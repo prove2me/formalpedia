@@ -1,0 +1,73 @@
+-- Prove2me | solution 1 for GlobalTheory.Harm.colActHom_diagInvAt_monomial
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-27T21:24:48.896426+00:00
+-- url     : https://prove2.me/submissions/d2002e15-6c80-424f-9d63-91e195168678
+
+import Mathlib
+import Definitions.hex_a5.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SumSmulMemOfSumZpowSmulMem
+import Definitions.hex_01.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HarmonicColumnOperatorEndMemOfUnitaryStable
+import Theorems.hex_5e.hex_e3.Thm_GlobalTheory_Harm_colAct_apply
+import Theorems.hex_46.hex_dc.Thm_GlobalTheory_Harm_colWeight_add
+import Theorems.hex_d3.hex_82.Thm_GlobalTheory_Harm_colWeight_single_xVar
+import Theorems.hex_b4.hex_2b.Thm_GlobalTheory_Harm_colWeight_single_yVar
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped ComplexConjugate
+open MvPolynomial Matrix
+open GlobalTheory GlobalTheory.Harm
+variable {R : Type*} [CommRing R] {T : Type*} [DecidableEq T] {p q : ℕ} {κ : Type*} [Fintype κ]
+  [DecidableEq κ]
+namespace GlobalTheory.Harm
+theorem _root_.solution (t : T) (k : κ) (u : Rˣ) (m : Var T p q κ →₀ ℕ) (c : R) :
+    colActHom (Pi.mulSingle t (diagInvAt k u)) (monomial m c : Poly R T p q κ) =
+      ((u ^ colWeight m t k : Rˣ) : R) • monomial m c := by
+  change colAct R T p q κ (Pi.mulSingle t (diagInvAt k u)) (monomial m c) = _
+  revert m c
+  have hX (v : Var T p q κ) : colAct R T p q κ (Pi.mulSingle t (diagInvAt k u)) (X v) =
+      ((u ^ colWeight (Finsupp.single v 1) t k : Rˣ) : R) • X v := by
+    obtain ⟨t', a | b, j⟩ := v
+    · rw [colAct_apply, colSubst_X_xVar, ← xForm_single, ← map_smul, colWeight_single_xVar]
+      congr 1; ext i
+      by_cases ht : t' = t
+      · subst ht
+        by_cases hj : j = k <;> by_cases hi : j = i <;>
+          simp [diagInvAt, diagonal_apply, Pi.single_apply, hj, hi, eq_comm] <;> simp_all [eq_comm]
+      · simp [Pi.mulSingle_eq_of_ne ht, Matrix.one_apply, Pi.single_apply, eq_comm, Ne.symm ht]
+    · rw [colAct_apply, colSubst_X_yVar, ← yForm_single, ← map_smul, colWeight_single_yVar]
+      congr 1; ext i
+      by_cases ht : t' = t
+      · subst ht
+        by_cases hj : j = k <;> by_cases hi : j = i <;>
+          simp [diagInvAt, diagonal_apply, Pi.single_apply, hj, hi, eq_comm] <;> simp_all [eq_comm]
+      · simp [Pi.mulSingle_eq_of_ne ht, Matrix.one_apply, Pi.single_apply, eq_comm, Ne.symm ht]
+  have hpow (v : Var T p q κ) (e : ℕ) :
+      colAct R T p q κ (Pi.mulSingle t (diagInvAt k u)) (monomial (Finsupp.single v e) 1) =
+        ((u ^ colWeight (Finsupp.single v e) t k : Rˣ) : R) • monomial (Finsupp.single v e) 1 := by
+    induction e with
+    | zero => simp [colWeight]
+    | succ e ih =>
+      rw [Finsupp.single_add, colWeight_add, monomial_add_single, pow_one, map_mul, ih, hX,
+        _root_.zpow_add, Units.val_mul, smul_mul_smul_comm]
+  have hm (m : Var T p q κ →₀ ℕ) : colAct R T p q κ (Pi.mulSingle t (diagInvAt k u)) (monomial m 1) =
+        ((u ^ colWeight m t k : Rˣ) : R) • monomial m 1 := by
+    induction m using Finsupp.induction_linear with
+    | zero => simp [colWeight]
+    | add m m' h h' =>
+      have e : (monomial (m + m') 1 : Poly R T p q κ) = monomial m 1 * monomial m' 1 := by
+        rw [monomial_mul, mul_one]
+      rw [e, map_mul, h, h', colWeight_add, _root_.zpow_add, Units.val_mul, smul_mul_smul_comm]
+    | single v e => exact hpow v e
+  intro m c
+  have e : (monomial m c : Poly R T p q κ) = c • monomial m 1 := by
+    rw [smul_monomial, smul_eq_mul, mul_one]
+  rw [e, map_smul, hm, smul_comm]
+end GlobalTheory.Harm

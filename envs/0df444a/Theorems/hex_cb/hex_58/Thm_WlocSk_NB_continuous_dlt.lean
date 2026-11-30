@@ -1,0 +1,32 @@
+-- Prove2me | Theorems.hex_cb.hex_58.Thm_WlocSk_NB_continuous_dlt
+-- name    : WlocSk.NB.continuous_dlt
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-11-28T16:14:57.638952+00:00
+-- url     : https://prove2.me/theorems/cb58d825-1fef-52d4-a77f-d7918944bc73
+-- title:
+--   NB: continuous dlt
+-- statement:
+--   The NB construction uses the continuous dlt property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/HaarTransversals/UnitaryHaarProducts/LocalWeightCharts/NShear.lean#L113-L115
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/HaarTransversals/UnitaryHaarProducts/LocalWeightCharts/NShear.lean#L113-L115
+
+import Definitions.hex_3e.hex_b9.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_NilpotentChartRightInverse
+import Definitions.hex_b6.hex_8f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LowerShearHaar_MeasurePreservingOfCard
+import Definitions.hex_cd.hex_25.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_NShear
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Formalism.QuantumDeterminants MeasureTheory
+noncomputable section
+open WlocSk WlocSk.NB
+variable {k r : ℕ}
+
+theorem WlocSk.NB.continuous_dlt (m₀ : Mx k r) : Continuous (dlt m₀) := by sorry

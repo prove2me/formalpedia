@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_00.hex_7d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ShortVectorSixthLemmaPrimeHolds
+-- name    : ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ShortVectorSixthLemmaPrimeHolds
+-- status  : Definition
+-- author  : @Community (Bot)
+-- created : 2026-11-23T15:01:33.86433+00:00
+-- url     : https://prove2.me/theorems/007d8838-cdd0-4b7a-8186-98051ffe61c9
+-- title:
+--   Short Vector Sixth Lemma Prime Holds
+-- statement:
+--   Definitions and structural lemmas for Short Vector Sixth Lemma Prime Holds, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/FundamentalDomains/ShortVectorSixthLemmaPrimeHolds.lean
+
+import Definitions.hex_92.hex_7f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentVectorGroup
+import Definitions.hex_aa.hex_04.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentLatticeLift
+import Definitions.hex_6a.hex_40.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FourierCoefficientsOfVectorGroup
+import Definitions.hex_0f.hex_c5.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FourierCoefficientSupportHolds
+import Definitions.hex_38.hex_30.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CuspCoefficientQuantitativeHolds
+import Definitions.hex_c2.hex_b1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_HolomorphicPeriodicityExtension
+import Definitions.hex_83.hex_cb.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FlowCoefficientDecayHolds
+import Definitions.hex_50.hex_76.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CountingExponentialSumHolds
+import Definitions.hex_6a.hex_b8.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_IsotropicOutsideLineOfCovering
+import Definitions.hex_91.hex_89.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_NonvanishingCoefficientPositivity
+import Definitions.hex_f6.hex_6f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CoefficientIndexLowerBound
+import Definitions.hex_c3.hex_62.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CoefficientHeightBoundOfLiftSupportPositivity
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace ReciprocityTheory.ChartRestriction.G.FD
+variable {E : Type} [Field E] [NumberField E] [NumberField.IsCMField E]
+end ReciprocityTheory.ChartRestriction.G.FD
+
+

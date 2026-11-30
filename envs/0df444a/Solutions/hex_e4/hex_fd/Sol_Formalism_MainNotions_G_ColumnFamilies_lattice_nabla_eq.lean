@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.ColumnFamilies.lattice_nabla_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-28T23:42:34.45013+00:00
+-- url     : https://prove2.me/submissions/1d025ca0-06d0-4408-8ad5-7da2b3703a8f
+
+import Definitions.hex_7f.hex_95.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_NablaDualLatticeOfIrreducibleLowestGenerated
+import Definitions.hex_82.hex_78.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_DividedPowerReverseDividedPowerEqSelf
+import Definitions.hex_82.hex_48.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_HighestWeightSpaceEqSpanHighestWeightVector
+import Definitions.hex_78.hex_aa.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_ContragredientLatticeFGOfIrreducible
+import Definitions.hex_33.hex_0d.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_LatticeGeneratedLowestWeight
+import Theorems.hex_d9.hex_ef.Thm_Formalism_MainNotions_G_ColumnFamilies_lattice_generated_lowest_weight
+import Theorems.hex_9c.hex_7a.Thm_Formalism_MainNotions_G_ColumnFamilies_contragredientIrreducible_generated
+import Theorems.hex_1a.hex_c5.Thm_Formalism_MainNotions_G_ColumnFamilies_dualFunctional_lowestWeight_injective
+import Theorems.hex_cc.hex_fe.Thm_Formalism_MainNotions_G_ColumnFamilies_nablaDualLattice_of_irreducible_lowest_generated
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.ColumnFamilies
+namespace Formalism.MainNotions.G.ColumnFamilies
+theorem _root_.solution (D : Formalism.BasicNotions.D7) : NablaContragredientEqDualLatticeDelta := nablaDualLattice_of_irreducible_lowest_generated (contragredientIrreducible_generated D) (dualFunctional_lowestWeight_injective D) (lattice_generated_lowest_weight D)
+end Formalism.MainNotions.G.ColumnFamilies

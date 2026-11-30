@@ -1,0 +1,262 @@
+-- Prove2me | solution 1 for WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalColoredPreparationCall.meets
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-04T16:16:11.747932+00:00
+-- url     : https://prove2.me/submissions/16850e6d-a038-4b8d-8a4c-80d07a4c8815
+
+import Definitions.hex_30.hex_b8.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_GlobalBank
+import Definitions.hex_81.hex_56.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_TernaryColoredSolverNeed
+import Definitions.hex_d8.hex_23.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_LightTernaryColoredSolver
+import Definitions.hex_cc.hex_5f.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_TernaryColoredPreparationCall
+import Theorems.hex_9e.hex_73.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_WeightedGlobalColoredPreparationCall_lift
+import Theorems.hex_83.hex_2c.Thm_Light_SolvesN_meets
+import Theorems.hex_50.hex_fb.Thm_Light_Solves_meets
+import Theorems.hex_32.hex_62.Thm_ThreeSum_LightArgumentTable_meets
+import Definitions.hex_a9.hex_f0.Def_WeightedCache3SUM_Alias_fe1d986d2522f297
+import Definitions.hex_f8.hex_33.Def_WeightedCache3SUM_Alias_4c62aff33317338c
+import Definitions.hex_1a.hex_d1.Def_WeightedCache3SUM_Alias_d9563e39a04084e5
+import Definitions.hex_4a.hex_dd.Def_WeightedCache3SUM_Alias_fecb00c51dea7534
+import Definitions.hex_ea.hex_56.Def_WeightedCache3SUM_Alias_ee0aafec5c99c3fa
+import Definitions.hex_46.hex_70.Def_WeightedCache3SUM_Alias_f2e191e7f7b92ebc
+import Definitions.hex_f4.hex_a7.Def_WeightedCache3SUM_Alias_9c326f345c0ba28d
+import Theorems.hex_79.hex_e0.Thm_ThreeSum_LightBlockQuery_meets
+import Definitions.hex_92.hex_3d.Def_WeightedCache3SUM_Alias_d7235e9f603abd3f
+import Definitions.hex_85.hex_7b.Def_WeightedCache3SUM_Alias_180c3abfd6d390ad
+import Definitions.hex_65.hex_ff.Def_WeightedCache3SUM_Alias_443601c744eb157d
+import Definitions.hex_69.hex_b5.Def_WeightedCache3SUM_Alias_84a6d1c69132a490
+import Definitions.hex_d9.hex_23.Def_WeightedCache3SUM_Alias_cd0e44d57dc54f82
+import Definitions.hex_0e.hex_85.Def_WeightedCache3SUM_Alias_98152438e5b788f3
+import Theorems.hex_20.hex_ef.Thm_ThreeSum_LightCoefficientDecode_meets
+import Definitions.hex_6c.hex_12.Def_WeightedCache3SUM_Alias_ec1db2019105351a
+import Definitions.hex_96.hex_55.Def_WeightedCache3SUM_Alias_e24e346b903ae22f
+import Definitions.hex_18.hex_ef.Def_WeightedCache3SUM_Alias_1bc522b5c56beb35
+import Definitions.hex_b7.hex_82.Def_WeightedCache3SUM_Alias_5d83a00a3f301eb9
+import Definitions.hex_12.hex_97.Def_WeightedCache3SUM_Alias_6cd6f72823a59258
+import Definitions.hex_d7.hex_e1.Def_WeightedCache3SUM_Alias_84379a8b0e0ffbf1
+import Definitions.hex_2f.hex_35.Def_WeightedCache3SUM_Alias_9d1dcf23da3dbe87
+import Theorems.hex_6a.hex_a7.Thm_ThreeSum_LightColoredTwoSum_meets
+import Theorems.hex_34.hex_a2.Thm_ThreeSum_LightDeletedTwoSum_meets
+import Definitions.hex_58.hex_2c.Def_WeightedCache3SUM_Alias_673095557addf664
+import Definitions.hex_2f.hex_7a.Def_WeightedCache3SUM_Alias_31257a44f822c74e
+import Theorems.hex_b6.hex_4f.Thm_ThreeSum_LightExplicitSum_meets
+import Theorems.hex_a6.hex_7f.Thm_ThreeSum_LightExtensionFactorCheck_Procs_meets
+import Theorems.hex_39.hex_b4.Thm_ThreeSum_LightExtensionFactorPredicate_Procs_meets
+import Theorems.hex_0e.hex_7a.Thm_ThreeSum_LightExtensionMultiplyCell_meets
+import Theorems.hex_1b.hex_07.Thm_ThreeSum_LightExtensionMultiplyTable_meets
+import Theorems.hex_cb.hex_0e.Thm_ThreeSum_LightExtensionQuotientPredicate_Procs_meets
+import Theorems.hex_3c.hex_c7.Thm_ThreeSum_LightExtensionSeedMatrix_meets
+import Theorems.hex_ca.hex_70.Thm_ThreeSum_LightExtensionSeedRow_meets
+import Theorems.hex_1e.hex_4d.Thm_ThreeSum_LightFiniteTable_meets
+import Definitions.hex_7a.hex_cd.Def_WeightedCache3SUM_Alias_3718d050d478b160
+import Definitions.hex_16.hex_83.Def_WeightedCache3SUM_Alias_35c8db9f38e66e96
+import Definitions.hex_70.hex_43.Def_WeightedCache3SUM_Alias_54cf43efc96d8adf
+import Theorems.hex_cf.hex_73.Thm_ThreeSum_LightLeafSum_meets
+import Definitions.hex_d6.hex_e3.Def_WeightedCache3SUM_Alias_9f151fd16c06b1ef
+import Definitions.hex_cd.hex_d7.Def_WeightedCache3SUM_Alias_eb65baeba73fd57c
+import Definitions.hex_36.hex_a6.Def_WeightedCache3SUM_Alias_3b3552e2795ab46d
+import Definitions.hex_2f.hex_6b.Def_WeightedCache3SUM_Alias_e2ad5e59f3af6ab7
+import Definitions.hex_a4.hex_0e.Def_WeightedCache3SUM_Alias_3252ff1ef14149f2
+import Definitions.hex_ba.hex_41.Def_WeightedCache3SUM_Alias_737c7144994f79de
+import Definitions.hex_a9.hex_c5.Def_WeightedCache3SUM_Alias_de0ba8c01a8a208c
+import Definitions.hex_e2.hex_26.Def_WeightedCache3SUM_Alias_d061ef657958844a
+import Definitions.hex_d3.hex_ef.Def_WeightedCache3SUM_Alias_2ab790e73b946b9f
+import Definitions.hex_f8.hex_16.Def_WeightedCache3SUM_Alias_c287aeb916bf4368
+import Definitions.hex_b6.hex_b6.Def_WeightedCache3SUM_Alias_e1d95931a2ead3e4
+import Theorems.hex_09.hex_58.Thm_ThreeSum_LightModuloCounts_Procs_meets
+import Definitions.hex_a2.hex_95.Def_WeightedCache3SUM_Alias_03cdb09d18890d4e
+import Definitions.hex_4e.hex_be.Def_WeightedCache3SUM_Alias_d92129e9a4741fac
+import Theorems.hex_c3.hex_a9.Thm_ThreeSum_LightNaturalDot_meets
+import Definitions.hex_11.hex_f0.Def_WeightedCache3SUM_Alias_d98593d0ef804094
+import Definitions.hex_0e.hex_d6.Def_WeightedCache3SUM_Alias_aeb4de5e6b301b55
+import Theorems.hex_82.hex_26.Thm_ThreeSum_LightOriginalBucketFilter_meets
+import Definitions.hex_62.hex_49.Def_WeightedCache3SUM_Alias_375bd97fc128be02
+import Definitions.hex_2c.hex_eb.Def_WeightedCache3SUM_Alias_54f2bf19dfb01d66
+import Definitions.hex_db.hex_4d.Def_WeightedCache3SUM_Alias_9a4576158068ee52
+import Theorems.hex_1c.hex_4d.Thm_ThreeSum_LightPairSearch_meets
+import Definitions.hex_c5.hex_58.Def_WeightedCache3SUM_Alias_97fa2774a4e14663
+import Theorems.hex_b1.hex_11.Thm_ThreeSum_LightPolynomialCoefficient_meets
+import Theorems.hex_c0.hex_16.Thm_ThreeSum_LightPolynomialProductArray_meets
+import Theorems.hex_36.hex_5d.Thm_ThreeSum_LightPolynomialProductCheck_meets
+import Theorems.hex_f7.hex_c9.Thm_ThreeSum_LightPolynomialQuotientCheck_Procs_meets
+import Theorems.hex_fa.hex_87.Thm_ThreeSum_LightPrimality_Procs_meets
+import Definitions.hex_cb.hex_41.Def_WeightedCache3SUM_Alias_137b880911028d95
+import Theorems.hex_23.hex_5f.Thm_ThreeSum_LightPrimeAddArray_meets
+import Definitions.hex_84.hex_f6.Def_WeightedCache3SUM_Alias_a00dee90c4e0ea45
+import Definitions.hex_8f.hex_82.Def_WeightedCache3SUM_Alias_e3ff37f6db941441
+import Definitions.hex_94.hex_c8.Def_WeightedCache3SUM_Alias_daea56ef26e5693b
+import Definitions.hex_b4.hex_e1.Def_WeightedCache3SUM_Alias_874c626a95c648fa
+import Definitions.hex_fc.hex_ce.Def_WeightedCache3SUM_Alias_e6a24ed55341e959
+import Definitions.hex_5a.hex_92.Def_WeightedCache3SUM_Alias_4b4040d8de1fb856
+import Definitions.hex_f1.hex_66.Def_WeightedCache3SUM_Alias_32e47c9a32bb047b
+import Theorems.hex_0f.hex_33.Thm_ThreeSum_LightReportingAffine_meets
+import Definitions.hex_18.hex_3d.Def_WeightedCache3SUM_Alias_166ac700a68b6c71
+import Definitions.hex_1d.hex_a5.Def_WeightedCache3SUM_Alias_7aba91d69ad782cd
+import Definitions.hex_cf.hex_ee.Def_WeightedCache3SUM_Alias_4b224c9ee30c137c
+import Definitions.hex_cc.hex_8b.Def_WeightedCache3SUM_Alias_dc0a334da481a327
+import Definitions.hex_3f.hex_7e.Def_WeightedCache3SUM_Alias_9b3006da0fcbdf4e
+import Theorems.hex_8f.hex_c2.Thm_ThreeSum_LightScaleArray_meets
+import Theorems.hex_52.hex_ea.Thm_ThreeSum_LightScales_Procs_meets
+import Definitions.hex_e5.hex_64.Def_WeightedCache3SUM_Alias_984013d7ba738e5d
+import Definitions.hex_10.hex_c6.Def_WeightedCache3SUM_Alias_276ab4baf5d9c1f3
+import Definitions.hex_57.hex_74.Def_WeightedCache3SUM_Alias_3cbba57b9f47c556
+import Theorems.hex_40.hex_b3.Thm_ThreeSum_LightSignedBoxSetup_meets
+import Theorems.hex_82.hex_9d.Thm_ThreeSum_LightSignedCoefficientLayout_meets
+import Theorems.hex_31.hex_c9.Thm_ThreeSum_LightSignedCoefficientMatrix_meets
+import Theorems.hex_0a.hex_05.Thm_ThreeSum_LightSignedFiniteTable_meets
+import Theorems.hex_a9.hex_1e.Thm_ThreeSum_LightSignedLeafBatch_meets
+import Theorems.hex_18.hex_8e.Thm_ThreeSum_LightSignedLeafCell_meets
+import Definitions.hex_4f.hex_b1.Def_WeightedCache3SUM_Alias_d9b8d9638683d951
+import Theorems.hex_6c.hex_e2.Thm_ThreeSum_LightSignedLeafTable_meets
+import Theorems.hex_34.hex_b0.Thm_ThreeSum_LightSignedLeaf_meets
+import Theorems.hex_55.hex_f9.Thm_ThreeSum_LightSignedRowHash_Procs_meets
+import Definitions.hex_04.hex_19.Def_WeightedCache3SUM_Alias_73246870e6a638ab
+import Definitions.hex_63.hex_7b.Def_WeightedCache3SUM_Alias_f253b70ba796e513
+import Definitions.hex_43.hex_31.Def_WeightedCache3SUM_Alias_db7e3579c631dfa5
+import Definitions.hex_c7.hex_4b.Def_WeightedCache3SUM_Alias_8c6e823b5fcef3e6
+import Definitions.hex_14.hex_98.Def_WeightedCache3SUM_Alias_3b570d79c28763f9
+import Definitions.hex_de.hex_a3.Def_WeightedCache3SUM_Alias_075817043fa4e845
+import Definitions.hex_34.hex_65.Def_WeightedCache3SUM_Alias_724c353a3aa82655
+import Theorems.hex_04.hex_5c.Thm_ThreeSum_LightSourceResidues_meets
+import Theorems.hex_77.hex_58.Thm_ThreeSum_LightSpanAxpy_meets
+import Theorems.hex_8e.hex_6f.Thm_ThreeSum_LightSpanCatalogBlock_meets
+import Theorems.hex_4b.hex_46.Thm_ThreeSum_LightSpanCatalogStep_meets
+import Theorems.hex_59.hex_5e.Thm_ThreeSum_LightSpanCatalogTest_meets
+import Theorems.hex_ec.hex_96.Thm_ThreeSum_LightSpanRowEqual_meets
+import Theorems.hex_34.hex_a6.Thm_ThreeSum_LightSparseQuery_meets
+import Definitions.hex_97.hex_d7.Def_WeightedCache3SUM_Alias_5c1e55e66cf081b7
+import Definitions.hex_77.hex_af.Def_WeightedCache3SUM_Alias_f29d07b5f5ce2e2c
+import Definitions.hex_9f.hex_e6.Def_WeightedCache3SUM_Alias_098d503c7eb426c7
+import Definitions.hex_30.hex_5c.Def_WeightedCache3SUM_Alias_037fdff845f4735d
+import Definitions.hex_ed.hex_55.Def_WeightedCache3SUM_Alias_8a94481881de516b
+import Theorems.hex_b6.hex_ba.Thm_ThreeSum_LightTernaryAppendKeys_Procs_meets
+import Theorems.hex_86.hex_bf.Thm_ThreeSum_LightTernaryBankAssembly_meets
+import Theorems.hex_0b.hex_21.Thm_ThreeSum_LightTernaryBudgetStep_meets
+import Theorems.hex_2e.hex_30.Thm_ThreeSum_LightTernaryCarryApply_meets
+import Theorems.hex_29.hex_2e.Thm_ThreeSum_LightTernaryCarryCodes_meets
+import Theorems.hex_f1.hex_43.Thm_ThreeSum_LightTernaryColorPrelude_meets
+import Theorems.hex_9a.hex_c2.Thm_ThreeSum_LightTernaryCountFrontend_meets
+import Theorems.hex_08.hex_0f.Thm_ThreeSum_LightTernaryCountFrontend_row
+import Theorems.hex_00.hex_2d.Thm_ThreeSum_LightTernaryDivide_meets
+import Theorems.hex_46.hex_ea.Thm_ThreeSum_LightTernaryEnumeration_meets
+import Theorems.hex_ac.hex_2a.Thm_ThreeSum_LightTernaryEulerMemo_meets
+import Theorems.hex_83.hex_b2.Thm_ThreeSum_LightTernaryEulerMetadata_meets
+import Theorems.hex_87.hex_cd.Thm_ThreeSum_LightTernaryEulerRow_meets
+import Theorems.hex_09.hex_6f.Thm_ThreeSum_LightTernaryEulerScan_meets
+import Theorems.hex_a0.hex_a0.Thm_ThreeSum_LightTernaryGroupBankStep_meets
+import Theorems.hex_46.hex_56.Thm_ThreeSum_LightTernaryGroupedBanks_meets
+import Theorems.hex_ce.hex_a4.Thm_ThreeSum_LightTernaryGroupedSourceKeys_meets
+import Theorems.hex_f4.hex_16.Thm_ThreeSum_LightTernaryGroupedSources_meets
+import Theorems.hex_71.hex_a4.Thm_ThreeSum_LightTernaryInversePass_meets
+import Theorems.hex_44.hex_d4.Thm_ThreeSum_LightTernaryMetadata_meets
+import Theorems.hex_bf.hex_a1.Thm_ThreeSum_LightTernaryMomentAccumulate_meets
+import Theorems.hex_a0.hex_ef.Thm_ThreeSum_LightTernaryMomentChannelStep_Procs_meets
+import Theorems.hex_1e.hex_34.Thm_ThreeSum_LightTernaryNearDigits_meets
+import Theorems.hex_93.hex_24.Thm_ThreeSum_LightTernaryNearEnumerationMain_meets
+import Theorems.hex_2e.hex_b1.Thm_ThreeSum_LightTernaryNearSourceWords_meets
+import Theorems.hex_13.hex_b5.Thm_ThreeSum_LightTernaryNearSource_meets
+import Theorems.hex_63.hex_63.Thm_ThreeSum_LightTernaryOriginalRequester_Procs_meets
+import Theorems.hex_8a.hex_61.Thm_ThreeSum_LightTernaryPairedPolynomial_meets
+import Theorems.hex_41.hex_e1.Thm_ThreeSum_LightTernaryPairedPotentialBatch_meets
+import Theorems.hex_a5.hex_74.Thm_ThreeSum_LightTernaryPairedPotential_meets
+import Theorems.hex_42.hex_50.Thm_ThreeSum_LightTernaryPass_meets
+import Theorems.hex_64.hex_97.Thm_ThreeSum_LightTernaryPredecessorTable_meets
+import Theorems.hex_75.hex_1f.Thm_ThreeSum_LightTernaryPredecessor_meets
+import Theorems.hex_20.hex_08.Thm_ThreeSum_LightTernaryPreparedState_Snapshot_meets
+import Theorems.hex_54.hex_c9.Thm_ThreeSum_LightTernaryProductChannel_meets
+import Theorems.hex_5a.hex_25.Thm_ThreeSum_LightTernaryProduct_meets
+import Theorems.hex_ad.hex_e8.Thm_ThreeSum_LightTernaryQueryLookup_meets
+import Theorems.hex_4d.hex_ff.Thm_ThreeSum_LightTernaryRankTable_meets
+import Theorems.hex_bb.hex_4c.Thm_ThreeSum_LightTernaryRank_meets
+import Theorems.hex_08.hex_03.Thm_ThreeSum_LightTernaryRepeatWord_meets
+import Theorems.hex_22.hex_9b.Thm_ThreeSum_LightTernaryRequesterMatrix_Procs_meets
+import Theorems.hex_53.hex_5f.Thm_ThreeSum_LightTernaryRowSelector_meets
+import Theorems.hex_da.hex_06.Thm_ThreeSum_LightTernaryScalarChannel_meets
+import Theorems.hex_b3.hex_4d.Thm_ThreeSum_LightTernarySignedMatrix_Procs_meets
+import Theorems.hex_ed.hex_ee.Thm_ThreeSum_LightTernarySignedRow_Procs_meets
+import Theorems.hex_56.hex_4b.Thm_ThreeSum_LightTernarySourceHistogram_meets
+import Theorems.hex_da.hex_09.Thm_ThreeSum_LightTernarySourceKeys_meets
+import Theorems.hex_e6.hex_8a.Thm_ThreeSum_LightTernaryTaggedChannel_meets
+import Theorems.hex_00.hex_c2.Thm_ThreeSum_LightTernaryTensorScatter_meets
+import Theorems.hex_99.hex_df.Thm_ThreeSum_LightTernaryWantedCanonical_meets
+import Theorems.hex_85.hex_35.Thm_ThreeSum_LightTernaryWantedRowDispatch_meets
+import Theorems.hex_77.hex_6b.Thm_ThreeSum_LightTernaryWeightedHistogram_meets
+import Definitions.hex_55.hex_b3.Def_WeightedCache3SUM_Alias_7018b9952430b957
+import Definitions.hex_55.hex_91.Def_WeightedCache3SUM_Alias_5471e369d555e9e5
+import Definitions.hex_14.hex_0c.Def_WeightedCache3SUM_Alias_b5410f4bcc10d599
+import Definitions.hex_d5.hex_84.Def_WeightedCache3SUM_Alias_faf0bf412734022a
+import Definitions.hex_bb.hex_02.Def_WeightedCache3SUM_Alias_c0e528b1e0cee255
+import Definitions.hex_78.hex_e7.Def_WeightedCache3SUM_Alias_44f02ed11cdb23f7
+import Definitions.hex_0e.hex_34.Def_WeightedCache3SUM_Alias_d110f06b53aa1a96
+import Definitions.hex_68.hex_69.Def_WeightedCache3SUM_Alias_197272b1cee37ac5
+import Theorems.hex_64.hex_79.Thm_ThreeSum_ReportingHostRelocation_meets
+import Theorems.hex_cf.hex_40.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightCacheEnumeration_meets
+import Theorems.hex_79.hex_69.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedBankAssembly_meets
+import Theorems.hex_00.hex_fd.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedCost_meets
+import Theorems.hex_42.hex_7a.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedCountFrontend_meets
+import Theorems.hex_11.hex_b3.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedCountFrontend_row
+import Theorems.hex_1c.hex_3f.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedEnumerationSetup_meets
+import Theorems.hex_dd.hex_f3.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedEulerMetadata_meets
+import Theorems.hex_73.hex_46.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGlobalColorPreparationProof_meets
+import Theorems.hex_86.hex_da.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGlobalDigitLength_meets
+import Theorems.hex_45.hex_43.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGlobalMomentChannelFactory_meets
+import Theorems.hex_ae.hex_0c.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGlobalPrefixSetup_meets
+import Theorems.hex_b4.hex_b6.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGlobalQuarticStep_meets
+import Theorems.hex_c5.hex_e0.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGroupBankStep_meets
+import Theorems.hex_54.hex_2b.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGroupedBanks_meets
+import Theorems.hex_1b.hex_c2.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedNearDigits_meets
+import Theorems.hex_bc.hex_b8.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedNearEnumerationMain_meets
+import Theorems.hex_7a.hex_58.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedNearSourceWords_meets
+import Theorems.hex_cf.hex_61.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedNearSource_meets
+import Theorems.hex_36.hex_6f.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedPredecessorTable_meets
+import Theorems.hex_0e.hex_5a.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedPredecessor_meets
+import Theorems.hex_b5.hex_68.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedPreparedState_Snapshot_meets
+import Theorems.hex_ee.hex_13.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedWantedRowDispatch_meets
+import Theorems.hex_2e.hex_c4.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_WeightedGlobalColoredSolverNeed_dimension_words
+import Theorems.hex_20.hex_47.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_WeightedGlobalColoredSolverNeed_preparation_bounds
+import Theorems.hex_53.hex_93.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_WeightedGlobalColoredSolverNeed_preparation_fits
+attribute [local simp] ThreeSum.LightTernaryCountFrontend.row
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedCountFrontend.row
+
+
+
+set_option autoImplicit false
+open WeightedCache3SUMRefinement_e1ae71d
+open _root_.ThreeSum
+noncomputable section
+open WeightedCache3SUMRefinement_e1ae71d.ThreeSum WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalColoredPreparationCall
+open Light LightWeightedGlobalColoredSolver
+set_option maxHeartbeats 2000000
+set_option maxRecDepth 24000
+namespace WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalColoredPreparationCall
+theorem _root_.solution {p m F : ℕ} [Fact p.Prime]
+    {maps : Fin F→WeightedGlobalCoverGoodMaps.Weight m p} {τ cap M radix K H drift scale n U free depth src params row menu : ℕ}
+    (Alloc : WeightedGlobalArenaAllocation.Allocation maps τ cap M radix K H drift scale)
+    {lim : Limits} (μ : ℕ→ℤ)
+    (color : Coloring.Parameter (LightColorParametersCosts.width n)) (x : Fin n→ℤ)
+    (xl yl zl xr yr zr : List ℤ) (raws : List ℤ) (words mapCodes : List ℕ)
+    (bDigit a b scaleBase R alpha2 alphaRank localQ L postMain : ℕ) (post : Program)
+    (hn : 0<n) (hb : 1<radix) (hneed : (WeightedGlobalColoredSolverNeed.need Alloc n U).Ok lim free depth)
+    (hsrc : src+n≤free) (hparams : params+19≤free) (hparams9 : 9≤params)
+    (hrow : row+6≤free) (hmenu : menu≤free)
+    (hUread : μ (params-9)=(U:ℤ))
+    (hRread : μ (params-8)=(LightWeightedGlobalDimensions.r M n:ℤ))
+    (hJread : μ (params-7)=(LightWeightedGlobalDimensions.J M radix n U:ℤ))
+    (hqread : μ (params-5)=((p^(LightWeightedGlobalDimensions.dim M radix p K n U):ℕ):ℤ))
+    (hmenuread : μ (params-3)=(menu:ℤ)) (hbits : μ params=(Scales.inputBits n:ℤ))
+    (hfields : Seg μ row (ColorParameters.fields color))
+    (hinput : Seg μ src (List.ofFn x)) (hbound : ∀i,|x i|≤(U:ℤ)) :
+    Meets lim (program radix Alloc.D Alloc.E K bDigit a b scaleBase p R F m alpha2 alphaRank localQ L
+      raws words mapCodes xl yl zl xr yr zr post postMain) 50 (depth+1)
+      [src,n,params,row,free] μ
+      (LightWeightedGlobalColorPreparationProof.time n (LightWeightedGlobalDimensions.J M radix n U) U)
+      (fun ret ν=>LightWeightedGlobalColorPreparationProof.Output μ ν free U (LightWeightedGlobalDimensions.r M n)
+        (LightWeightedGlobalDimensions.J M radix n U) (p^(LightWeightedGlobalDimensions.dim M radix p K n U)) menu radix color x ret) := by
+  have hw:=WeightedGlobalColoredSolverNeed.dimension_words Alloc hneed
+  have hm : (menu:ℤ)≤lim.word :=
+    (Int.ofNat_le.mpr (hmenu.trans (by have:=hneed.cells;omega))).trans hneed.space
+  exact lift raws words mapCodes xl yl zl xr yr zr post postMain
+    (LightWeightedGlobalColorPreparationProof.meets μ color x hn hb
+      (WeightedGlobalColoredSolverNeed.preparation_bounds Alloc hneed) hsrc hparams hparams9 hrow
+      (WeightedGlobalColoredSolverNeed.preparation_fits Alloc hneed) hw.1 hw.2.2.2 hm
+      hUread hRread hJread hqread hmenuread hbits hfields hinput hbound)
+end WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalColoredPreparationCall

@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.CH.H_eq_blk
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T18:54:22.767131+00:00
+-- url     : https://prove2.me/submissions/d88b7282-ce7f-47a1-a485-71c0684e07c8
+
+import Mathlib
+import Definitions.hex_b3.hex_b5.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_OfNatTrans
+import Definitions.hex_1c.hex_80.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_FaceFaceApply
+import Definitions.hex_79.hex_22.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_InstAddCommGroup
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+set_option linter.unusedVariables false
+noncomputable section
+open CategoryTheory
+open GlobalTheory.CatH (face toLast)
+universe w w' w'' v u v' u' v'' u''
+open CrystallineSemistableComparison
+attribute [instance] Cx.instAddCommGroup Cx.instModule
+universe w₁ w₂ w₃
+open CrystallineSemistableComparison.CH
+variable {R : Type} [CommRing R] {C : Type u} [Category.{v} C] (F : C ⥤ ModuleCat.{w} R)
+variable {F} {R' : Type} [CommRing R'] {C' : Type u'} [Category.{v'} C'] {F' : C' ⥤ ModuleCat.{w'} R'} {σ : R →+* R'}
+namespace CrystallineSemistableComparison.CH
+theorem _root_.solution (F : C ⥤ ModuleCat.{0} R) (n : ℕ) : H F n = GlobalTheory.CatH.H F n := rfl
+end CrystallineSemistableComparison.CH

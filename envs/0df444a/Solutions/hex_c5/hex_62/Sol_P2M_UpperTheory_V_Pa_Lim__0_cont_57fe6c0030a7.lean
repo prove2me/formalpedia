@@ -1,0 +1,27 @@
+-- Prove2me | solution 1 for P2M_UpperTheory_V_Pa_Lim__0_cont_57fe6c0030a7
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-28T02:28:07.068216+00:00
+-- url     : https://prove2.me/submissions/f921c496-b3b8-4918-9a69-777444c378d0
+
+import Definitions.hex_60.hex_64.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_PatchedSupportCompletions
+import Definitions.hex_e8.hex_8f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AlgebraTools_ProfDefs
+import Definitions.hex_cb.hex_9a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_SeparableMatrixStability_SecondSelmerSpanBoundAtAllLevels
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open IsLocalRing Matrix Filter UpperTheory.V.Alg UpperTheory.V.W UpperTheory.V.AlgebraTools
+open UpperTheory UpperTheory.V UpperTheory.V.Pa
+variable {l : ℕ} [Fact l.Prime] {L : Loc}
+open UpperTheory.V.Pa.Lim
+variable {G0 : Glob l L} {T : TWGrp G0} (Λ : Lim T)
+namespace UpperTheory.V.Pa.Lim
+theorem _root_.solution (N : ℕ) : Continuous (Λ.π0 N) := ((Λ.π_cont N).comp continuous_subtype_val).subtype_mk _
+end UpperTheory.V.Pa.Lim

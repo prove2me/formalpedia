@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.multiplicity_one
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-27T09:47:33.036601+00:00
+-- url     : https://prove2.me/submissions/b3898bc1-2b1a-4a2e-b519-7807a70d1cd3
+
+import Definitions.hex_79.hex_e3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CommonEigenvectors
+import Definitions.hex_66.hex_d3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HighestWeightPolynomials
+import Definitions.hex_20.hex_04.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CapelliAbstractCharacter
+import Definitions.hex_a4.hex_39.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StarSumLemmas
+import Definitions.hex_aa.hex_d4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BorderedDeterminants
+import Definitions.hex_32.hex_28.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BranchingSystems
+import Definitions.hex_c9.hex_7a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ClosureOperators
+import Definitions.hex_16.hex_eb.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_WeightMonotonicity
+import Definitions.hex_34.hex_f0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StrictBoxOrder
+import Definitions.hex_aa.hex_50.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_IrreducibleCapelliModules
+import Theorems.hex_c6.hex_e7.Thm_Formalism_FourierDecayAlt_P_dual_minor
+import Theorems.hex_5e.hex_76.Thm_Formalism_FourierDecayAlt_P_exists_singular_maximal_vector
+import Theorems.hex_88.hex_74.Thm_Formalism_FourierDecayAlt_P_qr_multOne_of
+import Theorems.hex_6c.hex_2d.Thm_Formalism_FourierDecayAlt_P_span_singular_vectors
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.FourierDecayAlt
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Qr.MultOne := qr_multOne_of exists_singular_maximal_vector dual_minor span_singular_vectors
+end Formalism.FourierDecayAlt.P

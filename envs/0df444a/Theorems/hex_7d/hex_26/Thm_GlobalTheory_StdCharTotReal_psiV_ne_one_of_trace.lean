@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_7d.hex_26.Thm_GlobalTheory_StdCharTotReal_psiV_ne_one_of_trace
+-- name    : GlobalTheory.StdCharTotReal.psiV_ne_one_of_trace
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-28T16:10:11.881001+00:00
+-- url     : https://prove2.me/theorems/7d26dc67-2903-54d7-b48d-4913ba18b802
+-- title:
+--   Std Char Tot Real: psi V ne one of trace
+-- statement:
+--   The Std Char Tot Real construction uses the psi V ne one of trace property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/PsiVNeOneOfTrace.lean#L119-L142
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/PsiVNeOneOfTrace.lean#L119-L142
+
+import Mathlib
+import Definitions.hex_a8.hex_5c.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_Measures
+import Definitions.hex_61.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_AddCharTrivialIntegralFiniteAdeleMul
+import Definitions.hex_d3.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FiniteAdeleStrongApproximationModNat
+import Definitions.hex_31.hex_87.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsUniqueIdeleOfLinearEquivQuotientLocal
+import Definitions.hex_33.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_StdCharFinitePartRationalEqExpTrace
+import Definitions.hex_9d.hex_55.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_PsiVNeOneOfTrace
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain MeasureTheory Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.SG.Sub Formalism.L2.SG.Measures
+open scoped TensorProduct ENNReal nonZeroDivisors
+open GlobalTheory GlobalTheory.StdCharTotReal
+variable {F : Type} [Field F] [NumberField F]
+
+theorem GlobalTheory.StdCharTotReal.psiV_ne_one_of_trace {ψ : AddChar (AF F) ℂ} (h : IsCharAF F ψ)
+    (hinf : ∀ a : F, psiInf F ψ (algebraMap F (Ainf F) a) =
+      Complex.exp (2 * Real.pi * Complex.I * ((Algebra.trace ℚ F a : ℚ) : ℂ))) (v : HeightOneSpectrum (𝓞 F)) :
+    ∃ y, psiV F ψ v y ≠ 1 := by sorry

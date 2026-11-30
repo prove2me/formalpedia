@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_23.hex_e7.Thm_GlobalTheory_Henselisation_EtNbhd_trans_isLocalHom_injective
+-- name    : GlobalTheory.Henselisation.EtNbhd.trans_isLocalHom_injective
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-29T18:44:43.115659+00:00
+-- url     : https://prove2.me/theorems/23e73612-4010-579f-b295-0a3be42c1c6a
+-- title:
+--   Et Nbhd: trans is Local Hom injective
+-- statement:
+--   The Et Nbhd construction uses the trans is Local Hom injective property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EtaleNbhdLocalRingTransitionMapIsLocalHomInjecti.lean#L7-L23
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EtaleNbhdLocalRingTransitionMapIsLocalHomInjecti.lean#L7-L23
+
+import Mathlib
+import Definitions.hex_f4.hex_d1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InstPreorder
+import Definitions.hex_d1.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleNbhdLocalRingTransitionMapIsLocalHomInjecti
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open IsLocalRing GlobalTheory.Henselisation
+open GlobalTheory GlobalTheory.Henselisation
+
+theorem GlobalTheory.Henselisation.EtNbhd.trans_isLocalHom_injective (R : Type) [CommRing R] [IsLocalRing R] (i j : EtNbhd R)
+    (h : i ≤ j) : IsLocalHom (EtNbhd.trans h) ∧ Function.Injective (EtNbhd.trans h) := by sorry

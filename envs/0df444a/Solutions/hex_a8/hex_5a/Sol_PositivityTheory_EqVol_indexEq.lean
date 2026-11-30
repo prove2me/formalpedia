@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for PositivityTheory.EqVol.indexEq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-29T13:58:12.839156+00:00
+-- url     : https://prove2.me/submissions/1b397d03-a0e0-441d-bcf3-eb1bb22d5993
+
+import Definitions.hex_72.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_LandherrAndLandherrSt
+import Definitions.hex_fa.hex_10.Def_Development_WeilBound_CoreStatements_EqualVolumeCompactOpens_SaOpen
+import Definitions.hex_6d.hex_07.Def_Development_WeilBound_CoreStatements_EqualVolumeCompactOpens_LocalToAdelic
+import Definitions.hex_03.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CmTypeLetterFrameColumnDictionary
+import Definitions.hex_a5.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsCombAtIffIsDerivAt0
+import Definitions.hex_99.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_UniformizationPeriodLatticeChange
+import Definitions.hex_29.hex_40.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsInvariantNatLengthLattice
+import Definitions.hex_cb.hex_00.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsLevelBlockOfEq
+import Definitions.hex_99.hex_de.Def_Development_WeilBound_CoreStatements_EqualVolumeCompactOpens_LevelIndexEq
+import Theorems.hex_5a.hex_b5.Thm_PositivityTheory_EqVol_coSA
+import Theorems.hex_8a.hex_8b.Thm_PositivityTheory_EqVol_divisible
+import Theorems.hex_4a.hex_cc.Thm_PositivityTheory_EqVol_indexEq_of
+import Theorems.hex_43.hex_44.Thm_PositivityTheory_EqVol_saOpen
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.EqVol
+namespace PositivityTheory.EqVol
+theorem _root_.solution : IndexEq := indexEq_of (coSA saOpen) divisible
+end PositivityTheory.EqVol

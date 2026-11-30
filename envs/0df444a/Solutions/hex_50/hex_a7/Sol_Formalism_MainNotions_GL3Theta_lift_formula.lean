@@ -1,0 +1,100 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.GL3Theta.lift_formula
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-29T16:14:13.845316+00:00
+-- url     : https://prove2.me/submissions/aff555f7-10d0-4fc5-bd1c-f4e001c882d5
+
+import Mathlib
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_b8.hex_f5.Def_Formalism_SharpRestriction_ParConsts
+import Definitions.hex_04.hex_0a.Def_Formalism_SharpRestriction_GlobalSchurBounds_GeneralLinearActions_IsDiscriminantTwelfthRootOfIdealLattice
+import Definitions.hex_df.hex_1f.Def_Formalism_SharpRestriction_GlobalSchurBounds_TaylorLogMetric
+import Definitions.hex_0a.hex_2f.Def_Formalism_SharpRestriction_GlobalSchurBounds_GL3Theta
+import Theorems.hex_da.hex_2f.Thm_Formalism_MainNotions_GL3Theta_lift_eqC
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+
+
+
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.GL3Theta
+open NumberField Formalism.BasicNotions Classical Formalism.MainNotions.TaylorLogMetric
+namespace Formalism.MainNotions.GL3Theta
+theorem _root_.solution (D : D7) (T : Tor D) (e : FamE D) {u : D.what₂.Word}
+    {C : ColumnChain D.R D.what₂.Tau (D.hcW u)} (O : LiftObj D C) (i : ℕ) (hi : i < D.R.m) (h : liftTie D T e O i)
+    (φ : C.cls i → C.Y i → ℂ) (Q : C.cls i → MvPolynomial (FrV D (D.R.N i)) ℂ)
+    (hQ : ∀ c, C.sharp i (φ c) = fun y => evFr D (Q c) (O.frm i y)) (c' : C.cls (i + 1)) (y' : C.Y (i + 1)) :
+    C.K i φ c' y' = ∑ c, (((Nat.card (C.stab i c) : ℕ) : ℂ)⁻¹) *
+      ((((rhoOf D O.mt i (O.dt i c) : ℂˣ) : ℂ) * ((rhoOf' D O.mt i (O.dt (i + 1) c') : ℂˣ) : ℂ)) *
+        ((∏ τ, (C.de (i + 1) y' τ) ^ (C.sDiv i τ))⁻¹ *
+          applyAt0 D (polD D O.dgen (Q c) (O.frm (i + 1) y')) (O.Th i c c'))) := by
+  obtain ⟨-, h2⟩ := h
+  rw [lift_eqC D C O.mt O.dt O.c13 i hi φ c', Finset.sum_apply]
+  refine Finset.sum_congr rfl fun c _ => ?_
+  have key := h2 c c' (Q c) y'
+  rw [hQ c]
+  simp only [Pi.smul_apply, smul_eq_mul, Formalism.BasicNotions.ColumnChain.divDe, Formalism.BasicNotions.mulFun, LinearMap.coe_mk,
+    AddHom.coe_mk, key]
+end Formalism.MainNotions.GL3Theta

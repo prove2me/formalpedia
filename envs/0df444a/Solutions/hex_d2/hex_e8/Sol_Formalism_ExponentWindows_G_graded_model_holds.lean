@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.ExponentWindows.G.graded_model_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-28T17:13:29.746472+00:00
+-- url     : https://prove2.me/submissions/dec58926-ca1c-41bf-b870-010f85910770
+
+import Mathlib
+import Definitions.hex_13.hex_82.Def_Formalism_DistinguishedUnitIdeals_ExistsConstOfInvariantMod
+import Definitions.hex_98.hex_ed.Def_Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_Graded
+import Theorems.hex_bc.hex_57.Thm_Formalism_ExponentWindows_G_xi_module_structure
+import Theorems.hex_88.hex_7c.Thm_Formalism_ExponentWindows_G_xi_shift_holds
+import Theorems.hex_3c.hex_62.Thm_Formalism_ExponentWindows_G_xi_gamma_commute
+import Theorems.hex_cb.hex_a9.Thm_Formalism_ExponentWindows_G_graded_pieces_finite
+import Theorems.hex_16.hex_9f.Thm_Formalism_ExponentWindows_G_graded_first_clause
+import Theorems.hex_50.hex_ec.Thm_Formalism_ExponentWindows_G_graded_third_clause
+import Theorems.hex_48.hex_b5.Thm_Formalism_ExponentWindows_G_continuation_chart_defined
+import Theorems.hex_7d.hex_03.Thm_Formalism_ExponentWindows_G_polynomial_action_constant
+import Theorems.hex_4e.hex_65.Thm_Formalism_ExponentWindows_G_graded_fourth_first_estimate
+import Theorems.hex_20.hex_16.Thm_Formalism_ExponentWindows_G_graded_fourth_second_estimate
+import Theorems.hex_a6.hex_4c.Thm_Formalism_ExponentWindows_G_graded_fourth_estimate
+import Theorems.hex_f4.hex_37.Thm_Formalism_ExponentWindows_G_reduction_degree_module
+import Theorems.hex_8d.hex_88.Thm_Formalism_ExponentWindows_G_graded_second_clause
+import Theorems.hex_45.hex_5a.Thm_Formalism_ExponentWindows_G_graded_semilinear_holds
+import Theorems.hex_79.hex_86.Thm_Formalism_ExponentWindows_G_polynomial_evaluation_holds_alt
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.ExponentWindows Formalism.ExponentWindows.G
+namespace Formalism.ExponentWindows.G
+theorem _root_.solution : GradedModel := ⟨xi_module_structure, xi_shift_holds, graded_semilinear_holds, xi_gamma_commute, graded_pieces_finite, graded_first_clause,
+  graded_second_clause, graded_third_clause, continuation_chart_defined, polynomial_evaluation_holds_alt, polynomial_action_constant, graded_fourth_first_estimate, graded_fourth_second_estimate,
+  graded_fourth_estimate, reduction_degree_module⟩
+end Formalism.ExponentWindows.G

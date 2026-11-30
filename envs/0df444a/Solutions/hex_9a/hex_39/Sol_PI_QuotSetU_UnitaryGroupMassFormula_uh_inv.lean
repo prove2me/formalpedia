@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for PI.QuotSetU.UnitaryGroupMassFormula.uh_inv
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-28T05:01:07.934826+00:00
+-- url     : https://prove2.me/submissions/4912ab6a-69a6-462b-b700-410f97128005
+
+import Definitions.hex_51.hex_31.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryQuotientCompactness_SsetGroup
+import Mathlib.Analysis.CStarAlgebra.Matrix
+import Definitions.hex_bd.hex_8a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryQuotientCompactness_MaximalCompactIsCompact
+import Theorems.hex_0d.hex_86.Thm_PI_QuotSetU_UnitaryGroupMassFormula_uh_det
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Matrix
+noncomputable section
+open PI PI.QuotSetU PI.QuotSetU.UnitaryGroupMassFormula
+open PI PI.QuotSetU
+namespace PI.QuotSetU.UnitaryGroupMassFormula
+theorem _root_.solution {k r : ℕ} {a : Matrix (Fin (2 * r + k + 1)) (Fin (2 * r + k + 1)) ℂ}
+    (ha : a ∈ UH (Hpk k r)) : a⁻¹ ∈ UH (Hpk k r) := by
+  have ha' : aᴴ * Hpk k r * a = Hpk k r := ha
+  have hd : IsUnit a.det := uh_det ha
+  have hd' : IsUnit aᴴ.det := by
+    rw [Matrix.det_conjTranspose]
+    exact hd.star
+  show (a⁻¹)ᴴ * Hpk k r * a⁻¹ = Hpk k r
+  rw [Matrix.conjTranspose_nonsing_inv]
+  calc (aᴴ)⁻¹ * Hpk k r * a⁻¹ = (aᴴ)⁻¹ * (aᴴ * Hpk k r * a) * a⁻¹ := by rw [ha']
+    _ = ((aᴴ)⁻¹ * aᴴ) * Hpk k r * (a * a⁻¹) := by simp only [Matrix.mul_assoc]
+    _ = Hpk k r := by
+        rw [Matrix.nonsing_inv_mul _ hd', Matrix.mul_nonsing_inv _ hd, Matrix.one_mul, Matrix.mul_one]
+end PI.QuotSetU.UnitaryGroupMassFormula

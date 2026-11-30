@@ -1,0 +1,63 @@
+-- Prove2me | solution 1 for GlobalTheory.TraceLevel.uv_act
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-29T05:38:14.045132+00:00
+-- url     : https://prove2.me/submissions/6e7c4ea6-c2c4-4e80-9f39-436e058bdf58
+
+import Mathlib
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_ab.hex_b9.Def_Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied
+import Definitions.hex_5e.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation
+import Definitions.hex_5c.hex_d0.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocCoh
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_e7.hex_27.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TracePairingInjectiveEquivariantLevelMap
+import Theorems.hex_93.hex_ef.Thm_GlobalTheory_TraceLevel_rho_inv
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations Formalism.MainNotions.N TensorProduct Module
+open ReciprocityTheory.Gal
+noncomputable section
+open GlobalTheory GlobalTheory.TraceLevel
+variable {l : ℕ} [Fact l.Prime] {K : FinExt l} {LL : Type} [Field LL] [Algebra ℚ_[l] LL]
+  [TopologicalSpace LL] {O : Type} [CommRing O] [Algebra O LL]
+  {A A' : GRep ↥(GK K) ℚ_[l] LL O} {LA : Lattice (O := O) A.ρ} {LA' : Lattice (O := O) A'.ρ}
+  {m : A.V →ₗ[LL] A'.V →ₗ[LL] LL} {lam : LL →ₗ[ℚ_[l]] ℚ_[l]}
+  (h2 : ∀ y, y ∈ LA'.T ↔ ∀ x ∈ LA.T, ∃ a : O, m x y = algebraMap O LL a)
+  (hlam : ∀ a : LL, (∀ b : O, ∃ u : ℤ_[l], lam (a * algebraMap O LL b) = (u : ℚ_[l])) ↔
+      ∃ b : O, algebraMap O LL b = a)
+variable {r : ℕ} {M : Type} [AddCommGroup M] [Module (ZMod (l ^ r)) M]
+  (e : (↥LA.T ⧸ (Ideal.span {((l : ℕ) : O) ^ r} • ⊤ : Submodule O ↥LA.T)) ≃+ M)
+namespace GlobalTheory.TraceLevel
+theorem _root_.solution (c : ↥(GK K) → LL)
+    (h1 : ∀ g x y, m (A.ρ g x) (A'.ρ g y) = c g * m x y)
+    (hc : ∀ g : ↥(GK K), ∃ w : ℤ_[l], c g = algebraMap ℚ_[l] LL (w : ℚ_[l]) ∧
+      (PadicInt.toZModPow r w : ZMod (l ^ r)) =
+        ((Formalism.GaloisCohomology.cycK l K.1 r (IntermediateField.fixingSubgroupEquiv K.1 g) : (ZMod (l ^ r))ˣ) :
+          ZMod (l ^ r)))
+    (g : Formalism.GaloisCohomology.GK l K.1) (x : ↥LA.T) (y : ↥LA'.T) :
+    PadicInt.toZModPow r
+        (uv h2 hlam x (actT LA' ((IntermediateField.fixingSubgroupEquiv K.1).symm g) y)) =
+      ((Formalism.GaloisCohomology.cycK l K.1 r g : (ZMod (l ^ r))ˣ) : ZMod (l ^ r)) *
+        PadicInt.toZModPow r
+          (uv h2 hlam (actT LA ((IntermediateField.fixingSubgroupEquiv K.1).symm g)⁻¹ x) y) := by
+  obtain ⟨w, hw1, hw2⟩ := hc ((IntermediateField.fixingSubgroupEquiv K.1).symm g)
+  rw [MulEquiv.apply_symm_apply] at hw2
+  rw [← hw2, ← map_mul]
+  congr 1
+  apply Subtype.ext
+  rw [PadicInt.coe_mul, coe_uv, coe_uv]
+  generalize (IntermediateField.fixingSubgroupEquiv K.1).symm g = h at hw1
+  show lam (m (x : A.V) (A'.ρ h y)) = (w : ℚ_[l]) * lam (m (A.ρ h⁻¹ x) y)
+  have key := h1 h (A.ρ h⁻¹ x) y
+  rw [show A.ρ h (A.ρ h⁻¹ (x : A.V)) = x from rho_inv A.ρ h x] at key
+  rw [key, hw1, ← Algebra.smul_def, map_smul, smul_eq_mul]
+end GlobalTheory.TraceLevel

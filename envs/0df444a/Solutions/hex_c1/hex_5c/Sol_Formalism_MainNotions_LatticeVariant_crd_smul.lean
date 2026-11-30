@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.LatticeVariant.crd_smul
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T09:22:31.933958+00:00
+-- url     : https://prove2.me/submissions/431be6ff-f7ed-49a7-9fee-714c16a44a7c
+
+import Mathlib
+import Definitions.hex_09.hex_51.Def_Formalism_SharpRestriction_LevelLetterCocycles_LatticeVariant
+import Definitions.hex_65.hex_9b.Def_Formalism_SharpRestriction_LevelLetterCocycles_CurveIdealTorusProperties
+import Definitions.hex_22.hex_1a.Def_Formalism_SharpRestriction_LevelLetterCocycles_CommutingEndomorphismPreservesInvariants
+import Definitions.hex_9f.hex_2d.Def_Formalism_PadicSubsetSums_StableGradedCounts_TWReuse
+import Definitions.hex_38.hex_16.Def_Formalism_PadicSubsetSums_StableGradedCounts_TWHeckeDetFactors
+import Definitions.hex_c8.hex_33.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_CayleySignature
+import Definitions.hex_49.hex_c0.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_CommonEigenvectorBis
+import Definitions.hex_1a.hex_02.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_NormLeOneOfMonicRoot
+import Definitions.hex_8c.hex_86.Def_Formalism_SharpRestriction_LevelLetterCocycles_LinearIndependentSmulOfNeZero
+import Theorems.hex_5f.hex_92.Thm_Formalism_MainNotions_LatticeVariant_crd_rTensor
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.LatticeVariant
+open Formalism.IrreducibleCountingLemmas.TW
+open scoped TensorProduct
+variable {O Fm : Type} [CommRing O] [AddCommGroup Fm] [Module O Fm]
+variable {B : Submodule O Fm} {d : ℕ} (β : Module.Basis (Fin d) O B)
+  (Λ : Type) [CommRing Λ] [Algebra O Λ]
+variable {Λ}
+namespace Formalism.MainNotions.LatticeVariant
+theorem _root_.solution [Module.Flat O Λ] (c : O) {w : Fm ⊗[O] Λ} (h : IntIn B Λ w) :
+    crd β Λ (c • w) = c • crd β Λ w := by
+  obtain ⟨W, rfl⟩ := h
+  rw [← map_smul, crd_rTensor, crd_rTensor, map_smul]
+end Formalism.MainNotions.LatticeVariant

@@ -1,0 +1,93 @@
+-- Prove2me | solution 1 for FunctorialResolution.EmbeddedResolution.orderAt_comap_fieldBaseChange
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T23:26:40.982324+00:00
+-- url     : https://prove2.me/submissions/d3b43a36-ea14-42b2-8501-43f499a963d9
+
+import Mathlib
+import Definitions.hex_2f.hex_1c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_ChartRing
+import Definitions.hex_87.hex_45.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_EtaleCoordinates
+import Definitions.hex_be.hex_94.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_EtaleChartExistence
+import Definitions.hex_bf.hex_65.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_EtaleChartFieldBaseChange
+import Definitions.hex_7b.hex_55.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheaf
+import Definitions.hex_28.hex_57.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealFieldExtension
+import Definitions.hex_49.hex_ba.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder
+import Definitions.hex_03.hex_4a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheafOrderDecrease
+import Definitions.hex_46.hex_0c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheafSmoothPullback
+import Definitions.hex_05.hex_63.Def_Development_ResolutionOfSingularities_Foundations_Schemes_IdealSheafData
+import Definitions.hex_bb.hex_8a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_MaximalContactHypersurfaces_MaxContactIdeal
+import Definitions.hex_7f.hex_a0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheafFieldBaseChange
+import Theorems.hex_d1.hex_ab.Thm_FunctorialResolution_EmbeddedResolution_orderAtLeastLocus_comap_fieldBaseChange
+import Theorems.hex_d3.hex_80.Thm_Derivation_liftToLocalization_algebraMap
+import Theorems.hex_02.hex_df.Thm_Derivation_mapToLocalization_algebraMap
+import Theorems.hex_81.hex_63.Thm_FunctorialResolution_EmbeddedResolution_EtaleChart_baseChange_coord
+import Theorems.hex_60.hex_82.Thm_FunctorialResolution_EmbeddedResolution_EtaleChart_coordRingHom_X
+import Theorems.hex_f4.hex_b7.Thm_FunctorialResolution_EmbeddedResolution_EtaleChart_ofCoords_map
+import Theorems.hex_b7.hex_69.Thm_FunctorialResolution_EmbeddedResolution_EtaleCoordinates_algebraMap_X_inl
+import Theorems.hex_65.hex_a4.Thm_FunctorialResolution_EmbeddedResolution_EtaleCoordinates_algebraMap_X_inr
+import Theorems.hex_5d.hex_6a.Thm_FunctorialResolution_EmbeddedResolution_EtaleCoordinates_basisDerivation_apply
+import Theorems.hex_e6.hex_eb.Thm_FunctorialResolution_EmbeddedResolution_EtaleCoordinates_coord_inl
+import Theorems.hex_3b.hex_07.Thm_FunctorialResolution_EmbeddedResolution_EtaleCoordinates_coord_inr
+import Theorems.hex_91.hex_0f.Thm_FunctorialResolution_EmbeddedResolution_JacobianCriterion_coordBasis_apply
+import Theorems.hex_b2.hex_62.Thm_FunctorialResolution_EmbeddedResolution_JacobianCriterion_inducedBasis_apply
+import Theorems.hex_d7.hex_09.Thm_FunctorialResolution_EmbeddedResolution_JacobianCriterion_tensorKaehlerBasis_mapBaseChange
+import Theorems.hex_af.hex_48.Thm_FunctorialResolution_EmbeddedResolution_coordVectorInl_inl
+import Theorems.hex_1a.hex_80.Thm_FunctorialResolution_EmbeddedResolution_coordVectorInl_inr
+import Theorems.hex_5b.hex_9a.Thm_FunctorialResolution_EmbeddedResolution_coordVectorInr_inl
+import Theorems.hex_a3.hex_3a.Thm_FunctorialResolution_EmbeddedResolution_coordVectorInr_inr
+import Theorems.hex_5f.hex_d0.Thm_FunctorialResolution_EmbeddedResolution_derivIdealSheafIterate_ideal
+import Theorems.hex_86.hex_e6.Thm_FunctorialResolution_EmbeddedResolution_derivIdealSheafIterate_zero
+import Theorems.hex_65.hex_b1.Thm_FunctorialResolution_EmbeddedResolution_derivIdealSheaf_ideal
+import Theorems.hex_ca.hex_55.Thm_FunctorialResolution_EmbeddedResolution_maxContactIdeal_eq_derivIdealSheafIterate
+import Theorems.hex_d9.hex_19.Thm_FunctorialResolution_EmbeddedResolution_mem_orderAtLeastLocus_iff
+import Theorems.hex_46.hex_a4.Thm_FunctorialResolution_EmbeddedResolution_pullbackCoord_def
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Derivation.liftToLocalization_algebraMap
+attribute [local simp] Derivation.mapToLocalization_algebraMap
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleChart.baseChange_coord
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleChart.coordRingHom_X
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleChart.ofCoords_map
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleCoordinates.algebraMap_X_inl
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleCoordinates.algebraMap_X_inr
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleCoordinates.basisDerivation_apply
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleCoordinates.coord_inl
+attribute [local simp] FunctorialResolution.EmbeddedResolution.EtaleCoordinates.coord_inr
+attribute [local simp] FunctorialResolution.EmbeddedResolution.JacobianCriterion.coordBasis_apply
+attribute [local simp] FunctorialResolution.EmbeddedResolution.JacobianCriterion.inducedBasis_apply
+attribute [local simp] FunctorialResolution.EmbeddedResolution.JacobianCriterion.tensorKaehlerBasis_mapBaseChange
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coordVectorInl_inl
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coordVectorInl_inr
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coordVectorInr_inl
+attribute [local simp] FunctorialResolution.EmbeddedResolution.coordVectorInr_inr
+attribute [local simp] FunctorialResolution.EmbeddedResolution.derivIdealSheafIterate_ideal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.derivIdealSheafIterate_zero
+attribute [local simp] FunctorialResolution.EmbeddedResolution.derivIdealSheaf_ideal
+attribute [local simp] FunctorialResolution.EmbeddedResolution.maxContactIdeal_eq_derivIdealSheafIterate
+attribute [local simp] FunctorialResolution.EmbeddedResolution.pullbackCoord_def
+
+
+
+set_option autoImplicit false
+universe u
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace
+noncomputable section
+open FunctorialResolution FunctorialResolution.EmbeddedResolution
+namespace FunctorialResolution.EmbeddedResolution
+theorem _root_.solution {k L : Type u} [Field k] [Field L] [CharZero k]
+    [CharZero L] {X : Scheme.{u}} (p : X ⟶ Spec (CommRingCat.of k))
+    [AlgebraicGeometry.Smooth p] (φ : CommRingCat.of k ⟶ CommRingCat.of L)
+    (I : X.IdealSheafData) (y : ↥(pullback p (Spec.map φ))) :
+    orderAt (I.comap (pullback.fst p (Spec.map φ))) y =
+      orderAt I ((pullback.fst p (Spec.map φ)).base y) := by
+  refine ENat.eq_of_forall_natCast_le_iff ?_
+  intro n
+  have h := orderAtLeastLocus_comap_fieldBaseChange p φ I n
+  have hy := Set.ext_iff.mp h y
+  simpa [mem_orderAtLeastLocus_iff, Set.mem_preimage] using hy
+end FunctorialResolution.EmbeddedResolution

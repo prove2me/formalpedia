@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.UnusedSlot33.field_lemmas_two_to_six
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-28T23:29:47.58662+00:00
+-- url     : https://prove2.me/submissions/0caa3844-0aaa-47df-a4c8-ca036555795e
+
+import Mathlib
+import Definitions.hex_b8.hex_0e.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_SecondPropositionEveryLocalisation
+import Definitions.hex_96.hex_a2.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_NoThreeConsecutiveThickPlaces
+import Definitions.hex_3d.hex_9d.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_GenericFramesLetters
+import Definitions.hex_b5.hex_56.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_BranchingInterlacingPairs
+import Definitions.hex_26.hex_b2.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_PointsPropertyOfD7
+import Definitions.hex_2e.hex_4e.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_DroppingPropositionHolds
+import Definitions.hex_be.hex_ca.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_RamificationTwoAndConjugationAtQAndD
+import Definitions.hex_39.hex_29.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_LemmaOneEightOfPolarisation
+import Definitions.hex_48.hex_61.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_LemmaOneEightOfDifferent
+import Definitions.hex_a9.hex_70.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_LemmaOneEightHolds
+import Definitions.hex_35.hex_d3.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_CMFieldLemmas
+import Theorems.hex_1c.hex_97.Thm_Formalism_MainNotions_UnusedSlot33_branching_interlacing_pairs
+import Theorems.hex_b8.hex_4f.Thm_Formalism_MainNotions_UnusedSlot33_generic_frames_letters
+import Theorems.hex_6b.hex_c5.Thm_Formalism_MainNotions_UnusedSlot33_no_three_consecutive_thick_places
+import Theorems.hex_3d.hex_28.Thm_Formalism_MainNotions_UnusedSlot33_points_property_of_d7
+import Theorems.hex_32.hex_23.Thm_Formalism_MainNotions_UnusedSlot33_second_proposition_every_localisation
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.UnusedSlot33
+open Formalism.BasicNotions
+namespace Formalism.MainNotions.UnusedSlot33
+theorem _root_.solution (D : D7) (sc : Scale) :
+    Conclusion2 D ∧ PointsLemma D ∧ Conclusion4 D 100 ∧ TorusPairsWithVariant D ∧ Conclusion6 D sc :=
+  ⟨second_proposition_every_localisation D, points_property_of_d7 D, generic_frames_letters D, no_three_consecutive_thick_places D, branching_interlacing_pairs D sc⟩
+end Formalism.MainNotions.UnusedSlot33

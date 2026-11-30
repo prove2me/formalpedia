@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.WeaklyAdmissibleFiltrations.pht_filphi
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-25T17:36:29.345596+00:00
+-- url     : https://prove2.me/submissions/809bf294-16da-4fde-b90f-ae4fdffe92c4
+
+import Definitions.hex_78.hex_4d.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_Window
+import Definitions.hex_c2.hex_04.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_JumpsPFilAntitoneOfLe
+import Definitions.hex_bc.hex_f2.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_RankOne
+import Definitions.hex_d9.hex_3e.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_ExwaFiltrationNegOneEqSpanSingle
+import Definitions.hex_ba.hex_f2.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_Galois
+import Definitions.hex_e0.hex_98.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_TrivCrys
+import Definitions.hex_b2.hex_5f.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_ExLattice
+import Definitions.hex_de.hex_5d.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_ExistsPeriodRingDataHolds
+import Definitions.hex_c7.hex_69.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_WachCol
+import Definitions.hex_93.hex_65.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_LiftGal
+import Definitions.hex_28.hex_29.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_NegJumps
+import Definitions.hex_6d.hex_4b.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_DPotCrisStableAndExistsPotentiallyCrystallineDat
+import Definitions.hex_39.hex_67.Def_Formalism_WeaklyAdmissibleFiltrations_CrystallineStableLifts_WindowCountIcoTelescope
+import Definitions.hex_49.hex_2d.Def_Formalism_WeaklyAdmissibleFiltrations_PhtGalois
+import Theorems.hex_84.hex_f9.Thm_Formalism_WeaklyAdmissibleFiltrations_exWA
+import Theorems.hex_3e.hex_36.Thm_Formalism_WeaklyAdmissibleFiltrations_hodgeDegreeWindow_and_multiplicitySum
+import Theorems.hex_94.hex_d5.Thm_Formalism_WeaklyAdmissibleFiltrations_jumpsIcc_and_subTopBot
+import Theorems.hex_b9.hex_2f.Thm_Formalism_WeaklyAdmissibleFiltrations_rankOneWA
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.WeaklyAdmissibleFiltrations
+namespace Formalism.WeaklyAdmissibleFiltrations
+theorem _root_.solution : THWindow ∧ DimSum ∧ JumpsIcc ∧ SubTopBot ∧ RankOneWA ∧ ExWA :=
+  ⟨hodgeDegreeWindow_and_multiplicitySum.1, hodgeDegreeWindow_and_multiplicitySum.2, jumpsIcc_and_subTopBot.1, jumpsIcc_and_subTopBot.2, rankOneWA,
+    exWA⟩
+end Formalism.WeaklyAdmissibleFiltrations

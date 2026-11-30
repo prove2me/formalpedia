@@ -1,0 +1,105 @@
+-- Prove2me | solution 1 for GlobalTheory.RootConst.preconnectedSpace_algHom
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T12:54:05.575622+00:00
+-- url     : https://prove2.me/submissions/6085dd5f-a2c2-4796-879a-ea0a26364fe6
+
+import Mathlib
+import Definitions.hex_21.hex_9f.Def_Development_AbelianVarietyTheory_Definitions_KeyFormula_KaRuleK
+import Definitions.hex_27.hex_bd.Def_Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing
+import Definitions.hex_c7.hex_08.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc
+import Definitions.hex_46.hex_7a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SymplecticGenerators_IsPluriharmonicSiegel
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_da.hex_c7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_MapsAtLeA
+import Definitions.hex_78.hex_a1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed
+import Definitions.hex_32.hex_ac.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SymplecticGenerators_SymplecticCharacters_OneEqSpTranslZero
+import Definitions.hex_b3.hex_04.Def_Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_ContinuousOnThetaFrameValueHolomorphicFamilyStatement
+import Definitions.hex_69.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_HasAlgebraicChartsOfIsStandardSmooth
+import Definitions.hex_bb.hex_7b.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_IsConnectedAndDenseComplHypersurface
+import Definitions.hex_bd.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsMvPolynomialOfPolyBoundOffHypersurface
+import Definitions.hex_ae.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_IsConnectedUnramifiedCoverOfIrreducible
+import Definitions.hex_31.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsPrimitiveElementDiscriminantMultiple
+import Definitions.hex_79.hex_26.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsIsConnectedPrincipalOpen
+import Definitions.hex_b8.hex_6d.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_PrincipalOpenDenseComplexPoints
+import Definitions.hex_1e.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_IsConnectedBasicOpenComplexPointsOfDense
+import Definitions.hex_7a.hex_79.Def_Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_ThetaFrameValueEqUnitSmoothConnectedBase
+import Theorems.hex_ed.hex_9a.Thm_GlobalTheory_EigenSplit_coe_eigenBaseChangeEquiv_tmul
+import Theorems.hex_13.hex_ab.Thm_GlobalTheory_PeriodVol_reImCoord_inl
+import Theorems.hex_5c.hex_ba.Thm_GlobalTheory_PeriodVol_reImCoord_inr
+import Theorems.hex_45.hex_6f.Thm_GlobalTheory_PeriodVol_reImCoord_symm_im
+import Theorems.hex_65.hex_28.Thm_GlobalTheory_PeriodVol_reImCoord_symm_re
+import Theorems.hex_94.hex_0d.Thm_GlobalTheory_SqZero_IsAway_ext
+import Theorems.hex_da.hex_ba.Thm_GlobalTheory_SqZero_ptsMap_apply
+import Theorems.hex_8f.hex_63.Thm_GlobalTheory_coe_modNEquivTorsion_mk
+import Theorems.hex_f3.hex_80.Thm_GlobalTheory_coe_symplecticGroupMap
+import Theorems.hex_4d.hex_6a.Thm_GlobalTheory_evalPair_C
+import Theorems.hex_ac.hex_16.Thm_GlobalTheory_evalPair_X
+import Theorems.hex_97.hex_3c.Thm_GlobalTheory_exists_isConnected_principalOpen
+import Theorems.hex_b4.hex_03.Thm_GlobalTheory_exists_mvPolynomial_of_poly_bound_off_hypersurface
+import Theorems.hex_a4.hex_38.Thm_GlobalTheory_isConnected_and_dense_compl_hypersurface
+import Theorems.hex_47.hex_02.Thm_GlobalTheory_isConnected_basicOpen_complexPoints_of_dense
+import Theorems.hex_41.hex_af.Thm_GlobalTheory_isConnected_unramified_cover_of_irreducible
+import Theorems.hex_41.hex_f2.Thm_GlobalTheory_noetherNormalization_primitive
+import Theorems.hex_52.hex_f0.Thm_GlobalTheory_orthogonalQuotientForm_mk
+import Theorems.hex_6c.hex_2a.Thm_GlobalTheory_powFn_powSecMk
+import Theorems.hex_ae.hex_7f.Thm_GlobalTheory_powFn_secCast
+import Theorems.hex_e8.hex_e6.Thm_GlobalTheory_powFn_secMul
+import Theorems.hex_af.hex_71.Thm_GlobalTheory_powFn_secOfFn
+import Theorems.hex_d2.hex_d2.Thm_GlobalTheory_powFn_secPow
+import Theorems.hex_55.hex_87.Thm_GlobalTheory_principalOpen_dense_complexPoints
+import Theorems.hex_10.hex_f8.Thm_GlobalTheory_thetaLevelBasis_apply
+import Theorems.hex_f7.hex_04.Thm_GlobalTheory_thetaLevelCharBasis_apply
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.EigenSplit.coe_eigenBaseChangeEquiv_tmul
+attribute [local simp] GlobalTheory.PeriodVol.reImCoord_inl
+attribute [local simp] GlobalTheory.PeriodVol.reImCoord_inr
+attribute [local simp] GlobalTheory.PeriodVol.reImCoord_symm_im
+attribute [local simp] GlobalTheory.PeriodVol.reImCoord_symm_re
+attribute [local simp] GlobalTheory.SqZero.ptsMap_apply
+attribute [local simp] GlobalTheory.coe_modNEquivTorsion_mk
+attribute [local simp] GlobalTheory.coe_symplecticGroupMap
+attribute [local simp] GlobalTheory.evalPair_C
+attribute [local simp] GlobalTheory.evalPair_X
+attribute [local simp] GlobalTheory.orthogonalQuotientForm_mk
+attribute [local simp] GlobalTheory.powFn_powSecMk
+attribute [local simp] GlobalTheory.powFn_secCast
+attribute [local simp] GlobalTheory.powFn_secMul
+attribute [local simp] GlobalTheory.powFn_secOfFn
+attribute [local simp] GlobalTheory.powFn_secPow
+attribute [local simp] GlobalTheory.thetaLevelBasis_apply
+attribute [local simp] GlobalTheory.thetaLevelCharBasis_apply
+
+
+
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.AbLaw
+open GlobalTheory.KeyPow GlobalTheory.KeyKa
+open GlobalTheory GlobalTheory.RootConst
+open GlobalTheory.AffinePoints
+namespace GlobalTheory.RootConst
+theorem _root_.solution (S : Type) [CommRing S] [IsDomain S] [Algebra ℂ S]
+    [Algebra.FiniteType ℂ S] : PreconnectedSpace (S →ₐ[ℂ] ℂ) := by
+  have hc := isConnected_basicOpen_complexPoints_of_dense
+    (exists_isConnected_principalOpen noetherNormalization_primitive
+      (isConnected_unramified_cover_of_irreducible isConnected_and_dense_compl_hypersurface
+        exists_mvPolynomial_of_poly_bound_off_hypersurface))
+    (principalOpen_dense_complexPoints noetherNormalization_primitive
+      isConnected_and_dense_compl_hypersurface) S 1 one_ne_zero
+  refine ⟨(isEmbedding_coe (R := ℂ) (A := S) (C := ℂ)).isInducing.isPreconnected_image.1 ?_⟩
+  convert hc.isPreconnected using 1
+  ext x
+  constructor
+  · rintro ⟨y, -, rfl⟩
+    exact ⟨_, rfl, by simp⟩
+  · rintro ⟨φ, rfl, -⟩
+    exact ⟨φ, trivial, rfl⟩
+end GlobalTheory.RootConst

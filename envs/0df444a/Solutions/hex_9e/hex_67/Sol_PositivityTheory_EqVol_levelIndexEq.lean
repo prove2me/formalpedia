@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for PositivityTheory.EqVol.levelIndexEq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-29T17:46:23.137497+00:00
+-- url     : https://prove2.me/submissions/2a1a0ff6-2630-42d4-8451-6408c29f0c8b
+
+import Definitions.hex_72.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_LandherrAndLandherrSt
+import Definitions.hex_fa.hex_10.Def_Development_WeilBound_CoreStatements_EqualVolumeCompactOpens_SaOpen
+import Definitions.hex_6d.hex_07.Def_Development_WeilBound_CoreStatements_EqualVolumeCompactOpens_LocalToAdelic
+import Definitions.hex_03.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CmTypeLetterFrameColumnDictionary
+import Definitions.hex_a5.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsCombAtIffIsDerivAt0
+import Definitions.hex_99.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_UniformizationPeriodLatticeChange
+import Definitions.hex_29.hex_40.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsInvariantNatLengthLattice
+import Definitions.hex_cb.hex_00.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsLevelBlockOfEq
+import Definitions.hex_99.hex_de.Def_Development_WeilBound_CoreStatements_EqualVolumeCompactOpens_LevelIndexEq
+import Theorems.hex_a8.hex_5a.Thm_PositivityTheory_EqVol_indexEq
+import Theorems.hex_46.hex_b8.Thm_PositivityTheory_EqVol_hatCompactOpen
+import Theorems.hex_f9.hex_40.Thm_PositivityTheory_EqVol_hatRat
+import Theorems.hex_f9.hex_8d.Thm_PositivityTheory_EqVol_levelCO
+import Theorems.hex_26.hex_c4.Thm_PositivityTheory_EqVol_levelConj
+import Theorems.hex_12.hex_f4.Thm_PositivityTheory_EqVol_levelIndexEq_of
+import Theorems.hex_82.hex_88.Thm_PositivityTheory_EqVol_levelRat
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.EqVol
+namespace PositivityTheory.EqVol
+theorem _root_.solution : LevelIndexEq :=
+  levelIndexEq_of indexEq (levelCO hatCompactOpen) levelConj (levelRat hatRat)
+end PositivityTheory.EqVol

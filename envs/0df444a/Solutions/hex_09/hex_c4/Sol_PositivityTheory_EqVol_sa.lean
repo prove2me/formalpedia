@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for PositivityTheory.EqVol.sa
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T02:27:37.15335+00:00
+-- url     : https://prove2.me/submissions/8b13f685-a9a3-4ea3-953c-8856a5fdcb01
+
+import Definitions.hex_5b.hex_2a.Def_GroundTheory_HeightsAndTheta_Heights_StrongApproximation_Assembly
+import Definitions.hex_fa.hex_10.Def_Development_WeilBound_CoreStatements_EqualVolumeCompactOpens_SaOpen
+import Theorems.hex_b1.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_AENeighbourhoods_full_dd20660e7273
+import Theorems.hex_c1.hex_23.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_AETopologicalRing_full_6578c044b741
+import Theorems.hex_7d.hex_1d.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_ClosureIsSubmonoid_full_3cf579e82384
+import Theorems.hex_86.hex_66.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_EDenseInAE_full_6a6771c566a1
+import Theorems.hex_be.hex_d2.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_EichlerAtPlace_full_0e04afb80990
+import Theorems.hex_3c.hex_10.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_EichlerDense_full_0eaf7b7a458e
+import Theorems.hex_e4.hex_54.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_HypPairExists_full_2fa6d033f2a6
+import Theorems.hex_17.hex_15.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_LocalInClosure_full_05dd9bb2cdba
+import Theorems.hex_49.hex_7a.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_LocalRingHypotheses_full_651b2eb758f8
+import Theorems.hex_15.hex_8c.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_OrthProjection_full_2a79a453c5bd
+import Theorems.hex_39.hex_f6.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_PlaceMaps_full_1278e54dd43b
+import Theorems.hex_51.hex_f6.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_SAHolds_full_5ea00a358f81
+import Theorems.hex_ae.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_SAOpenHolds_full_0cc46538e607
+import Theorems.hex_85.hex_4d.Thm_P2M_GroundTheory_Heights__Heights_StrongApprox_Truncation_full_1cc30e595d13
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.EqVol
+namespace PositivityTheory.EqVol
+theorem _root_.solution : ReciprocityTheory.ChartRestriction.G.SA.SAStatement := GroundTheory.Heights₂.Heights.StrongApprox.SAHolds.full
+end PositivityTheory.EqVol

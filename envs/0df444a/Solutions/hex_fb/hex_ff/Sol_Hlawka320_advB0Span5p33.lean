@@ -1,0 +1,609 @@
+-- Prove2me | solution 1 for Hlawka320.advB0Span5p33
+-- status  : ACCEPTED   (prove)
+-- author  : @DavidDenisov
+-- created : 2026-11-29T15:12:35.621055+00:00
+-- url     : https://prove2.me/submissions/7f538d2f-3f69-4c3f-ac01-9c69dc5da5fa
+
+import Definitions.hex_3c.hex_a9.Def_Hlawka350ReplayProjections
+
+open HlawkaSchatten.Threshold
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option Elab.async false
+set_option maxRecDepth 12000
+set_option maxHeartbeats 20000000
+
+def gridExponentsAdverse375BLower320B0Span5N64 : Array (ℕ × ℕ) := #[
+  (9999999999999, 10000000000002), (10226475851839, 10226475851842), (10454505610640, 10454505610643), (10684076151220, 10684076151223),
+  (10915174654182, 10915174654185), (11147788594375, 11147788594378), (11381905729965, 11381905729968), (11617514092054, 11617514092057),
+  (11854601974822, 11854601974825), (12093157926166, 12093157926169), (12333170738780, 12333170738783), (12574629441684, 12574629441687),
+  (12817523292139, 12817523292142), (13061841767953, 13061841767956), (13307574560137, 13307574560140), (13554711565900, 13554711565903),
+  (13803242881960, 13803242881963), (14053158798148, 14053158798151), (14304449791305, 14304449791308), (14557106519430, 14557106519433),
+  (14811119816092, 14811119816095), (15066480685071, 15066480685074), (15323180295226, 15323180295229), (15581209975580, 15581209975583),
+  (15840561210599, 15840561210602), (16101225635668, 16101225635671), (16363195032746, 16363195032749), (16626461326191, 16626461326194),
+  (16891016578756, 16891016578759), (17156852987731, 17156852987734), (17423962881236, 17423962881239), (17692338714660, 17692338714663),
+  (17961973067225, 17961973067228), (18232858638681, 18232858638684), (18504988246130, 18504988246133), (18778354820949, 18778354820952),
+  (19052951405840, 19052951405843), (19328771151976, 19328771151979), (19605807316250, 19605807316253), (19884053258622, 19884053258625),
+  (20163502439554, 20163502439557), (20444148417536, 20444148417539), (20725984846694, 20725984846697), (21009005474483, 21009005474486),
+  (21293204139446, 21293204139449), (21578574769061, 21578574769064), (21865111377648, 21865111377651), (22152808064349, 22152808064352),
+  (22441659011168, 22441659011171), (22731658481081, 22731658481084), (23022800816196, 23022800816199), (23315080435982, 23315080435985),
+  (23608491835537, 23608491835540), (23903029583930, 23903029583933), (24198688322572, 24198688322575), (24495462763653, 24495462763656),
+  (24793347688615, 24793347688618), (25092337946677, 25092337946680), (25392428453399, 25392428453402), (25693614189292, 25693614189295),
+  (25995890198462, 25995890198465), (26299251587302, 26299251587305), (26603693523212, 26603693523215), (26909211233362, 26909211233365),
+  (27215800003486, 27215800003489)
+]
+
+def supportGridAdverse375BLower320B0Span5N64 : PowerGrid 64 := ⟨fun i => gridExponentsAdverse375BLower320B0Span5N64[i.val]!⟩
+
+theorem supportGridValidAdverse375BLower320B0Span5N64 : supportGridAdverse375BLower320B0Span5N64.Valid (13/9:ℚ) (13/9:ℚ) := by
+  decide +kernel
+
+
+end HlawkaSchatten.MiddlePrimal
+
+section
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff6
+  HlawkaSchatten.MiddlePrimal HlawkaSchatten.Threshold HlawkaSchatten.LinearCertificate
+set_option autoImplicit false
+set_option maxHeartbeats 12000000
+set_option maxRecDepth 14000
+set_option Elab.async false
+
+namespace HlawkaSchatten.DiagonalCutoff4
+
+private theorem middlePrimalMainLeNorm {p : ℝ} (hp : 1 ≤ p) (X : Matrix3)
+    (orders : Fin 3 → Fin 3 → Fin 3) (signs : Fin 3 → Fin 3 → Bool) (i : Fin 3) :
+    signedPair X signs i (orders i 0) ≤ lpNorm p (pair X i) := by
+  calc
+    _ ≤ |signedPair X signs i (orders i 0)| := le_abs_self _
+    _ = |pair X i (orders i 0)| := abs_signedPair X signs i (orders i 0)
+    _ ≤ lpNorm p (pair X i) := by
+      simpa [Real.norm_eq_abs] using norm_apply_le_lpNorm hp (pair X i) (orders i 0)
+
+private theorem middlePrimalFullCap {p k A d : ℝ} (hp : 1 ≤ p) (hpa : (16/5 : ℝ) ≤ p)
+    (X : Matrix3) (orders : Fin 3 → Fin 3 → Fin 3) (signs : Fin 3 → Fin 3 → Bool)
+    (hx : OrderedChart p k A d X orders signs) (i : Fin 3) :
+    lpNorm p (pair X i) ≤ signedPair X signs i (orders i 0) +
+      (75580566273/312500000000 : ℝ)*signedPair X signs i (orders i 1)+
+      (1677567971093/10000000000000 : ℝ)*signedPair X signs i (orders i 2) := by
+  have h1 : (2:ℝ) ≤ (388080566273/312500000000 : ℝ) ^ (16/5 : ℝ) := by
+    exact (by have H := HlawkaSchatten.Threshold.rational_rpow_lower (x:=(388080566273/312500000000:ℚ)) (y:=(2:ℚ)) (p:=(16/5:ℚ)) ⟨388080566273, 312500000000, 0⟩ ⟨1, 1, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel); push_cast at H; exact H)
+  have h2 : (3:ℝ) ≤ (14096146091829/10000000000000 : ℝ) ^ (16/5 : ℝ) := by
+    exact (by have H := HlawkaSchatten.Threshold.rational_rpow_lower (x:=(14096146091829/10000000000000:ℚ)) (y:=(3:ℚ)) (p:=(16/5:ℚ)) ⟨14096146091829, 10000000000000, 0⟩ ⟨3, 2, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel); push_cast at H; exact H)
+  exact pilot_chart_majorant hp (by norm_num : 0 < (16/5 : ℝ)) hpa (by norm_num : (0:ℝ) < 1) (by norm_num)
+    (by norm_num) (by norm_num) (by norm_num; exact h1) (by norm_num; exact h2) X orders signs hx i
+    (by simpa only [one_mul] using (hx.ordered i).2.2)
+
+private def θ : ChartParameters := ⟨(58151/50000:ℚ),(2309949/1000000:ℚ),(709413/1000000:ℚ),(75580566273/312500000000:ℚ),(1677567971093/10000000000000:ℚ)⟩
+
+private def model_adv320B0Span5p33_0 : ChartReplay 64 0 0 where
+  parameters := θ
+  orders := ![![0,1,2],![0,1,2],![0,2,1]]
+  signs := ![![true,true,true],![false,true,false],![false,false,true]]
+  support := fun j => decodeChartSupport supportGridAdverse375BLower320B0Span5N64 (by decide) (13/9:ℚ) 0 j.val
+  caps := ![]
+  extra := asRow 0 0
+
+private def leaf_adv320B0Span5p33_0_0 : ReplayLeaf 0 0 := (decodeReplayLeaf 12 3562007014114281515204442642929324392666623522273579316871114776470461988219863037573871901510636758310569006450731765599530478113677126726719116805668785718795210561541679670982971392 (-431410934561219121/125000000000000000:ℚ) true)
+
+private def tree_adv320B0Span5p33_0 : ChartTree 0 0 :=
+  .leaf leaf_adv320B0Span5p33_0_0
+
+private theorem support_adv320B0Span5p33_0 : ∀ j, ((model_adv320B0Span5p33_0.support j).witness).Valid supportGridAdverse375BLower320B0Span5N64 (13/9:ℚ) := by
+  decide +kernel
+
+private theorem leaf_adv320B0Span5p33_0_0_valid : leaf_adv320B0Span5p33_0_0.Valid model_adv320B0Span5p33_0 (tailRatioRanges (1:ℚ)) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_0) (R:=tailRatioRanges (1:ℚ)) leaf_adv320B0Span5p33_0_0 (by decide +kernel)
+
+private theorem valid_adv320B0Span5p33_0 : tree_adv320B0Span5p33_0.Valid model_adv320B0Span5p33_0 (tailRatioRanges (1:ℚ)) := by
+  exact leaf_adv320B0Span5p33_0_0_valid
+
+theorem middlePrimal_replay_adv320B0Span5p33_0 (p : ℝ) (hpa : (16/5 : ℝ)≤p) (hpb : p≤(13/4 : ℝ))
+    (X : Matrix3) (hFrame : OrderedChart p (58151/50000 : ℝ) (2309949/1000000 : ℝ) (709413/1000000 : ℝ)
+      X ![![0,1,2],![0,1,2],![0,2,1]] ![![true,true,true],![false,true,false],![false,false,true]])   : False := by
+  have ht : OrderedChart p (θ.k:ℝ) (θ.A:ℝ) (θ.d:ℝ)
+      X model_adv320B0Span5p33_0.orders model_adv320B0Span5p33_0.signs := by
+    simpa only [model_adv320B0Span5p33_0,θ,Rat.cast_div,Rat.cast_ofNat] using hFrame
+  have hp : 1<p := by linarith only [hpa]
+  have chart : ChartFacts θ p X model_adv320B0Span5p33_0.orders model_adv320B0Span5p33_0.signs := by
+    refine ⟨hp.le,by norm_num [θ],ht,?_⟩
+    intro i
+    have H := middlePrimalFullCap hp.le hpa X model_adv320B0Span5p33_0.orders model_adv320B0Span5p33_0.signs ht i
+    simp only [θ,ChartParameters.firstTail,ChartParameters.secondTail] at H ⊢
+    push_cast
+    exact H
+  have hCap : ∀ j,(model_adv320B0Span5p33_0.caps j).Valid (16/5 : ℝ) := by
+    intro j
+    fin_cases j
+
+  have hExtra : model_adv320B0Span5p33_0.extra.eval (chartPoint p X)≤model_adv320B0Span5p33_0.extra.bound := by
+    simp only [model_adv320B0Span5p33_0,asRow_eval,asRow_bound,dot_zero,Rat.cast_zero]; exact le_rfl
+  have hM (i : Fin 3) : 0 < signedPair X model_adv320B0Span5p33_0.signs i (model_adv320B0Span5p33_0.orders i 0) := by
+    have hP := raw_pair_positive hp.le (by norm_num [θ]) (by norm_num [θ]) X ht.raw i
+    exact (mul_pos (by norm_num [θ]) hP).trans_le (ht.main i)
+  have data : ChartReplayFacts model_adv320B0Span5p33_0 p (16/5 : ℝ) (13/4:ℚ) (13/9:ℚ) supportGridAdverse375BLower320B0Span5N64 X :=
+    ⟨chart,hp,by norm_num,by norm_num,hpa,by push_cast; exact hpb,by norm_num,by norm_num,by norm_num,
+      by decide,supportGridValidAdverse375BLower320B0Span5N64,support_adv320B0Span5p33_0,hCap,hM,hExtra⟩
+  exact ChartTree.sound data (RatioRanges.start_contains chart) tree_adv320B0Span5p33_0 valid_adv320B0Span5p33_0
+private def cap_adv320B0Span5p33_1_0 : RectangleCap := ⟨⟨(0:ℚ),(1:ℚ),(0:ℚ),(1:ℚ)⟩,⟨(39062500081/39062500000:ℚ),(24185781/100000000:ℚ),(24185781/100000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_1_0_valid : cap_adv320B0Span5p33_1_0.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_1_0) (p:=(16/5:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_1_1 : RectangleCap := ⟨⟨(0:ℚ),(1/2:ℚ),(0:ℚ),(1:ℚ)⟩,⟨(5000000010887/5000000000000:ℚ),(3280643/50000000:ℚ),(24185781/100000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_1_1_valid : cap_adv320B0Span5p33_1_1.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_1_1) (p:=(16/5:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_1_2 : RectangleCap := ⟨⟨(1/2:ℚ),(1:ℚ),(0:ℚ),(1:ℚ)⟩,⟨(1029693819383/1250000000000:ℚ),(10452569/25000000:ℚ),(4595667/20000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_1_2_valid : cap_adv320B0Span5p33_1_2.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_1_2) (p:=(16/5:ℚ)) (caps:=![⟨(1088188204121/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_1_3 : RectangleCap := ⟨⟨(1/2:ℚ),(1:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(32950202153/40000000000:ℚ),(10452569/25000000:ℚ),(3066149/50000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_1_3_valid : cap_adv320B0Span5p33_1_3.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_1_3) (p:=(16/5:ℚ)) (caps:=![⟨(1088188204121/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_1_4 : RectangleCap := ⟨⟨(1/2:ℚ),(1:ℚ),(1/2:ℚ),(1:ℚ)⟩,⟨(831530256883/1250000000000:ℚ),(9956093/25000000:ℚ),(9956093/25000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_1_4_valid : cap_adv320B0Span5p33_1_4.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_1_4) (p:=(16/5:ℚ)) (caps:=![⟨(1088188204121/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def model_adv320B0Span5p33_1 : ChartReplay 64 18 5 where
+  parameters := θ
+  orders := ![![0,1,2],![0,1,2],![0,2,1]]
+  signs := ![![true,true,true],![false,true,false],![false,true,false]]
+  support := fun j => decodeChartSupport supportGridAdverse375BLower320B0Span5N64 (by decide) (13/9:ℚ) 2599591259973662914613575605474894775523014020614416896010446492708802750697784237634420480968051683684950125076604874951572914092475527616196511925185363252204512701069902904740491871082574522418494029910386411168684244351637196258395946629471658268654419323195321245810847442420955912209843510959401807236970344221103808736298647805539777129351205403711664040596057001061310617135938968122130235413600281250251536616574448748476206399863057239957000411495335017116 j.val
+  caps := ![cap_adv320B0Span5p33_1_0,cap_adv320B0Span5p33_1_1,cap_adv320B0Span5p33_1_2,cap_adv320B0Span5p33_1_3,cap_adv320B0Span5p33_1_4]
+  extra := asRow 0 0
+
+private def leaf_adv320B0Span5p33_1_0 : ReplayLeaf 18 5 := (decodeReplayLeaf 16 983680076138587953700619664665366029265960383104513676715404587706421904502286332413471897771025933166890632607724837867444600985143756080320817545667814786653057964295155719350699316989573591716066902612219066592710080687585756324583771764666497 (-12378541662226661313/3125000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_1_1 : ReplayLeaf 18 5 := (decodeReplayLeaf 16 983261840561445790230576266637007107086435046618672203562420995323208879939035454491388441639326634293935567709635148248283066840066899527489000071988842236694898914969527913140043516811888004777138289040592598356017952936235973167949816921161857 (-994044648143572472139/250000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_1_2 : ReplayLeaf 18 5 := (decodeReplayLeaf 16 1562439218750132249358045489177850253314214873726438788533540043089117156436867658004721979111397273832646373399353984236495796803279204875587916314530477372198486650572359749393301328754634493967634905063214490384648409604126970733957482988007553 (-239275198417752274047/62500000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_1_3 : ReplayLeaf 18 5 := (decodeReplayLeaf 16 2239894299769732225889297683119510807327533604345155593323060996923326817281931793110048202492549714792718228957904379225674013076609105673066329411930379524344412213899313835251468568216755021994052811403570903246771147576766706837100402184597633 (-954203573792178304011/250000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_1_4 : ReplayLeaf 18 5 := (decodeReplayLeaf 16 1623723246352191665788527232394687532805014952612992738602496554532410439846308848759658574531660243218994329442243109301316582980331349847129222815279141802702878733719628200146347774721214242674945759179667546006040962879594585194507087576862849 (-1988246480366612149233/500000000000000000000:ℚ) true)
+
+private def tree_adv320B0Span5p33_1 : ChartTree 18 5 :=
+  .split 1 false
+    (.leaf leaf_adv320B0Span5p33_1_0)
+    (.split 2 false
+      (.leaf leaf_adv320B0Span5p33_1_1)
+      (.split 2 true
+        (.leaf leaf_adv320B0Span5p33_1_2)
+        (.split 1 true
+          (.leaf leaf_adv320B0Span5p33_1_3)
+          (.leaf leaf_adv320B0Span5p33_1_4))))
+
+private theorem support_adv320B0Span5p33_1 : ∀ j, ((model_adv320B0Span5p33_1.support j).witness).Valid supportGridAdverse375BLower320B0Span5N64 (13/9:ℚ) := by
+  decide +kernel
+
+private theorem leaf_adv320B0Span5p33_1_0_valid : leaf_adv320B0Span5p33_1_0.Valid model_adv320B0Span5p33_1 ((tailRatioRanges (1:ℚ)).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_1) (R:=(tailRatioRanges (1:ℚ)).bisect 1 false false) leaf_adv320B0Span5p33_1_0 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_1_1_valid : leaf_adv320B0Span5p33_1_1.Valid model_adv320B0Span5p33_1 (((tailRatioRanges (1:ℚ)).bisect 1 false true).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_1) (R:=((tailRatioRanges (1:ℚ)).bisect 1 false true).bisect 2 false false) leaf_adv320B0Span5p33_1_1 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_1_2_valid : leaf_adv320B0Span5p33_1_2.Valid model_adv320B0Span5p33_1 ((((tailRatioRanges (1:ℚ)).bisect 1 false true).bisect 2 false true).bisect 2 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_1) (R:=(((tailRatioRanges (1:ℚ)).bisect 1 false true).bisect 2 false true).bisect 2 true false) leaf_adv320B0Span5p33_1_2 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_1_3_valid : leaf_adv320B0Span5p33_1_3.Valid model_adv320B0Span5p33_1 (((((tailRatioRanges (1:ℚ)).bisect 1 false true).bisect 2 false true).bisect 2 true true).bisect 1 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_1) (R:=((((tailRatioRanges (1:ℚ)).bisect 1 false true).bisect 2 false true).bisect 2 true true).bisect 1 true false) leaf_adv320B0Span5p33_1_3 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_1_4_valid : leaf_adv320B0Span5p33_1_4.Valid model_adv320B0Span5p33_1 (((((tailRatioRanges (1:ℚ)).bisect 1 false true).bisect 2 false true).bisect 2 true true).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_1) (R:=((((tailRatioRanges (1:ℚ)).bisect 1 false true).bisect 2 false true).bisect 2 true true).bisect 1 true true) leaf_adv320B0Span5p33_1_4 (by decide +kernel)
+
+private theorem valid_adv320B0Span5p33_1 : tree_adv320B0Span5p33_1.Valid model_adv320B0Span5p33_1 (tailRatioRanges (1:ℚ)) := by
+  exact ⟨leaf_adv320B0Span5p33_1_0_valid,⟨leaf_adv320B0Span5p33_1_1_valid,⟨leaf_adv320B0Span5p33_1_2_valid,⟨leaf_adv320B0Span5p33_1_3_valid,leaf_adv320B0Span5p33_1_4_valid⟩⟩⟩⟩
+
+theorem middlePrimal_replay_adv320B0Span5p33_1 (p : ℝ) (hpa : (16/5 : ℝ)≤p) (hpb : p≤(13/4 : ℝ))
+    (X : Matrix3) (hFrame : OrderedChart p (58151/50000 : ℝ) (2309949/1000000 : ℝ) (709413/1000000 : ℝ)
+      X ![![0,1,2],![0,1,2],![0,2,1]] ![![true,true,true],![false,true,false],![false,true,false]])   : False := by
+  have ht : OrderedChart p (θ.k:ℝ) (θ.A:ℝ) (θ.d:ℝ)
+      X model_adv320B0Span5p33_1.orders model_adv320B0Span5p33_1.signs := by
+    simpa only [model_adv320B0Span5p33_1,θ,Rat.cast_div,Rat.cast_ofNat] using hFrame
+  have hp : 1<p := by linarith only [hpa]
+  have chart : ChartFacts θ p X model_adv320B0Span5p33_1.orders model_adv320B0Span5p33_1.signs := by
+    refine ⟨hp.le,by norm_num [θ],ht,?_⟩
+    intro i
+    have H := middlePrimalFullCap hp.le hpa X model_adv320B0Span5p33_1.orders model_adv320B0Span5p33_1.signs ht i
+    simp only [θ,ChartParameters.firstTail,ChartParameters.secondTail] at H ⊢
+    push_cast
+    exact H
+  have hCap : ∀ j,(model_adv320B0Span5p33_1.caps j).Valid (16/5 : ℝ) := by
+    intro j
+    fin_cases j
+    · exact cap_adv320B0Span5p33_1_0_valid
+    · exact cap_adv320B0Span5p33_1_1_valid
+    · exact cap_adv320B0Span5p33_1_2_valid
+    · exact cap_adv320B0Span5p33_1_3_valid
+    · exact cap_adv320B0Span5p33_1_4_valid
+  have hExtra : model_adv320B0Span5p33_1.extra.eval (chartPoint p X)≤model_adv320B0Span5p33_1.extra.bound := by
+    simp only [model_adv320B0Span5p33_1,asRow_eval,asRow_bound,dot_zero,Rat.cast_zero]; exact le_rfl
+  have hM (i : Fin 3) : 0 < signedPair X model_adv320B0Span5p33_1.signs i (model_adv320B0Span5p33_1.orders i 0) := by
+    have hP := raw_pair_positive hp.le (by norm_num [θ]) (by norm_num [θ]) X ht.raw i
+    exact (mul_pos (by norm_num [θ]) hP).trans_le (ht.main i)
+  have data : ChartReplayFacts model_adv320B0Span5p33_1 p (16/5 : ℝ) (13/4:ℚ) (13/9:ℚ) supportGridAdverse375BLower320B0Span5N64 X :=
+    ⟨chart,hp,by norm_num,by norm_num,hpa,by push_cast; exact hpb,by norm_num,by norm_num,by norm_num,
+      by decide,supportGridValidAdverse375BLower320B0Span5N64,support_adv320B0Span5p33_1,hCap,hM,hExtra⟩
+  exact ChartTree.sound data (RatioRanges.start_contains chart) tree_adv320B0Span5p33_1 valid_adv320B0Span5p33_1
+
+private def model_adv320B0Span5p33_2 : ChartReplay 64 0 0 where
+  parameters := θ
+  orders := ![![0,1,2],![0,1,2],![0,2,1]]
+  signs := ![![true,true,true],![false,true,false],![false,false,false]]
+  support := fun j => decodeChartSupport supportGridAdverse375BLower320B0Span5N64 (by decide) (13/9:ℚ) 0 j.val
+  caps := ![]
+  extra := asRow 0 0
+
+private def leaf_adv320B0Span5p33_2_0 : ReplayLeaf 0 0 := (decodeReplayLeaf 14 103831647462575511251385135198447140254107608906045894966756957438828536550998662545064450169417143022495305397666781736576158368475455122686058681004206737858513273495813135980845907497328393273737699139805640642560 (-987435188712796714779/250000000000000000000:ℚ) true)
+
+private def tree_adv320B0Span5p33_2 : ChartTree 0 0 :=
+  .leaf leaf_adv320B0Span5p33_2_0
+
+private theorem support_adv320B0Span5p33_2 : ∀ j, ((model_adv320B0Span5p33_2.support j).witness).Valid supportGridAdverse375BLower320B0Span5N64 (13/9:ℚ) := by
+  decide +kernel
+
+private theorem leaf_adv320B0Span5p33_2_0_valid : leaf_adv320B0Span5p33_2_0.Valid model_adv320B0Span5p33_2 (tailRatioRanges (1:ℚ)) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_2) (R:=tailRatioRanges (1:ℚ)) leaf_adv320B0Span5p33_2_0 (by decide +kernel)
+
+private theorem valid_adv320B0Span5p33_2 : tree_adv320B0Span5p33_2.Valid model_adv320B0Span5p33_2 (tailRatioRanges (1:ℚ)) := by
+  exact leaf_adv320B0Span5p33_2_0_valid
+
+theorem middlePrimal_replay_adv320B0Span5p33_2 (p : ℝ) (hpa : (16/5 : ℝ)≤p) (hpb : p≤(13/4 : ℝ))
+    (X : Matrix3) (hFrame : OrderedChart p (58151/50000 : ℝ) (2309949/1000000 : ℝ) (709413/1000000 : ℝ)
+      X ![![0,1,2],![0,1,2],![0,2,1]] ![![true,true,true],![false,true,false],![false,false,false]])   : False := by
+  have ht : OrderedChart p (θ.k:ℝ) (θ.A:ℝ) (θ.d:ℝ)
+      X model_adv320B0Span5p33_2.orders model_adv320B0Span5p33_2.signs := by
+    simpa only [model_adv320B0Span5p33_2,θ,Rat.cast_div,Rat.cast_ofNat] using hFrame
+  have hp : 1<p := by linarith only [hpa]
+  have chart : ChartFacts θ p X model_adv320B0Span5p33_2.orders model_adv320B0Span5p33_2.signs := by
+    refine ⟨hp.le,by norm_num [θ],ht,?_⟩
+    intro i
+    have H := middlePrimalFullCap hp.le hpa X model_adv320B0Span5p33_2.orders model_adv320B0Span5p33_2.signs ht i
+    simp only [θ,ChartParameters.firstTail,ChartParameters.secondTail] at H ⊢
+    push_cast
+    exact H
+  have hCap : ∀ j,(model_adv320B0Span5p33_2.caps j).Valid (16/5 : ℝ) := by
+    intro j
+    fin_cases j
+
+  have hExtra : model_adv320B0Span5p33_2.extra.eval (chartPoint p X)≤model_adv320B0Span5p33_2.extra.bound := by
+    simp only [model_adv320B0Span5p33_2,asRow_eval,asRow_bound,dot_zero,Rat.cast_zero]; exact le_rfl
+  have hM (i : Fin 3) : 0 < signedPair X model_adv320B0Span5p33_2.signs i (model_adv320B0Span5p33_2.orders i 0) := by
+    have hP := raw_pair_positive hp.le (by norm_num [θ]) (by norm_num [θ]) X ht.raw i
+    exact (mul_pos (by norm_num [θ]) hP).trans_le (ht.main i)
+  have data : ChartReplayFacts model_adv320B0Span5p33_2 p (16/5 : ℝ) (13/4:ℚ) (13/9:ℚ) supportGridAdverse375BLower320B0Span5N64 X :=
+    ⟨chart,hp,by norm_num,by norm_num,hpa,by push_cast; exact hpb,by norm_num,by norm_num,by norm_num,
+      by decide,supportGridValidAdverse375BLower320B0Span5N64,support_adv320B0Span5p33_2,hCap,hM,hExtra⟩
+  exact ChartTree.sound data (RatioRanges.start_contains chart) tree_adv320B0Span5p33_2 valid_adv320B0Span5p33_2
+private def cap_adv320B0Span5p33_3_1 : RectangleCap := ⟨⟨(0:ℚ),(1:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(5000000010887/5000000000000:ℚ),(24185781/100000000:ℚ),(3280643/50000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_1_valid : cap_adv320B0Span5p33_3_1.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_1) (p:=(16/5:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_3 : RectangleCap := ⟨⟨(0:ℚ),(1/2:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(5000000010887/5000000000000:ℚ),(3280643/50000000:ℚ),(3280643/50000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_3_valid : cap_adv320B0Span5p33_3_3.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_3) (p:=(16/5:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_5 : RectangleCap := ⟨⟨(1/2:ℚ),(3/4:ℚ),(1/2:ℚ),(1:ℚ)⟩,⟨(897194994383/1250000000000:ℚ),(14659007/50000000:ℚ),(9956093/25000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_5_valid : cap_adv320B0Span5p33_3_5.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_5) (p:=(16/5:ℚ)) (caps:=![⟨(1088188204121/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(995717297069/2500000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(995717297069/2500000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_6 : RectangleCap := ⟨⟨(3/4:ℚ),(1:ℚ),(1/2:ℚ),(1:ℚ)⟩,⟨(581670991047/1000000000000:ℚ),(50330731/100000000:ℚ),(35522297/100000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_6_valid : cap_adv320B0Span5p33_3_6.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_6) (p:=(16/5:ℚ)) (caps:=![⟨(995717297069/2500000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(995717297069/2500000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_7 : RectangleCap := ⟨⟨(0:ℚ),(1/2:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(5000000010887/5000000000000:ℚ),(3280643/50000000:ℚ),(1474207/100000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_7_valid : cap_adv320B0Span5p33_3_7.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_7) (p:=(16/5:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_8 : RectangleCap := ⟨⟨(0:ℚ),(1/2:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(4872823010887/5000000000000:ℚ),(1627757/25000000:ℚ),(5824183/50000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_8_valid : cap_adv320B0Span5p33_3_8.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_8) (p:=(16/5:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_9 : RectangleCap := ⟨⟨(1/2:ℚ),(3/4:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(8775201472417/10000000000000:ℚ),(31057257/100000000:ℚ),(137369/10000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_9_valid : cap_adv320B0Span5p33_3_9.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_9) (p:=(16/5:ℚ)) (caps:=![⟨(1088188204121/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(995717297069/2500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(995717297069/2500000000000:ℚ),(118415356759/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_10 : RectangleCap := ⟨⟨(1/2:ℚ),(1:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(4118775260887/5000000000000:ℚ),(10452569/25000000:ℚ),(137369/10000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_10_valid : cap_adv320B0Span5p33_3_10.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_10) (p:=(16/5:ℚ)) (caps:=![⟨(1088188204121/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_11 : RectangleCap := ⟨⟨(3/4:ℚ),(1:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(7162248622417/10000000000000:ℚ),(10512659/20000000:ℚ),(1172089/100000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_11_valid : cap_adv320B0Span5p33_3_11.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_11) (p:=(16/5:ℚ)) (caps:=![⟨(995717297069/2500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(995717297069/2500000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_12 : RectangleCap := ⟨⟨(1/2:ℚ),(1:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(2002757898077/2500000000000:ℚ),(20791023/50000000:ℚ),(10890907/100000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_12_valid : cap_adv320B0Span5p33_3_12.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_12) (p:=(16/5:ℚ)) (caps:=![⟨(1088188204121/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_13 : RectangleCap := ⟨⟨(1/2:ℚ),(3/4:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(2136837773077/2500000000000:ℚ),(3856957/12500000:ℚ),(10890907/100000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_13_valid : cap_adv320B0Span5p33_3_13.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_13) (p:=(16/5:ℚ)) (caps:=![⟨(1088188204121/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(1088188204121/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(995717297069/2500000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(995717297069/2500000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_14 : RectangleCap := ⟨⟨(3/4:ℚ),(1:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(6976833640209/10000000000000:ℚ),(13077109/25000000:ℚ),(1870653/20000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_14_valid : cap_adv320B0Span5p33_3_14.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_14) (p:=(16/5:ℚ)) (caps:=![⟨(995717297069/2500000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(995717297069/2500000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(118415356759/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv320B0Span5p33_3_15 : RectangleCap := ⟨⟨(0:ℚ),(1:ℚ),(1/2:ℚ),(1:ℚ)⟩,⟨(1029693819383/1250000000000:ℚ),(4595667/20000000:ℚ),(10452569/25000000:ℚ)⟩⟩
+
+private theorem cap_adv320B0Span5p33_3_15_valid : cap_adv320B0Span5p33_3_15.Valid (16/5 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv320B0Span5p33_3_15) (p:=(16/5:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1088188204121/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def model_adv320B0Span5p33_3 : ChartReplay 64 109 16 where
+  parameters := θ
+  orders := ![![0,1,2],![0,1,2],![1,0,2]]
+  signs := ![![true,true,true],![false,true,false],![false,true,true]]
+  support := fun j => decodeChartSupport supportGridAdverse375BLower320B0Span5N64 (by decide) (13/9:ℚ) 29969869057995562328228224378513751916058490170437576469596310816545370913730159937128046544430717030028421618709349275026768378551812065268642588866659655990378484192724421752393503751733919471958573247556447091333646496232918889730516231136769759820552390261642267445363456942242428154262577191098536722048465204322061301939312510432196246158082560711351733067705875972957020508970869506128602209610058214939797869521118743403881313840601754595498358240744234113648970270284550479656567576237834903274143397710772872360834350134877722644426196550581515546074933316622277298569889901204984990026059703676290374333616164929381557050432133311957006626331523058451900959379225123694924110146046249527423762995705268111300716271488159328494610724541286454966964355617553729564388221874450766771138875092363330828982877326022571586777071053195896578813668466839650232969776803943576935683638558343521581933686324115957950650213872125047078073104668204487126402964892890951946304897519994901451981368914172757692296742423397816920463456445071601947046518503978741231690167949105914630968414539284596331689100765025094851814184241148041220872017122363311325611530111584420722256216985944656994285385790678848330407415953986193964010587492410823520615983245793321190577679635217083605057412453412274531232970293855916772937142061740943164942222822399615308805541327418225304739225553056165443361866027030901196080858502726550805624224995043018715168127010343575541741287945599493003426522999021620629517553302004426037700142838418007934265236936513244608380436278174604471655841598464265578368746847079933080124760781094343906333279819257487249195781992532967923296458164255985197928446434445171541973439957421011856395381819187678355632272547161932651320416813409832092163719265034331473235773644163276837034153918588385821815599321334588989778695571298419719431667644506369728649687178399483519830379563308198859753451422638297658683019415761222300067939213846308894210605115562183177985780012119471620939622066429691803507858973606621903377055635516068518956844153030341619575765213053955714931902163119515418735515296736210786839445171168958586303060428102581207980490810256285936830223181481119387659093996237298773394236019503096317153776935447010590431165729644665775992667551328809821181777495186857025843901307628227045789186570611981370911858301596616374514872418134218358736083909188612963696021002672561329619761609783365524929042948773706363561611598471144332531315306669105277136293193972505861931387266132649888213045513494301902594629006824621566596877108357681430164218175510635696780676575825683060747490208121475635634430032706187761088458358051302969059246779845484178713021392205829845874682028944018245695008202971240416348571165381646510164182978567818781062067163056663063715387664038412697973759456931193 j.val
+  caps := ![cap_adv320B0Span5p33_1_1,cap_adv320B0Span5p33_3_1,cap_adv320B0Span5p33_1_3,cap_adv320B0Span5p33_3_3,cap_adv320B0Span5p33_1_4,cap_adv320B0Span5p33_3_5,cap_adv320B0Span5p33_3_6,cap_adv320B0Span5p33_3_7,cap_adv320B0Span5p33_3_8,cap_adv320B0Span5p33_3_9,cap_adv320B0Span5p33_3_10,cap_adv320B0Span5p33_3_11,cap_adv320B0Span5p33_3_12,cap_adv320B0Span5p33_3_13,cap_adv320B0Span5p33_3_14,cap_adv320B0Span5p33_3_15]
+  extra := asRow 0 0
+
+private def leaf_adv320B0Span5p33_3_0 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 2491911957354289006505715655413161942104720856564985166759483952518315328447618419638097215203735337237256981282918431740280925795738054442644321159599197076744521177693325165105258508276485093863195027393449705173588349689861075922401183656067201 (-991683524382180968991/250000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_1 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1816356348805462034640557681454161294532414328222361193548701722932135734845893541625744400366936718865531860661495985989938698423521999386423897697265100818399165338079441310155401747535212443390450622243251362281273320248538310631966009079124226 (-491023833621832184673/125000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_2 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1870614346902844325744190930963297917629418722148876954778542318282476967059876354773945914845855230894901337315853948300790379457527592200946002033651533488290715874710042660737144565527110797417014986140441277780291429684476956758937887558439172 (-497071219573833091299/125000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_3 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1694155346958328882499209396243402763374214602674104928065295836636238641953062797498864423519164289772420675376216768556624283576138665607153521820951097944272204607626318208275521007537700920765596855157597890624458605068099639491397536114049157 (-1579854299631409497/400000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_4 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1679518221776352815998071288480057453458583923823312481851397875691899560405967223519856737308088950171507197291542412276749174255971579768040817527812553566788472359707579324364085608416060996746568117677450067420015179017831684149864548787236993 (-123625567137749620173/31250000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_5 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1071752096363732004580342617997032218525174101079806400129364084962912123137716462704914985634351080074340990207479972928457766167525602028385929445703068874029744582492806193339485617292479566378027387877120845512205270390228301805256092116279554 (-988320428976636842121/250000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_6 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1610820846800019966945412222212366438550876005221530981370463186152901658035862258145517783185914085618824492585403872912134296400263824738030357612360489088047089178197845142234474226374146526054325576733458230641962075877732573619551223276359809 (-123554236956700832793/31250000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_7 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1478718963538109730889912459095706165476415551529428738190893450238355436947289651862855432732638059809051583543782451584108028522199752627404158961317645825393660477976209677103375718137240626087470171509293850935777883020183455813115772728422529 (-1984287580204455558969/500000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_8 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1307058615808374321927321407368528682509088211363124393916213788572959745092418977367325862835558128709746195596414141970717757454311537029962072476706104638605319621838480598550479232228236707260372650124642071089198407212842196518925667945201926 (-494720286197245326963/125000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_9 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1209800285683889047622634995379258820394122789294282433568904959798313849791138510767233007827391086528641791885143653896009251917560535689247461068600196620309951655911179653028292943484900404735798793922030511743554023717176086443650643438788737 (-491527096608579072153/125000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_10 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 3309407635615976338049318070009873563727272838692660723390894291398578482119287817598151354000515059288249821070415763123774435478645471269694768147911197137490144562520309090177253063714469599679803533131772885444606061386048056282399282316103809 (-245471651885539502391/62500000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_11 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 799769752393848435796683129005206091068001409985167824235356200890553973805099357304011822440875845720314705573818530630660340698252246305284790913630765860144252440950936247091722898382805630928239341164752237669001297877114795147506707512529154 (-247037299107419294451/62500000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_12 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 3400719321072107581955571735199827671302259490942525972470811342839160471312175809739247421226053052406141816653918672670287038552806212912645440912692472089879118181158011285652785756232719574976682804542107806738226122782578399659815778575708291 (-979209234520032286251/250000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_13 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 3388078771321082854045441652472232198225227544185077841662658620392630874084444774143867339569072563444301412170898088568696021563492112740069773892861124467893143825650255584494855261970844516033517891385775116056338599708039602726019213005267075 (-30486547204431807/7812500000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_14 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 2008781883262577762566013996210832637537265167931629519051978796933077500078659805197309335850257702265692905723774530696402413106073721213443575963812683426293475813109096888418386834146155837885459607314613049245589867952876107262757789649903745 (-493716832500655852497/125000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_15 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1120493745099132417359983367455639030862994672322108639341877398665169544443327230522099196709426280762295444321205012027656731970345314985633587103784873827746264545868409354796916870141562713026929552613175492351366831887638194585863794011021572 (-1984013575836886282677/500000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_16 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1203824728921704897080588831760367772455135223410123017654238671854800244429521136298260545403408010942856616945894410764681658753452054077931767234442912306384930284822260159414286614010970892998023481522219846389669361792293371250582528840327428 (-15326646321167601381/3906250000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_17 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 825040667545727836251931406590954144059122669909672844583911366437120784889698213340843025077600464099546850939596657471149688897799247561720615640329050807052493223139655623053918986979265615832037053066991508532289963560041693317994902873235716 (-494066468044669622097/125000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_18 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1051348414996953014467261407785618769291776105324860324652989887516709280610820287437004444003816609372338850194610112784072068702052592612647684293746948151879796108799877759516850776587523321558771872584513950087737087049678061469451241046708484 (-497257082020767854787/125000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_19 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1964387701796620682629041020749908659640898630369922785640669619300917983988200075954466846761428332683320917064621073574012663008879712938437805717808001403265505335339871823011950681429522987439860162987515538846137723609387873988770389775782017 (-49115834304953840787/12500000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_20 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1729980530798612976108531917409384719141091144375430817073629873050210834064374214416379255364258262084133703442460303819799743805838620133061646497355273730312459289000009597181751934436211139423819764865995207259384404373580973156566722922496129 (-978792476207318563803/250000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_21 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 1223891545324966332958142556610452764814598238277166071309430830074376494889904295297969869019072422977403427771073299330451158981948383568932931974741744597543227126768254614799506839426021564111908543631585517066152116367487501119060916605743233 (-496097695944835157319/125000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_22 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 2758905975355093747016301212019437507360289736061564292140397870847646620897644410378737741735015905377412149108141948013451091947258192970016111001462805018195067429713781913762646152787551219227619188043802123813620254890531332789650913275920518 (-12024947726424998739/3125000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_23 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 2829339899246427278368755725906164045883609815887176967609667906739763450658525739536253217316796553510865566039948405672876386456036876926572516312503091158511922664891443344264718399074143655097088517496549494795776116926430567070051183767900294 (-488667213555588942693/125000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_24 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 2993712914655897863964489456919267007551667393219390882305801583394040458298844335692779973607947172119372388853871850507416381305888623619943422309050004510445472474976575192837874950105049905779494335253245432270104834170438390707604455788347526 (-496916393188186047561/125000000000000000000:ℚ) true)
+private def leaf_adv320B0Span5p33_3_25 : ReplayLeaf 109 16 := (decodeReplayLeaf 16 3183479708592559148039734370160919697311450891504065048431508008004156892735732387382729543642509828820172697982720113937219243619968703074565245287682389913317939139058770866391391551663424408413196180547139121411509580999120798424398464172798086 (-916656858432282117/250000000000000000:ℚ) true)
+
+private def tree_adv320B0Span5p33_3 : ChartTree 109 16 :=
+  .split 2 true
+    (.split 1 false
+      (.split 0 false
+        (.leaf leaf_adv320B0Span5p33_3_0)
+        (.split 2 false
+          (.split 0 true
+            (.leaf leaf_adv320B0Span5p33_3_1)
+            (.leaf leaf_adv320B0Span5p33_3_2))
+          (.leaf leaf_adv320B0Span5p33_3_3)))
+      (.split 1 true
+        (.split 2 false
+          (.split 0 false
+            (.leaf leaf_adv320B0Span5p33_3_4)
+            (.split 0 true
+              (.leaf leaf_adv320B0Span5p33_3_5)
+              (.split 0 false
+                (.leaf leaf_adv320B0Span5p33_3_6)
+                (.split 2 true
+                  (.leaf leaf_adv320B0Span5p33_3_7)
+                  (.leaf leaf_adv320B0Span5p33_3_8)))))
+          (.split 0 false
+            (.leaf leaf_adv320B0Span5p33_3_9)
+            (.split 0 true
+              (.split 2 true
+                (.split 1 true
+                  (.split 1 false
+                    (.leaf leaf_adv320B0Span5p33_3_10)
+                    (.leaf leaf_adv320B0Span5p33_3_11))
+                  (.leaf leaf_adv320B0Span5p33_3_12))
+                (.leaf leaf_adv320B0Span5p33_3_13))
+              (.split 2 true
+                (.split 1 true
+                  (.split 1 false
+                    (.leaf leaf_adv320B0Span5p33_3_14)
+                    (.leaf leaf_adv320B0Span5p33_3_15))
+                  (.split 1 false
+                    (.leaf leaf_adv320B0Span5p33_3_16)
+                    (.leaf leaf_adv320B0Span5p33_3_17)))
+                (.leaf leaf_adv320B0Span5p33_3_18)))))
+        (.split 2 false
+          (.split 0 false
+            (.leaf leaf_adv320B0Span5p33_3_19)
+            (.split 0 true
+              (.leaf leaf_adv320B0Span5p33_3_20)
+              (.leaf leaf_adv320B0Span5p33_3_21)))
+          (.leaf leaf_adv320B0Span5p33_3_22))))
+    (.split 1 true
+      (.split 1 false
+        (.leaf leaf_adv320B0Span5p33_3_23)
+        (.leaf leaf_adv320B0Span5p33_3_24))
+      (.leaf leaf_adv320B0Span5p33_3_25))
+
+private theorem support_adv320B0Span5p33_3 : ∀ j, ((model_adv320B0Span5p33_3.support j).witness).Valid supportGridAdverse375BLower320B0Span5N64 (13/9:ℚ) := by
+  decide +kernel
+
+private theorem leaf_adv320B0Span5p33_3_0_valid : leaf_adv320B0Span5p33_3_0.Valid model_adv320B0Span5p33_3 ((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false false).bisect 0 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false false).bisect 0 false false) leaf_adv320B0Span5p33_3_0 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_1_valid : leaf_adv320B0Span5p33_3_1.Valid model_adv320B0Span5p33_3 ((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 2 false false).bisect 0 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 2 false false).bisect 0 true false) leaf_adv320B0Span5p33_3_1 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_2_valid : leaf_adv320B0Span5p33_3_2.Valid model_adv320B0Span5p33_3 ((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 2 false false).bisect 0 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 2 false false).bisect 0 true true) leaf_adv320B0Span5p33_3_2 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_3_valid : leaf_adv320B0Span5p33_3_3.Valid model_adv320B0Span5p33_3 (((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 2 false true) leaf_adv320B0Span5p33_3_3 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_4_valid : leaf_adv320B0Span5p33_3_4.Valid model_adv320B0Span5p33_3 ((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false false).bisect 0 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false false).bisect 0 false false) leaf_adv320B0Span5p33_3_4 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_5_valid : leaf_adv320B0Span5p33_3_5.Valid model_adv320B0Span5p33_3 (((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false false).bisect 0 false true).bisect 0 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false false).bisect 0 false true).bisect 0 true false) leaf_adv320B0Span5p33_3_5 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_6_valid : leaf_adv320B0Span5p33_3_6.Valid model_adv320B0Span5p33_3 ((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false false).bisect 0 false true).bisect 0 true true).bisect 0 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false false).bisect 0 false true).bisect 0 true true).bisect 0 false false) leaf_adv320B0Span5p33_3_6 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_7_valid : leaf_adv320B0Span5p33_3_7.Valid model_adv320B0Span5p33_3 (((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false false).bisect 0 false true).bisect 0 true true).bisect 0 false true).bisect 2 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false false).bisect 0 false true).bisect 0 true true).bisect 0 false true).bisect 2 true false) leaf_adv320B0Span5p33_3_7 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_8_valid : leaf_adv320B0Span5p33_3_8.Valid model_adv320B0Span5p33_3 (((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false false).bisect 0 false true).bisect 0 true true).bisect 0 false true).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false false).bisect 0 false true).bisect 0 true true).bisect 0 false true).bisect 2 true true) leaf_adv320B0Span5p33_3_8 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_9_valid : leaf_adv320B0Span5p33_3_9.Valid model_adv320B0Span5p33_3 ((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false false) leaf_adv320B0Span5p33_3_9 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_10_valid : leaf_adv320B0Span5p33_3_10.Valid model_adv320B0Span5p33_3 ((((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true false).bisect 2 true false).bisect 1 true false).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true false).bisect 2 true false).bisect 1 true false).bisect 1 false false) leaf_adv320B0Span5p33_3_10 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_11_valid : leaf_adv320B0Span5p33_3_11.Valid model_adv320B0Span5p33_3 ((((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true false).bisect 2 true false).bisect 1 true false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true false).bisect 2 true false).bisect 1 true false).bisect 1 false true) leaf_adv320B0Span5p33_3_11 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_12_valid : leaf_adv320B0Span5p33_3_12.Valid model_adv320B0Span5p33_3 (((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true false).bisect 2 true false).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true false).bisect 2 true false).bisect 1 true true) leaf_adv320B0Span5p33_3_12 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_13_valid : leaf_adv320B0Span5p33_3_13.Valid model_adv320B0Span5p33_3 ((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true false).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true false).bisect 2 true true) leaf_adv320B0Span5p33_3_13 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_14_valid : leaf_adv320B0Span5p33_3_14.Valid model_adv320B0Span5p33_3 ((((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true true).bisect 2 true false).bisect 1 true false).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true true).bisect 2 true false).bisect 1 true false).bisect 1 false false) leaf_adv320B0Span5p33_3_14 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_15_valid : leaf_adv320B0Span5p33_3_15.Valid model_adv320B0Span5p33_3 ((((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true true).bisect 2 true false).bisect 1 true false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true true).bisect 2 true false).bisect 1 true false).bisect 1 false true) leaf_adv320B0Span5p33_3_15 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_16_valid : leaf_adv320B0Span5p33_3_16.Valid model_adv320B0Span5p33_3 ((((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true true).bisect 2 true false).bisect 1 true true).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true true).bisect 2 true false).bisect 1 true true).bisect 1 false false) leaf_adv320B0Span5p33_3_16 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_17_valid : leaf_adv320B0Span5p33_3_17.Valid model_adv320B0Span5p33_3 ((((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true true).bisect 2 true false).bisect 1 true true).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true true).bisect 2 true false).bisect 1 true true).bisect 1 false true) leaf_adv320B0Span5p33_3_17 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_18_valid : leaf_adv320B0Span5p33_3_18.Valid model_adv320B0Span5p33_3 ((((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true true).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true false).bisect 2 false true).bisect 0 false true).bisect 0 true true).bisect 2 true true) leaf_adv320B0Span5p33_3_18 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_19_valid : leaf_adv320B0Span5p33_3_19.Valid model_adv320B0Span5p33_3 ((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true true).bisect 2 false false).bisect 0 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true true).bisect 2 false false).bisect 0 false false) leaf_adv320B0Span5p33_3_19 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_20_valid : leaf_adv320B0Span5p33_3_20.Valid model_adv320B0Span5p33_3 (((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true true).bisect 2 false false).bisect 0 false true).bisect 0 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true true).bisect 2 false false).bisect 0 false true).bisect 0 true false) leaf_adv320B0Span5p33_3_20 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_21_valid : leaf_adv320B0Span5p33_3_21.Valid model_adv320B0Span5p33_3 (((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true true).bisect 2 false false).bisect 0 false true).bisect 0 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true true).bisect 2 false false).bisect 0 false true).bisect 0 true true) leaf_adv320B0Span5p33_3_21 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_22_valid : leaf_adv320B0Span5p33_3_22.Valid model_adv320B0Span5p33_3 (((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 1 false true).bisect 1 true true).bisect 2 false true) leaf_adv320B0Span5p33_3_22 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_23_valid : leaf_adv320B0Span5p33_3_23.Valid model_adv320B0Span5p33_3 ((((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 1 true false).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 1 true false).bisect 1 false false) leaf_adv320B0Span5p33_3_23 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_24_valid : leaf_adv320B0Span5p33_3_24.Valid model_adv320B0Span5p33_3 ((((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 1 true false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=(((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 1 true false).bisect 1 false true) leaf_adv320B0Span5p33_3_24 (by decide +kernel)
+private theorem leaf_adv320B0Span5p33_3_25_valid : leaf_adv320B0Span5p33_3_25.Valid model_adv320B0Span5p33_3 (((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv320B0Span5p33_3) (R:=((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 1 true true) leaf_adv320B0Span5p33_3_25 (by decide +kernel)
+
+private theorem valid_adv320B0Span5p33_3 : tree_adv320B0Span5p33_3.Valid model_adv320B0Span5p33_3 (tailRatioRanges (1:ℚ)) := by
+  exact ⟨⟨⟨leaf_adv320B0Span5p33_3_0_valid,⟨⟨leaf_adv320B0Span5p33_3_1_valid,leaf_adv320B0Span5p33_3_2_valid⟩,leaf_adv320B0Span5p33_3_3_valid⟩⟩,⟨⟨⟨leaf_adv320B0Span5p33_3_4_valid,⟨leaf_adv320B0Span5p33_3_5_valid,⟨leaf_adv320B0Span5p33_3_6_valid,⟨leaf_adv320B0Span5p33_3_7_valid,leaf_adv320B0Span5p33_3_8_valid⟩⟩⟩⟩,⟨leaf_adv320B0Span5p33_3_9_valid,⟨⟨⟨⟨leaf_adv320B0Span5p33_3_10_valid,leaf_adv320B0Span5p33_3_11_valid⟩,leaf_adv320B0Span5p33_3_12_valid⟩,leaf_adv320B0Span5p33_3_13_valid⟩,⟨⟨⟨leaf_adv320B0Span5p33_3_14_valid,leaf_adv320B0Span5p33_3_15_valid⟩,⟨leaf_adv320B0Span5p33_3_16_valid,leaf_adv320B0Span5p33_3_17_valid⟩⟩,leaf_adv320B0Span5p33_3_18_valid⟩⟩⟩⟩,⟨⟨leaf_adv320B0Span5p33_3_19_valid,⟨leaf_adv320B0Span5p33_3_20_valid,leaf_adv320B0Span5p33_3_21_valid⟩⟩,leaf_adv320B0Span5p33_3_22_valid⟩⟩⟩,⟨⟨leaf_adv320B0Span5p33_3_23_valid,leaf_adv320B0Span5p33_3_24_valid⟩,leaf_adv320B0Span5p33_3_25_valid⟩⟩
+
+theorem middlePrimal_replay_adv320B0Span5p33_3 (p : ℝ) (hpa : (16/5 : ℝ)≤p) (hpb : p≤(13/4 : ℝ))
+    (X : Matrix3) (hFrame : OrderedChart p (58151/50000 : ℝ) (2309949/1000000 : ℝ) (709413/1000000 : ℝ)
+      X ![![0,1,2],![0,1,2],![1,0,2]] ![![true,true,true],![false,true,false],![false,true,true]])   : False := by
+  have ht : OrderedChart p (θ.k:ℝ) (θ.A:ℝ) (θ.d:ℝ)
+      X model_adv320B0Span5p33_3.orders model_adv320B0Span5p33_3.signs := by
+    simpa only [model_adv320B0Span5p33_3,θ,Rat.cast_div,Rat.cast_ofNat] using hFrame
+  have hp : 1<p := by linarith only [hpa]
+  have chart : ChartFacts θ p X model_adv320B0Span5p33_3.orders model_adv320B0Span5p33_3.signs := by
+    refine ⟨hp.le,by norm_num [θ],ht,?_⟩
+    intro i
+    have H := middlePrimalFullCap hp.le hpa X model_adv320B0Span5p33_3.orders model_adv320B0Span5p33_3.signs ht i
+    simp only [θ,ChartParameters.firstTail,ChartParameters.secondTail] at H ⊢
+    push_cast
+    exact H
+  have hCap : ∀ j,(model_adv320B0Span5p33_3.caps j).Valid (16/5 : ℝ) := by
+    intro j
+    fin_cases j
+    · exact cap_adv320B0Span5p33_1_1_valid
+    · exact cap_adv320B0Span5p33_3_1_valid
+    · exact cap_adv320B0Span5p33_1_3_valid
+    · exact cap_adv320B0Span5p33_3_3_valid
+    · exact cap_adv320B0Span5p33_1_4_valid
+    · exact cap_adv320B0Span5p33_3_5_valid
+    · exact cap_adv320B0Span5p33_3_6_valid
+    · exact cap_adv320B0Span5p33_3_7_valid
+    · exact cap_adv320B0Span5p33_3_8_valid
+    · exact cap_adv320B0Span5p33_3_9_valid
+    · exact cap_adv320B0Span5p33_3_10_valid
+    · exact cap_adv320B0Span5p33_3_11_valid
+    · exact cap_adv320B0Span5p33_3_12_valid
+    · exact cap_adv320B0Span5p33_3_13_valid
+    · exact cap_adv320B0Span5p33_3_14_valid
+    · exact cap_adv320B0Span5p33_3_15_valid
+  have hExtra : model_adv320B0Span5p33_3.extra.eval (chartPoint p X)≤model_adv320B0Span5p33_3.extra.bound := by
+    simp only [model_adv320B0Span5p33_3,asRow_eval,asRow_bound,dot_zero,Rat.cast_zero]; exact le_rfl
+  have hM (i : Fin 3) : 0 < signedPair X model_adv320B0Span5p33_3.signs i (model_adv320B0Span5p33_3.orders i 0) := by
+    have hP := raw_pair_positive hp.le (by norm_num [θ]) (by norm_num [θ]) X ht.raw i
+    exact (mul_pos (by norm_num [θ]) hP).trans_le (ht.main i)
+  have data : ChartReplayFacts model_adv320B0Span5p33_3 p (16/5 : ℝ) (13/4:ℚ) (13/9:ℚ) supportGridAdverse375BLower320B0Span5N64 X :=
+    ⟨chart,hp,by norm_num,by norm_num,hpa,by push_cast; exact hpb,by norm_num,by norm_num,by norm_num,
+      by decide,supportGridValidAdverse375BLower320B0Span5N64,support_adv320B0Span5p33_3,hCap,hM,hExtra⟩
+  exact ChartTree.sound data (RatioRanges.start_contains chart) tree_adv320B0Span5p33_3 valid_adv320B0Span5p33_3
+end HlawkaSchatten.DiagonalCutoff4
+
+end
+
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff4 HlawkaSchatten.DiagonalCutoff6
+
+open HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+set_option maxRecDepth 16000
+set_option maxHeartbeats 15000000
+set_option Elab.async false
+theorem solution (p : ℝ) (ha : (16/5 : ℝ)≤p) (hb : p≤(13/4 : ℝ))
+    (i : Fin 4) (X : Fin 3 → Fin 3 → ℝ) :
+    let O : Fin 4 → Fin 3 → Fin 3 → Fin 3 := ![![![0,1,2],![0,1,2],![0,2,1]],![![0,1,2],![0,1,2],![0,2,1]],![![0,1,2],![0,1,2],![0,2,1]],![![0,1,2],![0,1,2],![1,0,2]]]
+    let S : Fin 4 → Fin 3 → Fin 3 → Bool := ![![![true,true,true],![false,true,false],![false,false,true]],![![true,true,true],![false,true,false],![false,true,false]],![![true,true,true],![false,true,false],![false,false,false]],![![true,true,true],![false,true,false],![false,true,true]]]
+    OrderedChart p (58151/50000 : ℝ) (2309949/1000000 : ℝ) (709413/1000000 : ℝ) X (O i) (S i) → False := by
+  intro O S h
+  fin_cases i
+  · exact middlePrimal_replay_adv320B0Span5p33_0 p ha hb X h
+  · exact middlePrimal_replay_adv320B0Span5p33_1 p ha hb X h
+  · exact middlePrimal_replay_adv320B0Span5p33_2 p ha hb X h
+  · exact middlePrimal_replay_adv320B0Span5p33_3 p ha hb X h
+
+#print axioms solution

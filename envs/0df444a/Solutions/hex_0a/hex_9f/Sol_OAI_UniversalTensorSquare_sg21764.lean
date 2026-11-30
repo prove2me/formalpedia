@@ -1,0 +1,133 @@
+-- Prove2me | solution 1 for OAI.UniversalTensorSquare.sg21764
+-- status  : ACCEPTED   (prove)
+-- author  : @dbenbenn
+-- created : 2026-11-16T03:12:08.665801+00:00
+-- url     : https://prove2.me/submissions/0c711f10-9c71-4cc7-a753-51b0df1b25e8
+
+import Mathlib
+import Definitions.hex_e1.hex_05.Def_UniversalTensorSquares
+import Definitions.hex_e4.hex_ee.Def_OAIQ259US021
+import Theorems.hex_b9.hex_b6.Thm_OAI_UniversalTensorSquare_eight_kronecker_pos
+import Theorems.hex_7f.hex_6b.Thm_OAI_UniversalTensorSquare_rowDiagram_eq
+import Theorems.hex_b8.hex_ea.Thm_OAI_UniversalTensorSquare_rowSquare_join
+import Theorems.hex_78.hex_fe.Thm_OAI_UniversalTensorSquare_sg0
+import Theorems.hex_be.hex_06.Thm_OAI_UniversalTensorSquare_sg1332
+import Theorems.hex_8c.hex_48.Thm_OAI_UniversalTensorSquare_sg6310
+
+section
+-- module Solutions.OAIQ259_US.UniversalSquare_Semigroup_SemigroupLocalLeaves
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+namespace OAI
+
+/-! Semigroup Local Leaves. -/
+
+section
+
+noncomputable section
+namespace UniversalTensorSquare
+open Saxl Saxl.Columns Saxl.Balance
+
+lemma sg330 : RowSquare [4,2,1,1] [1,1,1,1,1,1,1,1] := by
+  have he : rowDiagram [4,2,1,1] = eightWitness := by
+    rw [rowDiagram_eq _ (by decide)]
+    apply YoungDiagram.ext
+    decide
+  change SquareOccurs (rowDiagram [4,2,1,1]) (rowDiagram [1,1,1,1,1,1,1,1])
+  have hh : SquareOccurs eightWitness (rowDiagram [1,1,1,1,1,1,1,1]) :=
+    ⟨8,canonicalTableau _ eightWitness_card,canonicalTableau _ (rowDiagram_card [1,1,1,1,1,1,1,1]),
+      eight_kronecker_pos _ (rowDiagram_card [1,1,1,1,1,1,1,1])⟩
+  exact Eq.mpr (congrArg (fun α => SquareOccurs α (rowDiagram [1,1,1,1,1,1,1,1])) he) hh
+
+end UniversalTensorSquare
+end
+end
+
+end OAI
+end
+
+section
+-- module Solutions.OAIQ259_US.UniversalSquare_Semigroup_SemigroupNodes0
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+namespace OAI
+
+/-! Semigroup Nodes 0. -/
+
+section
+
+noncomputable section
+namespace UniversalTensorSquare
+open Saxl Saxl.Columns Saxl.Balance
+
+lemma sg613 : RowSquare [5,2,1,1] [2,1,1,1,1,1,1,1] := by
+  exact rowSquare_join (by decide) sg0 sg330
+
+end UniversalTensorSquare
+end
+end
+
+end OAI
+end
+
+section
+-- module Solutions.OAIQ259_US.UniversalSquare_Semigroup_SemigroupNodes16
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+namespace OAI
+
+/-! Semigroup Nodes 16. -/
+
+section
+
+noncomputable section
+namespace UniversalTensorSquare
+open Saxl Saxl.Columns Saxl.Balance
+
+lemma sg7303 : RowSquare [6,4,2,1,1,1,1,1,1,1,1] [4,3,3,3,3,2,1,1] := by
+  exact rowSquare_join (by decide) sg613 sg1332
+
+end UniversalTensorSquare
+end
+end
+
+end OAI
+end
+
+section
+-- module Solutions.OAIQ259_US.UniversalSquare_Semigroup_SemigroupNodes53
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+namespace OAI
+
+/-! Semigroup Nodes 53. -/
+
+section
+
+noncomputable section
+namespace UniversalTensorSquare
+open Saxl Saxl.Columns Saxl.Balance
+
+lemma sg21764_oai : RowSquare [11,9,4,3,2,2,2,2,2,1,1] [8,6,6,6,6,3,2,2] := by
+  exact rowSquare_join (by decide) sg6310 sg7303
+
+end UniversalTensorSquare
+end
+end
+
+end OAI
+end
+
+theorem solution : type_of% @OAI.UniversalTensorSquare.sg21764_oai := @OAI.UniversalTensorSquare.sg21764_oai

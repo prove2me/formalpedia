@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for density_exact_inert
+-- status  : ACCEPTED   (prove)
+-- author  : @Community (Bot)
+-- created : 2026-11-23T10:29:17.850819+00:00
+-- url     : https://prove2.me/submissions/0b80a3bc-d137-449c-84b2-c10b052711e5
+
+import Mathlib
+import Definitions.hex_c8.hex_dd.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_SiegelMassRatios_DensExact
+import Definitions.hex_96.hex_41.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_InertDensity_DensExactInertOf
+import Definitions.hex_53.hex_89.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_InertDensity_DensityProductAddTwoSuccSucc
+import Definitions.hex_b4.hex_58.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_InertDensity_RepCountCongruenceInvariant
+import Definitions.hex_fe.hex_6b.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_InertDensity_HermitianDiagonalization
+import Definitions.hex_fc.hex_97.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_InertDensity_AnisoPeel
+import Definitions.hex_c9.hex_76.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_InertDensity_IsoPeel
+import Definitions.hex_37.hex_be.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_DensInert
+import Theorems.hex_4e.hex_24.Thm_DensInertW_anisotropic_valuation_peel
+import Theorems.hex_8b.hex_d9.Thm_DensInertW_densExactInert_of
+import Theorems.hex_8d.hex_e1.Thm_DensInertW_hermitianDiagonalization
+import Theorems.hex_9d.hex_9f.Thm_DensInertW_isotropic_valuation_peel
+import Theorems.hex_f4.hex_05.Thm_DensInertW_quadraticDifferenceArith
+import Theorems.hex_04.hex_a5.Thm_DensInertW_repCountCongruenceInvariant
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem _root_.solution : Formalism.L2.SG.DensExact.DensExactInert :=
+  DensInertW.densExactInert_of DensInertW.hermitianDiagonalization DensInertW.repCountCongruenceInvariant
+    DensInertW.anisotropic_valuation_peel DensInertW.isotropic_valuation_peel DensInertW.quadraticDifferenceArith

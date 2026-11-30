@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_81.hex_74.Thm_GlobalTheory_DimCut_length_le
+-- name    : GlobalTheory.DimCut.length_le
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-27T21:07:50.154989+00:00
+-- url     : https://prove2.me/theorems/8174e6aa-af91-4a52-b17e-b7ba68a394e7
+-- title:
+--   Dim Cut: length le
+-- statement:
+--   The Dim Cut construction uses the length le property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/ThetaLawProofs/TopologicalKrullDimLeOfFiniteCommonZeros.lean#L106-L145
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/ThetaLawProofs/TopologicalKrullDimLeOfFiniteCommonZeros.lean#L106-L145
+
+import Mathlib
+import Definitions.hex_d6.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsAffineOpenNonzeroLocusOfUniversallyClosed
+import Definitions.hex_ce.hex_a7.Def_Development_AbelianVarietyTheory_Definitions_KeyFormula_IsSquareDeterminantComparison
+import Definitions.hex_27.hex_bd.Def_Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing
+import Definitions.hex_c7.hex_08.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc
+import Definitions.hex_46.hex_7a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SymplecticGenerators_IsPluriharmonicSiegel
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_da.hex_c7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_MapsAtLeA
+import Definitions.hex_78.hex_a1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed
+import Definitions.hex_32.hex_ac.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SymplecticGenerators_SymplecticCharacters_OneEqSpTranslZero
+import Definitions.hex_d4.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_ThetaLawProofs_TopologicalKrullDimLeOfFiniteCommonZeros
+import Theorems.hex_35.hex_9f.Thm_GlobalTheory_AmpleSpan_IsRatio_basicOpen
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.AbLaw
+open GlobalTheory.KeyKa
+open TopologicalSpace
+open GlobalTheory GlobalTheory.DimCut
+variable {X : Scheme.{0}}
+
+theorem GlobalTheory.DimCut.length_le {K : Type} [Field K] (f : X ⟶ Spec (CommRingCat.of K)) [IsProper f] (r : ℕ) :
+    ∀ (D : Fin r → X.Opens), (∀ i, IsAffineOpen (D i)) →
+      (∀ i (y : X), ∃ (V : X.Opens) (g : Γ(X, V)), y ∈ V ∧ D i ⊓ V = X.basicOpen g) →
+      ∀ W : Set X, IsClosed W → {y ∈ W | ∀ i, y ∉ D i}.Finite → ∀ p : LTSeries X, p.last ∈ W → p.length ≤ r := by sorry

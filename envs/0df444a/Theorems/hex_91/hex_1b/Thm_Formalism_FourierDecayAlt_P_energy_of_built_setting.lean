@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_91.hex_1b.Thm_Formalism_FourierDecayAlt_P_energy_of_built_setting
+-- name    : Formalism.FourierDecayAlt.P.energy_of_built_setting
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-11-28T10:38:41.78189+00:00
+-- url     : https://prove2.me/theorems/911b0515-193c-4bef-b67b-c23af3471a44
+-- title:
+--   P: energy of built setting
+-- statement:
+--   The P construction uses the energy of built setting property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/RealInputsBuiltClosedForm.lean#L193-L222
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/RealInputsBuiltClosedForm.lean#L193-L222
+
+import Definitions.hex_8b.hex_5d.Def_Formalism_HermitianCurvature_StatementJCT
+import Definitions.hex_61.hex_d1.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelZeroEstimateProduct
+import Definitions.hex_23.hex_c5.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ConcreteBoundOfRecursion
+import Definitions.hex_68.hex_57.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ComponentFamilySettingOfSetting
+import Definitions.hex_f4.hex_38.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentCoordinatesMeasurePreserving
+import Definitions.hex_4f.hex_94.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_TheoremPIntegralOfPlaces
+import Definitions.hex_62.hex_92.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SecondPolynomialClauses
+import Definitions.hex_0a.hex_2b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BlockEstimatesSumForm
+import Definitions.hex_28.hex_bc.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RealInputsBuiltClosedForm
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Finset NumberField MeasureTheory Formalism.FourierDecayAlt
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+noncomputable section
+
+theorem Formalism.FourierDecayAlt.P.energy_of_built_setting : JCT.EnergyOfLemmaE := by sorry

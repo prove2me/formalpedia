@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_b0.hex_b0.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_vLayerMap_urRes
+-- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_urRes
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-29T15:37:34.685319+00:00
+-- url     : https://prove2.me/theorems/b0b0fa8f-9bc3-568b-823c-737f432e7ae1
+-- title:
+--   Local Class Field: v Layer Map ur Res
+-- statement:
+--   The Local Class Field construction uses the v Layer Map ur Res property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/ReciprocityTheory/ClassFieldTheory/LocalClassField/InvRes.lean#L93-L100
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/ReciprocityTheory/ClassFieldTheory/LocalClassField/InvRes.lean#L93-L100
+
+import Mathlib
+import Definitions.hex_ad.hex_83.Def_ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsIntEKMulVbar
+import Definitions.hex_29.hex_fb.Def_ReciprocityTheory_ClassFieldTheory_LocalClassField_GalBasic
+import Definitions.hex_34.hex_e6.Def_ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne
+import Definitions.hex_cb.hex_4d.Def_ReciprocityTheory_ClassFieldTheory_LocalClassField_InflationH2InjectiveOfSameRamification
+import Definitions.hex_01.hex_02.Def_ReciprocityTheory_ClassFieldTheory_LocalClassField_InvRes
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.DiscreteGroups ReciprocityTheory.DiscreteGroups.LocalClassField
+open _root_.Neutral.B1 ReciprocityTheory.Coh Function
+variable (p : ℕ) [Fact p.Prime] (K L : IntermediateField ℚ_[p] (PadicAlgCl p))
+variable {p K L}
+
+theorem ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_urRes (hK : FiniteDimensional ℚ_[p] K) (hL : FiniteDimensional ℚ_[p] L) (h : K ≤ L)
+    (x : (urT p K).V) (y : (urT p L).V) (hxy : y.1 = x.1) :
+    vLayerMap p L (MaximalUnramifiedExtension p L) y = (eLK p K L : ℤ) • vLayerMap p K (MaximalUnramifiedExtension p K) x := by sorry

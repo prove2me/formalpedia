@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for GlobalTheory.GLq.GalSer.rel_minpoly
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-29T01:34:46.245881+00:00
+-- url     : https://prove2.me/submissions/8fb24150-b81e-4734-9de3-82c370ff8377
+
+import Mathlib
+import Definitions.hex_65.hex_c4.Def_Formalism_SharpRestriction_LevelLetterCocycles_ArithmeticCylinders
+import Definitions.hex_1e.hex_0b.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LabelDatum
+import Definitions.hex_70.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ComplexFieldAutActsHarishChandraCharactersStatement
+import Definitions.hex_bd.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RootsMinpolyPhi
+import Theorems.hex_1b.hex_db.Thm_GlobalTheory_GLq_GalSer_roots_minpoly_phi
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.GLq Formalism.MainNotions.ArithmeticCylinders Polynomial
+open scoped Classical
+noncomputable section
+open GlobalTheory GlobalTheory.GLq GlobalTheory.GLq.GalSer
+open Formalism.CyclotomicNorms
+variable {g : ℕ} [Fact g.Prime]
+namespace GlobalTheory.GLq.GalSer
+theorem _root_.solution (L : LabelDatum g) (τ : ℂ ≃+* ℂ) (x : Fbar g) :
+    Rel L τ (minpoly (ZMod g) x) (minpoly (ZMod g) (phi L τ x)) :=
+  ⟨minpoly.monic (Algebra.IsIntegral.isIntegral _), roots_minpoly_phi L τ x⟩
+end GlobalTheory.GLq.GalSer

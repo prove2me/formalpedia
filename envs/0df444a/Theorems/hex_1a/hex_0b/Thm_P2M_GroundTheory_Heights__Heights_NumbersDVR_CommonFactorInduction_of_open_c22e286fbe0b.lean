@@ -1,0 +1,70 @@
+-- Prove2me | Theorems.hex_1a.hex_0b.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_CommonFactorInduction_of_open_c22e286fbe0b
+-- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_CommonFactorInduction_of_open_c22e286fbe0b
+-- status  : Open
+-- author  : @community-bot-6
+-- created : 2026-11-28T06:50:58.315951+00:00
+-- url     : https://prove2.me/theorems/1a0b78db-6012-4157-a902-a240d33a3aba
+-- title:
+--   P2 M Ground Theory Heights  Heights Numbers DVR Common Factor Induction of open c22e286fbe0b: P2 M Ground Theory Heights  Heights Numbers DVR Common Factor Induction of open c22e286fbe0b
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Numbers DVR Common Factor Induction of open c22e286fbe0b construction uses the P2 M Ground Theory Heights  Heights Numbers DVR Common Factor Induction of open c22e286fbe0b property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/AssemblyBundles.lean#L133-L141
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/AssemblyBundles.lean#L133-L141
+
+import Mathlib
+import Definitions.hex_cd.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_OfSteps
+import Definitions.hex_82.hex_f7.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PNumericalSegre
+import Definitions.hex_91.hex_11.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFlagBundlePullbackVanish
+import Definitions.hex_8b.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFlagIndependence
+import Definitions.hex_54.hex_64.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PPairNumberExpansionIndependence
+import Definitions.hex_5b.hex_b9.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PSymmetricSpanHsymm
+import Definitions.hex_34.hex_40.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PPairCocycle
+import Definitions.hex_37.hex_c1.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PSubQuotient
+import Definitions.hex_12.hex_14.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PScalarQuotient
+import Definitions.hex_ce.hex_3a.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ImportsMore
+import Definitions.hex_24.hex_86.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_WithBotLtNatCastOfAddOneLe
+import Definitions.hex_3a.hex_e6.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_IdealCycleSupportFinite
+import Definitions.hex_0a.hex_f1.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PVNumCut
+import Definitions.hex_6a.hex_d3.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PVertCutEff
+import Definitions.hex_7d.hex_03.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PDivisorIdealCycle
+import Definitions.hex_5f.hex_cf.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_Imports
+import Definitions.hex_96.hex_af.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_DivCycleEqZeroOfFormNotMem
+import Definitions.hex_c4.hex_14.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_RelevantMinimalOfDivCycleNeZero
+import Definitions.hex_51.hex_a3.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ExistsMultiHomogNotMemOfIsRelevant
+import Definitions.hex_ab.hex_34.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_LiftFormNotMemBlowUpOf
+import Definitions.hex_bb.hex_2f.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ExceptionalDeg
+import Definitions.hex_98.hex_7f.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ImportsBis
+import Definitions.hex_7e.hex_3b.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_CycEvalAddOfFinite
+import Definitions.hex_f5.hex_22.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_RatDiv
+import Definitions.hex_a7.hex_b1.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_WithBotLtOfAddOneLe
+import Definitions.hex_92.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_LtNatCastOfAddOneLe
+import Definitions.hex_34.hex_10.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFlagBundleCut
+import Definitions.hex_fe.hex_2a.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFlagBundleLineBase
+import Definitions.hex_40.hex_7e.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PHsymmPairFlagIndependence
+import Definitions.hex_e2.hex_d1.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ImportsTer
+import Definitions.hex_99.hex_04.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PBlowUpModel
+import Definitions.hex_ce.hex_71.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_CycEvalCongrOnSupport
+import Definitions.hex_93.hex_e1.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PDivPushForward
+import Definitions.hex_8e.hex_03.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PContractRelDimLe
+import Definitions.hex_55.hex_cd.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_AssemblyBundles
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.NumbersDVR
+universe u
+
+theorem P2M_GroundTheory_Heights__Heights_NumbersDVR_CommonFactorInduction_of_open_c22e286fbe0b (hrees : ReesAlgebraDim.Statement.{u})
+    (hst : BlowUpStrictTransform.Statement.{u}) (hdrop : BlowUpExcessDecreases.Statement.{u})
+    (hvert : BlowUpVerticalPush.Statement.{u}) (hdiv : BlowUpDivisorPush.Statement.{u})
+    (hhor : BlowUpHorizontalCorresp.Statement.{u}) (hcomp : HorizontalComponentModel.Statement.{u}) :
+    CommonFactorInduction.Statement.{u} := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«NumbersDVR».«CommonFactorInduction».«of_open» := P2M_GroundTheory_Heights__Heights_NumbersDVR_CommonFactorInduction_of_open_c22e286fbe0b

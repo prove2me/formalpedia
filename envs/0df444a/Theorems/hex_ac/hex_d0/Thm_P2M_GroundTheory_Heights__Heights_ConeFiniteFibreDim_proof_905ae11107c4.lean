@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_ac.hex_d0.Thm_P2M_GroundTheory_Heights__Heights_ConeFiniteFibreDim_proof_905ae11107c4
+-- name    : P2M_GroundTheory_Heights__Heights_ConeFiniteFibreDim_proof_905ae11107c4
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-25T13:17:54.878801+00:00
+-- url     : https://prove2.me/theorems/acd0f81d-ac5e-59ae-9b35-30566c90d09d
+-- title:
+--   P2 M Ground Theory Heights  Heights Cone Finite Fibre Dim proof 905ae11107c4: P2 M Ground Theory Heights  Heights Cone Finite Fibre Dim proof 905ae11107c4
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Cone Finite Fibre Dim proof 905ae11107c4 construction uses the P2 M Ground Theory Heights  Heights Cone Finite Fibre Dim proof 905ae11107c4 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ArithmeticBezout/PConeFiniteFibreDim.lean#L54-L156
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ArithmeticBezout/PConeFiniteFibreDim.lean#L54-L156
+
+import Mathlib
+import Definitions.hex_62.hex_9e.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_StatementsConeFiniteFibreDim
+import Definitions.hex_5f.hex_2b.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeFibreDegree
+import Definitions.hex_ae.hex_0b.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeMassOfFibre
+import Definitions.hex_fc.hex_aa.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionsContainOpen
+import Definitions.hex_78.hex_d8.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsFinite
+import Definitions.hex_f8.hex_33.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjHomInjective
+import Definitions.hex_b4.hex_34.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsOpen
+import Definitions.hex_b0.hex_7f.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsExists
+import Definitions.hex_52.hex_2f.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLeadIdealDim
+import Definitions.hex_92.hex_26.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearFormCut
+import Definitions.hex_e6.hex_b5.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHomogDimZeroPow
+import Definitions.hex_eb.hex_e0.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeFiniteFibreDim
+import Theorems.hex_33.hex_ef.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsExists_proof_791d6fddc3f1
+import Theorems.hex_b1.hex_04.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsFinite_proof_1e0c84911ab6
+import Theorems.hex_04.hex_cb.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsOpen_proof_265a021d820f
+import Theorems.hex_32.hex_16.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjHomInjective_proof_a56a3c2f38d9
+import Theorems.hex_f6.hex_e4.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjectionsContainOpen_proof_15145ee0a27d
+import Theorems.hex_13.hex_40.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_HomogDimZeroPow_proof_57ceec37771d
+import Theorems.hex_92.hex_da.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_LeadIdealDim_proof_02c6e2a8e310
+import Theorems.hex_96.hex_3d.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_LinearFormCut_proof_0748af3de968
+import Theorems.hex_5e.hex_17.Thm_P2M_GroundTheory_Heights__Heights_ConeFibreDegree_proof_d325f728742c
+import Theorems.hex_78.hex_93.Thm_P2M_GroundTheory_Heights__Heights_ConeIntegralMass_proof_0af09eb068df
+import Theorems.hex_e5.hex_09.Thm_P2M_GroundTheory_Heights__Heights_ConeMassOfFibre_proof_e2b8f0be35c4
+import Theorems.hex_a8.hex_5c.Thm_P2M_GroundTheory_Heights__Heights_PointLine_proof_60a02c7c6efe
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+open MvPolynomial MeasureTheory
+open scoped Matrix
+noncomputable section
+
+theorem P2M_GroundTheory_Heights__Heights_ConeFiniteFibreDim_proof_905ae11107c4 : ConeFiniteFibreDim.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«ConeFiniteFibreDim».«proof» := P2M_GroundTheory_Heights__Heights_ConeFiniteFibreDim_proof_905ae11107c4

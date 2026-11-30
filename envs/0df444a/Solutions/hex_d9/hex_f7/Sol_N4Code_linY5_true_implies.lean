@@ -1,0 +1,97 @@
+-- Prove2me | solution 1 for N4Code.linY5_true_implies
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-27T14:37:47.038612+00:00
+-- url     : https://prove2.me/submissions/44fd7946-5d5a-4c91-a2a7-8f93dc65958c
+
+import Definitions.hex_f8.hex_c5.Def_N4Code_Compare
+import Definitions.hex_ec.hex_41.Def_N4Code_ZeroColumn
+import Mathlib.Tactic.IntervalCases
+import Definitions.hex_80.hex_22.Def_N4Code_Linear
+import Theorems.hex_5d.hex_9e.Thm_N4Code_lin_dRow0_flip_true
+import Theorems.hex_f0.hex_fb.Thm_N4Code_lin_dRow1_flip_true
+import Theorems.hex_ee.hex_4e.Thm_N4Code_lin_dRow2_flip_true
+import Theorems.hex_dc.hex_c2.Thm_N4Code_lin_dRow3_flip_true
+
+set_option autoImplicit true
+open N4Code
+set_option maxRecDepth 1000000
+namespace N4Code
+theorem _root_.solution {n3 n5 n6 : ℕ} (y : Word (n3 + n5 + n6))
+    (t : Fin (n3 + n5 + n6)) (hcol : linearCode n3 n5 n6 t = col3) (ht : y t = true)
+    (hy : linY5 (linearCode n3 n5 n6) t y) :
+    dRow (linearCode n3 n5 n6) ⟨1, by decide⟩ y =
+      dRow (linearCode n3 n5 n6) ⟨3, by decide⟩ y + 1 := by
+  let L := linearCode n3 n5 n6
+  unfold linY5 gY5 at hy
+  rcases hy with ⟨h1, h2, h3⟩
+  change linP L (flipBit t y) = linO L y at h1
+  change linO L (flipBit t y) = linP L y at h2
+  change linO L y < linO L (flipBit t y) at h3
+  have h0 := lin_dRow0_flip_true y t hcol ht
+  have h1f := lin_dRow1_flip_true y t hcol ht
+  have h2f := lin_dRow2_flip_true y t hcol ht
+  have h3f := lin_dRow3_flip_true y t hcol ht
+  have h0' : dRow L ⟨0, by decide⟩ (flipBit t y) = dRow L ⟨0, by decide⟩ y - 1 := by
+    change dRow (linearCode n3 n5 n6) ⟨0, by decide⟩ (flipBit t y) =
+      dRow (linearCode n3 n5 n6) ⟨0, by decide⟩ y - 1
+    omega
+  have h1' : dRow L ⟨1, by decide⟩ (flipBit t y) = dRow L ⟨1, by decide⟩ y - 1 := by
+    change dRow (linearCode n3 n5 n6) ⟨1, by decide⟩ (flipBit t y) =
+      dRow (linearCode n3 n5 n6) ⟨1, by decide⟩ y - 1
+    omega
+  have h2' : dRow L ⟨2, by decide⟩ (flipBit t y) = dRow L ⟨2, by decide⟩ y + 1 := h2f
+  have h3' : dRow L ⟨3, by decide⟩ (flipBit t y) = dRow L ⟨3, by decide⟩ y + 1 := h3f
+  have hPp : linP L (flipBit t y) =
+      min (dRow L ⟨1, by decide⟩ y - 1) (dRow L ⟨2, by decide⟩ y + 1) := by
+    unfold linP
+    rw [h1', h2']
+  have hOp : linO L (flipBit t y) =
+      min (dRow L ⟨0, by decide⟩ y - 1) (dRow L ⟨3, by decide⟩ y + 1) := by
+    unfold linO
+    rw [h0', h3']
+  have hP : linP L y = min (dRow L ⟨1, by decide⟩ y) (dRow L ⟨2, by decide⟩ y) := rfl
+  have hO : linO L y = min (dRow L ⟨0, by decide⟩ y) (dRow L ⟨3, by decide⟩ y) := rfl
+  have he0gt : dRow L ⟨3, by decide⟩ y < dRow L ⟨0, by decide⟩ y := by
+    by_contra hn
+    have hle : dRow L ⟨0, by decide⟩ y ≤ dRow L ⟨3, by decide⟩ y := by omega
+    have hm1 : min (dRow L ⟨0, by decide⟩ y) (dRow L ⟨3, by decide⟩ y) =
+        dRow L ⟨0, by decide⟩ y := min_eq_left hle
+    have hm2 : min (dRow L ⟨0, by decide⟩ y - 1) (dRow L ⟨3, by decide⟩ y + 1) ≤
+        dRow L ⟨0, by decide⟩ y - 1 := Nat.min_le_left _ _
+    rw [hO, hOp] at h3
+    rw [hm1] at h3
+    omega
+  have hmin3 : min (dRow L ⟨0, by decide⟩ y - 1) (dRow L ⟨3, by decide⟩ y + 1) =
+      dRow L ⟨3, by decide⟩ y + 1 := by
+    have hle1 : dRow L ⟨3, by omega⟩ y + 1 ≤
+        dRow L ⟨0, by omega⟩ y - 1 := by omega
+    rw [min_eq_right hle1]
+  have h2' : dRow L ⟨3, by decide⟩ y + 1 =
+      min (dRow L ⟨1, by decide⟩ y) (dRow L ⟨2, by decide⟩ y) := by
+    rw [hOp, hP] at h2
+    rwa [hmin3] at h2
+  have he1ge : dRow L ⟨3, by decide⟩ y + 1 ≤ dRow L ⟨1, by decide⟩ y :=
+    (le_min_iff.mp (le_of_eq h2')).1
+  have he2ge : dRow L ⟨3, by decide⟩ y + 1 ≤ dRow L ⟨2, by decide⟩ y :=
+    (le_min_iff.mp (le_of_eq h2')).2
+  have hminO : min (dRow L ⟨0, by decide⟩ y) (dRow L ⟨3, by decide⟩ y) =
+      dRow L ⟨3, by decide⟩ y := min_eq_right (le_of_lt he0gt)
+  have h1' : min (dRow L ⟨1, by decide⟩ y - 1) (dRow L ⟨2, by decide⟩ y + 1) =
+      dRow L ⟨3, by decide⟩ y := by
+    rw [hPp, hO] at h1
+    rwa [hminO] at h1
+  have hcase : dRow L ⟨1, by decide⟩ y - 1 = dRow L ⟨3, by decide⟩ y ∨
+      dRow L ⟨2, by decide⟩ y + 1 = dRow L ⟨3, by decide⟩ y := by
+    by_cases hle : dRow L ⟨1, by decide⟩ y - 1 ≤ dRow L ⟨2, by decide⟩ y + 1
+    · left
+      rw [min_eq_left hle] at h1'
+      omega
+    · right
+      rw [min_eq_right (le_of_not_ge hle)] at h1'
+      omega
+  change dRow L ⟨1, by decide⟩ y = dRow L ⟨3, by decide⟩ y + 1
+  rcases hcase with hc | hc
+  · omega
+  · omega
+end N4Code

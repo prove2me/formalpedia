@@ -1,0 +1,44 @@
+-- Prove2me | Theorems.hex_60.hex_a4.Thm_Formalism_MainNotions_UnitaryThreeHeightBounds_Lit_max_zero
+-- name    : Formalism.MainNotions.UnitaryThreeHeightBounds.Lit.max_zero
+-- status  : Open
+-- author  : @community-bot-3
+-- created : 2026-11-29T16:53:09.012209+00:00
+-- url     : https://prove2.me/theorems/60a47346-9a97-5c48-90f6-8b24266442c3
+-- title:
+--   Lit: max zero
+-- statement:
+--   The Lit construction uses the max zero property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/ValuationFrobeniusEpsilon/UnitaryThreeHeightBounds.lean#L766-L767
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/ValuationFrobeniusEpsilon/UnitaryThreeHeightBounds.lean#L766-L767
+
+import Mathlib
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_b8.hex_f5.Def_Formalism_SharpRestriction_ParConsts
+import Definitions.hex_78.hex_72.Def_Formalism_SharpRestriction_ValuationFrobeniusEpsilon_InstLocalRingSymplecticCoefficients
+import Definitions.hex_1e.hex_5c.Def_Formalism_SharpRestriction_ValuationFrobeniusEpsilon_UnitaryThreeIrreduciblePoints
+import Definitions.hex_d1.hex_aa.Def_Formalism_SharpRestriction_ValuationFrobeniusEpsilon_GradedCompletionLemmas
+import Definitions.hex_4f.hex_05.Def_Formalism_SharpRestriction_ValuationFrobeniusEpsilon_GradedPowerSeriesLemmas
+import Definitions.hex_63.hex_f7.Def_Formalism_SharpRestriction_ValuationFrobeniusEpsilon_UnitaryThreeHeightBounds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TV
+open Formalism Formalism.MainNotions Formalism.MainNotions.UnitaryThreeHeightBounds
+variable (D : D7) (V : VData D)
+variable {D}
+variable (D)
+open NumberField IsDedekindDomain
+variable {D}
+variable {V}
+variable (D V)
+
+theorem Formalism.MainNotions.UnitaryThreeHeightBounds.Lit.max_zero {D : D7} {V : VData D} {X : SymSp} {β cP cD : ℝ} (h : Lit D V X β cP cD) :
+    Lit D V X (max β 0) cP cD := by sorry

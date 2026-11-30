@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_44.hex_1e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryJacquetNonzero
+-- name    : Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryJacquetNonzero
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-11-29T07:26:58.222292+00:00
+-- url     : https://prove2.me/theorems/441e0228-2196-5378-ad02-51dde8eedb9e
+-- title:
+--   Unitary Jacquet Nonzero
+-- statement:
+--   Definitions and structural lemmas for Unitary Jacquet Nonzero, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/UnitaryJacquetNonzero.lean
+
+import Mathlib
+import Definitions.hex_6f.hex_9f.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IwahoriFactorisation_StrictDominance_UnitaryExtremality_SatPowNonvan
+import Definitions.hex_17.hex_ea.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IwahoriFactorisation_StrictDominance_JointGeneralisedEigenvectors_CasselmanStrictlyDominantExample
+import Definitions.hex_a4.hex_b3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StabFiniteIndexOfSmooth
+import Definitions.hex_c5.hex_04.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsStrictDom
+import Definitions.hex_f6.hex_b5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FormHeckeVecDosetInd
+import Definitions.hex_0b.hex_e3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SatakePowerNonvanishingStatement
+import Definitions.hex_d9.hex_a6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NilpotentOfProjectionZero
+import Definitions.hex_f1.hex_33.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsDomMonoid
+import Definitions.hex_12.hex_53.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CasselmanFirstPropertyStatement
+import Definitions.hex_2c.hex_45.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeckeCharacterExistsUniqueStatement
+import Definitions.hex_f6.hex_1d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwahoriUnipotentDatumStatement
+import Definitions.hex_97.hex_91.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DominantUnipotentContractionStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.PRep Formalism.UG GlobalTheory.LFun PositivityTheory.SphericalProduct
+namespace GlobalTheory.CompanionTheory.JacSph
+end GlobalTheory.CompanionTheory.JacSph
+
+

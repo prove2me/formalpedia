@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_NumbersDVR_vNumL_perm_2f982afad210
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T05:15:51.973265+00:00
+-- url     : https://prove2.me/submissions/81975654-6f60-4ff8-991a-61d860890a49
+
+import Mathlib
+import Definitions.hex_9c.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFlagIndependenceAlgebra
+import Definitions.hex_62.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PMixedDiffLinear
+import Definitions.hex_cd.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_OfSteps
+import Definitions.hex_78.hex_fe.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PPairNumberExpansionKoszul
+import Theorems.hex_41.hex_de.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_vNumL_eq_foldr_3c1ed327871b
+import Theorems.hex_6b.hex_c8.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_foldr_diffStep_perm_12a838203ed6
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.NumbersDVR
+open MvPolynomial
+noncomputable section
+variable {K : Type*} [DecidableEq K] {ι : K → Type*}
+  {O : Type*} [CommRing O] [IsDomain O] [IsDiscreteValuationRing O]
+namespace GroundTheory.Heights₂.Heights.NumbersDVR
+theorem _root_.solution (W : Ideal (MRing ι O)) {l₁ l₂ : List (K → ℤ)} (hl : l₁.Perm l₂) :
+    vNumL W l₁ = vNumL W l₂ := by
+  rw [vNumL_eq_foldr, vNumL_eq_foldr, foldr_diffStep_perm hl]
+end GroundTheory.Heights₂.Heights.NumbersDVR

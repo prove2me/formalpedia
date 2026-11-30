@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_BaseChangeLogBound_of_leaves_bd9af0a8cb17
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-25T09:56:51.332444+00:00
+-- url     : https://prove2.me/submissions/d37c408b-46a3-48d9-858c-af7c988e2755
+
+import Mathlib
+import Definitions.hex_e0.hex_25.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_RenameProdMapMul
+import Definitions.hex_ba.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SphereMean
+import Definitions.hex_3f.hex_80.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_LogGaussNormSupportFinite
+import Definitions.hex_f1.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_ContinuousHermNormGroup
+import Definitions.hex_52.hex_47.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_MahlerMul
+import Definitions.hex_c7.hex_f0.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_HeightMul
+import Definitions.hex_51.hex_91.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_LineInhabitant
+import Definitions.hex_11.hex_ad.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_LowerBoundConditional
+import Definitions.hex_0b.hex_84.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeLogBound
+import Definitions.hex_5a.hex_78.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PBaseChangeLogBound
+import Definitions.hex_90.hex_35.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PRecursion
+import Definitions.hex_14.hex_dd.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PCharacterised
+import Definitions.hex_31.hex_7a.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_OfLeaves
+import Theorems.hex_ae.hex_41.Thm_P2M_GroundTheory_Heights__Heights_BaseChangeLogBound_proof_d1598fdd0006
+import Theorems.hex_a2.hex_5e.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightCharacterised_proof_5cff3b7b4e2f
+import Theorems.hex_01.hex_3a.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightRecursion_proof_551609a7f0f6
+import Theorems.hex_a4.hex_64.Thm_P2M_GroundTheory_Heights__Heights_ConeLogBound_proof_ab4a666aa1df
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+namespace GroundTheory.Heights₂.Heights
+namespace BaseChangeLogBound
+theorem _root_.solution (hB : ChowFormBaseChange.Statement)
+    (hAv : BaseChangeAvoid.Statement) (hMass : ConeIntegralMass.Statement)
+    (hFin : ConeBallFinite.Statement) (hInt : ConeFsLogIntegrable.Statement)
+    (hNull : ConeHyperplaneNull.Statement) : BaseChangeLogBound.Statement :=
+  BaseChangeLogBound.proof hB hAv (ConeLogBound.proof hMass hFin hInt hNull)
+end BaseChangeLogBound
+end GroundTheory.Heights₂.Heights

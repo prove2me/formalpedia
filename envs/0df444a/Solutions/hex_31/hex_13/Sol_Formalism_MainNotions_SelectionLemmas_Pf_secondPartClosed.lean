@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.SelectionLemmas.Pf.secondPartClosed
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T09:47:16.62414+00:00
+-- url     : https://prove2.me/submissions/999123bb-7a84-4f3c-b503-313b29c6885d
+
+import Definitions.hex_c5.hex_2d.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_NonemptyDvrSettingOfStandard
+import Definitions.hex_8c.hex_a1.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_Coarse
+import Definitions.hex_56.hex_1b.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_RestCountOf
+import Definitions.hex_e5.hex_16.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_GoodPathWeight
+import Definitions.hex_96.hex_b3.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_StrictMonoIntExists
+import Definitions.hex_91.hex_ef.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_SelIsComplRestrictSupport
+import Definitions.hex_2e.hex_45.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_FiniteRestrictSupport
+import Definitions.hex_24.hex_b8.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_DiscriminantNonzeroModUniformiser
+import Definitions.hex_f7.hex_36.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_DivMulSubLeDivSubDiv
+import Definitions.hex_9a.hex_fc.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_SumSingleApplyZero
+import Definitions.hex_43.hex_b5.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_BetaRatioBound
+import Definitions.hex_f4.hex_11.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_GoodPathWeightAlt
+import Definitions.hex_37.hex_63.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_RestLamOf
+import Definitions.hex_15.hex_a4.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_M0LeBwOfIsW
+import Definitions.hex_9f.hex_51.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_BfamAtWLetterEq
+import Definitions.hex_f7.hex_6f.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree
+import Theorems.hex_00.hex_2f.Thm_Formalism_MainNotions_SelectionLemmas_Pf_second_estimate_of_restrictions
+import Theorems.hex_e6.hex_ab.Thm_Formalism_MainNotions_SelectionLemmas_Pf_restMon
+import Theorems.hex_e9.hex_24.Thm_Formalism_MainNotions_SelectionLemmas_Pf_restInd
+import Theorems.hex_88.hex_90.Thm_Formalism_MainNotions_SelectionLemmas_Pf_discriminant_nonzero_mod_uniformiser
+import Theorems.hex_74.hex_d6.Thm_Formalism_MainNotions_SelectionLemmas_Pf_generator_modulo_uniformiser_of_adm
+import Theorems.hex_2c.hex_da.Thm_Formalism_MainNotions_SelectionLemmas_Pf_good_path_weight
+import Theorems.hex_86.hex_cd.Thm_Formalism_MainNotions_SelectionLemmas_Pf_restLamDeg
+import Theorems.hex_ee.hex_16.Thm_Formalism_MainNotions_SelectionLemmas_Pf_restLam_of
+import Theorems.hex_5d.hex_26.Thm_Formalism_MainNotions_SelectionLemmas_Pf_restMem_of
+import Theorems.hex_b5.hex_8e.Thm_Formalism_MainNotions_SelectionLemmas_Pf_restPad
+import Theorems.hex_e2.hex_65.Thm_Formalism_MainNotions_SelectionLemmas_Pf_restSum
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.SelectionLemmas Formalism.MainNotions.SelectionLemmas.Pf
+open Formalism.MainNotions.G Formalism.MainNotions.SelectionLemmas
+namespace Formalism.MainNotions.SelectionLemmas.Pf
+theorem _root_.solution (D : Formalism.BasicNotions.D7) : SecondPartClosed D :=
+  second_estimate_of_restrictions D discriminant_nonzero_mod_uniformiser (fun hA => generator_modulo_uniformiser_of_adm D hA 1088 (by norm_num))
+    (fun hA => restLam_of D hA 1088 restLamDeg)
+    restPad restSum (fun hA => restMem_of D hA) (fun hA => restInd D hA) (fun hA => good_path_weight D hA) restMon
+end Formalism.MainNotions.SelectionLemmas.Pf

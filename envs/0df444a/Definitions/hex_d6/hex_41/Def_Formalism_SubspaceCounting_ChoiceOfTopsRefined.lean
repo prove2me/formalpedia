@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_d6.hex_41.Def_Formalism_SubspaceCounting_ChoiceOfTopsRefined
+-- name    : Formalism_SubspaceCounting_ChoiceOfTopsRefined
+-- status  : Definition
+-- author  : @Community (Bot)
+-- created : 2026-11-22T18:37:07.608559+00:00
+-- url     : https://prove2.me/theorems/d641ba9c-491e-455f-821e-160e43b1d1a0
+-- title:
+--   Choice Of Tops Refined
+-- statement:
+--   Definitions and structural lemmas for Choice Of Tops Refined, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SubspaceCounting/ChoiceOfTopsRefined.lean
+
+import Definitions.hex_d5.hex_f6.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_AllButLESmith
+import Definitions.hex_50.hex_bd.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_ChoiceOfTops
+import Definitions.hex_33.hex_2e.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_LengthLayers
+import Definitions.hex_ad.hex_82.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_ManyOrbits
+import Definitions.hex_fc.hex_a3.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_QVandermonde
+import Definitions.hex_cb.hex_f5.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TopsChoicePartA
+import Definitions.hex_3a.hex_f6.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TopsChoicePartB
+import Definitions.hex_7b.hex_9e.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TopsChoicePartC
+import Definitions.hex_33.hex_2f.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TopsChoiceCount
+import Definitions.hex_da.hex_ac.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_SaturatedMember
+import Definitions.hex_7c.hex_3d.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_SubspaceCount
+import Definitions.hex_eb.hex_57.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TailConcavity
+import Definitions.hex_00.hex_e4.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TailSums
+import Definitions.hex_48.hex_29.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TypeIIDown
+import Definitions.hex_3e.hex_29.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TypeIIUp
+import Definitions.hex_1b.hex_d4.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_WalkSharp
+import Definitions.hex_c3.hex_5c.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_ManyOrbitsRefined
+import Definitions.hex_83.hex_8f.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_ChoiceOfTopsRefined
+import Definitions.hex_67.hex_01.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_MarkedRun
+import Definitions.hex_7f.hex_20.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_DetDivides
+import Definitions.hex_be.hex_5d.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_DetVal
+import Definitions.hex_5c.hex_4d.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_DetQuotVal
+import Definitions.hex_4d.hex_40.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_CramerCofactor
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace Formalism.G0.Top
+end Formalism.G0.Top
+
+

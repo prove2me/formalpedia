@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_4a.hex_50.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_Residue
+-- name    : Formalism_PeriodIntegrals_OrbitalBoundsConclusion_Residue
+-- status  : Definition
+-- author  : @Community (Bot)
+-- created : 2026-11-22T20:41:36.615494+00:00
+-- url     : https://prove2.me/theorems/4a5020e6-057e-4813-b821-b6b94eddca4f
+-- title:
+--   Residue
+-- statement:
+--   Definitions and structural lemmas for Residue, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/OrbitalBoundsConclusion/Residue.lean
+
+import Mathlib
+import Definitions.hex_0f.hex_ae.Def_Formalism_PeriodIntegrals_Residue
+import Definitions.hex_d4.hex_bc.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_ResidueBoundOf
+import Definitions.hex_07.hex_ae.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_HeckeLowerOf
+import Definitions.hex_a4.hex_32.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_BClass
+import Definitions.hex_1f.hex_b4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_BUnfold
+import Definitions.hex_03.hex_b2.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_NormAtPlacePosOfNormPos
+import Definitions.hex_06.hex_f6.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_RealHitIneq
+import Definitions.hex_c8.hex_36.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_DvdSpanOfIdealSet
+import Definitions.hex_56.hex_4e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_IdealEquiv
+import Definitions.hex_19.hex_ce.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_BoxEqConvexBodyLT
+import Definitions.hex_75.hex_32.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_MemSmulNormLeOne
+import Definitions.hex_8f.hex_2c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_UnitMulDetNeZero
+import Definitions.hex_14.hex_55.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_NnrealOfEnnreal
+import Definitions.hex_e9.hex_cd.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_SumRangeLe
+import Definitions.hex_1f.hex_e4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_ThirdLeLog
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+

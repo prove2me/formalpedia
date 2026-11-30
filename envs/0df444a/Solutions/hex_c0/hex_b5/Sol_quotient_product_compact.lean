@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for quotient_product_compact
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-25T12:38:31.201855+00:00
+-- url     : https://prove2.me/submissions/142d972d-8727-4984-9024-74fa5a8b5d87
+
+import Definitions.hex_2d.hex_84.Def_Formalism_PeriodIntegrals_QuotProdK
+import Definitions.hex_70.hex_c2.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_WeilQuotientHaar_QuotProdKOf
+import Definitions.hex_72.hex_e8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_WeilQuotientHaar_WeilQuotientGlobalAssumptions
+import Definitions.hex_9b.hex_90.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_WeilQuotientHaar_ProdSetIsClosed
+import Definitions.hex_c5.hex_c7.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_WeilQuotientHaar_HaarMeasureUniqueness
+import Definitions.hex_9a.hex_93.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_WeilQuotientHaar_ConjugationInvariantMeasure
+import Definitions.hex_a1.hex_42.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_WeilQuotientHaar_SiegelMeasureDefinition
+import Definitions.hex_9c.hex_37.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_WeilQuotientHaar_BruhatDecomposition
+import Definitions.hex_5a.hex_53.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_WeilQuotientHaar_LocalWeilRepresentation
+import Definitions.hex_be.hex_72.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QuotProdK
+import Theorems.hex_b1.hex_5c.Thm_P2M_QPK_bruhat_decomposition__ef6a7602566e
+import Theorems.hex_c4.hex_5d.Thm_QPK_conjugation_invariant_measure
+import Theorems.hex_8a.hex_dc.Thm_QPK_haar_measure_existence
+import Theorems.hex_17.hex_4a.Thm_QPK_haar_measure_uniqueness
+import Theorems.hex_a6.hex_45.Thm_QPK_locPack_of
+import Theorems.hex_cd.hex_65.Thm_QPK_local_weil_representation
+import Theorems.hex_f7.hex_eb.Thm_QPK_quotProdK_of
+import Theorems.hex_b5.hex_fc.Thm_QPK_siegel_measure_definition
+import Theorems.hex_03.hex_73.Thm_QPK_weil_quotient_global_assumptions
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem _root_.solution : PI.QuotProdK.QuotProdK :=
+  QPK.quotProdK_of QPK.weil_quotient_global_assumptions QPK.haar_measure_uniqueness
+    (QPK.locPack_of QPK.haar_measure_existence QPK.conjugation_invariant_measure QPK.siegel_measure_definition QPK.bruhat_decomposition'
+      QPK.local_weil_representation)

@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.RadialRuleConsequences.levOf_HC
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T16:40:51.072501+00:00
+-- url     : https://prove2.me/submissions/8b7b406f-781a-470e-9548-46bb00d12b74
+
+import Definitions.hex_9f.hex_b9.Def_Formalism_SharpRestriction_CuspSpanNormBounds_DiagonalEntryIdentity
+import Definitions.hex_f9.hex_1c.Def_Formalism_SharpRestriction_CuspSpanNormBounds_FamilyBlockLiftEstimate
+import Definitions.hex_0d.hex_13.Def_Formalism_SharpRestriction_CuspSpanNormBounds_LeSCSCl
+import Definitions.hex_93.hex_38.Def_Formalism_SharpRestriction_CuspSpanNormBounds_RadialLemmaE
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix MeasureTheory Filter Topology Polynomial
+open scoped ContDiff
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.RadialRuleConsequences
+open Formalism.QuantumDeterminants Formalism.MainNotions.S Formalism.MainNotions.S.TopsChoicePartA Formalism.MainNotions.S.LevR
+namespace Formalism.MainNotions.RadialRuleConsequences
+theorem _root_.solution {k0 r : ℕ} (L : LocBessel (k0 + 1) r) (μsec : ℂ → Matrix (Fin (k0 + 1 + 1)) (Fin (k0 + 1 + 1)) ℂ)
+    (h : ∀ i, ∃ m : ℤ, L.u i - L.u' i = m) : (levOf L μsec).HC L.u L.u' := ⟨L.hπ, L.hπ', h⟩
+end Formalism.MainNotions.RadialRuleConsequences

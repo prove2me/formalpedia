@@ -1,0 +1,113 @@
+-- Prove2me | solution 1 for LateralTheory.Fix.LeafCl.intersectionNumber_baseChange
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T22:47:04.087369+00:00
+-- url     : https://prove2.me/submissions/1c0b3e5b-bb22-4829-98c3-4428766b01dd
+
+import Definitions.hex_4c.hex_43.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafThom
+import Definitions.hex_af.hex_03.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafChart
+import Definitions.hex_14.hex_a6.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafExc
+import Definitions.hex_a6.hex_fe.Def_Development_EtaleCohomology_CohomologicalPurity_LeafClCut
+import Definitions.hex_4f.hex_36.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDescOSepPf
+import Definitions.hex_1e.hex_7e.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDescOGluePfP
+import Definitions.hex_6c.hex_33.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDescPfGlue
+import Definitions.hex_13.hex_b1.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDictPfDbl
+import Definitions.hex_6c.hex_bc.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDiscNrmPf
+import Definitions.hex_fb.hex_52.Def_Development_EtaleCohomology_CohomologicalPurity_LeafEvPf
+import Definitions.hex_88.hex_5c.Def_Development_EtaleCohomology_CohomologicalPurity_LeafPairPf
+import Definitions.hex_e3.hex_b9.Def_Development_EtaleCohomology_CohomologicalPurity_LeafZornPf
+import Definitions.hex_fa.hex_2d.Def_Development_EtaleCohomology_CohomologicalPurity_LeafBdAddPf
+import Definitions.hex_9d.hex_5a.Def_Development_EtaleCohomology_CohomologicalPurity_LeafBZPf
+import Definitions.hex_6d.hex_06.Def_Development_EtaleCohomology_CohomologicalPurity_LeafZlocPf
+import Definitions.hex_c2.hex_7b.Def_Development_EtaleCohomology_CohomologicalPurity_LeafZeroPf
+import Definitions.hex_90.hex_82.Def_Development_EtaleCohomology_CohomologicalPurity_LeafStepPf
+import Definitions.hex_6b.hex_8d.Def_Development_EtaleCohomology_CohomologicalPurity_LeafTopPf
+import Definitions.hex_76.hex_c9.Def_Development_EtaleCohomology_CohomologicalPurity_LeafFlqPf
+import Definitions.hex_c2.hex_99.Def_Development_EtaleCohomology_CohomologicalPurity_LeafNbPf
+import Definitions.hex_35.hex_0b.Def_Development_EtaleCohomology_CohomologicalPurity_LeafVanRingPf
+import Definitions.hex_17.hex_d6.Def_Development_EtaleCohomology_CohomologicalPurity_LeafVanPf
+import Definitions.hex_e1.hex_47.Def_Development_EtaleCohomology_CohomologicalPurity_LeafVanFPf
+import Definitions.hex_c0.hex_e7.Def_Development_EtaleCohomology_CohomologicalPurity_LeafOffPf
+import Definitions.hex_25.hex_e0.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGenRingPf
+import Definitions.hex_9c.hex_a1.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGenKerPf
+import Definitions.hex_e4.hex_7e.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGenPf
+import Definitions.hex_25.hex_9c.Def_Development_EtaleCohomology_CohomologicalPurity_LeafMatPf
+import Definitions.hex_6d.hex_ac.Def_Development_EtaleCohomology_CohomologicalPurity_LeafCmpPfAll
+import Definitions.hex_1b.hex_29.Def_Development_EtaleCohomology_CohomologicalPurity_FixLeafCl
+import Theorems.hex_3f.hex_28.Thm_LateralTheory_CohomologicalPurity_Bd_LeafGen_of
+import Theorems.hex_09.hex_c8.Thm_LateralTheory_CohomologicalPurity_Bd_goal_of
+import Theorems.hex_c7.hex_6f.Thm_LateralTheory_CohomologicalPurity_ChartCut_goal_of
+import Theorems.hex_99.hex_00.Thm_LateralTheory_CohomologicalPurity_Cl_Flq_LeafBZ_of
+import Theorems.hex_d8.hex_95.Thm_LateralTheory_CohomologicalPurity_Cl_Flq_LeafBdAdd_of
+import Theorems.hex_d6.hex_1a.Thm_LateralTheory_CohomologicalPurity_Cl_Flq_LeafFlq_of
+import Theorems.hex_13.hex_02.Thm_LateralTheory_CohomologicalPurity_Cl_Flq_LeafTop_of
+import Theorems.hex_1f.hex_70.Thm_LateralTheory_CohomologicalPurity_Cl_Flq_LeafZero_of
+import Theorems.hex_45.hex_58.Thm_LateralTheory_CohomologicalPurity_Cl_Flq_StepPf_LeafStep_of
+import Theorems.hex_2b.hex_21.Thm_LateralTheory_CohomologicalPurity_Cl_LeafCmp_of_Mat
+import Theorems.hex_00.hex_a2.Thm_LateralTheory_CohomologicalPurity_Cl_LeafDescOGlue_of
+import Theorems.hex_17.hex_e8.Thm_LateralTheory_CohomologicalPurity_Cl_LeafDescOSep_of
+import Theorems.hex_54.hex_c1.Thm_LateralTheory_CohomologicalPurity_Cl_LeafGenKer_of
+import Theorems.hex_a8.hex_38.Thm_LateralTheory_CohomologicalPurity_Cl_LeafGenRing_of
+import Theorems.hex_0d.hex_a9.Thm_LateralTheory_CohomologicalPurity_Cl_LeafGen_of
+import Theorems.hex_ec.hex_c5.Thm_LateralTheory_CohomologicalPurity_Cl_LeafMat_of
+import Theorems.hex_72.hex_db.Thm_LateralTheory_CohomologicalPurity_Cl_LeafOff_of
+import Theorems.hex_aa.hex_4d.Thm_LateralTheory_CohomologicalPurity_Cl_LeafVanF_of
+import Theorems.hex_a5.hex_28.Thm_LateralTheory_CohomologicalPurity_Cl_LeafVanRing_of
+import Theorems.hex_d8.hex_14.Thm_LateralTheory_CohomologicalPurity_Cl_LeafVan_of
+import Theorems.hex_82.hex_6b.Thm_LateralTheory_CohomologicalPurity_Cl_goal_of
+import Theorems.hex_4f.hex_16.Thm_LateralTheory_CohomologicalPurity_DictPf_LeafEv_of
+import Theorems.hex_c2.hex_57.Thm_LateralTheory_CohomologicalPurity_LeafPairPf_LeafPair_of
+import Theorems.hex_80.hex_9c.Thm_LateralTheory_CohomologicalPurity_NbPf_nb
+import Theorems.hex_c7.hex_1a.Thm_LateralTheory_CohomologicalPurity_Thom_goal_of
+import Theorems.hex_47.hex_28.Thm_LateralTheory_CohomologicalPurity_ZlocPf_LeafZloc_of
+import Theorems.hex_51.hex_0e.Thm_LateralTheory_CohomologicalPurity_ZornPf_LeafZorn_of
+import Theorems.hex_34.hex_84.Thm_LateralTheory_Fin_LeafChart_intersectionNumber_baseChange
+import Theorems.hex_75.hex_48.Thm_LateralTheory_Fin_LeafExc_intersectionNumber_baseChange
+import Theorems.hex_76.hex_ca.Thm_LateralTheory_Fin_LeafThom_intersectionNumber_baseChange
+import Theorems.hex_82.hex_a3.Thm_LateralTheory_KummerTheory_ContCut_goal_of
+import Theorems.hex_c9.hex_37.Thm_P2M_LateralTheory_CohomologicalPurity_Cl_LeafDesc_of__8a56fcf4623e
+import Theorems.hex_c1.hex_4f.Thm_P2M_LateralTheory_CohomologicalPurity_Cl_LeafDisc_of__0ba729e2da46
+import Theorems.hex_d6.hex_c8.Thm_P2M_LateralTheory_CohomologicalPurity_DictPf_LeafDict_of__d0035c9fa183
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+namespace LateralTheory.Fix.LeafCl
+theorem _root_.solution : LateralTheory.CohomologicalPurity.LeafCl := by
+  have h54 : LateralTheory.CohomologicalPurity.LeafThom := LateralTheory.Fin.LeafThom.intersectionNumber_baseChange
+  have h80 : LateralTheory.CohomologicalPurity.LeafChart := LateralTheory.Fin.LeafChart.intersectionNumber_baseChange
+  have h89 : LateralTheory.CohomologicalPurity.LeafExc := LateralTheory.Fin.LeafExc.intersectionNumber_baseChange
+  have h55 : LateralTheory.CohomologicalPurity.Cl.LeafDisc := LateralTheory.CohomologicalPurity.Cl.LeafDisc_of'
+  have h56 : LateralTheory.CohomologicalPurity.DictPf.LeafEv := LateralTheory.CohomologicalPurity.DictPf.LeafEv_of
+  have h57 : LateralTheory.CohomologicalPurity.DictPf.LeafPair := LateralTheory.CohomologicalPurity.LeafPairPf.LeafPair_of
+  have h58 : LateralTheory.CohomologicalPurity.Cl.LeafDict := LateralTheory.CohomologicalPurity.DictPf.LeafDict_of' h55 h56 h57
+  have h59 : LateralTheory.CohomologicalPurity.Cl.LeafZorn := LateralTheory.CohomologicalPurity.ZornPf.LeafZorn_of
+  have h60 : LateralTheory.CohomologicalPurity.Cl.Flq.LeafBdAdd := LateralTheory.CohomologicalPurity.Cl.Flq.LeafBdAdd_of
+  have h61 : LateralTheory.CohomologicalPurity.Cl.Flq.LeafBZ := LateralTheory.CohomologicalPurity.Cl.Flq.LeafBZ_of
+  have h62 : LateralTheory.CohomologicalPurity.Cl.Flq.LeafZloc := LateralTheory.CohomologicalPurity.ZlocPf.LeafZloc_of
+  have h63 : LateralTheory.CohomologicalPurity.Cl.Flq.LeafZero := LateralTheory.CohomologicalPurity.Cl.Flq.LeafZero_of
+  have h64 : LateralTheory.CohomologicalPurity.Cl.Flq.LeafStep := LateralTheory.CohomologicalPurity.Cl.Flq.StepPf.LeafStep_of
+  have h65 : LateralTheory.CohomologicalPurity.Cl.Flq.LeafTop := LateralTheory.CohomologicalPurity.Cl.Flq.LeafTop_of
+  have h66 : LateralTheory.CohomologicalPurity.Cl.LeafFlq := LateralTheory.CohomologicalPurity.Cl.Flq.LeafFlq_of h59 h60 h61 h62 h63 h64 h65
+  have h67 : LateralTheory.CohomologicalPurity.Cl.LeafDescOSep := LateralTheory.CohomologicalPurity.Cl.LeafDescOSep_of
+  have h68 : LateralTheory.CohomologicalPurity.Cl.LeafDescOGlue := LateralTheory.CohomologicalPurity.Cl.LeafDescOGlue_of
+  have h69 : LateralTheory.CohomologicalPurity.Cl.LeafDesc := LateralTheory.CohomologicalPurity.Cl.LeafDesc_of' h58 h66 h67 h68
+  have h90 : LateralTheory.CohomologicalPurity.Cl.LeafNb := LateralTheory.CohomologicalPurity.NbPf.nb h89
+  have h91 : LateralTheory.CohomologicalPurity.Cl.LeafVanRing := LateralTheory.CohomologicalPurity.Cl.LeafVanRing_of h90 h54
+  have h92 : LateralTheory.CohomologicalPurity.Cl.LeafVan := LateralTheory.CohomologicalPurity.Cl.LeafVan_of h80 h91
+  have h93 : LateralTheory.CohomologicalPurity.Cl.LeafVanF := LateralTheory.CohomologicalPurity.Cl.LeafVanF_of h92
+  have h94 : LateralTheory.CohomologicalPurity.Cl.LeafOff := LateralTheory.CohomologicalPurity.Cl.LeafOff_of
+  have h95 : LateralTheory.CohomologicalPurity.Cl.LeafGenRing := LateralTheory.CohomologicalPurity.Cl.LeafGenRing_of
+  have h96 : LateralTheory.CohomologicalPurity.Cl.LeafGenKer := LateralTheory.CohomologicalPurity.Cl.LeafGenKer_of
+  have h97 : LateralTheory.CohomologicalPurity.Cl.LeafGen := LateralTheory.CohomologicalPurity.Cl.LeafGen_of h80 h95 h96
+  have h98 : LateralTheory.CohomologicalPurity.Cl.LeafMat := LateralTheory.CohomologicalPurity.Cl.LeafMat_of
+  have h99 : LateralTheory.CohomologicalPurity.Cl.LeafCmp := LateralTheory.CohomologicalPurity.Cl.LeafCmp_of_Mat h98
+  exact LateralTheory.CohomologicalPurity.Cl.goal_of h54 h69 h92 h93 h94 h97 h99
+end LateralTheory.Fix.LeafCl

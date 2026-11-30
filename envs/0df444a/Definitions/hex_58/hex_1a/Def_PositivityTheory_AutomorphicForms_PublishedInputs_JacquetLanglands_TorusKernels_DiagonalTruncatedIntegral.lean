@@ -1,0 +1,30 @@
+-- Prove2me | Definitions.hex_58.hex_1a.Def_PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DiagonalTruncatedIntegral
+-- name    : PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DiagonalTruncatedIntegral
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-11-27T11:20:48.693636+00:00
+-- url     : https://prove2.me/theorems/581a17c8-5c70-400e-bfe3-3325464704a1
+-- title:
+--   Diagonal Truncated Integral
+-- statement:
+--   Definitions and structural lemmas for Diagonal Truncated Integral, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/PositivityTheory/AutomorphicForms/PublishedInputs/JacquetLanglands/TorusKernels/DiagonalTruncatedIntegral.lean
+
+import Definitions.hex_8a.hex_87.Def_PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormula
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Matrix
+open scoped ENNReal NNReal ComplexConjugate
+namespace UpperTheory.Esk.UnipotentTruncatedIntegral
+open UpperTheory.Esk
+end UpperTheory.Esk.UnipotentTruncatedIntegral
+
+

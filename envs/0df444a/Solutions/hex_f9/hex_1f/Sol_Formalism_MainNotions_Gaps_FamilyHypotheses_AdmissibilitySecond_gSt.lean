@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.Gaps.FamilyHypotheses.AdmissibilitySecond.gSt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-29T16:24:34.313909+00:00
+-- url     : https://prove2.me/submissions/7e697bf3-d1e7-4be2-8d52-d4269ca1dd0e
+
+import Definitions.hex_a6.hex_03.Def_Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound
+import Definitions.hex_2e.hex_75.Def_Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_GlobalFamilyData
+import Definitions.hex_13.hex_1c.Def_Formalism_LocalToGlobal_LatticeGeometry_ViewsC
+import Definitions.hex_2c.hex_03.Def_Formalism_SharpRestriction_Divisibility_AbelianOpenPart_OEOsInjective
+import Definitions.hex_0a.hex_f6.Def_Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_AdmissibleModuleIffLatticeQuotients
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.WeightAlgebra Formalism.L2.Geo NumberField IsDedekindDomain
+open Formalism Formalism.MainNotions Formalism.MainNotions.Gaps Formalism.MainNotions.Gaps.FamilyHypotheses
+variable {D : D7} {G : DV.Geo D.what₂.LL} {Lev : Type}
+variable (F : ShimFam D G Lev) (I : Type) (dat : I → Dat D Lev) (hI : ∀ i, (dat i).Indef) (iW : ℕ → I)
+  (hiW : ∀ j, 1 ≤ j → j < D.R.m → dat (iW j) = datW D F.κg j)
+namespace Formalism.MainNotions.Gaps.FamilyHypotheses
+namespace AdmissibilitySecond
+theorem _root_.solution {large₂ : SizeData₂ D} {CA C1 A1 CG AG : ℝ} (h : AdmissibilitySecond F I dat hI iW hiW large₂ CA C1 A1 CG AG) : GSt F large₂ CG AG := h.2
+end AdmissibilitySecond
+end Formalism.MainNotions.Gaps.FamilyHypotheses

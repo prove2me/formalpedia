@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for GlobalTheory.HTW.Rec.enl_locChi_epsU
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-29T04:58:28.394618+00:00
+-- url     : https://prove2.me/submissions/c9e7868a-b423-4d21-bd78-3c8ad7fcbd08
+
+import Definitions.hex_39.hex_3e.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NotDvdCondN
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_50.hex_24.Def_Formalism_FrobeniusOrbits_HostCorollaries
+import Definitions.hex_b8.hex_f5.Def_Formalism_SharpRestriction_ParConsts
+import Definitions.hex_a2.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocChiEpsU
+import Definitions.hex_39.hex_63.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_CoefficientFieldEnlargementLocChiCyclotomic
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_97.hex_f5.Thm_GlobalTheory_CycBridge_locChi_epsU
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain GlobalTheory.HTW GlobalTheory.HTW.Rec Formalism.WeaklyAdmissibleFiltrations Formalism.MainNotions.N Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.FrobeniusOrbits
+open GlobalTheory GlobalTheory.HTW GlobalTheory.HTW.Rec
+namespace GlobalTheory.HTW.Rec
+theorem _root_.solution : ∀ {D : D7} (i : D.nd.Loc) (w : HeightOneSpectrum (𝓞 D.host.E)) (hw : w ∈ placesOver D.host.E (D.nd.l i)) (C : Enl D i w hw), (∀ z : ℚ_[D.nd.l i], C.inc (algebraMap _ _ z) = algebraMap _ _ z) → ∀ s, C.inc ((Br.locChi D.nbr i w hw (epsU D.nd i) s : (Br.LL D.nbr i w hw)ˣ) : Br.LL D.nbr i w hw) = ((cycLL (Br.PD D.loc D.nbr i w hw) ↥C.LL.1 s : (↥C.LL.1)ˣ) : ↥C.LL.1) := by
+  intro D i w hw C hC s
+  rw [GlobalTheory.CycBridge.locChi_epsU D i w hw s]
+  exact hC _
+end GlobalTheory.HTW.Rec

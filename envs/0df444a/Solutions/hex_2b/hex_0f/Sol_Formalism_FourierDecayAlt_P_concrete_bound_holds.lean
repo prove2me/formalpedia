@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.concrete_bound_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-24T17:38:39.44381+00:00
+-- url     : https://prove2.me/submissions/97b75be5-541f-4354-af98-763816ada19d
+
+import Definitions.hex_b3.hex_19.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FirstNormRealNonneg
+import Definitions.hex_cd.hex_5a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RecursionWithDensities
+import Definitions.hex_7d.hex_2f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PoissonSummationDecay
+import Definitions.hex_7b.hex_14.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelSizesJointMean
+import Definitions.hex_97.hex_b2.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DualCovolumeChangeOfVariables
+import Definitions.hex_08.hex_0e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PoissonJointFirstReduction
+import Definitions.hex_d2.hex_81.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LocalConditionsAndQuotientSplitting
+import Definitions.hex_23.hex_c5.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ConcreteBoundOfRecursion
+import Theorems.hex_f3.hex_f5.Thm_Formalism_FourierDecayAlt_P_real_inputs_concrete_holds
+import Theorems.hex_43.hex_29.Thm_Formalism_FourierDecayAlt_P_concrete_bound_of_recursion
+import Theorems.hex_93.hex_da.Thm_Formalism_FourierDecayAlt_P_poisson_joint
+import Theorems.hex_25.hex_e6.Thm_Formalism_FourierDecayAlt_P_poisson_level_joint
+import Theorems.hex_5a.hex_05.Thm_Formalism_FourierDecayAlt_P_poisson_summation_level_statement
+import Theorems.hex_b4.hex_9c.Thm_Formalism_FourierDecayAlt_P_theorem_a_after
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Finset Formalism.FourierDecayAlt Formalism.FourierDecayAlt.C
+noncomputable section
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : C.TheoremAConcrete :=
+  concrete_bound_of_recursion theorem_a_after poisson_summation_level_statement poisson_joint
+    poisson_level_joint real_inputs_concrete_holds
+end Formalism.FourierDecayAlt.P

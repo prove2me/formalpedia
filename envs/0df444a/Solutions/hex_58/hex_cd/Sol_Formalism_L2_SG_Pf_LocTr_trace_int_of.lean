@@ -1,0 +1,130 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.Pf.LocTr.trace_int_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-28T18:47:42.724339+00:00
+-- url     : https://prove2.me/submissions/e701ca21-5654-49a7-ae63-711bf0dd0b61
+
+import Mathlib
+import Definitions.hex_2b.hex_9d.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_CondStd
+import Definitions.hex_6d.hex_c9.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_DiffGenLoc
+import Definitions.hex_bb.hex_de.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocTrDual
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+
+
+section
+noncomputable section
+open NumberField IsDedekindDomain IsDedekindDomain.HeightOneSpectrum Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open scoped nonZeroDivisors WithZero
+namespace Formalism.L2.SG.Pf.LocTr
+variable {F : Type} [Field F] [NumberField F] (v : HeightOneSpectrum (𝓞 F))
+private theorem diff_coe_lemma :
+    ((differentIdeal ℤ (𝓞 F) : Ideal (𝓞 F)) : FractionalIdeal (𝓞 F)⁰ F) =
+      (FractionalIdeal.dual ℤ ℚ (1 : FractionalIdeal (𝓞 F)⁰ F))⁻¹ := by
+  first
+    | exact coeIdeal_differentIdeal ℤ ℚ
+    | exact coeIdeal_differentIdeal (A := ℤ) (K := ℚ) (L := F) (B := 𝓞 F)
+    | exact coeIdeal_differentIdeal (A := ℤ) (K := ℚ)
+    | exact coeIdeal_differentIdeal ℤ ℚ F (𝓞 F)
+    | rw [coeIdeal_differentIdeal (A := ℤ) (K := ℚ)]
+end Formalism.L2.SG.Pf.LocTr
+namespace Formalism.L2.SG.Pf.LocTr
+variable {F : Type} [Field F] [NumberField F] (v : HeightOneSpectrum (𝓞 F))
+end Formalism.L2.SG.Pf.LocTr
+namespace Formalism.L2.SG.Pf.LocTr
+variable {F : Type} [Field F] [NumberField F] (v : HeightOneSpectrum (𝓞 F))
+end Formalism.L2.SG.Pf.LocTr
+end
+end
+
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain IsDedekindDomain.HeightOneSpectrum Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open scoped nonZeroDivisors WithZero
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.LocTr
+variable {F : Type} [Field F] [NumberField F] (v : HeightOneSpectrum (𝓞 F))
+namespace Formalism.L2.SG.Pf.LocTr
+theorem _root_.solution (q : F)
+    (h : ∀ d0 ∈ differentIdeal ℤ (𝓞 F), q * algebraMap (𝓞 F) F d0 ∈ (algebraMap (𝓞 F) F).range) :
+    ∃ n : ℤ, Algebra.trace ℚ F q = n := by
+  have hJ : FractionalIdeal.dual ℤ ℚ (1 : FractionalIdeal (𝓞 F)⁰ F) ≠ 0 :=
+    FractionalIdeal.dual_ne_zero ℤ ℚ one_ne_zero
+  have hD0 : ((differentIdeal ℤ (𝓞 F) : Ideal (𝓞 F)) : FractionalIdeal (𝓞 F)⁰ F) ≠ 0 := by
+    rw [diff_coe_lemma]; exact inv_ne_zero hJ
+
+  have hq : q ∈ ((differentIdeal ℤ (𝓞 F) : Ideal (𝓞 F)) : FractionalIdeal (𝓞 F)⁰ F)⁻¹ := by
+    rw [FractionalIdeal.mem_inv_iff hD0]
+    intro z hz
+    obtain ⟨d0, hd0, rfl⟩ := (FractionalIdeal.mem_coeIdeal _).mp hz
+    obtain ⟨c, hc⟩ := RingHom.mem_range.mp (h d0 hd0)
+    rw [FractionalIdeal.mem_one_iff]
+    exact ⟨c, hc⟩
+  rw [diff_coe_lemma, inv_inv, FractionalIdeal.mem_dual (A := ℤ) (K := ℚ) (one_ne_zero : (1 : FractionalIdeal (𝓞 F)⁰ F) ≠ 0)] at hq
+  obtain ⟨n, hn⟩ := RingHom.mem_range.mp (hq 1 (FractionalIdeal.one_mem_one _))
+  refine ⟨n, ?_⟩
+  rw [Algebra.traceForm_apply, mul_one] at hn
+  rw [← hn]
+  simp
+end Formalism.L2.SG.Pf.LocTr

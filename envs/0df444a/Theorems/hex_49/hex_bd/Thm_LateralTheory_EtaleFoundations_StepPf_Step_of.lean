@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_49.hex_bd.Thm_LateralTheory_EtaleFoundations_StepPf_Step_of
+-- name    : LateralTheory.EtaleFoundations.StepPf.Step_of
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-29T21:57:22.871904+00:00
+-- url     : https://prove2.me/theorems/49bd7727-b707-5dea-8f7a-f21c0c11baa3
+-- title:
+--   Step Pf: Step of
+-- statement:
+--   The Step Pf construction uses the Step of property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/TateTwists/StepPf.lean#L58-L86
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/TateTwists/StepPf.lean#L58-L86
+
+import Definitions.hex_3a.hex_a4.Def_Development_EtaleCohomology_TateTwists_TensorVanishing
+import Definitions.hex_7d.hex_65.Def_Development_EtaleCohomology_TateTwists_StepPf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits AlgebraicGeometry Opposite CochainComplex GlobalTheory.EtC
+open scoped TensorProduct DirectSum
+noncomputable section
+open LateralTheory LateralTheory.EtaleFoundations LateralTheory.EtaleFoundations.StepPf
+open LateralTheory.EtaleFoundations.stairPf
+variable {R : Type} [CommRing R] {C J T : Cx R}
+
+theorem LateralTheory.EtaleFoundations.StepPf.Step_of : LateralTheory.EtaleFoundations.stairPf.Step := by sorry

@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_IntegralIndep_closed_849b9f91ade8
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-27T05:08:52.993886+00:00
+-- url     : https://prove2.me/submissions/6c52e0b4-577d-434f-9e06-f96f3763cab0
+
+import Mathlib
+import Definitions.hex_9e.hex_72.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PIntegralIndependent
+import Definitions.hex_45.hex_06.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPosPartIndependent
+import Definitions.hex_14.hex_17.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetOnlyNull
+import Definitions.hex_8e.hex_6d.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteMapOpen
+import Definitions.hex_db.hex_cf.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCriticalImageNull
+import Definitions.hex_90.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPosPartLocal
+import Definitions.hex_59.hex_57.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PPosPartSplit
+import Definitions.hex_5a.hex_16.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PIntegralIndep
+import Theorems.hex_d3.hex_61.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_CriticalImageNull_proof_bedda1fe3c58
+import Theorems.hex_1e.hex_b2.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_FiniteMapOpen_proof_223c44725f20
+import Theorems.hex_ec.hex_ab.Thm_P2M_GroundTheory_Heights__Heights_IntegralIndep_proof_4b5bf5e5d261
+import Theorems.hex_41.hex_d5.Thm_P2M_GroundTheory_Heights__Heights_PosPartIndep_proof_0995bedb399d
+import Theorems.hex_5d.hex_e7.Thm_P2M_GroundTheory_Heights__Heights_PosPartLocal_proof_e81aa8f9681d
+import Theorems.hex_d5.hex_b7.Thm_P2M_GroundTheory_Heights__Heights_PosPartSplit_proof_e6248afef178
+import Theorems.hex_ea.hex_f7.Thm_P2M_GroundTheory_Heights__Heights_SheetOnlyNull_proof_03186e126e60
+import Theorems.hex_97.hex_65.Thm_P2M_GroundTheory_Heights__Heights_SheetSumMeasurable_proof_de88497bcca1
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+namespace GroundTheory.Heights₂.Heights
+namespace IntegralIndep
+theorem _root_.solution : IntegralIndep.Statement :=
+  IntegralIndep.proof
+    (PosPartIndep.proof
+      (SheetOnlyNull.proof IndefiniteRowSideFullHecke.ComplexSets.FiniteMapOpen.proof
+        IndefiniteRowSideFullHecke.ComplexSets.CriticalImageNull.proof)
+      PosPartLocal.proof PosPartSplit.proof)
+end IntegralIndep
+end GroundTheory.Heights₂.Heights

@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for GlobalTheory.gaugeExp_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-25T15:19:43.063823+00:00
+-- url     : https://prove2.me/submissions/5655a9a8-1430-45c2-8562-790791ebc2ca
+
+import Mathlib
+import Definitions.hex_02.hex_f8.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ChartChg
+import Definitions.hex_d4.hex_64.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_WickOperatorVanishing
+import Definitions.hex_25.hex_f3.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GEWick
+import Definitions.hex_df.hex_7b.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_G2Assumption
+import Definitions.hex_9d.hex_cc.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_TruncatedExpSecondEqFull
+import Definitions.hex_6d.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_NabTrans
+import Definitions.hex_ee.hex_92.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_AxisPderivComp
+import Definitions.hex_71.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_GermExpAddAndEvConst
+import Definitions.hex_a8.hex_33.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_CanonGaugeSubIsBiadd
+import Definitions.hex_a3.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_FormalSecondPointDerivativeSecondCoordinate
+import Definitions.hex_d6.hex_81.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_SecondOrderMonomial
+import Definitions.hex_ff.hex_20.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_WickVanishOfHalf
+import Definitions.hex_a6.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_CanonGaugeIndependenceAll
+import Theorems.hex_f0.hex_71.Thm_GlobalTheory_HalfIdentity_halfSt
+import Theorems.hex_cf.hex_0a.Thm_GlobalTheory_canonGauge_sub_isBiadd
+import Theorems.hex_58.hex_40.Thm_GlobalTheory_germ_expAdd_and_evConst
+import Theorems.hex_b4.hex_d7.Thm_GlobalTheory_quadDeriv_of_biadditive
+import Theorems.hex_df.hex_ab.Thm_ReciprocityTheory_ChartRestriction_G_TB_GE_gauge_exp_identity
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPowerSeries ReciprocityTheory.ChartRestriction.G.Geo.Tor.Germ ReciprocityTheory.ChartRestriction.G.TB
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution : GaugeExpSt :=
+  GE.gauge_exp_identity germ_expAdd_and_evConst.1 germ_expAdd_and_evConst.2 canonGauge_sub_isBiadd
+    quadDeriv_of_biadditive HalfIdentity.halfSt
+end GlobalTheory

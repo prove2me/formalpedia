@@ -1,0 +1,56 @@
+-- Prove2me | Theorems.hex_70.hex_cc.Thm_P2M_GroundTheory_Heights__Heights_HeightAsIntersection_full_3873dd5de88d
+-- name    : P2M_GroundTheory_Heights__Heights_HeightAsIntersection_full_3873dd5de88d
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-11-28T02:24:36.605516+00:00
+-- url     : https://prove2.me/theorems/70ccb3f7-d4ed-4d5e-a704-b30f9b43e48f
+-- title:
+--   P2 M Ground Theory Heights  Heights Height As Intersection full 3873dd5de88d: P2 M Ground Theory Heights  Heights Height As Intersection full 3873dd5de88d
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Height As Intersection full 3873dd5de88d construction uses the P2 M Ground Theory Heights  Heights Height As Intersection full 3873dd5de88d property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightComparison/HeightAssemblyFinal.lean#L28-L38
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightComparison/HeightAssemblyFinal.lean#L28-L38
+
+import Mathlib
+import Definitions.hex_20.hex_e5.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_HeightAssemblyClosed
+import Definitions.hex_6f.hex_87.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitChartRing
+import Definitions.hex_df.hex_39.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitChartMax
+import Definitions.hex_f4.hex_6b.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitChartQuot
+import Definitions.hex_6a.hex_fa.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitChartDehom
+import Definitions.hex_16.hex_93.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitChartResidue
+import Definitions.hex_aa.hex_78.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitChartMult
+import Definitions.hex_4a.hex_4a.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PLocalQuotCard
+import Definitions.hex_99.hex_d9.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PCentredPlacesFinite
+import Definitions.hex_0a.hex_9e.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PCentredRingNormal
+import Definitions.hex_36.hex_9b.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PLocalNormalIndex
+import Definitions.hex_04.hex_ec.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PLocalQuotCentred
+import Definitions.hex_bb.hex_f0.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PPlacesRingQuot
+import Definitions.hex_90.hex_75.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PLocalLengthPlaces
+import Definitions.hex_2c.hex_c3.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitCenterChart
+import Definitions.hex_8d.hex_bc.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PPlaceCentredSum
+import Definitions.hex_8c.hex_70.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitChartTerm
+import Definitions.hex_3c.hex_12.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitCenterLe
+import Definitions.hex_64.hex_ca.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitCenterMemIff
+import Definitions.hex_21.hex_72.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitCenterPrime
+import Definitions.hex_7c.hex_dd.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_PSubringPrimeMaximal
+import Definitions.hex_c8.hex_aa.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_POrbitCenterDivSupp
+import Definitions.hex_36.hex_e1.Def_GroundTheory_HeightsAndTheta_Heights_HeightComparison_HeightAssemblyFinal
+import Theorems.hex_90.hex_a6.Thm_P2M_GroundTheory_Heights__Heights_OrbitCurve_full_3c2dbdc5d679
+import Theorems.hex_c9.hex_c5.Thm_P2M_GroundTheory_Heights__Heights_OrbitDegree_full_f938816fbbe2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+
+theorem P2M_GroundTheory_Heights__Heights_HeightAsIntersection_full_3873dd5de88d : HeightAsIntersection.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«HeightAsIntersection».«full» := P2M_GroundTheory_Heights__Heights_HeightAsIntersection_full_3873dd5de88d

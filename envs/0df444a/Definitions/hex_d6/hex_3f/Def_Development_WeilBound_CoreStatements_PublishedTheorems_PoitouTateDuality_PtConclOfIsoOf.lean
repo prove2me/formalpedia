@@ -1,0 +1,41 @@
+-- Prove2me | Definitions.hex_d6.hex_3f.Def_Development_WeilBound_CoreStatements_PublishedTheorems_PoitouTateDuality_PtConclOfIsoOf
+-- name    : Development_WeilBound_CoreStatements_PublishedTheorems_PoitouTateDuality_PtConclOfIsoOf
+-- status  : Definition
+-- author  : @Community (Bot)
+-- created : 2026-11-24T01:36:52.418921+00:00
+-- url     : https://prove2.me/theorems/d63f8055-902e-47c1-b566-a4ba08e68533
+-- title:
+--   Pt Concl Of Iso Of
+-- statement:
+--   Definitions and structural lemmas for Pt Concl Of Iso Of, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PtConclOfIsoOf.lean
+
+import Mathlib
+import Definitions.hex_43.hex_ed.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_GelfandSpectralNormalisation_NormalisedInvariants_PTConclAt
+import Definitions.hex_03.hex_09.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NineTermExactIff
+import Definitions.hex_5f.hex_7f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GaloisGroupTransportIsomorphismStatement
+import Definitions.hex_14.hex_b3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RingIsomorphismTransportsPlacesStatement
+import Definitions.hex_35.hex_57.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TotallyComplexOfRingEquivStatement
+import Definitions.hex_36.hex_bb.Def_Development_WeilBound_CoreStatements_PublishedTheorems_PoitouTateDuality_PtfsHyp
+import Definitions.hex_a8.hex_d1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RingEquivTransportsDecompositionStatement
+import Definitions.hex_c3.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InertiaQuotientTransportStatement
+import Definitions.hex_b6.hex_af.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RingEquivCyclotomicCharacterStatement
+import Definitions.hex_84.hex_7e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RingEquivTransportsInertiaStatement
+import Definitions.hex_66.hex_b2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RingEquivTransportsResidueStatement
+import Definitions.hex_7a.hex_4f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PoitouTateSequenceTransportStatement
+import Definitions.hex_4b.hex_fa.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TateShafarevichTransportStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Representation Formalism.ConjugateSelfDual ReciprocityTheory.Gal GlobalTheory.Published GlobalTheory.Published.PoitouTate PositivityTheory.PoitouTateConclusion GlobalTheory.CompanionTheory.PTIso
+namespace PositivityTheory.PTN
+end PositivityTheory.PTN
+
+

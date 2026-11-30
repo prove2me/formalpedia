@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.ColumnFamilies.lattice_generated_lowest_weight
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-28T23:30:09.65632+00:00
+-- url     : https://prove2.me/submissions/6a78e5b3-65ab-4774-a327-cc2ddafa3f03
+
+import Definitions.hex_7f.hex_95.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_NablaDualLatticeOfIrreducibleLowestGenerated
+import Definitions.hex_82.hex_78.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_DividedPowerReverseDividedPowerEqSelf
+import Definitions.hex_82.hex_48.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_HighestWeightSpaceEqSpanHighestWeightVector
+import Definitions.hex_78.hex_aa.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_ContragredientLatticeFGOfIrreducible
+import Definitions.hex_33.hex_0d.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_LatticeGeneratedLowestWeight
+import Theorems.hex_c5.hex_34.Thm_Formalism_MainNotions_G_ColumnFamilies_deltaGenerated_of_extremalVector_of_dualInjective
+import Theorems.hex_1a.hex_c5.Thm_Formalism_MainNotions_G_ColumnFamilies_dualFunctional_lowestWeight_injective
+import Theorems.hex_5e.hex_0a.Thm_Formalism_MainNotions_G_ColumnFamilies_lowest_weight_extremal_vector
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.ColumnFamilies
+namespace Formalism.MainNotions.G.ColumnFamilies
+theorem _root_.solution (D : Formalism.BasicNotions.D7) : DeltaGeneratedByLowestWeightVector := deltaGenerated_of_extremalVector_of_dualInjective lowest_weight_extremal_vector (dualFunctional_lowestWeight_injective D)
+end Formalism.MainNotions.G.ColumnFamilies

@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.Num.LocFreeProj.pow_smul_mem
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T08:48:34.825128+00:00
+-- url     : https://prove2.me/submissions/7be7833c-471c-497e-a1f3-6a065aa4b90a
+
+import Mathlib
+import Definitions.hex_8d.hex_29.Def_Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_FlagMinor
+import Definitions.hex_3b.hex_ef.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_LocallyFreeFiniteProjectiveBaseChange
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Num GlobalTheory.CompanionTheory.Ar.Num.LocFreeProj
+open GlobalTheory.CompanionTheory.Ar.Num TensorProduct
+variable {o Ω : Type*} [CommRing o] [Field Ω] [Algebra o Ω] {R : Subalgebra o Ω}
+  {E : Type*} [AddCommGroup E] [Module Ω E]
+namespace GlobalTheory.CompanionTheory.Ar.Num.LocFreeProj
+theorem _root_.solution {L : Submodule R E} (f : R) {n m : ℕ} (hnm : n ≤ m) {e : E}
+    (h : (f : Ω) ^ n • e ∈ L) : (f : Ω) ^ m • e ∈ L := by
+  obtain ⟨j, rfl⟩ := Nat.exists_eq_add_of_le' hnm
+  have := L.smul_mem (f ^ j) h
+  rw [pow_add, mul_smul]
+  simpa [Subalgebra.smul_def] using this
+end GlobalTheory.CompanionTheory.Ar.Num.LocFreeProj

@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_a9.hex_7e.Thm_PI_MassDataKppVolLemmas_Cst_int
+-- name    : PI.MassDataKppVolLemmas.Cst_int
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-11-29T13:19:20.303857+00:00
+-- url     : https://prove2.me/theorems/a97e6bf4-bad3-5092-9c86-eeab884e494c
+-- title:
+--   Mass Data Kpp Vol Lemmas: Cst int
+-- statement:
+--   The Mass Data Kpp Vol Lemmas construction uses the Cst int property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/LocalVolumeIndices/CstNatCastApply.lean#L45-L52
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/LocalVolumeIndices/CstNatCastApply.lean#L45-L52
+
+import Mathlib
+import Definitions.hex_6b.hex_70.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalVolumeIndices_CompPiVLocGSame
+import Definitions.hex_a3.hex_70.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalVolumeIndices_CstNatCastApply
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.MassDataKppVolLemmas
+open scoped TensorProduct
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.SG.TypedSets NumberField IsDedekindDomain
+open Formalism.MainNotions.S (AutInst)
+variable (I : AutInst)
+
+theorem PI.MassDataKppVolLemmas.Cst_int (g1 g2 : ℕ) : cElt I g1 g2 ∈ Formalism.UG.intAd I.F := by sorry

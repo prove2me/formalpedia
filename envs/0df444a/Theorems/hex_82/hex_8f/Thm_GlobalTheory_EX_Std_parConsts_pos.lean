@@ -1,0 +1,54 @@
+-- Prove2me | Theorems.hex_82.hex_8f.Thm_GlobalTheory_EX_Std_parConsts_pos
+-- name    : GlobalTheory.EX.Std.parConsts_pos
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-28T22:56:52.920885+00:00
+-- url     : https://prove2.me/theorems/828fa2b9-265d-54a4-be86-4c1b06d263df
+-- title:
+--   Std: par Consts pos
+-- statement:
+--   The Std construction uses the par Consts pos property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ExplicitConstantsParameterConditionsLarge.lean#L32-L41
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ExplicitConstantsParameterConditionsLarge.lean#L32-L41
+
+import Mathlib
+import Definitions.hex_e5.hex_56.Def_Formalism_SharpRestriction_InertJacobiLevels_AsmIface
+import Definitions.hex_52.hex_12.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_PairRowIffQdRows
+import Definitions.hex_d5.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowAndImp
+import Definitions.hex_2f.hex_96.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowPrimesConductorStatement
+import Definitions.hex_08.hex_64.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExplicitChoiceRankKLowerUpperBounds
+import Definitions.hex_a3.hex_07.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_RankRowsOfCrudeBounds
+import Definitions.hex_9b.hex_70.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LogfSqLeRS
+import Definitions.hex_09.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowEtaBoundsStatement
+import Definitions.hex_04.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowEtaLeWStatement
+import Definitions.hex_6b.hex_85.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowTopsBandBottomsStatement
+import Definitions.hex_e2.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowCloudLe
+import Definitions.hex_05.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowWindowLength
+import Definitions.hex_8a.hex_26.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowExact
+import Definitions.hex_60.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_HalfLeAbsNodeSubMid
+import Definitions.hex_4e.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExplicitChoiceRowWeightRatioAndLastCloudLeTwiceFStatement
+import Definitions.hex_9f.hex_39.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowThinSizeGe
+import Definitions.hex_91.hex_80.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowCloudUnitLowerStatement
+import Definitions.hex_ae.hex_24.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowNodeGapStatement
+import Definitions.hex_bd.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowGapFunFNStatement
+import Definitions.hex_fd.hex_41.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowSigGaps
+import Definitions.hex_9d.hex_28.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_RbSNumeric
+import Definitions.hex_20.hex_80.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowLStarStatement
+import Definitions.hex_9e.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowCardWordsLe
+import Definitions.hex_0d.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowTypePrimesStatement
+import Definitions.hex_69.hex_a7.Def_Development_AutomorphicArithmetic_WeightCongruences_IffNum
+import Definitions.hex_6d.hex_15.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExplicitConstantsParameterConditionsLarge
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.LevelStarExponents Formalism.MainNotions Formalism.MainNotions.Inhab GlobalTheory.EX NumberField
+open GlobalTheory GlobalTheory.EX
+
+theorem GlobalTheory.EX.Std.parConsts_pos {C : FC} (hC : Std C) : ∀ c ∈ C.P.list, 0 < c := by sorry

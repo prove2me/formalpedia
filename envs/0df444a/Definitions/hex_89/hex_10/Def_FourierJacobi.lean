@@ -1,0 +1,85 @@
+-- Prove2me | Definitions.hex_89.hex_10.Def_FourierJacobi
+-- name    : FourierJacobi
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-26T13:53:49.323256+00:00
+-- url     : https://prove2.me/theorems/8910054c-b1e9-41b3-9a29-82c4a68a814e
+-- title:
+--   Fourier Jacobi
+-- statement:
+--   Definitions and structural lemmas for Fourier Jacobi, from Abhishek Saha (abhisaha-git/fourier-jacobi-core-evaluation; see pinned Apache-2.0 LICENSE and formalization.yaml)'s pinned Explicit Fourier-Jacobi Haar-core evaluation and Abel limits development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/abhisaha-git/fourier-jacobi-core-evaluation/blob/fb2b788d6271dd6228044b2c4e9e47c891a16762/FourierJacobi.lean
+
+import Definitions.hex_a7.hex_74.Def_FourierJacobi_Algebra_EulerFactors
+import Definitions.hex_9e.hex_fc.Def_FourierJacobi_Algebra_FiniteCalculation
+import Definitions.hex_26.hex_ac.Def_FourierJacobi_Algebra_Intertwiner
+import Definitions.hex_79.hex_49.Def_FourierJacobi_Algebra_Matrices
+import Definitions.hex_ee.hex_35.Def_FourierJacobi_Algebra_RegionSum
+import Definitions.hex_d5.hex_3e.Def_FourierJacobi_Algebra_UnitaryFinite
+import Definitions.hex_08.hex_9c.Def_FourierJacobi_Algebra_UnitaryParameters
+import Definitions.hex_12.hex_63.Def_FourierJacobi_Algebra_WeylCoefficient0
+import Definitions.hex_93.hex_95.Def_FourierJacobi_Algebra_WeylCoefficient1
+import Definitions.hex_16.hex_18.Def_FourierJacobi_Algebra_WeylCoefficient10
+import Definitions.hex_d0.hex_b2.Def_FourierJacobi_Algebra_WeylCoefficient2
+import Definitions.hex_89.hex_b4.Def_FourierJacobi_Algebra_WeylCoefficient3
+import Definitions.hex_10.hex_7b.Def_FourierJacobi_Algebra_WeylCoefficient4
+import Definitions.hex_23.hex_62.Def_FourierJacobi_Algebra_WeylCoefficient5
+import Definitions.hex_1c.hex_86.Def_FourierJacobi_Algebra_WeylCoefficient6
+import Definitions.hex_73.hex_19.Def_FourierJacobi_Algebra_WeylCoefficient7
+import Definitions.hex_b0.hex_c1.Def_FourierJacobi_Algebra_WeylCoefficient8
+import Definitions.hex_64.hex_3d.Def_FourierJacobi_Algebra_WeylCoefficient9
+import Definitions.hex_00.hex_80.Def_FourierJacobi_Algebra_WeylData
+import Definitions.hex_f5.hex_f3.Def_FourierJacobi_Algebra_WeylEvaluation
+import Definitions.hex_99.hex_17.Def_FourierJacobi_Algebra_WeylSum
+import Definitions.hex_dc.hex_73.Def_FourierJacobi_Analysis_CentralWeylSeries
+import Definitions.hex_49.hex_0c.Def_FourierJacobi_Analysis_CoreParameters
+import Definitions.hex_e2.hex_70.Def_FourierJacobi_Analysis_Damping
+import Definitions.hex_2c.hex_f9.Def_FourierJacobi_Analysis_ExplicitKernel
+import Definitions.hex_0e.hex_38.Def_FourierJacobi_Analysis_FiberIntegration
+import Definitions.hex_e6.hex_40.Def_FourierJacobi_Analysis_HaarCellMass
+import Definitions.hex_f5.hex_5b.Def_FourierJacobi_Analysis_HaarCellMaster
+import Definitions.hex_b0.hex_31.Def_FourierJacobi_Analysis_HaarCellValue
+import Definitions.hex_a4.hex_e3.Def_FourierJacobi_Analysis_HaarCoreAssembly
+import Definitions.hex_66.hex_35.Def_FourierJacobi_Analysis_HaarKernel
+import Definitions.hex_c0.hex_b0.Def_FourierJacobi_Analysis_HaarLatticePartition
+import Definitions.hex_ed.hex_5e.Def_FourierJacobi_Analysis_HaarLimits
+import Definitions.hex_d7.hex_cf.Def_FourierJacobi_Analysis_I0Complete
+import Definitions.hex_5d.hex_6d.Def_FourierJacobi_Analysis_I0Master
+import Definitions.hex_34.hex_e5.Def_FourierJacobi_Analysis_I1Assembly
+import Definitions.hex_dc.hex_0b.Def_FourierJacobi_Analysis_I1Complete
+import Definitions.hex_2c.hex_a4.Def_FourierJacobi_Analysis_I1Partition
+import Definitions.hex_44.hex_37.Def_FourierJacobi_Analysis_I1SourceRows
+import Definitions.hex_27.hex_0b.Def_FourierJacobi_Analysis_I2Ambient
+import Definitions.hex_bf.hex_4d.Def_FourierJacobi_Analysis_I2Assembly
+import Definitions.hex_f8.hex_01.Def_FourierJacobi_Analysis_I2Complete
+import Definitions.hex_fe.hex_90.Def_FourierJacobi_Analysis_I2Convergence
+import Definitions.hex_ae.hex_de.Def_FourierJacobi_Analysis_I2Domains
+import Definitions.hex_fc.hex_11.Def_FourierJacobi_Analysis_I2Master
+import Definitions.hex_ae.hex_9b.Def_FourierJacobi_Analysis_I2Partition
+import Definitions.hex_e4.hex_cf.Def_FourierJacobi_Analysis_I2Predicates
+import Definitions.hex_8d.hex_4b.Def_FourierJacobi_Analysis_IntertwinerDerivative
+import Definitions.hex_15.hex_be.Def_FourierJacobi_Analysis_LatticeCore
+import Definitions.hex_8a.hex_32.Def_FourierJacobi_Analysis_LatticeLimits
+import Definitions.hex_4a.hex_17.Def_FourierJacobi_Analysis_MasterDamping
+import Definitions.hex_2f.hex_c5.Def_FourierJacobi_Analysis_MasterSeries
+import Definitions.hex_03.hex_ef.Def_FourierJacobi_Analysis_PaperDomain
+import Definitions.hex_9f.hex_3b.Def_FourierJacobi_Analysis_RationalLimits
+import Definitions.hex_56.hex_31.Def_FourierJacobi_Analysis_ValuationSeries
+import Definitions.hex_83.hex_44.Def_FourierJacobi_Measure_IntegerShells
+import Definitions.hex_7e.hex_33.Def_FourierJacobi_Measure_JointCollision
+import Definitions.hex_3a.hex_47.Def_FourierJacobi_Measure_LocalHaar
+import Definitions.hex_b0.hex_f1.Def_FourierJacobi_Measure_MultiplicativeHaar
+import Definitions.hex_0d.hex_07.Def_FourierJacobi_Measure_NullSets
+import Definitions.hex_d2.hex_de.Def_FourierJacobi_Measure_PaperMultiplicativeHaar
+import Definitions.hex_f6.hex_ad.Def_FourierJacobi_Measure_ShellCollision
+import Definitions.hex_bf.hex_da.Def_FourierJacobi_Measure_UnitScaling
+import Definitions.hex_02.hex_be.Def_FourierJacobi_Valuations_Cartan
+import Definitions.hex_47.hex_dc.Def_FourierJacobi_Valuations_KernelIndices
+import Definitions.hex_c3.hex_f2.Def_FourierJacobi_Valuations_KernelShells
+import Definitions.hex_6f.hex_36.Def_FourierJacobi_Valuations_LocalField
+import Definitions.hex_91.hex_38.Def_FourierJacobi_Valuations_LocalMatrix
+import Definitions.hex_db.hex_ff.Def_FourierJacobi_Valuations_MatrixBridge
+set_option autoImplicit false
+
+

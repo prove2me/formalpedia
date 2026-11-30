@@ -1,0 +1,62 @@
+-- Prove2me | Theorems.hex_2d.hex_0e.Thm_Formalism_ELL_veluIntegralModel
+-- name    : Formalism.ELL.veluIntegralModel
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-25T11:24:39.432791+00:00
+-- url     : https://prove2.me/theorems/2d0ec7a5-14d9-5e2d-8e50-9e915ea89136
+-- title:
+--   ELL: velu Integral Model
+-- statement:
+--   The ELL construction uses the velu Integral Model property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/EllipticTorsion/FormalGroupPointsNoTorsion.lean#L90-L90
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/EllipticTorsion/FormalGroupPointsNoTorsion.lean#L90-L90
+
+import Definitions.hex_f9.hex_b1.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_LegendreInvariant
+import Definitions.hex_c0.hex_15.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_Legendre
+import Definitions.hex_78.hex_7e.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_Deuring
+import Definitions.hex_16.hex_3f.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_ModelUnitOf
+import Definitions.hex_aa.hex_31.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_IntVal
+import Definitions.hex_c0.hex_26.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_PadicMult
+import Definitions.hex_85.hex_1a.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_ConstantCoeffLogOnePlus
+import Definitions.hex_6c.hex_bf.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_IntegralPSBserSubOne
+import Definitions.hex_1d.hex_fc.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_NDeriv
+import Definitions.hex_29.hex_15.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_JetsCube
+import Definitions.hex_e6.hex_64.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_JetsTwo
+import Definitions.hex_36.hex_cf.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_JetsOne
+import Definitions.hex_4f.hex_79.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_FormalGroupPointsSubgroupHolds
+import Definitions.hex_c5.hex_94.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_FormalGroupPointsNoPrimeToPTorsion
+import Definitions.hex_0a.hex_e8.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_TorInt
+import Definitions.hex_09.hex_de.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_IsogenyExpansion
+import Definitions.hex_52.hex_3d.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_Change
+import Definitions.hex_97.hex_7b.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_UnitCancel
+import Definitions.hex_fb.hex_bb.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_LogWeight
+import Definitions.hex_93.hex_a8.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_ExpWeight
+import Definitions.hex_4d.hex_e6.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_CompExp
+import Definitions.hex_86.hex_cd.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_CoefficientWeightsLemmaTwo
+import Definitions.hex_c9.hex_1b.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_ExistsSumPowPrimePow
+import Definitions.hex_c6.hex_d5.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_WSeries
+import Definitions.hex_5f.hex_22.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_WPoint
+import Definitions.hex_eb.hex_c2.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_WChord
+import Definitions.hex_9d.hex_27.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_WSubst
+import Definitions.hex_95.hex_41.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_ExistsUnitFactor
+import Definitions.hex_c9.hex_4c.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_FormalGroupPointsParamDef
+import Definitions.hex_60.hex_7b.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_VeluInt
+import Definitions.hex_f9.hex_04.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_VeluUSeries
+import Definitions.hex_fb.hex_92.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_FormalGroupPointsHomDef
+import Definitions.hex_92.hex_86.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_CubeTwo
+import Definitions.hex_38.hex_1b.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_CubeThree
+import Definitions.hex_9a.hex_d1.Def_Formalism_EllipticTorsion_FormalGroupPointsNoTorsion
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u
+open Formalism Formalism.ELL
+
+theorem Formalism.ELL.veluIntegralModel : VeluIntegralModel.{u} := by sorry

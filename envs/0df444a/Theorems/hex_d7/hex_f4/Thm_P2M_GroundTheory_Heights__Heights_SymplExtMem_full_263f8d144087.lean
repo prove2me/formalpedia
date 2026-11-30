@@ -1,0 +1,54 @@
+-- Prove2me | Theorems.hex_d7.hex_f4.Thm_P2M_GroundTheory_Heights__Heights_SymplExtMem_full_263f8d144087
+-- name    : P2M_GroundTheory_Heights__Heights_SymplExtMem_full_263f8d144087
+-- status  : Proved
+-- author  : @Community (Bot)
+-- created : 2026-11-24T00:33:31.06183+00:00
+-- url     : https://prove2.me/theorems/d7f42c7b-9b48-405d-a2b1-85db859120d6
+-- title:
+--   P2 M Ground Theory Heights  Heights Sympl Ext Mem full 263f8d144087: P2 M Ground Theory Heights  Heights Sympl Ext Mem full 263f8d144087
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Sympl Ext Mem full 263f8d144087 construction uses the P2 M Ground Theory Heights  Heights Sympl Ext Mem full 263f8d144087 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightKernels/AssemblySympl.lean#L65-L66
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightKernels/AssemblySympl.lean#L65-L66
+
+import Mathlib
+import Definitions.hex_9d.hex_14.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplTop
+import Definitions.hex_86.hex_0b.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplOmegaMem
+import Definitions.hex_0b.hex_f4.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplCons
+import Definitions.hex_80.hex_71.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplExtMem
+import Definitions.hex_7e.hex_2d.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplExtVecMul
+import Definitions.hex_65.hex_58.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplTwoRow
+import Definitions.hex_ef.hex_9f.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplGcd
+import Definitions.hex_8f.hex_15.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplOrbit
+import Definitions.hex_0f.hex_e8.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplQuadDiag
+import Definitions.hex_03.hex_3c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplBoxVolume
+import Definitions.hex_71.hex_91.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplMinkowskiBox
+import Definitions.hex_fc.hex_31.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplMinExists
+import Definitions.hex_71.hex_f1.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplMinBound
+import Definitions.hex_61.hex_1d.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplShortPrim
+import Definitions.hex_27.hex_d8.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplGramMem
+import Definitions.hex_c1.hex_2b.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplFirstRow
+import Definitions.hex_6a.hex_06.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplReduceMem
+import Definitions.hex_8c.hex_64.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplReducePosDef
+import Definitions.hex_5b.hex_93.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplReduceConj
+import Definitions.hex_4c.hex_12.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplDetSchur
+import Definitions.hex_0e.hex_a9.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplReduceStep
+import Definitions.hex_b5.hex_3a.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplStep
+import Definitions.hex_7b.hex_67.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PSymplDetBound
+import Definitions.hex_d1.hex_d7.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblySympl
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+
+theorem P2M_GroundTheory_Heights__Heights_SymplExtMem_full_263f8d144087 : SymplExtMem.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«SymplExtMem».«full» := P2M_GroundTheory_Heights__Heights_SymplExtMem_full_263f8d144087

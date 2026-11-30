@@ -1,0 +1,27 @@
+-- Prove2me | solution 1 for zerosWindow_closed
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-25T16:47:27.293468+00:00
+-- url     : https://prove2.me/submissions/e2846b5f-fe5a-4369-9356-d8e1a94315b6
+
+import Definitions.hex_26.hex_6f.Def_Formalism_PeriodIntegrals_ExplicitFormulaCounts_AnalyticInputs
+import Definitions.hex_8a.hex_94.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_ZerosWindow
+import Definitions.hex_92.hex_59.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_ExplicitFormula
+import Definitions.hex_b4.hex_b3.Def_Formalism_PeriodIntegrals_ExplicitFormulaCounts_ExplicitFormula
+import Theorems.hex_63.hex_3b.Thm_chk_lBoundRight
+import Theorems.hex_0d.hex_b5.Thm_chk_lInvRight
+import Theorems.hex_1c.hex_de.Thm_chk_zetaBoundRight
+import Theorems.hex_95.hex_85.Thm_zerosWindow_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem _root_.solution : PI.ZerosWindow :=
+  zerosWindow_of chk_lBoundRight chk_zetaBoundRight chk_lInvRight

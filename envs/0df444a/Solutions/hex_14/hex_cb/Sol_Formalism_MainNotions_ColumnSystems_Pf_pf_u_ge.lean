@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.ColumnSystems.Pf.pf_u_ge
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-28T21:25:16.249334+00:00
+-- url     : https://prove2.me/submissions/ff3def07-f837-48db-aad0-0e0ec4d4fd39
+
+import Definitions.hex_c8.hex_1c.Def_Formalism_SharpRestriction_GrowthBounds_BinomialRatio_CoarseDegreeRatioConsecutive
+import Definitions.hex_c7.hex_c4.Def_Formalism_SharpRestriction_GrowthBounds_BinomialRatio_PairCount
+import Definitions.hex_fe.hex_78.Def_Formalism_SharpRestriction_GrowthBounds_BinomialRatio_UpperCountOfTopRows
+import Definitions.hex_35.hex_72.Def_Formalism_SharpRestriction_GrowthBounds_BinomialRatio_PairFacts
+import Theorems.hex_8d.hex_cc.Thm_Formalism_MainNotions_ColumnSystems_Pf_pf_rho_le
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.ColumnSystems Formalism.MainNotions.ColumnSystems.Pf
+open Formalism.MainNotions.G Finset
+variable {s r : ℕ} {A : ℕ} {Ai Ci : Fin s → ℕ} {mu : Fin (2 * s + 1 + 1) → Fin (r + 1) → ℤ} {lam : Fin r → ℤ}
+namespace Formalism.MainNotions.ColumnSystems.Pf
+theorem _root_.solution [NeZero r] (h : IsChain (kLetters A Ai Ci) mu) (i : Fin s) :
+    pairSg mu Ai i - mu ⟨2 * i.val + 1, by omega⟩ (0 : Fin r).succ ≤ pairO mu Ai i - pairRho mu i.val := by
+  have h1 := pf_rho_le h i
+  have hs : pairSg mu Ai i = pairO mu Ai i - pairW mu i.val := rfl
+  linarith
+end Formalism.MainNotions.ColumnSystems.Pf

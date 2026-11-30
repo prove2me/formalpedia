@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_d3.hex_4c.Thm_P2M_GlobalTheory_CompanionTheory_SobGL_Smooth_isOpen_GLs__793f97ae4216
+-- name    : P2M_GlobalTheory_CompanionTheory_SobGL_Smooth_isOpen_GLs__793f97ae4216
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-28T12:10:15.726063+00:00
+-- url     : https://prove2.me/theorems/d34c2841-4c53-5e6c-858d-ef0cac237727
+-- title:
+--   P2 M Global Theory Companion Theory Sob GL Smooth is Open GLs  793f97ae4216: P2 M Global Theory Companion Theory Sob GL Smooth is Open GLs  793f97ae4216
+-- statement:
+--   The P2 M Global Theory Companion Theory Sob GL Smooth is Open GLs  793f97ae4216 construction uses the P2 M Global Theory Companion Theory Sob GL Smooth is Open GLs  793f97ae4216 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ChartAndRightWordsSmooth.lean#L13-L15
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ChartAndRightWordsSmooth.lean#L13-L15
+
+import Mathlib
+import Definitions.hex_3e.hex_b8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DwCons
+import Definitions.hex_b6.hex_a8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ChartAndRightWordsSmooth
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Matrix Finset
+open scoped ContDiff
+open PositivityTheory.RgTw (Mat G)
+open PositivityTheory.RgBcC GlobalTheory.CompanionTheory.SobGL
+attribute [local instance] Matrix.normedAddCommGroup Matrix.normedSpace
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.SobGL GlobalTheory.CompanionTheory.SobGL.Smooth
+
+theorem P2M_GlobalTheory_CompanionTheory_SobGL_Smooth_isOpen_GLs__793f97ae4216 (n : ℕ) : IsOpen (GLs n) := by sorry
+
+alias «GlobalTheory».«CompanionTheory».«SobGL».«Smooth».«isOpen_GLs'» := P2M_GlobalTheory_CompanionTheory_SobGL_Smooth_isOpen_GLs__793f97ae4216

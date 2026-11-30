@@ -1,0 +1,60 @@
+-- Prove2me | solution 1 for GlobalTheory.PolarU.polar_coordinates
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-29T11:42:43.83069+00:00
+-- url     : https://prove2.me/submissions/59fcf812-1e89-4d59-b486-5608daf24b27
+
+import Mathlib
+import Definitions.hex_55.hex_7e.Def_Formalism_SharpRestriction_Divisibility_SchurIrreducible
+import Definitions.hex_c2.hex_29.Def_Formalism_LocalToGlobal_BesselHermitianTheta_DefsReal
+import Definitions.hex_cb.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousExptPY
+import Definitions.hex_64.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoverUpqClosureExpTopAndCartanStatement
+import Definitions.hex_1f.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryPQCoverUnimodularStatement
+import Definitions.hex_02.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_PolarJacobianBlockDiagConjInvariantStatement
+import Definitions.hex_96.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsSvdStatement
+import Definitions.hex_ac.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsUnitaryCoverLiftBlockDiagonalStatement
+import Definitions.hex_34.hex_15.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SinhcAdMulVecOfAdSqEigenStatement
+import Definitions.hex_21.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdMatSqMulVecAdSqEigenvectorMatrixUnitPStatement
+import Definitions.hex_05.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DetAdSqEigenvectorMatrixUnitPNeZeroStatement
+import Definitions.hex_b9.hex_92.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ProdSinhcRootValueOfMatrixUnitPStatement
+import Definitions.hex_26.hex_a3.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasDerivAtExpTwoAddSmulSinhcAdjointStatement
+import Definitions.hex_4c.hex_64.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HasStrictFDerivAtExpTwoUpperRightBlockElementPStatement
+import Definitions.hex_99.hex_63.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SinhcAdjointApplyMatrixUpperRightBlockElementPStatement
+import Definitions.hex_fe.hex_32.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DetSinhcAdjointUpperRightCoordEqPolJStatement
+import Definitions.hex_6e.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsContinuousOnPolarLogStatement
+import Definitions.hex_8d.hex_70.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsHomeomorphicActionOfCoverOnPStatement
+import Definitions.hex_ed.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_JacobianActionUpperRightBlockExpCoordsStatement
+import Definitions.hex_8c.hex_96.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_MapWithDensityOfJacobianComplexMatricesStatement
+import Definitions.hex_af.hex_98.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousPolarCoordinatesJacobianStatement
+import Definitions.hex_ce.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsCompactDetSqrtCoverMaxCompactStatement
+import Definitions.hex_ba.hex_86.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsBiinvariantProbabilityOnCompactSubgroupStatement
+import Definitions.hex_56.hex_23.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LintegralHaarEqCompactSubgroupTransversalStatement
+import Definitions.hex_27.hex_99.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_PolarCoordinatesUnitaryPQDoubleCover
+import Theorems.hex_a5.hex_b0.Thm_GlobalTheory_PolarU_polJ_aOf_eq_prod
+import Theorems.hex_90.hex_43.Thm_GlobalTheory_PolarU_polJ_conj
+import Theorems.hex_ec.hex_06.Thm_GlobalTheory_PolarU_exists_conj_aOf
+import Theorems.hex_a6.hex_46.Thm_GlobalTheory_PolarU_haar_polar
+import Theorems.hex_88.hex_89.Thm_GlobalTheory_PolarU_Conj_polJ_conj
+import Theorems.hex_c0.hex_2e.Thm_GlobalTheory_T_prod_sinhc_rootValueOfMatrixUnitP
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions.TH Formalism.MainNotions.SchurIrreducible GlobalTheory.PolarU Matrix MeasureTheory
+noncomputable section
+open GlobalTheory GlobalTheory.PolarU
+namespace GlobalTheory.PolarU
+theorem _root_.solution : ∀ X : ProvA, CoverHaarIntegration X := by
+  intro X p q
+  refine ⟨haar_polar (X.grp p q), fun k hk Y _ => ?_, fun Y hY => ?_, fun h => ?_⟩
+  · rw [← matG_inv]; exact polJ_conj _ hk Y
+  · obtain ⟨k, hk, h, hY⟩ := exists_conj_aOf (X.grp p q) hY
+    exact ⟨k, hk, h, by rw [← matG_inv]; exact hY⟩
+  · rw [polJ_aOf_eq_prod, GlobalTheory.T.prod_sinhc_rootValueOfMatrixUnitP]
+end GlobalTheory.PolarU

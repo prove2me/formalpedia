@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for GlobalTheory.ParIndExact.isSubquotient_subQuot
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-28T15:14:06.408055+00:00
+-- url     : https://prove2.me/submissions/d5fe9b12-8415-455d-9b28-ea1dc86dfa93
+
+import Mathlib
+import Definitions.hex_9b.hex_30.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsIwVecTrivial
+import Definitions.hex_49.hex_46.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__DepthZeroJacquetInjective_c3bc9a59fdc232f4
+import Definitions.hex_c0.hex_5e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible
+import Definitions.hex_fe.hex_62.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsCuspidalIffCompositions
+import Definitions.hex_3c.hex_ff.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_JhMultSubAddQuot
+import Definitions.hex_74.hex_08.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsIrreducibleSubquotientTwoBlockConstituents
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.SplitWeil GlobalTheory.SplitRead GlobalTheory.ThetaGL GlobalTheory.TameIwahori ValuativeRel
+open GlobalTheory GlobalTheory.ParIndExact
+open TensorProduct
+variable {F G V : Type} [Field F] [Group G] [AddCommGroup V] [Module F V] {ρ : Representation F G V}
+namespace GlobalTheory.ParIndExact
+theorem _root_.solution (S T : Subrepresentation ρ) : IsSubquotient (subQuot S T) ρ :=
+  ⟨S, ⟨(Submodule.comap S.toSubmodule.subtype T.toSubmodule).mkQ, fun g => LinearMap.ext fun x => rfl⟩,
+    Submodule.mkQ_surjective _⟩
+end GlobalTheory.ParIndExact

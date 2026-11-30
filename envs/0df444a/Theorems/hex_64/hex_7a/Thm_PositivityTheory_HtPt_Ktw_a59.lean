@@ -1,0 +1,56 @@
+-- Prove2me | Theorems.hex_64.hex_7a.Thm_PositivityTheory_HtPt_Ktw_a59
+-- name    : PositivityTheory.HtPt.Ktw.a59
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-11-29T13:02:35.856831+00:00
+-- url     : https://prove2.me/theorems/647ac238-570b-594b-b134-f52646591a45
+-- title:
+--   Ktw: a59
+-- statement:
+--   The Ktw construction uses the a59 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/HodgeTatePoints/A53.lean#L69-L73
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/HodgeTatePoints/A53.lean#L69-L73
+
+import Mathlib
+import Definitions.hex_7d.hex_cc.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCutOneGenerator
+import Definitions.hex_8b.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PGlobalFunctionsIntegral
+import Definitions.hex_9c.hex_85.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCutNonempty
+import Definitions.hex_4b.hex_fe.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCutComponent
+import Definitions.hex_96.hex_d2.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCutZeroNotLe
+import Definitions.hex_a8.hex_31.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCutDimLower
+import Definitions.hex_3e.hex_b1.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PVeryAmpleProductPos
+import Definitions.hex_7f.hex_1a.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PPointDegreePos
+import Definitions.hex_47.hex_57.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCutMultPos
+import Definitions.hex_8a.hex_94.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PClaimSeq
+import Definitions.hex_6f.hex_a0.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PZeroIdealChart
+import Definitions.hex_0e.hex_91.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PStepTwoFilt
+import Definitions.hex_a5.hex_36.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PPrimeFiltrationExists
+import Definitions.hex_31.hex_4d.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PStepTwoReduce
+import Definitions.hex_cd.hex_75.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PQuotTrans
+import Definitions.hex_94.hex_6d.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PStepTwoPiece
+import Definitions.hex_9d.hex_0b.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_FullOfCharts
+import Definitions.hex_c1.hex_e7.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PRestrictQuotX
+import Definitions.hex_91.hex_18.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PTwistSplit
+import Definitions.hex_a0.hex_86.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PStepThreeOnWLift
+import Definitions.hex_26.hex_0a.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PStepThreeOnWGen
+import Definitions.hex_d0.hex_57.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PRestrictGenerated
+import Definitions.hex_55.hex_32.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_Assembly
+import Definitions.hex_c0.hex_96.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PPointGenerated
+import Definitions.hex_46.hex_40.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCountDrop
+import Definitions.hex_cd.hex_fa.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PSectionCount
+import Definitions.hex_7d.hex_65.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_A36
+import Definitions.hex_15.hex_24.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_A53
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.HtPt PositivityTheory.HtPt.Ktw
+
+theorem PositivityTheory.HtPt.Ktw.a59 :
+    GroundTheory.Heights₂.Heights.Kleiman.ClaimVanish.Statement.{0, 0} := by sorry

@@ -1,0 +1,61 @@
+-- Prove2me | solution 1 for ZetaZeros.D.EllReg.elliptic_regularity_of_parts
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-25T17:15:07.607257+00:00
+-- url     : https://prove2.me/submissions/dcedad17-d0af-423a-a3a0-547466bcb24a
+
+import Definitions.hex_0c.hex_b2.Def_Formalism_UnipotentAdelicQuotients_EllRegStep
+import Definitions.hex_a4.hex_ae.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_SmoothOfLocallySmooth
+import Definitions.hex_e9.hex_d8.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_IteratedPartialFourierChar
+import Definitions.hex_31.hex_d2.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_PairingLocal
+import Definitions.hex_97.hex_78.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_BaseLevel
+import Definitions.hex_96.hex_be.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_WeightedNormFinite
+import Definitions.hex_7e.hex_c7.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_Moments
+import Definitions.hex_dc.hex_5d.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_ConvolutionBound
+import Definitions.hex_4c.hex_2b.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_WeightDiff
+import Definitions.hex_b2.hex_59.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_SymbLower
+import Definitions.hex_5e.hex_a6.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_PairingFourier
+import Definitions.hex_84.hex_94.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_WeakFourier
+import Definitions.hex_00.hex_66.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_Decompose
+import Definitions.hex_a7.hex_36.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_ExistsSmoothExt
+import Definitions.hex_12.hex_37.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_StepCore
+import Definitions.hex_04.hex_05.Def_Formalism_UnipotentAdelicQuotients_EllRegCheck
+import Theorems.hex_bc.hex_aa.Thm_ZetaZeros_D_EllReg_adjointPairingFourier
+import Theorems.hex_2d.hex_4d.Thm_ZetaZeros_D_EllReg_adjointPairingLocal
+import Theorems.hex_44.hex_68.Thm_ZetaZeros_D_EllReg_convolution_bound
+import Theorems.hex_97.hex_60.Thm_ZetaZeros_D_EllReg_cutoffContinuous
+import Theorems.hex_54.hex_d8.Thm_ZetaZeros_D_EllReg_existsBump
+import Theorems.hex_64.hex_e9.Thm_ZetaZeros_D_EllReg_frozenDecompositionOfParts
+import Theorems.hex_f5.hex_6a.Thm_ZetaZeros_D_EllReg_frozenKernelSmall
+import Theorems.hex_6e.hex_7f.Thm_ZetaZeros_D_EllReg_integralFourierChar
+import Theorems.hex_81.hex_6f.Thm_ZetaZeros_D_EllReg_internal_of_all
+import Theorems.hex_f0.hex_37.Thm_ZetaZeros_D_EllReg_iteratedPartialFourierChar
+import Theorems.hex_2e.hex_62.Thm_ZetaZeros_D_EllReg_regularity_inductive_step
+import Theorems.hex_f1.hex_6d.Thm_ZetaZeros_D_EllReg_smoothOfLocallySmooth
+import Theorems.hex_51.hex_9f.Thm_ZetaZeros_D_EllReg_smoothOfSobolevAll
+import Theorems.hex_4e.hex_ef.Thm_ZetaZeros_D_EllReg_sobolevOfCompactSupport
+import Theorems.hex_5a.hex_d1.Thm_ZetaZeros_D_EllReg_sobolevWeightLipschitz
+import Theorems.hex_d7.hex_df.Thm_ZetaZeros_D_EllReg_stepOfParts_of
+import Theorems.hex_11.hex_91.Thm_ZetaZeros_D_EllReg_symbolLowerBound
+import Theorems.hex_71.hex_f5.Thm_ZetaZeros_D_EllReg_weakEquationFourier
+import Theorems.hex_4e.hex_31.Thm_ZetaZeros_D_EllReg_weightedNormFinite
+import Theorems.hex_08.hex_e9.Thm_ZetaZeros_D_EllReg_weightedNormLimit
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ZetaZeros ZetaZeros.D ZetaZeros.D.EllReg
+namespace ZetaZeros.D.EllReg
+theorem _root_.solution : Internal := by
+  have hSP : StepOfParts :=
+    stepOfParts_of frozenDecompositionOfParts weightedNormFinite weightedNormLimit regularity_inductive_step
+  exact internal_of_all smoothOfSobolevAll existsBump cutoffContinuous smoothOfLocallySmooth
+    sobolevOfCompactSupport symbolLowerBound sobolevWeightLipschitz convolution_bound frozenKernelSmall
+    adjointPairingFourier iteratedPartialFourierChar integralFourierChar adjointPairingLocal weakEquationFourier hSP
+end ZetaZeros.D.EllReg

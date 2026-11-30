@@ -1,0 +1,66 @@
+-- Prove2me | Definitions.hex_06.hex_28.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_StandardSeriesBConditionsLargePrime
+-- name    : Development_AbelianVarietyTheory_Proofs_SatakeParameters_StandardSeriesBConditionsLargePrime
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-11-28T20:44:35.269193+00:00
+-- url     : https://prove2.me/theorems/06289397-9ee4-5965-856f-0c6e7a4c2d45
+-- title:
+--   Standard Series BConditions Large Prime
+-- statement:
+--   Definitions and structural lemmas for Standard Series BConditions Large Prime, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/StandardSeriesBConditionsLargePrime.lean
+
+import Mathlib
+import Definitions.hex_ec.hex_0b.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_StdBases
+import Definitions.hex_82.hex_c9.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_BeData
+import Definitions.hex_44.hex_84.Def_Formalism_LocalRingCardinality_CoeNeZeroOfNotMem
+import Definitions.hex_e5.hex_79.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_StatementB
+import Definitions.hex_49.hex_60.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_BiextensionHypothesesOfLevelOne
+import Definitions.hex_90.hex_a1.Def_Formalism_GaussJetBounds_GaussJetProofs_Transfer
+import Definitions.hex_b4.hex_d1.Def_Formalism_SharpRestriction_Divisibility_JetPolynomialLogs_LetterLogIntegrality
+import Theorems.hex_d2.hex_2b.Thm_Formalism_DworkPowerSeriesWeights_Transfer_cc_of_noLow
+import Theorems.hex_71.hex_52.Thm_Formalism_DworkPowerSeriesWeights_Transfer_cc_torus
+import Theorems.hex_41.hex_50.Thm_Formalism_DworkPowerSeriesWeights_Transfer_constantCoeff_defectOne
+import Theorems.hex_c3.hex_4a.Thm_Formalism_DworkPowerSeriesWeights_Transfer_constantCoeff_defectTwo
+import Theorems.hex_64.hex_62.Thm_Formalism_DworkPowerSeriesWeights_Transfer_map_defectOne
+import Theorems.hex_4c.hex_8b.Thm_Formalism_DworkPowerSeriesWeights_Transfer_map_defectTwo
+import Theorems.hex_32.hex_dc.Thm_Formalism_DworkPowerSeriesWeights_Transfer_map_logExp
+import Theorems.hex_5a.hex_a6.Thm_Formalism_DworkPowerSeriesWeights_Transfer_map_torus
+import Theorems.hex_6c.hex_d8.Thm_Formalism_L2_Th1_D_B4_constantCoeff_defectOne
+import Theorems.hex_ba.hex_97.Thm_Formalism_L2_Th1_D_B4_constantCoeff_defectTwo
+import Theorems.hex_d5.hex_b2.Thm_Formalism_L2_Th1_D_TorusDerivation_coeff_subst_scale
+import Theorems.hex_28.hex_c2.Thm_Formalism_MainNotions_DIV_Bridge_LetterLogIntegrality_cobX_eq
+import Theorems.hex_5d.hex_f7.Thm_Formalism_MainNotions_DIV_Bridge_LetterLogIntegrality_cobY_eq
+import Theorems.hex_3e.hex_ff.Thm_Formalism_MainNotions_DIV_Bridge_LetterLogIntegrality_coeff_subst_rename
+import Theorems.hex_20.hex_78.Thm_Formalism_MainNotions_DIV_Bridge_LetterLogIntegrality_coeff_subst_scale
+import Theorems.hex_c9.hex_69.Thm_Formalism_MainNotions_DIV_Bridge_LetterLogIntegrality_hasSubst_XeV
+import Theorems.hex_6b.hex_d1.Thm_Formalism_MainNotions_DIV_Bridge_LetterLogIntegrality_jetLogG_cc
+import Theorems.hex_a8.hex_ee.Thm_Formalism_MainNotions_DIV_Bridge_LetterLogIntegrality_jetLog_rename
+import Theorems.hex_ab.hex_2d.Thm_Formalism_MainNotions_DIV_Bridge_LetterLogIntegrality_letterLog_cc
+import Theorems.hex_39.hex_11.Thm_Formalism_MainNotions_DIV_Bridge_LetterLogIntegrality_lw_twist
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.TaylorLogMetric GlobalTheory.KerStd Classical
+open Formalism.L2.Th1.CM (MaximalUnramifiedExtension)
+open Formalism.L2.Th1.D (F1 F2 OwOK TrDual addC thetaInZ sumE)
+open Formalism.InvariantFactorPaths.G7 (UnrOK IsLawOfLog cob)
+namespace GlobalTheory.KerStd.StdHyp
+open Formalism.DworkPowerSeriesWeights (BHyp NoLowBidegree degE degO letterLog mvExp de1 de2 Integral torus lw V2)
+open Formalism.MainNotions.DIV.Bridge.LetterLogIntegrality (eV coeff_subst_scale lw_twist cobX_eq cobY_eq jetLog_rename coeff_subst_rename
+  hasSubst_XeV letterLog_cc jetLogG_cc)
+end GlobalTheory.KerStd.StdHyp
+namespace GlobalTheory.KerStd
+open Formalism.DworkPowerSeriesWeights (NoLowBidegree)
+open Formalism.DworkPowerSeriesWeights.Transfer (map_defectOne map_defectTwo map_logExp constantCoeff_defectOne constantCoeff_defectTwo cc_of_noLow map_torus cc_torus)
+end GlobalTheory.KerStd
+
+

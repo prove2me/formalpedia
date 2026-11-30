@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.DS.QRH.map_qrMap_nuQR
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T16:21:24.638296+00:00
+-- url     : https://prove2.me/submissions/24964ad2-885d-4f0a-a389-c03a4a80ea8c
+
+import Definitions.hex_35.hex_11.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_HaarVolumes_LeftMulMapEqTransposeConj
+import Definitions.hex_92.hex_7c.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_HaarVolumes_TriUniq
+import Definitions.hex_d9.hex_91.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_HaarVolumes_QrMapMeasurableSetImage
+import Definitions.hex_fc.hex_f1.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_HaarVolumes_DetNull
+import Definitions.hex_b0.hex_b0.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_HaarVolumes_QRHaarA
+import Theorems.hex_54.hex_31.Thm_ReciprocityTheory_ChartRestriction_DS_QRH_measurable_qrMap
+import Theorems.hex_7c.hex_d5.Thm_ReciprocityTheory_ChartRestriction_DS_QRH_map_qrW_nuW
+import Theorems.hex_a1.hex_e4.Thm_ReciprocityTheory_Gal_LocalEulerCharAt_restrict
+import Theorems.hex_5c.hex_0c.Thm_ReciprocityTheory_Gal_LocalEulerChar_restrict
+import Theorems.hex_a4.hex_3e.Thm_ReciprocityTheory_Gal_LocalFinitenessAt_restrict
+import Theorems.hex_0f.hex_e4.Thm_ReciprocityTheory_Gal_LocalFiniteness_restrict
+import Theorems.hex_90.hex_48.Thm_ReciprocityTheory_Gal_LocalTateDualityAt_restrict
+import Theorems.hex_e9.hex_4c.Thm_ReciprocityTheory_Gal_LocalTateDuality_restrict
+import Theorems.hex_5d.hex_e8.Thm_ReciprocityTheory_Gal_UnramifiedOrthogonalityAt_restrict
+import Theorems.hex_16.hex_c8.Thm_ReciprocityTheory_Gal_UnramifiedOrthogonality_restrict
+import Theorems.hex_fb.hex_fe.Thm_Reformulated_AutPerF_AcrisZero_map_map
+import Theorems.hex_80.hex_66.Thm_Reformulated_AutPerF_Acris_map_map
+import Theorems.hex_05.hex_9b.Thm_Reformulated_AutPerF_AinfInv_map_map
+import Theorems.hex_8e.hex_96.Thm_Reformulated_AutPerF_Ainf_map_map
+import Theorems.hex_0e.hex_c4.Thm_Reformulated_AutPerF_BcrisPlus_map_map
+import Theorems.hex_79.hex_f6.Thm_Reformulated_AutPerF_Bcris_map_map
+import Theorems.hex_fb.hex_8f.Thm_Reformulated_AutPerF_BdR_map_map
+import Theorems.hex_93.hex_55.Thm_Reformulated_AutPerF_Bst_map_map
+import Theorems.hex_3c.hex_9b.Thm_Reformulated_AutPerF_PFlat_map_map
+import Theorems.hex_82.hex_bd.Thm_Reformulated_AutPerF_Tilt_map_map
+import Theorems.hex_d8.hex_d6.Thm_Reformulated_AutPerF_tateModule_map_map
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset Matrix MeasureTheory
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.QRH
+open ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.S7
+variable {N : ℕ}
+namespace ReciprocityTheory.ChartRestriction.DS.QRH
+theorem _root_.solution : (nuQR N).map qrMap = (gmMeas N).restrict (glSet N) := by
+  rw [nuQR, Measure.map_map measurable_qrMap measurable_subtype_coe]
+  exact map_qrW_nuW
+end ReciprocityTheory.ChartRestriction.DS.QRH

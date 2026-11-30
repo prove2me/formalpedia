@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for Formalism.RepresentationBoundsCohomology.ringDataObjects.x0
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-27T21:03:45.470471+00:00
+-- url     : https://prove2.me/submissions/b38473e3-213e-470f-ae82-1d2bd9627089
+
+import Definitions.hex_53.hex_e4.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_ChainFromPrimitiveData
+import Definitions.hex_ae.hex_66.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_RingObjectsExist
+import Definitions.hex_e2.hex_9c.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_DeltaRing
+import Definitions.hex_df.hex_b4.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_DensityPointOfCornerSimple
+import Definitions.hex_9e.hex_d8.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_Density
+import Definitions.hex_5d.hex_1d.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_CornerSimple
+import Definitions.hex_eb.hex_8c.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_MemCcIdealIffForall
+import Definitions.hex_9a.hex_a8.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_LengthKerOfDetEqZero
+import Definitions.hex_6c.hex_5d.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_AbsIrrOfSpan
+import Theorems.hex_4a.hex_a2.Thm_Formalism_RepresentationBoundsCohomology_ringDataObjects_cornerSimple
+import Theorems.hex_04.hex_d5.Thm_Formalism_RepresentationBoundsCohomology_ringDataObjects_density
+import Theorems.hex_9b.hex_28.Thm_Formalism_RepresentationBoundsCohomology_ringDataObjects_density_point_of_corner_simple
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Finset Classical
+noncomputable section
+open Formalism Formalism.RepresentationBoundsCohomology Formalism.RepresentationBoundsCohomology.ringDataObjects
+open Formalism.NG Formalism.TruncatedSeriesCounting.TruncatedSeriesCountingIdentities Formalism.RepresentationBoundsCohomology.BR
+namespace Formalism.RepresentationBoundsCohomology.ringDataObjects
+theorem _root_.solution : DensityPointExists := density_point_of_corner_simple density cornerSimple
+end Formalism.RepresentationBoundsCohomology.ringDataObjects

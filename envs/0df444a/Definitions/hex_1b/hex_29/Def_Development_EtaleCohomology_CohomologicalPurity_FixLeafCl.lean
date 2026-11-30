@@ -1,0 +1,52 @@
+-- Prove2me | Definitions.hex_1b.hex_29.Def_Development_EtaleCohomology_CohomologicalPurity_FixLeafCl
+-- name    : Development_EtaleCohomology_CohomologicalPurity_FixLeafCl
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-11-29T21:56:58.240552+00:00
+-- url     : https://prove2.me/theorems/1b293884-b06f-5147-906c-7644ec1c9976
+-- title:
+--   Fix Leaf Cl
+-- statement:
+--   Definitions and structural lemmas for Fix Leaf Cl, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/CohomologicalPurity/FixLeafCl.lean
+
+import Definitions.hex_4c.hex_43.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafThom
+import Definitions.hex_af.hex_03.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafChart
+import Definitions.hex_14.hex_a6.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafExc
+import Definitions.hex_a6.hex_fe.Def_Development_EtaleCohomology_CohomologicalPurity_LeafClCut
+import Definitions.hex_4f.hex_36.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDescOSepPf
+import Definitions.hex_1e.hex_7e.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDescOGluePfP
+import Definitions.hex_6c.hex_33.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDescPfGlue
+import Definitions.hex_13.hex_b1.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDictPfDbl
+import Definitions.hex_6c.hex_bc.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDiscNrmPf
+import Definitions.hex_fb.hex_52.Def_Development_EtaleCohomology_CohomologicalPurity_LeafEvPf
+import Definitions.hex_88.hex_5c.Def_Development_EtaleCohomology_CohomologicalPurity_LeafPairPf
+import Definitions.hex_e3.hex_b9.Def_Development_EtaleCohomology_CohomologicalPurity_LeafZornPf
+import Definitions.hex_fa.hex_2d.Def_Development_EtaleCohomology_CohomologicalPurity_LeafBdAddPf
+import Definitions.hex_9d.hex_5a.Def_Development_EtaleCohomology_CohomologicalPurity_LeafBZPf
+import Definitions.hex_6d.hex_06.Def_Development_EtaleCohomology_CohomologicalPurity_LeafZlocPf
+import Definitions.hex_c2.hex_7b.Def_Development_EtaleCohomology_CohomologicalPurity_LeafZeroPf
+import Definitions.hex_90.hex_82.Def_Development_EtaleCohomology_CohomologicalPurity_LeafStepPf
+import Definitions.hex_6b.hex_8d.Def_Development_EtaleCohomology_CohomologicalPurity_LeafTopPf
+import Definitions.hex_76.hex_c9.Def_Development_EtaleCohomology_CohomologicalPurity_LeafFlqPf
+import Definitions.hex_c2.hex_99.Def_Development_EtaleCohomology_CohomologicalPurity_LeafNbPf
+import Definitions.hex_35.hex_0b.Def_Development_EtaleCohomology_CohomologicalPurity_LeafVanRingPf
+import Definitions.hex_17.hex_d6.Def_Development_EtaleCohomology_CohomologicalPurity_LeafVanPf
+import Definitions.hex_e1.hex_47.Def_Development_EtaleCohomology_CohomologicalPurity_LeafVanFPf
+import Definitions.hex_c0.hex_e7.Def_Development_EtaleCohomology_CohomologicalPurity_LeafOffPf
+import Definitions.hex_25.hex_e0.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGenRingPf
+import Definitions.hex_9c.hex_a1.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGenKerPf
+import Definitions.hex_e4.hex_7e.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGenPf
+import Definitions.hex_25.hex_9c.Def_Development_EtaleCohomology_CohomologicalPurity_LeafMatPf
+import Definitions.hex_6d.hex_ac.Def_Development_EtaleCohomology_CohomologicalPurity_LeafCmpPfAll
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+

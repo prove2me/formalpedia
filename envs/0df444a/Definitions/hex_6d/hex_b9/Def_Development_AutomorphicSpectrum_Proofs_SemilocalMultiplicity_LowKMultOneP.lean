@@ -1,0 +1,41 @@
+-- Prove2me | Definitions.hex_6d.hex_b9.Def_Development_AutomorphicSpectrum_Proofs_SemilocalMultiplicity_LowKMultOneP
+-- name    : Development_AutomorphicSpectrum_Proofs_SemilocalMultiplicity_LowKMultOneP
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-11-28T14:07:45.739971+00:00
+-- url     : https://prove2.me/theorems/6db91c17-64dd-50c5-ba0f-c3fd77098141
+-- title:
+--   Low KMult One P
+-- statement:
+--   Definitions and structural lemmas for Low KMult One P, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/SemilocalMultiplicity/LowKMultOneP.lean
+
+import Mathlib
+import Definitions.hex_98.hex_2b.Def_CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_WtProj
+import Definitions.hex_9c.hex_b4.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsPowEqZero
+import Definitions.hex_2a.hex_4a.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_InNOfMem
+import Definitions.hex_17.hex_28.Def_CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_RhoSurj
+import Definitions.hex_6c.hex_df.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsAdFam
+import Definitions.hex_1d.hex_5c.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CompactFiniteAdelesAwayPBoundedDenominators
+import Definitions.hex_06.hex_52.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_OrthCycCycStable
+import Definitions.hex_17.hex_e2.Def_CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_FilterAll
+import Definitions.hex_12.hex_a6.Def_CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_CreAnnApply
+import Definitions.hex_de.hex_c8.Def_CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_KoszulDifferentialAnticommutator
+import Definitions.hex_8d.hex_9f.Def_CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_GeneralizedVermaModulePolynomial
+import Definitions.hex_50.hex_a6.Def_CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_CycDense
+import Definitions.hex_cf.hex_a7.Def_CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_Bridge
+import Definitions.hex_68.hex_60.Def_Development_AutomorphicSpectrum_Proofs_SemilocalMultiplicity_DsInfCharCap
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace GlobalTheory.CompanionTheory.TypeCount.LowK
+open CompanionTheory.D.LK
+end GlobalTheory.CompanionTheory.TypeCount.LowK
+
+

@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.LieModel.pt_zero
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-27T09:20:40.281589+00:00
+-- url     : https://prove2.me/submissions/3d3a8d9a-6118-4d2b-b204-0aef32761fc4
+
+import Mathlib
+import Definitions.hex_37.hex_24.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_EigLat
+import Definitions.hex_9c.hex_4b.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_InjectiveOfIsCptGen
+import Definitions.hex_0a.hex_45.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_StdSmoothMvPolynomial
+import Definitions.hex_60.hex_29.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsExcisionNbhdAway
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj
+open LieTangent
+variable {X : Scheme.{0}} {Ω : Type} [Field Ω]
+variable {G : Over X} [GrpObj G] {ξ : Spec (CommRingCat.of Ω) ⟶ X} {E : Type} [AddCommGroup E] [Module Ω E]
+open GlobalTheory.CompanionTheory.Ar.LieModel
+namespace GlobalTheory.CompanionTheory.Ar.LieModel
+theorem _root_.solution {R : Type} [CommRing R] {x : Spec (CommRingCat.of R) ⟶ X} {E : Type} [AddCommGroup E] [Module R E]
+    (M : LieModel G x E) : M.pt 0 = 1 := by
+  have := M.add 0 0
+  rw [add_zero] at this
+  exact mul_eq_left.1 this.symm
+end GlobalTheory.CompanionTheory.Ar.LieModel

@@ -1,0 +1,77 @@
+-- Prove2me | Theorems.hex_fc.hex_84.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGlobalCertifiedMomentDriver_program_length
+-- name    : WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedGlobalCertifiedMomentDriver.program_length
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-04T12:21:24.070212+00:00
+-- url     : https://prove2.me/theorems/fc846b73-9db2-4653-b3b4-788f468c3d1e
+-- title:
+--   program_length
+-- statement:
+--   Refined weighted-cache 3SUM lemma. Its formal statement preserves the complete source hypotheses and conclusion.
+--
+--   Source: https://github.com/Wang-jiong-han/3sum-weighted-cache/blob/e1ae71db2231f172c6541820e2ce0a54aa14fc64/Submission/Weighted/Global/LightTernaryCertifiedMomentDriver.lean#L28-L30
+-- source:
+--   https://github.com/Wang-jiong-han/3sum-weighted-cache/blob/e1ae71db2231f172c6541820e2ce0a54aa14fc64/Submission/Weighted/Global/LightTernaryCertifiedMomentDriver.lean#L28-L30
+
+import Definitions.hex_30.hex_b8.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_GlobalBank
+import Definitions.hex_80.hex_f6.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_LightTernaryMomentDriver
+import Definitions.hex_56.hex_36.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_LightTernaryMomentChannelFactory
+import Definitions.hex_a6.hex_c0.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_LightTernaryCertifiedMomentDriver
+import Theorems.hex_aa.hex_31.Thm_ThreeSum_LightOriginalOffset_program_length
+import Theorems.hex_5f.hex_d1.Thm_ThreeSum_LightSourceBucketBuild_program_length
+import Theorems.hex_de.hex_72.Thm_ThreeSum_LightSourceBucketSetup_program_length
+import Theorems.hex_6d.hex_b9.Thm_ThreeSum_LightTernaryBankAssembly_program_length
+import Theorems.hex_3a.hex_2c.Thm_ThreeSum_LightTernaryBankStages_program_length
+import Theorems.hex_88.hex_ec.Thm_ThreeSum_LightTernaryCountFrontend_program_length
+import Theorems.hex_43.hex_86.Thm_ThreeSum_LightTernaryGroupBankStep_program_length
+import Theorems.hex_fc.hex_22.Thm_ThreeSum_LightTernaryGroupedBanks_program_length
+import Theorems.hex_0e.hex_00.Thm_ThreeSum_LightTernaryNearPair_program_length
+import Theorems.hex_f1.hex_63.Thm_ThreeSum_LightTernaryNearSetup_program_length
+import Theorems.hex_88.hex_bf.Thm_ThreeSum_LightTernaryPreparedWanted_program_length
+import Theorems.hex_13.hex_dd.Thm_ThreeSum_LightTernarySourceCountHost_program_length
+import Theorems.hex_f3.hex_f8.Thm_ThreeSum_LightTernaryWantedQuery_program_length
+import Theorems.hex_4d.hex_05.Thm_ThreeSum_LightTernaryWantedRows_program_length
+import Theorems.hex_77.hex_26.Thm_ThreeSum_LightWantedSetup_program_length
+import Theorems.hex_09.hex_d9.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedBankAssembly_program_length
+import Theorems.hex_55.hex_51.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedBankStages_program_length
+import Theorems.hex_1e.hex_dd.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedCountFrontend_program_length
+import Theorems.hex_db.hex_b1.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGroupBankStep_program_length
+import Theorems.hex_53.hex_74.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGroupedBanks_program_length
+import Theorems.hex_6f.hex_8e.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedNearPair_program_length
+import Theorems.hex_8b.hex_c3.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedNearSetup_program_length
+import Theorems.hex_ab.hex_c6.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedPreparedWanted_program_length
+import Theorems.hex_3a.hex_b1.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedSourceCountHost_program_length
+import Theorems.hex_90.hex_0e.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedWantedQuery_program_length
+import Theorems.hex_6d.hex_94.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedWantedRows_program_length
+attribute [local simp] ThreeSum.LightTernaryBankAssembly.program_length
+attribute [local simp] ThreeSum.LightTernaryBankStages.program_length
+attribute [local simp] ThreeSum.LightTernaryCountFrontend.program_length
+attribute [local simp] ThreeSum.LightTernaryGroupedBanks.program_length
+attribute [local simp] ThreeSum.LightTernaryNearPair.program_length
+attribute [local simp] ThreeSum.LightTernaryNearSetup.program_length
+attribute [local simp] ThreeSum.LightTernaryPreparedWanted.program_length
+attribute [local simp] ThreeSum.LightTernarySourceCountHost.program_length
+attribute [local simp] ThreeSum.LightTernaryWantedQuery.program_length
+attribute [local simp] ThreeSum.LightTernaryWantedRows.program_length
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedBankAssembly.program_length
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedBankStages.program_length
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedCountFrontend.program_length
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedGroupedBanks.program_length
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedNearPair.program_length
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedNearSetup.program_length
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedPreparedWanted.program_length
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedSourceCountHost.program_length
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedWantedQuery.program_length
+attribute [local simp] WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedWantedRows.program_length
+
+
+set_option autoImplicit false
+open WeightedCache3SUMRefinement_e1ae71d
+open _root_.ThreeSum
+noncomputable section
+open WeightedCache3SUMRefinement_e1ae71d.ThreeSum WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedGlobalCertifiedMomentDriver
+open Light TernaryMomentSchedule LightWeightedGlobalMomentChannelFactory
+set_option maxHeartbeats 3000000
+
+theorem WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedGlobalCertifiedMomentDriver.program_length {N : ℕ} (S : WeightedSourceCountExecutionFactory.Setup N) (terms : ℕ) :
+    (program S terms).length=139*(channels terms).length+2 := by sorry

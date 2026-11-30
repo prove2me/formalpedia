@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.G.I2.thetaBasis_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-25T16:46:42.693834+00:00
+-- url     : https://prove2.me/submissions/ea646d18-3405-40bb-ae0f-a5448e1c5c14
+
+import Definitions.hex_33.hex_8d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_TiledBoundaries_NstatementOf
+import Definitions.hex_94.hex_20.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_TiledBoundaries_MemSpanBn
+import Definitions.hex_f4.hex_4a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_TiledBoundaries_ETSymmApply
+import Definitions.hex_5c.hex_38.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_TiledBoundaries_MemSpanMap
+import Definitions.hex_09.hex_8c.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_TBNFinal
+import Theorems.hex_89.hex_f1.Thm_ReciprocityTheory_ChartRestriction_G_I2_TiledBoundaries_nstatement_of
+import Theorems.hex_26.hex_de.Thm_ReciprocityTheory_ChartRestriction_G_I2_TiledBoundaries_stepD
+import Theorems.hex_96.hex_4b.Thm_ReciprocityTheory_ChartRestriction_G_I2_TiledBoundaries_stepDual
+import Theorems.hex_f3.hex_10.Thm_ReciprocityTheory_ChartRestriction_G_I2_TiledBoundaries_stepF
+import Theorems.hex_99.hex_b5.Thm_ReciprocityTheory_ChartRestriction_G_I2_TiledBoundaries_stepI
+import Theorems.hex_17.hex_e4.Thm_ReciprocityTheory_ChartRestriction_G_I2_TiledBoundaries_stepK
+import Theorems.hex_24.hex_08.Thm_ReciprocityTheory_ChartRestriction_G_I2_TiledBoundaries_stepP
+import Theorems.hex_41.hex_a1.Thm_ReciprocityTheory_ChartRestriction_G_I2_TiledBoundaries_stepPos
+import Theorems.hex_f5.hex_22.Thm_ReciprocityTheory_ChartRestriction_G_I2_TiledBoundaries_stepT
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+namespace ReciprocityTheory.ChartRestriction.G.I2
+theorem _root_.solution : ReciprocityTheory.ChartRestriction.G.I2.NStatement :=
+  ReciprocityTheory.ChartRestriction.G.I2.TiledBoundaries.nstatement_of ReciprocityTheory.ChartRestriction.G.I2.TiledBoundaries.stepT ReciprocityTheory.ChartRestriction.G.I2.TiledBoundaries.stepI ReciprocityTheory.ChartRestriction.G.I2.TiledBoundaries.stepF ReciprocityTheory.ChartRestriction.G.I2.TiledBoundaries.stepP ReciprocityTheory.ChartRestriction.G.I2.TiledBoundaries.stepPos ReciprocityTheory.ChartRestriction.G.I2.TiledBoundaries.stepDual ReciprocityTheory.ChartRestriction.G.I2.TiledBoundaries.stepK
+    ReciprocityTheory.ChartRestriction.G.I2.TiledBoundaries.stepD
+end ReciprocityTheory.ChartRestriction.G.I2

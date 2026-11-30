@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for LateralTheory.E.ChernClassEdgeValuesFromKummerTorsor.prim_loc_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T20:52:48.014572+00:00
+-- url     : https://prove2.me/submissions/740dfd6f-abdc-4a7a-8d99-f3c5b04d4a1b
+
+import Definitions.hex_ed.hex_d5.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassExistence
+import Definitions.hex_7c.hex_00.Def_Development_EtaleCohomology_EtaleSheaves_CupProductRingLaws
+import Definitions.hex_76.hex_8e.Def_Development_EtaleCohomology_TateTwists_ExistsNaturalEtaleKummerDegreeOneValueOfRootsKum
+import Definitions.hex_8d.hex_26.Def_Development_EtaleCohomology_TateTwists_EtaleLocallyExistsPrimitiveRootOfUnityOfInvertibleOrder
+import Definitions.hex_d3.hex_d1.Def_Development_EtaleCohomology_TateTwists_EtaleSheafSectionsGlueOfForgetIsSheaf
+import Definitions.hex_5f.hex_07.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassValueFirst
+import Theorems.hex_30.hex_58.Thm_LateralTheory_EtaleFoundations_etale_locally_exists_primitive_root_of_unity_of_invertible_order
+import Theorems.hex_ef.hex_e6.Thm_LateralTheory_EtaleFoundations_etale_locally_roots_of_unity_structure_of_exists_and_kummer
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry Opposite CochainComplex CochainComplex.HomComplex GlobalTheory.EtC
+open LateralTheory LateralTheory.E LateralTheory.E.ChernClassEdgeValuesFromKummerTorsor
+namespace LateralTheory.E.ChernClassEdgeValuesFromKummerTorsor
+theorem _root_.solution (hr : LateralTheory.E.ChernClassRootLocalization.LeafRootLoc) : LateralTheory.EtaleFoundations.EtalePrimitiveRootsExistLocally :=
+  LateralTheory.EtaleFoundations.etale_locally_roots_of_unity_structure_of_exists_and_kummer LateralTheory.EtaleFoundations.etale_locally_exists_primitive_root_of_unity_of_invertible_order hr
+end LateralTheory.E.ChernClassEdgeValuesFromKummerTorsor

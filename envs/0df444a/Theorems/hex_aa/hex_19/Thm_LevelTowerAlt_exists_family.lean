@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_aa.hex_19.Thm_LevelTowerAlt_exists_family
+-- name    : LevelTowerAlt.exists_family
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-29T09:07:50.226229+00:00
+-- url     : https://prove2.me/theorems/aa193f48-cb87-5d23-814c-ce2d1a8fa2bc
+-- title:
+--   Level Tower Alt: exists family
+-- statement:
+--   The Level Tower Alt construction uses the exists family property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/PlurisubharmonicCones/FiniteOfTorsion.lean#L108-L129
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/PlurisubharmonicCones/FiniteOfTorsion.lean#L108-L129
+
+import Mathlib
+import Definitions.hex_e5.hex_09.Def_Development_AutomorphicSpectrum_Definitions_MetricPeriods_IsEigFrames
+import Definitions.hex_f5.hex_6f.Def_Development_WeilBound_CoreStatements_PlurisubharmonicCones_EmbEquivSymmApply
+import Definitions.hex_5c.hex_98.Def_Development_WeilBound_CoreStatements_PlurisubharmonicCones_FiniteOfTorsion
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Matrix GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Cusp GroundTheory.Heights₂.Heights.LowerBoundFree
+open scoped ComplexConjugate ComplexOrder
+noncomputable section
+open LevelTowerAlt
+variable {E : Type} [Field E] [NumberField E] {M N : Type} [AddCommGroup M] [Module (𝓞 E) M] [AddCommGroup N]
+  [Module (𝓞 E) N]
+
+theorem LevelTowerAlt.exists_family [Module.Free ℤ M] [Module.Finite ℤ M] {I : Submodule (𝓞 E) M} (hI : I ≠ ⊥) :
+    ∃ r v, IsNzFamily I r v := by sorry

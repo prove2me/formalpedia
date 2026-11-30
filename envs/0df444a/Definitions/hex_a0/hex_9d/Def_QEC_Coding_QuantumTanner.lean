@@ -1,0 +1,49 @@
+-- Prove2me | Definitions.hex_a0.hex_9d.Def_QEC_Coding_QuantumTanner
+-- name    : QEC_Coding_QuantumTanner
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-07T06:45:47.392565+00:00
+-- url     : https://prove2.me/theorems/a09d696d-99f0-4add-b41e-40c2e07e8ea3
+-- title:
+--   Quantum Tanner
+-- statement:
+--   Definitions and structural lemmas for Quantum Tanner, from The Lean-QECert contributors's pinned Lean-QECert development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/QudeLeap/Lean-QECert/blob/4a64933303628b4f94c4567347e86636853f64a4/QEC/Coding/QuantumTanner.lean
+
+import Definitions.hex_fa.hex_bd.Def_QEC_Coding_QuantumTanner_Core
+import Definitions.hex_1f.hex_a2.Def_QEC_Coding_QuantumTanner_CayleyLink
+import Definitions.hex_86.hex_8c.Def_QEC_Coding_QuantumTanner_CayleySquareGraph
+import Definitions.hex_61.hex_84.Def_QEC_Coding_QuantumTanner_Distance
+import Definitions.hex_0a.hex_00.Def_QEC_Coding_QuantumTanner_DistanceBudgets
+import Definitions.hex_e0.hex_77.Def_QEC_Coding_QuantumTanner_ExceptionalVertices
+import Definitions.hex_1c.hex_87.Def_QEC_Coding_QuantumTanner_ExpandingDistance
+import Definitions.hex_b5.hex_21.Def_QEC_Coding_QuantumTanner_Goodness
+import Definitions.hex_14.hex_7a.Def_QEC_Coding_QuantumTanner_RobustnessTransport
+import Definitions.hex_fc.hex_46.Def_QEC_Coding_QuantumTanner_Parameters
+import Definitions.hex_62.hex_40.Def_QEC_Coding_QuantumTanner_SampleParameters
+import Definitions.hex_bf.hex_91.Def_QEC_Coding_QuantumTanner_SpectralFamily
+import Definitions.hex_c3.hex_1e.Def_QEC_Coding_QuantumTanner_ArithmeticGeometry
+import Definitions.hex_86.hex_ed.Def_QEC_Coding_QuantumTanner_ArithmeticPSLGeometry
+import Definitions.hex_ee.hex_f7.Def_QEC_Coding_QuantumTanner_ArithmeticPSLFamily
+import Definitions.hex_bc.hex_74.Def_QEC_Coding_QuantumTanner_ArithmeticPSLGoodness
+import Definitions.hex_06.hex_07.Def_QEC_Coding_QuantumTanner_HeavyEdges
+import Definitions.hex_42.hex_bd.Def_QEC_Coding_QuantumTanner_HeavySelection
+import Definitions.hex_69.hex_73.Def_QEC_Coding_QuantumTanner_LocalReduction
+import Definitions.hex_40.hex_a9.Def_QEC_Coding_QuantumTanner_LocalDescent
+import Definitions.hex_c8.hex_94.Def_QEC_Coding_QuantumTanner_LiftedProductRestriction
+import Definitions.hex_64.hex_f0.Def_QEC_Coding_QuantumTanner_LiftedProductActionBridge
+import Definitions.hex_0d.hex_0e.Def_QEC_Coding_QuantumTanner_LiftedProductTensorBridge
+import Definitions.hex_88.hex_1f.Def_QEC_Coding_QuantumTanner_LiftedProductTannerBridge
+import Definitions.hex_50.hex_fc.Def_QEC_Coding_QuantumTanner_LiftedProductTannerCode
+import Definitions.hex_1f.hex_93.Def_QEC_Coding_QuantumTanner_NormalViews
+import Definitions.hex_65.hex_e0.Def_QEC_Coding_QuantumTanner_NeighborViews
+import Definitions.hex_03.hex_09.Def_QEC_Coding_QuantumTanner_ViewAssembly
+import Definitions.hex_b6.hex_70.Def_QEC_Coding_QuantumTanner_SquareGraph
+import Definitions.hex_d7.hex_ba.Def_QEC_Coding_QuantumTanner_TensorApproximation
+import Definitions.hex_9f.hex_ec.Def_QEC_Coding_QuantumTanner_TensorPuncture
+import Definitions.hex_3c.hex_85.Def_QEC_Coding_QuantumTanner_TensorDuality
+import Definitions.hex_d6.hex_7f.Def_QEC_Coding_QuantumTanner_TensorDistance
+set_option autoImplicit false
+
+

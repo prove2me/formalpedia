@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GlobalTheory.ZH.RatModel.pairing_div
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-28T14:54:59.921444+00:00
+-- url     : https://prove2.me/submissions/ce05cf2f-b873-4a24-adaa-c4a8a5bbd533
+
+import Mathlib
+import Definitions.hex_7a.hex_00.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_HomExtOfIsOpenImmersion
+import Definitions.hex_b3.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsAffineOpenRingOnEqAdjoinInv
+import Definitions.hex_bf.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsHomRangeSubset
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry
+open scoped CategoryTheory.Obj
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.ZH
+open Classical
+noncomputable section
+open GlobalTheory GlobalTheory.ZH GlobalTheory.ZH.RatModel
+open GlobalTheory.Points
+variable {o Ω : Type} [CommRing o] [Field Ω] [Algebra o Ω] {M : RatModel o Ω}
+  {Ω' : Type} [Field Ω'] [Algebra o Ω'] {M' : RatModel o Ω'} {φ : Ω →ₐ[o] Ω'}
+variable {J : Type} [Fintype J]
+namespace GlobalTheory.ZH.RatModel
+theorem _root_.solution (s : J → Ω') (v : J → Ω) (c : Ω) :
+    pairing φ s (fun j => v j / c) = (φ c)⁻¹ * pairing φ s v := by
+  simp only [pairing, map_div₀, Finset.mul_sum]
+  exact Finset.sum_congr rfl fun j _ => by ring
+end GlobalTheory.ZH.RatModel

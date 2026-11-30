@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_33.hex_ff.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_NormIdentityBesselCoefficientQuotient
+-- name    : Development_AbelianVarietyTheory_Proofs_FlagMeasures_NormIdentityBesselCoefficientQuotient
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-11-29T06:16:38.227134+00:00
+-- url     : https://prove2.me/theorems/33ffd4ee-da1d-578b-a0bf-5df6f6cd6a63
+-- title:
+--   Norm Identity Bessel Coefficient Quotient
+-- statement:
+--   Definitions and structural lemmas for Norm Identity Bessel Coefficient Quotient, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/NormIdentityBesselCoefficientQuotient.lean
+
+import Mathlib
+import Definitions.hex_ee.hex_1e.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_MatrixOfBesselTwoSidedAction
+import Definitions.hex_db.hex_63.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_WeilFormulaBesselUnitaryIntegrableStatement
+import Definitions.hex_32.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_BesselSubgroupsClosedUnitaryWCompactStatement
+import Definitions.hex_3f.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_UnimodularBesselSubgroupsUWNStatement
+import Definitions.hex_8a.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_BesselFunctionalEquivariantUnipotentCharacterStatement
+import Definitions.hex_d4.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_InnerBesselFunctionalEqIntegralSubgroupStatement
+import Definitions.hex_06.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_IntegrableMatrixCoefficientQuotientMeasureStatement
+import Definitions.hex_78.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_MatrixCoeffMulInnerBesselFunctionalEqIntegralStatement
+import Definitions.hex_bf.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_IntegrableBesselFubiniIntegrandProdStatement
+import Definitions.hex_ee.hex_80.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_BesselSchurTranslatedMatrixCoefficientStatement
+import Definitions.hex_7f.hex_12.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_BesselSubgroupIntegralEqInnerBesselFormStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Matrix Formalism.QuantumDeterminants Formalism.MainNotions.S GlobalTheory.SgInf
+open scoped InnerProductSpace
+namespace GlobalTheory.SgInf
+end GlobalTheory.SgInf
+
+

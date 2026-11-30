@@ -1,0 +1,88 @@
+-- Prove2me | Definitions.hex_54.hex_d5.Def_RequestProject_All
+-- name    : RequestProject_All
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-24T03:57:44.909847+00:00
+-- url     : https://prove2.me/theorems/54d55e66-08dc-41fd-a30f-67dfabfdd130
+-- title:
+--   All
+-- statement:
+--   Definitions and structural lemmas for All, from yotam-gafni/FairAllocationWithOptionalSelling contributors (see pinned CC0-1.0 LICENSE and source headers)'s pinned Fair allocation with optional selling and maximin-share bounds development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/yotam-gafni/FairAllocationWithOptionalSelling/blob/daed8afbbc6b4da634e8cbffa11e861f99533f56/RequestProject/All.lean
+
+import Mathlib
+import Definitions.hex_a9.hex_cb.Def_RequestProject_Selling
+import Definitions.hex_4b.hex_3a.Def_RequestProject_SmallN
+import Definitions.hex_a6.hex_12.Def_RequestProject_MMSPartition
+import Definitions.hex_63.hex_1c.Def_RequestProject_TwoAgents
+import Definitions.hex_b4.hex_8e.Def_RequestProject_TPSCompute
+import Definitions.hex_65.hex_44.Def_RequestProject_TPSApprox
+import Definitions.hex_4b.hex_5c.Def_RequestProject_TPSSefx
+import Definitions.hex_35.hex_7f.Def_RequestProject_TPSSefxExamples
+import Definitions.hex_fb.hex_d4.Def_RequestProject_TPSSefxZero
+import Definitions.hex_f6.hex_f1.Def_RequestProject_TPSSefxGeneral
+import Definitions.hex_5b.hex_c9.Def_RequestProject_TPSSefxMoney
+import Definitions.hex_9f.hex_50.Def_RequestProject_TPSSefxCharge
+import Definitions.hex_f8.hex_5e.Def_RequestProject_TPSSefxServe
+import Definitions.hex_ec.hex_4f.Def_RequestProject_TPSSefxConfig
+import Definitions.hex_1b.hex_6b.Def_RequestProject_TPSSefxStep
+import Definitions.hex_35.hex_45.Def_RequestProject_TPSSefxPhase
+import Definitions.hex_6a.hex_91.Def_RequestProject_TPSSefxPhaseStep
+import Definitions.hex_ee.hex_d2.Def_RequestProject_TPSSefxPhaseImp
+import Definitions.hex_74.hex_05.Def_RequestProject_TPSSefxPot
+import Definitions.hex_a9.hex_40.Def_RequestProject_TPSSefxPotStep
+import Definitions.hex_de.hex_c3.Def_RequestProject_TPSSefxPotImp
+import Definitions.hex_f5.hex_c7.Def_RequestProject_TPSSefxMixedExample
+import Definitions.hex_4e.hex_9f.Def_RequestProject_TPSSefxTheorem2
+import Definitions.hex_08.hex_cc.Def_RequestProject_TPSSefxSharing
+import Definitions.hex_2c.hex_14.Def_RequestProject_ThreeAgents
+import Definitions.hex_3a.hex_57.Def_RequestProject_CanonicalPartition
+import Definitions.hex_15.hex_4b.Def_RequestProject_CanonicalStrict
+import Definitions.hex_c2.hex_a9.Def_RequestProject_Matching
+import Definitions.hex_cc.hex_da.Def_RequestProject_MatchingPhase
+import Definitions.hex_82.hex_7f.Def_RequestProject_ConfigSplit
+import Definitions.hex_48.hex_be.Def_RequestProject_ThreeAgentCash
+import Definitions.hex_e3.hex_ee.Def_RequestProject_ThreeAgentCashComposition
+import Definitions.hex_eb.hex_ef.Def_RequestProject_ThreeAgentReduction
+import Definitions.hex_58.hex_3c.Def_RequestProject_LemmaFourResidual
+import Definitions.hex_fa.hex_6e.Def_RequestProject_LemmaFourNecessity
+import Definitions.hex_32.hex_b6.Def_RequestProject_PreliminaryPhase
+import Definitions.hex_f6.hex_9b.Def_RequestProject_ThreeAgentTheorem
+import Definitions.hex_27.hex_6f.Def_RequestProject_EquiMMS
+import Definitions.hex_15.hex_4b.Def_RequestProject_TwoThirdsMatching
+import Definitions.hex_1b.hex_bf.Def_RequestProject_TwoThirdsCanonical
+import Definitions.hex_b8.hex_be.Def_RequestProject_TwoThirdsLoss
+import Definitions.hex_19.hex_93.Def_RequestProject_TwoThirdsBudget
+import Definitions.hex_0d.hex_d1.Def_RequestProject_TwoThirdsProp6
+import Definitions.hex_36.hex_23.Def_RequestProject_TwoThirdsGlue
+import Definitions.hex_1b.hex_e0.Def_RequestProject_TwoThirdsDescent
+import Definitions.hex_1e.hex_f8.Def_RequestProject_TwoThirdsLemma9
+import Definitions.hex_dd.hex_b1.Def_RequestProject_TwoThirds
+import Definitions.hex_49.hex_49.Def_RequestProject_TwoThirdsBagFilling
+import Definitions.hex_b0.hex_62.Def_RequestProject_TwoThirdsReduction
+import Definitions.hex_e1.hex_bf.Def_RequestProject_TwoThirdsFull
+import Definitions.hex_a4.hex_8c.Def_RequestProject_Examples
+import Definitions.hex_8f.hex_1c.Def_RequestProject_EnvyRelaxation
+import Definitions.hex_32.hex_4c.Def_RequestProject_FeigeNorkin
+import Definitions.hex_7b.hex_52.Def_RequestProject_ElevenTwelfths
+import Definitions.hex_64.hex_c0.Def_RequestProject_EpsEnvy
+import Definitions.hex_80.hex_27.Def_RequestProject_LemmaTen
+import Definitions.hex_16.hex_c1.Def_RequestProject_LemmaEleven
+import Definitions.hex_3c.hex_f4.Def_RequestProject_ChoresModel
+import Definitions.hex_43.hex_5b.Def_RequestProject_ChoresEnvy
+import Definitions.hex_89.hex_ac.Def_RequestProject_ChoresPreAlloc
+import Definitions.hex_01.hex_a5.Def_RequestProject_ChoresBagLemma
+import Definitions.hex_c4.hex_bd.Def_RequestProject_ChoresBagFilling
+import Definitions.hex_e1.hex_5a.Def_RequestProject_ChoresMMSApprox
+import Definitions.hex_43.hex_9f.Def_RequestProject_ChoresExamples
+import Definitions.hex_67.hex_0b.Def_RequestProject_ChoresMMSPartition
+import Definitions.hex_29.hex_59.Def_RequestProject_ChoresTwoAgents
+import Definitions.hex_47.hex_64.Def_RequestProject_FeigeNorkinChores
+import Definitions.hex_1c.hex_f0.Def_RequestProject_NineteenEighteenths
+import Definitions.hex_c1.hex_85.Def_RequestProject_EqualProceeds
+import Definitions.hex_35.hex_58.Def_RequestProject_EqualProceedsExamples
+import Definitions.hex_ec.hex_7d.Def_RequestProject_EqualProceedsBagFilling
+set_option autoImplicit true
+
+

@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.EqForm.eqFormU
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T09:59:00.118787+00:00
+-- url     : https://prove2.me/submissions/9ba7177f-6d5e-49de-9cac-3aa37378e87c
+
+import Mathlib
+import Definitions.hex_6f.hex_9f.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IwahoriFactorisation_StrictDominance_UnitaryExtremality_SatPowNonvan
+import Definitions.hex_17.hex_ea.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IwahoriFactorisation_StrictDominance_JointGeneralisedEigenvectors_CasselmanStrictlyDominantExample
+import Definitions.hex_4e.hex_9b.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NonemptyEquivOfRangeEq
+import Definitions.hex_0c.hex_01.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetLemmaHoldsStatement
+import Definitions.hex_f6.hex_1d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwahoriUnipotentDatumStatement
+import Definitions.hex_c8.hex_1d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DominantUnipotentContraction
+import Definitions.hex_c5.hex_04.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsStrictDom
+import Definitions.hex_75.hex_e7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryEquivariantForm
+import Theorems.hex_d0.hex_5a.Thm_GlobalTheory_CompanionTheory_EqForm_eqFormU_of
+import Theorems.hex_1a.hex_93.Thm_GlobalTheory_CompanionTheory_DomUnitary_domU
+import Theorems.hex_16.hex_19.Thm_GlobalTheory_CompanionTheory_KUFactsU_kuFacts
+import Theorems.hex_11.hex_27.Thm_GlobalTheory_T_iwahori_unipotent_datum
+import Theorems.hex_86.hex_01.Thm_GlobalTheory_T_jacquet_lemma_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.PRep Formalism.UG GlobalTheory.LFun PositivityTheory.SphericalProduct
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.EqForm
+namespace GlobalTheory.CompanionTheory.EqForm
+theorem _root_.solution : EqFormU :=
+  eqFormU_of (fun G _ _ _ => GlobalTheory.T.jacquet_lemma_holds G) GlobalTheory.T.iwahori_unipotent_datum GlobalTheory.CompanionTheory.DomUnitary.domU GlobalTheory.CompanionTheory.KUFactsU.kuFacts
+end GlobalTheory.CompanionTheory.EqForm

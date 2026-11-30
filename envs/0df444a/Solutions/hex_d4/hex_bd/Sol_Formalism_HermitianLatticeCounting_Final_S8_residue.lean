@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for Formalism.HermitianLatticeCounting.Final.S8.residue
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-25T16:58:10.466821+00:00
+-- url     : https://prove2.me/submissions/4aab97f6-1c2b-40c5-bb5a-1baa80c6cd0b
+
+import Definitions.hex_f3.hex_82.Def_Formalism_FlagUnipotentLattices_MemLpTwoOfOneTop
+import Definitions.hex_06.hex_1a.Def_Formalism_FlagUnipotentLattices_InterlaceBlocksW
+import Definitions.hex_fe.hex_e0.Def_Formalism_FlagUnipotentLattices_QDetNegTranspose
+import Definitions.hex_e1.hex_58.Def_Formalism_FlagUnipotentLattices_BlockDistFromLows
+import Definitions.hex_81.hex_d3.Def_Formalism_FlagUnipotentLattices_HeightConditionFromCubic
+import Definitions.hex_c9.hex_b5.Def_Formalism_FlagUnipotentLattices_MinkowskiFactorialBounds_InterlacingOfBlocksSecondCase
+import Definitions.hex_d6.hex_a1.Def_Formalism_FlagUnipotentLattices_MinkowskiFactorialBounds_LanglandsParameterEquivariant
+import Definitions.hex_b7.hex_e2.Def_Formalism_FlagUnipotentLattices_MinkowskiFactorialBounds_AntisymmetrizedProductEqFactorialSmulQdet
+import Definitions.hex_bf.hex_0a.Def_Formalism_FlagUnipotentLattices_MinkowskiFactorialBounds_IntegrableOnAndSetIntegralEqZeroOfIsCompact
+import Definitions.hex_e1.hex_d7.Def_Formalism_FlagUnipotentLattices_ThirdHeightFromSecond
+import Theorems.hex_63.hex_b4.Thm_Formalism_HermitianLatticeCounting_P_residue_formula
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.HermitianLatticeCounting Formalism.HermitianLatticeCounting.Final Formalism.HermitianLatticeCounting.Final.S8
+namespace Formalism.HermitianLatticeCounting.Final.S8
+theorem _root_.solution : Formalism.HermitianLatticeCounting.S8.Residue := Formalism.HermitianLatticeCounting.P.residue_formula
+end Formalism.HermitianLatticeCounting.Final.S8

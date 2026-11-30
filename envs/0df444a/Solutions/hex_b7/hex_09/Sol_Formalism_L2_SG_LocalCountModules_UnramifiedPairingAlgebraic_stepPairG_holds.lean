@@ -1,0 +1,27 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.LocalCountModules.UnramifiedPairingAlgebraic.stepPairG_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-29T08:48:47.876898+00:00
+-- url     : https://prove2.me/submissions/30bcbf3d-6244-42b4-9ebf-41931682fc6a
+
+import Definitions.hex_b5.hex_7f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_FormPairAlgebra_FwdEx
+import Definitions.hex_d6.hex_a4.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_FormPairAlgebra_BwdEx
+import Definitions.hex_9b.hex_6e.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_FormInverseCounting_AssembleG
+import Definitions.hex_c8.hex_91.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_FormPairAlgebra_AlgAllHolds
+import Theorems.hex_8e.hex_be.Thm_Formalism_L2_SG_LocalCountModules_UnramifiedPairingAlgebraic_bwdEx
+import Theorems.hex_49.hex_42.Thm_Formalism_L2_SG_LocalCountModules_UnramifiedPairingAlgebraic_fwdEx
+import Theorems.hex_40.hex_da.Thm_Formalism_L2_SG_LocalCountModules_UnramifiedPairingAlgebraic_stepPairG_of_fwd_bwd
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.LocalCountModules Formalism.L2.SG.LocalCountModules.UnramifiedPairingAlgebraic
+namespace Formalism.L2.SG.LocalCountModules.UnramifiedPairingAlgebraic
+theorem _root_.solution : StepPairG := stepPairG_of_fwd_bwd fwdEx bwdEx
+end Formalism.L2.SG.LocalCountModules.UnramifiedPairingAlgebraic

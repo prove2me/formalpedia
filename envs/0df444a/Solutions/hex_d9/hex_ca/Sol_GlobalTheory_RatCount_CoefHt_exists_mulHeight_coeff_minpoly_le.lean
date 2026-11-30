@@ -1,0 +1,188 @@
+-- Prove2me | solution 1 for GlobalTheory.RatCount.CoefHt.exists_mulHeight_coeff_minpoly_le
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T07:35:30.059306+00:00
+-- url     : https://prove2.me/submissions/d86237fd-87bd-4d66-871c-2166b6df27af
+
+import Mathlib
+import Definitions.hex_01.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_OneLeHtE
+import Definitions.hex_31.hex_6d.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_InfinitePlaceMinpolyCoeffLePowMaxEmbeddingsStatement
+import Definitions.hex_9c.hex_61.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_NnnormMinpolyCoeffFinitePlaceLePowStatement
+import Definitions.hex_d4.hex_76.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsMulHeightMinpolyCoeffLeRelativeHeight
+import Theorems.hex_36.hex_1b.Thm_GlobalTheory_RatCount_CoefHt_mult_le_two
+import Theorems.hex_67.hex_78.Thm_Formalism_FrobeniusOrbits_Inertia_sup
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_7a.hex_33.Thm_Formalism_H_dualEquiv_apply
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_05.hex_5c.Thm_GlobalTheory_AdelicU_eventually_absFin_le_one
+import Theorems.hex_de.hex_5c.Thm_GlobalTheory_AdelicU_heightGL_one
+import Theorems.hex_6d.hex_40.Thm_GlobalTheory_AdelicU_infEmb_tmul
+import Theorems.hex_19.hex_39.Thm_GlobalTheory_T_infinitePlace_minpoly_coeff_le_pow_max_embeddings
+import Theorems.hex_a7.hex_6d.Thm_GlobalTheory_T_nnnorm_minpoly_coeff_finitePlace_le_pow
+import Theorems.hex_4a.hex_de.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218
+import Theorems.hex_23.hex_10.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da
+import Theorems.hex_5e.hex_7e.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba
+import Theorems.hex_cd.hex_a5.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794
+import Theorems.hex_b6.hex_ed.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c
+import Theorems.hex_69.hex_0e.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760
+import Theorems.hex_71.hex_6c.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a
+import Theorems.hex_b7.hex_d0.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537
+import Theorems.hex_e9.hex_ef.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304
+import Theorems.hex_3c.hex_4d.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584
+import Theorems.hex_a7.hex_79.Thm_P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.H.dualEquiv_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] GlobalTheory.AdelicU.heightGL_one
+attribute [local simp] GlobalTheory.AdelicU.infEmb_tmul
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_e_cd4c86133218
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_f_95382bea84da
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_k_8a59f7856bba
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_m_92f5719d2794
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_order_e93fa31b6760
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_r_6b0f69a7b59a
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_rankComplement_9cb33f905537
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_vertexCount_b44560ac9584
+attribute [local simp] P2M_Formalism_BasicNotions_Examples__exampleRanks_wittIndex_e86ea14fff7c
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+
+
+
+set_option autoImplicit false
+open NumberField IsDedekindDomain GlobalTheory.AdelicU
+open scoped TensorProduct NNReal
+open GlobalTheory GlobalTheory.RatCount GlobalTheory.RatCount.CoefHt
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open Classical
+namespace GlobalTheory.RatCount.CoefHt
+theorem _root_.solution : ∀ (F E : Type) [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E], ∃ (c : ℝ) (a : ℕ),
+    ∀ (x : E) (j : ℕ), Height.mulHeight₁ ((minpoly F x).coeff j) ≤ c * (GlobalTheory.RatCount.htE F x : ℝ) ^ a := by
+  intro F E _ _ _ _ _
+  refine ⟨4 ^ (Module.finrank F E * Fintype.card (InfinitePlace F)), 2 * Module.finrank F E, fun x j => ?_⟩
+  set m := Module.finrank F E with hm
+  set c := (minpoly F x).coeff j with hc
+  let A : InfinitePlace F → ℝ := fun w =>
+    ((max 1 (Finset.univ.sup fun τ : EmbOver E w => ‖τ.1 x‖₊) : ℝ≥0) : ℝ)
+  let B0 : HeightOneSpectrum (𝓞 F) → ℝ≥0 := fun v => max 1 (absFin F v ((1 : v.adicCompletion F) ⊗ₜ[F] x))
+  let B : HeightOneSpectrum (𝓞 F) → ℝ := fun v => (B0 v : ℝ)
+  have hA : ∀ w, 1 ≤ A w := fun w => by simp only [A]; exact_mod_cast le_max_left _ _
+  have hB : ∀ v, 1 ≤ B v := fun v => by simp only [B, B0]; exact_mod_cast le_max_left _ _
+  have hB0fin : Function.HasFiniteMulSupport B0 := by
+    have h := eventually_absFin_le_one (E := E) F ((1 : AF F) ⊗ₜ[F] x)
+    refine (Filter.eventually_cofinite.1 h).subset fun v hv hv' => hv ?_
+    have e : compFin F E v ((1 : AF F) ⊗ₜ[F] x) = (1 : v.adicCompletion F) ⊗ₜ[F] x := by
+      simp [compFin, map_one]
+    rw [e] at hv'
+    exact max_eq_left hv'
+  have hBfin : Function.HasFiniteMulSupport B := by
+    refine hB0fin.subset fun v hv hv' => hv ?_
+    simp only [B, hv', NNReal.coe_one]
+  have hht : (htE F x : ℝ) = (∏ w, A w) * ∏ᶠ v, B v := by
+    rw [htE, NNReal.coe_mul, NNReal.coe_prod]
+    congr 1
+    exact (MonoidHom.map_finprod NNReal.toRealHom.toMonoidHom hB0fin)
+  have hB1 : ∀ v, 1 ≤ B v ^ m := fun v => one_le_pow₀ (hB v)
+
+  have hinf : (∏ w : InfinitePlace F, max (w c) 1 ^ w.mult) ≤
+      4 ^ (m * Fintype.card (InfinitePlace F)) * (∏ w, A w) ^ (2 * m) := by
+    have h1 : ∀ w : InfinitePlace F, max (w c) 1 ^ w.mult ≤ 4 ^ m * A w ^ (2 * m) := fun w => by
+      have hb : 1 ≤ 2 ^ m * A w ^ m := one_le_mul_of_one_le_of_one_le (one_le_pow₀ (by norm_num)) (one_le_pow₀ (hA w))
+      have h2 : max (w c) 1 ≤ 2 ^ m * A w ^ m := max_le (GlobalTheory.T.infinitePlace_minpoly_coeff_le_pow_max_embeddings F E x w j) hb
+      calc max (w c) 1 ^ w.mult ≤ (2 ^ m * A w ^ m) ^ w.mult :=
+            pow_le_pow_left₀ (le_trans zero_le_one (le_max_right _ _)) h2 _
+        _ ≤ (2 ^ m * A w ^ m) ^ 2 := pow_le_pow_right₀ hb (mult_le_two F w)
+        _ = 4 ^ m * A w ^ (2 * m) := by
+          rw [mul_pow, ← pow_mul, ← pow_mul, mul_comm m 2, pow_mul, mul_comm 2 m, pow_mul]; norm_num
+    calc (∏ w : InfinitePlace F, max (w c) 1 ^ w.mult) ≤ ∏ w : InfinitePlace F, (4 ^ m * A w ^ (2 * m)) :=
+          Finset.prod_le_prod (fun w _ => pow_nonneg (le_trans zero_le_one (le_max_right _ _)) _) fun w _ => h1 w
+      _ = _ := by
+        rw [Finset.prod_mul_distrib, Finset.prod_const, Finset.card_univ, ← pow_mul, Finset.prod_pow]
+
+  have hfin : (∏ᶠ v : FinitePlace F, max (v c) 1) ≤ (∏ᶠ v, B v) ^ (2 * m) := by
+    have e : (∏ᶠ v : FinitePlace F, max (v c) 1) =
+        ∏ᶠ v : HeightOneSpectrum (𝓞 F), max (FinitePlace.mk v c) 1 := by
+      rw [← finprod_comp_equiv FinitePlace.equivHeightOneSpectrum.symm]
+      rfl
+    have hle : ∀ v : HeightOneSpectrum (𝓞 F), max (FinitePlace.mk v c) 1 ≤ B v ^ m := fun v => by
+      refine max_le ?_ (hB1 v)
+      rw [FinitePlace.mk_apply]
+      have := GlobalTheory.T.nnnorm_minpoly_coeff_finitePlace_le_pow F E x v j
+      simp only [B, B0]
+      exact_mod_cast this
+    have hBm : Function.HasFiniteMulSupport fun v => B v ^ m := by
+      refine hBfin.subset fun v hv hv' => hv ?_
+      simp only [hv', one_pow]
+    have hf : Function.HasFiniteMulSupport fun v : HeightOneSpectrum (𝓞 F) => max (FinitePlace.mk v c) 1 := by
+      refine hBfin.subset fun v hv hv' => hv ?_
+      exact le_antisymm ((hle v).trans (by rw [hv', one_pow])) (le_max_right _ _)
+    rw [e]
+    calc (∏ᶠ v : HeightOneSpectrum (𝓞 F), max (FinitePlace.mk v c) 1) ≤ ∏ᶠ v, B v ^ m :=
+          finprod_le_finprod hf (fun v => le_trans zero_le_one (le_max_right _ _)) hBm hle
+      _ = (∏ᶠ v, B v) ^ m := (finprod_pow hBfin m).symm
+      _ ≤ (∏ᶠ v, B v) ^ (2 * m) := pow_le_pow_right₀ (one_le_finprod fun v => hB v) (by omega)
+  rw [NumberField.mulHeight₁_eq, hht, mul_pow, ← mul_assoc]
+  exact mul_le_mul hinf hfin (finprod_nonneg fun v => le_trans zero_le_one (le_max_right _ _))
+    (mul_nonneg (by positivity) (pow_nonneg (Finset.prod_nonneg fun w _ => le_trans zero_le_one (hA w)) _))
+end GlobalTheory.RatCount.CoefHt

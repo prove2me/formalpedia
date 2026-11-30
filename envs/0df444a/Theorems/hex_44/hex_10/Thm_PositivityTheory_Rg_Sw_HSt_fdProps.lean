@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_44.hex_10.Thm_PositivityTheory_Rg_Sw_HSt_fdProps
+-- name    : PositivityTheory.Rg.Sw.HSt.fdProps
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-29T05:43:30.44464+00:00
+-- url     : https://prove2.me/theorems/44109803-32e8-5736-bd1c-54ad06aa1070
+-- title:
+--   HSt: fd Props
+-- statement:
+--   The HSt construction uses the fd Props property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/CayleyCosetSums/FdAnalytic.lean#L27-L102
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/HolomorphicContinuation/CayleyCosetSums/FdAnalytic.lean#L27-L102
+
+import Definitions.hex_dd.hex_93.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_FzSliceContDiffOn
+import Definitions.hex_f2.hex_f5.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_FdAnalytic
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Matrix Filter Topology Set
+open scoped ContDiff
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.HSt
+open PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.LVs
+attribute [local instance] Matrix.normedAddCommGroup Matrix.normedSpace
+variable {n : ℕ}
+
+theorem PositivityTheory.Rg.Sw.HSt.fdProps : FdProps := by sorry

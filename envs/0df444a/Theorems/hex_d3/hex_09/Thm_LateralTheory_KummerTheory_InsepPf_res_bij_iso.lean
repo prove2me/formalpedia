@@ -1,0 +1,32 @@
+-- Prove2me | Theorems.hex_d3.hex_09.Thm_LateralTheory_KummerTheory_InsepPf_res_bij_iso
+-- name    : LateralTheory.KummerTheory.InsepPf.res_bij_iso
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-29T19:20:55.067142+00:00
+-- url     : https://prove2.me/theorems/d3092ffd-0c1c-5ccd-89b7-52ff1b8f6c60
+-- title:
+--   Insep Pf: res bij iso
+-- statement:
+--   The Insep Pf construction uses the res bij iso property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/KummerTheory/InsepPf.lean#L16-L20
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/KummerTheory/InsepPf.lean#L16-L20
+
+import Definitions.hex_ef.hex_35.Def_Development_EtaleCohomology_KummerTheory_InjSlice
+import Definitions.hex_51.hex_d5.Def_Development_EtaleCohomology_KummerTheory_InsepPf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry Opposite CochainComplex CochainComplex.HomComplex GlobalTheory.EtC
+open scoped TensorProduct
+open LateralTheory LateralTheory.KummerTheory LateralTheory.KummerTheory.InsepPf
+
+theorem LateralTheory.KummerTheory.InsepPf.res_bij_iso {R : Type} [CommRing R] (F : Shv R) {V U : Scheme.{0}} (e : V ≅ U) :
+    Function.Bijective (Sec.res (F := F) e.hom) := by sorry

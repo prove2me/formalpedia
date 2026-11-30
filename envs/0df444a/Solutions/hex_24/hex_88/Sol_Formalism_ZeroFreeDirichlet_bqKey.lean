@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.ZeroFreeDirichlet.bqKey
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-25T05:07:04.138666+00:00
+-- url     : https://prove2.me/submissions/9d45b7c4-04d6-4f44-9f98-363d076e959b
+
+import Definitions.hex_22.hex_51.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_CharExists
+import Definitions.hex_fd.hex_a5.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_BqCoeff
+import Definitions.hex_6a.hex_54.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_BqEntire
+import Definitions.hex_9c.hex_f2.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_BqGrowth
+import Definitions.hex_76.hex_e7.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_LFunctionOneUpperBound
+import Definitions.hex_20.hex_03.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_BqKeyOf
+import Definitions.hex_a7.hex_5f.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_ZetaNegReal
+import Definitions.hex_06.hex_af.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_LRealPos
+import Definitions.hex_1a.hex_d7.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_SameCharacterLFunctionOne
+import Definitions.hex_37.hex_96.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_SiegelOf
+import Definitions.hex_ab.hex_74.Def_Formalism_LandauZeroFreeBounds_FinalSiegel
+import Theorems.hex_8c.hex_b2.Thm_Formalism_ZeroFreeDirichlet_dirichlet_product_coefficients
+import Theorems.hex_69.hex_4f.Thm_Formalism_ZeroFreeDirichlet_dirichlet_product_entire
+import Theorems.hex_b7.hex_74.Thm_Formalism_ZeroFreeDirichlet_lfunction_one_upper_bound
+import Theorems.hex_35.hex_9e.Thm_Formalism_ZeroFreeDirichlet_product_lfunction_growth_bound
+import Theorems.hex_21.hex_09.Thm_Formalism_ZeroFreeDirichlet_product_lfunction_key_inequality
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.ZeroFreeDirichlet
+namespace Formalism.ZeroFreeDirichlet
+theorem _root_.solution : BqKey :=
+  product_lfunction_key_inequality dirichlet_product_coefficients dirichlet_product_entire product_lfunction_growth_bound lfunction_one_upper_bound
+end Formalism.ZeroFreeDirichlet

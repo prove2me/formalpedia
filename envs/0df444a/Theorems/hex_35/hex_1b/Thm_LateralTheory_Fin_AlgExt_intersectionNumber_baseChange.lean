@@ -1,0 +1,32 @@
+-- Prove2me | Theorems.hex_35.hex_1b.Thm_LateralTheory_Fin_AlgExt_intersectionNumber_baseChange
+-- name    : LateralTheory.Fin.AlgExt.intersectionNumber_baseChange
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-29T19:46:32.528137+00:00
+-- url     : https://prove2.me/theorems/351bb443-4df9-5a88-aba6-c7e33b7c8be6
+-- title:
+--   Alg Ext: intersection Number base Change
+-- statement:
+--   The Alg Ext construction uses the intersection Number base Change property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/KummerTheory/FinAlgExt.lean#L18-L18
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/KummerTheory/FinAlgExt.lean#L18-L18
+
+import Definitions.hex_8f.hex_fb.Def_Development_EtaleCohomology_KummerTheory_PlaceResGoodPf
+import Definitions.hex_3b.hex_3f.Def_Development_EtaleCohomology_KummerTheory_PlaceStepPf
+import Definitions.hex_c9.hex_ae.Def_Development_EtaleCohomology_KummerTheory_PlaceExPfZorn
+import Definitions.hex_95.hex_cf.Def_Development_EtaleCohomology_KummerTheory_PlacePfVal
+import Definitions.hex_43.hex_b1.Def_Development_EtaleCohomology_KummerTheory_AlgExtPf
+import Definitions.hex_f5.hex_71.Def_Development_EtaleCohomology_KummerTheory_FinAlgExt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.Fin LateralTheory.Fin.AlgExt
+
+theorem LateralTheory.Fin.AlgExt.intersectionNumber_baseChange : LateralTheory.KummerTheory.AlgExt := by sorry

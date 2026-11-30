@@ -1,0 +1,28 @@
+-- Prove2me | Theorems.hex_c6.hex_d4.Thm_V7_Stage1E03_not_guardFails_of_checkHolds
+-- name    : V7.Stage1E03.not_guardFails_of_checkHolds
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-27T15:43:49.786558+00:00
+-- url     : https://prove2.me/theorems/c6d45039-5afe-4b3a-95a2-05b057ac9c4d
+-- title:
+--   Stage1 E03: not guard Fails of check Holds
+-- statement:
+--   The Stage1 E03 construction uses the not guard Fails of check Holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/yuningyang19/parameter_free_gradient_p/blob/f71215fa936fe01aff8a765c62b399e131df963b/V7/Proofs/Stage1E03/Semantics.lean#L133-L141
+-- source:
+--   https://github.com/yuningyang19/parameter_free_gradient_p/blob/f71215fa936fe01aff8a765c62b399e131df963b/V7/Proofs/Stage1E03/Semantics.lean#L133-L141
+
+import Definitions.hex_1a.hex_70.Def_V7_Proofs_Stage1E03_Correctness
+import Definitions.hex_94.hex_91.Def_V7_Proofs_Stage1E03_Semantics
+set_option autoImplicit true
+open V7
+open V7.Stage1E03
+attribute [local instance] V7.Stage1E03.semanticsPropDecidable
+
+theorem V7.Stage1E03.not_guardFails_of_checkHolds (p M : ℝ) (oracle : PairOracle d)
+    (check : ObservableGuardCheck d)
+    (hx : check.xPair = oracle.observe check.xPair.point)
+    (hy : check.yPair = oracle.observe check.yPair.point)
+    (hcheck : CheckHolds p M check) :
+    ¬ GuardFails p M oracle check.failure := by sorry

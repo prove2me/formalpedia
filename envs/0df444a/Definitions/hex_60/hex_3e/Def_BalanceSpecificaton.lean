@@ -1,0 +1,84 @@
+-- Prove2me | Definitions.hex_60.hex_3e.Def_BalanceSpecificaton
+-- name    : BalanceSpecificaton
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-24T03:19:21.045829+00:00
+-- url     : https://prove2.me/theorems/603e1af2-3755-4242-8370-431ed02b0462
+-- title:
+--   Balance Specificaton
+-- statement:
+--   Definitions and structural lemmas for Balance Specificaton, from pseudorandom/balance_and_specification contributors (see pinned CC0-1.0 LICENSE and source headers)'s pinned Bi-balanced symbolic shifts, variable specification and entropy development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/pseudorandom/balance_and_specification/blob/62771ced95e6f431064d40780b623362263ae9e4/BalanceSpecificaton.lean
+
+module
+public import Definitions.hex_e9.hex_8f.Def_BalanceSpecificaton_AbsoluteContinuity
+public import Definitions.hex_8b.hex_1a.Def_BalanceSpecificaton_ArbitraryEntropy
+public import Definitions.hex_62.hex_b2.Def_BalanceSpecificaton_BlockEntropy
+public import Definitions.hex_53.hex_d4.Def_BalanceSpecificaton_BlockingEstimate
+public import Definitions.hex_b9.hex_07.Def_BalanceSpecificaton_Coded
+public import Definitions.hex_c9.hex_b1.Def_BalanceSpecificaton_CodedLanguage
+public import Definitions.hex_19.hex_58.Def_BalanceSpecificaton_CountBounds
+public import Definitions.hex_ba.hex_e2.Def_BalanceSpecificaton_Counting
+public import Definitions.hex_db.hex_62.Def_BalanceSpecificaton_CylinderAlgebra
+public import Definitions.hex_a1.hex_ca.Def_BalanceSpecificaton_Entropy
+public import Definitions.hex_67.hex_5c.Def_BalanceSpecificaton_EntropyAlgebra
+public import Definitions.hex_89.hex_8d.Def_BalanceSpecificaton_EntropyContinuity
+public import Definitions.hex_e8.hex_dc.Def_BalanceSpecificaton_EntropyMinimal
+public import Definitions.hex_e9.hex_56.Def_BalanceSpecificaton_EntropyModel
+public import Definitions.hex_64.hex_c6.Def_BalanceSpecificaton_EntropyRealization
+public import Definitions.hex_a9.hex_ef.Def_BalanceSpecificaton_Examples
+public import Definitions.hex_52.hex_c2.Def_BalanceSpecificaton_FactorialEntropy
+public import Definitions.hex_c1.hex_a2.Def_BalanceSpecificaton_FiniteEntropy
+public import Definitions.hex_11.hex_8e.Def_BalanceSpecificaton_FiveSymbol
+public import Definitions.hex_2e.hex_c0.Def_BalanceSpecificaton_FiveSymbolBalance
+public import Definitions.hex_cb.hex_6f.Def_BalanceSpecificaton_Forbidden
+public import Definitions.hex_03.hex_78.Def_BalanceSpecificaton_GibbsBalance
+public import Definitions.hex_59.hex_64.Def_BalanceSpecificaton_GibbsEntropyMinimal
+public import Definitions.hex_6e.hex_ea.Def_BalanceSpecificaton_GibbsErgodic
+public import Definitions.hex_8f.hex_46.Def_BalanceSpecificaton_GibbsExistence
+public import Definitions.hex_28.hex_11.Def_BalanceSpecificaton_Growth
+public import Definitions.hex_9c.hex_6a.Def_BalanceSpecificaton_GrowthTiling
+public import Definitions.hex_a8.hex_c8.Def_BalanceSpecificaton_GrowthUpperBounds
+public import Definitions.hex_ca.hex_17.Def_BalanceSpecificaton_IntrinsicErgodicity
+public import Definitions.hex_0c.hex_ef.Def_BalanceSpecificaton_Language
+public import Definitions.hex_2c.hex_74.Def_BalanceSpecificaton_LanguageProperties
+public import Definitions.hex_23.hex_4b.Def_BalanceSpecificaton_MainEquivalence
+public import Definitions.hex_6f.hex_5b.Def_BalanceSpecificaton_MarkedRenewal
+public import Definitions.hex_0c.hex_0b.Def_BalanceSpecificaton_MarkerCodeCounts
+public import Definitions.hex_dc.hex_b0.Def_BalanceSpecificaton_MarkerConstruction
+public import Definitions.hex_5b.hex_57.Def_BalanceSpecificaton_MarkerEmbedding
+public import Definitions.hex_7f.hex_72.Def_BalanceSpecificaton_MarkerEstimates
+public import Definitions.hex_e1.hex_36.Def_BalanceSpecificaton_MarkerExtension
+public import Definitions.hex_a2.hex_97.Def_BalanceSpecificaton_MarkerNonleft
+public import Definitions.hex_b8.hex_61.Def_BalanceSpecificaton_MarkerRight
+public import Definitions.hex_eb.hex_4d.Def_BalanceSpecificaton_MarkerSuffix
+public import Definitions.hex_1a.hex_b5.Def_BalanceSpecificaton_MarkerWordBounds
+public import Definitions.hex_48.hex_8f.Def_BalanceSpecificaton_MaximalEntropy
+public import Definitions.hex_a5.hex_34.Def_BalanceSpecificaton_Measures
+public import Definitions.hex_c6.hex_05.Def_BalanceSpecificaton_Occurrence
+public import Definitions.hex_08.hex_dc.Def_BalanceSpecificaton_OneSidedBounds
+public import Definitions.hex_c4.hex_b6.Def_BalanceSpecificaton_OneSidedExample
+public import Definitions.hex_65.hex_b4.Def_BalanceSpecificaton_OneSidedGraph
+public import Definitions.hex_b1.hex_26.Def_BalanceSpecificaton_OneSidedGraphLanguage
+public import Definitions.hex_68.hex_27.Def_BalanceSpecificaton_Periodicity
+public import Definitions.hex_16.hex_ce.Def_BalanceSpecificaton_ProductShift
+public import Definitions.hex_12.hex_9d.Def_BalanceSpecificaton_RenewalBounds
+public import Definitions.hex_c3.hex_bc.Def_BalanceSpecificaton_Results
+public import Definitions.hex_35.hex_25.Def_BalanceSpecificaton_SGap
+public import Definitions.hex_bc.hex_ae.Def_BalanceSpecificaton_SGapBSM
+public import Definitions.hex_b4.hex_5e.Def_BalanceSpecificaton_SGapBounds
+public import Definitions.hex_99.hex_ea.Def_BalanceSpecificaton_SGapEntropy
+public import Definitions.hex_77.hex_f5.Def_BalanceSpecificaton_SGapRenewal
+public import Definitions.hex_02.hex_34.Def_BalanceSpecificaton_Shortlex
+public import Definitions.hex_3a.hex_24.Def_BalanceSpecificaton_Specification
+public import Definitions.hex_e5.hex_39.Def_BalanceSpecificaton_Synchronization
+public import Definitions.hex_06.hex_fd.Def_BalanceSpecificaton_SynchronizedCoded
+public import Definitions.hex_35.hex_a4.Def_BalanceSpecificaton_TilingBounds
+public import Definitions.hex_b7.hex_d7.Def_BalanceSpecificaton_TopologicalMixing
+public import Definitions.hex_71.hex_71.Def_BalanceSpecificaton_TwoSidedCounts
+public import Definitions.hex_c5.hex_1a.Def_BalanceSpecificaton_VariationalPrinciple
+set_option autoImplicit true
+@[expose] public section
+
+

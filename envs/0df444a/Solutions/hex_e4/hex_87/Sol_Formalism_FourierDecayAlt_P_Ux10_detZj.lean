@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.Ux10.detZj
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-24T17:11:19.794856+00:00
+-- url     : https://prove2.me/submissions/fc91a5a6-73f2-45e0-a441-9cf6ef6d2b19
+
+import Definitions.hex_54.hex_af.Def_Formalism_HermitianCurvature_StatementU
+import Definitions.hex_32.hex_80.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DilationUnipotentWeylMeasure
+import Definitions.hex_44.hex_d9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BetaSesquilinearity
+import Definitions.hex_d9.hex_50.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixTranspose
+import Definitions.hex_9a.hex_fe.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixMul
+import Definitions.hex_c1.hex_f8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DirectionsInParabolic
+import Definitions.hex_84.hex_9f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_Block3MulBlocks
+import Definitions.hex_33.hex_84.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateSizesOfHypotheses
+import Definitions.hex_83.hex_b8.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_CayleyTransformPreservesForm
+import Definitions.hex_83.hex_f1.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PhiBoundPartsOfRadicalParametrisation
+import Theorems.hex_f7.hex_5d.Thm_Formalism_FourierDecayAlt_P_Ux10_block2_det_lower_triangular
+import Theorems.hex_48.hex_a7.Thm_Formalism_FourierDecayAlt_P_Ux10_block2_det_upper_triangular
+import Theorems.hex_c5.hex_ee.Thm_Formalism_FourierDecayAlt_P_Ux10_det_upper
+import Theorems.hex_73.hex_c8.Thm_Formalism_FourierDecayAlt_P_Ux10_det_lowW
+import Theorems.hex_3a.hex_0b.Thm_Formalism_FourierDecayAlt_P_Ux3_block2_det_lower_triangular
+import Theorems.hex_c8.hex_ac.Thm_Formalism_FourierDecayAlt_P_Ux3_block2_det_upper_triangular
+import Theorems.hex_72.hex_03.Thm_Formalism_FourierDecayAlt_P_Ux3_det_lowW
+import Theorems.hex_81.hex_f8.Thm_Formalism_FourierDecayAlt_P_Ux3_det_upper
+import Theorems.hex_10.hex_81.Thm_Formalism_FourierDecayAlt_P_Ux4_block2_det_upper_triangular
+import Theorems.hex_78.hex_fc.Thm_Formalism_FourierDecayAlt_P_Ux6_block2_det_lower_triangular
+import Theorems.hex_44.hex_67.Thm_Formalism_FourierDecayAlt_P_Ux6_block2_det_upper_triangular
+import Theorems.hex_21.hex_c8.Thm_Formalism_FourierDecayAlt_P_Ux6_det_lowW
+import Theorems.hex_3f.hex_1c.Thm_Formalism_FourierDecayAlt_P_Ux6_det_upper
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix MeasureTheory
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.U Formalism.REAL Formalism.QuantumDeterminants
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.Ux10
+namespace Formalism.FourierDecayAlt.P.Ux10
+theorem _root_.solution : DetZj := by
+  intro p s σ d η Z
+  unfold ZjH Zj headH hMat G.detM
+  rw [Matrix.det_mul, Matrix.det_mul, block2_det_lower_triangular, block2_det_lower_triangular, block2_det_upper_triangular]
+  simp only [Matrix.det_mul, det_upper, det_lowW, Matrix.det_one]
+  ring
+end Formalism.FourierDecayAlt.P.Ux10

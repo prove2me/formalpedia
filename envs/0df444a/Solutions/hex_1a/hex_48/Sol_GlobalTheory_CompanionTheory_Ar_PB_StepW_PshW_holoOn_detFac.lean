@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.PB.StepW.PshW.holoOn_detFac
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-29T10:10:14.294805+00:00
+-- url     : https://prove2.me/submissions/c6d9e3df-b491-4a13-8c99-0b3ea13e42af
+
+import Mathlib
+import Definitions.hex_3a.hex_a6.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_HasStepCharts
+import Definitions.hex_8e.hex_70.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_SelM
+import Definitions.hex_d9.hex_b9.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagPotentialBlockDecompositionStatement
+import Definitions.hex_b5.hex_b8.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BlockDiagonalMinorVanishingStatement
+import Definitions.hex_8b.hex_98.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_IsClosedSectionBoundaryStatement
+import Definitions.hex_51.hex_10.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_PeriodChartPotentialLeviFormStatement
+import Definitions.hex_41.hex_b1.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagGapHolomorphicPullbackSecond
+import Theorems.hex_2e.hex_c4.Thm_GlobalTheory_CompanionTheory_Ar_PB_StepW_PshW_holoOn_mul
+import Theorems.hex_80.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_PB_StepW_PshW_holoOn_const
+import Theorems.hex_57.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_PB_StepW_PshW_holoOn_minorIJ
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.PB GlobalTheory.CompanionTheory.Ar.PB.StepW GlobalTheory.CompanionTheory.Ar.PB.StepW.PshW
+open MvPolynomial MeasureTheory Filter Topology Matrix ReciprocityTheory.AnForm ReciprocityTheory.AnForm.M ReciprocityTheory.AnForm.P ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.AI.I1 ReciprocityTheory.ChartRestriction.G.AI.I2 ReciprocityTheory.ChartRestriction.G.AI.I4 GlobalTheory.CompanionTheory.Ar.PB GlobalTheory.CompanionTheory.Ar.PB.StepW GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.LowerBoundFree
+open scoped ComplexOrder Classical
+variable {e : ℕ} {X : Type} [TopologicalSpace X] {A : FinHolAtlas e X}
+namespace GlobalTheory.CompanionTheory.Ar.PB.StepW.PshW
+theorem _root_.solution {N j : ℕ} (i : Fin N) {V : Set X} {m : X → Matrix (Fin N) (Fin N) ℂ}
+    (h : ∀ a b, A.HoloOn V fun y => m y a b) : A.HoloOn V fun y => detFac j i (m y) := by
+  unfold detFac
+  refine holoOn_mul ?_ ?_
+  · split_ifs
+    · exact holoOn_minorIJ h _ _
+    · exact holoOn_const _ _
+  · split_ifs
+    · exact holoOn_minorIJ h _ _
+    · exact holoOn_const _ _
+end GlobalTheory.CompanionTheory.Ar.PB.StepW.PshW

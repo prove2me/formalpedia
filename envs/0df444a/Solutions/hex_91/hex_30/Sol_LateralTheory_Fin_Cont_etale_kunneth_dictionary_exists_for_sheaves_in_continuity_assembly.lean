@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for LateralTheory.Fin.Cont.etale_kunneth_dictionary_exists_for_sheaves_in_continuity_assembly
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T20:12:53.47978+00:00
+-- url     : https://prove2.me/submissions/643a8ffa-fc5c-4150-a0ed-edb2d7537bd1
+
+import Definitions.hex_d9.hex_b7.Def_Development_EtaleCohomology_KummerTheory_FivePf
+import Definitions.hex_55.hex_f3.Def_Development_EtaleCohomology_KummerTheory_ISupFinSuccEq
+import Definitions.hex_8c.hex_cf.Def_Development_EtaleCohomology_KummerTheory_BcHomIsPullback
+import Definitions.hex_60.hex_6a.Def_Development_EtaleCohomology_KummerTheory_GluePf
+import Definitions.hex_ac.hex_10.Def_Development_EtaleCohomology_KummerTheory_FlasquePf
+import Definitions.hex_2a.hex_93.Def_Development_EtaleCohomology_KummerTheory_DictExistPf
+import Definitions.hex_d1.hex_f8.Def_Development_EtaleCohomology_KummerTheory_NrmMkPf
+import Definitions.hex_0a.hex_48.Def_Development_EtaleCohomology_KummerTheory_DictNormalPf
+import Definitions.hex_60.hex_82.Def_Development_EtaleCohomology_KummerTheory_DictZeroPf
+import Definitions.hex_e7.hex_47.Def_Development_EtaleCohomology_KummerTheory_DictPfEv
+import Definitions.hex_91.hex_18.Def_Development_EtaleCohomology_KummerTheory_DeltaPf
+import Definitions.hex_31.hex_e6.Def_Development_EtaleCohomology_KummerTheory_ExactPf
+import Definitions.hex_33.hex_4e.Def_Development_EtaleCohomology_KummerTheory_MVnatPf
+import Definitions.hex_61.hex_1b.Def_Development_EtaleCohomology_KummerTheory_AffRingPf
+import Definitions.hex_0c.hex_40.Def_Development_EtaleCohomology_KummerTheory_LimOfIso
+import Definitions.hex_05.hex_4e.Def_Development_EtaleCohomology_KummerTheory_ContCut
+import Definitions.hex_23.hex_32.Def_Development_EtaleCohomology_KummerTheory_FinCont
+import Theorems.hex_5c.hex_32.Thm_LateralTheory_Fin_Cont_etale_kunneth_normalized_dictionary_exists_in_continuity_assembly
+import Theorems.hex_aa.hex_81.Thm_LateralTheory_Fin_Cont_etale_kunneth_dictionary_normalized_in_continuity_assembly
+import Theorems.hex_ef.hex_e6.Thm_LateralTheory_Fin_Cont_etale_kunneth_dictionary_vanishes_on_zero_in_continuity_assembly
+import Theorems.hex_dc.hex_bd.Thm_P2M_LateralTheory_KummerTheory_Dict_of__d23891c45762
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.Fin LateralTheory.Fin.Cont
+namespace LateralTheory.Fin.Cont
+theorem _root_.solution : LateralTheory.KummerTheory.Dict := by
+  apply LateralTheory.KummerTheory.Dict_of' <;> first | exact etale_kunneth_normalized_dictionary_exists_in_continuity_assembly | exact etale_kunneth_dictionary_normalized_in_continuity_assembly | exact etale_kunneth_dictionary_vanishes_on_zero_in_continuity_assembly
+end LateralTheory.Fin.Cont

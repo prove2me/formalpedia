@@ -1,0 +1,121 @@
+-- Prove2me | solution 1 for ThreeSum.WeightedGlobalActualSeedRuntime.prepare_time_shape
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-03T23:20:42.798662+00:00
+-- url     : https://prove2.me/submissions/10c60daf-3d0d-478b-bca8-3e3f8d5b6f38
+
+import Definitions.hex_36.hex_49.Def_Submission_Weighted_GlobalBank
+import Definitions.hex_d1.hex_5b.Def_Submission_Weighted_Global_TernaryActualPrefixRuntime
+import Definitions.hex_c6.hex_1c.Def_Submission_Weighted_Global_TernaryArenaSeedCandidate
+import Definitions.hex_61.hex_88.Def_Submission_Weighted_Global_TernaryArenaControllerCore
+import Definitions.hex_60.hex_79.Def_Submission_Weighted_Global_TernarySeedCoefficientBudget
+import Definitions.hex_d6.hex_1a.Def_Submission_Weighted_Global_LightTernaryPrefixStep
+import Definitions.hex_6f.hex_78.Def_Submission_Weighted_Global_LightTernaryPrefixInit
+import Definitions.hex_ee.hex_1f.Def_Submission_Weighted_Global_TernaryActualSeedRuntime
+import Theorems.hex_92.hex_1e.Thm_ThreeSum_LightBalancedOffset_time_bound
+import Theorems.hex_22.hex_7a.Thm_ThreeSum_LightBlockCoefficients_time_bound
+import Theorems.hex_07.hex_54.Thm_ThreeSum_LightCacheEnumeration_time_bound
+import Theorems.hex_1a.hex_1c.Thm_ThreeSum_LightKaratsuba_time_bound
+import Theorems.hex_c0.hex_ad.Thm_ThreeSum_LightLocalKeyRow_time_bound
+import Theorems.hex_fb.hex_62.Thm_ThreeSum_LightLocalKeys_time_bound
+import Theorems.hex_08.hex_34.Thm_ThreeSum_LightMaskBits_time_bound
+import Theorems.hex_f7.hex_16.Thm_ThreeSum_LightMaskHashes_time_bound
+import Theorems.hex_a4.hex_ef.Thm_ThreeSum_LightOriginalCollisionCleanup_time_bound
+import Definitions.hex_1b.hex_50.Def_WeightedCache3SUM_Alias_957e2f25efb6cbcf
+import Theorems.hex_14.hex_a7.Thm_ThreeSum_LightPairSearch_time_bound
+import Definitions.hex_98.hex_a5.Def_WeightedCache3SUM_Alias_a98211a6e8223f5f
+import Theorems.hex_97.hex_3c.Thm_ThreeSum_LightRadixRows_time_bound
+import Theorems.hex_15.hex_52.Thm_ThreeSum_LightResidueHistogram_time_bound
+import Theorems.hex_80.hex_d3.Thm_ThreeSum_LightSmallDivide_time_bound
+import Theorems.hex_a4.hex_5b.Thm_ThreeSum_LightSourceBucketBuild_time_bound
+import Theorems.hex_e5.hex_38.Thm_ThreeSum_LightSourceBucketFromHistogram_time_bound
+import Theorems.hex_cf.hex_d7.Thm_ThreeSum_LightSourceBucketSetup_time_bound
+import Theorems.hex_d7.hex_65.Thm_ThreeSum_LightSourceResidues_time_bound
+import Theorems.hex_b9.hex_17.Thm_ThreeSum_LightSpanCatalogStep_time_bound
+import Theorems.hex_41.hex_68.Thm_ThreeSum_LightSpanCatalogTest_time_bound
+import Theorems.hex_4f.hex_7b.Thm_ThreeSum_LightSubsetEnumeration_time_bound
+import Theorems.hex_79.hex_8d.Thm_ThreeSum_LightTernaryBankAssembly_time_bound
+import Theorems.hex_a7.hex_96.Thm_ThreeSum_LightTernaryBankCoordinate_time_bound
+import Theorems.hex_d4.hex_8a.Thm_ThreeSum_LightTernaryBankSweep_time_bound
+import Theorems.hex_3d.hex_ba.Thm_ThreeSum_LightTernaryCarryCodes_time_bound
+import Theorems.hex_56.hex_28.Thm_ThreeSum_LightTernaryCountFrontend_time_bound
+import Theorems.hex_dc.hex_21.Thm_ThreeSum_LightTernaryDivide_time_bound
+import Theorems.hex_d3.hex_b9.Thm_ThreeSum_LightTernaryEnumeration_time_bound
+import Theorems.hex_2c.hex_14.Thm_ThreeSum_LightTernaryEulerMemo_time_bound
+import Theorems.hex_f6.hex_5a.Thm_ThreeSum_LightTernaryEulerMetadata_time_bound
+import Theorems.hex_68.hex_27.Thm_ThreeSum_LightTernaryEulerRow_time_bound
+import Theorems.hex_4a.hex_eb.Thm_ThreeSum_LightTernaryGroupBankStep_time_bound
+import Theorems.hex_bf.hex_d7.Thm_ThreeSum_LightTernaryGroupedBanks_time_bound
+import Theorems.hex_f4.hex_7d.Thm_ThreeSum_LightTernaryGroupedSourceKeys_time_bound
+import Theorems.hex_2e.hex_33.Thm_ThreeSum_LightTernaryGroupedSources_time_bound
+import Theorems.hex_53.hex_e2.Thm_ThreeSum_LightTernaryInversePass_time_bound
+import Theorems.hex_2e.hex_b6.Thm_ThreeSum_LightTernaryLookup_time_bound
+import Theorems.hex_92.hex_3a.Thm_ThreeSum_LightTernaryMetadata_time_bound
+import Theorems.hex_1e.hex_aa.Thm_ThreeSum_LightTernaryNearEnumeration_time_bound
+import Theorems.hex_f0.hex_75.Thm_ThreeSum_LightTernaryNearSetup_time_bound
+import Theorems.hex_c8.hex_5d.Thm_ThreeSum_LightTernaryNearSource_time_bound
+import Theorems.hex_2a.hex_e2.Thm_ThreeSum_LightTernaryPass_time_bound
+import Theorems.hex_a5.hex_f2.Thm_ThreeSum_LightTernaryPredecessorTable_time_bound
+import Theorems.hex_b5.hex_41.Thm_ThreeSum_LightTernaryPredecessor_time_bound
+import Theorems.hex_91.hex_a0.Thm_ThreeSum_LightTernaryQueryLookup_time_bound
+import Theorems.hex_40.hex_d4.Thm_ThreeSum_LightTernaryRankTable_time_bound
+import Theorems.hex_31.hex_6f.Thm_ThreeSum_LightTernaryRequesterMatrix_time_bound
+import Theorems.hex_22.hex_0b.Thm_ThreeSum_LightTernarySignedMatrix_time_bound
+import Theorems.hex_ce.hex_23.Thm_ThreeSum_LightTernarySourceHistogram_time_bound
+import Theorems.hex_0e.hex_39.Thm_ThreeSum_LightTernarySourceHostBudget_time_bound
+import Theorems.hex_25.hex_d0.Thm_ThreeSum_LightTernarySourceKeys_time_bound
+import Theorems.hex_0f.hex_8a.Thm_ThreeSum_LightTernaryWantedCanonical_time_bound
+import Theorems.hex_0c.hex_10.Thm_ThreeSum_LightTernaryWeightedHistogram_time_bound
+import Theorems.hex_53.hex_af.Thm_ThreeSum_LightWantedJoin_time_bound
+import Theorems.hex_b1.hex_c8.Thm_ThreeSum_LightWantedSetup_time_bound
+import Theorems.hex_71.hex_82.Thm_ThreeSum_LightWeightedBankAssembly_time_bound
+import Theorems.hex_73.hex_48.Thm_ThreeSum_LightWeightedBankCoordinate_time_bound
+import Theorems.hex_dc.hex_8b.Thm_ThreeSum_LightWeightedBankSweep_time_bound
+import Theorems.hex_15.hex_7b.Thm_ThreeSum_LightWeightedCountFrontend_time_bound
+import Theorems.hex_06.hex_78.Thm_ThreeSum_LightWeightedEnumerationSetup_time_bound
+import Theorems.hex_0d.hex_74.Thm_ThreeSum_LightWeightedEulerMetadata_time_bound
+import Theorems.hex_74.hex_98.Thm_ThreeSum_LightWeightedGlobalPrefixSetup_nb_eq_bankSize
+import Theorems.hex_8d.hex_64.Thm_ThreeSum_LightWeightedGlobalPrefixSetup_time_bound
+import Theorems.hex_65.hex_2e.Thm_ThreeSum_LightWeightedGlobalSeedControllerBudget_time_bound
+import Theorems.hex_da.hex_6d.Thm_ThreeSum_LightWeightedGroupBankStep_time_bound
+import Theorems.hex_b9.hex_33.Thm_ThreeSum_LightWeightedGroupedBanks_time_bound
+import Theorems.hex_99.hex_e5.Thm_ThreeSum_LightWeightedNearEnumeration_time_bound
+import Theorems.hex_1b.hex_a1.Thm_ThreeSum_LightWeightedNearSetup_time_bound
+import Theorems.hex_3c.hex_16.Thm_ThreeSum_LightWeightedNearSource_time_bound
+import Theorems.hex_81.hex_12.Thm_ThreeSum_LightWeightedPredecessorTable_time_bound
+import Theorems.hex_d0.hex_d2.Thm_ThreeSum_LightWeightedPredecessor_time_bound
+import Definitions.hex_1e.hex_0b.Def_WeightedCache3SUM_Alias_f1c95625e9077016
+
+
+set_option autoImplicit false
+noncomputable section
+open ThreeSum ThreeSum.WeightedGlobalActualSeedRuntime
+open Real Light Filter
+open TernaryJointType WeightedGlobalLocalParameters WeightedGlobalCoverGoodMaps
+open WeightedGlobalArenaSourceSetup WeightedGlobalArenaSeedCandidate WeightedGlobalNativeCompleteFrontend
+open WeightedGlobalActualPrefixRuntime WeightedGlobalEntropyRates WeightedGlobalOversizePrime
+open WeightedGlobalOversizeRates WeightedGlobalOversizeOverhead WeightedGlobalCoverScale
+set_option maxHeartbeats 10000000
+set_option maxRecDepth 24000
+attribute [local instance] Classical.propDecidable
+namespace ThreeSum.WeightedGlobalActualSeedRuntime
+theorem _root_.solution (m j alpha2 : ℕ) :
+    LightWeightedGlobalPrefixPrepare.time m j alpha2≤
+      10000*(fixedLength m+alpha2+1)*(j+2)*(WeightedGlobalDimensionBounds.bankSize m (j+1)+1):=by
+  have he:=LightWeightedEnumerationSetup.time_bound (LightWeightedGlobalPrefixSetup.N m (j+1))
+    (LightWeightedGlobalPrefixSetup.T m (j+1))
+  change _≤500*(LightWeightedGlobalPrefixSetup.N m (j+1)+1)*(LightWeightedGlobalPrefixSetup.nb m (j+1)+1) at he
+  rw [LightWeightedGlobalPrefixSetup.nb_eq_bankSize] at he
+  have hN : LightWeightedGlobalPrefixSetup.N m (j+1)=fixedLength m*(j+1):=by
+    unfold LightWeightedGlobalPrefixSetup.N fixedLength; ring
+  rw [hN] at he
+  have hn : 1≤WeightedGlobalDimensionBounds.bankSize m (j+1)+1:=by omega
+  have hh:=Nat.mul_le_mul_right (WeightedGlobalDimensionBounds.bankSize m (j+1)+1)
+    (show 10000*(fixedLength m+alpha2+1)*(j+2)≥500*(fixedLength m*(j+1)+1)+
+      20*(fixedLength m*(j+1))+20*(j+1)+20*(alpha2*(j+1))+30*(j+1)+8000 by nlinarith)
+  have hc:=Nat.mul_le_mul_left (20*(fixedLength m*(j+1))+20*(j+1)+20*(alpha2*(j+1))+30*(j+1)+8000) hn
+  unfold LightWeightedGlobalPrefixPrepare.time LightWeightedGlobalPrefixSetup.allocateTime LightWeightedGlobalPrefixSetup.time
+    LightWeightedGlobalPrefixHeader.time LightNatPower.time LightTernaryRepeatWord.time
+  rw [hN]
+  nlinarith only [he,hh,hc]
+end ThreeSum.WeightedGlobalActualSeedRuntime

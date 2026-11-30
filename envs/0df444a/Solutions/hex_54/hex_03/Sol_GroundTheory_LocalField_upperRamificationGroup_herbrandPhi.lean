@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for GroundTheory.LocalField.upperRamificationGroup_herbrandPhi
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-25T08:48:39.285291+00:00
+-- url     : https://prove2.me/submissions/7ee5703b-1b46-4a70-a7c4-01bf6c0c4966
+
+import Mathlib
+import Definitions.hex_0f.hex_cb.Def_GroundTheory_LocalFields_LowerIndex
+import Definitions.hex_da.hex_e7.Def_GroundTheory_LocalFields_HerbrandFunction
+import Theorems.hex_a8.hex_04.Thm_GroundTheory_LocalField_herbrandPsi_herbrandPhi
+import Theorems.hex_41.hex_1c.Thm_GroundTheory_LocalField_lowerIndex_inv
+import Theorems.hex_fe.hex_dd.Thm_GroundTheory_LocalField_lowerIndex_one
+import Theorems.hex_cf.hex_63.Thm_GroundTheory_LocalField_lowerIndex_restrictScalars
+import Theorems.hex_32.hex_4f.Thm_GroundTheory_LocalField_residueAlgEquiv_residue
+import Theorems.hex_18.hex_0b.Thm_GroundTheory_LocalField_unitsEquivResidueProd_fst
+import Theorems.hex_35.hex_67.Thm_GroundTheory_LocalField_unitsEquivResidueProd_symm_apply
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option synthInstance.maxHeartbeats 400000
+-- END pinned source Lake options
+attribute [local simp] GroundTheory.LocalField.lowerIndex_inv
+attribute [local simp] GroundTheory.LocalField.lowerIndex_one
+attribute [local simp] GroundTheory.LocalField.lowerIndex_restrictScalars
+attribute [local simp] GroundTheory.LocalField.residueAlgEquiv_residue
+attribute [local simp] GroundTheory.LocalField.unitsEquivResidueProd_fst
+attribute [local simp] GroundTheory.LocalField.unitsEquivResidueProd_symm_apply
+
+
+attribute [local simp] GroundTheory.LocalField.herbrandPsi_herbrandPhi
+
+set_option autoImplicit false
+noncomputable section
+open GroundTheory GroundTheory.LocalField
+open ValuativeRel Filter Topology MeasureTheory
+variable (K L : Type*) [Field K] [ValuativeRel K] [TopologicalSpace K]
+  [IsNonarchimedeanLocalField K]
+  [Field L] [ValuativeRel L] [TopologicalSpace L] [IsNonarchimedeanLocalField L]
+  [Algebra K L] [ValuativeExtension K L] [FiniteDimensional K L]
+variable {K L}
+namespace GroundTheory.LocalField
+theorem _root_.solution (u : ℝ) :
+    upperRamificationGroup K L (herbrandPhi K L u) = lowerRamificationGroupReal K L u := by
+  rw [upperRamificationGroup, herbrandPsi_herbrandPhi]
+end GroundTheory.LocalField

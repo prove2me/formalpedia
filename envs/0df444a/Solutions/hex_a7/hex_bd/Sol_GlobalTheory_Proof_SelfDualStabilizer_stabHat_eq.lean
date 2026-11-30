@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for GlobalTheory.Proof.SelfDualStabilizer.stabHat_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-29T03:32:46.082137+00:00
+-- url     : https://prove2.me/submissions/9275cb3b-f3fe-426e-9973-f7d7d9ebb38a
+
+import Mathlib
+import Definitions.hex_56.hex_81.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_StabilizerCompletions
+import Definitions.hex_b4.hex_73.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_StabilizerLattices
+import Definitions.hex_b6.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SelfDualStabilizer
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.Proof GlobalTheory.Proof.SelfDualStabilizer
+open scoped TensorProduct Pointwise
+open NumberField IsDedekindDomain
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+  (σ : E →ₐ[F] E) {M : ℕ} (J : Matrix (Fin M) (Fin M) E)
+omit [NumberField E]
+namespace GlobalTheory.Proof.SelfDualStabilizer
+theorem _root_.solution (S : Set (Fin M → E)) :
+    GlobalTheory.IndefiniteRowSideFullHecke.SelfDualLatticeOrthogonalParts.stabHat σ J S = GlobalTheory.IndefiniteRowSideFullHecke.SelfDualLatticeStabilizers.stabLat (Af F) σ J (latHat F E S) :=
+  Subgroup.ext fun _ => Iff.rfl
+end GlobalTheory.Proof.SelfDualStabilizer

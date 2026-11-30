@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for PI.VolStabSW.archPos_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-29T12:32:56.215661+00:00
+-- url     : https://prove2.me/submissions/8526427b-601c-4e90-8eac-fe91783e7542
+
+import Mathlib
+import Definitions.hex_c3.hex_46.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensPos
+import Definitions.hex_bd.hex_68.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LBSubm
+import Definitions.hex_11.hex_de.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DensInfAll
+import Definitions.hex_77.hex_f9.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_DensInfSS
+import Definitions.hex_a5.hex_92.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_ArchPosHolds
+import Theorems.hex_e6.hex_d1.Thm_PI_VolStabSW_lbInf_holds
+import Theorems.hex_26.hex_73.Thm_PI_VolStabSW_archPos_of_lb
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.VolStabSW
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.SG.Sub NumberField IsDedekindDomain MeasureTheory PI.VolFromSW
+  Filter Topology Set LocPosW
+open scoped TensorProduct ENNReal
+namespace PI.VolStabSW
+theorem _root_.solution : ArchPos := archPos_of_lb lbInf_holds
+end PI.VolStabSW

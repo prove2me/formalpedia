@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_f7.hex_66.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_BergmanL1Convergence_proof_ee2c5dccb170
+-- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_BergmanL1Convergence_proof_ee2c5dccb170
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-29T12:44:54.780103+00:00
+-- url     : https://prove2.me/theorems/f766c785-e597-4af8-8d59-17e6e7d65e35
+-- title:
+--   P2 M Ground Theory Heights  Heights Hilbert Samuel Bergman L1 Convergence proof ee2c5dccb170: P2 M Ground Theory Heights  Heights Hilbert Samuel Bergman L1 Convergence proof ee2c5dccb170
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Hilbert Samuel Bergman L1 Convergence proof ee2c5dccb170 construction uses the P2 M Ground Theory Heights  Heights Hilbert Samuel Bergman L1 Convergence proof ee2c5dccb170 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ElementarySymmetric/BergmanLerpSelf.lean#L35-L72
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ElementarySymmetric/BergmanLerpSelf.lean#L35-L72
+
+import Mathlib
+import Definitions.hex_29.hex_ae.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsBergman
+import Definitions.hex_69.hex_f7.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsBergmanIntegrable
+import Definitions.hex_da.hex_67.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsBergmanDensIntegrable
+import Definitions.hex_77.hex_1a.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_BergmanNorms
+import Definitions.hex_98.hex_d2.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ImportsBis
+import Definitions.hex_72.hex_24.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PLocalBergmanBound
+import Definitions.hex_14.hex_a1.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PUniformBergmanBound
+import Definitions.hex_05.hex_a5.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PChartBergmanBound
+import Definitions.hex_fd.hex_e6.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PChartTaylorCover
+import Definitions.hex_3a.hex_16.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PComplexTaylorTwo
+import Definitions.hex_d0.hex_e4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPolydiscSubmean
+import Definitions.hex_88.hex_0d.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PIntegralOfBergman
+import Definitions.hex_46.hex_dc.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBergmanIntegrable
+import Definitions.hex_60.hex_17.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBergmanDensIntegrable
+import Definitions.hex_d9.hex_a4.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_BergmanLerpSelf
+import Theorems.hex_04.hex_df.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_BergmanDensIntegrable_proof_b91531ef3826
+import Theorems.hex_33.hex_5f.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_BergmanIntegrable_proof_4c70418b873d
+import Theorems.hex_c1.hex_5f.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartBergmanBound_proof_e5a8eeb77f1c
+import Theorems.hex_1b.hex_4b.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartTaylorCover_proof_9cfa55d049e5
+import Theorems.hex_34.hex_56.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ComplexTaylorTwo_proof_7280953cab4c
+import Theorems.hex_30.hex_0b.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_IntegralOfBergman_proof_974fe5fd2256
+import Theorems.hex_e3.hex_a3.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_L1Convergence_proof_e1eeeb36a371
+import Theorems.hex_f3.hex_72.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LocalBergmanBound_proof_2ef375dbbd99
+import Theorems.hex_77.hex_73.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_PolydiscSubmean_proof_bde19a2a4272
+import Theorems.hex_89.hex_c6.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_UniformBergmanBound_proof_bca703e4542d
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.HilbertSamuel
+open MeasureTheory Set Filter Topology ReciprocityTheory.AnForm ReciprocityTheory.AnForm.M
+noncomputable section
+
+theorem P2M_GroundTheory_Heights__Heights_HilbertSamuel_BergmanL1Convergence_proof_ee2c5dccb170 (hL1 : L1Convergence.Statement)
+    (hLoc : LocalBergmanBound.Statement) (hUnif : UniformBergmanBound.Statement)
+    (hInt : IntegralOfBergman.Statement) (hBI : BergmanIntegrable.Statement)
+    (hDI : BergmanDensIntegrable.Statement) : BergmanL1Convergence.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«HilbertSamuel».«BergmanL1Convergence».«proof» := P2M_GroundTheory_Heights__Heights_HilbertSamuel_BergmanL1Convergence_proof_ee2c5dccb170

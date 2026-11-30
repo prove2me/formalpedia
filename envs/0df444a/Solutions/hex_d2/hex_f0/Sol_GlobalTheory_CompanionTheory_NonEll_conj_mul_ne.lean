@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.NonEll.conj_mul_ne
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-28T23:48:04.427881+00:00
+-- url     : https://prove2.me/submissions/77b7f667-376c-4f20-8fc5-b4dcb9ff1fa0
+
+import Mathlib
+import Definitions.hex_0a.hex_5b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_QuotientVanishing_NonEllFlag
+import Definitions.hex_c2.hex_6b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EqZeroOfRight
+import Theorems.hex_13.hex_3a.Thm_Formalism_FrobeniusOrbits_Final_conj
+import Theorems.hex_c9.hex_9d.Thm_Formalism_L2_Host_Frame_conj
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField Matrix
+open PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.D4
+open scoped ComplexConjugate ComplexOrder
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.NonEll
+variable {n : ℕ}
+namespace GlobalTheory.CompanionTheory.NonEll
+theorem _root_.solution {μ ν : ℂ} (h : ‖μ‖ * ‖ν‖ ≠ 1) : conj μ * ν ≠ 1 := by
+  intro e
+  have := congrArg norm e
+  rw [norm_mul, Complex.norm_conj, norm_one] at this
+  exact h this
+end GlobalTheory.CompanionTheory.NonEll

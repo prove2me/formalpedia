@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_d6.hex_d0.Thm_NRR_Geometry_ConvexBody_supportFunction_imageLinearEquiv
+-- name    : NRR.Geometry.ConvexBody.supportFunction_imageLinearEquiv
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-28T11:05:45.765435+00:00
+-- url     : https://prove2.me/theorems/d6d0df4f-8632-4706-baf6-2f7d88fe3278
+-- title:
+--   Convex Body: support Function image Linear Equiv
+-- statement:
+--   **Image under a continuous linear equivalence.** `h_{eK}(u) = h_K(eᵀ u)`, where `eᵀ` is the
+--   adjoint of `e`.
+--
+--   Source: https://github.com/akopjan/NRR-AAK/blob/9e57be63320f29cbb8d2da7c4a8ad6afdef681eb/NRR/Geometry/ConvexBody/SupportFunctionBasic.lean#L163-L189
+-- source:
+--   https://github.com/akopjan/NRR-AAK/blob/9e57be63320f29cbb8d2da7c4a8ad6afdef681eb/NRR/Geometry/ConvexBody/SupportFunctionBasic.lean#L163-L189
+
+import Definitions.hex_5e.hex_c5.Def_NRR_Geometry_ConvexBody_SupportFunction
+import Definitions.hex_18.hex_d4.Def_NRR_Geometry_ConvexBody_AffineOps
+import Definitions.hex_78.hex_ea.Def_NRR_Geometry_ConvexBody_LinearImage
+import Definitions.hex_07.hex_e9.Def_NRR_Geometry_ConvexBody_SupportFunctionBasic
+set_option autoImplicit true
+open NRR NRR.Geometry
+open NRR.Geometry.ConvexBody
+variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+variable {F : Type*} [NormedAddCommGroup F] [InnerProductSpace ℝ F]
+
+theorem NRR.Geometry.ConvexBody.supportFunction_imageLinearEquiv
+    [CompleteSpace E] [CompleteSpace F]
+    (K : ConvexBody E) (e : E ≃L[ℝ] F) (u : F) :
+    supportFunction (K.imageLinearEquiv e) u =
+      supportFunction K (ContinuousLinearMap.adjoint (e : E →L[ℝ] F) u) := by sorry

@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for P2M_GlobalTheory_PrinTwo_Irr_isIrreducible_prod__7b7c966810dd
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-27T18:54:16.418045+00:00
+-- url     : https://prove2.me/submissions/533237ce-7d9d-4264-9556-26e1b49c20bb
+
+import Mathlib
+import Definitions.hex_50.hex_b9.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsSubquotientDetRepParInd
+import Definitions.hex_76.hex_41.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WEMulNUMulTD
+import Definitions.hex_35.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnramifiedPrincipalSeriesNonzeroAtOneStatement
+import Definitions.hex_75.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalSeriesZeroOfCoordinateZeroStatement
+import Definitions.hex_8d.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalSeriesCoordinateLocallyConstantStatement
+import Definitions.hex_22.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalSeriesCoordinateNearInfinityStatement
+import Definitions.hex_cf.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnramifiedPrincipalSeriesNoInvariantStatement
+import Definitions.hex_2d.hex_6d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslationDilationStableRadialElementStatement
+import Definitions.hex_34.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RadialElementDifferenceExistsStatement
+import Definitions.hex_73.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DifferenceSpanLeStableSubspaceStatement
+import Definitions.hex_09.hex_72.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslateDifferenceMemSpanStatement
+import Definitions.hex_ff.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DilationDifferenceMemSpanStatement
+import Definitions.hex_0a.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalSeriesIrreducibleUnram
+import Theorems.hex_41.hex_ca.Thm_GlobalTheory_PrinTwo_Irr_isIrreducible_of
+import Theorems.hex_a4.hex_91.Thm_GlobalTheory_T_difference_span_le_stable_subspace
+import Theorems.hex_11.hex_2c.Thm_GlobalTheory_T_dilation_difference_mem_span
+import Theorems.hex_b2.hex_5e.Thm_GlobalTheory_T_principal_series_coordinate_locally_constant
+import Theorems.hex_53.hex_c6.Thm_GlobalTheory_T_principal_series_coordinate_near_infinity
+import Theorems.hex_72.hex_b6.Thm_GlobalTheory_T_principal_series_zero_of_coordinate_zero
+import Theorems.hex_19.hex_28.Thm_GlobalTheory_T_radial_element_difference_exists
+import Theorems.hex_59.hex_30.Thm_GlobalTheory_T_translate_difference_mem_span
+import Theorems.hex_01.hex_6b.Thm_GlobalTheory_T_translation_dilation_stable_radial_element
+import Theorems.hex_c9.hex_5b.Thm_GlobalTheory_T_unramified_principal_series_no_invariant
+import Theorems.hex_05.hex_7a.Thm_GlobalTheory_T_unramified_principal_series_nonzero_at_one
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.SplitWeil ValuativeRel GlobalTheory.PrinTwo
+namespace GlobalTheory.PrinTwo.Irr
+theorem _root_.solution : ∀ (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+    (μ₁ μ₂ : kˣ →* ℂˣ), GlobalTheory.SplitWeil.IsUnram μ₁ → GlobalTheory.SplitWeil.IsUnram μ₂ →
+    μ₁ ≠ μ₂ * GlobalTheory.SmGL.absPow k 1 → μ₂ ≠ μ₁ * GlobalTheory.SmGL.absPow k 1 →
+    (GlobalTheory.SmGL.prod₂ (GlobalTheory.SmGL.detRep (Fin 1) μ₁) (GlobalTheory.SmGL.detRep (Fin 1) μ₂)).IsIrreducible :=
+  fun k _ _ _ _ μ₁ μ₂ h₁ h₂ hne₁ hne₂ => GlobalTheory.PrinTwo.Irr.isIrreducible_of GlobalTheory.T.unramified_principal_series_nonzero_at_one GlobalTheory.T.principal_series_zero_of_coordinate_zero GlobalTheory.T.principal_series_coordinate_locally_constant
+    GlobalTheory.T.principal_series_coordinate_near_infinity GlobalTheory.T.unramified_principal_series_no_invariant GlobalTheory.T.translation_dilation_stable_radial_element GlobalTheory.T.radial_element_difference_exists GlobalTheory.T.difference_span_le_stable_subspace GlobalTheory.T.translate_difference_mem_span GlobalTheory.T.dilation_difference_mem_span h₁ h₂ hne₁ hne₂
+end GlobalTheory.PrinTwo.Irr

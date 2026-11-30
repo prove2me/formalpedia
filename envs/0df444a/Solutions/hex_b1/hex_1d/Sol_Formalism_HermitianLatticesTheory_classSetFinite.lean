@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.HermitianLatticesTheory.classSetFinite
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-24T10:18:43.735797+00:00
+-- url     : https://prove2.me/submissions/89b7c50b-1d5a-488b-8a07-befd6ef48557
+
+import Definitions.hex_d0.hex_0e.Def_Formalism_HermitianLattices_HermitianLatticesProofs_ClassSetAssembly
+import Definitions.hex_80.hex_3a.Def_Formalism_HermitianLattices_HermitianLatticesProofs_TraceReal
+import Definitions.hex_d7.hex_aa.Def_Formalism_HermitianLattices_HermitianLatticesProofs_GenusCovolBound
+import Definitions.hex_a3.hex_5a.Def_Formalism_HermitianLattices_HermitianLatticesProofs_ShortVectors
+import Definitions.hex_d3.hex_30.Def_Formalism_HermitianLattices_HermitianLatticesProofs_GenusScale
+import Definitions.hex_c6.hex_df.Def_Formalism_HermitianLattices_HermitianLatticesProofs_FinIntermediate
+import Definitions.hex_b3.hex_4a.Def_Formalism_HermitianLattices_HermitianLatticesProofs_IsomOfTrace
+import Definitions.hex_87.hex_ab.Def_Formalism_HermitianLattices_HermitianLatticesProofs_ClassSetFinite
+import Theorems.hex_36.hex_14.Thm_Formalism_HermitianLatticesTheory_classSetFinite_of
+import Theorems.hex_7b.hex_4c.Thm_Formalism_HermitianLatticesTheory_finIntermediate
+import Theorems.hex_27.hex_54.Thm_Formalism_HermitianLatticesTheory_genusCovolBound
+import Theorems.hex_10.hex_e0.Thm_Formalism_HermitianLatticesTheory_genusScale
+import Theorems.hex_b5.hex_3b.Thm_Formalism_HermitianLatticesTheory_isomOfTrace
+import Theorems.hex_98.hex_04.Thm_Formalism_HermitianLatticesTheory_shortVectors
+import Theorems.hex_4f.hex_a6.Thm_Formalism_HermitianLatticesTheory_traceReal
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.HermitianLatticesTheory
+namespace Formalism.HermitianLatticesTheory
+theorem _root_.solution : ClassSetFinite :=
+  classSetFinite_of traceReal genusCovolBound shortVectors genusScale finIntermediate isomOfTrace
+end Formalism.HermitianLatticesTheory

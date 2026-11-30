@@ -1,0 +1,32 @@
+-- Prove2me | Definitions.hex_81.hex_ce.Def_MainRoute_EveryMachine
+-- name    : MainRoute_EveryMachine
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-05T09:02:59.891409+00:00
+-- url     : https://prove2.me/theorems/81ce63be-9eeb-41ab-9b39-de140d33f602
+-- title:
+--   Every Machine
+-- statement:
+--   Definitions and structural lemmas for Every Machine, from Anthropic’s pinned ETH development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/eth/proof/maintheorem/MainRoute/EveryMachine.lean
+
+/- Copyright (c) 2026 Anthropic, PBC. All rights reserved.
+Released under Apache 2.0; SPDX-License-Identifier: Apache-2.0.
+Source and original notices: https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/eth/NOTICE -/
+import Definitions.hex_0e.hex_db.Def_MainRoute_Defs
+import Definitions.hex_44.hex_f6.Def_RecursionWithPieces_Main
+import Definitions.hex_f3.hex_1b.Def_GeneralPieces_ThmRunningTime
+import Definitions.hex_72.hex_63.Def_GeneralPieces_Num_Asymptotic
+import Definitions.hex_db.hex_42.Def_VariableBound_Paper_Rename_Time
+import Definitions.hex_25.hex_0d.Def_VariableBound_Paper_Arith
+set_option autoImplicit false
+section
+section
+@[expose] section
+namespace MainRoute
+open Turing Groundwork PaddedDescent PaddedDescent.F ClauseBound.Alg Wrap TwoMachines MainTheoremForms MinOfBounds PairsToBound
+open Sat3 (CNF)
+end MainRoute
+
+

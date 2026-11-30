@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_ea.hex_bc.Thm_Formalism_FourierDecayAlt_P_PBM_mMap_mulVec_lift
+-- name    : Formalism.FourierDecayAlt.P.PBM.mMap_mulVec_lift
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-29T09:50:17.815299+00:00
+-- url     : https://prove2.me/theorems/eabc787d-4670-5b20-bde5-4d6bf2e4adb1
+-- title:
+--   PBM: m Map mul Vec lift
+-- statement:
+--   The PBM construction uses the m Map mul Vec lift property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/AdjugateBlockSingleLastColumn.lean#L91-L98
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/AdjugateBlockSingleLastColumn.lean#L91-L98
+
+import Definitions.hex_0e.hex_28.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_VectorVanishesBigCell
+import Definitions.hex_9a.hex_fe.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixMul
+import Definitions.hex_c1.hex_f8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DirectionsInParabolic
+import Definitions.hex_b4.hex_7e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_AdjugateBlockSingleLastColumn
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Formalism.REAL Formalism.QuantumDeterminants Formalism.FourierDecayAlt Formalism.FourierDecayAlt.U
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.PBM
+variable {k j : ℕ}
+
+theorem Formalism.FourierDecayAlt.P.PBM.mMap_mulVec_lift (Z : Matrix (Fin j) (Fin j) ℂ) (γ0 : B.Mat k 0) (u : Fin (2 * 0 + k + 1) → ℂ) :
+    mMap k j 0 Z γ0 *ᵥ liftVec k j 0 u = liftVec k j 0 (γ0 *ᵥ u) := by sorry

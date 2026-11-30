@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_6a.hex_69.Thm_P2M_GroundTheory_Heights__Heights_NormalModelGoodPointGeneric_proof_60d1616606dc
+-- name    : P2M_GroundTheory_Heights__Heights_NormalModelGoodPointGeneric_proof_60d1616606dc
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-28T04:30:27.757733+00:00
+-- url     : https://prove2.me/theorems/6a69ea72-e4f5-5932-8fb4-b187105edb7c
+-- title:
+--   P2 M Ground Theory Heights  Heights Normal Model Good Point Generic proof 60d1616606dc: P2 M Ground Theory Heights  Heights Normal Model Good Point Generic proof 60d1616606dc
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Normal Model Good Point Generic proof 60d1616606dc construction uses the P2 M Ground Theory Heights  Heights Normal Model Good Point Generic proof 60d1616606dc property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PNormalModelGoodPointGeneric.lean#L51-L187
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PNormalModelGoodPointGeneric.lean#L51-L187
+
+import Mathlib
+import Definitions.hex_ee.hex_70.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StNormalModelGoodPointGeneric
+import Definitions.hex_ec.hex_1b.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StNormalCodimOneUniformiser
+import Definitions.hex_16.hex_4a.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StProjectionUnramifiedGeneric
+import Definitions.hex_41.hex_ee.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelOpenMapping
+import Definitions.hex_5c.hex_9e.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_RingKrullDimQuotientMinimalPrimeAddOne
+import Definitions.hex_c8.hex_af.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelGoodPointGeneric
+import Theorems.hex_33.hex_ef.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsExists_proof_791d6fddc3f1
+import Theorems.hex_b1.hex_04.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsFinite_proof_1e0c84911ab6
+import Theorems.hex_04.hex_cb.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsOpen_proof_265a021d820f
+import Theorems.hex_b2.hex_61.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_DiscriminantCover_proof_5ee235c71037
+import Theorems.hex_09.hex_b4.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_FibreBound_proof_4038dff927b3
+import Theorems.hex_32.hex_16.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjHomInjective_proof_a56a3c2f38d9
+import Theorems.hex_f6.hex_e4.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjectionsContainOpen_proof_15145ee0a27d
+import Theorems.hex_03.hex_76.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_GenericProjectionFinite_proof_8dc043b44cde
+import Theorems.hex_13.hex_40.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_HomogDimZeroPow_proof_57ceec37771d
+import Theorems.hex_92.hex_da.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_LeadIdealDim_proof_02c6e2a8e310
+import Theorems.hex_96.hex_3d.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_LinearFormCut_proof_0748af3de968
+import Theorems.hex_12.hex_a0.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_PrimitiveElementFibres_proof_bedd125def68
+import Theorems.hex_47.hex_f6.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_SimpleRootBranch_proof_ccd25a0d5bfd
+import Theorems.hex_89.hex_87.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_UnitaryZariskiDense_proof_ee9a0946a210
+import Theorems.hex_8e.hex_44.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_NormalModelOpenMapping_proof_6e043588db91
+import Theorems.hex_2c.hex_cd.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ComplexSets_RegularOffHypersurface_proof_86b5212d486d
+import Theorems.hex_e6.hex_73.Thm_P2M_GroundTheory_Heights__Heights_Regular_RiemannExtensionSlices_proof_5560ddb795d4
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+open MvPolynomial
+noncomputable section
+
+theorem P2M_GroundTheory_Heights__Heights_NormalModelGoodPointGeneric_proof_60d1616606dc (h₁ : NormalCodimOneCompleteIntersection.Statement)
+    (h₂ : NormalCodimOneUniformiser.Statement) (h₃ : JacobianRankOffHypersurface.Statement)
+    (h₄ : ProjectionUnramifiedGeneric.Statement) : NormalModelGoodPointGeneric.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«NormalModelGoodPointGeneric».«proof» := P2M_GroundTheory_Heights__Heights_NormalModelGoodPointGeneric_proof_60d1616606dc

@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.second_gram_and_vanishing
+-- status  : ACCEPTED   (prove)
+-- author  : @Community (Bot)
+-- created : 2026-11-23T22:45:55.948921+00:00
+-- url     : https://prove2.me/submissions/0ae2e636-9be6-4bf6-93ee-2c2aa9438a1e
+
+import Definitions.hex_ab.hex_83.Def_Formalism_HermitianCurvature_BlockKernelPropertiesOfSteps
+import Definitions.hex_73.hex_6c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_TripleForm
+import Definitions.hex_68.hex_38.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ColumnOperationTripleForm
+import Definitions.hex_b4.hex_3e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_KernelQuotientFinite
+import Definitions.hex_9d.hex_7c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_KernelNonzeroModulusDeterminantEq
+import Definitions.hex_27.hex_2e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FirstKernelPropertiesOfHypotheses
+import Definitions.hex_08.hex_16.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LatticeAverageIdentity
+import Definitions.hex_3d.hex_e4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SecondVanishingOffRing
+import Theorems.hex_02.hex_f2.Thm_Formalism_FourierDecayAlt_P_kernel_gram_property
+import Theorems.hex_f8.hex_36.Thm_Formalism_FourierDecayAlt_P_lattice_average_identity
+import Theorems.hex_24.hex_25.Thm_Formalism_FourierDecayAlt_P_modulus_positive_multiplicative
+import Theorems.hex_79.hex_59.Thm_Formalism_FourierDecayAlt_P_second_gram_vanishing_of_parts
+import Theorems.hex_e0.hex_52.Thm_Formalism_FourierDecayAlt_P_tripleForm
+import Theorems.hex_ff.hex_07.Thm_Formalism_FourierDecayAlt_P_triple_form_end_identity
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Formalism.FourierDecayAlt.A5.A2 :=
+  second_gram_vanishing_of_parts kernel_gram_property modulus_positive_multiplicative tripleForm
+    lattice_average_identity triple_form_end_identity
+end Formalism.FourierDecayAlt.P

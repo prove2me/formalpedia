@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.Num.BaseChange.pointIdeal_eq_map
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-29T10:14:31.115261+00:00
+-- url     : https://prove2.me/submissions/c06a430e-ff9a-49cd-9015-14169db529e7
+
+import Mathlib
+import Definitions.hex_2e.hex_4d.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsPreFamilyOfLatticeFamilyTwo
+import Definitions.hex_1c.hex_40.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsFlagIndependence
+import Definitions.hex_9a.hex_34.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PDvrConeDimTrdeg
+import Definitions.hex_51.hex_9a.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_NatDegreeMinpolyEqOfClosed
+import Definitions.hex_6d.hex_2f.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ModelOverDvrExtension
+import Theorems.hex_38.hex_9d.Thm_GlobalTheory_CompanionTheory_Ar_Num_BaseChange_map_le_pointIdeal
+import Theorems.hex_47.hex_61.Thm_GlobalTheory_CompanionTheory_Ar_Num_BaseChange_exists_decomp_mem
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Num GlobalTheory.CompanionTheory.Ar.Num.BaseChange
+noncomputable section
+open MvPolynomial
+open GroundTheory.Heights₂.Heights.NumbersDVR
+variable {O Ω O' Ω' : Type} [CommRing O] [IsDomain O] [IsDiscreteValuationRing O] [Field Ω]
+  [CharZero Ω] [Algebra O Ω] [CommRing O'] [IsDomain O'] [Algebra O O'] [Algebra.IsAlgebraic O O']
+  [Field Ω'] [Algebra Ω Ω'] [Algebra O' Ω'] [Algebra O Ω'] [IsScalarTower O O' Ω']
+  [IsScalarTower O Ω Ω'] {K : Type} {J : K → Type} (y : (Σ k, J k) → Ω)
+namespace GlobalTheory.CompanionTheory.Ar.Num.BaseChange
+theorem _root_.solution (hcl : IsIntegrallyClosedIn O Ω)
+    (hinj : Function.Injective (algebraMap O' Ω')) (hOO' : Function.Injective (algebraMap O O')) :
+    pointIdeal O' (fun v => algebraMap Ω Ω' (y v)) =
+      (pointIdeal O y).map (MvPolynomial.map (algebraMap O O')) := by
+  refine le_antisymm (fun f hf => ?_) (map_le_pointIdeal y)
+  obtain ⟨r, e, g, hg, rfl⟩ := exists_decomp_mem y hcl hinj hOO' hf
+  exact Ideal.sum_mem _ fun i _ => Ideal.mul_mem_left _ _ (Ideal.mem_map_of_mem _ (hg i))
+end GlobalTheory.CompanionTheory.Ar.Num.BaseChange

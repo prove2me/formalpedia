@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for Formalism.RepresentationBoundsCohomology.N2.lagrange_and_w_all
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-28T11:14:00.120178+00:00
+-- url     : https://prove2.me/submissions/af122327-41f7-4bb3-9eb0-62f1a92cb02a
+
+import Definitions.hex_6c.hex_b7.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_EtaleClosedPointLiftsSimpleRootsMonic
+import Definitions.hex_90.hex_b7.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_Letters
+import Definitions.hex_6b.hex_2d.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_UnitLemmaPrimeExtensionHolds
+import Definitions.hex_be.hex_1e.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_SumVal
+import Definitions.hex_c8.hex_7d.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_SizeBoundSecondCase
+import Definitions.hex_0e.hex_9e.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_ResidueSeriesExpansionHolds
+import Definitions.hex_83.hex_c1.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_DualWByLettersExtended
+import Theorems.hex_42.hex_2c.Thm_Formalism_RepresentationBoundsCohomology_N2_lagrange_annihilation
+import Theorems.hex_21.hex_1b.Thm_Formalism_RepresentationBoundsCohomology_N2_lagrange_resolvent_kills_class
+import Theorems.hex_61.hex_1a.Thm_Formalism_RepresentationBoundsCohomology_N2_unit_lemma_case_a_level_zero
+import Theorems.hex_ab.hex_07.Thm_Formalism_RepresentationBoundsCohomology_N2_unit_lemma_case_a_unconditional
+import Theorems.hex_fb.hex_8a.Thm_Formalism_RepresentationBoundsCohomology_N2_unit_lemma_case_b_holds
+import Theorems.hex_36.hex_98.Thm_Formalism_WindowSums_lagrange_annihilation
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.RepresentationBoundsCohomology Formalism.RepresentationBoundsCohomology.N2
+namespace Formalism.RepresentationBoundsCohomology.N2
+theorem _root_.solution : StatLagrange ∧ StatLagrangeKill ∧ StatWB ∧ StatWA ∧ StatWA0 :=
+  ⟨lagrange_annihilation, lagrange_resolvent_kills_class, unit_lemma_case_b_holds, unit_lemma_case_a_unconditional, unit_lemma_case_a_level_zero⟩
+end Formalism.RepresentationBoundsCohomology.N2

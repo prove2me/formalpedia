@@ -1,0 +1,31 @@
+-- Prove2me | Definitions.hex_c3.hex_48.Def_Development_AutomorphicArithmetic_Foundations_Convolution_HermitianDescent_GalBase
+-- name    : Development_AutomorphicArithmetic_Foundations_Convolution_HermitianDescent_GalBase
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-11-29T15:25:20.722952+00:00
+-- url     : https://prove2.me/theorems/c348c269-318a-555a-9866-f6de7a028278
+-- title:
+--   Gal Base
+-- statement:
+--   Definitions and structural lemmas for Gal Base, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/Convolution/HermitianDescent/GalBase.lean
+
+import Definitions.hex_6b.hex_15.Def_Development_AutomorphicArithmetic_Foundations_Convolution_HermitianDescent_NormAlmostAll
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped TensorProduct
+namespace UpperTheory.ConvolutionTheory.D
+section
+variable {k R : Type} [CommRing k] [CommRing R] [Algebra k R] {σ : R ≃ₐ[k] R} {q : ℕ}
+end
+end UpperTheory.ConvolutionTheory.D
+
+

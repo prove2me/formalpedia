@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_92.hex_b8.Thm_GlobalTheory_RealPar_KStabLie_Jm_sq
+-- name    : GlobalTheory.RealPar.KStabLie.Jm_sq
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-28T12:28:50.779068+00:00
+-- url     : https://prove2.me/theorems/92b8e093-37d7-5df8-932a-64bab3379145
+-- title:
+--   KStab Lie: Jm sq
+-- statement:
+--   The KStab Lie construction uses the Jm sq property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/HeightProofs/FiniteDimKStableSubspaceKFiniteLie.lean#L43-L47
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/HeightProofs/FiniteDimKStableSubspaceKFiniteLie.lean#L43-L47
+
+import Mathlib
+import Definitions.hex_c2.hex_29.Def_Formalism_LocalToGlobal_BesselHermitianTheta_DefsReal
+import Definitions.hex_bb.hex_5f.Def_Formalism_LocalToGlobal_BesselHermitianTheta_TiedSmooth
+import Definitions.hex_fa.hex_a2.Def_Formalism_RealPlaceAnalysis_RealPlaceTaylor_CompactExponentialSurjective
+import Definitions.hex_f1.hex_b4.Def_Development_AbelianVarietyTheory_BlockTheory_HeightDefect_IsotypicSignedParameters
+import Definitions.hex_28.hex_14.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsBlockOrd
+import Definitions.hex_c8.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_FiniteDimKStableSubspaceKFiniteLie
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.S Formalism.L2.Theta GlobalTheory.RealPar Matrix MeasureTheory
+open scoped TensorProduct
+noncomputable section
+open GlobalTheory GlobalTheory.RealPar GlobalTheory.RealPar.KStabLie
+variable {p q n : ℕ}
+
+theorem GlobalTheory.RealPar.KStabLie.Jm_sq (p q : ℕ) : Jm p q * Jm p q = 1 := by sorry

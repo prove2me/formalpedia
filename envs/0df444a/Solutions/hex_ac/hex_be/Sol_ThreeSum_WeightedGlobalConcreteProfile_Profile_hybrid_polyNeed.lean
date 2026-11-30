@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for ThreeSum.WeightedGlobalConcreteProfile.Profile.hybrid_polyNeed
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-04T01:13:34.068749+00:00
+-- url     : https://prove2.me/submissions/b4a175a6-9ed9-4582-8896-b2f7f3d46ab2
+
+import Definitions.hex_36.hex_49.Def_Submission_Weighted_GlobalBank
+import Definitions.hex_9f.hex_17.Def_Submission_Weighted_Global_TernaryConcreteProfile
+import Definitions.hex_68.hex_35.Def_Submission_Weighted_Global_TernaryActualGlobalQueryRuntime
+import Definitions.hex_00.hex_49.Def_Submission_Weighted_Global_TernaryFastProgramBudget
+import Definitions.hex_a8.hex_4a.Def_Submission_ThreeSum_TernarySolverEndBridge
+import Definitions.hex_3e.hex_28.Def_Submission_Weighted_Global_TernaryProfileRuntime
+import Theorems.hex_ed.hex_56.Thm_ThreeSum_LightBandRawAResources_poly_need
+import Definitions.hex_8b.hex_34.Def_WeightedCache3SUM_Alias_6a1084014ed2fa0e
+import Theorems.hex_61.hex_f4.Thm_ThreeSum_LightWeightedGlobalDimensions_poly_need
+import Theorems.hex_5f.hex_55.Thm_ThreeSum_SharedReportingBankResourceBounds_poly_need
+import Theorems.hex_76.hex_ee.Thm_ThreeSum_TernaryColorPreludeResources_polyNeed
+import Theorems.hex_5b.hex_e4.Thm_ThreeSum_TernaryHybridResources_poly_need
+import Theorems.hex_94.hex_09.Thm_ThreeSum_ThreeSumColorDriverResources_poly_need
+import Theorems.hex_04.hex_c2.Thm_ThreeSum_ThreeSumParameterResources_poly_need
+import Theorems.hex_61.hex_00.Thm_ThreeSum_WeightedFrontendResources_polyNeed
+import Theorems.hex_16.hex_a5.Thm_ThreeSum_WeightedGlobalArenaAllocationResources_polyNeed
+import Theorems.hex_ad.hex_e7.Thm_ThreeSum_WeightedGlobalArenaFixedParameters_cutoff
+import Theorems.hex_07.hex_c9.Thm_ThreeSum_WeightedGlobalColoredSolverNeed_polyNeed
+import Theorems.hex_a9.hex_27.Thm_ThreeSum_WeightedGlobalConcreteProfile_Profile_polyNeed
+import Theorems.hex_8e.hex_0d.Thm_ThreeSum_WeightedGlobalFastProgramResources_polyNeed
+import Theorems.hex_83.hex_14.Thm_ThreeSum_WeightedGlobalFrontendResources_polyNeed
+import Theorems.hex_68.hex_7e.Thm_ThreeSum_WeightedGlobalMomentChannelResources_polyNeed
+import Theorems.hex_08.hex_5c.Thm_ThreeSum_WeightedGlobalMomentDetectorResources_polyNeed
+import Theorems.hex_7a.hex_fd.Thm_ThreeSum_WeightedGlobalPrefixSetupResources_polyNeed
+import Theorems.hex_8a.hex_ae.Thm_ThreeSum_WeightedGlobalTensorWordResources_polyNeed
+
+
+set_option autoImplicit false
+noncomputable section
+open ThreeSum ThreeSum.WeightedGlobalConcreteProfile ThreeSum.WeightedGlobalConcreteProfile.Profile
+open Light StageBounds WeightedGlobalLocalParameters WeightedGlobalActualColoredRuntime
+open WeightedGlobalActualPrefixRuntime WeightedGlobalOversizeOverhead Filter
+open scoped Topology
+set_option maxHeartbeats 5000000
+set_option maxRecDepth 24000
+variable {κ : ℕ}
+namespace ThreeSum.WeightedGlobalConcreteProfile.Profile
+theorem _root_.solution (P : Profile κ) : PolyNeed P.hybridNeed :=
+  TernaryHybridResources.poly_need P.need P.polyNeed κ P.cutoff
+end ThreeSum.WeightedGlobalConcreteProfile.Profile

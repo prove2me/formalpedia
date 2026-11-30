@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_d9.hex_d8.Thm_GlobalTheory_ClassFin_RatInvTensor_good_sum
+-- name    : GlobalTheory.ClassFin.RatInvTensor.good_sum
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-27T17:54:02.419951+00:00
+-- url     : https://prove2.me/theorems/d9d8b45c-69ff-5718-be66-56e7bde68468
+-- title:
+--   Rat Inv Tensor: good sum
+-- statement:
+--   The Rat Inv Tensor construction uses the good sum property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/ExistsRationalInvariantTensor.lean#L46-L48
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/ExistsRationalInvariantTensor.lean#L46-L48
+
+import Mathlib
+import Definitions.hex_92.hex_02.Def_Development_AbelianVarietyTheory_Definitions_AdelicHermitianForms_AdelicPair
+import Definitions.hex_bc.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsLeftTranslationReynoldsOperatorStatement
+import Definitions.hex_a6.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HilbertFinitenessLeftInvariantMatrixPolyStatement
+import Definitions.hex_e2.hex_14.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_InvariantFormEqSumInvariantTensorsStatement
+import Definitions.hex_f8.hex_4b.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_MemSpanRationalKroneckerInvariantsStatement
+import Definitions.hex_c7.hex_21.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsRationalInvariantTensor
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix GlobalTheory.ClassFin
+open scoped Kronecker ComplexOrder TensorProduct
+open GlobalTheory GlobalTheory.ClassFin GlobalTheory.ClassFin.RatInvTensor
+variable {ι : Type} [Fintype ι] [DecidableEq ι]
+
+theorem GlobalTheory.ClassFin.RatInvTensor.good_sum {Γ : Set (Matrix ι ι ℂ)} {β : Type} (s : Finset β) (φ : β → Matrix ι ι ℂ → ℂ)
+    (h : ∀ b, Good Γ (φ b)) : Good Γ (∑ b ∈ s, φ b) := by sorry

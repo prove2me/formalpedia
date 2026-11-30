@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_5c.hex_08.Thm_Formalism_MainNotions_G_Joints_fock_monomial_right
+-- name    : Formalism.MainNotions.G.Joints.fock_monomial_right
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-28T07:26:12.42158+00:00
+-- url     : https://prove2.me/theorems/5c0892be-95ca-45d9-b174-d1cd98f3cb54
+-- title:
+--   Joints: fock monomial right
+-- statement:
+--   The Joints construction uses the fock monomial right property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GrowthBounds/ProjectionOfIsotypicDecomposition.lean#L1495-L1501
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GrowthBounds/ProjectionOfIsotypicDecomposition.lean#L1495-L1501
+
+import Definitions.hex_b0.hex_27.Def_Formalism_SharpRestriction_GrowthBounds_Lemma5aAt
+import Definitions.hex_f1.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_ProjectionOfIsotypicDecomposition
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MvPolynomial Finset Formalism.MainNotions.G
+open Classical
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.Joints
+variable {K : Type*} [Field K] {σ : Type*}
+
+theorem Formalism.MainNotions.G.Joints.fock_monomial_right (F : MvPolynomial σ K) (m : σ →₀ ℕ) :
+    fock F (monomial m 1) = F.coeff m * (expFact m : K) := by sorry

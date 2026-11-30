@@ -1,0 +1,25 @@
+-- Prove2me | solution 1 for Auto.aux_doublyCancellativeCSRawFubiniReorder_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-28T18:11:41.377745+00:00
+-- url     : https://prove2.me/submissions/571ffcbe-7055-4605-8fa7-4bb51feb657f
+
+module
+public import Definitions.hex_ad.hex_26.Def_LeanNct_Auto_WienerSpace
+public import Definitions.hex_0b.hex_0d.Def_LeanNct_Auto_Preliminaries_KKernels
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open Auto
+open MeasureTheory
+open Metric
+open scoped BigOperators ENNReal
+noncomputable section
+namespace Auto
+theorem _root_.solution (k : ℕ)
+    (y : RealVector (k + 1) × RealVector (k + 1)) (t r q : ℝ)
+    (x : RealVector (k + 1 + 1 - (k + 1))) :
+    aux_doublyCancellativeCSRawFubiniReorder k ((y, (t, (r, x))), q) =
+      (((y, (t, x)), q), r) := rfl
+end Auto

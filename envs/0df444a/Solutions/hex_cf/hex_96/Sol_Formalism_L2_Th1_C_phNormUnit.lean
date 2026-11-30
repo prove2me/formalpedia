@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for Formalism.L2.Th1.C.phNormUnit
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-25T01:20:54.486802+00:00
+-- url     : https://prove2.me/submissions/a7f6df0f-359d-49e8-bd66-32fb000b16c8
+
+import Definitions.hex_12.hex_f5.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_CoeffPowEqZeroOfCc
+import Definitions.hex_88.hex_cf.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_DegreeLeOfMemAntidiagonal
+import Definitions.hex_bd.hex_be.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_ConstantCoeffSubstBinomSeries
+import Definitions.hex_0e.hex_82.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_HasSecondLogDerivPowerSeriesExp
+import Definitions.hex_14.hex_98.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_SecondCoeffConsistency
+import Definitions.hex_7a.hex_17.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_USideA
+import Definitions.hex_1d.hex_e0.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_USideB
+import Definitions.hex_b3.hex_02.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_SecondCoeffConsistency
+import Theorems.hex_f0.hex_84.Thm_Formalism_L2_Th1_C_mvExpLaws
+import Theorems.hex_82.hex_62.Thm_Formalism_L2_Th1_C_mvExpSubst
+import Theorems.hex_2a.hex_f6.Thm_Formalism_L2_Th1_C_lGHalf
+import Theorems.hex_87.hex_cf.Thm_Formalism_L2_Th1_C_isogenyU
+import Theorems.hex_1d.hex_36.Thm_Formalism_L2_Th1_C_phNormUnit_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.Th1 Formalism.L2.Th1.C
+namespace Formalism.L2.Th1.C
+theorem _root_.solution : PhNormUnit := phNormUnit_of mvExpLaws mvExpSubst lGHalf isogenyU
+end Formalism.L2.Th1.C

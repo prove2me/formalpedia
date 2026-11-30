@@ -1,0 +1,47 @@
+-- Prove2me | solution 1 for PositivityTheory.Xgn.A_relabel_bundle.pointIdeal_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T13:42:34.635225+00:00
+-- url     : https://prove2.me/submissions/bd939fd5-832f-4859-ad70-263faf2e091d
+
+import Mathlib
+import Definitions.hex_d0.hex_18.Def_Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_TrivFlagMod
+import Definitions.hex_8d.hex_29.Def_Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_FlagMinor
+import Definitions.hex_0d.hex_c2.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsBundles
+import Definitions.hex_44.hex_da.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_SameGenericSymm
+import Definitions.hex_f8.hex_5c.Def_Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_XRelabelBundle
+import Theorems.hex_2c.hex_fb.Thm_PositivityTheory_Xgn_A_relabel_bundle_cone_rename
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial GlobalTheory.CompanionTheory.Ar.Num GroundTheory.Heights₂.Heights.NumbersDVR
+open ReciprocityTheory.ChartRestriction.G.Geo (ChartBundle chartRing)
+open GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.NumbersDVR.Bundles (mseg mcIdeal chartMon joinCoord bcCoord pullDeg liftVar fnField ck rootNum SameGeneric LatLE IsPull IsPullBC IsSubQuot QuotIso IsFrobPres FlagModel modelDeg)
+open PositivityTheory PositivityTheory.Xgn PositivityTheory.Xgn.A_relabel_bundle
+variable {K₁ K₂ : Type} {ι₁ : K₁ → Type} {ι₂ : K₂ → Type}
+variable {Ω : Type} [Field Ω]
+namespace PositivityTheory.Xgn.A_relabel_bundle
+theorem _root_.solution (O : Type) [CommRing O] [Algebra O Ω] (e : K₁ ≃ K₂)
+    (σ : (Σ k, ι₁ k) ≃ (Σ k, ι₂ k)) (hσ : ∀ v, (σ v).1 = e v.1) (y : (Σ k, ι₂ k) → Ω) :
+    pointIdeal O y = (pointIdeal O (y ∘ σ)).map (rename σ) := by
+  apply le_antisymm
+  · intro g hg
+    obtain ⟨f, rfl⟩ := rename_surjective (R := O) σ σ.surjective g
+    apply Ideal.mem_map_of_mem
+    have h0 : pointConeMap O y (rename σ f) = 0 := hg
+    rw [cone_rename O e σ hσ] at h0
+    show pointConeMap O (y ∘ σ) f = 0
+    apply rename_injective e e.injective
+    rw [h0, map_zero]
+  · rw [Ideal.map_le_iff_le_comap]
+    intro f hf
+    have h0 : pointConeMap O (y ∘ σ) f = 0 := hf
+    show pointConeMap O y (rename σ f) = 0
+    rw [cone_rename O e σ hσ, h0, map_zero]
+end PositivityTheory.Xgn.A_relabel_bundle

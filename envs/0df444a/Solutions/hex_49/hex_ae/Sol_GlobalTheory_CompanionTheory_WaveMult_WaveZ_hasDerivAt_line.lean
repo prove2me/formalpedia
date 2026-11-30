@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.WaveMult.WaveZ.hasDerivAt_line
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T13:32:24.340052+00:00
+-- url     : https://prove2.me/submissions/da734ed9-c48d-42dd-8765-05b9b11a81e9
+
+import Mathlib
+import Definitions.hex_10.hex_68.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_WaveSt
+import Definitions.hex_4a.hex_f6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsMultOfFintype
+import Definitions.hex_aa.hex_0f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EventuallyEqOfAgreeGLs
+import Definitions.hex_e7.hex_b5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RdEqFderiv
+import Definitions.hex_17.hex_f6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ZOpSmooth
+import Definitions.hex_df.hex_af.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CenterOperatorPreservesWave
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Matrix Finset
+open scoped ContDiff ComplexConjugate InnerProductSpace
+open PositivityTheory.RgTw (Mat G)
+open PositivityTheory.RgBcC
+open GlobalTheory.CompanionTheory.WaveMult
+attribute [local instance] Matrix.normedAddCommGroup Matrix.normedSpace
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.WaveMult GlobalTheory.CompanionTheory.WaveMult.WaveZ
+variable {n : ℕ} {V : Type} [NormedAddCommGroup V] [NormedSpace ℂ V]
+namespace GlobalTheory.CompanionTheory.WaveMult.WaveZ
+theorem _root_.solution (t : ℝ) (g : Mat n) :
+    HasDerivAt (fun s : ℝ => (s, g)) ((1 : ℝ), (0 : Mat n)) t := by
+  exact (hasDerivAt_id t).prodMk (hasDerivAt_const t g)
+end GlobalTheory.CompanionTheory.WaveMult.WaveZ

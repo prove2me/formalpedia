@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GlobalTheory.Published.cheb_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T05:08:56.077073+00:00
+-- url     : https://prove2.me/submissions/15dd5361-47cf-449f-80a1-300a8685b7bf
+
+import Mathlib
+import Definitions.hex_38.hex_d9.Def_ReciprocityTheory_GaloisValuations_Global
+import Definitions.hex_ab.hex_2d.Def_ReciprocityTheory_GaloisValuations_GlobalA
+import Definitions.hex_43.hex_2e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ChebotarevDegreeOneIffCheb_897d6ff5a2cb8115
+import Definitions.hex_fe.hex_99.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPrimeDvdSubOneCyclotomicIrreducibleOverStatement
+import Definitions.hex_5a.hex_42.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCyclotomicCrossingFieldDecidingFrobeniusStatement
+import Definitions.hex_cc.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsFrobRestrictScalarsOfPrimeAbsNormStatement
+import Definitions.hex_17.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPrimeAbsNormEqOfIrreducibleCyclotomicStatement
+import Definitions.hex_2c.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinitePlacesInertiaNotFixingFiniteExtensionStatement
+import Definitions.hex_9c.hex_da.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChebotarevDegreeOne
+import Theorems.hex_6d.hex_31.Thm_P2M_GlobalTheory_Published_chebotarevDegreeOne__50981e18e528
+import Theorems.hex_6c.hex_d6.Thm_GlobalTheory_Published_chebotarevDegreeOne_iff_cheb
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Polynomial Formalism.ConjugateSelfDual ReciprocityTheory.Gal
+open GlobalTheory GlobalTheory.Published
+namespace GlobalTheory.Published
+theorem _root_.solution : GlobalTheory.TwSys.Cheb :=
+  chebotarevDegreeOne_iff_cheb.1 chebotarevDegreeOne'
+end GlobalTheory.Published

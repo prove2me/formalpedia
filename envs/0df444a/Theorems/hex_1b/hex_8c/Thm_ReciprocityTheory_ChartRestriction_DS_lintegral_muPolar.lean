@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_1b.hex_8c.Thm_ReciprocityTheory_ChartRestriction_DS_lintegral_muPolar
+-- name    : ReciprocityTheory.ChartRestriction.DS.lintegral_muPolar
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-29T15:06:53.426509+00:00
+-- url     : https://prove2.me/theorems/1b8cce1c-2470-56b6-8331-96b6ef428391
+-- title:
+--   DS: lintegral mu Polar
+-- statement:
+--   The DS construction uses the lintegral mu Polar property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/ReciprocityTheory/ReductiveGroups/DiscreteSeries/FormalDegree/IntMuCD.lean#L122-L131
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/ReciprocityTheory/ReductiveGroups/DiscreteSeries/FormalDegree/IntMuCD.lean#L122-L131
+
+import Definitions.hex_31.hex_b3.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_PolarBasic
+import Definitions.hex_45.hex_c2.Def_Formalism_RealPlaceAnalysis_RealPlaceTaylor_KoszulLowersPower
+import Definitions.hex_a7.hex_85.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_IntMuCD
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset Matrix MeasureTheory
+open scoped InnerProductSpace
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS
+open ReciprocityTheory.ChartRestriction.DS.S7
+variable {n : ℕ}
+
+theorem ReciprocityTheory.ChartRestriction.DS.lintegral_muPolar (ε : Fin n → Bool) (F : (Fin n → Fin n → ℂ) → ENNReal) (hF : Measurable F) :
+    ∫⁻ g, F (toM g) ∂(muPolar ε) =
+      ∫⁻ k, ∫⁻ z, F (polarM (k, z)) * ENNReal.ofReal (Jac z) ∂volume ∂(dk ε) := by sorry

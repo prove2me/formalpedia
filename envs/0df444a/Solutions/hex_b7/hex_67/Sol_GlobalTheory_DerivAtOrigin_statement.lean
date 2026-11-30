@@ -1,0 +1,65 @@
+-- Prove2me | solution 1 for GlobalTheory.DerivAtOrigin.statement
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T05:57:38.153836+00:00
+-- url     : https://prove2.me/submissions/4438919e-af9d-42bd-9ad4-817e4d5214a7
+
+import Mathlib
+import Definitions.hex_02.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DTermOrigin
+import Definitions.hex_d3.hex_39.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DifferentiableRisingS
+import Definitions.hex_57.hex_51.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemIntegersOfMemHatO
+import Definitions.hex_3d.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomothetyLatSum
+import Definitions.hex_86.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticePrincMulUnit
+import Definitions.hex_bd.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualFormExistsUnique
+import Definitions.hex_53.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RiemannClEqSum
+import Definitions.hex_2d.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualFormValueOfValues
+import Definitions.hex_57.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualFormBaseOfValue
+import Definitions.hex_14.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeformedProductDerivativeTermNormLeUniform
+import Definitions.hex_ee.hex_61.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasFDerivAtDeformedProductDerivativeTerm
+import Definitions.hex_73.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SeriesDifferentiable
+import Definitions.hex_d9.hex_03.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DerivFormulaOfSeries
+import Definitions.hex_2f.hex_86.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DifferentiableOnWirtWordMulExpCompStatement
+import Definitions.hex_e4.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IteratedComplexPartialDerivativeEqWirtingerWordStatement
+import Definitions.hex_b0.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEquivCmTypeRealEmbeddingsMaxRealSubfieldStatement
+import Definitions.hex_49.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsElementPosImUnderCmTypeStatement
+import Definitions.hex_8c.hex_34.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrderLatticeEqSteinitzFormCmStatement
+import Definitions.hex_8c.hex_30.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasSumDeformedLatticeEisensteinSummandWeightTwoStatement
+import Definitions.hex_96.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasFDerivAtWeightTwoDerivativeEisensteinTermStatement
+import Definitions.hex_c2.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightTwoDerivativeEisensteinTermUniformBoundStatement
+import Definitions.hex_30.hex_17.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmLatticeDerivClassInvarianceOfHecke
+import Theorems.hex_74.hex_42.Thm_GlobalTheory_DerivAtOrigin_derivFormula_two
+import Theorems.hex_bd.hex_8c.Thm_GlobalTheory_ClassInv_classInvariance
+import Theorems.hex_10.hex_30.Thm_GlobalTheory_DeformedSum_Series_series_differentiable
+import Theorems.hex_fc.hex_c7.Thm_GlobalTheory_DerivAtOrigin_derivFormula_of_series
+import Theorems.hex_0f.hex_56.Thm_GlobalTheory_DualBase_dualFormBase_of_value
+import Theorems.hex_a1.hex_82.Thm_GlobalTheory_DualFormExists_dualForm_existsUnique
+import Theorems.hex_df.hex_01.Thm_GlobalTheory_DualFormOrtho_dualFormValue_of_values
+import Theorems.hex_1f.hex_13.Thm_GlobalTheory_DualFormValues_dualForm_values
+import Theorems.hex_f4.hex_6c.Thm_GlobalTheory_HomothetyLatSum_homothety
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain GlobalTheory.CMVal GlobalTheory.IndefiniteRowSideFullHecke.DefiningCoordinates GlobalTheory.IndefiniteRowSideFullHecke.OmegaFactorization GlobalTheory.WeightTwoSum GlobalTheory.DeformedSum
+open scoped ContDiff nonZeroDivisors
+open GlobalTheory GlobalTheory.DerivAtOrigin
+namespace GlobalTheory.DerivAtOrigin
+theorem _root_.solution (hH : HeckeWeightTwo) : GlobalTheory.IndefiniteRowSideFullHecke.DefiningCoordinates.Statement := by
+  intro E _ _ _ I _ _ φ hF hφ
+  have hV := GlobalTheory.DualFormOrtho.dualFormValue_of_values E I φ hφ (GlobalTheory.DualFormExists.dualForm_existsUnique E)
+    (GlobalTheory.DualFormValues.dualForm_values E)
+  refine ⟨fun s hs => ⟨fun c y hc => ⟨?_, GlobalTheory.HomothetyLatSum.homothety E I φ hφ s _⟩,
+    GlobalTheory.ClassInv.classInvariance E I φ hφ (GlobalTheory.HomothetyLatSum.homothety E I φ hφ) s⟩, hV,
+    GlobalTheory.DualBase.dualFormBase_of_value E I φ hφ hV⟩
+  rcases Nat.lt_or_ge s 2 with h | h
+  · obtain rfl : s = 1 := by omega
+    exact derivFormula_two hH E I φ hF hφ c y hc
+  · exact derivFormula_of_series E I φ (2 * s) _ (by omega)
+      (fun m z hz => GlobalTheory.DeformedSum.Series.series_differentiable E I φ hφ s h c y hc m z hz)
+end GlobalTheory.DerivAtOrigin

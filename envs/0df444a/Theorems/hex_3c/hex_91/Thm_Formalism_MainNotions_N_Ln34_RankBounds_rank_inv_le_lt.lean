@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_3c.hex_91.Thm_Formalism_MainNotions_N_Ln34_RankBounds_rank_inv_le_lt
+-- name    : Formalism.MainNotions.N.Ln34.RankBounds.rank_inv_le_lt
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-29T10:08:17.22914+00:00
+-- url     : https://prove2.me/theorems/3c91dc04-2b1a-5258-a20e-11bad0652bcd
+-- title:
+--   Rank Bounds: rank inv le lt
+-- statement:
+--   The Rank Bounds construction uses the rank inv le lt property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/RankBounds.lean#L21-L41
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/RankBounds.lean#L21-L41
+
+import Definitions.hex_f3.hex_e0.Def_Formalism_SharpRestriction_LevelLetterCocycles_SecondPropositionRingAll
+import Definitions.hex_eb.hex_97.Def_Formalism_SharpRestriction_LevelLetterCocycles_ModelKStep
+import Definitions.hex_c5.hex_d7.Def_Formalism_SharpRestriction_LevelLetterCocycles_DvrLatticeRank_RankInverseBounds
+import Definitions.hex_ea.hex_34.Def_Formalism_SharpRestriction_LevelLetterCocycles_DvrLatticeRank_RankLinkProof
+import Definitions.hex_92.hex_80.Def_Formalism_SharpRestriction_LevelLetterCocycles_DvrLatticeRank_GradNPfB
+import Definitions.hex_37.hex_e2.Def_Formalism_SharpRestriction_LevelLetterCocycles_DvrLatticeRank_FrobPiNPf
+import Definitions.hex_41.hex_b3.Def_Formalism_SharpRestriction_LevelLetterCocycles_DvrLatticeRank_RankBounds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.N Formalism.MainNotions.N.Ln34 Formalism.MainNotions.N.Ln34.RankBounds
+open Formalism.WeaklyAdmissibleFiltrations Formalism.BasicNotions Formalism.BasicNotions.Loc Module Formalism.MainNotions.ElementDenominator Formalism.MainNotions.ElementDenominator.CongruenceModules TensorProduct
+open scoped Classical
+variable {O V : Type*} [CommRing O] [IsDomain O] [AddCommGroup V] [Module O V]
+open Formalism.MainNotions.N.Ln34.RankInverseBounds
+
+theorem Formalism.MainNotions.N.Ln34.RankBounds.rank_inv_le_lt (γ : V →ₗ[O] V) (K' : Submodule O V) (hK : ∀ x ∈ K', γ x ∈ K') :
+    ∀ (N : ℕ) (F : ℕ → Submodule O V) (c : ℕ → O), (∀ k < N, F (k + 1) ≤ F k) →
+      (∀ k < N, ∀ x ∈ F k, γ x - c k • x ∈ F (k + 1)) → F N ≤ K' →
+      Module.rank O (InvQ γ K' (F 0)) ≤
+        ∑ k ∈ Finset.range N, (if c k = 1 then Module.rank O (Gr (F k) (F (k + 1))) else 0) := by sorry

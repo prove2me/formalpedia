@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for UpperTheory.V.Pa.Core.MN.smul_def
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-27T11:16:17.287886+00:00
+-- url     : https://prove2.me/submissions/a3309fb6-bc24-4b17-bc64-c437ea32275f
+
+import Definitions.hex_60.hex_64.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_PatchedSupportCompletions
+import Definitions.hex_f3.hex_48.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AlgebraTools_UltraDefs
+import Definitions.hex_0a.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IsWeaklyRegularIffIsQuasiRegularSeqOfIsLocalRing
+import Definitions.hex_cc.hex_c5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_AnnihilatorBaseChange_SpecializationMapCompUniversalSection
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open IsLocalRing Matrix Filter UpperTheory.V.Alg UpperTheory.V.W UpperTheory.V.AlgebraTools
+open scoped TensorProduct
+open UpperTheory UpperTheory.V UpperTheory.V.Pa UpperTheory.V.Pa.Core
+attribute [instance] PMod.ring PMod.alg PMod.add PMod.mod
+variable {l : ℕ} [Fact l.Prime] {L : Loc} {G0 : Glob l L} {T : TWGrp G0} (Λ : Lim T)
+variable {n : ℕ} {O : Type} [CommRing O] [IsLocalRing O] [Algebra ℤ_[l] O] {r : Resid G0.frame O n}
+  {B : Type} [CommRing B] [Algebra O B] [IsCO O B] {u : Pair r B} {J : Ideal B} {D : ℕ} (A : TWAut u J Unit D T)
+attribute [instance] RRObj.ring RRObj.alg RRObj.co
+variable {Λ A} (W : RRObj Λ A)
+variable {W} (m : RMaps W)
+namespace UpperTheory.V.Pa.Core
+namespace MN
+theorem _root_.solution (N : ℕ) (a : W.R) (x : MN m N) : a • x = m.ρ N a • x := rfl
+end MN
+end UpperTheory.V.Pa.Core

@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_d4.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjAvoidingForm_isMultiHomog_of_weighted_b1f175096798
+-- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjAvoidingForm_isMultiHomog_of_weighted_b1f175096798
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-29T04:24:37.731946+00:00
+-- url     : https://prove2.me/theorems/d4e81ccf-aa52-530e-aa1a-84112c6b13c5
+-- title:
+--   P2 M Ground Theory Heights  Heights Hilbert Samuel Proj Avoiding Form is Multi Homog of weighted b1f175096798: P2 M Ground Theory Heights  Heights Hilbert Samuel Proj Avoiding Form is Multi Homog of w
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Hilbert Samuel Proj Avoiding Form is Multi Homog of weighted b1f175096798 construction uses the P2 M Ground Theory Heights  Heights Hilbert Samuel Proj Avoiding Form is Multi Homog of weighted b1f175096798 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HilbertSamuel/ExistsHomogeneousComponentNeZero.lean#L105-L109
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HilbertSamuel/ExistsHomogeneousComponentNeZero.lean#L105-L109
+
+import Mathlib
+import Definitions.hex_e7.hex_0d.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsSegreArith
+import Definitions.hex_27.hex_8a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_LemCone
+import Definitions.hex_8e.hex_7b.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGoodB
+import Definitions.hex_62.hex_08.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ExistsHomogeneousComponentNeZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.HilbertSamuel
+open GroundTheory.Heights₂.Heights.HilbertSamuel.ProjAvoidingForm
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry
+noncomputable section
+set_option linter.unusedSectionVars false
+variable {K : Type} [Fintype K] {ι : K → Type} [∀ k, Fintype (ι k)]
+variable {Ω : Type} [Field Ω]
+variable [CharZero Ω]
+variable [DecidableEq K]
+
+theorem P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjAvoidingForm_isMultiHomog_of_weighted_b1f175096798 {s : MRing ι} {a : K → ℕ}
+    (h : ∀ k, IsWeightedHomogeneous (blockW k) s (a k)) : IsMultiHomog s a := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«HilbertSamuel».«ProjAvoidingForm».«isMultiHomog_of_weighted» := P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjAvoidingForm_isMultiHomog_of_weighted_b1f175096798

@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_74.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalEmbeddingsTowerCompatible
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalEmbeddingsTowerCompatible
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-11-29T20:17:30.258022+00:00
+-- url     : https://prove2.me/theorems/74cbf509-c927-5b11-bb42-3393b97d6b9f
+-- title:
+--   Local Embeddings Tower Compatible
+-- statement:
+--   Definitions and structural lemmas for Local Embeddings Tower Compatible, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/LocalEmbeddingsTowerCompatible.lean
+
+import Mathlib
+import Definitions.hex_d0.hex_38.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasNormGroups
+import Definitions.hex_71.hex_bd.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ChevalleyUnits_44a913e24a17d21a
+import Definitions.hex_bb.hex_07.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StandardCosocleGL_b40d423be58a90da
+import Definitions.hex_7e.hex_65.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DecompositionGroupLocalGaloisIsoStatement
+import Definitions.hex_05.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ValuationPowOfIsPlaceOverStatement
+import Definitions.hex_0f.hex_df.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsExtensionPowStatement
+import Definitions.hex_60.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MinpolyIrreducibleLocalEmbeddingStatement
+import Definitions.hex_da.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SpanBasisImageAdicCompletionEqTopStatement
+import Definitions.hex_ba.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LinearIndependentCompletionOfIrreducibleMinpolyAStatement
+import Definitions.hex_f5.hex_09.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdicCompletionTraceNormOfBasisImageStatement
+import Definitions.hex_bb.hex_09.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdicCompletionTraceNormContinuousStatement
+import Definitions.hex_f3.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ResidueClosureIsoRamifiedExtStatement
+import Definitions.hex_27.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalEmbeddingsDifferByDecompositionStatement
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain ValuativeRel Matrix MeasureTheory TensorProduct Formalism.ConjugateSelfDual ReciprocityTheory.Gal GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.SplitWeil GlobalTheory.LocGL GlobalTheory.Whittaker GlobalTheory.WeilDeligne GlobalTheory.LocLanglands GlobalTheory.LocDict
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+noncomputable section
+end
+
+

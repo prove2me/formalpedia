@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_81.hex_a2.Thm_Formalism_MainNotions_FrameBoundFromBesselTorus_blk_tau
+-- name    : Formalism.MainNotions.FrameBoundFromBesselTorus.blk_tau
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-11-28T19:42:24.120527+00:00
+-- url     : https://prove2.me/theorems/81a2f109-4981-42d5-92bf-b9c51411ba74
+-- title:
+--   Frame Bound From Bessel Torus: blk tau
+-- statement:
+--   The Frame Bound From Bessel Torus construction uses the blk tau property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/CuspSpanNormBounds/BlockExponentKappaIdentity.lean#L148-L160
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/CuspSpanNormBounds/BlockExponentKappaIdentity.lean#L148-L160
+
+import Definitions.hex_e6.hex_e1.Def_Formalism_SharpRestriction_CuspSpanNormBounds_RatioInvLeFrameFactor
+import Definitions.hex_81.hex_5f.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BlockExponentKappaIdentity
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Matrix Finset
+noncomputable section
+set_option linter.unusedVariables false
+open Formalism Formalism.MainNotions Formalism.MainNotions.FrameBoundFromBesselTorus
+open Formalism.QuantumDeterminants Formalism.MainNotions.S Formalism.MainNotions.S.ThB Formalism.BasicNotions Formalism.MainNotions.OnePlaceEstimates
+variable {k r : ℕ} {κ τ : ℝ}
+
+theorem Formalism.MainNotions.FrameBoundFromBesselTorus.blk_tau (hk : 1 ≤ k) (a s : ℕ) (h : a + s ≤ r + 1) :
+    2 * frGN k r a s = ∑ i ∈ range s, 4 * (2 * (r - (a + i)) + k - 1) := by sorry

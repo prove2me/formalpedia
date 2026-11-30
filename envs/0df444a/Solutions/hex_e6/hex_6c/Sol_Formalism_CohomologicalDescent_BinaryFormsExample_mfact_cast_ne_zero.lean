@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for Formalism.CohomologicalDescent.BinaryFormsExample.mfact_cast_ne_zero
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-28T16:41:20.105433+00:00
+-- url     : https://prove2.me/submissions/43cc370e-e4f6-4495-a443-723b24f891f6
+
+import Definitions.hex_23.hex_34.Def_Formalism_PieriBlockIdeals_LemmaDSkeletonUnit
+import Definitions.hex_ef.hex_1b.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization
+import Definitions.hex_61.hex_ef.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_DividedPowerZeroZeroVector
+import Definitions.hex_f0.hex_bc.Def_Formalism_PieriBlockIdeals_PieriColumnMinors_BinaryFormsExample
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Polynomial
+open Formalism Formalism.CohomologicalDescent Formalism.CohomologicalDescent.BinaryFormsExample
+open Formalism.CohomologicalDescent.Symmetrization
+namespace Formalism.CohomologicalDescent.BinaryFormsExample
+theorem _root_.solution {k ι : Type*} [Field k] [CharZero k] [Fintype ι] [DecidableEq ι] {n : ℕ} (m : Sym ι n) :
+    (mfact m : k) ≠ 0 := by
+  rw [Nat.cast_ne_zero]
+  exact Finset.prod_ne_zero_iff.2 fun v _ => Nat.factorial_ne_zero _
+end Formalism.CohomologicalDescent.BinaryFormsExample

@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_26.hex_ec.Thm_Formalism_L2_Th1_D_complex_multiplication_field_data
+-- name    : Formalism.L2.Th1.D.complex_multiplication_field_data
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-28T18:42:49.65287+00:00
+-- url     : https://prove2.me/theorems/26ec6b86-04d8-53c3-aaee-ddc59dd675ea
+-- title:
+--   D: complex multiplication field data
+-- statement:
+--   The D construction uses the complex multiplication field data property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/TorsionIntegrality/GaussSumParity/KummerThetaLogarithms/ComplexMultiplicationFieldData.lean#L184-L199
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/TorsionIntegrality/GaussSumParity/KummerThetaLogarithms/ComplexMultiplicationFieldData.lean#L184-L199
+
+import Definitions.hex_ff.hex_58.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KurComplete
+import Definitions.hex_d3.hex_4d.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_StatementF
+import Definitions.hex_70.hex_c2.Def_Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_FinalC
+import Definitions.hex_25.hex_56.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_SecondLevelOfNormHolds
+import Definitions.hex_0a.hex_2d.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_ComplexMultiplicationFieldData
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped BigOperators
+open Finset
+open Formalism Formalism.L2 Formalism.L2.Th1 Formalism.L2.Th1.D
+open Formalism.DworkPowerSeriesWeights (Integral)
+open Formalism.InvariantFactorPaths.G7 (lgF at1 Simeq cob UnrOK IsLawOfLog)
+open Formalism.L2.Th1.CM (MaximalUnramifiedExtension cW wpNum wpDen uSer)
+
+theorem Formalism.L2.Th1.D.complex_multiplication_field_data : FieldDataCM := by sorry

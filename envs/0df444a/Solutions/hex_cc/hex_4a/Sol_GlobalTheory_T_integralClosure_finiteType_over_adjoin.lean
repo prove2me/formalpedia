@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for GlobalTheory.T.integralClosure_finiteType_over_adjoin
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-29T20:57:07.780058+00:00
+-- url     : https://prove2.me/submissions/d97b521d-e1fe-4890-80f7-d614e7d5586f
+
+import Mathlib
+import Definitions.hex_d9.hex_71.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralClosureFiniteTypeOfCharZero
+import Mathlib
+import Definitions.hex_81.hex_bc.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DlogRatioVolumeFormNeZero
+import Definitions.hex_c3.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralClosureFiniteTypeOfCharZeroStatement
+import Theorems.hex_00.hex_c6.Thm_GlobalTheory_integralClosure_finiteType_of_charZero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.PD GlobalTheory.CechDR KaehlerDifferential
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : ∀ (k F K : Type) [Field k] [CharZero k] [Field F] [Field K] [Algebra k F] [Algebra k K] [Algebra F K] [IsScalarTower k F K] [FiniteDimensional F K] (d : ℕ) (u : Fin d → F), AlgebraicIndependent k u → ∀ (A : Subalgebra k F) [IsFractionRing A F], A = Algebra.adjoin k (Set.range u) → ∀ (B : Subalgebra k K), B = (integralClosure A K).restrictScalars k → Algebra.FiniteType k B := by
+  first | (exact @GlobalTheory.integralClosure_finiteType_of_charZero) | (exact GlobalTheory.integralClosure_finiteType_of_charZero) | (intros; apply GlobalTheory.integralClosure_finiteType_of_charZero  <;> assumption)
+end _root_.GlobalTheory.T

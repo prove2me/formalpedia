@@ -1,0 +1,27 @@
+-- Prove2me | Definitions.hex_47.hex_c7.Def_Development_AutomorphicArithmetic_AdelicQuotients_HaarUnimodularCriterion
+-- name    : Development_AutomorphicArithmetic_AdelicQuotients_HaarUnimodularCriterion
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-11-29T15:23:06.222768+00:00
+-- url     : https://prove2.me/theorems/47c77517-ff06-5ee8-b926-302c580793ce
+-- title:
+--   Haar Unimodular Criterion
+-- statement:
+--   Definitions and structural lemmas for Haar Unimodular Criterion, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AdelicQuotients/HaarUnimodularCriterion.lean
+
+import Definitions.hex_c7.hex_9c.Def_Development_AutomorphicArithmetic_Foundations_Convolution_LocalGroupAnalysis_SplitEquiv
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory.ConvolutionTheory.G UpperTheory.ConvolutionTheory.T4
+open MeasureTheory
+open scoped ENNReal NNReal
+
+

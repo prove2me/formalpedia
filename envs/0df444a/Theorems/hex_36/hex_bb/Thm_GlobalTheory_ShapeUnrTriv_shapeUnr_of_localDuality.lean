@@ -1,0 +1,48 @@
+-- Prove2me | Theorems.hex_36.hex_bb.Thm_GlobalTheory_ShapeUnrTriv_shapeUnr_of_localDuality
+-- name    : GlobalTheory.ShapeUnrTriv.shapeUnr_of_localDuality
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-27T12:41:05.050975+00:00
+-- url     : https://prove2.me/theorems/36bb0bc6-004a-5b77-b9af-b708b495f272
+-- title:
+--   Shape Unr Triv: shape Unr of local Duality
+-- statement:
+--   The Shape Unr Triv construction uses the shape Unr of local Duality property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/GaloisHomModuloUnramifiedShapeOfLocalDuality.lean#L142-L327
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/GaloisHomModuloUnramifiedShapeOfLocalDuality.lean#L142-L327
+
+import Mathlib
+import Definitions.hex_ed.hex_ca.Def_ReciprocityTheory_ReductiveGroups_TraceFormulas_LatDefs
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_b0.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LevRepZApply
+import Definitions.hex_c1.hex_33.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteResidueFieldOfCompactIsAdicDvr
+import Definitions.hex_d0.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FractionRingQuotDivisibleByUniformizer
+import Definitions.hex_46.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FractionRingQuotKilledByPowUniformizer
+import Definitions.hex_2d.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ContActionTorsionLevelZModOfIsLocallyConstant
+import Definitions.hex_a5.hex_31.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteCardTorsionLevelFractionRingQuot
+import Definitions.hex_8b.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TransferCardH0H1Eq
+import Definitions.hex_5d.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardH2LevelRepOneLe
+import Definitions.hex_84.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HcLCExistsPowSmulEqZero
+import Definitions.hex_23.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivFractionRingQuotPiProdFinite
+import Definitions.hex_35.hex_94.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TorsionShapeOfTorsionCounts
+import Definitions.hex_82.hex_75.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardH1LevelRepFormula
+import Definitions.hex_23.hex_95.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PowMulEqZeroOfMul
+import Definitions.hex_3b.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteH1H2Local
+import Definitions.hex_46.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardUnramifiedLevelTrivialAction
+import Definitions.hex_a4.hex_57.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GaloisHomModuloUnramifiedShapeOfLocalDuality
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.ShapeUnrTriv
+open ReciprocityTheory.Gal Formalism.NG Formalism.RepresentationBoundsCohomology.BR ReciprocityTheory.ChartRestriction.T2 GlobalTheory.ShapeNeg
+set_option maxHeartbeats 400000
+
+theorem GlobalTheory.ShapeUnrTriv.shapeUnr_of_localDuality (hT : _root_.Formalism.GaloisCohomology.LocalTateDualityK) (hE : _root_.Formalism.GaloisCohomology.LocalEulerCharK) :
+    _root_.ReciprocityTheory.ChartRestriction.T2.ShapeUnr := by sorry

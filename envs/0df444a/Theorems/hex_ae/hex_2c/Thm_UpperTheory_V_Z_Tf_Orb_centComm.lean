@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_ae.hex_2c.Thm_UpperTheory_V_Z_Tf_Orb_centComm
+-- name    : UpperTheory.V.Z.Tf.Orb.centComm
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-29T15:21:25.979142+00:00
+-- url     : https://prove2.me/theorems/ae2c556a-54e3-57a3-9798-64ba6fd1621a
+-- title:
+--   Orb: cent Comm
+-- statement:
+--   The Orb construction uses the cent Comm property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/OrbitalIntegrals/TwistedOrbitalIntegrals/CentComm.lean#L33-L47
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/OrbitalIntegrals/TwistedOrbitalIntegrals/CentComm.lean#L33-L47
+
+import Mathlib
+import Definitions.hex_4b.hex_b2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_OrbitalIntegrals_QuotFubini
+import Definitions.hex_ca.hex_1f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_OrbitalIntegrals_TwistedOrbitalIntegrals_CentComm
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Module
+open UpperTheory UpperTheory.V UpperTheory.V.Z UpperTheory.V.Z.Tf UpperTheory.V.Z.Tf.Orb
+
+theorem UpperTheory.V.Z.Tf.Orb.centComm : CentComm := by sorry

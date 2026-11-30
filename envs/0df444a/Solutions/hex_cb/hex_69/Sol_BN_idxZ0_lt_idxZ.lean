@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for BN.idxZ0_lt_idxZ
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-28T23:19:55.431137+00:00
+-- url     : https://prove2.me/submissions/9d4a8c7f-0f8b-413f-a3f9-93cf273c43f8
+
+import Definitions.hex_32.hex_95.Def_BN_M_Basic
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Fintype.Option
+import Mathlib.Data.Fintype.Sum
+import Mathlib.Logic.Equiv.Fin.Basic
+import Definitions.hex_48.hex_02.Def_BN_M_Config
+import Theorems.hex_3f.hex_b8.Thm_BN_idxZ0_eq
+import Theorems.hex_e2.hex_a3.Thm_BN_idxZ_val
+import Theorems.hex_41.hex_6d.Thm_BN_posPart_apply
+attribute [local simp] BN.posPart_apply
+
+
+
+set_option autoImplicit true
+open BN
+open Matrix Finset Function
+open scoped Matrix
+noncomputable section
+variable {k p : ℕ}
+namespace BN
+theorem _root_.solution (i : Fin k) : (idxZ0 : ConfigIdx k p) < idxZ i := by
+  rw [Fin.lt_def, idxZ0_eq]
+  simp [idxZ_val]
+end BN

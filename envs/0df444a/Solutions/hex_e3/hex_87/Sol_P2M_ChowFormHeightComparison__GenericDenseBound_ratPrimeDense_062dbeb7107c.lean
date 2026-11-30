@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for P2M_ChowFormHeightComparison__GenericDenseBound_ratPrimeDense_062dbeb7107c
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-27T13:46:36.200698+00:00
+-- url     : https://prove2.me/submissions/7d3c334a-894c-441d-9921-624fbf0938b8
+
+import Mathlib
+import Definitions.hex_0d.hex_16.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PRatPrimeDense
+import Definitions.hex_4e.hex_46.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PFiniteSeparatingModel
+import Definitions.hex_1d.hex_c4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PRootsNear
+import Definitions.hex_56.hex_55.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PRootsBounded
+import Definitions.hex_7f.hex_af.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPolyNonvanishDense
+import Definitions.hex_e0.hex_e9.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNoetherProjection
+import Definitions.hex_05.hex_95.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PRootsLiftToZeros
+import Definitions.hex_6d.hex_21.Def_Development_WeilBound_CoreStatements_MinimalPrimeDimensions_ContinuousAeval
+import Theorems.hex_43.hex_b2.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_FiniteSeparatingModel_proof_59fe66e6e306
+import Theorems.hex_b9.hex_bd.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_NoetherProjection_proof_65b4dea3ff0d
+import Theorems.hex_37.hex_f0.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_PolyNonvanishDense_proof_de87f7ac635d
+import Theorems.hex_6d.hex_43.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RatPrimeDense_proof_9d77bb516c00
+import Theorems.hex_67.hex_5e.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RootsBounded_proof_671503a58d50
+import Theorems.hex_b7.hex_99.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RootsLiftToZeros_proof_20ae74ee621a
+import Theorems.hex_84.hex_47.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RootsNear_proof_821536a8ed45
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial Filter Topology NumberField
+open ChowFormHeightComparison₂ ChowFormHeightComparison₂.GenericDenseBound
+namespace ChowFormHeightComparison₂.GenericDenseBound
+theorem _root_.solution : GroundTheory.Heights₂.Heights.HilbertSamuel.RatPrimeDense.Statement :=
+  GroundTheory.Heights₂.Heights.HilbertSamuel.RatPrimeDense.proof
+    (GroundTheory.Heights₂.Heights.HilbertSamuel.FiniteSeparatingModel.proof
+      GroundTheory.Heights₂.Heights.HilbertSamuel.NoetherProjection.proof
+      GroundTheory.Heights₂.Heights.HilbertSamuel.RootsLiftToZeros.proof)
+    GroundTheory.Heights₂.Heights.HilbertSamuel.RootsNear.proof
+    GroundTheory.Heights₂.Heights.HilbertSamuel.RootsBounded.proof
+    GroundTheory.Heights₂.Heights.HilbertSamuel.PolyNonvanishDense.proof
+end ChowFormHeightComparison₂.GenericDenseBound

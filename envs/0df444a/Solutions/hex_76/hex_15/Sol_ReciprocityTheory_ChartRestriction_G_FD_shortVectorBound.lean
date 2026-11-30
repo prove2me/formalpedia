@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.G.FD.shortVectorBound
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-28T18:40:23.687938+00:00
+-- url     : https://prove2.me/submissions/876046a2-8719-47b8-9cb4-54a3fa1c0252
+
+import Definitions.hex_71.hex_d2.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ShortVectorBoundOfCoefficientBounds
+import Definitions.hex_00.hex_7d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ShortVectorSixthLemmaPrimeHolds
+import Definitions.hex_05.hex_8d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ShortVectorBound
+import Theorems.hex_bb.hex_09.Thm_ReciprocityTheory_ChartRestriction_G_FD_coefficientHeight_bound
+import Theorems.hex_b9.hex_2e.Thm_ReciprocityTheory_ChartRestriction_G_FD_coefficientIndex_lowerBound
+import Theorems.hex_0e.hex_74.Thm_ReciprocityTheory_ChartRestriction_G_FD_counting_exponential_sum_holds
+import Theorems.hex_b1.hex_3c.Thm_ReciprocityTheory_ChartRestriction_G_FD_cusp_coefficient_quantitative_holds
+import Theorems.hex_7f.hex_fe.Thm_ReciprocityTheory_ChartRestriction_G_FD_flowCoefficientDecay
+import Theorems.hex_dc.hex_30.Thm_ReciprocityTheory_ChartRestriction_G_FD_fourier_coefficients_holds
+import Theorems.hex_2b.hex_b6.Thm_ReciprocityTheory_ChartRestriction_G_FD_isotropic_outside_line
+import Theorems.hex_4e.hex_62.Thm_ReciprocityTheory_ChartRestriction_G_FD_shortVectorBound_of_coefficient_bounds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.FD
+variable {E : Type} [Field E] [NumberField E] [NumberField.IsCMField E]
+namespace ReciprocityTheory.ChartRestriction.G.FD
+theorem _root_.solution : ShortVectorBound (E := E) :=
+  shortVectorBound_of_coefficient_bounds fourier_coefficients_holds cusp_coefficient_quantitative_holds flowCoefficientDecay coefficientIndex_lowerBound coefficientHeight_bound counting_exponential_sum_holds isotropic_outside_line
+end ReciprocityTheory.ChartRestriction.G.FD

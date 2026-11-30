@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for LateralTheory.Fin.LeafBd.etale_boundary_map_of_thom_isomorphism
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T21:40:18.974237+00:00
+-- url     : https://prove2.me/submissions/6a4acb5c-d3aa-4555-b4e0-059ca0fc8557
+
+import Definitions.hex_7e.hex_9b.Def_Development_EtaleCohomology_CohomologicalPurity_LeafMonoPf
+import Definitions.hex_0b.hex_45.Def_Development_EtaleCohomology_CohomologicalPurity_LeafPushPf
+import Definitions.hex_f0.hex_ea.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGoodPf
+import Definitions.hex_f4.hex_e1.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDeltaPf
+import Definitions.hex_a0.hex_f9.Def_Development_EtaleCohomology_CohomologicalPurity_LeafExactPf
+import Definitions.hex_e4.hex_7e.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGenPf
+import Definitions.hex_c1.hex_14.Def_Development_EtaleCohomology_CohomologicalPurity_LeafImgHomPf
+import Definitions.hex_e2.hex_ca.Def_Development_EtaleCohomology_CohomologicalPurity_LeafImgPf
+import Definitions.hex_bf.hex_bf.Def_Development_EtaleCohomology_CohomologicalPurity_LeafBdCut
+import Definitions.hex_e0.hex_45.Def_Development_EtaleCohomology_CohomologicalPurity_PresSheafify
+import Definitions.hex_74.hex_2b.Def_Development_EtaleCohomology_CohomologicalPurity_FreePMapMk
+import Definitions.hex_d2.hex_d7.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafBd
+import Theorems.hex_2a.hex_6b.Thm_LateralTheory_Fin_LeafBd_etale_boundary_monomorphism_of_thom_isomorphism
+import Theorems.hex_6b.hex_66.Thm_LateralTheory_Fin_LeafBd_etale_relative_boundary_pushout_property_holds
+import Theorems.hex_99.hex_46.Thm_LateralTheory_Fin_LeafBd_etale_boundary_good_pair_of_thom_isomorphism
+import Theorems.hex_98.hex_8e.Thm_LateralTheory_Fin_LeafBd_etale_boundary_connecting_of_thom_isomorphism
+import Theorems.hex_9b.hex_3a.Thm_LateralTheory_Fin_LeafBd_etale_boundary_exact_of_thom_isomorphism
+import Theorems.hex_f9.hex_70.Thm_LateralTheory_Fin_LeafBd_etale_boundary_generator_of_thom_isomorphism
+import Theorems.hex_53.hex_8a.Thm_LateralTheory_Fin_LeafBd_etale_boundary_image_hom_of_thom_isomorphism
+import Theorems.hex_a3.hex_bb.Thm_LateralTheory_Fin_LeafBd_etale_boundary_image_of_thom_isomorphism
+import Theorems.hex_09.hex_c8.Thm_LateralTheory_CohomologicalPurity_Bd_goal_of
+import Theorems.hex_82.hex_6b.Thm_LateralTheory_CohomologicalPurity_Cl_goal_of
+import Theorems.hex_6e.hex_bc.Thm_LateralTheory_CohomologicalPurity_TubeCut_goal_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.Fin LateralTheory.Fin.LeafBd
+namespace LateralTheory.Fin.LeafBd
+theorem _root_.solution : LateralTheory.CohomologicalPurity.LeafBd := by
+  apply LateralTheory.CohomologicalPurity.Bd.goal_of <;> first | exact etale_boundary_monomorphism_of_thom_isomorphism | exact etale_relative_boundary_pushout_property_holds | exact etale_boundary_good_pair_of_thom_isomorphism | exact etale_boundary_connecting_of_thom_isomorphism | exact etale_boundary_exact_of_thom_isomorphism | exact etale_boundary_generator_of_thom_isomorphism | exact etale_boundary_image_hom_of_thom_isomorphism | exact etale_boundary_image_of_thom_isomorphism
+end LateralTheory.Fin.LeafBd

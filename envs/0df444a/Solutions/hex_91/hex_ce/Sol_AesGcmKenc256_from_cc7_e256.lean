@@ -1,0 +1,2673 @@
+-- Prove2me | solution 1 for AesGcmKenc256.from_cc7_e256
+-- status  : ACCEPTED   (prove)
+-- author  : @dbenbenn
+-- created : 2026-11-29T20:40:33.694672+00:00
+-- url     : https://prove2.me/submissions/259e7bc0-6bc3-430b-917a-3babb8d4b8fd
+
+import Mathlib.Algebra.Field.ZMod
+import Mathlib.Algebra.Polynomial.Reverse
+import Mathlib.Data.ZMod.Basic
+import Mathlib.RingTheory.AdjoinRoot
+import Mathlib.Tactic.ComputeDegree
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.LinearCombination
+import Definitions.hex_c9.hex_28.Def_AesGcmDebian_Spec
+import Definitions.hex_2b.hex_a8.Def_Arm64_ISA_Semantics
+import Definitions.hex_24.hex_2c.Def_Ke256B002
+import Theorems.hex_ab.hex_37.Thm_Arm64Facts_steps_codeLoaded_v2
+import Theorems.hex_a6.hex_ec.Thm_AesGcmKenc256_Rd_perm_e256
+import Theorems.hex_46.hex_c2.Thm_AesGcmKenc256_RdT_perm_e256
+import Theorems.hex_9a.hex_d1.Thm_AesGcmKenc256_Sim_cons_e256
+import Theorems.hex_47.hex_f2.Thm_AesGcmKenc256_Sim_nil_e256
+import Theorems.hex_02.hex_d8.Thm_AesGcmKenc256_Wr_perm_e256
+import Theorems.hex_64.hex_6e.Thm_AesGcmKenc256_ctrBlk_bytes_e256
+import Theorems.hex_62.hex_5c.Thm_AesGcmKenc256_fin_tag_e256
+import Theorems.hex_48.hex_be.Thm_AesGcmKenc256_one_ldr_off_e256
+import Theorems.hex_7a.hex_f7.Thm_AesGcmKenc256_one_ldrd_off_e256
+import Theorems.hex_da.hex_cc.Thm_AesGcmKenc256_one_pure_e256
+import Theorems.hex_df.hex_5b.Thm_AesGcmKenc256_rel_self_e256
+import Theorems.hex_35.hex_27.Thm_AesGcmKenc256_si_c_e256
+import Theorems.hex_e1.hex_d5.Thm_AesGcmKenc256_sim_chain_e256
+import Theorems.hex_b3.hex_4d.Thm_AesGcmKenc256_y_length_e256
+
+section
+-- module Solutions.AesGcmKencC256.Fw_Pieces
+/-! # Byte-slice ownership: reads, writes, splits
+
+Plain-Lean replacements for the parts of DeepMind's ProofLib (google-deepmind/code-verification
+@ 8c8d371f, Apache-2.0, `ProofLib/SepLogic/Bytes.lean`) that the x25519 ladder proofs use:
+`a ↦ₛ bs` owns `bs` at `a`; a store to an owned byte updates the list; `pointsTo64` and `memRegion`
+are byte slices. -/
+
+set_option autoImplicit false
+
+namespace Arm64
+
+/-! ## Memory facts about `write8` -/
+
+namespace Memory
+
+theorem read8_write8_same' (m : Memory) (x : BitVec 64) (v : BitVec 8) :
+    (m.write8 x v).read8 x = v := by
+  simp [write8, read8]
+
+theorem read8_write8_ne' (m : Memory) {x y : BitVec 64} (v : BitVec 8) (h : y ≠ x) :
+    (m.write8 x v).read8 y = m.read8 y := by
+  simp [write8, read8, h]
+
+theorem perm_write8' (m : Memory) (x y : BitVec 64) (v : BitVec 8) :
+    (m.write8 x v).perm y = m.perm y := by
+  by_cases h : y = x
+  · subst h; simp only [write8, perm, rawPerm, if_true]
+    cases hc : m.cells y with
+    | none => rfl
+    | some c => obtain ⟨p, b⟩ := c; cases p <;> rfl
+  · simp [write8, perm, h]
+
+theorem isAnon_write8' (m : Memory) (x y : BitVec 64) (v : BitVec 8) :
+    (m.write8 x v).isAnon y = m.isAnon y := by
+  by_cases h : y = x
+  · subst h; simp only [write8, isAnon, rawPerm, if_true]
+    cases hc : m.cells y with
+    | none => rfl
+    | some c => obtain ⟨p, b⟩ := c; cases p <;> rfl
+  · simp [write8, isAnon, h]
+
+theorem isLazyFree_write8_same' (m : Memory) (x : BitVec 64) (v : BitVec 8) :
+    (m.write8 x v).isLazyFree x = false := by
+  simp only [write8, isLazyFree, rawPerm, if_true]
+  cases hc : m.cells x with
+  | none => rfl
+  | some c => obtain ⟨p, b⟩ := c; cases p <;> rfl
+
+theorem isLazyFree_write8_ne' (m : Memory) {x y : BitVec 64} (v : BitVec 8) (h : y ≠ x) :
+    (m.write8 x v).isLazyFree y = m.isLazyFree y := by
+  simp [write8, isLazyFree, h]
+
+end Memory
+
+/-! ## Byte slices as heaps -/
+
+/-! ## Satisfaction-level reads and writes -/
+
+/-! ## Splitting byte slices -/
+
+end Arm64
+end
+
+section
+-- module Solutions.AesGcmKencC256.Fw_MkS
+/-! # Abstract machine states
+
+Every state inside a block proof is `mkS s0 pc r sp ps m v`: the state `s0` with the program
+counter, the general registers, the stack pointer, the flags, the memory and the vector registers
+replaced. The instruction evaluators map such states to such states, and these lemmas let `simp`
+compute the result without unfolding `State`. -/
+
+set_option autoImplicit false
+
+namespace AesGcmFw
+
+
+open Arm64
+
+theorem mkS_self (s : State) : mkS s s.pc s.regs.regs s.sp s.pstate s.mem s.vregs.regs = s := rfl
+
+/-- Register reads of the entry state, as `mkS` sees them. -/
+theorem readGpr_eq (s : State) (i : BitVec 5) (h : i ≠ 31#5) :
+    s.readReg64 (.gpr i) = s.regs.regs i := by
+  simp [State.readReg64, RegFile.read, h]
+
+end AesGcmFw
+end
+
+section
+-- module Solutions.AesGcmKencC256.Fw_Exec
+/-! # Execution by backward chaining, and the loop rules
+
+`Reach p s Q`: from `s` the program `p` reaches a state satisfying `Q`. `Reach.mk` runs one fetched
+instruction on an abstract state `mkS …`; `Reach.mkC` also keeps track of the loaded code.
+`Reach.loop` and `Reach.loop_from` are induction on the number of iterations left. -/
+
+set_option autoImplicit false
+
+namespace AesGcmFw
+
+open Arm64 Arm64.Obj
+
+theorem Steps.trans' {p : Program} {a b c : State} (h1 : Steps p a b) (h2 : Steps p b c) :
+    Steps p a c := by
+  induction h1 with
+  | refl => exact h2
+  | step h _ ih => exact Steps.step h (ih h2)
+
+theorem Reach.done {p : Program} {s : State} {Q : State → Prop} (h : Q s) : Reach p s Q :=
+  ⟨s, Steps.refl s, h⟩
+
+theorem Reach.exec {p : Program} {s : State} {Q : State → Prop} {i : Instr}
+    (hrun : s.status = .Running) (hf : p.fetchMem s.mem s.pc = some i)
+    (h : Reach p (execInstWithSvc (evalSvc p.svc) i s) Q) : Reach p s Q := by
+  obtain ⟨sf, hst, hq⟩ := h
+  exact ⟨sf, Steps.step (Step.exec hrun hf) hst, hq⟩
+
+theorem Reach.steps {p : Program} {s s' : State} {Q : State → Prop} (h1 : Steps p s s')
+    (h : Reach p s' Q) : Reach p s Q := by
+  obtain ⟨sf, hst, hq⟩ := h
+  exact ⟨sf, Steps.trans' h1 hst, hq⟩
+
+theorem Reach.trans {p : Program} {s : State} {M Q : State → Prop} (h : Reach p s M)
+    (hq : ∀ s, M s → Reach p s Q) : Reach p s Q := by
+  obtain ⟨sf, hst, h⟩ := h; exact Reach.steps hst (hq _ h)
+
+/-- One instruction on an abstract state: fetch `i`, compute `execInstWithSvc` (rewrite it with
+the `ex_*` lemmas). -/
+theorem Reach.mk {p : Program} {s0 : State} {pc : BitVec 64} {r : BitVec 5 → BitVec 64}
+    {sp : BitVec 64} {ps : PState} {m : Memory} {v : BitVec 5 → BitVec 128}
+    {Q : State → Prop} {i : Instr} (hrun : s0.status = .Running)
+    (hf : p.fetchMem m pc = some i)
+    (h : Reach p (execInstWithSvc (evalSvc p.svc) i (mkS s0 pc r sp ps m v)) Q) :
+    Reach p (mkS s0 pc r sp ps m v) Q :=
+  Reach.exec hrun hf h
+
+/-- Code loaded before stays loaded after any run. -/
+theorem codeLoaded_steps {p : Program} {s s' : State} (h : Steps p s s') (hL : p.CodeLoaded s.mem) :
+    p.CodeLoaded s'.mem := Arm64Facts.steps_codeLoaded_v2 h hL
+
+theorem pc_add (b : BitVec 64) (k j : Nat) :
+    b + BitVec.ofNat 64 k + BitVec.ofNat 64 j = b + BitVec.ofNat 64 (k + j) := by
+  rw [BitVec.add_assoc, BitVec.ofNat_add]
+
+/-! ## Loops -/
+
+end AesGcmFw
+end
+
+section
+-- module Solutions.AesGcmKencC256.Fw_Int
+/-! # One lemma per integer instruction shape, on abstract states `mkS` -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace AesGcmFw
+
+open Arm64 Arm64.Obj
+
+theorem awc_false_fst (x y : BitVec 64) : (AddWithCarry64 x y false).1 = x + y := by
+  apply BitVec.eq_of_toNat_eq
+  simp [AddWithCarry64, BitVec.toNat_setWidth]
+  omega
+
+theorem awc_sub (x y : BitVec 64) : (AddWithCarry64 x (~~~y) true).1 = x - y := by
+  simp only [AddWithCarry64, if_true]
+  apply BitVec.eq_of_toNat_eq
+  simp only [BitVec.truncate_eq_setWidth, BitVec.zeroExtend_eq_setWidth, BitVec.toNat_setWidth,
+    BitVec.toNat_add, BitVec.toNat_not, BitVec.toNat_sub, BitVec.toNat_ofNat]
+  have hx := x.isLt; have hy := y.isLt
+  omega
+
+section exec
+variable {svc : State → State} {s0 : State} {pc : BitVec 64} {r : BitVec 5 → BitVec 64}
+  {sp : BitVec 64} {ps : PState} {m : Memory} {v : BitVec 5 → BitVec 128}
+
+theorem ex_mov (d n : BitVec 5) (hd : d ≠ 31#5) (hn : n ≠ 31#5) :
+    execInstWithSvc svc (.logicalShift .W64 .ORR (.gpr d) .xzr (.gpr n) .LSL 0) (mkS s0 pc r sp ps m v) =
+      mkS s0 (pc + 4#64) (upd r d (r n)) sp ps m v := by
+  simp [execInstWithSvc, execLogicalShift, evalLogical, State.readReg, State.writeReg, shiftVal,
+    shift64, hd, hn]
+
+theorem ex_add_gpr_sp (d : BitVec 5) (hd : d ≠ 31#5) (imm : BitVec 12) :
+    execInstWithSvc svc (.addSubImm .W64 .ADD (.gpr d) .sp imm false) (mkS s0 pc r sp ps m v) =
+      mkS s0 (pc + 4#64) (upd r d (sp + imm.zeroExtend 64)) sp ps m v := by
+  simp [execInstWithSvc, evalAddSub, State.readReg, State.writeReg, awc_false_fst, hd]
+
+theorem ex_sub_imm (d n : BitVec 5) (hd : d ≠ 31#5) (hn : n ≠ 31#5) (imm : BitVec 12) :
+    execInstWithSvc svc (.addSubImm .W64 .SUB (.gpr d) (.gpr n) imm false) (mkS s0 pc r sp ps m v) =
+      mkS s0 (pc + 4#64) (upd r d (r n - imm.zeroExtend 64)) sp ps m v := by
+  simp [execInstWithSvc, evalAddSub, State.readReg, State.writeReg, awc_sub, hd, hn]
+
+theorem ex_cmp_imm (n : BitVec 5) (hn : n ≠ 31#5) (imm : BitVec 12) :
+    execInstWithSvc svc (.addSubImm .W64 .SUBS .xzr (.gpr n) imm false) (mkS s0 pc r sp ps m v) =
+      mkS s0 (pc + 4#64) r sp (AddWithCarry64 (r n) (~~~(imm.zeroExtend 64)) true).2 m v := by
+  simp [execInstWithSvc, evalAddSub, State.readReg, State.writeReg, hn]
+
+theorem ex_and_imm (d n : BitVec 5) (hd : d ≠ 31#5) (hn : n ≠ 31#5) (mask : BitVec 64) :
+    execInstWithSvc svc (.logicalImm .W64 .AND (.gpr d) (.gpr n) mask) (mkS s0 pc r sp ps m v) =
+      mkS s0 (pc + 4#64) (upd r d (r n &&& mask)) sp ps m v := by
+  simp [execInstWithSvc, evalLogical, State.readReg, State.writeReg, hd, hn]
+
+theorem ex_add_shift (d n k : BitVec 5) (hd : d ≠ 31#5) (hn : n ≠ 31#5) (hk : k ≠ 31#5)
+    (sh : ShiftType) (amt : Nat) :
+    execInstWithSvc svc (.addSubShift .W64 .ADD (.gpr d) (.gpr n) (.gpr k) sh amt)
+        (mkS s0 pc r sp ps m v) =
+      mkS s0 (pc + 4#64) (upd r d (r n + shift64 (r k) sh amt)) sp ps m v := by
+  simp [execInstWithSvc, evalAddSub, State.readReg, State.writeReg, shiftVal, awc_false_fst, hd, hn,
+    hk]
+
+theorem ex_b (off : BitVec 64) :
+    execInstWithSvc svc (.b off) (mkS s0 pc r sp ps m v) = mkS s0 (pc + off) r sp ps m v := by
+  simp [execInstWithSvc]
+
+theorem ex_sub_shift0 (d n k : BitVec 5) (hd : d ≠ 31#5) (hn : n ≠ 31#5) (hk : k ≠ 31#5) :
+    execInstWithSvc svc (.addSubShift .W64 .SUB (.gpr d) (.gpr n) (.gpr k) .LSL 0)
+        (mkS s0 pc r sp ps m v) =
+      mkS s0 (pc + 4#64) (upd r d (r n - r k)) sp ps m v := by
+  simp [execInstWithSvc, evalAddSub, State.readReg, State.writeReg, shiftVal, shift64, awc_sub,
+    hd, hn, hk]
+
+theorem ex_add_shift0 (d n k : BitVec 5) (hd : d ≠ 31#5) (hn : n ≠ 31#5) (hk : k ≠ 31#5) :
+    execInstWithSvc svc (.addSubShift .W64 .ADD (.gpr d) (.gpr n) (.gpr k) .LSL 0)
+        (mkS s0 pc r sp ps m v) =
+      mkS s0 (pc + 4#64) (upd r d (r n + r k)) sp ps m v := by
+  simp [execInstWithSvc, evalAddSub, State.readReg, State.writeReg, shiftVal, shift64,
+    awc_false_fst, hd, hn, hk]
+
+theorem ex_cmp_reg (n k : BitVec 5) (hn : n ≠ 31#5) (hk : k ≠ 31#5) :
+    execInstWithSvc svc (.addSubShift .W64 .SUBS .xzr (.gpr n) (.gpr k) .LSL 0)
+        (mkS s0 pc r sp ps m v) =
+      mkS s0 (pc + 4#64) r sp (AddWithCarry64 (r n) (~~~(r k)) true).2 m v := by
+  simp [execInstWithSvc, evalAddSub, State.readReg, State.writeReg, shiftVal, shift64, hn, hk]
+
+theorem ex_csel (c : CondCode) (d n k : BitVec 5) (hd : d ≠ 31#5) (hn : n ≠ 31#5)
+    (hk : k ≠ 31#5) :
+    execInstWithSvc svc (.condSelect .W64 .CSEL (.gpr d) (.gpr n) (.gpr k) c)
+        (mkS s0 pc r sp ps m v) =
+      mkS s0 (pc + 4#64) (upd r d (if ConditionHolds c ps = true then r n else r k)) sp ps m v := by
+  by_cases h : ConditionHolds c ps = true <;>
+    simp [execInstWithSvc, State.readReg, State.writeReg, hd, hn, hk, h]
+
+end exec
+
+/-! ## Flags of `cmp` -/
+
+end AesGcmFw
+end
+
+section
+-- module Solutions.AesGcmKencC256.Fw_Mem
+/-! # Loads and stores inside owned or read-only byte lists; stack regions
+
+* `memRegion_split`, `memRegion_merge`: stack frames.
+* `Readable m a bs`: the bytes of `bs` at `a` are readable and hold `bs` (from `a ↦ₛ bs` or
+  `a ↦ᵣ bs`), with `read128_of`, `read64_of`, `read32_of`, `canRead_slice`.
+* `sat_write128`, `sat_write64'`: a store inside owned bytes. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace AesGcmFw
+
+open Arm64 Arm64.Obj
+open AesGcmDebian (leBytes)
+
+/-! ## Reading -/
+
+theorem add_add_ofNat (a : BitVec 64) (x y : Nat) :
+    a + BitVec.ofNat 64 x + BitVec.ofNat 64 y = a + BitVec.ofNat 64 (x + y) := by
+  rw [BitVec.add_assoc, BitVec.ofNat_add]
+
+/-- Byte `j` of a `read64` is the memory byte at `a + j`. -/
+theorem read64_byte (m : Memory) (a : BitVec 64) (j : Nat) (hj : j < 8) :
+    (m.read64 a).extractLsb' (8 * j) 8 = m.read8 (a + BitVec.ofNat 64 j) := by
+  simp only [Memory.read64]
+  rw [show a + 0#64 = a + BitVec.ofNat 64 0 by rfl]
+  apply BitVec.eq_of_getLsbD_eq; intro i hi
+  simp only [BitVec.getLsbD_extractLsb']
+  interval_cases j <;> interval_cases i <;> simp only [← BitVec.getLsbD_eq_getElem, BitVec.getLsbD_append] <;> simp
+
+/-- Byte `j` of a `read128` is the memory byte at `a + j`. -/
+theorem read128_byte (m : Memory) (a : BitVec 64) (j : Nat) (hj : j < 16) :
+    (m.read128 a).extractLsb' (8 * j) 8 = m.read8 (a + BitVec.ofNat 64 j) := by
+  simp only [Memory.read128]
+  by_cases h : j < 8
+  · have : (m.read64 (a + 8#64) ++ m.read64 a).extractLsb' (8 * j) 8 =
+        (m.read64 a).extractLsb' (8 * j) 8 := by
+      apply BitVec.eq_of_getLsbD_eq; intro i hi
+      simp only [BitVec.getLsbD_extractLsb', BitVec.getLsbD_append]
+      simp [show 8 * j + i < 64 by omega]
+    rw [this, read64_byte m a j h]
+  · have : (m.read64 (a + 8#64) ++ m.read64 a).extractLsb' (8 * j) 8 =
+        (m.read64 (a + 8#64)).extractLsb' (8 * (j - 8)) 8 := by
+      apply BitVec.eq_of_getLsbD_eq; intro i hi
+      simp only [BitVec.getLsbD_extractLsb', BitVec.getLsbD_append]
+      rw [show 8 * j + i - 64 = 8 * (j - 8) + i by omega]
+      simp [show ¬ 8 * j + i < 64 by omega]
+    rw [this, read64_byte m (a + 8#64) (j - 8) (by omega),
+      show (8#64 : BitVec 64) = BitVec.ofNat 64 8 from rfl, add_add_ofNat,
+      show 8 + (j - 8) = j by omega]
+
+/-! ## Writing -/
+
+theorem leBytes_getElem {w : Nat} (n : Nat) (v : BitVec w) (j : Nat)
+    (hj : j < (leBytes n v).length) : (leBytes n v)[j] = v.extractLsb' (8 * j) 8 := by
+  simp [leBytes]
+
+end AesGcmFw
+end
+
+section
+-- module Solutions.AesGcmKencC256.Fw_Program
+/-! # The placed program: environment, hooks, and instruction fetch through code slices
+
+`P pl ex` is `opensslDebianAesGcmLib.program pl ex`. No hook has its entry point inside the text
+block (`hook_none_in`); at an external function's address the hook is that function's
+(`hook_extern`).
+
+Instructions are fetched **through a code slice**, so that the 66,656-byte code list is traversed
+once per function and never evaluated again:
+
+```
+theorem sl_foo : Slice 0x2a0 [0xd503245f#32, 0xb940f043#32, …] := by
+  unfold Slice; decide +kernel
+theorem f_2a4 (hP : …Placeable pl) (hCL : (P pl ex).CodeLoaded m) :
+    (P pl ex).fetchMem m (pl.base + BitVec.ofNat 64 0x2a4) = some (…) :=
+  fetch_slice hP hCL sl_foo 1 0x2a4 (by rfl) (by decide) (by decide +kernel) (by rfl)
+```
+-/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace AesGcmFw
+
+open Arm64 Arm64.Obj AesGcmDebian
+
+theorem lib_text : opensslDebianAesGcmLib.text = opensslDebianAesGcmText := by
+  unfold opensslDebianAesGcmLib; rfl
+
+theorem text_code : opensslDebianAesGcmText.code = opensslDebianAesGcmPlacedCode := by
+  unfold opensslDebianAesGcmText; rfl
+
+theorem code_length : opensslDebianAesGcmPlacedCode.length = 66656 := by decide +kernel
+
+theorem text_length : opensslDebianAesGcmLib.text.code.length = 66656 := by
+  rw [lib_text, text_code, code_length]
+
+theorem text_align : opensslDebianAesGcmText.align = 32 := by unfold opensslDebianAesGcmText; rfl
+
+theorem patched_length_gen (blk : CodeBlock) (pl : Placement) :
+    (blk.patched pl).length = 4 * (blk.code.length / 4) := by
+  unfold CodeBlock.patched
+  rw [List.length_flatMap]
+  have : ∀ n, (List.map (fun j => (bytesOfWordLE (blk.patchedWord pl (4 * j))).length)
+      (List.range n)).sum = 4 * n := by
+    intro n
+    induction n with
+    | zero => rfl
+    | succ n ih =>
+      rw [List.range_succ, List.map_append, List.sum_append, ih]
+      simp [bytesOfWordLE, bytesLE]; omega
+  exact this _
+
+theorem patched_length (pl : Placement) :
+    (opensslDebianAesGcmLib.text.patched pl).length = 66656 := by
+  rw [patched_length_gen, text_length]
+
+theorem prog_code (pl : Placement) (ex : String → Option (State → State)) :
+    (P pl ex).code = opensslDebianAesGcmLib.text.patched pl := by
+  rw [P, PlacedLib.program]
+
+theorem prog_base (pl : Placement) (ex : String → Option (State → State)) :
+    (P pl ex).base = pl.base := by
+  rw [P, PlacedLib.program]
+
+/-! ## The environment -/
+
+theorem textPlaceable {pl : Placement} (hP : opensslDebianAesGcmLib.Placeable pl) :
+    opensslDebianAesGcmText.Placeable pl := lib_text ▸ hP.text
+
+theorem base_mod4 {pl : Placement} (hP : opensslDebianAesGcmLib.Placeable pl) :
+    pl.base.toNat % 4 = 0 := by
+  have := (textPlaceable hP).base_aligned
+  rw [text_align] at this; omega
+
+theorem base_nowrap {pl : Placement} (hP : opensslDebianAesGcmLib.Placeable pl) :
+    pl.base.toNat + 66656 ≤ 2 ^ 64 := by
+  have := (textPlaceable hP).no_wrap
+  rwa [text_code, code_length] at this
+
+/-! ## Hooks -/
+
+theorem stub_far {pl : Placement} (hP : opensslDebianAesGcmLib.Placeable pl) (e : String)
+    (he : e ∈ opensslDebianAesGcmText.externs) : 66656 ≤ (pl.ρ e - pl.base).toNat := by
+  have := ((textPlaceable hP).externs_ok e he).2
+  rwa [text_code, code_length] at this
+
+theorem prog_externAt (pl : Placement) (ex : String → Option (State → State)) (a : BitVec 64) :
+    (P pl ex).externAt? a =
+      ((opensslDebianAesGcmText.externs.map fun e' => (e', (pl.ρ e' - pl.base).toNat)).findSome?
+        (fun (n, o) => if o == (a - pl.base).toNat then ex n else none)).or
+      (opensslDebianAesGcmText.symbols.findSome?
+        (fun (n, o) => if o == (a - pl.base).toNat then (none : Option (State → State)) else none)) := by
+  simp only [Program.externAt?, Program.hookAtOff?, P, PlacedLib.program, lib_text]
+
+theorem findSome_none {α β : Type} (L : List α) (f : α → Option β) (h : ∀ x ∈ L, f x = none) :
+    L.findSome? f = none := by
+  rw [List.findSome?_eq_none_iff]; exact h
+
+/-- No hook has its entry point inside the text block. -/
+theorem hook_none_in {pl : Placement} (hP : opensslDebianAesGcmLib.Placeable pl)
+    (ex : String → Option (State → State)) {off : Nat} (hoff : off < 66656) :
+    (P pl ex).externAt? (pl.base + BitVec.ofNat 64 off) = none := by
+  have e : (pl.base + BitVec.ofNat 64 off - pl.base).toNat = off := by
+    rw [BitVec.add_comm, BitVec.add_sub_cancel, BitVec.toNat_ofNat]; omega
+  rw [prog_externAt, e]
+  rw [findSome_none, findSome_none]
+  · rfl
+  · intro x _; exact ite_self _
+  · intro x hx
+    obtain ⟨e', he', rfl⟩ := List.mem_map.mp hx
+    have := stub_far hP e' he'
+    have hne : ((pl.ρ e' - pl.base).toNat == off) = false := by
+      simp only [beq_eq_false_iff_ne]; omega
+    simp only [hne, Bool.false_eq_true, ite_false]
+
+/-! ## Fetch -/
+
+theorem length_bytesOfWordLE (w : BitVec 32) : (bytesOfWordLE w).length = 4 := by
+  simp [bytesOfWordLE, bytesLE]
+
+theorem drop_take_flatMap_bytesOfWordLE {α : Type} (g : α → BitVec 32) :
+    ∀ (L : List α) (j : Nat) (hj : j < L.length),
+      ((L.flatMap fun a => bytesOfWordLE (g a)).drop (4 * j)).take 4 =
+        bytesOfWordLE (g (L[j]'hj))
+  | [], _, hj => by simp at hj
+  | a :: L, 0, _ => by
+    simp only [List.flatMap_cons, Nat.mul_zero, List.drop_zero, List.getElem_cons_zero]
+    rw [List.take_append_of_le_length (by simp [length_bytesOfWordLE])]
+    exact List.take_of_length_le (by simp [length_bytesOfWordLE])
+  | a :: L, j + 1, hj => by
+    simp only [List.flatMap_cons, List.getElem_cons_succ]
+    rw [show 4 * (j + 1) = (bytesOfWordLE (g a)).length + 4 * j by
+          simp [length_bytesOfWordLE]; omega,
+      ← List.drop_drop, List.drop_left]
+    exact drop_take_flatMap_bytesOfWordLE g L j (by simp at hj; omega)
+
+theorem take4_drop_patched {blk : CodeBlock} {pl : Placement} {off : Nat}
+    (hal : off % 4 = 0) (hlen : off + 4 ≤ blk.code.length) :
+    ((blk.patched pl).drop off).take 4 = bytesOfWordLE (blk.patchedWord pl off) := by
+  have hj : off / 4 < (List.range (blk.code.length / 4)).length := by
+    simp only [List.length_range]; omega
+  have h := drop_take_flatMap_bytesOfWordLE (fun j => blk.patchedWord pl (4 * j))
+    (List.range (blk.code.length / 4)) (off / 4) hj
+  rw [List.getElem_range, show 4 * (off / 4) = off by omega] at h
+  exact h
+
+theorem codeLoaded_cell {p : Program} {m : Memory} (h : p.CodeLoaded m) (i : Nat)
+    (hi : i < p.code.length) :
+    m.read8 (p.base + BitVec.ofNat 64 i) = p.code[i] ∧
+    m.perm (p.base + BitVec.ofNat 64 i) = some Perm.rx := by
+  unfold Program.CodeLoaded at h
+  exact ⟨(h.2.2 i hi).1, (h.2.2 i hi).2.1⟩
+
+/-- Byte `k < 4` of the word at aligned offset `off` of the placed code. -/
+theorem read8_code {pl : Placement} {ex : String → Option (State → State)} {m : Memory}
+    (hCL : (P pl ex).CodeLoaded m) {off k : Nat}
+    (hal : off % 4 = 0) (hlen : off + 4 ≤ 66656) (hk : k < 4) :
+    m.read8 (pl.base + BitVec.ofNat 64 off + BitVec.ofNat 64 k) =
+      (opensslDebianAesGcmLib.text.patchedWord pl off).extractLsb' (8 * k) 8 ∧
+    m.perm (pl.base + BitVec.ofNat 64 off + BitVec.ofNat 64 k) = some Perm.rx := by
+  have hl : (P pl ex).code.length = 66656 := by rw [prog_code]; exact patched_length pl
+  have h := codeLoaded_cell hCL (off + k) (by omega)
+  have ha : pl.base + BitVec.ofNat 64 off + BitVec.ofNat 64 k =
+      (P pl ex).base + BitVec.ofNat 64 (off + k) := by
+    rw [prog_base, pc_add]
+  rw [ha]
+  refine ⟨?_, h.2⟩
+  rw [h.1]
+  have ht := take4_drop_patched (blk := opensslDebianAesGcmLib.text) (pl := pl) hal
+    (by rw [text_length]; exact hlen)
+  have e1 : (P pl ex).code[off + k]'(by omega) =
+      (((opensslDebianAesGcmLib.text.patched pl).drop off).take 4)[k]'(by
+        simp [List.length_take, List.length_drop, patched_length]; omega) := by
+    simp only [List.getElem_take, List.getElem_drop, prog_code]
+  rw [e1]
+  simp only [ht, bytesOfWordLE, bytesLE, List.getElem_map, List.getElem_range]
+  apply BitVec.eq_of_getLsbD_eq; intro i hi
+  simp only [BitVec.getLsbD_extractLsb', BitVec.getLsbD_setWidth]
+  have : 8 * k + i < 32 := by omega
+  simp [hi, this]; omega
+
+/-- Fetch at an aligned offset of the block: decode of the relocated word. -/
+theorem fetch_word {pl : Placement} {ex : String → Option (State → State)} {m : Memory}
+    (hP : opensslDebianAesGcmLib.Placeable pl)
+    (hCL : (P pl ex).CodeLoaded m) {off : Nat} (hal : off % 4 = 0) (hlen : off + 4 ≤ 66656) :
+    (P pl ex).fetchMem m (pl.base + BitVec.ofNat 64 off) =
+      decode (opensslDebianAesGcmText.patchedWord pl off) := by
+  rw [← lib_text]
+  have hb4 := base_mod4 hP
+  have hnw := base_nowrap hP
+  have hpc : (pl.base + BitVec.ofNat 64 off).toNat % 4 = 0 := by
+    rw [BitVec.toNat_add, BitVec.toNat_ofNat]
+    have h1 : off % 2 ^ 64 = off := Nat.mod_eq_of_lt (by omega)
+    have h2 : (pl.base.toNat + off) % 2 ^ 64 = pl.base.toNat + off := Nat.mod_eq_of_lt (by omega)
+    rw [h1, h2]; omega
+  have r0 := read8_code hCL hal hlen (k := 0) (by omega)
+  have r1 := read8_code hCL hal hlen (k := 1) (by omega)
+  have r2 := read8_code hCL hal hlen (k := 2) (by omega)
+  have r3 := read8_code hCL hal hlen (k := 3) (by omega)
+  simp only [Program.fetchMem, hook_none_in hP ex (show off < 66656 by omega), Option.isSome_none,
+    Bool.false_eq_true, if_false, hpc, ne_eq, not_true_eq_false]
+  generalize ha : pl.base + BitVec.ofNat 64 off = a at *
+  simp only [Nat.mul_zero, Nat.mul_one, Nat.reduceMul] at r0 r1 r2 r3
+  have hx : m.canExec a 4 = true := by
+    simp only [Memory.canExec, Memory.allPerm, BitVec.add_assoc, BitVec.reduceAdd]
+    simp only [BitVec.add_zero] at r0
+    simp [r0.2, r1.2, r2.2, r3.2, Perm.rx]
+  simp only [hx, Bool.not_true, Bool.false_eq_true, if_false]
+  congr 1
+  simp only [Memory.read32]
+  rw [r0.1, r1.1, r2.1, r3.1]
+  apply BitVec.eq_of_getLsbD_eq; intro i hi
+  simp only [BitVec.getLsbD_append, BitVec.getLsbD_extractLsb']
+  interval_cases i <;> simp
+
+theorem patchedWord_plain (pl : Placement) {off : Nat}
+    (h : opensslDebianAesGcmText.relocAt? off = none) :
+    opensslDebianAesGcmText.patchedWord pl off = opensslDebianAesGcmText.wordAt off := by
+  simp [CodeBlock.patchedWord, h]
+
+/-! ## Code slices -/
+
+theorem wordOfBytesLE_flatMap (W : List (BitVec 32)) (i : Nat) (hi : i < W.length)
+    (code : List (BitVec 8)) (F : Nat)
+    (h : (code.drop F).take (4 * W.length) = W.flatMap bytesOfWordLE) :
+    wordOfBytesLE code (F + 4 * i) = W[i] := by
+  have h4 := drop_take_flatMap_bytesOfWordLE (fun w => w) W i hi
+  rw [← h] at h4
+  have hbyte : ∀ k, k < 4 → code.getD (F + 4 * i + k) 0#8 = (W[i]).extractLsb' (8 * k) 8 := by
+    intro k hk
+    have := congrArg (fun l : List (BitVec 8) => l[k]?) h4
+    simp only [List.getElem?_take, List.getElem?_drop, if_pos hk,
+      if_pos (show 4 * i + k < 4 * W.length by omega)] at this
+    rw [List.getD_eq_getElem?_getD, Nat.add_assoc, this]
+    have e : (bytesOfWordLE W[i])[k]? = some ((W[i]).extractLsb' (8 * k) 8) := by
+      rw [List.getElem?_eq_getElem (by rw [length_bytesOfWordLE]; exact hk)]
+      simp only [bytesOfWordLE, bytesLE, List.getElem_map, List.getElem_range, Option.some.injEq]
+      apply BitVec.eq_of_getLsbD_eq; intro j hj
+      simp only [BitVec.getLsbD_extractLsb', BitVec.getLsbD_setWidth]
+      have : 8 * k + j < 32 := by omega
+      simp [hj, this]; omega
+    rw [e]; rfl
+  have b0 := hbyte 0 (by omega)
+  have b1 := hbyte 1 (by omega)
+  have b2 := hbyte 2 (by omega)
+  have b3 := hbyte 3 (by omega)
+  rw [Nat.add_zero] at b0
+  unfold wordOfBytesLE
+  rw [b0, b1, b2, b3]
+  generalize W[i] = w
+  apply BitVec.eq_of_getLsbD_eq; intro j hj
+  simp only [BitVec.truncate_eq_setWidth, BitVec.zeroExtend_eq_setWidth, BitVec.getLsbD_or,
+    BitVec.getLsbD_shiftLeft, BitVec.getLsbD_setWidth, BitVec.getLsbD_extractLsb']
+  interval_cases j <;> simp
+
+theorem wordAt_of_slice {F : Nat} {W : List (BitVec 32)} (S : Slice F W) (i : Nat)
+    (hi : i < W.length) : opensslDebianAesGcmText.wordAt (F + 4 * i) = W[i] := by
+  unfold CodeBlock.wordAt
+  rw [text_code]
+  exact wordOfBytesLE_flatMap W i hi _ F S
+
+/-- Fetch of the unrelocated instruction `i` of a slice, at offset `off = F + 4 i`. -/
+theorem fetch_slice {pl : Placement} {ex : String → Option (State → State)} {m : Memory}
+    (hP : opensslDebianAesGcmLib.Placeable pl) (hCL : (P pl ex).CodeLoaded m)
+    {F : Nat} {W : List (BitVec 32)} (S : Slice F W) (i off : Nat) {w : BitVec 32} {ins : Instr}
+    (hw : W[i]? = some w) (hoff : off = F + 4 * i ∧ off % 4 = 0 ∧ off + 4 ≤ 66656)
+    (hr : opensslDebianAesGcmText.relocAt? off = none) (hd : decode w = some ins) :
+    (P pl ex).fetchMem m (pl.base + BitVec.ofNat 64 off) = some ins := by
+  obtain ⟨hi, hw'⟩ := List.getElem?_eq_some_iff.mp hw
+  rw [fetch_word hP hCL hoff.2.1 hoff.2.2, patchedWord_plain pl hr, hoff.1,
+    wordAt_of_slice S i hi, hw', hd]
+
+/-- No relocation lies in `[F, F + len)`: then `relocAt?` is `none` there. -/
+theorem relocAt_none_of_range {F len off : Nat}
+    (h : (opensslDebianAesGcmText.relocs.all fun r => decide (r.off < F ∨ F + len ≤ r.off)) = true)
+    (h1 : F ≤ off) (h2 : off < F + len) : opensslDebianAesGcmText.relocAt? off = none := by
+  unfold CodeBlock.relocAt?
+  rw [List.find?_eq_none]
+  intro r hr
+  have := of_decide_eq_true (List.all_eq_true.mp h r hr)
+  simp only [beq_iff_eq]; omega
+
+/-! ## Function addresses -/
+
+end AesGcmFw
+end
+
+section
+-- module Solutions.AesGcmKencC256.Fw_Vec
+/-! # One lemma per vector instruction shape, on abstract states `mkS`
+
+Vector results are stated through `lo`, `hi` (the 64-bit halves), `pm` (the 64 × 64 carry-less
+product) and `rev64`. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace AesGcmFw
+
+open Arm64 Arm64.Obj
+
+theorem lo_append (a b : BitVec 64) : lo (a ++ b) = b := by
+  apply BitVec.eq_of_getLsbD_eq; intro i hi'
+  simp only [lo, BitVec.getLsbD_extractLsb', BitVec.getLsbD_append]
+  simp [hi']
+
+end AesGcmFw
+end
+
+section
+-- module Solutions.AesGcmKencC256.Ghash_Math
+/-! # The code's Karatsuba products and reduction, in terms of `clmul`, `montReduce` and `•` -/
+
+namespace AesGcmGh
+
+open AesGcmDebian Polynomial AesGcmFw
+
+/-! ## `polyMul` -/
+
+/-! ## `montReduce` is linear -/
+
+/-! ## The Karatsuba form of a 256-bit product -/
+
+/-! ## The field -/
+
+/-! ## Products against the twisted table -/
+
+/-! ## GHASH -/
+
+theorem G_append (H Y : BitVec 128) (a b : List (BitVec 128)) : G H Y (a ++ b) = G H (G H Y a) b := by
+  simp [G, List.foldl_append]
+
+end AesGcmGh
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kdec_Ctr
+/-! # Mathematics of the unroll8 decrypt kernels, independent of the machine code
+
+* counter mode over whole blocks, block by block (`gctr_blocks`);
+* the code's 32-bit counter (`rev32`, add to lane 3, `rev32`) is `incN` (`ctr_bytes`);
+* GHASH over concatenated byte strings (`ghashFrom_append`);
+* the aggregated GHASH of any number of blocks with one sum of products by `H^n … H^1`
+  (`G_agg`), which the kernels use with 1 to 8 blocks. -/
+
+namespace AesGcmKdec
+
+open AesGcmDebian Sp80038D Fips197 AesGcmGh
+
+/-! ## Chunks -/
+
+theorem chunks16_length (x : List (BitVec 8)) (n : Nat) (hx : x.length = 16 * n) :
+    (chunks16 x).length = n := by
+  simp [chunks16, hx]; omega
+
+theorem chunks16_getElem (x : List (BitVec 8)) (i : Nat) (hi : i < (chunks16 x).length) :
+    (chunks16 x)[i] = (x.drop (16 * i)).take 16 := by
+  simp [chunks16]
+
+theorem chunks16_append (a b : List (BitVec 8)) (n : Nat) (ha : a.length = 16 * n) :
+    chunks16 (a ++ b) = chunks16 a ++ chunks16 b := by
+  unfold chunks16
+  have h1 : ((a ++ b).length + 15) / 16 = n + (b.length + 15) / 16 := by
+    simp [ha]; omega
+  have h2 : (a.length + 15) / 16 = n := by omega
+  rw [h1, h2, List.range_add, List.map_append, List.map_map]
+  congr 1
+  · apply List.map_congr_left
+    intro i hi
+    have hi : i < n := List.mem_range.mp hi
+    rw [List.drop_append_of_le_length (by omega), List.take_append_of_le_length]
+    simp [ha]; omega
+  · apply List.map_congr_left
+    intro i _
+    simp only [Function.comp]
+    rw [List.drop_append, List.drop_eq_nil_of_le (by omega), List.nil_append]
+    congr 2
+    omega
+
+/-! ## Counter mode, block by block -/
+
+/-! ## The code's counter -/
+
+/-! ## GHASH over byte strings -/
+
+/-! ## Aggregated GHASH -/
+
+end AesGcmKdec
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_Run
+/-! # A block executor
+
+`eff i s` is the effect of the instruction `i` when its memory accesses are permitted (`Ok i s`).
+`chain` runs a list of instructions by evaluation. -/
+
+set_option autoImplicit false
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian
+
+/-! ## `Good` per instruction shape -/
+
+theorem good_pure {i : Instr}
+    (h : ∀ (svc : State → State) (s : State),
+      execInstWithSvc svc i s = eff i s ∧ (eff i s).status = s.status ∧ (eff i s).pc = s.pc + 4#64) :
+    Good i := fun svc s _ => h svc s
+
+theorem good_nil : ∀ i ∈ ([] : List Instr), Good i := fun _ h => absurd h (List.not_mem_nil)
+
+theorem good_cons {a : Instr} {l : List Instr} (h : Good a) (t : ∀ i ∈ l, Good i) :
+    ∀ i ∈ a :: l, Good i := List.forall_mem_cons.mpr ⟨h, t⟩
+
+theorem good_ldr (sz : SimdMemSize) (vt : BitVec 5) (addr : AddrMode) : Good (.ldrSimd sz vt addr) := by
+  intro svc s ⟨h1, h2⟩
+  refine ⟨?_, ?_, ?_⟩
+  · simp [execInstWithSvc, eff, h1, h2, wbk] <;> rfl
+  · show (wbk s _).status = _; simp
+  · show (wbk s _).pc + 4#64 = _; simp
+
+theorem good_str (sz : SimdMemSize) (vt : BitVec 5) (addr : AddrMode) : Good (.strSimd sz vt addr) := by
+  intro svc s ⟨h1, h2⟩
+  refine ⟨?_, ?_, ?_⟩
+  · simp [execInstWithSvc, eff, h1, h2, wbk] <;> rfl
+  · show (wbk (s.setMem _) _).status = _; rw [wbk_status]; rfl
+  · show (wbk (s.setMem _) _).pc + 4#64 = _; rw [wbk_pc]; rfl
+
+theorem good_ldp (sz : SimdMemSize) (a b : BitVec 5) (addr : AddrMode) : Good (.ldpSimd sz a b addr) := by
+  intro svc s ⟨h1, h2, h3⟩
+  refine ⟨?_, ?_, ?_⟩
+  · cases sz <;> simp only [stepBytes, SimdMemSize.bytes] at h2 h3 <;>
+      simp [execInstWithSvc, eff, stepBytes, SimdMemSize.bytes, h1, h2, h3, wbk] <;> rfl
+  · show (wbk s _).status = _; simp
+  · show (wbk s _).pc + 4#64 = _; simp
+
+theorem good_stp (sz : SimdMemSize) (a b : BitVec 5) (addr : AddrMode) : Good (.stpSimd sz a b addr) := by
+  intro svc s ⟨h1, h2, h3⟩
+  refine ⟨?_, ?_, ?_⟩
+  · cases sz <;> simp only [stepBytes, SimdMemSize.bytes] at h2 h3 <;>
+      simp [execInstWithSvc, eff, stepBytes, SimdMemSize.bytes, h1, h2, h3, wbk] <;> rfl
+  · show (wbk (s.setMem _) _).status = _; rw [wbk_status]; rfl
+  · show (wbk (s.setMem _) _).pc + 4#64 = _; rw [wbk_pc]; rfl
+
+theorem simdLoadRegs_status_pc (sz : SimdMemSize) (m : Memory) :
+    ∀ (n : Nat) (vt : BitVec 5) (ea : BitVec 64) (s : State),
+      (simdLoadRegs sz m n vt ea s).status = s.status ∧ (simdLoadRegs sz m n vt ea s).pc = s.pc
+  | 0, _, _, _ => ⟨rfl, rfl⟩
+  | n + 1, vt, ea, s => by
+    rw [simdLoadRegs]
+    have := simdLoadRegs_status_pc sz m n (vt + 1#5) (ea + BitVec.ofNat 64 sz.bytes)
+      (s.writeVReg128 vt (m.readSimdSized sz ea))
+    exact this
+
+theorem writeReg64_status (s : State) (r : Reg) (x : BitVec 64) : (s.writeReg64 r x).status = s.status := by
+  have := wbk_status s (some (r, x)); exact this
+theorem writeReg64_pc (s : State) (r : Reg) (x : BitVec 64) : (s.writeReg64 r x).pc = s.pc := by
+  have := wbk_pc s (some (r, x)); exact this
+
+theorem good_multi (l q : Bool) (size : BitVec 2) (n : Nat) (rn : Reg) (post : Bool) (rm vt : BitVec 5) :
+    Good (.simdLdSt1Multi l q size n rn post rm vt) := by
+  intro svc s ⟨h1, h2⟩
+  refine ⟨?_, ?_, ?_⟩
+  · cases l <;> simp only [Bool.false_eq_true, if_false, if_true] at h2 <;>
+      simp [execInstWithSvc, eff, h1, h2]
+  · have hp := simdLoadRegs_status_pc (SimdMemSize.ofQ q) s.mem n vt (s.readReg64 rn) s
+    cases l <;> cases post <;>
+      simp only [eff, Bool.false_eq_true, if_false, if_true, State.advancePC, writeReg64_status, hp.1] <;> rfl
+  · have hp := simdLoadRegs_status_pc (SimdMemSize.ofQ q) s.mem n vt (s.readReg64 rn) s
+    cases l <;> cases post <;>
+      simp only [eff, Bool.false_eq_true, if_false, if_true, State.advancePC, writeReg64_pc, hp.2] <;> rfl
+
+/-- A block: the words `W` at offset `F` of the text decode to `is`, and none is relocated. -/
+theorem fetch_block {pl : Placement} {ex : String → Option (State → State)}
+    (hP : opensslDebianAesGcmLib.Placeable pl) {F : Nat} {W : List (BitVec 32)} (S : Slice F W)
+    {is : List Instr} (hd : W.map decode = is.map some) (hF : F % 4 = 0)
+    (hlen : F + 4 * W.length ≤ 66656)
+    (hrel : (opensslDebianAesGcmText.relocs.all fun r =>
+      decide (r.off < F ∨ F + 4 * W.length ≤ r.off)) = true) :
+    ∀ (m : Memory) (k : Nat) (h : k < is.length), (P pl ex).CodeLoaded m →
+      (P pl ex).fetchMem m (pl.base + BitVec.ofNat 64 F + BitVec.ofNat 64 (4 * k)) = some is[k] := by
+  intro m k hk hCL
+  have hl : W.length = is.length := by simpa using congrArg List.length hd
+  have hkW : k < W.length := by omega
+  have hdk : decode W[k] = some is[k] := by
+    have := congrArg (fun l => l[k]?) hd
+    simpa [List.getElem?_map, hkW, hk] using this
+  have hb : F + 4 * k + 4 ≤ 66656 := by omega
+  have h1 : F ≤ F + 4 * k := by omega
+  have h2 : F + 4 * k < F + 4 * W.length := by omega
+  have hn : opensslDebianAesGcmText.relocAt? (F + 4 * k) = none :=
+    relocAt_none_of_range (len := 4 * W.length) hrel h1 h2
+  rw [pc_add]
+  exact fetch_slice hP hCL S k (F + 4 * k) (List.getElem?_eq_getElem hkW) ⟨rfl, by omega, hb⟩ hn hdk
+
+
+/-! ## Permissions survive stores -/
+
+theorem Mono.refl (m : Memory) : Mono m m := fun _ _ => ⟨id, id⟩
+
+theorem Mono.trans {a b c : Memory} (h : Mono a b) (h' : Mono b c) : Mono a c :=
+  fun x n => ⟨fun r => (h' x n).1 ((h x n).1 r), fun w => (h' x n).2 ((h x n).2 w)⟩
+
+theorem mono_write8 (m : Memory) (x : BitVec 64) (v : BitVec 8) : Mono m (m.write8 x v) := by
+  have hp : ∀ (f : Option Perm → Bool) (n : Nat) (a : BitVec 64),
+      (m.write8 x v).allPerm f a n = m.allPerm f a n := by
+    intro f n
+    induction n with
+    | zero => intro a; rfl
+    | succ n ih => intro a; simp only [Memory.allPerm, Memory.perm_write8', ih]
+  have hz : ∀ (n : Nat) (a : BitVec 64), m.allNoLazyFree a n = true →
+      (m.write8 x v).allNoLazyFree a n = true := by
+    intro n
+    induction n with
+    | zero => intro a _; rfl
+    | succ n ih =>
+      intro a h
+      simp only [Memory.allNoLazyFree, Bool.and_eq_true] at h ⊢
+      refine ⟨?_, ih _ h.2⟩
+      by_cases hx : a = x
+      · subst hx; rw [Memory.isLazyFree_write8_same']; rfl
+      · rw [Memory.isLazyFree_write8_ne' _ _ hx]; exact h.1
+  intro a n
+  refine ⟨fun h => ?_, fun h => ?_⟩
+  · simp only [Memory.canRead, Bool.and_eq_true] at h ⊢
+    exact ⟨by rw [hp]; exact h.1, hz _ _ h.2⟩
+  · simpa only [Memory.canWrite, hp] using h
+
+theorem mono_write64 (m : Memory) (x : BitVec 64) (v : BitVec 64) : Mono m (m.write64 x v) := by
+  unfold Memory.write64
+  repeat' first
+    | exact Mono.refl _
+    | refine Mono.trans ?_ (mono_write8 _ _ _)
+
+theorem mono_write128 (m : Memory) (x : BitVec 64) (v : BitVec 128) : Mono m (m.write128 x v) :=
+  Mono.trans (mono_write64 m x _) (mono_write64 _ _ _)
+
+/-! ## Blocks with base registers
+
+A block's memory accesses are addressed from base registers (or `sp`) that change only by the
+post-increments of the accesses themselves. `Sim` collects the accesses relative to the entry
+state. -/
+
+theorem addr_off {B : List (BitVec 5)} {s0 s : State} {d : BitVec 5 → Nat} (r : Rel B s0 d s)
+    {n : BitVec 5} (hn : n ∈ B) (hn31 : n ≠ 31#5) (off : BitVec 64) :
+    s.readReg64 (.gpr n) + off = baseVal s0 (some n) + BitVec.ofNat 64 (d n + off.toNat) := by
+  rw [AesGcmFw.readGpr_eq s n hn31, r.regs n hn, BitVec.add_assoc, BitVec.ofNat_add,
+    BitVec.ofNat_toNat, BitVec.setWidth_eq]
+  rfl
+
+theorem readGpr_base {B : List (BitVec 5)} {s0 s : State} {d : BitVec 5 → Nat} (r : Rel B s0 d s)
+    {n : BitVec 5} (hn : n ∈ B) (hn31 : n ≠ 31#5) :
+    s.readReg64 (.gpr n) = baseVal s0 (some n) + BitVec.ofNat 64 (d n) := by
+  rw [AesGcmFw.readGpr_eq s n hn31, r.regs n hn]; rfl
+
+/-- Changing only vector registers, `pc` and memory (monotonically). -/
+theorem rel_of {B : List (BitVec 5)} {s0 s s' : State} {d : BitVec 5 → Nat} (r : Rel B s0 d s)
+    (hr : s'.regs = s.regs) (hs : s'.sp = s.sp) (hm : Mono s.mem s'.mem) : Rel B s0 d s' := by
+  refine ⟨fun n hn => by rw [hr]; exact r.regs n hn, hs.trans r.sp, ?_, r.mono.trans hm⟩
+  have := r.al; unfold State.spAligned at this ⊢; rw [hs]; exact this
+
+theorem perm_rd {s0 s : State} {B : List (BitVec 5)} {d : BitVec 5 → Nat} (r : Rel B s0 d s)
+    {a : BitVec 64} {b : Option (BitVec 5)} {o len : Nat} (h : Perm0 s0 ⟨b, o, len, false⟩)
+    (e : a = baseVal s0 b + BitVec.ofNat 64 o) : s.mem.canRead a len = true := by
+  subst e; exact (r.mono _ _).1 h
+
+theorem perm_wr {s0 s : State} {B : List (BitVec 5)} {d : BitVec 5 → Nat} (r : Rel B s0 d s)
+    {a : BitVec 64} {b : Option (BitVec 5)} {o len : Nat} (h : Perm0 s0 ⟨b, o, len, true⟩)
+    (e : a = baseVal s0 b + BitVec.ofNat 64 o) : s.mem.canWrite a len = true := by
+  subst e; exact (r.mono _ _).2 h
+
+theorem one_str_off {B : List (BitVec 5)} {d : BitVec 5 → Nat} (vt n : BitVec 5) (off : BitVec 64)
+    (hn : n ∈ B) (h31 : n ≠ 31#5) :
+    One B (.strSimd .Q128 vt (.Offset (.gpr n) off)) d d [⟨some n, d n + off.toNat, 16, true⟩] := by
+  intro s0 s r hp
+  refine ⟨⟨rfl, perm_wr r (hp _ (List.mem_singleton_self _)) (addr_off r hn h31 off)⟩, ?_⟩
+  exact rel_of r rfl rfl (mono_write128 _ _ _)
+
+theorem one_ld1 {B : List (BitVec 5)} {d : BitVec 5 → Nat} (sz : BitVec 2) (rm vt n : BitVec 5)
+    (hn : n ∈ B) (h31 : n ≠ 31#5) :
+    One B (.simdLdSt1Multi true true sz 1 (.gpr n) false rm vt) d d [⟨some n, d n, 16, false⟩] := by
+  intro s0 s r hp
+  refine ⟨⟨rfl, perm_rd r (hp _ (List.mem_singleton_self _)) (readGpr_base r hn h31)⟩, ?_⟩
+  exact rel_of r rfl rfl (Mono.refl _)
+
+theorem one_st1 {B : List (BitVec 5)} {d : BitVec 5 → Nat} (sz : BitVec 2) (rm vt n : BitVec 5)
+    (hn : n ∈ B) (h31 : n ≠ 31#5) :
+    One B (.simdLdSt1Multi false true sz 1 (.gpr n) false rm vt) d d [⟨some n, d n, 16, true⟩] := by
+  intro s0 s r hp
+  refine ⟨⟨rfl, perm_wr r (hp _ (List.mem_singleton_self _)) (readGpr_base r hn h31)⟩, ?_⟩
+  exact rel_of r rfl rfl (mono_write128 _ _ _)
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_Run2
+/-! # Running segments up to a continuation, and the branches -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian
+
+/-- `reach_chain`, handing the continuation the status, `pc` and the loaded code. -/
+theorem reach_chain' {p : Program} {Q : State → Prop} :
+    ∀ (is : List Instr) (s : State), (∀ i ∈ is, Good i) → s.status = .Running →
+      p.CodeLoaded s.mem →
+      (∀ (m : Memory) (k : Nat) (h : k < is.length), p.CodeLoaded m →
+        p.fetchMem m (s.pc + BitVec.ofNat 64 (4 * k)) = some is[k]) →
+      chain (fun s' => s'.status = .Running → s'.pc = s.pc + BitVec.ofNat 64 (4 * is.length) →
+        p.CodeLoaded s'.mem → Reach p s' Q) is s → Reach p s Q
+  | [], s, _, hrun, hCL, _, hc => hc hrun (by simp) hCL
+  | i :: is, s, hg, hrun, hCL, hf, hc => by
+    obtain ⟨hok, hc⟩ := hc
+    obtain ⟨he, hst, hpc⟩ := hg i (List.mem_cons_self ..) (evalSvc p.svc) s hok
+    have h0 : p.fetchMem s.mem s.pc = some i := by
+      have := hf s.mem 0 (by simp) hCL
+      simpa using this
+    have hstep : Step p s (eff i s) := he ▸ Step.exec hrun h0
+    have hCL' : p.CodeLoaded (eff i s).mem :=
+      codeLoaded_steps (Steps.step hstep (Steps.refl _)) hCL
+    refine Reach.steps (Steps.step hstep (Steps.refl _)) ?_
+    have e : ∀ k, s.pc + 4#64 + BitVec.ofNat 64 (4 * k) = s.pc + BitVec.ofNat 64 (4 * (k + 1)) := by
+      intro k
+      rw [BitVec.add_assoc, show 4 * (k + 1) = 4 + 4 * k by omega, BitVec.ofNat_add]
+    refine reach_chain' is (eff i s) (fun j hj => hg j (List.mem_cons_of_mem _ hj))
+      (by rw [hst]; exact hrun) hCL' (fun m k hk hm => ?_) ?_
+    · have := hf m (k + 1) (by simpa using hk) hm
+      rw [hpc, e]
+      simpa using this
+    · rw [hpc, e]
+      exact hc
+
+/-- Run the block at offset `F` and continue. -/
+theorem reach_block' {pl : Placement} {ex : String → Option (State → State)}
+    (hP : opensslDebianAesGcmLib.Placeable pl) {F : Nat} {W : List (BitVec 32)} (S : Slice F W)
+    {is : List Instr} (hd : W.map decode = is.map some) (hg : ∀ i ∈ is, Good i) (hF : F % 4 = 0)
+    (hlen : F + 4 * W.length ≤ 66656)
+    (hrel : (opensslDebianAesGcmText.relocs.all fun r =>
+      decide (r.off < F ∨ F + 4 * W.length ≤ r.off)) = true)
+    {s : State} {Q : State → Prop} (hrun : s.status = .Running) (hCL : (P pl ex).CodeLoaded s.mem)
+    (hpc : s.pc = pl.base + BitVec.ofNat 64 F)
+    (hc : chain (fun s' => s'.status = .Running →
+      s'.pc = pl.base + BitVec.ofNat 64 (F + 4 * is.length) →
+      (P pl ex).CodeLoaded s'.mem → Reach (P pl ex) s' Q) is s) : Reach (P pl ex) s Q := by
+  refine reach_chain' is s hg hrun hCL
+    (fun m k h hm => hpc ▸ fetch_block hP S hd hF hlen hrel m k h hm) ?_
+  have e : s.pc + BitVec.ofNat 64 (4 * is.length) =
+      pl.base + BitVec.ofNat 64 (F + 4 * is.length) := by rw [hpc, pc_add]
+  rw [e]
+  exact hc
+
+/-- One instruction fetched from the text at offset `F`. -/
+theorem fetch1 {pl : Placement} {ex : String → Option (State → State)}
+    (hP : opensslDebianAesGcmLib.Placeable pl) {F : Nat} {w : BitVec 32} (S : Slice F [w])
+    {i : Instr} (hd : decode w = some i) (hF : F % 4 = 0) (hlen : F + 4 ≤ 66656)
+    (hrel : (opensslDebianAesGcmText.relocs.all fun r =>
+      decide (r.off < F ∨ F + 4 ≤ r.off)) = true) {m : Memory} (hCL : (P pl ex).CodeLoaded m) :
+    (P pl ex).fetchMem m (pl.base + BitVec.ofNat 64 F) = some i := by
+  have := fetch_block (ex := ex) hP S (is := [i]) (by simp [hd]) hF hlen hrel m 0 (by simp) hCL
+  simpa using this
+
+/-- An unconditional branch. -/
+theorem reach_b {p : Program} {s : State} {Q : State → Prop} {off : BitVec 64}
+    (hrun : s.status = .Running) (f : p.fetchMem s.mem s.pc = some (.b off))
+    (k : Reach p { s with pc := s.pc + off } Q) : Reach p s Q := by
+  rw [← mkS_self s]
+  refine Reach.mk hrun f ?_
+  rw [ex_b]
+  exact k
+
+/-! ## The signed conditions after `cmp a, b` -/
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_Branches
+/-! Generated by `gen/branches.py`. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace AesGcmKenc256
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian
+
+theorem sl_ccc : Slice 52420 [335544428#32] := by unfold Slice; decide +kernel
+theorem br_ccc {pl : Placement} {ex : String → Option (State → State)}
+    (hP : opensslDebianAesGcmLib.Placeable pl) (s : State) (Q : State → Prop)
+    (hrun : s.status = .Running) (hCL : (P pl ex).CodeLoaded s.mem)
+    (hpc : s.pc = pl.base + BitVec.ofNat 64 52420)
+    (k : Reach (P pl ex) { s with pc := pl.base + BitVec.ofNat 64 52852 } Q) :
+    Reach (P pl ex) s Q := by
+  have f := fetch1 (ex := ex) hP sl_ccc (i := .b 0x00000000000001b0#64) (by decide +kernel) (by omega)
+    (by omega) (by decide +kernel) hCL
+  rw [← hpc] at f
+  refine reach_b hrun f ?_
+  have e : pl.base + BitVec.ofNat 64 52420 + 0x00000000000001b0#64 = pl.base + BitVec.ofNat 64 52852 := by
+      rw [BitVec.add_assoc, show BitVec.ofNat 64 52420 + 0x00000000000001b0#64 = BitVec.ofNat 64 52852 by decide]
+  rw [hpc, e]
+  exact k
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_Casc7Chain
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedVariables false
+
+namespace AesGcmKenc256
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian
+
+theorem sCasc7 : Slice 52412 wCasc7 := by unfold Slice wCasc7; decide +kernel
+theorem dCasc7 : wCasc7.map decode = iCasc7.map some := by decide +kernel
+theorem gCasc7 : ∀ i ∈ iCasc7, Good i := by
+  unfold iCasc7
+  repeat' first
+    | exact good_nil
+    | refine good_cons ?_ ?_
+    | exact good_pure fun _ _ => ⟨rfl, rfl, rfl⟩
+    | exact good_ldr _ _ _
+    | exact good_str _ _ _
+    | exact good_ldp _ _ _ _
+    | exact good_stp _ _ _ _
+    | exact good_multi _ _ _ _ _ _ _ _
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_Sym2
+/-! # The symbolic executor, extended with the integer and lane instructions of the prologue,
+the tail and the end of the unroll8 kernels (a copy of `Sym.lean` in namespace `AesGcmKenc256.T`). -/
+
+set_option autoImplicit false
+set_option maxHeartbeats 600000
+set_option maxRecDepth 100000
+
+namespace AesGcmKenc256
+
+theorem vbif_eq (d n m : BitVec 128) : vbif d n m = (d &&& m) ||| (n &&& ~~~m) := by
+  apply BitVec.eq_of_getLsbD_eq
+  intro i hi
+  simp only [vbif, BitVec.getLsbD_xor, BitVec.getLsbD_and, BitVec.getLsbD_or, BitVec.getLsbD_not, hi,
+    decide_true, Bool.true_and]
+  cases d.getLsbD i <;> cases n.getLsbD i <;> cases m.getLsbD i <;> rfl
+
+namespace T
+
+open Arm64 AesGcmFw
+
+theorem agree_init (s : State) : Agree s s init :=
+  ⟨fun _ => by simp [init, E.den], fun _ => by simp [init, A.den], by simp [init, M.den], rfl, rfl⟩
+
+theorem agree_setV {s0 s s' : State} {σ : SSt} (h : Agree s0 s σ) (d : BitVec 5) (e : E)
+    (x : BitVec 128) (hx : x = e.den s0) (hv : s'.vregs.regs = upd s.vregs.regs d x)
+    (hr : s'.regs = s.regs) (hm : s'.mem = s.mem) (hf : s'.pstate = s.pstate) (hs : s'.sp = s.sp) :
+    Agree s0 s' (σ.setV d e) := by
+  refine ⟨fun j => ?_, fun n => by rw [hr]; exact h.x n, hm.trans h.m, hf.trans h.f, hs.trans h.sp⟩
+  rw [hv]
+  show upd s.vregs.regs d x j = (upd σ.v d e j).den s0
+  unfold upd
+  split
+  · exact hx
+  · exact h.v j
+
+theorem agree_setX {s0 s s' : State} {σ : SSt} (h : Agree s0 s σ) (d : BitVec 5) (a : A)
+    (x : BitVec 64) (hx : x = a.den s0) (hr : s'.regs.regs = upd s.regs.regs d x)
+    (hv : s'.vregs = s.vregs) (hm : s'.mem = s.mem) (hf : s'.pstate = s.pstate) (hs : s'.sp = s.sp) :
+    Agree s0 s' (σ.setX d a) := by
+  refine ⟨fun j => by rw [hv]; exact h.v j, fun n => ?_, hm.trans h.m, hf.trans h.f, hs.trans h.sp⟩
+  rw [hr]
+  show upd s.regs.regs d x n = (upd σ.x d a n).den s0
+  unfold upd
+  split
+  · exact hx
+  · exact h.x n
+
+theorem agree_same {s0 s s' : State} {σ : SSt} (h : Agree s0 s σ) (hv : s'.vregs = s.vregs)
+    (hr : s'.regs = s.regs) (hm : s'.mem = s.mem) (hf : s'.pstate = s.pstate) (hs : s'.sp = s.sp) :
+    Agree s0 s' σ :=
+  ⟨fun j => by rw [hv]; exact h.v j, fun n => by rw [hr]; exact h.x n, hm.trans h.m, hf.trans h.f,
+    hs.trans h.sp⟩
+
+theorem agree_write {s0 s : State} {σ : SSt} (h : Agree s0 s σ) (d : BitVec 5) (e : E)
+    (x : BitVec 128) (hx : x = e.den s0) : Agree s0 (s.writeVReg128 d x) (σ.setV d e) :=
+  agree_setV h d e x hx rfl rfl rfl rfl rfl
+
+theorem writeGpr (s : State) (n : BitVec 5) (hn : n ≠ 31#5) (x : BitVec 64) :
+    s.writeReg64 (.gpr n) x = { s with regs := ⟨upd s.regs.regs n x⟩ } := by
+  have := AesGcmFw.mkS_writeGpr s s.pc s.regs.regs s.sp s.pstate s.mem s.vregs.regs n x
+  rw [AesGcmFw.mkS_self, if_neg hn] at this
+  exact this
+
+theorem agree_writeX {s0 s : State} {σ : SSt} (h : Agree s0 s σ) (n : BitVec 5) (hn : n ≠ 31#5)
+    (a : A) (x : BitVec 64) (hx : x = a.den s0) :
+    Agree s0 (s.writeReg64 (.gpr n) x) (σ.setX n a) := by
+  rw [writeGpr s n hn]; exact agree_setX h n a x hx rfl rfl rfl rfl rfl
+
+/-- An integer instruction that writes one register and moves `pc`. -/
+theorem agree_int {s0 s s' : State} {σ : SSt} (h : Agree s0 s σ) (n : BitVec 5) (hn : n ≠ 31#5)
+    (a : A) (x : BitVec 64) (hx : x = a.den s0)
+    (e : s' = (s.writeReg64 (.gpr n) x).advancePC) : Agree s0 s' (σ.setX n a) := by
+  subst e
+  exact agree_same (agree_writeX h n hn a x hx) rfl rfl rfl rfl rfl
+
+theorem eff_int (i : Instr) (s : State) (hi : isMem i = false) : eff i s = execInstWithSvc id i s := by
+  cases i <;> first | rfl | (simp [isMem] at hi)
+
+theorem eff_mk (i : Instr) (s : State) (hi : isMem i = false) :
+    eff i s = execInstWithSvc id i (mkS s s.pc s.regs.regs s.sp s.pstate s.mem s.vregs.regs) := by
+  rw [AesGcmFw.mkS_self, eff_int i s hi]
+
+theorem mk_int (s : State) (n : BitVec 5) (hn : n ≠ 31#5) (x : BitVec 64) :
+    mkS s (s.pc + 4#64) (upd s.regs.regs n x) s.sp s.pstate s.mem s.vregs.regs =
+      (s.writeReg64 (.gpr n) x).advancePC := by
+  rw [writeGpr s n hn]; rfl
+
+theorem sound1 {i : Instr} {s0 s : State} {σ σ' : SSt} (hs : sstep i σ = some σ')
+    (h : Agree s0 s σ) : Agree s0 (eff i s) σ' := by
+  have hx : ∀ n, n ≠ 31#5 → s.readReg64 (.gpr n) = (σ.x n).den s0 := fun n hn => by
+    rw [AesGcmFw.readGpr_eq s n hn]; exact h.x n
+  unfold sstep at hs
+  split at hs
+  all_goals (try split at hs)
+  all_goals (try split at hs)
+  all_goals (first | (cases hs; done) | skip)
+  all_goals (simp only [Option.some.injEq] at hs; subst hs)
+  -- BULLETS
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · rename_i d n hdn
+    subst hdn
+    refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, ← h.v]; rfl
+  · rename_i n d hn
+    have hxn := hx n hn
+    have e : eff (.simdInsDup true false 24#5 3#4 n d) s = (s.writeVReg128 d
+        (setLane (s.vregs.regs d) 1 (((s.readReg64 (.gpr n)).zeroExtend 128) &&& ((1#128 <<< 64) - 1#128)))).advancePC := by
+      simp only [eff]
+      simp [execInstWithSvc, State.readVReg128, setLane, Reg.fromZRBits, hn]
+      try rfl
+    rw [e]
+    refine agree_same (agree_write h d _ _ ?_) rfl rfl rfl rfl rfl
+    simp only [E.den, ← h.v, ← hxn]
+  · rename_i n d hn
+    have hxn := hx n hn
+    have e : eff (.simdInsDup true false 8#5 3#4 n d) s = (s.writeVReg128 d
+        (setLane (s.vregs.regs d) 0 (((s.readReg64 (.gpr n)).zeroExtend 128) &&& ((1#128 <<< 64) - 1#128)))).advancePC := by
+      simp only [eff]
+      simp [execInstWithSvc, State.readVReg128, setLane, Reg.fromZRBits, hn]
+      try rfl
+    rw [e]
+    refine agree_same (agree_write h d _ _ ?_) rfl rfl rfl rfl rfl
+    simp only [E.den, ← h.v, ← hxn]
+  · rename_i n d
+    have e : eff (.simdInsDup true true 8#5 8#4 n d) s = (s.writeVReg128 d
+        (setLane (s.vregs.regs d) 0 (getSimdLane (s.vregs.regs n) 64 1))).advancePC := by
+      simp only [eff]
+      simp [execInstWithSvc, State.readVReg128, setLane]
+      try rfl
+    rw [e]
+    refine agree_same (agree_write h d _ _ ?_) rfl rfl rfl rfl rfl
+    simp only [E.den, ← h.v]
+  · rename_i n d
+    have e : eff (.simdInsDup true true 24#5 0#4 n d) s = (s.writeVReg128 d
+        (setLane (s.vregs.regs d) 1 (getSimdLane (s.vregs.regs n) 64 0))).advancePC := by
+      simp only [eff]
+      simp [execInstWithSvc, State.readVReg128, setLane]
+      try rfl
+    rw [e]
+    refine agree_same (agree_write h d _ _ ?_) rfl rfl rfl rfl rfl
+    simp only [E.den, ← h.v]
+  · rename_i t n off hn
+    refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, A.den, ← h.m, ← h.x]
+    show (s.writeVReg128 t (s.mem.readSimdSized .Q128 (s.readReg64 (.gpr n) + off))).vregs = _
+    rw [AesGcmFw.readGpr_eq s n hn]; rfl
+  · rename_i t n off hn
+    refine agree_same (agree_write h _ _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, A.den, ← h.m, ← h.x]
+    show (s.writeVReg128 t (s.mem.readSimdSized .D64 (s.readReg64 (.gpr n) + off))).vregs = _
+    rw [AesGcmFw.readGpr_eq s n hn]
+  · rename_i t n off hn
+    have h1 := agree_writeX h n hn (.add (σ.x n) off) (s.readReg64 (.gpr n) + off)
+      (by rw [hx n hn]; rfl)
+    refine agree_same (agree_write h1 t (.q σ.m (σ.x n)) (s.mem.read128 (s.readReg64 (.gpr n)))
+      (by rw [hx n hn]; simp only [E.den, ← h.m])) ?_ ?_ ?_ ?_ ?_ <;> rfl
+  · rename_i t n off hn
+    refine ⟨h.v, h.x, ?_, h.f, h.sp⟩
+    show _ = M.den s0 _
+    simp only [M.den, A.den, ← h.m, ← h.v, ← hx n hn]; rfl
+  · rename_i a c n off hn
+    refine agree_same (agree_write (agree_write h a _ _ rfl) c _ _ rfl) ?_ rfl rfl rfl rfl
+    simp only [E.den, A.den, ← h.m, ← h.x]
+    show ((s.writeVReg128 a (s.mem.readSimdSized .Q128 (s.readReg64 (.gpr n) + off))).writeVReg128 c
+      (s.mem.readSimdSized .Q128 (s.readReg64 (.gpr n) + off + 16#64))).vregs = _
+    rw [AesGcmFw.readGpr_eq s n hn]; rfl
+  · rename_i a c n off hn
+    have h1 := agree_writeX h n hn (.add (σ.x n) off) (s.readReg64 (.gpr n) + off)
+      (by rw [hx n hn]; rfl)
+    refine agree_same (agree_write (agree_write h1 a (.q σ.m (σ.x n)) (s.mem.read128 (s.readReg64 (.gpr n)))
+      (by rw [hx n hn]; simp only [E.den, ← h.m])) c (.q σ.m (.add (σ.x n) 16#64))
+      (s.mem.read128 (s.readReg64 (.gpr n) + 16#64))
+      (by rw [hx n hn]; simp only [E.den, A.den, ← h.m])) ?_ ?_ ?_ ?_ ?_ <;> rfl
+  · rename_i a c n off hn
+    have h0 : Agree s0 (s.setMem ((s.mem.write128 (s.readReg64 (.gpr n)) (s.vregs.regs a)).write128
+        (s.readReg64 (.gpr n) + 16#64) (s.vregs.regs c)))
+        { σ with m := .w128 (.w128 σ.m (σ.x n) (σ.v a)) (.add (σ.x n) 16#64) (σ.v c) } := by
+      refine ⟨h.v, h.x, ?_, h.f, h.sp⟩
+      show _ = M.den s0 _
+      simp only [M.den, A.den, ← h.m, ← h.v, ← hx n hn]; rfl
+    have h1 := agree_writeX h0 n hn (.add (σ.x n) off) (s.readReg64 (.gpr n) + off)
+      (by rw [hx n hn]; rfl)
+    refine agree_same h1 ?_ ?_ ?_ ?_ ?_ <;> rfl
+  · rename_i _ n _ t hn
+    refine agree_same (agree_write h t (.q σ.m (σ.x n)) (s.mem.read128 (s.readReg64 (.gpr n)))
+      (by rw [hx n hn]; simp only [E.den, ← h.m])) ?_ ?_ ?_ ?_ ?_ <;> rfl
+  · rename_i _ n _ t hn
+    refine ⟨h.v, h.x, ?_, h.f, h.sp⟩
+    show _ = M.den s0 _
+    simp only [M.den, ← h.m, ← h.v, ← hx n hn]; rfl
+  · rename_i _ n t hn
+    have h0 : Agree s0 (s.setMem (s.mem.write128 (s.readReg64 (.gpr n)) (s.vregs.regs t)))
+        { σ with m := .w128 σ.m (σ.x n) (σ.v t) } := by
+      refine ⟨h.v, h.x, ?_, h.f, h.sp⟩
+      show _ = M.den s0 _
+      simp only [M.den, ← h.m, ← h.v, ← hx n hn]; rfl
+    have h1 := agree_writeX h0 n hn (.add (σ.x n) 16#64) (s.readReg64 (.gpr n) + 16#64)
+      (by rw [hx n hn]; rfl)
+    refine agree_same h1 ?_ ?_ ?_ ?_ ?_ <;> rfl
+  · rename_i n k hnk
+    have hn : n ≠ 31#5 := fun e => hnk (Or.inl e)
+    have hk : k ≠ 31#5 := fun e => hnk (Or.inr e)
+    rw [eff_mk _ _ rfl, AesGcmFw.ex_cmp_reg n k hn hk]
+    refine ⟨h.v, h.x, h.m, ?_, h.sp⟩
+    show _ = (AddWithCarry64 ((σ.x n).den s0) (~~~((σ.x k).den s0)) true).2
+    rw [← h.x, ← h.x]; rfl
+  · rename_i d n k hg
+    simp only [not_or] at hg
+    obtain ⟨hd, hn, hk⟩ := hg
+    refine agree_int h d hd _ (s.regs.regs n + s.regs.regs k) (by simp only [A.den, ← h.x]) ?_
+    rw [eff_mk _ _ rfl, AesGcmFw.ex_add_shift0 d n k hd hn hk]; exact mk_int s d hd _
+  · rename_i d n k hg
+    simp only [not_or] at hg
+    obtain ⟨hd, hn, hk⟩ := hg
+    refine agree_int h d hd _ (s.regs.regs n + (s.regs.regs k >>> 3)) (by simp only [A.den, ← h.x]) ?_
+    rw [eff_mk _ _ rfl, AesGcmFw.ex_add_shift d n k hd hn hk]; exact mk_int s d hd _
+  · rename_i d n k hg
+    simp only [not_or] at hg
+    obtain ⟨hd, hn, hk⟩ := hg
+    refine agree_int h d hd _ (s.regs.regs n - s.regs.regs k) (by simp only [A.den, ← h.x]) ?_
+    rw [eff_mk _ _ rfl, AesGcmFw.ex_sub_shift0 d n k hd hn hk]; exact mk_int s d hd _
+  · rename_i d k hg
+    simp only [not_or] at hg
+    obtain ⟨hd, hk⟩ := hg
+    refine agree_int h d hd _ (0#64 - s.regs.regs k) (by simp only [A.den, ← h.x]) ?_
+    rw [eff_mk _ _ rfl, ← mk_int s d hd]
+    simp [execInstWithSvc, evalAddSub, State.readReg, State.writeReg, shiftVal, shift64,
+      AesGcmFw.awc_sub, hd, hk]
+  · rename_i n imm hn
+    rw [eff_mk _ _ rfl, AesGcmFw.ex_cmp_imm n hn]
+    refine ⟨h.v, h.x, h.m, ?_, h.sp⟩
+    show _ = (AddWithCarry64 ((σ.x n).den s0) (~~~(imm.zeroExtend 64)) true).2
+    rw [← h.x]; rfl
+  · rename_i d n imm hg
+    simp only [not_or] at hg
+    obtain ⟨hd, hn⟩ := hg
+    refine agree_int h d hd _ (s.regs.regs n - imm.zeroExtend 64) (by simp only [A.den, ← h.x]) ?_
+    rw [eff_mk _ _ rfl, AesGcmFw.ex_sub_imm d n hd hn]; exact mk_int s d hd _
+  · rename_i d imm hd
+    refine agree_int h d hd _ (s.sp + imm.zeroExtend 64) (by simp only [A.den, h.sp]) ?_
+    rw [eff_mk _ _ rfl, AesGcmFw.ex_add_gpr_sp d hd]; exact mk_int s d hd _
+  · rename_i d n mask hg
+    simp only [not_or] at hg
+    obtain ⟨hd, hn⟩ := hg
+    refine agree_int h d hd _ (s.regs.regs n &&& mask) (by simp only [A.den, ← h.x]) ?_
+    rw [eff_mk _ _ rfl, AesGcmFw.ex_and_imm d n hd hn]; exact mk_int s d hd _
+  · rename_i d k hg
+    simp only [not_or] at hg
+    obtain ⟨hd, hk⟩ := hg
+    refine agree_int h d hd _ (s.regs.regs k) (by simp only [← h.x]) ?_
+    rw [eff_mk _ _ rfl, AesGcmFw.ex_mov d k hd hk]; exact mk_int s d hd _
+  · rename_i d hd
+    refine agree_int h d hd _ (~~~(0#64)) (by simp only [A.den]) ?_
+    rw [eff_mk _ _ rfl, ← mk_int s d hd]
+    simp [execInstWithSvc, execLogicalShift, evalLogical, State.readReg, State.writeReg, shiftVal,
+      shift64, hd]
+  · rename_i d imm k hd
+    refine agree_int h d hd _ ((imm.zeroExtend 64) <<< k) (by simp only [A.den]) ?_
+    rw [eff_mk _ _ rfl, ← mk_int s d hd]
+    simp [execInstWithSvc, execMoveWide, State.writeReg, hd]
+  · rename_i d n k hg
+    simp only [not_or] at hg
+    obtain ⟨hd, hn, hk⟩ := hg
+    refine agree_int h d hd _ (s.regs.regs n >>> ((s.regs.regs k).toNat % 64))
+      (by simp only [A.den, ← h.x]) ?_
+    rw [eff_mk _ _ rfl, ← mk_int s d hd]
+    simp [execInstWithSvc, execDataProc2, State.readReg, State.writeReg, shift64, hd, hn, hk]
+  · rename_i d n k c hg _o a b heq
+    simp only [not_or] at hg
+    obtain ⟨hd, hn, hk⟩ := hg
+    have hf : s.pstate = (AddWithCarry64 (a.den s0) (~~~(b.den s0)) true).2 := by
+      rw [h.f, heq]; rfl
+    refine agree_int h d hd _ (if ConditionHolds c s.pstate = true then s.regs.regs n else s.regs.regs k)
+      ?_ ?_
+    · simp only [A.den, csel64, ← h.x, ← hf]
+    rw [eff_mk _ _ rfl, ← mk_int s d hd]
+    exact AesGcmFw.ex_csel c d n k hd hn hk
+  · rename_i d n c hg _o a b heq
+    simp only [not_or] at hg
+    obtain ⟨hd, hn⟩ := hg
+    have hf : s.pstate = (AddWithCarry64 (a.den s0) (~~~(b.den s0)) true).2 := by
+      rw [h.f, heq]; rfl
+    refine agree_int h d hd _ (if ConditionHolds c s.pstate = true then s.regs.regs n else 0#64)
+      ?_ ?_
+    · simp only [A.den, csel64, ← h.x, ← hf]
+    rw [eff_mk _ _ rfl, ← mk_int s d hd]
+    by_cases hc : ConditionHolds c s.pstate = true <;>
+      simp [execInstWithSvc, State.readReg, State.writeReg, hd, hn, hc]
+
+theorem run_sound {s0 : State} : ∀ (is : List Instr) (s : State) (σ σ' : SSt),
+    run is σ = some σ' → Agree s0 s σ → Agree s0 (runI is s) σ'
+  | [], s, σ, σ', hr, h => by cases hr; exact h
+  | i :: is, s, σ, σ', hr, h => by
+    obtain ⟨σ1, h1, h2⟩ := Option.bind_eq_some_iff.mp hr
+    exact run_sound is (eff i s) σ1 σ' h2 (sound1 h1 h)
+
+theorem run_agree {is : List Instr} {σ : SSt} (hr : run is init = some σ) (s : State) :
+    Agree s (runI is s) σ := run_sound is s init σ hr (agree_init s)
+
+end T
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_Casc7Regs
+/-! Generated by `gen/tail.py`: the registers and memory after the segment `Casc7`
+(function offsets 0xfdc to 0xfe4) in terms of the entry state `s`: `out_v<j>`,
+`out_x<n>` (every register, changed or not), `out_mem`, `out_flags`. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedSimpArgs false
+
+namespace AesGcmKenc256.Casc7Seg
+open Arm64 Arm64.Obj AesGcmFw AesGcmKenc256 AesGcmKenc256.T
+
+theorem sym_ok : (T.run iCasc7 T.init).isSome = true := by decide +kernel
+
+theorem agree (s : State) : T.Agree s (runI iCasc7 s) sym := by
+  refine T.run_agree ?_ s
+  have h := sym_ok
+  unfold sym
+  cases e : T.run iCasc7 T.init with
+  | none => rw [e] at h; cases h
+  | some a => rfl
+
+theorem sym_v1 : sym.v 1#5 = (.v 1#5) := by decide +kernel
+theorem out_v1 (s : State) : (runI iCasc7 s).vregs.regs 1#5 =
+    (s.vregs.regs 1#5) := by
+  rw [(agree s).v, sym_v1]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_v9 : sym.v 9#5 = (.v 9#5) := by decide +kernel
+theorem out_v9 (s : State) : (runI iCasc7 s).vregs.regs 9#5 =
+    (s.vregs.regs 9#5) := by
+  rw [(agree s).v, sym_v9]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_v16 : sym.v 16#5 = (.v 16#5) := by decide +kernel
+theorem out_v16 (s : State) : (runI iCasc7 s).vregs.regs 16#5 =
+    (s.vregs.regs 16#5) := by
+  rw [(agree s).v, sym_v16]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_v17 : sym.v 17#5 = (.v 17#5) := by decide +kernel
+theorem out_v17 (s : State) : (runI iCasc7 s).vregs.regs 17#5 =
+    (s.vregs.regs 17#5) := by
+  rw [(agree s).v, sym_v17]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_v18 : sym.v 18#5 = (.v 18#5) := by decide +kernel
+theorem out_v18 (s : State) : (runI iCasc7 s).vregs.regs 18#5 =
+    (s.vregs.regs 18#5) := by
+  rw [(agree s).v, sym_v18]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_v19 : sym.v 19#5 = (.v 19#5) := by decide +kernel
+theorem out_v19 (s : State) : (runI iCasc7 s).vregs.regs 19#5 =
+    (s.vregs.regs 19#5) := by
+  rw [(agree s).v, sym_v19]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_v21 : sym.v 21#5 = (.q .init (.add (.reg 3#5) 0x0000000000000030#64)) := by decide +kernel
+theorem out_v21 (s : State) : (runI iCasc7 s).vregs.regs 21#5 =
+    (Memory.read128 s.mem ((s.regs.regs 3#5) + 0x0000000000000030#64)) := by
+  rw [(agree s).v, sym_v21]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_v24 : sym.v 24#5 = (.v 24#5) := by decide +kernel
+theorem out_v24 (s : State) : (runI iCasc7 s).vregs.regs 24#5 =
+    (s.vregs.regs 24#5) := by
+  rw [(agree s).v, sym_v24]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_v29 : sym.v 29#5 = (.v 29#5) := by decide +kernel
+theorem out_v29 (s : State) : (runI iCasc7 s).vregs.regs 29#5 =
+    (s.vregs.regs 29#5) := by
+  rw [(agree s).v, sym_v29]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_v30 : sym.v 30#5 = (.sub4s (.v 30#5) (.v 31#5)) := by decide +kernel
+theorem out_v30 (s : State) : (runI iCasc7 s).vregs.regs 30#5 =
+    (sub4s (s.vregs.regs 30#5) (s.vregs.regs 31#5)) := by
+  rw [(agree s).v, sym_v30]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_v31 : sym.v 31#5 = (.v 31#5) := by decide +kernel
+theorem out_v31 (s : State) : (runI iCasc7 s).vregs.regs 31#5 =
+    (s.vregs.regs 31#5) := by
+  rw [(agree s).v, sym_v31]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+theorem sym_x0 : sym.x 0#5 = (.reg 0#5) := by
+  have h : ∀ a b : T.A, decide (a = b) = true → a = b := fun _ _ => of_decide_eq_true
+  exact h _ _ (by decide +kernel)
+theorem out_x0 (s : State) : (runI iCasc7 s).regs.regs 0#5 =
+    (s.regs.regs 0#5) := by
+  rw [(agree s).x, sym_x0]; simp only [T.A.den]
+
+theorem sym_x2 : sym.x 2#5 = (.reg 2#5) := by
+  have h : ∀ a b : T.A, decide (a = b) = true → a = b := fun _ _ => of_decide_eq_true
+  exact h _ _ (by decide +kernel)
+theorem out_x2 (s : State) : (runI iCasc7 s).regs.regs 2#5 =
+    (s.regs.regs 2#5) := by
+  rw [(agree s).x, sym_x2]; simp only [T.A.den]
+
+theorem sym_x5 : sym.x 5#5 = (.reg 5#5) := by
+  have h : ∀ a b : T.A, decide (a = b) = true → a = b := fun _ _ => of_decide_eq_true
+  exact h _ _ (by decide +kernel)
+theorem out_x5 (s : State) : (runI iCasc7 s).regs.regs 5#5 =
+    (s.regs.regs 5#5) := by
+  rw [(agree s).x, sym_x5]; simp only [T.A.den]
+
+theorem sym_m : sym.m = .init := by decide +kernel
+theorem out_mem (s : State) : (runI iCasc7 s).mem =
+    s.mem := by
+  rw [(agree s).m, sym_m]; simp only [T.E.den, T.A.den, T.M.den, rnd]
+  try rfl
+
+end AesGcmKenc256.Casc7Seg
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_FinChain
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedVariables false
+
+namespace AesGcmKenc256
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian
+
+theorem sFin : Slice 52852 wFin := by unfold Slice wFin; decide +kernel
+theorem dFin : wFin.map decode = iFin.map some := by decide +kernel
+theorem gFin : ∀ i ∈ iFin, Good i := by
+  unfold iFin
+  repeat' first
+    | exact good_nil
+    | refine good_cons ?_ ?_
+    | exact good_pure fun _ _ => ⟨rfl, rfl, rfl⟩
+    | exact good_ldr _ _ _
+    | exact good_str _ _ _
+    | exact good_ldp _ _ _ _
+    | exact good_stp _ _ _ _
+    | exact good_multi _ _ _ _ _ _ _ _
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_FinS
+/-! Generated by `gen_kl/fin_compact.py`: the facts of `FinRegs.lean` the proof uses (`sym`, `agree`,
+`sym_x0`, `out_x0`), with `sym.m` stated through named shared subterms (`c<i>`), so that the module stays small. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+namespace AesGcmKenc256.FinSeg
+open Arm64 Arm64.Obj AesGcmFw AesGcmKenc256 AesGcmKenc256.T
+
+theorem sym_ok : (T.run iFin T.init).isSome = true := by decide +kernel
+
+theorem agree (s : State) : T.Agree s (runI iFin s) sym := by
+  refine T.run_agree ?_ s
+  have h := sym_ok
+  unfold sym
+  cases e : T.run iFin T.init with
+  | none => rw [e] at h; cases h
+  | some a => rfl
+
+theorem sym_x0 : sym.x 0#5 = (.reg 9#5) := by
+  have h : ∀ a b : T.A, decide (a = b) = true → a = b := fun _ _ => of_decide_eq_true
+  exact h _ _ (by decide +kernel)
+theorem out_x0 (s : State) : (runI iFin s).regs.regs 0#5 =
+    (s.regs.regs 9#5) := by
+  rw [(agree s).x, sym_x0]; simp only [T.A.den]
+
+
+theorem sym_m : sym.m = (.w128 c4 (.reg 3#5) (.rev64 (.ext8 c11 c11))) := by decide +kernel
+
+end AesGcmKenc256.FinSeg
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_LoopMath
+/-! # The segments' math against FIPS 197 and SP 800-38D
+
+`rev32s`/`add4s`/`ctrN` are the counter `inc_32`; `aes14` is `encrypt`; `red8`/`accL`/`accH`/`accM`
+over the table `htable H` are GHASH. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+namespace AesGcmKenc256
+
+open Arm64 AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197
+
+attribute [local irreducible] Arm64.Memory.read128 Arm64.polyMul
+
+/-! ## Byte order -/
+
+/-! ## The counter -/
+
+theorem addTop_addTop (a b : BitVec 32) (w : BitVec 128) :
+    AesGcmKdec.addTop b (AesGcmKdec.addTop a w) = AesGcmKdec.addTop (a + b) w := by
+  have h1 : (AesGcmKdec.addTop a w).extractLsb' 96 32 = w.extractLsb' 96 32 + a := by
+    unfold AesGcmKdec.addTop
+    apply BitVec.eq_of_getLsbD_eq; intro i hi'
+    rw [BitVec.getLsbD_extractLsb', BitVec.getLsbD_append]
+    simp [hi', show ¬ 96 + i < 96 by omega]
+  have h2 : (AesGcmKdec.addTop a w).extractLsb' 0 96 = w.extractLsb' 0 96 := by
+    unfold AesGcmKdec.addTop
+    apply BitVec.eq_of_getLsbD_eq; intro i hi'
+    rw [BitVec.getLsbD_extractLsb', BitVec.getLsbD_append]
+    simp [hi']
+  show (_ ++ _) = _
+  rw [h1, h2, BitVec.add_assoc]; rfl
+
+/-! ## The cipher -/
+
+/-! ## The table -/
+
+theorem kara_eq (t : BitVec 128) : kara t = lo t ^^^ hi t := by
+  rw [BitVec.xor_comm]; rfl
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_LoopMem
+/-! # Memory facts for the loop: 128-bit stores, reads of unchanged cells, the table layout -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197
+
+/-! ## Stores -/
+
+theorem w128_cells (m : Memory) (a b : BitVec 64) (v : BitVec 128)
+    (h : ∀ j, j < 16 → b ≠ a + BitVec.ofNat 64 j) : (m.write128 a v).cells b = m.cells b := by
+  have h0 : b ≠ a := by simpa using h 0 (by omega)
+  have h1 : b ≠ a + 1#64 := h 1 (by omega)
+  have h2 : b ≠ a + 2#64 := h 2 (by omega)
+  have h3 : b ≠ a + 3#64 := h 3 (by omega)
+  have h4 : b ≠ a + 4#64 := h 4 (by omega)
+  have h5 : b ≠ a + 5#64 := h 5 (by omega)
+  have h6 : b ≠ a + 6#64 := h 6 (by omega)
+  have h7 : b ≠ a + 7#64 := h 7 (by omega)
+  have h8 : b ≠ a + 8#64 := h 8 (by omega)
+  have h9 : b ≠ a + 9#64 := h 9 (by omega)
+  have h10 : b ≠ a + 10#64 := h 10 (by omega)
+  have h11 : b ≠ a + 11#64 := h 11 (by omega)
+  have h12 : b ≠ a + 12#64 := h 12 (by omega)
+  have h13 : b ≠ a + 13#64 := h 13 (by omega)
+  have h14 : b ≠ a + 14#64 := h 14 (by omega)
+  have h15 : b ≠ a + 15#64 := h 15 (by omega)
+  simp only [Memory.write128, Memory.write64, Memory.write8, BitVec.add_assoc, BitVec.reduceAdd,
+    BitVec.add_zero, h0, h1, h2, h3, h4, h5, h6, h7, h8, h9, h10, h11, h12, h13, h14, h15, if_false]
+
+theorem w128_perm (m : Memory) (a b : BitVec 64) (v : BitVec 128) :
+    (m.write128 a v).perm b = m.perm b := by
+  simp only [Memory.write128, Memory.write64, Memory.perm_write8']
+
+theorem w128_in (m : Memory) (a : BitVec 64) (v : BitVec 128) (j : Nat) (hj : j < 16) :
+    (m.write128 a v).read8 (a + BitVec.ofNat 64 j) = v.extractLsb' (8 * j) 8 ∧
+    (m.write128 a v).isLazyFree (a + BitVec.ofNat 64 j) = false := by
+  constructor <;>
+  · interval_cases j <;>
+    simp (disch := (rw [Ne, BitVec.add_right_inj]; decide)) only [Memory.write128, Memory.write64,
+      BitVec.add_assoc, BitVec.reduceAdd, BitVec.ofNat_eq_ofNat, Memory.read8_write8_ne',
+      Memory.read8_write8_same', Memory.isLazyFree_write8_ne', Memory.isLazyFree_write8_same'] <;>
+    (try (apply BitVec.eq_of_getLsbD_eq; intro i hi'; simp [hi', -BitVec.getLsbD_eq_getElem,
+      show i < 64 by omega, show 8 + i < 64 by omega, show 16 + i < 64 by omega,
+      show 24 + i < 64 by omega, show 32 + i < 64 by omega, show 40 + i < 64 by omega,
+      show 48 + i < 64 by omega, show 56 + i < 64 by omega, ← Nat.add_assoc]))
+
+theorem off_ne (a : BitVec 64) {x y : Nat} (hx : x < 2 ^ 64) (hy : y < 2 ^ 64) (h : x ≠ y) :
+    a + BitVec.ofNat 64 x ≠ a + BitVec.ofNat 64 y := by
+  intro e
+  have := congrArg BitVec.toNat (BitVec.add_right_inj a |>.mp e)
+  simp only [BitVec.toNat_ofNat, Nat.mod_eq_of_lt hx, Nat.mod_eq_of_lt hy] at this
+  exact h this
+
+theorem wb_cells (m : Memory) (a b : BitVec 64) (f : Nat → BitVec 128) :
+    ∀ n, (∀ j, j < 16 * n → b ≠ a + BitVec.ofNat 64 j) →
+      (writeBlocks m a f n).cells b = m.cells b
+  | 0, _ => rfl
+  | n + 1, h => by
+    show (Memory.write128 _ _ _).cells b = _
+    rw [w128_cells, wb_cells m a b f n (fun j hj => h j (by omega))]
+    intro j hj
+    rw [add_add_ofNat]; exact h _ (by omega)
+
+theorem wb_perm (m : Memory) (a b : BitVec 64) (f : Nat → BitVec 128) :
+    ∀ n, (writeBlocks m a f n).perm b = m.perm b
+  | 0 => rfl
+  | n + 1 => by
+    show (Memory.write128 _ _ _).perm b = _
+    rw [w128_perm, wb_perm m a b f n]
+
+theorem wb_mono (m : Memory) (a : BitVec 64) (f : Nat → BitVec 128) :
+    ∀ n, Mono m (writeBlocks m a f n)
+  | 0 => Mono.refl m
+  | n + 1 => Mono.trans (wb_mono m a f n) (mono_write128 _ _ _)
+
+theorem read8_cells {m m' : Memory} {a : BitVec 64} (h : m'.cells a = m.cells a) :
+    m'.read8 a = m.read8 a := by simp only [Memory.read8, h]
+
+theorem lazy_cells {m m' : Memory} {a : BitVec 64} (h : m'.cells a = m.cells a) :
+    m'.isLazyFree a = m.isLazyFree a := by simp only [Memory.isLazyFree, h]
+
+theorem wb_in (m : Memory) (a : BitVec 64) (f : Nat → BitVec 128) :
+    ∀ n, 16 * n ≤ 2 ^ 64 → ∀ i j, i < n → j < 16 →
+      (writeBlocks m a f n).read8 (a + BitVec.ofNat 64 (16 * i + j)) = (f i).extractLsb' (8 * j) 8 ∧
+      (writeBlocks m a f n).isLazyFree (a + BitVec.ofNat 64 (16 * i + j)) = false
+  | 0, _, _, _, hi', _ => by omega
+  | n + 1, hn, i, j, hi', hj => by
+    show (Memory.write128 _ _ _).read8 _ = _ ∧ (Memory.write128 _ _ _).isLazyFree _ = false
+    by_cases h : i = n
+    · subst h
+      have := w128_in (writeBlocks m a f i) (a + BitVec.ofNat 64 (16 * i)) (f i) j hj
+      rwa [add_add_ofNat] at this
+    · have c : (Memory.write128 (writeBlocks m a f n) (a + BitVec.ofNat 64 (16 * n)) (f n)).cells
+          (a + BitVec.ofNat 64 (16 * i + j)) =
+          (writeBlocks m a f n).cells (a + BitVec.ofNat 64 (16 * i + j)) := by
+        refine w128_cells _ _ _ _ fun t ht => ?_
+        rw [add_add_ofNat]
+        exact off_ne a (by omega) (by omega) (by omega)
+      rw [read8_cells c, lazy_cells c]
+      exact wb_in m a f n (by omega) i j (by omega) hj
+
+/-! ## Reads -/
+
+theorem ext_bytes16 (v w : BitVec 128)
+    (h : ∀ j, j < 16 → v.extractLsb' (8 * j) 8 = w.extractLsb' (8 * j) 8) : v = w := by
+  apply BitVec.eq_of_getLsbD_eq; intro i hi'
+  have := congrArg (fun b => b.getLsbD (i % 8)) (h (i / 8) (by omega))
+  simpa [BitVec.getLsbD_extractLsb', show i % 8 < 8 by omega, Nat.div_add_mod,
+    -BitVec.getLsbD_eq_getElem] using this
+
+theorem read128_congr {m m' : Memory} {a : BitVec 64}
+    (h : ∀ j, j < 16 → m'.cells (a + BitVec.ofNat 64 j) = m.cells (a + BitVec.ofNat 64 j)) :
+    m'.read128 a = m.read128 a :=
+  ext_bytes16 _ _ fun j hj => by
+    rw [read128_byte _ _ _ hj, read128_byte _ _ _ hj, read8_cells (h j hj)]
+
+theorem read64_congr {m m' : Memory} {a : BitVec 64}
+    (h : ∀ j, j < 8 → m'.cells (a + BitVec.ofNat 64 j) = m.cells (a + BitVec.ofNat 64 j)) :
+    m'.read64 a = m.read64 a := by
+  apply BitVec.eq_of_getLsbD_eq; intro i hi'
+  have e : ∀ n : Memory, (n.read64 a).getLsbD i =
+      (n.read8 (a + BitVec.ofNat 64 (i / 8))).getLsbD (i % 8) := by
+    intro n
+    rw [← read64_byte n a (i / 8) (by omega)]
+    simp [BitVec.getLsbD_extractLsb', show i % 8 < 8 by omega, Nat.div_add_mod,
+      -BitVec.getLsbD_eq_getElem]
+  rw [e, e, read8_cells (h (i / 8) (by omega))]
+
+/-! ## The table and the key from their bytes -/
+
+/-! ## Block lists -/
+
+theorem chunks16_map (l : List (BitVec 8)) (n : Nat) (hl : l.length = 16 * n) :
+    chunks16 l = (List.range n).map fun j => (l.drop (16 * j)).take 16 := by
+  apply List.ext_getElem
+  · rw [AesGcmKdec.chunks16_length l n hl]; simp
+  · intro i h1 h2
+    rw [AesGcmKdec.chunks16_getElem]; simp
+
+/-! ## The loop branch -/
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_Wok
+/-! # Stores keep the anonymous bit and never set `lazyFree`
+
+`WOk m0 m`: every byte has the same `isAnon` bit in `m` as in `m0`, and a byte lazy-free in `m` was
+lazy-free in `m0`.  Every store (`write8` and the wider ones built from it) preserves this, so it
+holds between the entry memory and any memory reached by stores only. -/
+
+set_option autoImplicit false
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw
+
+theorem WOk.refl (m : Memory) : WOk m m := ⟨fun _ => rfl, fun _ h => h⟩
+
+theorem WOk.trans {a b c : Memory} (h : WOk a b) (k : WOk b c) : WOk a c :=
+  ⟨fun x => (k.anon x).trans (h.anon x), fun x y => h.lazy x (k.lazy x y)⟩
+
+theorem wok_write8 (m : Memory) (x : BitVec 64) (v : BitVec 8) : WOk m (m.write8 x v) := by
+  refine ⟨fun a => Memory.isAnon_write8' m x a v, fun a h => ?_⟩
+  by_cases e : a = x
+  · subst e; rw [Memory.isLazyFree_write8_same'] at h; cases h
+  · rwa [Memory.isLazyFree_write8_ne' _ _ e] at h
+
+theorem wok_write64 (m : Memory) (x : BitVec 64) (v : BitVec 64) : WOk m (m.write64 x v) := by
+  unfold Memory.write64
+  dsimp only
+  exact ((((((((wok_write8 _ _ _).trans (wok_write8 _ _ _)).trans (wok_write8 _ _ _)).trans
+    (wok_write8 _ _ _)).trans (wok_write8 _ _ _)).trans (wok_write8 _ _ _)).trans
+    (wok_write8 _ _ _)).trans (wok_write8 _ _ _))
+
+theorem wok_write128 (m : Memory) (x : BitVec 64) (v : BitVec 128) : WOk m (m.write128 x v) := by
+  unfold Memory.write128
+  dsimp only
+  exact (wok_write64 _ _ _).trans (wok_write64 _ _ _)
+
+theorem wok_writeBlocks (m : Memory) (a : BitVec 64) (f : Nat → BitVec 128) :
+    ∀ n, WOk m (writeBlocks m a f n)
+  | 0 => WOk.refl m
+  | n + 1 => (wok_writeBlocks m a f n).trans (wok_write128 _ _ _)
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_Loop
+/-! # The main loop of the 256-bit encrypt kernel and the segment after it
+
+`body_step` (one iteration, `+0x390 … +0x7f4`), `loop_run` (from `+0x390` to `+0x7f8`),
+`after_loop` (`+0x7f8 … +0xbe0`), `loop_to_tail`. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197
+
+attribute [local irreducible] aese mc pmull pmull2 rev32s add4s ext8 trn AesGcmFw.rev64
+  Arm64.Memory.read128 Arm64.polyMul
+
+section
+variable {pl : Placement} {ex : String → Option (State → State)} {g : LG} {m0 : Memory}
+
+theorem disj_cells {m : Memory} {k : Nat} (M : MemAt g m0 m k) (hk : k ≤ g.N) {a : BitVec 64}
+    {i : Nat} (h : g.Disj a i) : m.cells (a + BitVec.ofNat 64 i) = m0.cells (a + BitVec.ofNat 64 i) :=
+  M.frame _ fun j hj => h j (by omega)
+
+theorem disj_read128 {m : Memory} {k : Nat} (M : MemAt g m0 m k) (hk : k ≤ g.N) {a : BitVec 64}
+    {o : Nat} (h : ∀ t, t < 16 → g.Disj a (o + t)) :
+    m.read128 (a + BitVec.ofNat 64 o) = m0.read128 (a + BitVec.ofNat 64 o) :=
+  read128_congr fun t ht => by
+    rw [add_add_ofNat]; exact disj_cells M hk (h t ht)
+
+end
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_TlChainA
+/-! Generated by `gen_tl/chains.py`: `chain<Seg>T`/`reach<Seg>T`, the tail segments'
+chain theorems with the table readable only at `[x3 + 32, x3 + 224)` (`RdT`). -/
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+
+namespace AesGcmKenc256
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian
+
+theorem chainCasc7T (s : State) (Q : State → Prop) (hal : s.spAligned = true)
+    (hH : RdT s.mem (baseVal s (some 3#5)))
+    (h : ∀ d : BitVec 5 → Nat, Rel [3#5] s d (runI iCasc7 s) → d 3#5 = 0 → Q (runI iCasc7 s)) :
+    chain Q iCasc7 s := by
+  obtain ⟨d, acc, hsim, hd, hperm⟩ : ∃ (d : BitVec 5 → Nat) (acc : List Acc),
+      Sim [3#5] iCasc7 (fun _ => 0) d acc ∧ (d 3#5 = 0) ∧
+      (∀ a ∈ acc, Perm0 s a) := by
+    refine ⟨_, _, (by
+      unfold iCasc7
+      exact
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩))) <|
+      (Sim.cons_e256 (one_ldr_off_e256 0x15#5 0x03#5 0x0000000000000030#64 (by decide) (by decide)) <|
+      Sim.nil_e256 _ _))), ?val, ?perm⟩
+    case val => exact rfl
+    case perm =>
+      simp only [List.forall_mem_append, List.forall_mem_cons, List.not_mem_nil, false_implies,
+        implies_true, and_true, List.nil_append, List.cons_append]
+      repeat' apply And.intro
+      all_goals first | exact hH.perm_e256 (by decide) (by decide)
+  exact sim_chain_e256 _ _ _ _ s hsim hperm (rel_self_e256 _ s hal)
+    (fun r => h d r hd)
+
+theorem reachCasc7T {pl : Placement} {ex : String → Option (State → State)}
+    (hP : opensslDebianAesGcmLib.Placeable pl) (s : State) (Q : State → Prop)
+    (hrun : s.status = .Running) (hCL : (P pl ex).CodeLoaded s.mem)
+    (hpc : s.pc = pl.base + BitVec.ofNat 64 52412) (hal : s.spAligned = true)
+    (hH : RdT s.mem (baseVal s (some 3#5)))
+    (h : (runI iCasc7 s).status = .Running →
+      (runI iCasc7 s).pc = pl.base + BitVec.ofNat 64 52420 →
+      (P pl ex).CodeLoaded (runI iCasc7 s).mem → (runI iCasc7 s).sp = s.sp →
+      Mono s.mem (runI iCasc7 s).mem → (runI iCasc7 s).spAligned = true → Reach (P pl ex) (runI iCasc7 s) Q) :
+    Reach (P pl ex) s Q := by
+  refine reach_block' hP sCasc7 dCasc7 gCasc7 (by omega) (by decide) (by decide +kernel) hrun hCL
+    hpc ?_
+  exact chainCasc7T s _ hal hH (fun _ r _ => fun a b c => h a b c r.sp r.mono r.al)
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_TlChainC
+/-! Generated by `gen_tl/chains.py`: `chain<Seg>T`/`reach<Seg>T`, the tail segments'
+chain theorems with the table readable only at `[x3 + 32, x3 + 224)` (`RdT`). -/
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+
+namespace AesGcmKenc256
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian
+
+theorem chainFinT (s : State) (Q : State → Prop) (hal : s.spAligned = true)
+    (hIv : Wr s.mem (baseVal s (some 16#5)) 16)
+    (hOr : Rd s.mem (baseVal s (some 2#5)) 16)
+    (hO : Wr s.mem (baseVal s (some 2#5)) 16)
+    (hM : Rd s.mem (baseVal s (some 10#5)) 8)
+    (hH : RdT s.mem (baseVal s (some 3#5)))
+    (hXi : Wr s.mem (baseVal s (some 3#5)) 16)
+    (h : ∀ d : BitVec 5 → Nat, Rel [16#5, 2#5, 10#5, 3#5] s d (runI iFin s) → d 16#5 = 0 → d 2#5 = 0 → d 10#5 = 0 → d 3#5 = 0 → Q (runI iFin s)) :
+    chain Q iFin s := by
+  obtain ⟨d, acc, hsim, hd, hperm⟩ : ∃ (d : BitVec 5 → Nat) (acc : List Acc),
+      Sim [16#5, 2#5, 10#5, 3#5] iFin (fun _ => 0) d acc ∧ (d 16#5 = 0 ∧ d 2#5 = 0 ∧ d 10#5 = 0 ∧ d 3#5 = 0) ∧
+      (∀ a ∈ acc, Perm0 s a) := by
+    refine ⟨_, _, (by
+      unfold iFin
+      exact
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_ldr_off_e256 0x14#5 0x03#5 0x0000000000000020#64 (by decide) (by decide)) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_ld1 0x0#2 0x00#5 0x1a#5 0x02#5 (by decide) (by decide)) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_str_off 0x1e#5 0x10#5 0x0000000000000000#64 (by decide) (by decide)) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_st1 0x0#2 0x00#5 0x09#5 0x02#5 (by decide) (by decide)) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_ldrd_off_e256 0x10#5 0x0a#5 0x0000000000000000#64 (by decide) (by decide)) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      (Sim.cons_e256 (one_st1 0x0#2 0x00#5 0x13#5 0x03#5 (by decide) (by decide)) <|
+      (Sim.cons_e256 (one_pure_e256 (fun _ => trivial) (fun _ => ⟨rfl, rfl⟩) (fun _ => (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, (List.forall_mem_cons.mpr ⟨rfl, List.forall_mem_nil _⟩)⟩)⟩)⟩))) <|
+      Sim.nil_e256 _ _))))))))))))))))))))))))))))))))))))))))))), ?val, ?perm⟩
+    case val => exact ⟨rfl, rfl, rfl, rfl⟩
+    case perm =>
+      simp only [List.forall_mem_append, List.forall_mem_cons, List.not_mem_nil, false_implies,
+        implies_true, and_true, List.nil_append, List.cons_append]
+      repeat' apply And.intro
+      all_goals first | exact hIv.perm_e256 (by decide) | exact hOr.perm_e256 (by decide) | exact hO.perm_e256 (by decide) | exact hM.perm_e256 (by decide) | exact hH.perm_e256 (by decide) (by decide) | exact hXi.perm_e256 (by decide)
+  exact sim_chain_e256 _ _ _ _ s hsim hperm (rel_self_e256 _ s hal)
+    (fun r => h d r hd.1 hd.2.1 hd.2.2.1 hd.2.2.2)
+
+theorem reachFinT {pl : Placement} {ex : String → Option (State → State)}
+    (hP : opensslDebianAesGcmLib.Placeable pl) (s : State) (Q : State → Prop)
+    (hrun : s.status = .Running) (hCL : (P pl ex).CodeLoaded s.mem)
+    (hpc : s.pc = pl.base + BitVec.ofNat 64 52852) (hal : s.spAligned = true)
+    (hIv : Wr s.mem (baseVal s (some 16#5)) 16)
+    (hOr : Rd s.mem (baseVal s (some 2#5)) 16)
+    (hO : Wr s.mem (baseVal s (some 2#5)) 16)
+    (hM : Rd s.mem (baseVal s (some 10#5)) 8)
+    (hH : RdT s.mem (baseVal s (some 3#5)))
+    (hXi : Wr s.mem (baseVal s (some 3#5)) 16)
+    (h : (runI iFin s).status = .Running →
+      (runI iFin s).pc = pl.base + BitVec.ofNat 64 53020 →
+      (P pl ex).CodeLoaded (runI iFin s).mem → (runI iFin s).sp = s.sp →
+      Mono s.mem (runI iFin s).mem → (runI iFin s).spAligned = true → Reach (P pl ex) (runI iFin s) Q) :
+    Reach (P pl ex) s Q := by
+  refine reach_block' hP sFin dFin gFin (by omega) (by decide) (by decide +kernel) hrun hCL
+    hpc ?_
+  exact chainFinT s _ hal hIv hOr hO hM hH hXi (fun _ r _ _ _ _ => fun a b c => h a b c r.sp r.mono r.al)
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_TlMath
+/-! # Math for the tail `+0xbe0 … +0xf24` of the 256-bit encrypt kernel
+
+Lane lemmas for the Karatsuba products of the tail stages, the counter decrement `sub4s`, the
+partial GHASH sums over the tail blocks (`sL`, `sH`, `sM`) and their reduction, GHASH over `r`
+output blocks, and memory facts for single 128-bit stores. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedSimpArgs false
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197
+
+/-! ## Lanes -/
+
+/-! ## The products of a tail stage, `x = rev64 v9 ^ t0`, `c = swap64 x` -/
+
+theorem lo_kk (a b : BitVec 128) : lo (kara a ++ kara b) = lo b ^^^ hi b := by
+  rw [lo_append, kara_eq]
+
+/-! ## The counter decrement of the cascade -/
+
+theorem sub4s_lanes (a b : BitVec 128) : sub4s a b =
+    (a.extractLsb' 96 32 - b.extractLsb' 96 32) ++ (a.extractLsb' 64 32 - b.extractLsb' 64 32) ++
+    (a.extractLsb' 32 32 - b.extractLsb' 32 32) ++ (a.extractLsb' 0 32 - b.extractLsb' 0 32) := by
+  have r : sub4s a b = 0#128 |||
+      ((((a >>> (0 * 32) &&& ((1#128 <<< 32) - 1#128)) - (b >>> (0 * 32) &&& ((1#128 <<< 32) - 1#128))) &&& ((1#128 <<< 32) - 1#128)) <<< (0 * 32)) |||
+      ((((a >>> (1 * 32) &&& ((1#128 <<< 32) - 1#128)) - (b >>> (1 * 32) &&& ((1#128 <<< 32) - 1#128))) &&& ((1#128 <<< 32) - 1#128)) <<< (1 * 32)) |||
+      ((((a >>> (2 * 32) &&& ((1#128 <<< 32) - 1#128)) - (b >>> (2 * 32) &&& ((1#128 <<< 32) - 1#128))) &&& ((1#128 <<< 32) - 1#128)) <<< (2 * 32)) |||
+      ((((a >>> (3 * 32) &&& ((1#128 <<< 32) - 1#128)) - (b >>> (3 * 32) &&& ((1#128 <<< 32) - 1#128))) &&& ((1#128 <<< 32) - 1#128)) <<< (3 * 32)) := by
+    simp [sub4s, zipSimdLanes, Std.Legacy.Range.forIn_eq_forIn_range', Std.Legacy.Range.size,
+      List.range']
+  have lane : ∀ (x : BitVec 128) (s : Nat),
+      ((x >>> s) &&& 4294967295#128) = (x.extractLsb' s 32).setWidth 128 := by
+    intro x s
+    rw [show 4294967295#128 = BitVec.ofNat 128 (2 ^ 32 - 1) by decide]
+    apply BitVec.eq_of_getLsbD_eq; intro i hi'
+    simp only [BitVec.getLsbD_and, BitVec.getLsbD_ushiftRight, BitVec.getLsbD_ofNat,
+      Nat.testBit_two_pow_sub_one, BitVec.getLsbD_setWidth, BitVec.getLsbD_extractLsb']
+    by_cases h : i < 32 <;> simp [h, hi', -BitVec.getLsbD_eq_getElem]
+  have sub : ∀ x y : BitVec 32,
+      (x.setWidth 128 - y.setWidth 128) &&& 4294967295#128 = (x - y).setWidth 128 := by
+    intro x y
+    rw [show 4294967295#128 = BitVec.ofNat 128 (2 ^ 32 - 1) by decide]
+    apply BitVec.eq_of_toNat_eq
+    rw [BitVec.toNat_and, BitVec.toNat_ofNat,
+      show (2 ^ 32 - 1) % 2 ^ 128 = 2 ^ 32 - 1 by decide, Nat.and_two_pow_sub_one_eq_mod]
+    have := x.isLt; have := y.isLt
+    simp only [BitVec.toNat_sub, BitVec.toNat_setWidth]
+    omega
+  rw [r]
+  simp only [show (1#128 <<< 32) - 1#128 = 4294967295#128 by decide, Nat.zero_mul, Nat.one_mul,
+    Nat.reduceMul, lane, sub]
+  generalize a.extractLsb' 0 32 - b.extractLsb' 0 32 = w0
+  generalize a.extractLsb' 32 32 - b.extractLsb' 32 32 = w1
+  generalize a.extractLsb' 64 32 - b.extractLsb' 64 32 = w2
+  generalize a.extractLsb' 96 32 - b.extractLsb' 96 32 = w3
+  apply BitVec.eq_of_getLsbD_eq; intro i hi'
+  simp only [BitVec.getLsbD_or, BitVec.getLsbD_shiftLeft, BitVec.getLsbD_setWidth,
+    BitVec.getLsbD_append, BitVec.getLsbD_zero]
+  interval_cases i <;> simp [-BitVec.getLsbD_eq_getElem]
+
+theorem sub4s_oneTop (v : BitVec 128) : sub4s v oneTop = AesGcmKdec.addTop (-1#32) v := by
+  rw [sub4s_lanes]
+  have e : oneTop.extractLsb' 96 32 = 1#32 ∧ oneTop.extractLsb' 64 32 = 0#32 ∧
+      oneTop.extractLsb' 32 32 = 0#32 ∧ oneTop.extractLsb' 0 32 = 0#32 := by decide
+  rw [e.1, e.2.1, e.2.2.1, e.2.2.2]
+  simp only [BitVec.sub_zero, AesGcmKdec.addTop, BitVec.sub_eq_add_neg]
+  apply BitVec.eq_of_getLsbD_eq; intro i hi'
+  simp only [BitVec.getLsbD_append]
+  interval_cases i <;> simp
+
+theorem sub4s_rawCtr (c0 : BitVec 128) (j : Nat) :
+    sub4s (rawCtr c0 (j + 1)) oneTop = rawCtr c0 j := by
+  rw [sub4s_oneTop, rawCtr, addTop_addTop, rawCtr, BitVec.ofNat_add, BitVec.add_assoc,
+    show BitVec.ofNat 32 1 + -1#32 = 0#32 by decide, BitVec.add_zero]
+
+/-! ## Partial GHASH sums over the tail blocks
+
+Tail block `q` (of `r`) is multiplied by `H^(r-q)`; `sL`, `sH`, `sM` are the three Karatsuba
+accumulators after the first `q` blocks (registers `v17`, `v19`, `v18`). -/
+
+/-- GHASH over the `r` output blocks after the first `j`. -/
+theorem acc_r {g : LG} {m0 : Memory} (L : Layout g m0) (j r : Nat) (hj : j + r ≤ g.N) :
+    G g.H (g.acc j) ((List.range r).map
+      (fun i => blockOfBytes ((g.y.drop (16 * (j + i))).take 16))) = g.acc (j + r) := by
+  have hy := y_length_e256 L
+  unfold LG.acc
+  rw [← G_append]
+  congr 1
+  have e : g.y.take (16 * (j + r)) = g.y.take (16 * j) ++ (g.y.drop (16 * j)).take (16 * r) := by
+    rw [Nat.mul_add, List.take_add]
+  have l1 : (g.y.take (16 * j)).length = 16 * j := by rw [List.length_take]; omega
+  have l2 : ((g.y.drop (16 * j)).take (16 * r)).length = 16 * r := by
+    rw [List.length_take, List.length_drop]; omega
+  rw [e, AesGcmKdec.chunks16_append _ _ j l1, List.map_append, chunks16_map _ r l2, List.map_map]
+  congr 1
+  apply List.map_congr_left
+  intro i hi'
+  have hir : i < r := List.mem_range.mp hi'
+  rw [Function.comp_apply, List.drop_take, List.take_take, List.drop_drop,
+    Nat.min_eq_left (by omega), Nat.mul_add]
+
+/-! ## Memory -/
+
+section
+variable {g : LG} {m0 : Memory}
+
+/-- Writing output block `j` extends `MemAt` by one block. -/
+theorem memAt_write1 (L : Layout g m0) {m : Memory} {j : Nat} (M : MemAt g m0 m j)
+    (hj : j < g.N) (v : BitVec 128) (hv : leBytes 16 v = (g.y.drop (16 * j)).take 16) :
+    MemAt g m0 (m.write128 (g.out + BitVec.ofNat 64 (16 * j)) v) (j + 1) := by
+  have hb := L.bound
+  have hw : m.write128 (g.out + BitVec.ofNat 64 (16 * j)) v =
+      writeBlocks m (g.out + BitVec.ofNat 64 (16 * j)) (fun _ => v) 1 := by
+    simp [writeBlocks]
+  rw [hw]
+  have keep : ∀ x, (∀ t, t < 16 → x ≠ g.out + BitVec.ofNat 64 (16 * j + t)) →
+      (writeBlocks m (g.out + BitVec.ofNat 64 (16 * j)) (fun _ => v) 1).cells x = m.cells x := by
+    intro x hx
+    exact wb_cells _ _ _ _ 1 fun t ht => by rw [add_add_ofNat]; exact hx t ht
+  have perm' : ∀ x, (writeBlocks m (g.out + BitVec.ofNat 64 (16 * j)) (fun _ => v) 1).perm x = m0.perm x := by
+    intro x; rw [wb_perm]; exact M.perm x
+  refine ⟨fun x hx => ?_, Mono.trans M.mono (wb_mono _ _ _ 1), perm', fun i hi => ?_,
+    M.wok.trans (wok_writeBlocks _ _ _ 1)⟩
+  · rw [keep x fun t ht => hx _ (by omega)]
+    exact M.frame x fun i hi => hx i (by omega)
+  · have hy := y_length_e256 L
+    have hil : i < 16 * (j + 1) := by rw [List.length_take] at hi; omega
+    have hr : ((writeBlocks m (g.out + BitVec.ofNat 64 (16 * j)) (fun _ => v) 1).perm (g.out + BitVec.ofNat 64 i)).r = true := by
+      rw [perm']; exact L.outR i (by omega)
+    rw [List.getElem_take]
+    by_cases h : i < 16 * j
+    · have c : (writeBlocks m (g.out + BitVec.ofNat 64 (16 * j)) (fun _ => v) 1).cells (g.out + BitVec.ofNat 64 i) =
+          m.cells (g.out + BitVec.ofNat 64 i) :=
+        keep _ fun t ht => off_ne _ (by omega) (by omega) (by omega)
+      have old := M.written i (by rw [List.length_take]; omega)
+      rw [List.getElem_take] at old
+      exact ⟨(read8_cells c).trans old.1, hr, (lazy_cells c).trans old.2.2⟩
+    · obtain ⟨t, ht, rfl⟩ : ∃ t, t < 16 ∧ i = 16 * j + t :=
+        ⟨i - 16 * j, by omega, by omega⟩
+      have w := wb_in m (g.out + BitVec.ofNat 64 (16 * j)) (fun _ => v) 1 (by omega) 0 t (by omega) ht
+      rw [show 16 * 0 + t = t by omega, add_add_ofNat] at w
+      refine ⟨?_, hr, w.2⟩
+      rw [w.1]
+      have := congrArg (fun l => l[t]?) hv
+      simp only [leBytes, List.getElem?_map, List.getElem?_range ht, Option.map_some,
+        List.getElem?_take_of_lt ht, List.getElem?_drop] at this
+      rw [List.getElem?_eq_getElem (by omega)] at this
+      exact Option.some.inj this
+
+end
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_TlFinM
+/-! # The end segment `+0xe7c … +0xf24` (`less_than_1`) in named form
+
+`fmaskOf`: the last-block mask (all ones for whole blocks); `finRed`: the last GHASH block and
+the reduction, as the segment computes them. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedSimpArgs false
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197
+open AesGcmKenc256.T
+
+theorem fin_mem (s : State) : (runI iFin s).mem =
+    Memory.write128 (fmem2 s) (s.regs.regs 3#5)
+      (finRed (s.vregs.regs 9#5 &&& fmask s) (s.vregs.regs 16#5) (s.vregs.regs 17#5)
+        (s.vregs.regs 18#5) (s.vregs.regs 19#5) (Memory.read128 s.mem ((s.regs.regs 3#5) + 0x0000000000000020#64))
+        (s.vregs.regs 21#5) (Memory.readSimdSized (fmem2 s) .D64 ((s.regs.regs 10#5) + 0x0000000000000000#64))) := by
+  rw [(FinSeg.agree s).m, FinSeg.sym_m]
+  rfl
+
+theorem fmaskOf_eq (x1 : BitVec 64) (v0 : BitVec 128) (h : x1 &&& 0x000000000000007f#64 = 0#64) :
+    fmaskOf x1 v0 = BitVec.allOnes 128 := by
+  unfold fmaskOf
+  rw [h]
+  have e1 : csel64 .LT (((0#64) - ((0#64) - ((0x080#12).zeroExtend 64))) &&& (0x000000000000007f#64))
+      ((0x040#12).zeroExtend 64) ((~~~(0#64)) >>> (((((0#64) - ((0#64) - ((0x080#12).zeroExtend 64))) &&& (0x000000000000007f#64))).toNat % 64)) (0#64) = BitVec.allOnes 64 := by
+    decide
+  have e2 : csel64 .LT (((0#64) - ((0#64) - ((0x080#12).zeroExtend 64))) &&& (0x000000000000007f#64))
+      ((0x040#12).zeroExtend 64) (~~~(0#64)) ((~~~(0#64)) >>> (((((0#64) - ((0#64) - ((0x080#12).zeroExtend 64))) &&& (0x000000000000007f#64))).toNat % 64)) = BitVec.allOnes 64 := by
+    decide
+  rw [e1, e2]
+  apply BitVec.eq_of_getLsbD_eq; intro i hi'
+  have : ((1#128 <<< 64) - 1#128) = BitVec.ofNat 128 (2 ^ 64 - 1) := by decide
+  simp only [setLane, this, BitVec.getLsbD_or, BitVec.getLsbD_and, BitVec.getLsbD_not,
+    BitVec.getLsbD_shiftLeft, BitVec.getLsbD_ofNat, Nat.testBit_two_pow_sub_one,
+    BitVec.getLsbD_setWidth, BitVec.getLsbD_allOnes, BitVec.truncate_eq_setWidth]
+  by_cases h1 : i < 64 <;> simp [h1, hi']; omega
+
+theorem vbif_ones (d n : BitVec 128) : vbif d n (BitVec.allOnes 128) = d := by
+  rw [vbif_eq, BitVec.and_allOnes, BitVec.not_allOnes, BitVec.and_zero, BitVec.or_zero]
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_TlXregs
+/-! Generated by `gen_tl/xregs.py`: general registers kept by the tail segments. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+namespace AesGcmKenc256
+open Arm64 AesGcmFw
+
+theorem Casc7_x (s : State) (r : BitVec 5) (h0 : r ≠ 0#5) (h2 : r ≠ 2#5) (h5 : r ≠ 5#5) :
+    (runI iCasc7 s).regs.regs r = s.regs.regs r := by
+  have h : ∀ r : BitVec 5, r ≠ 0#5 → r ≠ 2#5 → r ≠ 5#5 → decide (Casc7Seg.sym.x r = .reg r) = true := by
+    decide +kernel
+  rw [(Casc7Seg.agree s).x, of_decide_eq_true (h r h0 h2 h5)]
+  simp only [T.A.den]
+
+theorem Fin_x (s : State) (r : BitVec 5) (h : 19 ≤ r.toNat) :
+    (runI iFin s).regs.regs r = s.regs.regs r := by
+  have h' : ∀ r : BitVec 5, 19 ≤ r.toNat → decide (FinSeg.sym.x r = .reg r) = true := by
+    decide +kernel
+  rw [(FinSeg.agree s).x, of_decide_eq_true (h' r h)]
+  simp only [T.A.den]
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_TlInv
+/-! # Invariants of the tail
+
+With `k` blocks done on entry and `r = N - k` tail blocks:
+* `CC k c s` — after `TStart` and `Casc1 … Casc(c-1)` (`1 ≤ c ≤ 8`), so `r ≤ 9 - c`: the first tail
+  block is computed (`v9`), the counter registers are shifted down by `c - 1`, `v30` counts back.
+* `SI k q i s` — at the entry of `Stage i` (`i ≤ 7`) or of `Fin` (`i = 8`), `q = i + r - 9` tail
+  blocks stored and hashed into the Karatsuba sums `v17`/`v18`/`v19`, block `k + q` pending in `v9`. -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedSimpArgs false
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197
+
+section
+variable {pl : Placement} {ex : String → Option (State → State)} {g : LG} {m0 : Memory}
+
+theorem TB.x3 {s : State} {ivP : BitVec 64} {R : BitVec 5 → BitVec 64} (B : TB pl ex g m0 s)
+    (E : REnv g ivP R) : s.regs.regs 3#5 = g.xiP :=
+  (B.xo _ (by decide) (by decide) (by decide)).trans E.r3
+
+/-- **The cascade reaches a stage**: when `r = 9 - c`, the state after `Casc(c-1)` is the entry
+of `Stage c`. -/
+theorem si_of_cc {k c : Nat} {s : State} (C : CC pl ex g m0 k c s) (hr : g.N - k = 9 - c)
+    (hpc : s.pc = pl.base + BitVec.ofNat 64 (stPc c)) : SI pl ex g m0 k 0 c s where
+  B := C.B
+  pc := hpc
+  hq := by have := C.hc; omega
+  hi := C.hc
+  hk := C.hk
+  hr := by have := C.hc; omega
+  x0 := C.x0
+  x2 := C.x2
+  v9 := C.v9
+  v16 := by rw [if_pos rfl]; exact C.v16
+  acc := fun h => by
+    obtain ⟨a, b, c⟩ := C.acc h
+    exact ⟨a, b, c⟩
+  ks := fun j h1 h2 => by have := C.ks j h1 h2; simpa using this
+  v30 := by rw [C.v30]; congr 1; have := C.hc; omega
+  hA := fun h => C.hA (by omega)
+  hB := fun h => C.hB (by omega)
+  hC := C.hC
+  mem := C.mem
+
+/-- A table entry read in a memory that differs from `m0` only in output bytes. -/
+theorem tab_read (L : Layout g m0) {m : Memory} {j : Nat} (M : MemAt g m0 m j) (hj : j ≤ g.N)
+    (o : Nat) (h1 : 32 ≤ o) (h2 : o + 16 ≤ 224) :
+    m.read128 (g.xiP + BitVec.ofNat 64 o) = Tm g m0 o :=
+  disj_read128 M hj fun t ht => L.tabD _ (by omega) (by omega)
+
+/-- `CC` does not depend on `pc`. -/
+theorem CC.setpc {k c : Nat} {s : State} (C : CC pl ex g m0 k c s) (x : BitVec 64) :
+    CC pl ex g m0 k c { s with pc := x } :=
+  { B := { run := C.B.run, code := C.B.code, al := C.B.al, sp := C.B.sp, xo := C.B.xo, v29 := C.B.v29 }
+    hc := C.hc, hk := C.hk, x0 := C.x0, x2 := C.x2, x5 := C.x5, v9 := C.v9, v16 := C.v16,
+    acc := C.acc, ks := C.ks, ks1 := C.ks1, v30 := C.v30, v31 := C.v31, hA := fun h =>
+      { v20 := (C.hA h).v20, v21 := (C.hA h).v21, v22 := (C.hA h).v22, v23 := (C.hA h).v23,
+        v24 := (C.hA h).v24, v25 := (C.hA h).v25 }
+    hB := C.hB, hC := C.hC, mem := C.mem }
+
+end
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_TlCasc
+/-! Generated by `gen_tl/casc.py`: the cascade `Casc1 … Casc7` (`CC c → CC (c+1)`). -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197
+
+attribute [local irreducible] aese mc pmull pmull2 rev32s add4s ext8 trn AesGcmFw.rev64
+  Arm64.Memory.read128 Arm64.polyMul
+
+section
+variable {pl : Placement} {ex : String → Option (State → State)} {g : LG} {m0 : Memory}
+
+/-- **Casc7**: shift the counter registers, count `v30` back. -/
+theorem casc7_step (hP : opensslDebianAesGcmLib.Placeable pl) (Ly : Layout g m0) {ivP : BitVec 64}
+    {R : BitVec 5 → BitVec 64} (E : REnv g ivP R) {k : Nat} {s : State} (C : CC pl ex g m0 k 7 s)
+    (hpc : s.pc = pl.base + BitVec.ofNat 64 52412) :
+    Reach (P pl ex) s (fun t => CC pl ex g m0 k 8 t ∧ t.pc = pl.base + BitVec.ofNat 64 52420) := by
+  have hk := C.hk
+  have e3 := C.B.x3 E
+  refine reachCasc7T hP s _ C.B.run C.B.code hpc C.B.al ?_ ?_
+  · show RdT s.mem (s.regs.regs 3#5)
+    intro a len h1 h2
+    rw [e3]; exact (C.mem.mono _ _).1 (Ly.tabR a len h1 h2)
+  intro hrun hpc' hCL hsp hmono hal
+  refine Reach.done ⟨⟨⟨hrun, hCL, hal, by rw [hsp]; exact C.B.sp, fun r h0 h2 h5 => by
+      rw [Casc7_x s r h0 h2 h5]; exact C.B.xo r h0 h2 h5, by rw [Casc7Seg.out_v29]; exact C.B.v29⟩,
+    by omega, hk, by rw [Casc7Seg.out_x0]; exact C.x0, by rw [Casc7Seg.out_x2]; exact C.x2,
+    by rw [Casc7Seg.out_x5]; exact C.x5, by rw [Casc7Seg.out_v9]; exact C.v9,
+    by rw [Casc7Seg.out_v16]; exact C.v16, ?_, ?_, by rw [Casc7Seg.out_v1]; exact C.ks1, ?_,
+    by rw [Casc7Seg.out_v31]; exact C.v31, ?_, ?_, ?_, by rw [Casc7Seg.out_mem]; exact C.mem⟩, hpc'⟩
+  · intro _
+    obtain ⟨a1, a2, a3⟩ := C.acc (by decide)
+    exact ⟨by rw [Casc7Seg.out_v17]; exact a1, by rw [Casc7Seg.out_v18]; exact a2, by rw [Casc7Seg.out_v19]; exact a3⟩
+  · intro j h1 h2
+    omega
+  · rw [Casc7Seg.out_v30, C.v30, C.v31, show k + 9 - 7 = (k + 9 - 8) + 1 by omega, sub4s_rawCtr]
+  · intro h; omega
+  · intro _; rw [Casc7Seg.out_v24]; exact C.hB (by decide)
+  · intro _; rw [Casc7Seg.out_v21, e3]; exact tab_read Ly C.mem (by omega) 48 (by omega) (by omega)
+
+end
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_TlFin
+/-! # The end of the tail (`less_than_1`, `+0xe7c … +0xf24`): `SI k q 8 → AtEnd`
+
+256-bit kernel: `H` is read before any store (`hivT` unused); the reduction constant is read after
+the counter store (`hivC`: `ivec` disjoint from `[cP, cP + 8)`); the last output block must be
+readable in `m0` (`houtR`: the segment loads it before the masked store). -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197
+
+attribute [local irreducible] aese mc pmull pmull2 rev32s add4s ext8 trn AesGcmFw.rev64
+  Arm64.Memory.read128 Arm64.polyMul
+
+/-! ## Stores -/
+
+theorem w8_congr {m m' : Memory} {b : BitVec 64} (h : m.cells b = m'.cells b) (x : BitVec 64)
+    (v : BitVec 8) : (m.write8 x v).cells b = (m'.write8 x v).cells b := by
+  unfold Memory.write8
+  dsimp only
+  by_cases e : b = x
+  · subst e; simp only [if_true, Memory.rawPerm, h]
+  · simp only [e, if_false, h]
+
+theorem w64_congr {m m' : Memory} {b : BitVec 64} (h : m.cells b = m'.cells b) (x : BitVec 64)
+    (v : BitVec 64) : (m.write64 x v).cells b = (m'.write64 x v).cells b := by
+  unfold Memory.write64
+  dsimp only
+  exact w8_congr (w8_congr (w8_congr (w8_congr (w8_congr (w8_congr (w8_congr (w8_congr h _ _)
+    _ _) _ _) _ _) _ _) _ _) _ _) _ _
+
+theorem w128_congr {m m' : Memory} {b : BitVec 64} (h : m.cells b = m'.cells b) (x : BitVec 64)
+    (v : BitVec 128) : (m.write128 x v).cells b = (m'.write128 x v).cells b := by
+  unfold Memory.write128
+  dsimp only
+  exact w64_congr (w64_congr h _ _) _ _
+
+theorem readable_congr {m m' : Memory} {a : BitVec 64} {bs : List (BitVec 8)} (h : Readable m a bs)
+    (hc : ∀ j, j < bs.length → m'.cells (a + BitVec.ofNat 64 j) = m.cells (a + BitVec.ofNat 64 j)) :
+    Readable m' a bs := by
+  intro j hj
+  obtain ⟨h1, h2, h3⟩ := h j hj
+  have c := hc j hj
+  refine ⟨(read8_cells c).trans h1, ?_, (lazy_cells c).trans h3⟩
+  have : m'.perm (a + BitVec.ofNat 64 j) = m.perm (a + BitVec.ofNat 64 j) := by
+    simp only [Memory.perm, c]
+  rw [this]; exact h2
+
+theorem readable_w128_self (m : Memory) (a : BitVec 64) (v : BitVec 128)
+    (hr : ∀ j, j < 16 → (m.perm (a + BitVec.ofNat 64 j)).r = true) :
+    Readable (m.write128 a v) a (leBytes 16 v) := by
+  intro j hj
+  have hj' : j < 16 := by simpa [leBytes] using hj
+  obtain ⟨w1, w2⟩ := w128_in m a v j hj'
+  refine ⟨?_, by rw [w128_perm]; exact hr j hj', w2⟩
+  rw [w1, leBytes_getElem]
+
+theorem rd_perm {m : Memory} {a : BitVec 64} {n : Nat} (h : Rd m a n) (j : Nat) (hj : j < n) :
+    (m.perm (a + BitVec.ofNat 64 j)).r = true := by
+  have := h j 1 (by omega)
+  simp [Memory.canRead, Memory.allPerm, Memory.allNoLazyFree] at this
+  exact this.1
+
+theorem and_7f (N : Nat) (h : 128 * N < 2 ^ 64) :
+    BitVec.ofNat 64 (128 * N) &&& 0x000000000000007f#64 = 0#64 := by
+  apply BitVec.eq_of_toNat_eq
+  rw [BitVec.toNat_and, show (0x000000000000007f#64 : BitVec 64).toNat = 2 ^ 7 - 1 from rfl,
+    Nat.and_two_pow_sub_one_eq_mod, BitVec.toNat_ofNat, Nat.mod_eq_of_lt h]
+  simp
+
+section
+variable {pl : Placement} {ex : String → Option (State → State)} {g : LG} {m0 : Memory}
+
+/-- **The end segment.** -/
+theorem fin_step (hP : opensslDebianAesGcmLib.Placeable pl) (L : Layout g m0) {ivP : BitVec 64}
+    {R : BitVec 5 → BitVec 64} (M : MEnv g m0 ivP) (E : REnv g ivP R)
+    (hivT : ∀ i j, 32 ≤ i → i < 48 → j < 16 → g.xiP + BitVec.ofNat 64 i ≠ ivP + BitVec.ofNat 64 j)
+    (hivC : ∀ i j, i < 8 → j < 16 → g.cP + BitVec.ofNat 64 i ≠ ivP + BitVec.ofNat 64 j)
+    (houtR : Rd m0 g.out (16 * g.N))
+    {k q : Nat} {s : State} (I : SI pl ex g m0 k q 8 s) :
+    Reach (P pl ex) s (AtEnd pl ex g m0 ivP R) := by
+  have hq := I.hq
+  have hk := I.hk
+  have hr := I.hr
+  have hb := L.bound
+  have hy := y_length_e256 L
+  obtain rfl : q = g.N - k - 1 := by omega
+  have eN : k + (g.N - k - 1) = g.N - 1 := by omega
+  have e2 : s.regs.regs 2#5 = g.out + BitVec.ofNat 64 (16 * (g.N - 1)) := by rw [I.x2, eN]
+  have e3 := I.B.x3 E
+  have e16 : s.regs.regs 16#5 = ivP := (I.B.xo _ (by decide) (by decide) (by decide)).trans E.r16
+  have e10 : s.regs.regs 10#5 = g.cP := (I.B.xo _ (by decide) (by decide) (by decide)).trans E.r10
+  have e1 : s.regs.regs 1#5 = BitVec.ofNat 64 (128 * g.N) :=
+    (I.B.xo _ (by decide) (by decide) (by decide)).trans E.r1
+  have e9 : s.regs.regs 9#5 = BitVec.ofNat 64 (16 * g.N) :=
+    (I.B.xo _ (by decide) (by decide) (by decide)).trans E.r9
+  have Mm := I.mem
+  rw [eN] at Mm
+  refine reachFinT hP s _ I.B.run I.B.code I.pc I.B.al ?_ ?_ ?_ ?_ ?_ ?_ ?_
+  · show Wr s.mem (s.regs.regs 16#5) 16
+    intro a len hl; rw [e16]; exact (Mm.mono _ _).2 (M.ivW a len hl)
+  · show Rd s.mem (s.regs.regs 2#5) 16
+    intro a len hl; rw [e2, add_add_ofNat]; exact (Mm.mono _ _).1 (houtR _ _ (by omega))
+  · show Wr s.mem (s.regs.regs 2#5) 16
+    intro a len hl; rw [e2, add_add_ofNat]; exact (Mm.mono _ _).2 (L.outW _ _ (by omega))
+  · show Rd s.mem (s.regs.regs 10#5) 8
+    intro a len hl; rw [e10]; exact (Mm.mono _ _).1 (L.cR a len hl)
+  · show RdT s.mem (s.regs.regs 3#5)
+    intro a len h1 h2; rw [e3]; exact (Mm.mono _ _).1 (L.tabR a len h1 h2)
+  · show Wr s.mem (s.regs.regs 3#5) 16
+    intro a len hl; rw [e3]; exact (Mm.mono _ _).2 (M.xiW a len hl)
+  intro hrun hpc hCL hsp hmono hal
+  -- the mask and the two first stores
+  have hmask : fmask s = BitVec.allOnes 128 := fmaskOf_eq _ _ (by rw [e1]; exact and_7f _ (by omega))
+  generalize hctr : ctrBlk g.c0 g.N = ctr
+  generalize hv9 : s.vregs.regs 9#5 = v9
+  have hm1 : fmem1 s = s.mem.write128 ivP ctr := by
+    rw [fmem1, e16, BitVec.add_zero, I.v30, ← hctr]; rfl
+  generalize ho : g.out + BitVec.ofNat 64 (16 * (g.N - 1)) = oL at e2
+  have hm2 : fmem2 s = (s.mem.write128 ivP ctr).write128 oL v9 := by
+    rw [fmem2, hmask, vbif_ones, BitVec.and_allOnes, hm1, e2, hv9]
+  have hmem := fin_mem s
+  rw [hm2, hmask, BitVec.and_allOnes, e3, e10, hv9] at hmem
+  generalize hm2' : (s.mem.write128 ivP ctr).write128 oL v9 = m2 at hmem
+  -- cells of `m2`
+  have c2 : ∀ a, (∀ j, j < 16 → a ≠ ivP + BitVec.ofNat 64 j) →
+      (∀ j, j < 16 * g.N → a ≠ g.out + BitVec.ofNat 64 j) → m2.cells a = m0.cells a := by
+    intro a h1 h2
+    rw [← hm2', w128_cells _ _ _ _ fun j hj => by
+        rw [← ho, add_add_ofNat]; exact h2 _ (by omega),
+      w128_cells _ _ _ _ h1]
+    exact Mm.frame a fun j hj => h2 j (by omega)
+  have hT : Memory.read128 s.mem (g.xiP + 0x0000000000000020#64) = Tm g m0 32 := by
+    rw [show (0x0000000000000020#64 : BitVec 64) = BitVec.ofNat 64 32 from rfl]
+    exact tab_read L Mm (by omega) 32 (by omega) (by omega)
+  have hcc : lo (Memory.readSimdSized m2 .D64 (g.cP + 0x0000000000000000#64)) = AesGcmGh.c64 := by
+    rw [BitVec.add_zero]
+    show lo ((m2.read64 g.cP).zeroExtend 128) = _
+    rw [read64_congr (m := m0) fun t ht => c2 _ (fun j hj => hivC t j ht hj)
+      (fun j hj => L.cD t ht j hj), L.cVal]
+    decide
+  rw [hT] at hmem
+  -- the tag
+  have htag : leBytes 16 (finRed v9 (s.vregs.regs 16#5) (s.vregs.regs 17#5) (s.vregs.regs 18#5)
+      (s.vregs.regs 19#5) (Tm g m0 32) (s.vregs.regs 21#5)
+      (Memory.readSimdSized m2 .D64 (g.cP + 0x0000000000000000#64))) =
+      bytesOfBlock (g.acc g.N) := by
+    obtain ⟨hL, hM, hH⟩ := I.acc (by decide)
+    have hc := si_c_e256 I
+    rw [hv9] at hc
+    have hk12 : lo (s.vregs.regs 21#5) = lo (twist (hpow g.H 1)) ^^^ hi (twist (hpow g.H 1)) := by
+      rw [I.hC rfl, show Tm g m0 48 = _ from L.tab.k12, lo_kk]
+    rw [fin_tag_e256 g.H (g.acc k) (fun i => blockOfBytes (yb g (k + i))) (g.N - k) (by omega) _ _ _ _ _
+      _ _ _ hc hL hH hM (show Tm g m0 32 = _ from L.tab.p1) hk12 hcc]
+    have := acc_r L k (g.N - k) (by omega)
+    rw [show k + (g.N - k) = g.N by omega] at this
+    unfold yb
+    rw [this]
+  generalize hX : finRed v9 (s.vregs.regs 16#5) (s.vregs.regs 17#5) (s.vregs.regs 18#5)
+      (s.vregs.regs 19#5) (Tm g m0 32) (s.vregs.regs 21#5)
+      (Memory.readSimdSized m2 .D64 (g.cP + 0x0000000000000000#64)) = X at htag hmem
+  -- the output block
+  have hv : leBytes 16 v9 = (g.y.drop (16 * (g.N - 1))).take 16 := by rw [← hv9, I.v9, eN]; rfl
+  have Mo := memAt_write1 L Mm (by omega) v9 hv
+  rw [ho, show g.N - 1 + 1 = g.N by omega] at Mo
+  refine Reach.done
+    { pc := by rw [hpc]; rfl
+      run := hrun, code := hCL, al := hal, sp := hsp.trans I.B.sp
+      x0 := by rw [FinSeg.out_x0, e9]
+      hi := fun r hr19 => by
+        rw [Fin_x s r hr19, I.B.xo r (fun e => by rw [e] at hr19; simp at hr19)
+          (fun e => by rw [e] at hr19; simp at hr19) (fun e => by rw [e] at hr19; simp at hr19)]
+        exact E.hi r hr19
+      frame := fun a hO hX' hI => by
+        rw [hmem, w128_cells _ _ _ _ fun j hj => hX' j hj]
+        exact c2 a hI hO
+      perm := fun a => by
+        rw [hmem, w128_perm, ← hm2', w128_perm, w128_perm]; exact Mm.perm a
+      wok := by
+        rw [hmem, ← hm2']
+        exact ((Mm.wok.trans (wok_write128 _ _ _)).trans (wok_write128 _ _ _)).trans
+          (wok_write128 _ _ _)
+      out := ?_
+      xi := ?_
+      iv := ?_ }
+  · -- the output
+    have W := Mo.written
+    rw [List.take_of_length_le (by omega)] at W
+    refine readable_congr W fun j hj => ?_
+    rw [hy] at hj
+    rw [hmem, w128_cells _ _ _ _ fun t ht => fun e => M.xiD t ht j hj e.symm, ← hm2', ← ho]
+    exact w128_congr (w128_cells _ _ _ _ fun t ht => fun e => M.ivD t ht j hj e.symm) _ _
+  · -- the tag
+    rw [hmem, ← htag]
+    refine readable_w128_self _ _ _ fun j hj => ?_
+    rw [← hm2', w128_perm, w128_perm, Mm.perm]
+    exact rd_perm M.xiR j hj
+  · -- the counter
+    have hcb : leBytes 16 ctr = bytesOfBlock (incN g.N (blockOfBytes g.ivb)) := by
+      rw [← hctr, ctrBlk_bytes_e256, L.c0_iv]
+    rw [← hcb]
+    refine readable_congr (readable_w128_self s.mem ivP ctr fun j hj => ?_) fun j hj => ?_
+    · rw [Mm.perm]; exact rd_perm M.ivR j hj
+    · have hj' : j < 16 := by simpa [leBytes] using hj
+      rw [hmem, w128_cells _ _ _ _ fun t ht => fun e => M.xiv t j ht hj' e.symm, ← hm2',
+        w128_cells _ _ _ _ fun t ht => fun e => M.ivD j hj' (16 * (g.N - 1) + t) (by omega)
+          (by rw [e, ← ho, add_add_ofNat])]
+
+end
+
+end AesGcmKenc256
+end
+
+section
+-- module Solutions.AesGcmKencC256.Kenc256_TlRun
+/-! # The tail `+0xbe0 … +0xf24` of the 256-bit encrypt kernel (`tail_run`)
+
+Generated by `gen_tl/run.py`. Path for `r = N - k` tail blocks: `TStart`; `Casc1 … Casc(8-r)`
+(each followed by its branch); `Stage(9-r) … Stage7`; `Fin`.
+
+**Port note (256).** Theorem and offset names are those of the 128-bit proof (`+0xbe0` here is
+the 256-bit tail start `+0xef8`, and so on). In this kernel `Fin` loads `H` (`Xi + 32`) before any
+store, so `hivT` is not used (kept for the shape of the 128-bit statement); the reduction constant
+is read after the counter store (`hivC` needed) and the last output block is loaded before it is
+written (`houtR` needed). -/
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+
+namespace AesGcmKenc256
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197
+
+attribute [local irreducible] aese mc pmull pmull2 rev32s add4s ext8 trn AesGcmFw.rev64
+  Arm64.Memory.read128 Arm64.polyMul
+
+section
+variable {pl : Placement} {ex : String → Option (State → State)} {g : LG} {m0 : Memory}
+
+theorem run_s8 (hP : opensslDebianAesGcmLib.Placeable pl) (L : Layout g m0) {ivP : BitVec 64}
+    {R : BitVec 5 → BitVec 64} (M : MEnv g m0 ivP) (E : REnv g ivP R)
+    (hivT : ∀ i j, 32 ≤ i → i < 48 → j < 16 → g.xiP + BitVec.ofNat 64 i ≠ ivP + BitVec.ofNat 64 j)
+    (hivC : ∀ i j, i < 8 → j < 16 → g.cP + BitVec.ofNat 64 i ≠ ivP + BitVec.ofNat 64 j)
+    (houtR : Rd m0 g.out (16 * g.N))
+    {k q : Nat} {s : State} (I : SI pl ex g m0 k q 8 s) : Reach (P pl ex) s (AtEnd pl ex g m0 ivP R) :=
+  fin_step hP L M E hivT hivC houtR I
+
+theorem from_cc7_e256_oai (hP : opensslDebianAesGcmLib.Placeable pl) (L : Layout g m0) {ivP : BitVec 64}
+    {R : BitVec 5 → BitVec 64} (M : MEnv g m0 ivP) (E : REnv g ivP R)
+    (hivT : ∀ i j, 32 ≤ i → i < 48 → j < 16 → g.xiP + BitVec.ofNat 64 i ≠ ivP + BitVec.ofNat 64 j)
+    (hivC : ∀ i j, i < 8 → j < 16 → g.cP + BitVec.ofNat 64 i ≠ ivP + BitVec.ofNat 64 j)
+    (houtR : Rd m0 g.out (16 * g.N))
+    {k : Nat} {s : State} (C : CC pl ex g m0 k 7 s) (hpc : s.pc = pl.base + BitVec.ofNat 64 52412)
+    (hr : g.N - k ≤ 1) : Reach (P pl ex) s (AtEnd pl ex g m0 ivP R) := by
+  refine Reach.trans (casc7_step hP L E C hpc) fun t h => ?_
+  obtain ⟨C', hpc'⟩ := h
+  refine br_ccc hP t _ C'.B.run C'.B.code hpc' ?_
+  have := C.hk
+  exact run_s8 hP L M E hivT hivC houtR (si_of_cc (C'.setpc _) (by omega) rfl)
+
+end
+
+end AesGcmKenc256
+end
+
+theorem solution : type_of% @AesGcmKenc256.from_cc7_e256_oai := @AesGcmKenc256.from_cc7_e256_oai

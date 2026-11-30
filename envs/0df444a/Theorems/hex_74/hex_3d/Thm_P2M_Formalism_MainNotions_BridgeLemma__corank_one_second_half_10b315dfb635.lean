@@ -1,0 +1,44 @@
+-- Prove2me | Theorems.hex_74.hex_3d.Thm_P2M_Formalism_MainNotions_BridgeLemma__corank_one_second_half_10b315dfb635
+-- name    : P2M_Formalism_MainNotions_BridgeLemma__corank_one_second_half_10b315dfb635
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-29T09:27:24.826773+00:00
+-- url     : https://prove2.me/theorems/743d59b9-aaae-5c79-a394-401249bac2f2
+-- title:
+--   P2 M Formalism Main Notions Bridge Lemma  corank one second half 10b315dfb635: P2 M Formalism Main Notions Bridge Lemma  corank one second half 10b315dfb635
+-- statement:
+--   The P2 M Formalism Main Notions Bridge Lemma  corank one second half 10b315dfb635 construction uses the P2 M Formalism Main Notions Bridge Lemma  corank one second half 10b315dfb635 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/CuspSpanNormBounds/CayleyDegreeNondegeneracy/RowsOneD.lean#L147-L193
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/CuspSpanNormBounds/CayleyDegreeNondegeneracy/RowsOneD.lean#L147-L193
+
+import Definitions.hex_1d.hex_d8.Def_Formalism_SharpRestriction_CuspSpanNormBounds_CayleyDegreeNondegeneracy_RowsOneC
+import Definitions.hex_a0.hex_ee.Def_Formalism_SharpRestriction_CuspSpanNormBounds_CayleyDegreeNondegeneracy_RowsOneD
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.BridgeLemma₂
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.MainNotions.S.Cnt Formalism.HermitianLatticeCounting Formalism.MainNotions.BridgeLemma
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7} {large₂ : SizeData₂ D} {X : TermTie D} {u u' : D.what₂.Word} {C1 : ℝ} (Y : LoopTie D large₂ X u u' C1)
+variable {C' Cl Cg cb Cu cT CT C0 A c Cpr Ca C2 Ch δ δm : ℝ} {q : ℕ}
+
+theorem P2M_Formalism_MainNotions_BridgeLemma__corank_one_second_half_10b315dfb635 (h : rows_Hyps Y C' Cl Cg cb Cu cT CT C0 A c Cpr Ca C2 Ch δ δm q)
+    (hSW : UnitaryVolumeMass.stSW D large₂ u u' C' Cl Cg cb Cu cT CT C0 A c) (hC4 : UnitaryVolumeMass.PartnerCountBound D large₂ u u' C' Cl Cg cb Cu cT CT C0 A c)
+    (hF : rowsSingleFibre X Y) (hF' : wordPairTermSingleFibre X Y) (h7 : VanishingOnXAndXPlus.adm7 D large₂ C' Cl Cg cb Cu cT CT C0)
+    (hδ2 : δ ≤ 1 / 2) (hδm0 : 0 ≤ δm) (hδm : δm ≤ 1 / 4) (hCa : 0 ≤ Ca) (hCak : (max Ca 1) ^ 3 ≤ D.R.k)
+    (hq1 : 12 * (c * (D.R.rS : ℝ) ^ 2) + C2 * (D.R.m : ℝ) ^ 2 / 2 + |C2 * (D.R.m : ℝ) ^ 4| +
+      12 * ((D.R.rS : ℝ) + 1) ^ 2 ≤ (q : ℝ) / ((D.R.rS : ℝ) + 1))
+    (S : Finset (D.s.Pair u u'))
+    (hS : ∀ p ∈ S, (clsOne p ∧ D.s.relevant (D.s.pfst p) ∧ D.s.relevant (D.s.psnd p)) ∧ IsSmallTerm Y (D.s.psnd p)) :
+    ∑ p ∈ S, wP X p ≤ massRows D Y.F0 Y.what₂ * dimPi (hc := D.hcW) u *
+      (labelPairConstant D large₂ u u' c C2 Ch δ C0 * rows_Phi D large₂ c Ch ^ 2) := by sorry
+
+alias «Formalism».«MainNotions».«BridgeLemma₂».«corank_one_second_half» := P2M_Formalism_MainNotions_BridgeLemma__corank_one_second_half_10b315dfb635

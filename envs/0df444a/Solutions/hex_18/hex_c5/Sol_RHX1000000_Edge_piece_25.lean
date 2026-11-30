@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for RHX1000000.Edge.piece_25
+-- status  : ACCEPTED   (prove)
+-- author  : @@bwdaugherty
+-- created : 2026-11-24T03:26:26.115557+00:00
+-- url     : https://prove2.me/submissions/5a2fdd76-a7f7-4b60-a171-148576ba9ed8
+
+import Definitions.hex_9e.hex_35.Def_RHX_Edge1000000Data
+import Definitions.hex_9c.hex_9a.Def_ArdaRS_Config64
+import Theorems.hex_9e.hex_2a.Thm_RHX1000000_Run_E25_blk0
+import Theorems.hex_dc.hex_e1.Thm_RHX1000000_Run_E25_blk1
+import Theorems.hex_e9.hex_5d.Thm_RHX1000000_Run_E25_blk2
+import Theorems.hex_b0.hex_c9.Thm_RHX1000000_Run_E25_blk3
+import Theorems.hex_a2.hex_c8.Thm_RHX1000000_Run_E25_blk4
+import Theorems.hex_9f.hex_c9.Thm_RHX1000000_Run_E25_blk5
+import Theorems.hex_af.hex_ab.Thm_RHX1000000_Run_E25_blk6
+import Theorems.hex_fa.hex_eb.Thm_RHX1000000_Run_E25_blk7
+import Theorems.hex_d7.hex_a4.Thm_RHX1000000_Run_E25_blk8
+import Theorems.hex_47.hex_00.Thm_RHX1000000_Run_E25_blk9
+import Theorems.hex_fc.hex_f1.Thm_RHX1000000_Run_E25_run
+import Theorems.hex_93.hex_54.Thm_RHX_accBeq_eq
+import Theorems.hex_05.hex_a8.Thm_RHX_accsBeq_eq
+import Theorems.hex_22.hex_be.Thm_RHX_boxOK_of_run
+import Theorems.hex_fd.hex_63.Thm_RHX_cellOK_of_run
+import Theorems.hex_89.hex_99.Thm_RHX_pieceJ_of
+import Theorems.hex_dd.hex_3a.Thm_RHX_pieceOK_of
+import Theorems.hex_14.hex_7a.Thm_RHX_pieceOK_of_run
+import Theorems.hex_71.hex_2a.Thm_RHX_runO_add
+import Theorems.hex_4a.hex_49.Thm_RHX_runO_chain
+import Theorems.hex_ae.hex_a7.Thm_RHX_runO_succ
+import Theorems.hex_4e.hex_19.Thm_RHX_stoBeq_eq
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+open ArbEcon.Off
+
+namespace RHX1000000.Edge.P25
+theorem ok : Arb4.pieceOK 1000000 0 300000 RHX1000000.Edge.E.L (RHX1000000.Edge.E.pc 25) = true :=
+  RHX.pieceOK_of_run _ _ _ _ _ _ RHX1000000.Run.E25.run (by decide +kernel)
+theorem i1 : Arb4.inRad (RHX1000000.Edge.E.x 25) (RHX1000000.Edge.E.pc 25) = true := by decide +kernel
+theorem i2 : Arb4.inRad (RHX1000000.Edge.E.x (25 + 1)) (RHX1000000.Edge.E.pc 25) = true := by decide +kernel
+end RHX1000000.Edge.P25
+
+theorem RHX1000000.Edge.piece_25 : H11K.pieceJ RHX1000000.Edge.E 25 = true := RHX.pieceJ_of _ _ RHX1000000.Edge.P25.ok RHX1000000.Edge.P25.i1 RHX1000000.Edge.P25.i2
+open ArbEcon.Off in
+theorem solution : H11K.pieceJ RHX1000000.Edge.E 25 = true := by
+  apply RHX1000000.Edge.piece_25 <;> assumption

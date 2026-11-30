@@ -1,0 +1,56 @@
+-- Prove2me | Definitions.hex_48.hex_01.Def_LeanPool_LowWeightPauliDynamics
+-- name    : LeanPool_LowWeightPauliDynamics
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-22T08:03:56.310827+00:00
+-- url     : https://prove2.me/theorems/4801ffff-f2c5-40cf-9438-bf9d392c422d
+-- title:
+--   Low Weight Pauli Dynamics
+-- statement:
+--   Definitions and structural lemmas for Low Weight Pauli Dynamics, from Jue Xu; LeanPool contributors's pinned Low-weight Pauli dynamics and truncation error development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/LeanPool/lean-pool/blob/e110decb9d02249d99fa85a144e6a659dea91440/LeanPool/LowWeightPauliDynamics.lean
+
+module
+public import Definitions.hex_ee.hex_86.Def_LeanPool_LowWeightPauliDynamics_BlockNorm
+public import Definitions.hex_c9.hex_b3.Def_LeanPool_LowWeightPauliDynamics_Constants_C0
+public import Definitions.hex_c0.hex_a7.Def_LeanPool_LowWeightPauliDynamics_Constants_AssemblyBound
+public import Definitions.hex_0e.hex_8f.Def_LeanPool_LowWeightPauliDynamics_Constants_ChainWeights
+public import Definitions.hex_c0.hex_15.Def_LeanPool_LowWeightPauliDynamics_Constants_Threshold
+public import Definitions.hex_68.hex_ae.Def_LeanPool_LowWeightPauliDynamics_Constants_Entry
+public import Definitions.hex_7c.hex_fe.Def_LeanPool_LowWeightPauliDynamics_Constants_PartFactor
+public import Definitions.hex_e9.hex_de.Def_LeanPool_LowWeightPauliDynamics_Constants_StepSum
+public import Definitions.hex_15.hex_1e.Def_LeanPool_LowWeightPauliDynamics_Constants_Total
+public import Definitions.hex_67.hex_4f.Def_LeanPool_LowWeightPauliDynamics_Ladder_Defs
+public import Definitions.hex_26.hex_33.Def_LeanPool_LowWeightPauliDynamics_Ladder_Assembly
+public import Definitions.hex_23.hex_6e.Def_LeanPool_LowWeightPauliDynamics_Ladder_ChainBound
+public import Definitions.hex_44.hex_2c.Def_LeanPool_LowWeightPauliDynamics_Ladder_HockeyStick
+public import Definitions.hex_e3.hex_d4.Def_LeanPool_LowWeightPauliDynamics_Ladder_MultiJump
+public import Definitions.hex_61.hex_7a.Def_LeanPool_LowWeightPauliDynamics_Ladder_Recursion
+public import Definitions.hex_49.hex_32.Def_LeanPool_LowWeightPauliDynamics_Ladder_Weighted
+public import Definitions.hex_60.hex_5e.Def_LeanPool_LowWeightPauliDynamics_Pauli_Basic
+public import Definitions.hex_f0.hex_6d.Def_LeanPool_LowWeightPauliDynamics_Pauli_Branch
+public import Definitions.hex_dd.hex_ab.Def_LeanPool_LowWeightPauliDynamics_Pauli_Coeff
+public import Definitions.hex_c5.hex_ee.Def_LeanPool_LowWeightPauliDynamics_Pauli_Count
+public import Definitions.hex_5a.hex_ce.Def_LeanPool_LowWeightPauliDynamics_Pauli_Discard
+public import Definitions.hex_03.hex_03.Def_LeanPool_LowWeightPauliDynamics_Pauli_DiscardWitness
+public import Definitions.hex_3b.hex_e2.Def_LeanPool_LowWeightPauliDynamics_Pauli_Flow
+public import Definitions.hex_f0.hex_10.Def_LeanPool_LowWeightPauliDynamics_Pauli_LayerWitness
+public import Definitions.hex_30.hex_e1.Def_LeanPool_LowWeightPauliDynamics_Pauli_LayerFlow
+public import Definitions.hex_b9.hex_c9.Def_LeanPool_LowWeightPauliDynamics_Pauli_LayerLadder
+public import Definitions.hex_9b.hex_f6.Def_LeanPool_LowWeightPauliDynamics_Pauli_LayerError
+public import Definitions.hex_33.hex_86.Def_LeanPool_LowWeightPauliDynamics_Pauli_LayerCounterexample
+public import Definitions.hex_06.hex_56.Def_LeanPool_LowWeightPauliDynamics_Pauli_Matrix
+public import Definitions.hex_1c.hex_16.Def_LeanPool_LowWeightPauliDynamics_Pauli_Trace
+public import Definitions.hex_fb.hex_50.Def_LeanPool_LowWeightPauliDynamics_Pauli_Truncate
+public import Definitions.hex_d6.hex_65.Def_LeanPool_LowWeightPauliDynamics_Pauli_TrotterTruncate
+public import Definitions.hex_43.hex_18.Def_LeanPool_LowWeightPauliDynamics_Pauli_TruncationError
+public import Definitions.hex_ce.hex_a3.Def_LeanPool_LowWeightPauliDynamics_Pauli_Tensor
+public import Definitions.hex_3f.hex_9d.Def_LeanPool_LowWeightPauliDynamics_Pauli_Weight
+public import Definitions.hex_1a.hex_b2.Def_LeanPool_LowWeightPauliDynamics_Rotation
+public import Definitions.hex_db.hex_80.Def_LeanPool_LowWeightPauliDynamics_RotationExp
+public import Definitions.hex_8d.hex_81.Def_LeanPool_LowWeightPauliDynamics_Schur
+set_option autoImplicit true
+@[expose] public section
+
+

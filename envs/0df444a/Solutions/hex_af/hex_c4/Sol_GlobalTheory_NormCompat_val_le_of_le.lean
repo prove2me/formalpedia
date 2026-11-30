@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GlobalTheory.NormCompat.val_le_of_le
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T03:05:24.161119+00:00
+-- url     : https://prove2.me/submissions/9616733a-14c8-45e0-9f6c-861422e88767
+
+import Mathlib
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_42.hex_92.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocUnitApply
+import Definitions.hex_10.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AbsoluteGaloisAbelianizationEqOneOfMemOpenSubgroStatement
+import Definitions.hex_30.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RestrictScalarsHomContinuousKrullStatement
+import Definitions.hex_c8.hex_02.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ProdIdeleCharGlobalUnitEqOneStatement
+import Definitions.hex_65.hex_49.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsOpenIdeleSubgroupContainsCongruenceUnitsStatement
+import Definitions.hex_34.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NormCloseToOneOfCloseAbovePlaceStatement
+import Definitions.hex_b9.hex_07.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CharacterGlobalArtinUnitsTrivialUniformiserPowerStatement
+import Definitions.hex_68.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ProdLocalValuesGlobalOverPlacesAboveStatement
+import Definitions.hex_4e.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsApproxFinitePlacesNumberFieldTargetStatement
+import Definitions.hex_bf.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFinsetPlacesOverFinsetPlacesStatement
+import Definitions.hex_26.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsTotallyComplexOfAlgebraOfIsTotallyComplexStatement
+import Definitions.hex_16.hex_54.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArtinRestrictEqArtinNormSinglePlace
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Neutral.B1 ReciprocityTheory.Neutral.Bridge.HCFR Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.L2.Host GlobalTheory.HeckeGal GlobalTheory.NormCompat
+open GlobalTheory GlobalTheory.NormCompat
+namespace GlobalTheory.NormCompat
+theorem _root_.solution {K : Type} [Field K] [NumberField K] (w : HeightOneSpectrum (𝓞 K)) {x : K} {N N' : ℤ}
+    (h : w.valuation K x ≤ WithZero.exp (-N)) (hN : N' ≤ N) : w.valuation K x ≤ WithZero.exp (-N') :=
+  h.trans (WithZero.exp_le_exp.mpr (by omega))
+end GlobalTheory.NormCompat

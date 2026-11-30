@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for LateralTheory.Fin.EtaleTwistResolutionUniversalExtension.etale_twisted_resolution_exists_of_flat_sections
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T20:08:11.568882+00:00
+-- url     : https://prove2.me/submissions/fba1cd67-4777-4945-83df-83483bbe1843
+
+import Definitions.hex_60.hex_3c.Def_Development_EtaleCohomology_TateTwists_EtaleInjectiveSheafSectionsInjectiveHolds
+import Definitions.hex_c1.hex_5b.Def_Development_EtaleCohomology_TateTwists_ZmodInjectiveModuleFlatHolds
+import Definitions.hex_4d.hex_fa.Def_Development_EtaleCohomology_TateTwists_EtaleKInjectiveExtensionAlongQuasiIsoFromSingle
+import Definitions.hex_ca.hex_3c.Def_Development_EtaleCohomology_TateTwists_EtaleTwistedResolutionExistsOfFlatSections
+import Theorems.hex_6f.hex_50.Thm_LateralTheory_Fin_EtaleTwistResolutionUniversalExtension_etale_twisted_resolution_sections_injective
+import Theorems.hex_e2.hex_64.Thm_LateralTheory_Fin_EtaleTwistResolutionUniversalExtension_etale_twisted_resolution_quasiIso_flat
+import Theorems.hex_74.hex_ad.Thm_LateralTheory_EtaleFoundations_etale_tate_twist_resolution_universal_of_injective_sections_and_zmod_f
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.Fin LateralTheory.Fin.EtaleTwistResolutionUniversalExtension
+namespace LateralTheory.Fin.EtaleTwistResolutionUniversalExtension
+theorem _root_.solution : LateralTheory.EtaleFoundations.EtaleTwistResolutionUniversalExtension := by
+  apply LateralTheory.EtaleFoundations.etale_tate_twist_resolution_universal_of_injective_sections_and_zmod_f <;> first | exact etale_twisted_resolution_sections_injective | exact etale_twisted_resolution_quasiIso_flat
+end LateralTheory.Fin.EtaleTwistResolutionUniversalExtension

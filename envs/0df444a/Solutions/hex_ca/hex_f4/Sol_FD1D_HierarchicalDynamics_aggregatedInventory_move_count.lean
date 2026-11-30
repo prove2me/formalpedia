@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for FD1D.HierarchicalDynamics.aggregatedInventory_move_count
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-28T11:05:44.05619+00:00
+-- url     : https://prove2.me/submissions/cfe2c312-e3e9-488c-8387-16bdc2608a22
+
+import Definitions.hex_f5.hex_af.Def_FD1D_Markov
+import Definitions.hex_c9.hex_18.Def_FD1D_Policy
+import Definitions.hex_00.hex_49.Def_FD1D_Potential
+import Definitions.hex_63.hex_5c.Def_FD1D_PotentialBounds
+import Definitions.hex_dd.hex_62.Def_FD1D_Dynamics
+import Theorems.hex_6b.hex_e1.Thm_FD1D_HierarchicalDynamics_aggregatedInventory_count
+import Theorems.hex_e7.hex_1d.Thm_FD1D_HierarchicalDynamics_sum_move_eq_updateCount
+
+set_option autoImplicit true
+open FD1D
+noncomputable section
+open scoped BigOperators
+open FD1D.HierarchicalDynamics
+variable {L m : ℕ}
+namespace FD1D.HierarchicalDynamics
+theorem _root_.solution
+    (x : InventoryState (DyadicNode L) m)
+    {deleted arrived : DyadicNode L} (hdeleted : 0 < x.1 deleted)
+    {d : ℕ} (hdL : d ≤ L) (v : DyadicNode d) :
+    (aggregatedInventory (InventoryState.move x deleted arrived)).count d v =
+      updateCount ((aggregatedInventory x).count d v)
+        (inBlock (leafBlock hdL v) deleted)
+        (inBlock (leafBlock hdL v) arrived) := by
+  rw [aggregatedInventory_count _ hdL,
+    aggregatedInventory_count _ hdL]
+  exact sum_move_eq_updateCount x (leafBlock hdL v) hdeleted
+end FD1D.HierarchicalDynamics

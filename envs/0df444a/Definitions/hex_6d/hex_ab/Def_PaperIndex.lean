@@ -1,0 +1,1219 @@
+-- Prove2me | Definitions.hex_6d.hex_ab.Def_PaperIndex
+-- name    : PaperIndex
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-05T16:24:58.764069+00:00
+-- url     : https://prove2.me/theorems/6dab3dcd-dd91-4124-9f6e-92c1f601ed4b
+-- title:
+--   Paper Index
+-- statement:
+--   Definitions and structural lemmas for Paper Index, from Anthropic’s pinned ETH development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/eth/proof/PaperIndex.lean
+
+/- Copyright (c) 2026 Anthropic, PBC. All rights reserved.
+Released under Apache 2.0; SPDX-License-Identifier: Apache-2.0.
+Source and original notices: https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/eth/NOTICE -/
+import Definitions.hex_f6.hex_52.Def_EightSquareStatement
+import Definitions.hex_d0.hex_68.Def_GeneralPieces_Main
+import Definitions.hex_cd.hex_be.Def_MinOfBounds_Arith
+import Definitions.hex_f6.hex_cd.Def_MinOfBounds_Main
+import Definitions.hex_8e.hex_c9.Def_MinOfBounds_Rename
+import Definitions.hex_48.hex_07.Def_SparsificationLemma_Main
+import Definitions.hex_0b.hex_47.Def_CountedToPadded_GenLevels
+import Definitions.hex_4a.hex_eb.Def_CountedToPadded_Levels
+import Definitions.hex_a5.hex_b3.Def_CountedToPadded_Main
+import Definitions.hex_db.hex_bb.Def_CountedToPadded_Need
+import Definitions.hex_10.hex_56.Def_CountedToPadded_Pick
+import Definitions.hex_14.hex_0a.Def_CountedToPadded_RunFor
+import Definitions.hex_98.hex_48.Def_CountedToPadded_SolverPoly
+import Definitions.hex_48.hex_f3.Def_CountedToPadded_Tables
+import Definitions.hex_24.hex_f9.Def_CountedToPadded_TablesValue
+import Definitions.hex_f1.hex_45.Def_Coding_Grid
+import Definitions.hex_67.hex_a8.Def_Coding_Occ
+import Definitions.hex_63.hex_60.Def_Coding_OccMore
+import Definitions.hex_65.hex_b0.Def_Coding_OccTests
+import Definitions.hex_e4.hex_f3.Def_Coding_Padding
+import Definitions.hex_37.hex_8e.Def_Coding_SetForm
+import Definitions.hex_54.hex_41.Def_Coding_Sets
+import Definitions.hex_da.hex_17.Def_Complement_FromGamma
+import Definitions.hex_2b.hex_e2.Def_Complement_Main
+import Definitions.hex_2e.hex_db.Def_Complement_Readers
+import Definitions.hex_51.hex_bd.Def_Complement_Sets
+import Definitions.hex_11.hex_eb.Def_QueryMachines_Comb
+import Definitions.hex_2f.hex_4a.Def_QueryMachines_CombRuns
+import Definitions.hex_1a.hex_bb.Def_QueryMachines_Poly
+import Definitions.hex_e3.hex_fd.Def_QueryMachines_Runs
+import Definitions.hex_06.hex_d4.Def_CountedRoute_Main
+import Definitions.hex_2f.hex_de.Def_VariableBound_Field_Main
+import Definitions.hex_dd.hex_d7.Def_VariableBound_StepParity
+import Definitions.hex_70.hex_c2.Def_RecursionToBound_Cert_Top
+import Definitions.hex_5a.hex_5d.Def_RecursionToBound_Exponent
+import Definitions.hex_f8.hex_0c.Def_RecursionToBound_Guard
+import Definitions.hex_fb.hex_9e.Def_RecursionToBound_Main
+import Definitions.hex_02.hex_bd.Def_RecursionToBound_Numbers
+import Definitions.hex_43.hex_e9.Def_RecursionToBound_OneOutput
+import Definitions.hex_8e.hex_7c.Def_RecursionToBound_Tree
+import Definitions.hex_d8.hex_3a.Def_PairsToBound_Arith
+import Definitions.hex_40.hex_b4.Def_PairsToBound_Exhaust
+import Definitions.hex_e3.hex_16.Def_PairsToBound_FrontEnd
+import Definitions.hex_5c.hex_a4.Def_PairsToBound_Main
+import Definitions.hex_9f.hex_5c.Def_PairsToBound_Pairs
+import Definitions.hex_8a.hex_06.Def_PairsToBound_Width
+import Definitions.hex_c9.hex_6b.Def_Eight_SecNetworks_Defs
+import Definitions.hex_7c.hex_66.Def_Eight_SecCrossing_Identity
+import Definitions.hex_d0.hex_38.Def_Eight_SecCrossing_LemPieces
+import Definitions.hex_b7.hex_1c.Def_Enumerate_Enumeration
+import Definitions.hex_6e.hex_32.Def_Enumerate_Named
+import Definitions.hex_40.hex_6f.Def_Exits_Count
+import Definitions.hex_52.hex_21.Def_Exits_Decides
+import Definitions.hex_38.hex_15.Def_Exits_End
+import Definitions.hex_25.hex_c5.Def_Exits_Grouping
+import Definitions.hex_a0.hex_00.Def_Exits_Level
+import Definitions.hex_27.hex_15.Def_Exits_Poly
+import Definitions.hex_3d.hex_6b.Def_Exits_Runs
+import Definitions.hex_fd.hex_2c.Def_ExplicitCost_Cost
+import Definitions.hex_68.hex_51.Def_ExplicitCost_GroupingCall
+import Definitions.hex_e6.hex_48.Def_ExplicitCost_GroupingLemma
+import Definitions.hex_77.hex_fb.Def_ExplicitCost_GroupingNumbers
+import Definitions.hex_67.hex_9d.Def_ExplicitCost_GroupingPoly
+import Definitions.hex_85.hex_dd.Def_ExplicitCost_GroupingSearch
+import Definitions.hex_cf.hex_e5.Def_ExplicitCost_Poly
+import Definitions.hex_1e.hex_c7.Def_ExplicitCost_SameRuns
+import Definitions.hex_b0.hex_68.Def_FixedWidthSteps_Choice
+import Definitions.hex_5e.hex_27.Def_FixedWidthSteps_Hypothesis
+import Definitions.hex_3f.hex_64.Def_FixedWidthSteps_Main
+import Definitions.hex_82.hex_1a.Def_FixedWidthSteps_Numbers
+import Definitions.hex_7f.hex_30.Def_FixedWidthSteps_Sentence
+import Definitions.hex_bb.hex_80.Def_FixedWidthSteps_Small
+import Definitions.hex_d8.hex_93.Def_FreeCode_Behind
+import Definitions.hex_ed.hex_8d.Def_FreeCode_Brute
+import Definitions.hex_9f.hex_4f.Def_FreeCode_Code
+import Definitions.hex_91.hex_3d.Def_FreeCode_Main
+import Definitions.hex_30.hex_68.Def_FreeCode_Order
+import Definitions.hex_e0.hex_59.Def_FreeCode_Random
+import Definitions.hex_74.hex_a1.Def_FreeCode_ReaderCert
+import Definitions.hex_00.hex_96.Def_FromPrinted_Circuits
+import Definitions.hex_8e.hex_7e.Def_FromPrinted_Core
+import Definitions.hex_d9.hex_49.Def_FromPrinted_Count
+import Definitions.hex_fe.hex_6b.Def_FromPrinted_Dom
+import Definitions.hex_82.hex_3b.Def_FromPrinted_FreeCode
+import Definitions.hex_1b.hex_80.Def_FromPrinted_Sat3Graph
+import Definitions.hex_26.hex_72.Def_FromPrinted_Sets
+import Definitions.hex_57.hex_8e.Def_FromPrinted_SplitSat
+import Definitions.hex_b6.hex_a2.Def_FromPrinted_Verifier
+import Definitions.hex_43.hex_1a.Def_Given_End
+import Definitions.hex_b1.hex_37.Def_Given_Level
+import Definitions.hex_f8.hex_42.Def_Given_Networks
+import Definitions.hex_14.hex_dd.Def_CountedInstance_Main
+import Definitions.hex_bc.hex_88.Def_NamesInOrder_Arith
+import Definitions.hex_06.hex_cb.Def_NamesInOrder_Chain
+import Definitions.hex_4e.hex_c7.Def_NamesInOrder_General
+import Definitions.hex_b7.hex_a4.Def_NamesInOrder_Main
+import Definitions.hex_2a.hex_c1.Def_Occ_Main
+import Definitions.hex_ee.hex_c0.Def_PiecesCounted_Assume
+import Definitions.hex_9a.hex_9e.Def_PiecesCounted_Basic
+import Definitions.hex_0a.hex_a8.Def_PiecesCounted_EightSquare
+import Definitions.hex_81.hex_35.Def_PiecesCounted_Half
+import Definitions.hex_b7.hex_0a.Def_PiecesCounted_Oracle
+import Definitions.hex_ef.hex_a5.Def_PiecesCounted_Padded
+import Definitions.hex_a4.hex_67.Def_Printed_Achievable
+import Definitions.hex_82.hex_2f.Def_Printed_Coding
+import Definitions.hex_bb.hex_4e.Def_Printed_End
+import Definitions.hex_5c.hex_a0.Def_Printed_GroupingEntry
+import Definitions.hex_c3.hex_13.Def_Printed_GroupingPoly
+import Definitions.hex_cc.hex_62.Def_Printed_GroupingProcs
+import Definitions.hex_51.hex_ef.Def_Printed_GroupingRun
+import Definitions.hex_95.hex_10.Def_Printed_LevelFrom
+import Definitions.hex_da.hex_aa.Def_Printed_LevelNetworks
+import Definitions.hex_e0.hex_67.Def_PrintedOrder_AddUp
+import Definitions.hex_0c.hex_18.Def_PrintedOrder_Close
+import Definitions.hex_a1.hex_ca.Def_PrintedOrder_Counting
+import Definitions.hex_98.hex_cf.Def_PrintedOrder_Deciding
+import Definitions.hex_26.hex_d4.Def_CountedRecursion_Main
+import Definitions.hex_98.hex_e9.Def_Sat3Graph_Ask
+import Definitions.hex_3d.hex_1b.Def_Sat3Graph_Cert
+import Definitions.hex_8a.hex_58.Def_Sat3Graph_Coloring
+import Definitions.hex_4c.hex_af.Def_Sat3Graph_Dominating
+import Definitions.hex_99.hex_68.Def_Sat3Graph_Main
+import Definitions.hex_3d.hex_bd.Def_Sat3Graph_Sets
+import Definitions.hex_49.hex_a2.Def_SizeCircuit_Gamma
+import Definitions.hex_9f.hex_4d.Def_SizeCircuit_General
+import Definitions.hex_65.hex_05.Def_SizeCircuit_Main
+import Definitions.hex_26.hex_c7.Def_SizeCircuit_Sized
+import Definitions.hex_eb.hex_6f.Def_SizeCircuit_SizedCert
+import Definitions.hex_c5.hex_80.Def_SplitCount_Cert
+import Definitions.hex_5b.hex_a6.Def_SplitCount_Disjoint
+import Definitions.hex_e8.hex_41.Def_SplitCount_StepOne
+import Definitions.hex_c1.hex_d5.Def_SplitCount_Suffices
+import Definitions.hex_13.hex_51.Def_SplitCount_Tree
+import Definitions.hex_58.hex_a8.Def_SplitCount_Width
+import Definitions.hex_ac.hex_83.Def_SplitSat_Cert
+import Definitions.hex_0d.hex_c8.Def_SplitSat_Leaf
+import Definitions.hex_ab.hex_97.Def_SplitSat_Main
+import Definitions.hex_84.hex_53.Def_SplitSat_Reader
+import Definitions.hex_8c.hex_0c.Def_SplitSat_Walk
+import Definitions.hex_b4.hex_9f.Def_Suffices_Loop
+import Definitions.hex_75.hex_81.Def_Suffices_Main
+import Definitions.hex_d9.hex_76.Def_Suffices_Total
+import Definitions.hex_29.hex_99.Def_ThmVariables_Bound
+import Definitions.hex_59.hex_8b.Def_ThmVariables_EveryMachine
+import Definitions.hex_a6.hex_41.Def_ThmVariables_Main
+import Definitions.hex_e1.hex_57.Def_ThmVariables_PartA
+import Definitions.hex_1c.hex_ce.Def_ThmCount_FrontEnd
+import Definitions.hex_6f.hex_c1.Def_ThmCount_MEps
+import Definitions.hex_6f.hex_94.Def_ThmCount_Main
+import Definitions.hex_e7.hex_99.Def_ThmCount_Rates
+import Definitions.hex_b9.hex_f6.Def_ThmCount_Remark
+import Definitions.hex_3c.hex_4e.Def_Tower_Cost
+import Definitions.hex_98.hex_e5.Def_Tower_Poly
+import Definitions.hex_21.hex_e0.Def_Tower_PolyTower
+import Definitions.hex_a5.hex_28.Def_Tower_Runs
+import Definitions.hex_29.hex_05.Def_Tower_TowerRuns
+import Definitions.hex_07.hex_c5.Def_Tower_Toy_Machines
+import Definitions.hex_be.hex_fe.Def_Tower_Toy_Meets
+import Definitions.hex_42.hex_1f.Def_Value_Blocks
+import Definitions.hex_e1.hex_d2.Def_Value_Clique
+import Definitions.hex_04.hex_fc.Def_Value_End
+import Definitions.hex_35.hex_e5.Def_Value_Joint
+import Definitions.hex_39.hex_bf.Def_Value_Sums
+import Definitions.hex_da.hex_2d.Def_Variance_Cov
+import Definitions.hex_2f.hex_9b.Def_Variance_Grouping
+import Definitions.hex_cd.hex_cf.Def_Variance_Var
+import Definitions.hex_60.hex_85.Def_GivenStatement
+import Definitions.hex_b4.hex_45.Def_KSatFreeCodeStatement
+import Definitions.hex_a0.hex_da.Def_Eth_16a5ce4_Solution_Definitions
+import Definitions.hex_5a.hex_d2.Def_OccurM_AllOccur
+import Definitions.hex_8f.hex_5d.Def_OccurM_Arith
+import Definitions.hex_a6.hex_58.Def_OccurM_Main
+import Definitions.hex_c5.hex_d2.Def_OccurM_Prep
+import Definitions.hex_b1.hex_07.Def_OccurM_Top
+import Definitions.hex_95.hex_3d.Def_OccurM_Wrapper
+import Definitions.hex_1b.hex_f8.Def_Paper_SecNetworks_DefFactor
+import Definitions.hex_52.hex_7a.Def_PaperSentencesStatement
+import Definitions.hex_00.hex_98.Def_PiecesCountedStatement
+import Definitions.hex_60.hex_00.Def_PrintedStatement
+import Definitions.hex_72.hex_33.Def_KSatStatement
+import Batteries.Tactic.Alias
+import Theorems.hex_4d.hex_92.Thm_AppHalfPieces_lemmaDual
+import Theorems.hex_a4.hex_83.Thm_AppHalfPieces_lemmaQ
+import Theorems.hex_4a.hex_63.Thm_ClausesOccur_allOccurOfUnary
+import Theorems.hex_d5.hex_64.Thm_ClausesOccur_boundInClauses
+import Theorems.hex_34.hex_a1.Thm_ClausesOccur_boundInClausesFrom
+import Theorems.hex_20.hex_ce.Thm_ClausesOccur_boundInClausesIsHalf
+import Theorems.hex_cf.hex_88.Thm_ClausesOccur_countsFromPieces
+import Theorems.hex_9f.hex_11.Thm_ClausesOccur_countsUnaryFromPieces
+import Theorems.hex_45.hex_fb.Thm_ClausesOccur_expHalf
+import Theorems.hex_a7.hex_70.Thm_ClausesOccur_runningTimesFromPieces
+import Theorems.hex_f8.hex_e2.Thm_ClausesOccur_someVariableOccurs
+import Theorems.hex_b5.hex_0a.Thm_CliqueLevels_levelsAreComputed
+import Theorems.hex_7e.hex_26.Thm_CliqueLevels_solvesGrowsWithTheConstant
+import Theorems.hex_ff.hex_73.Thm_CliqueLevels_solvesOfSolvesInFactor
+import Theorems.hex_8f.hex_c1.Thm_Coding_stCubic
+import Theorems.hex_79.hex_6f.Thm_Coding_stGridLength
+import Theorems.hex_72.hex_9f.Thm_Coding_stGridPadding
+import Theorems.hex_23.hex_c9.Thm_Coding_stOccNet
+import Theorems.hex_e1.hex_14.Thm_Coding_stOccNetCounts
+import Theorems.hex_3d.hex_e2.Thm_Coding_stOccNetCountsOf
+import Theorems.hex_ca.hex_f8.Thm_Coding_stOccNetIs
+import Theorems.hex_92.hex_2b.Thm_Coding_stOccNetSmall
+import Theorems.hex_fe.hex_fd.Thm_Coding_stPaddingValue
+import Theorems.hex_e9.hex_cf.Thm_Coding_stRowSumReached
+import Theorems.hex_29.hex_1a.Thm_Coding_stSetForm
+import Theorems.hex_ee.hex_bd.Thm_Coding_stSetFormOf
+import Theorems.hex_f8.hex_29.Thm_Coding_stTests
+import Theorems.hex_3b.hex_07.Thm_Coding_stWrites
+import Theorems.hex_a3.hex_1a.Thm_Complement_stCliques
+import Theorems.hex_4f.hex_b1.Thm_Complement_stComplCert
+import Theorems.hex_57.hex_d2.Thm_Complement_stComplMatrix
+import Theorems.hex_22.hex_ac.Thm_Complement_stCounts
+import Theorems.hex_fc.hex_63.Thm_Complement_stCovers
+import Theorems.hex_b1.hex_69.Thm_Complement_stFromGamma
+import Theorems.hex_6c.hex_b7.Thm_Complement_stFromGamma_of
+import Theorems.hex_cf.hex_15.Thm_Complement_stFromSized
+import Theorems.hex_63.hex_01.Thm_Complement_stIndepAlone
+import Theorems.hex_fe.hex_58.Thm_Complement_stOnTuringMachines
+import Theorems.hex_95.hex_73.Thm_Complement_stReaders
+import Theorems.hex_8c.hex_07.Thm_Complement_stReadersCert
+import Theorems.hex_f5.hex_f8.Thm_CountedInstance_theRecursionMeetsTheHypothesis
+import Theorems.hex_b2.hex_95.Thm_CountedRoute_boundInMHolds
+import Theorems.hex_ee.hex_a6.Thm_CountedRoute_closedStatementsFrom
+import Theorems.hex_a3.hex_88.Thm_CountedRoute_corMinHolds
+import Theorems.hex_77.hex_c1.Thm_CountedRoute_mainTheoremHolds
+import Theorems.hex_91.hex_bc.Thm_CountedRoute_onEveryMachineWithQueryAccess
+import Theorems.hex_76.hex_a7.Thm_CountedRoute_onEveryMachineWithQueryAccessFrom
+import Theorems.hex_f8.hex_b8.Thm_CountedRoute_onTheCountedRecursion
+import Theorems.hex_69.hex_29.Thm_CountedRoute_onTheCountedRecursionFrom
+import Theorems.hex_03.hex_30.Thm_CountedRoute_thmVariablesBHolds
+import Theorems.hex_81.hex_35.Thm_Eight_SecNetworks_groupingFacts
+import Theorems.hex_a7.hex_8e.Thm_Eight_ViaGrouping_stKeeps
+import Theorems.hex_a9.hex_67.Thm_Eight_ViaGrouping_stSearch
+import Theorems.hex_ee.hex_74.Thm_Eight_ViaGrouping_stValue
+import Theorems.hex_d5.hex_c3.Thm_Eight_lemPieces
+import Theorems.hex_b9.hex_30.Thm_Eight_signs
+import Theorems.hex_e5.hex_3d.Thm_Eight_stKeeps
+import Theorems.hex_bd.hex_34.Thm_Enumerate_stEnumeratesTau
+import Theorems.hex_25.hex_54.Thm_Enumerate_stEnumeration
+import Theorems.hex_17.hex_b3.Thm_Enumerate_stNamed
+import Theorems.hex_c6.hex_71.Thm_Enumerate_stNamedGives
+import Theorems.hex_a2.hex_6d.Thm_Enumerate_stNamedOf
+import Theorems.hex_9a.hex_35.Thm_Enumerate_stProducedIsList
+import Theorems.hex_ff.hex_38.Thm_Enumerate_stSameTree
+import Theorems.hex_4f.hex_dd.Thm_Exits_eStar_eq_zero
+import Theorems.hex_ee.hex_44.Thm_Exits_stAlgorithm
+import Theorems.hex_4a.hex_28.Thm_Exits_stAlgorithmOf
+import Theorems.hex_d1.hex_90.Thm_Exits_stByAlgorithmOf
+import Theorems.hex_12.hex_fb.Thm_Exits_stClique
+import Theorems.hex_55.hex_84.Thm_Exits_stCliqueOf
+import Theorems.hex_db.hex_ed.Thm_Exits_stCountCost
+import Theorems.hex_50.hex_1d.Thm_Exits_stCountCostOf
+import Theorems.hex_a1.hex_c1.Thm_Exits_stCountNil
+import Theorems.hex_c5.hex_8a.Thm_Exits_stDecides
+import Theorems.hex_53.hex_14.Thm_Exits_stDecidesOf
+import Theorems.hex_4b.hex_6a.Thm_Exits_stEStarOf
+import Theorems.hex_04.hex_e9.Thm_Exits_stFirstUntil
+import Theorems.hex_1a.hex_39.Thm_Exits_stFirstUntilOf
+import Theorems.hex_e8.hex_f6.Thm_Exits_stFoldUntil
+import Theorems.hex_8c.hex_79.Thm_Exits_stFoldUntilPoly
+import Theorems.hex_2f.hex_dd.Thm_Exits_stGroupingLemma
+import Theorems.hex_b6.hex_2f.Thm_Exits_stGroupingLemmaOf
+import Theorems.hex_77.hex_39.Thm_Exits_stKeeps
+import Theorems.hex_f8.hex_10.Thm_Exits_stKeepsOf
+import Theorems.hex_06.hex_09.Thm_Exits_stLevelAchievable
+import Theorems.hex_91.hex_f8.Thm_Exits_stLevelAchievableOf
+import Theorems.hex_27.hex_ba.Thm_Exits_stLevelUp
+import Theorems.hex_18.hex_cb.Thm_Exits_stLevelUpOf
+import Theorems.hex_12.hex_e7.Thm_Exits_stProofNamed
+import Theorems.hex_47.hex_e8.Thm_Exits_stProofNamedOf
+import Theorems.hex_91.hex_8b.Thm_Exits_stSearchStops
+import Theorems.hex_c6.hex_32.Thm_Exits_stSearchStopsOf
+import Theorems.hex_3c.hex_62.Thm_Exits_stThroughEStarOf
+import Theorems.hex_5b.hex_49.Thm_Exits_stWalkUntil
+import Theorems.hex_07.hex_f7.Thm_Exits_stWalkUntilOf
+import Theorems.hex_b6.hex_5e.Thm_Exits_threeSat_by_algorithm
+import Theorems.hex_44.hex_23.Thm_Exits_threeSat_through_eStar
+import Theorems.hex_98.hex_db.Thm_ExplicitCost_entryCostExplicit
+import Theorems.hex_57.hex_ea.Thm_ExplicitCost_entryPoly
+import Theorems.hex_c7.hex_19.Thm_ExplicitCost_entrySameRuns
+import Theorems.hex_4e.hex_65.Thm_ExplicitCost_groupingExplicit
+import Theorems.hex_d1.hex_98.Thm_ExplicitCost_groupingExplicitFrom
+import Theorems.hex_eb.hex_22.Thm_ExplicitCost_groupingPoly
+import Theorems.hex_9d.hex_9a.Thm_ExplicitCost_groupingWithCall
+import Theorems.hex_c0.hex_65.Thm_ExplicitCost_groupingWithCallFrom
+import Theorems.hex_e5.hex_05.Thm_ExplicitCost_labelLengthIsL
+import Theorems.hex_69.hex_d9.Thm_ExplicitCost_recursionSolves
+import Theorems.hex_4a.hex_5d.Thm_ExplicitCost_searchCost
+import Theorems.hex_f8.hex_94.Thm_ExplicitCost_searchFinds
+import Theorems.hex_90.hex_43.Thm_FixedWidthSteps_chainOfInequalities
+import Theorems.hex_8e.hex_3c.Thm_FixedWidthSteps_conditionsHoldEventually
+import Theorems.hex_c6.hex_13.Thm_FixedWidthSteps_everyChoiceCounts
+import Theorems.hex_27.hex_7b.Thm_FixedWidthSteps_everyChoiceCountsFrom
+import Theorems.hex_b2.hex_c2.Thm_FixedWidthSteps_hypothesisHolds
+import Theorems.hex_6b.hex_17.Thm_FixedWidthSteps_hypothesisHoldsFrom
+import Theorems.hex_36.hex_d8.Thm_FixedWidthSteps_rateOfThePairs
+import Theorems.hex_da.hex_41.Thm_FixedWidthSteps_readAsThree
+import Theorems.hex_1e.hex_0a.Thm_FixedWidthSteps_sentenceFromTheSteps
+import Theorems.hex_f8.hex_bf.Thm_FixedWidthSteps_smallCasesAreWithinTheBound
+import Theorems.hex_16.hex_bd.Thm_FixedWidth_countsFromPieces
+import Theorems.hex_3f.hex_2c.Thm_FixedWidth_provisoHolds
+import Theorems.hex_48.hex_02.Thm_FixedWidth_runningTimesFromPieces
+import Theorems.hex_03.hex_e7.Thm_FreeCode_allZeroFrom
+import Theorems.hex_d1.hex_5e.Thm_FreeCode_stBehindReader
+import Theorems.hex_6e.hex_db.Thm_FreeCode_stBrute
+import Theorems.hex_7c.hex_d1.Thm_FreeCode_stLength
+import Theorems.hex_fc.hex_f8.Thm_FreeCode_stReader
+import Theorems.hex_e2.hex_2e.Thm_FreeCode_stTied
+import Theorems.hex_52.hex_51.Thm_FreeCode_stTiedThree
+import Theorems.hex_aa.hex_d4.Thm_FromPrinted_Consequences_circuits
+import Theorems.hex_89.hex_98.Thm_FromPrinted_Consequences_circuitsFrom
+import Theorems.hex_7c.hex_4e.Thm_FromPrinted_Consequences_graphsByCounting
+import Theorems.hex_5a.hex_44.Thm_FromPrinted_Consequences_graphsFrom
+import Theorems.hex_1e.hex_e9.Thm_FromPrinted_Consequences_nsethFalse
+import Theorems.hex_3d.hex_7c.Thm_FromPrinted_Consequences_nsethFrom
+import Theorems.hex_6a.hex_4e.Thm_FromPrinted_Consequences_stAlgoRuns
+import Theorems.hex_1d.hex_6a.Thm_FromPrinted_Consequences_stColoringsCounted
+import Theorems.hex_4a.hex_2e.Thm_FromPrinted_Consequences_stDominatingCounted
+import Theorems.hex_6f.hex_e4.Thm_FromPrinted_Consequences_stSetsCounted
+import Theorems.hex_c3.hex_b9.Thm_FromPrinted_Consequences_stSmallWidths
+import Theorems.hex_ea.hex_29.Thm_FromPrinted_Consequences_stVerifier
+import Theorems.hex_da.hex_9d.Thm_FromPrinted_FreeCode_allZero
+import Theorems.hex_28.hex_c2.Thm_FromPrinted_FreeCode_allZeroFrom
+import Theorems.hex_31.hex_5d.Thm_FromPrinted_FreeCode_allZeroRandomized
+import Theorems.hex_da.hex_ff.Thm_FromPrinted_FreeCode_stTied
+import Theorems.hex_0c.hex_ab.Thm_FromPrinted_FreeCode_stTiedThree
+import Theorems.hex_36.hex_1c.Thm_FromPrinted_Sat3Graph_decideFromThreeSat
+import Theorems.hex_60.hex_48.Thm_FromPrinted_Sat3Graph_endFrom
+import Theorems.hex_4d.hex_a1.Thm_FromPrinted_Sat3Graph_stTiedTM
+import Theorems.hex_9a.hex_2c.Thm_FromPrinted_Sat3Graph_stWithThreeSatMachine
+import Theorems.hex_53.hex_47.Thm_FromPrinted_SplitCount_countingCorollary
+import Theorems.hex_3a.hex_73.Thm_FromPrinted_SplitCount_endFrom
+import Theorems.hex_36.hex_38.Thm_FromPrinted_SplitCount_stCOUNTsplitCounts
+import Theorems.hex_32.hex_04.Thm_FromPrinted_SplitCount_stComputesZ
+import Theorems.hex_e3.hex_40.Thm_FromPrinted_SplitCount_stCountIsNetworkMachine
+import Theorems.hex_a5.hex_ee.Thm_FromPrinted_SplitCount_stCountsAt
+import Theorems.hex_fe.hex_f6.Thm_FromPrinted_SplitCount_stCountsWithAnyCliqueAlgorithm
+import Theorems.hex_8d.hex_3d.Thm_FromPrinted_SplitCount_stEngineCounts
+import Theorems.hex_cf.hex_3e.Thm_FromPrinted_SplitCount_stFirstLine
+import Theorems.hex_96.hex_18.Thm_FromPrinted_SplitCount_stStepOne
+import Theorems.hex_7e.hex_54.Thm_FromPrinted_SplitCount_stTiedTM
+import Theorems.hex_ef.hex_c7.Thm_FromPrinted_SplitSat_endFrom
+import Theorems.hex_c8.hex_d9.Thm_FromPrinted_SplitSat_eth_and_seth_false
+import Theorems.hex_6a.hex_56.Thm_FromPrinted_SplitSat_stCore3
+import Theorems.hex_74.hex_88.Thm_FromPrinted_SplitSat_stCore3Eq
+import Theorems.hex_4c.hex_b9.Thm_FromPrinted_SplitSat_stSATsplit
+import Theorems.hex_27.hex_a0.Thm_FromPrinted_SplitSat_stTiedTM
+import Theorems.hex_7d.hex_5a.Thm_FromPrinted_SplitSat_stTiedThreeTM
+import Theorems.hex_4d.hex_92.Thm_GeneralPieces_Dual_lemmaDual
+import Theorems.hex_7e.hex_14.Thm_GeneralPieces_lemmaQ
+import Theorems.hex_d6.hex_9b.Thm_GeneralPieces_mayAssume
+import Theorems.hex_fd.hex_ad.Thm_Given_eStarZero
+import Theorems.hex_d6.hex_08.Thm_Given_endStatements
+import Theorems.hex_b0.hex_39.Thm_Given_levelProposition
+import Theorems.hex_ba.hex_83.Thm_Given_stAlgorithm
+import Theorems.hex_c8.hex_55.Thm_Given_stClique
+import Theorems.hex_32.hex_ce.Thm_Given_stCountCost
+import Theorems.hex_84.hex_5d.Thm_Given_stDecides
+import Theorems.hex_67.hex_85.Thm_Given_stEveryEta
+import Theorems.hex_4d.hex_f4.Thm_Given_stFormulaGiven
+import Theorems.hex_ce.hex_dd.Thm_Given_stGridGiven
+import Theorems.hex_a5.hex_fe.Thm_Given_stLevelPoly
+import Theorems.hex_37.hex_1f.Thm_Given_stLevelTied
+import Theorems.hex_46.hex_49.Thm_Given_stOnGiven
+import Theorems.hex_37.hex_39.Thm_Given_stProofNamed
+import Theorems.hex_88.hex_bf.Thm_Given_threeSat_by_algorithm
+import Theorems.hex_4a.hex_87.Thm_Given_threeSat_through_eStar
+import Theorems.hex_6c.hex_05.Thm_Groundwork_PolyT_count
+import Theorems.hex_1a.hex_e3.Thm_Groundwork_Stepped_ofOption_runs
+import Theorems.hex_55.hex_55.Thm_MainResults_ethIsFalse
+import Theorems.hex_df.hex_90.Thm_MainResults_mainTheorem
+import Theorems.hex_88.hex_13.Thm_MinOfBounds_bothComputeTheSameNumber
+import Theorems.hex_65.hex_b0.Thm_MinOfBounds_boundInMSuffices
+import Theorems.hex_7c.hex_f5.Thm_MinOfBounds_decidingFromTheTwoTheorems
+import Theorems.hex_f5.hex_dd.Thm_MinOfBounds_everyAlternationDecidesWithinMinBound
+import Theorems.hex_0c.hex_42.Thm_MinOfBounds_everyAlternationMeetsMinBound
+import Theorems.hex_ef.hex_18.Thm_MinOfBounds_minBoundFromTheTwoTheorems
+import Theorems.hex_aa.hex_a4.Thm_MinOfBounds_minBoundIsTheMainTheorem
+import Theorems.hex_46.hex_4d.Thm_MinOfBounds_overheadGoesIntoC
+import Theorems.hex_42.hex_54.Thm_MinOfBounds_propositionsUnfold
+import Theorems.hex_b3.hex_8f.Thm_MinOfBounds_renamedCodeIsPolynomial
+import Theorems.hex_57.hex_7a.Thm_MinOfBounds_renamedCodeIsTheCodeOfARenaming
+import Theorems.hex_01.hex_14.Thm_MinOfBounds_renamingFrontEndExists
+import Theorems.hex_de.hex_3c.Thm_MinOfBounds_theTwoTheoremsImplyMinBound
+import Theorems.hex_df.hex_66.Thm_NamesInOrder_alternationCostGoesIntoC
+import Theorems.hex_c1.hex_bd.Thm_NamesInOrder_boundInMHolds
+import Theorems.hex_00.hex_9a.Thm_NamesInOrder_boundInMWithoutThePolynomial
+import Theorems.hex_3b.hex_8a.Thm_NamesInOrder_builtIsAssembledDirectly
+import Theorems.hex_bb.hex_33.Thm_NamesInOrder_codeIsShort
+import Theorems.hex_f7.hex_77.Thm_NamesInOrder_corMinHolds
+import Theorems.hex_22.hex_84.Thm_NamesInOrder_everyDirectAlternationMeetsTheBound
+import Theorems.hex_a4.hex_f3.Thm_NamesInOrder_forAllPieces
+import Theorems.hex_e3.hex_7a.Thm_NamesInOrder_generalFormFollows
+import Theorems.hex_85.hex_19.Thm_NamesInOrder_generalFormFollowsAsPropositions
+import Theorems.hex_47.hex_e6.Thm_NamesInOrder_mainTheoremHolds
+import Theorems.hex_96.hex_80.Thm_NamesInOrder_onEverySolver
+import Theorems.hex_89.hex_22.Thm_NamesInOrder_polynomialIsBelowTheBound
+import Theorems.hex_4f.hex_2c.Thm_NamesInOrder_polynomialIsBelowTheBoundInM
+import Theorems.hex_3e.hex_96.Thm_NamesInOrder_polynomialIsBelowTheBoundInN
+import Theorems.hex_37.hex_16.Thm_NamesInOrder_variablesAreFew
+import Theorems.hex_3b.hex_2b.Thm_Occ_stCountAllOccur
+import Theorems.hex_ed.hex_60.Thm_Occ_stCountNil
+import Theorems.hex_fb.hex_8f.Thm_Occ_stCountOcc
+import Theorems.hex_ce.hex_a7.Thm_Occ_stNumOccCert
+import Theorems.hex_12.hex_bb.Thm_Occ_stNumOccLe
+import Theorems.hex_6e.hex_1d.Thm_Occ_stSameAsFin
+import Theorems.hex_27.hex_48.Thm_Occ_stTimesFreeCert
+import Theorems.hex_46.hex_d9.Thm_OccurM_boundInClausesTied
+import Theorems.hex_bf.hex_53.Thm_OccurM_countsFromPiecesTied
+import Theorems.hex_91.hex_20.Thm_OccurM_everyWrapperCounts
+import Theorems.hex_5d.hex_82.Thm_OccurM_everyWrapperCountsUnary
+import Theorems.hex_05.hex_7a.Thm_OccurM_preparation
+import Theorems.hex_56.hex_2e.Thm_OccurM_topOccurOfTop
+import Theorems.hex_e5.hex_4d.Thm_OccurM_untie
+import Theorems.hex_a7.hex_c1.Thm_PaddedDescent_F_stBrute
+import Theorems.hex_04.hex_3e.Thm_PaddedDescent_F_stLeaf
+import Theorems.hex_81.hex_a5.Thm_PairsToBound_clauseCountPowStmt
+import Theorems.hex_8a.hex_b0.Thm_PairsToBound_everyChoiceMeetsThmVariablesB
+import Theorems.hex_b3.hex_80.Thm_PairsToBound_everyExhaustiveMachineTriesAll
+import Theorems.hex_8f.hex_ad.Thm_PairsToBound_exhaustiveMachineExists
+import Theorems.hex_6a.hex_c1.Thm_PairsToBound_fallBackIsWithinTheBound
+import Theorems.hex_53.hex_6a.Thm_PairsToBound_frontEndAndTestExist
+import Theorems.hex_ca.hex_9c.Thm_PairsToBound_mainRegimeBound
+import Theorems.hex_ab.hex_2b.Thm_PairsToBound_theBoundIncreasesWithTheWidth
+import Theorems.hex_4e.hex_b0.Thm_PairsToBound_thePairsSatisfyTheHypothesis
+import Theorems.hex_81.hex_94.Thm_PairsToBound_theRecursionHasLevels
+import Theorems.hex_f8.hex_1f.Thm_PairsToBound_thetaOfThePairs
+import Theorems.hex_01.hex_30.Thm_PairsToBound_thmVariablesAImpliesThmVariablesB
+import Theorems.hex_0e.hex_d3.Thm_PairsToBound_thmVariablesBFromThmVariablesA
+import Theorems.hex_d5.hex_da.Thm_PairsToBound_widthOr3Stmt
+import Theorems.hex_0d.hex_8c.Thm_PiecesCounted_eightSquarePieces
+import Theorems.hex_7b.hex_5b.Thm_PiecesCounted_fromPadded
+import Theorems.hex_9d.hex_07.Thm_PiecesCounted_growWithTheParameters
+import Theorems.hex_aa.hex_f3.Thm_PiecesCounted_halfPieces
+import Theorems.hex_59.hex_66.Thm_PiecesCounted_halfPiecesExist
+import Theorems.hex_0a.hex_97.Thm_PiecesCounted_halfPiecesFrom
+import Theorems.hex_bc.hex_99.Thm_PiecesCounted_mayAssume
+import Theorems.hex_71.hex_1e.Thm_PiecesCounted_oracleFromAlgorithm
+import Theorems.hex_4b.hex_ff.Thm_PiecesCounted_toPure
+import Theorems.hex_59.hex_67.Thm_PrintedOrder_boundsFrom
+import Theorems.hex_b8.hex_5d.Thm_PrintedOrder_countRateFromBoundInN
+import Theorems.hex_bb.hex_c6.Thm_PrintedOrder_countingCorollary
+import Theorems.hex_36.hex_30.Thm_PrintedOrder_endThroughImplication
+import Theorems.hex_fb.hex_6f.Thm_PrintedOrder_eth_and_seth_false
+import Theorems.hex_62.hex_35.Thm_PrintedOrder_hostedFrom
+import Theorems.hex_b6.hex_6b.Thm_PrintedOrder_stAddUp
+import Theorems.hex_07.hex_1b.Thm_PrintedOrder_stBounds
+import Theorems.hex_d4.hex_84.Thm_PrintedOrder_stCovered
+import Theorems.hex_28.hex_85.Thm_PrintedOrder_stHosted
+import Theorems.hex_03.hex_6d.Thm_PrintedOrder_stRootSame
+import Theorems.hex_b5.hex_36.Thm_PrintedOrder_stStepAdds
+import Theorems.hex_0c.hex_3e.Thm_PrintedOrder_stThreeSatFamily
+import Theorems.hex_1d.hex_4c.Thm_PrintedOrder_stTreeAddsUp
+import Theorems.hex_7d.hex_3f.Thm_PrintedOrder_stepAddsFrom
+import Theorems.hex_37.hex_43.Thm_PrintedOrder_stepTwoFrom
+import Theorems.hex_90.hex_1f.Thm_PrintedOrder_tiedFrom
+import Theorems.hex_f5.hex_37.Thm_PrintedOrder_treeAddsUpFrom
+import Theorems.hex_7f.hex_a0.Thm_Printed_eStarZero
+import Theorems.hex_3b.hex_7b.Thm_Printed_endStatements
+import Theorems.hex_40.hex_37.Thm_Printed_endStatements_of
+import Theorems.hex_4d.hex_ef.Thm_Printed_grid_isNetwork_of
+import Theorems.hex_87.hex_cd.Thm_Printed_groupingLemma
+import Theorems.hex_8e.hex_6d.Thm_Printed_levelProposition
+import Theorems.hex_c2.hex_f5.Thm_Printed_stAlgorithm
+import Theorems.hex_fc.hex_77.Thm_Printed_stAnswerEachQuery
+import Theorems.hex_11.hex_a5.Thm_Printed_stAskServes
+import Theorems.hex_c2.hex_95.Thm_Printed_stBothNetworks
+import Theorems.hex_93.hex_d8.Thm_Printed_stBrute
+import Theorems.hex_e3.hex_42.Thm_Printed_stClique
+import Theorems.hex_30.hex_50.Thm_Printed_stCliqueValue
+import Theorems.hex_b7.hex_e1.Thm_Printed_stCountCost
+import Theorems.hex_c5.hex_e1.Thm_Printed_stDecides
+import Theorems.hex_3f.hex_05.Thm_Printed_stEntryCost
+import Theorems.hex_e6.hex_a0.Thm_Printed_stEveryEta
+import Theorems.hex_83.hex_6b.Thm_Printed_stGroupingPoly
+import Theorems.hex_f4.hex_fc.Thm_Printed_stGroupingTied
+import Theorems.hex_8e.hex_3b.Thm_Printed_stGroupingTiedOf
+import Theorems.hex_c4.hex_91.Thm_Printed_stHalf
+import Theorems.hex_02.hex_a6.Thm_Printed_stLevelPoly
+import Theorems.hex_5f.hex_c2.Thm_Printed_stLevelTied
+import Theorems.hex_10.hex_3f.Thm_Printed_stMono
+import Theorems.hex_15.hex_7f.Thm_Printed_stOnProcedures
+import Theorems.hex_50.hex_86.Thm_Printed_stProofNamed
+import Theorems.hex_cb.hex_e2.Thm_Printed_stToLists
+import Theorems.hex_d4.hex_b9.Thm_Printed_threeSat_by_algorithm
+import Theorems.hex_0a.hex_55.Thm_Printed_threeSat_through_eStar
+import Theorems.hex_81.hex_e4.Thm_QueryMachines_Bridge_bitsOfTablesFacts
+import Theorems.hex_bb.hex_e5.Thm_QueryMachines_Bridge_cutNumberFacts
+import Theorems.hex_d3.hex_17.Thm_QueryMachines_Bridge_everyWordIsCompared
+import Theorems.hex_82.hex_a3.Thm_QueryMachines_Bridge_needIsSmall
+import Theorems.hex_d8.hex_9f.Thm_QueryMachines_Bridge_needSuffices
+import Theorems.hex_76.hex_2a.Thm_QueryMachines_Bridge_pickOfFacts
+import Theorems.hex_86.hex_15.Thm_QueryMachines_Bridge_precisionCarriesOver
+import Theorems.hex_b9.hex_7c.Thm_QueryMachines_Bridge_runForIsRight
+import Theorems.hex_f9.hex_4d.Thm_QueryMachines_Bridge_runForPoly
+import Theorems.hex_bf.hex_91.Thm_QueryMachines_Bridge_runForPolyFrom
+import Theorems.hex_59.hex_ce.Thm_QueryMachines_Bridge_solverOfMachineLevels
+import Theorems.hex_a0.hex_7f.Thm_QueryMachines_Bridge_solverOfMachineLevelsFrom
+import Theorems.hex_fc.hex_46.Thm_QueryMachines_Bridge_solverOfMachinePoly
+import Theorems.hex_f5.hex_60.Thm_QueryMachines_Bridge_solverOfMachinePolyFrom
+import Theorems.hex_1a.hex_32.Thm_QueryMachines_Bridge_tablesValue
+import Theorems.hex_61.hex_bc.Thm_QueryMachines_QueryMachine_close_bind
+import Theorems.hex_12.hex_c1.Thm_QueryMachines_QueryMachine_close_both
+import Theorems.hex_35.hex_c8.Thm_QueryMachines_QueryMachine_close_branch
+import Theorems.hex_de.hex_be.Thm_QueryMachines_QueryMachine_close_const
+import Theorems.hex_87.hex_71.Thm_QueryMachines_QueryMachine_close_foldRange
+import Theorems.hex_73.hex_a7.Thm_QueryMachines_QueryMachine_close_foldWhile
+import Theorems.hex_b0.hex_35.Thm_QueryMachines_QueryMachine_close_gated
+import Theorems.hex_88.hex_da.Thm_QueryMachines_QueryMachine_close_ite
+import Theorems.hex_18.hex_5e.Thm_QueryMachines_QueryMachine_close_lift
+import Theorems.hex_e2.hex_21.Thm_QueryMachines_QueryMachine_close_mapAsk
+import Theorems.hex_ac.hex_74.Thm_QueryMachines_QueryMachine_close_mapIn
+import Theorems.hex_81.hex_ff.Thm_QueryMachines_QueryMachine_close_mapOut
+import Theorems.hex_65.hex_91.Thm_QueryMachines_QueryMachine_close_optBind
+import Theorems.hex_10.hex_54.Thm_QueryMachines_QueryMachine_close_prodRange
+import Theorems.hex_8c.hex_24.Thm_QueryMachines_QueryMachine_close_query
+import Theorems.hex_06.hex_b8.Thm_QueryMachines_QueryMachine_close_sumRange
+import Theorems.hex_66.hex_41.Thm_QueryMachines_Tower_Toy_toyMeets
+import Theorems.hex_5a.hex_3d.Thm_QueryMachines_Tower_Toy_toyPoly
+import Theorems.hex_17.hex_67.Thm_QueryMachines_Tower_Toy_toyRuns
+import Theorems.hex_58.hex_c2.Thm_QueryMachines_Tower_costShape
+import Theorems.hex_18.hex_59.Thm_QueryMachines_Tower_costSlowDown
+import Theorems.hex_10.hex_c8.Thm_QueryMachines_Tower_selfCallPoly
+import Theorems.hex_b1.hex_02.Thm_QueryMachines_Tower_selfCallRuns
+import Theorems.hex_6e.hex_c6.Thm_QueryMachines_Tower_towerPoly
+import Theorems.hex_5c.hex_1e.Thm_QueryMachines_Tower_towerRuns
+import Theorems.hex_37.hex_33.Thm_QueryMachines_stBindRuns
+import Theorems.hex_3a.hex_8c.Thm_QueryMachines_stBothRuns
+import Theorems.hex_fe.hex_31.Thm_QueryMachines_stBranchRuns
+import Theorems.hex_f2.hex_83.Thm_QueryMachines_stClose
+import Theorems.hex_00.hex_c9.Thm_QueryMachines_stCloseSubst
+import Theorems.hex_1f.hex_a7.Thm_QueryMachines_stFoldRangeRuns
+import Theorems.hex_75.hex_75.Thm_QueryMachines_stFoldWhileRuns
+import Theorems.hex_4e.hex_2b.Thm_QueryMachines_stLiftRuns
+import Theorems.hex_51.hex_d9.Thm_QueryMachines_stMapAskRuns
+import Theorems.hex_37.hex_3a.Thm_QueryMachines_stMapInRuns
+import Theorems.hex_fb.hex_9e.Thm_QueryMachines_stMapOutRuns
+import Theorems.hex_51.hex_85.Thm_QueryMachines_stMono
+import Theorems.hex_7e.hex_cc.Thm_QueryMachines_stPlug
+import Theorems.hex_97.hex_fa.Thm_QueryMachines_stPolyClose
+import Theorems.hex_c3.hex_b8.Thm_QueryMachines_stPolyPlug
+import Theorems.hex_46.hex_33.Thm_QueryMachines_stPolySubst
+import Theorems.hex_cc.hex_a7.Thm_QueryMachines_stQueriesLe
+import Theorems.hex_26.hex_f6.Thm_QueryMachines_stQueryRuns
+import Theorems.hex_38.hex_04.Thm_QueryMachines_stSlowDown
+import Theorems.hex_5f.hex_4f.Thm_QueryMachines_stSubst
+import Theorems.hex_19.hex_55.Thm_QueryMachines_stSubstWithin
+import Theorems.hex_f4.hex_ee.Thm_QueryMachines_stUnique
+import Theorems.hex_5c.hex_4d.Thm_QueryMachines_stWithinRules
+import Theorems.hex_a9.hex_4b.Thm_RecursionToBound_boundsGrowWithDelta
+import Theorems.hex_34.hex_de.Thm_RecursionToBound_countIsPolynomialTime
+import Theorems.hex_cc.hex_e8.Thm_RecursionToBound_countIsRight
+import Theorems.hex_b9.hex_a0.Thm_RecursionToBound_cutOffIsIdle
+import Theorems.hex_7d.hex_f9.Thm_RecursionToBound_exponentIsWithinTheBound
+import Theorems.hex_c5.hex_af.Thm_RecursionToBound_occBoundIsThePrinted
+import Theorems.hex_8d.hex_47.Thm_RecursionToBound_oneOutputCost
+import Theorems.hex_b1.hex_d6.Thm_RecursionToBound_outputsAreFew
+import Theorems.hex_8b.hex_b8.Thm_RecursionToBound_outputsAreWithinTheSetting
+import Theorems.hex_f8.hex_41.Thm_RecursionToBound_ownDeltaIsBounded
+import Theorems.hex_89.hex_5a.Thm_RecursionToBound_planFailsOnlyAboveN
+import Theorems.hex_40.hex_ed.Thm_RecursionToBound_thmVariablesAForEveryMachine
+import Theorems.hex_59.hex_06.Thm_RecursionToBound_thmVariablesAWithNumberBetween
+import Theorems.hex_db.hex_aa.Thm_RecursionToBound_walkCost
+import Theorems.hex_db.hex_f1.Thm_RecursionToBound_walkTreeIsSparsify
+import Theorems.hex_ce.hex_8a.Thm_RecursionToBound_widthOnTheCode
+import Theorems.hex_87.hex_79.Thm_Sat3Graph_stAskSized
+import Theorems.hex_e0.hex_98.Thm_Sat3Graph_stCert
+import Theorems.hex_94.hex_e6.Thm_Sat3Graph_stCert_of
+import Theorems.hex_4b.hex_8e.Thm_Sat3Graph_stColoring
+import Theorems.hex_3a.hex_23.Thm_Sat3Graph_stDominating
+import Theorems.hex_5b.hex_d3.Thm_Sat3Graph_stSets
+import Theorems.hex_8e.hex_3e.Thm_Sat3Graph_stSets_of
+import Theorems.hex_0a.hex_d3.Thm_SatFree_allZero
+import Theorems.hex_91.hex_e7.Thm_SatFree_allZeroRandomized
+import Theorems.hex_52.hex_a9.Thm_SatFree_atMostOne
+import Theorems.hex_07.hex_fe.Thm_SatFree_bruteForce
+import Theorems.hex_7e.hex_74.Thm_SatFree_codeReadable
+import Theorems.hex_f1.hex_d6.Thm_SatFree_deterministicIsRandomized
+import Theorems.hex_48.hex_af.Thm_SatFree_henceForEverySequence
+import Theorems.hex_ac.hex_1c.Thm_SatFree_increasing
+import Theorems.hex_09.hex_7f.Thm_SatFree_limitAndEth
+import Theorems.hex_93.hex_e9.Thm_SatFree_randomnessHelps
+import Theorems.hex_7c.hex_34.Thm_SatFree_sameMachine
+import Theorems.hex_8d.hex_a7.Thm_SatFree_sethGivesSomeK
+import Theorems.hex_a5.hex_15.Thm_SatFree_supOneGivesPositive
+import Theorems.hex_f8.hex_b8.Thm_SizeCircuit_stCircuitExists
+import Theorems.hex_76.hex_24.Thm_SizeCircuit_stForces
+import Theorems.hex_9d.hex_e9.Thm_SizeCircuit_stGamma
+import Theorems.hex_13.hex_6a.Thm_SizeCircuit_stGammaCount
+import Theorems.hex_d9.hex_b9.Thm_SizeCircuit_stSizeGates
+import Theorems.hex_df.hex_d1.Thm_SizeCircuit_stSizedBy
+import Theorems.hex_d3.hex_fe.Thm_SizeCircuit_stSizedCert
+import Theorems.hex_a9.hex_88.Thm_SizeCircuit_stSizedFromEngine
+import Theorems.hex_79.hex_81.Thm_SizeCircuit_stSizedFromEngines
+import Theorems.hex_ec.hex_75.Thm_SizeCircuit_stSizedViaGamma
+import Theorems.hex_3f.hex_3c.Thm_SizeCircuit_stUniqueExtension
+import Theorems.hex_74.hex_9c.Thm_SparsificationLemma_Mach_lemSparsification_holds
+import Theorems.hex_7c.hex_c0.Thm_SplitCount_endFrom
+import Theorems.hex_e9.hex_22.Thm_SplitCount_stCert
+import Theorems.hex_fe.hex_a5.Thm_SplitCount_stComputesZ
+import Theorems.hex_2f.hex_d5.Thm_SplitCount_stCountIsNetworkMachine
+import Theorems.hex_a1.hex_d0.Thm_SplitCount_stCountsAt
+import Theorems.hex_88.hex_6b.Thm_SplitCount_stDisjoint
+import Theorems.hex_21.hex_b9.Thm_SplitCount_stDisjointLeaves
+import Theorems.hex_a0.hex_8b.Thm_SplitCount_stStepOne
+import Theorems.hex_cc.hex_42.Thm_SplitCount_stStepOneFor
+import Theorems.hex_55.hex_25.Thm_SplitCount_stStepThree
+import Theorems.hex_8b.hex_eb.Thm_SplitCount_stStepTwo
+import Theorems.hex_05.hex_ad.Thm_SplitCount_stSuffices
+import Theorems.hex_cb.hex_04.Thm_SplitSat_endFrom
+import Theorems.hex_fd.hex_0c.Thm_SplitSat_eth_and_seth_false
+import Theorems.hex_21.hex_f7.Thm_SplitSat_stCore3
+import Theorems.hex_d3.hex_fe.Thm_SplitSat_stCore3Eq
+import Theorems.hex_d7.hex_3d.Thm_SplitSat_stImplication
+import Theorems.hex_5a.hex_b2.Thm_SplitSat_stLeaf
+import Theorems.hex_b4.hex_b8.Thm_SplitSat_stReduce
+import Theorems.hex_ba.hex_2a.Thm_SplitSat_stReduceCert
+import Theorems.hex_bf.hex_ed.Thm_SplitSat_stReduceCore
+import Theorems.hex_be.hex_28.Thm_SplitSat_stSATsplit
+import Theorems.hex_93.hex_14.Thm_SplitSat_stSparsifyK
+import Theorems.hex_b3.hex_8a.Thm_SplitSat_stTiedTM
+import Theorems.hex_10.hex_ef.Thm_SplitSat_stTiedThreeTM
+import Theorems.hex_a0.hex_b9.Thm_Suffices_stLoopRuns
+import Theorems.hex_6d.hex_96.Thm_Suffices_stLoopRunsOf
+import Theorems.hex_62.hex_16.Thm_Suffices_stPrintedGivesSparse
+import Theorems.hex_9c.hex_8e.Thm_Suffices_stSuffices
+import Theorems.hex_ad.hex_49.Thm_Suffices_stSufficesOf
+import Theorems.hex_82.hex_18.Thm_Suffices_stTotal
+import Theorems.hex_ab.hex_6a.Thm_ThmCount_stCanBeWrappedAndEveryWrapperCounts
+import Theorems.hex_d8.hex_6c.Thm_ThmCount_stFromVariablesB
+import Theorems.hex_0a.hex_d9.Thm_ThmCount_stFrontEnd
+import Theorems.hex_80.hex_02.Thm_ThmCount_stInputLength
+import Theorems.hex_e6.hex_16.Thm_ThmCount_stLastStep
+import Theorems.hex_10.hex_59.Thm_ThmCount_stMEps
+import Theorems.hex_09.hex_a5.Thm_ThmCount_stMEpsClauses
+import Theorems.hex_a5.hex_14.Thm_ThmCount_stPadKeepsCount
+import Theorems.hex_b9.hex_0c.Thm_ThmCount_stRates
+import Theorems.hex_5f.hex_78.Thm_ThmCount_stRemarkTime
+import Theorems.hex_eb.hex_48.Thm_ThmCount_stRemarkTime_of
+import Theorems.hex_b2.hex_fe.Thm_ThmCount_stTheorem
+import Theorems.hex_fb.hex_63.Thm_ThmVariables_boundAtANumberBetween
+import Theorems.hex_96.hex_cd.Thm_ThmVariables_inParticular
+import Theorems.hex_7c.hex_44.Thm_ThmVariables_partA
+import Theorems.hex_fc.hex_fd.Thm_ThmVariables_partAForEveryMachine
+import Theorems.hex_d5.hex_ea.Thm_ThmVariables_partAForEveryMachineFrom
+import Theorems.hex_76.hex_ac.Thm_ThmVariables_partAFromEveryMachine
+import Theorems.hex_dc.hex_59.Thm_ThmVariables_partAFromThePaddingString
+import Theorems.hex_99.hex_5e.Thm_ThmVariables_solverFromMachine
+import Theorems.hex_e5.hex_a3.Thm_Value_stAppendedZero
+import Theorems.hex_18.hex_13.Thm_Value_stBlocks
+import Theorems.hex_e5.hex_68.Thm_Value_stCliqueValue
+import Theorems.hex_7f.hex_be.Thm_Value_stCliqueValueOf
+import Theorems.hex_a2.hex_33.Thm_Value_stCopiesMustAgree
+import Theorems.hex_fb.hex_5e.Thm_Value_stJointSum
+import Theorems.hex_34.hex_80.Thm_Value_stJointSumOf
+import Theorems.hex_ac.hex_77.Thm_Value_stLayout
+import Theorems.hex_9c.hex_13.Thm_Value_stOneStringPerEdge
+import Theorems.hex_20.hex_79.Thm_Value_stSameBlock
+import Theorems.hex_d8.hex_f1.Thm_Value_stSumOut
+import Theorems.hex_33.hex_75.Thm_Value_stSumOverSettings
+import Theorems.hex_64.hex_0f.Thm_Value_stSumsInside
+import Theorems.hex_85.hex_c7.Thm_Value_stValue
+import Theorems.hex_48.hex_4c.Thm_Value_stValueEqualsZ
+import Theorems.hex_5a.hex_5d.Thm_Value_stValueEqualsZOf
+import Theorems.hex_fb.hex_69.Thm_Value_stValueOf
+import Theorems.hex_46.hex_9c.Thm_VariableBound_Fld_lemFamily_listed
+import Theorems.hex_ff.hex_9f.Thm_VariableBound_Net_FitL_stBounds
+import Theorems.hex_d8.hex_ee.Thm_VariableBound_Net_Total_stTotal
+import Theorems.hex_d7.hex_4e.Thm_VariableBound_lemCutoff
+import Theorems.hex_ec.hex_d7.Thm_Variance_groupingFacts
+import Theorems.hex_07.hex_e6.Thm_Variance_stChebOfVar
+import Theorems.hex_9f.hex_e0.Thm_Variance_stCovDisjoint
+import Theorems.hex_75.hex_a4.Thm_Variance_stCovLeOne
+import Theorems.hex_fe.hex_75.Thm_Variance_stGroupingOf
+import Theorems.hex_2e.hex_48.Thm_Variance_stHence
+import Theorems.hex_74.hex_27.Thm_Variance_stMean
+import Theorems.hex_8a.hex_e7.Thm_Variance_stMeeting
+import Theorems.hex_73.hex_11.Thm_Variance_stPairProb
+import Theorems.hex_f0.hex_6b.Thm_Variance_stSearch
+import Theorems.hex_a8.hex_f7.Thm_Variance_stSearchOfGrouping
+import Theorems.hex_bf.hex_15.Thm_Variance_stSoMean
+import Theorems.hex_49.hex_a9.Thm_Variance_stSomePairOfCheb
+import Theorems.hex_40.hex_43.Thm_Variance_stTotalLe
+import Theorems.hex_f5.hex_40.Thm_Variance_stVar
+import Theorems.hex_fd.hex_b5.Thm_Variance_stVarIsSumOfCov
+import Theorems.hex_a1.hex_04.Thm_Variance_stVarOf
+import Theorems.hex_ae.hex_14.Thm_Variance_stYIsSum
+attribute [local fun_prop] Groundwork.PolyT.count
+attribute [local simp] QueryMachines.QueryMachine.close_bind
+attribute [local simp] QueryMachines.QueryMachine.close_both
+attribute [local simp] QueryMachines.QueryMachine.close_branch
+attribute [local simp] QueryMachines.QueryMachine.close_const
+attribute [local simp] QueryMachines.QueryMachine.close_foldRange
+attribute [local simp] QueryMachines.QueryMachine.close_foldWhile
+attribute [local simp] QueryMachines.QueryMachine.close_gated
+attribute [local simp] QueryMachines.QueryMachine.close_ite
+attribute [local simp] QueryMachines.QueryMachine.close_lift
+attribute [local simp] QueryMachines.QueryMachine.close_mapAsk
+attribute [local simp] QueryMachines.QueryMachine.close_mapIn
+attribute [local simp] QueryMachines.QueryMachine.close_mapOut
+attribute [local simp] QueryMachines.QueryMachine.close_optBind
+attribute [local simp] QueryMachines.QueryMachine.close_prodRange
+attribute [local simp] QueryMachines.QueryMachine.close_query
+attribute [local simp] QueryMachines.QueryMachine.close_sumRange
+
+
+set_option autoImplicit false
+alias PaperIndex.mainTheorem := MainResults.mainTheorem
+alias PaperIndex.mainTheoremInNamesInOrder := NamesInOrder.mainTheoremHolds
+alias PaperIndex.mainTheoremOverNarrowImports := CountedRoute.mainTheoremHolds
+alias PaperIndex.mainTheorem.NamesInOrder.polynomialIsBelowTheBound := NamesInOrder.polynomialIsBelowTheBound
+alias PaperIndex.mainTheorem.NamesInOrder.forAllPieces := NamesInOrder.forAllPieces
+alias PaperIndex.mainTheorem.NamesInOrder.variablesAreFew := NamesInOrder.variablesAreFew
+alias PaperIndex.mainTheorem.NamesInOrder.codeIsShort := NamesInOrder.codeIsShort
+alias PaperIndex.mainTheorem.NamesInOrder.polynomialIsBelowTheBoundInM := NamesInOrder.polynomialIsBelowTheBoundInM
+alias PaperIndex.mainTheorem.NamesInOrder.polynomialIsBelowTheBoundInN := NamesInOrder.polynomialIsBelowTheBoundInN
+alias PaperIndex.mainTheorem.NamesInOrder.builtIsAssembledDirectly := NamesInOrder.builtIsAssembledDirectly
+alias PaperIndex.mainTheorem.CountedRoute.onEveryMachineWithQueryAccess := CountedRoute.onEveryMachineWithQueryAccess
+alias PaperIndex.mainTheorem.CountedRoute.closedStatementsFrom := CountedRoute.closedStatementsFrom
+alias PaperIndex.mainTheorem.CountedRoute.onEveryMachineWithQueryAccessFrom := CountedRoute.onEveryMachineWithQueryAccessFrom
+alias PaperIndex.threeSat := Given.threeSat_through_eStar
+alias PaperIndex.threeSatByAlgorithm := Given.threeSat_by_algorithm
+alias PaperIndex.threeSatInPrinted := Printed.threeSat_through_eStar
+alias PaperIndex.threeSatInPrintedByAlgorithm := Printed.threeSat_by_algorithm
+alias PaperIndex.threeSatInExits := Exits.threeSat_through_eStar
+alias PaperIndex.threeSatInExitsByAlgorithm := Exits.threeSat_by_algorithm
+alias PaperIndex.threeSat.Exits.stFoldUntil := Exits.stFoldUntil
+alias PaperIndex.threeSat.Exits.stFirstUntil := Exits.stFirstUntil
+alias PaperIndex.threeSat.Exits.stWalkUntil := Exits.stWalkUntil
+alias PaperIndex.threeSat.Exits.stFoldUntilPoly := Exits.stFoldUntilPoly
+alias PaperIndex.threeSat.Exits.stFirstUntilOf := Exits.stFirstUntilOf
+alias PaperIndex.threeSat.Exits.stWalkUntilOf := Exits.stWalkUntilOf
+alias PaperIndex.threeSat.Suffices.stPrintedGivesSparse := Suffices.stPrintedGivesSparse
+alias PaperIndex.threeSat.Suffices.stLoopRuns := Suffices.stLoopRuns
+alias PaperIndex.threeSat.Suffices.stTotal := Suffices.stTotal
+alias PaperIndex.threeSat.Suffices.stSuffices := Suffices.stSuffices
+alias PaperIndex.threeSat.Suffices.stLoopRunsOf := Suffices.stLoopRunsOf
+alias PaperIndex.threeSat.Suffices.stSufficesOf := Suffices.stSufficesOf
+alias PaperIndex.threeSat.Exits.stClique := Exits.stClique
+alias PaperIndex.threeSat.Exits.stCliqueOf := Exits.stCliqueOf
+alias PaperIndex.threeSat.Exits.stCountNil := Exits.stCountNil
+alias PaperIndex.threeSat.Exits.stCountCost := Exits.stCountCost
+alias PaperIndex.threeSat.Exits.stCountCostOf := Exits.stCountCostOf
+alias PaperIndex.threeSat.Exits.stAlgorithm := Exits.stAlgorithm
+alias PaperIndex.threeSat.Exits.stAlgorithmOf := Exits.stAlgorithmOf
+alias PaperIndex.threeSat.Exits.stDecides := Exits.stDecides
+alias PaperIndex.threeSat.Exits.stDecidesOf := Exits.stDecidesOf
+alias PaperIndex.threeSat.Exits.stProofNamed := Exits.stProofNamed
+alias PaperIndex.threeSat.Exits.stProofNamedOf := Exits.stProofNamedOf
+alias PaperIndex.threeSat.Exits.stThroughEStarOf := Exits.stThroughEStarOf
+alias PaperIndex.threeSat.Exits.stByAlgorithmOf := Exits.stByAlgorithmOf
+alias PaperIndex.threeSat.Printed.stProofNamed := Printed.stProofNamed
+alias PaperIndex.threeSat.Printed.stClique := Printed.stClique
+alias PaperIndex.threeSat.Printed.stAlgorithm := Printed.stAlgorithm
+alias PaperIndex.threeSat.Printed.stDecides := Printed.stDecides
+alias PaperIndex.threeSat.Printed.endStatements_of := Printed.endStatements_of
+alias PaperIndex.threeSat.Printed.endStatements := Printed.endStatements
+alias PaperIndex.threeSat.Given.stClique := Given.stClique
+alias PaperIndex.threeSat.Given.stProofNamed := Given.stProofNamed
+alias PaperIndex.threeSat.Given.stAlgorithm := Given.stAlgorithm
+alias PaperIndex.threeSat.Given.stDecides := Given.stDecides
+alias PaperIndex.threeSat.Given.endStatements := Given.endStatements
+alias PaperIndex.threeSat.Coding.stSetFormOf := Coding.stSetFormOf
+alias PaperIndex.threeSat.Coding.stSetForm := Coding.stSetForm
+alias PaperIndex.threeSat.Printed.stCountCost := Printed.stCountCost
+alias PaperIndex.threeSat.Given.stCountCost := Given.stCountCost
+alias PaperIndex.threeSat.Coding.stPaddingValue := Coding.stPaddingValue
+alias PaperIndex.threeSat.Coding.stOccNet := Coding.stOccNet
+alias PaperIndex.threeSat.Coding.stOccNetSmall := Coding.stOccNetSmall
+alias PaperIndex.threeSat.Coding.stOccNetCounts := Coding.stOccNetCounts
+alias PaperIndex.threeSat.Coding.stOccNetCountsOf := Coding.stOccNetCountsOf
+alias PaperIndex.threeSat.Coding.stTests := Coding.stTests
+alias PaperIndex.threeSat.Coding.stRowSumReached := Coding.stRowSumReached
+alias PaperIndex.threeSat.Coding.stWrites := Coding.stWrites
+alias PaperIndex.threeSat.Coding.stCubic := Coding.stCubic
+alias PaperIndex.factorsThrough := Paper.FactorsThrough
+alias PaperIndex.network := Given.IsGivenNetwork
+alias PaperIndex.network.Given.stFormulaGiven := Given.stFormulaGiven
+alias PaperIndex.network.Coding.stOccNetIs := Coding.stOccNetIs
+alias PaperIndex.clique := Eight.SecNetworks.clique
+alias PaperIndex.tableQueries := Printed.tables
+alias PaperIndex.clique.Value.stSumOverSettings := Value.stSumOverSettings
+alias PaperIndex.clique.Value.stCopiesMustAgree := Value.stCopiesMustAgree
+alias PaperIndex.clique.Value.stOneStringPerEdge := Value.stOneStringPerEdge
+alias PaperIndex.clique.Value.stCliqueValue := Value.stCliqueValue
+alias PaperIndex.clique.Value.stCliqueValueOf := Value.stCliqueValueOf
+alias PaperIndex.clique.Printed.stToLists := Printed.stToLists
+alias PaperIndex.clique.Printed.stCliqueValue := Printed.stCliqueValue
+alias PaperIndex.clique.Printed.stAskServes := Printed.stAskServes
+alias PaperIndex.clique.QueryMachines.Bridge.tablesValue := QueryMachines.Bridge.tablesValue
+alias PaperIndex.achievable := Printed.Achievable
+alias PaperIndex.achievable.QueryMachines.stMono := QueryMachines.stMono
+alias PaperIndex.achievable.QueryMachines.stWithinRules := QueryMachines.stWithinRules
+alias PaperIndex.achievable.QueryMachines.stUnique := QueryMachines.stUnique
+alias PaperIndex.achievable.QueryMachines.stClose := QueryMachines.stClose
+alias PaperIndex.achievable.QueryMachines.stQueriesLe := QueryMachines.stQueriesLe
+alias PaperIndex.achievable.QueryMachines.stSlowDown := QueryMachines.stSlowDown
+alias PaperIndex.achievable.QueryMachines.stSubst := QueryMachines.stSubst
+alias PaperIndex.achievable.QueryMachines.stPlug := QueryMachines.stPlug
+alias PaperIndex.achievable.QueryMachines.stSubstWithin := QueryMachines.stSubstWithin
+alias PaperIndex.achievable.QueryMachines.stCloseSubst := QueryMachines.stCloseSubst
+alias PaperIndex.achievable.QueryMachines.stPolyPlug := QueryMachines.stPolyPlug
+alias PaperIndex.achievable.QueryMachines.stPolySubst := QueryMachines.stPolySubst
+alias PaperIndex.achievable.QueryMachines.stPolyClose := QueryMachines.stPolyClose
+alias PaperIndex.achievable.QueryMachines.stLiftRuns := QueryMachines.stLiftRuns
+alias PaperIndex.achievable.QueryMachines.stQueryRuns := QueryMachines.stQueryRuns
+alias PaperIndex.achievable.QueryMachines.stMapAskRuns := QueryMachines.stMapAskRuns
+alias PaperIndex.achievable.QueryMachines.stMapInRuns := QueryMachines.stMapInRuns
+alias PaperIndex.achievable.QueryMachines.stMapOutRuns := QueryMachines.stMapOutRuns
+alias PaperIndex.achievable.QueryMachines.stBindRuns := QueryMachines.stBindRuns
+alias PaperIndex.achievable.QueryMachines.stBothRuns := QueryMachines.stBothRuns
+alias PaperIndex.achievable.QueryMachines.stBranchRuns := QueryMachines.stBranchRuns
+alias PaperIndex.achievable.QueryMachines.stFoldWhileRuns := QueryMachines.stFoldWhileRuns
+alias PaperIndex.achievable.QueryMachines.stFoldRangeRuns := QueryMachines.stFoldRangeRuns
+alias PaperIndex.achievable.Groundwork.Stepped.ofOption_runs := Groundwork.Stepped.ofOption_runs
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_lift := QueryMachines.QueryMachine.close_lift
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_query := QueryMachines.QueryMachine.close_query
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_mapAsk := QueryMachines.QueryMachine.close_mapAsk
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_mapIn := QueryMachines.QueryMachine.close_mapIn
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_mapOut := QueryMachines.QueryMachine.close_mapOut
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_bind := QueryMachines.QueryMachine.close_bind
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_foldWhile := QueryMachines.QueryMachine.close_foldWhile
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_branch := QueryMachines.QueryMachine.close_branch
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_both := QueryMachines.QueryMachine.close_both
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_ite := QueryMachines.QueryMachine.close_ite
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_const := QueryMachines.QueryMachine.close_const
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_optBind := QueryMachines.QueryMachine.close_optBind
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_foldRange := QueryMachines.QueryMachine.close_foldRange
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_sumRange := QueryMachines.QueryMachine.close_sumRange
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_prodRange := QueryMachines.QueryMachine.close_prodRange
+alias PaperIndex.achievable.QueryMachines.QueryMachine.close_gated := QueryMachines.QueryMachine.close_gated
+alias PaperIndex.achievable.Printed.stMono := Printed.stMono
+alias PaperIndex.achievable.Printed.stBrute := Printed.stBrute
+alias PaperIndex.achievable.Printed.stHalf := Printed.stHalf
+alias PaperIndex.grouping := Printed.groupingLemma
+alias PaperIndex.groupingForTheAlgorithm := Printed.stGroupingTied
+alias PaperIndex.grouping.Variance.stYIsSum := Variance.stYIsSum
+alias PaperIndex.grouping.Variance.stPairProb := Variance.stPairProb
+alias PaperIndex.grouping.Variance.stMean := Variance.stMean
+alias PaperIndex.grouping.Variance.stVarIsSumOfCov := Variance.stVarIsSumOfCov
+alias PaperIndex.grouping.Variance.stCovDisjoint := Variance.stCovDisjoint
+alias PaperIndex.grouping.Variance.stCovLeOne := Variance.stCovLeOne
+alias PaperIndex.grouping.Variance.stMeeting := Variance.stMeeting
+alias PaperIndex.grouping.Variance.stVar := Variance.stVar
+alias PaperIndex.grouping.Variance.stHence := Variance.stHence
+alias PaperIndex.grouping.Variance.stVarOf := Variance.stVarOf
+alias PaperIndex.grouping.Variance.stSoMean := Variance.stSoMean
+alias PaperIndex.grouping.Variance.stTotalLe := Variance.stTotalLe
+alias PaperIndex.grouping.Variance.stChebOfVar := Variance.stChebOfVar
+alias PaperIndex.grouping.Variance.stSomePairOfCheb := Variance.stSomePairOfCheb
+alias PaperIndex.grouping.Variance.stGroupingOf := Variance.stGroupingOf
+alias PaperIndex.grouping.Variance.groupingFacts := Variance.groupingFacts
+alias PaperIndex.grouping.Variance.stSearchOfGrouping := Variance.stSearchOfGrouping
+alias PaperIndex.grouping.Variance.stSearch := Variance.stSearch
+alias PaperIndex.grouping.Value.stLayout := Value.stLayout
+alias PaperIndex.grouping.Value.stSameBlock := Value.stSameBlock
+alias PaperIndex.grouping.Value.stAppendedZero := Value.stAppendedZero
+alias PaperIndex.grouping.Value.stBlocks := Value.stBlocks
+alias PaperIndex.grouping.Value.stSumsInside := Value.stSumsInside
+alias PaperIndex.grouping.Value.stJointSum := Value.stJointSum
+alias PaperIndex.grouping.Value.stSumOut := Value.stSumOut
+alias PaperIndex.grouping.Value.stValueEqualsZ := Value.stValueEqualsZ
+alias PaperIndex.grouping.Value.stJointSumOf := Value.stJointSumOf
+alias PaperIndex.grouping.Value.stValueEqualsZOf := Value.stValueEqualsZOf
+alias PaperIndex.grouping.Value.stValueOf := Value.stValueOf
+alias PaperIndex.grouping.Value.stValue := Value.stValue
+alias PaperIndex.grouping.Exits.stSearchStops := Exits.stSearchStops
+alias PaperIndex.grouping.Exits.stSearchStopsOf := Exits.stSearchStopsOf
+alias PaperIndex.grouping.Exits.stGroupingLemmaOf := Exits.stGroupingLemmaOf
+alias PaperIndex.grouping.Exits.stKeeps := Exits.stKeeps
+alias PaperIndex.grouping.Exits.stKeepsOf := Exits.stKeepsOf
+alias PaperIndex.grouping.Printed.stAnswerEachQuery := Printed.stAnswerEachQuery
+alias PaperIndex.grouping.Printed.stEntryCost := Printed.stEntryCost
+alias PaperIndex.grouping.Printed.stGroupingTiedOf := Printed.stGroupingTiedOf
+alias PaperIndex.grouping.Printed.stGroupingPoly := Printed.stGroupingPoly
+alias PaperIndex.grouping.Printed.stOnProcedures := Printed.stOnProcedures
+alias PaperIndex.grouping.Given.stOnGiven := Given.stOnGiven
+alias PaperIndex.grouping.Exits.stGroupingLemma := Exits.stGroupingLemma
+alias PaperIndex.eightSquareIdentity := Eight.signs
+alias PaperIndex.pieces := Eight.A
+alias PaperIndex.piecesLemma := Eight.lemPieces
+alias PaperIndex.level := Given.levelProposition
+alias PaperIndex.levelHence := Given.eStarZero
+alias PaperIndex.level.Exits.stLevelUp := Exits.stLevelUp
+alias PaperIndex.level.Exits.stLevelUpOf := Exits.stLevelUpOf
+alias PaperIndex.level.Exits.stLevelAchievableOf := Exits.stLevelAchievableOf
+alias PaperIndex.level.Exits.stEStarOf := Exits.stEStarOf
+alias PaperIndex.level.Exits.eStar_eq_zero := Exits.eStar_eq_zero
+alias PaperIndex.level.Printed.grid_isNetwork_of := Printed.grid_isNetwork_of
+alias PaperIndex.level.Printed.stBothNetworks := Printed.stBothNetworks
+alias PaperIndex.level.Printed.stLevelTied := Printed.stLevelTied
+alias PaperIndex.level.Printed.stLevelPoly := Printed.stLevelPoly
+alias PaperIndex.level.Printed.levelProposition := Printed.levelProposition
+alias PaperIndex.level.Printed.eStarZero := Printed.eStarZero
+alias PaperIndex.level.Printed.stEveryEta := Printed.stEveryEta
+alias PaperIndex.level.Given.stGridGiven := Given.stGridGiven
+alias PaperIndex.level.Given.stLevelTied := Given.stLevelTied
+alias PaperIndex.level.Given.stLevelPoly := Given.stLevelPoly
+alias PaperIndex.level.Given.stEveryEta := Given.stEveryEta
+alias PaperIndex.level.Coding.stGridLength := Coding.stGridLength
+alias PaperIndex.level.Coding.stGridPadding := Coding.stGridPadding
+alias PaperIndex.level.Exits.stLevelAchievable := Exits.stLevelAchievable
+alias PaperIndex.sparsification := SparsificationLemma.Mach.lemSparsification_holds
+alias PaperIndex.sparsificationAsEnumeration := Enumerate.stEnumeration
+alias PaperIndex.sparsificationWithItsList := Enumerate.stNamed
+alias PaperIndex.sparsification.Enumerate.stProducedIsList := Enumerate.stProducedIsList
+alias PaperIndex.sparsification.Enumerate.stSameTree := Enumerate.stSameTree
+alias PaperIndex.sparsification.Enumerate.stEnumeratesTau := Enumerate.stEnumeratesTau
+alias PaperIndex.sparsification.Enumerate.stNamedOf := Enumerate.stNamedOf
+alias PaperIndex.sparsification.Enumerate.stNamedGives := Enumerate.stNamedGives
+alias PaperIndex.exponentOfKSat := SatK.sTM
+alias PaperIndex.exponentOfKSatForACodeWithoutSlots := SatFree.s
+alias PaperIndex.exponentsIncrease := SatFree.increasing
+alias PaperIndex.limitAndEth := SatFree.limitAndEth
+alias PaperIndex.sInfinity := PaperSentences.sInfty
+alias PaperIndex.eth := PaperSentences.ETH
+alias PaperIndex.seth := PaperSentences.SETH
+alias PaperIndex.exponentOfKSat.FreeCode.stBrute := FreeCode.stBrute
+alias PaperIndex.exponentOfKSat.SatFree.bruteForce := SatFree.bruteForce
+alias PaperIndex.exponentOfKSat.SatFree.atMostOne := SatFree.atMostOne
+alias PaperIndex.exponentOfKSat.SatFree.allZeroRandomized := SatFree.allZeroRandomized
+alias PaperIndex.exponentOfKSat.SatFree.sameMachine := SatFree.sameMachine
+alias PaperIndex.exponentOfKSat.SatFree.henceForEverySequence := SatFree.henceForEverySequence
+alias PaperIndex.exponentOfKSat.SatFree.deterministicIsRandomized := SatFree.deterministicIsRandomized
+alias PaperIndex.exponentOfKSat.SatFree.randomnessHelps := SatFree.randomnessHelps
+alias PaperIndex.exponentOfKSat.SatFree.sInfty := SatFree.sInfty
+alias PaperIndex.exponentOfKSat.SatFree.ETH := SatFree.ETH
+alias PaperIndex.exponentOfKSat.SatFree.SETH := SatFree.SETH
+alias PaperIndex.exponentOfKSat.SatFree.codeReadable := SatFree.codeReadable
+alias PaperIndex.ethAndSethFail := FromPrinted.SplitSat.eth_and_seth_false
+alias PaperIndex.ethIsFalse := MainResults.ethIsFalse
+alias PaperIndex.ethAndSethFailForACodeWithoutSlots := FromPrinted.FreeCode.allZero
+alias PaperIndex.ethAndSethFailForRandomizedAlgorithms := FromPrinted.FreeCode.allZeroRandomized
+alias PaperIndex.nsethFails := FromPrinted.Consequences.nsethFalse
+alias PaperIndex.ethAndSethFailInThePrintedOrder := PrintedOrder.eth_and_seth_false
+alias PaperIndex.ethAndSethFail.SatFree.supOneGivesPositive := SatFree.supOneGivesPositive
+alias PaperIndex.ethAndSethFail.SatFree.sethGivesSomeK := SatFree.sethGivesSomeK
+alias PaperIndex.ethAndSethFail.SplitSat.stReduceCert := SplitSat.stReduceCert
+alias PaperIndex.ethAndSethFail.SplitSat.stLeaf := SplitSat.stLeaf
+alias PaperIndex.ethAndSethFail.SplitSat.stSparsifyK := SplitSat.stSparsifyK
+alias PaperIndex.ethAndSethFail.SplitSat.stImplication := SplitSat.stImplication
+alias PaperIndex.ethAndSethFail.SplitSat.stReduce := SplitSat.stReduce
+alias PaperIndex.ethAndSethFail.SplitSat.stReduceCore := SplitSat.stReduceCore
+alias PaperIndex.ethAndSethFail.FreeCode.stReader := FreeCode.stReader
+alias PaperIndex.ethAndSethFail.FreeCode.stLength := FreeCode.stLength
+alias PaperIndex.ethAndSethFail.FreeCode.stBehindReader := FreeCode.stBehindReader
+alias PaperIndex.ethAndSethFail.FromPrinted.SplitSat.stCore3Eq := FromPrinted.SplitSat.stCore3Eq
+alias PaperIndex.ethAndSethFail.FromPrinted.SplitSat.stCore3 := FromPrinted.SplitSat.stCore3
+alias PaperIndex.ethAndSethFail.FromPrinted.SplitSat.stSATsplit := FromPrinted.SplitSat.stSATsplit
+alias PaperIndex.ethAndSethFail.FromPrinted.SplitSat.stTiedTM := FromPrinted.SplitSat.stTiedTM
+alias PaperIndex.ethAndSethFail.FromPrinted.SplitSat.stTiedThreeTM := FromPrinted.SplitSat.stTiedThreeTM
+alias PaperIndex.ethAndSethFail.FromPrinted.SplitSat.endFrom := FromPrinted.SplitSat.endFrom
+alias PaperIndex.ethAndSethFail.FromPrinted.FreeCode.stTiedThree := FromPrinted.FreeCode.stTiedThree
+alias PaperIndex.ethAndSethFail.FromPrinted.FreeCode.stTied := FromPrinted.FreeCode.stTied
+alias PaperIndex.ethAndSethFail.FromPrinted.FreeCode.allZeroFrom := FromPrinted.FreeCode.allZeroFrom
+alias PaperIndex.ethAndSethFail.FromPrinted.Consequences.stVerifier := FromPrinted.Consequences.stVerifier
+alias PaperIndex.ethAndSethFail.FromPrinted.Consequences.stSmallWidths := FromPrinted.Consequences.stSmallWidths
+alias PaperIndex.ethAndSethFail.FromPrinted.Consequences.nsethFrom := FromPrinted.Consequences.nsethFrom
+alias PaperIndex.ethAndSethFail.PrintedOrder.stThreeSatFamily := PrintedOrder.stThreeSatFamily
+alias PaperIndex.ethAndSethFail.PrintedOrder.stHosted := PrintedOrder.stHosted
+alias PaperIndex.ethAndSethFail.PrintedOrder.endThroughImplication := PrintedOrder.endThroughImplication
+alias PaperIndex.ethAndSethFail.PrintedOrder.hostedFrom := PrintedOrder.hostedFrom
+alias PaperIndex.circuits := FromPrinted.Consequences.circuits
+alias PaperIndex.circuits.FromPrinted.Consequences.stAlgoRuns := FromPrinted.Consequences.stAlgoRuns
+alias PaperIndex.circuits.FromPrinted.Consequences.circuitsFrom := FromPrinted.Consequences.circuitsFrom
+alias PaperIndex.counting := FromPrinted.SplitCount.countingCorollary
+alias PaperIndex.countingInThePrintedOrder := PrintedOrder.countingCorollary
+alias PaperIndex.counting.Occ.stNumOccLe := Occ.stNumOccLe
+alias PaperIndex.counting.Occ.stSameAsFin := Occ.stSameAsFin
+alias PaperIndex.counting.Occ.stCountOcc := Occ.stCountOcc
+alias PaperIndex.counting.Occ.stCountNil := Occ.stCountNil
+alias PaperIndex.counting.Occ.stCountAllOccur := Occ.stCountAllOccur
+alias PaperIndex.counting.Occ.stNumOccCert := Occ.stNumOccCert
+alias PaperIndex.counting.Occ.stTimesFreeCert := Occ.stTimesFreeCert
+alias PaperIndex.counting.SplitCount.stCert := SplitCount.stCert
+alias PaperIndex.counting.SplitCount.stDisjoint := SplitCount.stDisjoint
+alias PaperIndex.counting.SplitCount.stDisjointLeaves := SplitCount.stDisjointLeaves
+alias PaperIndex.counting.SplitCount.stStepOneFor := SplitCount.stStepOneFor
+alias PaperIndex.counting.SplitCount.stSuffices := SplitCount.stSuffices
+alias PaperIndex.counting.SplitCount.stStepTwo := SplitCount.stStepTwo
+alias PaperIndex.counting.SplitCount.stStepThree := SplitCount.stStepThree
+alias PaperIndex.counting.FromPrinted.SplitCount.stComputesZ := FromPrinted.SplitCount.stComputesZ
+alias PaperIndex.counting.FromPrinted.SplitCount.stCountIsNetworkMachine := FromPrinted.SplitCount.stCountIsNetworkMachine
+alias PaperIndex.counting.FromPrinted.SplitCount.stStepOne := FromPrinted.SplitCount.stStepOne
+alias PaperIndex.counting.FromPrinted.SplitCount.stCountsAt := FromPrinted.SplitCount.stCountsAt
+alias PaperIndex.counting.FromPrinted.SplitCount.stCountsWithAnyCliqueAlgorithm := FromPrinted.SplitCount.stCountsWithAnyCliqueAlgorithm
+alias PaperIndex.counting.FromPrinted.SplitCount.stEngineCounts := FromPrinted.SplitCount.stEngineCounts
+alias PaperIndex.counting.FromPrinted.SplitCount.stCOUNTsplitCounts := FromPrinted.SplitCount.stCOUNTsplitCounts
+alias PaperIndex.counting.FromPrinted.SplitCount.stTiedTM := FromPrinted.SplitCount.stTiedTM
+alias PaperIndex.counting.FromPrinted.SplitCount.endFrom := FromPrinted.SplitCount.endFrom
+alias PaperIndex.counting.PrintedOrder.stAddUp := PrintedOrder.stAddUp
+alias PaperIndex.counting.PrintedOrder.stepTwoFrom := PrintedOrder.stepTwoFrom
+alias PaperIndex.counting.PrintedOrder.tiedFrom := PrintedOrder.tiedFrom
+alias PaperIndex.counting.FromPrinted.SplitCount.stFirstLine := FromPrinted.SplitCount.stFirstLine
+alias PaperIndex.counting.PrintedOrder.stCovered := PrintedOrder.stCovered
+alias PaperIndex.counting.PrintedOrder.stRootSame := PrintedOrder.stRootSame
+alias PaperIndex.counting.PrintedOrder.stTreeAddsUp := PrintedOrder.stTreeAddsUp
+alias PaperIndex.counting.PrintedOrder.stBounds := PrintedOrder.stBounds
+alias PaperIndex.counting.PrintedOrder.stStepAdds := PrintedOrder.stStepAdds
+alias PaperIndex.counting.PrintedOrder.treeAddsUpFrom := PrintedOrder.treeAddsUpFrom
+alias PaperIndex.counting.PrintedOrder.stepAddsFrom := PrintedOrder.stepAddsFrom
+alias PaperIndex.counting.PrintedOrder.boundsFrom := PrintedOrder.boundsFrom
+alias PaperIndex.graphs := FromPrinted.Consequences.graphsByCounting
+alias PaperIndex.graphsFromThreeSatAlone := FromPrinted.Sat3Graph.decideFromThreeSat
+alias PaperIndex.graphs.SizeCircuit.stGamma := SizeCircuit.stGamma
+alias PaperIndex.graphs.SizeCircuit.stGammaCount := SizeCircuit.stGammaCount
+alias PaperIndex.graphs.SizeCircuit.stForces := SizeCircuit.stForces
+alias PaperIndex.graphs.SizeCircuit.stUniqueExtension := SizeCircuit.stUniqueExtension
+alias PaperIndex.graphs.SizeCircuit.stSizeGates := SizeCircuit.stSizeGates
+alias PaperIndex.graphs.SizeCircuit.stCircuitExists := SizeCircuit.stCircuitExists
+alias PaperIndex.graphs.SizeCircuit.stSizedFromEngine := SizeCircuit.stSizedFromEngine
+alias PaperIndex.graphs.SizeCircuit.stSizedFromEngines := SizeCircuit.stSizedFromEngines
+alias PaperIndex.graphs.SizeCircuit.stSizedViaGamma := SizeCircuit.stSizedViaGamma
+alias PaperIndex.graphs.SizeCircuit.stSizedBy := SizeCircuit.stSizedBy
+alias PaperIndex.graphs.SizeCircuit.stSizedCert := SizeCircuit.stSizedCert
+alias PaperIndex.graphs.Complement.stFromGamma := Complement.stFromGamma
+alias PaperIndex.graphs.Complement.stOnTuringMachines := Complement.stOnTuringMachines
+alias PaperIndex.graphs.Complement.stIndepAlone := Complement.stIndepAlone
+alias PaperIndex.graphs.Complement.stComplCert := Complement.stComplCert
+alias PaperIndex.graphs.Complement.stReadersCert := Complement.stReadersCert
+alias PaperIndex.graphs.Complement.stReaders := Complement.stReaders
+alias PaperIndex.graphs.Complement.stCounts := Complement.stCounts
+alias PaperIndex.graphs.Complement.stFromSized := Complement.stFromSized
+alias PaperIndex.graphs.Complement.stFromGamma_of := Complement.stFromGamma_of
+alias PaperIndex.graphs.Complement.stCliques := Complement.stCliques
+alias PaperIndex.graphs.Complement.stCovers := Complement.stCovers
+alias PaperIndex.graphs.Complement.stComplMatrix := Complement.stComplMatrix
+alias PaperIndex.graphs.Sat3Graph.stAskSized := Sat3Graph.stAskSized
+alias PaperIndex.graphs.Sat3Graph.stCert_of := Sat3Graph.stCert_of
+alias PaperIndex.graphs.Sat3Graph.stColoring := Sat3Graph.stColoring
+alias PaperIndex.graphs.Sat3Graph.stDominating := Sat3Graph.stDominating
+alias PaperIndex.graphs.Sat3Graph.stSets := Sat3Graph.stSets
+alias PaperIndex.graphs.Sat3Graph.stCert := Sat3Graph.stCert
+alias PaperIndex.graphs.Sat3Graph.stSets_of := Sat3Graph.stSets_of
+alias PaperIndex.graphs.FromPrinted.Consequences.stSetsCounted := FromPrinted.Consequences.stSetsCounted
+alias PaperIndex.graphs.FromPrinted.Consequences.stColoringsCounted := FromPrinted.Consequences.stColoringsCounted
+alias PaperIndex.graphs.FromPrinted.Consequences.stDominatingCounted := FromPrinted.Consequences.stDominatingCounted
+alias PaperIndex.graphs.FromPrinted.Consequences.graphsFrom := FromPrinted.Consequences.graphsFrom
+alias PaperIndex.graphs.FromPrinted.Sat3Graph.stWithThreeSatMachine := FromPrinted.Sat3Graph.stWithThreeSatMachine
+alias PaperIndex.graphs.FromPrinted.Sat3Graph.stTiedTM := FromPrinted.Sat3Graph.stTiedTM
+alias PaperIndex.graphs.FromPrinted.Sat3Graph.endFrom := FromPrinted.Sat3Graph.endFrom
+alias PaperIndex.generalPieces := PiecesCounted.IsPieces
+alias PaperIndex.generalPieces.PiecesCounted.toPure := PiecesCounted.toPure
+alias PaperIndex.generalPieces.PiecesCounted.growWithTheParameters := PiecesCounted.growWithTheParameters
+alias PaperIndex.generalPieces.PiecesCounted.mayAssume := PiecesCounted.mayAssume
+alias PaperIndex.generalPieces.PiecesCounted.eightSquarePieces := PiecesCounted.eightSquarePieces
+alias PaperIndex.generalPieces.PiecesCounted.oracleFromAlgorithm := PiecesCounted.oracleFromAlgorithm
+alias PaperIndex.generalPieces.PiecesCounted.fromPadded := PiecesCounted.fromPadded
+alias PaperIndex.groupingExplicit := ExplicitCost.groupingExplicit
+alias PaperIndex.groupingExplicit.ExplicitCost.entryPoly := ExplicitCost.entryPoly
+alias PaperIndex.groupingExplicit.ExplicitCost.entrySameRuns := ExplicitCost.entrySameRuns
+alias PaperIndex.groupingExplicit.ExplicitCost.labelLengthIsL := ExplicitCost.labelLengthIsL
+alias PaperIndex.groupingExplicit.ExplicitCost.searchFinds := ExplicitCost.searchFinds
+alias PaperIndex.groupingExplicit.ExplicitCost.searchCost := ExplicitCost.searchCost
+alias PaperIndex.groupingExplicit.ExplicitCost.groupingWithCallFrom := ExplicitCost.groupingWithCallFrom
+alias PaperIndex.groupingExplicit.ExplicitCost.groupingWithCall := ExplicitCost.groupingWithCall
+alias PaperIndex.groupingExplicit.ExplicitCost.groupingExplicitFrom := ExplicitCost.groupingExplicitFrom
+alias PaperIndex.groupingExplicit.ExplicitCost.groupingPoly := ExplicitCost.groupingPoly
+alias PaperIndex.groupingExplicit.ExplicitCost.entryCostExplicit := ExplicitCost.entryCostExplicit
+alias PaperIndex.rate := FixedWidth.runningTimesFromPieces
+alias PaperIndex.rate.ClausesOccur.runningTimesFromPieces := ClausesOccur.runningTimesFromPieces
+alias PaperIndex.cliquesOfAllLevelsInCountedOperations := ExplicitCost.recursionSolves
+alias PaperIndex.rate.QueryMachines.Bridge.bitsOfTablesFacts := QueryMachines.Bridge.bitsOfTablesFacts
+alias PaperIndex.rate.QueryMachines.Bridge.needSuffices := QueryMachines.Bridge.needSuffices
+alias PaperIndex.rate.CliqueLevels.solvesOfSolvesInFactor := CliqueLevels.solvesOfSolvesInFactor
+alias PaperIndex.rate.QueryMachines.Tower.selfCallPoly := QueryMachines.Tower.selfCallPoly
+alias PaperIndex.rate.QueryMachines.Tower.towerPoly := QueryMachines.Tower.towerPoly
+alias PaperIndex.rate.QueryMachines.Tower.selfCallRuns := QueryMachines.Tower.selfCallRuns
+alias PaperIndex.rate.QueryMachines.Tower.towerRuns := QueryMachines.Tower.towerRuns
+alias PaperIndex.rate.QueryMachines.Tower.costShape := QueryMachines.Tower.costShape
+alias PaperIndex.rate.QueryMachines.Bridge.everyWordIsCompared := QueryMachines.Bridge.everyWordIsCompared
+alias PaperIndex.rate.QueryMachines.Bridge.runForIsRight := QueryMachines.Bridge.runForIsRight
+alias PaperIndex.rate.QueryMachines.Bridge.runForPolyFrom := QueryMachines.Bridge.runForPolyFrom
+alias PaperIndex.rate.QueryMachines.Bridge.runForPoly := QueryMachines.Bridge.runForPoly
+alias PaperIndex.rate.QueryMachines.Bridge.needIsSmall := QueryMachines.Bridge.needIsSmall
+alias PaperIndex.rate.QueryMachines.Bridge.solverOfMachinePolyFrom := QueryMachines.Bridge.solverOfMachinePolyFrom
+alias PaperIndex.rate.QueryMachines.Bridge.solverOfMachinePoly := QueryMachines.Bridge.solverOfMachinePoly
+alias PaperIndex.rate.QueryMachines.Bridge.solverOfMachineLevelsFrom := QueryMachines.Bridge.solverOfMachineLevelsFrom
+alias PaperIndex.rate.QueryMachines.Tower.costSlowDown := QueryMachines.Tower.costSlowDown
+alias PaperIndex.rate.QueryMachines.Tower.Toy.toyPoly := QueryMachines.Tower.Toy.toyPoly
+alias PaperIndex.rate.QueryMachines.Tower.Toy.toyMeets := QueryMachines.Tower.Toy.toyMeets
+alias PaperIndex.rate.QueryMachines.Tower.Toy.toyRuns := QueryMachines.Tower.Toy.toyRuns
+alias PaperIndex.boundInTheNumberOfClauses := CountedRoute.boundInMHolds
+alias PaperIndex.rate.ClausesOccur.expHalf := ClausesOccur.expHalf
+alias PaperIndex.rate.ClausesOccur.someVariableOccurs := ClausesOccur.someVariableOccurs
+alias PaperIndex.rate.ClausesOccur.allOccurOfUnary := ClausesOccur.allOccurOfUnary
+alias PaperIndex.rate.ClausesOccur.countsFromPieces := ClausesOccur.countsFromPieces
+alias PaperIndex.rate.ClausesOccur.countsUnaryFromPieces := ClausesOccur.countsUnaryFromPieces
+alias PaperIndex.rate.ClausesOccur.boundInClausesIsHalf := ClausesOccur.boundInClausesIsHalf
+alias PaperIndex.rate.ClausesOccur.boundInClausesFrom := ClausesOccur.boundInClausesFrom
+alias PaperIndex.rate.ClausesOccur.boundInClauses := ClausesOccur.boundInClauses
+alias PaperIndex.rate.OccurM.preparation := OccurM.preparation
+alias PaperIndex.rate.OccurM.topOccurOfTop := OccurM.topOccurOfTop
+alias PaperIndex.rate.OccurM.countsFromPiecesTied := OccurM.countsFromPiecesTied
+alias PaperIndex.rate.OccurM.boundInClausesTied := OccurM.boundInClausesTied
+alias PaperIndex.rate.OccurM.untie := OccurM.untie
+alias PaperIndex.rate.OccurM.everyWrapperCounts := OccurM.everyWrapperCounts
+alias PaperIndex.rate.OccurM.everyWrapperCountsUnary := OccurM.everyWrapperCountsUnary
+alias PaperIndex.rate.CliqueLevels.solvesGrowsWithTheConstant := CliqueLevels.solvesGrowsWithTheConstant
+alias PaperIndex.rate.FixedWidth.provisoHolds := FixedWidth.provisoHolds
+alias PaperIndex.rate.FixedWidth.countsFromPieces := FixedWidth.countsFromPieces
+alias PaperIndex.rate.FixedWidthSteps.chainOfInequalities := FixedWidthSteps.chainOfInequalities
+alias PaperIndex.rate.FixedWidthSteps.rateOfThePairs := FixedWidthSteps.rateOfThePairs
+alias PaperIndex.rate.FixedWidthSteps.conditionsHoldEventually := FixedWidthSteps.conditionsHoldEventually
+alias PaperIndex.rate.FixedWidthSteps.readAsThree := FixedWidthSteps.readAsThree
+alias PaperIndex.rate.FixedWidthSteps.smallCasesAreWithinTheBound := FixedWidthSteps.smallCasesAreWithinTheBound
+alias PaperIndex.rate.FixedWidthSteps.hypothesisHoldsFrom := FixedWidthSteps.hypothesisHoldsFrom
+alias PaperIndex.rate.FixedWidthSteps.everyChoiceCountsFrom := FixedWidthSteps.everyChoiceCountsFrom
+alias PaperIndex.rate.FixedWidthSteps.sentenceFromTheSteps := FixedWidthSteps.sentenceFromTheSteps
+alias PaperIndex.rate.FixedWidthSteps.hypothesisHolds := FixedWidthSteps.hypothesisHolds
+alias PaperIndex.rate.FixedWidthSteps.everyChoiceCounts := FixedWidthSteps.everyChoiceCounts
+alias PaperIndex.rate.NamesInOrder.boundInMWithoutThePolynomial := NamesInOrder.boundInMWithoutThePolynomial
+alias PaperIndex.rate.NamesInOrder.onEverySolver := NamesInOrder.onEverySolver
+alias PaperIndex.rate.NamesInOrder.boundInMHolds := NamesInOrder.boundInMHolds
+alias PaperIndex.halfPieces := PiecesCounted.halfPiecesExist
+alias PaperIndex.halfPiecesNamed := PiecesCounted.halfPieces
+alias PaperIndex.halfPieces.PiecesCounted.halfPiecesFrom := PiecesCounted.halfPiecesFrom
+alias PaperIndex.operators := AppHalfPieces.lemmaQ
+alias PaperIndex.dual := AppHalfPieces.lemmaDual
+alias PaperIndex.count := PrintedOrder.countRateFromBoundInN
+alias PaperIndex.count.ThmCount.stTheorem := ThmCount.stTheorem
+alias PaperIndex.count.ThmCount.stFrontEnd := ThmCount.stFrontEnd
+alias PaperIndex.count.ThmCount.stPadKeepsCount := ThmCount.stPadKeepsCount
+alias PaperIndex.count.ThmCount.stInputLength := ThmCount.stInputLength
+alias PaperIndex.count.ThmCount.stLastStep := ThmCount.stLastStep
+alias PaperIndex.count.ThmCount.stFromVariablesB := ThmCount.stFromVariablesB
+alias PaperIndex.count.ThmCount.stCanBeWrappedAndEveryWrapperCounts := ThmCount.stCanBeWrappedAndEveryWrapperCounts
+alias PaperIndex.count.ThmCount.stRemarkTime_of := ThmCount.stRemarkTime_of
+alias PaperIndex.count.ThmCount.stRates := ThmCount.stRates
+alias PaperIndex.count.ThmCount.stMEps := ThmCount.stMEps
+alias PaperIndex.count.ThmCount.stMEpsClauses := ThmCount.stMEpsClauses
+alias PaperIndex.count.ThmCount.stRemarkTime := ThmCount.stRemarkTime
+alias PaperIndex.oneLogFromLevels.QueryMachines.Bridge.pickOfFacts := QueryMachines.Bridge.pickOfFacts
+alias PaperIndex.oneLogFromLevels := ThmVariables.partA
+alias PaperIndex.oneLogFromLevelsForEveryMachine := RecursionToBound.thmVariablesAForEveryMachine
+alias PaperIndex.oneLogFromLevels.RecursionToBound.thmVariablesAWithNumberBetween := RecursionToBound.thmVariablesAWithNumberBetween
+alias PaperIndex.oneLogFromLevels.RecursionToBound.walkTreeIsSparsify := RecursionToBound.walkTreeIsSparsify
+alias PaperIndex.oneLogFromLevels.RecursionToBound.outputsAreFew := RecursionToBound.outputsAreFew
+alias PaperIndex.oneLogFromLevels.RecursionToBound.outputsAreWithinTheSetting := RecursionToBound.outputsAreWithinTheSetting
+alias PaperIndex.oneLogFromLevels.RecursionToBound.ownDeltaIsBounded := RecursionToBound.ownDeltaIsBounded
+alias PaperIndex.oneLogFromLevels.RecursionToBound.occBoundIsThePrinted := RecursionToBound.occBoundIsThePrinted
+alias PaperIndex.oneLogFromLevels.RecursionToBound.boundsGrowWithDelta := RecursionToBound.boundsGrowWithDelta
+alias PaperIndex.oneLogFromLevels.RecursionToBound.oneOutputCost := RecursionToBound.oneOutputCost
+alias PaperIndex.oneLogFromLevels.RecursionToBound.walkCost := RecursionToBound.walkCost
+alias PaperIndex.oneLogFromLevels.RecursionToBound.exponentIsWithinTheBound := RecursionToBound.exponentIsWithinTheBound
+alias PaperIndex.oneLogFromLevels.RecursionToBound.planFailsOnlyAboveN := RecursionToBound.planFailsOnlyAboveN
+alias PaperIndex.oneLogFromLevels.RecursionToBound.cutOffIsIdle := RecursionToBound.cutOffIsIdle
+alias PaperIndex.oneLogFromLevels.RecursionToBound.widthOnTheCode := RecursionToBound.widthOnTheCode
+alias PaperIndex.oneLogFromLevels.RecursionToBound.countIsRight := RecursionToBound.countIsRight
+alias PaperIndex.oneLogFromLevels.RecursionToBound.countIsPolynomialTime := RecursionToBound.countIsPolynomialTime
+alias PaperIndex.oneLogFromLevels.QueryMachines.Bridge.cutNumberFacts := QueryMachines.Bridge.cutNumberFacts
+alias PaperIndex.oneLogFromLevels.QueryMachines.Bridge.precisionCarriesOver := QueryMachines.Bridge.precisionCarriesOver
+alias PaperIndex.oneLogFromLevels.QueryMachines.Bridge.solverOfMachineLevels := QueryMachines.Bridge.solverOfMachineLevels
+alias PaperIndex.oneLogFromLevels.CliqueLevels.levelsAreComputed := CliqueLevels.levelsAreComputed
+alias PaperIndex.oneLogFromLevels.ThmVariables.inParticular := ThmVariables.inParticular
+alias PaperIndex.oneLogFromLevels.ThmVariables.solverFromMachine := ThmVariables.solverFromMachine
+alias PaperIndex.oneLogFromLevels.ThmVariables.partAFromThePaddingString := ThmVariables.partAFromThePaddingString
+alias PaperIndex.oneLogFromLevels.ThmVariables.partAForEveryMachineFrom := ThmVariables.partAForEveryMachineFrom
+alias PaperIndex.oneLogFromLevels.ThmVariables.partAFromEveryMachine := ThmVariables.partAFromEveryMachine
+alias PaperIndex.oneLogFromLevels.ThmVariables.partAForEveryMachine := ThmVariables.partAForEveryMachine
+alias PaperIndex.oneLogFromLevels.ThmVariables.boundAtANumberBetween := ThmVariables.boundAtANumberBetween
+alias PaperIndex.oneLog := CountedRoute.thmVariablesBHolds
+alias PaperIndex.oneLogFromPartA := PairsToBound.thmVariablesBFromThmVariablesA
+alias PaperIndex.theRecursionMeetsTheHypothesis := CountedInstance.theRecursionMeetsTheHypothesis
+alias PaperIndex.oneLog.PairsToBound.theRecursionHasLevels := PairsToBound.theRecursionHasLevels
+alias PaperIndex.oneLog.PairsToBound.thePairsSatisfyTheHypothesis := PairsToBound.thePairsSatisfyTheHypothesis
+alias PaperIndex.oneLog.PairsToBound.thetaOfThePairs := PairsToBound.thetaOfThePairs
+alias PaperIndex.oneLog.PairsToBound.mainRegimeBound := PairsToBound.mainRegimeBound
+alias PaperIndex.oneLog.PairsToBound.widthOr3Stmt := PairsToBound.widthOr3Stmt
+alias PaperIndex.oneLog.PairsToBound.theBoundIncreasesWithTheWidth := PairsToBound.theBoundIncreasesWithTheWidth
+alias PaperIndex.oneLog.PairsToBound.frontEndAndTestExist := PairsToBound.frontEndAndTestExist
+alias PaperIndex.oneLog.PairsToBound.everyExhaustiveMachineTriesAll := PairsToBound.everyExhaustiveMachineTriesAll
+alias PaperIndex.oneLog.PairsToBound.exhaustiveMachineExists := PairsToBound.exhaustiveMachineExists
+alias PaperIndex.oneLog.PairsToBound.clauseCountPowStmt := PairsToBound.clauseCountPowStmt
+alias PaperIndex.oneLog.PairsToBound.fallBackIsWithinTheBound := PairsToBound.fallBackIsWithinTheBound
+alias PaperIndex.oneLog.PairsToBound.everyChoiceMeetsThmVariablesB := PairsToBound.everyChoiceMeetsThmVariablesB
+alias PaperIndex.oneLog.PairsToBound.thmVariablesAImpliesThmVariablesB := PairsToBound.thmVariablesAImpliesThmVariablesB
+alias PaperIndex.oneLog.CountedRoute.onTheCountedRecursion := CountedRoute.onTheCountedRecursion
+alias PaperIndex.oneLog.CountedRoute.onTheCountedRecursionFrom := CountedRoute.onTheCountedRecursionFrom
+alias PaperIndex.minOfBounds := CountedRoute.corMinHolds
+alias PaperIndex.minOfBoundsFromTheTwoTheorems := MinOfBounds.minBoundFromTheTwoTheorems
+alias PaperIndex.minOfBoundsIsTheMainTheorem := MinOfBounds.minBoundIsTheMainTheorem
+alias PaperIndex.minOfBounds.MinOfBounds.propositionsUnfold := MinOfBounds.propositionsUnfold
+alias PaperIndex.minOfBounds.MinOfBounds.boundInMSuffices := MinOfBounds.boundInMSuffices
+alias PaperIndex.minOfBounds.MinOfBounds.renamedCodeIsTheCodeOfARenaming := MinOfBounds.renamedCodeIsTheCodeOfARenaming
+alias PaperIndex.minOfBounds.MinOfBounds.renamingFrontEndExists := MinOfBounds.renamingFrontEndExists
+alias PaperIndex.minOfBounds.MinOfBounds.bothComputeTheSameNumber := MinOfBounds.bothComputeTheSameNumber
+alias PaperIndex.minOfBounds.MinOfBounds.renamedCodeIsPolynomial := MinOfBounds.renamedCodeIsPolynomial
+alias PaperIndex.minOfBounds.MinOfBounds.overheadGoesIntoC := MinOfBounds.overheadGoesIntoC
+alias PaperIndex.minOfBounds.MinOfBounds.everyAlternationMeetsMinBound := MinOfBounds.everyAlternationMeetsMinBound
+alias PaperIndex.minOfBounds.MinOfBounds.everyAlternationDecidesWithinMinBound := MinOfBounds.everyAlternationDecidesWithinMinBound
+alias PaperIndex.minOfBounds.MinOfBounds.decidingFromTheTwoTheorems := MinOfBounds.decidingFromTheTwoTheorems
+alias PaperIndex.minOfBounds.MinOfBounds.theTwoTheoremsImplyMinBound := MinOfBounds.theTwoTheoremsImplyMinBound
+alias PaperIndex.minOfBounds.NamesInOrder.alternationCostGoesIntoC := NamesInOrder.alternationCostGoesIntoC
+alias PaperIndex.minOfBounds.NamesInOrder.everyDirectAlternationMeetsTheBound := NamesInOrder.everyDirectAlternationMeetsTheBound
+alias PaperIndex.minOfBounds.NamesInOrder.corMinHolds := NamesInOrder.corMinHolds
+alias PaperIndex.minOfBounds.NamesInOrder.generalFormFollows := NamesInOrder.generalFormFollows
+alias PaperIndex.minOfBounds.NamesInOrder.generalFormFollowsAsPropositions := NamesInOrder.generalFormFollowsAsPropositions
+alias PaperIndex.cutOff := VariableBound.lemCutoff
+alias PaperIndex.familyOfChecks := VariableBound.Fld.lemFamily_listed
+
+

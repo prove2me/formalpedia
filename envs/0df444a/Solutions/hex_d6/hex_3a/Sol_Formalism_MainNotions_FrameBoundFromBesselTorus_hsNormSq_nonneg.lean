@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.FrameBoundFromBesselTorus.hsNormSq_nonneg
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-28T12:47:37.043456+00:00
+-- url     : https://prove2.me/submissions/6dc16b4f-e978-46c9-8130-379ea1fe8098
+
+import Definitions.hex_62.hex_12.Def_Formalism_SharpRestriction_CuspSpanNormBounds_StarVecMulDM
+import Definitions.hex_5a.hex_0c.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BcWeightEqZeroOf
+import Theorems.hex_c5.hex_01.Thm_Formalism_MainNotions_FrameBoundFromBesselTorus_hsNormSq_eq_sum
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Matrix Finset
+open scoped ContDiff
+noncomputable section
+set_option linter.unusedVariables false
+open Formalism Formalism.MainNotions Formalism.MainNotions.FrameBoundFromBesselTorus
+open Formalism.QuantumDeterminants Formalism.MainNotions.S Formalism.MainNotions.S.ThB Formalism.BasicNotions Formalism.MainNotions.OnePlaceEstimates
+variable {k r : ℕ} {κ τ : ℝ}
+namespace Formalism.MainNotions.FrameBoundFromBesselTorus
+theorem _root_.solution {Wp Wq : Type*} [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp] [NormedAddCommGroup Wq]
+    [InnerProductSpace ℂ Wq] [FiniteDimensional ℂ Wq] (A : Wq →L[ℂ] Wp) : 0 ≤ hsNormSq A := by
+  rw [hsNormSq_eq_sum]; positivity
+end Formalism.MainNotions.FrameBoundFromBesselTorus

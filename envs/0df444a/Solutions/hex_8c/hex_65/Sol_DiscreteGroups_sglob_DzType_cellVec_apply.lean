@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for DiscreteGroups.sglob.DzType.cellVec_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-29T15:49:54.342152+00:00
+-- url     : https://prove2.me/submissions/6262f36a-3601-4df8-a88f-049395a5e847
+
+import Mathlib
+import Definitions.hex_68.hex_e3.Def_Development_DiscreteGroups_GlobalIrreducibility_InCellMulRightIff
+import Definitions.hex_8f.hex_e6.Def_Development_DiscreteGroups_GlobalIrreducibility_CellVecFixed
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.Whittaker GlobalTheory.SplitWeil ValuativeRel Matrix
+open DiscreteGroups DiscreteGroups.sglob DiscreteGroups.sglob.DzType
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k] {m : ℕ}
+  {S : Subgroup (GL (Fin m) k)}
+variable (hS1 : KOne k (Fin m) ≤ S)
+  (hS4 : ∀ y ∈ S, ∀ a, valuation k (((y : GL (Fin m) k) : Matrix (Fin m) (Fin m) k) a a) = 1)
+namespace DiscreteGroups.sglob.DzType
+theorem _root_.solution (g : GL (Fin m) k) : (cellVec hS1 hS4).1.1 g = cellFun S g := rfl
+end DiscreteGroups.sglob.DzType

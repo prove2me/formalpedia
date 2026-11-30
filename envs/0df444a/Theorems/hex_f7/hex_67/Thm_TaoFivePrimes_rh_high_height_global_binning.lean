@@ -1,0 +1,52 @@
+-- Prove2me | Theorems.hex_f7.hex_67.Thm_TaoFivePrimes_rh_high_height_global_binning
+-- name    : TaoFivePrimes.rh_high_height_global_binning
+-- status  : Proved
+-- author  : @raresbuhai
+-- created : 2026-10-15T04:40:47.465267+00:00
+-- url     : https://prove2.me/theorems/f767c089-aa58-4554-9b16-94dc34a4e12a
+-- title:
+--   TaoFivePrimes.rh_high_height_global_binning
+-- statement:
+--   Exact componentwise merge of the33 proposed binned coefficient packets into the604 nonempty frequency bins in the global929-bin table, simultaneously for all24 complex Taylor orders. Separate binning and input-accuracy proofs connect these proposed integer coefficients to the original50000 Dirichlet terms. This arithmetic theorem makes no analytic accuracy, sign, count or RH claim.
+-- source:
+--   Platt DOI10.1090/mcom/3198, binned Taylor/Fourier reconstruction. Original surrounding attribution sometik179 c9908072-d99a-4431-aad8-a72c6352619a and Gabewhigham.
+
+import Mathlib
+import Definitions.hex_86.hex_e2.Def_TaoFivePrimes_RHHighBinningMerge
+import Definitions.hex_1e.hex_34.Def_TaoFivePrimes_RHHighGlobalDirichletBins
+import Definitions.hex_43.hex_fe.Def_TaoFivePrimes_RHHighDirichletBins00
+import Definitions.hex_5c.hex_fd.Def_TaoFivePrimes_RHHighDirichletBins01
+import Definitions.hex_63.hex_79.Def_TaoFivePrimes_RHHighDirichletBins02
+import Definitions.hex_de.hex_31.Def_TaoFivePrimes_RHHighDirichletBins03
+import Definitions.hex_c2.hex_8e.Def_TaoFivePrimes_RHHighDirichletBins04
+import Definitions.hex_1e.hex_94.Def_TaoFivePrimes_RHHighDirichletBins05
+import Definitions.hex_52.hex_77.Def_TaoFivePrimes_RHHighDirichletBins06
+import Definitions.hex_d0.hex_37.Def_TaoFivePrimes_RHHighDirichletBins07
+import Definitions.hex_e1.hex_1e.Def_TaoFivePrimes_RHHighDirichletBins08
+import Definitions.hex_35.hex_99.Def_TaoFivePrimes_RHHighDirichletBins09
+import Definitions.hex_80.hex_ce.Def_TaoFivePrimes_RHHighDirichletBins10
+import Definitions.hex_5f.hex_cc.Def_TaoFivePrimes_RHHighDirichletBins11
+import Definitions.hex_17.hex_d2.Def_TaoFivePrimes_RHHighDirichletBins12
+import Definitions.hex_1f.hex_c7.Def_TaoFivePrimes_RHHighDirichletBins13
+import Definitions.hex_b2.hex_73.Def_TaoFivePrimes_RHHighDirichletBins14
+import Definitions.hex_f8.hex_a3.Def_TaoFivePrimes_RHHighDirichletBins15
+import Definitions.hex_77.hex_bb.Def_TaoFivePrimes_RHHighDirichletBins16
+import Definitions.hex_58.hex_4d.Def_TaoFivePrimes_RHHighDirichletBins17
+import Definitions.hex_f2.hex_9c.Def_TaoFivePrimes_RHHighDirichletBins18
+import Definitions.hex_79.hex_c5.Def_TaoFivePrimes_RHHighDirichletBins19
+import Definitions.hex_ac.hex_e5.Def_TaoFivePrimes_RHHighDirichletBins20
+import Definitions.hex_c2.hex_3f.Def_TaoFivePrimes_RHHighDirichletBins21
+import Definitions.hex_13.hex_7d.Def_TaoFivePrimes_RHHighDirichletBins22
+import Definitions.hex_1b.hex_69.Def_TaoFivePrimes_RHHighDirichletBins23
+import Definitions.hex_6c.hex_a7.Def_TaoFivePrimes_RHHighDirichletBins24
+import Definitions.hex_09.hex_bc.Def_TaoFivePrimes_RHHighDirichletBins25
+import Definitions.hex_13.hex_b0.Def_TaoFivePrimes_RHHighDirichletBins26
+import Definitions.hex_ba.hex_f2.Def_TaoFivePrimes_RHHighDirichletBins27
+import Definitions.hex_af.hex_22.Def_TaoFivePrimes_RHHighDirichletBins28
+import Definitions.hex_95.hex_fa.Def_TaoFivePrimes_RHHighDirichletBins29
+import Definitions.hex_7e.hex_f1.Def_TaoFivePrimes_RHHighDirichletBins30
+import Definitions.hex_06.hex_24.Def_TaoFivePrimes_RHHighDirichletBins31
+import Definitions.hex_fc.hex_22.Def_TaoFivePrimes_RHHighDirichletBins32
+
+theorem TaoFivePrimes.rh_high_height_global_binning :
+  RHHighBinningMerge.merge ([RHHighDirichletBins00.values.map RHHighDirichletBinning.decode,RHHighDirichletBins01.values.map RHHighDirichletBinning.decode,RHHighDirichletBins02.values.map RHHighDirichletBinning.decode,RHHighDirichletBins03.values.map RHHighDirichletBinning.decode,RHHighDirichletBins04.values.map RHHighDirichletBinning.decode,RHHighDirichletBins05.values.map RHHighDirichletBinning.decode,RHHighDirichletBins06.values.map RHHighDirichletBinning.decode,RHHighDirichletBins07.values.map RHHighDirichletBinning.decode,RHHighDirichletBins08.values.map RHHighDirichletBinning.decode,RHHighDirichletBins09.values.map RHHighDirichletBinning.decode,RHHighDirichletBins10.values.map RHHighDirichletBinning.decode,RHHighDirichletBins11.values.map RHHighDirichletBinning.decode,RHHighDirichletBins12.values.map RHHighDirichletBinning.decode,RHHighDirichletBins13.values.map RHHighDirichletBinning.decode,RHHighDirichletBins14.values.map RHHighDirichletBinning.decode,RHHighDirichletBins15.values.map RHHighDirichletBinning.decode,RHHighDirichletBins16.values.map RHHighDirichletBinning.decode,RHHighDirichletBins17.values.map RHHighDirichletBinning.decode,RHHighDirichletBins18.values.map RHHighDirichletBinning.decode,RHHighDirichletBins19.values.map RHHighDirichletBinning.decode,RHHighDirichletBins20.values.map RHHighDirichletBinning.decode,RHHighDirichletBins21.values.map RHHighDirichletBinning.decode,RHHighDirichletBins22.values.map RHHighDirichletBinning.decode,RHHighDirichletBins23.values.map RHHighDirichletBinning.decode,RHHighDirichletBins24.values.map RHHighDirichletBinning.decode,RHHighDirichletBins25.values.map RHHighDirichletBinning.decode,RHHighDirichletBins26.values.map RHHighDirichletBinning.decode,RHHighDirichletBins27.values.map RHHighDirichletBinning.decode,RHHighDirichletBins28.values.map RHHighDirichletBinning.decode,RHHighDirichletBins29.values.map RHHighDirichletBinning.decode,RHHighDirichletBins30.values.map RHHighDirichletBinning.decode,RHHighDirichletBins31.values.map RHHighDirichletBinning.decode,RHHighDirichletBins32.values.map RHHighDirichletBinning.decode].flatten)=RHHighGlobalDirichletBins.groups := by sorry

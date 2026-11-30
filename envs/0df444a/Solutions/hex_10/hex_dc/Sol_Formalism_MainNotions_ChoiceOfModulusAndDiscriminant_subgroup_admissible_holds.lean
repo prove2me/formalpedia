@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.ChoiceOfModulusAndDiscriminant.subgroup_admissible_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T12:27:19.284866+00:00
+-- url     : https://prove2.me/submissions/c8cb0fc0-243a-4d52-a98a-725a30eadbd7
+
+import Definitions.hex_06.hex_f8.Def_Formalism_SharpRestriction_CuspSpanNormBounds_ChoiceOfModulusAndDiscriminant
+import Definitions.hex_96.hex_d1.Def_Formalism_SharpRestriction_CuspSpanNormBounds_RadialRules
+import Definitions.hex_46.hex_ee.Def_Formalism_SharpRestriction_CuspSpanNormBounds_RadialChainStatements
+import Definitions.hex_26.hex_e6.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BlockEstimateTheorem
+import Definitions.hex_e1.hex_38.Def_Formalism_SharpRestriction_CuspSpanNormBounds_HereditaryPositivity
+import Definitions.hex_93.hex_38.Def_Formalism_SharpRestriction_CuspSpanNormBounds_RadialLemmaE
+import Definitions.hex_c4.hex_d9.Def_Formalism_SharpRestriction_CuspSpanNormBounds_OnePlaceEstimates
+import Definitions.hex_35.hex_35.Def_Formalism_FormalDegreeBessel_FinalIO
+import Definitions.hex_5d.hex_0b.Def_Formalism_SharpRestriction_CuspSpanNormBounds_PExtra
+import Definitions.hex_c8.hex_aa.Def_Formalism_SharpRestriction_CuspSpanNormBounds_ResidualIrreducibilityFormsEquivalent
+import Theorems.hex_50.hex_0b.Thm_Formalism_QuantumDeterminants_capCentralH
+import Theorems.hex_f4.hex_67.Thm_Formalism_QuantumDeterminants_capComatrix
+import Theorems.hex_06.hex_03.Thm_Formalism_QuantumDeterminants_capHWH
+import Theorems.hex_b6.hex_8c.Thm_Formalism_QuantumDeterminants_capLeftH
+import Theorems.hex_12.hex_6e.Thm_Formalism_QuantumDeterminants_eabHGl
+import Theorems.hex_76.hex_7a.Thm_Formalism_QuantumDeterminants_eabHTransport
+import Theorems.hex_28.hex_ce.Thm_Formalism_QuantumDeterminants_glRelAd
+import Theorems.hex_4e.hex_c7.Thm_Formalism_QuantumDeterminants_qMinorLeft
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions
+namespace Formalism.MainNotions
+namespace ChoiceOfModulusAndDiscriminant
+theorem _root_.solution (D : Formalism.BasicNotions.D7) : ChoiceOfModulusAndDiscriminant.adm3 D :=
+  ⟨Formalism.QuantumDeterminants.capCentralH, Formalism.QuantumDeterminants.capLeftH, Formalism.QuantumDeterminants.capHWH, Formalism.QuantumDeterminants.capComatrix, Formalism.QuantumDeterminants.qMinorLeft,
+    Formalism.QuantumDeterminants.glRelAd, Formalism.QuantumDeterminants.eabHGl, Formalism.QuantumDeterminants.eabHTransport⟩
+end ChoiceOfModulusAndDiscriminant
+end Formalism.MainNotions

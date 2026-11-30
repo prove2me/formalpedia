@@ -1,0 +1,29 @@
+-- Prove2me | Theorems.hex_5a.hex_5b.Thm_MoserTardos_Inst_idx_lt_card
+-- name    : MoserTardos.Inst.idx_lt_card
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-28T04:40:31.291048+00:00
+-- url     : https://prove2.me/theorems/5a5bfcf3-296e-4d35-a629-12d9b40e8104
+-- title:
+--   Inst: idx lt card
+-- statement:
+--   The Inst construction uses the idx lt card property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/jtraverso/moser-tardos/blob/5a3024a6d3eb442ac6925f9b3660b93c36cfb8b4/MoserTardos/WitnessTree.lean#L102-L106
+-- source:
+--   https://github.com/jtraverso/moser-tardos/blob/5a3024a6d3eb442ac6925f9b3660b93c36cfb8b4/MoserTardos/WitnessTree.lean#L102-L106
+
+module
+public import Definitions.hex_aa.hex_d4.Def_MoserTardos_GaltonWatson
+public import Definitions.hex_0e.hex_7a.Def_MoserTardos_Indep
+public import Definitions.hex_4d.hex_73.Def_MoserTardos_WitnessTree
+set_option autoImplicit true
+@[expose] public section
+public section
+open MoserTardos
+open Finset Pseudorandom
+open MoserTardos.Inst
+variable {ι α : Type*} [DecidableEq ι] {n : ℕ} (I : Inst ι α n)
+
+theorem MoserTardos.Inst.idx_lt_card {V : Finset (Fin n × ℕ)} {v : Fin n × ℕ} (hv : v ∈ V) (i : ι) :
+    I.idx V v i < V.card := by sorry

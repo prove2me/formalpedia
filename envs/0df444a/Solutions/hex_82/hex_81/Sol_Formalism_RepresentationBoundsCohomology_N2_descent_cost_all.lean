@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for Formalism.RepresentationBoundsCohomology.N2.descent_cost_all
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-28T06:29:37.115193+00:00
+-- url     : https://prove2.me/submissions/f2b61810-c793-4260-b859-0d2173071fff
+
+import Definitions.hex_6c.hex_b7.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_EtaleClosedPointLiftsSimpleRootsMonic
+import Definitions.hex_90.hex_b7.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_Letters
+import Definitions.hex_6b.hex_2d.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_UnitLemmaPrimeExtensionHolds
+import Definitions.hex_be.hex_1e.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_SumVal
+import Definitions.hex_c8.hex_7d.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_SizeBoundSecondCase
+import Definitions.hex_0e.hex_9e.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_ResidueSeriesExpansionHolds
+import Definitions.hex_83.hex_c1.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_DualWByLettersExtended
+import Theorems.hex_4d.hex_a3.Thm_Formalism_RepresentationBoundsCohomology_N2_character_value_formula_holds
+import Theorems.hex_6d.hex_ca.Thm_Formalism_RepresentationBoundsCohomology_N2_cost_bound
+import Theorems.hex_70.hex_72.Thm_Formalism_RepresentationBoundsCohomology_N2_cost_bound_kills_obstruction
+import Theorems.hex_1a.hex_73.Thm_Formalism_RepresentationBoundsCohomology_N2_cost_formula_holds
+import Theorems.hex_ee.hex_23.Thm_Formalism_RepresentationBoundsCohomology_N2_descent_reduces_level
+import Theorems.hex_52.hex_63.Thm_Formalism_RepresentationBoundsCohomology_N2_mem_span_of_frobenius_mem_span
+import Theorems.hex_c5.hex_0c.Thm_Formalism_RepresentationBoundsCohomology_N2_residue_always_holds
+import Theorems.hex_8f.hex_39.Thm_Formalism_RepresentationBoundsCohomology_N2_residue_at_truncation
+import Theorems.hex_12.hex_a8.Thm_Formalism_RepresentationBoundsCohomology_N2_residue_finite_holds
+import Theorems.hex_e6.hex_3e.Thm_Formalism_RepresentationBoundsCohomology_N2_residue_quotient_holds
+import Theorems.hex_67.hex_b6.Thm_Formalism_RepresentationBoundsCohomology_N2_second_descent_free_part_holds
+import Theorems.hex_5a.hex_ae.Thm_Formalism_RepresentationBoundsCohomology_N2_second_descent_statement_holds
+import Theorems.hex_d6.hex_c2.Thm_Formalism_RepresentationBoundsCohomology_N2_unconditional_first_statement
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.RepresentationBoundsCohomology Formalism.RepresentationBoundsCohomology.N2
+namespace Formalism.RepresentationBoundsCohomology.N2
+theorem _root_.solution : StatChiVal ∧ StatDescentStep ∧ StatDescent ∧ StatCostFormula ∧ StatCostBound ∧
+    StatCostKills ∧ Stat1 ∧ Stat2Free ∧ Stat2 ∧ StatResFinite ∧ StatResAlways ∧ StatResQ ∧ StatResCut :=
+  ⟨character_value_formula_holds, descent_reduces_level, mem_span_of_frobenius_mem_span, cost_formula_holds, cost_bound,
+    cost_bound_kills_obstruction, unconditional_first_statement, second_descent_free_part_holds, second_descent_statement_holds, residue_finite_holds, residue_always_holds,
+    residue_quotient_holds, residue_at_truncation⟩
+end Formalism.RepresentationBoundsCohomology.N2

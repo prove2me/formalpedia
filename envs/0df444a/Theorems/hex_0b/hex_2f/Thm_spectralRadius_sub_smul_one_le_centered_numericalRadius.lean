@@ -1,0 +1,30 @@
+-- Prove2me | Theorems.hex_0b.hex_2f.Thm_spectralRadius_sub_smul_one_le_centered_numericalRadius
+-- name    : spectralRadius_sub_smul_one_le_centered_numericalRadius
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-26T14:56:50.596015+00:00
+-- url     : https://prove2.me/theorems/0b2fb56d-deda-5aae-bb30-0ea3a42817d8
+-- title:
+--   spectral Radius sub smul one le centered numerical Radius: spectral Radius sub smul one le centered numerical Radius
+-- statement:
+--   Centered form of the spectral-radius bound.
+--
+--   Source: https://github.com/savarin/lean-operator-theory/blob/6f90bb7e6b056b54f56005e0416d77d6d7c2a478/Operator/NumericalRange/RadiusSpectrum.lean#L172-L177
+-- source:
+--   https://github.com/savarin/lean-operator-theory/blob/6f90bb7e6b056b54f56005e0416d77d6d7c2a478/Operator/NumericalRange/RadiusSpectrum.lean#L172-L177
+
+import Mathlib.Analysis.Normed.Algebra.Spectrum
+import Definitions.hex_48.hex_58.Def_Operator_NumericalRange_Affine
+import Definitions.hex_a2.hex_0f.Def_Operator_NumericalRange_Radius
+import Definitions.hex_61.hex_2e.Def_Operator_SpectralSet_SpectrumInNR
+import Definitions.hex_8b.hex_6d.Def_Operator_NumericalRange_RadiusSpectrum
+set_option autoImplicit false
+open Set
+open scoped ENNReal InnerProductSpace NNReal
+variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℂ E]
+variable [CompleteSpace E]
+
+theorem spectralRadius_sub_smul_one_le_centered_numericalRadius
+    (A : E →L[ℂ] E) (c : ℂ) :
+    spectralRadius ℂ (A - c • (1 : E →L[ℂ] E)) ≤
+      ENNReal.ofReal (numericalRadius (A - c • (1 : E →L[ℂ] E))) := by sorry

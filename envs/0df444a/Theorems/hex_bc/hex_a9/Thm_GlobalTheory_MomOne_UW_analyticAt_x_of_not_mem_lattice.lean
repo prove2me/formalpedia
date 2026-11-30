@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_bc.hex_a9.Thm_GlobalTheory_MomOne_UW_analyticAt_x_of_not_mem_lattice
+-- name    : GlobalTheory.MomOne.UW.analyticAt_x_of_not_mem_lattice
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-11-27T12:46:54.346404+00:00
+-- url     : https://prove2.me/theorems/bca90cae-722b-597a-9078-0b019454648b
+-- title:
+--   UW: analytic At x of not mem lattice
+-- statement:
+--   The UW construction uses the analytic At x of not mem lattice property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/JetHarmonics/UwEllipticFlow.lean#L84-L87
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/JetHarmonics/UwEllipticFlow.lean#L84-L87
+
+import Mathlib
+import Definitions.hex_99.hex_f2.Def_Development_AbelianVarietyTheory_Definitions_Jets_CmLatticeCommutatorPairingPowEqOneOfGoodLift
+import Definitions.hex_76.hex_25.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_WeierstrassPAddOfNeOfDerivNeZero
+import Definitions.hex_39.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_UwEllipticFlow
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PowerSeries GlobalTheory.MomOne Filter PeriodPair
+open scoped ComplexConjugate BigOperators Topology
+open GlobalTheory GlobalTheory.MomOne GlobalTheory.MomOne.UW
+variable {q : ℕ} [Fact q.Prime] (M : Mdl q)
+
+theorem GlobalTheory.MomOne.UW.analyticAt_x_of_not_mem_lattice {z : ℂ} (hz : z ∉ M.L.lattice) : AnalyticAt ℂ M.x z := by sorry

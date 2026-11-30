@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for StieltjesFunction.measurable_measure_u0027__p2m_7a48f7e131ba
+-- status  : ACCEPTED   (prove)
+-- author  : @WillR
+-- created : 2026-11-28T14:51:40.175055+00:00
+-- url     : https://prove2.me/submissions/115d1af9-5ed8-489d-b91d-ee60113d8c77
+
+import Definitions.hex_57.hex_3e.Def_SourceProof_7a48f7e131ba745ff8600551
+import Definitions.hex_8d.hex_6a.Def_BrownianMotion_Auxiliary_Filtration_F000_BM8fd8dc52
+import Definitions.hex_d8.hex_4c.Def_BrownianMotion_StochasticIntegral_Cadlag_F000_BM8fd8dc52
+import Definitions.hex_c4.hex_cf.Def_BrownianMotion_StochasticIntegral_Cadlag_F001_BM8fd8dc52
+import Definitions.hex_32.hex_7c.Def_BrownianMotion_StochasticIntegral_Cadlag_F002
+import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+import Mathlib.MeasureTheory.Measure.GiryMonad
+import Mathlib.MeasureTheory.Measure.Stieltjes
+import Mathlib.MeasureTheory.VectorMeasure.BoundedVariation
+import Mathlib.MeasureTheory.VectorMeasure.Variation.Defs
+import Mathlib.Probability.Kernel.Defs
+
+/-
+Copyright (c) 2026 Yongxi Lin. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Yongxi Lin
+-/
+
+/-! # The Keneral Associated with a Process
+
+-/
+
+
+open MeasureTheory Filter Function Set Topology ProbabilityTheory
+open scoped ENNReal
+
+variable {ι Ω E : Type*} [TopologicalSpace ι] [LinearOrder ι] {a b : ι}
+variable {mΩ : MeasurableSpace Ω} {ℱ : Filtration ι mΩ}
+variable {X : ι → Ω → ℝ} {Y : ι → Ω → E}
+
+
+
+variable [OrderTopology ι] [DenselyOrdered ι]
+
+variable [MeasurableSpace ι] [BorelSpace ι] [CompactIccSpace ι] [SecondCountableTopology ι]
+
+theorem solution {f : Ω → StieltjesFunction ι}
+    (hf : ∀ i, Measurable (f · i)) :
+    Measurable fun ω => (f ω).measure := by
+  first
+  | exact Prove2MeSourceProof.h_7a48f7e131ba745ff8600551
+  | apply Prove2MeSourceProof.h_7a48f7e131ba745ff8600551 <;> assumption

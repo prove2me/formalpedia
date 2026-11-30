@@ -1,0 +1,28 @@
+-- Prove2me | Definitions.hex_09.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousRestrStatement
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousRestrStatement
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-11-27T12:22:07.245816+00:00
+-- url     : https://prove2.me/theorems/097a4af7-f87b-53ec-ab11-17f9a02baa03
+-- title:
+--   Continuous Restr Statement
+-- statement:
+--   Definitions and structural lemmas for Continuous Restr Statement, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ContinuousRestrStatement.lean
+
+import Mathlib
+import Definitions.hex_3a.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousRestr
+import Mathlib
+import Definitions.hex_64.hex_99.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsCyclotomicExtensionQI
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open IsDedekindDomain
+
+

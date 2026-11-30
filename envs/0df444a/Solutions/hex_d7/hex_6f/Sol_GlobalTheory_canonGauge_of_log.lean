@@ -1,0 +1,58 @@
+-- Prove2me | solution 1 for GlobalTheory.canonGauge_of_log
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T06:57:26.476754+00:00
+-- url     : https://prove2.me/submissions/4fed1bf4-78de-47e4-8847-ea15ef17437d
+
+import Mathlib
+import Definitions.hex_02.hex_f8.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ChartChg
+import Definitions.hex_d4.hex_64.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_WickOperatorVanishing
+import Definitions.hex_25.hex_f3.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GEWick
+import Definitions.hex_c2.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_FormalSeriesSubstPointsStandardThree
+import Definitions.hex_fa.hex_05.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsFormalBiextMap
+import Definitions.hex_ff.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_CanonGaugeOfSteps
+import Definitions.hex_95.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsGaugeFirstLaw
+import Definitions.hex_3f.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_GermEvGermEvThreePoints
+import Definitions.hex_fb.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsActionGauge
+import Definitions.hex_f2.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_ExistsGaugeOfSymmetry
+import Definitions.hex_87.hex_64.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_DerivationInnerOfSeparabilityElement
+import Definitions.hex_f5.hex_81.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_FormalCompApplyEqMvPowerSeriesSubst
+import Definitions.hex_c3.hex_73.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_EqZeroOfAdditiveOfPderiv
+import Definitions.hex_14.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_GermEvRegaugedSecondLawFamily
+import Definitions.hex_c8.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_FormallyUnramifiedOfIsReduced
+import Definitions.hex_92.hex_92.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_CanonGaugeOfLog
+import Theorems.hex_44.hex_9f.Thm_GlobalTheory_ActionGauge_exists_action_gauge
+import Theorems.hex_2e.hex_19.Thm_GlobalTheory_AdditiveSeries_eq_zero_of_additive_of_pderiv
+import Theorems.hex_3c.hex_09.Thm_GlobalTheory_ChartInv_exists_isInvPair
+import Theorems.hex_dc.hex_90.Thm_GlobalTheory_FormalCocycle_exists_coboundary_of_symm_cocycle
+import Theorems.hex_dc.hex_76.Thm_GlobalTheory_GaugeFirstLaw_exists_gauge_first_law
+import Theorems.hex_f6.hex_0e.Thm_GlobalTheory_SecondLawGauge_exists_gauge_second_law
+import Theorems.hex_28.hex_9b.Thm_GlobalTheory_SepIdem_exists_separability_element
+import Theorems.hex_36.hex_42.Thm_GlobalTheory_SymGauge_exists_gauge_of_symmetry
+import Theorems.hex_4f.hex_3e.Thm_GlobalTheory_canonGauge_of_steps
+import Theorems.hex_31.hex_89.Thm_GlobalTheory_derivation_inner_of_reduced_order
+import Theorems.hex_8b.hex_45.Thm_GlobalTheory_exists_formalBiext_map
+import Theorems.hex_62.hex_6f.Thm_GlobalTheory_exists_regauge
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPowerSeries ReciprocityTheory.ChartRestriction.G.Geo.Tor.Germ ReciprocityTheory.ChartRestriction.G.TB
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution : LogSt → CanonGaugeSt := fun hlog =>
+  have hcob := FormalCocycle.exists_coboundary_of_symm_cocycle hlog ChartInv.exists_isInvPair
+  have huniq := AdditiveSeries.eq_zero_of_additive_of_pderiv
+  canonGauge_of_steps exists_formalBiext_map exists_regauge
+    (GaugeFirstLaw.exists_gauge_first_law hcob huniq)
+    (SecondLawGauge.exists_gauge_second_law hcob huniq)
+    (ActionGauge.exists_action_gauge
+      (derivation_inner_of_reduced_order SepIdem.exists_separability_element))
+    SymGauge.exists_gauge_of_symmetry
+end GlobalTheory

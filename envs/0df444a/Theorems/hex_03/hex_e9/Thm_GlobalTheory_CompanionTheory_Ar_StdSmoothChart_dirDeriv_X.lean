@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_03.hex_e9.Thm_GlobalTheory_CompanionTheory_Ar_StdSmoothChart_dirDeriv_X
+-- name    : GlobalTheory.CompanionTheory.Ar.StdSmoothChart.dirDeriv_X
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-11-27T10:14:15.017934+00:00
+-- url     : https://prove2.me/theorems/03e923ca-6194-40d8-83d9-76c0d99fc938
+-- title:
+--   Std Smooth Chart: dir Deriv X
+-- statement:
+--   The Std Smooth Chart construction uses the dir Deriv X property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/DerivationDeterminesChart.lean#L48-L50
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/DerivationDeterminesChart.lean#L48-L50
+
+import Mathlib
+import Definitions.hex_a7.hex_e3.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_OneLeftSpMap
+import Definitions.hex_ac.hex_0e.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ImplicitFunctionHolomorphicStatement
+import Definitions.hex_8e.hex_d0.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AnChart
+import Definitions.hex_fa.hex_df.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_DerivationDeterminesChart
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.StdSmoothChart
+open MvPolynomial
+variable {R ι : Type} [CommRing R]
+
+theorem GlobalTheory.CompanionTheory.Ar.StdSmoothChart.dirDeriv_X [Fintype ι] [DecidableEq ι] (ψ : R →+* ℂ) (x v : ι → ℂ) (i : ι) :
+    dirDeriv ψ x v (X i) = v i := by sorry

@@ -1,0 +1,50 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.Gaps.FamilyHypotheses.tiedP_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T16:25:36.815629+00:00
+-- url     : https://prove2.me/submissions/971c6ed8-2820-4736-90ed-1551bc6fb206
+
+import Definitions.hex_a6.hex_03.Def_Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_WeightedPrimeSumBound
+import Definitions.hex_2e.hex_75.Def_Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_GlobalFamilyData
+import Definitions.hex_13.hex_1c.Def_Formalism_LocalToGlobal_LatticeGeometry_ViewsC
+import Definitions.hex_2c.hex_03.Def_Formalism_SharpRestriction_Divisibility_AbelianOpenPart_OEOsInjective
+import Definitions.hex_0a.hex_f6.Def_Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_AdmissibleModuleIffLatticeQuotients
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.WeightAlgebra Formalism.L2.Geo NumberField IsDedekindDomain
+open Formalism Formalism.MainNotions Formalism.MainNotions.Gaps Formalism.MainNotions.Gaps.FamilyHypotheses
+variable {D : D7} {G : DV.Geo D.what₂.LL} {Lev : Type}
+variable (F : ShimFam D G Lev) (I : Type) (dat : I → Dat D Lev) (hI : ∀ i, (dat i).Indef) (iW : ℕ → I)
+  (hiW : ∀ j, 1 ≤ j → j < D.R.m → dat (iW j) = datW D F.κg j)
+namespace Formalism.MainNotions.Gaps.FamilyHypotheses
+theorem _root_.solution {hinj : Function.Injective D.what₂.OtoLL} {EX : ErrX D} {p : ℕ} {large₂ : SizeData₂ D} {H : KHyp} {C2 A2 CR CT Gc Prw : ℝ} (hown : OwnPr D p)
+    (hW : TiedWStP F I dat hI iW hiW hinj EX p large₂ H C2 A2 CR CT Gc Prw) (hT : TiedThStP F I dat hI iW hiW hinj EX p large₂ H C2 A2 CR CT Gc)
+    (hZ : TiedZStP F I dat hI iW hiW hinj EX p large₂ H C2 A2 CR CT Gc)
+    (j : ℕ) (h1 : 1 ≤ j) (h2 : j ≤ D.R.m) (ka wL wF : WeightFamilies.Wt D j) (T nP nW : ℕ) (h0 : ℝ)
+    (hp : HypPage large₂ (toWeightAlgebra F I dat hI iW hiW j h1 h2) H C2 A2 CR CT ka wL wF T nP nW h0) (hc : SupBoundPageRows D large₂ ka) :
+    ∃ (G₀ : Formalism.MainNotions.Gaps.EtaleWeightGaps.GlobalFamilyData (toWeightAlgebra F I dat hI iW hiW j h1 h2) ka wL wF) (Sh : Finset ((toWeightFamilies F).Cusp j wF))
+      (Sh0 : Finset ((toWeightFamilies F).Cusp j ((toWeightAlgebra F I dat hI iW hiW j h1 h2).wF0 wL wF))),
+      Submodule.span (toWeightFamilies F).KO (Sh : Set ((toWeightFamilies F).Cusp j wF)) = ⊤ ∧
+      Submodule.span (toWeightFamilies F).KO (Sh0 : Set ((toWeightFamilies F).Cusp j ((toWeightAlgebra F I dat hI iW hiW j h1 h2).wF0 wL wF))) = ⊤ ∧
+      ∀ (del : ℕ) (th' : Fin del → (toWeightFamilies F).Cusp j wF) (rz : ℕ) (alz : Fin rz → Fin (WeightFamilies.dimY D j) → ℕ)
+        (th0 : Fin rz → (toWeightFamilies F).Cusp j ((toWeightAlgebra F I dat hI iW hiW j h1 h2).wF0 wL wF))
+        (zc : Fin rz → ((Fin (WeightFamilies.dimY D j + 1) × Fin G₀.N) →₀ ℕ) →₀ (toWeightFamilies F).Cusp j ka)
+        (rq : ℕ) (th : Fin rq → (toWeightFamilies F).Mlat j ka) (iet : ℕ) (et : (toWeightFamilies F).Cusp j (Formalism.MainNotions.Gaps.EtaleWeightGaps.etWt D j iet)),
+        (∀ i, th' i ∈ Sh) → (∀ k, th0 k ∈ Sh0) → ZSel (refill G₀ del th' rz alz th0 zc rq th iet et) T →
+        (refill G₀ del th' rz alz th0 zc rq th iet et).TiedW (Formalism.MainNotions.DIV.Cons.scalOfP (toWeightFamilies F) hinj EX p ka wL wF T) Gc Prw ∧
+        (refill G₀ del th' rz alz th0 zc rq th iet et).TiedTh (Formalism.MainNotions.DIV.Cons.scalOfP (toWeightFamilies F) hinj EX p ka wL wF T) Gc ∧
+        (refill G₀ del th' rz alz th0 zc rq th iet et).TiedZ (Formalism.MainNotions.DIV.Cons.scalOfP (toWeightFamilies F) hinj EX p ka wL wF T) T Gc := by
+  obtain ⟨G₀, hw⟩ := hW j h1 h2 ka wL wF T nP nW h0 hp hc
+  obtain ⟨Sh, hs, hth⟩ := hT hown j h1 h2 ka wL wF T nP nW h0 hp hc
+  obtain ⟨Sh0, hs0, hz⟩ := hZ hown j h1 h2 ka wL wF T nP nW h0 hp hc
+  exact ⟨G₀, Sh, Sh0, hs, hs0, fun del th' rz alz th0 zc rq th iet et a b c =>
+    ⟨hw, hth (refill G₀ del th' rz alz th0 zc rq th iet et) a, hz (refill G₀ del th' rz alz th0 zc rq th iet et) b c⟩⟩
+end Formalism.MainNotions.Gaps.FamilyHypotheses

@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for PositivityTheory.Xgf.BaseChangeTangents.push_act
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T13:31:36.560991+00:00
+-- url     : https://prove2.me/submissions/3b561d69-c19c-4cfe-8988-d998d639d8f9
+
+import Definitions.hex_b9.hex_5a.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsTransition
+import Definitions.hex_60.hex_29.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsExcisionNbhdAway
+import Definitions.hex_2b.hex_9b.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsLieModel
+import Definitions.hex_44.hex_f4.Def_Development_WeilBound_CoreStatements_SesquilinearFractions_SpMapMonoOfFraction
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open Matrix GlobalTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Fl
+noncomputable section
+open PositivityTheory PositivityTheory.Xgf PositivityTheory.Xgf.BaseChangeTangents
+variable {S : Scheme.{0}} {K : Type} [CommRing K] {G : Over S} [GrpObj G] {G' : Over (Sp K)} [GrpObj G']
+  {y₀ : Sp K ⟶ S} {φ : G'.left ⟶ G.left} (hp : IsGrpPullback G' G y₀ φ)
+include hp
+namespace PositivityTheory.Xgf.BaseChangeTangents
+theorem _root_.solution (α' : G' ⟶ G') (α : G ⟶ G) (hα : α'.left ≫ φ = φ ≫ α.left) (s : epsAt (𝟙 (Sp K)) ⟶ G') :
+    push hp (s ≫ α') = push hp s ≫ α := by
+  apply Over.OverMorphism.ext
+  rw [push_left, Over.comp_left, Over.comp_left, push_left, Category.assoc, hα, Category.assoc]
+end PositivityTheory.Xgf.BaseChangeTangents

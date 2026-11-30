@@ -1,0 +1,74 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.NformRed.hermForm_sum_left
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T13:59:36.318131+00:00
+-- url     : https://prove2.me/submissions/46c2f89c-0228-43e5-86c3-8cacb8c6e89f
+
+import Mathlib
+import Definitions.hex_8a.hex_fe.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsThetaMeanSquareNorm
+import Definitions.hex_92.hex_de.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_ZhangDimensionPushDownGrassmannianHeightBounds
+import Definitions.hex_f7.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_KernelsLattice
+import Definitions.hex_45.hex_76.Def_GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_StatementsBundles
+import Definitions.hex_5b.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_KernelsMatrix
+import Definitions.hex_8e.hex_ad.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblyAnalytic
+import Definitions.hex_84.hex_90.Def_GroundTheory_HeightsAndTheta_Heights_FactorialBounds_Assembly
+import Definitions.hex_72.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_HasSumPolyDerivMulProdAddMatrix
+import Definitions.hex_90.hex_12.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFundamentalDomainMeanNormSqThetaChar
+import Definitions.hex_b7.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_IsUnitOfLagrangian
+import Definitions.hex_1e.hex_d2.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_CoordSiegel
+import Definitions.hex_d1.hex_d7.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblySympl
+import Definitions.hex_bc.hex_9e.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_RealPartGramInSymplecticGroup
+import Theorems.hex_52.hex_f0.Thm_GlobalTheory_orthogonalQuotientForm_mk
+import Theorems.hex_10.hex_f8.Thm_GlobalTheory_thetaLevelBasis_apply
+import Theorems.hex_f7.hex_04.Thm_GlobalTheory_thetaLevelCharBasis_apply
+import Theorems.hex_31.hex_a8.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_add
+import Theorems.hex_44.hex_64.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_mkSection
+import Theorems.hex_91.hex_33.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_neg
+import Theorems.hex_13.hex_f9.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_sub
+import Theorems.hex_69.hex_95.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_zero
+import Theorems.hex_4e.hex_66.Thm_GroundTheory_Global_gaussianSchwartz_apply
+import Theorems.hex_b1.hex_db.Thm_P2M_GroundTheory_Heights__Heights_CP_liftCLM_apply_9967eb0e0ab3
+import Theorems.hex_c8.hex_1a.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_one_661faae583ac
+import Theorems.hex_51.hex_30.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_zero_4f3b615e7508
+import Theorems.hex_46.hex_2d.Thm_ReciprocityTheory_AnForm_M_ima_apply
+import Theorems.hex_6b.hex_e7.Thm_ReciprocityTheory_AnForm_M_rea_apply
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.orthogonalQuotientForm_mk
+attribute [local simp] GlobalTheory.thetaLevelBasis_apply
+attribute [local simp] GlobalTheory.thetaLevelCharBasis_apply
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_add
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_mkSection
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_neg
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_sub
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_zero
+attribute [local simp] GroundTheory.Global.gaussianSchwartz_apply
+attribute [local simp] P2M_GroundTheory_Heights__Heights_CP_liftCLM_apply_9967eb0e0ab3
+attribute [local simp] P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_one_661faae583ac
+attribute [local simp] P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_zero_4f3b615e7508
+attribute [local simp] ReciprocityTheory.AnForm.M.ima_apply
+attribute [local simp] ReciprocityTheory.AnForm.M.rea_apply
+
+
+
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi
+open GroundTheory.Heights₂.Heights TensorProduct
+open GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Sl
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.NformRed
+open scoped Matrix
+variable {g : ℕ}
+namespace GlobalTheory.CompanionTheory.Ar.NformRed
+theorem _root_.solution {κ : Type*} [Fintype κ] (Hm : Matrix (Fin g) (Fin g) ℂ) (a : κ → ℤ)
+    (x : κ → Fin g → ℂ) (w : Fin g → ℂ) :
+    hermForm Hm (∑ i, a i • x i) w = ∑ i, (a i : ℂ) * hermForm Hm (x i) w := by
+  simp only [hermForm, sum_dotProduct]
+  refine Finset.sum_congr rfl fun i _ => ?_
+  rw [smul_dotProduct, zsmul_eq_mul]
+end GlobalTheory.CompanionTheory.Ar.NformRed

@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_42.hex_b1.Thm_Formalism_MainNotions_GlobalTheoryTheory_JSL_jnt_rpow_le_pow
+-- name    : Formalism.MainNotions.GlobalTheoryTheory.JSL.jnt_rpow_le_pow
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-28T20:14:40.236124+00:00
+-- url     : https://prove2.me/theorems/42b1759c-1b15-46d5-92f7-7d2cf85c152b
+-- title:
+--   JSL: jnt rpow le pow
+-- statement:
+--   The JSL construction uses the jnt rpow le pow property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GlobalSchurBounds/JointsL.lean#L1591-L1593
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GlobalSchurBounds/JointsL.lean#L1591-L1593
+
+import Definitions.hex_e2.hex_92.Def_Formalism_SharpRestriction_GlobalSchurBounds_JointsF
+import Definitions.hex_bb.hex_56.Def_Formalism_SharpRestriction_GlobalSchurBounds_QuadraticLogDerivCongr
+import Definitions.hex_9c.hex_8b.Def_Formalism_SharpRestriction_GlobalSchurBounds_Chosen
+import Definitions.hex_e2.hex_e2.Def_Formalism_LocalRingCardinality_Lemmas
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_b3.hex_81.Def_Formalism_SharpRestriction_ParamsHeightRankConstant
+import Definitions.hex_de.hex_f6.Def_Formalism_SharpRestriction_GlobalSchurBounds_JointsL
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.GlobalTheoryTheory
+open Formalism.BasicNotions Formalism.MainNotions
+open Formalism.MainNotions.GlobalTheoryTheory.JSL
+open Formalism.FrobeniusOrbits
+
+theorem Formalism.MainNotions.GlobalTheoryTheory.JSL.jnt_rpow_le_pow {x y : ℝ} (hx : 1 ≤ x) (K : ℕ) (hy : y ≤ K) : x ^ y ≤ x ^ K := by sorry

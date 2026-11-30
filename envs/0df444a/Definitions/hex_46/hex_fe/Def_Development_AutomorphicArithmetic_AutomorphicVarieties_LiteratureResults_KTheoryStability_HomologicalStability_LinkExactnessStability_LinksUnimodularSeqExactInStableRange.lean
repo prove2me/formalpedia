@@ -1,0 +1,34 @@
+-- Prove2me | Definitions.hex_46.hex_fe.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_LinksUnimodularSeqExactInStableRange
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_LinksUnimodularSeqExactInStableRange
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-11-29T16:23:17.451261+00:00
+-- url     : https://prove2.me/theorems/46fefc58-d65d-5722-b635-bfa89d1ff3f2
+-- title:
+--   Links Unimodular Seq Exact In Stable Range
+-- statement:
+--   Definitions and structural lemmas for Links Unimodular Seq Exact In Stable Range, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/LiteratureResults/KTheoryStability/HomologicalStability/LinkExactnessStability/LinksUnimodularSeqExactInStableRange.lean
+
+import Mathlib
+import Definitions.hex_3c.hex_fd.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_LinkExactAff
+import Definitions.hex_07.hex_0b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_TensorHomCubes_StabDirectedSystem
+import Definitions.hex_ee.hex_3c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_LinkExactLowAddOneOfLinkExactAff
+import Definitions.hex_39.hex_a5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_ExactAtLinkNilCoordSubspaceUnionTranslate
+import Definitions.hex_4f.hex_e8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_ExactAtLinkInSuccUnionTranslateOfNeNil
+import Definitions.hex_89.hex_a3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_ExistsMemTranslateUnimodularPairOfStableRangeLe
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.SeqCx Matrix UpperTheory.V.KL
+section
+open GlobalTheory.SeqCx Matrix UpperTheory.V.KL
+end
+
+

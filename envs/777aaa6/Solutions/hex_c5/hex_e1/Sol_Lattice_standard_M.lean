@@ -1,0 +1,83 @@
+-- Prove2me | solution 1 for Lattice.standard_M
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-21T10:31:00.703264+00:00
+-- url     : https://prove2.me/submissions/2039c211-52e6-4bb9-bcd6-6ddfac5092f4
+
+import Definitions.hex_07.hex_e4.Def_BruhatTits_Lattice_Basic
+import Definitions.hex_b3.hex_f7.Def_BruhatTits_Utils_ValuationRings
+import Definitions.hex_7f.hex_55.Def_BruhatTits_Lattice_Construction
+import Theorems.hex_fe.hex_25.Thm_Basis_restrict_apply
+import Theorems.hex_c3.hex_a0.Thm_Basis_restrictToLattice_apply
+import Theorems.hex_46.hex_fb.Thm_Basis_smulGL_apply
+import Theorems.hex_90.hex_b3.Thm_P2M_Basis_smul__apply_df6e729461ee
+import Theorems.hex_70.hex_86.Thm_Basis_toLinear_symm_ofLinearEquiv_mulVec
+import Theorems.hex_f4.hex_c0.Thm_P2M_Basis_swap__apply__280e1e1cec15
+import Theorems.hex_57.hex_c8.Thm_P2M_Basis_swap__apply__cd04b6b0ed1e
+import Theorems.hex_b8.hex_76.Thm_P2M_Basis_swap__symm_e7ab2aa72738
+import Theorems.hex_3d.hex_f8.Thm_P2M_Basis_swap_apply__293cd211b0be
+import Theorems.hex_de.hex_20.Thm_P2M_Basis_swap_apply__dc9b61a54bcb
+import Theorems.hex_9c.hex_e0.Thm_GL_coe_map_inv_mul_map
+import Theorems.hex_09.hex_be.Thm_GL_coe_map_mul_map_inv
+import Theorems.hex_de.hex_49.Thm_GL_map_apply
+import Theorems.hex_ea.hex_a4.Thm_GL_map_inv_mul_map
+import Theorems.hex_e3.hex_4b.Thm_GL_map_mul_map_inv
+import Theorems.hex_c9.hex_70.Thm_GL_map_one
+import Theorems.hex_58.hex_5a.Thm_Matrix_BlockTriangular_fin_two_iff
+import Theorems.hex_09.hex_d2.Thm_Matrix_GeneralLinearGroup_mem_upperTriangularSubgroup_iff
+import Theorems.hex_2a.hex_e6.Thm_Subring_coe_det
+import Theorems.hex_83.hex_40.Thm_Subring_coe_map_inv_mul_map
+import Theorems.hex_2d.hex_d5.Thm_Subring_coe_map_mul_map_inv
+import Theorems.hex_55.hex_75.Thm_Subtype_val_comp_add
+import Theorems.hex_4c.hex_d6.Thm_Subtype_val_comp_single
+import Theorems.hex_5d.hex_08.Thm_Subtype_val_comp_smul
+import Theorems.hex_50.hex_16.Thm_zaddVal_mul
+import Theorems.hex_e3.hex_95.Thm_zaddVal_units_map
+attribute [local simp] GL.coe_map_inv_mul_map
+attribute [local simp] GL.coe_map_mul_map_inv
+attribute [local simp] GL.map_apply
+attribute [local simp] GL.map_inv_mul_map
+attribute [local simp] GL.map_mul_map_inv
+attribute [local simp] GL.map_one
+attribute [local simp] Matrix.BlockTriangular.fin_two_iff
+attribute [local simp] Matrix.GeneralLinearGroup.mem_upperTriangularSubgroup_iff
+attribute [local simp] Subring.coe_det
+attribute [local simp] Subring.coe_map_inv_mul_map
+attribute [local simp] Subring.coe_map_mul_map_inv
+attribute [local simp] Subtype.val_comp_add
+attribute [local simp] Subtype.val_comp_single
+attribute [local simp] Subtype.val_comp_smul
+attribute [local simp] zaddVal_mul
+attribute [local simp] zaddVal_units_map
+
+
+attribute [local simp] Basis.restrict_apply
+attribute [local simp] Basis.restrictToLattice_apply
+attribute [local simp] Basis.smulGL_apply
+attribute [local simp] Basis.smul'_apply
+attribute [local simp] Basis.toLinear_symm_ofLinearEquiv_mulVec
+attribute [local simp] Basis.swap₂_apply₀
+attribute [local simp] Basis.swap₂_apply₁
+attribute [local simp] Basis.swap₂_symm
+attribute [local simp] Basis.swap_apply₀
+attribute [local simp] Basis.swap_apply₁
+
+set_option autoImplicit false
+suppress_compilation
+variable {K : Type*} [Field K]
+variable {R : Subring K}
+open BruhatTits
+namespace Lattice
+theorem _root_.solution :
+    (Lattice.standard R).M = LinearMap.range ((Algebra.linearMap R K).compLeft _) := by
+  have : Submodule.span R (Set.range <| Pi.basisFun R (Fin 2)) = ⊤ :=
+    (Pi.basisFun (↥R) (Fin 2)).span_eq
+  simp only [Lattice.standard, Basis.toLattice_module, Basis.toSubmodule]
+  rw [← Submodule.map_top, ← this, Submodule.map_span]
+  congr 1
+  ext x
+  have hsingle (a : Fin 2) : ((Algebra.linearMap (↥R) K).compLeft (Fin 2)) (Pi.single a 1) = Pi.single a 1 := by
+    ext j
+    simp [Algebra.algebraMap_ofSubring_apply, Pi.single_apply]
+  simp [hsingle, or_and_right, exists_or]
+end Lattice

@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_3e.hex_23.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagImageGrass_cone_map_a84ebcc0a4ec
+-- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagImageGrass_cone_map_a84ebcc0a4ec
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-27T09:22:20.988015+00:00
+-- url     : https://prove2.me/theorems/3e230d73-dfb4-4429-8aeb-9a982adad7d9
+-- title:
+--   P2 M Ground Theory Heights  Heights Lower Bound Free Flag Image Grass cone map a84ebcc0a4ec: P2 M Ground Theory Heights  Heights Lower Bound Free Flag Image Grass cone map a84ebcc0a4ec
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Lower Bound Free Flag Image Grass cone map a84ebcc0a4ec construction uses the P2 M Ground Theory Heights  Heights Lower Bound Free Flag Image Grass cone map a84ebcc0a4ec property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HodgeLowerBound/PFlagImageGrass.lean#L23-L30
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HodgeLowerBound/PFlagImageGrass.lean#L23-L30
+
+import Mathlib
+import Definitions.hex_58.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsFlagGrassSteps
+import Definitions.hex_53.hex_d1.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ImageCoord
+import Definitions.hex_97.hex_01.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PFlagImageGrass
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.LowerBoundFree
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.AI.I4 Matrix
+open GroundTheory.Heights₂.Heights.LowerBoundFree.FlagImageGrass
+variable {K : Type} {ι : K → Type}
+
+theorem P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagImageGrass_cone_map_a84ebcc0a4ec {A B : Type} [CommRing A] [CommRing B] (φ : A →+* B) (y : (Σ k, ι k) → A)
+    (F : MvPolynomial (Σ k, ι k) ℤ) :
+    eval₂ (Int.castRingHom _) (fun p => C (φ (y p)) * X p.1 : (Σ k, ι k) → MvPolynomial K B) F =
+      map φ (eval₂ (Int.castRingHom _) (fun p => C (y p) * X p.1 : (Σ k, ι k) → MvPolynomial K A) F) := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«LowerBoundFree».«FlagImageGrass».«cone_map» := P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagImageGrass_cone_map_a84ebcc0a4ec

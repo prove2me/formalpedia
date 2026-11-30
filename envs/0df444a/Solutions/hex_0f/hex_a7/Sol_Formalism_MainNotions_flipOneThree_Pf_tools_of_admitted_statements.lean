@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.flipOneThree.Pf.tools_of_admitted_statements
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-28T23:33:01.463312+00:00
+-- url     : https://prove2.me/submissions/bbf9da8b-5dae-481c-857c-c54c8a3bac5e
+
+import Definitions.hex_e9.hex_82.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_TheoremIOfIntermediateBounds
+import Definitions.hex_9b.hex_2b.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_LatticeCountPrimeMonoLevel
+import Definitions.hex_23.hex_8e.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_MidMeanOf
+import Definitions.hex_35.hex_8d.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_ThrLPOf
+import Definitions.hex_6d.hex_f9.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_ThresholdFixedWeightFacts
+import Definitions.hex_17.hex_a7.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_ThresholdDensityFacts
+import Definitions.hex_8e.hex_37.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_ThresholdFinalFacts
+import Definitions.hex_17.hex_a6.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_FinrankLetter
+import Definitions.hex_ad.hex_c9.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_RhoUpperBoundSmallDepth
+import Definitions.hex_26.hex_2f.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_EdgeIndep
+import Definitions.hex_dc.hex_8e.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_InvariantSectionsTransportGL
+import Definitions.hex_c8.hex_ef.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_RhoSumBoundOfMapsSplitting
+import Definitions.hex_c2.hex_da.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_LatticeMapsOfFunctorComparison
+import Definitions.hex_2c.hex_fc.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_FunctorComparisonOfSingleWeightFacts
+import Definitions.hex_91.hex_e1.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_SingleWeightOfModelIdentification
+import Definitions.hex_6e.hex_d8.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_ModelIdentificationOfExplicitMap
+import Definitions.hex_9b.hex_4b.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_ResidueClassCountOfTensorBasisInclusion
+import Definitions.hex_72.hex_74.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_RestTensor
+import Definitions.hex_7d.hex_9d.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_HLepolyTr
+import Definitions.hex_3e.hex_94.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_LpRingIndepOf
+import Definitions.hex_b9.hex_11.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_RestOIso
+import Definitions.hex_f5.hex_f1.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_BlockSplit
+import Definitions.hex_a1.hex_ac.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_CloudBoundOfPropAndWeylDimension
+import Definitions.hex_a3.hex_da.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_CloudPropOfMapsBasis
+import Definitions.hex_7b.hex_63.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_TensorBoundOfOrderBound
+import Definitions.hex_03.hex_2e.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_TheoremIOfLatticeFunctorComparison
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.flipOneThree Formalism.MainNotions.flipOneThree.Pf
+open Formalism.MainNotions.G Formalism.MainNotions.flipOneThree
+namespace Formalism.MainNotions.flipOneThree.Pf
+theorem _root_.solution (D : Formalism.BasicNotions.D7) (hA : AdmBE D) : AdmT D := by
+  obtain ⟨T0, _, h0⟩ := hA 4 (by norm_num)
+  obtain ⟨T1, _, h1⟩ := h0 T0 le_rfl
+  obtain ⟨T2, _, h2⟩ := h1 T1 T1 T1 le_rfl le_rfl le_rfl
+  obtain ⟨CA, Ckap, Ct, Cs, _, _, _, _, hAdm⟩ := h2 T2 le_rfl
+  exact hAdm.2.2.2.2
+end Formalism.MainNotions.flipOneThree.Pf

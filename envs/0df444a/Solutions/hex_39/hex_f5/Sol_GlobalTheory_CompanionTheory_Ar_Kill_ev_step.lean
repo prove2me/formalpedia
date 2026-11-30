@@ -1,0 +1,68 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.Kill.ev_step
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-29T10:14:30.335159+00:00
+-- url     : https://prove2.me/submissions/533d559f-4185-476e-ac26-3b90ede3ebbf
+
+import Mathlib
+import Definitions.hex_f5.hex_30.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_ToFirst
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_4c.hex_86.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_GermPointsNoConstantTermFirstZero
+import Definitions.hex_1a.hex_04.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalModuleActionLawsStatement
+import Definitions.hex_66.hex_0d.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_MultiplicationByPFactorsFrobeniusStatement
+import Definitions.hex_b9.hex_18.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_PowOneSeriesPFormulaStatement
+import Definitions.hex_ac.hex_f7.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_PowerSeriesPowPFrobeniusStatement
+import Definitions.hex_a3.hex_19.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AlphaKernelDerivativeVanishes
+import Theorems.hex_cf.hex_36.Thm_GlobalTheory_CompanionTheory_Ar_Kill_noConst_three
+import Theorems.hex_3c.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_Kill_cc_comp1
+import Theorems.hex_a7.hex_fb.Thm_GlobalTheory_DerivEndo_cc_pt
+import Theorems.hex_81.hex_bd.Thm_GlobalTheory_DerivEndo_ev_ev
+import Theorems.hex_8f.hex_09.Thm_GlobalTheory_DerivEndo_ev_pt
+import Theorems.hex_69.hex_ac.Thm_GlobalTheory_DerivEndo_noConst_one
+import Theorems.hex_33.hex_4d.Thm_GlobalTheory_DerivEndo_noConst_two
+import Theorems.hex_a1.hex_e5.Thm_PositivityTheory_HtPt_Ca_ev_ev
+import Theorems.hex_1f.hex_5c.Thm_ReciprocityTheory_ChartRestriction_G_TB_ChartChgPfTP_ev_ev
+import Theorems.hex_43.hex_78.Thm_ReciprocityTheory_ChartRestriction_G_TB_LogPf_CZ_pt
+import Theorems.hex_ca.hex_d8.Thm_ReciprocityTheory_ChartRestriction_G_TB_LogPf_cc_pt
+import Theorems.hex_27.hex_f0.Thm_ReciprocityTheory_ChartRestriction_G_TB_LogPf_ev_ev
+import Theorems.hex_30.hex_f7.Thm_ReciprocityTheory_ChartRestriction_G_TB_LogPf_ev_pt
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj Formalism.MainNotions.ModuliIntegralCharts.H1 GlobalTheory.CompanionTheory.Ar.Crv GlobalTheory.CompanionTheory.Ar.Conj
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Kill
+open MvPowerSeries ReciprocityTheory.ChartRestriction.G.Geo.Tor.Germ GlobalTheory.DerivEndo
+variable {R : Type} [CommRing R] {d : ℕ}
+variable {O : Type} [CommRing O] [StarRing O]
+namespace GlobalTheory.CompanionTheory.Ar.Kill
+theorem _root_.solution (a : Pt R 1 d) (ha : ∀ i, constantCoeff (a i) = 0) (b : Pt R 3 d)
+    (hb : ∀ l, constantCoeff (b l) = 0) (k : PS R 3 d) :
+    ev (n := 3) ![pt R d 0, b] (ev (n := 2) ![comp1 a (pt R d 0), pt R d 0, pt R d 1] k) =
+      ev (n := 3) ![comp1 a (pt R d 0), pt R d 0, b] k := by
+  have n1 : NoConst (![pt R d 0, b] : Fin 2 → Pt R 3 d) := noConst_two (cc_pt 0) hb
+  have n2 : NoConst (![comp1 a (pt R d 0), pt R d 0, pt R d 1] : Fin 3 → Pt R 2 d) :=
+    noConst_three (cc_comp1 ha (cc_pt 0)) (cc_pt 0) (cc_pt 1)
+  rw [GlobalTheory.DerivEndo.ev_ev n1 n2]
+  congr 1
+  funext j i
+  fin_cases j
+  · change ev (n := 3) ![pt R d 0, b] (ev (n := 2) ![pt R d 0] (a i)) = ev (n := 3) ![pt R d 0] (a i)
+    rw [GlobalTheory.DerivEndo.ev_ev n1 (noConst_one (cc_pt 0))]
+    congr 1
+    funext j l
+    fin_cases j
+    exact ev_pt n1 0 l
+  · exact ev_pt n1 0 i
+  · exact ev_pt n1 1 i
+end GlobalTheory.CompanionTheory.Ar.Kill

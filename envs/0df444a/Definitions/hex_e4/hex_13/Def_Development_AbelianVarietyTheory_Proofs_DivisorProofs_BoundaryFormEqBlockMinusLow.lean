@@ -1,0 +1,28 @@
+-- Prove2me | Definitions.hex_e4.hex_13.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundaryFormEqBlockMinusLow
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundaryFormEqBlockMinusLow
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-11-29T12:54:35.013885+00:00
+-- url     : https://prove2.me/theorems/e41301ea-f763-45de-8e0b-560f14b76eeb
+-- title:
+--   Boundary Form Eq Block Minus Low
+-- statement:
+--   Definitions and structural lemmas for Boundary Form Eq Block Minus Low, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BoundaryFormEqBlockMinusLow.lean
+
+import Mathlib
+import Definitions.hex_b1.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SuperFact
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial GlobalTheory.FlagPoly GlobalTheory.FlagForm Formalism.DegreeFormula
+namespace GlobalTheory.FlagForm
+end GlobalTheory.FlagForm
+
+

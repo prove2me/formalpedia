@@ -1,0 +1,52 @@
+-- Prove2me | Definitions.hex_b7.hex_62.Def_Formalism_JumpKernelCokernel_LengthTheoremsWithEarlier
+-- name    : Formalism_JumpKernelCokernel_LengthTheoremsWithEarlier
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-11-28T12:31:03.750678+00:00
+-- url     : https://prove2.me/theorems/b762d2a4-5693-5d2b-a234-5c1abbc19848
+-- title:
+--   Length Theorems With Earlier
+-- statement:
+--   Definitions and structural lemmas for Length Theorems With Earlier, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/JumpKernelCokernel/LengthTheoremsWithEarlier.lean
+
+import Definitions.hex_c2.hex_94.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_DetLen
+import Definitions.hex_e7.hex_1d.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_RelZero
+import Definitions.hex_c3.hex_88.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_ColumnDegreeBound
+import Definitions.hex_1b.hex_7a.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_RowDegreeBound
+import Definitions.hex_ac.hex_dd.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_ExpRowD
+import Definitions.hex_5b.hex_fe.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_InvConst
+import Definitions.hex_0f.hex_2f.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_KerCoker
+import Definitions.hex_7d.hex_a5.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_JumpShift
+import Definitions.hex_62.hex_cd.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_PowBinom
+import Definitions.hex_bd.hex_27.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_HCoefLim
+import Definitions.hex_22.hex_0b.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_IdealPowerSumMem
+import Definitions.hex_ca.hex_42.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_ColThmC
+import Definitions.hex_f7.hex_9a.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_FiltrationExponentHolds
+import Definitions.hex_c3.hex_06.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_ThickB
+import Definitions.hex_c0.hex_63.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_KerCokerEq
+import Definitions.hex_b8.hex_f0.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_ThickA
+import Definitions.hex_b1.hex_15.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_PdFacts
+import Definitions.hex_22.hex_78.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_LenSplit
+import Definitions.hex_dd.hex_91.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_TorsKerSum
+import Definitions.hex_3b.hex_8c.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_TorsKer
+import Definitions.hex_d7.hex_34.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_RowDJoint
+import Definitions.hex_cf.hex_a2.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_LemmaDJoint
+import Definitions.hex_c6.hex_29.Def_Formalism_JumpKernelCokernel_JumpShiftProofs_CokerTors
+import Definitions.hex_1b.hex_7f.Def_Formalism_TruncatedSeriesCounting_EtaDeterminantPolynomialIdentities
+import Definitions.hex_eb.hex_81.Def_Formalism_EisensteinCokernelLengths_FactorialValuationBounds_DistinguishedPowMemSpanOfTrichotomy
+import Definitions.hex_bd.hex_af.Def_Formalism_EisensteinCokernelLengths_FactorialValuationBounds_PadicValNatFactorialLeReal
+import Definitions.hex_5c.hex_64.Def_Formalism_EisensteinCokernelLengths_FactorialValuationBounds_RationalTailBoundCubic
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace Formalism.KernelCokernelLengths
+end Formalism.KernelCokernelLengths
+
+

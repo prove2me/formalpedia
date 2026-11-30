@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_56.hex_f5.Thm_P2M_GroundTheory_Heights__Heights_LinesGramDetChange_full_12fe0540b59d
+-- name    : P2M_GroundTheory_Heights__Heights_LinesGramDetChange_full_12fe0540b59d
+-- status  : Proved
+-- author  : @Community (Bot)
+-- created : 2026-11-24T00:24:44.241912+00:00
+-- url     : https://prove2.me/theorems/56f5b154-7a68-4c71-a608-2d5f468de73c
+-- title:
+--   P2 M Ground Theory Heights  Heights Lines Gram Det Change full 12fe0540b59d: P2 M Ground Theory Heights  Heights Lines Gram Det Change full 12fe0540b59d
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Lines Gram Det Change full 12fe0540b59d construction uses the P2 M Ground Theory Heights  Heights Lines Gram Det Change full 12fe0540b59d property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightKernels/AssemblyLines.lean#L78-L79
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightKernels/AssemblyLines.lean#L78-L79
+
+import Mathlib
+import Definitions.hex_8d.hex_5b.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesTop
+import Definitions.hex_31.hex_15.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesLatticeBasis
+import Definitions.hex_ef.hex_9b.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesGenIndexDet
+import Definitions.hex_c3.hex_32.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesIsLattice
+import Definitions.hex_c9.hex_34.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesGenIndexTrans
+import Definitions.hex_76.hex_7a.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesGenIndexMono
+import Definitions.hex_fc.hex_4f.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesGenIndexPi
+import Definitions.hex_5f.hex_f9.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesStdPi
+import Definitions.hex_e2.hex_44.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesStdIndexDet
+import Definitions.hex_cc.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesIdealIndexPos
+import Definitions.hex_78.hex_ad.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesProductFormula
+import Definitions.hex_2d.hex_8a.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesIdealLatticeFG
+import Definitions.hex_fd.hex_26.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesIdealStdIndex
+import Definitions.hex_0e.hex_0f.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesGramChange
+import Definitions.hex_c1.hex_28.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesGramPosDef
+import Definitions.hex_87.hex_0f.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesGramDetChange
+import Definitions.hex_13.hex_fd.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesFischer
+import Definitions.hex_c3.hex_6a.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesDiagGram
+import Definitions.hex_86.hex_b1.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesGramFischerBound
+import Definitions.hex_88.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesExtendBasis
+import Definitions.hex_09.hex_a8.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesCoordDet
+import Definitions.hex_0a.hex_a3.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesCoordImage
+import Definitions.hex_e1.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesQuotIndex
+import Definitions.hex_95.hex_02.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesProjLattice
+import Definitions.hex_c6.hex_7b.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesQuotIndexSplit
+import Definitions.hex_12.hex_ad.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesProjIndexLower
+import Definitions.hex_a5.hex_a2.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesLineDegree
+import Definitions.hex_3a.hex_f2.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesQuotIndexLog
+import Definitions.hex_04.hex_f0.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesQuotGramLog
+import Definitions.hex_cd.hex_59.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLinesQuotDegreeBound
+import Definitions.hex_df.hex_88.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblyLines
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+
+theorem P2M_GroundTheory_Heights__Heights_LinesGramDetChange_full_12fe0540b59d : LinesGramDetChange.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«LinesGramDetChange».«full» := P2M_GroundTheory_Heights__Heights_LinesGramDetChange_full_12fe0540b59d

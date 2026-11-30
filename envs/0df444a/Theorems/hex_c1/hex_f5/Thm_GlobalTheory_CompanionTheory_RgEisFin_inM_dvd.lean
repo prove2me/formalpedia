@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_c1.hex_f5.Thm_GlobalTheory_CompanionTheory_RgEisFin_inM_dvd
+-- name    : GlobalTheory.CompanionTheory.RgEisFin.inM_dvd
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-29T09:42:04.022763+00:00
+-- url     : https://prove2.me/theorems/c1f5f48c-185c-58ed-8b7a-bf3b1f620b3f
+-- title:
+--   Rg Eis Fin: in M dvd
+-- statement:
+--   The Rg Eis Fin construction uses the in M dvd property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ExistsOfChiNeZero.lean#L42-L46
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ExistsOfChiNeZero.lean#L42-L46
+
+import Mathlib
+import Definitions.hex_e0.hex_41.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_UnitTestFunctions_LiftUnit
+import Definitions.hex_34.hex_01.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsOfChiNeZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain
+open scoped Classical
+set_option synthInstance.maxSize 1000
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.RgEisFin
+open PositivityTheory.RgEis PositivityTheory.RgEis.TF GroundTheory.Global GroundTheory.Automorphic GroundTheory.Global.IdeleGroup
+variable {k : Type} [Field k] [NumberField k]
+
+theorem GlobalTheory.CompanionTheory.RgEisFin.inM_dvd {M₀ M : ℕ} (h : M₀ ∣ M) {x : FiniteAdeleRing (𝓞 k) k} (hx : InM M x) :
+    InM M₀ x := by sorry

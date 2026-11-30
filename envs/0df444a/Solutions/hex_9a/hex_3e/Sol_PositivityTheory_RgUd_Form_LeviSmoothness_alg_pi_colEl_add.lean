@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for PositivityTheory.RgUd.Form.LeviSmoothness.alg.pi_colEl_add
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-29T09:03:07.57808+00:00
+-- url     : https://prove2.me/submissions/d43d8506-95de-44a4-8d31-91d4f0971fe1
+
+import Definitions.hex_db.hex_f6.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_HermitianForms_SelfAdjointForms_FixK
+import Definitions.hex_41.hex_66.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_HermitianForms_SelfAdjointForms_ColumnAlgebra_PiColElAdd
+import Theorems.hex_79.hex_33.Thm_PositivityTheory_RgUd_Form_ColumnElementGluing_colEl_add
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.SplitWeil GlobalTheory.BZMir
+open PositivityTheory PositivityTheory.RgUd PositivityTheory.RgUd.Form PositivityTheory.RgUd.Form.LeviSmoothness PositivityTheory.RgUd.Form.LeviSmoothness.alg
+open PositivityTheory.RgUd.Form PositivityTheory.RgUd.Form.ColumnElementGluing PositivityTheory.RgUd.Form.LeviSmoothness
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+variable (ψ : AddChar k Circle) {m N : ℕ} (h : m + 2 ≤ N) {V : Type} [AddCommGroup V] [Module ℂ V]
+  (π : Representation ℂ (GL (Fin N) k) V)
+variable {ψ h π}
+namespace PositivityTheory.RgUd.Form.LeviSmoothness.alg
+theorem _root_.solution (x y : Fin (m + 1) → k) (v : V) :
+    π (colEl k m N h (x + y)) v = π (colEl k m N h x) (π (colEl k m N h y) v) := by
+  rw [colEl_add, map_mul]; rfl
+end PositivityTheory.RgUd.Form.LeviSmoothness.alg

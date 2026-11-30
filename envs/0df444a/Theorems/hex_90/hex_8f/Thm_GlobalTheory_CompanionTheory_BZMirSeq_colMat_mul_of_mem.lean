@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_90.hex_8f.Thm_GlobalTheory_CompanionTheory_BZMirSeq_colMat_mul_of_mem
+-- name    : GlobalTheory.CompanionTheory.BZMirSeq.colMat_mul_of_mem
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-29T08:44:00.032132+00:00
+-- url     : https://prove2.me/theorems/908ff90d-16e8-542b-a7e6-bb01189ebc2b
+-- title:
+--   BZMir Seq: col Mat mul of mem
+-- statement:
+--   The BZMir Seq construction uses the col Mat mul of mem property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ExistsIntertwinerOfEquiv.lean#L35-L49
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ExistsIntertwinerOfEquiv.lean#L35-L49
+
+import Mathlib
+import Definitions.hex_ca.hex_28.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MirabolicDerivatives_TwistedKernels_ExPhiPlusOnto
+import Definitions.hex_4a.hex_4f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MirabolicFourierExpansion
+import Definitions.hex_36.hex_fe.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsGlLastRowEq
+import Definitions.hex_8e.hex_f6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MirabolicBetaSurjective
+import Definitions.hex_33.hex_21.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsIntertwinerOfEquiv
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix GlobalTheory.PRep GlobalTheory.BZMir GlobalTheory.BZMir.Fun
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.BZMirSeq
+variable {k : Type} [Field k]
+
+theorem GlobalTheory.CompanionTheory.BZMirSeq.colMat_mul_of_mem {n : ℕ} (h : GL (Fin (n + 1)) k) (hh : h ∈ Mir k n) (w : Fin n → k) :
+    colMat k n w * (h : Matrix (Fin (n + 1)) (Fin (n + 1)) k) = colMat k n w := by sorry

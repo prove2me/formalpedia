@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for GlobalTheory.DegCnt.PosJ.vec_mem
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T06:05:12.769724+00:00
+-- url     : https://prove2.me/submissions/4659f643-5668-48d0-91f8-b0e4a95397d3
+
+import Mathlib
+import Definitions.hex_cf.hex_c1.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_FlagPairDefinitePartLattice
+import Definitions.hex_8f.hex_2b.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ChartGen
+import Definitions.hex_b9.hex_32.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__MaxMass_96db7412d6455637
+import Definitions.hex_9b.hex_36.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_NormalFormDualOrthogonalLast
+import Definitions.hex_2f.hex_df.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_LeadingMinorsProdDenominatorUnitriangularFactors
+import Definitions.hex_86.hex_63.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianFramesPairingStabilizerBlockDiagonal
+import Definitions.hex_8b.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_NormalFormFlagLatticesNearUnderStabiliser
+import Theorems.hex_43.hex_6c.Thm_GlobalTheory_DegCnt_PosJ_ej_mem
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField Formalism.HermitianLatticeCounting.S6 GlobalTheory.HermLat GlobalTheory.DegCnt
+open scoped Pointwise ENNReal Classical nonZeroDivisors
+open GlobalTheory GlobalTheory.DegCnt GlobalTheory.DegCnt.PosJ
+open GlobalTheory.HL Matrix
+variable {K V : Type} [Field K] [StarRing K] [AddCommGroup V] [Module K V] (H : HermSpace K V) {j : ℕ}
+variable {H} {r : ℕ}
+namespace GlobalTheory.DegCnt.PosJ
+theorem _root_.solution (F : FlagD H r) (hj : j ≤ r) (S : Matrix (Fin j) (Fin j) K) (a : Fin j) {l : ℕ} (hl : j ≤ l) :
+    vec (ej F hj) S a ∈ F.Xa l :=
+  Submodule.sum_mem _ fun b _ => Submodule.smul_mem _ _ (ej_mem F hj b (lt_of_lt_of_le b.2 hl))
+end GlobalTheory.DegCnt.PosJ

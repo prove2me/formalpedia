@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_1a.hex_b6.Thm_GlobalTheory_GLq_ZOrth_zorth
+-- name    : GlobalTheory.GLq.ZOrth.zorth
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-27T18:41:27.899682+00:00
+-- url     : https://prove2.me/theorems/1ab63fdc-9af3-5c60-abe2-f87b334038e5
+-- title:
+--   ZOrth: zorth
+-- statement:
+--   The ZOrth construction uses the zorth property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/CentralIdempotentOfIrrCharacterOrthogonalCentral.lean#L37-L52
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/CentralIdempotentOfIrrCharacterOrthogonalCentral.lean#L37-L52
+
+import Definitions.hex_65.hex_c4.Def_Formalism_SharpRestriction_LevelLetterCocycles_ArithmeticCylinders
+import Definitions.hex_1e.hex_0b.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LabelDatum
+import Definitions.hex_0c.hex_57.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CentralIdempotentIrreducibleCharacterProps
+import Definitions.hex_e6.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CentralIdempotentOfIrrCharacterOrthogonalCentral
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.GLq Formalism.MainNotions.ArithmeticCylinders Polynomial
+open scoped Classical
+noncomputable section
+open GlobalTheory GlobalTheory.GLq GlobalTheory.GLq.ZOrth
+open GlobalTheory.BadShare GlobalTheory.BadShare.Basic
+
+theorem GlobalTheory.GLq.ZOrth.zorth : ∀ (G : Type) [Group G] [Fintype G] (χ χ' : G → ℂ), IsIrr χ → IsIrr χ' → (zOf χ * zOf χ' = if χ = χ' then zOf χ else 0) ∧ (∀ a, zOf χ * a = a * zOf χ) ∧ ip χ χ' = if χ = χ' then 1 else 0 := by sorry

@@ -1,0 +1,97 @@
+-- Prove2me | solution 1 for OAI.UniversalTensorSquare.sg26477
+-- status  : ACCEPTED   (prove)
+-- author  : @dbenbenn
+-- created : 2026-11-18T02:10:24.21005+00:00
+-- url     : https://prove2.me/submissions/85df1d1e-3312-408e-92a3-bc4c8141c989
+
+import Mathlib
+import Definitions.hex_e0.hex_55.Def_OAIQ259US007
+import Definitions.hex_b0.hex_f9.Def_OAIQ259US012
+import Theorems.hex_b8.hex_ea.Thm_OAI_UniversalTensorSquare_rowSquare_join
+import Theorems.hex_78.hex_fe.Thm_OAI_UniversalTensorSquare_sg0
+import Theorems.hex_97.hex_12.Thm_OAI_UniversalTensorSquare_sg890
+import Theorems.hex_fc.hex_c4.Thm_OAI_UniversalTensorSquare_sg910
+import Theorems.hex_30.hex_1d.Thm_OAI_UniversalTensorSquare_sg9507
+
+section
+-- module Solutions.OAIQ259_US.UniversalSquare_Semigroup_SemigroupNodes2
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+namespace OAI
+
+/-! Semigroup Nodes 2. -/
+
+section
+
+noncomputable section
+namespace UniversalTensorSquare
+open Saxl Saxl.Columns Saxl.Balance
+
+lemma sg1257 : RowSquare [5,2,1,1,1,1] [2,1,1,1,1,1,1,1,1,1] := by
+  exact rowSquare_join (by decide) sg0 sg910
+
+end UniversalTensorSquare
+end
+end
+
+end OAI
+end
+
+section
+-- module Solutions.OAIQ259_US.UniversalSquare_Semigroup_SemigroupNodes20
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+namespace OAI
+
+/-! Semigroup Nodes 20. -/
+
+section
+
+noncomputable section
+namespace UniversalTensorSquare
+open Saxl Saxl.Columns Saxl.Balance
+
+lemma sg8731 : RowSquare [6,6,2,1,1,1,1,1,1,1] [4,3,3,2,2,2,2,1,1,1] := by
+  exact rowSquare_join (by decide) sg890 sg1257
+
+end UniversalTensorSquare
+end
+end
+
+end OAI
+end
+
+section
+-- module Solutions.OAIQ259_US.UniversalSquare_Semigroup_SemigroupNodes64
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+namespace OAI
+
+/-! Semigroup Nodes 64. -/
+
+section
+
+noncomputable section
+namespace UniversalTensorSquare
+open Saxl Saxl.Columns Saxl.Balance
+
+lemma sg26477_oai : RowSquare [12,10,4,3,2,2,2,2,2,2,1,1] [9,8,6,5,5,4,3,1,1,1] := by
+  exact rowSquare_join (by decide) sg8731 sg9507
+
+end UniversalTensorSquare
+end
+end
+
+end OAI
+end
+
+theorem solution : type_of% @OAI.UniversalTensorSquare.sg26477_oai := @OAI.UniversalTensorSquare.sg26477_oai

@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_5d.hex_b8.Thm_GlobalTheory_PairLine_cont_bil
+-- name    : GlobalTheory.PairLine.cont_bil
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-11-29T01:12:36.46352+00:00
+-- url     : https://prove2.me/theorems/5db8c314-dd7d-5f86-be4b-b0dfdd26f148
+-- title:
+--   Pair Line: cont bil
+-- statement:
+--   The Pair Line construction uses the cont bil property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsRationalTatePairingBilinear.lean#L38-L51
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsRationalTatePairingBilinear.lean#L38-L51
+
+import Mathlib
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_ab.hex_b9.Def_Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied
+import Definitions.hex_5e.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation
+import Definitions.hex_5c.hex_d0.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocCoh
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_d9.hex_27.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpanQ
+import Definitions.hex_84.hex_59.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsRationalTatePairingBilinear
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations Formalism.MainNotions.N TensorProduct Module
+noncomputable section
+open GlobalTheory GlobalTheory.PairLine
+variable {G : Type} [Group G] [TopologicalSpace G] {LL : Type} [Field LL] [TopologicalSpace LL]
+  [IsTopologicalRing LL]
+
+theorem GlobalTheory.PairLine.cont_bil {V V' : Type} [AddCommGroup V] [Module LL V] [FiniteDimensional LL V]
+    [TopologicalSpace V] [IsModuleTopology LL V] [AddCommGroup V'] [Module LL V']
+    [FiniteDimensional LL V'] [TopologicalSpace V'] [IsModuleTopology LL V']
+    (m : V →ₗ[LL] V' →ₗ[LL] LL) : Continuous fun q : V × V' => m q.1 q.2 := by sorry

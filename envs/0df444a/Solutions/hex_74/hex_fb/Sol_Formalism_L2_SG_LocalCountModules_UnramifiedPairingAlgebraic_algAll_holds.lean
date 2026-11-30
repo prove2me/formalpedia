@@ -1,0 +1,26 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.LocalCountModules.UnramifiedPairingAlgebraic.algAll_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T08:57:42.579263+00:00
+-- url     : https://prove2.me/submissions/ca31dcd4-6664-4e4e-95ae-d56c3f21877f
+
+import Definitions.hex_b5.hex_7f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_FormPairAlgebra_FwdEx
+import Definitions.hex_d6.hex_a4.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_FormPairAlgebra_BwdEx
+import Definitions.hex_9b.hex_6e.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_FormInverseCounting_AssembleG
+import Definitions.hex_c8.hex_91.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_FormPairAlgebra_AlgAllHolds
+import Theorems.hex_b7.hex_09.Thm_Formalism_L2_SG_LocalCountModules_UnramifiedPairingAlgebraic_stepPairG_holds
+import Theorems.hex_98.hex_8b.Thm_Formalism_L2_SG_LocalCountModules_UnramifiedPairingAlgebraic_algAll_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.LocalCountModules Formalism.L2.SG.LocalCountModules.UnramifiedPairingAlgebraic
+namespace Formalism.L2.SG.LocalCountModules.UnramifiedPairingAlgebraic
+theorem _root_.solution : Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.ThetaMbeU.AlgAll := algAll_of stepPairG_holds
+end Formalism.L2.SG.LocalCountModules.UnramifiedPairingAlgebraic

@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for PI.PhNormUnits.UnitaryGroupMassFormula.norm_units_of_calculation
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-29T12:20:18.08528+00:00
+-- url     : https://prove2.me/submissions/165bdd4c-6e3a-420d-bfe7-69edfaf9b2ee
+
+import Mathlib
+import Definitions.hex_41.hex_8d.Def_Formalism_PeriodIntegrals_PhNormUnits
+import Definitions.hex_a7.hex_64.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PowerSeriesNormUnits_Development
+import Definitions.hex_4a.hex_4a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PowerSeriesNormUnits_ConstantCoeffFormalSMul
+import Definitions.hex_15.hex_51.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PowerSeriesNormUnits_TendstoCoeffOfCont
+import Definitions.hex_12.hex_2a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PowerSeriesNormUnits_ConstantCoeffVar
+import Definitions.hex_19.hex_3b.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PowerSeriesNormUnits_SimeqSubst1
+import Definitions.hex_dd.hex_ed.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PowerSeriesNormUnits_StepUnitsOf
+import Definitions.hex_75.hex_c7.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PowerSeriesNormUnits_TraceAt
+import Definitions.hex_a7.hex_73.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PowerSeriesNormUnits_NormUnitsSubstitution
+import Definitions.hex_34.hex_04.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PowerSeriesNormUnits_NormUnitsOfCalculation
+import Theorems.hex_92.hex_e7.Thm_PI_PhNormUnits_UnitaryGroupMassFormula_target_of_calc
+import Theorems.hex_07.hex_49.Thm_PI_PhNormUnits_UnitaryGroupMassFormula_natCast_dense_p_adic
+import Theorems.hex_98.hex_7f.Thm_PI_PhNormUnits_UnitaryGroupMassFormula_norm_units_closed_form
+import Theorems.hex_1e.hex_a0.Thm_PI_PhNormUnits_UnitaryGroupMassFormula_norm_units_equivalence
+import Theorems.hex_79.hex_59.Thm_PI_PhNormUnits_UnitaryGroupMassFormula_norm_units_substitution
+import Theorems.hex_fa.hex_8d.Thm_PI_PhNormUnits_UnitaryGroupMassFormula_norm_units_zp_scaling
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Classical
+open PI PI.PhNormUnits PI.PhNormUnits.UnitaryGroupMassFormula
+open PI.PhNormUnits
+namespace PI.PhNormUnits.UnitaryGroupMassFormula
+theorem _root_.solution : Target :=
+  target_of_calc norm_units_equivalence norm_units_substitution norm_units_closed_form natCast_dense_p_adic norm_units_zp_scaling
+end PI.PhNormUnits.UnitaryGroupMassFormula

@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.local_conditions_and_quotient_splitting
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-25T16:43:09.620933+00:00
+-- url     : https://prove2.me/submissions/3c9d3d2d-5601-4f5f-8c74-21eb288ee36d
+
+import Definitions.hex_c7.hex_e4.Def_Formalism_HermitianCurvature_PrimeToDifferent
+import Definitions.hex_32.hex_43.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DualIdealInclusion
+import Definitions.hex_01.hex_60.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FirstEmbeddingOne
+import Definitions.hex_5b.hex_cf.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DualVolumePowerIdentity
+import Definitions.hex_83.hex_1b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PeriodLatticeFactsSplitOfGeneral
+import Definitions.hex_da.hex_90.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LocalisationScaledIdealMemIff
+import Definitions.hex_dd.hex_9a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FinrankLeOfMapLe
+import Definitions.hex_ca.hex_84.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SplitPrimeToDifferent
+import Definitions.hex_15.hex_20.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_TwistedIsRealOrderLattice
+import Definitions.hex_76.hex_10.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LocalisationTypedIndependentExponent
+import Definitions.hex_d2.hex_81.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LocalConditionsAndQuotientSplitting
+import Theorems.hex_01.hex_bb.Thm_Formalism_FourierDecayAlt_P_assemble_local_conditions
+import Theorems.hex_34.hex_d8.Thm_Formalism_FourierDecayAlt_P_different_power_conj_stable
+import Theorems.hex_99.hex_dc.Thm_Formalism_FourierDecayAlt_P_localAwayFromLevel
+import Theorems.hex_38.hex_2a.Thm_Formalism_FourierDecayAlt_P_localTwistedLattice
+import Theorems.hex_9f.hex_01.Thm_Formalism_FourierDecayAlt_P_local_global_principle
+import Theorems.hex_ca.hex_84.Thm_Formalism_FourierDecayAlt_P_localisation_typed_condition
+import Theorems.hex_32.hex_a4.Thm_Formalism_FourierDecayAlt_P_splitPrimeToDifferent
+import Theorems.hex_99.hex_a6.Thm_Formalism_FourierDecayAlt_P_twistedIsRealOrderLattice
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Formalism.FourierDecayAlt.S6.TextLocal :=
+  assemble_local_conditions different_power_conj_stable splitPrimeToDifferent localTwistedLattice
+    localAwayFromLevel localisation_typed_condition twistedIsRealOrderLattice local_global_principle
+end Formalism.FourierDecayAlt.P

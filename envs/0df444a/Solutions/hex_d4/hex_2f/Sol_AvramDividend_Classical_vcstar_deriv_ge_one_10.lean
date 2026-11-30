@@ -1,0 +1,33 @@
+-- Prove2me | solution 10 for AvramDividend.Classical.vcstar_deriv_ge_one
+-- status  : ACCEPTED   (prove)
+-- author  : @WillR
+-- created : 2026-10-28T08:18:30.490001+00:00
+-- url     : https://prove2.me/submissions/cb848051-e146-41f9-86e5-0cb2d7a6e07d
+
+import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy
+import Definitions.hex_e6.hex_61.Def_AvramDividend_Classical_ScaleFunction
+import Theorems.hex_8d.hex_72.Thm_AvramDividend_Classical_scaleFunction_tilted_positive_monotone
+import Theorems.hex_31.hex_0b.Thm_AvramDividend_Classical_scaleFunction_contDiff_one_of_standing
+import Theorems.hex_36.hex_de.Thm_AvramDividend_Classical_vcstar_deriv_ge_one_of_scale_C1_tilt
+
+set_option pp.explicit true
+set_option pp.fullNames true
+set_option pp.universes true
+
+open MeasureTheory Set
+open scoped NNReal ENNReal
+
+open AvramDividend.Classical
+
+theorem solution
+    {Ω : Type*} [mΩ : MeasurableSpace Ω] {P : Measure Ω} {𝓕 : Filtration ℝ≥0 mΩ}
+    (X : SpectrallyNegativeLevy P 𝓕) (hX : X.Standing) (q : ℝ) (hq : 0 < q)
+    (W : ℝ → ℝ) (hW : IsScaleFunction X q W) :
+    ∀ x : ℝ, 0 < x → DifferentiableAt ℝ (vcstar W) x ∧ 1 ≤ deriv (vcstar W) x := by
+  have htilt_full := scaleFunction_tilted_positive_monotone X hX q hq W hW
+  have hreg : ContDiffOn ℝ 1 W (Ioi (0 : ℝ)) :=
+    scaleFunction_contDiff_one_of_standing X hX q hq W hW
+  have htilt : ∃ φ : ℝ, 0 < φ ∧
+      MonotoneOn (fun x : ℝ => Real.exp (-φ * x) * W x) (Ioi 0) :=
+    htilt_full.2
+  exact vcstar_deriv_ge_one_of_scale_C1_tilt X hX q hq W hW hreg htilt

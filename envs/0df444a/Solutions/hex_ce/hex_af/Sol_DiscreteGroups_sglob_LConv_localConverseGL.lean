@@ -1,0 +1,50 @@
+-- Prove2me | solution 1 for DiscreteGroups.sglob.LConv.localConverseGL
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-29T21:15:40.44546+00:00
+-- url     : https://prove2.me/submissions/61e7a6c7-772e-4067-96aa-75c7b49ea3ac
+
+import Mathlib
+import Definitions.hex_48.hex_35.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvCut
+import Definitions.hex_ef.hex_09.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvGlue
+import Definitions.hex_cc.hex_fb.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvUnitOf
+import Definitions.hex_34.hex_5c.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvDens
+import Definitions.hex_44.hex_0b.Def_Development_DiscreteGroups_GlobalIrreducibility_LConv
+import Definitions.hex_00.hex_b2.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvComm
+import Definitions.hex_ce.hex_43.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvUnif
+import Definitions.hex_d5.hex_e0.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvKM
+import Definitions.hex_0c.hex_05.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvIrr
+import Definitions.hex_c0.hex_7d.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvSep
+import Definitions.hex_97.hex_e6.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvGen
+import Definitions.hex_8c.hex_0a.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvKir
+import Definitions.hex_c8.hex_46.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvBig
+import Definitions.hex_4e.hex_c4.Def_Development_DiscreteGroups_GlobalIrreducibility_LConvFinal
+import Theorems.hex_37.hex_75.Thm_DiscreteGroups_sglob_LConv_altIdentity
+import Theorems.hex_d6.hex_04.Thm_DiscreteGroups_sglob_LConv_bigCell
+import Theorems.hex_96.hex_89.Thm_DiscreteGroups_sglob_LConv_commBound
+import Theorems.hex_ea.hex_2b.Thm_DiscreteGroups_sglob_LConv_cuspGen
+import Theorems.hex_5c.hex_f2.Thm_DiscreteGroups_sglob_LConv_extremeExists
+import Theorems.hex_29.hex_63.Thm_DiscreteGroups_sglob_LConv_extremeIrred
+import Theorems.hex_36.hex_2f.Thm_DiscreteGroups_sglob_LConv_finiteOfAlt
+import Theorems.hex_fe.hex_39.Thm_DiscreteGroups_sglob_LConv_glue
+import Theorems.hex_1b.hex_c3.Thm_DiscreteGroups_sglob_LConv_kirBump
+import Theorems.hex_b1.hex_1f.Thm_DiscreteGroups_sglob_LConv_localConverseGL_of_leaves
+import Theorems.hex_1d.hex_a9.Thm_DiscreteGroups_sglob_LConv_sepOfExtreme
+import Theorems.hex_f2.hex_c6.Thm_DiscreteGroups_sglob_LConv_unifOfComm
+import Theorems.hex_ab.hex_bf.Thm_DiscreteGroups_sglob_LConv_unitOfUnif
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open DiscreteGroups DiscreteGroups.sglob DiscreteGroups.sglob.LConv
+namespace DiscreteGroups.sglob.LConv
+theorem _root_.solution : GlobalTheory.Published.LocalConverseGL :=
+  localConverseGL_of_leaves cuspGen kirBump bigCell extremeExists extremeIrred sepOfExtreme commBound unifOfComm
+    altIdentity finiteOfAlt unitOfUnif glue
+end DiscreteGroups.sglob.LConv

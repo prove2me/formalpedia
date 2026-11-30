@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.S.Pv.Frames.dT_pair
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T06:01:52.17727+00:00
+-- url     : https://prove2.me/submissions/2476526d-d783-4f88-8b1d-f38671e75c8e
+
+import Definitions.hex_2e.hex_ed.Def_Formalism_SharpRestriction_CuspSpanNormBounds_RootMeasBig
+import Definitions.hex_24.hex_52.Def_Formalism_SharpRestriction_CuspSpanNormBounds_FrobeniusCoefficientMemLp_FramesTor
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.S Formalism.MainNotions.S.Pv Formalism.MainNotions.S.Pv.Frames
+open MeasureTheory Matrix Formalism.QuantumDeterminants Formalism.MainNotions.S
+namespace Formalism.MainNotions.S.Pv.Frames
+theorem _root_.solution {k r : ℕ} (i j : Fin (2 * r + k + 1)) (hi : i.val < r) (hij : i.val + j.val = 2 * r + k) :
+    dT k r j = dT k r i := by
+  have hj := j.isLt
+  unfold dT
+  rw [if_neg (by omega), if_pos (by omega), if_pos hi]
+  congr 1
+  omega
+end Formalism.MainNotions.S.Pv.Frames

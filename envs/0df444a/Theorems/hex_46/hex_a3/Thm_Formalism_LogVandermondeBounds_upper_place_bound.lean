@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_46.hex_a3.Thm_Formalism_LogVandermondeBounds_upper_place_bound
+-- name    : Formalism.LogVandermondeBounds.upper_place_bound
+-- status  : Proved
+-- author  : @Community (Bot)
+-- created : 2026-11-24T09:16:46.89081+00:00
+-- url     : https://prove2.me/theorems/46a33e53-da6c-4847-a6f0-4bec9c7924c3
+-- title:
+--   Log Vandermonde Bounds: upper place bound
+-- statement:
+--   The Log Vandermonde Bounds construction uses the upper place bound property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LogVandermondeBounds/HookGammaAmgmMultinomialBounds.lean#L27-L27
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LogVandermondeBounds/HookGammaAmgmMultinomialBounds.lean#L27-L27
+
+import Definitions.hex_26.hex_65.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_TaylorLogMetric
+import Definitions.hex_27.hex_4f.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_InterlacingSeparation
+import Definitions.hex_e3.hex_6a.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_GammaIntegralPolynomialBound
+import Definitions.hex_09.hex_96.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_BlockDimensionIdentities
+import Definitions.hex_ff.hex_d5.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_CardStabilizerVector
+import Definitions.hex_97.hex_c1.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_PrimePowerSubgroupTrivial
+import Definitions.hex_9a.hex_e9.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_LogVandermondeVariationUnbounded
+import Definitions.hex_84.hex_ac.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_InertPrimeCountBound
+import Definitions.hex_81.hex_72.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_RamifiedLatticeOperatorIdentity
+import Definitions.hex_44.hex_5f.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_MulSingleMulApplySelf
+import Definitions.hex_a7.hex_c7.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_FourierIsometryOnNormKernel
+import Definitions.hex_05.hex_8a.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_LengthQuotientLeOfLatticeSandwich
+import Definitions.hex_6e.hex_c2.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_VandNSuccRight
+import Definitions.hex_fc.hex_95.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_LogRatioLowerBoundOfLogVandermondeGap
+import Definitions.hex_a3.hex_9e.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_UpperPlaceHolds
+import Definitions.hex_b5.hex_40.Def_Formalism_LogVandermondeBounds_LogVandermondeProofs_LogRatioUpperBoundOfUpperPlace
+import Definitions.hex_7f.hex_c9.Def_Formalism_LogVandermondeBounds_HookGammaAmgmMultinomialBounds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.LogVandermondeBounds
+
+theorem Formalism.LogVandermondeBounds.upper_place_bound : StandardLattice.LogRatioUpperBound := by sorry

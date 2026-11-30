@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_01.hex_c7.Thm_Auto_vanishingDiagonal_implies_inductPositiveTerms
+-- name    : Auto.vanishingDiagonal_implies_inductPositiveTerms
+-- status  : Open
+-- author  : @marwahaha
+-- created : 2026-11-29T23:42:55.899476+00:00
+-- url     : https://prove2.me/theorems/01c727e5-6d1c-56a4-a92e-4a2273831705
+-- title:
+--   Auto: vanishing Diagonal implies induct Positive Terms
+-- statement:
+--   **Proposition.**
+--
+--   Let $k\in\mathbb{N}$ with $1\le k\le n$ and $C\in [1,\infty)$.
+--   If $\mathrm{VanishingDiagonal}(k,C)$ holds, then $\mathrm{InductPositiveTerms}(k,kC+2)$ holds.
+--
+--   Source: https://github.com/roos-j/lean-nct/blob/3e09aa52c478ec69abb02eb250c5e5ed06653c3a/LeanNct/Auto/MainArgument/MainInduction.lean#L2745-L2878
+-- source:
+--   https://github.com/roos-j/lean-nct/blob/3e09aa52c478ec69abb02eb250c5e5ed06653c3a/LeanNct/Auto/MainArgument/MainInduction.lean#L2745-L2878
+
+module
+public import Definitions.hex_ca.hex_dc.Def_LeanNct_Auto_MainArgument_MultipliersHLN
+public import Definitions.hex_eb.hex_83.Def_LeanNct_Auto_MainArgument_GaussianDomination
+public import Definitions.hex_0e.hex_bb.Def_LeanNct_Auto_MainArgument_MainInduction
+set_option autoImplicit true
+@[expose] public section
+public section
+open Auto
+open MeasureTheory
+open Filter Topology
+open scoped BigOperators ENNReal Real
+noncomputable section
+
+theorem Auto.vanishingDiagonal_implies_inductPositiveTerms {n k : ℕ} {C : ℝ}
+    (hk : 1 ≤ k) (hkn : k ≤ n) (hC : 1 ≤ C) :
+    VanishingDiagonal n k C hk hkn hC →
+      InductPositiveTerms n k (C_vanishingDiagonalImpliesInductPositiveTerms k C) hk hkn
+        (aux_one_le_C_vanishingDiagonalImpliesInductPositiveTerms k hC) := by sorry

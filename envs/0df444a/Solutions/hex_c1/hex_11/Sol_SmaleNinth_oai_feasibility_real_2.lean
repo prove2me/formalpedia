@@ -1,0 +1,65 @@
+-- Prove2me | solution 2 for SmaleNinth.oai_feasibility_real
+-- status  : SKETCH_ACCEPTED   (prove)
+-- author  : @Gonçalo Perdigão
+-- created : 2026-11-28T12:01:49.511122+00:00
+-- url     : https://prove2.me/submissions/653db43e-1d77-462f-af87-c94632ed17a4
+-- note    : a sketch -- it imports a theorem that is still Open,
+--           so it depends on `sorryAx` until that child is proved.
+
+import Definitions.hex_9b.hex_75.Def_OAILP_RAM_CallableDecision
+import Theorems.hex_11.hex_33.Thm_SmaleNinth_real_lp_finite_witness_fragment
+import Theorems.hex_7c.hex_99.Thm_SmaleNinth_dual_output_finite_memory
+import Theorems.hex_dc.hex_90.Thm_OAI_Optimization_LinearProgramming_Recovery_Principal_Published_decoded
+
+open Matrix OAI.Optimization.LinearProgramming
+open OAI.Optimization.LinearProgramming.RAM OAI.Optimization.LinearProgramming.RAM.Callable
+
+private theorem addPublishingClock (C E m d : ℕ) :
+    polyBound C E (m + d) + (8 * m + 12) + 2 ≤ polyBound (C + 14) (E + 1) (m + d) := by
+  let N := m + d + 1
+  have h₁ : 1 ≤ N := by dsimp [N]; omega
+  have hp : 1 ≤ N ^ E := Nat.succ_le_iff.mpr (Nat.pow_pos (by omega))
+  have hn : N ≤ N ^ (E + 1) := by
+    rw [pow_succ]
+    simpa using Nat.mul_le_mul_right N hp
+  have he : N ^ E ≤ N ^ (E + 1) := Nat.pow_le_pow_right h₁ (Nat.le_succ E)
+  change C * N ^ E + (8 * m + 12) + 2 ≤ (C + 14) * N ^ (E + 1)
+  rw [Nat.add_mul, Nat.add_assoc]
+  exact Nat.add_le_add (Nat.mul_le_mul_left _ he)
+    ((show 8 * m + 12 + 2 ≤ 14 * N by dsimp [N]; omega).trans (Nat.mul_le_mul_left _ hn))
+
+theorem solution :
+    ∃ (p : RAM.Program) (c e : ℕ), ∀ (m d : ℕ), 0 < m → 0 < d →
+      ∀ (A : Matrix (Fin m) (Fin d) ℝ) (b : Fin m → ℝ),
+      ∃ (k : ℕ) (t : Fin (k + 1) → RAM.State ℝ),
+        RAM.Trace p (RAM.start [m, d] (lpInput A b)) k t ∧ k ≤ RAM.polyBound c e (m + d) ∧
+        FeasibilityOutput A b (t (Fin.last k)) := by
+  obtain ⟨f, C, E, recover⟩ := SmaleNinth.real_lp_finite_witness_fragment
+  let orientation := Odd.cond (.addrLT 159 156)
+  let keep := Fragment.ofBlock Block.skip
+  let dual := Fragment.ofBlock (.seq (.op (.addrConst 16 1))
+    (.seq Recovery.Publish.block (.op (.addrConst 17 0))))
+  let finish := Fragment.branch orientation keep dual
+  let solver := f.seq finish
+  let guard := Recovery.Principal.outputGuard
+  refine ⟨solver.decisionProgram guard 1 0, C + 14, E + 1, ?_⟩
+  intro m d hm hd A b
+  obtain ⟨z, run, result⟩ := recover m d A b hm hd
+  have final : ∃ out, finish.Run (fun _ : ℝ => True) z (8 * m + 12) out ∧
+      Recovery.Principal.Published A b out := by
+    rcases result with ⟨orientationTrue, x, hx, data, tag, nil⟩ |
+      ⟨orientationFalse, src, y, space, ptr, len, actual, cert, norm⟩
+    · have unchanged : keep.Run (fun _ : ℝ => True) z 0 z :=
+        Fragment.Run.ofBlock (.skip (fun _ => True.intro))
+      refine ⟨z, (Fragment.Run.branchTrue orientationTrue unchanged _).mono (by omega), ?_⟩
+      exact .feasible x hx data tag nil
+    · obtain ⟨out, copied, data, tag, nil⟩ := SmaleNinth.dual_output_finite_memory
+        z y src (fun _ => True) (fun _ => True.intro) hm space ptr len actual
+      refine ⟨out, (Fragment.Run.branchFalse orientationFalse keep copied).mono (by omega), ?_⟩
+      exact .infeasible y cert norm data tag nil
+  obtain ⟨out, endRun, published⟩ := final
+  have execute : solver.Run (fun _ : ℝ => True) (start [m, d] (lpInput A b)).memory
+      (polyBound C E (m + d) + (8 * m + 12)) out := run.seq endRun
+  obtain ⟨k, time, trace, valid, halt, memory, _⟩ := Fragment.run_decision execute guard 1 0
+  have data : (trace (Fin.last k)).data = out.data := congrArg Memory.data memory
+  exact ⟨k, trace, valid, time.trans (addPublishingClock C E m d), (published.decoded data halt).2⟩

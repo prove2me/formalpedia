@@ -1,0 +1,99 @@
+-- Prove2me | Definitions.hex_05.hex_63.Def_AaronsonAmbainis_P2MImportIndex
+-- name    : AaronsonAmbainis_P2MImportIndex
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-06T23:42:49.461121+00:00
+-- url     : https://prove2.me/theorems/05638f38-06d7-4311-a6de-3f36f5c8dd18
+-- title:
+--   Aaronson Ambainis
+-- statement:
+--   Definitions and structural lemmas for Aaronson Ambainis, from David Turturean / physical-superintelligence; see upstream NOTICE for AI disclosure and mathematical attributions's pinned Aaronson–Ambainis development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/physical-superintelligence/aaronson-ambainis/blob/2a6ceaef872ae993708950f951989134084b851a/AaronsonAmbainis.lean
+
+import Definitions.hex_ac.hex_87.Def_AaronsonAmbainis_Conjecture
+import Definitions.hex_45.hex_21.Def_AaronsonAmbainis_Main
+import Definitions.hex_b6.hex_67.Def_AaronsonAmbainis_Defs
+import Definitions.hex_a1.hex_fe.Def_AaronsonAmbainis_Statements
+import Definitions.hex_c2.hex_f7.Def_AaronsonAmbainis_DetDefs
+import Definitions.hex_d6.hex_7c.Def_AaronsonAmbainis_AllPairsDefs
+import Definitions.hex_9c.hex_a5.Def_AaronsonAmbainis_RowDefs
+import Definitions.hex_fa.hex_35.Def_AaronsonAmbainis_DetLow_Basic
+import Definitions.hex_cc.hex_1c.Def_AaronsonAmbainis_DetLow_Unit
+import Definitions.hex_db.hex_5c.Def_AaronsonAmbainis_DetLow_NonZero
+import Definitions.hex_21.hex_d1.Def_AaronsonAmbainis_DetLow_RowOps
+import Definitions.hex_de.hex_0e.Def_AaronsonAmbainis_DetLow_Degree
+import Definitions.hex_ec.hex_e4.Def_AaronsonAmbainis_DetLow_Count
+import Definitions.hex_cb.hex_79.Def_AaronsonAmbainis_DetLow_Main
+import Definitions.hex_98.hex_e6.Def_AaronsonAmbainis_DetLow_Corollary
+import Definitions.hex_62.hex_27.Def_AaronsonAmbainis_DetBij_Basic
+import Definitions.hex_dd.hex_3c.Def_AaronsonAmbainis_DetBij_Identity
+import Definitions.hex_42.hex_85.Def_AaronsonAmbainis_DetBij_Perm
+import Definitions.hex_46.hex_5f.Def_AaronsonAmbainis_DetBij_Main
+import Definitions.hex_61.hex_84.Def_AaronsonAmbainis_DetBij_Bijection
+import Definitions.hex_27.hex_99.Def_AaronsonAmbainis_DetTheorem
+import Definitions.hex_e7.hex_86.Def_AaronsonAmbainis_TwoSided_Basic
+import Definitions.hex_64.hex_d3.Def_AaronsonAmbainis_TwoSided_Overlap
+import Definitions.hex_c6.hex_63.Def_AaronsonAmbainis_TwoSided_Antipodal
+import Definitions.hex_29.hex_2a.Def_AaronsonAmbainis_TwoSided_Glue
+import Definitions.hex_2c.hex_33.Def_AaronsonAmbainis_TwoSided_AllPairsCore
+import Definitions.hex_7b.hex_93.Def_AaronsonAmbainis_TwoSided_AllPairs
+import Definitions.hex_c7.hex_2b.Def_AaronsonAmbainis_TwoSided_CauchySchwarz
+import Definitions.hex_61.hex_77.Def_AaronsonAmbainis_TwoSided_RemoveWeights
+import Definitions.hex_e8.hex_c3.Def_AaronsonAmbainis_TwoSided_Main
+import Definitions.hex_11.hex_5a.Def_AaronsonAmbainis_Level_Basic
+import Definitions.hex_cb.hex_e1.Def_AaronsonAmbainis_Level_Rows
+import Definitions.hex_cb.hex_90.Def_AaronsonAmbainis_Level_AllPairs
+import Definitions.hex_f7.hex_5b.Def_AaronsonAmbainis_Level_Integral
+import Definitions.hex_84.hex_8c.Def_AaronsonAmbainis_Level_Integrated
+import Definitions.hex_59.hex_7c.Def_AaronsonAmbainis_Level_ThirdMoment
+import Definitions.hex_d1.hex_23.Def_AaronsonAmbainis_Level_Median
+import Definitions.hex_16.hex_ed.Def_AaronsonAmbainis_Level_Increments
+import Definitions.hex_c4.hex_9c.Def_AaronsonAmbainis_Level_Main
+import Definitions.hex_0b.hex_ee.Def_AaronsonAmbainis_Average_Coordinate
+import Definitions.hex_27.hex_29.Def_AaronsonAmbainis_Average_Iterate
+import Definitions.hex_c2.hex_10.Def_AaronsonAmbainis_Average_Influence
+import Definitions.hex_50.hex_8d.Def_AaronsonAmbainis_Average_Main
+import Definitions.hex_32.hex_66.Def_AaronsonAmbainis_Row_Chi
+import Definitions.hex_2f.hex_4e.Def_AaronsonAmbainis_Row_Degree
+import Definitions.hex_26.hex_ce.Def_AaronsonAmbainis_Row_Extension
+import Definitions.hex_7e.hex_46.Def_AaronsonAmbainis_Row_Markov
+import Definitions.hex_57.hex_e4.Def_AaronsonAmbainis_Row_Sensitivity
+import Definitions.hex_26.hex_82.Def_AaronsonAmbainis_Row_Gadget
+import Definitions.hex_84.hex_72.Def_AaronsonAmbainis_Row_Block
+import Definitions.hex_33.hex_3d.Def_AaronsonAmbainis_Row_Main
+import Definitions.hex_87.hex_63.Def_AaronsonAmbainis_Row_DisjointBlocks
+import Definitions.hex_b9.hex_af.Def_AaronsonAmbainis_Row_HypothesisCheck
+import Definitions.hex_91.hex_2f.Def_AaronsonAmbainis_Pack_Blocks
+import Definitions.hex_a5.hex_49.Def_AaronsonAmbainis_Pack_Gate
+import Definitions.hex_65.hex_a7.Def_AaronsonAmbainis_Pack_Scaled
+import Definitions.hex_94.hex_f6.Def_AaronsonAmbainis_Pack_Packing
+import Definitions.hex_d9.hex_a5.Def_AaronsonAmbainis_Pack_Main
+import Definitions.hex_5e.hex_82.Def_AaronsonAmbainis_Dual_Sets
+import Definitions.hex_d6.hex_2f.Def_AaronsonAmbainis_Dual_Functional
+import Definitions.hex_2b.hex_5b.Def_AaronsonAmbainis_Dual_Core
+import Definitions.hex_0f.hex_98.Def_AaronsonAmbainis_Dual_Cover
+import Definitions.hex_40.hex_6d.Def_AaronsonAmbainis_Dual_RowAux
+import Definitions.hex_17.hex_c9.Def_AaronsonAmbainis_Dual_Row
+import Definitions.hex_34.hex_7a.Def_AaronsonAmbainis_Dual_Main
+import Definitions.hex_ce.hex_3a.Def_AaronsonAmbainis_Dual_Sanity
+import Definitions.hex_8f.hex_a2.Def_AaronsonAmbainis_MainTheorem
+import Definitions.hex_cf.hex_67.Def_AaronsonAmbainis_Chain
+import Definitions.hex_45.hex_d7.Def_AaronsonAmbainis_Bridge_Basic
+import Definitions.hex_c5.hex_74.Def_AaronsonAmbainis_Bridge_Affine
+import Definitions.hex_eb.hex_07.Def_AaronsonAmbainis_Bridge_Fourier
+import Definitions.hex_fc.hex_de.Def_AaronsonAmbainis_Bridge_Algebra
+import Definitions.hex_5b.hex_93.Def_AaronsonAmbainis_Bridge_Poly
+import Definitions.hex_00.hex_ba.Def_AaronsonAmbainis_Bridge_ZeroOne
+import Definitions.hex_0b.hex_d3.Def_AaronsonAmbainis_Bridge_Transport
+import Definitions.hex_00.hex_cb.Def_AaronsonAmbainis_Bridge_PrintedRow
+import Definitions.hex_9b.hex_f3.Def_AaronsonAmbainis_Bridge_PrintedAA
+import Definitions.hex_a5.hex_8b.Def_AaronsonAmbainis_Bridge_Capstone
+import Definitions.hex_26.hex_88.Def_AaronsonAmbainis_Bridge_Instance
+import Definitions.hex_33.hex_20.Def_AaronsonAmbainis_Bridge_Positivity
+import Definitions.hex_1a.hex_1f.Def_AaronsonAmbainis_Bridge_PaperInequalities
+import Definitions.hex_8d.hex_35.Def_AaronsonAmbainis_Bridge_PaperTheorems
+import Definitions.hex_0c.hex_2c.Def_AaronsonAmbainis_AxiomReport
+set_option autoImplicit true
+
+

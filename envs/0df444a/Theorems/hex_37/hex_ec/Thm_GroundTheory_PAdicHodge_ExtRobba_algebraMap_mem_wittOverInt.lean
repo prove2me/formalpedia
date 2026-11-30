@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_37.hex_ec.Thm_GroundTheory_PAdicHodge_ExtRobba_algebraMap_mem_wittOverInt
+-- name    : GroundTheory.PAdicHodge.ExtRobba.algebraMap_mem_wittOverInt
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-27T22:33:56.119796+00:00
+-- url     : https://prove2.me/theorems/37ece9de-18fb-5ba1-85d1-dd853968d8a5
+-- title:
+--   Ext Robba: algebra Map mem witt Over Int
+-- statement:
+--   The Ext Robba construction uses the algebra Map mem witt Over Int property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/PAdicHodge/ExtRobbaGamma.lean#L131-L137
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/PAdicHodge/ExtRobbaGamma.lean#L131-L137
+
+import Mathlib
+import Definitions.hex_1c.hex_f2.Def_GroundTheory_PAdicHodge_ExtRobbaCohen
+import Definitions.hex_75.hex_c4.Def_GroundTheory_PAdicHodge_ExtRobbaGamma
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+set_option linter.unusedSectionVars false
+open GroundTheory GroundTheory.PAdicHodge
+open GroundTheory.PAdicHodge.ExtRobba
+open IsLocalRing WittVector Ideal TensorProduct
+variable {K : Type*} [NontriviallyNormedField K] [IsUltrametricDist K] [CompleteSpace K]
+  [IsDiscreteValuationRing (normInteger K)] [CharZero K]
+variable (p : ℕ) [hp : Fact p.Prime] [CharP (ResidueField (normInteger K)) p]
+  [PerfectRing (ResidueField (normInteger K)) p]
+variable {L : Type*} [NontriviallyNormedField L] [IsUltrametricDist L] [CompleteSpace L]
+  [CharP L p] [PerfectRing L p]
+variable (ι : ResidueField (normInteger K) →+* L)
+
+theorem GroundTheory.PAdicHodge.ExtRobba.algebraMap_mem_wittOverInt (hι : ∀ a, ‖ι a‖ ≤ 1)
+    (c : WittVector p (ResidueField (normInteger K))) :
+    algebraMap _ (WittOver p ι) c ∈ wittOverInt p ι := by sorry

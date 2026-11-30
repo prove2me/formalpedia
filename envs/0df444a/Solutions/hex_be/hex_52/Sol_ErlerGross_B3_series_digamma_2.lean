@@ -1,0 +1,23 @@
+-- Prove2me | solution 2 for ErlerGross.B3_series_digamma
+-- status  : ACCEPTED   (prove)
+-- author  : @Eyal1990
+-- created : 2026-09-26T12:42:36.56783+00:00
+-- url     : https://prove2.me/submissions/d13a5e79-4e67-4e67-8b6a-3e9afabd1a3d
+
+import Mathlib
+import Definitions.hex_95.hex_31.Def_ErlerGross_defs
+import Theorems.hex_40.hex_d9.Thm_ErlerGross_B3_series_closed_form
+import Theorems.hex_91.hex_44.Thm_ErlerGross_B3_digamma_values
+
+open Real Filter Topology MeasureTheory
+
+theorem solution :
+    HasSum (fun n : ℕ => ((ErlerGross.b3Term (n + 1) : ℝ) : ℂ))
+      (Complex.digamma ((2 : ℂ) / 3) / 2 + Complex.digamma ((1 : ℂ) / 3) / 2 -
+        Complex.digamma ((1 : ℂ) / 2)) := by
+  have h := ErlerGross.B3_series_closed_form
+  have hC : HasSum (fun n : ℕ => ((ErlerGross.b3Term (n + 1) : ℝ) : ℂ))
+      (((-Real.log (27 / 16) / 2 : ℝ) : ℂ)) := by
+    simpa using Complex.ofRealCLM.hasSum h
+  rw [ErlerGross.B3_digamma_values]
+  exact hC

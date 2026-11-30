@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_30.hex_64.Thm_UpperTheory_V_X_cobOn_of_eq_zero
+-- name    : UpperTheory.V.X.cobOn_of_eq_zero
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-29T08:43:48.979177+00:00
+-- url     : https://prove2.me/theorems/30642919-fccf-5568-8acd-05f1fa86c474
+-- title:
+--   X: cob On of eq zero
+-- statement:
+--   The X construction uses the cob On of eq zero property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/LevelCohomology/SoDefs.lean#L68-L69
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/LevelCohomology/SoDefs.lean#L68-L69
+
+import Definitions.hex_de.hex_d9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_HeightAndVanishing_DirichletPrimeToLPartMulLPowerPart
+import Definitions.hex_37.hex_b5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CommutativeAlgebra_ResMapBijective
+import Definitions.hex_95.hex_e9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ExistsPrimitiveRootPow_85cddf4c39d1fc1a
+import Definitions.hex_7d.hex_5b.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LevelCohomology_SoDefs
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.GaloisCohomology UpperTheory.V.Base
+open UpperTheory UpperTheory.V UpperTheory.V.X
+variable {O : Type} [CommRing O]
+variable {Γ M : Type} [Group Γ] [AddCommGroup M] [Module O M]
+
+theorem UpperTheory.V.X.cobOn_of_eq_zero [Nontrivial O] (θ : Γ →* Oˣ) {z : Γ → O} {D : Subgroup Γ} (h : ∀ g ∈ D, z g = 0) : CobOn θ z D := by sorry

@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_0d.hex_09.Thm_P2M_GroundTheory_Heights__Heights_AnalyticLimit_KaehlerBound_full_7c9aaf9aaadf
+-- name    : P2M_GroundTheory_Heights__Heights_AnalyticLimit_KaehlerBound_full_7c9aaf9aaadf
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-29T13:46:17.625178+00:00
+-- url     : https://prove2.me/theorems/0d095b3d-fdd5-54af-8f0a-2fe2cf4a7896
+-- title:
+--   P2 M Ground Theory Heights  Heights Analytic Limit Kaehler Bound full 7c9aaf9aaadf: P2 M Ground Theory Heights  Heights Analytic Limit Kaehler Bound full 7c9aaf9aaadf
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Analytic Limit Kaehler Bound full 7c9aaf9aaadf construction uses the P2 M Ground Theory Heights  Heights Analytic Limit Kaehler Bound full 7c9aaf9aaadf property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/Assembly.lean#L42-L42
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/Assembly.lean#L42-L42
+
+import Mathlib
+import Definitions.hex_c4.hex_1b.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_RegularizedMaxC2ExampleRealLine
+import Definitions.hex_37.hex_35.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_Convergence
+import Definitions.hex_02.hex_a4.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_ConvergenceRate
+import Definitions.hex_2b.hex_a2.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_EnergyStep
+import Definitions.hex_46.hex_db.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_EnergySum
+import Definitions.hex_31.hex_76.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_Monotone
+import Definitions.hex_6b.hex_f1.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBoundingKaehler
+import Definitions.hex_d5.hex_0a.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_TendstoLocallyUniformlyOnOfNhds
+import Definitions.hex_cf.hex_a4.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PDivisorNull
+import Definitions.hex_13.hex_31.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PGluedLocal
+import Definitions.hex_78.hex_4f.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PGreenMassZero
+import Definitions.hex_f3.hex_6c.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PKaehlerBound
+import Definitions.hex_0f.hex_be.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_LinearWeights
+import Definitions.hex_e6.hex_5f.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_Pullback
+import Definitions.hex_a0.hex_1e.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_SystemIndependence
+import Definitions.hex_91.hex_d8.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_TailBound
+import Definitions.hex_ea.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_Telescoping
+import Definitions.hex_52.hex_c5.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_UniformIntegrability
+import Definitions.hex_21.hex_6d.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_AgreementOnBase
+import Definitions.hex_b7.hex_59.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PPushDown
+import Definitions.hex_d7.hex_2f.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_Assembly
+import Theorems.hex_27.hex_f8.Thm_P2M_GroundTheory_Heights__Heights_Regular_CutoffsExist_full_b72b8c5abd7e
+import Theorems.hex_7a.hex_ca.Thm_P2M_GroundTheory_Heights__Heights_Regular_GlueRegularised_full_df930b4dcf3b
+import Theorems.hex_7c.hex_8b.Thm_P2M_GroundTheory_Heights__Heights_Regular_KernelPositive_full_d0178664207b
+import Theorems.hex_d1.hex_fc.Thm_P2M_GroundTheory_Heights__Heights_Regular_MollifiedLowerBound_full_c3e604badf01
+import Theorems.hex_29.hex_21.Thm_P2M_GroundTheory_Heights__Heights_Regular_PolyMaxOscillation_full_d24d8bc940bf
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.AnalyticLimit
+open GroundTheory.Heights₂.Heights.LowerBoundFree
+
+theorem P2M_GroundTheory_Heights__Heights_AnalyticLimit_KaehlerBound_full_7c9aaf9aaadf : KaehlerBound.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«AnalyticLimit».«KaehlerBound».«full» := P2M_GroundTheory_Heights__Heights_AnalyticLimit_KaehlerBound_full_7c9aaf9aaadf

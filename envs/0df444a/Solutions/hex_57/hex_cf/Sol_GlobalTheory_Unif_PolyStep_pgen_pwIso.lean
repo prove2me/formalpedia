@@ -1,0 +1,66 @@
+-- Prove2me | solution 1 for GlobalTheory.Unif.PolyStep.pgen_pwIso
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-27T11:55:34.76855+00:00
+-- url     : https://prove2.me/submissions/835980bd-2956-4190-8046-07f6407e2cad
+
+import Mathlib
+import Definitions.hex_27.hex_bd.Def_Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing
+import Definitions.hex_6e.hex_57.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_81.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul
+import Definitions.hex_96.hex_31.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU
+import Definitions.hex_17.hex_95.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SerreVanishingVeryAmpleStatement
+import Definitions.hex_15.hex_15.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsSectionEqMulOfVanishingModElementStatement
+import Definitions.hex_80.hex_89.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsFormCorrection
+import Theorems.hex_b4.hex_fc.Thm_GlobalTheory_Unif_PolyStep_gw_pwIso
+import Theorems.hex_71.hex_b8.Thm_GlobalTheory_AbLaw_CechOne_kerEquiv_val
+import Theorems.hex_5e.hex_69.Thm_GlobalTheory_Descent_freeIso_hom
+import Theorems.hex_64.hex_27.Thm_GlobalTheory_GrSum_map_of
+import Theorems.hex_f3.hex_c6.Thm_GlobalTheory_QCoh_germLinear_apply
+import Theorems.hex_7d.hex_4e.Thm_GlobalTheory_QCoh_resBasicOpen_apply
+import Theorems.hex_1b.hex_0a.Thm_GlobalTheory_QCoh_resLinear_apply
+import Theorems.hex_1a.hex_63.Thm_GlobalTheory_Wick_dividedContraction_one
+import Theorems.hex_8e.hex_d0.Thm_GlobalTheory_locCubeMap_app_toLocCube
+import Theorems.hex_86.hex_4e.Thm_GlobalTheory_locCubeMap_id
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_1b.hex_8a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_trans
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.AbLaw.CechOne.kerEquiv_val
+attribute [local simp] GlobalTheory.Descent.freeIso_hom
+attribute [local simp] GlobalTheory.GrSum.map_of
+attribute [local simp] GlobalTheory.QCoh.germLinear_apply
+attribute [local simp] GlobalTheory.QCoh.resBasicOpen_apply
+attribute [local simp] GlobalTheory.QCoh.resLinear_apply
+attribute [local simp] GlobalTheory.Wick.dividedContraction_one
+attribute [local simp] GlobalTheory.locCubeMap_app_toLocCube
+attribute [local simp] GlobalTheory.locCubeMap_id
+
+
+
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.AbLaw
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+noncomputable section
+open GlobalTheory GlobalTheory.Unif GlobalTheory.Unif.PolyStep
+open MvPolynomial
+variable {X X' X'' Z : Scheme.{0}} {R R' : Type} [CommRing R] [CommRing R']
+namespace GlobalTheory.Unif.PolyStep
+theorem _root_.solution {H : LB X} {H' : LB X'} {β : X' ⟶ X} {w : LB.Iso H' (H.pull β)} (hw : PGen w) (t : ℤ) :
+    PGen (pwIso w t) := by
+  intro Y f y j j' k k' hj hj' hk hk'
+  have e := congrArg (· ^ t) (hw Y f y j j' k k' hj hj' hk hk')
+  simp only [mul_zpow, inv_zpow] at e
+  refine (gw_pwIso w t f y j k).trans (e.trans (congrArg₂ (· * ·) (congrArg₂ (· * ·) ?_ (congrArg (·⁻¹) ?_))
+    (gw_pwIso w t f y j' k').symm))
+  · exact (map_zpow _ _ _).symm
+  · exact (map_zpow _ _ _).symm
+end GlobalTheory.Unif.PolyStep

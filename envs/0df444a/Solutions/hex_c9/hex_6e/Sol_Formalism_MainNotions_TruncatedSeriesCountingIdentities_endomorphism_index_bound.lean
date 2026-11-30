@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.TruncatedSeriesCountingIdentities.endomorphism_index_bound
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-28T12:03:48.738624+00:00
+-- url     : https://prove2.me/submissions/e832ad87-db19-4b3d-bdff-ccb1c380fb2c
+
+import Definitions.hex_95.hex_eb.Def_Formalism_SharpRestriction_LevelLetterCocycles_DecompositionData
+import Definitions.hex_39.hex_4d.Def_Formalism_CharacterColumnKernels_Assemble
+import Definitions.hex_e3.hex_b4.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_CongMem
+import Definitions.hex_4d.hex_3b.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_CharacterColumnKernelsOfBlockChiCOfBlockChiOne
+import Definitions.hex_26.hex_3a.Def_Formalism_TruncatedSeriesCounting_TruncatedSeriesProofs_LemmaDetPoly
+import Definitions.hex_7f.hex_1c.Def_Formalism_TruncatedSeriesCounting_TruncatedSeriesProofs_BridgeDet
+import Definitions.hex_a6.hex_23.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_IsUnitDetOfConst
+import Definitions.hex_5f.hex_87.Def_Formalism_CharacterColumnKernels_StatLowestInZ
+import Definitions.hex_10.hex_ba.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_CharacterColumnKernelLengthBound
+import Definitions.hex_eb.hex_8c.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_MemCcIdealIffForall
+import Definitions.hex_c4.hex_21.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_SumIteLe
+import Definitions.hex_5e.hex_ea.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_SplitFibre
+import Definitions.hex_8f.hex_81.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_SpacedProductLowerBound
+import Definitions.hex_04.hex_30.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_IdemNormalForm
+import Mathlib
+import Definitions.hex_15.hex_a8.Def_Formalism_CharacterColumnKernels_IdempotentNormalForms_SmulEqZeroIffCrit
+import Definitions.hex_c5.hex_51.Def_Formalism_SharpRestriction_LevelLetterCocycles_EndomorphismIndexBound
+import Theorems.hex_fa.hex_70.Thm_Formalism_MainNotions_TruncatedSeriesCountingIdentities_Br_hecke_length_bound_localised
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Module IsDiscreteValuationRing Formalism.BasicNotions
+open Formalism Formalism.MainNotions Formalism.MainNotions.TruncatedSeriesCountingIdentities
+namespace Formalism.MainNotions.TruncatedSeriesCountingIdentities
+theorem _root_.solution {D : Formalism.BasicNotions.D7} (i : D.nd.Loc) : EndomorphismIndexBound i := by
+  unfold EndomorphismIndexBound
+  intro Z' hZ' α A hA hcomm h1 h0
+  exact Br.hecke_length_bound_localised D.nd i Z' hZ' α A hA hcomm h1 h0
+end Formalism.MainNotions.TruncatedSeriesCountingIdentities

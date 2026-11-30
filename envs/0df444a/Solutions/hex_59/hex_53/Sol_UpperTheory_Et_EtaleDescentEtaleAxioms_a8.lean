@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for UpperTheory.Et.EtaleDescentEtaleAxioms.a8
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T22:43:38.750506+00:00
+-- url     : https://prove2.me/submissions/04f554a9-2f8b-4764-9f7e-4ff54eca4ff1
+
+import Mathlib
+import Definitions.hex_45.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HypercohomologyLongExactFirstOfInjectiveStatement
+import Definitions.hex_e5.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNaturalHomotopyEquivChainsConstantPresheafStatement
+import Definitions.hex_87.hex_f7.Def_Development_EtaleCohomology_EtaleSheaves_CxDescPf
+import Definitions.hex_d9.hex_ca.Def_Development_EtaleCohomology_EtaleSheaves_DescentInduction_Bounds
+import Definitions.hex_df.hex_a1.Def_Development_EtaleCohomology_EtaleSheaves_LevelIdentPf
+import Definitions.hex_44.hex_e5.Def_Development_EtaleCohomology_EtaleSheaves_inclPf
+import Definitions.hex_f3.hex_30.Def_Development_EtaleCohomology_EtaleSheaves_longPf
+import Definitions.hex_3b.hex_de.Def_Development_EtaleCohomology_EtaleSheaves_longPfSes
+import Definitions.hex_45.hex_4f.Def_Development_EtaleCohomology_EtaleSheaves_shiftPf
+import Definitions.hex_a5.hex_43.Def_Development_EtaleCohomology_EtaleSheaves_stupidPf
+import Definitions.hex_ce.hex_cd.Def_Development_EtaleCohomology_EtaleSheaves_CochainComplexSingleFunctorZeroMapFZero
+import Definitions.hex_da.hex_4a.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_EtaleCohomology_EtaleAxioms_DescentSteps
+import Theorems.hex_81.hex_f2.Thm_UpperTheory_Et_EtaleDescentEtaleAxioms_a4
+import Theorems.hex_27.hex_1a.Thm_UpperTheory_Et_EtaleDescentEtaleAxioms_a6
+import Theorems.hex_8c.hex_d1.Thm_UpperTheory_Et_EtaleDescentEtaleAxioms_a7
+import Theorems.hex_b9.hex_6d.Thm_LateralTheory_E_CxDescPf_CxDesc_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Et UpperTheory.Et.EtaleDescentEtaleAxioms
+namespace UpperTheory.Et.EtaleDescentEtaleAxioms
+theorem _root_.solution : LateralTheory.E.DescStepPf.CxDesc := LateralTheory.E.CxDescPf.CxDesc_of a4 a6 a7
+end UpperTheory.Et.EtaleDescentEtaleAxioms

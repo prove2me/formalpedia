@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for UpperTheory.Et.HenselianIdempotents.a10
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T21:14:47.792369+00:00
+-- url     : https://prove2.me/submissions/a26388a0-8a86-484f-b26d-948125a936e4
+
+import Mathlib
+import Definitions.hex_c6.hex_0b.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_LiftIdempotentFactorizationHolds
+import Definitions.hex_bf.hex_82.Def_Development_EtaleCohomology_EtaleSheaves_FiniteChartSurjPf
+import Definitions.hex_da.hex_76.Def_Development_EtaleCohomology_EtaleSheaves_HensIdemCut
+import Definitions.hex_96.hex_6a.Def_Development_EtaleCohomology_EtaleSheaves_LChartPf
+import Definitions.hex_bd.hex_28.Def_Development_EtaleCohomology_EtaleSheaves_LEtaleLiftPf
+import Definitions.hex_1e.hex_d3.Def_Development_EtaleCohomology_EtaleSheaves_LFactorPf
+import Definitions.hex_30.hex_50.Def_Development_EtaleCohomology_EtaleSheaves_LIdemLiftPf
+import Definitions.hex_67.hex_67.Def_Development_EtaleCohomology_EtaleSheaves_LIdemPf
+import Definitions.hex_8c.hex_51.Def_Development_EtaleCohomology_EtaleSheaves_LJacPf
+import Definitions.hex_d4.hex_8a.Def_Development_EtaleCohomology_EtaleSheaves_LMonicPf
+import Definitions.hex_02.hex_e7.Def_Development_EtaleCohomology_EtaleSheaves_SurjectiveCharts_EtaleSurjectiveChartOfFiniteChartSurj
+import Definitions.hex_68.hex_2d.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_EtaleCohomology_EtaleAxioms_HenselianIdempotents
+import Theorems.hex_2d.hex_38.Thm_UpperTheory_Et_HenselianIdempotents_a0
+import Theorems.hex_cb.hex_81.Thm_UpperTheory_Et_HenselianIdempotents_a1
+import Theorems.hex_cf.hex_70.Thm_UpperTheory_Et_HenselianIdempotents_a8
+import Theorems.hex_82.hex_7a.Thm_UpperTheory_Et_HenselianIdempotents_a9
+import Theorems.hex_05.hex_8b.Thm_LateralTheory_E_HensIdemCut_goal_of
+import Theorems.hex_6a.hex_91.Thm_LateralTheory_E_t_E1Cut_goal_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Et UpperTheory.Et.HenselianIdempotents
+namespace UpperTheory.Et.HenselianIdempotents
+theorem _root_.solution : LateralTheory.E.t_E1Cut.HensIdem := LateralTheory.E.HensIdemCut.goal_of a0 a1 a8 a9
+end UpperTheory.Et.HenselianIdempotents

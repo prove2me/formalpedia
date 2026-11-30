@@ -1,0 +1,44 @@
+-- Prove2me | Theorems.hex_0c.hex_1d.Thm_GlobalTheory_CompanionTheory_CartGL_stCartanGL
+-- name    : GlobalTheory.CompanionTheory.CartGL.stCartanGL
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-25T10:02:32.380783+00:00
+-- url     : https://prove2.me/theorems/0c1d0328-d7f6-59af-b86f-8a267dd0bc31
+-- title:
+--   Cart GL: st Cartan GL
+-- statement:
+--   The Cart GL construction uses the st Cartan GL property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CartanDecompositionGL.lean#L21-L83
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CartanDecompositionGL.lean#L21-L83
+
+import Mathlib
+import Definitions.hex_3c.hex_f3.Def_CompanionTheory_RealGroups_UnitaryAdmissibility_ArchimedeanUnitaryDual_InhabitedFinite
+import Definitions.hex_32.hex_6b.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_EntryMulSubOne
+import Definitions.hex_8e.hex_4a.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsUniformizerNonarchimedeanStatement
+import Definitions.hex_c7.hex_d0.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CartanDecompositionGlNonarchimedeanStatement
+import Definitions.hex_d6.hex_ec.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CongruenceSubgroupIsOpenStatement
+import Definitions.hex_22.hex_24.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CongruenceSubgroupIsCompactStatement
+import Definitions.hex_12.hex_6f.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CongruenceSubgroupsNeighborhoodBasisStatement
+import Definitions.hex_e8.hex_69.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CongruenceSubgroupNormalInMaximalCompactStatement
+import Definitions.hex_ac.hex_8a.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CompactSubgroupFiniteOpenCosetsStatement
+import Definitions.hex_09.hex_04.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_MatrixNearIdentityInCongruenceSubgroupStatement
+import Definitions.hex_65.hex_46.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_NearIdentityUpperLowerFactorizationStatement
+import Definitions.hex_62.hex_b1.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_DominantConjugationPreservesUpperCongruenceStatement
+import Definitions.hex_86.hex_11.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_DominantConjugationPreservesLowerCongruenceStatement
+import Definitions.hex_d1.hex_e1.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_DominantMonoidElementsAreAntitonePowersStatement
+import Definitions.hex_e2.hex_0a.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_AntitonePowersInDominantMonoidStatement
+import Definitions.hex_3d.hex_1a.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CartanDecompositionGL
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory.Rg.Fl Matrix
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.CartGL
+
+theorem GlobalTheory.CompanionTheory.CartGL.stCartanGL : StCartanGL := by sorry

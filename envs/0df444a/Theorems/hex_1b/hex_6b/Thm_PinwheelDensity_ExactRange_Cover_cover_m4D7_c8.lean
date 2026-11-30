@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_1b.hex_6b.Thm_PinwheelDensity_ExactRange_Cover_cover_m4D7_c8
+-- name    : PinwheelDensity.ExactRange.Cover.cover_m4D7_c8
+-- status  : Proved
+-- author  : @Shuze Chen
+-- created : 2026-11-28T19:40:18.069309+00:00
+-- url     : https://prove2.me/theorems/1b6bf0aa-bb34-556f-8276-36d15cb7f176
+-- title:
+--   density domain $\mathcal D^{(4)}_{7}$, density $\le 17/20$ — piece m4D7_c8
+-- statement:
+--   Let $n=7$, $m=4$, $B=17/20$, and let $R$ be the region of the statement (lower and upper bounds for each coordinate, all within $(0,1/m]$). Every sorted density vector $d$ with
+--   $$
+--   d_1\ge d_2\ge\dots\ge d_n>0,\qquad \sum_{i=1}^n d_i\le B,\qquad d\in R,
+--   $$
+--   has RatSchedulable reciprocals $(1/d_1,\dots,1/d_n)$.
+--
+--   This is one piece of the covering of the density domain $\mathcal D^{(m)}_n$ by finitely many periodic schedules. That covering shows that real-valued instances of dimension $n$ with all periods at least $m$ and density at most $B$ are schedulable (the density-domain lemmas of resource 885, Lemmas 5 and 11, for these parameters).
+--
+--   **Formalization Note** `Covered RatSchedulable ⟨n, Bn, Bd, false⟩ R`.
+-- source:
+--   Fujiwara–Gutowski–Ouchi–Wolff (mission resource 885), Section 3, Lemmas 5–6 and 11–12 (domain covering by periodic schedules); Arisan (paper 387), Theorems 1.2–1.3, Lemma C.1
+
+import Mathlib
+import Definitions.hex_89.hex_4a.Def_PinwheelDensity_ExactRange_Schedulable
+import Definitions.hex_a9.hex_b1.Def_PinwheelDensity_ExactRange_CoverCheck
+
+namespace PinwheelDensity.ExactRange.Cover
+
+theorem cover_m4D7_c8 :
+    Covered RatSchedulable
+    ⟨7, 17, 20, false⟩
+    [(⟨0, 1, true⟩, ⟨1, 4, false⟩), (⟨3, 20, true⟩, ⟨1, 4, false⟩), (⟨3, 22, false⟩, ⟨1, 4, false⟩), (⟨0, 1, true⟩, ⟨2, 15, false⟩), (⟨40, 459, true⟩, ⟨1, 4, false⟩), (⟨0, 1, true⟩, ⟨2, 27, false⟩), (⟨0, 1, true⟩, ⟨1, 14, true⟩)] := by sorry
+
+end PinwheelDensity.ExactRange.Cover

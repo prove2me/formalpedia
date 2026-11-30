@@ -1,0 +1,36 @@
+-- Prove2me | Definitions.hex_7f.hex_e6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfA
+-- name    : ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfA
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-11-28T15:11:44.097052+00:00
+-- url     : https://prove2.me/theorems/7fe6c60a-1486-53fe-a773-1af234a56895
+-- title:
+--   Onto Statement Pf A
+-- statement:
+--   Definitions and structural lemmas for Onto Statement Pf A, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/ArakelovVolumes/UpperBounds/OntoStatementPfA.lean
+
+import Definitions.hex_ba.hex_33.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement
+import Definitions.hex_ac.hex_e0.Def_ReciprocityTheory_L2DbarEstimates_NormFibrations_Hormander
+import Definitions.hex_68.hex_e9.Def_ReciprocityTheory_L2DbarEstimates_ChartDerivatives_MeasurableSetImageOfIsLocalHomeomorph
+import Definitions.hex_c1.hex_a3.Def_ReciprocityTheory_L2DbarEstimates_LeviForms_EventuallyDifferentiableAtOfContDiffAt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace ReciprocityTheory.ChartRestriction.G.AR.Up.OntoA
+open ReciprocityTheory.L2DbarEstimates MeasureTheory Topology Filter Set
+open scoped ContDiff ENNReal ComplexConjugate
+noncomputable section
+variable {n : ℕ} {U : Set (V n)}
+def gch (hU : IsOpen U) [Nonempty U] : OpenPartialHomeomorph U (V n) :=
+  hU.isOpenEmbedding_subtypeVal.toOpenPartialHomeomorph Subtype.val
+end
+end ReciprocityTheory.ChartRestriction.G.AR.Up.OntoA
+
+

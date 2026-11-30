@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for GlobalTheory.FracBd.good_mul
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-29T16:22:04.126753+00:00
+-- url     : https://prove2.me/submissions/d988f0c4-443e-4445-bba2-69f6e29e488d
+
+import Mathlib
+import Definitions.hex_cb.hex_c8.Def_Development_AbelianVarietyTheory_Definitions_Foundations_ApplyEqOfMemAdjoin
+import Definitions.hex_1e.hex_4a.Def_Development_AbelianVarietyTheory_Definitions_Foundations_IsTopWTopWOfExists
+import Definitions.hex_30.hex_67.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_SiegelUnitInTowerAnEqSiegelUnitOnComplex
+import Definitions.hex_ce.hex_16.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_SiegelUnitQExpansionCoefficientsStatement
+import Definitions.hex_27.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_SiegelUnitInTowerSlActionRowVectorStatement
+import Definitions.hex_20.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasQExpansionOfLevelCoeffAndFunctionUnique
+import Definitions.hex_a4.hex_62.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_SiegelUnitJPolynomialBoundedDenominators
+import Theorems.hex_92.hex_32.Thm_GlobalTheory_FracBd_adj_mono
+import Theorems.hex_5d.hex_fc.Thm_GlobalTheory_HasQExpansion_mul
+import Theorems.hex_8f.hex_61.Thm_GlobalTheory_QFam_HasQ_sum
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped MatrixGroups UpperHalfPlane
+open GlobalTheory.KZ GlobalTheory.Glue GlobalTheory.K5 GlobalTheory.KummerEisensteinGalois GlobalTheory.Sieg
+open GlobalTheory GlobalTheory.FracBd
+variable {Ω : Type} [Field Ω] [Algebra ℚ Ω]
+namespace GlobalTheory.FracBd
+theorem _root_.solution {F G : HahnSeries ℚ Ω} (hF : Good F) (hG : Good G) : Good (F * G) := by
+  classical
+  obtain ⟨S, D, hD, h⟩ := hF
+  obtain ⟨S', D', hD', h'⟩ := hG
+  refine ⟨S ∪ S', D * D', Nat.mul_pos hD hD', fun r => ⟨?_, ?_⟩⟩
+  · rw [HahnSeries.coeff_mul]
+    exact sum_mem fun ij _ => mul_mem (adj_mono Finset.subset_union_left (h ij.1).1)
+      (adj_mono Finset.subset_union_right (h' ij.2).1)
+  · rw [HahnSeries.coeff_mul, Finset.mul_sum]
+    refine IsIntegral.sum _ fun ij _ => ?_
+    have e : ((D * D' : ℕ) : Ω) * (F.coeff ij.1 * G.coeff ij.2) =
+        ((D : Ω) * F.coeff ij.1) * ((D' : Ω) * G.coeff ij.2) := by push_cast; ring
+    rw [e]
+    exact (h ij.1).2.mul (h' ij.2).2
+end GlobalTheory.FracBd

@@ -1,0 +1,58 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.SelectionLemmas.Pf.generator_modulo_uniformiser_of_adm
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T08:35:38.227452+00:00
+-- url     : https://prove2.me/submissions/c7061426-523a-4bea-916f-81acda7b7ee6
+
+import Definitions.hex_c6.hex_1d.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_FrobeniusReductionProduct
+import Definitions.hex_ff.hex_68.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_WordOrderBoundOfNumericBound
+import Definitions.hex_5e.hex_37.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_LateVectorsDistinctTops
+import Definitions.hex_24.hex_b8.Def_Formalism_SharpRestriction_GrowthBounds_SegmentDegree_DiscriminantNonzeroModUniformiser
+import Theorems.hex_88.hex_90.Thm_Formalism_MainNotions_SelectionLemmas_Pf_discriminant_nonzero_mod_uniformiser
+import Theorems.hex_8c.hex_71.Thm_Formalism_MainNotions_SelectionLemmas_Pf_allowed_letters_of_late_rows
+import Theorems.hex_c5.hex_2c.Thm_Formalism_MainNotions_SelectionLemmas_Pf_coarse_label_factorisation
+import Theorems.hex_fe.hex_3d.Thm_Formalism_MainNotions_SelectionLemmas_Pf_column_conditions_of_numeric_bounds
+import Theorems.hex_38.hex_4c.Thm_Formalism_MainNotions_SelectionLemmas_Pf_column_word_reduction_of_four
+import Theorems.hex_65.hex_8d.Thm_Formalism_MainNotions_SelectionLemmas_Pf_discriminant_multihomogeneous
+import Theorems.hex_ef.hex_5f.Thm_Formalism_MainNotions_SelectionLemmas_Pf_discriminant_ne_zero_of_residue_ne_zero
+import Theorems.hex_b2.hex_a9.Thm_Formalism_MainNotions_SelectionLemmas_Pf_ell_degree_le_power_bound
+import Theorems.hex_95.hex_3e.Thm_Formalism_MainNotions_SelectionLemmas_Pf_frobenius_reduction_product
+import Theorems.hex_b3.hex_de.Thm_Formalism_MainNotions_SelectionLemmas_Pf_generator_of_segment_reductions
+import Theorems.hex_6b.hex_d0.Thm_Formalism_MainNotions_SelectionLemmas_Pf_late_row_injective
+import Theorems.hex_4b.hex_19.Thm_Formalism_MainNotions_SelectionLemmas_Pf_oldest_letter_in_segment
+import Theorems.hex_8d.hex_00.Thm_Formalism_MainNotions_SelectionLemmas_Pf_order_numeric_bound_of_oldest
+import Theorems.hex_45.hex_9d.Thm_Formalism_MainNotions_SelectionLemmas_Pf_power_exceeds_max_multiplicity
+import Theorems.hex_67.hex_39.Thm_Formalism_MainNotions_SelectionLemmas_Pf_segment_image_multihomogeneous
+import Theorems.hex_aa.hex_75.Thm_Formalism_MainNotions_SelectionLemmas_Pf_segment_product_degree_determined
+import Theorems.hex_1d.hex_a5.Thm_Formalism_MainNotions_SelectionLemmas_Pf_segment_reduction_of_column_words
+import Theorems.hex_38.hex_19.Thm_Formalism_MainNotions_SelectionLemmas_Pf_threshold_power_bound_of_counts
+import Theorems.hex_51.hex_60.Thm_Formalism_MainNotions_SelectionLemmas_Pf_top_count_lower_bounds_of_occurrence
+import Theorems.hex_6e.hex_44.Thm_Formalism_MainNotions_SelectionLemmas_Pf_top_degree_comparison
+import Theorems.hex_98.hex_30.Thm_Formalism_MainNotions_SelectionLemmas_Pf_top_occurs_in_at_most_two_segments
+import Theorems.hex_c1.hex_15.Thm_Formalism_MainNotions_SelectionLemmas_Pf_word_order_bound_of_numeric_bound
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.SelectionLemmas Formalism.MainNotions.SelectionLemmas.Pf
+open Formalism.MainNotions.G Formalism.MainNotions.SelectionLemmas
+namespace Formalism.MainNotions.SelectionLemmas.Pf
+theorem _root_.solution (D : Formalism.BasicNotions.D7) (hAdm : AdmB D) (C₀ : ℝ) (hC : 32 ≤ C₀) : GeneratorModuloUniformiser C₀ := by
+  have hV1 : Formalism.MainNotions.CovariantDegrees.ValuationsAdditive D := hAdm.2.2.2.2.2.2.2.1.1
+  have hA3 : Formalism.MainNotions.CovariantDegrees.DefiniteRankOne D := hAdm.2.2.2.2.2.2.2.2.1
+  have hB12 : NestedTypeBound D := hAdm.2.2.2.2.2.2.2.2.2.2.2.1
+  have h41b : TopCountLowerBounds C₀ := top_count_lower_bounds_of_occurrence C₀ hC top_occurs_in_at_most_two_segments
+  have hW3 := column_conditions_of_numeric_bounds D hV1 hA3 C₀ late_row_injective ell_degree_le_power_bound (power_exceeds_max_multiplicity C₀) (threshold_power_bound_of_counts C₀ h41b oldest_letter_in_segment)
+  have hW4 := word_order_bound_of_numeric_bound D hA3 C₀ late_row_injective (order_numeric_bound_of_oldest C₀ oldest_letter_in_segment)
+  have hW2 := allowed_letters_of_late_rows D hA3 C₀ late_row_injective
+  have hWord := column_word_reduction_of_four D hB12 C₀ (frobenius_reduction_product C₀) hW2 hW3 hW4
+  exact generator_of_segment_reductions C₀ coarse_label_factorisation top_degree_comparison discriminant_multihomogeneous (discriminant_ne_zero_of_residue_ne_zero discriminant_nonzero_mod_uniformiser) h41b (segment_reduction_of_column_words D hB12 C₀ hWord)
+    segment_image_multihomogeneous segment_product_degree_determined
+end Formalism.MainNotions.SelectionLemmas.Pf

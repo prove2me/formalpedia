@@ -1,0 +1,21 @@
+-- Prove2me | solution 1 for Montgomery.load_const
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-27T11:32:10.30095+00:00
+-- url     : https://prove2.me/submissions/e78367bf-484c-4710-8a84-13c59fc8d7e1
+
+module
+public import Definitions.hex_ef.hex_6e.Def_Montgomery_Basic
+public import Definitions.hex_91.hex_aa.Def_Montgomery_Counting
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open Montgomery
+open Finset
+variable {V : Type*} [Fintype V] [DecidableEq V] {r : ℕ}
+variable {G : SimpleGraph V} [DecidableRel G.Adj] {part : V → Fin r}
+namespace Montgomery
+theorem _root_.solution (c : ℝ) (p q : V) : load r G (fun _ => c) p q = c * zPair r G p q := by
+  simp [load, zPair, sum_const, nsmul_eq_mul, mul_comm]
+end Montgomery

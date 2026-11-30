@@ -1,0 +1,49 @@
+-- Prove2me | Definitions.hex_eb.hex_54.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_RestAssembly
+-- name    : GroundTheory_HeightsAndTheta_Heights_HeightKernels_RestAssembly
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-11-25T08:57:42.378854+00:00
+-- url     : https://prove2.me/theorems/eb54b011-9035-56ea-aad7-d191f6f863d4
+-- title:
+--   Rest Assembly
+-- statement:
+--   Definitions and structural lemmas for Rest Assembly, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightKernels/RestAssembly.lean
+
+import Mathlib
+import Definitions.hex_e4.hex_fd.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestTop
+import Definitions.hex_e9.hex_42.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCaseCompare
+import Definitions.hex_6c.hex_c3.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCaseDecomp
+import Definitions.hex_89.hex_d0.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCaseSharp
+import Definitions.hex_97.hex_58.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCompare
+import Definitions.hex_04.hex_9f.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCompareReal
+import Definitions.hex_19.hex_22.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutFlagKillsIdeal
+import Definitions.hex_21.hex_01.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutHomDecomp
+import Definitions.hex_e6.hex_74.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutIdealSum
+import Definitions.hex_7a.hex_2e.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutIKillsIdeal
+import Definitions.hex_15.hex_a7.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutLieFirst
+import Definitions.hex_08.hex_e8.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutLieLast
+import Definitions.hex_b6.hex_1c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutPrimeEq
+import Definitions.hex_d8.hex_d1.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutPsiFlag
+import Definitions.hex_22.hex_e4.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutRealSyzygy
+import Definitions.hex_2d.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutRestHom
+import Definitions.hex_47.hex_8e.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutStairHom
+import Definitions.hex_63.hex_8e.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutStairNonzero
+import Definitions.hex_f1.hex_5d.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutTermEq
+import Definitions.hex_a3.hex_74.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutTransportFirst
+import Definitions.hex_82.hex_7c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutTransportLast
+import Definitions.hex_e3.hex_54.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutTransportPsum
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+namespace GroundTheory.Heights₂.Heights
+end GroundTheory.Heights₂.Heights
+
+

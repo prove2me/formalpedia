@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.branching_decomposition
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-28T10:00:20.2463+00:00
+-- url     : https://prove2.me/submissions/50e70cb2-3f4a-4965-bbaa-6c390e0d1e06
+
+import Definitions.hex_79.hex_e3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CommonEigenvectors
+import Definitions.hex_66.hex_d3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HighestWeightPolynomials
+import Definitions.hex_20.hex_04.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CapelliAbstractCharacter
+import Definitions.hex_a4.hex_39.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StarSumLemmas
+import Definitions.hex_aa.hex_d4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BorderedDeterminants
+import Definitions.hex_32.hex_28.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BranchingSystems
+import Definitions.hex_c9.hex_7a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ClosureOperators
+import Definitions.hex_16.hex_eb.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_WeightMonotonicity
+import Definitions.hex_34.hex_f0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StrictBoxOrder
+import Definitions.hex_aa.hex_50.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_IrreducibleCapelliModules
+import Theorems.hex_30.hex_09.Thm_Formalism_FourierDecayAlt_P_capelli_singular
+import Theorems.hex_10.hex_c5.Thm_Formalism_FourierDecayAlt_P_vector_descent
+import Theorems.hex_b6.hex_da.Thm_Formalism_FourierDecayAlt_P_raising_nonzero
+import Theorems.hex_27.hex_a0.Thm_Formalism_FourierDecayAlt_P_lowering_nonzero
+import Theorems.hex_92.hex_b5.Thm_Formalism_FourierDecayAlt_P_capelli_stabilizer
+import Theorems.hex_55.hex_18.Thm_Formalism_FourierDecayAlt_P_covariant_raising
+import Theorems.hex_5e.hex_76.Thm_Formalism_FourierDecayAlt_P_exists_singular_maximal_vector
+import Theorems.hex_37.hex_7b.Thm_Formalism_FourierDecayAlt_P_qr_decomp_of
+import Theorems.hex_40.hex_a6.Thm_Formalism_FourierDecayAlt_P_submodule_relations
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.FourierDecayAlt
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Qr.Decomp :=
+  qr_decomp_of exists_singular_maximal_vector capelli_singular capelli_stabilizer submodule_relations covariant_raising vector_descent
+    raising_nonzero lowering_nonzero
+end Formalism.FourierDecayAlt.P

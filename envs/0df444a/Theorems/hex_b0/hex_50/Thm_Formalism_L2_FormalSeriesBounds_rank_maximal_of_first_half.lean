@@ -1,0 +1,32 @@
+-- Prove2me | Theorems.hex_b0.hex_50.Thm_Formalism_L2_FormalSeriesBounds_rank_maximal_of_first_half
+-- name    : Formalism.L2.FormalSeriesBounds.rank_maximal_of_first_half
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-11-29T06:34:53.479131+00:00
+-- url     : https://prove2.me/theorems/b0507d35-7577-5837-abd4-30d3f45bf6ad
+-- title:
+--   Formal Series Bounds: rank maximal of first half
+-- statement:
+--   The Formal Series Bounds construction uses the rank maximal of first half property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/CharacterGerms/ConstantZeroFirstThenZero.lean#L379-L380
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/CharacterGerms/ConstantZeroFirstThenZero.lean#L379-L380
+
+import Definitions.hex_b7.hex_ee.Def_Formalism_LocalToGlobal_CharacterGerms_MaximalOfValuationGeOne
+import Definitions.hex_c2.hex_56.Def_Formalism_LocalToGlobal_CharacterGerms_ConstantZeroFirstThenZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open scoped BigOperators
+open Classical
+open Formalism Formalism.L2 Formalism.L2.FormalSeriesBounds
+
+theorem Formalism.L2.FormalSeriesBounds.rank_maximal_of_first_half (hP : FirstStepFirstHalfCondition) : RankMaximalOfNondegenerate := by sorry

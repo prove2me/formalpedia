@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for GlobalTheory.ParUpRoad.isoLoc_append_singleton
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-27T13:20:21.196791+00:00
+-- url     : https://prove2.me/submissions/ff6faf0d-95c1-4d55-bd16-9a7617551f8f
+
+import Mathlib
+import Definitions.hex_42.hex_b7.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_HeckeSplitOne
+import Definitions.hex_de.hex_cb.Def_Development_AbelianVarietyTheory_BlockTheory_ThetaLiftGeometry_ThetaEigenspaceImage
+import Definitions.hex_95.hex_7f.Def_Development_AbelianVarietyTheory_BlockTheory_ThetaLiftGeometry_ThetaLiftOfEachRow
+import Definitions.hex_af.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsoLocAppendSingleton
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.ParUpRoad
+open Formalism.BasicNotions Formalism.MainNotions.N GlobalTheory.ThetaExh GlobalTheory.IndefiniteRowSideFullHecke.ThetaEigenspaceImage GlobalTheory.IndefiniteRowSideFullHecke.ThetaLiftOfEachComponent
+variable {R : Ranks} {H : Host R} {what₂ : Rows.Data R} (N : NData R H what₂) (A : NAut N)
+namespace GlobalTheory.ParUpRoad
+theorem _root_.solution (S : List (Part A.CG)) (q : Part A.CG) (w : PlE H) :
+    isoLoc N A (S ++ [q]) w = A.lpSum (isoLoc N A S w) (spehLoc N A q w) := by
+  induction S with
+  | nil =>
+    change A.lpSum (spehLoc N A q w) (A.lpZero w) = A.lpSum (A.lpZero w) (spehLoc N A q w)
+    exact A.lpSum_comm _ _
+  | cons p S ih =>
+    change A.lpSum (spehLoc N A p w) (isoLoc N A (S ++ [q]) w) =
+      A.lpSum (A.lpSum (spehLoc N A p w) (isoLoc N A S w)) (spehLoc N A q w)
+    rw [ih, A.lpSum_assoc]
+end GlobalTheory.ParUpRoad

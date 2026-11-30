@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.flipTwoThree.lamCol_anti_real
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T23:06:23.509319+00:00
+-- url     : https://prove2.me/submissions/397c0811-c928-44c9-a294-175a8cf18075
+
+import Definitions.hex_10.hex_e6.Def_Formalism_SharpRestriction_GlobalSchurBounds_FlipTwoThree
+import Definitions.hex_b3.hex_81.Def_Formalism_SharpRestriction_ParamsHeightRankConstant
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_29.hex_b9.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_SevenLogLeLOfPowerBound
+import Theorems.hex_ef.hex_66.Thm_Formalism_MainNotions_flipTwoThree_lamCol_anti
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.flipTwoThree
+open Formalism.BasicNotions Formalism.MainNotions
+namespace Formalism.MainNotions.flipTwoThree
+theorem _root_.solution (D : D7) (u : D.what₂.Word) (τ : D.what₂.Tau) (i j : ℕ) (hij : i ≤ j) (hj : j < D.R.k) :
+    ((lamCol D u τ j : ℚ) : ℝ) ≤ ((lamCol D u τ i : ℚ) : ℝ) := by
+  exact_mod_cast lamCol_anti D u τ i j hij hj
+end Formalism.MainNotions.flipTwoThree

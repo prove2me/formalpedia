@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for Formalism.ZeroFreeDirichlet.siegelWalfisz_of_siegelLower
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-25T05:58:21.715069+00:00
+-- url     : https://prove2.me/submissions/55a2ff38-d6bb-431d-a3d3-1f34f89b37ec
+
+import Definitions.hex_b7.hex_9a.Def_Formalism_LandauZeroFreeBounds_NoZeroComplex
+import Definitions.hex_ab.hex_74.Def_Formalism_LandauZeroFreeBounds_FinalSiegel
+import Definitions.hex_20.hex_c9.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_LandauLocal3
+import Definitions.hex_fd.hex_33.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_PerronChi
+import Definitions.hex_4c.hex_ab.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_RectShiftChi
+import Definitions.hex_a7.hex_77.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_LogDerivRegionChiOf
+import Definitions.hex_05.hex_38.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_SmoothChiOf
+import Definitions.hex_7e.hex_b5.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_PsiChiBoundOf
+import Definitions.hex_cb.hex_bd.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_LDerivNearOne
+import Definitions.hex_a2.hex_b6.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_ExcBoundOf
+import Definitions.hex_9a.hex_59.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_SiegelWalfiszOf
+import Definitions.hex_9e.hex_9f.Def_Formalism_LandauZeroFreeBounds_ExceptionalZeroBounds_SiegelWalfiszAPOf
+import Definitions.hex_46.hex_59.Def_Formalism_ZeroFreeRegion_LogDerivRegion
+import Definitions.hex_37.hex_65.Def_Formalism_LandauZeroFreeBounds_SiegelWalfiszAPOfSiegelLower
+import Theorems.hex_73.hex_e6.Thm_Formalism_ZeroFreeDirichlet_psiChiBound
+import Theorems.hex_3d.hex_92.Thm_Formalism_ZeroFreeDirichlet_excBound_of_siegelLower
+import Theorems.hex_54.hex_d7.Thm_Formalism_ZeroFreeDirichlet_siegel_walfisz_character_of
+import Theorems.hex_50.hex_f5.Thm_Formalism_ZeroFreeDirichlet_zFRDirichlet
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.ZeroFreeDirichlet
+namespace Formalism.ZeroFreeDirichlet
+theorem _root_.solution (hS : SiegelLower) : SiegelWalfisz :=
+  siegel_walfisz_character_of psiChiBound zFRDirichlet (excBound_of_siegelLower hS)
+end Formalism.ZeroFreeDirichlet

@@ -1,0 +1,50 @@
+-- Prove2me | Theorems.hex_9e.hex_77.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_KHCechSES_finite_right_ee64f0a89e58
+-- name    : P2M_GroundTheory_Heights__Heights_Kleiman_KHCechSES_finite_right_ee64f0a89e58
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-29T12:30:41.211341+00:00
+-- url     : https://prove2.me/theorems/9e77878a-57f9-4f96-a2ff-b6ecccee4032
+-- title:
+--   P2 M Ground Theory Heights  Heights Kleiman KHCech SES finite right ee64f0a89e58: P2 M Ground Theory Heights  Heights Kleiman KHCech SES finite right ee64f0a89e58
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Kleiman KHCech SES finite right ee64f0a89e58 construction uses the P2 M Ground Theory Heights  Heights Kleiman KHCech SES finite right ee64f0a89e58 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/KleimanAmpleness/PKHCechSES.lean#L290-L324
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/KleimanAmpleness/PKHCechSES.lean#L290-L324
+
+import Mathlib
+import Definitions.hex_86.hex_09.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PKHCechMapDeg
+import Definitions.hex_22.hex_b5.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PKHCechSES
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.Kleiman
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry
+open GroundTheory.Heights₂.Heights.HilbertSamuel
+noncomputable section
+open GroundTheory.Heights₂.Heights.Kleiman.KHCechSES
+set_option linter.unusedSectionVars false
+variable {S : Type} [CommRing S] {K : Type} [Fintype K] [LinearOrder K] {ι : K → Type}
+  [∀ k, Fintype (ι k)] [∀ k, LinearOrder (ι k)]
+variable {M' M M'' : Type} [AddCommGroup M'] [Module (MRingOver S ι) M'] [Module S M']
+  [IsScalarTower S (MRingOver S ι) M'] [AddCommGroup M] [Module (MRingOver S ι) M] [Module S M]
+  [IsScalarTower S (MRingOver S ι) M] [AddCommGroup M''] [Module (MRingOver S ι) M''] [Module S M'']
+  [IsScalarTower S (MRingOver S ι) M'']
+  {𝓜' : (K → ℤ) → Submodule S M'} {𝓜 : (K → ℤ) → Submodule S M} {𝓜'' : (K → ℤ) → Submodule S M''}
+  {g : M' →ₗ[MRingOver S ι] M} {h : M →ₗ[MRingOver S ι] M''}
+
+theorem P2M_GroundTheory_Heights__Heights_Kleiman_KHCechSES_finite_right_ee64f0a89e58 (hSq : KH.CechDSqStatement) (hDeg : KH.CechDDegStatement)
+    (h𝓜' : KH.IsMGraded S ι 𝓜') (h𝓜 : KH.IsMGraded S ι 𝓜) (h𝓜'' : KH.IsMGraded S ι 𝓜'')
+    (hg : KH.IsMGradedMap S ι 𝓜' 𝓜 g) (hh : KH.IsMGradedMap S ι 𝓜 𝓜'' h) (hinj : Function.Injective g)
+    (hsurj : Function.Surjective h) (hex : LinearMap.range g = LinearMap.ker h) (hS : IsNoetherianRing S)
+    (c : K → ℤ) (n : ℕ) (hF : Module.Finite S (KH.cechHc ι 𝓜 c n))
+    (hF' : Module.Finite S (KH.cechHc ι 𝓜' c (n + 1))) : Module.Finite S (KH.cechHc ι 𝓜'' c n) := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«Kleiman».«KHCechSES».«finite_right» := P2M_GroundTheory_Heights__Heights_Kleiman_KHCechSES_finite_right_ee64f0a89e58

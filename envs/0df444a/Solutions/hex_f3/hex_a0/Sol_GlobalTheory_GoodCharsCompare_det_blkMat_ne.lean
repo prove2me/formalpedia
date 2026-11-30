@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for GlobalTheory.GoodCharsCompare.det_blkMat_ne
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-29T01:27:29.816947+00:00
+-- url     : https://prove2.me/submissions/a368a199-81dc-4a13-9d0f-f0c1bd5ead6a
+
+import Mathlib
+import Definitions.hex_21.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobeniusOrbitDegreeOverPrimeFieldFbar
+import Definitions.hex_ec.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_CharacterTheory_ExistsTeichmullerMapAlgebraicClosureFiniteField
+import Definitions.hex_62.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspidalCharacterFormula
+import Theorems.hex_58.hex_a0.Thm_Formalism_MainNotions_G_HEv_ne_zero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.GoodCharsCompare
+open Polynomial Formalism.CyclotomicNorms Formalism.L2.DIV GlobalTheory.FinGL GlobalTheory.IndefiniteRowSideFullHecke.CuspValueComparison GlobalTheory.IndefiniteRowSideFullHecke.TameCharacterTorusValues
+variable {g : ℕ} [Fact g.Prime]
+namespace GlobalTheory.GoodCharsCompare
+theorem _root_.solution {r : ℕ} (b : Fin r → ℕ) (c : ℕ) (p : blockTri (κ := ZMod g) b) : (blkMat b c p).det ≠ 0 :=
+  (blkDet b c p).ne_zero
+end GlobalTheory.GoodCharsCompare

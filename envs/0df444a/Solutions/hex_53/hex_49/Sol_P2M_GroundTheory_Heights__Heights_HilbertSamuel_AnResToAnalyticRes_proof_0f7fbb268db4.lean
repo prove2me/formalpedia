@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_HilbertSamuel_AnResToAnalyticRes_proof_0f7fbb268db4
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T17:40:52.007444+00:00
+-- url     : https://prove2.me/submissions/f8e8fa9d-99f2-4de0-873b-369523fbddbd
+
+import Mathlib
+import Definitions.hex_99.hex_27.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsAnResToAnalyticRes
+import Definitions.hex_a0.hex_90.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsNonvanishingDense
+import Definitions.hex_01.hex_24.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_EvalEqZeroOfAevalEqZero
+import Definitions.hex_06.hex_38.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PResChiSymMeasure
+import Definitions.hex_ad.hex_62.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_MemCoordIdealOfIsHomogeneous
+import Definitions.hex_e3.hex_e1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterBridgeB
+import Definitions.hex_67.hex_f2.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_CNormSt
+import Definitions.hex_0d.hex_45.Def_ReciprocityTheory_AnalyticForms_PotentialTheory_DegreeIntB
+import Definitions.hex_c2.hex_f4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PAnResToAnalyticRes
+import Theorems.hex_af.hex_5d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_AnResToAnalyticRes_isManifold_259250137049
+import Theorems.hex_05.hex_79.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_AnResToAnalyticRes_isAnalyticRes_88fa09078d67
+import Theorems.hex_02.hex_11.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_AnResToAnalyticRes_chi_eq_2834d1cc7568
+import Theorems.hex_92.hex_e7.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_AnResToAnalyticRes_symmetricMeasure_l2Norm_eq_resolutionL2_811e9270036c
+import Theorems.hex_77.hex_f2.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_IsHSDatum_equiv_7bb40f7daeae
+import Theorems.hex_c6.hex_20.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_IsSmoothVolume_equiv_8a408da1c8d9
+import Theorems.hex_52.hex_f2.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_PtDominated_equiv_8d0753b25e82
+import Theorems.hex_c9.hex_34.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SupLE_equiv_8de5d142ec8f
+import Theorems.hex_b0.hex_23.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_hHat0_equiv_0d7fc2f4b6d9
+import Theorems.hex_db.hex_76.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_hpow_equiv_e2a76e74d09a
+import Theorems.hex_bd.hex_e2.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_volHat_equiv_41ca90dad4c4
+import Theorems.hex_f2.hex_2c.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_chi_eq
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.HilbertSamuel
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry ReciprocityTheory.AnForm.M MeasureTheory Filter Topology
+open scoped Manifold ContDiff ComplexConjugate
+noncomputable section
+open AnResToAnalyticRes
+namespace GroundTheory.Heights₂.Heights.HilbertSamuel
+namespace AnResToAnalyticRes
+theorem _root_.solution (hND : NonvanishingDense.Statement) : AnResToAnalyticRes.Statement := by
+  intro D Ω _ _ κ _ d
+  exact ⟨d.R.X, inferInstance, inferInstance, inferInstance, chartedSpaceOfAtlas d.R.A, isManifold d,
+    d.meas, d.borel, liftF d, d.dV, isAnalyticRes d hND, (IsSmoothVolume.equiv d.R.A d.dV).1 d.vol,
+    chi_eq d, symmetricMeasure_l2Norm_eq_resolutionL2 d⟩
+end AnResToAnalyticRes
+end GroundTheory.Heights₂.Heights.HilbertSamuel

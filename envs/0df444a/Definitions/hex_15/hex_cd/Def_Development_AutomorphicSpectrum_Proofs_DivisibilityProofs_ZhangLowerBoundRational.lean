@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_15.hex_cd.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_ZhangLowerBoundRational
+-- name    : Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_ZhangLowerBoundRational
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-11-29T09:58:12.13167+00:00
+-- url     : https://prove2.me/theorems/15cd76d5-1d98-510a-95b6-fb5a2b74fa19
+-- title:
+--   Zhang Lower Bound Rational
+-- statement:
+--   Definitions and structural lemmas for Zhang Lower Bound Rational, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/DivisibilityProofs/ZhangLowerBoundRational.lean
+
+import Mathlib
+import Definitions.hex_23.hex_f7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt
+import Definitions.hex_2f.hex_6d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_ExistsUniqueStatement
+import Definitions.hex_97.hex_c3.Def_Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_HeckeSectionsIsotropicCommutatorPairingPower
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed
+import Definitions.hex_7d.hex_0b.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_KleimanSt
+import Definitions.hex_40.hex_6c.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RootModelArithIntersectionFormulaStatement
+import Definitions.hex_5e.hex_8e.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RootModelLogIntegralFormulaStatement
+import Definitions.hex_ec.hex_54.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RootModelPointHeightDegreeStatement
+import Definitions.hex_08.hex_2d.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RootModelCurveDegreeNefStatement
+import Definitions.hex_c8.hex_67.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RootModelSemipositiveConjStatement
+import Definitions.hex_f5.hex_24.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RationalWeightIntegralCoeffsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo Filter Topology GlobalTheory.CompanionTheory.Ar.Top
+namespace GlobalTheory.CompanionTheory.Ar.Top
+end GlobalTheory.CompanionTheory.Ar.Top
+
+

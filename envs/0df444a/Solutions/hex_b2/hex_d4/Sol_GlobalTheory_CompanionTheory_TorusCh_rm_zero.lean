@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.TorusCh.rm_zero
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-11-28T20:05:31.536274+00:00
+-- url     : https://prove2.me/submissions/58627834-67b4-4423-800d-24bd9a003ee1
+
+import Mathlib
+import Definitions.hex_0a.hex_5b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_QuotientVanishing_NonEllFlag
+import Definitions.hex_33.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LogAbsBasicFacts
+import Definitions.hex_46.hex_68.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MulEqOfRangeLe
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Matrix Polynomial
+open GlobalTheory.CuspRep GlobalTheory.UnitaryBC PositivityTheory.Rg.Tf.Loc PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.D4
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.TorusCh
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {n : ℕ}
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {n : ℕ}
+
+set_option maxHeartbeats 400000 in
+theorem solution : rm (0 : Matrix (Fin n) (Fin n) E) = 0 := by
+  first
+  | rfl
+  | (simp; done)
+  | (simp_all; done)
+  | decide
+  | (ext <;> simp)
+  | (norm_num; done)
+  | omega
+  | (aesop)
+  | (simp [rm]; done)
+  | (simp [rm] <;> ring)
+  | (unfold rm <;> simp)
+  | (simp only [rm] <;> rfl)

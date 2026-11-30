@@ -1,0 +1,256 @@
+-- Prove2me | solution 1 for LIDT.MIPStarRE.LDT.Commutativity.zero_to_fullSliceProductRight_le_one
+-- status  : ACCEPTED   (prove)
+-- author  : @Dengnifer
+-- created : 2026-10-27T14:08:57.857605+00:00
+-- url     : https://prove2.me/submissions/0f35afc7-707e-4715-9ab9-da8ff35e65b9
+
+-- Generated proof for MIPStarRE.LDT.Commutativity.zero_to_fullSliceProductRight_le_one.
+import Definitions.hex_34.hex_ec.Def_LIDT_MIPStarRE_LDT_Basic_AxisParallelLine
+import Definitions.hex_2e.hex_d7.Def_LIDT_MIPStarRE_LDT_Basic_DiagonalLine
+import Definitions.hex_b8.hex_85.Def_LIDT_MIPStarRE_LDT_Basic_Distribution
+import Definitions.hex_20.hex_c0.Def_LIDT_MIPStarRE_LDT_Basic_DistributionAvg
+import Definitions.hex_6a.hex_59.Def_LIDT_MIPStarRE_LDT_Basic_DistributionUniformSums
+import Definitions.hex_b0.hex_4d.Def_LIDT_MIPStarRE_LDT_Basic_LinePolynomials
+import Definitions.hex_3e.hex_8c.Def_LIDT_MIPStarRE_LDT_Basic_LowDegreePolynomial
+import Definitions.hex_1c.hex_cc.Def_LIDT_MIPStarRE_LDT_Basic_MeasurementLift
+import Definitions.hex_17.hex_1a.Def_LIDT_MIPStarRE_LDT_Basic_OpFamily
+import Definitions.hex_eb.hex_96.Def_LIDT_MIPStarRE_LDT_Basic_OperatorExpectations
+import Definitions.hex_0a.hex_11.Def_LIDT_MIPStarRE_LDT_Basic_PMFAverages
+import Definitions.hex_9b.hex_cc.Def_LIDT_MIPStarRE_LDT_Basic_PMFUniformAverages
+import Definitions.hex_a3.hex_4d.Def_LIDT_MIPStarRE_LDT_Basic_ParametersBase
+import Definitions.hex_15.hex_b4.Def_LIDT_MIPStarRE_LDT_Basic_ParametersFiniteAnswers
+import Definitions.hex_54.hex_25.Def_LIDT_MIPStarRE_LDT_Basic_QuantumState
+import Definitions.hex_ea.hex_1a.Def_LIDT_MIPStarRE_LDT_Basic_SubMeasurementCore
+import Definitions.hex_ed.hex_07.Def_LIDT_MIPStarRE_LDT_Basic_SubMeasurementFamilies
+import Definitions.hex_d1.hex_86.Def_LIDT_MIPStarRE_LDT_Basic_TensorPlacement
+import Definitions.hex_fb.hex_39.Def_LIDT_MIPStarRE_LDT_CommutativityPoints_Approximation
+import Definitions.hex_b4.hex_4e.Def_LIDT_MIPStarRE_LDT_CommutativityPoints_Defs
+import Definitions.hex_69.hex_59.Def_LIDT_MIPStarRE_LDT_Commutativity_Defs_Core
+import Definitions.hex_49.hex_44.Def_LIDT_MIPStarRE_LDT_Commutativity_Defs_Normalization
+import Definitions.hex_c3.hex_27.Def_LIDT_MIPStarRE_LDT_Commutativity_Defs_Stability
+import Definitions.hex_11.hex_e4.Def_LIDT_MIPStarRE_LDT_Commutativity_EvaluatedSliceBounds_PhaseOneThree
+import Definitions.hex_0a.hex_2c.Def_LIDT_MIPStarRE_LDT_Commutativity_Scaffold_Core
+import Definitions.hex_57.hex_f3.Def_LIDT_MIPStarRE_LDT_Commutativity_Scaffold_Products
+import Definitions.hex_03.hex_26.Def_LIDT_MIPStarRE_LDT_Commutativity_ScalarApproximation_Core
+import Definitions.hex_46.hex_e3.Def_LIDT_MIPStarRE_LDT_Commutativity_Transport_FullSlice_Averages
+import Definitions.hex_d8.hex_a0.Def_LIDT_MIPStarRE_LDT_Commutativity_Transport_Pullback
+import Definitions.hex_73.hex_c7.Def_LIDT_MIPStarRE_LDT_ExpansionHypercubeGraph_Defs_Core
+import Definitions.hex_a4.hex_6f.Def_LIDT_MIPStarRE_LDT_GlobalVariance_Defs_Core
+import Definitions.hex_ff.hex_c2.Def_LIDT_MIPStarRE_LDT_MakingMeasurementsProjective_Defs
+import Definitions.hex_a8.hex_86.Def_LIDT_MIPStarRE_LDT_Preliminaries_BipartiteSelfConsistency_Completion
+import Definitions.hex_63.hex_90.Def_LIDT_MIPStarRE_LDT_Preliminaries_BipartiteSelfConsistency_Core
+import Definitions.hex_3a.hex_a8.Def_LIDT_MIPStarRE_LDT_Preliminaries_BipartiteSelfConsistency_Local
+import Definitions.hex_c1.hex_04.Def_LIDT_MIPStarRE_LDT_Preliminaries_CauchySchwarz
+import Definitions.hex_42.hex_ac.Def_LIDT_MIPStarRE_LDT_Preliminaries_ComparisonCore
+import Definitions.hex_c7.hex_b2.Def_LIDT_MIPStarRE_LDT_Preliminaries_CompletionTransfer
+import Definitions.hex_17.hex_74.Def_LIDT_MIPStarRE_LDT_Preliminaries_Defs
+import Definitions.hex_bd.hex_d1.Def_LIDT_MIPStarRE_LDT_Preliminaries_DistanceBounds
+import Definitions.hex_55.hex_3e.Def_LIDT_MIPStarRE_LDT_Preliminaries_PolynomialAgreement
+import Definitions.hex_f5.hex_c1.Def_LIDT_MIPStarRE_LDT_Preliminaries_Polynomials
+import Definitions.hex_6b.hex_95.Def_LIDT_MIPStarRE_LDT_Preliminaries_SelfConsistency_Extensions
+import Definitions.hex_fc.hex_e5.Def_LIDT_MIPStarRE_LDT_Preliminaries_SwitchSandwichMain_Completeness
+import Definitions.hex_b3.hex_e5.Def_LIDT_MIPStarRE_LDT_Preliminaries_SwitchSandwichPrep_ApproxDelta
+import Definitions.hex_ad.hex_e7.Def_LIDT_MIPStarRE_LDT_Preliminaries_SwitchSandwichPrep_Core
+import Definitions.hex_21.hex_d5.Def_LIDT_MIPStarRE_LDT_Preliminaries_SwitchSandwichPrep_InnerProduct
+import Definitions.hex_37.hex_a2.Def_LIDT_MIPStarRE_LDT_Tactic_QuantumNonneg
+import Definitions.hex_cc.hex_12.Def_LIDT_MIPStarRE_LDT_Test_Defs
+import Definitions.hex_8a.hex_1f.Def_LIDT_MIPStarRE_LDT_Test_StrategyCore
+import Definitions.hex_35.hex_58.Def_LIDT_MIPStarRE_LDT_Test_StrategyFailures
+import Definitions.hex_5d.hex_4e.Def_LIDT_MIPStarRE_LDT_Test_StrategyPolynomialFamilies
+import Definitions.hex_94.hex_1c.Def_LIDT_MIPStarRE_LDT_Test_StrategyRole_Algebra
+import Definitions.hex_d0.hex_76.Def_LIDT_MIPStarRE_LDT_Test_StrategyRole_Core
+import Definitions.hex_f9.hex_2d.Def_LIDT_MIPStarRE_Quantum_FiniteMatrix_Basic
+import Definitions.hex_a0.hex_ba.Def_LIDT_MIPStarRE_Quantum_FiniteMatrix_BlockDiagonal
+import Definitions.hex_11.hex_64.Def_LIDT_MIPStarRE_Quantum_FiniteMatrix_NormalizedTrace
+import Definitions.hex_0f.hex_41.Def_LIDT_MIPStarRE_Quantum_FiniteMatrix_Order
+import Definitions.hex_39.hex_05.Def_LIDT_MIPStarRE_Quantum_FiniteMatrix_TracePairing
+import Definitions.hex_c1.hex_e3.Def_LIDT_MIPStarRE_Quantum_Measurement
+import Mathlib
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Algebra.MvPolynomial.SchwartzZippel
+import Mathlib.Algebra.Polynomial.Roots
+import Mathlib.Analysis.MeanInequalitiesPow
+import Mathlib.Probability.ProbabilityMassFunction.Integrals
+import Mathlib.Probability.ProbabilityMassFunction.Monad
+import Mathlib.RingTheory.MvPolynomial.Basic
+
+open scoped _root_.Matrix
+
+namespace LIDT.MIPStarRE.LDT.Commutativity
+end LIDT.MIPStarRE.LDT.Commutativity
+namespace LIDT.MIPStarRE.LDT.CommutativityPoints
+end LIDT.MIPStarRE.LDT.CommutativityPoints
+namespace LIDT.MIPStarRE.LDT.Preliminaries
+end LIDT.MIPStarRE.LDT.Preliminaries
+
+namespace LIDT
+
+/- Source helpers from MIPStarRE/LDT/Commutativity/Transport/FullSlice/ZeroBounds.lean. -/
+/-!
+# Zero-family bounds on the full-slice product
+
+Pointwise `qSDDOp` bounds and averaged `SDDOpRel` bounds for the
+ordered `fullSliceProductLeft` and reversed `fullSliceProductRight`
+factors against the zero family, each at most 1.
+
+## References
+
+- `references/ldt-paper/commutativity-G.tex`
+- `blueprint/src/chapter/ch08_commutativity.tex`
+-/
+
+@[expose] public section
+
+namespace MIPStarRE.LDT.Commutativity
+
+open MIPStarRE.LDT
+open MIPStarRE.LDT.ExpansionHypercubeGraph
+open MIPStarRE.LDT.CommutativityPoints
+open scoped BigOperators MatrixOrder _root_.Matrix ComplexOrder
+
+variable {ι : Type*} [Fintype ι] [DecidableEq ι]
+
+
+
+/-- Questionwise, the reversed full-slice product has squared distance at most `1`
+from the zero family. -/
+private lemma zero_qSDDOp_fullSliceProductRight_le_one
+    (params : Parameters) [FieldModel params.q]
+    (strategy : SymStrat params.next ι)
+    (family : IdxPolyFamily params ι)
+    (hnorm : strategy.state.IsNormalized)
+    (q : FullSliceQuestion params) :
+    qSDDOp strategy.state
+      (zeroFullSliceOpFamily (ι := ι) params)
+      (fullSliceProductRight params strategy family q) ≤ 1 := by
+  let A : SubMeas (Polynomial params) ι := fullSliceFirstFactor params family q
+  let B : SubMeas (Polynomial params) ι := fullSliceSecondFactor params family q
+  let S := sandwichByOuterSubMeas A B
+  unfold qSDDOp qSDDCore fullSliceProductRight
+  calc
+    ∑ gh : Polynomial params × Polynomial params,
+        ev strategy.state
+          (((0 - leftTensor (ι₂ := ι) (B.outcome gh.2 * A.outcome gh.1))ᴴ) *
+            (0 - leftTensor (ι₂ := ι) (B.outcome gh.2 * A.outcome gh.1)))
+      = ∑ gh : Polynomial params × Polynomial params,
+          ev strategy.state
+            (leftTensor (ι₂ := ι)
+              (A.outcome gh.1 * B.outcome gh.2 * A.outcome gh.1)) := by
+          refine Finset.sum_congr rfl ?_
+          intro gh _
+          have hAherm : (A.outcome gh.1)ᴴ = A.outcome gh.1 := A.outcome_hermitian gh.1
+          have hBherm : (B.outcome gh.2)ᴴ = B.outcome gh.2 := B.outcome_hermitian gh.2
+          have hBproj : B.outcome gh.2 * B.outcome gh.2 = B.outcome gh.2 := by
+            simpa [B, fullSliceSecondFactor] using (family.meas q.2).proj gh.2
+          have hleftH :
+              (leftTensor (ι₂ := ι) (B.outcome gh.2 * A.outcome gh.1))ᴴ =
+                leftTensor (ι₂ := ι) ((B.outcome gh.2 * A.outcome gh.1)ᴴ) := by
+            simp
+          have hmul :
+              (((B.outcome gh.2 * A.outcome gh.1)ᴴ) *
+                (B.outcome gh.2 * A.outcome gh.1)) =
+              A.outcome gh.1 * B.outcome gh.2 * A.outcome gh.1 := by
+            calc
+              (((B.outcome gh.2 * A.outcome gh.1)ᴴ) *
+                  (B.outcome gh.2 * A.outcome gh.1))
+                = (((A.outcome gh.1)ᴴ * (B.outcome gh.2)ᴴ) *
+                    (B.outcome gh.2 * A.outcome gh.1)) := by
+                    simp [Matrix.conjTranspose_mul]
+              _ = A.outcome gh.1 * (B.outcome gh.2 * B.outcome gh.2) * A.outcome gh.1 := by
+                    simp [hAherm, hBherm, mul_assoc]
+              _ = A.outcome gh.1 * B.outcome gh.2 * A.outcome gh.1 := by
+                    simp [hBproj, mul_assoc]
+          calc
+            ev strategy.state
+                (((0 - leftTensor (ι₂ := ι) (B.outcome gh.2 * A.outcome gh.1))ᴴ) *
+                  (0 - leftTensor (ι₂ := ι) (B.outcome gh.2 * A.outcome gh.1)))
+              = ev strategy.state
+                  (((leftTensor (ι₂ := ι) (B.outcome gh.2 * A.outcome gh.1))ᴴ) *
+                    leftTensor (ι₂ := ι) (B.outcome gh.2 * A.outcome gh.1)) := by simp
+            _ = ev strategy.state
+                  (leftTensor (ι₂ := ι)
+                    (((B.outcome gh.2 * A.outcome gh.1)ᴴ) *
+                      (B.outcome gh.2 * A.outcome gh.1))) := by
+                    rw [hleftH, leftTensor_mul_leftTensor]
+            _ = ev strategy.state
+                  (leftTensor (ι₂ := ι)
+                    (A.outcome gh.1 * B.outcome gh.2 * A.outcome gh.1)) := by rw [hmul]
+    _ = ev strategy.state (leftTensor (ι₂ := ι) S.total) := by
+          rw [← ev_sum strategy.state
+            (fun gh : Polynomial params × Polynomial params =>
+              leftTensor (ι₂ := ι) (A.outcome gh.1 * B.outcome gh.2 * A.outcome gh.1))]
+          congr 1
+          calc
+            ∑ gh : Polynomial params × Polynomial params,
+                leftTensor (ι₂ := ι) (A.outcome gh.1 * B.outcome gh.2 * A.outcome gh.1)
+              = leftTensor (ι₂ := ι)
+                  (∑ gh : Polynomial params × Polynomial params,
+                    A.outcome gh.1 * B.outcome gh.2 * A.outcome gh.1) := by
+                    exact leftTensor_finset_sum (ι₂ := ι) Finset.univ
+                      (fun gh : Polynomial params × Polynomial params =>
+                        A.outcome gh.1 * B.outcome gh.2 * A.outcome gh.1)
+            _ = leftTensor (ι₂ := ι) S.total := by
+                    congr 1
+                    simpa [S, sandwichByOuterSubMeas] using S.sum_eq_total
+    _ ≤ ev strategy.state (1 : MIPStarRE.Quantum.Op (ι × ι)) := by
+          exact ev_mono strategy.state _ _ <|
+            leftTensor_le_one (ι₂ := ι) S.total_le_one
+    _ = 1 := ev_one_of_isNormalized strategy.state hnorm
+
+
+
+
+
+end MIPStarRE.LDT.Commutativity
+
+end
+
+end LIDT
+
+open LIDT
+/-!
+# Zero-family bounds on the full-slice product
+
+Pointwise `qSDDOp` bounds and averaged `SDDOpRel` bounds for the
+ordered `fullSliceProductLeft` and reversed `fullSliceProductRight`
+factors against the zero family, each at most 1.
+
+## References
+
+- `references/ldt-paper/commutativity-G.tex`
+- `blueprint/src/chapter/ch08_commutativity.tex`
+-/
+
+@[expose] public section
+
+open LIDT.MIPStarRE.LDT.Commutativity
+
+open MIPStarRE.LDT
+open MIPStarRE.LDT.ExpansionHypercubeGraph
+open MIPStarRE.LDT.CommutativityPoints
+open scoped BigOperators MatrixOrder _root_.Matrix ComplexOrder
+
+variable {ι : Type*} [Fintype ι] [DecidableEq ι]
+
+theorem solution
+    (params : _root_.LIDT.MIPStarRE.LDT.Parameters) [_root_.LIDT.MIPStarRE.LDT.FieldModel params.q]
+    (strategy : _root_.LIDT.MIPStarRE.LDT.SymStrat params.next ι)
+    (family : _root_.LIDT.MIPStarRE.LDT.IdxPolyFamily params ι)
+    (hnorm : strategy.state.IsNormalized) :
+    _root_.LIDT.MIPStarRE.LDT.SDDOpRel strategy.state
+      (_root_.LIDT.MIPStarRE.LDT.uniformDistribution (_root_.LIDT.MIPStarRE.LDT.Commutativity.EvaluatedSliceQuestion params))
+      (fun _ => _root_.LIDT.MIPStarRE.LDT.Commutativity.zeroFullSliceOpFamily (ι := ι) params)
+      (fun q => _root_.LIDT.MIPStarRE.LDT.Commutativity.fullSliceProductRight params strategy family
+        (_root_.LIDT.MIPStarRE.LDT.Commutativity.fullSliceQuestionOfEvaluatedSlice params q))
+      1 := by
+  constructor
+  unfold _root_.LIDT.MIPStarRE.LDT.sddErrorOp
+  exact _root_.LIDT.MIPStarRE.LDT.avgOver_uniform_le_const
+    (fun q =>
+      _root_.LIDT.MIPStarRE.LDT.qSDDOp strategy.state
+        (_root_.LIDT.MIPStarRE.LDT.Commutativity.zeroFullSliceOpFamily (ι := ι) params)
+        (_root_.LIDT.MIPStarRE.LDT.Commutativity.fullSliceProductRight params strategy family
+          (_root_.LIDT.MIPStarRE.LDT.Commutativity.fullSliceQuestionOfEvaluatedSlice params q)))
+    1
+    (fun q => zero_qSDDOp_fullSliceProductRight_le_one params strategy family hnorm
+      (_root_.LIDT.MIPStarRE.LDT.Commutativity.fullSliceQuestionOfEvaluatedSlice params q))

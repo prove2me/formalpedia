@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_70.hex_44.Def_QEC_Coding_FiberBundle
+-- name    : QEC_Coding_FiberBundle
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-07T14:38:42.833687+00:00
+-- url     : https://prove2.me/theorems/7044dafe-5a19-4031-ae0b-ba514de0194a
+-- title:
+--   Fiber Bundle
+-- statement:
+--   Definitions and structural lemmas for Fiber Bundle, from The Lean-QECert contributors's pinned Lean-QECert development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/QudeLeap/Lean-QECert/blob/4a64933303628b4f94c4567347e86636853f64a4/QEC/Coding/FiberBundle.lean
+
+import Definitions.hex_96.hex_4f.Def_QEC_Coding_FiberBundle_ClassicalLDPCBalance
+import Definitions.hex_f5.hex_14.Def_QEC_Coding_FiberBundle_CohomologyDistance
+import Definitions.hex_19.hex_6a.Def_QEC_Coding_FiberBundle_CohomologyRepresentatives
+import Definitions.hex_9d.hex_63.Def_QEC_Coding_FiberBundle_Core
+import Definitions.hex_3c.hex_14.Def_QEC_Coding_FiberBundle_Distance
+import Definitions.hex_df.hex_e2.Def_QEC_Coding_FiberBundle_ExplicitFamily
+import Definitions.hex_7e.hex_ca.Def_QEC_Coding_FiberBundle_ExplicitFamily_Asymptotics
+import Definitions.hex_c3.hex_ad.Def_QEC_Coding_FiberBundle_ExplicitFamily_CohomologyDimension
+import Definitions.hex_97.hex_13.Def_QEC_Coding_FiberBundle_ExplicitFamily_DistanceBalancing
+import Definitions.hex_ea.hex_c8.Def_QEC_Coding_FiberBundle_ExplicitFamily_DistanceBalancingLocality
+import Definitions.hex_9e.hex_dd.Def_QEC_Coding_FiberBundle_ExplicitFamily_HomologyDimension
+import Definitions.hex_d9.hex_a8.Def_QEC_Coding_FiberBundle_ExplicitFamily_InitialCode
+import Definitions.hex_74.hex_1e.Def_QEC_Coding_FiberBundle_ExplicitFamily_InitialLocality
+import Definitions.hex_55.hex_9c.Def_QEC_Coding_FiberBundle_ExplicitFamily_Parameters
+import Definitions.hex_d5.hex_2d.Def_QEC_Coding_FiberBundle_HomologyRepresentatives
+import Definitions.hex_3b.hex_1a.Def_QEC_Coding_FiberBundle_PartitionedChecksProbability
+import Definitions.hex_85.hex_1d.Def_QEC_Coding_FiberBundle_RandomBase
+import Definitions.hex_1c.hex_db.Def_QEC_Coding_FiberBundle_RandomBase_Distance
+import Definitions.hex_2d.hex_fd.Def_QEC_Coding_FiberBundle_RandomBase_Expansion
+import Definitions.hex_99.hex_c4.Def_QEC_Coding_FiberBundle_RandomBase_ExpansionProbability
+import Definitions.hex_e2.hex_e1.Def_QEC_Coding_FiberBundle_RandomBase_Rank
+import Definitions.hex_60.hex_1e.Def_QEC_Coding_FiberBundle_RandomTwist
+import Definitions.hex_6e.hex_cf.Def_QEC_Coding_FiberBundle_TwistGraph
+import Definitions.hex_7c.hex_e9.Def_QEC_Coding_FiberBundle_TwistGraphFourier
+import Definitions.hex_16.hex_7f.Def_QEC_Coding_FiberBundle_TwistGraphLTC
+import Definitions.hex_df.hex_aa.Def_QEC_Coding_FiberBundle_TwistGraphMixing
+import Definitions.hex_c0.hex_36.Def_QEC_Coding_FiberBundle_TwistGraphOperator
+import Definitions.hex_02.hex_0d.Def_QEC_Coding_FiberBundle_TwistGraphSpectral
+import Definitions.hex_a1.hex_f7.Def_QEC_Coding_FiberBundle_TwistGraphSpectrumProbability
+import Definitions.hex_60.hex_fd.Def_QEC_Coding_FiberBundle_WeightReduction
+import Definitions.hex_8c.hex_e4.Def_QEC_Coding_FiberBundle_WeightReductionDistance
+import Definitions.hex_9e.hex_98.Def_QEC_Coding_FiberBundle_WeightReductionParameters
+set_option autoImplicit false
+
+

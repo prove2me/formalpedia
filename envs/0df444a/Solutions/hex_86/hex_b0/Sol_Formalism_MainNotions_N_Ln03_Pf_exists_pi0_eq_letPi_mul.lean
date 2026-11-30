@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.N.Ln03.Pf.exists_pi0_eq_letPi_mul
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T21:28:16.16299+00:00
+-- url     : https://prove2.me/submissions/1f0601af-933b-4078-9981-f2b0844b2a5a
+
+import Definitions.hex_05.hex_53.Def_Formalism_SharpRestriction_LevelLetterCocycles_LevelKernelDetection_PfMapFl
+import Definitions.hex_f1.hex_45.Def_Formalism_SharpRestriction_LevelLetterCocycles_LevelKernelDetection_GaloisActionFrobeniusComm
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.N Formalism.MainNotions.N.Ln03 Formalism.MainNotions.N.Ln03.Pf
+open Formalism.WeaklyAdmissibleFiltrations Formalism.BasicNotions Formalism.MainNotions.WachCoordinates Formalism.MainNotions.WachCoordinates.Br Formalism.ExponentWindows Formalism.ExponentWindows.G Formalism.MainNotions.N.Ln03 TensorProduct
+variable {G : Type} [Group G] [TopologicalSpace G] {Qp K₀ K : Type} [Field Qp] [Field K₀] [Field K]
+    [Algebra Qp K₀] [Algebra Qp K] [Algebra K₀ K] [IsScalarTower Qp K₀ K]
+    {B BdR : Type} [CommRing B] [CommRing BdR] [Algebra Qp B] [Algebra K₀ B] [IsScalarTower Qp K₀ B]
+    [Algebra Qp BdR] [Algebra K₀ BdR] [Algebra K BdR] [IsScalarTower Qp K BdR]
+    [IsScalarTower K₀ K BdR] [IsScalarTower Qp K₀ BdR]
+    {PD : PeriodData G Qp K₀ K B BdR} {LL : Type} [Field LL] [Algebra Qp LL]
+    {O : Type} [CommRing O] [Algebra O LL] [TopologicalSpace LL]
+    {v : AddValuation LL (WithTop ℚ)} {n : ℕ} [NeZero n] {W : LocWach PD LL O v n}
+    {hR : Ring9 W}
+variable {T : LocLat G Qp LL O}
+namespace Formalism.MainNotions.N.Ln03.Pf
+theorem _root_.solution (hR : Ring9 W) : ∃ u : LetA O n, W.π₀ = (letπ : LetA O n) * u := by
+  obtain ⟨w, -, hw⟩ := π₀₁_eq hR
+  have hp : 1 ≤ PD.p - 1 := by
+    have := PD.hp.two_le
+    omega
+  refine ⟨fun _ => w * PowerSeries.X ^ (PD.p - 1 - 1), ?_⟩
+  funext j
+  show W.π₀₁ = PowerSeries.X * (w * PowerSeries.X ^ (PD.p - 1 - 1))
+  rw [hw]
+  conv_lhs => rw [← Nat.sub_add_cancel hp, pow_succ]
+  ring
+end Formalism.MainNotions.N.Ln03.Pf

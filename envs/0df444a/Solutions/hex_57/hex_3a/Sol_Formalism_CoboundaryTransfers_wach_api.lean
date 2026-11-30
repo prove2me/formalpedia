@@ -1,0 +1,55 @@
+-- Prove2me | solution 1 for Formalism.CoboundaryTransfers.wach_api
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-25T16:18:18.940617+00:00
+-- url     : https://prove2.me/submissions/b1c9a23c-e3d8-4c0a-ae21-51d210a1720b
+
+import Definitions.hex_86.hex_5f.Def_Formalism_CoboundaryTransfers_GammaStableTransfers_MemCoboundariesOfIsOneCoboundary
+import Definitions.hex_c1.hex_e2.Def_Formalism_CoboundaryTransfers_GammaStableTransfers_GammaStableOfGammaQUnitHolds
+import Definitions.hex_c5.hex_1f.Def_Formalism_CoboundaryTransfers_GammaStableTransfers_DiffOneSmulOfTower
+import Definitions.hex_86.hex_bb.Def_Formalism_CoboundaryTransfers_GammaStableTransfers_TorsionKilledCriterionHolds
+import Definitions.hex_7d.hex_24.Def_Formalism_CoboundaryTransfers_GammaStableTransfers_BridgeCL
+import Definitions.hex_e6.hex_4e.Def_Formalism_CoboundaryTransfers_GammaStableTransfers_BridgeLIFT
+import Definitions.hex_9e.hex_8b.Def_Formalism_CoboundaryTransfers_GammaStableTransfers_DepthPageFirstZetaFactorEqPrimePower
+import Definitions.hex_c7.hex_c2.Def_Formalism_CoboundaryTransfers_GammaStableTransfers_Transfer
+import Definitions.hex_14.hex_d4.Def_Formalism_CoboundaryTransfers_GammaStableTransfers_WachLatticeNonemptyGamma
+import Definitions.hex_01.hex_bc.Def_Formalism_CoboundaryTransfers_GammaStableTransfers_IntegralWachDefinitions
+import Definitions.hex_3a.hex_19.Def_Formalism_CoboundaryTransfers_WachBridges
+import Theorems.hex_bc.hex_3b.Thm_Formalism_CL_W_gammaImageProduct_holds
+import Theorems.hex_59.hex_34.Thm_Formalism_CoboundaryTransfers_cochainsSubmodules_holds
+import Theorems.hex_98.hex_92.Thm_Formalism_CoboundaryTransfers_cocycleLiftOfExact_holds
+import Theorems.hex_1c.hex_6a.Thm_Formalism_CoboundaryTransfers_cocyclesFinite_holds
+import Theorems.hex_3d.hex_f5.Thm_Formalism_CoboundaryTransfers_cokernelLengthBound_holds
+import Theorems.hex_7f.hex_9f.Thm_Formalism_CoboundaryTransfers_differentialsComplex_holds
+import Theorems.hex_e4.hex_89.Thm_Formalism_CoboundaryTransfers_finiteClassesLift_holds
+import Theorems.hex_f8.hex_66.Thm_Formalism_CoboundaryTransfers_gammaGradedStep_holds
+import Theorems.hex_61.hex_7f.Thm_Formalism_CoboundaryTransfers_gammaImageProduct_holds
+import Theorems.hex_39.hex_df.Thm_Formalism_CoboundaryTransfers_gammaStableOfGammaQUnit_holds
+import Theorems.hex_ea.hex_58.Thm_Formalism_CoboundaryTransfers_homPreservesCochains_holds
+import Theorems.hex_c5.hex_ec.Thm_Formalism_CoboundaryTransfers_integral_wach_definitions
+import Theorems.hex_85.hex_52.Thm_Formalism_CoboundaryTransfers_liftsAt_mono
+import Theorems.hex_14.hex_fe.Thm_Formalism_CoboundaryTransfers_torsionKilledCriterion_holds
+import Theorems.hex_c4.hex_63.Thm_Formalism_CoboundaryTransfers_wach_lattice_nonempty_Q
+import Theorems.hex_68.hex_36.Thm_Formalism_CoboundaryTransfers_wach_lattice_nonempty_gamma
+import Theorems.hex_75.hex_59.Thm_Formalism_CoboundaryTransfers_wach_lattice_nonempty_unramified
+import Theorems.hex_26.hex_2f.Thm_Formalism_LIFT_gammaGradedStep_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.CoboundaryTransfers
+namespace Formalism.CoboundaryTransfers
+theorem _root_.solution : Complex ∧ Submods ∧ CocZf ∧ HomMaps ∧ GammaQNOf ∧ DiagramChase₂ ∧ CoboundaryTransfer ∧
+    GradedStep ∧ GammaOnto ∧ ColBound ∧ LiftHf ∧ Mono ∧ IntDefs ∧ NonemptyQ ∧ NonemptyU ∧
+    NonemptyG :=
+  ⟨differentialsComplex_holds, cochainsSubmodules_holds, cocyclesFinite_holds, homPreservesCochains_holds, gammaStableOfGammaQUnit_holds, cocycleLiftOfExact_holds,
+    torsionKilledCriterion_holds, gammaGradedStep_holds, gammaImageProduct_holds, cokernelLengthBound_holds, finiteClassesLift_holds, liftsAt_mono,
+    integral_wach_definitions, wach_lattice_nonempty_Q, wach_lattice_nonempty_unramified, wach_lattice_nonempty_gamma⟩
+end Formalism.CoboundaryTransfers

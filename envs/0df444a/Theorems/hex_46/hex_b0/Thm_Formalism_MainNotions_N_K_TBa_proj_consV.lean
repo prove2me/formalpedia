@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_46.hex_b0.Thm_Formalism_MainNotions_N_K_TBa_proj_consV
+-- name    : Formalism.MainNotions.N.K.TBa.proj_consV
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-27T19:35:03.37244+00:00
+-- url     : https://prove2.me/theorems/46b02a60-106a-56dc-a087-e52a6f67d392
+-- title:
+--   TBa: proj cons V
+-- statement:
+--   The TBa construction uses the proj cons V property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/AdmissibleDesigns/TensSubsingleton.lean#L184-L185
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/AdmissibleDesigns/TensSubsingleton.lean#L184-L185
+
+import Definitions.hex_95.hex_eb.Def_Formalism_SharpRestriction_LevelLetterCocycles_DecompositionData
+import Definitions.hex_47.hex_00.Def_Formalism_AdmissibleDesigns_TensSubsingleton
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Classical
+open Formalism Formalism.MainNotions Formalism.MainNotions.N Formalism.MainNotions.N.K Formalism.MainNotions.N.K.TBa
+open Module Formalism.WeaklyAdmissibleFiltrations Formalism.MainNotions Formalism.MainNotions.N TensorProduct
+variable {G : Type} [Group G] [TopologicalSpace G] {Qp K₀ K : Type} [Field Qp] [Field K₀] [Field K]
+    [Algebra Qp K₀] [Algebra Qp K] [Algebra K₀ K] [IsScalarTower Qp K₀ K]
+    {B BdR : Type} [CommRing B] [CommRing BdR] [Algebra Qp B] [Algebra K₀ B] [IsScalarTower Qp K₀ B]
+    [Algebra Qp BdR] [Algebra K₀ BdR] [Algebra K BdR] [IsScalarTower Qp K BdR]
+    [IsScalarTower K₀ K BdR] [IsScalarTower Qp K₀ BdR]
+    (PD : PeriodData G Qp K₀ K B BdR)
+    {LL : Type} [Field LL] [Algebra Qp LL] [TopologicalSpace LL] [IsTopologicalRing LL]
+    {O : Type} [CommRing O] [Algebra O LL]
+variable {W : Type} [AddCommGroup W] [Module LL W]
+
+theorem Formalism.MainNotions.N.K.TBa.proj_consV (m : ℕ) (v : W) : LinearMap.proj (R := LL) (φ := fun _ : Fin (m + 1) => W) 0 (consV (LL := LL) m v) = v := by sorry

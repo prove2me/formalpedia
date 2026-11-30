@@ -1,0 +1,164 @@
+-- Prove2me | solution 1 for OAI.NuclearUltrapower.SOS.residual_l1
+-- status  : ACCEPTED   (prove)
+-- author  : @dbenbenn
+-- created : 2026-10-30T16:45:38.347691+00:00
+-- url     : https://prove2.me/submissions/55f5b423-46d0-4671-8ca3-42533a06bba4
+
+import Mathlib
+import Definitions.hex_e1.hex_cd.Def_OAIQ019N049
+import Theorems.hex_3c.hex_e3.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_0
+import Theorems.hex_e2.hex_89.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_1
+import Theorems.hex_d9.hex_ae.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_10
+import Theorems.hex_4e.hex_aa.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_100
+import Theorems.hex_82.hex_0a.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_101
+import Theorems.hex_0f.hex_70.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_102
+import Theorems.hex_bf.hex_1b.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_103
+import Theorems.hex_cf.hex_71.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_104
+import Theorems.hex_a9.hex_69.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_105
+import Theorems.hex_ae.hex_b6.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_106
+import Theorems.hex_8c.hex_8d.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_107
+import Theorems.hex_a6.hex_fa.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_108
+import Theorems.hex_11.hex_73.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_109
+import Theorems.hex_5a.hex_52.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_11
+import Theorems.hex_c0.hex_39.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_110
+import Theorems.hex_9f.hex_c6.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_111
+import Theorems.hex_2b.hex_74.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_112
+import Theorems.hex_62.hex_7f.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_113
+import Theorems.hex_7b.hex_1e.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_114
+import Theorems.hex_b9.hex_a1.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_115
+import Theorems.hex_de.hex_2b.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_116
+import Theorems.hex_8b.hex_cd.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_117
+import Theorems.hex_d8.hex_ab.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_118
+import Theorems.hex_b2.hex_62.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_119
+import Theorems.hex_11.hex_49.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_12
+import Theorems.hex_7f.hex_5f.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_120
+import Theorems.hex_a5.hex_f9.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_121
+import Theorems.hex_72.hex_88.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_122
+import Theorems.hex_63.hex_e0.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_123
+import Theorems.hex_1e.hex_42.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_124
+import Theorems.hex_1d.hex_dc.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_125
+import Theorems.hex_f4.hex_c5.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_126
+import Theorems.hex_ce.hex_ef.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_127
+import Theorems.hex_f7.hex_f9.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_13
+import Theorems.hex_bb.hex_a7.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_14
+import Theorems.hex_da.hex_ee.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_15
+import Theorems.hex_38.hex_25.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_16
+import Theorems.hex_14.hex_66.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_17
+import Theorems.hex_56.hex_ba.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_18
+import Theorems.hex_87.hex_2d.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_19
+import Theorems.hex_97.hex_94.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_2
+import Theorems.hex_d3.hex_37.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_20
+import Theorems.hex_12.hex_72.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_21
+import Theorems.hex_7f.hex_2b.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_22
+import Theorems.hex_08.hex_e7.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_23
+import Theorems.hex_3b.hex_db.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_24
+import Theorems.hex_32.hex_8f.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_25
+import Theorems.hex_da.hex_f7.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_26
+import Theorems.hex_bb.hex_93.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_27
+import Theorems.hex_bd.hex_35.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_28
+import Theorems.hex_78.hex_ab.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_29
+import Theorems.hex_01.hex_93.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_3
+import Theorems.hex_9c.hex_73.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_30
+import Theorems.hex_a8.hex_e0.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_31
+import Theorems.hex_c2.hex_4c.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_32
+import Theorems.hex_35.hex_8b.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_33
+import Theorems.hex_bf.hex_16.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_34
+import Theorems.hex_e3.hex_8a.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_35
+import Theorems.hex_c6.hex_8a.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_36
+import Theorems.hex_06.hex_dd.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_37
+import Theorems.hex_2e.hex_8b.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_38
+import Theorems.hex_f4.hex_3b.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_39
+import Theorems.hex_31.hex_5b.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_4
+import Theorems.hex_c5.hex_60.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_40
+import Theorems.hex_cd.hex_e6.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_41
+import Theorems.hex_da.hex_d0.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_42
+import Theorems.hex_6d.hex_dc.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_43
+import Theorems.hex_65.hex_d2.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_44
+import Theorems.hex_c0.hex_52.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_45
+import Theorems.hex_39.hex_90.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_46
+import Theorems.hex_45.hex_07.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_47
+import Theorems.hex_21.hex_3c.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_48
+import Theorems.hex_29.hex_38.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_49
+import Theorems.hex_5d.hex_26.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_5
+import Theorems.hex_f8.hex_50.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_50
+import Theorems.hex_20.hex_94.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_51
+import Theorems.hex_58.hex_72.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_52
+import Theorems.hex_86.hex_4f.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_53
+import Theorems.hex_93.hex_13.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_54
+import Theorems.hex_d6.hex_04.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_55
+import Theorems.hex_ae.hex_d0.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_56
+import Theorems.hex_40.hex_81.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_57
+import Theorems.hex_82.hex_0f.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_58
+import Theorems.hex_6d.hex_78.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_59
+import Theorems.hex_87.hex_ef.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_6
+import Theorems.hex_77.hex_59.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_60
+import Theorems.hex_1e.hex_4c.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_61
+import Theorems.hex_29.hex_71.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_62
+import Theorems.hex_3b.hex_ec.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_63
+import Theorems.hex_22.hex_5d.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_64
+import Theorems.hex_5b.hex_0b.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_65
+import Theorems.hex_d4.hex_c0.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_66
+import Theorems.hex_98.hex_b8.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_67
+import Theorems.hex_5a.hex_fc.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_68
+import Theorems.hex_13.hex_28.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_69
+import Theorems.hex_c3.hex_dd.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_7
+import Theorems.hex_1d.hex_7a.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_70
+import Theorems.hex_cd.hex_be.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_71
+import Theorems.hex_5c.hex_37.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_72
+import Theorems.hex_34.hex_25.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_73
+import Theorems.hex_47.hex_9e.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_74
+import Theorems.hex_60.hex_64.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_75
+import Theorems.hex_68.hex_e5.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_76
+import Theorems.hex_e1.hex_5c.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_77
+import Theorems.hex_d6.hex_9b.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_78
+import Theorems.hex_61.hex_3a.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_79
+import Theorems.hex_c9.hex_8a.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_8
+import Theorems.hex_a0.hex_0c.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_80
+import Theorems.hex_46.hex_a2.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_81
+import Theorems.hex_eb.hex_67.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_82
+import Theorems.hex_c5.hex_55.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_83
+import Theorems.hex_e6.hex_9d.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_84
+import Theorems.hex_4b.hex_d1.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_85
+import Theorems.hex_7f.hex_dd.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_86
+import Theorems.hex_ba.hex_fc.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_87
+import Theorems.hex_ce.hex_28.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_88
+import Theorems.hex_d7.hex_be.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_89
+import Theorems.hex_fd.hex_4d.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_9
+import Theorems.hex_02.hex_2c.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_90
+import Theorems.hex_53.hex_85.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_91
+import Theorems.hex_0f.hex_ba.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_92
+import Theorems.hex_09.hex_b6.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_93
+import Theorems.hex_9f.hex_a1.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_94
+import Theorems.hex_94.hex_b1.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_95
+import Theorems.hex_5f.hex_40.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_96
+import Theorems.hex_e9.hex_f9.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_97
+import Theorems.hex_00.hex_51.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_98
+import Theorems.hex_37.hex_b3.Thm_OAI_NuclearUltrapower_SOS_bucket_l1_99
+import Theorems.hex_00.hex_ce.Thm_OAI_NuclearUltrapower_SOS_intL1_flatten
+
+section
+-- module Solutions.OAIQ019_Nuc.NuclearUltrapower_SOSSemantics
+attribute [-instance] _root_.OAI.NuclearUltrapower.GroupStarAlgebra.instInvolutiveStarMonoidAlgebraComplex_solutions _root_.OAI.NuclearUltrapower.GroupStarAlgebra.instSeminormedRingMonoidAlgebraComplex_solutions _root_.OAI.NuclearUltrapower.GroupStarAlgebra.instStarAddMonoidMonoidAlgebraComplex_solutions _root_.OAI.NuclearUltrapower.GroupStarAlgebra.instStarMonoidAlgebraComplex_solutions _root_.OAI.NuclearUltrapower.UniversalCompletion.completionInvolutiveStar _root_.OAI.NuclearUltrapower.UniversalCompletion.completionNormedAlgebra _root_.OAI.NuclearUltrapower.UniversalCompletion.completionStar _root_.OAI.NuclearUltrapower.UniversalCompletion.completionStarRing _root_.OAI.NuclearUltrapower.lp_finiteDimensional _root_.OAI.NuclearUltrapower.strongDualInner
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+namespace OAI
+
+section
+
+namespace NuclearUltrapower.SOS
+variable {A : Type*} [AddCommGroup A]
+
+theorem residual_l1_oai : intL1 residual = 29562852800 := by
+  simp only [residual, intL1_flatten, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, bucket_l1_0, bucket_l1_1, bucket_l1_2, bucket_l1_3, bucket_l1_4, bucket_l1_5, bucket_l1_6, bucket_l1_7, bucket_l1_8, bucket_l1_9, bucket_l1_10, bucket_l1_11, bucket_l1_12, bucket_l1_13, bucket_l1_14, bucket_l1_15, bucket_l1_16, bucket_l1_17, bucket_l1_18, bucket_l1_19, bucket_l1_20, bucket_l1_21, bucket_l1_22, bucket_l1_23, bucket_l1_24, bucket_l1_25, bucket_l1_26, bucket_l1_27, bucket_l1_28, bucket_l1_29, bucket_l1_30, bucket_l1_31, bucket_l1_32, bucket_l1_33, bucket_l1_34, bucket_l1_35, bucket_l1_36, bucket_l1_37, bucket_l1_38, bucket_l1_39, bucket_l1_40, bucket_l1_41, bucket_l1_42, bucket_l1_43, bucket_l1_44, bucket_l1_45, bucket_l1_46, bucket_l1_47, bucket_l1_48, bucket_l1_49, bucket_l1_50, bucket_l1_51, bucket_l1_52, bucket_l1_53, bucket_l1_54, bucket_l1_55, bucket_l1_56, bucket_l1_57, bucket_l1_58, bucket_l1_59, bucket_l1_60, bucket_l1_61, bucket_l1_62, bucket_l1_63, bucket_l1_64, bucket_l1_65, bucket_l1_66, bucket_l1_67, bucket_l1_68, bucket_l1_69, bucket_l1_70, bucket_l1_71, bucket_l1_72, bucket_l1_73, bucket_l1_74, bucket_l1_75, bucket_l1_76, bucket_l1_77, bucket_l1_78, bucket_l1_79, bucket_l1_80, bucket_l1_81, bucket_l1_82, bucket_l1_83, bucket_l1_84, bucket_l1_85, bucket_l1_86, bucket_l1_87, bucket_l1_88, bucket_l1_89, bucket_l1_90, bucket_l1_91, bucket_l1_92, bucket_l1_93, bucket_l1_94, bucket_l1_95, bucket_l1_96, bucket_l1_97, bucket_l1_98, bucket_l1_99, bucket_l1_100, bucket_l1_101, bucket_l1_102, bucket_l1_103, bucket_l1_104, bucket_l1_105, bucket_l1_106, bucket_l1_107, bucket_l1_108, bucket_l1_109, bucket_l1_110, bucket_l1_111, bucket_l1_112, bucket_l1_113, bucket_l1_114, bucket_l1_115, bucket_l1_116, bucket_l1_117, bucket_l1_118, bucket_l1_119, bucket_l1_120, bucket_l1_121, bucket_l1_122, bucket_l1_123, bucket_l1_124, bucket_l1_125, bucket_l1_126, bucket_l1_127]
+  norm_num
+
+end NuclearUltrapower.SOS
+end
+
+end OAI
+end
+
+theorem solution : type_of% @OAI.NuclearUltrapower.SOS.residual_l1_oai := @OAI.NuclearUltrapower.SOS.residual_l1_oai

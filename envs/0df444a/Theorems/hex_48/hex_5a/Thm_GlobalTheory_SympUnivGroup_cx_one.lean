@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_48.hex_5a.Thm_GlobalTheory_SympUnivGroup_cx_one
+-- name    : GlobalTheory.SympUnivGroup.cx_one
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-27T10:47:18.155706+00:00
+-- url     : https://prove2.me/theorems/485a5436-3a78-4e9f-a7a1-764548434542
+-- title:
+--   Symp Univ Group: cx one
+-- statement:
+--   The Symp Univ Group construction uses the cx one property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelActionIsMulAction.lean#L44-L51
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SiegelActionIsMulAction.lean#L44-L51
+
+import Mathlib
+import Definitions.hex_43.hex_d6.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_SiegelReframe
+import Definitions.hex_c5.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsMoreLast
+import Definitions.hex_b2.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapOfRealAdd
+import Definitions.hex_05.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsFurtherAlt
+import Definitions.hex_31.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapOfRealOne
+import Definitions.hex_cb.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegelActionIsMulAction
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix MeasureTheory GlobalTheory.IndefiniteRowSideFullHecke.SiegelReframe
+open scoped Real ContDiff
+open GlobalTheory GlobalTheory.SympUnivGroup
+variable {g : ℕ}
+
+theorem GlobalTheory.SympUnivGroup.cx_one {m : Type} [DecidableEq m] : cx (1 : Matrix m m ℝ) = 1 := by sorry

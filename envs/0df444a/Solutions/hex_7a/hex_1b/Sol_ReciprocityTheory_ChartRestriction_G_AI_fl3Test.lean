@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.G.AI.fl3Test
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-27T05:25:42.021955+00:00
+-- url     : https://prove2.me/submissions/f35a2c90-084f-4ed5-962f-30d9754ba731
+
+import Definitions.hex_b6.hex_7f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_KrullDimQuotientEqOneIffEqBot
+import Definitions.hex_85.hex_c7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_LengthTwoGeneratorQuotient
+import Definitions.hex_57.hex_21.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_IntegralMulLogZeroOne
+import Definitions.hex_e4.hex_26.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_CardQuotEqNatAbsNorm
+import Definitions.hex_35.hex_65.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_TsgPolyVolPolyCoeffEven
+import Definitions.hex_eb.hex_c1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_KappaB
+import Definitions.hex_30.hex_e7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_Inhabit
+import Definitions.hex_d5.hex_b2.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection
+import Theorems.hex_8d.hex_c3.Thm_ReciprocityTheory_ChartRestriction_G_AI_fl3Test_thm
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.AI
+namespace ReciprocityTheory.ChartRestriction.G.AI
+theorem _root_.solution : FlatnessTestCriterion := fl3Test_thm
+end ReciprocityTheory.ChartRestriction.G.AI

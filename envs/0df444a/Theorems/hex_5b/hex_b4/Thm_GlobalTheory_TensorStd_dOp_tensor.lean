@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_5b.hex_b4.Thm_GlobalTheory_TensorStd_dOp_tensor
+-- name    : GlobalTheory.TensorStd.dOp_tensor
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-29T02:57:05.39695+00:00
+-- url     : https://prove2.me/theorems/5bb479d8-c201-56da-ac5e-1810795144d2
+-- title:
+--   Tensor Std: d Op tensor
+-- statement:
+--   The Tensor Std construction uses the d Op tensor property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/JetHarmonics/CoefHasDerivAt.lean#L39-L61
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/JetHarmonics/CoefHasDerivAt.lean#L39-L61
+
+import Mathlib
+import Definitions.hex_33.hex_3a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DifferentialOperatorBracket
+import Definitions.hex_03.hex_15.Def_Formalism_RealPlaceAnalysis_ThirdArithmeticHolds
+import Definitions.hex_20.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_CoefHasDerivAt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Formalism.QuantumDeterminants Formalism.FourierDecayAlt.Q Formalism.FourierDecayAlt.Qr
+open Formalism.REAL (qdet GlRel IsHW)
+open Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.QrD
+open GlobalTheory GlobalTheory.TensorStd
+attribute [local instance] Matrix.normedAddCommGroup Matrix.normedSpace
+
+theorem GlobalTheory.TensorStd.dOp_tensor {V : Type} [NormedAddCommGroup V] [InnerProductSpace ℂ V] [FiniteDimensional ℂ V] {k r : ℕ}
+    {z : Fin (2 * r + k + 1) → ℂ} {π : Mx k r → (V →L[ℂ] V)} {B : Fin k → (Fin (2 * r + k + 1) → ℂ)}
+    {πt : Mx k r → ((PiLp 2 (fun _ : Fin k => V)) →L[ℂ] (PiLp 2 (fun _ : Fin k => V)))}
+    (hπ : IsRepW k r z π) (hπt : IsRepW k r z πt) (hB : IsFrameOf k r [z] B)
+    (hf : ∀ h ∈ UWset k r z, ∀ y c, πt h y c = ∑ d, herm (Hpk k r) (h *ᵥ B d) (B c) • π h (y d))
+    {X : Mx k r} (hX : InLieW k r z X) (y : PiLp 2 (fun _ : Fin k => V)) (c : Fin k) :
+    dOp πt X y c = dOp π X (y c) + ∑ d, herm (Hpk k r) (X *ᵥ B d) (B c) • y d := by sorry

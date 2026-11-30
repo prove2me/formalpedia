@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_a8.hex_a1.Thm_HsVirial_testNorm_axis3_sq
+-- name    : HsVirial.testNorm_axis3_sq
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-29T18:29:43.626105+00:00
+-- url     : https://prove2.me/theorems/a8a1cf4e-b043-5987-a191-3a77e9b844e7
+-- title:
+--   Hs Virial: test Norm axis3 sq
+-- statement:
+--   The Hs Virial construction uses the test Norm axis3 sq property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/ukiyois/hs-virial-nbc-identity/blob/6ff2cea17ea9320d8974b76f26bd502b4a4076a9/lean/HardSphereClosePair.lean#L59-L68
+-- source:
+--   https://github.com/ukiyois/hs-virial-nbc-identity/blob/6ff2cea17ea9320d8974b76f26bd502b4a4076a9/lean/HardSphereClosePair.lean#L59-L68
+
+import Definitions.hex_f0.hex_0d.Def_HardSphereCompound
+import Definitions.hex_83.hex_b4.Def_HardSphereTreeDifference
+import Mathlib.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.MeasureTheory.Integral.Prod
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import Definitions.hex_07.hex_ba.Def_HardSphereClosePair
+set_option autoImplicit true
+open HsVirial
+open Set
+open Metric
+open MeasureTheory
+open scoped BigOperators ENNReal
+noncomputable section
+
+theorem HsVirial.testNorm_axis3_sq (s : ℝ) (y : HS2) :
+    ‖testAxis3 s y‖ ^ 2 = s ^ 2 + ‖y‖ ^ 2 := by sorry

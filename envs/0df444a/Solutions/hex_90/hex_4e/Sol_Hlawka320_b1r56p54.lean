@@ -1,0 +1,804 @@
+-- Prove2me | solution 1 for Hlawka320.b1r56p54
+-- status  : ACCEPTED   (prove)
+-- author  : @DavidDenisov
+-- created : 2026-11-29T17:45:37.969148+00:00
+-- url     : https://prove2.me/submissions/8c12aecc-f2dc-4686-a7df-8aede48453a4
+
+import Definitions.hex_3c.hex_a9.Def_Hlawka350ReplayProjections
+
+section
+open scoped BigOperators
+open HlawkaSchatten.DiagonalConstruction
+namespace HlawkaSchatten.DiagonalCutoff6
+theorem total_eq (X : Fin 3 → Fin 3 → ℝ) : total X = X 0+X 1+X 2 := by
+  simp [total,Fin.sum_univ_three]
+end HlawkaSchatten.DiagonalCutoff6
+open HlawkaSchatten.DiagonalCutoff4 HlawkaSchatten.DiagonalCutoff6
+namespace HlawkaSchatten.MiddlePrimal
+@[simp] theorem dot_unit (i : Fin 16) (z : Fin 16 → ℝ) : dotForm (unitForm i) z=z i := by
+  simp only [dotForm,unitForm,apply_ite (fun r : ℚ => (r:ℝ)),Rat.cast_one,Rat.cast_zero,ite_mul,one_mul,zero_mul,
+    Finset.sum_ite_eq',Finset.mem_univ,if_true]
+
+@[simp] theorem dot_add (a b : FrameForm) (z : Fin 16 → ℝ) :
+    dotForm (a+b) z=dotForm a z+dotForm b z := by
+  simp only [dotForm,Pi.add_apply,Rat.cast_add,add_mul,Finset.sum_add_distrib]
+
+@[simp] theorem dot_sub (a b : FrameForm) (z : Fin 16 → ℝ) :
+    dotForm (a-b) z=dotForm a z-dotForm b z := by
+  simp only [dotForm,Pi.sub_apply,Rat.cast_sub,sub_mul,Finset.sum_sub_distrib]
+
+@[simp] theorem dot_neg (a : FrameForm) (z : Fin 16 → ℝ) : dotForm (-a) z= -dotForm a z := by
+  simp only [dotForm,Pi.neg_apply,Rat.cast_neg,neg_mul,Finset.sum_neg_distrib]
+
+@[simp] theorem dot_mul_const (k : ℚ) (a : FrameForm) (z : Fin 16 → ℝ) :
+    dotForm (fun i => k*a i) z=(k:ℝ)*dotForm a z := by
+  simp only [dotForm,Rat.cast_mul,Finset.mul_sum,mul_assoc]
+
+@[simp] theorem dot_coord (p : ℝ) (X : Matrix3) (i j : Fin 3) :
+    dotForm (coordForm i j) (chartPoint p X)=X i j := by
+  rw [coordForm,dot_unit]
+  fin_cases i <;> fin_cases j <;> rfl
+
+@[simp] theorem dot_total (p : ℝ) (X : Matrix3) (j : Fin 3) :
+    dotForm (totalForm j) (chartPoint p X)=total X j := by
+  simp only [totalForm,dot_add,dot_coord,total_eq,Pi.add_apply]
+
+@[simp] theorem dot_pairCoord (p : ℝ) (X : Matrix3) (i j : Fin 3) :
+    dotForm (pairCoordForm i j) (chartPoint p X)=pair X i j := by
+  simp only [pairCoordForm,dot_sub,dot_total,dot_coord,pair,Pi.sub_apply]
+
+theorem positiveTailRanges {p k A d : ℝ} {X : Matrix3} {o : Fin 3 → Fin 3 → Fin 3}
+    (hX : PositiveOrdered p k A d X o) {rho : ℚ} (h : SmallPairTails (rho:ℝ) X) :
+    (tailRatioRanges rho).Contains X o (fun _ _ => true) := by
+  intro i
+  have hne (j : Fin 3) (hj : j≠0) : i≠o i j := by
+    exact fun he => hj (((hX.1.permutation i).1 ((hX.2 i).trans he)).symm)
+  have h₁ := h i (o i 1) (hne 1 (by decide))
+  have h₂ := h i (o i 2) (hne 2 (by decide))
+  have O := hX.1.ordered i
+  simp only [tailRatioRanges,Rat.cast_zero,zero_mul,signedPair,signValue,if_true,one_mul,hX.2] at O ⊢
+  exact ⟨O.1.trans O.2.1,h₁,O.1,h₂⟩
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open HlawkaSchatten.Threshold
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option Elab.async false
+set_option maxRecDepth 12000
+set_option maxHeartbeats 20000000
+
+def gridExponentsRelative105d32n128 : Array (ℕ × ℕ) := #[
+  (9999999999999, 10000000000002), (10112563711845, 10112563711848), (10225510581177, 10225510581180), (10338838949799, 10338838949802),
+  (10452547179315, 10452547179318), (10566633650745, 10566633650748), (10681096764152, 10681096764155), (10795934938274, 10795934938277),
+  (10911146610172, 10911146610175), (11026730234884, 11026730234887), (11142684285086, 11142684285089), (11259007250765, 11259007250768),
+  (11375697638903, 11375697638906), (11492753973160, 11492753973163), (11610174793574, 11610174793577), (11727958656263, 11727958656266),
+  (11846104133139, 11846104133142), (11964609811625, 11964609811628), (12083474294382, 12083474294385), (12202696199036, 12202696199039),
+  (12322274157926, 12322274157929), (12442206817840, 12442206817843), (12562492839772, 12562492839775), (12683130898676, 12683130898679),
+  (12804119683231, 12804119683234), (12925457895606, 12925457895609), (13047144251240, 13047144251243), (13169177478613, 13169177478616),
+  (13291556319035, 13291556319038), (13414279526437, 13414279526440), (13537345867158, 13537345867161), (13660754119751, 13660754119754),
+  (13784503074780, 13784503074783), (13908591534630, 13908591534633), (14033018313319, 14033018313322), (14157782236315, 14157782236318),
+  (14282882140352, 14282882140355), (14408316873256, 14408316873259), (14534085293774, 14534085293777), (14660186271402, 14660186271405),
+  (14786618686222, 14786618686225), (14913381428741, 14913381428744), (15040473399731, 15040473399734), (15167893510075, 15167893510078),
+  (15295640680615, 15295640680618), (15423713842004, 15423713842007), (15552111934560, 15552111934563), (15680833908125, 15680833908128),
+  (15809878721921, 15809878721924), (15939245344421, 15939245344424), (16068932753206, 16068932753209), (16198939934842, 16198939934845),
+  (16329265884744, 16329265884747), (16459909607055, 16459909607058), (16590870114523, 16590870114526), (16722146428372, 16722146428375),
+  (16853737578194, 16853737578197), (16985642601823, 16985642601826), (17117860545228, 17117860545231), (17250390462395, 17250390462398),
+  (17383231415220, 17383231415223), (17516382473403, 17516382473406), (17649842714336, 17649842714339), (17783611223007, 17783611223010),
+  (17917687091890, 17917687091893), (18052069420852, 18052069420855), (18186757317050, 18186757317053), (18321749894837, 18321749894840),
+  (18457046275668, 18457046275671), (18592645588003, 18592645588006), (18728546967221, 18728546967224), (18864749555526, 18864749555529),
+  (19001252501863, 19001252501866), (19138054961829, 19138054961832), (19275156097588, 19275156097591), (19412555077789, 19412555077792),
+  (19550251077482, 19550251077485), (19688243278043, 19688243278046), (19826530867085, 19826530867088), (19965113038391, 19965113038394),
+  (20103988991830, 20103988991833), (20243157933287, 20243157933290), (20382619074585, 20382619074588), (20522371633414, 20522371633417),
+  (20662414833262, 20662414833265), (20802747903343, 20802747903346), (20943370078525, 20943370078528), (21084280599269, 21084280599272),
+  (21225478711556, 21225478711559), (21366963666825, 21366963666828), (21508734721908, 21508734721911), (21650791138965, 21650791138968),
+  (21793132185425, 21793132185428), (21935757133918, 21935757133921), (22078665262223, 22078665262226), (22221855853203, 22221855853206),
+  (22365328194748, 22365328194751), (22509081579717, 22509081579720), (22653115305883, 22653115305886), (22797428675876, 22797428675879),
+  (22942020997127, 22942020997130), (23086891581815, 23086891581818), (23232039746817, 23232039746820), (23377464813650, 23377464813653),
+  (23523166108422, 23523166108425), (23669142961783, 23669142961786), (23815394708874, 23815394708877), (23961920689274, 23961920689277),
+  (24108720246959, 24108720246962), (24255792730246, 24255792730249), (24403137491754, 24403137491757), (24550753888351, 24550753888354),
+  (24698641281112, 24698641281115), (24846799035274, 24846799035277), (24995226520189, 24995226520192), (25143923109285, 25143923109288),
+  (25292888180018, 25292888180021), (25442121113832, 25442121113835), (25591621296121, 25591621296124), (25741388116178, 25741388116181),
+  (25891420967167, 25891420967170), (26041719246071, 26041719246074), (26192282353663, 26192282353666), (26343109694459, 26343109694462),
+  (26494200676685, 26494200676688), (26645554712236, 26645554712239), (26797171216643, 26797171216646), (26949049609030, 26949049609033),
+  (27101189312085, 27101189312088)
+]
+
+def supportGridRelative105d32n128 : PowerGrid 128 := ⟨fun i => gridExponentsRelative105d32n128[i.val]!⟩
+
+theorem supportGridValidRelative105d32n128 : supportGridRelative105d32n128.Valid (105/73:ℚ) (105/73:ℚ) := by
+  refine ⟨?_, by decide +kernel⟩
+  intro i
+  fin_cases i <;> decide +kernel
+
+
+end HlawkaSchatten.MiddlePrimal
+
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff6
+  HlawkaSchatten.MiddlePrimal HlawkaSchatten.Threshold HlawkaSchatten.LinearCertificate
+set_option autoImplicit false
+set_option maxHeartbeats 12000000
+set_option maxRecDepth 14000
+set_option Elab.async false
+
+namespace HlawkaSchatten.DiagonalCutoff4
+
+private theorem middlePrimalMainLeNorm {p : ℝ} (hp : 1 ≤ p) (X : Matrix3)
+    (orders : Fin 3 → Fin 3 → Fin 3) (signs : Fin 3 → Fin 3 → Bool) (i : Fin 3) :
+    signedPair X signs i (orders i 0) ≤ lpNorm p (pair X i) := by
+  calc
+    _ ≤ |signedPair X signs i (orders i 0)| := le_abs_self _
+    _ = |pair X i (orders i 0)| := abs_signedPair X signs i (orders i 0)
+    _ ≤ lpNorm p (pair X i) := by
+      simpa [Real.norm_eq_abs] using norm_apply_le_lpNorm hp (pair X i) (orders i 0)
+
+private theorem middlePrimalFullCap {p k A d : ℝ} (hp : 1 ≤ p) (hpa : (2099/640 : ℝ) ≤ p)
+    (X : Matrix3) (orders : Fin 3 → Fin 3 → Fin 3) (signs : Fin 3 → Fin 3 → Bool)
+    (hx : OrderedChart p k A d X orders signs) (i : Fin 3) :
+    lpNorm p (pair X i) ≤ signedPair X signs i (orders i 0) +
+      (2353390857321/10000000000000 : ℝ)*signedPair X signs i (orders i 1)+
+      (812829558493/5000000000000 : ℝ)*signedPair X signs i (orders i 2) := by
+  have h1 : (2:ℝ) ≤ (12353390857321/10000000000000 : ℝ) ^ (2099/640 : ℝ) := by
+    exact (by have H := HlawkaSchatten.Threshold.rational_rpow_lower (x:=(12353390857321/10000000000000:ℚ)) (y:=(2:ℚ)) (p:=(2099/640:ℚ)) ⟨12353390857321, 10000000000000, 0⟩ ⟨1, 1, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel); push_cast at H; exact H)
+  have h2 : (3:ℝ) ≤ (13979049974307/10000000000000 : ℝ) ^ (2099/640 : ℝ) := by
+    exact (by have H := HlawkaSchatten.Threshold.rational_rpow_lower (x:=(13979049974307/10000000000000:ℚ)) (y:=(3:ℚ)) (p:=(2099/640:ℚ)) ⟨13979049974307, 10000000000000, 0⟩ ⟨3, 2, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel); push_cast at H; exact H)
+  exact pilot_chart_majorant hp (by norm_num : 0 < (2099/640 : ℝ)) hpa (by norm_num : (0:ℝ) < 1) (by norm_num)
+    (by norm_num) (by norm_num) (by norm_num; exact h1) (by norm_num; exact h2) X orders signs hx i
+    (by simpa only [one_mul] using (hx.ordered i).2.2)
+
+private def θ : ChartParameters := ⟨(3251447413/2728700000:ℚ),(3059803221/1364350000:ℚ),(71317/100000:ℚ),(2353390857321/10000000000000:ℚ),(812829558493/5000000000000:ℚ)⟩
+private def cap_relativeHlawka320Band1BoxCap560540_0 : RectangleCap := ⟨⟨(0:ℚ),(1/8:ℚ),(0:ℚ),(1/8:ℚ)⟩,⟨(5000000003097/5000000000000:ℚ),(266219/100000000:ℚ),(266219/100000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560540_0_valid : cap_relativeHlawka320Band1BoxCap560540_0.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560540_0) (p:=(2099/640:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_relativeHlawka320Band1BoxCap560540_1 : RectangleCap := ⟨⟨(0:ℚ),(1/8:ℚ),(1/8:ℚ),(1/4:ℚ)⟩,⟨(4987222209347/5000000000000:ℚ),(133009/50000000:ℚ),(1155333/50000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560540_1_valid : cap_relativeHlawka320Band1BoxCap560540_1.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560540_1) (p:=(2099/640:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(106030637407/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(106030637407/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_relativeHlawka320Band1BoxCap560540_2 : RectangleCap := ⟨⟨(0:ℚ),(1/8:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(5000000003097/5000000000000:ℚ),(266219/100000000:ℚ),(1288443/100000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560540_2_valid : cap_relativeHlawka320Band1BoxCap560540_2.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560540_2) (p:=(2099/640:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(106030637407/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(106030637407/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_relativeHlawka320Band1BoxCap560540_3 : RectangleCap := ⟨⟨(1/8:ℚ),(1/4:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(4987222209347/5000000000000:ℚ),(1155333/50000000:ℚ),(1287471/100000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560540_3_valid : cap_relativeHlawka320Band1BoxCap560540_3.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560540_3) (p:=(2099/640:ℚ)) (caps:=![⟨(10918099763/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(106030637407/10000000000000:ℚ)⟩,⟨(106030637407/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(106030637407/10000000000000:ℚ),(106030637407/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_relativeHlawka320Band1BoxCap560540_4 : RectangleCap := ⟨⟨(0:ℚ),(1/4:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1288443/100000000:ℚ),(1288443/100000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560540_4_valid : cap_relativeHlawka320Band1BoxCap560540_4.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560540_4) (p:=(2099/640:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(106030637407/10000000000000:ℚ)⟩,⟨(106030637407/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(106030637407/10000000000000:ℚ),(106030637407/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def model_relativeHlawka320Band1BoxCap560540 : ChartReplay 128 46 5 where
+  parameters := θ
+  orders := ![![0,1,2],![1,0,2],![2,0,1]]
+  signs := (fun _ _ => true)
+  support := fun j => decodeChartSupport supportGridRelative105d32n128 (by decide) (105/73:ℚ) 424558913458475449915151092500163849934039637921101704851291554241007018505739576470854545974977416690202799599085717110805555080211146043357258426011563080906483294175951217173294764698497642049080340176889355040979228839485491124840399846676690715042017900473377396451927952282638680716751657773428209299072150589999360613620279565576451100312186555332284431241945078630154455581771407692804751094758629205321316983446844844591934074710059454990046989587595486113397194219296015935209570832390970533475213103120793306906591506407263920107887649946701940806241956544648408959269754129734825514982365015540999305956747868414067444460410005832831059928462344458244249072025180092850549411215978123948131341661579561252074429213935054390627943704464974545148667361123782204414573307952548090121206539151122025805111830041857279146264490129966214645149004378496135964680773625927479887552984623817526945004294417744254933693354246714475789109464405629495409302763670948660177858109406367715603939302056577202604937373421886912498832490896252092360158510949586514226273847088970821372380914105368883385854526715454539805897027911703462645970781828402964036953915856534966745725319633148369296184 j.val
+  caps := ![cap_relativeHlawka320Band1BoxCap560540_0,cap_relativeHlawka320Band1BoxCap560540_1,cap_relativeHlawka320Band1BoxCap560540_2,cap_relativeHlawka320Band1BoxCap560540_3,cap_relativeHlawka320Band1BoxCap560540_4]
+  extra := asRow ((fun d => (41/50:ℚ)*coordForm 0 0 d) + (fun d => (3/25:ℚ)*(coordForm 0 1 + coordForm 0 2 + coordForm 1 0 + coordForm 1 2 + coordForm 2 0 + coordForm 2 1) d)) 0
+
+private def leaf_relativeHlawka320Band1BoxCap560540_0 : ReplayLeaf 46 5 := (decodeReplayLeaf 16 3602617499345206830453784833117335458072086543428018240670607046556992626883374935046398631078252912621241724808711741432152077964749121157676175174109495441798758198286094298378106665852766841247546526620311209638527652314464716956323370339152128 (-14153004949902349710843057/3410875000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560540_1 : ReplayLeaf 46 5 := (decodeReplayLeaf 16 3595574721663654105305609909871176339299081587022624373170580565573445160875851785253886501179446816604285542542075580909023902465933099201652172851772077514218227905351312827589911750084135328187579743193568176465122428288057731832710108717527296 (-7062668645352652504410591/1705437500000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560540_2 : ReplayLeaf 46 5 := (decodeReplayLeaf 16 3598330773519738029361846156627441136763243380566324209183951531782910440663218315984413388473894940309547442564392310959193775918679675078322101797303747825461409389678754444193367100392802897684680721419819167186202866256092710510859898872934656 (-11308931597780274734800509/2728700000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560540_3 : ReplayLeaf 46 5 := (decodeReplayLeaf 16 3601333750285289585551752512529421829036615152523267555497439582023866207525540880341684232261506881893690235438436713153903934560308063424208188366844726371174878116632398449134870284267699465267208947223303964037219526765049981386810253403426946 (-28295923557004311244293057/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560540_4 : ReplayLeaf 46 5 := (decodeReplayLeaf 16 3601304082830449368765509770335019210345247408099767937495639238398215811323290949639784822260494283484328817646772963132932775393590524923743181506223111600439815842335247214007098059061077924882540993377745898115462990995916930254099110756364546 (-28295690594612621850485421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560540_5 : ReplayLeaf 46 5 := (decodeReplayLeaf 16 3601267877595833133233878362590070016591560947164432727759634968260957571929274076227463264607936551459565114959694682243748845412708229815743512465366898483887199907535413948155238213755419832291791288914300643315645760761921355624088903021506818 (-56590812137708759271182409/13643500000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560540_6 : ReplayLeaf 46 5 := (decodeReplayLeaf 16 3602540087865150459830667665108826049033399798939959552685089952018486993978845526431513745640015798557093536262283658122976796755942816202523730570151260302645522503112976928233160292989722796522786247629225382627704168969190754260329761664540800 (-14152701293433812169730557/3410875000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560540_7 : ReplayLeaf 46 5 := (decodeReplayLeaf 16 3598070173971296621345083877384081620760124622596173206272215847194122480570260917850395411088400208856749395572019044317656354000404446769862805776002128696052939404833722435612544263429692739807731927768343226796397146399122890632686515173679232 (-28270281512470869804166671/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560540_8 : ReplayLeaf 46 5 := (decodeReplayLeaf 16 3597737320235212073605184023764985702783745947751674488687285616077436782509609663175901589548323694817950902873396403899512196448651113177107999882548307970434244643586112474804656142542903194053548708287443224729035024468429271857367424858370176 (-7066916654758781340079341/1705437500000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560540_9 : ReplayLeaf 46 5 := (decodeReplayLeaf 16 3600743813336498966232734471707794902463746926984304276338945611851643894518157246226074650978236495027677677326858222937232669549819491828368563805946483778774497751311080322598153046490999167289619726667314839960887045425643597902909347034558592 (-56582578159466698482594909/13643500000000000000000000:ℚ) true)
+
+private def tree_relativeHlawka320Band1BoxCap560540 : ChartTree 46 5 :=
+  .split 0 false
+    (.split 2 false
+      (.split 1 false
+        (.split 0 true
+          (.split 2 true
+            (.split 1 true
+              (.leaf leaf_relativeHlawka320Band1BoxCap560540_0)
+              (.leaf leaf_relativeHlawka320Band1BoxCap560540_1))
+            (.leaf leaf_relativeHlawka320Band1BoxCap560540_2))
+          (.leaf leaf_relativeHlawka320Band1BoxCap560540_3))
+        (.leaf leaf_relativeHlawka320Band1BoxCap560540_4))
+      (.leaf leaf_relativeHlawka320Band1BoxCap560540_5))
+    (.split 1 false
+      (.split 2 false
+        (.split 1 true
+          (.leaf leaf_relativeHlawka320Band1BoxCap560540_6)
+          (.leaf leaf_relativeHlawka320Band1BoxCap560540_7))
+        (.leaf leaf_relativeHlawka320Band1BoxCap560540_8))
+      (.leaf leaf_relativeHlawka320Band1BoxCap560540_9))
+
+private theorem support_relativeHlawka320Band1BoxCap560540 : ∀ j, ((model_relativeHlawka320Band1BoxCap560540.support j).witness).Valid supportGridRelative105d32n128 (105/73:ℚ) := by
+  decide +kernel
+
+private theorem leaf_relativeHlawka320Band1BoxCap560540_0_valid : leaf_relativeHlawka320Band1BoxCap560540_0.Valid model_relativeHlawka320Band1BoxCap560540 (((((((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560540) (R:=((((((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true false) leaf_relativeHlawka320Band1BoxCap560540_0 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560540_1_valid : leaf_relativeHlawka320Band1BoxCap560540_1.Valid model_relativeHlawka320Band1BoxCap560540 (((((((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560540) (R:=((((((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true true) leaf_relativeHlawka320Band1BoxCap560540_1 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560540_2_valid : leaf_relativeHlawka320Band1BoxCap560540_2.Valid model_relativeHlawka320Band1BoxCap560540 ((((((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560540) (R:=(((((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true true) leaf_relativeHlawka320Band1BoxCap560540_2 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560540_3_valid : leaf_relativeHlawka320Band1BoxCap560540_3.Valid model_relativeHlawka320Band1BoxCap560540 (((((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560540) (R:=((((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true true) leaf_relativeHlawka320Band1BoxCap560540_3 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560540_4_valid : leaf_relativeHlawka320Band1BoxCap560540_4.Valid model_relativeHlawka320Band1BoxCap560540 ((((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560540) (R:=(((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false false).bisect 1 false true) leaf_relativeHlawka320Band1BoxCap560540_4 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560540_5_valid : leaf_relativeHlawka320Band1BoxCap560540_5.Valid model_relativeHlawka320Band1BoxCap560540 (((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560540) (R:=((tailRatioRanges (1/4:ℚ)).bisect 0 false false).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560540_5 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560540_6_valid : leaf_relativeHlawka320Band1BoxCap560540_6.Valid model_relativeHlawka320Band1BoxCap560540 (((((tailRatioRanges (1/4:ℚ)).bisect 0 false true).bisect 1 false false).bisect 2 false false).bisect 1 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560540) (R:=((((tailRatioRanges (1/4:ℚ)).bisect 0 false true).bisect 1 false false).bisect 2 false false).bisect 1 true false) leaf_relativeHlawka320Band1BoxCap560540_6 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560540_7_valid : leaf_relativeHlawka320Band1BoxCap560540_7.Valid model_relativeHlawka320Band1BoxCap560540 (((((tailRatioRanges (1/4:ℚ)).bisect 0 false true).bisect 1 false false).bisect 2 false false).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560540) (R:=((((tailRatioRanges (1/4:ℚ)).bisect 0 false true).bisect 1 false false).bisect 2 false false).bisect 1 true true) leaf_relativeHlawka320Band1BoxCap560540_7 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560540_8_valid : leaf_relativeHlawka320Band1BoxCap560540_8.Valid model_relativeHlawka320Band1BoxCap560540 ((((tailRatioRanges (1/4:ℚ)).bisect 0 false true).bisect 1 false false).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560540) (R:=(((tailRatioRanges (1/4:ℚ)).bisect 0 false true).bisect 1 false false).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560540_8 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560540_9_valid : leaf_relativeHlawka320Band1BoxCap560540_9.Valid model_relativeHlawka320Band1BoxCap560540 (((tailRatioRanges (1/4:ℚ)).bisect 0 false true).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560540) (R:=((tailRatioRanges (1/4:ℚ)).bisect 0 false true).bisect 1 false true) leaf_relativeHlawka320Band1BoxCap560540_9 (by decide +kernel)
+
+private theorem valid_relativeHlawka320Band1BoxCap560540 : tree_relativeHlawka320Band1BoxCap560540.Valid model_relativeHlawka320Band1BoxCap560540 (tailRatioRanges (1/4:ℚ)) := by
+  exact ⟨⟨⟨⟨⟨⟨leaf_relativeHlawka320Band1BoxCap560540_0_valid,leaf_relativeHlawka320Band1BoxCap560540_1_valid⟩,leaf_relativeHlawka320Band1BoxCap560540_2_valid⟩,leaf_relativeHlawka320Band1BoxCap560540_3_valid⟩,leaf_relativeHlawka320Band1BoxCap560540_4_valid⟩,leaf_relativeHlawka320Band1BoxCap560540_5_valid⟩,⟨⟨⟨leaf_relativeHlawka320Band1BoxCap560540_6_valid,leaf_relativeHlawka320Band1BoxCap560540_7_valid⟩,leaf_relativeHlawka320Band1BoxCap560540_8_valid⟩,leaf_relativeHlawka320Band1BoxCap560540_9_valid⟩⟩
+
+theorem middlePrimal_replay_relativeHlawka320Band1BoxCap560540 (p : ℝ) (hpa : (2099/640 : ℝ)≤p) (hpb : p≤(105/32 : ℝ))
+    (X : Matrix3) (hFrame : OrderedChart p (3251447413/2728700000 : ℝ) (3059803221/1364350000 : ℝ) (71317/100000 : ℝ)
+      X ![![0,1,2],![1,0,2],![2,0,1]] (fun _ _ => true)) (hEscape : (41/50 : ℝ)*X 0 0 + (3/25 : ℝ)*(X 0 1 + X 0 2 + X 1 0 + X 1 2 + X 2 0 + X 2 1) ≤ 0) (hTails : SmallPairTails (1/4 : ℝ) X) : False := by
+  have ht : OrderedChart p (θ.k:ℝ) (θ.A:ℝ) (θ.d:ℝ)
+      X model_relativeHlawka320Band1BoxCap560540.orders model_relativeHlawka320Band1BoxCap560540.signs := by
+    simpa only [model_relativeHlawka320Band1BoxCap560540,θ,Rat.cast_div,Rat.cast_ofNat] using hFrame
+  have hp : 1<p := by linarith only [hpa]
+  have chart : ChartFacts θ p X model_relativeHlawka320Band1BoxCap560540.orders model_relativeHlawka320Band1BoxCap560540.signs := by
+    refine ⟨hp.le,by norm_num [θ],ht,?_⟩
+    intro i
+    have H := middlePrimalFullCap hp.le hpa X model_relativeHlawka320Band1BoxCap560540.orders model_relativeHlawka320Band1BoxCap560540.signs ht i
+    simp only [θ,ChartParameters.firstTail,ChartParameters.secondTail] at H ⊢
+    push_cast
+    exact H
+  have hCap : ∀ j,(model_relativeHlawka320Band1BoxCap560540.caps j).Valid (2099/640 : ℝ) := by
+    intro j
+    fin_cases j
+    · exact cap_relativeHlawka320Band1BoxCap560540_0_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_1_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_2_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_3_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_4_valid
+  have hExtra : model_relativeHlawka320Band1BoxCap560540.extra.eval (chartPoint p X)≤model_relativeHlawka320Band1BoxCap560540.extra.bound := by
+    simp only [model_relativeHlawka320Band1BoxCap560540,asRow_eval,asRow_bound,dot_coord,dot_add,dot_sub,dot_neg,dot_mul_const,dot_pairCoord]; push_cast; exact hEscape
+  have hM (i : Fin 3) : 0 < signedPair X model_relativeHlawka320Band1BoxCap560540.signs i (model_relativeHlawka320Band1BoxCap560540.orders i 0) := by
+    have hP := raw_pair_positive hp.le (by norm_num [θ]) (by norm_num [θ]) X ht.raw i
+    exact (mul_pos (by norm_num [θ]) hP).trans_le (ht.main i)
+  have data : ChartReplayFacts model_relativeHlawka320Band1BoxCap560540 p (2099/640 : ℝ) (105/32:ℚ) (105/73:ℚ) supportGridRelative105d32n128 X :=
+    ⟨chart,hp,by norm_num,by norm_num,hpa,by push_cast; exact hpb,by norm_num,by norm_num,by norm_num,
+      by decide,supportGridValidRelative105d32n128,support_relativeHlawka320Band1BoxCap560540,hCap,hM,hExtra⟩
+  exact ChartTree.sound data (positiveTailRanges (⟨ht,by intro i; fin_cases i <;> rfl⟩) (by push_cast; exact hTails)) tree_relativeHlawka320Band1BoxCap560540 valid_relativeHlawka320Band1BoxCap560540
+private def cap_relativeHlawka320Band1BoxCap560541_0 : RectangleCap := ⟨⟨(0:ℚ),(1/16:ℚ),(0:ℚ),(1/8:ℚ)⟩,⟨(5000000003097/5000000000000:ℚ),(10969/20000000:ℚ),(266219/100000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560541_0_valid : cap_relativeHlawka320Band1BoxCap560541_0.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560541_0) (p:=(2099/640:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩,⟨(1124249607/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1124249607/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_relativeHlawka320Band1BoxCap560541_2 : RectangleCap := ⟨⟨(1/16:ℚ),(1/8:ℚ),(0:ℚ),(1/8:ℚ)⟩,⟨(4998678909347/5000000000000:ℚ),(238797/50000000:ℚ),(266199/100000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560541_2_valid : cap_relativeHlawka320Band1BoxCap560541_2.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560541_2) (p:=(2099/640:ℚ)) (caps:=![⟨(1124249607/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1124249607/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_relativeHlawka320Band1BoxCap560541_5 : RectangleCap := ⟨⟨(1/8:ℚ),(1/4:ℚ),(0:ℚ),(1/8:ℚ)⟩,⟨(4987222209347/5000000000000:ℚ),(1155333/50000000:ℚ),(133009/50000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560541_5_valid : cap_relativeHlawka320Band1BoxCap560541_5.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560541_5) (p:=(2099/640:ℚ)) (caps:=![⟨(10918099763/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩,⟨(106030637407/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(106030637407/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_relativeHlawka320Band1BoxCap560541_6 : RectangleCap := ⟨⟨(0:ℚ),(1/4:ℚ),(0:ℚ),(1/8:ℚ)⟩,⟨(5000000003097/5000000000000:ℚ),(1288443/100000000:ℚ),(266219/100000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560541_6_valid : cap_relativeHlawka320Band1BoxCap560541_6.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560541_6) (p:=(2099/640:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩,⟨(106030637407/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(106030637407/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_relativeHlawka320Band1BoxCap560541_9 : RectangleCap := ⟨⟨(0:ℚ),(1/4:ℚ),(1/8:ℚ),(1/4:ℚ)⟩,⟨(4987222209347/5000000000000:ℚ),(1287471/100000000:ℚ),(1155333/50000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560541_9_valid : cap_relativeHlawka320Band1BoxCap560541_9.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560541_9) (p:=(2099/640:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(106030637407/10000000000000:ℚ)⟩,⟨(106030637407/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩,⟨(106030637407/10000000000000:ℚ),(106030637407/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def model_relativeHlawka320Band1BoxCap560541 : ChartReplay 128 88 10 where
+  parameters := θ
+  orders := ![![0,1,2],![1,0,2],![2,1,0]]
+  signs := (fun _ _ => true)
+  support := fun j => decodeChartSupport supportGridRelative105d32n128 (by decide) (105/73:ℚ) 4122593292925617424698448941440022831907150625087012263188809807950777070834623495271201704334537433296729661660255330619042889361846862030177004216162919282727774185539042305475252859334334396141671459817743520725542684009168458622031736649577403058608695179914442741476706045520067361941823218237509786368380475215478873109399048375052673570222112894520699100647783883764744853078731702131202157696956757943470926151949599228177181959303036850813004467296365888919959019153614601487979095825674568587101907234034711769435644620629596507566454869196574641235841771187003081724862154106543782945935043816459228933358948484439799057471150833390316903548818035052753550430780345454279851530463246487403098340743704118712671402185105261023608261754968220612041727171303537348538975075415093972541502254683267301596079089709771481389095612962811409657204998854751458079341383091243769032221048598189458243820584048011986559780061790933723656914454037145991019290566964630447000730743911821294004927814810926142457832599547900098684997804348081607457643523977069443383456860205566447205227170443951187627387521631869382159161448010849853578527975199213424320375804365605580694017018221867935496139735473919963326927580696417601089863573852925423085409829039806788463870764344136615784036531325618038549920222243140690681205874081362312799462717190840874910391318852520688238052032498558334320319727332563354215691498939984102063211876369983789807553035871786500276484823363241581130514054487506510348788874560364788627666809900211550707575703960192357192167174325755208202677133777066692125946110414823202658472786448403288286519116723447605140569775806480942130838268757961095888219782754076601133985411791413348855889557440135256366641063151541495016437554008160348417043107181167880260791517539236726818674110365007504647922407994501641459985042570652111964766829229328854457392995810037112419045347878635002114486646623065996795520741916662361835796165320735128972437007280998137965508872340723844901469559117760914501272654538761095147000738690931568541552653839488130224922177088904790433780213493556915092323580941819760694082482547615312039441529995486444440515106927022276114724339715216867661849332343645947332816237844385256259538844505810925792990167391019664579919379444 j.val
+  caps := ![cap_relativeHlawka320Band1BoxCap560541_0,cap_relativeHlawka320Band1BoxCap560540_0,cap_relativeHlawka320Band1BoxCap560541_2,cap_relativeHlawka320Band1BoxCap560540_1,cap_relativeHlawka320Band1BoxCap560540_2,cap_relativeHlawka320Band1BoxCap560541_5,cap_relativeHlawka320Band1BoxCap560541_6,cap_relativeHlawka320Band1BoxCap560540_3,cap_relativeHlawka320Band1BoxCap560540_4,cap_relativeHlawka320Band1BoxCap560541_9]
+  extra := asRow ((fun d => (41/50:ℚ)*coordForm 0 0 d) + (fun d => (3/25:ℚ)*(coordForm 0 1 + coordForm 0 2 + coordForm 1 0 + coordForm 1 2 + coordForm 2 0 + coordForm 2 1) d)) 0
+
+private def leaf_relativeHlawka320Band1BoxCap560541_0 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3602292720157849490543310628527624869078087529366624759780771487166696833743063160928307361311290480471368089564705302049399775851273300055084110279583452704594751078929759308347505736919411772295119724970156408381100062892276822587678187183050881 (-28303458490458590674554171/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_1 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3602287224255328499863526188723621861081364840246506479711461933857485528310494991763317054876169248141102227423873539567947707487169420206370351252037842470923558290843666618007571683269280585992757369761118820223069171965802896141811969834889474 (-7075853760214055241098091/1705437500000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_2 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3602547172630485568575603798863132507278478170173796723254438740001395314846748384983177525474572690922543929509386286865592935078399769537373309197646522905002795394070002309491859148345218713836011483864256626433411640925332248932191011743478018 (-28305457480864257901441671/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_3 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3597105682149284405212417099753111511217124409082779657586249543104041892430326011691649668582304525756981249179979307711586579782642621559639647933249871122769477712778880075196806402955725903230722813065069832528204268143475352183239095693619457 (-28262703379234170367310421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_4 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3602653678532891493874364397954653631781721791434537967877469660278294705920020034360515387458556038115210034177075883323124844338070723551850751107012591249339312634783078470284279446593688232976690540091745689260185647645448674806337332367077633 (-7076573735442197862848091/1705437500000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_5 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3601330077667965232068240172756730815758046868074597568672593855233257485276241340966039625862179305208441312507401747425119354984104929270301205070959945440099630673005604268231760779150658319278687315468680803877761812477434952479880449669759104 (-28295894708549802762035421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_6 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3600399056152774516209879943076981597393498737066414765568528613133145876187484339531452825850030059244452593552770126706152375642502143789983228920970710626096739879420290920911346036678337909805842102068222432658151262854113235941149874664558720 (-28288579640939979466066671/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_7 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3598571629494194771218221222216759916509749679825591759154637190445918183081615687516655065536733742755181510696912934781556503387770483528628656696563504889260700779460154942897563072687788326754704728835238682391859643682229230311075632445120640 (-7068555330434533958423091/1705437500000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_8 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3601267721314244921620159685921503982554073379903709740403525417922620091010080160511950292474585708615146786541917509807957256506566452458935898300864032252013605524657162719303272862780149623648726601588808077331643959970663493587938944309801217 (-28295405684550738048260421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_9 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3600943697487897214749083368518279253129601492810121830318910214984072079407162762426990884494271695371180292276971774561939881858081255895505554669551293908087668457638208083104632757014856463811068760288008711731066314409978055576155289471693061 (-28292859073976225629966671/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_10 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3602487837720805363435136142590931932682202472888111987028846223357656488686852060466377804519355506889333781890741618684103599632572451213523214923626519907709272906026577856070419897162272123842683488749571551702945445869715730549683162270150918 (-56609982986229557224382409/13643500000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_11 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3602615415590696888267459687698099588750342882501454297750014627037440372977394177829606115527741221426688326811337125646453308355651129329989937686948197252159516046089720449570053636619714252455898117658709737004578665292370526161946032287867010 (-28305993677926189077785421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_12 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3599676097525434510673112390271044385185691475722990324423058364200993385508021250065603783323797747223925290385770823419799724589201316631592239101036237317609069334570006087489184606329766872928430278934208780101152536150352589887612760193753218 (-7070724890169082055385591/1705437500000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560541_13 : ReplayLeaf 88 10 := (decodeReplayLeaf 16 3599355590034823186819610368623255760210501762591926852945488601285732441533374312001789893027990762749647514186021588161392921104993536309866905450387596185928326897079022041804176168069929743869670975662579805678661872260651369564811406718201986 (-56560762503088018001394909/13643500000000000000000000:ℚ) true)
+
+private def tree_relativeHlawka320Band1BoxCap560541 : ChartTree 88 10 :=
+  .split 0 true
+    (.split 2 true
+      (.split 1 false
+        (.split 0 false
+          (.split 2 false
+            (.split 1 true
+              (.split 0 false
+                (.leaf leaf_relativeHlawka320Band1BoxCap560541_0)
+                (.split 2 false
+                  (.leaf leaf_relativeHlawka320Band1BoxCap560541_1)
+                  (.leaf leaf_relativeHlawka320Band1BoxCap560541_2)))
+              (.leaf leaf_relativeHlawka320Band1BoxCap560541_3))
+            (.leaf leaf_relativeHlawka320Band1BoxCap560541_4))
+          (.split 1 true
+            (.split 2 false
+              (.leaf leaf_relativeHlawka320Band1BoxCap560541_5)
+              (.leaf leaf_relativeHlawka320Band1BoxCap560541_6))
+            (.leaf leaf_relativeHlawka320Band1BoxCap560541_7)))
+        (.split 0 false
+          (.leaf leaf_relativeHlawka320Band1BoxCap560541_8)
+          (.leaf leaf_relativeHlawka320Band1BoxCap560541_9)))
+      (.leaf leaf_relativeHlawka320Band1BoxCap560541_10))
+    (.split 2 true
+      (.split 1 false
+        (.leaf leaf_relativeHlawka320Band1BoxCap560541_11)
+        (.leaf leaf_relativeHlawka320Band1BoxCap560541_12))
+      (.leaf leaf_relativeHlawka320Band1BoxCap560541_13))
+
+private def supportIndex_relativeHlawka320Band1BoxCap560541 {n : ℕ} (start : ℕ) (h : start+n≤88)
+    (j : Fin n) : Fin 88 := ⟨start+j.val,(Nat.add_lt_add_left j.isLt start).trans_le h⟩
+
+private theorem support_relativeHlawka320Band1BoxCap560541_through64 : ∀ j : Fin 64, ((model_relativeHlawka320Band1BoxCap560541.support (supportIndex_relativeHlawka320Band1BoxCap560541 0 (by decide) j)).witness).Valid supportGridRelative105d32n128 (105/73:ℚ) := by
+  decide +kernel
+
+private theorem support_relativeHlawka320Band1BoxCap560541_through88 : ∀ j : Fin 24, ((model_relativeHlawka320Band1BoxCap560541.support (supportIndex_relativeHlawka320Band1BoxCap560541 64 (by decide) j)).witness).Valid supportGridRelative105d32n128 (105/73:ℚ) := by
+  decide +kernel
+
+private theorem support_relativeHlawka320Band1BoxCap560541 : ∀ j, ((model_relativeHlawka320Band1BoxCap560541.support j).witness).Valid supportGridRelative105d32n128 (105/73:ℚ) := by
+  intro j
+  have hj := j.isLt
+  by_cases ht64 : j.val<64
+  · let a : Fin 64 := ⟨j.val-0,by omega⟩
+    have hEq : supportIndex_relativeHlawka320Band1BoxCap560541 0 (by decide) a=j := by
+      apply Fin.ext
+      change 0+(j.val-0)=j.val
+      omega
+    have hValid := support_relativeHlawka320Band1BoxCap560541_through64 a
+    rwa [hEq] at hValid
+  by_cases ht88 : j.val<88
+  · let a : Fin 24 := ⟨j.val-64,by omega⟩
+    have hEq : supportIndex_relativeHlawka320Band1BoxCap560541 64 (by decide) a=j := by
+      apply Fin.ext
+      change 64+(j.val-64)=j.val
+      omega
+    have hValid := support_relativeHlawka320Band1BoxCap560541_through88 a
+    rwa [hEq] at hValid
+  omega
+
+private theorem leaf_relativeHlawka320Band1BoxCap560541_0_valid : leaf_relativeHlawka320Band1BoxCap560541_0.Valid model_relativeHlawka320Band1BoxCap560541 ((((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false false).bisect 2 false false).bisect 1 true false).bisect 0 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=(((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false false).bisect 2 false false).bisect 1 true false).bisect 0 false false) leaf_relativeHlawka320Band1BoxCap560541_0 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_1_valid : leaf_relativeHlawka320Band1BoxCap560541_1.Valid model_relativeHlawka320Band1BoxCap560541 (((((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false false).bisect 2 false false).bisect 1 true false).bisect 0 false true).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=((((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false false).bisect 2 false false).bisect 1 true false).bisect 0 false true).bisect 2 false false) leaf_relativeHlawka320Band1BoxCap560541_1 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_2_valid : leaf_relativeHlawka320Band1BoxCap560541_2.Valid model_relativeHlawka320Band1BoxCap560541 (((((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false false).bisect 2 false false).bisect 1 true false).bisect 0 false true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=((((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false false).bisect 2 false false).bisect 1 true false).bisect 0 false true).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560541_2 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_3_valid : leaf_relativeHlawka320Band1BoxCap560541_3.Valid model_relativeHlawka320Band1BoxCap560541 (((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false false).bisect 2 false false).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false false).bisect 2 false false).bisect 1 true true) leaf_relativeHlawka320Band1BoxCap560541_3 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_4_valid : leaf_relativeHlawka320Band1BoxCap560541_4.Valid model_relativeHlawka320Band1BoxCap560541 ((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false false).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=(((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false false).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560541_4 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_5_valid : leaf_relativeHlawka320Band1BoxCap560541_5.Valid model_relativeHlawka320Band1BoxCap560541 (((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 1 true false).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 1 true false).bisect 2 false false) leaf_relativeHlawka320Band1BoxCap560541_5 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_6_valid : leaf_relativeHlawka320Band1BoxCap560541_6.Valid model_relativeHlawka320Band1BoxCap560541 (((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 1 true false).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 1 true false).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560541_6 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_7_valid : leaf_relativeHlawka320Band1BoxCap560541_7.Valid model_relativeHlawka320Band1BoxCap560541 ((((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=(((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false false).bisect 0 false true).bisect 1 true true) leaf_relativeHlawka320Band1BoxCap560541_7 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_8_valid : leaf_relativeHlawka320Band1BoxCap560541_8.Valid model_relativeHlawka320Band1BoxCap560541 (((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false true).bisect 0 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false true).bisect 0 false false) leaf_relativeHlawka320Band1BoxCap560541_8 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_9_valid : leaf_relativeHlawka320Band1BoxCap560541_9.Valid model_relativeHlawka320Band1BoxCap560541 (((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false true).bisect 0 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=((((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true false).bisect 1 false true).bisect 0 false true) leaf_relativeHlawka320Band1BoxCap560541_9 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_10_valid : leaf_relativeHlawka320Band1BoxCap560541_10.Valid model_relativeHlawka320Band1BoxCap560541 (((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=((tailRatioRanges (1/4:ℚ)).bisect 0 true false).bisect 2 true true) leaf_relativeHlawka320Band1BoxCap560541_10 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_11_valid : leaf_relativeHlawka320Band1BoxCap560541_11.Valid model_relativeHlawka320Band1BoxCap560541 ((((tailRatioRanges (1/4:ℚ)).bisect 0 true true).bisect 2 true false).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=(((tailRatioRanges (1/4:ℚ)).bisect 0 true true).bisect 2 true false).bisect 1 false false) leaf_relativeHlawka320Band1BoxCap560541_11 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_12_valid : leaf_relativeHlawka320Band1BoxCap560541_12.Valid model_relativeHlawka320Band1BoxCap560541 ((((tailRatioRanges (1/4:ℚ)).bisect 0 true true).bisect 2 true false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=(((tailRatioRanges (1/4:ℚ)).bisect 0 true true).bisect 2 true false).bisect 1 false true) leaf_relativeHlawka320Band1BoxCap560541_12 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560541_13_valid : leaf_relativeHlawka320Band1BoxCap560541_13.Valid model_relativeHlawka320Band1BoxCap560541 (((tailRatioRanges (1/4:ℚ)).bisect 0 true true).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560541) (R:=((tailRatioRanges (1/4:ℚ)).bisect 0 true true).bisect 2 true true) leaf_relativeHlawka320Band1BoxCap560541_13 (by decide +kernel)
+
+private theorem valid_relativeHlawka320Band1BoxCap560541 : tree_relativeHlawka320Band1BoxCap560541.Valid model_relativeHlawka320Band1BoxCap560541 (tailRatioRanges (1/4:ℚ)) := by
+  exact ⟨⟨⟨⟨⟨⟨⟨leaf_relativeHlawka320Band1BoxCap560541_0_valid,⟨leaf_relativeHlawka320Band1BoxCap560541_1_valid,leaf_relativeHlawka320Band1BoxCap560541_2_valid⟩⟩,leaf_relativeHlawka320Band1BoxCap560541_3_valid⟩,leaf_relativeHlawka320Band1BoxCap560541_4_valid⟩,⟨⟨leaf_relativeHlawka320Band1BoxCap560541_5_valid,leaf_relativeHlawka320Band1BoxCap560541_6_valid⟩,leaf_relativeHlawka320Band1BoxCap560541_7_valid⟩⟩,⟨leaf_relativeHlawka320Band1BoxCap560541_8_valid,leaf_relativeHlawka320Band1BoxCap560541_9_valid⟩⟩,leaf_relativeHlawka320Band1BoxCap560541_10_valid⟩,⟨⟨leaf_relativeHlawka320Band1BoxCap560541_11_valid,leaf_relativeHlawka320Band1BoxCap560541_12_valid⟩,leaf_relativeHlawka320Band1BoxCap560541_13_valid⟩⟩
+
+theorem middlePrimal_replay_relativeHlawka320Band1BoxCap560541 (p : ℝ) (hpa : (2099/640 : ℝ)≤p) (hpb : p≤(105/32 : ℝ))
+    (X : Matrix3) (hFrame : OrderedChart p (3251447413/2728700000 : ℝ) (3059803221/1364350000 : ℝ) (71317/100000 : ℝ)
+      X ![![0,1,2],![1,0,2],![2,1,0]] (fun _ _ => true)) (hEscape : (41/50 : ℝ)*X 0 0 + (3/25 : ℝ)*(X 0 1 + X 0 2 + X 1 0 + X 1 2 + X 2 0 + X 2 1) ≤ 0) (hTails : SmallPairTails (1/4 : ℝ) X) : False := by
+  have ht : OrderedChart p (θ.k:ℝ) (θ.A:ℝ) (θ.d:ℝ)
+      X model_relativeHlawka320Band1BoxCap560541.orders model_relativeHlawka320Band1BoxCap560541.signs := by
+    simpa only [model_relativeHlawka320Band1BoxCap560541,θ,Rat.cast_div,Rat.cast_ofNat] using hFrame
+  have hp : 1<p := by linarith only [hpa]
+  have chart : ChartFacts θ p X model_relativeHlawka320Band1BoxCap560541.orders model_relativeHlawka320Band1BoxCap560541.signs := by
+    refine ⟨hp.le,by norm_num [θ],ht,?_⟩
+    intro i
+    have H := middlePrimalFullCap hp.le hpa X model_relativeHlawka320Band1BoxCap560541.orders model_relativeHlawka320Band1BoxCap560541.signs ht i
+    simp only [θ,ChartParameters.firstTail,ChartParameters.secondTail] at H ⊢
+    push_cast
+    exact H
+  have hCap : ∀ j,(model_relativeHlawka320Band1BoxCap560541.caps j).Valid (2099/640 : ℝ) := by
+    intro j
+    fin_cases j
+    · exact cap_relativeHlawka320Band1BoxCap560541_0_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_0_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_2_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_1_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_2_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_5_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_6_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_3_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_4_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_9_valid
+  have hExtra : model_relativeHlawka320Band1BoxCap560541.extra.eval (chartPoint p X)≤model_relativeHlawka320Band1BoxCap560541.extra.bound := by
+    simp only [model_relativeHlawka320Band1BoxCap560541,asRow_eval,asRow_bound,dot_coord,dot_add,dot_sub,dot_neg,dot_mul_const,dot_pairCoord]; push_cast; exact hEscape
+  have hM (i : Fin 3) : 0 < signedPair X model_relativeHlawka320Band1BoxCap560541.signs i (model_relativeHlawka320Band1BoxCap560541.orders i 0) := by
+    have hP := raw_pair_positive hp.le (by norm_num [θ]) (by norm_num [θ]) X ht.raw i
+    exact (mul_pos (by norm_num [θ]) hP).trans_le (ht.main i)
+  have data : ChartReplayFacts model_relativeHlawka320Band1BoxCap560541 p (2099/640 : ℝ) (105/32:ℚ) (105/73:ℚ) supportGridRelative105d32n128 X :=
+    ⟨chart,hp,by norm_num,by norm_num,hpa,by push_cast; exact hpb,by norm_num,by norm_num,by norm_num,
+      by decide,supportGridValidRelative105d32n128,support_relativeHlawka320Band1BoxCap560541,hCap,hM,hExtra⟩
+  exact ChartTree.sound data (positiveTailRanges (⟨ht,by intro i; fin_cases i <;> rfl⟩) (by push_cast; exact hTails)) tree_relativeHlawka320Band1BoxCap560541 valid_relativeHlawka320Band1BoxCap560541
+private def model_relativeHlawka320Band1BoxCap560542 : ChartReplay 128 61 10 where
+  parameters := θ
+  orders := ![![0,1,2],![1,2,0],![2,0,1]]
+  signs := (fun _ _ => true)
+  support := fun j => decodeChartSupport supportGridRelative105d32n128 (by decide) (105/73:ℚ) 4398496751689946142932020138457929439098204496319345227923647725535556800544455978221576891576295638003928669497471948297278152616893569517893260401522047557099119540333449604855176000951982219951319400784488709866162434946510060302756272565329952510811370809899763977395515369042980293566005880551986113705287484300697329278861830333145138160866182612603715815556019916701561946453072348939586120466001243464019427384728886413062667983098233338007040155758257359994642516973396487669559463950447090157283831048759777090599606513281666544749892397659252128917830638093352585032623074429459475487375475200972683846351002630328863754846521332911045190494001083733840908228210256047496482258894751449926748260279831361336754252811587739064665084938757279535359377374210159827914520639220222128616816590714761296666476725538582583610995539959092827462444226830366031867334271387783284421454576715154580018834531266968535945012568833138299151602350139865939949019323345056305145066136201424919852204988437534167217661105747700756100919672682923323941357644349254363965122353717985223518667087754230904936373253309715334964722565337494291940411808258983455365253831339572018906148578558799336088836206913726661958843773479130359427014600032305240061245209187677065259828063385262638985834001981476113518404805412466109660346148118280003875918653183141317777684195824890419876612246450894610467001735270090054731978508050179830972759122727785517040012621281451430863893935137098965490885528480997926757346814736136194555958975239840341434442123547899422599507746271342350053462049504292 j.val
+  caps := ![cap_relativeHlawka320Band1BoxCap560541_0,cap_relativeHlawka320Band1BoxCap560540_0,cap_relativeHlawka320Band1BoxCap560541_2,cap_relativeHlawka320Band1BoxCap560540_1,cap_relativeHlawka320Band1BoxCap560541_5,cap_relativeHlawka320Band1BoxCap560540_2,cap_relativeHlawka320Band1BoxCap560541_6,cap_relativeHlawka320Band1BoxCap560540_3,cap_relativeHlawka320Band1BoxCap560540_4,cap_relativeHlawka320Band1BoxCap560541_9]
+  extra := asRow ((fun d => (41/50:ℚ)*coordForm 0 0 d) + (fun d => (3/25:ℚ)*(coordForm 0 1 + coordForm 0 2 + coordForm 1 0 + coordForm 1 2 + coordForm 2 0 + coordForm 2 1) d)) 0
+
+private def leaf_relativeHlawka320Band1BoxCap560542_0 : ReplayLeaf 61 10 := (decodeReplayLeaf 16 3602451684580051768023889363449328090808560589850226841784260897933104828258941868733239224041937658088869495860324780674312344681612950635442922803496160949821180911927939078275401719934893505259440607435352491902479864921991043531653632528404609 (-28304707204754246913618057/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560542_1 : ReplayLeaf 61 10 := (decodeReplayLeaf 16 3602587363045602273332549960515430020184691500058113758366762716887419975278070681160454302451238018258628916601400957531051271977319206972418094940732375784948362975817335395586831355659335061320865880811474490806038502514686990999241699436802306 (-28305773219719713271460421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560542_2 : ReplayLeaf 61 10 := (decodeReplayLeaf 16 3598469239006945878202653409603066428266761093259942315865349432312900273194761718089333687205600318646856134552696821069278892162977639716964087062625403185798558610114811973380719904620428615309520012745916550671162910350603502604597111852380417 (-7068354299633928363398091/1705437500000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560542_3 : ReplayLeaf 61 10 := (decodeReplayLeaf 16 3602400580500687269216997871725038511328830324442266396357238104196904246118178979897904964427801307942506473675077981387605509217204693362986449401316870075598412233809090859817529703351657668298064165433635273961749044407695197436287624124313857 (-28304306107431486564260421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560542_4 : ReplayLeaf 61 10 := (decodeReplayLeaf 16 3601012096729697618948533003207223280499197591772401230458255093657249121681495345244803686132460242649359320888354941787547181389000736114596553614894753962008325132486580335146669826255266521276527895405724213892519132595816734406515241869217922 (-28293396300376985997710421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560542_5 : ReplayLeaf 61 10 := (decodeReplayLeaf 16 3602153004417935714470830024631364991046953554439482419628788011170375818123281587328822433552949180538604572724165453031995561220385538481646346079927675790719998217028314572459815215123069726266579245789719737929247111592562816983764521273798917 (-28302360523313541107960421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560542_6 : ReplayLeaf 61 10 := (decodeReplayLeaf 16 3602597807865084749786967276074156360962391520242917773632402085010779755744786345218791730902979973272824212631083755630143705867085378241576393306343667554373367504890412643745676293648925093310669619962692384676640436703774458131259751894708352 (-28305855497787088456310421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560542_7 : ReplayLeaf 61 10 := (decodeReplayLeaf 16 3600811821874328640605401713609638800611024736480264816662251610097571857531572187649929030209208701124069482234348324343211610031700731944391833228495744290365084940975494983351041573225974660677873301597544749286326310251504880082453343634247808 (-28291823517907664999791671/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560542_8 : ReplayLeaf 61 10 := (decodeReplayLeaf 16 3599989259781397100739304614654489536264474264389720455571044963289356462042760426674740550472204651004787039910598022594771453443487135910357181896120678611546637014093641311687030879163632433055792164288772362264157794077944574135562727877640320 (-28285360383306056636866671/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560542_9 : ReplayLeaf 61 10 := (decodeReplayLeaf 16 3601362401909806074338062846488963574690022771296786740601529371249800400633506637942669354868704931045751138317264053662283228141337873789291340881491964748280004187475294681032421764259431295663957604823935132950405832203789518079040875328450824 (-7074037151031951069880497/1705437500000000000000000:ℚ) true)
+
+private def tree_relativeHlawka320Band1BoxCap560542 : ChartTree 61 10 :=
+  .split 1 true
+    (.split 0 false
+      (.split 2 false
+        (.split 0 true
+          (.split 1 false
+            (.split 2 true
+              (.split 0 false
+                (.leaf leaf_relativeHlawka320Band1BoxCap560542_0)
+                (.leaf leaf_relativeHlawka320Band1BoxCap560542_1))
+              (.leaf leaf_relativeHlawka320Band1BoxCap560542_2))
+            (.leaf leaf_relativeHlawka320Band1BoxCap560542_3))
+          (.leaf leaf_relativeHlawka320Band1BoxCap560542_4))
+        (.leaf leaf_relativeHlawka320Band1BoxCap560542_5))
+      (.split 2 false
+        (.split 1 false
+          (.leaf leaf_relativeHlawka320Band1BoxCap560542_6)
+          (.leaf leaf_relativeHlawka320Band1BoxCap560542_7))
+        (.leaf leaf_relativeHlawka320Band1BoxCap560542_8)))
+    (.leaf leaf_relativeHlawka320Band1BoxCap560542_9)
+
+private theorem support_relativeHlawka320Band1BoxCap560542 : ∀ j, ((model_relativeHlawka320Band1BoxCap560542.support j).witness).Valid supportGridRelative105d32n128 (105/73:ℚ) := by
+  decide +kernel
+
+private theorem leaf_relativeHlawka320Band1BoxCap560542_0_valid : leaf_relativeHlawka320Band1BoxCap560542_0.Valid model_relativeHlawka320Band1BoxCap560542 ((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false false).bisect 0 true false).bisect 1 false false).bisect 2 true false).bisect 0 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560542) (R:=(((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false false).bisect 0 true false).bisect 1 false false).bisect 2 true false).bisect 0 false false) leaf_relativeHlawka320Band1BoxCap560542_0 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560542_1_valid : leaf_relativeHlawka320Band1BoxCap560542_1.Valid model_relativeHlawka320Band1BoxCap560542 ((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false false).bisect 0 true false).bisect 1 false false).bisect 2 true false).bisect 0 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560542) (R:=(((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false false).bisect 0 true false).bisect 1 false false).bisect 2 true false).bisect 0 false true) leaf_relativeHlawka320Band1BoxCap560542_1 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560542_2_valid : leaf_relativeHlawka320Band1BoxCap560542_2.Valid model_relativeHlawka320Band1BoxCap560542 (((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false false).bisect 0 true false).bisect 1 false false).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560542) (R:=((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false false).bisect 0 true false).bisect 1 false false).bisect 2 true true) leaf_relativeHlawka320Band1BoxCap560542_2 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560542_3_valid : leaf_relativeHlawka320Band1BoxCap560542_3.Valid model_relativeHlawka320Band1BoxCap560542 ((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false false).bisect 0 true false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560542) (R:=(((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false false).bisect 0 true false).bisect 1 false true) leaf_relativeHlawka320Band1BoxCap560542_3 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560542_4_valid : leaf_relativeHlawka320Band1BoxCap560542_4.Valid model_relativeHlawka320Band1BoxCap560542 (((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false false).bisect 0 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560542) (R:=((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false false).bisect 0 true true) leaf_relativeHlawka320Band1BoxCap560542_4 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560542_5_valid : leaf_relativeHlawka320Band1BoxCap560542_5.Valid model_relativeHlawka320Band1BoxCap560542 ((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560542) (R:=(((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false false).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560542_5 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560542_6_valid : leaf_relativeHlawka320Band1BoxCap560542_6.Valid model_relativeHlawka320Band1BoxCap560542 (((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false true).bisect 2 false false).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560542) (R:=((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false true).bisect 2 false false).bisect 1 false false) leaf_relativeHlawka320Band1BoxCap560542_6 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560542_7_valid : leaf_relativeHlawka320Band1BoxCap560542_7.Valid model_relativeHlawka320Band1BoxCap560542 (((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false true).bisect 2 false false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560542) (R:=((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false true).bisect 2 false false).bisect 1 false true) leaf_relativeHlawka320Band1BoxCap560542_7 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560542_8_valid : leaf_relativeHlawka320Band1BoxCap560542_8.Valid model_relativeHlawka320Band1BoxCap560542 ((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560542) (R:=(((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 0 false true).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560542_8 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560542_9_valid : leaf_relativeHlawka320Band1BoxCap560542_9.Valid model_relativeHlawka320Band1BoxCap560542 ((tailRatioRanges (1/4:ℚ)).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560542) (R:=(tailRatioRanges (1/4:ℚ)).bisect 1 true true) leaf_relativeHlawka320Band1BoxCap560542_9 (by decide +kernel)
+
+private theorem valid_relativeHlawka320Band1BoxCap560542 : tree_relativeHlawka320Band1BoxCap560542.Valid model_relativeHlawka320Band1BoxCap560542 (tailRatioRanges (1/4:ℚ)) := by
+  exact ⟨⟨⟨⟨⟨⟨⟨leaf_relativeHlawka320Band1BoxCap560542_0_valid,leaf_relativeHlawka320Band1BoxCap560542_1_valid⟩,leaf_relativeHlawka320Band1BoxCap560542_2_valid⟩,leaf_relativeHlawka320Band1BoxCap560542_3_valid⟩,leaf_relativeHlawka320Band1BoxCap560542_4_valid⟩,leaf_relativeHlawka320Band1BoxCap560542_5_valid⟩,⟨⟨leaf_relativeHlawka320Band1BoxCap560542_6_valid,leaf_relativeHlawka320Band1BoxCap560542_7_valid⟩,leaf_relativeHlawka320Band1BoxCap560542_8_valid⟩⟩,leaf_relativeHlawka320Band1BoxCap560542_9_valid⟩
+
+theorem middlePrimal_replay_relativeHlawka320Band1BoxCap560542 (p : ℝ) (hpa : (2099/640 : ℝ)≤p) (hpb : p≤(105/32 : ℝ))
+    (X : Matrix3) (hFrame : OrderedChart p (3251447413/2728700000 : ℝ) (3059803221/1364350000 : ℝ) (71317/100000 : ℝ)
+      X ![![0,1,2],![1,2,0],![2,0,1]] (fun _ _ => true)) (hEscape : (41/50 : ℝ)*X 0 0 + (3/25 : ℝ)*(X 0 1 + X 0 2 + X 1 0 + X 1 2 + X 2 0 + X 2 1) ≤ 0) (hTails : SmallPairTails (1/4 : ℝ) X) : False := by
+  have ht : OrderedChart p (θ.k:ℝ) (θ.A:ℝ) (θ.d:ℝ)
+      X model_relativeHlawka320Band1BoxCap560542.orders model_relativeHlawka320Band1BoxCap560542.signs := by
+    simpa only [model_relativeHlawka320Band1BoxCap560542,θ,Rat.cast_div,Rat.cast_ofNat] using hFrame
+  have hp : 1<p := by linarith only [hpa]
+  have chart : ChartFacts θ p X model_relativeHlawka320Band1BoxCap560542.orders model_relativeHlawka320Band1BoxCap560542.signs := by
+    refine ⟨hp.le,by norm_num [θ],ht,?_⟩
+    intro i
+    have H := middlePrimalFullCap hp.le hpa X model_relativeHlawka320Band1BoxCap560542.orders model_relativeHlawka320Band1BoxCap560542.signs ht i
+    simp only [θ,ChartParameters.firstTail,ChartParameters.secondTail] at H ⊢
+    push_cast
+    exact H
+  have hCap : ∀ j,(model_relativeHlawka320Band1BoxCap560542.caps j).Valid (2099/640 : ℝ) := by
+    intro j
+    fin_cases j
+    · exact cap_relativeHlawka320Band1BoxCap560541_0_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_0_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_2_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_1_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_5_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_2_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_6_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_3_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_4_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_9_valid
+  have hExtra : model_relativeHlawka320Band1BoxCap560542.extra.eval (chartPoint p X)≤model_relativeHlawka320Band1BoxCap560542.extra.bound := by
+    simp only [model_relativeHlawka320Band1BoxCap560542,asRow_eval,asRow_bound,dot_coord,dot_add,dot_sub,dot_neg,dot_mul_const,dot_pairCoord]; push_cast; exact hEscape
+  have hM (i : Fin 3) : 0 < signedPair X model_relativeHlawka320Band1BoxCap560542.signs i (model_relativeHlawka320Band1BoxCap560542.orders i 0) := by
+    have hP := raw_pair_positive hp.le (by norm_num [θ]) (by norm_num [θ]) X ht.raw i
+    exact (mul_pos (by norm_num [θ]) hP).trans_le (ht.main i)
+  have data : ChartReplayFacts model_relativeHlawka320Band1BoxCap560542 p (2099/640 : ℝ) (105/32:ℚ) (105/73:ℚ) supportGridRelative105d32n128 X :=
+    ⟨chart,hp,by norm_num,by norm_num,hpa,by push_cast; exact hpb,by norm_num,by norm_num,by norm_num,
+      by decide,supportGridValidRelative105d32n128,support_relativeHlawka320Band1BoxCap560542,hCap,hM,hExtra⟩
+  exact ChartTree.sound data (positiveTailRanges (⟨ht,by intro i; fin_cases i <;> rfl⟩) (by push_cast; exact hTails)) tree_relativeHlawka320Band1BoxCap560542 valid_relativeHlawka320Band1BoxCap560542
+private def cap_relativeHlawka320Band1BoxCap560543_3 : RectangleCap := ⟨⟨(1/16:ℚ),(1/8:ℚ),(0:ℚ),(1/16:ℚ)⟩,⟨(4998678909347/5000000000000:ℚ),(238797/50000000:ℚ),(1371/2500000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560543_3_valid : cap_relativeHlawka320Band1BoxCap560543_3.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560543_3) (p:=(2099/640:ℚ)) (caps:=![⟨(1124249607/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1124249607/10000000000000:ℚ),(1124249607/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(1124249607/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_relativeHlawka320Band1BoxCap560543_4 : RectangleCap := ⟨⟨(1/16:ℚ),(1/8:ℚ),(1/16:ℚ),(1/8:ℚ)⟩,⟨(4997358034177/5000000000000:ℚ),(477557/100000000:ℚ),(477557/100000000:ℚ)⟩⟩
+
+private theorem cap_relativeHlawka320Band1BoxCap560543_4_valid : cap_relativeHlawka320Band1BoxCap560543_4.Valid (2099/640 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_relativeHlawka320Band1BoxCap560543_4) (p:=(2099/640:ℚ)) (caps:=![⟨(1124249607/10000000000000:ℚ),(1124249607/10000000000000:ℚ)⟩,⟨(1124249607/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(1124249607/10000000000000:ℚ)⟩,⟨(10918099763/10000000000000:ℚ),(10918099763/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def model_relativeHlawka320Band1BoxCap560543 : ChartReplay 128 132 11 where
+  parameters := θ
+  orders := ![![0,1,2],![1,2,0],![2,1,0]]
+  signs := (fun _ _ => true)
+  support := fun j => decodeChartSupport supportGridRelative105d32n128 (by decide) (105/73:ℚ) 542460274304597219544595281516100937714438829725262587554693934054112727846511902657594778024434427778803725683841312668346239685508586985660503686743830599718652595662586075089021769382717715425977675527558092861785257161443648184021281975390902118566480165363793895819004160557438804919679942814363727061690213366640618309169186612673728938081453744204983374694794001333698723379199778432162202599771993087241250315201677444651828120377046885797460826229518909724934321431498348599066065391919405981332545957786530159788136080600523090597008837428216095316190631368430620146807347866465305674074868372781224759176143912841414217181338472494197392639189030961885678279127574357514892579846855917043425098369090987053708470967311293671950874628993093563968688290861380588322250289123538146805640982823735217943042100260546235337162427534240960441927315658860512609298329193945419104549769474803927725260721785184932017198389075566053103921440751246868295946484371457439699703230497926274608174228291388696052774965843921790138298747009541681127227262127547789560397673630728523311472646750378818873527839454479675773738372529134049761332321070718843188162760846677627760773635852248099442367585952048568926545861540403477799969233574252593384680389024594471299704605962558103932082902717029220288842379746403579693402247934643667999829625915841936362802838045791959021968363119464438630116795477499711873219831803582037140730439839398815193472295213729752003286344257412257497124416862604665233122948572455895755709050127983393550324605947704363762938716230778842041351561804318896815732606663289128891866591195916168144939063196299263025596415664167078439599607774795047600907439694488481726023262652540828867103706187701415347613779638957718846594306060040314310587582629455827452041851165101032182234709992394635094807472986920654604548917297978882008948034682416034546403815309605705847015726567941665476601620504934987097780684468887557040161931609181507661679983385319585982011463784974142565144354743282274286676737367135447379294095405559646573116848891826551764221890157102803246920900072886715467466359493309169794633061998095423959931745227265819083161227158116001511294732304391380559764702841622493530416890342135993773759947979016569058915596808300301642518201275946998912109418824968922927370773467260663442315691410454870791496748630709771580149233773850426808528535245832471814545531751233041737953212209390986028298956388002332181424921608861924415427381354075254879721109533147289776062428739324545634742729070192777675321439340818057368501662039640932159467747754138185580872305477883423191095653757133930563658666091166384049389886021168310551663720838371065304344440657085029064211074929567197780971434010999118295399534291335915915369978877490025324560951793816113910484683396842373463789707440359352843478920776201948669065033447710458450954651556399460768750160088972735270397334594293208700056291949996686918310007586250048243555267319000395034684026164804727165150726022430665533503357956567001178975660523268563548614166464299669660211808836417959213668082470231247664725303049224039205144375484689649247667081559649738190133494160571501716383848385932517446257934781711467892318137301344095737533215421102563293504612295095091913087092949677790073517975387202102039676757534069709467695316213892300905860397320762395986525650410910453847059485259101428721974579579311175600606920594414729 j.val
+  caps := ![cap_relativeHlawka320Band1BoxCap560540_0,cap_relativeHlawka320Band1BoxCap560541_0,cap_relativeHlawka320Band1BoxCap560541_2,cap_relativeHlawka320Band1BoxCap560543_3,cap_relativeHlawka320Band1BoxCap560543_4,cap_relativeHlawka320Band1BoxCap560541_5,cap_relativeHlawka320Band1BoxCap560540_1,cap_relativeHlawka320Band1BoxCap560541_6,cap_relativeHlawka320Band1BoxCap560540_3,cap_relativeHlawka320Band1BoxCap560540_4,cap_relativeHlawka320Band1BoxCap560541_9]
+  extra := asRow ((fun d => (41/50:ℚ)*coordForm 0 0 d) + (fun d => (3/25:ℚ)*(coordForm 0 1 + coordForm 0 2 + coordForm 1 0 + coordForm 1 2 + coordForm 2 0 + coordForm 2 1) d)) 0
+
+private def leaf_relativeHlawka320Band1BoxCap560543_0 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602532560301982443758962796960899155027724445286246536474196393600862580452484217429161193820974631476400035994744486247563410359480528065855379947563297883334999716808587252336561798735545028292184050278410260369024287008209255562814292683665664 (-28305343189221298237629171/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_1 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602113387035309289040480726906066733547869317786875546953616545326313716597414221641535698552311059167330171633194664185847801186208113909645550033578221995028902572269959338840349689697422558508432947579849326259748990518489575466935274269323520 (-28302050097315837263661807/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_2 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602667926204355711783618850141886810397648500457914065506479293488666610810024719760296180834213094738543290657795284504824226306765975820601225639604674892334491824629091954244172059721784053717534668819344964526244101318153289431442488993661057 (-28306406527114411426874307/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_3 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602575199128648837619294371175150076541262253312930076206681470164609266198818503615186712943274241250189920901507063540202744366184401080996096846440933748593830341541203717018906219526838654244007766916627828380443756002840064368760425369133187 (-28305677538365334595647921/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_4 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602542406042042892336587743545979009243795987294799381550478640680282040897934512380523264602810232856794479993352036140101636258481669650342001959695855075618687200503415130201298245918575635018727577110076868353300447587877178888592197639745796 (-28305420212700507541067151/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_5 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602549412666584031891417972206601056348987769791202828325825873933127002095181687110487034343457405684311577736081516939279969429866093449176502685364575922987385621602898116127841810574937472515054048127027192722292002109615520108230012358373636 (-28305475379841664942986381/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_6 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602519094038459462243442233232258219959487620804151033284226800593648253302980307484422899668589512102912609628876321129498991497495996171700491631870497064960086817059738016190903351959400705831001547889277864319886837255240412277175105119334656 (-28305237053142895632900693/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_7 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602482498099872884208829281072420183520048541339007589018928525958911566526194968702384474559937922074700487194988986814074370861343775226130606927616326601768313504064499045942296457955812179011146284479492254364739180762003393331839073000108288 (-28304950527178613006885421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_8 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602153290934180625928381828301539253249965383321729794593071955180398665440672941026544447563723057663970963087111902173467949194051768731490363609144966943012763744592743617022413023162246293710860423920141820409944148926886571001695044467437824 (-28302363148149020421166671/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_9 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602416156565652091376862737829997237464294858956034792588189384360793619531044921473142154594751227627414579325028049189494340170989462609688901998244930143852271555255038466805010325961645073533133420609019011379351777838828444648774054735593602 (-7076107107547047209085591/1705437500000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_10 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602581242016728173883558504512437025092791928954722095822837816179308667263245995475380230752668192995901320373107809924363440245728441565281887568697741733304767476098419621303932079060818576028607348018902250642174673024344480682556984728072320 (-28305725825048055783110421/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_11 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3601924911439854237381138643927880100810322542859442607787128072943101911596200801609096204302053445008633013821225747085195460979581427450777248665478085794526824182182361798812257641449786961911091849460760838456334991120825693254051006367326336 (-28300569624798832097191671/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_12 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3601622740988933445317873898548109274295854652913647163968786633569963687682830764619557255157238841151083084252822010131611461700073219602682403680805976804544004252865320015677082485915589236888511809394645707290837234601139741410878831923605632 (-28298194393002223527916671/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_13 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3601493391927707877912426540089687335901364588590466930745587490547012571585413353941176738545186201264480012101352368508280367210944890463516969510847091771879964741916415100899387530775141488387453363775131283175134788458848542548094411866636416 (-28297178006971259219772921/6821750000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_14 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3601619667451030897940936134659688434295434894582944393097349453616738492456698661327040228545788477215429192976512451246536129597645565835911574523859972568109028630505736786495039298873470909949233756231297378373546349020449385123593147461939465 (-56596340266753507314032409/13643500000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_15 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3602433373587293213977944715560298265869361438706589370199923164002039433243467065032282184020023401357186920446331057721939183225830998921201378682050672093342919057951325906223869838452990685044399409657035370311150871755068764098914987807355143 (-7076140856309132131466841/1705437500000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_16 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3593221068850435877860411041173328089440668813224643206914672162941499267109170405141678017331763761278542596858182721056631777332851021452837978629217262374190053660113774575401785523190885440919025481574719319259478325166260409946488311044911367 (-14116091072307969845136807/3410875000000000000000000:ℚ) true)
+private def leaf_relativeHlawka320Band1BoxCap560543_17 : ReplayLeaf 132 11 := (decodeReplayLeaf 16 3598508543826395903591615907302001403068683626867107225298123639638178418775793060088165279210075862277281294088321896962618183756674097353644548483916738476789714746413452600766582011458787112082458499198548089345702349147942947302427789468381314 (-56547452274128694832794909/13643500000000000000000000:ℚ) true)
+
+private def tree_relativeHlawka320Band1BoxCap560543 : ChartTree 132 11 :=
+  .split 1 true
+    (.split 2 true
+      (.split 0 false
+        (.split 0 true
+          (.split 1 false
+            (.split 2 false
+              (.split 2 false
+                (.leaf leaf_relativeHlawka320Band1BoxCap560543_0)
+                (.split 1 false
+                  (.leaf leaf_relativeHlawka320Band1BoxCap560543_1)
+                  (.split 0 false
+                    (.leaf leaf_relativeHlawka320Band1BoxCap560543_2)
+                    (.split 0 true
+                      (.leaf leaf_relativeHlawka320Band1BoxCap560543_3)
+                      (.split 1 true
+                        (.leaf leaf_relativeHlawka320Band1BoxCap560543_4)
+                        (.leaf leaf_relativeHlawka320Band1BoxCap560543_5))))))
+              (.leaf leaf_relativeHlawka320Band1BoxCap560543_6))
+            (.split 2 false
+              (.leaf leaf_relativeHlawka320Band1BoxCap560543_7)
+              (.leaf leaf_relativeHlawka320Band1BoxCap560543_8)))
+          (.leaf leaf_relativeHlawka320Band1BoxCap560543_9))
+        (.split 1 false
+          (.split 2 false
+            (.leaf leaf_relativeHlawka320Band1BoxCap560543_10)
+            (.leaf leaf_relativeHlawka320Band1BoxCap560543_11))
+          (.split 2 false
+            (.leaf leaf_relativeHlawka320Band1BoxCap560543_12)
+            (.leaf leaf_relativeHlawka320Band1BoxCap560543_13))))
+      (.leaf leaf_relativeHlawka320Band1BoxCap560543_14))
+    (.split 0 true
+      (.split 2 true
+        (.leaf leaf_relativeHlawka320Band1BoxCap560543_15)
+        (.leaf leaf_relativeHlawka320Band1BoxCap560543_16))
+      (.leaf leaf_relativeHlawka320Band1BoxCap560543_17))
+
+private def supportIndex_relativeHlawka320Band1BoxCap560543 {n : ℕ} (start : ℕ) (h : start+n≤132)
+    (j : Fin n) : Fin 132 := ⟨start+j.val,(Nat.add_lt_add_left j.isLt start).trans_le h⟩
+
+private theorem support_relativeHlawka320Band1BoxCap560543_through64 : ∀ j : Fin 64, ((model_relativeHlawka320Band1BoxCap560543.support (supportIndex_relativeHlawka320Band1BoxCap560543 0 (by decide) j)).witness).Valid supportGridRelative105d32n128 (105/73:ℚ) := by
+  decide +kernel
+
+private theorem support_relativeHlawka320Band1BoxCap560543_through128 : ∀ j : Fin 64, ((model_relativeHlawka320Band1BoxCap560543.support (supportIndex_relativeHlawka320Band1BoxCap560543 64 (by decide) j)).witness).Valid supportGridRelative105d32n128 (105/73:ℚ) := by
+  decide +kernel
+
+private theorem support_relativeHlawka320Band1BoxCap560543_through132 : ∀ j : Fin 4, ((model_relativeHlawka320Band1BoxCap560543.support (supportIndex_relativeHlawka320Band1BoxCap560543 128 (by decide) j)).witness).Valid supportGridRelative105d32n128 (105/73:ℚ) := by
+  decide +kernel
+
+private theorem support_relativeHlawka320Band1BoxCap560543 : ∀ j, ((model_relativeHlawka320Band1BoxCap560543.support j).witness).Valid supportGridRelative105d32n128 (105/73:ℚ) := by
+  intro j
+  have hj := j.isLt
+  by_cases ht64 : j.val<64
+  · let a : Fin 64 := ⟨j.val-0,by omega⟩
+    have hEq : supportIndex_relativeHlawka320Band1BoxCap560543 0 (by decide) a=j := by
+      apply Fin.ext
+      change 0+(j.val-0)=j.val
+      omega
+    have hValid := support_relativeHlawka320Band1BoxCap560543_through64 a
+    rwa [hEq] at hValid
+  by_cases ht128 : j.val<128
+  · let a : Fin 64 := ⟨j.val-64,by omega⟩
+    have hEq : supportIndex_relativeHlawka320Band1BoxCap560543 64 (by decide) a=j := by
+      apply Fin.ext
+      change 64+(j.val-64)=j.val
+      omega
+    have hValid := support_relativeHlawka320Band1BoxCap560543_through128 a
+    rwa [hEq] at hValid
+  by_cases ht132 : j.val<132
+  · let a : Fin 4 := ⟨j.val-128,by omega⟩
+    have hEq : supportIndex_relativeHlawka320Band1BoxCap560543 128 (by decide) a=j := by
+      apply Fin.ext
+      change 128+(j.val-128)=j.val
+      omega
+    have hValid := support_relativeHlawka320Band1BoxCap560543_through132 a
+    rwa [hEq] at hValid
+  omega
+
+private theorem leaf_relativeHlawka320Band1BoxCap560543_0_valid : leaf_relativeHlawka320Band1BoxCap560543_0.Valid model_relativeHlawka320Band1BoxCap560543 ((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=(((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false false) leaf_relativeHlawka320Band1BoxCap560543_0 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_1_valid : leaf_relativeHlawka320Band1BoxCap560543_1.Valid model_relativeHlawka320Band1BoxCap560543 (((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false true).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false true).bisect 1 false false) leaf_relativeHlawka320Band1BoxCap560543_1 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_2_valid : leaf_relativeHlawka320Band1BoxCap560543_2.Valid model_relativeHlawka320Band1BoxCap560543 ((((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false true).bisect 1 false true).bisect 0 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=(((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false true).bisect 1 false true).bisect 0 false false) leaf_relativeHlawka320Band1BoxCap560543_2 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_3_valid : leaf_relativeHlawka320Band1BoxCap560543_3.Valid model_relativeHlawka320Band1BoxCap560543 (((((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false true).bisect 1 false true).bisect 0 false true).bisect 0 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=((((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false true).bisect 1 false true).bisect 0 false true).bisect 0 true false) leaf_relativeHlawka320Band1BoxCap560543_3 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_4_valid : leaf_relativeHlawka320Band1BoxCap560543_4.Valid model_relativeHlawka320Band1BoxCap560543 ((((((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false true).bisect 1 false true).bisect 0 false true).bisect 0 true true).bisect 1 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=(((((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false true).bisect 1 false true).bisect 0 false true).bisect 0 true true).bisect 1 true false) leaf_relativeHlawka320Band1BoxCap560543_4 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_5_valid : leaf_relativeHlawka320Band1BoxCap560543_5.Valid model_relativeHlawka320Band1BoxCap560543 ((((((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false true).bisect 1 false true).bisect 0 false true).bisect 0 true true).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=(((((((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false false).bisect 2 false true).bisect 1 false true).bisect 0 false true).bisect 0 true true).bisect 1 true true) leaf_relativeHlawka320Band1BoxCap560543_5 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_6_valid : leaf_relativeHlawka320Band1BoxCap560543_6.Valid model_relativeHlawka320Band1BoxCap560543 (((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false false).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560543_6 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_7_valid : leaf_relativeHlawka320Band1BoxCap560543_7.Valid model_relativeHlawka320Band1BoxCap560543 (((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false true).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false true).bisect 2 false false) leaf_relativeHlawka320Band1BoxCap560543_7 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_8_valid : leaf_relativeHlawka320Band1BoxCap560543_8.Valid model_relativeHlawka320Band1BoxCap560543 (((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true false).bisect 1 false true).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560543_8 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_9_valid : leaf_relativeHlawka320Band1BoxCap560543_9.Valid model_relativeHlawka320Band1BoxCap560543 (((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 0 true true) leaf_relativeHlawka320Band1BoxCap560543_9 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_10_valid : leaf_relativeHlawka320Band1BoxCap560543_10.Valid model_relativeHlawka320Band1BoxCap560543 ((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 1 false false).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=(((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 1 false false).bisect 2 false false) leaf_relativeHlawka320Band1BoxCap560543_10 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_11_valid : leaf_relativeHlawka320Band1BoxCap560543_11.Valid model_relativeHlawka320Band1BoxCap560543 ((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 1 false false).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=(((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 1 false false).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560543_11 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_12_valid : leaf_relativeHlawka320Band1BoxCap560543_12.Valid model_relativeHlawka320Band1BoxCap560543 ((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 1 false true).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=(((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 1 false true).bisect 2 false false) leaf_relativeHlawka320Band1BoxCap560543_12 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_13_valid : leaf_relativeHlawka320Band1BoxCap560543_13.Valid model_relativeHlawka320Band1BoxCap560543 ((((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 1 false true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=(((((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 1 false true).bisect 2 false true) leaf_relativeHlawka320Band1BoxCap560543_13 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_14_valid : leaf_relativeHlawka320Band1BoxCap560543_14.Valid model_relativeHlawka320Band1BoxCap560543 (((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=((tailRatioRanges (1/4:ℚ)).bisect 1 true false).bisect 2 true true) leaf_relativeHlawka320Band1BoxCap560543_14 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_15_valid : leaf_relativeHlawka320Band1BoxCap560543_15.Valid model_relativeHlawka320Band1BoxCap560543 ((((tailRatioRanges (1/4:ℚ)).bisect 1 true true).bisect 0 true false).bisect 2 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=(((tailRatioRanges (1/4:ℚ)).bisect 1 true true).bisect 0 true false).bisect 2 true false) leaf_relativeHlawka320Band1BoxCap560543_15 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_16_valid : leaf_relativeHlawka320Band1BoxCap560543_16.Valid model_relativeHlawka320Band1BoxCap560543 ((((tailRatioRanges (1/4:ℚ)).bisect 1 true true).bisect 0 true false).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=(((tailRatioRanges (1/4:ℚ)).bisect 1 true true).bisect 0 true false).bisect 2 true true) leaf_relativeHlawka320Band1BoxCap560543_16 (by decide +kernel)
+private theorem leaf_relativeHlawka320Band1BoxCap560543_17_valid : leaf_relativeHlawka320Band1BoxCap560543_17.Valid model_relativeHlawka320Band1BoxCap560543 (((tailRatioRanges (1/4:ℚ)).bisect 1 true true).bisect 0 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_relativeHlawka320Band1BoxCap560543) (R:=((tailRatioRanges (1/4:ℚ)).bisect 1 true true).bisect 0 true true) leaf_relativeHlawka320Band1BoxCap560543_17 (by decide +kernel)
+
+private theorem valid_relativeHlawka320Band1BoxCap560543 : tree_relativeHlawka320Band1BoxCap560543.Valid model_relativeHlawka320Band1BoxCap560543 (tailRatioRanges (1/4:ℚ)) := by
+  exact ⟨⟨⟨⟨⟨⟨⟨leaf_relativeHlawka320Band1BoxCap560543_0_valid,⟨leaf_relativeHlawka320Band1BoxCap560543_1_valid,⟨leaf_relativeHlawka320Band1BoxCap560543_2_valid,⟨leaf_relativeHlawka320Band1BoxCap560543_3_valid,⟨leaf_relativeHlawka320Band1BoxCap560543_4_valid,leaf_relativeHlawka320Band1BoxCap560543_5_valid⟩⟩⟩⟩⟩,leaf_relativeHlawka320Band1BoxCap560543_6_valid⟩,⟨leaf_relativeHlawka320Band1BoxCap560543_7_valid,leaf_relativeHlawka320Band1BoxCap560543_8_valid⟩⟩,leaf_relativeHlawka320Band1BoxCap560543_9_valid⟩,⟨⟨leaf_relativeHlawka320Band1BoxCap560543_10_valid,leaf_relativeHlawka320Band1BoxCap560543_11_valid⟩,⟨leaf_relativeHlawka320Band1BoxCap560543_12_valid,leaf_relativeHlawka320Band1BoxCap560543_13_valid⟩⟩⟩,leaf_relativeHlawka320Band1BoxCap560543_14_valid⟩,⟨⟨leaf_relativeHlawka320Band1BoxCap560543_15_valid,leaf_relativeHlawka320Band1BoxCap560543_16_valid⟩,leaf_relativeHlawka320Band1BoxCap560543_17_valid⟩⟩
+
+theorem middlePrimal_replay_relativeHlawka320Band1BoxCap560543 (p : ℝ) (hpa : (2099/640 : ℝ)≤p) (hpb : p≤(105/32 : ℝ))
+    (X : Matrix3) (hFrame : OrderedChart p (3251447413/2728700000 : ℝ) (3059803221/1364350000 : ℝ) (71317/100000 : ℝ)
+      X ![![0,1,2],![1,2,0],![2,1,0]] (fun _ _ => true)) (hEscape : (41/50 : ℝ)*X 0 0 + (3/25 : ℝ)*(X 0 1 + X 0 2 + X 1 0 + X 1 2 + X 2 0 + X 2 1) ≤ 0) (hTails : SmallPairTails (1/4 : ℝ) X) : False := by
+  have ht : OrderedChart p (θ.k:ℝ) (θ.A:ℝ) (θ.d:ℝ)
+      X model_relativeHlawka320Band1BoxCap560543.orders model_relativeHlawka320Band1BoxCap560543.signs := by
+    simpa only [model_relativeHlawka320Band1BoxCap560543,θ,Rat.cast_div,Rat.cast_ofNat] using hFrame
+  have hp : 1<p := by linarith only [hpa]
+  have chart : ChartFacts θ p X model_relativeHlawka320Band1BoxCap560543.orders model_relativeHlawka320Band1BoxCap560543.signs := by
+    refine ⟨hp.le,by norm_num [θ],ht,?_⟩
+    intro i
+    have H := middlePrimalFullCap hp.le hpa X model_relativeHlawka320Band1BoxCap560543.orders model_relativeHlawka320Band1BoxCap560543.signs ht i
+    simp only [θ,ChartParameters.firstTail,ChartParameters.secondTail] at H ⊢
+    push_cast
+    exact H
+  have hCap : ∀ j,(model_relativeHlawka320Band1BoxCap560543.caps j).Valid (2099/640 : ℝ) := by
+    intro j
+    fin_cases j
+    · exact cap_relativeHlawka320Band1BoxCap560540_0_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_0_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_2_valid
+    · exact cap_relativeHlawka320Band1BoxCap560543_3_valid
+    · exact cap_relativeHlawka320Band1BoxCap560543_4_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_5_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_1_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_6_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_3_valid
+    · exact cap_relativeHlawka320Band1BoxCap560540_4_valid
+    · exact cap_relativeHlawka320Band1BoxCap560541_9_valid
+  have hExtra : model_relativeHlawka320Band1BoxCap560543.extra.eval (chartPoint p X)≤model_relativeHlawka320Band1BoxCap560543.extra.bound := by
+    simp only [model_relativeHlawka320Band1BoxCap560543,asRow_eval,asRow_bound,dot_coord,dot_add,dot_sub,dot_neg,dot_mul_const,dot_pairCoord]; push_cast; exact hEscape
+  have hM (i : Fin 3) : 0 < signedPair X model_relativeHlawka320Band1BoxCap560543.signs i (model_relativeHlawka320Band1BoxCap560543.orders i 0) := by
+    have hP := raw_pair_positive hp.le (by norm_num [θ]) (by norm_num [θ]) X ht.raw i
+    exact (mul_pos (by norm_num [θ]) hP).trans_le (ht.main i)
+  have data : ChartReplayFacts model_relativeHlawka320Band1BoxCap560543 p (2099/640 : ℝ) (105/32:ℚ) (105/73:ℚ) supportGridRelative105d32n128 X :=
+    ⟨chart,hp,by norm_num,by norm_num,hpa,by push_cast; exact hpb,by norm_num,by norm_num,by norm_num,
+      by decide,supportGridValidRelative105d32n128,support_relativeHlawka320Band1BoxCap560543,hCap,hM,hExtra⟩
+  exact ChartTree.sound data (positiveTailRanges (⟨ht,by intro i; fin_cases i <;> rfl⟩) (by push_cast; exact hTails)) tree_relativeHlawka320Band1BoxCap560543 valid_relativeHlawka320Band1BoxCap560543
+end HlawkaSchatten.DiagonalCutoff4
+
+end
+
+open HlawkaSchatten.DiagonalCutoff4 HlawkaSchatten.DiagonalCutoff6
+
+set_option autoImplicit false
+set_option maxRecDepth 16000
+set_option maxHeartbeats 15000000
+set_option Elab.async false
+theorem solution (p : ℝ) (ha : (2099/640 : ℝ)≤p) (hb : p≤(105/32 : ℝ)) (i : Fin 4) (X : Fin 3 → Fin 3 → ℝ) :
+    let O : Fin 4 → Fin 3 → Fin 3 → Fin 3 := ![![![0,1,2],![1,0,2],![2,0,1]],![![0,1,2],![1,0,2],![2,1,0]],![![0,1,2],![1,2,0],![2,0,1]],![![0,1,2],![1,2,0],![2,1,0]]]
+    let E : Fin 4 → Prop := ![((41/50 : ℝ)*X 0 0 + (3/25 : ℝ)*(X 0 1 + X 0 2 + X 1 0 + X 1 2 + X 2 0 + X 2 1) ≤ 0),((41/50 : ℝ)*X 0 0 + (3/25 : ℝ)*(X 0 1 + X 0 2 + X 1 0 + X 1 2 + X 2 0 + X 2 1) ≤ 0),((41/50 : ℝ)*X 0 0 + (3/25 : ℝ)*(X 0 1 + X 0 2 + X 1 0 + X 1 2 + X 2 0 + X 2 1) ≤ 0),((41/50 : ℝ)*X 0 0 + (3/25 : ℝ)*(X 0 1 + X 0 2 + X 1 0 + X 1 2 + X 2 0 + X 2 1) ≤ 0)]
+    OrderedChart p (3251447413/2728700000 : ℝ) (3059803221/1364350000 : ℝ) (71317/100000 : ℝ) X (O i) (fun _ _ => true) → E i →
+    (∀ j l : Fin 3, j≠l → pair X j l≤(1/4 : ℝ)*pair X j j) → False := by
+  intro O E h he ht
+  fin_cases i
+  · exact middlePrimal_replay_relativeHlawka320Band1BoxCap560540 p ha hb X h he ht
+  · exact middlePrimal_replay_relativeHlawka320Band1BoxCap560541 p ha hb X h he ht
+  · exact middlePrimal_replay_relativeHlawka320Band1BoxCap560542 p ha hb X h he ht
+  · exact middlePrimal_replay_relativeHlawka320Band1BoxCap560543 p ha hb X h he ht
+
+#print axioms solution

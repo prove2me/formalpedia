@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for GroundTheory.Automorphic.GL2Classical.realHomeomorph_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T17:35:57.230233+00:00
+-- url     : https://prove2.me/submissions/f36b7b7f-bdcf-4da0-b8f9-766e06a4e58e
+
+import Mathlib
+import Definitions.hex_65.hex_a7.Def_GroundTheory_AutomorphicForms_GL2Classical_IsWeightLevelAdelicLift
+import Definitions.hex_2d.hex_c1.Def_GroundTheory_AutomorphicForms_AutomorphicFormSpaces_ConstantTerm
+import Definitions.hex_c1.hex_d4.Def_GroundTheory_AutomorphicForms_GL2Classical_ConstantTerm
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Matrix MeasureTheory Set Filter Topology
+open scoped NumberField.AdeleRing
+open GroundTheory GroundTheory.Automorphic
+noncomputable section
+open GroundTheory.Automorphic.GL2Classical
+open AdelicGLn AutomorphicForm GroundTheory.Global
+set_option linter.unusedSectionVars false
+local notation "𝔸f" => FiniteAdeleRing (𝓞 ℚ) ℚ
+namespace GroundTheory.Automorphic.GL2Classical
+theorem _root_.solution (x : InfiniteAdeleRing ℚ) :
+    realHomeomorph x = RationalIdeles.realEquiv x :=
+  rfl
+end GroundTheory.Automorphic.GL2Classical

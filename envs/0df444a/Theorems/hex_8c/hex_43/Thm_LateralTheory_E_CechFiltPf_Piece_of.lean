@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_8c.hex_43.Thm_LateralTheory_E_CechFiltPf_Piece_of
+-- name    : LateralTheory.E.CechFiltPf.Piece_of
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-29T19:55:06.902991+00:00
+-- url     : https://prove2.me/theorems/8c4310f6-5816-578b-855a-fdf37ded59ad
+-- title:
+--   Cech Filt Pf: Piece of
+-- statement:
+--   The Cech Filt Pf construction uses the Piece of property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/EtaleSheaves/CechFiltPf.lean#L58-L60
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/EtaleSheaves/CechFiltPf.lean#L58-L60
+
+import Definitions.hex_c1.hex_a5.Def_Development_EtaleCohomology_EtaleSheaves_CechLevel
+import Definitions.hex_25.hex_55.Def_Development_EtaleCohomology_EtaleSheaves_CechFiltPf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry Opposite GlobalTheory.EtC CochainComplex CochainComplex.HomComplex
+open LateralTheory LateralTheory.E LateralTheory.E.CechFiltPf
+universe u v
+
+theorem LateralTheory.E.CechFiltPf.Piece_of (hD : DiscLvl) (hS : ShiftLvl) : Piece := by sorry

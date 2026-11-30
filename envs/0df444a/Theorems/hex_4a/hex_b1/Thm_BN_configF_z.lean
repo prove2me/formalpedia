@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_4a.hex_b1.Thm_BN_configF_z
+-- name    : BN.configF_z
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-29T00:14:31.863139+00:00
+-- url     : https://prove2.me/theorems/4ab1bc8a-c792-5ea2-8b13-709fa4e543ba
+-- title:
+--   BN: config F z
+-- statement:
+--   The BN construction uses the config F z property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/ShengtongZhang-alt/BN/blob/4625b2daaa48a5d1781315e78d933cc78ea6e0fb/BN/M/Schur.lean#L189-L191
+-- source:
+--   https://github.com/ShengtongZhang-alt/BN/blob/4625b2daaa48a5d1781315e78d933cc78ea6e0fb/BN/M/Schur.lean#L189-L191
+
+import Definitions.hex_a7.hex_b2.Def_BN_CP_Basic
+import Definitions.hex_e6.hex_26.Def_BN_Kernel_Data
+import Definitions.hex_e9.hex_b1.Def_BN_Kernel_Main
+import Definitions.hex_48.hex_02.Def_BN_M_Config
+import Definitions.hex_f0.hex_9d.Def_BN_M_Elim
+import Mathlib.Data.Matrix.ColumnRowPartitioned
+import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
+import Definitions.hex_d1.hex_4c.Def_BN_M_Schur
+set_option autoImplicit true
+open Matrix
+open scoped Matrix
+open BN
+variable {ι κ : Type*} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ]
+variable {R : Type*} [CommRing R]
+set_option linter.unusedSectionVars false
+noncomputable section
+open Finset
+variable {k p : ℕ}
+
+theorem BN.configF_z (s t : Fin k → ℝ) (ρ x : Fin p → ℝ) (i : Fin k) :
+    configF s t ρ x (idxZ i) = s i • v (t i) := by sorry

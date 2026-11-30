@@ -1,0 +1,599 @@
+-- Prove2me | solution 1 for Hlawka350.advB4Span17p20
+-- status  : ACCEPTED   (prove)
+-- author  : @DavidDenisov
+-- created : 2026-11-29T05:34:59.787524+00:00
+-- url     : https://prove2.me/submissions/9b2f3aa5-d9a8-4cda-9b80-efa6c0c3dc91
+
+import Definitions.hex_3c.hex_a9.Def_Hlawka350ReplayProjections
+
+open HlawkaSchatten.Threshold
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option Elab.async false
+set_option maxRecDepth 12000
+set_option maxHeartbeats 20000000
+
+def gridExponentsAdverse375BLowerB4Span17N64 : Array (ℕ × ℕ) := #[
+  (9999999999999, 10000000000002), (10213671495644, 10213671495647), (10428541745022, 10428541745025), (10644599157107, 10644599157110),
+  (10861832424766, 10861832424769), (11080230513726, 11080230513729), (11299782652114, 11299782652117), (11520478320552, 11520478320555),
+  (11742307242755, 11742307242758), (11965259376601, 11965259376604), (12189324905660, 12189324905663), (12414494231127, 12414494231130),
+  (12640757964154, 12640757964157), (12868106918549, 12868106918552), (13096532103819, 13096532103822), (13326024718541, 13326024718544),
+  (13556576144034, 13556576144037), (13788177938327, 13788177938330), (14020821830387, 14020821830390), (14254499714620, 14254499714623),
+  (14489203645595, 14489203645598), (14724925833011, 14724925833014), (14961658636872, 14961658636875), (15199394562870, 15199394562873),
+  (15438126257964, 15438126257967), (15677846506131, 15677846506134), (15918548224307, 15918548224310), (16160224458477, 16160224458480),
+  (16402868379934, 16402868379937), (16646473281675, 16646473281678), (16891032574952, 16891032574955), (17136539785939, 17136539785942),
+  (17382988552544, 17382988552547), (17630372621331, 17630372621334), (17878685844562, 17878685844565), (18127922177347, 18127922177350),
+  (18378075674903, 18378075674906), (18629140489904, 18629140489907), (18881110869939, 18881110869942), (19133981155050, 19133981155053),
+  (19387745775362, 19387745775365), (19642399248796, 19642399248799), (19897936178861, 19897936178864), (20154351252519, 20154351252522),
+  (20411639238128, 20411639238131), (20669794983452, 20669794983455), (20928813413733, 20928813413736), (21188689529835, 21188689529838),
+  (21449418406444, 21449418406447), (21710995190325, 21710995190328), (21973415098640, 21973415098643), (22236673417317, 22236673417320),
+  (22500765499472, 22500765499475), (22765686763875, 22765686763878), (23031432693473, 23031432693476), (23297998833953, 23297998833956),
+  (23565380792347, 23565380792350), (23833574235686, 23833574235689), (24102574889689, 24102574889692), (24372378537491, 24372378537494),
+  (24642981018414, 24642981018417), (24914378226768, 24914378226771), (25186566110689, 25186566110692), (25459540671016, 25459540671019),
+  (25733297960187, 25733297960190)
+]
+
+def supportGridAdverse375BLowerB4Span17N64 : PowerGrid 64 := ⟨fun i => gridExponentsAdverse375BLowerB4Span17N64[i.val]!⟩
+
+theorem supportGridValidAdverse375BLowerB4Span17N64 : supportGridAdverse375BLowerB4Span17N64.Valid (15/11:ℚ) (15/11:ℚ) := by
+  decide +kernel
+
+
+end HlawkaSchatten.MiddlePrimal
+
+section
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff6
+  HlawkaSchatten.MiddlePrimal HlawkaSchatten.Threshold HlawkaSchatten.LinearCertificate
+set_option autoImplicit false
+set_option maxHeartbeats 12000000
+set_option maxRecDepth 14000
+set_option Elab.async false
+
+namespace HlawkaSchatten.DiagonalCutoff4
+
+private theorem middlePrimalMainLeNorm {p : ℝ} (hp : 1 ≤ p) (X : Matrix3)
+    (orders : Fin 3 → Fin 3 → Fin 3) (signs : Fin 3 → Fin 3 → Bool) (i : Fin 3) :
+    signedPair X signs i (orders i 0) ≤ lpNorm p (pair X i) := by
+  calc
+    _ ≤ |signedPair X signs i (orders i 0)| := le_abs_self _
+    _ = |pair X i (orders i 0)| := abs_signedPair X signs i (orders i 0)
+    _ ≤ lpNorm p (pair X i) := by
+      simpa [Real.norm_eq_abs] using norm_apply_le_lpNorm hp (pair X i) (orders i 0)
+
+private theorem middlePrimalFullCap {p k A d : ℝ} (hp : 1 ≤ p) (hpa : (37/10 : ℝ) ≤ p)
+    (X : Matrix3) (orders : Fin 3 → Fin 3 → Fin 3) (signs : Fin 3 → Fin 3 → Bool)
+    (hx : OrderedChart p k A d X orders signs) (i : Fin 3) :
+    lpNorm p (pair X i) ≤ signedPair X signs i (orders i 0) +
+      (2060337413637/10000000000000 : ℝ)*signedPair X signs i (orders i 1)+
+      (279353823597/2000000000000 : ℝ)*signedPair X signs i (orders i 2) := by
+  have h1 : (2:ℝ) ≤ (12060337413637/10000000000000 : ℝ) ^ (37/10 : ℝ) := by
+    exact (by have H := HlawkaSchatten.Threshold.rational_rpow_lower (x:=(12060337413637/10000000000000:ℚ)) (y:=(2:ℚ)) (p:=(37/10:ℚ)) ⟨12060337413637, 10000000000000, 0⟩ ⟨1, 1, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel); push_cast at H; exact H)
+  have h2 : (3:ℝ) ≤ (6728553265811/5000000000000 : ℝ) ^ (37/10 : ℝ) := by
+    exact (by have H := HlawkaSchatten.Threshold.rational_rpow_lower (x:=(6728553265811/5000000000000:ℚ)) (y:=(3:ℚ)) (p:=(37/10:ℚ)) ⟨6728553265811, 5000000000000, 0⟩ ⟨3, 2, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel); push_cast at H; exact H)
+  exact pilot_chart_majorant hp (by norm_num : 0 < (37/10 : ℝ)) hpa (by norm_num : (0:ℝ) < 1) (by norm_num)
+    (by norm_num) (by norm_num) (by norm_num; exact h1) (by norm_num; exact h2) X orders signs hx i
+    (by simpa only [one_mul] using (hx.ordered i).2.2)
+
+private def θ : ChartParameters := ⟨(134953/100000:ℚ),(1978521/1000000:ℚ),(743101/1000000:ℚ),(2060337413637/10000000000000:ℚ),(279353823597/2000000000000:ℚ)⟩
+private def cap_adv350B4Span17_68_0 : RectangleCap := ⟨⟨(0:ℚ),(1/2:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(5000000002523/5000000000000:ℚ),(4047423/100000000:ℚ),(4047423/100000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_68_0_valid : cap_adv350B4Span17_68_0.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_68_0) (p:=(37/10:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_68_1 : RectangleCap := ⟨⟨(1/2:ℚ),(1:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(8344404913637/10000000000000:ℚ),(1486373/4000000:ℚ),(3841571/100000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_68_1_valid : cap_adv350B4Span17_68_1.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_68_1) (p:=(37/10:ℚ)) (caps:=![⟨(769465258341/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_68_2 : RectangleCap := ⟨⟨(0:ℚ),(1:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(10000000013637/10000000000000:ℚ),(10301687/50000000:ℚ),(4047423/100000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_68_2_valid : cap_adv350B4Span17_68_2.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_68_2) (p:=(37/10:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_68_3 : RectangleCap := ⟨⟨(0:ℚ),(1/2:ℚ),(1/2:ℚ),(1:ℚ)⟩,⟨(8344404913637/10000000000000:ℚ),(3841571/100000000:ℚ),(1486373/4000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_68_3_valid : cap_adv350B4Span17_68_3.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_68_3) (p:=(37/10:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_68_4 : RectangleCap := ⟨⟨(0:ℚ),(1/2:ℚ),(0:ℚ),(1:ℚ)⟩,⟨(10000000013637/10000000000000:ℚ),(4047423/100000000:ℚ),(10301687/50000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_68_4_valid : cap_adv350B4Span17_68_4.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_68_4) (p:=(37/10:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_68_5 : RectangleCap := ⟨⟨(0:ℚ),(1:ℚ),(1/2:ℚ),(1:ℚ)⟩,⟨(8344404913637/10000000000000:ℚ),(3963299/20000000:ℚ),(1486373/4000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_68_5_valid : cap_adv350B4Span17_68_5.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_68_5) (p:=(37/10:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_68_6 : RectangleCap := ⟨⟨(1/2:ℚ),(1:ℚ),(1/2:ℚ),(1:ℚ)⟩,⟨(1363061561117/2000000000000:ℚ),(35791419/100000000:ℚ),(35791419/100000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_68_6_valid : cap_adv350B4Span17_68_6.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_68_6) (p:=(37/10:ℚ)) (caps:=![⟨(769465258341/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_68_7 : RectangleCap := ⟨⟨(0:ℚ),(1:ℚ),(0:ℚ),(1:ℚ)⟩,⟨(10000000013637/10000000000000:ℚ),(10301687/50000000:ℚ),(10301687/50000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_68_7_valid : cap_adv350B4Span17_68_7.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_68_7) (p:=(37/10:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def model_adv350B4Span17_68 : ChartReplay 64 95 8 where
+  parameters := θ
+  orders := ![![0,1,2],![1,2,0],![2,0,1]]
+  signs := ![![true,true,true],![false,false,true],![true,true,true]]
+  support := fun j => decodeChartSupport supportGridAdverse375BLowerB4Span17N64 (by decide) (15/11:ℚ) 95233003889551331455405002498360399996032744484364530104082606483943565093438546489702500944542186753487982847179844873732765275582549550101117568254795961854540082293567900484264141983286986195425779572117455889414294940317355295590104720856136469146604328581045324030794694187306624945262127940964407497456235037196427723756162568414386657329431037921119049754799694927376597607919907117956764235393164609235915443850368540181265271093751892213024577992646524921617375450049706659975202982901958469675538758455005860025790389141949186537022905552611967515370882104318821391368550327347266118684367222701970748501602695422498326971226866631946796806357910272708414757088124337477825583721559748016426009034531380357014192386435454467569566685247289378506724105746681939733182342801380742690112419889642577789101310940035806840275581967074098123991282993423139834613164002454896780306416914458898844082811202733190311598023264542295329358445883974408797523596875379092573308780379704832776930085529317548663942042676412765408645713577580137233609941111909329929193137151010626179418621289583093611665548610270059151615313000839241033670279929242870968447905168008311221282715757386142362221636642103616981933720710978711356029898437496041828478593712932930576007737677497974794643026242790385427176251721309130451266663258240725803179858666942080555899968234746735882095771678782886774934482491590301782716524187537140776304758511091011410423552389688486829808297419261928570861142712533500450852480681698542825891192147397552945742808082043921245116535399144384780244589635180065730021788645834070154881893613189213263468247605046088152446128413042809437703914516199390576898702126607678879866880742239816533292007290314599178045007162389830742770659598978972140084438366402018831589525573402613163817397117438180486328392074344718242564847357005971218679426039555437639656863576999175483035311910750827429334787255801060414821545744080595465679099351821560782481107439152774324813923910760531728234089122699489112161636929997658766874476456805854655771430858543328870413960415288040657921719464622263405397320878407416508683131332478673768003114105329051144911544025300724340296451191991625195155751349951408585475219960824658820034208248143339889001141997249810293596825847132082025450528179417336413358843447264916601947689647393291097562133998322688180675067179907318535847371807927753422247370322345958400256736935780651998391799249864376570951692619159 j.val
+  caps := ![cap_adv350B4Span17_68_0,cap_adv350B4Span17_68_1,cap_adv350B4Span17_68_2,cap_adv350B4Span17_68_3,cap_adv350B4Span17_68_4,cap_adv350B4Span17_68_5,cap_adv350B4Span17_68_6,cap_adv350B4Span17_68_7]
+  extra := asRow 0 0
+
+private def leaf_adv350B4Span17_68_0 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 4419259281055515381535462186505100745438311769940118616059549701155610691260087885214940524482127081054715146079504682763044105395433779276746831623635421097124976298460198760941579279300549474484897135518981914811283906769485078517683353859293440 (-318122365657188849/62500000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_1 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 4267348836714959729581405366435824578374083224165539976322378391519145941115244242441069809417487795502529986694069717666867229634756046728176039275437580162618634251332298654504160625252517228510021198639263362273178805645426668496343243161764096 (-2457496161772468197/500000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_2 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 4350132027523712192613980858049022255281553198563496451642928048136077209519540301345088977185743112094973357299325838007538394957557028074077954538535859395212499520047958871661657763211003756441228113564833534290010078187039036108213498266419456 (-50103393292829421/10000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_3 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 4288012805067003734418305989332076201927695930217865620997035878632949882157630890656787574447207701595622899816725453256091159958829804145879750591993242040593164919444243013184905741754197366447619720077816861324324746103441409520449546050158722 (-154337264281848699/31250000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_4 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 4247404128326001047047949240933290491372904096920771184133091186821703961025150858757999656753846394348910809814349011450476470368554229141833161356355073530045255611062952090481134458696421713762575946794983110716758525123003308600027251711119489 (-2477690203266473517/500000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_5 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 4262815055745366989839196300856239581783632793421538458575729354074861340358240007607667560962175507287852576468371251664826895088355141301629395899307932605359245447252236763638448258112713407614989305508579605290692224984023093952302891674103937 (-629205047904337352661/125000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_6 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 3375184237942188606431362654532320498431819361941918221560450728263225115819133234750032692555359158558454767022930249282844532451524961524870136454775563025111785832023957343796693686000897235383863402833557577466056085836174706294032369887367297 (-2517860637719852814507/500000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_7 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 4295379294011728045358446968304214454227216773538763669634062975749761250298148729346322952570433122572564913566698520663724465204050921800437550958216934231087007665486116157795887859064546250000567626805085148330084597067088821463967633133453440 (-2473638429567107067/500000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_8 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 3234648957379361398788382250185117669565627442465549014190067358553470471558624145195963670569571167887169211119815518595454786900663683377493258236836087342305397298932285786414591307139694642263143968206968113249095634778331828303265545056886915 (-2490342522280512932709/500000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_9 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 4073686515815202238057287550400145515691325223193495777660036817496093861557176978374882510860631137835682448557228881380074948924678855963507015078723705434701171334984148177888619914322354434467748280656894606756218154472005188363989552298131587 (-2511649250411563308507/500000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_10 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 2853516504670304705849708846514351396131321870175107634671902871348158343903948536094371502562948584401224988293841541008600314480548708881303291285631085188428971183154537319077704046228023843346035247688322623641596253495632322367703110794772742 (-2536513165906769652381/500000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_11 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 1811265007222781333091307442612454839780469103782793962440946647092447558031959478986986538172607625197477295013103417143207993307906290756314160308666437030015865941731623617628758153091971785172895639559968489118439747485721294860252519082393862 (-637064411318052643113/125000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_12 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 4423267929841587817515483223983412486785782747725531551825863196930229353491795371858998107585826139539987923112594527861442902799277241304392636481472265247058492441076027588976112585977720325376806790349026648592423995978144725027833883005370497 (-509457479505502908261/100000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_13 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 3779554252105066571864086395315581444420642361798870941102634146663272150865401848709568360247626851667403256364423592501105939656531010885612688496017993207323955853423065371031900618566892558449666964873409910177246389421680013888635920696307843 (-1241679571807698483/250000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_14 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 2910633231627264415343706410464438009229600871368458620484910034183476552496644974121451761130378348817566567766811421653789274333959772339528816292851360529472146282905326806366188207902375045057861779294995317990664902961420947639480457080504582 (-2451588102867502878603/500000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_68_15 : ReplayLeaf 95 8 := (decodeReplayLeaf 16 2276109979205242215932388354229376306125798481295714902687639854058746341631774372669352583105655455242103983270666119432752631874886815168212379612310903431072317707350439367624452998531666739104535334992141171689406737361837422318355201378124038 (-496234945143223323/100000000000000000:ℚ) true)
+
+private def tree_adv350B4Span17_68 : ChartTree 95 8 :=
+  .split 2 true
+    (.split 0 false
+      (.split 1 true
+        (.split 0 true
+          (.split 2 false
+            (.split 1 false
+              (.leaf leaf_adv350B4Span17_68_0)
+              (.leaf leaf_adv350B4Span17_68_1))
+            (.leaf leaf_adv350B4Span17_68_2))
+          (.split 2 false
+            (.leaf leaf_adv350B4Span17_68_3)
+            (.leaf leaf_adv350B4Span17_68_4)))
+        (.split 2 false
+          (.leaf leaf_adv350B4Span17_68_5)
+          (.leaf leaf_adv350B4Span17_68_6)))
+      (.split 0 true
+        (.split 1 true
+          (.split 2 false
+            (.leaf leaf_adv350B4Span17_68_7)
+            (.leaf leaf_adv350B4Span17_68_8))
+          (.leaf leaf_adv350B4Span17_68_9))
+        (.split 2 false
+          (.leaf leaf_adv350B4Span17_68_10)
+          (.leaf leaf_adv350B4Span17_68_11))))
+    (.split 0 false
+      (.leaf leaf_adv350B4Span17_68_12)
+      (.split 0 true
+        (.leaf leaf_adv350B4Span17_68_13)
+        (.split 2 false
+          (.leaf leaf_adv350B4Span17_68_14)
+          (.leaf leaf_adv350B4Span17_68_15))))
+
+private def supportIndex_adv350B4Span17_68 {n : ℕ} (start : ℕ) (h : start+n≤95)
+    (j : Fin n) : Fin 95 := ⟨start+j.val,(Nat.add_lt_add_left j.isLt start).trans_le h⟩
+
+private theorem support_adv350B4Span17_68_through64 : ∀ j : Fin 64, ((model_adv350B4Span17_68.support (supportIndex_adv350B4Span17_68 0 (by decide) j)).witness).Valid supportGridAdverse375BLowerB4Span17N64 (15/11:ℚ) := by
+  decide +kernel
+
+private theorem support_adv350B4Span17_68_through95 : ∀ j : Fin 31, ((model_adv350B4Span17_68.support (supportIndex_adv350B4Span17_68 64 (by decide) j)).witness).Valid supportGridAdverse375BLowerB4Span17N64 (15/11:ℚ) := by
+  decide +kernel
+
+private theorem support_adv350B4Span17_68 : ∀ j, ((model_adv350B4Span17_68.support j).witness).Valid supportGridAdverse375BLowerB4Span17N64 (15/11:ℚ) := by
+  intro j
+  have hj := j.isLt
+  by_cases ht64 : j.val<64
+  · let a : Fin 64 := ⟨j.val-0,by omega⟩
+    have hEq : supportIndex_adv350B4Span17_68 0 (by decide) a=j := by
+      apply Fin.ext
+      change 0+(j.val-0)=j.val
+      omega
+    have hValid := support_adv350B4Span17_68_through64 a
+    rwa [hEq] at hValid
+  by_cases ht95 : j.val<95
+  · let a : Fin 31 := ⟨j.val-64,by omega⟩
+    have hEq : supportIndex_adv350B4Span17_68 64 (by decide) a=j := by
+      apply Fin.ext
+      change 64+(j.val-64)=j.val
+      omega
+    have hValid := support_adv350B4Span17_68_through95 a
+    rwa [hEq] at hValid
+  omega
+
+private theorem leaf_adv350B4Span17_68_0_valid : leaf_adv350B4Span17_68_0.Valid model_adv350B4Span17_68 (((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true false).bisect 0 true false).bisect 2 false false).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true false).bisect 0 true false).bisect 2 false false).bisect 1 false false) leaf_adv350B4Span17_68_0 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_1_valid : leaf_adv350B4Span17_68_1.Valid model_adv350B4Span17_68 (((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true false).bisect 0 true false).bisect 2 false false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true false).bisect 0 true false).bisect 2 false false).bisect 1 false true) leaf_adv350B4Span17_68_1 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_2_valid : leaf_adv350B4Span17_68_2.Valid model_adv350B4Span17_68 ((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true false).bisect 0 true false).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=(((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true false).bisect 0 true false).bisect 2 false true) leaf_adv350B4Span17_68_2 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_3_valid : leaf_adv350B4Span17_68_3.Valid model_adv350B4Span17_68 ((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true false).bisect 0 true true).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=(((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true false).bisect 0 true true).bisect 2 false false) leaf_adv350B4Span17_68_3 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_4_valid : leaf_adv350B4Span17_68_4.Valid model_adv350B4Span17_68 ((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true false).bisect 0 true true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=(((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true false).bisect 0 true true).bisect 2 false true) leaf_adv350B4Span17_68_4 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_5_valid : leaf_adv350B4Span17_68_5.Valid model_adv350B4Span17_68 (((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true true).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true true).bisect 2 false false) leaf_adv350B4Span17_68_5 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_6_valid : leaf_adv350B4Span17_68_6.Valid model_adv350B4Span17_68 (((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false false).bisect 1 true true).bisect 2 false true) leaf_adv350B4Span17_68_6 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_7_valid : leaf_adv350B4Span17_68_7.Valid model_adv350B4Span17_68 ((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false true).bisect 0 true false).bisect 1 true false).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=(((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false true).bisect 0 true false).bisect 1 true false).bisect 2 false false) leaf_adv350B4Span17_68_7 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_8_valid : leaf_adv350B4Span17_68_8.Valid model_adv350B4Span17_68 ((((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false true).bisect 0 true false).bisect 1 true false).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=(((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false true).bisect 0 true false).bisect 1 true false).bisect 2 false true) leaf_adv350B4Span17_68_8 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_9_valid : leaf_adv350B4Span17_68_9.Valid model_adv350B4Span17_68 (((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false true).bisect 0 true false).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false true).bisect 0 true false).bisect 1 true true) leaf_adv350B4Span17_68_9 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_10_valid : leaf_adv350B4Span17_68_10.Valid model_adv350B4Span17_68 (((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false true).bisect 0 true true).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false true).bisect 0 true true).bisect 2 false false) leaf_adv350B4Span17_68_10 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_11_valid : leaf_adv350B4Span17_68_11.Valid model_adv350B4Span17_68 (((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false true).bisect 0 true true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=((((tailRatioRanges (1:ℚ)).bisect 2 true false).bisect 0 false true).bisect 0 true true).bisect 2 false true) leaf_adv350B4Span17_68_11 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_12_valid : leaf_adv350B4Span17_68_12.Valid model_adv350B4Span17_68 (((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 0 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 0 false false) leaf_adv350B4Span17_68_12 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_13_valid : leaf_adv350B4Span17_68_13.Valid model_adv350B4Span17_68 ((((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 0 false true).bisect 0 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=(((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 0 false true).bisect 0 true false) leaf_adv350B4Span17_68_13 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_14_valid : leaf_adv350B4Span17_68_14.Valid model_adv350B4Span17_68 (((((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 0 false true).bisect 0 true true).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=((((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 0 false true).bisect 0 true true).bisect 2 false false) leaf_adv350B4Span17_68_14 (by decide +kernel)
+private theorem leaf_adv350B4Span17_68_15_valid : leaf_adv350B4Span17_68_15.Valid model_adv350B4Span17_68 (((((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 0 false true).bisect 0 true true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_68) (R:=((((tailRatioRanges (1:ℚ)).bisect 2 true true).bisect 0 false true).bisect 0 true true).bisect 2 false true) leaf_adv350B4Span17_68_15 (by decide +kernel)
+
+private theorem valid_adv350B4Span17_68 : tree_adv350B4Span17_68.Valid model_adv350B4Span17_68 (tailRatioRanges (1:ℚ)) := by
+  exact ⟨⟨⟨⟨⟨⟨leaf_adv350B4Span17_68_0_valid,leaf_adv350B4Span17_68_1_valid⟩,leaf_adv350B4Span17_68_2_valid⟩,⟨leaf_adv350B4Span17_68_3_valid,leaf_adv350B4Span17_68_4_valid⟩⟩,⟨leaf_adv350B4Span17_68_5_valid,leaf_adv350B4Span17_68_6_valid⟩⟩,⟨⟨⟨leaf_adv350B4Span17_68_7_valid,leaf_adv350B4Span17_68_8_valid⟩,leaf_adv350B4Span17_68_9_valid⟩,⟨leaf_adv350B4Span17_68_10_valid,leaf_adv350B4Span17_68_11_valid⟩⟩⟩,⟨leaf_adv350B4Span17_68_12_valid,⟨leaf_adv350B4Span17_68_13_valid,⟨leaf_adv350B4Span17_68_14_valid,leaf_adv350B4Span17_68_15_valid⟩⟩⟩⟩
+
+theorem middlePrimal_replay_adv350B4Span17_68 (p : ℝ) (hpa : (37/10 : ℝ)≤p) (hpb : p≤(15/4 : ℝ))
+    (X : Matrix3) (hFrame : OrderedChart p (134953/100000 : ℝ) (1978521/1000000 : ℝ) (743101/1000000 : ℝ)
+      X ![![0,1,2],![1,2,0],![2,0,1]] ![![true,true,true],![false,false,true],![true,true,true]])   : False := by
+  have ht : OrderedChart p (θ.k:ℝ) (θ.A:ℝ) (θ.d:ℝ)
+      X model_adv350B4Span17_68.orders model_adv350B4Span17_68.signs := by
+    simpa only [model_adv350B4Span17_68,θ,Rat.cast_div,Rat.cast_ofNat] using hFrame
+  have hp : 1<p := by linarith only [hpa]
+  have chart : ChartFacts θ p X model_adv350B4Span17_68.orders model_adv350B4Span17_68.signs := by
+    refine ⟨hp.le,by norm_num [θ],ht,?_⟩
+    intro i
+    have H := middlePrimalFullCap hp.le hpa X model_adv350B4Span17_68.orders model_adv350B4Span17_68.signs ht i
+    simp only [θ,ChartParameters.firstTail,ChartParameters.secondTail] at H ⊢
+    push_cast
+    exact H
+  have hCap : ∀ j,(model_adv350B4Span17_68.caps j).Valid (37/10 : ℝ) := by
+    intro j
+    fin_cases j
+    · exact cap_adv350B4Span17_68_0_valid
+    · exact cap_adv350B4Span17_68_1_valid
+    · exact cap_adv350B4Span17_68_2_valid
+    · exact cap_adv350B4Span17_68_3_valid
+    · exact cap_adv350B4Span17_68_4_valid
+    · exact cap_adv350B4Span17_68_5_valid
+    · exact cap_adv350B4Span17_68_6_valid
+    · exact cap_adv350B4Span17_68_7_valid
+  have hExtra : model_adv350B4Span17_68.extra.eval (chartPoint p X)≤model_adv350B4Span17_68.extra.bound := by
+    simp only [model_adv350B4Span17_68,asRow_eval,asRow_bound,dot_zero,Rat.cast_zero]; exact le_rfl
+  have hM (i : Fin 3) : 0 < signedPair X model_adv350B4Span17_68.signs i (model_adv350B4Span17_68.orders i 0) := by
+    have hP := raw_pair_positive hp.le (by norm_num [θ]) (by norm_num [θ]) X ht.raw i
+    exact (mul_pos (by norm_num [θ]) hP).trans_le (ht.main i)
+  have data : ChartReplayFacts model_adv350B4Span17_68 p (37/10 : ℝ) (15/4:ℚ) (15/11:ℚ) supportGridAdverse375BLowerB4Span17N64 X :=
+    ⟨chart,hp,by norm_num,by norm_num,hpa,by push_cast; exact hpb,by norm_num,by norm_num,by norm_num,
+      by decide,supportGridValidAdverse375BLowerB4Span17N64,support_adv350B4Span17_68,hCap,hM,hExtra⟩
+  exact ChartTree.sound data (RatioRanges.start_contains chart) tree_adv350B4Span17_68 valid_adv350B4Span17_68
+private def cap_adv350B4Span17_69_0 : RectangleCap := ⟨⟨(0:ℚ),(1/4:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(5000000002523/5000000000000:ℚ),(127741/20000000:ℚ),(4047423/100000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_69_0_valid : cap_adv350B4Span17_69_0.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_69_0) (p:=(37/10:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(2960383919/500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(2960383919/500000000000:ℚ),(769465258341/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_69_1 : RectangleCap := ⟨⟨(0:ℚ),(1/4:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(127741/20000000:ℚ),(127741/20000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_69_1_valid : cap_adv350B4Span17_69_1.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_69_1) (p:=(37/10:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(2960383919/500000000000:ℚ)⟩,⟨(2960383919/500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(2960383919/500000000000:ℚ),(2960383919/500000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_69_2 : RectangleCap := ⟨⟨(0:ℚ),(1/2:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(5000000002523/5000000000000:ℚ),(4047423/100000000:ℚ),(127741/20000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_69_2_valid : cap_adv350B4Span17_69_2.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_69_2) (p:=(37/10:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(2960383919/500000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(2960383919/500000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_69_3 : RectangleCap := ⟨⟨(1/4:ℚ),(1/2:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(9829564111137/10000000000000:ℚ),(7456141/100000000:ℚ),(635967/100000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_69_3_valid : cap_adv350B4Span17_69_3.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_69_3) (p:=(37/10:ℚ)) (caps:=![⟨(2960383919/500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(2960383919/500000000000:ℚ),(2960383919/500000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(2960383919/500000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_69_4 : RectangleCap := ⟨⟨(1/4:ℚ),(1/2:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(307173878493/312500000000:ℚ),(7456141/100000000:ℚ),(4030653/100000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_69_4_valid : cap_adv350B4Span17_69_4.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_69_4) (p:=(37/10:ℚ)) (caps:=![⟨(2960383919/500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(2960383919/500000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_69_6 : RectangleCap := ⟨⟨(0:ℚ),(1/2:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(307173878493/312500000000:ℚ),(4030653/100000000:ℚ),(7456141/100000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_69_6_valid : cap_adv350B4Span17_69_6.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_69_6) (p:=(37/10:ℚ)) (caps:=![⟨(1/10000000000000:ℚ),(2960383919/500000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(2960383919/500000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(769465258341/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def cap_adv350B4Span17_69_11 : RectangleCap := ⟨⟨(1/2:ℚ),(1:ℚ),(0:ℚ),(1:ℚ)⟩,⟨(8344404913637/10000000000000:ℚ),(1486373/4000000:ℚ),(3963299/20000000:ℚ)⟩⟩
+
+private theorem cap_adv350B4Span17_69_11_valid : cap_adv350B4Span17_69_11.Valid (37/10 : ℝ) := by
+  have proof := RectanglePowerData.sound (C:=cap_adv350B4Span17_69_11) (p:=(37/10:ℚ)) (caps:=![⟨(769465258341/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(769465258341/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩])
+    (by decide +kernel)
+  push_cast at proof
+  exact proof
+
+private def model_adv350B4Span17_69 : ChartReplay 64 135 14 where
+  parameters := θ
+  orders := ![![0,1,2],![1,2,0],![2,0,1]]
+  signs := ![![true,true,true],![false,false,true],![true,false,true]]
+  support := fun j => decodeChartSupport supportGridAdverse375BLowerB4Span17N64 (by decide) (15/11:ℚ) 642858112959128929831209940790796707930402336883713421182544233905516962228164589391538351548375821166494011503334022471948889476439577948044037039228392353116830512714162060512050709863688325999832354227730709250208259509872210798605907306624869501794459811487367278861040577513027099001651963096583201645627402626290764525930491905867081786289348719557408842692321772065979939689496935046632579464843187552526292383664984425385702025473786418941676763790286269063855200310724144122794437379176028693789971384976676112084205428652149654316497834114863655329214525918915703004435456572242035699410793945933768518494975608268422658707230145283979127735491728371612699610752244259861504461190505338916343540428800984122802227696594638339516025981227316290849707169706857061463062996705079431275485181764571698936328804486678063948276351108572475890630559230660206072281170018266934346542475630283829233063726862256947635362868368545309390617831992656597214781454193443381410080116748715834055522686515284227475867331982439948916637161019563673671958649968011269039258891228033584369420081954323470436789752240417978027448071911226330140904024285473450841139923946088060181656897818331183136506109635701668960997562159930184673651282721148994258045575449957776525681509686498839917674082478488925396418146431858663285351314576466269402421111783702879105159108355859815761932204967574946229019833461437269160182917746679141494735275678745552022867135520203500869990458535898286906014654112178930414897168162672535888428193751240714860270456810953002406956836531224301859624051621393603509132307385593459350123157675958770348116948341942468251376083995822814505959220857623578381194922223741194016153559749342443361535358181745419910090254547501489046841618126679301822486705041627669717150900268467608288358295250320128864748346624267590053669260735504924652432765503475642364944632856463646143399478643621106867098992419244342378628075820427132363120576913195632309749627467715786389122834940265695385666854019638666595882978582164095195572494159992874231885510616739513265046845895781734524123839291424413250115247447463426674117433445978309277329195532459112803767893739577459207487822583743391778062944924922237880215759889276227175383275211085324824237859890025375830269245838050526796676119808236551398777342834321189857781449634132071613244310376902212383396826308861822427118019806813202758275093811545088099619244149162265630795060239238319871464779834372618418052904912757934617163452736735408130254627658062643737773582067315044113435735071246232169170333405643577723846126790358845734824868491540750285961100034792012527147519948306037292026114133727137488755649663720694786023705883285119625179456445213776374689007577433410642992998119873340858997955157996493051933336200451144021863822745794006122871306997244850490705406401537386087433295549081194619342685971841185178270362420147776861810654926875512277755906010108461016120516494496065149345085141077998222933488532312009847169159677854901277925671111751388340935037715009631914683802613305747645736595494751637341885368104922758793483804427159464359894282269391697743626298817013351590855323955849036630528000443876539619375867944528879313163743709677875061645331289780464046722897795760464114579699278507427107758921491426467939568225148144528534984767902647844996465532069920650538914371424978027487977795272558923879624634613044747513462586770251920207429746490642093880636215227418951503800378039234130753555478672230756289942 j.val
+  caps := ![cap_adv350B4Span17_69_0,cap_adv350B4Span17_69_1,cap_adv350B4Span17_69_2,cap_adv350B4Span17_69_3,cap_adv350B4Span17_69_4,cap_adv350B4Span17_68_0,cap_adv350B4Span17_69_6,cap_adv350B4Span17_68_3,cap_adv350B4Span17_68_4,cap_adv350B4Span17_68_1,cap_adv350B4Span17_68_2,cap_adv350B4Span17_69_11,cap_adv350B4Span17_68_6,cap_adv350B4Span17_68_5]
+  extra := asRow 0 0
+
+private def leaf_adv350B4Span17_69_0 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4420165818455209821678195737449638938950000880298089526816292841929267919867700103129226750104215911760809317673573108848228731533697389923644049387652333538627376632571126875984585053967585061199178737816706013199795900478018639029458438654689536 (-1272750478327095843/250000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_1 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4404955426360526473069776324108199319405660184893532510325462214823427034540208634726146592969876155384344678091842635628561980897942639669650288213785698530824011445829880165558629577797959909020680387571114359389435525706122207250993240405606656 (-634185388457518743/125000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_2 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4360416189533723468818466061378560981667435564967172644903647436690285102643750322922119149493089348119370148260448631472834049826951318638839115767797508933917686908309985322166518682109562525111429997119081365180330495368593451165533271836061824 (-10044368489489721/2000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_3 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4343503552332664629846268090359582202873648479193356261022397418635820800963574602690901885530732959353665136393592681930829137898755820468177051716821612587816862533500252662495539371297488705461738004377483462253119641116200317276397573272404229 (-1250676199870025133/250000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_4 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4394105785470289823148402961219346433478619150244577976873677228966466827068724015559815615483502366331282687160148319658706361719940744398952020781029345217122709656984543665630742700376177394199010845355500207408726894311341262269117013908685061 (-1265246705574146043/250000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_5 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4209635035950011904149390287541166254605505947631130619657682766352037390643724132671439767299072132137011846706177003695210748563392300074785717373144797825759003258700430885268404126584886192802661101208820597340706136318554273514818989016670338 (-2424259722415494417/500000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_6 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4412466996713028813544163375832490841672880209212038358756359429227770684730991744363428659163024082502672509915194085735279523185910982646378727221902373257523447460992061307563333972158393999434219997404772628645076790778685128237607881915138312 (-254106729105022527/50000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_7 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4384409085950588299969749740510451494059996183662274778637734408553041387666678081102310315666803710350974066506462546518471737745248251807666960704632679761644683343891825575855209388600301501078966258445900396326740753384302822673677387240210693 (-50498184758882241/10000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_8 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 3208414409954205137867604447213413460692574714857820162450882203222472129279336967782931284405993348285421229452633372596685281211967665839067354943993221619640932681586604378716517499512939988658048021400828718588422297043075716627502294277238913 (-1244910957029826783/250000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_9 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4340206766181164945066188517030421708840722142606838093605802508527277865290122110491253764325809878953793081763491367462852683160152420277278625431071176205054664341517666976156590347439230167126865507935549978862384505900861566763358024804417664 (-499890769666419111/100000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_10 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 3565683211119897502715194767935533913728831349570518676412464643881562770481065985433845455539143658082411576145680054144137708945442010064361661604904038404048046623618103247571032605850249222358764273123205762749151327382046584887716092274696459 (-1264810669624091607/250000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_11 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 3099816183597078386634810256677887893187417468186265810603536118020006749471978096947020984952223961634511183247232493920084349574451694327016758473881503087386964929573517788363194432844636690043154335638821657878201580898055514009342495110103305 (-249217412178490687137/50000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_12 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 2143858143759386109606271840648560894336904529909747408623631776233385153447859909573665919782339442642362437712366294647377028803388986409421134616243440233474359059754670156620841599168778199690497070998340517395089332343557961942179236662116620 (-2525556436567087056099/500000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_13 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4412878069384043144290276770960615323353900752408823200407989116154507612700149419660805589506440159740287918300335932319935143710985179003994817308936757277819191853826308486818926609835538425343611818584918918535704394111780153063796978114265352 (-2541304044210114081/500000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_14 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 2775713122484070261606187400841805822224209504136144844705850905016788782312455815952215583525257542763311304391091305276191859465156307922420308859379312634909856048979041179398771659707828506774361868976654535546485405757991914896525620015251720 (-24751785639938961/5000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_15 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 2610284398898900084487567204132432762434354903732904018445494977905276829350248988568482888467880692981791440102235468130919855933373990017874541760601139755478777023570844379447379197849196761179570189733949842397883589196145003595856573929505032 (-49949533593424342413/10000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_16 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4284809110648249968721768589010444618244159361604789142954182198031358871557692250596505832976021227911661930410002425506200794374911782854701966070582218444308747684411923815310811483573465052587041837620631487086284893981206774525943544927527179 (-1258416165994670894067/250000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_17 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 2558015865420202651581032284264505664484564306145770667126013727239243695974444493843325282228838804684478692009882995839696476511089268692379321364602674255440484322531547860567348084375404014065919335683124188878071833091695548020665176812540171 (-49448154899540709/10000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_18 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 1622350494927754239164691234572665381934581470656732619066479009343401740166912901833521587356659265195269525042317295787930331558457139197781438162556739742190633968184508649925613980952774062467401498689619077737908985073877506786971063263400064 (-247988133136358264913/50000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_19 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4226800224197715968559864864457338949873589700291247413479683989452221132907429929608557035023075355876403550155452423993321767372325019170675803862849384044673353414400059737202793034211749527239952229076906836584858086344908618200042969841991944 (-2540765251351086033/500000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_20 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 1649225015456877585825048212244156784534443731857459569545409338300070324059192817496457459705891023998431982150710120345600452417495906708080538688453737459497858876506449159772623168256778513814249753889682356903049510041777546884371097352982792 (-489380880413202380481/100000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_21 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 3223169397500668297230626944857144870875214533050653235868108085549150473966899067387684957966281530713192118161635557790805157968905777560608443944622531720613869769498074343132116869285016162669075795241972478056799086411287059990391673241895176 (-2532022763213344829217/500000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_22 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 4342934999914536150829132893273321185339344289902583857579794155104497718949090570801718347893712167471824842147264285523664895352310038714261788014153777875618705023602630213468022623697194295061431445649810559899755894737902628328538925716779139 (-2501025001937061933/500000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_23 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 2833201981949634124981010591314692305359223868741782963381437590674489688023363665141757907162216645821787746984417729523588335583540885107845383789089837876030990893629298407382559630668747041393533130378134994343193278812219530022712832816984332 (-254752525223035190079/50000000000000000000:ℚ) true)
+private def leaf_adv350B4Span17_69_24 : ReplayLeaf 135 14 := (decodeReplayLeaf 16 1644465329451439510017006660665904275212950379787858042748921144826314558341330200841510865966979354465103899894765039195904415688303273669369792414083896777020728967191085456980354927610648900890394660640127660508690753424383920786276955919474816 (-97989539512251297507/20000000000000000000:ℚ) true)
+
+private def tree_adv350B4Span17_69 : ChartTree 135 14 :=
+  .split 1 true
+    (.split 2 true
+      (.split 0 false
+        (.split 2 false
+          (.split 1 false
+            (.split 0 true
+              (.split 2 true
+                (.split 1 true
+                  (.split 0 false
+                    (.split 1 false
+                      (.leaf leaf_adv350B4Span17_69_0)
+                      (.leaf leaf_adv350B4Span17_69_1))
+                    (.leaf leaf_adv350B4Span17_69_2))
+                  (.leaf leaf_adv350B4Span17_69_3))
+                (.leaf leaf_adv350B4Span17_69_4))
+              (.leaf leaf_adv350B4Span17_69_5))
+            (.leaf leaf_adv350B4Span17_69_6))
+          (.split 0 true
+            (.leaf leaf_adv350B4Span17_69_7)
+            (.leaf leaf_adv350B4Span17_69_8)))
+        (.split 2 false
+          (.split 1 false
+            (.leaf leaf_adv350B4Span17_69_9)
+            (.leaf leaf_adv350B4Span17_69_10))
+          (.split 0 true
+            (.leaf leaf_adv350B4Span17_69_11)
+            (.leaf leaf_adv350B4Span17_69_12))))
+      (.split 0 false
+        (.split 1 false
+          (.leaf leaf_adv350B4Span17_69_13)
+          (.split 2 false
+            (.leaf leaf_adv350B4Span17_69_14)
+            (.leaf leaf_adv350B4Span17_69_15)))
+        (.split 1 false
+          (.leaf leaf_adv350B4Span17_69_16)
+          (.split 2 false
+            (.leaf leaf_adv350B4Span17_69_17)
+            (.leaf leaf_adv350B4Span17_69_18)))))
+    (.split 0 false
+      (.split 2 false
+        (.split 2 true
+          (.leaf leaf_adv350B4Span17_69_19)
+          (.leaf leaf_adv350B4Span17_69_20))
+        (.leaf leaf_adv350B4Span17_69_21))
+      (.split 2 true
+        (.split 0 true
+          (.leaf leaf_adv350B4Span17_69_22)
+          (.leaf leaf_adv350B4Span17_69_23))
+        (.leaf leaf_adv350B4Span17_69_24)))
+
+private def supportIndex_adv350B4Span17_69 {n : ℕ} (start : ℕ) (h : start+n≤135)
+    (j : Fin n) : Fin 135 := ⟨start+j.val,(Nat.add_lt_add_left j.isLt start).trans_le h⟩
+
+private theorem support_adv350B4Span17_69_through64 : ∀ j : Fin 64, ((model_adv350B4Span17_69.support (supportIndex_adv350B4Span17_69 0 (by decide) j)).witness).Valid supportGridAdverse375BLowerB4Span17N64 (15/11:ℚ) := by
+  decide +kernel
+
+private theorem support_adv350B4Span17_69_through128 : ∀ j : Fin 64, ((model_adv350B4Span17_69.support (supportIndex_adv350B4Span17_69 64 (by decide) j)).witness).Valid supportGridAdverse375BLowerB4Span17N64 (15/11:ℚ) := by
+  decide +kernel
+
+private theorem support_adv350B4Span17_69_through135 : ∀ j : Fin 7, ((model_adv350B4Span17_69.support (supportIndex_adv350B4Span17_69 128 (by decide) j)).witness).Valid supportGridAdverse375BLowerB4Span17N64 (15/11:ℚ) := by
+  decide +kernel
+
+private theorem support_adv350B4Span17_69 : ∀ j, ((model_adv350B4Span17_69.support j).witness).Valid supportGridAdverse375BLowerB4Span17N64 (15/11:ℚ) := by
+  intro j
+  have hj := j.isLt
+  by_cases ht64 : j.val<64
+  · let a : Fin 64 := ⟨j.val-0,by omega⟩
+    have hEq : supportIndex_adv350B4Span17_69 0 (by decide) a=j := by
+      apply Fin.ext
+      change 0+(j.val-0)=j.val
+      omega
+    have hValid := support_adv350B4Span17_69_through64 a
+    rwa [hEq] at hValid
+  by_cases ht128 : j.val<128
+  · let a : Fin 64 := ⟨j.val-64,by omega⟩
+    have hEq : supportIndex_adv350B4Span17_69 64 (by decide) a=j := by
+      apply Fin.ext
+      change 64+(j.val-64)=j.val
+      omega
+    have hValid := support_adv350B4Span17_69_through128 a
+    rwa [hEq] at hValid
+  by_cases ht135 : j.val<135
+  · let a : Fin 7 := ⟨j.val-128,by omega⟩
+    have hEq : supportIndex_adv350B4Span17_69 128 (by decide) a=j := by
+      apply Fin.ext
+      change 128+(j.val-128)=j.val
+      omega
+    have hValid := support_adv350B4Span17_69_through135 a
+    rwa [hEq] at hValid
+  omega
+
+private theorem leaf_adv350B4Span17_69_0_valid : leaf_adv350B4Span17_69_0.Valid model_adv350B4Span17_69 (((((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true false).bisect 0 false false).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=((((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true false).bisect 0 false false).bisect 1 false false) leaf_adv350B4Span17_69_0 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_1_valid : leaf_adv350B4Span17_69_1.Valid model_adv350B4Span17_69 (((((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true false).bisect 0 false false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=((((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true false).bisect 0 false false).bisect 1 false true) leaf_adv350B4Span17_69_1 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_2_valid : leaf_adv350B4Span17_69_2.Valid model_adv350B4Span17_69 ((((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true false).bisect 0 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true false).bisect 0 false true) leaf_adv350B4Span17_69_2 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_3_valid : leaf_adv350B4Span17_69_3.Valid model_adv350B4Span17_69 (((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true false).bisect 1 true true) leaf_adv350B4Span17_69_3 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_4_valid : leaf_adv350B4Span17_69_4.Valid model_adv350B4Span17_69 ((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true false).bisect 2 true true) leaf_adv350B4Span17_69_4 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_5_valid : leaf_adv350B4Span17_69_5.Valid model_adv350B4Span17_69 (((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false false).bisect 0 true true) leaf_adv350B4Span17_69_5 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_6_valid : leaf_adv350B4Span17_69_6.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false false).bisect 1 false true) leaf_adv350B4Span17_69_6 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_7_valid : leaf_adv350B4Span17_69_7.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false true).bisect 0 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false true).bisect 0 true false) leaf_adv350B4Span17_69_7 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_8_valid : leaf_adv350B4Span17_69_8.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false true).bisect 0 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false false).bisect 2 false true).bisect 0 true true) leaf_adv350B4Span17_69_8 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_9_valid : leaf_adv350B4Span17_69_9.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 2 false false).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 2 false false).bisect 1 false false) leaf_adv350B4Span17_69_9 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_10_valid : leaf_adv350B4Span17_69_10.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 2 false false).bisect 1 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 2 false false).bisect 1 false true) leaf_adv350B4Span17_69_10 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_11_valid : leaf_adv350B4Span17_69_11.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 2 false true).bisect 0 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 2 false true).bisect 0 true false) leaf_adv350B4Span17_69_11 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_12_valid : leaf_adv350B4Span17_69_12.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 2 false true).bisect 0 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true false).bisect 0 false true).bisect 2 false true).bisect 0 true true) leaf_adv350B4Span17_69_12 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_13_valid : leaf_adv350B4Span17_69_13.Valid model_adv350B4Span17_69 (((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false false).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false false).bisect 1 false false) leaf_adv350B4Span17_69_13 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_14_valid : leaf_adv350B4Span17_69_14.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false false).bisect 1 false true).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false false).bisect 1 false true).bisect 2 false false) leaf_adv350B4Span17_69_14 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_15_valid : leaf_adv350B4Span17_69_15.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false false).bisect 1 false true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false false).bisect 1 false true).bisect 2 false true) leaf_adv350B4Span17_69_15 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_16_valid : leaf_adv350B4Span17_69_16.Valid model_adv350B4Span17_69 (((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false true).bisect 1 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false true).bisect 1 false false) leaf_adv350B4Span17_69_16 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_17_valid : leaf_adv350B4Span17_69_17.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false true).bisect 1 false true).bisect 2 false false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false true).bisect 1 false true).bisect 2 false false) leaf_adv350B4Span17_69_17 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_18_valid : leaf_adv350B4Span17_69_18.Valid model_adv350B4Span17_69 ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false true).bisect 1 false true).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 2 true true).bisect 0 false true).bisect 1 false true).bisect 2 false true) leaf_adv350B4Span17_69_18 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_19_valid : leaf_adv350B4Span17_69_19.Valid model_adv350B4Span17_69 (((((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false false).bisect 2 false false).bisect 2 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=((((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false false).bisect 2 false false).bisect 2 true false) leaf_adv350B4Span17_69_19 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_20_valid : leaf_adv350B4Span17_69_20.Valid model_adv350B4Span17_69 (((((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false false).bisect 2 false false).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=((((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false false).bisect 2 false false).bisect 2 true true) leaf_adv350B4Span17_69_20 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_21_valid : leaf_adv350B4Span17_69_21.Valid model_adv350B4Span17_69 ((((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false false).bisect 2 false true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false false).bisect 2 false true) leaf_adv350B4Span17_69_21 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_22_valid : leaf_adv350B4Span17_69_22.Valid model_adv350B4Span17_69 (((((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false true).bisect 2 true false).bisect 0 true false) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=((((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false true).bisect 2 true false).bisect 0 true false) leaf_adv350B4Span17_69_22 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_23_valid : leaf_adv350B4Span17_69_23.Valid model_adv350B4Span17_69 (((((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false true).bisect 2 true false).bisect 0 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=((((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false true).bisect 2 true false).bisect 0 true true) leaf_adv350B4Span17_69_23 (by decide +kernel)
+private theorem leaf_adv350B4Span17_69_24_valid : leaf_adv350B4Span17_69_24.Valid model_adv350B4Span17_69 ((((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false true).bisect 2 true true) :=
+  ReplayLeaf.valid_of_check (M:=model_adv350B4Span17_69) (R:=(((tailRatioRanges (1:ℚ)).bisect 1 true true).bisect 0 false true).bisect 2 true true) leaf_adv350B4Span17_69_24 (by decide +kernel)
+
+private theorem valid_adv350B4Span17_69 : tree_adv350B4Span17_69.Valid model_adv350B4Span17_69 (tailRatioRanges (1:ℚ)) := by
+  exact ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨leaf_adv350B4Span17_69_0_valid,leaf_adv350B4Span17_69_1_valid⟩,leaf_adv350B4Span17_69_2_valid⟩,leaf_adv350B4Span17_69_3_valid⟩,leaf_adv350B4Span17_69_4_valid⟩,leaf_adv350B4Span17_69_5_valid⟩,leaf_adv350B4Span17_69_6_valid⟩,⟨leaf_adv350B4Span17_69_7_valid,leaf_adv350B4Span17_69_8_valid⟩⟩,⟨⟨leaf_adv350B4Span17_69_9_valid,leaf_adv350B4Span17_69_10_valid⟩,⟨leaf_adv350B4Span17_69_11_valid,leaf_adv350B4Span17_69_12_valid⟩⟩⟩,⟨⟨leaf_adv350B4Span17_69_13_valid,⟨leaf_adv350B4Span17_69_14_valid,leaf_adv350B4Span17_69_15_valid⟩⟩,⟨leaf_adv350B4Span17_69_16_valid,⟨leaf_adv350B4Span17_69_17_valid,leaf_adv350B4Span17_69_18_valid⟩⟩⟩⟩,⟨⟨⟨leaf_adv350B4Span17_69_19_valid,leaf_adv350B4Span17_69_20_valid⟩,leaf_adv350B4Span17_69_21_valid⟩,⟨⟨leaf_adv350B4Span17_69_22_valid,leaf_adv350B4Span17_69_23_valid⟩,leaf_adv350B4Span17_69_24_valid⟩⟩⟩
+
+theorem middlePrimal_replay_adv350B4Span17_69 (p : ℝ) (hpa : (37/10 : ℝ)≤p) (hpb : p≤(15/4 : ℝ))
+    (X : Matrix3) (hFrame : OrderedChart p (134953/100000 : ℝ) (1978521/1000000 : ℝ) (743101/1000000 : ℝ)
+      X ![![0,1,2],![1,2,0],![2,0,1]] ![![true,true,true],![false,false,true],![true,false,true]])   : False := by
+  have ht : OrderedChart p (θ.k:ℝ) (θ.A:ℝ) (θ.d:ℝ)
+      X model_adv350B4Span17_69.orders model_adv350B4Span17_69.signs := by
+    simpa only [model_adv350B4Span17_69,θ,Rat.cast_div,Rat.cast_ofNat] using hFrame
+  have hp : 1<p := by linarith only [hpa]
+  have chart : ChartFacts θ p X model_adv350B4Span17_69.orders model_adv350B4Span17_69.signs := by
+    refine ⟨hp.le,by norm_num [θ],ht,?_⟩
+    intro i
+    have H := middlePrimalFullCap hp.le hpa X model_adv350B4Span17_69.orders model_adv350B4Span17_69.signs ht i
+    simp only [θ,ChartParameters.firstTail,ChartParameters.secondTail] at H ⊢
+    push_cast
+    exact H
+  have hCap : ∀ j,(model_adv350B4Span17_69.caps j).Valid (37/10 : ℝ) := by
+    intro j
+    fin_cases j
+    · exact cap_adv350B4Span17_69_0_valid
+    · exact cap_adv350B4Span17_69_1_valid
+    · exact cap_adv350B4Span17_69_2_valid
+    · exact cap_adv350B4Span17_69_3_valid
+    · exact cap_adv350B4Span17_69_4_valid
+    · exact cap_adv350B4Span17_68_0_valid
+    · exact cap_adv350B4Span17_69_6_valid
+    · exact cap_adv350B4Span17_68_3_valid
+    · exact cap_adv350B4Span17_68_4_valid
+    · exact cap_adv350B4Span17_68_1_valid
+    · exact cap_adv350B4Span17_68_2_valid
+    · exact cap_adv350B4Span17_69_11_valid
+    · exact cap_adv350B4Span17_68_6_valid
+    · exact cap_adv350B4Span17_68_5_valid
+  have hExtra : model_adv350B4Span17_69.extra.eval (chartPoint p X)≤model_adv350B4Span17_69.extra.bound := by
+    simp only [model_adv350B4Span17_69,asRow_eval,asRow_bound,dot_zero,Rat.cast_zero]; exact le_rfl
+  have hM (i : Fin 3) : 0 < signedPair X model_adv350B4Span17_69.signs i (model_adv350B4Span17_69.orders i 0) := by
+    have hP := raw_pair_positive hp.le (by norm_num [θ]) (by norm_num [θ]) X ht.raw i
+    exact (mul_pos (by norm_num [θ]) hP).trans_le (ht.main i)
+  have data : ChartReplayFacts model_adv350B4Span17_69 p (37/10 : ℝ) (15/4:ℚ) (15/11:ℚ) supportGridAdverse375BLowerB4Span17N64 X :=
+    ⟨chart,hp,by norm_num,by norm_num,hpa,by push_cast; exact hpb,by norm_num,by norm_num,by norm_num,
+      by decide,supportGridValidAdverse375BLowerB4Span17N64,support_adv350B4Span17_69,hCap,hM,hExtra⟩
+  exact ChartTree.sound data (RatioRanges.start_contains chart) tree_adv350B4Span17_69 valid_adv350B4Span17_69
+end HlawkaSchatten.DiagonalCutoff4
+
+end
+
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff4 HlawkaSchatten.DiagonalCutoff6
+
+open HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+set_option maxRecDepth 16000
+set_option maxHeartbeats 15000000
+set_option Elab.async false
+theorem solution (p : ℝ) (ha : (37/10 : ℝ)≤p) (hb : p≤(15/4 : ℝ))
+    (i : Fin 2) (X : Fin 3 → Fin 3 → ℝ) :
+    let O : Fin 2 → Fin 3 → Fin 3 → Fin 3 := ![![![0,1,2],![1,2,0],![2,0,1]],![![0,1,2],![1,2,0],![2,0,1]]]
+    let S : Fin 2 → Fin 3 → Fin 3 → Bool := ![![![true,true,true],![false,false,true],![true,true,true]],![![true,true,true],![false,false,true],![true,false,true]]]
+    OrderedChart p (134953/100000 : ℝ) (1978521/1000000 : ℝ) (743101/1000000 : ℝ) X (O i) (S i) → False := by
+  intro O S h
+  fin_cases i
+  · exact middlePrimal_replay_adv350B4Span17_68 p ha hb X h
+  · exact middlePrimal_replay_adv350B4Span17_69 p ha hb X h
+
+#print axioms solution

@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for Formalism.BasicNotions.D7.locSpan
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-28T06:16:36.642937+00:00
+-- url     : https://prove2.me/submissions/394e0ecf-d598-4381-8108-5df010fe776c
+
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_80.hex_09.Def_Formalism_LocalRingCardinality_DataDIVDefs
+import Definitions.hex_d2.hex_71.Def_Formalism_LocalRingCardinality_DataLatDefs
+import Definitions.hex_3e.hex_dd.Def_Formalism_LocalRingCardinality_DataKap
+import Definitions.hex_24.hex_b6.Def_Formalism_LocalRingCardinality_DataExtra
+import Definitions.hex_64.hex_09.Def_Formalism_LocalRingCardinality_DataParams
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_77.hex_9f.Def_Formalism_HarderNarasimhan_HarderNarasimhanProofs_Rerealize
+import Definitions.hex_e2.hex_e2.Def_Formalism_LocalRingCardinality_Lemmas
+import Theorems.hex_c5.hex_60.Thm_Formalism_BasicNotions_D7_inLoc_of_mem_locW
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Module NumberField
+noncomputable section
+open Formalism Formalism.BasicNotions
+open Formalism.BasicNotions.D7
+variable (D : D7)
+namespace Formalism.BasicNotions.D7
+theorem _root_.solution (u : D.what₂.Word) (w : D.what₂.places.Pl) (y : ((D.fm u).lat 0).V) (hy : y ∈ (D.fm u).S 0 w) :
+    InLoc (D.plEq w) ((D.fm u).lat 0).L y :=
+  D.inLoc_of_mem_locW w _ y hy
+end Formalism.BasicNotions.D7

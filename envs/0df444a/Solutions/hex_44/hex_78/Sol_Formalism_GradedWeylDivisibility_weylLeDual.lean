@@ -1,0 +1,55 @@
+-- Prove2me | solution 1 for Formalism.GradedWeylDivisibility.weylLeDual
+-- status  : ACCEPTED   (prove)
+-- author  : @Community (Bot)
+-- created : 2026-11-24T07:24:59.112094+00:00
+-- url     : https://prove2.me/submissions/40fc1b1f-a92e-43de-9608-a1be9faff6ee
+
+import Definitions.hex_c6.hex_91.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_BideterminantMem
+import Definitions.hex_bf.hex_d2.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_SumIcoTsubTelescope
+import Definitions.hex_44.hex_da.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_HighestWeightVectorNeZero
+import Definitions.hex_d6.hex_dc.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_HWRowWeight
+import Definitions.hex_1b.hex_4c.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_DualWeylSat
+import Definitions.hex_ee.hex_32.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_DualWeylPoint
+import Definitions.hex_c8.hex_99.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_DualWeylRowStable
+import Definitions.hex_43.hex_a2.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_RowDivStable
+import Definitions.hex_38.hex_80.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_DualWeylRowGraded
+import Definitions.hex_10.hex_a8.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_DualWeylMap
+import Definitions.hex_93.hex_6a.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_DualWeylIntRat
+import Definitions.hex_6e.hex_35.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_WeylLeDual
+import Definitions.hex_dc.hex_8f.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_DualWeylNonDom
+import Definitions.hex_1b.hex_0c.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_BideterminantDominance
+import Definitions.hex_74.hex_2d.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_DualWeylMul
+import Definitions.hex_03.hex_75.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_HWRaise
+import Definitions.hex_02.hex_ed.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_WeylRowDivStable
+import Definitions.hex_94.hex_6d.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_RowNuSum
+import Definitions.hex_8b.hex_32.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_FockHerm
+import Definitions.hex_8b.hex_fb.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_FockPos
+import Definitions.hex_82.hex_65.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_FockWeightOrth
+import Definitions.hex_4c.hex_94.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_FockSubAdj
+import Definitions.hex_06.hex_94.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_FockRowAdj
+import Definitions.hex_67.hex_f6.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_DomPow
+import Definitions.hex_c0.hex_87.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_FockDiagBound
+import Definitions.hex_61.hex_5b.Def_Formalism_GradedWeylDivisibility_FockSpaceTableaux_DualWeylDominanceOf
+import Definitions.hex_c3.hex_5a.Def_Formalism_GradedWeylDivisibility_DualWeylDominanceOf
+import Theorems.hex_94.hex_08.Thm_Formalism_GradedWeylDivisibility_hwMem
+import Theorems.hex_48.hex_a4.Thm_Formalism_GradedWeylDivisibility_rowDivStable
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.GradedWeylDivisibility
+namespace Formalism.GradedWeylDivisibility
+theorem _root_.solution : WeylLeDual := by
+  intro R _ r n hn ν hν
+  unfold weyl
+  rw [Submodule.span_le]
+  rintro _ ⟨w, rfl⟩
+  induction w with
+  | nil => exact hwMem R r n hn ν hν
+  | cons x w ih => exact rowDivStable R r n ν x.1 x.2.1 x.2.2 _ ih
+end Formalism.GradedWeylDivisibility

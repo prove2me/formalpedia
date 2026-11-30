@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for GlobalTheory.ChartIndepExpTest.chartIndepTrunc_of_expGauge
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-28T23:51:36.709246+00:00
+-- url     : https://prove2.me/submissions/56e64231-5a2f-4d4d-be80-74ea9ff7e211
+
+import Mathlib
+import Definitions.hex_e5.hex_c9.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpUniqChart
+import Definitions.hex_03.hex_45.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ConstantCoeffPolyAdd
+import Definitions.hex_8c.hex_94.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpTiePf
+import Definitions.hex_5c.hex_5d.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpChartOf
+import Definitions.hex_c8.hex_ee.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExpActOf
+import Definitions.hex_5d.hex_a6.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_LinEig
+import Definitions.hex_5f.hex_04.Def_Formalism_SharpRestriction_Divisibility_GeneratorPowers_GaugeUniqPf
+import Definitions.hex_a2.hex_16.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_KillAdd
+import Definitions.hex_c4.hex_71.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsIsNabNotIsNablaPin
+import Definitions.hex_97.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_HarmonicFixedCard
+import Definitions.hex_c7.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_ExistsTorusAndQuotientHom
+import Definitions.hex_7c.hex_f6.Def_Development_AbelianVarietyTheory_Counterexamples_JetSurvey_ChartIndepTruncOfExpGauge
+import Theorems.hex_d2.hex_94.Thm_GlobalTheory_ChartIndepExpTest_killAddVal
+import Theorems.hex_d7.hex_b9.Thm_GlobalTheory_ChartIndepExpTest_expUniqTan
+import Theorems.hex_22.hex_6b.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_ExpUniqChart_expUniqTan
+import Theorems.hex_65.hex_f1.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_LinEig_linEig_holds
+import Theorems.hex_9e.hex_67.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_chartIndepTrunc_of
+import Theorems.hex_8f.hex_56.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_expActOf_of
+import Theorems.hex_d8.hex_28.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_expChartOf_of
+import Theorems.hex_1c.hex_75.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_gaugeUniq_of_global
+import Theorems.hex_85.hex_d6.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_tie_holds
+import Theorems.hex_7f.hex_cd.Thm_GlobalTheory_SemiRigid_globalFns
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.ChartIndepExpTest
+open NumberField MvPowerSeries ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj Formalism.MainNotions.ModuliIntegralCharts.H1
+namespace GlobalTheory.ChartIndepExpTest
+theorem _root_.solution (hG : ExpGaugeOfSt) : ChartIndepTruncSt :=
+  chartIndepTrunc_of (expChartOf_of (expActOf_of LinEig.linEig_holds)) hG tie_holds expUniqTan
+    (gaugeUniq_of_global GlobalTheory.SemiRigid.globalFns) killAddVal
+end GlobalTheory.ChartIndepExpTest

@@ -1,0 +1,580 @@
+-- Prove2me | solution 1 for Wikipedia.SzemeredisTheorem.MajorizedCutSystem.terminalMajorantProduct_apTwoCopyMasked
+-- status  : ACCEPTED   (prove)
+-- author  : @kmehltretter82
+-- created : 2026-11-14T11:53:30.010989+00:00
+-- url     : https://prove2.me/submissions/b1a66c3f-8f14-4cb3-811e-27aeabd28ff7
+
+/- Mechanically transplanted from https://github.com/plby/lean-proofs.git at 8822f7ddef30fadbd92e1c6ab4ed897af356af5e. Original scopes and proof bytes are oracle-derived. -/
+import Definitions.hex_bb.hex_d8.Def_GreenTaoPort_Wikipedia_GreenTao_LinearForms_Condition
+import Definitions.hex_15.hex_81.Def_GreenTaoPort_Wikipedia_GreenTao_LinearForms_Independence
+import Definitions.hex_72.hex_d6.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_BoxNorm
+import Definitions.hex_a1.hex_4e.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_ConvolutionClosure
+import Definitions.hex_46.hex_8a.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_ConvolutionMoments
+import Definitions.hex_5d.hex_ab.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_Densification
+import Definitions.hex_ae.hex_1f.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_FaceMoments
+import Definitions.hex_ea.hex_26.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_GeneralRelativeSimplexStep
+import Definitions.hex_95.hex_03.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_ProjectedFaceCutClosure
+import Definitions.hex_91.hex_52.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_ProjectedMajorantExpansion
+import Definitions.hex_ac.hex_c7.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_RecursiveRelativeSimplex
+import Definitions.hex_9c.hex_2e.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_RelativeCountingCertificate
+import Definitions.hex_55.hex_f9.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_RelativeCountingDecoder
+import Definitions.hex_08.hex_3c.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_RelativeCountingDecoderStep
+import Definitions.hex_50.hex_93.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_RelativeCountingDecoderTerminal
+import Definitions.hex_38.hex_ee.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_RelativeSimplexComparison
+import Definitions.hex_53.hex_ae.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_RelativeSimplexIteration
+import Definitions.hex_bd.hex_01.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_StrongLinearForms
+import Definitions.hex_58.hex_65.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_WeightedStrongLinearForms
+import Definitions.hex_67.hex_18.Def_GreenTaoPort_Wikipedia_GreenTao_Transference_WeightedStrongLinearFormsCS
+import Definitions.hex_2c.hex_03.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_ArithmeticProgression_Count
+import Definitions.hex_70.hex_1a.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Finite_Mean
+import Definitions.hex_c8.hex_be.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Hypergraph_APCorrespondence
+import Definitions.hex_ec.hex_19.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Hypergraph_ConditionalAverage
+import Definitions.hex_a0.hex_cd.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Hypergraph_Energy
+import Definitions.hex_33.hex_0f.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Hypergraph_FacePartition
+import Definitions.hex_a5.hex_3d.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Hypergraph_Regularity
+import Definitions.hex_1e.hex_6f.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Hypergraph_Simplex
+import Definitions.hex_77.hex_15.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Hypergraph_WeakCounting
+import Definitions.hex_f0.hex_d3.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Hypergraph_WeakRegularity
+import Definitions.hex_e0.hex_b5.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_LinearForms_Basic
+import Definitions.hex_4a.hex_19.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Transference_APCut
+import Definitions.hex_eb.hex_8c.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Transference_BooleanCutReduction
+import Definitions.hex_12.hex_ed.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Transference_CutDiscrepancy
+import Definitions.hex_8a.hex_75.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Transference_CutTransport
+import Definitions.hex_6d.hex_89.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Transference_DenseModel
+import Definitions.hex_86.hex_f7.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Transference_GeneralizedConvolution
+import Definitions.hex_b0.hex_38.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Transference_PolynomialApproximation
+import Definitions.hex_4c.hex_0e.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Transference_SimplexCounting
+import Definitions.hex_b3.hex_ef.Def_GreenTaoPort_Wikipedia_SzemeredisTheorem_Transference_SimplexTelescoping
+import Mathlib.Algebra.BigOperators.Expect
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+import Mathlib.Algebra.Order.Chebyshev
+import Mathlib.Analysis.LocallyConvex.Separation
+import Mathlib.Data.Fin.Tuple.Basic
+import Mathlib.Data.Fintype.Card
+import Mathlib.Data.Int.Lemmas
+import Mathlib.Data.ZMod.Basic
+import Mathlib.Data.ZMod.Units
+import Mathlib.Order.Partition.Finpartition
+import Mathlib.RingTheory.Int.Basic
+import Mathlib.Tactic
+import Mathlib.Topology.ContinuousMap.Weierstrass
+import Theorems.hex_15.hex_10.Thm_Wikipedia_SzemeredisTheorem_terminalFaceMajorantProduct_eq
+
+set_option autoImplicit true
+set_option relaxedAutoImplicit false
+set_option maxSynthPendingDepth 3
+
+section
+
+
+
+
+/-!
+# Cut discrepancy on finite additive groups
+
+This file defines the deletion maps and cut-discrepancy relation used by the
+Green--Tao transference argument.
+-/
+
+namespace Wikipedia.SzemeredisTheorem
+
+open scoped BigOperators
+
+
+
+@[simp]
+theorem eraseCoordinate_apply {G : Type*} {n : ℕ}
+    (i : Fin (n + 1)) (x : Fin (n + 1) → G) (j : Fin n) :
+    eraseCoordinate i x j = x (i.succAbove j) :=
+  rfl
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Wikipedia.SzemeredisTheorem
+
+end
+
+section
+
+
+
+
+
+
+/-!
+# Arithmetic-progression face forms as transported cut forms
+
+For a fixed deleted vertex, the arithmetic-progression face form has
+coefficients `i - j`.  Coprimality of the modulus with `(k-1)!` makes every
+one of these coefficients a unit, so the face form is an automorphic
+coordinate sum.  This file proves the coefficient and reindexing facts needed
+to apply transported cut discrepancy.
+-/
+
+namespace Wikipedia.SzemeredisTheorem
+
+open scoped BigOperators
+
+
+
+
+
+
+
+
+
+@[simp]
+theorem finSuccAboveEquiv_apply_val
+    {n : ℕ} (j : Fin (n + 1)) (t : Fin n) :
+    (finSuccAboveEquiv j t).1 = j.succAbove t :=
+  rfl
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Wikipedia.SzemeredisTheorem
+
+end
+
+section
+
+
+/-!
+# Stage decoders for relative-counting Cauchy--Schwarz recursion
+
+Repeated applications of `MajorizedCutSystem.next` replace an external
+parameter `P` by the left-associated tower
+
+`(((P × (G × G)) × (G × G)) × ⋯)`.
+
+The declarations below give this tower a stable stage-indexed name and
+identify it with a base parameter together with a Boolean pair for every
+coordinate already eliminated.  In the AP application the base parameter
+is itself a Boolean pair, belonging to the distinguished omitted face.
+Thus stage `r` is canonically a Boolean cube on `r + 1` axes.
+-/
+
+namespace Wikipedia.SzemeredisTheorem
+
+open scoped BigOperators
+
+universe u
+
+/-! ## The nested parameter tower -/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/-! ## Boolean-axis form of the AP parameter -/
+
+
+
+
+
+
+
+/-! ## Full AP cube decoder -/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/-! ## Expected CFZ selectors at a decoded stage -/
+
+
+
+
+
+
+
+
+
+@[simp]
+theorem apCSActiveTerminalExponent_distinguished
+    {k : ℕ}
+    (active : Fin k → Bool) (j : Fin k)
+    (ω : DeletedCube k j) :
+    apCSActiveTerminalExponent active j j ω = false := by
+  simp [apCSActiveTerminalExponent]
+
+
+
+/-! ## Iterating `MajorizedCutSystem.next` -/
+
+namespace MajorizedCutSystem
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end MajorizedCutSystem
+
+/-! ## Quantitative endpoint after the decoded first stage -/
+
+
+
+end Wikipedia.SzemeredisTheorem
+
+end
+
+section
+
+
+/-!
+# Terminal identities for the relative-counting decoder
+
+This file closes the algebraic end of the mixed Cauchy--Schwarz recursion.
+After every deleted coordinate has been doubled, the nested parameter is a
+full Boolean AP cube.  The terminal core consists of the centered product
+on the distinguished face and one copy of every vertex on each active
+non-distinguished face.
+-/
+
+namespace Wikipedia.SzemeredisTheorem
+
+open scoped BigOperators
+
+universe u
+
+namespace MajorizedCutSystem
+
+
+
+
+
+
+
+@[simp]
+theorem terminalMajorantProduct_zero
+    {P G : Type u}
+    (S : MajorizedCutSystem P G 0)
+    (p : P) (a : Fin 0 → G × G) :
+    terminalMajorantProduct S p a = 1 :=
+  rfl
+
+@[simp]
+theorem terminalMajorantProduct_succ
+    {P G : Type u} {n : ℕ}
+    (S : MajorizedCutSystem P G (n + 1))
+    (p : P) (a : Fin (n + 1) → G × G) :
+    terminalMajorantProduct S p a =
+      ∏ i : Fin (n + 1),
+        ∏ bits : Fin n → Bool,
+          S.majorant p i
+            (eraseCoordinate i
+              (fun q =>
+                selectPair (a q)
+                  (@Fin.insertNth n
+                    (fun _ => Bool) i false bits q))) :=
+  rfl
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end MajorizedCutSystem
+
+/-! ## The terminal AP cube and its face vertices -/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+namespace MajorizedCutSystem
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end MajorizedCutSystem
+
+/-! ## Quantitative active-mask endpoint -/
+
+
+
+end Wikipedia.SzemeredisTheorem
+
+end
+/-!
+# Terminal identities for the relative-counting decoder
+
+This file closes the algebraic end of the mixed Cauchy--Schwarz recursion.
+After every deleted coordinate has been doubled, the nested parameter is a
+full Boolean AP cube.  The terminal core consists of the centered product
+on the distinguished face and one copy of every vertex on each active
+non-distinguished face.
+-/
+open Wikipedia.SzemeredisTheorem
+open scoped BigOperators
+universe u
+/-! ## The terminal AP cube and its face vertices -/
+open Wikipedia.SzemeredisTheorem.MajorizedCutSystem
+
+open Wikipedia.SzemeredisTheorem.MajorizedCutSystem in
+/-- Every original concrete designated majorant contributes exactly the
+active terminal exponent, face by face. -/
+theorem solution
+    (n N : ℕ)
+    (ν : ZMod N → ℝ)
+    (active : Fin (n + 1) → Bool)
+    (g : Bool → APFaceWeightFamily n N)
+    (j : Fin (n + 1))
+    (hrest :
+      ∀ b,
+        APUntouchedFaceBounds (g b)
+          (apMaskedFaceMajorant ν active) j)
+    (p : Bool → ZMod N)
+    (a : Fin n → ZMod N × ZMod N) :
+    terminalMajorantProduct
+        (apTwoCopyMaskedMajorizedCutSystem
+          n N ν active g j hrest) p a =
+      linearFormsProduct (n + 1) N ν
+        (apCSActiveTerminalExponent active j)
+        (apCSTerminalCubeEquiv n N j (p, a)) := by
+  classical
+  cases n with
+  | zero =>
+      rw [terminalMajorantProduct_zero]
+      unfold linearFormsProduct
+      apply Eq.symm
+      apply Fintype.prod_eq_one
+      intro i
+      have hi : i = j := by
+        apply Fin.ext
+        omega
+      subst i
+      apply Fintype.prod_eq_one
+      intro ω
+      simp
+  | succ m =>
+      rw [terminalMajorantProduct_succ]
+      change
+        (∏ t : Fin (m + 1),
+          ∏ bits : Fin m → Bool,
+            apTwoCopyCutTest (m + 1) N
+              (fun _ =>
+                apMaskedFaceMajorant ν active)
+              j p t
+              (eraseCoordinate t
+                (fun q =>
+                  selectPair (a q)
+                    (@Fin.insertNth m
+                      (fun _ => Bool) t false
+                        bits q)))) = _
+      rw [linearFormsProduct,
+        Fin.prod_univ_succAbove _ j]
+      have hself :
+          (∏ ω : DeletedCube ((m + 1) + 1) j,
+            if
+              apCSActiveTerminalExponent active j
+                j ω
+            then
+              ν (apLinearForm ((m + 1) + 1)
+                N j ω
+                (apCSTerminalCubeEquiv
+                  (m + 1) N j (p, a)))
+            else 1) = 1 := by
+        apply Fintype.prod_eq_one
+        intro ω
+        simp
+      rw [hself, one_mul]
+      apply Fintype.prod_congr
+      intro t
+      rw [terminalFaceMajorantProduct_eq]
+      apply Fintype.prod_congr
+      intro ω
+      simp [apCSActiveTerminalExponent,
+        Fin.succAbove_ne]

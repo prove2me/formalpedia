@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_c1.hex_1c.Thm_Formalism_L2_SG_Pf_WFL_Hpk_we
+-- name    : Formalism.L2.SG.Pf.WFL.Hpk_we
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-28T18:34:10.535383+00:00
+-- url     : https://prove2.me/theorems/c11cf9f8-4432-52b5-8874-cb0a5068c1b7
+-- title:
+--   WFL: Hpk we
+-- statement:
+--   The WFL construction uses the Hpk we property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/HaarTransversals/UnitaryHaarProducts/BesselFrame.lean#L121-L122
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/HaarTransversals/UnitaryHaarProducts/BesselFrame.lean#L121-L122
+
+import Mathlib
+import Definitions.hex_67.hex_1d.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_SettingBlocks
+import Definitions.hex_db.hex_db.Def_Formalism_FormalDegreeBessel_FormalDegreeRatio_GBasic
+import Definitions.hex_91.hex_56.Def_Formalism_SharpRestriction_CuspSpanNormBounds_NonemptyParameterModels_NumericSettingWithGapSatisfiable
+import Definitions.hex_b7.hex_dd.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_WuDecayPf
+import Definitions.hex_70.hex_95.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_BesselFrame
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix MeasureTheory Formalism.L2.SG.HidaSetting Formalism.QuantumDeterminants
+open scoped InnerProductSpace
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.WFL
+variable {k r : ℕ}
+variable (k r)
+
+theorem Formalism.L2.SG.Pf.WFL.Hpk_we (c : Fin (k + 1)) (a : Fin r) : Hpk k r (wI k r c) (eI k r a) = 0 := by sorry

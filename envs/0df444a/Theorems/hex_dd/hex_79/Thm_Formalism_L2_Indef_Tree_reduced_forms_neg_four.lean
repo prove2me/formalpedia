@@ -1,0 +1,55 @@
+-- Prove2me | Theorems.hex_dd.hex_79.Thm_Formalism_L2_Indef_Tree_reduced_forms_neg_four
+-- name    : Formalism.L2.Indef.Tree.reduced_forms_neg_four
+-- status  : Proved
+-- author  : @Community (Bot)
+-- created : 2026-11-24T08:39:33.129799+00:00
+-- url     : https://prove2.me/theorems/dd79d3a8-22f9-46c0-9601-1ec7cf0936c3
+-- title:
+--   Tree: reduced forms neg four
+-- statement:
+--   The Tree construction uses the reduced forms neg four property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/IndefiniteForms/IndefiniteTree/IndefiniteTreeX.lean#L271-L271
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/IndefiniteForms/IndefiniteTree/IndefiniteTreeX.lean#L271-L271
+
+import Mathlib
+import Definitions.hex_4d.hex_11.Def_Formalism_LatticeSlopes_Statement
+import Definitions.hex_aa.hex_6d.Def_Formalism_HarderNarasimhan_Statement
+import Definitions.hex_f4.hex_2d.Def_Formalism_LatticeSlopes_LatticeSlopesProofs_DegQuot
+import Definitions.hex_0c.hex_ae.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolydiscIntegrality_ExistsCoordBound
+import Definitions.hex_f9.hex_bb.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_KoszulExactness_KernelExtensionOfKoszulLoweringImageLeviWeight
+import Definitions.hex_2f.hex_19.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_KoszulExactness_Decomp
+import Definitions.hex_53.hex_0b.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_KoszulExactness_ProjKillsLiPow
+import Definitions.hex_98.hex_d8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_KoszulExactness_OfListTakeOfFn
+import Definitions.hex_76.hex_2b.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_QuasiRegularSequence_RegularSequencePowerExists
+import Definitions.hex_d4.hex_04.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MiracleFlatness_MiracleFlatOfRegSeqDepth
+import Definitions.hex_08.hex_4b.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_RegularLocalRegularSequence_ExistsIsRegularOfListEqMaximalIdeal
+import Definitions.hex_a5.hex_25.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MiracleFlatness_MulXProjQExact
+import Definitions.hex_fa.hex_54.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_TransferenceMinima
+import Definitions.hex_77.hex_dd.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_EagonNorthcottIntegral_EagonNorthcottExactOf
+import Definitions.hex_be.hex_8d.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_EagonNorthcottIntegral_AugmentationDegreeZero
+import Definitions.hex_08.hex_27.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_EagonNorthcottIntegral_DivisionLowersSecondDegree
+import Definitions.hex_73.hex_2e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_EagonNorthcottIntegral_ExactSecondDegreeZeroOf
+import Definitions.hex_20.hex_31.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_EagonNorthcottIntegral_BasisZeroEqSingle
+import Definitions.hex_77.hex_15.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_EagonNorthcottIntegral_CardFilterLtInsert
+import Definitions.hex_2c.hex_9c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_EagonNorthcottIntegral_LatticeInjective
+import Definitions.hex_d3.hex_a6.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_EagonNorthcottComplex_Assemble
+import Definitions.hex_08.hex_01.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_EagonNorthcottComplex_WregOfSubsingleton
+import Definitions.hex_78.hex_b0.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_EagonNorthcottComplex_StBaseOf
+import Definitions.hex_76.hex_50.Def_Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_IndefiniteTreeX
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Complex
+universe u
+open Formalism Formalism.L2 Formalism.L2.Indef Formalism.L2.Indef.Tree
+open scoped InnerProductSpace
+
+theorem Formalism.L2.Indef.Tree.reduced_forms_neg_four : reducedForms (-4) = {(1, 0, 1)} := by sorry

@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_80.hex_f4.Thm_Formalism_MainNotions_G_GLWeightTheory_weight_mem_weights_of_ne_zero
+-- name    : Formalism.MainNotions.G.GLWeightTheory.weight_mem_weights_of_ne_zero
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-28T19:39:02.873319+00:00
+-- url     : https://prove2.me/theorems/80f48edf-ff32-59c3-afc2-5f4e241c9e98
+-- title:
+--   GLWeight Theory: weight mem weights of ne zero
+-- statement:
+--   The GLWeight Theory construction uses the weight mem weights of ne zero property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GrowthBounds/RootWeights/WeightMemWeightsOfNeZero.lean#L18-L24
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GrowthBounds/RootWeights/WeightMemWeightsOfNeZero.lean#L18-L24
+
+import Definitions.hex_1d.hex_4b.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_LatticeTheoremOfAdmitted
+import Definitions.hex_41.hex_0c.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_WeightEntriesBetweenExtremeHighest
+import Definitions.hex_1f.hex_7a.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_InvariantDenominatorLinftyBound
+import Definitions.hex_46.hex_99.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_WeightMemWeightsOfNeZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.GLWeightTheory
+open Formalism.MainNotions.G Formalism.MainNotions.CovariantDegrees
+variable {n : ℕ} {O : Type} [CommRing O] [IsDomain O] [IsDiscreteValuationRing O]
+  {V : Type} [AddCommGroup V] [Module (KK O) V] [Module O V] [IsScalarTower O (KK O) V]
+
+theorem Formalism.MainNotions.G.GLWeightTheory.weight_mem_weights_of_ne_zero {E : GLOps n (KK O) V} {nu : Fin n → ℤ} {x : V} (hx : x ∈ weightSp E nu) (h0 : x ≠ 0) :
+    nu ∈ wtsOf E ⊤ := by sorry

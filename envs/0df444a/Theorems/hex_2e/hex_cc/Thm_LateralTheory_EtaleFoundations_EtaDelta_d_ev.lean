@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_2e.hex_cc.Thm_LateralTheory_EtaleFoundations_EtaDelta_d_ev
+-- name    : LateralTheory.EtaleFoundations.EtaDelta.d_ev
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-29T19:53:13.598034+00:00
+-- url     : https://prove2.me/theorems/2ecc87aa-f583-56d2-8e53-9b913911ad5a
+-- title:
+--   Eta Delta: d ev
+-- statement:
+--   The Eta Delta construction uses the d ev property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/TateTwists/CupflipEtaDeltaPf.lean#L59-L65
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/TateTwists/CupflipEtaDeltaPf.lean#L59-L65
+
+import Definitions.hex_4d.hex_af.Def_Development_EtaleCohomology_TateTwists_CupflipHomotopyPf
+import Definitions.hex_4d.hex_57.Def_Development_EtaleCohomology_TateTwists_EtaleAlexanderWhitneyCupLeibnizOfPairing
+import Definitions.hex_b9.hex_f2.Def_Development_EtaleCohomology_TateTwists_CupflipEtaDeltaPf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry Opposite CochainComplex CochainComplex.HomComplex GlobalTheory.EtC
+open LateralTheory.KummerTheory.AW LateralTheory.EtaleFoundations.AWLeib
+open LateralTheory LateralTheory.EtaleFoundations LateralTheory.EtaleFoundations.EtaDelta
+variable {R : Type} [CommRing R]
+
+theorem LateralTheory.EtaleFoundations.EtaDelta.d_ev {E : Spc} {I : Cx R} {n : ℤ} (α : Cocycle ((chains R).obj E) I n) (p : ℕ) (s t : ℤ)
+    (hs : -(p : ℤ) + n = s) (hst : s + 1 = t) (U : Scheme.{0}) (y : Sx E p U) :
+    Sec.map (I.d s t) (ev α.1 p s hs U y) =
+      ((n.negOnePow : ℤˣ) : ℤ) • bd (fun q z => if hh : -(q : ℤ) + n = t then ev α.1 q t hh U z else 0) p y := by sorry

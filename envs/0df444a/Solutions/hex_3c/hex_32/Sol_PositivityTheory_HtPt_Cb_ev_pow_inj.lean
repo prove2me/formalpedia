@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for PositivityTheory.HtPt.Cb.ev_pow_inj
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-29T12:58:13.129781+00:00
+-- url     : https://prove2.me/submissions/96cdb617-858e-4127-b26f-72e941f6e512
+
+import Definitions.hex_d7.hex_1a.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_CbBase
+import Definitions.hex_d0.hex_a6.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_CoeffEvPowOne
+import Theorems.hex_65.hex_7d.Thm_PositivityTheory_HtPt_Cb_scl_apply
+import Theorems.hex_81.hex_27.Thm_PositivityTheory_HtPt_Cb_coeff_scl
+import Theorems.hex_14.hex_1c.Thm_PositivityTheory_HtPt_Cb_ev_pow_one_eq
+import Theorems.hex_15.hex_4f.Thm_PositivityTheory_HtPt_Cb_w_ne
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] PositivityTheory.HtPt.Cb.scl_apply
+
+set_option autoImplicit false
+noncomputable section
+open PositivityTheory PositivityTheory.HtPt PositivityTheory.HtPt.Cb
+open MvPowerSeries ReciprocityTheory.ChartRestriction.G.Geo.Tor.Germ GlobalTheory.CompanionTheory.Ar.Crv GlobalTheory.CompanionTheory.Ar.Conj
+open ReciprocityTheory.ChartRestriction.G.TB
+variable {R : Type} [CommRing R] {d : ℕ} (p : ℕ)
+variable [hp : Fact p.Prime]
+namespace PositivityTheory.HtPt.Cb
+theorem _root_.solution {f g : PS R 1 d} (h : ev (n := 1) ![ptPow R d p 0] f = ev ![ptPow R d p 0] g) : f = g := by
+  ext m
+  rw [← coeff_scl (w_ne p) f, ← coeff_scl (w_ne p) g, ← ev_pow_one_eq, ← ev_pow_one_eq, h]
+end PositivityTheory.HtPt.Cb

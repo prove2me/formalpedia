@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_44.hex_ac.Thm_P2M_GroundTheory_Heights__Heights_ThetaMean_full_421522b84ac5
+-- name    : P2M_GroundTheory_Heights__Heights_ThetaMean_full_421522b84ac5
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-25T00:43:58.600815+00:00
+-- url     : https://prove2.me/theorems/44aca039-0885-4994-a5c6-c25fcad4085d
+-- title:
+--   P2 M Ground Theory Heights  Heights Theta Mean full 421522b84ac5: P2 M Ground Theory Heights  Heights Theta Mean full 421522b84ac5
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Theta Mean full 421522b84ac5 construction uses the P2 M Ground Theory Heights  Heights Theta Mean full 421522b84ac5 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightKernels/AssemblyAnalytic.lean#L46-L49
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightKernels/AssemblyAnalytic.lean#L46-L49
+
+import Mathlib
+import Definitions.hex_ab.hex_cf.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussTop
+import Definitions.hex_8c.hex_05.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussPoissonDual
+import Definitions.hex_54.hex_7d.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussSqrt
+import Definitions.hex_ac.hex_da.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussPoissonBound
+import Definitions.hex_55.hex_70.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussLatticeIsLattice
+import Definitions.hex_51.hex_3c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussLatticeCovolume
+import Definitions.hex_bc.hex_5c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussLatticeCoords
+import Definitions.hex_c4.hex_57.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussFourierSelf
+import Definitions.hex_32.hex_76.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussDualMin
+import Definitions.hex_09.hex_9e.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussDetFactor
+import Definitions.hex_8b.hex_95.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussShellSum
+import Definitions.hex_14.hex_ca.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussShell
+import Definitions.hex_ac.hex_01.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussPacking
+import Definitions.hex_72.hex_7c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussTermBound
+import Definitions.hex_16.hex_b9.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGaussConstant
+import Definitions.hex_74.hex_9c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaTop
+import Definitions.hex_47.hex_7b.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaMean
+import Definitions.hex_5f.hex_09.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaInnerMean
+import Definitions.hex_f8.hex_ef.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaSummandNorm
+import Definitions.hex_ba.hex_26.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaCubeParseval
+import Definitions.hex_33.hex_54.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaCharIntegral
+import Definitions.hex_c3.hex_fc.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaNormMajorant
+import Definitions.hex_e2.hex_b7.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaFirstCoordSplit
+import Definitions.hex_a7.hex_77.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PThetaConstants
+import Definitions.hex_8b.hex_e3.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PCauchyBinet
+import Definitions.hex_a6.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PPlueckerNormSq
+import Definitions.hex_77.hex_a9.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PHadamardPSD
+import Definitions.hex_8b.hex_a1.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PPlueckerUnitBound
+import Definitions.hex_19.hex_5b.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PPlueckerKernel
+import Definitions.hex_2d.hex_c6.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRootsOfUnityDense
+import Definitions.hex_8e.hex_ad.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblyAnalytic
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+
+theorem P2M_GroundTheory_Heights__Heights_ThetaMean_full_421522b84ac5 : ThetaMean.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«ThetaMean».«full» := P2M_GroundTheory_Heights__Heights_ThetaMean_full_421522b84ac5

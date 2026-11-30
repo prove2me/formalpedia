@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for Formalism.InvariantFactorPaths.INST.Top.coreQp
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T10:10:09.599639+00:00
+-- url     : https://prove2.me/submissions/96ed399f-30b6-47f1-b572-8c026f02a221
+
+import Definitions.hex_35.hex_56.Def_Formalism_ThetaLogCoordinates_SandwichModelDomains_SandwichModelProofs_GlFirstLineDividedPowers
+import Definitions.hex_c9.hex_95.Def_Formalism_ThetaLogCoordinates_SandwichModelDomains_SandwichModelProofs_SwappedHighestWeightNeZero
+import Definitions.hex_32.hex_58.Def_Formalism_ThetaLogCoordinates_SandwichModelDomains_SandwichModelProofs_Spread
+import Definitions.hex_07.hex_6f.Def_Formalism_ThetaLogCoordinates_SandwichModelDomains_SandwichModelProofs_Descent
+import Definitions.hex_60.hex_05.Def_Formalism_ThetaLogCoordinates_SandwichModelDomains_SandwichModelProofs_Ascent
+import Definitions.hex_aa.hex_1d.Def_Formalism_ThetaLogCoordinates_SandwichModelDomains_SandwichModelProofs_Assemble
+import Definitions.hex_f1.hex_66.Def_Formalism_ThetaLogCoordinates_SandwichModelDomains_FinalW
+import Theorems.hex_db.hex_f4.Thm_Formalism_InvariantFactorPaths_INST_Top_rowGlOne
+import Theorems.hex_37.hex_03.Thm_Formalism_InvariantFactorPaths_INST_Top_rowGlDiv
+import Theorems.hex_ff.hex_ab.Thm_Formalism_InvariantFactorPaths_INST_Top_swpWt
+import Theorems.hex_bd.hex_05.Thm_Formalism_InvariantFactorPaths_INST_Top_swpPol
+import Theorems.hex_b3.hex_1e.Thm_Formalism_InvariantFactorPaths_INST_Top_swpInt
+import Theorems.hex_68.hex_fa.Thm_Formalism_InvariantFactorPaths_INST_coreQp_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.InvariantFactorPaths Formalism.InvariantFactorPaths.INST Formalism.InvariantFactorPaths.INST.Top
+namespace Formalism.InvariantFactorPaths.INST.Top
+theorem _root_.solution : CoreQp := coreQp_of rowGlOne rowGlDiv swpWt swpPol swpInt
+end Formalism.InvariantFactorPaths.INST.Top

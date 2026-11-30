@@ -1,0 +1,107 @@
+-- Prove2me | solution 1 for MazurTransfer.order49_recurrence1_inner0_QuotientTerm0_row_band_recurrence1QuotientTerm0Band15_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @Vas
+-- created : 2026-10-07T09:48:07.373176+00:00
+-- url     : https://prove2.me/submissions/d2d5c012-1f08-4ba2-be8a-ba1513343150
+
+import Definitions.hex_fa.hex_04.Def_MazurTransfer_Order49Recurrence1Inner0ExactHelperDataPart1
+import Definitions.hex_a8.hex_37.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart1
+import Definitions.hex_e5.hex_5a.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart10
+import Definitions.hex_35.hex_b8.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart11
+import Definitions.hex_16.hex_eb.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart2
+import Definitions.hex_b1.hex_4b.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart3
+import Definitions.hex_35.hex_d2.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart4
+import Definitions.hex_ca.hex_8d.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart5
+import Definitions.hex_d8.hex_d4.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart6
+import Definitions.hex_f8.hex_c9.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart7
+import Definitions.hex_e4.hex_34.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart8
+import Definitions.hex_9d.hex_1a.Def_MazurTransfer_Order49Recurrence1QuotientTerm0ExactRowBandDataPart9
+import Definitions.hex_4e.hex_88.Def_MazurTransfer_Order49ResultantRecurrenceData0
+open Polynomial
+open _root_.MazurTorsion
+open _root_.MazurTorsion.Kubert
+namespace RB0QuotientTerm0
+/-
+Copyright (c) 2026 Vasily Ilin. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Vasily Ilin
+-/
+
+
+
+
+
+open Polynomial
+
+namespace MazurTorsion.Kubert.OrderSevenBacktrackingCertificate
+namespace Internal.ResultantCertificate
+
+noncomputable section
+
+
+
+
+
+
+
+
+
+
+
+theorem recurrence1QuotientTerm0Band15_eq :
+    MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Band15 = MazurTransfer.Order49Recurrence1Inner0ExactHelperData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Block15 := by
+  unfold MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Band15 MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Row1Band15
+  unfold MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Row2Band15 MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Row3Band15
+  unfold MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Row4Band15 MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Row5Band15
+  unfold MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Row6Band15 MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Row7Band15
+  unfold MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Row8Band15 MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Row9Band15
+  unfold MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Row10Band15 MazurTransfer.Order49Recurrence1Inner0ExactHelperData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Block15
+  ring
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end
+
+end Internal.ResultantCertificate
+end MazurTorsion.Kubert.OrderSevenBacktrackingCertificate
+
+end RB0QuotientTerm0
+
+theorem solution :
+    MazurTransfer.Order49Recurrence1QuotientTerm0ExactRowBandData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Band15 = MazurTransfer.Order49Recurrence1Inner0ExactHelperData.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Block15 := by
+  exact RB0QuotientTerm0.MazurTorsion.Kubert.OrderSevenBacktrackingCertificate.Internal.ResultantCertificate.recurrence1QuotientTerm0Band15_eq
+#print axioms solution

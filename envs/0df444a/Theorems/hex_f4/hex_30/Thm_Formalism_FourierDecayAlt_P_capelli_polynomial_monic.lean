@@ -1,0 +1,50 @@
+-- Prove2me | Theorems.hex_f4.hex_30.Thm_Formalism_FourierDecayAlt_P_capelli_polynomial_monic
+-- name    : Formalism.FourierDecayAlt.P.capelli_polynomial_monic
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-25T11:42:36.688439+00:00
+-- url     : https://prove2.me/theorems/f4300e5e-51b9-45b1-9935-fc0a03b49db9
+-- title:
+--   P: capelli polynomial monic
+-- statement:
+--   The P construction uses the capelli polynomial monic property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/LemmaDDeterminantIdentity.lean#L65-L65
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/LemmaDDeterminantIdentity.lean#L65-L65
+
+import Definitions.hex_fe.hex_32.Def_Formalism_HermitianCurvature_StatementQ
+import Definitions.hex_d6.hex_8b.Def_Formalism_PeriodIntegrals_ContractionsCovariantIff
+import Definitions.hex_ee.hex_84.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QmColExp
+import Definitions.hex_79.hex_b4.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QmRowExp
+import Definitions.hex_6e.hex_ea.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QmRowForm
+import Definitions.hex_d8.hex_ac.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QmSkip
+import Definitions.hex_c0.hex_b1.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QmStar
+import Definitions.hex_98.hex_ff.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QmIndep
+import Definitions.hex_ef.hex_d7.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QmLemD
+import Definitions.hex_d5.hex_8b.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnCovLin
+import Definitions.hex_e3.hex_1b.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnCovDet
+import Definitions.hex_46.hex_b7.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnCovHat
+import Definitions.hex_6d.hex_ec.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_CovariantHatSqOfLin
+import Definitions.hex_be.hex_27.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnAdapted
+import Definitions.hex_9a.hex_81.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnEabGl
+import Definitions.hex_a5.hex_83.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnEabPres
+import Definitions.hex_d0.hex_1d.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnFFZero
+import Definitions.hex_a0.hex_d9.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnMinorLeft
+import Definitions.hex_98.hex_84.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnRdSkew
+import Definitions.hex_9b.hex_20.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnRuleRight
+import Definitions.hex_ee.hex_fd.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnVMonic
+import Definitions.hex_09.hex_5c.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_WeylLevelElementProperties
+import Definitions.hex_03.hex_7a.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnYLeibniz
+import Definitions.hex_4b.hex_26.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QnZeroLevel
+import Definitions.hex_20.hex_1d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LemmaDDeterminantIdentity
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem Formalism.FourierDecayAlt.P.capelli_polynomial_monic : Formalism.FourierDecayAlt.Q.VMonic := by sorry

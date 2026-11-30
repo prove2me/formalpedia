@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_LowerBoundFree_BoundaryNull_proof_83dd62e75d50
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-29T17:47:37.521212+00:00
+-- url     : https://prove2.me/submissions/d4825008-abab-46bd-8d26-aa5b85b0bdb5
+
+import Mathlib
+import Definitions.hex_07.hex_f1.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsBoundaryNull
+import Definitions.hex_9e.hex_26.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PBoundaryPtsNull
+import Definitions.hex_0c.hex_d7.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PBoundaryNull
+import Theorems.hex_d7.hex_b6.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_BoundaryPtsNull_proof_d84448b96e03
+import Theorems.hex_b9.hex_bc.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_FsPotLaplacian_proof_8f110261dda5
+import Theorems.hex_46.hex_90.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_InvDerivDecay_proof_df326dbb8b19
+import Theorems.hex_c2.hex_98.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_LaplacianDecayZero_proof_0954bde49798
+import Theorems.hex_28.hex_cc.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_LaplacianLogGrowth_proof_9994d7304fbb
+import Theorems.hex_23.hex_ca.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_ProjLineAmple_proof_144eb0aa8e30
+import Theorems.hex_6b.hex_06.Thm_P2M_GroundTheory_Heights__Heights_Regular_BoundedGlue_proof_d6b5ddec5d81
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.LowerBoundFree
+open MvPolynomial MeasureTheory ReciprocityTheory.ChartRestriction.G.Geo
+namespace GroundTheory.Heights₂.Heights.LowerBoundFree
+namespace BoundaryNull
+theorem _root_.solution : BoundaryNull.Statement := by
+  intro II Ψ _ K _ ι _ Ω _ _ E _ _ D
+  classical
+  exact BoundaryPtsNull.proof II Ψ K ι Ω E D
+end BoundaryNull
+end GroundTheory.Heights₂.Heights.LowerBoundFree

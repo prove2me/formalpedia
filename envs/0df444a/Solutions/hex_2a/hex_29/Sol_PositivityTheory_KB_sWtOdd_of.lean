@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for PositivityTheory.KB.sWtOdd_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-29T17:47:52.163873+00:00
+-- url     : https://prove2.me/submissions/e6c8848e-931a-4860-b910-0cf0f5b7d267
+
+import Definitions.hex_15.hex_7a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_PermutationSigns_SwtAll
+import Definitions.hex_10.hex_66.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_OddWeightCycles_AevApply
+import Definitions.hex_0e.hex_88.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_OddWeightCycles_Weights
+import Definitions.hex_45.hex_e4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_OddWeightCycles_SWtOddOf
+import Theorems.hex_a6.hex_9b.Thm_PositivityTheory_KB_BlockEvaluationBounds_swtOdd
+import Theorems.hex_db.hex_d7.Thm_PositivityTheory_KB_BlockEvaluationBounds_wOneOdd
+import Theorems.hex_36.hex_34.Thm_PositivityTheory_KB_BlockEvaluationBounds_wRot
+import Theorems.hex_e8.hex_f0.Thm_PositivityTheory_KB_BlockInvariants_aGood
+import Theorems.hex_c7.hex_e7.Thm_PositivityTheory_KB_BlockInvariants_blockSum_preserves_cone
+import Theorems.hex_cf.hex_45.Thm_PositivityTheory_KB_BlockInvariants_cplx
+import Theorems.hex_85.hex_6c.Thm_PositivityTheory_KB_BlockInvariants_fft_of
+import Theorems.hex_a8.hex_41.Thm_PositivityTheory_KB_BlockInvariants_pStab
+import Theorems.hex_9d.hex_ac.Thm_PositivityTheory_KB_BlockInvariants_sw1
+import Theorems.hex_c1.hex_95.Thm_PositivityTheory_KB_BlockInvariants_sw2
+import Theorems.hex_8c.hex_54.Thm_PositivityTheory_KB_BlockInvariants_tBlk
+import Theorems.hex_12.hex_23.Thm_PositivityTheory_KB_BlockInvariants_tStab
+import Theorems.hex_3e.hex_31.Thm_PositivityTheory_KB_BlockInvariants_wCyc
+import Theorems.hex_d3.hex_8a.Thm_PositivityTheory_KB_BlockInvariants_wInv
+import Theorems.hex_89.hex_bc.Thm_PositivityTheory_KB_BlockInvariants_wPad
+import Theorems.hex_51.hex_06.Thm_PositivityTheory_KB_BlockInvariants_weylTwoBlockMatrix
+import Theorems.hex_84.hex_73.Thm_PositivityTheory_KB_TwAG_aGood
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.KB
+open BlockInvariants BlockEvaluationBounds
+namespace PositivityTheory.KB
+theorem _root_.solution : SChain → SEv → SPsi → SStokes → SWtOdd := fun _ hE _ hS =>
+  swtOdd hE hS (fft_of cplx sw1 sw2) aGood wPad weylTwoBlockMatrix wInv wCyc tStab tBlk pStab blockSum_preserves_cone wOneOdd wRot
+end PositivityTheory.KB

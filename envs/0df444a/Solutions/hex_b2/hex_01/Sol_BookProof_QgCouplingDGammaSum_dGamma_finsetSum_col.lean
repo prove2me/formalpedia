@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for BookProof.QgCouplingDGammaSum.dGamma_finsetSum_col
+-- status  : ACCEPTED   (prove)
+-- author  : @leonardopedro
+-- created : 2026-10-11T08:21:56.158718+00:00
+-- url     : https://prove2.me/submissions/5e1ad7b6-edc6-42c1-a5f9-492bff735f38
+
+-- Generated from ChapterQgCouplingDGammaSum.lean — solution of BookProof.QgCouplingDGammaSum.dGamma_finsetSum_col
+import Mathlib
+import Definitions.hex_4a.hex_92.Def_ChapterQgCouplingDGammaSum
+import Theorems.hex_b3.hex_5c.Thm_BookProof_QgCouplingDGammaSum_creVec_finsetSum
+import Theorems.hex_d2.hex_c9.Thm_BookProof_FockSecondQuantization_dGamma_eq_sum
+import Definitions.hex_5e.hex_87.Def_ChapterNavierStokesAffineFiberEsa
+import Definitions.hex_33.hex_65.Def_ChapterNavierStokesIkebeKato
+import Definitions.hex_25.hex_74.Def_ChapterFarisLavine
+import Definitions.hex_ee.hex_86.Def_ChapterFriedrichsExtension
+import Definitions.hex_35.hex_4a.Def_ChapterYangMillsFriedrichs
+import Definitions.hex_4c.hex_01.Def_ChapterFockSecondQuantization
+open BookProof.QgCouplingDGammaSum
+
+
+
+
+open BookProof.FockSecondQuantization
+open BookProof.NavierStokesFlow BookProof.NavierStokesFlow.IkebeKato
+open BookProof.FarisLavine BookProof.FriedrichsExtension BookProof.YangMillsFriedrichs
+
+noncomputable section
+
+variable {ι : Type*}
+
+variable {ι : Type*}
+
+set_option maxHeartbeats 1000000 in
+theorem solution (s : Finset ι) (cols : ι → ℕ → (ℕ →₀ ℂ)) (u : FockAlg) :
+    dGamma (fun k => ∑ i ∈ s, cols i k) u = ∑ i ∈ s, dGamma (cols i) u := by
+
+  classical
+  rw [dGamma_eq_sum _ (Finset.Subset.refl (modes u))]
+  have hterm : ∀ k ∈ modes u,
+      creVec (∑ i ∈ s, cols i k) (annA k u) = ∑ i ∈ s, creVec (cols i k) (annA k u) :=
+    fun k _ => creVec_finsetSum s (fun i => cols i k) (annA k u)
+  rw [Finset.sum_congr rfl hterm, Finset.sum_comm]
+  exact Finset.sum_congr rfl fun i _ =>
+    (dGamma_eq_sum (cols i) (Finset.Subset.refl (modes u))).symm

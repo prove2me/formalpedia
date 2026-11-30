@@ -1,0 +1,162 @@
+-- Prove2me | Definitions.hex_cd.hex_5c.Def_V7_Proofs_Stage8Main_RuntimeMachine
+-- name    : V7_Proofs_Stage8Main_RuntimeMachine
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-28T14:22:45.856959+00:00
+-- url     : https://prove2.me/theorems/cd5ccc52-9a99-5229-9a5e-6fa9a74ce51c
+-- title:
+--   Runtime Machine
+-- statement:
+--   Definitions and structural lemmas for Runtime Machine, from Yuning Yang (yuningyang19/parameter_free_gradient_p; see pinned Apache-2.0 LICENSE and formalization.yaml)'s pinned Parameter-free gradient minimization in l_p geometry development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/yuningyang19/parameter_free_gradient_p/blob/f71215fa936fe01aff8a765c62b399e131df963b/V7/Proofs/Stage8Main/RuntimeMachine.lean
+
+import Definitions.hex_78.hex_36.Def_V7_Proofs_Stage8Main_LocalDispatch
+import Definitions.hex_f1.hex_b7.Def_O3_Stage12AAnchorMachine
+import Definitions.hex_72.hex_99.Def_O3_Stage11RConditionBar
+set_option autoImplicit true
+namespace V7.Stage8Main
+noncomputable local instance runtimePropDecidable (q : Prop) : Decidable q :=
+  Classical.propDecidable q
+structure RuntimeData (d : ℕ) where
+  input : MethodInput d
+  hp : 1 < input.p
+  heps : 0 < input.eps
+  hM0 : 0 < input.M0
+  cached : CachedPair d
+  G : ℝ
+  G_eq : G = lpNorm (conjugateExponent input.p) cached.observation.gradient
+  hG : 0 < G
+  anchorEpoch : ℕ
+  anchorTrace : List (Observation d)
+noncomputable def RuntimeData.Ma (data : RuntimeData d) : ℝ :=
+  (2 : ℝ) ^ data.anchorEpoch * data.input.M0
+theorem RuntimeData.Ma_pos (data : RuntimeData d) : 0 < data.Ma := by
+  exact mul_pos (pow_pos (by norm_num) _) data.hM0
+structure RuntimeControllerState (d : ℕ) where
+  scaleEpoch : ℕ
+  radiusLevel : ℕ
+  visits : List ControllerVisit
+  reports : List (TrialReport d)
+def initialRuntimeControllerState : RuntimeControllerState d :=
+  ⟨0, 0, [], []⟩
+noncomputable def RuntimeControllerState.M (data : RuntimeData d)
+    (state : RuntimeControllerState d) : ℝ :=
+  (2 : ℝ) ^ state.scaleEpoch * data.Ma
+noncomputable def RuntimeControllerState.D (data : RuntimeData d)
+    (state : RuntimeControllerState d) : ℝ :=
+  (2 : ℝ) ^ state.radiusLevel * data.G / state.M data
+theorem RuntimeControllerState.M_pos (data : RuntimeData d)
+    (state : RuntimeControllerState d) : 0 < state.M data := by
+  exact mul_pos (pow_pos (by norm_num) _) data.Ma_pos
+theorem RuntimeControllerState.D_pos (data : RuntimeData d)
+    (state : RuntimeControllerState d) : 0 < state.D data := by
+  exact div_pos (mul_pos (pow_pos (by norm_num) _) data.hG) (state.M_pos data)
+noncomputable def runtimeTrial (data : RuntimeData d)
+    (state : RuntimeControllerState d) : LocalTrial d :=
+  if hp2 : data.input.p < 2 then
+    belowTrialFor data.input.p data.hp hp2 data.input.eps
+      (state.M data) (state.D data) data.heps (state.M_pos data)
+      (state.D_pos data) data.input.x0 data.cached
+  else if hpEq : data.input.p = 2 then
+    euclideanTrialFor data.input.eps (state.M data) (state.D data)
+      data.heps (state.M_pos data) (state.D_pos data)
+      data.input.x0 data.cached
+  else
+    aboveTrialFor data.input.p (lt_of_le_of_ne (le_of_not_gt hp2) (Ne.symm hpEq))
+      data.input.eps (state.M data) (state.D data) data.heps
+      (state.M_pos data) (state.D_pos data) data.input.x0 data.cached
+noncomputable def nextScale (data : RuntimeData d) (state : RuntimeControllerState d)
+    (report : TrialReport d) : RuntimeControllerState d :=
+  { scaleEpoch := state.scaleEpoch + 1
+    radiusLevel := 0
+    visits := state.visits ++ [⟨state.M data, state.D data⟩]
+    reports := state.reports ++ [report] }
+noncomputable def nextRadius (data : RuntimeData d) (state : RuntimeControllerState d)
+    (report : TrialReport d) : RuntimeControllerState d :=
+  { scaleEpoch := state.scaleEpoch
+    radiusLevel := state.radiusLevel + 1
+    visits := state.visits ++ [⟨state.M data, state.D data⟩]
+    reports := state.reports ++ [report] }
+inductive CurrentMethodState (d : ℕ) where
+  | needX0 (input : MethodInput d)
+  | earlyDone (input : MethodInput d)
+  | anchoring (input : MethodInput d) (hp : 1 < input.p)
+      (heps : 0 < input.eps) (hM0 : 0 < input.M0)
+      (cached : CachedPair d) (G : ℝ)
+      (G_eq : G = lpNorm (conjugateExponent input.p) cached.observation.gradient)
+      (hG : 0 < G)
+      (epoch : ℕ) (observations : List (Observation d))
+  | controllerReady (data : RuntimeData d) (state : RuntimeControllerState d)
+  | localTrial (data : RuntimeData d) (state : RuntimeControllerState d)
+      (machineState : (runtimeTrial data state).State)
+      (observations : List (Observation d))
+noncomputable def startLocalAction (data : RuntimeData d)
+    (state : RuntimeControllerState d) : O3.Action d (CurrentMethodState d) :=
+  let trial := runtimeTrial data state
+  match trial.action (trial.initial (state.M data) (state.D data) data.cached) with
+  | .query x next =>
+      .query x fun observation => .localTrial data state (next observation) [observation]
+  | .finish _ _ => .done data.input.x0
+noncomputable def continueLocalAction (data : RuntimeData d)
+    (state : RuntimeControllerState d)
+    (machineState : (runtimeTrial data state).State)
+    (observations : List (Observation d)) : O3.Action d (CurrentMethodState d) :=
+  let trial := runtimeTrial data state
+  match trial.action machineState with
+  | .query x next =>
+      .query x fun observation =>
+        .localTrial data state (next observation) (observations ++ [observation])
+  | .finish guards outcome =>
+      let report : TrialReport d := ⟨observations, guards, outcome⟩
+      match outcome with
+      | .success terminal => .done terminal.point
+      | .scale _ => startLocalAction data (nextScale data state report)
+      | .radius _ => startLocalAction data (nextRadius data state report)
+noncomputable def currentMethodAction :
+    CurrentMethodState d → O3.Action d (CurrentMethodState d)
+  | .needX0 input =>
+      .query input.x0 fun observation =>
+        if hvalid : 1 < input.p ∧ 0 < input.eps ∧ 0 < input.M0 then
+          let G := lpNorm (conjugateExponent input.p) observation.gradient
+          if hsmall : G ≤ input.eps then .earlyDone input
+          else .anchoring input hvalid.1 hvalid.2.1 hvalid.2.2
+            ⟨observation⟩ G rfl
+            (lt_trans hvalid.2.1 (lt_of_not_ge hsmall)) 0 []
+        else .earlyDone input
+  | .earlyDone input => .done input.x0
+  | .anchoring input hp heps hM0 cached G G_eq hG epoch observations =>
+      let cfg := O3.anchorPrefixConfig input.toO3 cached.observation.value
+        cached.observation.gradient G
+      let D := O3.anchorRadius cfg.G cfg.M₀ epoch
+      let y := O3.anchorProbePoint cfg.q cfg.x₀ cfg.g₀ cfg.G cfg.M₀ epoch
+      .query y fun observation =>
+        let observations' := observations ++ [observation]
+        if observation.value ≤ cfg.f₀ - cfg.G * D / 2 then
+          let data : RuntimeData d :=
+            { input := input
+              hp := hp
+              heps := heps
+              hM0 := hM0
+              cached := cached
+              G := G
+              G_eq := G_eq
+              hG := hG
+              anchorEpoch := epoch
+              anchorTrace := observations' }
+          .controllerReady data initialRuntimeControllerState
+        else .anchoring input hp heps hM0 cached G G_eq hG
+          (epoch + 1) observations'
+  | .controllerReady data state => startLocalAction data state
+  | .localTrial data state machineState observations =>
+      continueLocalAction data state machineState observations
+noncomputable def currentMethod (d : ℕ) : O3.FirstOrderMethod d where
+  State := CurrentMethodState d
+  initial := fun input => CurrentMethodState.needX0
+    { p := input.p, eps := input.eps, x0 := input.x0,
+      z0 := input.z0, M0 := input.M0 }
+  action := currentMethodAction
+noncomputable def currentMethodFamily : RuntimeMethodFamily := fun d => currentMethod d
+end V7.Stage8Main
+
+

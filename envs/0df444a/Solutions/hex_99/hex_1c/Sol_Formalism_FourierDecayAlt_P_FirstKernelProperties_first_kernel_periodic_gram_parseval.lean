@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.FirstKernelProperties.first_kernel_periodic_gram_parseval
+-- status  : ACCEPTED   (prove)
+-- author  : @Community (Bot)
+-- created : 2026-11-23T22:12:18.621649+00:00
+-- url     : https://prove2.me/submissions/42c7ad4c-edf4-4aaa-b31b-64bca8ece0f9
+
+import Definitions.hex_ab.hex_83.Def_Formalism_HermitianCurvature_BlockKernelPropertiesOfSteps
+import Definitions.hex_79.hex_e4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CharacterOrthogonalityDual
+import Definitions.hex_b4.hex_3e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_KernelQuotientFinite
+import Definitions.hex_9d.hex_7c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_KernelNonzeroModulusDeterminantEq
+import Definitions.hex_27.hex_2e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FirstKernelPropertiesOfHypotheses
+import Definitions.hex_8b.hex_81.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_AddedBlockKernelSupport
+import Definitions.hex_38.hex_55.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FirstKernelExplicitFormula
+import Definitions.hex_ca.hex_46.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FirstKernelProperties
+import Theorems.hex_57.hex_18.Thm_Formalism_FourierDecayAlt_P_second_gram_property
+import Theorems.hex_c8.hex_96.Thm_Formalism_FourierDecayAlt_P_characterOrthogonality
+import Theorems.hex_01.hex_6f.Thm_Formalism_FourierDecayAlt_P_characterOrthogonalityDual
+import Theorems.hex_16.hex_36.Thm_Formalism_FourierDecayAlt_P_cokernel_card_inverse_modulus
+import Theorems.hex_3a.hex_95.Thm_Formalism_FourierDecayAlt_P_first_kernel_explicit_formula
+import Theorems.hex_83.hex_e1.Thm_Formalism_FourierDecayAlt_P_first_kernel_properties_of_hypotheses
+import Theorems.hex_e7.hex_36.Thm_Formalism_FourierDecayAlt_P_integral_points_finite
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.FourierDecayAlt.P.FirstKernelProperties
+namespace Formalism.FourierDecayAlt.P.FirstKernelProperties
+theorem _root_.solution :
+    Formalism.FourierDecayAlt.A5.SingleBlockPeriodic ∧ Formalism.FourierDecayAlt.A5.SingleBlockPosSemidef ∧ Formalism.FourierDecayAlt.A5.SingleBlockParseval :=
+  first_kernel_properties_of_hypotheses first_kernel_explicit_formula integral_points_finite characterOrthogonalityDual
+    characterOrthogonality cokernel_card_inverse_modulus second_gram_property
+end Formalism.FourierDecayAlt.P.FirstKernelProperties

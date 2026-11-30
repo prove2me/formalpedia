@@ -1,0 +1,60 @@
+-- Prove2me | solution 1 for GlobalTheory.MatrixGauge.small_balanced
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-27T11:30:15.051931+00:00
+-- url     : https://prove2.me/submissions/809627be-29dd-4e18-8879-357055c5e136
+
+import Mathlib
+import Definitions.hex_4b.hex_4e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CocycleRightZeroThd
+import Definitions.hex_84.hex_15.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeTrans
+import Definitions.hex_f2.hex_74.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_CalcExp
+import Definitions.hex_a3.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_FormalSecondPointDerivativeSecondCoordinate
+import Definitions.hex_12.hex_73.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_PowerSeriesExpIntegralCanonGaugeAdditiveSecond
+import Definitions.hex_87.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIntegralUnitMatrixGauge
+import Theorems.hex_31.hex_a8.Thm_GlobalTheory_MatrixGauge_IsBase_gp
+import Theorems.hex_c7.hex_45.Thm_GlobalTheory_MatrixGauge_Small_subst
+import Theorems.hex_1b.hex_07.Thm_GlobalTheory_MatrixGauge_isBase2
+import Theorems.hex_0f.hex_0b.Thm_GlobalTheory_MatrixGauge_gp_act
+import Theorems.hex_b0.hex_d4.Thm_P2M_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_gp_zero__bb72846b09b6
+import Theorems.hex_8a.hex_b0.Thm_P2M_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_gt_ev_ev__a7884319006c
+import Theorems.hex_62.hex_31.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_evP_comp1
+import Theorems.hex_f3.hex_ab.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_evP_pt
+import Theorems.hex_17.hex_a7.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_eval_pair_points
+import Theorems.hex_ff.hex_fa.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_gp_comp1
+import Theorems.hex_28.hex_14.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_gp_pt
+import Theorems.hex_8e.hex_81.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_gt_const_ev_eq
+import Theorems.hex_fa.hex_6e.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_gt_ev_sub
+import Theorems.hex_85.hex_c3.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_pair_points_zero_constant
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open MvPowerSeries ReciprocityTheory.ChartRestriction.G.Geo.Tor.Germ ReciprocityTheory.ChartRestriction.G.TB.WickVanishing GlobalTheory.QuadDeriv
+open GlobalTheory GlobalTheory.MatrixGauge
+variable {R : Type} [CommRing R] {d : ℕ} {O : Type} [CommRing O] [StarRing O]
+  {k : Type} [CommRing k] [Algebra ℚ k] [Algebra R k] {B : FB R d O} {h : PS k 2 d} {m : ℕ}
+namespace GlobalTheory.MatrixGauge
+theorem _root_.solution (hh : B.IsCanonGauge k h) (a : O) {P Q : Pt k m d} (hP : IsBase R P)
+    (hQ : IsBase R Q) :
+    Small R (ev ![comp1 (B.actK k a) P, Q] h - ev ![P, comp1 (B.actK k (star a)) Q] h) := by
+  have p0 : GP (pt k (n := 2) d 0) := gp_pt 0
+  have p1 : GP (pt k (n := 2) d 1) := gp_pt 1
+  have c0 := pair_points_zero_constant (gp_comp1 _ _ (gp_act B a) p0) p1
+  have c1 := pair_points_zero_constant p0 (gp_comp1 _ _ (gp_act B (star a)) p1)
+  have w1 : constantCoeff (B.ad a) = 1 := by
+    rw [← gt_const_ev_eq _ (pair_points_zero_constant (gp_zero₂ (n := 1)) (gp_pt 0)), B.adjoint_zero_fst, map_one]
+  have key := Small.subst (isBase2 hP hQ) ⟨by
+    rw [map_sub, gt_const_ev_eq _ c0, gt_const_ev_eq _ c1, sub_self], _, w1, hh.ad a⟩
+  have hV := pair_points_zero_constant hP.gp hQ.gp
+  rw [gt_ev_sub _ hV, gt_ev_ev' _ _ hV c0, gt_ev_ev' _ _ hV c1, eval_pair_points, eval_pair_points,
+    evP_comp1 _ hV _ _ p0, evP_comp1 _ hV _ _ p1, evP_pt _ hV, evP_pt _ hV] at key
+  exact key
+end GlobalTheory.MatrixGauge

@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_3e.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_FlagModel_exists_gen
+-- name    : GlobalTheory.CompanionTheory.Ar.FlagModel.exists_gen
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-27T09:33:01.492727+00:00
+-- url     : https://prove2.me/theorems/3e26e6e0-3957-4b81-9638-2d9c5f547158
+-- title:
+--   Flag Model: exists gen
+-- statement:
+--   The Flag Model construction uses the exists gen property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Definitions/GlobalGeometry/NotIsGenericFlagSelf.lean#L75-L96
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Definitions/GlobalGeometry/NotIsGenericFlagSelf.lean#L75-L96
+
+import Mathlib
+import Definitions.hex_0c.hex_c7.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsGenericFlag
+import Definitions.hex_e2.hex_7b.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_NotIsGenericFlagSelf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.FlagModel
+open AlgebraicGeometry CategoryTheory
+variable {X : Scheme.{0}} {Ω : Type} [Field Ω]
+variable {ξ : Spec (CommRingCat.of Ω) ⟶ X} {E : Type} [AddCommGroup E] [Module Ω E]
+
+theorem GlobalTheory.CompanionTheory.Ar.FlagModel.exists_gen {r : ℕ} (L : Lat ξ E) (T : Set (Cpt ξ)) (b₀ : Fin r → E) (h : L.IsFlagVBOn T b₀)
+    (p : Cpt ξ) (hp : p ∈ T) (i : Fin r) : ∃ c, (L.gr b₀ i).IsGenAt p c := by sorry

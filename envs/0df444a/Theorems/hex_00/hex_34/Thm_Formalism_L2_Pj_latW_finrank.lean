@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_00.hex_34.Thm_Formalism_L2_Pj_latW_finrank
+-- name    : Formalism.L2.Pj.latW_finrank
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-28T18:30:26.362373+00:00
+-- url     : https://prove2.me/theorems/003428d9-795f-5cf2-a297-6f827e89e95a
+-- title:
+--   Pj: lat W finrank
+-- statement:
+--   The Pj construction uses the lat W finrank property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/ProjectiveLattices/HostRank.lean#L76-L79
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/ProjectiveLattices/HostRank.lean#L76-L79
+
+import Mathlib
+import Definitions.hex_94.hex_f6.Def_Formalism_LocalToGlobal_ProjectiveLattices_HalfOneAddSqrtNegIsIntegral
+import Definitions.hex_ee.hex_46.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_EmbeddingTypes
+import Definitions.hex_ba.hex_1f.Def_Formalism_LocalToGlobal_ProjectiveLattices_HostRank
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Pj
+open NumberField Formalism.BasicNotions nonZeroDivisors
+
+theorem Formalism.L2.Pj.latW_finrank (D : D7) (j : ℕ) :
+    Module.finrank (𝓞 D.host.E) (latW D j) = Module.finrank D.host.E (D.sp.W j).V := by sorry

@@ -1,0 +1,58 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_ChowHeightLowerBound_of_leaves_e4aa9edac6ec
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-28T18:22:48.536138+00:00
+-- url     : https://prove2.me/submissions/ae7d3c2a-8331-4c2e-98b3-254c282a17da
+
+import Mathlib
+import Definitions.hex_e0.hex_25.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_RenameProdMapMul
+import Definitions.hex_ba.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SphereMean
+import Definitions.hex_3f.hex_80.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_LogGaussNormSupportFinite
+import Definitions.hex_f1.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_ContinuousHermNormGroup
+import Definitions.hex_52.hex_47.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_MahlerMul
+import Definitions.hex_c7.hex_f0.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_HeightMul
+import Definitions.hex_51.hex_91.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_LineInhabitant
+import Definitions.hex_11.hex_ad.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_LowerBoundConditional
+import Definitions.hex_0b.hex_84.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeLogBound
+import Definitions.hex_5a.hex_78.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PBaseChangeLogBound
+import Definitions.hex_90.hex_35.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PRecursion
+import Definitions.hex_14.hex_dd.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PCharacterised
+import Definitions.hex_31.hex_7a.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_OfLeaves
+import Theorems.hex_8a.hex_d3.Thm_P2M_GroundTheory_Heights__Heights_SphereMeanLinear_full_31e270c28397
+import Theorems.hex_ab.hex_67.Thm_P2M_GroundTheory_Heights__Heights_ChowFormSwap_full_b74178c489e2
+import Theorems.hex_1e.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_GaussLemma_full_d46a7dc3148d
+import Theorems.hex_29.hex_29.Thm_P2M_GroundTheory_Heights__Heights_MahlerMul_full_4da1469534a5
+import Theorems.hex_30.hex_6f.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightMul_full_8111df422348
+import Theorems.hex_84.hex_a2.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightConst_full_3faaa5f07ab0
+import Theorems.hex_4e.hex_60.Thm_P2M_GroundTheory_Heights__Heights_ConeLogBound_of_leaves_d950f357a44f
+import Theorems.hex_b5.hex_c6.Thm_P2M_GroundTheory_Heights__Heights_BaseChangeLogBound_of_leaves_bd9af0a8cb17
+import Theorems.hex_e9.hex_d6.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightRecursion_of_leaves_0a5aad2feecb
+import Theorems.hex_ae.hex_41.Thm_P2M_GroundTheory_Heights__Heights_BaseChangeLogBound_proof_d1598fdd0006
+import Theorems.hex_a2.hex_5e.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightCharacterised_proof_5cff3b7b4e2f
+import Theorems.hex_01.hex_3a.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightRecursion_proof_551609a7f0f6
+import Theorems.hex_a4.hex_64.Thm_P2M_GroundTheory_Heights__Heights_ConeLogBound_proof_ab4a666aa1df
+import Theorems.hex_c4.hex_b7.Thm_P2M_GroundTheory_Heights__Heights_chowHeightLowerBound_of_291a6f0897b2
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+namespace GroundTheory.Heights₂.Heights
+namespace ChowHeightLowerBound
+theorem _root_.solution (hV : ChowFormSectionVertical.Statement)
+    (hA : MahlerSection.Statement) (hS : ChowFormSection.Statement)
+    (hB : ChowFormBaseChange.Statement) (hAv : BaseChangeAvoid.Statement)
+    (hMass : ConeIntegralMass.Statement) (hFin : ConeBallFinite.Statement)
+    (hInt : ConeFsLogIntegrable.Statement) (hNull : ConeHyperplaneNull.Statement) :
+    ChowHeightLowerBound.Statement :=
+  chowHeightLowerBound_of (ChowHeightRecursion.proof hV hA hB hAv) hS
+    (BaseChangeLogBound.of_leaves hB hAv hMass hFin hInt hNull) ChowHeightMul.full
+end ChowHeightLowerBound
+end GroundTheory.Heights₂.Heights

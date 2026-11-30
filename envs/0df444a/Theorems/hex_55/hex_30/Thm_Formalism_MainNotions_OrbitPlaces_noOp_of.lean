@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_55.hex_30.Thm_Formalism_MainNotions_OrbitPlaces_noOp_of
+-- name    : Formalism.MainNotions.OrbitPlaces.noOp_of
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-28T20:34:34.275768+00:00
+-- url     : https://prove2.me/theorems/5530cb3d-8579-54ae-8d3f-39fad0fc321a
+-- title:
+--   Orbit Places: no Op of
+-- statement:
+--   The Orbit Places construction uses the no Op of property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/Divisibility/OrbitPlaces.lean#L919-L932
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/Divisibility/OrbitPlaces.lean#L919-L932
+
+import Definitions.hex_ec.hex_89.Def_Formalism_SharpRestriction_GrowthBounds_WeilJacquetShalikaLaw
+import Definitions.hex_ac.hex_e7.Def_Formalism_SharpRestriction_Divisibility_ProductZerothFirstParts
+import Definitions.hex_b1.hex_d7.Def_Formalism_LocalRingCardinality_DataKerI
+import Definitions.hex_f2.hex_96.Def_Development_AutomorphicArithmetic_OrbitLabellings_ColDefs
+import Definitions.hex_fc.hex_ad.Def_Formalism_SharpRestriction_Divisibility_OrbitPlaces
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped BigOperators
+open Classical
+open NumberField IsDedekindDomain Formalism.FrobeniusOrbits Formalism.BasicNotions Formalism.BasicNotions.DV Formalism.MainNotions.G Formalism.MainNotions.WeilJacquetShalikaLaw
+open Formalism Formalism.MainNotions Formalism.MainNotions.OrbitPlaces
+variable {D : D7}
+variable {L : SizeData₂ D}
+
+theorem Formalism.MainNotions.OrbitPlaces.noOp_of {X : Inst D L} {K : Consts} {Dx : DivX D} {T : TwForms D} {lev : LevelData D} {Xe : ErrX D} {ce : ErrC} {sp : ℝ}
+    (hc : ValuationComposition D T) (hl : OneLiftInertBound D L X K Dx T lev Xe ce sp) : NoOperatorOrbitBound D L X K Dx T lev Xe ce sp := by sorry

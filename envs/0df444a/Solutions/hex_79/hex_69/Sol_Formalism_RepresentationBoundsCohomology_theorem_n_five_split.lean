@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for Formalism.RepresentationBoundsCohomology.theorem_n_five_split
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T01:27:38.06733+00:00
+-- url     : https://prove2.me/submissions/cf17643f-7704-41ac-bb74-7646e07168fc
+
+import Definitions.hex_93.hex_cc.Def_Formalism_WachLatticeTwists_TorsionLengthCounts_RowCol
+import Definitions.hex_8a.hex_84.Def_Formalism_WachLatticeTwists_TorsionLengthCounts_SubmoduleLengthBoundStatement
+import Definitions.hex_3b.hex_2b.Def_Formalism_WachLatticeTwists_TorsionLengthCounts_CardFilterAddLeOfNone
+import Definitions.hex_04.hex_1a.Def_Formalism_WachLatticeTwists_TorsionLengthCounts_TheoremFiveSplitOfBounds
+import Definitions.hex_3b.hex_03.Def_Formalism_WachLatticeTwists_TorsionLengthCounts_LengthHomCoker
+import Definitions.hex_b5.hex_0a.Def_Formalism_WachLatticeTwists_TheoremNFiveSplit
+import Theorems.hex_05.hex_21.Thm_Formalism_RepresentationBoundsCohomology_jumpsColumn
+import Theorems.hex_78.hex_31.Thm_Formalism_RepresentationBoundsCohomology_jumpsRow
+import Theorems.hex_4b.hex_4f.Thm_Formalism_RepresentationBoundsCohomology_rowColength
+import Theorems.hex_fc.hex_ab.Thm_Formalism_RepresentationBoundsCohomology_submoduleLengthBound_statement
+import Theorems.hex_40.hex_fe.Thm_Formalism_RepresentationBoundsCohomology_theorem_five_split_of_bounds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.RepresentationBoundsCohomology
+namespace Formalism.RepresentationBoundsCohomology
+theorem _root_.solution : LengthBoundViaSplitting := theorem_five_split_of_bounds rowColength submoduleLengthBound_statement jumpsColumn jumpsRow
+end Formalism.RepresentationBoundsCohomology

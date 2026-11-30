@@ -1,0 +1,49 @@
+-- Prove2me | solution 1 for WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalArenaPrefixFootprints.digits
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-04T13:51:45.593021+00:00
+-- url     : https://prove2.me/submissions/b3b68508-bc33-4633-8d54-b4007fff85f9
+
+import Definitions.hex_30.hex_b8.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_GlobalBank
+import Definitions.hex_ef.hex_07.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_TernaryArenaPairMass
+import Definitions.hex_62.hex_5a.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_LightTernaryDimensionsBudget
+import Definitions.hex_38.hex_e1.Def_Submission_ThreeSum_LightTernaryInitialBudgets
+import Definitions.hex_3e.hex_fa.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_TernaryMomentWeightBounds
+import Definitions.hex_b4.hex_b3.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_TernaryArenaCapacity
+import Definitions.hex_71.hex_b6.Def_Submission_ThreeSum_LightTernaryPairedPotential
+import Definitions.hex_1b.hex_af.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_TernaryMomentChannelResources
+import Definitions.hex_32.hex_d4.Def_Submission_ThreeSum_LightTernaryAppendKeys
+import Definitions.hex_ce.hex_1c.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_Global_TernaryArenaPrefixFootprints
+import Theorems.hex_fb.hex_61.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_WeightedGlobalArenaPrefixFootprints_Uniform_mono
+import Theorems.hex_a0.hex_e0.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_WeightedGlobalArenaPrefixFootprints_inputN
+import Theorems.hex_ca.hex_4b.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_WeightedGlobalArenaPrefixFootprints_inputU
+import Theorems.hex_0d.hex_4d.Thm_Light_Ends_mono
+import Theorems.hex_7f.hex_25.Thm_Light_Meets_mono
+import Theorems.hex_11.hex_cf.Thm_Light_Need_Ok_mono
+import Theorems.hex_7e.hex_a9.Thm_Light_SameOn_mono
+import Theorems.hex_f9.hex_af.Thm_Light_SameOutside_mono
+import Theorems.hex_37.hex_d6.Thm_Light_SolvedIn_mono
+import Theorems.hex_1a.hex_5f.Thm_ThreeSum_StageBounds_PowerBound_const
+import Theorems.hex_04.hex_00.Thm_ThreeSum_StageBounds_PowerBound_mul
+import Theorems.hex_f4.hex_94.Thm_ThreeSum_StageBounds_PowerBound_pow
+import Theorems.hex_1e.hex_47.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGlobalDimensions_J_le
+
+
+set_option autoImplicit false
+open WeightedCache3SUMRefinement_e1ae71d
+open _root_.ThreeSum
+noncomputable section
+open WeightedCache3SUMRefinement_e1ae71d.ThreeSum WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalArenaPrefixFootprints
+open WeightedGlobalArenaLayout WeightedGlobalArenaPairMass WeightedGlobalSignedPadding
+open WeightedGlobalCoverGoodMaps WeightedGlobalLocalParameters WeightedGlobalNativeCompleteFrontend
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 20000
+attribute [local semireducible] Uniform
+
+namespace WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalArenaPrefixFootprints
+theorem _root_.solution {M b : ℕ} (hM : 1<M) (hb : 1<b) :
+    Uniform M (fun n U _=>LightWeightedGlobalDimensions.J M b n U) := by
+  refine (((inputN M |>.pow 2).add ((Uniform.const M 4).mul (inputU M))).add (Uniform.const M 3)).mono ?_
+  intro n U j hj
+  exact LightWeightedGlobalDimensions.J_le hM hb n U
+end WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalArenaPrefixFootprints

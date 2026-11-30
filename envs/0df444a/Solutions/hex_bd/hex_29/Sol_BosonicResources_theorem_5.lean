@@ -1,0 +1,475 @@
+-- Prove2me | solution 1 for BosonicResources.theorem_5
+-- status  : SKETCH_ACCEPTED   (prove)
+-- author  : @Senrui Chen
+-- created : 2026-11-27T17:32:51.146237+00:00
+-- url     : https://prove2.me/submissions/fe8d7058-4d07-45ef-9fc8-2111de566107
+-- note    : a sketch -- it imports a theorem that is still Open,
+--           so it depends on `sorryAx` until that child is proved.
+
+import Mathlib
+import Theorems.hex_e1.hex_d2.Thm_BosonicResources_theorem_1
+import Theorems.hex_13.hex_79.Thm_BosonicResources_lemma_B3
+import Theorems.hex_e5.hex_ad.Thm_BosonicLearn_vacuum_isGaussianState
+import Definitions.hex_8d.hex_ea.Def_BosonicLearn_successProb
+import Definitions.hex_5b.hex_8f.Def_BosonicLearn_IsGaussianState
+import Theorems.hex_06.hex_cc.Thm_BosonicResources_weyl_parseval
+import Theorems.hex_60.hex_4a.Thm_BosonicResources_gaussian_integrable_posDef
+import Definitions.hex_c7.hex_8c.Def_TotalVariationDist
+
+open QAlgorithms.Papers.Independent.Dependency50.P33 (State IsDensity traceSize)
+open QAlgorithms.Papers.Independent.Claimed50.P47 (Occupation)
+open BosonicLearn BosonicResources MeasureTheory ProbabilityTheory
+open MarkovChainCLT (tvDist)
+open scoped ENNReal Matrix
+noncomputable section
+
+open QAlgorithms.Papers.Independent.Dependency50.P33 (State IsDensity traceSize)
+open QAlgorithms.Papers.Independent.Claimed50.P47 (Occupation)
+open BosonicLearn
+
+open MeasureTheory
+open scoped Matrix
+
+open BosonicResources
+
+open QAlgorithms.Papers.Independent.Support50.P14
+  (GaussianAt CompleteMoments oscillatorCharacteristic varianceForm meanForm)
+
+noncomputable section
+
+private def qidx (n : ℕ) : Fin n × Fin 2 ≃ Fin n ⊕ Fin n where
+  toFun a := if a.2 = 0 then Sum.inl a.1 else Sum.inr a.1
+  invFun s := Sum.elim (fun j => (j, 0)) (fun j => (j, 1)) s
+  left_inv := by
+    rintro ⟨j, k⟩
+    fin_cases k <;> simp
+  right_inv := by
+    rintro (j | j) <;> simp
+
+private lemma qidx_apply (n : ℕ) (a : Fin n × Fin 2) :
+    qidx n a = if a.2 = 0 then Sum.inl a.1 else Sum.inr a.1 := rfl
+
+/-! ### The characteristic function of a Gaussian state in matrix form -/
+
+/-- The characteristic function of the Gaussian state `ρ(μ, S)` is
+`χ(ξ) = exp(−½ ξᵀ S' ξ + i μ'·ξ)`, with `S'`, `μ'` the covariance and the mean in interleaved labels. -/
+private lemma gaussian_char {n : ℕ} {ρ : State (Occupation (Fin n))} {μ : Fin n ⊕ Fin n → ℝ}
+    {S : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℝ} (h : IsGaussianState ρ μ S)
+    (ξ : Fin n × Fin 2 → ℝ) :
+    oscillatorCharacteristic ρ.coefficients ξ =
+      Complex.exp (((-(1 / 2) * (ξ ⬝ᵥ ((S.submatrix (qidx n) (qidx n)) *ᵥ ξ)) : ℝ) : ℂ) +
+        Complex.I * (((μ ∘ qidx n) ⬝ᵥ ξ : ℝ) : ℂ)) := by
+  have hv : -varianceForm
+      (fun a b : Fin n × Fin 2 => 2 * S (if a.2 = 0 then Sum.inl a.1 else Sum.inr a.1)
+        (if b.2 = 0 then Sum.inl b.1 else Sum.inr b.1)) ξ / 4 =
+      -(1 / 2) * (ξ ⬝ᵥ ((S.submatrix (qidx n) (qidx n)) *ᵥ ξ)) := by
+    have hv2 : varianceForm
+        (fun a b : Fin n × Fin 2 => 2 * S (if a.2 = 0 then Sum.inl a.1 else Sum.inr a.1)
+          (if b.2 = 0 then Sum.inl b.1 else Sum.inr b.1)) ξ =
+        2 * (ξ ⬝ᵥ ((S.submatrix (qidx n) (qidx n)) *ᵥ ξ)) := by
+      simp only [varianceForm, dotProduct, Matrix.mulVec, Matrix.submatrix_apply, qidx_apply,
+        Finset.mul_sum]
+      refine Finset.sum_congr rfl fun a _ => Finset.sum_congr rfl fun b _ => ?_
+      ring
+    rw [hv2]
+    ring
+  have hm : meanForm (fun a : Fin n × Fin 2 => μ (if a.2 = 0 then Sum.inl a.1 else Sum.inr a.1)) ξ =
+      (μ ∘ qidx n) ⬝ᵥ ξ := by
+    simp only [meanForm, dotProduct, Function.comp_apply, qidx_apply]
+    refine Finset.sum_congr rfl fun a _ => ?_
+    ring
+  have hχ := h.2 ξ
+  rw [hv, hm] at hχ
+  exact hχ
+
+/-- The covariance matrix of a Gaussian state is symmetric (in interleaved labels). -/
+private lemma gaussian_symm {n : ℕ} {ρ : State (Occupation (Fin n))} {μ : Fin n ⊕ Fin n → ℝ}
+    {S : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℝ} (h : IsGaussianState ρ μ S) :
+    (S.submatrix (qidx n) (qidx n)).IsSymm := by
+  have hsym := h.1.2.1
+  refine Matrix.IsSymm.ext fun a b => ?_
+  have hab : 2 * S (qidx n b) (qidx n a) = 2 * S (qidx n a) (qidx n b) :=
+    congrFun (congrFun hsym a) b
+  show S (qidx n b) (qidx n a) = S (qidx n a) (qidx n b)
+  linarith
+
+
+/-- `|χ(ξ)|² = exp(−ξᵀ S' ξ)` for a Gaussian state. -/
+private lemma gaussian_char_self {n : ℕ} {ρ : State (Occupation (Fin n))} {μ : Fin n ⊕ Fin n → ℝ}
+    {S : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℝ} (h : IsGaussianState ρ μ S)
+    (ξ : Fin n × Fin 2 → ℝ) :
+    oscillatorCharacteristic ρ.coefficients ξ * star (oscillatorCharacteristic ρ.coefficients ξ) =
+      ((Real.exp (-(ξ ⬝ᵥ ((S.submatrix (qidx n) (qidx n)) *ᵥ ξ))) : ℝ) : ℂ) := by
+  rw [gaussian_char h, Complex.star_def, ← Complex.exp_conj, ← Complex.exp_add, Complex.ofReal_exp]
+  congr 1
+  simp only [map_add, map_mul, Complex.conj_ofReal, Complex.conj_I]
+  push_cast
+  ring
+
+/-- The covariance matrix of a Gaussian state is positive definite: by Parseval `|χ|² = exp(−ξᵀ S' ξ)` is
+integrable, and an integrable Gaussian-type function has a positive definite quadratic form. -/
+private lemma gaussian_posDef {n : ℕ} {ρ : State (Occupation (Fin n))} {μ : Fin n ⊕ Fin n → ℝ}
+    {S : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℝ} (h : IsGaussianState ρ μ S) :
+    (S.submatrix (qidx n) (qidx n)).PosDef := by
+  refine gaussian_integrable_posDef _ (gaussian_symm h) ?_
+  have hint := (weyl_parseval ρ.coefficients ρ.coefficients ρ.density.1 ρ.density.1).2.2.2.2.1
+  have hfun : (fun ξ : Fin n × Fin 2 → ℝ =>
+      oscillatorCharacteristic ρ.coefficients ξ * star (oscillatorCharacteristic ρ.coefficients ξ)) =
+      fun ξ => ((Real.exp (-(ξ ⬝ᵥ ((S.submatrix (qidx n) (qidx n)) *ᵥ ξ))) : ℝ) : ℂ) :=
+    funext fun ξ => gaussian_char_self h ξ
+  rw [hfun] at hint
+  have hre := hint.re
+  simp only [RCLike.re_to_complex, Complex.ofReal_re] at hre
+  exact hre
+
+/-- Undo the relabelling: positive definiteness in grouped labels. -/
+private lemma posDef_of_submatrix {n : ℕ} {S : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℝ}
+    (h : (S.submatrix (qidx n) (qidx n)).PosDef) : S.PosDef := by
+  have h' := h.submatrix (qidx n).symm.injective
+  have e : (S.submatrix (qidx n) (qidx n)).submatrix (qidx n).symm (qidx n).symm = S := by
+    ext a b
+    simp
+  rwa [e] at h'
+
+private lemma br_gaussian_posDef {n : ℕ} {ρ : State (Occupation (Fin n))} {μ : Fin n ⊕ Fin n → ℝ}
+    {S : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℝ} (h : IsGaussianState ρ μ S) : S.PosDef :=
+  posDef_of_submatrix (gaussian_posDef h)
+
+open MeasureTheory ProbabilityTheory MarkovChainCLT TopologicalSpace
+open scoped ENNReal MatrixOrder
+
+private theorem br_pi_gaussian_ac_fin (n : ℕ) :
+    (Measure.pi fun _ : Fin n => gaussianReal 0 1) ≪
+      (Measure.pi fun _ : Fin n => (volume : Measure ℝ)) := by
+  induction n with
+  | zero =>
+    rw [Measure.pi_of_empty _ Fin.elim0, Measure.pi_of_empty _ Fin.elim0]
+  | succ n ih =>
+    let e := MeasurableEquiv.piFinSuccAbove (fun _ : Fin (n+1) => ℝ) 0
+    have hp := (measurePreserving_piFinSuccAbove (fun _ : Fin (n+1) => gaussianReal 0 1) 0).map_eq
+    have hq := (measurePreserving_piFinSuccAbove (fun _ : Fin (n+1) => (volume : Measure ℝ)) 0).map_eq
+    have h : (Measure.pi fun _ : Fin (n+1) => gaussianReal 0 1).map e ≪
+        (Measure.pi fun _ : Fin (n+1) => (volume : Measure ℝ)).map e := by
+      rw [hp, hq]
+      exact (gaussianReal_absolutelyContinuous 0 one_ne_zero).prod ih
+    simpa only [MeasurableEquiv.map_symm_map] using h.map e.symm.measurable
+
+private theorem br_stdGaussian_ac (d : Type) [Fintype d] :
+    stdGaussian (EuclideanSpace ℝ d) ≪ volume := by
+  let e : Fin (Fintype.card d) ≃ d := (Fintype.equivFin d).symm
+  have hp := (measurePreserving_piCongrLeft (fun _ : d => gaussianReal 0 1) e).map_eq
+  have hq := (measurePreserving_piCongrLeft (fun _ : d => (volume : Measure ℝ)) e).map_eq
+  have hac := (br_pi_gaussian_ac_fin (Fintype.card d)).map (MeasurableEquiv.piCongrLeft (fun _ : d => ℝ) e).measurable
+  rw [hp, hq] at hac
+  rw [← map_pi_eq_stdGaussian, ← (PiLp.volume_preserving_toLp d).map_eq]
+  exact hac.map (WithLp.measurable_toLp 2 _)
+
+private theorem br_gaussian_ac {d : Type} [Fintype d] [DecidableEq d]
+    (μ : EuclideanSpace ℝ d) (S : Matrix d d ℝ) (hS : S.PosDef) :
+    multivariateGaussian μ S ≪ volume := by
+  let T := Matrix.toEuclideanCLM (𝕜 := ℝ) (CFC.sqrt S)
+  have hdet : (CFC.sqrt S).det ≠ 0 := by
+    have h := congrArg Matrix.det (CFC.sqrt_mul_sqrt_self S hS.posSemidef.nonneg)
+    rw [Matrix.det_mul] at h
+    intro hzero
+    rw [hzero, zero_mul] at h
+    exact hS.det_pos.ne' h.symm
+  have hd : T.det ≠ 0 := by
+    change LinearMap.det (Matrix.toLin (PiLp.basisFun 2 ℝ d) (PiLp.basisFun 2 ℝ d) (CFC.sqrt S)) ≠ 0
+    rwa [LinearMap.det_toLin]
+  have hlin := Measure.ContinuousLinearMap.quasiMeasurePreserving volume T hd
+  have hshift := quasiMeasurePreserving_add_left (G := EuclideanSpace ℝ d) volume μ
+  have hmap := hshift.comp hlin
+  exact ((br_stdGaussian_ac d).map hmap.measurable).trans hmap.absolutelyContinuous
+
+private noncomputable def br_densityL1 {X : Type*} [MeasurableSpace X] (m ν : Measure X)
+    [IsFiniteMeasure ν] : X →₁[m] ℝ :=
+  Measure.integrable_toReal_rnDeriv.toL1 (fun x => (ν.rnDeriv m x).toReal)
+
+private theorem br_tv_le_density_dist {X : Type*} [MeasurableSpace X] (m P Q : Measure X)
+    [SigmaFinite m] [IsFiniteMeasure P] [IsFiniteMeasure Q] (hP : P ≪ m) (hQ : Q ≪ m) :
+    tvDist P Q ≤ dist (br_densityL1 m P) (br_densityL1 m Q) := by
+  let f := fun x => (P.rnDeriv m x).toReal
+  let g := fun x => (Q.rnDeriv m x).toReal
+  have hf : Integrable f m := Measure.integrable_toReal_rnDeriv
+  have hg : Integrable g m := Measure.integrable_toReal_rnDeriv
+  have hd : dist (br_densityL1 m P) (br_densityL1 m Q) = ∫ x, ‖f x - g x‖ ∂m := by
+    change dist (hf.toL1 f) (hg.toL1 g) = _
+    rw [dist_eq_norm, ← Integrable.toL1_sub, L1.norm_of_fun_eq_integral_norm]
+    rfl
+  rw [hd]
+  unfold tvDist
+  refine csSup_le ?_ ?_
+  · exact ⟨0, ∅, MeasurableSet.empty, by simp⟩
+  rintro v ⟨s, _, rfl⟩
+  change |P.real s - Q.real s| ≤ _
+  rw [← Measure.setIntegral_toReal_rnDeriv hP s, ← Measure.setIntegral_toReal_rnDeriv hQ s]
+  change |(∫ x in s, f x ∂m) - (∫ x in s, g x ∂m)| ≤ _
+  rw [← integral_sub hf.integrableOn hg.integrableOn, ← Real.norm_eq_abs]
+  exact (norm_integral_le_integral_norm _).trans <|
+    integral_mono_measure Measure.restrict_le_self (ae_of_all _ (fun _ => norm_nonneg _)) (hf.sub hg).norm
+
+private theorem br_pure_tv_dense {ι d : Type} [Nonempty ι] [Fintype d] [DecidableEq d]
+    (μ : ι → EuclideanSpace ℝ d) (S : ι → Matrix d d ℝ) (hS : ∀ i, (S i).PosDef) :
+    ∃ seq : ℕ → ι, ∀ (i : ι) (δ : ℝ), 0 < δ → ∃ k,
+      tvDist (multivariateGaussian (μ i) (S i))
+        (multivariateGaussian (μ (seq k)) (S (seq k))) < δ := by
+  classical
+  let P (i : ι) := multivariateGaussian (μ i) (S i)
+  have hP (i : ι) : P i ≪ volume := by
+    exact br_gaussian_ac _ _ (hS i)
+  let F (i : ι) := br_densityL1 volume (P i)
+  let R := Set.range F
+  let _ : Nonempty R := (Set.range_nonempty F).to_subtype
+  let _ : Fact ((1 : ℝ≥0∞) ≠ ∞) := ⟨by simp⟩
+  let _ : SecondCountableTopology (EuclideanSpace ℝ d →₁[volume] ℝ) := inferInstance
+  let _ : SecondCountableTopology R := inferInstance
+  let q := denseSeq R
+  choose seq hseq using fun k => (q k).property
+  refine ⟨seq, ?_⟩
+  intro i δ hδ
+  obtain ⟨k, hk⟩ := (denseRange_denseSeq R).exists_dist_lt (⟨F i, Set.mem_range_self i⟩ : R) hδ
+  refine ⟨k, (br_tv_le_density_dist volume _ _ (hP _) (hP _)).trans_lt ?_⟩
+  change dist (F i) (F (seq k)) < δ
+  rw [hseq k]
+  exact hk
+
+open MeasureTheory MarkovChainCLT Set
+
+private lemma value_gap {X : Type*} [MeasurableSpace X]
+    (P Q : ProbabilityMeasure X) {A : Set X} (hA : MeasurableSet A) :
+    |(P : Measure X).real A - (Q : Measure X).real A| ≤ tvDist (P : Measure X) (Q : Measure X) := by
+  unfold tvDist
+  refine le_csSup ?_ ⟨A,hA,rfl⟩
+  refine ⟨1, ?_⟩
+  rintro _ ⟨s, _, rfl⟩
+  change |(P : Measure X).real s - (Q : Measure X).real s| ≤ 1
+  have p0 := measureReal_nonneg (μ := (P : Measure X)) (s := s)
+  have p1 : (P : Measure X).real s ≤ 1 := measureReal_le_one
+  have q0 := measureReal_nonneg (μ := (Q : Measure X)) (s := s)
+  have q1 : (Q : Measure X).real s ≤ 1 := measureReal_le_one
+  rw [abs_le]
+  constructor <;> linarith
+
+private lemma near_witness {X : Type*} [MeasurableSpace X]
+    (P Q : ProbabilityMeasure X) (η : ℝ) (hη : 0 < η) :
+    ∃ A : Set X, MeasurableSet A ∧
+      tvDist (P : Measure X) (Q : Measure X) ≤ |(P : Measure X).real A - (Q : Measure X).real A| + η := by
+  by_contra! hc
+  have hh : tvDist (P : Measure X) (Q : Measure X) ≤ tvDist (P : Measure X) (Q : Measure X) - η := by
+    apply csSup_le
+    · exact ⟨_, ∅, MeasurableSet.empty, rfl⟩
+    · rintro _ ⟨A,hA,rfl⟩
+      have h := hc A hA
+      change |(P : Measure X).real A - (Q : Measure X).real A| ≤ _
+      linarith
+  linarith
+
+private lemma real_triangle (a b c : ℝ) : |a-c| ≤ |a-b| + |b-c| := by
+  simpa [Real.dist_eq] using dist_triangle a b c
+
+/-- A measurable minimum-distance decoder for any countable family of probability laws.
+The decoder uses one almost optimal total-variation witness for every pair of candidates. -/
+theorem countable_tv_decoder {X : Type*} [MeasurableSpace X]
+    (P : ℕ → ProbabilityMeasure X) (η : ℝ) (hη : 0 < η) :
+    ∃ d : ProbabilityMeasure X → ℕ, Measurable d ∧ ∀ (ν t : ProbabilityMeasure X),
+      tvDist (ν : Measure X) t ≤ η →
+      (∃ i, tvDist (P i : Measure X) t ≤ η) →
+      tvDist (P (d ν) : Measure X) t ≤ 6*η := by
+  classical
+  -- One witness set per pair gives a countable family of measurable evaluations.
+  choose A hA hpair using fun i j => near_witness (P i) (P j) η hη
+  let val (ν : ProbabilityMeasure X) (j k : ℕ) := (ν : Measure X).real (A j k)
+  let good (ν : ProbabilityMeasure X) (i : ℕ) := ∀ j k, |val (P i) j k - val ν j k| ≤ 2*η
+  have hval (j k : ℕ) : Measurable (fun ν : ProbabilityMeasure X => val ν j k) :=
+    ENNReal.measurable_toReal.comp ((Measure.measurable_coe (hA j k)).comp measurable_subtype_coe)
+  have hgood (i : ℕ) : MeasurableSet {ν | good ν i} := by
+    simp only [good, Set.ofPred_forall]
+    refine MeasurableSet.iInter (fun j => MeasurableSet.iInter (fun k => ?_))
+    exact measurableSet_le ((measurable_const.sub (hval j k)).abs) measurable_const
+  -- If the compatibility test has no solution, the least acceptable index defaults to zero.
+  let ok (ν : ProbabilityMeasure X) (i : ℕ) := good ν i ∨ ¬ ∃ j, good ν j
+  have hex (ν : ProbabilityMeasure X) : ∃ i, ok ν i := by
+    by_cases h : ∃ i, good ν i
+    · obtain ⟨i,hi⟩ := h
+      exact ⟨i, Or.inl hi⟩
+    · exact ⟨0, Or.inr h⟩
+  have hok (i : ℕ) : MeasurableSet {ν | ok ν i} := by
+    have eq : {ν | ok ν i} = {ν | good ν i} ∪ (⋃ j, {ν | good ν j})ᶜ := by
+      ext ν
+      simp [ok]
+    rw [eq]
+    exact (hgood i).union (MeasurableSet.iUnion hgood).compl
+  let d (ν : ProbabilityMeasure X) := Nat.find (hex ν)
+  refine ⟨d, measurable_find hex hok, ?_⟩
+  rintro ν t hν ⟨b,hb⟩
+  have hbg : good ν b := by
+    intro j k
+    have h1 := (value_gap (P b) t (hA j k)).trans hb
+    have h2 := (value_gap ν t (hA j k)).trans hν
+    change |val (P b) j k - val t j k| ≤ η at h1
+    change |val ν j k - val t j k| ≤ η at h2
+    rw [abs_sub_comm] at h2
+    linarith [real_triangle (val (P b) j k) (val t j k) (val ν j k)]
+  have hd : good ν (d ν) := (Nat.find_spec (hex ν)).resolve_right
+      (fun h => h ⟨b,hbg⟩)
+  -- Both models fit the same observed law on their distinguishing set to within 2η.
+  have hbridge : tvDist (P (d ν) : Measure X) (P b : Measure X) ≤ 5*η := by
+    have h := hpair (d ν) b
+    change tvDist (P (d ν) : Measure X) (P b : Measure X) ≤ |val (P (d ν)) (d ν) b - val (P b) (d ν) b| + η at h
+    have h1 := hd (d ν) b
+    have h2 := hbg (d ν) b
+    rw [abs_sub_comm] at h2
+    linarith [real_triangle (val (P (d ν)) (d ν) b) (val ν (d ν) b) (val (P b) (d ν) b)]
+  apply csSup_le
+  · exact ⟨_, ∅, MeasurableSet.empty, rfl⟩
+  · rintro _ ⟨s,hs,rfl⟩
+    have h1 := (value_gap (P (d ν)) (P b) hs).trans hbridge
+    have h2 := (value_gap (P b) t hs).trans hb
+    change |(P (d ν) : Measure X).real s - (t : Measure X).real s| ≤ _
+    linarith [real_triangle ((P (d ν) : Measure X).real s) ((P b : Measure X).real s) ((t : Measure X).real s)]
+
+/-- Closed trace-distance balls around a state are Borel sets of the trace-norm topology. -/
+private lemma measurableSet_traceBall {I : Type} (ρ : State I) (ε : ℝ) (hε : 0 ≤ ε) :
+    MeasurableSet {σ : State I | traceDist σ.coefficients ρ.coefficients ≤ ENNReal.ofReal ε} := by
+  have e : {σ : State I | traceDist σ.coefficients ρ.coefficients ≤ ENNReal.ofReal ε} =
+      ⋂ k : ℕ, {σ : State I | traceSize (σ.coefficients - ρ.coefficients) <
+        ENNReal.ofReal (2 * ε + 1 / ((k : ℝ) + 1))} := by
+    ext σ
+    rw [Set.mem_iInter]
+    show traceDist σ.coefficients ρ.coefficients ≤ ENNReal.ofReal ε ↔
+      ∀ k : ℕ, traceSize (σ.coefficients - ρ.coefficients) <
+        ENNReal.ofReal (2 * ε + 1 / ((k : ℝ) + 1))
+    unfold traceDist
+    rw [ENNReal.div_le_iff_le_mul (Or.inl (by norm_num)) (Or.inl (by norm_num))]
+    have h2 : ENNReal.ofReal ε * 2 = ENNReal.ofReal (2 * ε) := by
+      rw [mul_comm 2 ε, ENNReal.ofReal_mul hε]
+      simp
+    rw [h2]
+    constructor
+    · intro h k
+      refine h.trans_lt ((ENNReal.ofReal_lt_ofReal_iff (by positivity)).mpr ?_)
+      have : (0 : ℝ) < 1 / ((k : ℝ) + 1) := by positivity
+      linarith
+    · intro h
+      refine ENNReal.le_of_forall_pos_le_add fun δ hδ _ => ?_
+      obtain ⟨k, hk⟩ := exists_nat_one_div_lt (show (0 : ℝ) < δ by exact_mod_cast hδ)
+      refine (h k).le.trans ?_
+      have h3 : ENNReal.ofReal (2 * ε) + (δ : ℝ≥0∞) = ENNReal.ofReal (2 * ε + δ) := by
+        rw [ENNReal.ofReal_add (by positivity) δ.coe_nonneg, ENNReal.ofReal_coe_nnreal]
+      rw [h3]
+      exact ENNReal.ofReal_le_ofReal (by linarith)
+  rw [e]
+  refine MeasurableSet.iInter fun k => ?_
+  have ho : IsOpen {σ : State I | traceSize (σ.coefficients - ρ.coefficients) <
+      ENNReal.ofReal (2 * ε + 1 / ((k : ℝ) + 1))} :=
+    TopologicalSpace.isOpen_generateFrom_of_mem ⟨ρ, 2 * ε + 1 / ((k : ℝ) + 1), by positivity, rfl⟩
+  exact MeasurableSpace.measurableSet_generateFrom ho
+
+private structure PureGaussianModel (n : ℕ) where
+  state : State (Occupation (Fin n))
+  mean : Fin n ⊕ Fin n → ℝ
+  cov : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℝ
+  gaussian : IsGaussianState state mean cov
+  pure : IsPure state
+
+/-- The energy-dependent term in the sample bound is nonnegative on its stated domain. -/
+private lemma iteratedLogCost_nonneg (n : ℕ) {E : ℝ} (hE : 16 ≤ E) :
+    0 ≤ ((n : ℝ) + Real.log (Real.log (Real.log E))) * Real.log (Real.log E) := by
+  have hlo : Real.exp 1 ≤ Real.log E := by
+    have h16 : Real.log (16 : ℝ) = 4 * Real.log 2 := by
+      rw [show (16 : ℝ) = 2 ^ 4 by norm_num, Real.log_pow]
+      norm_num
+    have hm := Real.log_le_log (by norm_num : (0 : ℝ) < 16) hE
+    rw [h16] at hm
+    linarith [Real.log_two_gt_d9, Real.exp_one_lt_d9]
+  have hll : 1 ≤ Real.log (Real.log E) := by
+    simpa only [Real.log_exp] using Real.log_le_log (Real.exp_pos 1) hlo
+  exact mul_nonneg (add_nonneg (Nat.cast_nonneg _) (Real.log_nonneg hll)) (by linarith)
+
+/-- Project a law-valued Wigner estimate onto a countable collection of pure
+Gaussian models. The projection is measurable in the estimate, including
+estimates that are arbitrary probability measures. -/
+private theorem pureGaussianDecoder (n : ℕ) {ε : ℝ} (hε : 0 < ε) (hε1 : ε < 1) :
+    ∃ f : ProbabilityMeasure (EuclideanSpace ℝ (Fin n ⊕ Fin n)) → State (Occupation (Fin n)),
+       Measurable f ∧ ∀ (ρ : State (Occupation (Fin n))) (μ : Fin n ⊕ Fin n → ℝ)
+         (S : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℝ),
+         IsPure ρ → IsGaussianState ρ μ S →
+         ∀ ν : ProbabilityMeasure (EuclideanSpace ℝ (Fin n ⊕ Fin n)), tvDist (ν : Measure (EuclideanSpace ℝ (Fin n ⊕ Fin n)))
+           (multivariateGaussian (WithLp.toLp 2 μ) S) ≤ ε / 10000 →
+           traceDist (f ν).coefficients ρ.coefficients ≤ ENNReal.ofReal ε := by
+  classical
+  by_cases inhabited : Nonempty (PureGaussianModel n)
+  · let mean (m : PureGaussianModel n) := WithLp.toLp 2 m.mean
+    let cov (m : PureGaussianModel n) := m.cov
+    obtain ⟨seq, hseq⟩ := br_pure_tv_dense mean cov (fun i => br_gaussian_posDef i.gaussian)
+    let P (i : ℕ) : ProbabilityMeasure (EuclideanSpace ℝ (Fin n ⊕ Fin n)) :=
+      ⟨multivariateGaussian (mean (seq i)) (cov (seq i)), inferInstance⟩
+    have hη : 0 < ε / 10000 := by positivity
+    obtain ⟨d, hd, hdec⟩ := countable_tv_decoder P (ε / 10000) hη
+    refine ⟨(fun i => (seq i).state) ∘ d, (measurable_of_countable _).comp hd, ?_⟩
+    intro ρ μ S hp hG ν hν
+    let m : PureGaussianModel n := ⟨ρ, μ, S, hG, hp⟩
+    let t : ProbabilityMeasure (EuclideanSpace ℝ (Fin n ⊕ Fin n)) :=
+      ⟨multivariateGaussian (WithLp.toLp 2 μ) S, inferInstance⟩
+    obtain ⟨i, hi⟩ := hseq m _ hη
+    have hi' : tvDist (P i : Measure (EuclideanSpace ℝ (Fin n ⊕ Fin n))) (t : Measure (EuclideanSpace ℝ (Fin n ⊕ Fin n))) ≤ ε / 10000 := by
+      apply le_of_lt
+      change tvDist (P i : Measure (EuclideanSpace ℝ (Fin n ⊕ Fin n))) (t : Measure (EuclideanSpace ℝ (Fin n ⊕ Fin n))) < ε / 10000
+      have eqtv (p q : Measure (EuclideanSpace ℝ (Fin n ⊕ Fin n))) : tvDist p q = tvDist q p := by
+        unfold tvDist
+        congr 1
+        ext x
+        change (∃ T, MeasurableSet T ∧ x = |(p T).toReal - (q T).toReal|) ↔
+          ∃ T, MeasurableSet T ∧ x = |(q T).toReal - (p T).toReal|
+        constructor <;> rintro ⟨T, hT, heq⟩ <;> exact ⟨T, hT, heq.trans (abs_sub_comm _ _)⟩
+      rw [eqtv]
+      exact hi
+    have hnear := hdec ν t hν ⟨i, hi'⟩
+    change tvDist (multivariateGaussian (mean (seq (d ν))) (cov (seq (d ν))))
+        (multivariateGaussian (WithLp.toLp 2 μ) S) ≤ 6 * (ε / 10000) at hnear
+    have hsmall : tvDist (multivariateGaussian (mean (seq (d ν))) (cov (seq (d ν))))
+        (multivariateGaussian (WithLp.toLp 2 μ) S) < 1 / 600 := by linarith
+    exact (lemma_B3 (seq (d ν)).state ρ (seq (d ν)).mean μ (seq (d ν)).cov S
+      (seq (d ν)).gaussian hG (seq (d ν)).pure hp hsmall).trans
+      (ENNReal.ofReal_le_ofReal (by linarith [hnear]))
+  · obtain ⟨vac, _, _⟩ := vacuum_isGaussianState n
+    refine ⟨fun _ => vac, measurable_const, ?_⟩
+    intro ρ μ S hp hG
+    exact (inhabited ⟨⟨ρ, μ, S, hG, hp⟩⟩).elim
+
+theorem solution :
+    ∃ C : ℝ, 0 < C ∧ ∀ n : ℕ, 1 ≤ n → ∀ ε : ℝ, 0 < ε → ε < 1 → ∀ E : ℝ, 16 ≤ E →
+      ∃ N : ℕ, (N : ℝ) ≤ C * ((n : ℝ) ^ 2 / ε ^ 2 +
+          ((n : ℝ) + Real.log (Real.log (Real.log E))) * Real.log (Real.log E)) ∧
+        ∃ Sch : AdaptiveScheme n N (EuclideanSpace ℝ (Fin n ⊕ Fin n)), IsGaussianScheme Sch ∧
+          ∃ est : Kernel (Fin N → EuclideanSpace ℝ (Fin n ⊕ Fin n)) (State (Occupation (Fin n))),
+            IsMarkovKernel est ∧
+            ∀ (ρ : State (Occupation (Fin n))) (μ : Fin n ⊕ Fin n → ℝ)
+                (S : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℝ),
+              IsPure ρ → IsGaussianState ρ μ S →
+              (E • (1 : Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) ℝ) - S).PosSemidef →
+              ENNReal.ofReal (2 / 3) ≤ successProb Sch est ρ.coefficients ε := by
+  obtain ⟨C, hC, hlearn⟩ := theorem_1.2
+  refine ⟨C * 10000 ^ 2, by positivity, ?_⟩
+  intro n hn ε hε hε1 E hE
+  obtain ⟨N, hN, Sch, hSch, est, hest, hsucc⟩ :=
+    hlearn n hn (ε / 10000) (by positivity) (by linarith) E hE
+  refine ⟨N, hN.trans ?_, Sch, hSch, ?_⟩
+  · let L := ((n : ℝ) + Real.log (Real.log (Real.log E))) * Real.log (Real.log E)
+    have hL : 0 ≤ L := iteratedLogCost_nonneg n hE
+    change C * ((n : ℝ)^2 / (ε / 10000)^2 + L) ≤ (C * 10000^2) * ((n : ℝ)^2 / ε^2 + L)
+    have heq : (n : ℝ)^2 / (ε / 10000)^2 = 10000^2 * ((n : ℝ)^2 / ε^2) := by ring
+    rw [heq]
+    nlinarith [mul_nonneg hC.le hL]
+  · obtain ⟨f, hf, hdecode⟩ := pureGaussianDecoder n hε hε1
+    refine ⟨est.map f, Kernel.IsMarkovKernel.map _ hf, ?_⟩
+    intro ρ μ S hp hG hcov
+    apply (hsucc ρ μ S hG hcov).trans
+    apply lintegral_mono
+    intro x
+    dsimp only
+    rw [Kernel.map_apply' est hf x (measurableSet_traceBall ρ ε hε.le)]
+    apply measure_mono
+    intro ν hν
+    exact hdecode ρ μ S hp hG ν hν

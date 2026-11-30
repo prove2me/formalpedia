@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for ReciprocityTheory.PGsh.Up.unramifiedCokernelLength_of_monomialDeterminant_frobeniusBlock_lengthBound
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-27T08:22:12.192268+00:00
+-- url     : https://prove2.me/submissions/877734fe-c4e4-49a8-b739-0943d185d7e3
+
+import Definitions.hex_71.hex_d0.Def_ReciprocityTheory_DualLattices_UnramifiedCokernelLengthOfLengthEigenLengthProduct
+import Definitions.hex_78.hex_9d.Def_ReciprocityTheory_DualLattices_EqZeroOfIsoZero
+import Definitions.hex_eb.hex_4d.Def_ReciprocityTheory_DualLattices_MatEquivApply
+import Definitions.hex_8d.hex_a5.Def_ReciprocityTheory_DualLattices_EigenLengthProductStatementHolds
+import Definitions.hex_45.hex_14.Def_ReciprocityTheory_DualLattices_LenEx
+import Definitions.hex_5f.hex_4e.Def_ReciprocityTheory_DualLattices_MonomialsSpanOfProdEq
+import Definitions.hex_c7.hex_43.Def_ReciprocityTheory_DualLattices_EigenLiftsFrobenius
+import Definitions.hex_f4.hex_cc.Def_ReciprocityTheory_DualLattices_ElementaryDivisorStatement
+import Definitions.hex_57.hex_28.Def_ReciprocityTheory_DualLattices_RankEqRankOfPermAndZero
+import Definitions.hex_2e.hex_02.Def_ReciprocityTheory_DualLattices_LiftMonomialDeterminantStatementHolds
+import Definitions.hex_e6.hex_ed.Def_ReciprocityTheory_DualLattices_FrobeniusBlock
+import Definitions.hex_7b.hex_48.Def_ReciprocityTheory_DualLattices_SumX
+import Definitions.hex_21.hex_7f.Def_ReciprocityTheory_DualLattices_EmbeddingSeparatingGroup
+import Definitions.hex_81.hex_52.Def_ReciprocityTheory_DualLattices_FrobeniusOfGroupDivisorsRank
+import Theorems.hex_1a.hex_ed.Thm_ReciprocityTheory_PGsh_Up_frobenius_of_group_divisors_rank
+import Theorems.hex_9b.hex_83.Thm_ReciprocityTheory_PGsh_Up_elementary_divisor_statement
+import Theorems.hex_e4.hex_76.Thm_ReciprocityTheory_PGsh_Up_rank_eq_rank_of_perm_and_zero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.PGsh ReciprocityTheory.PGsh.Up
+namespace ReciprocityTheory.PGsh.Up
+theorem _root_.solution (hG : EmbeddingSeparatingGroupStatement) (hF1 : LiftMonomialDeterminantStatement) (hF2 : FrobeniusBlockStatement)
+    (hF3 : FrobeniusLengthBoundStatement) : UnramifiedCokernelLengthStatement :=
+  frobenius_of_group_divisors_rank hG elementary_divisor_statement rank_eq_rank_of_perm_and_zero hF1 hF2 hF3
+end ReciprocityTheory.PGsh.Up

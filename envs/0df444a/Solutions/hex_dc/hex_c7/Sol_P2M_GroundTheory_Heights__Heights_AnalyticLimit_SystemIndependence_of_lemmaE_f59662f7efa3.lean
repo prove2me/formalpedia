@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_AnalyticLimit_SystemIndependence_of_lemmaE_f59662f7efa3
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T16:58:57.224315+00:00
+-- url     : https://prove2.me/submissions/4dc6b561-5245-4ce0-8fa0-670ab379aaa9
+
+import Mathlib
+import Definitions.hex_d7.hex_2f.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_Assembly
+import Definitions.hex_2e.hex_a4.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PListProductMass
+import Definitions.hex_65.hex_d7.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PListTailLog
+import Definitions.hex_95.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PListTailLogSmooth
+import Definitions.hex_da.hex_6e.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PProductBounds
+import Definitions.hex_f2.hex_ff.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PGreenMassStep
+import Definitions.hex_d4.hex_35.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PGreenMassReplace
+import Definitions.hex_b5.hex_a4.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PGreenMassError
+import Definitions.hex_de.hex_ad.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PWeightCocycle
+import Definitions.hex_31.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PPolynomialInWeights
+import Definitions.hex_02.hex_e6.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_Imports
+import Definitions.hex_00.hex_58.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PPropertyF
+import Definitions.hex_fc.hex_d2.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_OfListTailLog
+import Theorems.hex_58.hex_21.Thm_P2M_GroundTheory_Heights__Heights_AnalyticLimit_ListTailLog_of_lemmaE_4ec7075b114f
+import Theorems.hex_14.hex_1e.Thm_P2M_GroundTheory_Heights__Heights_AnalyticLimit_TailBound_of_lemmaE_aa7591650471
+import Theorems.hex_88.hex_e4.Thm_P2M_GroundTheory_Heights__Heights_AnalyticLimit_ListTailLogSmooth_of_lemmaE_5dbcbedebea7
+import Theorems.hex_05.hex_7a.Thm_P2M_GroundTheory_Heights__Heights_AnalyticLimit_ProductBounds_of_lemmaE_db2d2691b04a
+import Theorems.hex_4e.hex_19.Thm_P2M_GroundTheory_Heights__Heights_AnalyticLimit_SystemIndependence_of_productBounds_f6faadfb59af
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.AnalyticLimit
+namespace GroundTheory.Heights₂.Heights.AnalyticLimit
+namespace SystemIndependence
+theorem _root_.solution (hE : LemmaETailLog.Statement) (hM : ListMono.Statement)
+    (hC : RegSection.Statement) (hS : TailShift.Statement) : SystemIndependence.Statement :=
+  SystemIndependence.of_productBounds (ProductBounds.of_lemmaE hE hM hC hS)
+end SystemIndependence
+end GroundTheory.Heights₂.Heights.AnalyticLimit

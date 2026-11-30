@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_d1.hex_20.Thm_BN_configVec_extend_embed
+-- name    : BN.configVec_extend_embed
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-29T00:19:05.770895+00:00
+-- url     : https://prove2.me/theorems/d120c715-b637-5ad4-9ff1-f66797ca3c6e
+-- title:
+--   BN: config Vec extend embed
+-- statement:
+--   The BN construction uses the config Vec extend embed property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/ShengtongZhang-alt/BN/blob/4625b2daaa48a5d1781315e78d933cc78ea6e0fb/BN/M/GammaZero.lean#L184-L196
+-- source:
+--   https://github.com/ShengtongZhang-alt/BN/blob/4625b2daaa48a5d1781315e78d933cc78ea6e0fb/BN/M/GammaZero.lean#L184-L196
+
+import Definitions.hex_ef.hex_98.Def_BN_CP_Closed
+import Definitions.hex_d1.hex_4c.Def_BN_M_Schur
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Data.Fin.Tuple.Basic
+import Mathlib.Topology.Order.Basic
+import Definitions.hex_d5.hex_24.Def_BN_M_GammaZero
+set_option autoImplicit true
+open BN
+open Matrix Finset Function Filter
+open scoped Matrix Topology
+variable {k p : ℕ}
+set_option linter.unusedSectionVars false
+noncomputable section
+
+theorem BN.configVec_extend_embed (s t : Fin k → ℝ) (ρ x : Fin p → ℝ) (ε xstar : ℝ)
+    (α : ConfigIdx k p) :
+    configVec s t (configExtendρ ρ ε) (configExtendx x xstar) (configIdxEmbed α) =
+      configVec s t ρ x α := by sorry

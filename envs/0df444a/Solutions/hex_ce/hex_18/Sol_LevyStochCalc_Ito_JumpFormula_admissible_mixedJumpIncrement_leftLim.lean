@@ -1,0 +1,84 @@
+-- Prove2me | solution 1 for LevyStochCalc.Ito.JumpFormula.admissible_mixedJumpIncrement_leftLim
+-- status  : ACCEPTED   (prove)
+-- author  : @Barry_Wu
+-- created : 2026-11-29T02:11:04.653341+00:00
+-- url     : https://prove2.me/submissions/ff3f2ec8-ce26-4f30-a407-51711216422e
+
+import Mathlib
+import Definitions.hex_4f.hex_25.Def_SourceProof_6ec651d06dfccf2636413f7c
+
+/-
+Copyright (c) 2026 Christian Garry. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Garry
+-/
+
+/-!
+# Steps of the finite-activity Itô–Lévy identity in the mixed form
+
+Regularity of the time-augmented path, window integrability of the mixed integrands, the
+dictionary identifying the time-augmented drift and quadratic terms with the mixed drift
+integrand, and the predictability and admissibility of the mixed jump increment read at the
+left limits.
+
+## Main statements
+
+* `LevyStochCalc.Ito.JumpFormula.measurable_uncurry_timeAugProcess`
+* `LevyStochCalc.Ito.JumpFormula.measurable_timeAugProcess_adapted`
+* `LevyStochCalc.Ito.JumpFormula.tendsto_timeAugProcess_nhdsWithin_gt`
+* `LevyStochCalc.Ito.JumpFormula.ae_integrableOn_mixed_window`
+* `LevyStochCalc.Ito.JumpFormula.ae_setIntegral_timeAug_eq_mixedDrift`
+* `LevyStochCalc.Ito.JumpFormula.admissible_mixedJumpIncrement_leftLim`
+* `LevyStochCalc.Ito.JumpFormula.ae_countable_setOf_leftLim_ne_pair`
+* `LevyStochCalc.Ito.JumpFormula.markedPredictable_zeroExtPos_mixedJumpIncrement_leftLim`
+* `LevyStochCalc.Ito.JumpFormula.lintegral_referenceIntensity_window_ne_top`
+-/
+
+open MeasureTheory ProbabilityTheory Filter Topology
+open scoped NNReal ENNReal
+open LevyStochCalc.Ito.Setting LevyStochCalc.Poisson.Compensated LevyStochCalc.Probability
+open LevyStochCalc.Brownian.Ito LevyStochCalc.Brownian.Multidim LevyStochCalc.Ito.BigJump
+open LevyStochCalc.Ito.JumpSplitting
+
+namespace LevyStochCalc.Ito.JumpFormula
+
+universe u v
+
+section TimeAug
+
+variable {Ω : Type u} [MeasurableSpace Ω] {n : ℕ} {y : ℝ → Ω → Fin n → ℝ}
+
+end TimeAug
+
+section Mixed
+
+variable {Ω : Type u} [MeasurableSpace Ω] {E : Type v} [MeasurableSpace E]
+  {P : Measure Ω} [IsProbabilityMeasure P] {ν : Measure E} [SigmaFinite ν] {n d : ℕ}
+  {W : MultidimBrownianMotion P d} {N : LevyStochCalc.Poisson.PoissonRandomMeasure P ν}
+  {coeffs : JumpDiffusionCoeffs n d E} {x₀ : Fin n → ℝ} {X : JumpDiffusion W N coeffs x₀}
+
+theorem _root_.solution (S : SdeData X)
+    (hℱ0 : ∀ t : ℝ, t ≤ 0 → S.ℱ 0 ≤ S.ℱ t)
+    {u : ℝ → (Fin n → ℝ) → ℝ} (hu : ContDiff ℝ 2 (Function.uncurry u))
+    {K₁ : ℝ} (hK₁ : ∀ s x i, |gradient u s x i| ≤ K₁)
+    {y : ℝ → Ω → Fin n → ℝ} (hy_m : Measurable (Function.uncurry y))
+    (hy_ad : ∀ t : ℝ, Measurable[S.ℱ t] (y t))
+    (hy_left : ∀ (ω : Ω) (t : ℝ) (j : Fin n),
+      ∃ L : ℝ, Tendsto (fun s => y s ω j) (𝓝[<] t) (𝓝 L))
+    (hγmL : ∀ i : Fin n, Measurable fun p : Ω × ℝ × E =>
+      coeffs.γ p.2.1 (leftLimPathAt X.X p.2.1 p.1) p.2.2 i)
+    (hγpL : ∀ i : Fin n, Probability.MarkedProgressivelyMeasurable S.ℱ
+      fun ω s e => coeffs.γ s (leftLimPathAt X.X s ω) e i)
+    (hγqL : ∀ (i : Fin n) (T' : ℝ), 0 < T' → ∫⁻ ω, ∫⁻ s in Set.Icc (0 : ℝ) T', ∫⁻ e,
+      (‖coeffs.γ s (leftLimPathAt X.X s ω) e i‖₊ : ℝ≥0∞) ^ 2 ∂ν ∂volume ∂P < ⊤) :
+    Measurable (fun p : Ω × ℝ × E => mixedJumpIncrement u coeffs.γ p.2.1
+        (leftLimPathAt y p.2.1 p.1) (leftLimPathAt X.X p.2.1 p.1) p.2.2)
+      ∧ Probability.MarkedProgressivelyMeasurable S.ℱ (fun ω s e =>
+          mixedJumpIncrement u coeffs.γ s (leftLimPathAt y s ω) (leftLimPathAt X.X s ω) e)
+      ∧ ∀ T' : ℝ, 0 < T' → ∫⁻ ω, ∫⁻ s in Set.Icc (0 : ℝ) T', ∫⁻ e,
+          (‖mixedJumpIncrement u coeffs.γ s (leftLimPathAt y s ω)
+            (leftLimPathAt X.X s ω) e‖₊ : ℝ≥0∞) ^ 2 ∂ν ∂volume ∂P < ⊤ := by
+  first
+  | exact Prove2MeSourceProof.h_6ec651d06dfccf2636413f7c
+  | apply Prove2MeSourceProof.h_6ec651d06dfccf2636413f7c <;> assumption
+

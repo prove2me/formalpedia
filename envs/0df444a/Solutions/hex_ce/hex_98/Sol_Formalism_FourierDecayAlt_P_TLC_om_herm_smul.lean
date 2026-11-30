@@ -1,0 +1,56 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.TLC.om_herm_smul
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-28T09:32:29.218244+00:00
+-- url     : https://prove2.me/submissions/393a27bd-e42a-4447-9b59-8f2d25654472
+
+import Definitions.hex_44.hex_bc.Def_Formalism_HermitianCurvature_StatementTL
+import Definitions.hex_33.hex_81.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameCompletion
+import Definitions.hex_f1.hex_5f.Def_Formalism_FlagUnipotentLattices_MinkowskiFactorialBounds_BlockMinorAbsoluteOfExplicit
+import Definitions.hex_f0.hex_8a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HomogeneityNaturalDegree
+import Definitions.hex_3f.hex_4c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_WCellMemOmPlus
+import Definitions.hex_f0.hex_bf.Def_Formalism_FormalDegreeBessel_FormalDegreeRatio_BFCell
+import Definitions.hex_54.hex_4f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OmpCofLPd
+import Definitions.hex_a5.hex_5d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_InvMulVecOfFixedVector
+import Theorems.hex_83.hex_fa.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_first_eq_one
+import Theorems.hex_41.hex_66.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_last_eq_zero
+import Theorems.hex_b4.hex_49.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_restriction_zero
+import Theorems.hex_91.hex_90.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_first_eq_zero
+import Theorems.hex_19.hex_e8.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_last
+import Theorems.hex_fa.hex_ca.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_restriction_zero
+import Theorems.hex_31.hex_23.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_F
+import Theorems.hex_b8.hex_32.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_L
+import Theorems.hex_45.hex_b8.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_res
+import Theorems.hex_22.hex_bd.Thm_Formalism_FourierDecayAlt_P_HermitianFormFactor_Frame_herm
+import Theorems.hex_36.hex_1d.Thm_PI_QnWCellW_cN_val
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_first_eq_one
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_last_eq_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_restriction_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_first_eq_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_last
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_restriction_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_F
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_L
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_res
+attribute [local simp] PI.QnWCellW.cN_val
+
+
+
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.TLC
+open Matrix Formalism.QuantumDeterminants Formalism.FourierDecayAlt Formalism.FourierDecayAlt.TL
+open scoped ComplexConjugate
+noncomputable section
+variable {k r : ℕ}
+namespace Formalism.FourierDecayAlt.P.TLC
+theorem _root_.solution (H : Matrix (Fin (2 * r + k + 1)) (Fin (2 * r + k + 1)) ℂ) (c : ℂ) (v u : Fin (2 * r + k + 1) → ℂ) :
+    herm H (c • v) u = c * herm H v u := by
+  simp only [herm, Matrix.mulVec_smul, dotProduct_smul, smul_eq_mul]
+end Formalism.FourierDecayAlt.P.TLC

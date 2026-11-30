@@ -1,0 +1,32 @@
+-- Prove2me | Theorems.hex_04.hex_56.Thm_Auto_aux_diagonalTranslate_integrable
+-- name    : Auto.aux_diagonalTranslate_integrable
+-- status  : Open
+-- author  : @marwahaha
+-- created : 2026-11-29T23:55:18.843573+00:00
+-- url     : https://prove2.me/theorems/0456a4ad-e894-5058-986a-93355619ad9d
+-- title:
+--   Auto: aux diagonal Translate integrable
+-- statement:
+--   The Auto construction uses the aux diagonal Translate integrable property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/roos-j/lean-nct/blob/3e09aa52c478ec69abb02eb250c5e5ed06653c3a/LeanNct/Auto/Reduction/OnDiagonalOffDiagonal.lean#L1404-L1426
+-- source:
+--   https://github.com/roos-j/lean-nct/blob/3e09aa52c478ec69abb02eb250c5e5ed06653c3a/LeanNct/Auto/Reduction/OnDiagonalOffDiagonal.lean#L1404-L1426
+
+module
+public import Definitions.hex_29.hex_ec.Def_LeanNct_Auto_Reduction_OnDiagonalMainArgument
+public import Definitions.hex_5b.hex_d1.Def_LeanNct_Auto_Reduction_WindowsAndPairs
+public import Definitions.hex_19.hex_8d.Def_LeanNct_Auto_Reduction_BumpFunctions
+public import Definitions.hex_65.hex_1d.Def_LeanNct_Auto_Reduction_Miscellany
+public import Definitions.hex_3e.hex_e1.Def_LeanNct_Auto_Reduction_OnDiagonalOffDiagonal
+set_option autoImplicit true
+@[expose] public section
+public section
+open Auto
+open MeasureTheory Set Filter Topology
+open scoped BigOperators ENNReal FourierTransform Real Convolution RealInnerProductSpace
+noncomputable section
+
+theorem Auto.aux_diagonalTranslate_integrable
+    (M : RealPlane → ℝ) (hM : MemW0 M) (v : RealPlane) :
+    Integrable (fun p : ℝ => M (v.1 - p, v.2 - p)) := by sorry

@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.Joints.StandardMonomialSpace.exists_thr_bot
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-28T20:22:00.540108+00:00
+-- url     : https://prove2.me/submissions/88bdc5c0-9221-4c3f-b22d-380cb8ca33b1
+
+import Definitions.hex_32.hex_bc.Def_Formalism_SharpRestriction_GrowthBounds_ValuationLowestDegreeRename
+import Definitions.hex_a4.hex_dc.Def_Formalism_SharpRestriction_GrowthBounds_SourceCleaning
+import Definitions.hex_ef.hex_5e.Def_Formalism_SharpRestriction_GrowthBounds_ValuationLowestDegreeMapFractionField
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MvPolynomial
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.Joints Formalism.MainNotions.G.Joints.StandardMonomialSpace
+open Formalism.MainNotions.G
+open Formalism.MainNotions.CovariantDegrees
+variable {R : Type} [CommRing R]
+namespace Formalism.MainNotions.G.Joints.StandardMonomialSpace
+theorem _root_.solution (v : WithBot ℤ) (Bl : Finset ℤ) :
+    ∃ t : ℤ, v ≤ (t : WithBot ℤ) ∧ ∀ X ∈ Bl, v ≤ (X : WithBot ℤ) → t ≤ X := by
+  induction v using WithBot.recBotCoe with
+  | bot =>
+    obtain ⟨t, ht⟩ := (Bl.image (fun x => -x)).exists_le
+    exact ⟨-t, bot_le, fun X hX _ => by
+      have := ht (-X) (Finset.mem_image_of_mem _ hX)
+      omega⟩
+  | coe z => exact ⟨z, le_rfl, fun X _ h => WithBot.coe_le_coe.mp h⟩
+end Formalism.MainNotions.G.Joints.StandardMonomialSpace

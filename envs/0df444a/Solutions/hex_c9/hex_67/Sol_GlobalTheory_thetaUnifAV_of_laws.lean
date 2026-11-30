@@ -1,0 +1,140 @@
+-- Prove2me | solution 1 for GlobalTheory.thetaUnifAV_of_laws
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-27T04:44:21.725159+00:00
+-- url     : https://prove2.me/submissions/b0a93e8f-123e-4a9a-bef1-a8c21b1cd8a4
+
+import Mathlib
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_78.hex_a1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed
+import Definitions.hex_ee.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_DifferentiableOnDoublingIterate
+import Definitions.hex_2a.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_EventuallyEqZeroOfIsBigOCubeOfDoubling
+import Definitions.hex_c4.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_CubeSectionFacesAndDoubling
+import Definitions.hex_bc.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_SeriesApplyEqZeroOfFace
+import Definitions.hex_95.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsLocalFrameCompatibleCube
+import Definitions.hex_58.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsGlobalFrameOfLocal
+import Definitions.hex_e2.hex_67.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_AutomorphyFactorExpLinearOfCube
+import Definitions.hex_08.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_AppellHumbertNormalFormOfLinearExponent
+import Definitions.hex_3f.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ReFormPosOfThetaNeZero
+import Definitions.hex_15.hex_39.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_BilinFormBijectiveOfNondegenerateMod
+import Definitions.hex_5d.hex_32.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_FourierCoeffUnitCubeTranslateOfEntirePeriodic
+import Definitions.hex_21.hex_53.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_EntirePeriodicEqZeroOfFourierCoeffEqZero
+import Definitions.hex_2d.hex_65.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_CardLePowOfLinearIndependent
+import Definitions.hex_b7.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_IsUnitOfLagrangian
+import Definitions.hex_9c.hex_20.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_CardLePowOfLinearIndependentThetaPrincipal
+import Definitions.hex_58.hex_30.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_TopLePreimageOfValAtNeZero
+import Definitions.hex_0b.hex_35.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsUniquePointOfRingHom
+import Definitions.hex_2d.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_EqZeroOfForallAlgHomComplex
+import Definitions.hex_db.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_IsReducedSchemeOfSmoothOfIsIntegrallyClosed
+import Definitions.hex_7c.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_HolFamilyOfIsPullback
+import Definitions.hex_0d.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_IsTopologicalGroupComplexPoints
+import Definitions.hex_44.hex_61.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_CompactSpacePointsPolAV
+import Definitions.hex_c7.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsTestFunctionsSubsetOfMemNhds
+import Definitions.hex_ea.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsEtaleCoordsVanishing
+import Definitions.hex_ad.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ContinuousOnValue
+import Definitions.hex_6e.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_TangentBijectionOfValues
+import Definitions.hex_a2.hex_58.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsLinearLift
+import Definitions.hex_dd.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_CubeTrivialisationOnUniformisingSpace
+import Definitions.hex_16.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsAppellHumbertFrameIsRig
+import Definitions.hex_9e.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsConstOfCover
+import Definitions.hex_b5.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_WeilIsExpRiemannForm
+import Definitions.hex_24.hex_73.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_RiemannFormBijectiveOfWeilNondeg
+import Definitions.hex_e6.hex_71.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_SectionsPowThetaFunctions
+import Definitions.hex_4d.hex_79.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsIndepSections
+import Definitions.hex_dc.hex_51.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_IsAHOfPolarisation
+import Definitions.hex_4e.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_MemSpanOfCardLe
+import Definitions.hex_49.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ThetaUnifAVOfParts
+import Definitions.hex_9b.hex_69.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ThetaUnifAVOfLaws
+import Theorems.hex_e7.hex_b0.Thm_GlobalTheory_AbelianExp_exists_holUnif
+import Theorems.hex_a3.hex_2c.Thm_GlobalTheory_ClassicalTheta_card_le_pow_of_linearIndependent
+import Theorems.hex_04.hex_65.Thm_GlobalTheory_CubeFrame_exists_global_frame
+import Theorems.hex_b1.hex_16.Thm_GlobalTheory_EndoLinear_exists_linear_lift
+import Theorems.hex_cf.hex_c3.Thm_GlobalTheory_HolChart_exists_holomorphic_chart
+import Theorems.hex_43.hex_93.Thm_GlobalTheory_LocalCube_exists_third_difference
+import Theorems.hex_55.hex_16.Thm_GlobalTheory_PointsCompact_compactSpace_points_polAV
+import Theorems.hex_fd.hex_1d.Thm_GlobalTheory_PowSec_exists_indep_sections
+import Theorems.hex_a0.hex_b9.Thm_GlobalTheory_SiegelNormalForm_exists_normal_form
+import Theorems.hex_45.hex_81.Thm_GlobalTheory_TangentOrigin_tangent_bijection_of_values
+import Theorems.hex_3e.hex_d5.Thm_GlobalTheory_ThetaGroupFrame_thetaGrp_in_frame
+import Theorems.hex_70.hex_a0.Thm_GlobalTheory_ThetaOnto_theta_from_section
+import Theorems.hex_c8.hex_f9.Thm_GlobalTheory_ThetaPositivity_re_form_pos_of_theta_ne_zero
+import Theorems.hex_af.hex_cb.Thm_GlobalTheory_WeilExp_weilIs_exp_riemannForm
+import Theorems.hex_7d.hex_86.Thm_GlobalTheory_appellHumbert_normal_form_of_linear_exponent
+import Theorems.hex_06.hex_75.Thm_GlobalTheory_automorphyFactor_exp_linear_of_cube
+import Theorems.hex_d1.hex_c9.Thm_GlobalTheory_bilinForm_bijective_of_nondegenerate_mod
+import Theorems.hex_37.hex_38.Thm_GlobalTheory_card_le_pow_of_linearIndependent_theta_principal
+import Theorems.hex_72.hex_65.Thm_GlobalTheory_cube_section_faces_and_doubling
+import Theorems.hex_3c.hex_db.Thm_GlobalTheory_cube_trivialisation_on_uniformising_space
+import Theorems.hex_b7.hex_ca.Thm_GlobalTheory_entire_periodic_eq_zero_of_fourierCoeff_eq_zero
+import Theorems.hex_cd.hex_6a.Thm_GlobalTheory_eventually_eq_zero_of_isBigO_cube_of_doubling
+import Theorems.hex_e2.hex_1d.Thm_GlobalTheory_existsUnique_point_of_ringHom
+import Theorems.hex_dd.hex_32.Thm_GlobalTheory_exists_appellHumbert_frame_isRig
+import Theorems.hex_c6.hex_a5.Thm_GlobalTheory_exists_doubling_solution_pi
+import Theorems.hex_8f.hex_ae.Thm_GlobalTheory_exists_holomorphic_section_of_etale
+import Theorems.hex_90.hex_d2.Thm_GlobalTheory_exists_localFrame_compatible_cube
+import Theorems.hex_51.hex_eb.Thm_GlobalTheory_fourierCoeff_unitCube_translate_of_entire_periodic
+import Theorems.hex_2d.hex_81.Thm_GlobalTheory_holFamily_lift
+import Theorems.hex_11.hex_3f.Thm_GlobalTheory_isAH_of_polarisation
+import Theorems.hex_9e.hex_b1.Thm_GlobalTheory_isReduced_of_smooth_complex
+import Theorems.hex_c9.hex_3e.Thm_GlobalTheory_isTopologicalGroup_complexPoints
+import Theorems.hex_46.hex_14.Thm_GlobalTheory_riemannForm_bijective_of_weilNondeg
+import Theorems.hex_03.hex_b2.Thm_GlobalTheory_sections_pow_theta_functions
+import Theorems.hex_57.hex_9a.Thm_GlobalTheory_thetaUnifAV_of_parts
+import Theorems.hex_2c.hex_8c.Thm_P2M_GlobalTheory_eq_of_valAt__eq_229a7b1c0d79
+import Theorems.hex_a7.hex_af.Thm_P2M_GlobalTheory_valAt__rules_bb0546efa0f1
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution :
+    Out.CubeSt → Out.MulNSt → Out.WeilSt → Out.WeilNondegSt → Out.GlobalSectionsRankAlgClosed → ThetaUnifAV := by
+  intro hcube hmul hpair hnd hsec
+  have hval := @valAt'_rules
+  have hvalaff := @existsUnique_point_of_ringHom
+  have hvalext := @eq_of_valAt'_eq hval hvalaff
+  have hsmred := @isReduced_of_smooth_complex
+  have hchring := @exists_holomorphic_section_of_etale
+  have hchart := @HolChart.exists_holomorphic_chart hval hvalaff hchring
+  have hcpt := @PointsCompact.compactSpace_points_polAV hval hvalaff
+  have hholprod := @holFamily_lift hval
+  have htopgrp := @isTopologicalGroup_complexPoints hval
+  have hexp := @AbelianExp.exists_holUnif hmul hval hholprod htopgrp hcpt hchart
+  have htan := @TangentOrigin.tangent_bijection_of_values hval
+  have hendo := @EndoLinear.exists_linear_lift hval
+  have hcubet := @cube_trivialisation_on_uniformising_space hval hholprod
+  have hdbl := @exists_doubling_solution_pi
+  have hdblu := @eventually_eq_zero_of_isBigO_cube_of_doubling
+  have hlock := @LocalCube.exists_third_difference hdbl hdblu
+  have hface := @cube_section_faces_and_doubling
+  have hlocframe := @exists_localFrame_compatible_cube @hface hlock
+  have hglobframe := @CubeFrame.exists_global_frame
+  have hautfactor := @automorphyFactor_exp_linear_of_cube
+  have hahform := @appellHumbert_normal_form_of_linear_exponent
+  have hframe := @exists_appellHumbert_frame_isRig hcube hval hcubet
+    @hlocframe @hglobframe @hautfactor hahform
+  have hthg := @ThetaGroupFrame.thetaGrp_in_frame hval hholprod
+  have hweil := @WeilExp.weilIs_exp_riemannForm hpair hval hvalext hsmred hthg
+  have hunimod := @bilinForm_bijective_of_nondegenerate_mod
+  have hperf := @riemannForm_bijective_of_weilNondeg hnd hunimod hweil
+  have hsecfn := @sections_pow_theta_functions hval hvalext hsmred
+  have hfshift := @fourierCoeff_unitCube_translate_of_entire_periodic
+  have hfvan := @entire_periodic_eq_zero_of_fourierCoeff_eq_zero hfshift
+  have hdimcl := @ClassicalTheta.card_le_pow_of_linearIndependent hfshift hfvan
+  have hnormform := @SiegelNormalForm.exists_normal_form
+  have hdim := @card_le_pow_of_linearIndependent_theta_principal hnormform hdimcl
+  have hindep := @PowSec.exists_indep_sections hsec
+  have hpos := @ThetaPositivity.re_form_pos_of_theta_ne_zero
+  have hisah := @isAH_of_polarisation hval hpos hindep hsecfn
+  have hseconto := @ThetaOnto.theta_from_section hval hdim hindep hsecfn
+  exact thetaUnifAV_of_parts hexp htan hendo hframe hweil hperf hsecfn hseconto hisah
+end GlobalTheory

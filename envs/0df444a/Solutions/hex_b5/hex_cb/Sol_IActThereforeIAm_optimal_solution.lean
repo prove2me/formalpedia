@@ -1,0 +1,290 @@
+-- Prove2me | solution 1 for IActThereforeIAm.optimal_solution
+-- status  : ACCEPTED   (prove)
+-- author  : @Xeroth
+-- created : 2026-11-28T19:25:43.819895+00:00
+-- url     : https://prove2.me/submissions/8830914b-abb1-4ee1-806e-db18a0c18bba
+
+import Mathlib
+import Definitions.hex_a4.hex_61.Def_IActThereforeIAm_Basic
+
+open MeasureTheory Filter Topology
+open scoped ENNReal NNReal ContDiff
+
+namespace IActThereforeIAm
+
+theorem _root_.solution {d : ℕ} {A X Θ : Type*} [MeasurableSpace A] [MeasurableSpace X]
+    (M : LatentSCM d A) (hM : M.IsValid) (g : (Fin d → ℝ) → X) (hg : Measurable g)
+    (lam : ℝ) (hlam : 1 ≤ lam) (model : Θ → (Fin d → ℝ) × A → (Fin d → ℝ) → ℝ)
+    (h : X → Fin d → ℝ) (φ : Θ) (hmin : IsGlobalMin M g lam model h φ)
+    (hattain : ((objective M g lam h (model φ) : ℝ) : EReal) = -((latentInfo M : ℝ≥0∞) : EReal)) :
+    reprInfo M g h = latentInfo M ∧ IsReprTransitionDensity M g h (model φ) := by
+  classical
+  have hadm := hmin.1
+  haveI := hM.1
+  haveI := hM.2.1
+  have hm : Measurable (fun x : ((Fin d → ℝ) × A) × (Fin d → ℝ) =>
+      (x.1, fun i => M.mech i x.1.1 x.1.2 (x.2 i))) :=
+    measurable_fst.prodMk (measurable_pi_lambda _ fun i =>
+      (hM.2.2.1 i).comp (measurable_fst.prodMk ((measurable_pi_apply i).comp measurable_snd)))
+  haveI : IsProbabilityMeasure M.jointLaw := Measure.isProbabilityMeasure_map hm.aemeasurable
+  let f := fun s : Fin d → ℝ => h (g s)
+  let q := fun c : (Fin d → ℝ) × A => (f c.1, c.2)
+  have hf : Measurable f := hadm.1.comp hg
+  have hq : Measurable q := (hf.comp measurable_fst).prodMk measurable_snd
+  have hdp : reprInfo M g h ≤ latentInfo M := by
+    let P := M.jointLaw
+    change InformationTheory.klDiv (P.map (fun w => (f w.2, q w.1)))
+        ((P.map (fun w => f w.2)).prod (P.map (fun w => q w.1))) ≤ _
+    have hJ : P.map (fun w => (f w.2, q w.1)) = (P.map Prod.swap).map (Prod.map f q) := by
+      rw [Measure.map_map (hf.prodMap hq) measurable_swap]; rfl
+    have hR : (P.map (fun w => f w.2)).prod (P.map (fun w => q w.1)) =
+        ((P.map Prod.snd).prod (P.map Prod.fst)).map (Prod.map f q) := by
+      rw [← Measure.map_prod_map _ _ hf hq, Measure.map_map hf measurable_snd,
+        Measure.map_map hq measurable_fst]; rfl
+    rw [hJ, hR]
+    exact InformationTheory.klDiv_map_le _ _ (hf.prodMap hq)
+  by_cases hInf : latentInfo M = ⊤
+  · simp [hInf] at hattain
+  have en_le (x : ℝ) (hx : 0 ≤ x) : Real.negMulLog x ≤ 1 - x := by
+    rcases hx.eq_or_lt with rfl | hx
+    · simp
+    · have h := Real.log_le_sub_one_of_pos (inv_pos.2 hx)
+      rw [Real.log_inv] at h
+      have : x * (-Real.log x) ≤ x * (x⁻¹ - 1) := mul_le_mul_of_nonneg_left h hx.le
+      rw [mul_sub, mul_inv_cancel₀ hx.ne'] at this
+      unfold Real.negMulLog; linarith
+  
+  have en_eq (x : ℝ) (hx : 0 ≤ x) (h : Real.negMulLog x = 1 - x) : x = 1 := by
+    rcases hx.eq_or_lt with rfl | hx
+    · simp at h
+    · by_contra hne
+      have h1 := Real.log_lt_sub_one_of_pos (inv_pos.2 hx) (by simpa using hne)
+      rw [Real.log_inv] at h1
+      have : x * (-Real.log x) < x * (x⁻¹ - 1) := mul_lt_mul_of_pos_left h1 hx
+      rw [mul_sub, mul_inv_cancel₀ hx.ne'] at this
+      unfold Real.negMulLog at h; linarith
+  
+  have en_meas (d : ℕ) : MeasurableSet (unitCube d) := by
+    unfold unitCube; exact MeasurableSet.univ_pi fun _ => measurableSet_Ioo
+  
+  have en_vol (d : ℕ) : volume (unitCube d) = 1 := by
+    unfold unitCube; rw [Real.volume_pi_Ioo]; simp
+  
+  have en_cube (d : ℕ) :
+      ((volume : Measure (Fin d → ℝ)).restrict (unitCube d)) ≪ volume ∧
+      (fun z => Real.negMulLog
+        (((volume : Measure (Fin d → ℝ)).restrict (unitCube d)).rnDeriv volume z).toReal)
+        =ᵐ[volume] 0 := by
+    refine ⟨Measure.absolutelyContinuous_of_le Measure.restrict_le_self, ?_⟩
+    filter_upwards [Measure.rnDeriv_restrict_self (volume : Measure (Fin d → ℝ)) (en_meas d)]
+      with z hz
+    rw [hz]
+    by_cases hzC : z ∈ unitCube d <;> simp [Set.indicator, hzC]
+  
+  have entropy_cube {d : ℕ} (μ : MeasureTheory.Measure (Fin d → ℝ)) [MeasureTheory.IsProbabilityMeasure μ]
+      (hμ : μ (unitCube d)ᶜ = 0) :
+      diffEntropy μ ≤ 0 ∧ (diffEntropy μ = 0 ↔ μ = MeasureTheory.volume.restrict (unitCube d)) := by
+    classical
+    have hC : MeasurableSet (unitCube d) := en_meas d
+    have hvC : volume (unitCube d) = 1 := en_vol d
+    obtain ⟨hνac, hνz⟩ := en_cube d
+    have hνint : Integrable (fun z => Real.negMulLog
+        (((volume : Measure (Fin d → ℝ)).restrict (unitCube d)).rnDeriv volume z).toReal) volume :=
+      (integrable_zero _ _ _).congr hνz.symm
+    have hν0 : diffEntropy ((volume : Measure (Fin d → ℝ)).restrict (unitCube d)) = 0 := by
+      unfold diffEntropy; rw [if_pos ⟨hνac, hνint⟩, integral_congr_ae hνz]; simp
+    by_cases hcond : μ ≪ volume ∧
+        Integrable (fun z => Real.negMulLog (μ.rnDeriv volume z).toReal) volume
+    swap
+    · have hb : diffEntropy μ = ⊥ := by unfold diffEntropy; rw [if_neg hcond]
+      refine ⟨by rw [hb]; exact bot_le, ?_⟩
+      rw [hb]; constructor
+      · intro h; exact absurd h EReal.bot_ne_zero
+      · intro h; subst h; exact absurd ⟨hνac, hνint⟩ hcond
+    obtain ⟨hac, hint⟩ := hcond
+    have hE : diffEntropy μ = ((∫ z, Real.negMulLog (μ.rnDeriv volume z).toReal : ℝ) : EReal) := by
+      unfold diffEntropy; rw [if_pos ⟨hac, hint⟩]
+    have hoff : ∀ᵐ z ∂(volume : Measure (Fin d → ℝ)), z ∈ (unitCube d)ᶜ → μ.rnDeriv volume z = 0 := by
+      have h1 : ∫⁻ z in (unitCube d)ᶜ, μ.rnDeriv volume z ∂volume = 0 := by
+        rw [Measure.setLIntegral_rnDeriv hac]; exact hμ
+      rw [lintegral_eq_zero_iff (Measure.measurable_rnDeriv _ _)] at h1
+      exact (ae_restrict_iff' hC.compl).1 h1
+    have hfin := Measure.rnDeriv_lt_top μ (volume : Measure (Fin d → ℝ))
+    set f : (Fin d → ℝ) → ℝ := fun z => (μ.rnDeriv volume z).toReal with hf
+    have hf0 : ∀ z, 0 ≤ f z := fun z => ENNReal.toReal_nonneg
+    have hfi : Integrable f volume := Measure.integrable_toReal_rnDeriv
+    set h : (Fin d → ℝ) → ℝ := fun z =>
+      (unitCube d).indicator (fun z => 1 - f z) z - Real.negMulLog (f z) with hh
+    have hh0 : 0 ≤ᵐ[volume] h := by
+      filter_upwards [hoff] with z hz
+      by_cases hzC : z ∈ unitCube d
+      · simp only [hh, Pi.zero_apply, Set.indicator_of_mem hzC]
+        linarith [en_le _ (hf0 z)]
+      · have : f z = 0 := by simp [hf, hz hzC]
+        simp [hh, Set.indicator, hzC, this]
+    have hc1 : IntegrableOn (fun _ => (1:ℝ)) (unitCube d) volume :=
+      integrableOn_const (by rw [hvC]; exact ENNReal.one_ne_top)
+    have hion : IntegrableOn (fun z => 1 - f z) (unitCube d) volume := hc1.sub hfi.integrableOn
+    have hhi : Integrable h volume := (hion.integrable_indicator hC).sub hint
+    have hμC : μ (unitCube d) = 1 := (prob_compl_eq_zero_iff hC).1 hμ
+    have hint_h : ∫ z, h z = - ∫ z, Real.negMulLog (f z) := by
+      simp only [hh]
+      rw [integral_sub (hion.integrable_indicator hC) hint, integral_indicator hC,
+        integral_sub hc1 hfi.integrableOn,
+        setIntegral_const, Measure.setIntegral_toReal_rnDeriv hac]
+      simp [Measure.real, hvC, hμC]
+      rfl
+    have hEle : ∫ z, Real.negMulLog (f z) ≤ 0 := by
+      have := integral_nonneg_of_ae hh0; linarith
+    refine ⟨by rw [hE]; exact_mod_cast hEle, ?_⟩
+    constructor
+    · intro h0
+      rw [hE] at h0
+      have h0' : ∫ z, Real.negMulLog (f z) = 0 := by exact_mod_cast h0
+      have hz : h =ᵐ[volume] 0 := (integral_eq_zero_iff_of_nonneg_ae hh0 hhi).1 (by linarith)
+      have hrn : μ.rnDeriv volume =ᵐ[volume] (unitCube d).indicator 1 := by
+        filter_upwards [hz, hoff, hfin] with z h1 h2 h3
+        by_cases hzC : z ∈ unitCube d
+        · simp only [hh, Pi.zero_apply, Set.indicator_of_mem hzC] at h1
+          have hf1 : f z = 1 := en_eq _ (hf0 z) (by linarith)
+          rw [Set.indicator_of_mem hzC]
+          simp only [hf] at hf1
+          simpa using (ENNReal.toReal_eq_one_iff _).1 hf1
+        · rw [h2 hzC]; simp [Set.indicator, hzC]
+      rw [← Measure.withDensity_rnDeriv_eq μ volume hac, withDensity_congr_ae hrn,
+        withDensity_indicator_one hC]
+    · intro h1
+      rw [h1]; exact hν0
+  have hmz : Measurable (fun w : ((Fin d → ℝ) × A) × (Fin d → ℝ) => h (g w.2)) := (hadm.1.comp hg).comp (measurable_snd (α := (Fin d → ℝ) × A))
+  haveI : IsProbabilityMeasure (reprLaw M g h) := Measure.isProbabilityMeasure_map hmz.aemeasurable
+  have hc : reprLaw M g h (unitCube d)ᶜ = 0 := by
+    rw [reprLaw, Measure.map_apply hmz (en_meas d).compl]
+    have he : (fun w : ((Fin d → ℝ) × A) × (Fin d → ℝ) => h (g w.2)) ⁻¹' (unitCube d)ᶜ = ∅ := by
+      apply Set.eq_empty_iff_forall_notMem.mpr
+      intro w hw
+      exact hw (fun i _ => hadm.2.1 _ i)
+    rw [he, measure_empty]
+  obtain ⟨hEnt, hUni⟩ := entropy_cube _ hc
+  have hrep : reprInfo M g h ≠ ⊤ := ne_top_of_le_ne_top hInf hdp
+  have hgap := ENNReal.toReal_mono hInf hdp
+  have hentR := EReal.toReal_nonpos hEnt
+  let p := model φ
+  let Z := reprLaw M g h
+  let T := fun w : ((Fin d → ℝ) × A) × (Fin d → ℝ) => (f w.2, q w.1)
+  have hT : Measurable T := (hf.comp measurable_snd).prodMk (hq.comp measurable_fst)
+  let C := M.jointLaw.map (fun w => q w.1)
+  let J := M.jointLaw.map T
+  let S := Z.prod C
+  let R := (volume : Measure (Fin d → ℝ)).prod C
+  let u := fun x : (Fin d → ℝ) × ((Fin d → ℝ) × A) => p x.2 x.1
+  let Q := R.withDensity (fun x => ENNReal.ofReal (u x))
+  obtain ⟨_, _, hp, hpos, hlog, hfinite⟩ := hadm
+  change IsTransitionModel p at hp
+  have hu : Measurable u := hp.1.comp measurable_swap
+  haveI : IsProbabilityMeasure C := Measure.isProbabilityMeasure_map (hq.comp measurable_fst).aemeasurable
+  haveI : IsProbabilityMeasure J := Measure.isProbabilityMeasure_map hT.aemeasurable
+  haveI : IsProbabilityMeasure Z := ‹IsProbabilityMeasure (reprLaw M g h)›
+  haveI : IsProbabilityMeasure S := inferInstanceAs (IsProbabilityMeasure (Z.prod C))
+  haveI : SigmaFinite R := inferInstanceAs (SigmaFinite (volume.prod C : Measure ((Fin d → ℝ) × _)))
+  have hzcond : Z ≪ volume ∧ Integrable (fun z => Real.negMulLog (Z.rnDeriv volume z).toReal) volume := by
+    by_contra hn
+    exact hfinite (by change diffEntropy Z = ⊥; simp [diffEntropy, hn])
+  have hS : S = R.withDensity (fun x => Z.rnDeriv volume x.1) := by
+    change Z.prod C = _
+    conv_lhs => rw [← Measure.withDensity_rnDeriv_eq _ _ hzcond.1]
+    exact prod_withDensity_left (Measure.measurable_rnDeriv _ _)
+  have hSR : S ≪ R := hS ▸ withDensity_absolutelyContinuous _ _
+  change InformationTheory.klDiv J S ≠ ⊤ at hrep
+  obtain ⟨hJS, hiJS⟩ := InformationTheory.klDiv_ne_top_iff.mp hrep
+  have hJR := hJS.trans hSR
+  have hposJ : ∀ᵐ x ∂J, 0 < u x := (ae_map_iff hT.aemeasurable (hu measurableSet_Ioi)).2 hpos
+  have hJQ : J ≪ Q := by
+    apply Measure.ae_le_iff_absolutelyContinuous.mp
+    intro s hs
+    filter_upwards [hJR.ae_le ((ae_withDensity_iff hu.ennreal_ofReal).1 hs), hposJ] with x hx hxpos
+    exact hx (ENNReal.ofReal_ne_zero_iff.mpr hxpos)
+  have hn (c) : ∫⁻ z, ENNReal.ofReal (p c z) = 1 := by
+    have hi : Integrable (p c) := by
+      by_contra hn
+      simpa [integral_undef hn] using hp.2.2 c
+    rw [← ofReal_integral_eq_lintegral_ofReal hi (ae_of_all _ (hp.2.1 c)), hp.2.2 c]
+    simp
+  haveI : IsProbabilityMeasure Q := by
+    constructor
+    change R.withDensity _ Set.univ = 1
+    rw [withDensity_apply _ MeasurableSet.univ, Measure.restrict_univ]
+    change (∫⁻ x, ENNReal.ofReal (u x) ∂volume.prod C) = 1
+    rw [lintegral_prod_symm' _ hu.ennreal_ofReal]
+    simp [u, hn]
+  have chain (B : Measure ((Fin d → ℝ) × ((Fin d → ℝ) × A))) [IsProbabilityMeasure B]
+      (hJB : J ≪ B) (hBR : B ≪ R) :
+      (fun x => llr J B x + llr B R x) =ᵐ[J] llr J R := by
+    filter_upwards [hJR.ae_le (Measure.rnDeriv_mul_rnDeriv (κ := R) hJB),
+      Measure.rnDeriv_pos hJB, hJB.ae_le (Measure.rnDeriv_ne_top J B),
+      hJB.ae_le (Measure.rnDeriv_pos hBR), hJR.ae_le (Measure.rnDeriv_ne_top B R)] with x he h1 h2 h3 h4
+    change J.rnDeriv B x * B.rnDeriv R x = J.rnDeriv R x at he
+    simp only [llr, ← he, ENNReal.toReal_mul, Real.log_mul (ENNReal.toReal_pos h1.ne' h2).ne'
+      (ENNReal.toReal_pos h3.ne' h4).ne']
+  have hsRN : S.rnDeriv R =ᵐ[R] fun x => Z.rnDeriv volume x.1 := by
+    rw [hS]; exact Measure.rnDeriv_withDensity _ ((Measure.measurable_rnDeriv _ _).comp measurable_fst)
+  have hqRN : Q.rnDeriv R =ᵐ[R] fun x => ENNReal.ofReal (u x) :=
+    Measure.rnDeriv_withDensity _ hu.ennreal_ofReal
+  have heq : llr J Q =ᵐ[J] fun x => llr J S x + llr Z volume x.1 - Real.log (u x) := by
+    filter_upwards [chain S hJS hSR, chain Q hJQ (withDensity_absolutelyContinuous _ _),
+      hJR.ae_le hsRN, hJR.ae_le hqRN, hposJ] with x hs hq' hrs hrq hx
+    change llr J S x + Real.log (S.rnDeriv R x).toReal = _ at hs
+    change llr J Q x + Real.log (Q.rnDeriv R x).toReal = _ at hq'
+    rw [hrs] at hs
+    rw [hrq, ENNReal.toReal_ofReal hx.le] at hq'
+    unfold llr at *
+    linarith
+  have hZint : Integrable (llr Z volume) Z := by
+    apply (integrable_rnDeriv_mul_log_iff hzcond.1).mp
+    simpa [Real.negMulLog, neg_mul] using hzcond.2.neg
+  have hfst : J.map Prod.fst = Z := by
+    dsimp [J]; rw [Measure.map_map measurable_fst hT]; rfl
+  have hiZ : Integrable (fun x => llr Z volume x.1) J := by
+    have hi : Integrable (llr Z volume) (J.map Prod.fst) := by rw [hfst]; exact hZint
+    exact hi.comp_measurable measurable_fst
+  have hip : Integrable (fun x => Real.log (u x)) J :=
+    (integrable_map_measure (hu.log.aestronglyMeasurable) hT.aemeasurable).2 hlog
+  have hiQ := ((hiJS.add hiZ).sub hip).congr heq.symm
+  have hfin := InformationTheory.klDiv_ne_top_iff.mpr ⟨hJQ, hiQ⟩
+  have hid := InformationTheory.toReal_klDiv_of_measure_eq hJQ (show J Set.univ = Q Set.univ by simp)
+  rw [integral_congr_ae heq, integral_sub (show Integrable (fun x => llr J S x + llr Z volume x.1) J from hiJS.add hiZ) hip, integral_add hiJS hiZ] at hid
+  have hzi : (∫ x, llr Z volume x.1 ∂J) = ∫ z, llr Z volume z ∂Z := by
+    calc
+      _ = ∫ z, llr Z volume z ∂(J.map Prod.fst) := (integral_map measurable_fst.aemeasurable (measurable_llr Z volume).aestronglyMeasurable).symm
+      _ = _ := by rw [hfst]
+  rw [hzi, ← integral_rnDeriv_mul_log hzcond.1] at hid
+  have hdec : objective M g 1 h p = (InformationTheory.klDiv J Q).toReal - (reprInfo M g h).toReal := by
+    change -(∫ w, (fun x => Real.log (u x)) (T w) ∂M.jointLaw) - 1 * (diffEntropy Z).toReal = _ - (InformationTheory.klDiv J S).toReal
+    rw [InformationTheory.toReal_klDiv_of_measure_eq hJS (by simp),
+      ← integral_map hT.aemeasurable hu.log.aestronglyMeasurable, diffEntropy, if_pos hzcond]
+    simp only [EReal.toReal_coe, Real.negMulLog, neg_mul, integral_neg, one_mul]
+    change -(∫ x, Real.log (u x) ∂J) - -(∫ z, (Z.rnDeriv volume z).toReal * Real.log (Z.rnDeriv volume z).toReal) = _
+    linarith only [hid]
+  rw [← EReal.coe_ennreal_toReal hInf, ← EReal.coe_neg, EReal.coe_eq_coe_iff] at hattain
+  change objective M g lam h p = _ at hattain
+  unfold objective at hattain hdec
+  have hsign := mul_nonpos_of_nonneg_of_nonpos (sub_nonneg.mpr hlam) hentR
+  have hk := ENNReal.toReal_nonneg (a := InformationTheory.klDiv J Q)
+  change reprInfo M g h ≠ ⊤ at hrep
+  constructor
+  · exact (ENNReal.toReal_eq_toReal_iff' hrep hInf).mp (by nlinarith only [hgap, hsign, hk, hattain, hdec])
+  · have hz : (InformationTheory.klDiv J Q).toReal = 0 := by nlinarith only [hgap, hsign, hk, hattain, hdec]
+    have hjq : J = Q := InformationTheory.klDiv_eq_zero_iff.mp (((ENNReal.toReal_eq_zero_iff _).mp hz).resolve_right hfin)
+    have hswap : J.map Prod.swap = M.jointLaw.map (fun w => ((h (g w.1.1), w.1.2), h (g w.2))) := by
+      dsimp only [J]
+      rw [Measure.map_map measurable_swap hT]
+      rfl
+    unfold IsReprTransitionDensity
+    rw [← hswap, hjq]
+    ext s hs
+    rw [Measure.map_apply measurable_swap hs, withDensity_apply _ hs]
+    change (R.withDensity (fun x => ENNReal.ofReal (u x))) (Prod.swap ⁻¹' s) = _
+    rw [withDensity_apply _ (measurable_swap hs), ← lintegral_indicator (measurable_swap hs),
+      ← lintegral_indicator hs]
+    exact lintegral_prod_swap (μ := C) (ν := volume) (s.indicator (fun x => ENNReal.ofReal (p x.1 x.2)))
+
+end IActThereforeIAm

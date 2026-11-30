@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_42.hex_8a.Thm_BookProof_ChapterAbelianClassificationList_diffuse_finite_multiplication_model_inc
+-- name    : BookProof.ChapterAbelianClassificationList.diffuse_finite_multiplication_model_inc
+-- status  : Proved
+-- author  : @leonardopedro
+-- created : 2026-10-17T20:15:32.80541+00:00
+-- url     : https://prove2.me/theorems/428a5e6a-d19b-47f3-b23f-d5994cce98d5
+-- title:
+--   `BookProof.ChapterAbelianClassificationList.diffuse_finite_multiplication_model_inc` (hne : nu Set.univ ≠ 0) : ∃ U : Lp ℂ 2 (volume.restrict (Set.Icc (0 : ℝ) 1)) ≃ₗᵢ[ℂ] Lp ℂ 2...
+-- statement:
+--   Prove the following Lean 4 theorem from `ChapterAbelianClassificationList`.
+--
+--   `BookProof.ChapterAbelianClassificationList.diffuse_finite_multiplication_model_inc` (hne : nu Set.univ ≠ 0) : ∃ U : Lp ℂ 2 (volume.restrict (Set.Icc (0 : ℝ) 1)) ≃ₗᵢ[ℂ] Lp ℂ 2 nu, ∀ (g : ℝ → ℂ) (hg : MemLp g ⊤ (volume.restrict (Set.Icc (0 : ℝ) 1))) (u : Lp ℂ 2 (volume.restrict (Set.Icc (0 : ℝ) 1))), (U (multOp g hg u) : ℝ → ℂ) =ᵐ[nu] fun x => g (cdf (normalized nu) x) * (U u : ℝ → ℂ) x
+--
+--   Formalization note: Lean 4 identifier `BookProof.ChapterAbelianClassificationList.diffuse_finite_multiplication_model_inc`.
+--
+--   Replaces the unuploadable node `BookProof_ChapterAbelianClassificationList_diffuse_finite_multiplication_model`, whose statement name is already declared inside its published definition bundle; the `_inc` suffix publishes the same statement as its own node.
+
+-- Generated from ChapterAbelianClassificationList.lean — theorem BookProof.ChapterAbelianClassificationList.diffuse_finite_multiplication_model_inc
+import Definitions.hex_58.hex_69.Def_ChapterMeasureAtomicDiffuse
+import Definitions.hex_8d.hex_72.Def_ChapterAtomicDiagonalModel
+import Definitions.hex_e2.hex_08.Def_ChapterDiffuseUnitaryModel
+import Definitions.hex_2a.hex_3c.Def_ChapterLpRestrictSplit
+import Mathlib
+import Definitions.hex_f1.hex_73.Def_ChapterAbelianClassificationList
+import Definitions.hex_8c.hex_4d.Def_ChapterLinftyMultiplication
+import Definitions.hex_09.hex_26.Def_ChapterLpScaleMeasure
+open BookProof.ChapterLinftyMultiplication
+open BookProof.ChapterLpScaleMeasure
+open BookProof.ChapterAbelianClassificationList
+
+
+noncomputable section
+
+open MeasureTheory ProbabilityTheory
+
+
+open BookProof.ChapterMeasureAtomicDiffuse BookProof.ChapterAtomicDiagonalModel
+open BookProof.ChapterDiffuseUnitaryModel BookProof.ChapterLinftyMultiplication
+open BookProof.ChapterLpRestrictSplit BookProof.ChapterLpScaleMeasure
+
+variable {α : Type*} [MeasurableSpace α] [MeasurableSingletonClass α]
+variable (nu : Measure ℝ) [IsFiniteMeasure nu] [NullSingletonClass nu]
+
+theorem BookProof.ChapterAbelianClassificationList.diffuse_finite_multiplication_model_inc (hne : nu Set.univ ≠ 0) :
+    ∃ U : Lp ℂ 2 (volume.restrict (Set.Icc (0 : ℝ) 1)) ≃ₗᵢ[ℂ] Lp ℂ 2 nu,
+      ∀ (g : ℝ → ℂ) (hg : MemLp g ⊤ (volume.restrict (Set.Icc (0 : ℝ) 1)))
+        (u : Lp ℂ 2 (volume.restrict (Set.Icc (0 : ℝ) 1))),
+        (U (multOp g hg u) : ℝ → ℂ)
+          =ᵐ[nu] fun x => g (cdf (normalized nu) x) * (U u : ℝ → ℂ) x := by sorry

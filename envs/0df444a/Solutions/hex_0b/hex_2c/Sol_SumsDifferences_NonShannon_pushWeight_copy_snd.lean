@@ -1,0 +1,27 @@
+-- Prove2me | solution 1 for SumsDifferences.NonShannon.pushWeight_copy_snd
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-28T02:00:43.663681+00:00
+-- url     : https://prove2.me/submissions/d3f19903-2ed1-45fa-9211-b44a5f3cce2b
+
+module
+public import Mathlib
+public import Definitions.hex_98.hex_1a.Def_SumDifference_CondEntropy
+public import Definitions.hex_65.hex_18.Def_SumDifference_CopyLemma
+public import Theorems.hex_26.hex_ba.Thm_SumsDifferences_NonShannon_pushWeight_eq_sum_ite
+public import Theorems.hex_ea.hex_b3.Thm_SumsDifferences_NonShannon_copy_sum_snd
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open Finset
+open SumsDifferences
+open SumsDifferences.NonShannon
+variable {ι κ α β : Type*} [DecidableEq κ]
+namespace SumsDifferences.NonShannon
+theorem _root_.solution {s : Finset ι} {p : ι → ℝ} (hp : ∀ i ∈ s, 0 ≤ p i) (K : ι → κ)
+    [DecidableEq α] (F : ι → α) (a : α) :
+    pushWeight (copySet s K) (copyW s p K) (fun q => F q.2) a = pushWeight s p F a := by
+  rw [pushWeight_eq_sum_ite, pushWeight_eq_sum_ite]
+  exact copy_sum_snd hp K (fun i => if F i = a then 1 else 0)
+end SumsDifferences.NonShannon

@@ -1,0 +1,27 @@
+-- Prove2me | solution 1 for LateralTheory.Fix.EtaleSchemeGlobalSectionCohomologyClass.delta
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-29T19:53:24.619936+00:00
+-- url     : https://prove2.me/submissions/5102c018-c121-49ff-9bfc-1e9d69e69d17
+
+import Definitions.hex_c7.hex_f0.Def_Development_EtaleCohomology_TateTwists_EtaleSimplicialCochainExistsFromNaturalSections
+import Definitions.hex_17.hex_9d.Def_Development_EtaleCohomology_TateTwists_EtaleSimplicialChainsCochainMkOfCompatibleSectio
+import Definitions.hex_c0.hex_f2.Def_Development_EtaleCohomology_TateTwists_EtaleChainCochainEvalDifferentialFormulaHolds
+import Definitions.hex_d0.hex_fa.Def_Development_EtaleCohomology_TateTwists_EtaleSimplicialCochainEvaluationPrecompSpaceMap
+import Definitions.hex_b4.hex_4a.Def_Development_EtaleCohomology_TateTwists_EtaleSimplicialSchemeCocycleVanishingAtIdIsCobou
+import Definitions.hex_19.hex_53.Def_Development_EtaleCohomology_TateTwists_Delta
+import Theorems.hex_8d.hex_3c.Thm_LateralTheory_EtaleFoundations_etale_chain_cochain_eval_differential_formula_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.Fix LateralTheory.Fix.EtaleSchemeGlobalSectionCohomologyClass
+namespace LateralTheory.Fix.EtaleSchemeGlobalSectionCohomologyClass
+theorem _root_.solution : LateralTheory.EtaleFoundations.EtaleSimplicialCochainEvaluationDifferentialFormula := LateralTheory.EtaleFoundations.etale_chain_cochain_eval_differential_formula_holds
+end LateralTheory.Fix.EtaleSchemeGlobalSectionCohomologyClass

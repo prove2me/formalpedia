@@ -1,0 +1,27 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.DS.TRGap.ff_mul
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T16:22:10.992046+00:00
+-- url     : https://prove2.me/submissions/5e09a89e-5d04-49d7-b02c-4675fcb27731
+
+import Definitions.hex_d2.hex_c7.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TraceGap_IsPhysSet
+import Definitions.hex_ab.hex_ca.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TraceGap_AdMatConjTranspose
+import Theorems.hex_65.hex_e4.Thm_ReciprocityTheory_ChartRestriction_DS_TRGap_adPhys_mul
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset Matrix
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.TRGap
+variable {n : ℕ} {ε : Fin n → Bool}
+namespace ReciprocityTheory.ChartRestriction.DS.TRGap
+theorem _root_.solution {k k' : Matrix (Fin n) (Fin n) ℂ} (hk : k ∈ Kset ε) (hk' : k' ∈ Kset ε) :
+    ff ε (k * k') = (ff ε k).comp (ff ε k') := by
+  rw [ff, ff, ff, adPhys_mul hk hk', ExteriorAlgebra.map_comp_map]
+end ReciprocityTheory.ChartRestriction.DS.TRGap

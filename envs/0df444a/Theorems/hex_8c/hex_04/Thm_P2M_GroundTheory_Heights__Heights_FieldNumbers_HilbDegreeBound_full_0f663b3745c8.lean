@@ -1,0 +1,65 @@
+-- Prove2me | Theorems.hex_8c.hex_04.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbDegreeBound_full_0f663b3745c8
+-- name    : P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbDegreeBound_full_0f663b3745c8
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-25T02:41:47.252348+00:00
+-- url     : https://prove2.me/theorems/8c0433bf-9e97-4e85-b353-02be50eeef62
+-- title:
+--   P2 M Ground Theory Heights  Heights Field Numbers Hilb Degree Bound full 0f663b3745c8: P2 M Ground Theory Heights  Heights Field Numbers Hilb Degree Bound full 0f663b3745c8
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Field Numbers Hilb Degree Bound full 0f663b3745c8 construction uses the P2 M Ground Theory Heights  Heights Field Numbers Hilb Degree Bound full 0f663b3745c8 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/FieldsOfNumbers/Assembly.lean#L63-L66
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/FieldsOfNumbers/Assembly.lean#L63-L66
+
+import Mathlib
+import Definitions.hex_3d.hex_52.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PGradedFinite
+import Definitions.hex_2d.hex_9e.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PHilbExactDivide
+import Definitions.hex_42.hex_93.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PPolyOfDiffs
+import Definitions.hex_9f.hex_6c.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_HilbEventuallyPolyQualified
+import Definitions.hex_10.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PPrimeFiltration
+import Definitions.hex_cd.hex_e3.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PEventuallyPolyUnique
+import Definitions.hex_d0.hex_02.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PEventuallyPolyShift
+import Definitions.hex_63.hex_31.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PHilbIrrelevantZero
+import Definitions.hex_a9.hex_ab.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRelevantPrimeDimGe
+import Definitions.hex_3c.hex_c6.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PHilbDegreeBound
+import Definitions.hex_65.hex_ec.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PMixedDiffConst
+import Definitions.hex_18.hex_20.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PIntNumSymm
+import Definitions.hex_29.hex_f3.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PIntNumAdd
+import Definitions.hex_ae.hex_fa.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PIntNumZeroSlot
+import Definitions.hex_23.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PIntNumBase
+import Definitions.hex_bd.hex_04.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PMultEqualsCoeff
+import Definitions.hex_87.hex_28.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PCutRegular
+import Definitions.hex_9d.hex_dd.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PCutRational
+import Definitions.hex_0f.hex_ec.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PDivPrincipalDegree
+import Definitions.hex_52.hex_bf.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PExistsForm
+import Definitions.hex_52.hex_40.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PDivCycleSupport
+import Definitions.hex_ac.hex_1a.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PIntNumUnique
+import Definitions.hex_43.hex_22.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PIntNumBaseChange
+import Definitions.hex_26.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PPFContracted
+import Definitions.hex_c3.hex_0b.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PPFDegree
+import Definitions.hex_9d.hex_7a.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PHilbAddBlock
+import Definitions.hex_bf.hex_30.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PPNProduct
+import Definitions.hex_b0.hex_7e.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRenameMultiHomog
+import Definitions.hex_2e.hex_15.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRenameHilbFn
+import Definitions.hex_50.hex_54.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRenameIntNum
+import Definitions.hex_b5.hex_d2.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRenameMultiProjPrime
+import Definitions.hex_a3.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PSplitRelDeg
+import Definitions.hex_76.hex_94.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_Assembly
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.FieldNumbers
+open GroundTheory.Heights₂.Heights.NumbersDVR
+universe u
+
+theorem P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbDegreeBound_full_0f663b3745c8 : HilbDegreeBound.Statement.{u} := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«FieldNumbers».«HilbDegreeBound».«full» := P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbDegreeBound_full_0f663b3745c8

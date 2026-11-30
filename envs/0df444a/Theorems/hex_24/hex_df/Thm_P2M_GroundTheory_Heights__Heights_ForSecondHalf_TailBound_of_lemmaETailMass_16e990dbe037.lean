@@ -1,0 +1,62 @@
+-- Prove2me | Theorems.hex_24.hex_df.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_TailBound_of_lemmaETailMass_16e990dbe037
+-- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_TailBound_of_lemmaETailMass_16e990dbe037
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-29T15:47:21.164003+00:00
+-- url     : https://prove2.me/theorems/24df550b-1c53-5486-ba61-6e9bc837739c
+-- title:
+--   P2 M Ground Theory Heights  Heights For Second Half Tail Bound of lemma ETail Mass 16e990dbe037: P2 M Ground Theory Heights  Heights For Second Half Tail Bound of lemma ETail Mass 16e990dbe037
+-- statement:
+--   The P2 M Ground Theory Heights  Heights For Second Half Tail Bound of lemma ETail Mass 16e990dbe037 construction uses the P2 M Ground Theory Heights  Heights For Second Half Tail Bound of lemma ETail Mass 16e990dbe037 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/SemipositiveHeights/TailBound.lean#L63-L64
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/SemipositiveHeights/TailBound.lean#L63-L64
+
+import Mathlib
+import Definitions.hex_fc.hex_d2.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_OfListTailLog
+import Definitions.hex_dd.hex_d3.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PLemmaETailLog
+import Definitions.hex_c9.hex_df.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PTailLogOfMass
+import Definitions.hex_1e.hex_5e.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PListMono
+import Definitions.hex_0e.hex_63.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PListMonoRaise
+import Definitions.hex_0d.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PListMonoDens
+import Definitions.hex_27.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PLocDensContOnOpen
+import Definitions.hex_6d.hex_d9.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PMIntegrableOfDensLe
+import Definitions.hex_e1.hex_f3.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PMIntMonoOfDensLe
+import Definitions.hex_71.hex_48.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PRegSection
+import Definitions.hex_e1.hex_2f.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PRegYoDense
+import Definitions.hex_ee.hex_22.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PRegRCont
+import Definitions.hex_49.hex_d0.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PChartCont
+import Definitions.hex_e9.hex_3e.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBdEqHolo
+import Definitions.hex_5f.hex_f1.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PHyperplaneDivisible
+import Definitions.hex_a4.hex_50.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PCoordDivDivisible
+import Definitions.hex_38.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBdDivides
+import Definitions.hex_19.hex_72.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBdTransition
+import Definitions.hex_c9.hex_8d.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBdCocycle
+import Definitions.hex_11.hex_c1.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PLogNormHolo
+import Definitions.hex_71.hex_1c.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBdPartition
+import Definitions.hex_9c.hex_3b.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PIndicatorSmooth
+import Definitions.hex_d7.hex_89.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PNormSqSmooth
+import Definitions.hex_67.hex_ea.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBdWeight
+import Definitions.hex_eb.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBdMetric
+import Definitions.hex_b4.hex_02.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBdSectionProps
+import Definitions.hex_18.hex_bc.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBdNormCont
+import Definitions.hex_7c.hex_5c.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBddOnInner
+import Definitions.hex_64.hex_2e.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PBdComparison
+import Definitions.hex_0c.hex_71.Def_GroundTheory_HeightsAndTheta_Heights_AnalyticLimit_PTailShift
+import Definitions.hex_25.hex_ee.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_TailBound
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.ForSecondHalf
+open GroundTheory.Heights₂.Heights.AnalyticLimit
+
+theorem P2M_GroundTheory_Heights__Heights_ForSecondHalf_TailBound_of_lemmaETailMass_16e990dbe037 (h : LemmaETailMass.Statement) : TailBound.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«ForSecondHalf».«TailBound».«of_lemmaETailMass» := P2M_GroundTheory_Heights__Heights_ForSecondHalf_TailBound_of_lemmaETailMass_16e990dbe037

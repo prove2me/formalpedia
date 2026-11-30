@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_b7.hex_06.Thm_PI_NRCW_e_mem_X
+-- name    : PI.NRCW.e_mem_X
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-28T09:56:57.891784+00:00
+-- url     : https://prove2.me/theorems/b706c7e7-1f83-427d-9af3-58da2c63c02b
+-- title:
+--   NRCW: e mem X
+-- statement:
+--   The NRCW construction uses the e mem X property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/NormRepresentationChange/CoefXOfMemXS.lean#L53-L54
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/NormRepresentationChange/CoefXOfMemXS.lean#L53-L54
+
+import Mathlib
+import Definitions.hex_84.hex_12.Def_Formalism_PeriodIntegrals_PairValDefs
+import Definitions.hex_9b.hex_96.Def_Formalism_PeriodIntegrals_NormRepChange
+import Definitions.hex_a9.hex_ec.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_NormRepresentationChange_Development
+import Definitions.hex_05.hex_c4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_NormRepresentationChange_NlamFrameMem
+import Definitions.hex_4e.hex_81.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_NormRepresentationChange_CoefXOfMemXS
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Classical
+open PI PI.NRCW
+open NumberField Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat PI.PairValDefs
+variable {E : Type} [Field E] [NumberField E] [StarRing E] {S : HSpace E} {r : ℕ} {T : E}
+
+theorem PI.NRCW.e_mem_X (F : FlagG S r T) (a : Fin r) : F.e a ∈ F.X := by sorry

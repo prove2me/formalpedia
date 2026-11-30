@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.adelicUnitaryHaar_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-29T06:50:27.585799+00:00
+-- url     : https://prove2.me/submissions/58134652-4555-4b13-8c01-bdd96a2ec3f0
+
+import Mathlib
+import Definitions.hex_0a.hex_66.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_AdelicUnitaryHaarMeasure
+import Definitions.hex_7a.hex_32.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_AdelicUnitaryGroupStabilisersUnimodularStatement
+import Definitions.hex_49.hex_99.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ArchimedeanUnitaryGroupStabilisersUnimodularStatement
+import Definitions.hex_5a.hex_14.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_FiniteAdelicUnitaryGroupStabilizersUnimodularStatement
+import Definitions.hex_3c.hex_71.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LocalUnitaryGroupStabilizersUnimodularFinitePlacStatement
+import Definitions.hex_8c.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_UnitaryRationalPointsCountableDiscreteFundDomainStatement
+import Definitions.hex_b0.hex_44.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_IsCountableDiscreteWithFundDomainsRationalVectorStatement
+import Definitions.hex_7a.hex_af.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_AdelicUnitaryGroupHaarPropertiesProof
+import Theorems.hex_64.hex_17.Thm_GlobalTheory_T_adelic_unitaryGroup_stabilisers_unimodular
+import Theorems.hex_59.hex_c4.Thm_GlobalTheory_T_archimedean_unitaryGroup_stabilisers_unimodular
+import Theorems.hex_d4.hex_4a.Thm_GlobalTheory_T_finiteAdelicUnitaryGroup_stabilizers_unimodular
+import Theorems.hex_80.hex_91.Thm_GlobalTheory_T_isCountableDiscreteWithFundDomains_rationalVectorStabilizer
+import Theorems.hex_cf.hex_52.Thm_GlobalTheory_T_localUnitaryGroup_stabilizers_unimodular_finitePlace
+import Theorems.hex_ad.hex_dd.Thm_GlobalTheory_T_unitaryRationalPoints_countable_discrete_fundDomains_cm
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution : GlobalTheory.IndefiniteRowSideFullHecke.AdelicUnitaryHaarMeasure.AdelicUnitaryHaar := by
+  intro F E _ _ _ _ _ σ hσ M J hJ
+  exact ⟨GlobalTheory.T.adelic_unitaryGroup_stabilisers_unimodular F E σ hσ M J hJ, GlobalTheory.T.archimedean_unitaryGroup_stabilisers_unimodular F E σ hσ M J hJ,
+    GlobalTheory.T.finiteAdelicUnitaryGroup_stabilizers_unimodular F E σ hσ M J hJ, GlobalTheory.T.localUnitaryGroup_stabilizers_unimodular_finitePlace F E σ hσ M J hJ,
+    GlobalTheory.T.unitaryRationalPoints_countable_discrete_fundDomains_cm F E σ hσ M J hJ, GlobalTheory.T.isCountableDiscreteWithFundDomains_rationalVectorStabilizer F E σ hσ M J hJ⟩
+end GlobalTheory

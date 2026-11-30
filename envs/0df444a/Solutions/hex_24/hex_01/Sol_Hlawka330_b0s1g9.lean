@@ -1,0 +1,3700 @@
+-- Prove2me | solution 1 for Hlawka330.b0s1g9
+-- status  : ACCEPTED   (prove)
+-- author  : @DavidDenisov
+-- created : 2026-11-29T02:49:57.469435+00:00
+-- url     : https://prove2.me/submissions/1984dd13-49f5-4e60-96b7-cf3af3ef428d
+
+import Definitions.hex_67.hex_a4.Def_HlawkaSchatten_DiagonalConstruction_BoxHessian
+import Definitions.hex_c4.hex_c4.Def_HlawkaSchatten_DiagonalConstruction_Cyclic
+import Mathlib.Data.Real.Basic
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Analysis.Convex.SpecificFunctions.Pow
+import Definitions.hex_f1.hex_24.Def_HlawkaSchatten_DiagonalConstruction_Basic
+import Definitions.hex_a5.hex_4e.Def_HlawkaSchatten_DiagonalConstruction_Coordinates
+import Definitions.hex_db.hex_77.Def_HlawkaSchatten_DiagonalConstruction_Normalization
+import Definitions.hex_ce.hex_15.Def_HlawkaSchatten_DiagonalCutoff4_Localization
+import Definitions.hex_45.hex_33.Def_HlawkaSchatten_DiagonalCutoff6_Localization
+import Definitions.hex_f1.hex_3a.Def_HlawkaSchatten_GapComparison
+import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+import Mathlib.Analysis.MeanInequalities
+import Mathlib.Analysis.Normed.Lp.PiLp
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Tactic.Abel
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Topology.Order.Compact
+import Mathlib.Analysis.Calculus.Deriv.Abs
+import Mathlib.Analysis.Calculus.Deriv.Slope
+import Mathlib.Analysis.Convex.Function
+import Mathlib.Analysis.Normed.Module.Convex
+import Definitions.hex_0b.hex_49.Def_HlawkaSchatten_DiagonalConstruction_ScalarBounds
+import Mathlib.Analysis.Convex.Jensen
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Definitions.hex_40.hex_83.Def_HlawkaSchatten_DiagonalConstruction_Localization
+import Definitions.hex_da.hex_a2.Def_HlawkaSchatten_DiagonalConstruction_NormHessian
+import Mathlib.Analysis.InnerProductSpace.NormPow
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Definitions.hex_ee.hex_94.Def_HlawkaSchatten_DiagonalConstruction_BoxGeometry
+import Definitions.hex_da.hex_95.Def_HlawkaSchatten_DiagonalConstruction_BoxCoordinates
+import Mathlib.Tactic.GCongr
+import Definitions.hex_14.hex_9c.Def_HlawkaSchatten_DiagonalConstruction_BoxConvexity
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.Tactic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.Analysis.Calculus.Deriv.Pow
+
+set_option Elab.async false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedTactic false
+set_option maxRecDepth 14000
+set_option maxHeartbeats 30000000
+
+section
+
+open scoped BigOperators
+
+namespace HlawkaSchatten.MatrixCertificate
+
+noncomputable def quadratic {n : ℕ} (H : Fin n → Fin n → ℝ) (x : Fin n → ℝ) : ℝ :=
+  ∑ i, ∑ j, H i j * x i * x j
+
+def scaledSchur {n : ℕ} (A : Fin (n+1) → Fin (n+1) → ℤ) (i j : Fin n) : ℤ :=
+  A 0 0 * A i.succ j.succ - A 0 i.succ * A 0 j.succ
+
+def check : (n : ℕ) → (Fin n → Fin n → ℤ) → Bool
+  | 0, _ => true
+  | n+1, A => decide (0 < A 0 0) && check n (scaledSchur A)
+
+private theorem completeSquare {n : ℕ} (H : Fin (n+1) → Fin (n+1) → ℝ)
+    (hH : ∀ i j, H i j = H j i) (x : Fin (n+1) → ℝ) :
+    H 0 0 * quadratic H x =
+      (H 0 0 * x 0 + ∑ i : Fin n, H 0 i.succ * x i.succ)^2 +
+      quadratic (fun i j : Fin n => H 0 0 * H i.succ j.succ - H 0 i.succ * H 0 j.succ)
+        (fun i : Fin n => x i.succ) := by
+  let C := ∑ i : Fin n, H 0 i.succ*x i.succ
+  let D := ∑ i : Fin n, ∑ j : Fin n, H i.succ j.succ*x i.succ*x j.succ
+  have hr : (∑ j : Fin n, H 0 j.succ*x 0*x j.succ) = x 0*C := by
+    simp only [C, Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro j _
+    ring
+  have hc : (∑ i : Fin n, H i.succ 0*x i.succ*x 0) = x 0*C := by
+    simp only [C, Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro i _
+    rw [hH i.succ 0]
+    ring
+  have hsplit : quadratic H x = H 0 0*x 0*x 0+x 0*C+x 0*C+D := by
+    unfold quadratic
+    rw [Fin.sum_univ_succ]
+    simp_rw [Fin.sum_univ_succ,Finset.sum_add_distrib]
+    rw [hr,hc]
+    simp [D,add_assoc]
+  have hd' : (∑ i : Fin n, ∑ j : Fin n, H 0 0*H i.succ j.succ*x i.succ*x j.succ) = H 0 0*D := by
+    simp only [D,Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro i _
+    apply Finset.sum_congr rfl
+    intro j _
+    ring
+  have hc' : (∑ i : Fin n, ∑ j : Fin n, H 0 i.succ*H 0 j.succ*x i.succ*x j.succ) = C*C := by
+    simp only [C,Finset.sum_mul,Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro i _
+    apply Finset.sum_congr rfl
+    intro j _
+    ring
+  have hS : quadratic (fun i j : Fin n => H 0 0*H i.succ j.succ-H 0 i.succ*H 0 j.succ)
+      (fun i : Fin n => x i.succ) = H 0 0*D-C*C := by
+    simp only [quadratic,sub_mul,Finset.sum_sub_distrib,hd',hc']
+  rw [hsplit,hS]
+  change H 0 0*(H 0 0*x 0*x 0+x 0*C+x 0*C+D) = (H 0 0*x 0+C)^2+(H 0 0*D-C*C)
+  ring
+
+theorem sound (n : ℕ) (A : Fin n → Fin n → ℤ) (hA : ∀ i j, A i j = A j i)
+    (hcheck : check n A = true) (x : Fin n → ℝ) :
+    0 ≤ quadratic (fun i j => (A i j : ℝ)) x := by
+  induction n with
+  | zero => simp [quadratic]
+  | succ n ih =>
+      have recorded : (decide (0 < A 0 0) && check n (scaledSchur A)) = true := hcheck
+      have h := Bool.and_eq_true_iff.mp recorded
+      have ha : (0:ℝ) < (A 0 0 : ℝ) := by exact_mod_cast of_decide_eq_true h.1
+      have hS (i j : Fin n) : scaledSchur A i j = scaledSchur A j i := by
+        unfold scaledSchur
+        rw [hA i.succ j.succ,mul_comm (A 0 i.succ) (A 0 j.succ)]
+      have hq := ih (scaledSchur A) hS h.2 (fun i : Fin n => x i.succ)
+      simpa only [scaledSchur,Int.cast_sub,Int.cast_mul] using (show 0 ≤ quadratic _ x from by
+        refine nonneg_of_mul_nonneg_left ?_ ha
+        rw [mul_comm,completeSquare (fun i j => (A i j : ℝ)) (fun i j => by rw [hA i j]) x]
+        exact add_nonneg (sq_nonneg _) (by simpa only [scaledSchur,Int.cast_sub,Int.cast_mul] using hq))
+
+
+end HlawkaSchatten.MatrixCertificate
+end
+
+section
+
+/- Portions adapted from the accepted Prove2Me proofs e2a20870, 936285f6, 5be64096 and 80c17568 (Apache-2.0). -/
+/- Generic norm facts retain Apache-2.0 attribution to Ezzeri Esa,
+bwdaugherty and Yuxuan Xu. All new numerical implications are checked below. -/
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option maxRecDepth 10000
+set_option linter.unusedSimpArgs false
+namespace HlawkaSchatten.DiagonalConstruction
+
+variable {ι E : Type*} [Fintype ι] [NormedAddCommGroup E]
+
+/-- The coordinate `p`-norm is nonnegative. -/
+theorem lpNorm_nonneg (p : ℝ) (x : ι → E) : 0 ≤ lpNorm p x :=
+  Real.rpow_nonneg (Finset.sum_nonneg fun _ _ ↦ Real.rpow_nonneg (norm_nonneg _) _) _
+
+/-- The coordinate `p`-norm agrees with the `PiLp` norm. -/
+theorem lpNorm_eq_piLp {p : ℝ} (hp : 0 < p) (x : ι → E) :
+    lpNorm p x = ‖WithLp.toLp (ENNReal.ofReal p) x‖ := by
+  rw [PiLp.norm_eq_sum (by simpa only [ENNReal.toReal_ofReal hp.le] using hp)]
+  simp [lpNorm, ENNReal.toReal_ofReal hp.le]
+
+/-- The `p`-norm of zero is zero. -/
+@[simp]
+theorem lpNorm_zero {p : ℝ} (hp : 0 < p) : lpNorm p (0 : ι → E) = 0 := by
+  simp [lpNorm, hp.ne']
+
+/-- The `p`-norm is invariant under negation. -/
+@[simp]
+theorem lpNorm_neg (p : ℝ) (x : ι → E) : lpNorm p (-x) = lpNorm p x := by
+  simp [lpNorm]
+
+/-- Minkowski's inequality for the coordinate `p`-norm. -/
+theorem lpNorm_add {p : ℝ} (hp : 1 ≤ p) (x y : ι → E) :
+    lpNorm p (x + y) ≤ lpNorm p x + lpNorm p y := by
+  have hp0 : 0 < p := lt_of_lt_of_le zero_lt_one hp
+  let : Fact (1 ≤ ENNReal.ofReal p) := ⟨ENNReal.one_le_ofReal.mpr hp⟩
+  simpa only [lpNorm_eq_piLp hp0, ← WithLp.toLp_add] using
+    norm_add_le (WithLp.toLp (ENNReal.ofReal p) x) (WithLp.toLp (ENNReal.ofReal p) y)
+
+/-- Each coordinate norm is at most the `p`-norm. -/
+theorem norm_apply_le_lpNorm {p : ℝ} (hp : 1 ≤ p) (x : ι → E) (i : ι) :
+    ‖x i‖ ≤ lpNorm p x := by
+  have hp0 : 0 < p := lt_of_lt_of_le zero_lt_one hp
+  let : Fact (1 ≤ ENNReal.ofReal p) := ⟨ENNReal.one_le_ofReal.mpr hp⟩
+  rw [lpNorm_eq_piLp hp0]
+  exact PiLp.norm_apply_le (WithLp.toLp (ENNReal.ofReal p) x) i
+
+/-- Raising the `p`-norm to the `p`-th power recovers the sum of `p`-th powers. -/
+theorem lpNorm_rpow {p : ℝ} (hp : 0 < p) (x : ι → E) :
+    lpNorm p x ^ p = ∑ i, ‖x i‖ ^ p := by
+  unfold lpNorm
+  rw [← Real.rpow_mul (Finset.sum_nonneg fun i _ ↦ Real.rpow_nonneg (norm_nonneg _) _)]
+  rw [one_div_mul_cancel hp.ne', Real.rpow_one]
+
+/-- The `p`-norm vanishes iff the vector is zero. -/
+theorem lpNorm_eq_zero_iff {p : ℝ} (hp : 0 < p) (x : ι → E) :
+    lpNorm p x = 0 ↔ x = 0 := by
+  constructor
+  · intro h
+    have hs : (∑ i, ‖x i‖ ^ p) = 0 := by
+      rw [← lpNorm_rpow hp x, h, Real.zero_rpow hp.ne']
+    have hi := (Finset.sum_eq_zero_iff_of_nonneg
+      (fun i (_ : i ∈ Finset.univ) ↦ Real.rpow_nonneg (norm_nonneg (x i)) p)).mp hs
+    funext i
+    exact norm_eq_zero.mp ((Real.rpow_eq_zero (norm_nonneg (x i)) hp.ne').mp
+      (hi i (Finset.mem_univ i)))
+  · rintro rfl
+    exact lpNorm_zero hp
+
+/-- A nonzero vector has strictly positive `p`-norm. -/
+theorem lpNorm_pos {p : ℝ} (hp : 0 < p) {x : ι → E} (hx : x ≠ 0) :
+    0 < lpNorm p x :=
+  lt_of_le_of_ne (lpNorm_nonneg p x) (Ne.symm ((lpNorm_eq_zero_iff hp x).not.mpr hx))
+
+/-- The `p`-norm of a constant vector. -/
+theorem lpNorm_const {p : ℝ} (hp : 0 < p) (x : E) :
+    lpNorm p (fun _ : ι ↦ x) = (Fintype.card ι : ℝ) ^ (1 / p) * ‖x‖ := by
+  unfold lpNorm
+  simp only [Finset.sum_const, Finset.card_univ, nsmul_eq_mul]
+  rw [Real.mul_rpow (Nat.cast_nonneg _) (Real.rpow_nonneg (norm_nonneg _) _),
+    ← Real.rpow_mul (norm_nonneg x), mul_one_div_cancel hp.ne', Real.rpow_one]
+
+/-- The `p`-norm scales homogeneously. -/
+theorem lpNorm_smul [NormedSpace ℝ E] {p : ℝ} (hp : 0 < p)
+    (c : ℝ) (x : ι → E) : lpNorm p (c • x) = |c| * lpNorm p x := by
+  unfold lpNorm
+  simp only [Pi.smul_apply, norm_smul, Real.norm_eq_abs,
+    Real.mul_rpow (abs_nonneg c) (norm_nonneg _), ← Finset.mul_sum]
+  rw [Real.mul_rpow (Real.rpow_nonneg (abs_nonneg c) _)
+    (Finset.sum_nonneg fun i _ ↦ Real.rpow_nonneg (norm_nonneg (x i)) _),
+    ← Real.rpow_mul (abs_nonneg c), mul_one_div_cancel hp.ne', Real.rpow_one]
+
+/-- The coordinate `p`-norm is convex for `p ≥ 1`. -/
+theorem convexOn_lpNorm [NormedSpace ℝ E] {p : ℝ} (hp : 1 ≤ p) :
+    ConvexOn ℝ Set.univ (lpNorm p : (ι → E) → ℝ) := by
+  refine ⟨convex_univ, ?_⟩
+  intro x _ y _ a b ha hb _
+  have hp0 := zero_lt_one.trans_le hp
+  simpa only [lpNorm_smul hp0, abs_of_nonneg ha, abs_of_nonneg hb, smul_eq_mul]
+    using lpNorm_add hp (a • x) (b • y)
+
+/-- The coordinate `p`-norm is continuous. -/
+theorem continuous_lpNorm {p : ℝ} (hp : 0 < p) :
+    Continuous (lpNorm p : (ι → E) → ℝ) := by
+  exact (continuous_finsetSum _ fun i _ ↦
+    (continuous_apply i).norm.rpow_const (fun _ ↦ Or.inr hp.le)).rpow_const
+      (fun _ ↦ Or.inr (one_div_nonneg.mpr hp.le))
+
+/-- The `p`-norm is at most `n^(1/p) * M` when each coordinate norm is at most `M`. -/
+theorem lpNorm_le_card_root_mul {p M : ℝ} (hp : 0 < p) (hM : 0 ≤ M)
+    (x : ι → E) (hx : ∀ i, ‖x i‖ ≤ M) :
+    lpNorm p x ≤ (Fintype.card ι : ℝ) ^ (1 / p) * M := by
+  have hsum : (∑ i, ‖x i‖ ^ p) ≤ (Fintype.card ι : ℝ) * M ^ p := by
+    calc
+      _ ≤ ∑ _ : ι, M ^ p :=
+        Finset.sum_le_sum fun i _ ↦ Real.rpow_le_rpow (norm_nonneg _) (hx i) hp.le
+      _ = _ := by simp
+  have h := Real.rpow_le_rpow
+    (Finset.sum_nonneg fun i _ ↦ Real.rpow_nonneg (norm_nonneg (x i)) p)
+    hsum (one_div_nonneg.mpr hp.le)
+  rw [Real.mul_rpow (Nat.cast_nonneg _) (Real.rpow_nonneg hM _),
+    ← Real.rpow_mul hM, mul_one_div_cancel hp.ne', Real.rpow_one] at h
+  exact h
+
+/-- The `p`-norm of real coordinates equals the `p`-norm of their complex embeddings. -/
+theorem lpNorm_ofReal (p : ℝ) (x : ι → ℝ) :
+    lpNorm p (fun i ↦ (x i : ℂ)) = lpNorm p x := by
+  simp [lpNorm]
+
+/-- Appending zero coordinates does not change the `p`-norm. -/
+theorem lpNorm_fin_append_zero {p : ℝ} (hp : 0 < p) {n : ℕ}
+    (x : Fin n → E) (m : ℕ) :
+    lpNorm p (Fin.append x (0 : Fin m → E)) = lpNorm p x := by
+  simp [lpNorm, Fin.sum_univ_add, hp.ne']
+
+/-- A Hlawka constant in dimension `n` is also admissible in every lower dimension. -/
+theorem hasHlawkaConstant_fin_of_le {p C : ℝ} (hp : 0 < p)
+    {m n : ℕ} (hn : m ≤ n)
+    (hC : HasHlawkaConstant (lpNorm p : (Fin n → E) → ℝ) C) :
+    HasHlawkaConstant (lpNorm p : (Fin m → E) → ℝ) C := by
+  obtain ⟨k, rfl⟩ := Nat.exists_eq_add_of_le hn
+  intro x y z
+  have h := hC (Fin.append x (0 : Fin k → E))
+    (Fin.append y (0 : Fin k → E)) (Fin.append z (0 : Fin k → E))
+  have hadd (u v : Fin m → E) :
+      Fin.append u (0 : Fin k → E) + Fin.append v (0 : Fin k → E) =
+        Fin.append (u + v) (0 : Fin k → E) := by
+    ext i
+    refine Fin.addCases (fun j ↦ ?_) (fun j ↦ ?_) i <;> simp
+  simpa only [tripleGap, pairGapSum, pairGap, hadd, lpNorm_fin_append_zero hp] using h
+
+/-- A Hlawka constant in dimension `n ≥ 3` is admissible in dimension 3. -/
+theorem hasHlawkaConstant_fin_three_of_ge {p C : ℝ} (hp : 0 < p)
+    {n : ℕ} (hn : 3 ≤ n)
+    (hC : HasHlawkaConstant (lpNorm p : (Fin n → E) → ℝ) C) :
+    HasHlawkaConstant (lpNorm p : (Fin 3 → E) → ℝ) C :=
+  hasHlawkaConstant_fin_of_le hp hn hC
+
+/-- The `p`-norm is invariant under coordinate permutation. -/
+theorem lpNorm_comp_equiv {κ : Type*} [Fintype κ]
+    (p : ℝ) (x : κ → E) (e : ι ≃ κ) : lpNorm p (x ∘ e) = lpNorm p x := by
+  unfold lpNorm
+  congr 1
+  exact e.sum_comp (fun i ↦ ‖x i‖ ^ p)
+
+/-- The `p`-norm restricted to a subtype equals the full norm when unsupported entries vanish. -/
+theorem lpNorm_subtype {p : ℝ} (hp : 0 < p) (x : ι → E)
+    (P : ι → Prop) [DecidablePred P] (hx : ∀ i, ¬P i → x i = 0) :
+    lpNorm p (fun i : Subtype P ↦ x i.1) = lpNorm p x := by
+  unfold lpNorm
+  congr 1
+  have hzero : (∑ i : {i : ι // ¬P i}, ‖x i.1‖ ^ p) = 0 := by
+    exact Finset.sum_eq_zero fun i _ ↦ by simp [hx i.1 i.2, hp.ne']
+  rw [← Fintype.sum_subtype_add_sum_subtype P (fun i ↦ ‖x i‖ ^ p), hzero, add_zero]
+
+/-- A Hlawka constant in dimension 3 lifts to any index type of cardinality at most 3. -/
+theorem hasHlawkaConstant_of_card_le_three {p C : ℝ} (hp : 0 < p)
+    (hcard : Fintype.card ι ≤ 3)
+    (hC : HasHlawkaConstant (lpNorm p : (Fin 3 → E) → ℝ) C) :
+    HasHlawkaConstant (lpNorm p : (ι → E) → ℝ) C := by
+  let e := (Fintype.equivFin ι).symm
+  have hf := hasHlawkaConstant_fin_of_le hp hcard hC
+  intro x y z
+  have h := hf (x ∘ e) (y ∘ e) (z ∘ e)
+  have hadd (u v : ι → E) : u ∘ e + v ∘ e = (u + v) ∘ e := rfl
+  simpa only [tripleGap, pairGapSum, pairGap, hadd, lpNorm_comp_equiv] using h
+
+/-- The pair deficit is nonneg for `p ≥ 1` by Minkowski. -/
+theorem pairGap_nonneg {p : ℝ} (hp : 1 ≤ p) (x y : ι → E) :
+    0 ≤ pairGap (lpNorm p) x y := sub_nonneg.mpr (lpNorm_add hp x y)
+
+/-- The sum of pair deficits is nonneg for `p ≥ 1`. -/
+theorem pairGapSum_nonneg {p : ℝ} (hp : 1 ≤ p) (x y z : ι → E) :
+    0 ≤ pairGapSum (lpNorm p) x y z :=
+  add_nonneg (add_nonneg (pairGap_nonneg hp x y) (pairGap_nonneg hp x z))
+    (pairGap_nonneg hp y z)
+
+end HlawkaSchatten.DiagonalConstruction
+namespace HlawkaSchatten.DiagonalCutoff12
+theorem norm_cap_of_power_budget {p a U : ℝ} (hp : 0 < p) (ha : 0 ≤ a)
+    (hap : a ≤ p) (hU : 0 ≤ U) (b x : Fin 3 → ℝ)
+    (hb0 : ∀ i, 0 ≤ b i) (hb1 : ∀ i, b i ≤ 1)
+    (hx : ∀ i, |x i| ≤ U*b i) (hbudget : (∑ i, (b i)^a) ≤ 1) :
+    lpNorm p x ≤ U := by
+  have hs : (∑ i, (b i)^p) ≤ 1 :=
+    (Finset.sum_le_sum fun i _ => Real.rpow_le_rpow_of_exponent_ge'
+      (hb0 i) (hb1 i) ha hap).trans hbudget
+  have hsum : (∑ i, ‖x i‖^p) ≤ U^p := by
+    calc
+      _ ≤ ∑ i, U^p*(b i)^p := by
+        apply Finset.sum_le_sum
+        intro i _
+        rw [Real.norm_eq_abs, ← Real.mul_rpow hU (hb0 i)]
+        exact Real.rpow_le_rpow (abs_nonneg _) (hx i) hp.le
+      _ = U^p*(∑ i, (b i)^p) := by rw [Finset.mul_sum]
+      _ ≤ U^p*1 := mul_le_mul_of_nonneg_left hs (Real.rpow_nonneg hU p)
+      _ = U^p := mul_one _
+  have h := Real.rpow_le_rpow
+    (Finset.sum_nonneg fun i _ => Real.rpow_nonneg (norm_nonneg (x i)) p)
+    hsum (one_div_nonneg.mpr hp.le)
+  rw [one_div, Real.rpow_rpow_inv hU hp.ne'] at h
+  simpa only [lpNorm, one_div] using h
+end HlawkaSchatten.DiagonalCutoff12
+namespace HlawkaSchatten.DiagonalCutoff6
+theorem norm_cap_power_sum {p a C : ℝ} (hp : 0 < p) (ha : 0 ≤ a)
+    (hap : a ≤ p) (hC : 0 < C) (x : Fin 3 → ℝ)
+    (hx : ∀ i, |x i| ≤ C) (hbudget : (∑ i, |x i|^a) ≤ C^a) :
+    lpNorm p x ≤ C := by
+  apply HlawkaSchatten.DiagonalCutoff12.norm_cap_of_power_budget hp ha hap hC.le
+    (fun i => |x i|/C) x
+  · intro i; positivity
+  · intro i; exact (div_le_one hC).mpr (hx i)
+  · intro i; rw [mul_div_cancel₀ _ hC.ne']
+  · simp_rw [Real.div_rpow (abs_nonneg _) hC.le]
+    rw [← Finset.sum_div]
+    exact (div_le_one (Real.rpow_pos_of_pos hC a)).mpr hbudget
+end HlawkaSchatten.DiagonalCutoff6
+namespace HlawkaSchatten.DiagonalConstruction
+theorem cyclicA_pos {p t : ℝ} (ht : 0 ≤ t) : 0 < cyclicA p t := by
+  unfold cyclicA
+  exact Real.rpow_pos_of_pos (by positivity) _
+
+/-- The cyclic pair-sum norm is nonneg. -/
+theorem cyclicB_nonneg (p t : ℝ) : 0 ≤ cyclicB p t := by
+  unfold cyclicB
+  positivity
+
+/-- Raising `cyclicA` to the `p`-th power recovers `t^p + 2`. -/
+theorem cyclicA_rpow {p t : ℝ} (hp : 0 < p) (ht : 0 ≤ t) :
+    cyclicA p t ^ p = t ^ p + 2 := by
+  rw [cyclicA, ← Real.rpow_mul (by positivity : 0 ≤ t ^ p + 2),
+    one_div_mul_cancel hp.ne', Real.rpow_one]
+
+/-- Raising `cyclicB` to the `p`-th power recovers `2|1-t|^p + 2^p`. -/
+theorem cyclicB_rpow {p : ℝ} (hp : 0 < p) (t : ℝ) :
+    cyclicB p t ^ p = 2 * |1 - t| ^ p + (2 : ℝ) ^ p := by
+  rw [cyclicB, ← Real.rpow_mul (by positivity :
+    0 ≤ 2 * |1 - t| ^ p + (2 : ℝ) ^ p), one_div_mul_cancel hp.ne', Real.rpow_one]
+
+/-- The denominator of the cyclic ratio is strictly positive for `p > 1`. -/
+theorem cyclic_denominator_pos {p t : ℝ} (hp : 1 < p) (ht : 0 ≤ t) :
+    0 < 6 * cyclicA p t - 3 * cyclicB p t := by
+  have hp0 : 0 < p := zero_lt_one.trans hp
+  have habs : |1 - t| ^ p ≤ 1 + t ^ p := by
+    rcases le_total t 1 with h | h
+    · have hpow := Real.rpow_le_rpow (abs_nonneg (1 - t))
+        (show |1 - t| ≤ 1 by rw [abs_of_nonneg (sub_nonneg.mpr h)]; linarith) hp0.le
+      rw [Real.one_rpow] at hpow
+      linarith [Real.rpow_nonneg ht p]
+    · have hpow := Real.rpow_le_rpow (abs_nonneg (1 - t))
+        (show |1 - t| ≤ t by rw [abs_of_nonpos (sub_nonpos.mpr h)]; linarith) hp0.le
+      linarith
+  have htwo : (2 : ℝ) < (2 : ℝ) ^ p := by
+    simpa using Real.rpow_lt_rpow_of_exponent_lt (by norm_num : (1 : ℝ) < 2) hp
+  have hlt : cyclicB p t ^ p < (2 * cyclicA p t) ^ p := by
+    rw [cyclicB_rpow hp0, Real.mul_rpow (by norm_num) (cyclicA_pos ht).le,
+      cyclicA_rpow hp0 ht]
+    nlinarith [Real.rpow_nonneg ht p]
+  have h := (Real.rpow_lt_rpow_iff (cyclicB_nonneg p t)
+    (mul_nonneg (by norm_num) (cyclicA_pos ht).le) hp0).mp hlt
+  linarith
+
+/-- `cyclicA p` is continuous in `t`. -/
+theorem continuous_cyclicA {p : ℝ} (hp : 0 < p) : Continuous (cyclicA p) := by
+  exact ((Real.continuous_rpow_const hp.le).add continuous_const).rpow_const
+    (fun _ ↦ Or.inr (one_div_nonneg.mpr hp.le))
+
+/-- `cyclicB p` is continuous in `t`. -/
+theorem continuous_cyclicB {p : ℝ} (hp : 0 < p) : Continuous (cyclicB p) := by
+  apply Continuous.rpow_const _ (fun _ ↦ Or.inr (one_div_nonneg.mpr hp.le))
+  exact (continuous_const.mul
+    ((continuous_const.sub continuous_id).abs.rpow_const
+      (fun _ ↦ Or.inr hp.le))).add continuous_const
+
+/-- `cyclicRatio p` is continuous on `[0, ∞)`. -/
+theorem continuousOn_cyclicRatio {p : ℝ} (hp : 1 < p) :
+    ContinuousOn (cyclicRatio p) (Set.Ici 0) := by
+  have hp0 : 0 < p := zero_lt_one.trans hp
+  apply ContinuousOn.div
+  · exact ((continuous_const.mul (continuous_cyclicA hp0)).sub
+      (continuous_const.mul (continuous_const.sub continuous_id).abs)).continuousOn
+  · exact ((continuous_const.mul (continuous_cyclicA hp0)).sub
+      (continuous_const.mul (continuous_cyclicB hp0))).continuousOn
+  · intro t ht
+    exact (cyclic_denominator_pos hp ht).ne'
+
+/-- The cyclic constant is attained at some `t ∈ [1/2, 2]`. -/
+theorem cyclic_maximum_attained {p : ℝ} (hp : 1 < p) :
+    ∃ t ∈ Set.Icc (1 / 2 : ℝ) 2, cyclicRatio p t = cyclicConstant p := by
+  have hc := (continuousOn_cyclicRatio hp).mono
+    (show Set.Icc (1 / 2 : ℝ) 2 ⊆ Set.Ici 0 from fun t ht ↦ by
+      simp only [Set.mem_Ici]; linarith [ht.1])
+  obtain ⟨t, ht, heq⟩ := isCompact_Icc.exists_sSup_image_eq
+    (Set.nonempty_Icc.mpr (by norm_num : (1 / 2 : ℝ) ≤ 2)) hc
+  exact ⟨t, ht, heq.symm⟩
+
+/-- Every cyclic ratio on `[1/2, 2]` is at most `cyclicConstant p`. -/
+theorem cyclicRatio_le_constant {p t : ℝ} (hp : 1 < p)
+    (ht : t ∈ Set.Icc (1 / 2 : ℝ) 2) : cyclicRatio p t ≤ cyclicConstant p := by
+  have hc := (continuousOn_cyclicRatio hp).mono
+    (show Set.Icc (1 / 2 : ℝ) 2 ⊆ Set.Ici 0 from fun s hs ↦ by
+      simp only [Set.mem_Ici]; linarith [hs.1])
+  exact le_csSup (isCompact_Icc.image_of_continuousOn hc).bddAbove
+    (Set.mem_image_of_mem (cyclicRatio p) ht)
+
+/-- At `t = 2`, the cyclic ratio equals 1. -/
+theorem cyclicRatio_two (p : ℝ) : cyclicRatio p 2 = 1 := by
+  have hA : 0 < cyclicA p 2 := cyclicA_pos (by norm_num)
+  have hB : cyclicB p 2 = cyclicA p 2 := by
+    norm_num [cyclicA, cyclicB, add_comm]
+  rw [cyclicRatio, hB]
+  norm_num only [sub_self, abs_zero, mul_zero, sub_zero]
+  have hden : 6 * cyclicA p 2 - 3 * cyclicA p 2 = 3 * cyclicA p 2 := by ring
+  rw [hden, div_self (by positivity)]
+
+/-- The cyclic constant is at least 1. -/
+theorem one_le_cyclicConstant {p : ℝ} (hp : 1 < p) : 1 ≤ cyclicConstant p := by
+  rw [← cyclicRatio_two p]
+  exact cyclicRatio_le_constant hp (by norm_num)
+
+
+end HlawkaSchatten.DiagonalConstruction
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff6
+
+namespace HlawkaSchatten.DiagonalCutoff4
+
+theorem cyclicA_eq_norm {p t : ℝ} (ht : 0 ≤ t) :
+    cyclicA p t = lpNorm p ![t,1,1] := by
+  simp only [cyclicA,lpNorm,Fin.sum_univ_three]
+  congr 1
+  change t^p+2=‖t‖^p+‖(1:ℝ)‖^p+‖(1:ℝ)‖^p
+  simp [Real.norm_eq_abs,abs_of_nonneg ht]
+  ring
+
+theorem cyclicB_eq_norm (p t : ℝ) :
+    cyclicB p t = lpNorm p ![2,1-t,1-t] := by
+  simp only [cyclicB,lpNorm,Fin.sum_univ_three]
+  congr 1
+  change 2*|1-t|^p+2^p=‖(2:ℝ)‖^p+‖1-t‖^p+‖1-t‖^p
+  norm_num only [Real.norm_eq_abs,abs_of_pos (by norm_num : (0:ℝ)<2)]
+  ring
+
+/-- A witness bound retaining the small positive tails in the pair norm. -/
+theorem cyclicConstant_lower_from_bounds {p k t AU CU BL : ℝ}
+    (hp : 1 < p) (ht : t ∈ Set.Icc (1/2 : ℝ) 2) (hk : 1/2 ≤ k)
+    (hA : cyclicA p t ≤ AU) (hC : (3 : ℝ)^(1/p) ≤ CU) (hB : BL ≤ cyclicB p t)
+    (hmargin : (6*k-3)*AU+CU*(2-t) < 3*k*BL) :
+    k < cyclicConstant p := by
+  have hden := cyclic_denominator_pos hp (show 0 ≤ t by linarith [ht.1])
+  have h1 := mul_le_mul_of_nonneg_left hA (show 0 ≤ 6*k-3 by linarith)
+  have h2 := mul_le_mul_of_nonneg_right hC (show 0 ≤ 2-t by linarith [ht.2])
+  have h3 := mul_le_mul_of_nonneg_left hB (show 0 ≤ 3*k by linarith)
+  have hratio : k < cyclicRatio p t := by
+    rw [cyclicRatio,abs_of_nonneg (show 0 ≤ 2-t by linarith [ht.2]),lt_div_iff₀ hden]
+    nlinarith only [h1,h2,h3,hmargin]
+  exact hratio.trans_le (cyclicRatio_le_constant hp ht)
+
+/-- An affine supporting line for the singleton norm and a uniform pair cap
+give a one-dimensional interval bound for the cyclic quotient. -/
+theorem cyclicRatio_upper_from_affine {p t K alpha beta CL BU : ℝ}
+    (hp : 1 < p) (ht : t ∈ Set.Icc (1/2 : ℝ) 2) (hK : 1/2 ≤ K)
+    (hA : alpha*t+beta ≤ cyclicA p t) (hC : CL ≤ (3 : ℝ)^(1/p))
+    (hB : cyclicB p t ≤ BU)
+    (hmargin : 3*K*BU ≤ (6*K-3)*(alpha*t+beta)+CL*(2-t)) :
+    cyclicRatio p t ≤ K := by
+  have hden := cyclic_denominator_pos hp (show 0 ≤ t by linarith [ht.1])
+  have h1 := mul_le_mul_of_nonneg_left hA (show 0 ≤ 6*K-3 by linarith)
+  have h2 := mul_le_mul_of_nonneg_right hC (show 0 ≤ 2-t by linarith [ht.2])
+  have h3 := mul_le_mul_of_nonneg_left hB (show 0 ≤ 3*K by linarith)
+  rw [cyclicRatio,abs_of_nonneg (show 0 ≤ 2-t by linarith [ht.2]),div_le_iff₀ hden]
+  nlinarith only [h1,h2,h3,hmargin]
+
+theorem cyclicConstant_upper_of_ratios {p K : ℝ} (hp : 1 < p)
+    (h : ∀ t ∈ Set.Icc (1/2 : ℝ) 2, cyclicRatio p t ≤ K) :
+    cyclicConstant p ≤ K := by
+  obtain ⟨t,ht,he⟩ := cyclic_maximum_attained hp
+  rw [← he]
+  exact h t ht
+
+theorem cyclicA_cap_from_power {p a t C : ℝ}
+    (hp : 0 < p) (ha : 0 ≤ a) (hap : a ≤ p)
+    (ht : 0 ≤ t) (htC : t ≤ C) (hC : 1 ≤ C)
+    (hbudget : t^a+2 ≤ C^a) : cyclicA p t ≤ C := by
+  rw [cyclicA_eq_norm ht]
+  apply norm_cap_power_sum hp ha hap (by linarith)
+  · intro i; fin_cases i <;> simp [abs_of_nonneg ht] <;> linarith
+  · simp [Fin.sum_univ_three,abs_of_nonneg ht]
+    nlinarith only [hbudget]
+
+theorem cyclicB_cap_from_power {p a t H C : ℝ}
+    (hp : 0 < p) (ha : 0 ≤ a) (hap : a ≤ p)
+    (hH : 0 ≤ H) (hHC : H ≤ C) (hC : 2 ≤ C) (ht : |1-t| ≤ H)
+    (hbudget : (2 : ℝ)^a+2*H^a ≤ C^a) : cyclicB p t ≤ C := by
+  rw [cyclicB_eq_norm]
+  apply norm_cap_power_sum hp ha hap (by linarith)
+  · intro i; fin_cases i <;> simp <;> linarith
+  · have htail := Real.rpow_le_rpow (abs_nonneg (1-t)) ht ha
+    simp [Fin.sum_univ_three]
+    nlinarith only [htail,hbudget]
+
+end HlawkaSchatten.DiagonalCutoff4
+namespace HlawkaSchatten.DiagonalCutoff4
+def permutation3 : Fin 6 → Equiv.Perm (Fin 3) := ![
+  Equiv.refl _, Equiv.swap 1 2, Equiv.swap 0 1,
+  (Equiv.swap 1 2).trans (Equiv.swap 0 1),
+  (Equiv.swap 0 1).trans (Equiv.swap 1 2), Equiv.swap 0 2]
+
+end HlawkaSchatten.DiagonalCutoff4
+namespace HlawkaSchatten.DiagonalCutoff4
+theorem lpNorm_antitone_exponent_three {p q : ℝ} (hp : 1 ≤ p) (hpq : p ≤ q)
+    (X : Fin 3 → ℝ) : lpNorm q X ≤ lpNorm p X := by
+  by_cases hX : X = 0
+  · simp [hX,lpNorm_zero (show 0 < p by linarith),lpNorm_zero (show 0 < q by linarith)]
+  have hp₀ : 0 < p := by linarith
+  have hN := lpNorm_pos hp₀ hX
+  apply HlawkaSchatten.DiagonalCutoff12.norm_cap_of_power_budget (a := p)
+    (hp₀.trans_le hpq) hp₀.le hpq hN.le (fun i => |X i| / lpNorm p X) X
+  · intro i; positivity
+  · intro i; apply (div_le_one hN).mpr
+    simpa only [Real.norm_eq_abs] using norm_apply_le_lpNorm hp X i
+  · intro i; rw [mul_div_cancel₀ _ hN.ne']
+  · simp_rw [Real.div_rpow (abs_nonneg _) hN.le, ← Finset.sum_div]
+    rw [lpNorm_rpow hp₀]
+    simp only [Real.norm_eq_abs]
+    have hm : (∑ i : Fin 3, |X i| ^ p) ≠ 0 := by
+      rw [← show lpNorm p X ^ p = ∑ i : Fin 3, |X i| ^ p by simpa [Real.norm_eq_abs] using lpNorm_rpow hp₀ X]
+      positivity
+    rw [div_self hm]
+
+end HlawkaSchatten.DiagonalCutoff4
+end
+
+section
+
+
+/- Derivative facts adapted from the Prove2Me submissions 4753aff4-c621-4df6-9535-63c865f87fd0
+   and de577b6b-0253-45ac-9b17-ccf002bb69a6. Authors Ezzeri Esa, bwdaugherty and Yuxuan Xu.
+   Distributed under Apache-2.0. -/
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction
+open Set Filter Topology
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+namespace HlawkaSchatten.DiagonalConstruction
+
+variable {ι : Type*} [Fintype ι]
+
+/-- The power sum is nonneg. -/
+theorem powerSum_nonneg (p : ℝ) (v : ι → ℝ) : 0 ≤ powerSum p v :=
+  Finset.sum_nonneg fun i _ ↦ Real.rpow_nonneg (abs_nonneg (v i)) p
+
+/-- The power sum equals the `p`-norm raised to `p`. -/
+theorem powerSum_eq_lpNorm_rpow {p : ℝ} (hp : 0 < p) (v : ι → ℝ) :
+    powerSum p v = lpNorm p v ^ p := by
+  rw [lpNorm_rpow hp]
+  rfl
+
+/-- The power sum is strictly positive for nonzero `v`. -/
+theorem powerSum_pos {p : ℝ} (hp : 0 < p) {v : ι → ℝ} (hv : v ≠ 0) : 0 < powerSum p v := by
+  rw [powerSum_eq_lpNorm_rpow hp]
+  exact Real.rpow_pos_of_pos (lpNorm_pos hp hv) p
+
+omit [Fintype ι] in
+private theorem abs_rpow_mul_sq {q : ℝ} (hq : 0 < q) (x : ℝ) :
+    |x| ^ q * x ^ 2 = |x| ^ (q + 2) := by
+  by_cases hx : x = 0
+  · simp [hx, hq.ne', show q + 2 ≠ 0 by linarith]
+  · rw [← sq_abs, ← Real.rpow_two, ← Real.rpow_add (abs_pos.mpr hx)]
+
+/-- The quadratic form at `h = v` equals the power sum. -/
+theorem powerQuad_self {p : ℝ} (hp : 2 < p) (v : ι → ℝ) :
+    powerQuad p v v = powerSum p v := by
+  unfold powerQuad powerSum
+  apply Finset.sum_congr rfl
+  intro i _
+  simpa only [sub_add_cancel] using abs_rpow_mul_sq (by linarith : 0 < p - 2) (v i)
+
+/-- The power residual decomposes into radial and tangential parts. -/
+theorem powerResidual_eq {p : ℝ} (hp : 2 < p) (v h : ι → ℝ) (a : ℝ) :
+    powerResidual p v h a = powerQuad p v h - 2 * a * powerPair p v h + a ^ 2 * powerSum p v := by
+  rw [← powerQuad_self hp v]
+  simp only [powerResidual, powerQuad, powerPair, Finset.mul_sum, ← Finset.sum_sub_distrib,
+    ← Finset.sum_add_distrib]
+  apply Finset.sum_congr rfl
+  intro i _
+  ring
+
+/-- The optimal radial coefficient minimizes the residual. -/
+theorem powerResidual_radial {p : ℝ} (hp : 2 < p) (v h : ι → ℝ) (hv : v ≠ 0) :
+    powerResidual p v h (radialCoefficient p v h) =
+      powerQuad p v h - powerPair p v h ^ 2 / powerSum p v := by
+  rw [powerResidual_eq hp, radialCoefficient]
+  field_simp [(powerSum_pos (by linarith : 0 < p) hv).ne']
+  ring
+
+/-- The residual at the optimal coefficient is minimal. -/
+theorem powerResidual_min {p : ℝ} (hp : 2 < p) (v h : ι → ℝ) (hv : v ≠ 0) (a : ℝ) :
+    powerResidual p v h (radialCoefficient p v h) ≤ powerResidual p v h a := by
+  have hS := powerSum_pos (by linarith : 0 < p) hv
+  rw [powerResidual_radial hp v h hv, powerResidual_eq hp]
+  have hn := mul_nonneg hS.le (sq_nonneg (a - powerPair p v h / powerSum p v))
+  have hmul : powerSum p v * (powerPair p v h / powerSum p v) = powerPair p v h :=
+    mul_div_cancel₀ _ hS.ne'
+  have hmul2 : powerSum p v * (powerPair p v h / powerSum p v) ^ 2 =
+      powerPair p v h ^ 2 / powerSum p v := by field_simp
+  nlinarith [congrArg (fun x : ℝ ↦ a * x) hmul]
+
+/-- The power residual is nonneg. -/
+theorem powerResidual_nonneg (p : ℝ) (v h : ι → ℝ) (a : ℝ) : 0 ≤ powerResidual p v h a :=
+  Finset.sum_nonneg fun i _ ↦ mul_nonneg
+    (Real.rpow_nonneg (abs_nonneg (v i)) (p - 2)) (sq_nonneg (h i - a * v i))
+
+/-- The norm Hessian is nonneg for `p ≥ 1`. -/
+theorem normHessian_nonneg {p : ℝ} (hp : 1 ≤ p) (v h : ι → ℝ) : 0 ≤ normHessian p v h :=
+  mul_nonneg (mul_nonneg (sub_nonneg.mpr hp) (Real.rpow_nonneg (powerSum_nonneg p v) _))
+    (powerResidual_nonneg p v h _)
+
+/-- The norm Hessian is bounded by the power residual. -/
+theorem normHessian_le_residual {p : ℝ} (hp : 2 < p) (v h : ι → ℝ) (hv : v ≠ 0) (a : ℝ) :
+    normHessian p v h ≤ (p - 1) * powerSum p v ^ (1 / p - 1) * powerResidual p v h a := by
+  exact mul_le_mul_of_nonneg_left (powerResidual_min hp v h hv a)
+    (mul_nonneg (by linarith) (Real.rpow_nonneg (powerSum_nonneg p v) _))
+
+omit [Fintype ι] in
+private theorem hasDerivAt_abs_power_slope {p : ℝ} (hp : 2 < p) (x : ℝ) :
+    HasDerivAt (fun x : ℝ ↦ |x| ^ (p - 2) * x) ((p - 1) * |x| ^ (p - 2)) x := by
+  have hq : 0 < p-2 := by linarith
+  by_cases hx : x = 0
+  · subst x
+    rw [hasDerivAt_iff_tendsto_slope_zero]
+    have he : (fun t : ℝ ↦ t⁻¹ • (|0+t|^(p-2)*(0+t)-|0|^(p-2)*0)) =
+        (fun t : ℝ ↦ |t|^(p-2)) := by
+      funext t
+      by_cases ht : t = 0
+      · simp [ht,Real.zero_rpow hq.ne']
+      · simp only [zero_add,mul_zero,sub_zero,smul_eq_mul]
+        field_simp
+    rw [he]
+    have hc : ContinuousAt (fun t : ℝ ↦ |t|^(p-2)) 0 :=
+      continuousAt_id.abs.rpow_const (Or.inr hq.le)
+    simpa [Real.zero_rpow hq.ne'] using hc.tendsto.mono_left nhdsWithin_le_nhds
+  · have h := ((hasDerivAt_abs hx).rpow_const (p := p-2)
+      (Or.inl (abs_pos.mpr hx).ne')).mul (hasDerivAt_id x)
+    have he : |x|^(p-2-1)*|x| = |x|^(p-2) := by
+      rw [← Real.rpow_add_one (abs_pos.mpr hx).ne']
+      congr 1
+      ring
+    have hsign : (SignType.sign x : ℝ)*x = |x| := by
+      rcases lt_or_gt_of_ne hx with hn | hp
+      · simp [hn, abs_of_neg hn]
+      · simp [hp, abs_of_pos hp]
+    have hd : ((SignType.sign x : ℝ)*(p-2)*|x|^(p-2-1))*x+|x|^(p-2)*1 =
+        (p-1)*|x|^(p-2) := by
+      calc
+        _ = (p-2)*(|x|^(p-2-1)*((SignType.sign x : ℝ)*x))+|x|^(p-2) := by ring
+        _ = (p-1)*|x|^(p-2) := by rw [hsign,he]; ring
+    convert! h using 1
+    simpa only [id_eq] using hd.symm
+
+
+/-- Differentiability of the power sum along a line. -/
+theorem hasDerivAt_powerSum_line {p : ℝ} (hp : 1 < p) (v h : ι → ℝ) (t : ℝ) :
+    HasDerivAt (fun s : ℝ ↦ powerSum p (v + s • h))
+      (p * powerPair p (v + t • h) h) t := by
+  have hi (i : ι) : HasDerivAt (fun s : ℝ ↦ |v i + s * h i| ^ p)
+      (p * |v i + t * h i| ^ (p - 2) * (v i + t * h i) * h i) t := by
+    simpa only [one_mul, id_eq, Function.comp_def] using
+      (hasDerivAt_abs_rpow _ hp).comp t (((hasDerivAt_id t).mul_const (h i)).const_add (v i))
+  simpa only [powerSum, powerPair, Pi.add_apply, Pi.smul_apply, smul_eq_mul, Finset.mul_sum,
+    mul_assoc] using HasDerivAt.fun_sum (u := Finset.univ) (fun i _ ↦ hi i)
+
+/-- Differentiability of the first-order form along a line. -/
+theorem hasDerivAt_powerPair_line {p : ℝ} (hp : 2 < p) (v h : ι → ℝ) (t : ℝ) :
+    HasDerivAt (fun s : ℝ ↦ powerPair p (v + s • h) h)
+      ((p - 1) * powerQuad p (v + t • h) h) t := by
+  have hi (i : ι) := ((hasDerivAt_abs_power_slope hp (v i + t * h i)).comp t
+    (((hasDerivAt_id t).mul_const (h i)).const_add (v i))).mul_const (h i)
+  simpa only [powerPair, powerQuad, Pi.add_apply, Pi.smul_apply, smul_eq_mul, Finset.mul_sum,
+    pow_two, mul_assoc, Function.comp_def, id_eq, one_mul] using
+      HasDerivAt.fun_sum (u := Finset.univ) (fun i _ ↦ hi i)
+
+/-- Differentiability of the `p`-norm along a line. -/
+theorem hasDerivAt_lpNorm_line {p : ℝ} (hp : 1 < p) (v h : ι → ℝ) (t : ℝ)
+    (hv : v + t • h ≠ 0) :
+    HasDerivAt (fun s : ℝ ↦ lpNorm p (v + s • h)) (normSlope p (v + t • h) h) t := by
+  have hp0 := zero_lt_one.trans hp
+  have hh := (hasDerivAt_powerSum_line hp v h t).rpow_const (p := 1 / p)
+    (Or.inl (powerSum_pos hp0 hv).ne')
+  have he : p * powerPair p (v + t • h) h * (1 / p) * powerSum p (v + t • h) ^ (1 / p - 1) =
+      normSlope p (v + t • h) h := by
+    unfold normSlope
+    field_simp
+  convert hh using 1
+  · rfl
+  · exact he.symm
+
+/-- Differentiability of the norm slope along a line. -/
+theorem hasDerivAt_normSlope_line {p : ℝ} (hp : 2 < p) (v h : ι → ℝ) (t : ℝ)
+    (hv : v + t • h ≠ 0) :
+    HasDerivAt (fun s : ℝ ↦ normSlope p (v + s • h) h) (normHessian p (v + t • h) h) t := by
+  have hp0 : 0 < p := by linarith
+  have hS := powerSum_pos hp0 hv
+  have hh := ((hasDerivAt_powerSum_line (by linarith) v h t).rpow_const (p := 1 / p - 1)
+    (Or.inl hS.ne')).mul (hasDerivAt_powerPair_line hp v h t)
+  have hpow : powerSum p (v + t • h) ^ (1 / p - 1 - 1) =
+      powerSum p (v + t • h) ^ (1 / p - 1) / powerSum p (v + t • h) := by
+    rw [Real.rpow_sub hS, Real.rpow_one]
+  have he : (p * powerPair p (v + t • h) h * (1 / p - 1) *
+      powerSum p (v + t • h) ^ (1 / p - 1 - 1)) * powerPair p (v + t • h) h +
+      powerSum p (v + t • h) ^ (1 / p - 1) * ((p - 1) * powerQuad p (v + t • h) h) =
+        normHessian p (v + t • h) h := by
+    rw [normHessian, powerResidual_radial (by linarith) _ _ hv, hpow]
+    field_simp
+    ring
+  rwa [he] at hh
+
+/-- The first-order form with a radial correction. -/
+theorem powerPair_sub_smul {p : ℝ} (hp : 2 < p) (v h : ι → ℝ) (a : ℝ) :
+    powerPair p v (h - a • v) = powerPair p v h - a * powerSum p v := by
+  rw [← powerQuad_self hp v]
+  simp only [powerPair, powerQuad, Pi.sub_apply, Pi.smul_apply, smul_eq_mul,
+    Finset.mul_sum, ← Finset.sum_sub_distrib]
+  exact Finset.sum_congr rfl fun i _ ↦ by ring
+
+/-- The norm Hessian with a radial correction. -/
+theorem normHessian_sub_smul {p : ℝ} (hp : 2 < p) (v h : ι → ℝ) (hv : v ≠ 0) (a : ℝ) :
+    normHessian p v (h - a • v) = normHessian p v h := by
+  simp only [normHessian, powerResidual_radial hp v _ hv, powerPair_sub_smul hp]
+  congr 1
+  have hquad : powerQuad p v (h - a • v) = powerResidual p v h a := rfl
+  rw [hquad, powerResidual_eq hp]
+  field_simp [(powerSum_pos (by linarith : 0 < p) hv).ne']
+  ring
+
+/-- The `(p-1)/p`-th power of the power sum root. -/
+theorem powerSum_root_pred {p : ℝ} (hp : 0 < p) (v : ι → ℝ) :
+    powerSum p v ^ (1 / p - 1) = (lpNorm p v ^ (p - 1))⁻¹ := by
+  rw [powerSum_eq_lpNorm_rpow hp, ← Real.rpow_mul (lpNorm_nonneg p v),
+    show p * (1 / p - 1) = -(p - 1) by field_simp; ring,
+    Real.rpow_neg (lpNorm_nonneg p v)]
+
+/-- The norm Hessian as a ratio of quadratic form to power sum. -/
+theorem normHessian_eq_div {p : ℝ} (hp : 0 < p) (v h : ι → ℝ) :
+    normHessian p v h = (p - 1) / lpNorm p v ^ (p - 1) *
+      powerResidual p v h (radialCoefficient p v h) := by
+  rw [normHessian, powerSum_root_pred hp]
+  rfl
+
+end HlawkaSchatten.DiagonalConstruction
+
+namespace HlawkaSchatten.DiagonalRealBundle
+open HlawkaSchatten.DiagonalConstruction
+theorem totalTriple_eq (X : Triple) : totalTriple X = X 0 + X 1 + X 2 := by
+  simp [totalTriple, Fin.sum_univ_three]
+/-- The deficit expressed in terms of power sums. -/
+theorem tripleDeficit_eq_sums (p K : ℝ) (X : Triple) :
+    tripleDeficit p K X = (2 * K - 1) * (∑ j, lpNorm p (X j)) +
+      lpNorm p (totalTriple X) - K * (∑ j, lpNorm p (pairTriple X j)) := by
+  simp only [tripleDeficit, hlawkaDeficit, totalTriple_eq, pairTriple, Fin.sum_univ_three,
+    Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, Matrix.head_cons,
+    Matrix.tail_cons]
+  ring
+
+/-- The total of a linearly perturbed triple. -/
+theorem totalTriple_add_smul (X Z : Triple) (t : ℝ) :
+    totalTriple (X + t • Z) = totalTriple X + t • totalTriple Z := by
+  simp [totalTriple, Finset.sum_add_distrib, Finset.smul_sum]
+
+/-- The pairs of a linearly perturbed triple. -/
+theorem pairTriple_add_smul (X Z : Triple) (t : ℝ) :
+    pairTriple (X + t • Z) = pairTriple X + t • pairTriple Z := by
+  ext j i
+  fin_cases j <;> simp [pairTriple] <;> ring
+
+/-- Differentiability of the deficit along a line. -/
+theorem hasDerivAt_tripleDeficit_line {p : ℝ} (hp : 1 < p) (K : ℝ) (X Z : Triple) (t : ℝ)
+    (hcol0 : ∀ j, (X + t • Z) j ≠ 0)
+    (htotal0 : totalTriple (X + t • Z) ≠ 0)
+    (hpair0 : ∀ j, pairTriple (X + t • Z) j ≠ 0) :
+    HasDerivAt (fun s : ℝ ↦ tripleDeficit p K (X + s • Z))
+      (deficitSlope p K (X + t • Z) Z) t := by
+  have hcol (j : Fin 3) := hasDerivAt_lpNorm_line hp (X j) (Z j) t
+    (hcol0 j)
+  have htotal := hasDerivAt_lpNorm_line hp (totalTriple X) (totalTriple Z) t
+    (by rw [← totalTriple_add_smul]; exact htotal0)
+  have hpair (j : Fin 3) := hasDerivAt_lpNorm_line hp (pairTriple X j) (pairTriple Z j) t
+    (by change (pairTriple X + t • pairTriple Z) j ≠ 0
+        rw [← pairTriple_add_smul]; exact hpair0 j)
+  have h := (((HasDerivAt.fun_sum (u := Finset.univ) (fun j _ ↦ hcol j)).const_mul (2 * K - 1)).add
+    htotal).sub ((HasDerivAt.fun_sum (u := Finset.univ) (fun j _ ↦ hpair j)).const_mul K)
+  convert! h using 1 <;>
+    simp only [tripleDeficit_eq_sums, deficitSlope, totalTriple_add_smul, pairTriple_add_smul,
+      Pi.add_apply, Pi.smul_apply]
+  rfl
+
+/-- Differentiability of the deficit slope along a line. -/
+theorem hasDerivAt_deficitSlope_line {p : ℝ} (hp : 2 < p) (K : ℝ) (X Z : Triple) (t : ℝ)
+    (hcol0 : ∀ j, (X + t • Z) j ≠ 0)
+    (htotal0 : totalTriple (X + t • Z) ≠ 0)
+    (hpair0 : ∀ j, pairTriple (X + t • Z) j ≠ 0) :
+    HasDerivAt (fun s : ℝ ↦ deficitSlope p K (X + s • Z) Z)
+      (deficitHessian p K (X + t • Z) Z) t := by
+  have hcol (j : Fin 3) := hasDerivAt_normSlope_line hp (X j) (Z j) t
+    (hcol0 j)
+  have htotal := hasDerivAt_normSlope_line hp (totalTriple X) (totalTriple Z) t
+    (by rw [← totalTriple_add_smul]; exact htotal0)
+  have hpair (j : Fin 3) := hasDerivAt_normSlope_line hp (pairTriple X j) (pairTriple Z j) t
+    (by change (pairTriple X + t • pairTriple Z) j ≠ 0
+        rw [← pairTriple_add_smul]; exact hpair0 j)
+  have h := (((HasDerivAt.fun_sum (u := Finset.univ) (fun j _ ↦ hcol j)).const_mul (2 * K - 1)).add
+    htotal).sub ((HasDerivAt.fun_sum (u := Finset.univ) (fun j _ ↦ hpair j)).const_mul K)
+  convert! h using 1 <;>
+    simp only [deficitSlope, deficitHessian, totalTriple_add_smul, pairTriple_add_smul,
+      Pi.add_apply, Pi.smul_apply]
+  rfl
+
+/-- Continuity of the deficit functional. -/
+theorem continuous_tripleDeficit {p : ℝ} (hp : 0 < p) (K : ℝ) :
+    Continuous (tripleDeficit p K) := by
+  have hc (j : Fin 3) : Continuous (fun X : Triple ↦ lpNorm p (X j)) :=
+    (continuous_lpNorm hp).comp (continuous_apply j)
+  have ht : Continuous (fun X : Triple ↦ lpNorm p (X 0 + X 1 + X 2)) :=
+    (continuous_lpNorm hp).comp
+      (((continuous_apply 0).add (continuous_apply 1)).add (continuous_apply 2))
+  have hpairs (j k : Fin 3) : Continuous (fun X : Triple ↦ lpNorm p (X j + X k)) :=
+    (continuous_lpNorm hp).comp ((continuous_apply j).add (continuous_apply k))
+  exact ((continuous_const.mul (((hc 0).add (hc 1)).add (hc 2))).add ht).sub
+    (continuous_const.mul (((hpairs 0 1).add (hpairs 0 2)).add (hpairs 1 2)))
+end HlawkaSchatten.DiagonalRealBundle
+
+open scoped BigOperators
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction
+namespace HlawkaSchatten.HessianCertificate
+
+noncomputable def crossSquare (p : ℝ) (v z : Fin 3 → ℝ) (i j : Fin 3) : ℝ :=
+  |v i|^(p-2)*|v j|^(p-2)*(v i*z j-v j*z i)^2
+
+noncomputable def crossSum (p : ℝ) (v z : Fin 3 → ℝ) : ℝ :=
+  crossSquare p v z 0 1+crossSquare p v z 0 2+crossSquare p v z 1 2
+
+theorem crossSum_eq {p : ℝ} (hp : 2 < p) (v z : Fin 3 → ℝ) :
+    crossSum p v z = powerSum p v*powerQuad p v z-powerPair p v z^2 := by
+  rw [← powerQuad_self hp v]
+  simp only [crossSum,crossSquare,powerQuad,powerPair,Fin.sum_univ_three]
+  ring
+
+theorem normHessian_cross {p : ℝ} (hp : 2 < p) (v z : Fin 3 → ℝ) (hv : v ≠ 0) :
+    normHessian p v z = (p-1)*(crossSum p v z / powerSum p v^(2-1/p)) := by
+  have hs := powerSum_pos (by linarith only [hp] : 0 < p) hv
+  have hres : powerResidual p v z (radialCoefficient p v z) = crossSum p v z/powerSum p v := by
+    rw [powerResidual_radial hp v z hv,crossSum_eq hp]
+    field_simp [hs.ne']
+  rw [normHessian,hres]
+  have hpow : powerSum p v^(1/p-1) / powerSum p v = 1 / powerSum p v^(2-1/p) := by
+    calc
+      _ = powerSum p v^(1/p-1-1) := by rw [Real.rpow_sub hs (1/p-1) 1,Real.rpow_one]
+      _ = powerSum p v^(-(2-1/p)) := by congr 1; ring
+      _ = _ := by simp only [Real.rpow_neg hs.le,one_div]
+  calc
+    _ = (p-1)*(crossSum p v z*(powerSum p v^(1/p-1)/powerSum p v)) := by ring
+    _ = _ := by rw [hpow]; ring
+
+theorem square_lower {e a b : ℝ} (he : 0 < e) :
+    (1-e)*a^2 - (1/e-1)*b^2 ≤ (a+b)^2 := by
+  refine le_of_sub_nonneg ?_
+  apply nonneg_of_mul_nonneg_left _ he
+  calc
+    _ = (e*a+b)^2 := by field_simp [he.ne']; ring
+    _ ≥ 0 := sq_nonneg _
+
+theorem square_upper {e a b : ℝ} (he : 0 < e) :
+    (a+b)^2 ≤ (1+e)*a^2+(1+1/e)*b^2 := by
+  refine le_of_sub_nonneg ?_
+  apply nonneg_of_mul_nonneg_left _ he
+  calc
+    _ = (e*a-b)^2 := by field_simp [he.ne']; ring
+    _ ≥ 0 := sq_nonneg _
+
+theorem square_center_error {x y u v rx ry : ℝ}
+    (hx : |x| ≤ rx) (hy : |y| ≤ ry) :
+    (x*u-y*v)^2 ≤ (rx+ry)*(rx*u^2+ry*v^2) := by
+  have hrx : 0 ≤ rx := (abs_nonneg _).trans hx
+  have hry : 0 ≤ ry := (abs_nonneg _).trans hy
+  have habs : |x*u-y*v| ≤ rx*|u|+ry*|v| := by
+    apply (abs_sub_le (x*u) 0 (y*v)).trans
+    simp only [sub_zero,zero_sub,abs_neg,abs_mul]
+    gcongr
+  have hsq := (sq_le_sq₀ (abs_nonneg (x*u-y*v)) (by positivity)).mpr habs
+  rw [sq_abs] at hsq
+  apply hsq.trans
+  apply le_of_sub_nonneg
+  calc
+    _ = rx*ry*(|u|-|v|)^2 := by
+      rw [← sq_abs u,← sq_abs v]
+      ring
+    _ ≥ 0 := by positivity
+
+end HlawkaSchatten.HessianCertificate
+end
+
+section
+
+open scoped BigOperators
+open HlawkaSchatten.MatrixCertificate HlawkaSchatten.HessianCertificate
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+
+theorem quadratic_rank_one {n : ℕ} (c : ℝ) (v x : Fin n → ℝ) :
+    quadratic (fun i j => c*v i*v j) x=c*(∑ i,v i*x i)^2 := by
+  simp only [pow_two,quadratic,Finset.sum_mul,Finset.mul_sum]
+  apply Finset.sum_congr rfl
+  intro i _
+  apply Finset.sum_congr rfl
+  intro j _
+  ring
+
+private theorem quadratic_rounding_error {n : ℕ} (E : Fin n → Fin n → ℝ)
+    (hE : ∀ i j, |E i j|≤1) (x : Fin n → ℝ) :
+    -((n:ℝ)*(∑ i,(x i)^2))≤quadratic E x := by
+  have point (i j : Fin n) : -(|x i| * |x j|)≤E i j*x i*x j := by
+    have e : |E i j*x i*x j|≤|x i| * |x j| := by
+      simp only [abs_mul]
+      exact mul_le_mul_of_nonneg_right
+        (by simpa only [one_mul] using mul_le_mul_of_nonneg_right (hE i j) (abs_nonneg (x i)))
+        (abs_nonneg (x j))
+    exact (neg_le_neg e).trans (neg_abs_le _)
+  have H := Finset.sum_le_sum (s:=Finset.univ) (fun i (_ : i∈Finset.univ) =>
+    Finset.sum_le_sum (s:=Finset.univ) (fun j (_ : j∈Finset.univ) => point i j))
+  have G := Finset.sum_mul_sq_le_sq_mul_sq (s:=Finset.univ)
+    (fun _ : Fin n => (1:ℝ)) (fun i => |x i|)
+  have G' : (∑ i,|x i|)^2≤(n:ℝ)*(∑ i,(x i)^2) := by
+    simpa only [one_mul,one_pow,Finset.sum_const,Finset.card_univ,Fintype.card_fin,
+      nsmul_eq_mul,mul_one,sq_abs] using G
+  calc
+    _ ≤ -((∑ i,|x i|)^2) := neg_le_neg G'
+    _ = ∑ i,∑ j,-(|x i| * |x j|) := by
+      simp only [pow_two,Finset.sum_mul,Finset.mul_sum,Finset.sum_neg_distrib]
+      rw [Finset.sum_comm]
+    _ ≤ quadratic E x := H
+
+theorem integer_padded_quadratic_nonneg {n : ℕ} {scale : ℝ} (hs : 0<scale)
+    (M : Fin n → Fin n → ℝ) (A : Fin n → Fin n → ℤ)
+    (hA : ∀ i j,A i j=A j i) (hRound : ∀ i j,|scale*M i j-(A i j : ℝ)|≤1)
+    (hCheck : check n (fun i j => A i j-(if i=j then (n:ℤ) else 0))=true)
+    (x : Fin n → ℝ) : 0≤quadratic M x := by
+  let B (i j : Fin n) := A i j-(if i=j then (n:ℤ) else 0)
+  have hB (i j : Fin n) : B i j=B j i := by
+    simp only [B,hA i j]
+    by_cases h : i=j
+    · subst j; rfl
+    · simp only [if_neg h,if_neg (Ne.symm h)]
+  have SPD := sound n B hB hCheck x
+  have Error := quadratic_rounding_error (fun i j => scale*M i j-(A i j : ℝ)) hRound x
+  have hDiag : (∑ i,∑ j, (if i=j then (n:ℝ) else 0)*x i*x j)=(n:ℝ)*(∑ i,(x i)^2) := by
+    simp only [ite_mul,zero_mul,Finset.sum_ite_eq,Finset.mem_univ,ite_true,Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro i _
+    ring
+  have hSPD : 0≤quadratic (fun i j => (A i j : ℝ)) x-(n:ℝ)*(∑ i,(x i)^2) := by
+    unfold quadratic at SPD ⊢
+    simp only [B,Int.cast_sub,Int.cast_ite,Int.cast_natCast,Int.cast_zero,sub_mul,
+      Finset.sum_sub_distrib,hDiag] at SPD
+    exact SPD
+  have hError : -((n:ℝ)*(∑ i,(x i)^2))≤scale*quadratic M x-quadratic (fun i j => (A i j : ℝ)) x := by
+    unfold quadratic at Error ⊢
+    simp only [sub_mul,Finset.sum_sub_distrib] at Error
+    simp only [Finset.mul_sum,mul_assoc] at Error ⊢
+    exact Error
+  exact nonneg_of_mul_nonneg_right (by linarith only [hSPD,hError]) hs
+
+private theorem split_cross_error {v₀ v₁ c₀ c₁ z₀ z₁ r₀ r₁ : ℝ}
+    (h₀ : |v₀-c₀|≤r₀) (h₁ : |v₁-c₁|≤r₁) :
+    ((v₀*z₁-v₁*z₀)-(c₀*z₁-c₁*z₀))^2≤(r₀+r₁)*(r₀*z₁^2+r₁*z₀^2) := by
+  have H := square_center_error (u:=z₁) (v:=z₀) h₀ h₁
+  rw [show (v₀*z₁-v₁*z₀)-(c₀*z₁-c₁*z₀)=(v₀-c₀)*z₁-(v₁-c₁)*z₀ by ring]
+  exact H
+
+theorem cross_square_interval_lower {v₀ v₁ c₀ c₁ z₀ z₁ r₀ r₁ ε gain bound : ℝ}
+    (h₀ : |v₀-c₀|≤r₀) (h₁ : |v₁-c₁|≤r₁) (hε : 0<ε) (hε₁ : ε≤1)
+    (hb : 0≤bound) (hg : bound≤gain) :
+    bound*((1-ε)*(c₀*z₁-c₁*z₀)^2-(1/ε-1)*(r₀+r₁)*(r₀*z₁^2+r₁*z₀^2))≤
+      gain*(v₀*z₁-v₁*z₀)^2 := by
+  have E := split_cross_error (z₀:=z₀) (z₁:=z₁) h₀ h₁
+  have hLoss : 0≤1/ε-1 := sub_nonneg.mpr ((le_div_iff₀ hε).mpr (by simpa using hε₁))
+  have Q := square_lower (a:=c₀*z₁-c₁*z₀) (b:=(v₀*z₁-v₁*z₀)-(c₀*z₁-c₁*z₀)) hε
+  rw [add_sub_cancel] at Q
+  apply le_trans _ (mul_le_mul_of_nonneg_right hg (sq_nonneg _))
+  apply mul_le_mul_of_nonneg_left _ hb
+  linarith only [Q,mul_le_mul_of_nonneg_left E hLoss]
+
+theorem cross_square_interval_upper {v₀ v₁ c₀ c₁ z₀ z₁ r₀ r₁ ε gain bound : ℝ}
+    (h₀ : |v₀-c₀|≤r₀) (h₁ : |v₁-c₁|≤r₁) (hε : 0<ε)
+    (hg : 0≤gain) (hb : gain≤bound) :
+    gain*(v₀*z₁-v₁*z₀)^2≤
+      bound*((1+ε)*(c₀*z₁-c₁*z₀)^2+(1+1/ε)*(r₀+r₁)*(r₀*z₁^2+r₁*z₀^2)) := by
+  have E := split_cross_error (z₀:=z₀) (z₁:=z₁) h₀ h₁
+  have hLoss : 0≤1+1/ε := by positivity
+  have Q := square_upper (a:=c₀*z₁-c₁*z₀) (b:=(v₀*z₁-v₁*z₀)-(c₀*z₁-c₁*z₀)) hε
+  rw [add_sub_cancel] at Q
+  refine (mul_le_mul_of_nonneg_right hb (sq_nonneg _)).trans ?_
+  apply mul_le_mul_of_nonneg_left _ (hg.trans hb)
+  linarith only [Q,mul_le_mul_of_nonneg_left E hLoss]
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open scoped BigOperators
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+def logScale : ℕ := 10^32
+
+private theorem logScale_pos : 0<logScale := by decide
+
+private theorem logScale_real_pos : 0<(logScale:ℝ) := by exact_mod_cast logScale_pos
+
+def ceilDiv (a b : ℕ) : ℕ := (a+b-1)/b
+
+private theorem le_ceilDiv_mul (a b : ℕ) (hb : 0<b) : a≤ceilDiv a b*b := by
+  have h₁ := Nat.mod_lt (a+b-1) hb
+  have h₂ := Nat.mod_add_div' (a+b-1) b
+  unfold ceilDiv
+  omega
+
+private theorem floorDiv_real (a b : ℕ) (hb : 0<b) :
+    ((a/b:ℕ):ℝ)≤(a:ℝ)/b := by
+  rw [le_div_iff₀ (show (0:ℝ)<b by exact_mod_cast hb)]
+  exact_mod_cast Nat.div_mul_le_self a b
+
+private theorem ceilDiv_real (a b : ℕ) (hb : 0<b) :
+    (a:ℝ)/b≤(ceilDiv a b:ℝ) := by
+  rw [div_le_iff₀ (show (0:ℝ)<b by exact_mod_cast hb)]
+  exact_mod_cast le_ceilDiv_mul a b hb
+
+private noncomputable abbrev logScaled (a : ℕ) : ℝ := (a:ℝ)/logScale
+
+private theorem scaledFloor (a b : ℕ) (hb : 0<b) :
+    logScaled (a*logScale/b)≤(a:ℝ)/b := by
+  calc
+    _ ≤ (((a*logScale:ℕ):ℝ)/b)/logScale :=
+      div_le_div_of_nonneg_right (floorDiv_real (a*logScale) b hb) logScale_real_pos.le
+    _ = _ := by push_cast; field_simp [logScale_real_pos.ne']
+
+private theorem scaledCeil (a b : ℕ) (hb : 0<b) :
+    (a:ℝ)/b≤logScaled (ceilDiv (a*logScale) b) := by
+  calc
+    _ = (((a*logScale:ℕ):ℝ)/b)/logScale := by
+      push_cast
+      field_simp [logScale_real_pos.ne']
+    _ ≤ _ := div_le_div_of_nonneg_right (ceilDiv_real (a*logScale) b hb) logScale_real_pos.le
+
+private theorem scaledFloorMul (a b : ℕ) :
+    logScaled (a*b/logScale)≤logScaled a*logScaled b := by
+  calc
+    _ ≤ (((a*b:ℕ):ℝ)/logScale)/logScale :=
+      div_le_div_of_nonneg_right (floorDiv_real (a*b) logScale logScale_pos) logScale_real_pos.le
+    _ = _ := by push_cast; ring
+
+private theorem scaledCeilMul (a b : ℕ) :
+    logScaled a*logScaled b≤logScaled (ceilDiv (a*b) logScale) := by
+  calc
+    _ = (((a*b:ℕ):ℝ)/logScale)/logScale := by push_cast; ring
+    _ ≤ _ := div_le_div_of_nonneg_right (ceilDiv_real (a*b) logScale logScale_pos) logScale_real_pos.le
+
+def lowerLogPower (a b : ℕ) : ℕ → ℕ
+  | 0 => a
+  | n+1 => lowerLogPower a b n*b/logScale
+
+def upperLogPower (a b : ℕ) : ℕ → ℕ
+  | 0 => a
+  | n+1 => ceilDiv (upperLogPower a b n*b) logScale
+
+private theorem lowerLogPower_sound {a b : ℕ} {r : ℝ} (hr : 0≤r)
+    (ha : logScaled a≤r) (hb : logScaled b≤r^2) (j : ℕ) :
+    logScaled (lowerLogPower a b j)≤r^(2*j+1) := by
+  induction j with
+  | zero => simpa [lowerLogPower] using ha
+  | succ j ih =>
+    rw [lowerLogPower,show 2*(j+1)+1=(2*j+1)+2 by omega,pow_add]
+    exact (scaledFloorMul _ _).trans (mul_le_mul ih hb (by positivity) (by positivity))
+
+private theorem upperLogPower_sound {a b : ℕ} {r : ℝ} (hr : 0≤r)
+    (ha : r≤logScaled a) (hb : r^2≤logScaled b) (j : ℕ) :
+    r^(2*j+1)≤logScaled (upperLogPower a b j) := by
+  induction j with
+  | zero => simpa [upperLogPower] using ha
+  | succ j ih =>
+    rw [upperLogPower,show 2*(j+1)+1=(2*j+1)+2 by omega,pow_add]
+    exact (mul_le_mul ih hb (by positivity) (by positivity)).trans (scaledCeilMul _ _)
+
+private theorem logTerm_floor (a b : ℕ) (hb : 0<b) :
+    logScaled (2*a/b)≤2*logScaled a/b := by
+  calc
+    _ ≤ (((2*a:ℕ):ℝ)/b)/logScale :=
+      div_le_div_of_nonneg_right (floorDiv_real (2*a) b hb) logScale_real_pos.le
+    _ = _ := by push_cast; ring
+
+private theorem logTerm_ceil (m a b : ℕ) (hb : 0<b) :
+    (m:ℝ)*logScaled a/b≤logScaled (ceilDiv (m*a) b) := by
+  calc
+    _ = (((m*a:ℕ):ℝ)/b)/logScale := by push_cast; ring
+    _ ≤ _ := div_le_div_of_nonneg_right (ceilDiv_real (m*a) b hb) logScale_real_pos.le
+
+def normalizedLogBoundsWithTerms (n a b : ℕ) : ℕ × ℕ :=
+  let lo := (a-b)*logScale/(a+b)
+  let hi := ceilDiv ((a-b)*logScale) (a+b)
+  let loSq := lo*lo/logScale
+  let hiSq := ceilDiv (hi*hi) logScale
+  (∑ j ∈ Finset.range n, 2*lowerLogPower lo loSq j/(2*j+1),
+   (∑ j ∈ Finset.range n, ceilDiv (2*upperLogPower hi hiSq j) (2*j+1))+
+           ceilDiv (9*upperLogPower hi hiSq n) 4)
+
+theorem normalizedLogBoundsWithTerms_sound (n a b : ℕ) (hb : 0<b) (hba : b≤a) (hab : a≤2*b) :
+    logScaled (normalizedLogBoundsWithTerms n a b).1≤Real.log ((a:ℝ)/b) ∧
+      Real.log ((a:ℝ)/b)≤logScaled (normalizedLogBoundsWithTerms n a b).2 := by
+  let r := ((a-b:ℕ):ℝ)/((a+b:ℕ):ℝ)
+  let lo := (a-b)*logScale/(a+b)
+  let hi := ceilDiv ((a-b)*logScale) (a+b)
+  let ls := lo*lo/logScale
+  let us := ceilDiv (hi*hi) logScale
+  have hab_pos : 0<a+b := by omega
+  have hr : 0≤r := by dsimp [r]; positivity
+  have hA : (a:ℝ)≤2*(b:ℝ) := by exact_mod_cast hab
+  have hB : (0:ℝ)<b := by exact_mod_cast hb
+  have hA₀ : 0<(a:ℝ) := by exact_mod_cast (hb.trans_le hba)
+  have hr₃ : r≤1/3 := by
+    dsimp [r]
+    rw [Nat.cast_sub hba,Nat.cast_add,div_le_iff₀ (add_pos hA₀ hB)]
+    linarith only [hA]
+  have hr₁ : r<1 := hr₃.trans_lt (by norm_num)
+  have hratio : (1+r)/(1-r)=(a:ℝ)/b := by
+    dsimp [r]
+    rw [Nat.cast_sub hba,Nat.cast_add]
+    field_simp [hB.ne']
+    <;> ring
+  have hlo : logScaled lo≤r := scaledFloor _ _ hab_pos
+  have hhi : r≤logScaled hi := scaledCeil _ _ hab_pos
+  have hls : logScaled ls≤r^2 := by
+    rw [pow_two]
+    exact (scaledFloorMul lo lo).trans (mul_le_mul hlo hlo (by positivity) hr)
+  have hus : r^2≤logScaled us := by
+    rw [pow_two]
+    exact (mul_le_mul hhi hhi hr (by positivity)).trans (scaledCeilMul hi hi)
+  have hLo (j : ℕ) : logScaled (2*lowerLogPower lo ls j/(2*j+1))≤
+      2*(r^(2*j+1))/((2*j+1:ℕ):ℝ) := by
+    exact (logTerm_floor _ _ (by omega)).trans
+      (div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left (lowerLogPower_sound hr hlo hls j)
+        (by norm_num)) (by positivity))
+  have hHi (j : ℕ) : 2*(r^(2*j+1))/((2*j+1:ℕ):ℝ)≤
+      logScaled (ceilDiv (2*upperLogPower hi us j) (2*j+1)) := by
+    refine (div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left
+      (upperLogPower_sound hr hhi hus j) (by norm_num)) (by positivity)).trans ?_
+    exact logTerm_ceil 2 _ _ (by omega)
+  have hmainder : 2*(r^(2*n+1)/(1-r^2))≤logScaled (ceilDiv (9*upperLogPower hi us n) 4) := by
+    have hrsq : r^2≤(1/3:ℝ)^2 := by gcongr
+    have hn : 0<1-r^2 := by linarith only [hrsq]
+    have hp : 0≤r^(2*n+1) := pow_nonneg hr _
+    have hf : (2:ℝ)/(1-r^2)≤9/4 := by
+      rw [div_le_iff₀ hn]
+      linarith only [hrsq]
+    have hrat : 2*(r^(2*n+1)/(1-r^2)) ≤ 9*r^(2*n+1)/4 := by
+      calc
+        _ = (2/(1-r^2))*r^(2*n+1) := by ring
+        _ ≤ (9/4)*r^(2*n+1) := mul_le_mul_of_nonneg_right hf hp
+        _ = _ := by ring
+    refine hrat.trans ((div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left
+      (upperLogPower_sound hr hhi hus n) (by norm_num)) (by norm_num)).trans ?_)
+    exact logTerm_ceil 9 _ 4 (by decide)
+  have C₁ := Real.sum_range_le_log_div hr hr₁ n
+  have C₂ := Real.log_div_le_sum_range_add hr hr₁ n
+  rw [hratio] at C₁ C₂
+  have H₁ := Finset.sum_le_sum (s:=Finset.range n) fun j _ => hLo j
+  have H₂ := Finset.sum_le_sum (s:=Finset.range n) fun j _ => hHi j
+  simp only [logScaled,← Finset.sum_div,← Nat.cast_sum] at H₁ H₂
+  push_cast at H₁ H₂
+  have C (j : ℕ) : 2*r^(2*j+1)/(2*(j:ℝ)+1)=2*(r^(2*j+1)/(2*(j:ℝ)+1)) := by ring
+  simp_rw [C,← Finset.mul_sum] at H₁ H₂
+  constructor
+  · change logScaled (∑ j ∈ Finset.range n,2*lowerLogPower lo ls j/(2*j+1))≤_
+    simp only [logScaled,Nat.cast_sum]
+    linarith only [H₁,C₁]
+  · change _≤logScaled ((∑ j ∈ Finset.range n,ceilDiv (2*upperLogPower hi us j) (2*j+1))+
+        ceilDiv (9*upperLogPower hi us n) 4)
+    simp only [logScaled,Nat.cast_add,add_div,Nat.cast_sum] at hmainder ⊢
+    linarith only [H₂,C₂,hmainder]
+
+def normalizedLogBounds : ℕ → ℕ → ℕ × ℕ := normalizedLogBoundsWithTerms 22
+
+theorem normalizedLogBounds_sound (a b : ℕ) (hb : 0<b) (hba : b≤a) (hab : a≤2*b) :
+    logScaled (normalizedLogBounds a b).1≤Real.log ((a:ℝ)/b) ∧
+      Real.log ((a:ℝ)/b)≤logScaled (normalizedLogBounds a b).2 :=
+  normalizedLogBoundsWithTerms_sound 22 a b hb hba hab
+
+
+end HlawkaSchatten.Threshold
+end
+
+section
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+structure LogWitness where
+  num : ℕ
+  den : ℕ
+  shift : ℤ
+
+def LogWitness.rational (a : LogWitness) : ℚ := (a.num:ℚ)/a.den*(2:ℚ)^a.shift
+
+def LogWitness.Valid (a : LogWitness) (x : ℚ) : Prop :=
+  0<a.den ∧ a.den≤a.num ∧ a.num≤2*a.den ∧ x=a.rational
+
+instance (a : LogWitness) (x : ℚ) : Decidable (a.Valid x) := by
+  unfold LogWitness.Valid
+  infer_instance
+
+private def logTwoIntegerBounds : ℕ × ℕ :=
+  (69314718055994530941721528616600,69314718055994530941797688462369)
+
+private theorem exact_log_two_bounds : normalizedLogBounds 2 1=logTwoIntegerBounds := by
+  decide +kernel
+
+def LogWitness.bounds (a : LogWitness) : ℤ × ℤ :=
+  let l := normalizedLogBounds a.num a.den
+  let base := logTwoIntegerBounds
+  if 0≤a.shift then
+    (l.1+a.shift*base.1,l.2+a.shift*base.2)
+  else (l.1+a.shift*base.2,l.2+a.shift*base.1)
+
+private theorem LogWitness.real_eq {a : LogWitness} {x : ℚ} (ha : a.Valid x) :
+    (x:ℝ)=(a.num:ℝ)/a.den*(2:ℝ)^a.shift := by
+  rw [ha.2.2.2]
+  simp [LogWitness.rational]
+
+theorem LogWitness.real_pos {a : LogWitness} {x : ℚ} (ha : a.Valid x) : 0<(x:ℝ) := by
+  rw [LogWitness.real_eq ha]
+  have hn : 0<a.num := ha.1.trans_le ha.2.1
+  have hn' : 0<(a.num:ℝ) := by exact_mod_cast hn
+  have hd' : 0<(a.den:ℝ) := by exact_mod_cast ha.1
+  exact mul_pos (div_pos hn' hd') (zpow_pos (by norm_num) _)
+
+theorem LogWitness.sound {a : LogWitness} {x : ℚ} (ha : a.Valid x) :
+    (a.bounds.1:ℝ)/logScale≤Real.log (x:ℝ) ∧
+      Real.log (x:ℝ)≤(a.bounds.2:ℝ)/logScale := by
+  have hb := normalizedLogBounds_sound a.num a.den ha.1 ha.2.1 ha.2.2.1
+  have ht := normalizedLogBounds_sound 2 1 (by decide) (by decide) (by decide)
+  rw [exact_log_two_bounds] at ht
+  norm_num at ht
+  have hn : (0:ℝ)<a.num := by exact_mod_cast (ha.1.trans_le ha.2.1)
+  have hd : (0:ℝ)<a.den := by exact_mod_cast ha.1
+  rw [LogWitness.real_eq ha,Real.log_mul (div_pos hn hd).ne' (zpow_pos (by norm_num : (0:ℝ)<2) _).ne',
+    Real.log_zpow]
+  by_cases h : 0≤a.shift
+  · rw [LogWitness.bounds,if_pos h]
+    push_cast
+    simp only [add_div,mul_div_assoc]
+    have hE : (0:ℝ)≤a.shift := by exact_mod_cast h
+    exact ⟨add_le_add hb.1 (mul_le_mul_of_nonneg_left ht.1 hE),
+      add_le_add hb.2 (mul_le_mul_of_nonneg_left ht.2 hE)⟩
+  · rw [LogWitness.bounds,if_neg h]
+    push_cast
+    simp only [add_div,mul_div_assoc]
+    have hE : (a.shift:ℝ)≤0 := by exact_mod_cast (le_of_not_ge h)
+    exact ⟨add_le_add hb.1 (mul_le_mul_of_nonpos_left ht.2 hE),
+      add_le_add hb.2 (mul_le_mul_of_nonpos_left ht.1 hE)⟩
+
+private theorem scale_pos : (0:ℝ)<logScale := by norm_num [logScale]
+
+theorem rational_rpow_upper {x y p : ℚ} (a b : LogWitness)
+    (ha : a.Valid x) (hb : b.Valid y) (hp : 0≤p)
+    (test : (p:ℚ)*(a.bounds.2:ℚ)≤(b.bounds.1:ℚ)) :
+    (x:ℝ)^(p:ℝ)≤(y:ℝ) := by
+  have hp' : (0:ℝ)≤p := by exact_mod_cast hp
+  have htest : (p:ℝ)*(a.bounds.2:ℝ)≤(b.bounds.1:ℝ) := by exact_mod_cast test
+  have hs := div_le_div_of_nonneg_right htest scale_pos.le
+  rw [mul_div_assoc] at hs
+  apply (Real.log_le_log_iff (Real.rpow_pos_of_pos (LogWitness.real_pos ha) _) (LogWitness.real_pos hb)).mp
+  rw [Real.log_rpow (LogWitness.real_pos ha)]
+  exact ((mul_le_mul_of_nonneg_left (LogWitness.sound ha).2 hp').trans hs).trans (LogWitness.sound hb).1
+
+theorem rational_rpow_lower {x y p : ℚ} (a b : LogWitness)
+    (ha : a.Valid x) (hb : b.Valid y) (hp : 0≤p)
+    (test : (b.bounds.2:ℚ)≤(p:ℚ)*(a.bounds.1:ℚ)) :
+    (y:ℝ)≤(x:ℝ)^(p:ℝ) := by
+  have hp' : (0:ℝ)≤p := by exact_mod_cast hp
+  have htest : (b.bounds.2:ℝ)≤(p:ℝ)*(a.bounds.1:ℝ) := by exact_mod_cast test
+  have hs := div_le_div_of_nonneg_right htest scale_pos.le
+  rw [mul_div_assoc] at hs
+  apply (Real.log_le_log_iff (LogWitness.real_pos hb) (Real.rpow_pos_of_pos (LogWitness.real_pos ha) _)).mp
+  rw [Real.log_rpow (LogWitness.real_pos ha)]
+  exact ((LogWitness.sound hb).2.trans hs).trans (mul_le_mul_of_nonneg_left (LogWitness.sound ha).1 hp')
+
+
+end HlawkaSchatten.Threshold
+end
+
+section
+
+open scoped BigOperators
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+structure RatInterval where
+  lo : ℚ
+  hi : ℚ
+
+def RatInterval.Contains (I : RatInterval) (x : ℝ) : Prop := (I.lo:ℝ)≤x ∧ x≤(I.hi:ℝ)
+
+def RatInterval.scale (b : ℚ) (I : RatInterval) : RatInterval :=
+  if 0≤b then ⟨b*I.lo,b*I.hi⟩ else ⟨b*I.hi,b*I.lo⟩
+
+def RatInterval.sum {ι : Type*} [Fintype ι] (F : ι → RatInterval) : RatInterval :=
+  ⟨∑ i,(F i).lo,∑ i,(F i).hi⟩
+
+def RatInterval.absUpper (I : RatInterval) : ℚ := max (-I.lo) I.hi
+
+theorem RatInterval.contains_scale {x : ℝ} {I : RatInterval} (h : I.Contains x) (b : ℚ) :
+    (I.scale b).Contains ((b:ℝ)*x) := by
+  unfold RatInterval.Contains RatInterval.scale
+  by_cases H : 0≤b
+  · rw [if_pos H]
+    have H' : (0:ℝ)≤b := by exact_mod_cast H
+    simp only [Rat.cast_mul]
+    exact ⟨mul_le_mul_of_nonneg_left h.1 H',mul_le_mul_of_nonneg_left h.2 H'⟩
+  · rw [if_neg H]
+    have H' : (b:ℝ)≤0 := by exact_mod_cast (le_of_not_ge H)
+    simp only [Rat.cast_mul]
+    exact ⟨mul_le_mul_of_nonpos_left h.2 H',mul_le_mul_of_nonpos_left h.1 H'⟩
+
+theorem RatInterval.contains_sum {ι : Type*} [Fintype ι] {F : ι → RatInterval} {f : ι → ℝ}
+    (h : ∀ i,(F i).Contains (f i)) : (RatInterval.sum F).Contains (∑ i,f i) := by
+  unfold RatInterval.sum RatInterval.Contains
+  simp only [Rat.cast_sum]
+  exact ⟨Finset.sum_le_sum fun i _ => (h i).1,Finset.sum_le_sum fun i _ => (h i).2⟩
+
+theorem RatInterval.abs_le_upper {x : ℝ} {I : RatInterval} (h : I.Contains x) :
+    |x|≤(I.absUpper:ℝ) := by
+  have h₁ : -I.lo≤I.absUpper := le_max_left _ _
+  have h₂ : I.hi≤I.absUpper := le_max_right _ _
+  have hL : -(I.lo:ℝ)≤(I.absUpper:ℝ) := by exact_mod_cast h₁
+  have hR : (I.hi:ℝ)≤(I.absUpper:ℝ) := by exact_mod_cast h₂
+  exact abs_le.mpr ⟨(neg_le_neg hL).trans_eq (neg_neg _)|>.trans h.1,h.2.trans hR⟩
+
+end HlawkaSchatten.Threshold
+end
+
+section
+
+open scoped BigOperators
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+structure PowerIntervalCertificate where
+  values : RatInterval
+  argumentLog : LogWitness
+  lowerLog : LogWitness
+  upperLog : LogWitness
+
+def lowerPowerExponent (x lo hi : ℚ) : ℚ := if x≤1 then hi else lo
+def upperPowerExponent (x lo hi : ℚ) : ℚ := if x≤1 then lo else hi
+
+def PowerIntervalCertificate.Valid (c : PowerIntervalCertificate) (x lo hi : ℚ) : Prop :=
+  if x=0 then c.values.lo≤0 ∧ 0≤c.values.hi
+  else c.argumentLog.Valid x ∧ c.upperLog.Valid c.values.hi ∧
+    upperPowerExponent x lo hi*(c.argumentLog.bounds.2:ℚ)≤(c.upperLog.bounds.1:ℚ) ∧
+    (c.values.lo≤0 ∨ c.lowerLog.Valid c.values.lo ∧
+      (c.lowerLog.bounds.2:ℚ)≤lowerPowerExponent x lo hi*(c.argumentLog.bounds.1:ℚ))
+
+instance (c : PowerIntervalCertificate) (x lo hi : ℚ) : Decidable (c.Valid x lo hi) := by
+  unfold PowerIntervalCertificate.Valid
+  split <;> infer_instance
+
+theorem PowerIntervalCertificate.sound {c : PowerIntervalCertificate} {x lo hi : ℚ}
+    (hc : c.Valid x lo hi) (hlo : 0<lo) {q : ℝ} (hl : (lo:ℝ)≤q) (hh : q≤(hi:ℝ)) :
+    c.values.Contains ((x:ℝ)^q) := by
+  have hLo : (0:ℝ)<lo := by exact_mod_cast hlo
+  have hq := hLo.trans_le hl
+  have hHi : (0:ℝ)<hi := hq.trans_le hh
+  by_cases hzero : x=0
+  · rw [PowerIntervalCertificate.Valid,if_pos hzero] at hc
+    rw [hzero,Rat.cast_zero,Real.zero_rpow hq.ne']
+    exact ⟨by exact_mod_cast hc.1,by exact_mod_cast hc.2⟩
+  rw [PowerIntervalCertificate.Valid,if_neg hzero] at hc
+  obtain ⟨ha,hb,hhigh,hlow⟩ := hc
+  have hpos := LogWitness.real_pos ha
+  have hplo : 0≤lowerPowerExponent x lo hi := by
+    unfold lowerPowerExponent
+    split
+    · exact_mod_cast hHi.le
+    · exact hlo.le
+  have hphi : 0≤upperPowerExponent x lo hi := by
+    unfold upperPowerExponent
+    split
+    · exact hlo.le
+    · exact_mod_cast hHi.le
+  have hleft : (x:ℝ)^((lowerPowerExponent x lo hi):ℝ)≤(x:ℝ)^q := by
+    unfold lowerPowerExponent
+    split
+    · have h : (x:ℝ)≤1 := by exact_mod_cast ‹x≤1›
+      exact Real.rpow_le_rpow_of_exponent_ge' hpos.le h hq.le hh
+    · have h : (1:ℝ)≤x := by exact_mod_cast (le_of_not_ge ‹¬x≤1›)
+      exact Real.rpow_le_rpow_of_exponent_le h hl
+  have hright : (x:ℝ)^q≤(x:ℝ)^((upperPowerExponent x lo hi):ℝ) := by
+    unfold upperPowerExponent
+    split
+    · have h : (x:ℝ)≤1 := by exact_mod_cast ‹x≤1›
+      exact Real.rpow_le_rpow_of_exponent_ge' hpos.le h hLo.le hl
+    · have h : (1:ℝ)≤x := by exact_mod_cast (le_of_not_ge ‹¬x≤1›)
+      exact Real.rpow_le_rpow_of_exponent_le h hh
+  refine ⟨?_,hright.trans (rational_rpow_upper _ _ ha hb hphi hhigh)⟩
+  rcases hlow with h | ⟨h,test⟩
+  · exact (show (c.values.lo:ℝ)≤0 by exact_mod_cast h).trans (Real.rpow_nonneg hpos.le _)
+  · exact (rational_rpow_lower _ _ ha h hplo test).trans hleft
+
+
+end HlawkaSchatten.Threshold
+end
+
+section
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+def RatInterval.point (a : ℚ) : RatInterval := ⟨a,a⟩
+def RatInterval.add (a b : RatInterval) : RatInterval := ⟨a.lo+b.lo,a.hi+b.hi⟩
+def RatInterval.sub (a b : RatInterval) : RatInterval := ⟨a.lo-b.hi,a.hi-b.lo⟩
+def RatInterval.mulNonneg (a b : RatInterval) : RatInterval := ⟨a.lo*b.lo,a.hi*b.hi⟩
+def RatInterval.reciprocal (a : RatInterval) : RatInterval := ⟨1/a.hi,1/a.lo⟩
+
+theorem RatInterval.point_contains (a : ℚ) : (RatInterval.point a).Contains (a:ℝ) :=
+  ⟨le_rfl,le_rfl⟩
+
+theorem RatInterval.contains_add {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) : (a.add b).Contains (x+y) := by
+  simp only [RatInterval.add,RatInterval.Contains,Rat.cast_add]
+  exact ⟨add_le_add ha.1 hb.1,add_le_add ha.2 hb.2⟩
+
+theorem RatInterval.contains_sub {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) : (a.sub b).Contains (x-y) := by
+  simp only [RatInterval.sub,RatInterval.Contains,Rat.cast_sub]
+  exact ⟨sub_le_sub ha.1 hb.2,sub_le_sub ha.2 hb.1⟩
+
+def RatInterval.maximum (a b : RatInterval) : RatInterval :=
+  ⟨max a.lo b.lo,max a.hi b.hi⟩
+
+theorem RatInterval.contains_maximum {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) : (a.maximum b).Contains (max x y) := by
+  simp only [RatInterval.maximum,RatInterval.Contains,Rat.cast_max]
+  exact ⟨max_le_max ha.1 hb.1,max_le_max ha.2 hb.2⟩
+
+def RatInterval.absolute (a : RatInterval) : RatInterval :=
+  ⟨max 0 (max a.lo (-a.hi)),a.absUpper⟩
+
+theorem RatInterval.contains_absolute {a : RatInterval} {x : ℝ} (ha : a.Contains x) :
+    a.absolute.Contains |x| := by
+  refine ⟨?_,RatInterval.abs_le_upper ha⟩
+  simp only [RatInterval.absolute,Rat.cast_max,Rat.cast_zero,Rat.cast_neg]
+  exact max_le (abs_nonneg _) (max_le (ha.1.trans (le_abs_self _))
+    ((neg_le_neg ha.2).trans (neg_le_abs _)))
+
+theorem RatInterval.contains_mulNonneg {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) (h₁ : 0≤a.lo) (h₂ : 0≤b.lo) :
+    (a.mulNonneg b).Contains (x*y) := by
+  have h₁' : (0:ℝ)≤a.lo := by exact_mod_cast h₁
+  have h₂' : (0:ℝ)≤b.lo := by exact_mod_cast h₂
+  simp only [RatInterval.mulNonneg,RatInterval.Contains,Rat.cast_mul]
+  exact ⟨mul_le_mul ha.1 hb.1 h₂' (h₁'.trans ha.1),
+    mul_le_mul ha.2 hb.2 (h₂'.trans hb.1) (h₁'.trans (ha.1.trans ha.2))⟩
+
+def RatInterval.mul (a b : RatInterval) : RatInterval :=
+  let lower := b.scale a.lo
+  let upper := b.scale a.hi
+  ⟨min lower.lo upper.lo,max lower.hi upper.hi⟩
+
+theorem RatInterval.contains_mul {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) : (a.mul b).Contains (x*y) := by
+  have lo := RatInterval.contains_scale hb a.lo
+  have hi := RatInterval.contains_scale hb a.hi
+  simp only [RatInterval.mul,RatInterval.Contains,Rat.cast_min,Rat.cast_max] at ⊢
+  rcases le_total 0 y with hy | hy
+  · exact ⟨(min_le_left _ _).trans (lo.1.trans (mul_le_mul_of_nonneg_right ha.1 hy)),
+      (mul_le_mul_of_nonneg_right ha.2 hy).trans (hi.2.trans (le_max_right _ _))⟩
+  · exact ⟨(min_le_right _ _).trans (hi.1.trans (mul_le_mul_of_nonpos_right ha.2 hy)),
+      (mul_le_mul_of_nonpos_right ha.1 hy).trans (lo.2.trans (le_max_left _ _))⟩
+
+theorem RatInterval.contains_reciprocal {a : RatInterval} {x : ℝ}
+    (ha : a.Contains x) (h₁ : 0<a.lo) : a.reciprocal.Contains (1/x) := by
+  have h₁' : (0:ℝ)<a.lo := by exact_mod_cast h₁
+  simp only [RatInterval.reciprocal,RatInterval.Contains,Rat.cast_div,Rat.cast_one]
+  exact ⟨one_div_le_one_div_of_le (h₁'.trans_le ha.1) ha.2,one_div_le_one_div_of_le h₁' ha.1⟩
+
+def RatInterval.divPos (a b : RatInterval) : RatInterval :=
+  a.mul b.reciprocal
+
+theorem RatInterval.contains_divPos {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) (hn : 0<b.lo) :
+    (a.divPos b).Contains (x/y) := by
+  simpa only [RatInterval.divPos,div_eq_mul_inv,one_mul] using
+    RatInterval.contains_mul ha (RatInterval.contains_reciprocal hb hn)
+
+theorem RatInterval.contains_divNonneg {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) (h₁ : 0≤a.lo) (h₂ : 0<b.lo)
+    (h₃ : 0≤b.reciprocal.lo) : (a.mulNonneg b.reciprocal).Contains (x/y) := by
+  simpa only [div_eq_mul_inv,one_mul] using
+    RatInterval.contains_mulNonneg ha (RatInterval.contains_reciprocal hb h₂) h₁ h₃
+
+theorem RatInterval.contains_of_endpoints {a b : RatInterval} {x : ℝ}
+    (ha : a.Contains x) (h₁ : b.lo≤a.lo) (h₂ : a.hi≤b.hi) : b.Contains x := by
+  exact ⟨(by exact_mod_cast h₁ : (b.lo:ℝ)≤a.lo).trans ha.1,
+    ha.2.trans (by exact_mod_cast h₂)⟩
+
+theorem RatInterval.contains_rpow_of_certificates {a exponent : RatInterval} {x q : ℝ}
+    (ha : a.Contains x) (he : exponent.Contains q) (hX : 0≤a.lo) (hE : 0<exponent.lo)
+    {left right : PowerIntervalCertificate}
+    (hl : left.Valid a.lo exponent.lo exponent.hi) (hr : right.Valid a.hi exponent.lo exponent.hi) :
+    (⟨left.values.lo,right.values.hi⟩ : RatInterval).Contains (x^q) := by
+  have h0 : (0:ℝ)≤a.lo := by exact_mod_cast hX
+  have h1 : (0:ℝ)<exponent.lo := by exact_mod_cast hE
+  have hq : 0≤q := h1.le.trans he.1
+  have hl' := PowerIntervalCertificate.sound hl hE he.1 he.2
+  have hr' := PowerIntervalCertificate.sound hr hE he.1 he.2
+  exact ⟨hl'.1.trans (Real.rpow_le_rpow h0 ha.1 hq),
+    (Real.rpow_le_rpow (h0.trans ha.1) ha.2 hq).trans hr'.2⟩
+
+
+end HlawkaSchatten.Threshold
+end
+
+section
+
+open scoped BigOperators
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.MatrixCertificate
+  HlawkaSchatten.HessianCertificate HlawkaSchatten.Threshold
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+
+def crossFirst : Fin 3 → Fin 3 := ![0,0,1]
+def crossSecond : Fin 3 → Fin 3 := ![1,2,2]
+
+noncomputable def crossGain (p : ℝ) (v : Fin 3 → ℝ) (i : Fin 3) : ℝ :=
+  |v (crossFirst i)|^(p-2)*|v (crossSecond i)|^(p-2)/powerSum p v^(2-1/p)
+
+theorem normHessian_crossGain {p : ℝ} {v : Fin 3 → ℝ} (hp : 2<p) (hv : v≠0)
+    (z : Fin 3 → ℝ) : normHessian p v z=(p-1)*∑ i,
+      crossGain p v i*(v (crossFirst i)*z (crossSecond i)-v (crossSecond i)*z (crossFirst i))^2 := by
+  rw [normHessian_cross hp v z hv]
+  congr 1
+  simp only [crossGain,crossSum,crossSquare,Fin.sum_univ_three,
+    show crossFirst 0=0 from rfl,show crossFirst 1=0 from rfl,show crossFirst 2=1 from rfl,
+    show crossSecond 0=1 from rfl,show crossSecond 1=2 from rfl,show crossSecond 2=2 from rfl]
+  ring
+
+theorem crossGain_in_interval {p : ℝ} {v : Fin 3 → ℝ} (i : Fin 3)
+    {weights : Fin 3 → RatInterval} {D : RatInterval}
+    (hw : ∀ j,(weights j).Contains (|v j|^(p-2)))
+    (hD : D.Contains (powerSum p v^(2-1/p)))
+    (hw₀ : ∀ j,0≤(weights j).lo) (hD₀ : 0<D.lo) (hD₁ : 0≤D.reciprocal.lo) :
+    (((weights (crossFirst i)).mulNonneg (weights (crossSecond i))).mulNonneg D.reciprocal).Contains
+      (crossGain p v i) := by
+  unfold crossGain
+  apply RatInterval.contains_divNonneg
+  · exact RatInterval.contains_mulNonneg (hw _) (hw _) (hw₀ _) (hw₀ _)
+  · exact hD
+  · exact mul_nonneg (hw₀ _) (hw₀ _)
+  · exact hD₀
+  · exact hD₁
+
+def rankOne {n : ℕ} (c : ℚ) (f : Fin n → ℚ) (i j : Fin n) : ℚ := c*f i*f j
+
+def crossMatrix {n : ℕ} (negative : Bool) (c₀ c₁ r₀ r₁ ε gain : ℚ)
+    (f₀ f₁ : Fin n → ℚ) (i j : Fin n) : ℚ :=
+  let phi (k : Fin n) := c₀*f₁ k-c₁*f₀ k
+  let nominal := if negative then -gain*(1+ε) else gain*(1-ε)
+  let error := if negative then -gain*(1+1/ε)*(r₀+r₁) else -gain*(1/ε-1)*(r₀+r₁)
+  rankOne nominal phi i j + rankOne (error*r₀) f₁ i j + rankOne (error*r₁) f₀ i j
+
+theorem quadratic_add {n : ℕ} (A B : Fin n → Fin n → ℝ) (x : Fin n → ℝ) :
+    quadratic (fun i j => A i j+B i j) x=quadratic A x+quadratic B x := by
+  simp only [quadratic,add_mul,Finset.sum_add_distrib]
+
+theorem quadratic_rankOne {n : ℕ} (a : ℚ) (f : Fin n → ℚ) (x : Fin n → ℝ) :
+    quadratic (fun i j => (rankOne a f i j : ℝ)) x=(a:ℝ)*(∑ i,(f i:ℝ)*x i)^2 := by
+  simp only [rankOne,Rat.cast_mul]
+  exact quadratic_rank_one (a:ℝ) _ x
+
+theorem crossMatrix_eval {n : ℕ} (negative : Bool) (c₀ c₁ r₀ r₁ ε gain : ℚ)
+    (f₀ f₁ : Fin n → ℚ) (x : Fin n → ℝ) :
+    let z₀ := ∑ k,(f₀ k:ℝ)*x k
+    let z₁ := ∑ k,(f₁ k:ℝ)*x k
+    quadratic (fun i j => (crossMatrix negative c₀ c₁ r₀ r₁ ε gain f₀ f₁ i j:ℝ)) x =
+      if negative then
+        -(gain:ℝ)*((1+(ε:ℝ))*((c₀:ℝ)*z₁-(c₁:ℝ)*z₀)^2+
+          (1+1/(ε:ℝ))*((r₀:ℝ)+(r₁:ℝ))*((r₀:ℝ)*z₁^2+(r₁:ℝ)*z₀^2))
+      else
+        (gain:ℝ)*((1-(ε:ℝ))*((c₀:ℝ)*z₁-(c₁:ℝ)*z₀)^2-
+          (1/(ε:ℝ)-1)*((r₀:ℝ)+(r₁:ℝ))*((r₀:ℝ)*z₁^2+(r₁:ℝ)*z₀^2)) := by
+  dsimp only
+  have H : (∑ k, (↑(c₀*f₁ k-c₁*f₀ k):ℝ)*x k)=
+      (c₀:ℝ)*(∑ k,(f₁ k:ℝ)*x k)-(c₁:ℝ)*(∑ k,(f₀ k:ℝ)*x k) := by
+    simp only [Rat.cast_sub,Rat.cast_mul,sub_mul,Finset.sum_sub_distrib,Finset.mul_sum,mul_assoc]
+  simp only [Rat.cast_sub,Rat.cast_mul] at H
+  cases negative <;> simp only [crossMatrix,Rat.cast_add,quadratic_add,quadratic_rankOne,H,
+    Bool.false_eq_true,if_false,if_true,Rat.cast_mul,Rat.cast_div,Rat.cast_one,Rat.cast_sub,Rat.cast_neg] <;> ring
+
+theorem crossMatrix_lower_bound {n : ℕ} {negative : Bool} {c₀ c₁ r₀ r₁ ε bound : ℚ}
+    {v₀ v₁ gain : ℝ} (f₀ f₁ : Fin n → ℚ) (x : Fin n → ℝ)
+    (h₀ : |v₀-c₀|≤r₀) (h₁ : |v₁-c₁|≤r₁) (hε : 0<ε) (hε₁ : ε≤1)
+    (hgain : 0≤gain) (hbound : 0≤bound)
+    (hg : if negative then gain≤bound else (bound:ℝ)≤gain) :
+    quadratic (fun i j => (crossMatrix negative c₀ c₁ r₀ r₁ ε bound f₀ f₁ i j : ℝ)) x ≤
+      (if negative then -gain else gain)*
+        (v₀*(∑ k,(f₁ k:ℝ)*x k)-v₁*(∑ k,(f₀ k:ℝ)*x k))^2 := by
+  have hε' : (0:ℝ)<ε := by exact_mod_cast hε
+  have hε₁' : (ε:ℝ)≤1 := by exact_mod_cast hε₁
+  have hb' : (0:ℝ)≤bound := by exact_mod_cast hbound
+  rw [crossMatrix_eval]
+  cases negative
+  · exact cross_square_interval_lower h₀ h₁ hε' hε₁' hb' hg
+  · simpa only [neg_mul,if_true] using neg_le_neg (cross_square_interval_upper h₀ h₁ hε' hgain hg
+       (z₀:=∑ k,(f₀ k:ℝ)*x k) (z₁:=∑ k,(f₁ k:ℝ)*x k))
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+def logWitnessFor (x : ℚ) : LogWitness :=
+  if x.num≤0 then ⟨1,1,0⟩ else
+    let a := x.num.natAbs
+    let b := x.den
+    let k := (a.log2:ℤ)-(b.log2:ℤ)
+    let numerator := a <<< (-k).toNat
+    let denominator := b <<< k.toNat
+    if numerator<denominator then ⟨2*numerator,denominator,k-1⟩
+    else ⟨numerator,denominator,k⟩
+
+def packedPowerScale : ℕ := 10^13
+
+def powerIntervalFromScaled (x : ℚ) (data : ℕ × ℕ) : PowerIntervalCertificate :=
+  let lower := (data.1:ℚ)/packedPowerScale
+  let upper := (data.2:ℚ)/packedPowerScale
+  ⟨⟨lower,upper⟩,logWitnessFor x,logWitnessFor lower,logWitnessFor upper⟩
+
+
+end HlawkaSchatten.Threshold
+end
+
+section
+
+open scoped BigOperators
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.Threshold
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+
+structure EndpointPowers where
+  lower : ℕ × ℕ
+  upper : ℕ × ℕ
+
+def EndpointPowers.range (e : EndpointPowers) (a : RatInterval) : RatInterval :=
+  ⟨(powerIntervalFromScaled a.lo e.lower).values.lo,(powerIntervalFromScaled a.hi e.upper).values.hi⟩
+
+def EndpointPowers.Valid (e : EndpointPowers) (a ex : RatInterval) : Prop :=
+  0≤a.lo ∧ 0<ex.lo ∧ (powerIntervalFromScaled a.lo e.lower).Valid a.lo ex.lo ex.hi ∧
+    (powerIntervalFromScaled a.hi e.upper).Valid a.hi ex.lo ex.hi
+
+instance endpointPowersValidDecidable (e : EndpointPowers) (a ex : RatInterval) : Decidable (e.Valid a ex) := by
+  unfold EndpointPowers.Valid
+  infer_instance
+
+theorem EndpointPowers.sound {e : EndpointPowers} {a ex : RatInterval} {x q : ℝ}
+    (h : e.Valid a ex) (hx : a.Contains x) (hq : ex.Contains q) :
+    (e.range a).Contains (x^q) :=
+  RatInterval.contains_rpow_of_certificates hx hq h.1 h.2.1 h.2.2.1 h.2.2.2
+
+structure BlockPowers where
+  momentPowers : Fin 3 → EndpointPowers
+  weightPowers : Fin 3 → EndpointPowers
+  denominatorPower : EndpointPowers
+
+def BlockPowers.momentRange (b : BlockPowers) (x : Fin 3 → RatInterval) (j : Fin 3) : RatInterval :=
+  (b.momentPowers j).range (x j).absolute
+
+def BlockPowers.weightRange (b : BlockPowers) (x : Fin 3 → RatInterval) (j : Fin 3) : RatInterval :=
+  (b.weightPowers j).range (x j).absolute
+
+def BlockPowers.massRange (b : BlockPowers) (x : Fin 3 → RatInterval) : RatInterval :=
+  ((b.momentRange x 0).add (b.momentRange x 1)).add (b.momentRange x 2)
+
+def BlockPowers.denominatorRange (b : BlockPowers) (x : Fin 3 → RatInterval) : RatInterval :=
+  b.denominatorPower.range (b.massRange x)
+
+def weightExponent (p : RatInterval) : RatInterval := p.sub (RatInterval.point 2)
+def denExponent (p : RatInterval) : RatInterval := (RatInterval.point 2).sub p.reciprocal
+
+def BlockPowers.Valid (b : BlockPowers) (x : Fin 3 → RatInterval) (p : RatInterval) : Prop :=
+  (∀ j, (b.momentPowers j).Valid (x j).absolute p ∧
+    (b.weightPowers j).Valid (x j).absolute (weightExponent p)) ∧
+  b.denominatorPower.Valid (b.massRange x) (denExponent p) ∧
+  0 < (b.denominatorRange x).lo ∧ 0 ≤ (b.denominatorRange x).reciprocal.lo
+
+instance blockPowersValidDecidable (b : BlockPowers) (x : Fin 3 → RatInterval) (p : RatInterval) : Decidable (b.Valid x p) := by
+  unfold BlockPowers.Valid
+  infer_instance
+
+theorem BlockPowers.weight_contains {b : BlockPowers} {x : Fin 3 → RatInterval} {P : RatInterval}
+    {p : ℝ} {v : Fin 3 → ℝ} (hb : b.Valid x P) (hx : ∀ j,(x j).Contains (v j))
+    (hp : P.Contains p) (j : Fin 3) : (b.weightRange x j).Contains (|v j|^(p-2)) := by
+  apply EndpointPowers.sound (hb.1 j).2 (RatInterval.contains_absolute (hx j))
+  exact RatInterval.contains_sub hp (RatInterval.point_contains 2)
+
+theorem BlockPowers.denominator_contains {b : BlockPowers} {x : Fin 3 → RatInterval} {P : RatInterval}
+    {p : ℝ} {v : Fin 3 → ℝ} (hb : b.Valid x P) (hx : ∀ j,(x j).Contains (v j))
+    (hp : P.Contains p) (hP : 0<P.lo) : (b.denominatorRange x).Contains (powerSum p v^(2-1/p)) := by
+  have H (j : Fin 3) : (b.momentRange x j).Contains (|v j|^p) :=
+    EndpointPowers.sound (hb.1 j).1 (RatInterval.contains_absolute (hx j)) hp
+  have hm : (b.massRange x).Contains (powerSum p v) := by
+    simp only [powerSum,Fin.sum_univ_three]
+    exact RatInterval.contains_add (RatInterval.contains_add (H 0) (H 1)) (H 2)
+  exact EndpointPowers.sound hb.2.1 hm
+    (RatInterval.contains_sub (RatInterval.point_contains 2) (RatInterval.contains_reciprocal hp hP))
+
+def BlockPowers.gainRange (b : BlockPowers) (x : Fin 3 → RatInterval) (j : Fin 3) : RatInterval :=
+  ((b.weightRange x (crossFirst j)).mulNonneg (b.weightRange x (crossSecond j))).mulNonneg
+    (b.denominatorRange x).reciprocal
+
+theorem BlockPowers.gain_contains {b : BlockPowers} {x : Fin 3 → RatInterval} {P : RatInterval}
+    {p : ℝ} {v : Fin 3 → ℝ} (hb : b.Valid x P) (hx : ∀ j,(x j).Contains (v j))
+    (hp : P.Contains p) (hP : 0<P.lo) (j : Fin 3) :
+    (b.gainRange x j).Contains (crossGain p v j) := by
+  apply crossGain_in_interval j (b.weight_contains hb hx hp) (b.denominator_contains hb hx hp hP)
+  · intro i
+    change 0≤((powerIntervalFromScaled (x i).absolute.lo (b.weightPowers i).lower).values.lo)
+    change 0≤((b.weightPowers i).lower.1:ℚ)/packedPowerScale
+    positivity
+  · exact hb.2.2.1
+  · exact hb.2.2.2
+
+theorem BlockPowers.gain_lo_nonneg {b : BlockPowers} {x : Fin 3 → RatInterval} {P : RatInterval}
+    (hb : b.Valid x P) (j : Fin 3) : 0≤(b.gainRange x j).lo := by
+  have h (i : Fin 3) : 0≤(b.weightRange x i).lo := by
+    change 0≤((b.weightPowers i).lower.1:ℚ)/packedPowerScale
+    positivity
+  exact mul_nonneg (mul_nonneg (h _) (h _)) hb.2.2.2
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+/- The cyclic-vector norm identities and permutation average are adapted from
+   Ezzeri Esa, bwdaugherty and Yuxuan Xu's Apache-2.0 Hlawka-Schatten proofs. -/
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction
+open Set
+open scoped BigOperators
+
+set_option autoImplicit false
+
+namespace HlawkaSchatten.MiddlePrimal
+
+/-- Permute both row and column indices of a triple. -/
+def conjugate (e : Equiv.Perm (Fin 3)) (X : Triple) : Triple :=
+  fun j i ↦ X (e j) (e i)
+
+private def permutations : Fin 6 → Equiv.Perm (Fin 3) :=
+  ![Equiv.refl _, Equiv.swap 0 1, Equiv.swap 0 2, Equiv.swap 1 2,
+    (Equiv.swap 0 1).trans (Equiv.swap 1 2), (Equiv.swap 1 2).trans (Equiv.swap 0 1)]
+
+private theorem tripleDeficit_conjugate_six (p K : ℝ) (X : Triple) (k : Fin 6) :
+    tripleDeficit p K (conjugate (permutations k) X) = tripleDeficit p K X := by
+  have he (e : Equiv.Perm (Fin 3)) :
+      tripleDeficit p K (conjugate e X) = hlawkaDeficit p K (X (e 0)) (X (e 1)) (X (e 2)) := by
+    have hsum (u v : Fin 3 → ℝ) : u ∘ e + v ∘ e = (u + v) ∘ e := rfl
+    change hlawkaDeficit p K (X (e 0) ∘ e) (X (e 1) ∘ e) (X (e 2) ∘ e) = _
+    simp only [hlawkaDeficit, hsum, lpNorm_comp_equiv]
+  rw [he]
+  fin_cases k <;> simp [permutations, tripleDeficit, hlawkaDeficit, Equiv.swap_apply_def,
+    add_comm, add_left_comm, add_assoc]
+
+/-- The orbit average over the six simultaneous row-and-column permutations. -/
+noncomputable def orbitAverage (X : Triple) : Triple :=
+  ∑ k : Fin 6, (1 / 6 : ℝ) • conjugate (permutations k) X
+
+/-- The average diagonal entry of a triple. -/
+noncomputable def averageDiagonal (X : Triple) : ℝ := (X 0 0 + X 1 1 + X 2 2) / 3
+
+/-- The average off-diagonal entry of a triple. -/
+noncomputable def averageOffDiagonal (X : Triple) : ℝ :=
+  (X 0 1 + X 0 2 + X 1 0 + X 1 2 + X 2 0 + X 2 1) / 6
+
+/-- The orbit average is constant on diagonal and off-diagonal entries. -/
+theorem orbitAverage_apply (X : Triple) (j i : Fin 3) :
+    orbitAverage X j i = if i = j then averageDiagonal X else averageOffDiagonal X := by
+  fin_cases j <;> fin_cases i <;>
+    norm_num [orbitAverage, permutations, conjugate, Fin.sum_univ_succ, Equiv.swap_apply_def,
+      averageDiagonal, averageOffDiagonal, Fin.ext_iff] <;> ring!
+
+def ClosedCyclicBox (ell u v w : ℝ) (X : Triple) : Prop :=
+  ∀ i j, if i=j then -u≤X i j ∧ X i j≤ -ell else v≤X i j ∧ X i j≤w
+
+def TransverseDirection (Z : Triple) : Prop :=
+  averageDiagonal Z=0 ∧ averageOffDiagonal Z=0
+
+private theorem average_mem_box {ell u v w : ℝ} {X : Triple} (h : ClosedCyclicBox ell u v w X) :
+    ClosedCyclicBox ell u v w (orbitAverage X) := by
+  have d0 := h 0 0; have d1 := h 1 1; have d2 := h 2 2
+  have a01 := h 0 1; have a02 := h 0 2; have a10 := h 1 0
+  have a12 := h 1 2; have a20 := h 2 0; have a21 := h 2 1
+  norm_num [Fin.ext_iff] at d0 d1 d2 a01 a02 a10 a12 a20 a21
+  intro i j
+  by_cases H : i=j
+  · simp only [orbitAverage_apply,if_pos H,if_pos H.symm,averageDiagonal]
+    constructor <;> linarith only [d0.1,d0.2,d1.1,d1.2,d2.1,d2.2]
+  · simp only [orbitAverage_apply,if_neg H,if_neg (Ne.symm H),averageOffDiagonal]
+    constructor <;> linarith only [a01.1,a02.1,a10.1,a12.1,a20.1,a21.1,
+      a01.2,a02.2,a10.2,a12.2,a20.2,a21.2]
+
+private theorem direction_from_average (X : Triple) : TransverseDirection (X-orbitAverage X) := by
+  have off (i j : Fin 3) (h : j≠i) : orbitAverage X i j=averageOffDiagonal X := by
+    rw [orbitAverage_apply,if_neg h]
+  have diag (i : Fin 3) : orbitAverage X i i=averageDiagonal X := by
+    rw [orbitAverage_apply,if_pos rfl]
+  constructor
+  · simp only [averageDiagonal,Pi.sub_apply,diag]; ring
+  · simp only [averageOffDiagonal,Pi.sub_apply,off 0 1 (by decide),
+      off 0 2 (by decide),off 1 0 (by decide),off 1 2 (by decide),off 2 0 (by decide),
+      off 2 1 (by decide)]
+    ring
+
+private theorem box_nonzero {ell u v w : ℝ} (hEll : 0<ell) (hv : 0<v) (hu : u<2*v)
+    {Y : Triple} (hY : ClosedCyclicBox ell u v w Y) :
+    (∀ j,Y j≠0) ∧ totalTriple Y≠0 ∧ (∀ j,pairTriple Y j≠0) := by
+  refine ⟨?_,?_,?_⟩
+  · intro i hi
+    have H : -u≤Y i i ∧ Y i i≤ -ell := by
+      simpa only [if_pos (show i=i from rfl),if_true] using hY i i
+    have hi' : Y i i=0 := congrFun hi i
+    linarith only [hi',H.2,hEll]
+  · intro h
+    have H := congrFun h 0
+    have h0 := hY 0 0; have h1 := hY 1 0; have h2 := hY 2 0
+    norm_num [Fin.ext_iff] at h0 h1 h2
+    rw [HlawkaSchatten.DiagonalRealBundle.totalTriple_eq] at H
+    change Y 0 0+Y 1 0+Y 2 0=0 at H
+    linarith only [H,h0.1,h1.1,h2.1,hu]
+  · intro i hi
+    have H := congrFun hi i
+    have h01 := hY 0 1; have h02 := hY 0 2; have h10 := hY 1 0
+    have h12 := hY 1 2; have h20 := hY 2 0; have h21 := hY 2 1
+    norm_num [Fin.ext_iff] at h01 h02 h10 h12 h20 h21
+    fin_cases i
+    · change Y 1 0+Y 2 0=0 at H; linarith only [H,h10.1,h20.1,hv]
+    · change Y 0 1+Y 2 1=0 at H; linarith only [H,h01.1,h21.1,hv]
+    · change Y 0 2+Y 1 2=0 at H; linarith only [H,h02.1,h12.1,hv]
+
+private theorem box_line {ell u v w : ℝ} {Y X : Triple}
+    (hY : ClosedCyclicBox ell u v w Y) (hX : ClosedCyclicBox ell u v w X)
+    {t : ℝ} (ht : t∈Icc (0:ℝ) 1) : ClosedCyclicBox ell u v w (Y+t • (X-Y)) := by
+  intro i j
+  have HY := hY i j
+  have HX := hX i j
+  have comb : (Y+t • (X-Y)) i j=(1-t)*Y i j+t*X i j := by
+    simp only [Pi.add_apply,Pi.smul_apply,smul_eq_mul,Pi.sub_apply]; ring
+  rw [comb]
+  have aux {b c : ℝ} (hy : b≤Y i j ∧ Y i j≤c) (hx : b≤X i j ∧ X i j≤c) :
+      b≤(1-t)*Y i j+t*X i j ∧ (1-t)*Y i j+t*X i j≤c := by
+    have h := sub_nonneg.mpr ht.2
+    exact ⟨by linarith only [mul_le_mul_of_nonneg_left hy.1 h,mul_le_mul_of_nonneg_left hx.1 ht.1],
+      by linarith only [mul_le_mul_of_nonneg_left hy.2 h,mul_le_mul_of_nonneg_left hx.2 ht.1]⟩
+  split_ifs at HY HX ⊢ <;> exact aux HY HX
+
+private theorem normSlope_add (p : ℝ) (v x y : Fin 3 → ℝ) :
+    normSlope p v (x+y)=normSlope p v x+normSlope p v y := by
+  simp only [normSlope,powerPair,Pi.add_apply,mul_add,Finset.sum_add_distrib]
+
+private theorem normSlope_smul (p t : ℝ) (v x : Fin 3 → ℝ) :
+    normSlope p v (t • x)=t*normSlope p v x := by
+  unfold normSlope powerPair
+  have H : (∑ i, |v i|^(p-2)*v i*(t • x) i)=t*(∑ i, |v i|^(p-2)*v i*x i) := by
+    rw [Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro i _
+    simp only [Pi.smul_apply,smul_eq_mul]
+    ring
+  rw [H]
+  ring
+
+private noncomputable def slopeLinear (p K : ℝ) (Y : Triple) : Triple →ₗ[ℝ] ℝ where
+  toFun := deficitSlope p K Y
+  map_add' Z W := by
+    have pair : pairTriple (Z+W)=pairTriple Z+pairTriple W := by
+      simpa only [one_smul] using HlawkaSchatten.DiagonalRealBundle.pairTriple_add_smul Z W 1
+    have total : totalTriple (Z+W)=totalTriple Z+totalTriple W := by
+      simpa only [one_smul] using HlawkaSchatten.DiagonalRealBundle.totalTriple_add_smul Z W 1
+    simp only [deficitSlope,pair,total,Pi.add_apply,normSlope_add,Finset.sum_add_distrib]
+    ring
+  map_smul' t Z := by
+    have pair : pairTriple (t • Z)=t • pairTriple Z := by
+      ext i j
+      fin_cases i <;> simp [pairTriple,mul_add]
+    have total : totalTriple (t • Z)=t • totalTriple Z := by
+      simp only [totalTriple,Pi.smul_apply,Finset.smul_sum]
+    simp only [deficitSlope,pair,total,Pi.smul_apply,normSlope_smul,←Finset.mul_sum,
+      RingHom.id_apply,smul_eq_mul]
+    ring
+
+private theorem stationary_average {p K ell u v w : ℝ} (hp : 1<p) (hEll : 0<ell)
+    (hv : 0<v) (hu : u<2*v) {X Z : Triple} (hX : ClosedCyclicBox ell u v w X)
+    (hZ : TransverseDirection Z) : deficitSlope p K (orbitAverage X) Z=0 := by
+  let Y := orbitAverage X
+  have hNon := box_nonzero hEll hv hu (average_mem_box hX)
+  have derivative (W : Triple) : HasDerivAt (fun s : ℝ => tripleDeficit p K (Y+s • W))
+      (deficitSlope p K Y W) 0 := by
+    have H := HlawkaSchatten.DiagonalRealBundle.hasDerivAt_tripleDeficit_line hp K Y W 0
+    simpa using H (by simpa using hNon.1) (by simpa using hNon.2.1) (by simpa using hNon.2.2)
+  have hSym (k : Fin 6) : deficitSlope p K Y (conjugate (permutations k) Z)=deficitSlope p K Y Z := by
+    let e := permutations k
+    have hY : conjugate e Y=Y := by
+      ext i j
+      change orbitAverage X (e i) (e j)=orbitAverage X i j
+      simp only [orbitAverage_apply,e.injective.eq_iff]
+    have hF : (fun t : ℝ => tripleDeficit p K (Y+t • conjugate e Z))=
+        (fun t : ℝ => tripleDeficit p K (Y+t • Z)) := by
+      funext t
+      have eq : conjugate e (Y+t • Z)=Y+t • conjugate e Z := by
+        have R : conjugate e (Y+t • Z)=conjugate e Y+t • conjugate e Z := rfl
+        simpa only [hY] using R
+      rw [←eq]
+      exact tripleDeficit_conjugate_six p K (Y+t • Z) k
+    have H := derivative (conjugate e Z)
+    rw [hF] at H
+    exact H.unique (derivative Z)
+  have hAvg : orbitAverage Z=0 := by
+    ext i j
+    rw [orbitAverage_apply,hZ.1,hZ.2]
+    simp
+  have hF (k : Fin 6) : slopeLinear p K Y (conjugate (permutations k) Z)=slopeLinear p K Y Z := hSym k
+  have h := congrArg (slopeLinear p K Y) hAvg
+  simp only [orbitAverage,map_sum,LinearMap.map_smul,hF,Finset.sum_const,Finset.card_univ,
+    Fintype.card_fin,map_zero,nsmul_eq_mul,smul_eq_mul,Nat.cast_ofNat] at h
+  change deficitSlope p K Y Z=0
+  change 6*(1/6*deficitSlope p K Y Z)=0 at h
+  linarith only [h]
+
+/-- The deficit and its slope along the segment from the cyclic orbit average. -/
+theorem orbit_line_derivatives {p K ell u v w : ℝ} (hp : 2<p)
+    (hEll : 0<ell) (hv : 0<v) (hu : u<2*v)
+    {X : Triple} (hX : ClosedCyclicBox ell u v w X) :
+    let Y := orbitAverage X
+    let Z := X-Y
+    let f := fun t : ℝ ↦ tripleDeficit p K (Y+t • Z)
+    let g := fun t : ℝ ↦ deficitSlope p K (Y+t • Z) Z
+    f 0=tripleDeficit p K Y ∧ g 0=0 ∧ f 1=tripleDeficit p K X ∧
+    ∀ t ∈ Icc (0:ℝ) 1, HasDerivAt f (g t) t ∧
+      HasDerivAt g (deficitHessian p K (Y+t • Z) Z) t := by
+  dsimp only
+  have hp1 : 1<p := by linarith only [hp]
+  have hX' : orbitAverage X+(X-orbitAverage X)=X := by abel
+  refine ⟨?_,?_,by simpa only [one_smul,hX'],?_⟩
+  · simp only [zero_smul,add_zero]
+  · simpa only [zero_smul,add_zero] using stationary_average (K:=K) hp1
+      hEll hv hu hX (direction_from_average X)
+  · intro t ht
+    have htBox := box_line (average_mem_box hX) hX ht
+    obtain ⟨a,b,c⟩ := box_nonzero hEll hv hu htBox
+    exact ⟨HlawkaSchatten.DiagonalRealBundle.hasDerivAt_tripleDeficit_line
+      hp1 K (orbitAverage X) (X-orbitAverage X) t a b c,
+      HlawkaSchatten.DiagonalRealBundle.hasDerivAt_deficitSlope_line
+      hp K (orbitAverage X) (X-orbitAverage X) t a b c⟩
+
+theorem transverse_orbit_difference (X : Triple) : TransverseDirection (X-orbitAverage X) :=
+  direction_from_average X
+
+theorem orbit_line_mem_box {ell u v w : ℝ} {X : Triple} (hX : ClosedCyclicBox ell u v w X)
+    {t : ℝ} (ht : t∈Icc (0:ℝ) 1) : ClosedCyclicBox ell u v w (orbitAverage X+t • (X-orbitAverage X)) :=
+  box_line (average_mem_box hX) hX ht
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open scoped BigOperators
+open HlawkaSchatten.DiagonalConstruction
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+set_option maxRecDepth 10000
+set_option maxHeartbeats 6000000
+
+def transverseCoordinates (Z : Triple) : Fin 7 → ℝ :=
+  ![Z 0 0,Z 1 1,Z 0 1,Z 0 2,Z 1 0,Z 1 2,Z 2 0]
+
+private def entryForm (i j : Fin 3) (k : Fin 7) : ℚ :=
+  let e (l : Fin 7) := if k.val=l.val then (1:ℚ) else 0
+  let off := -e 2-e 3-e 4-e 5-e 6
+  ![![e 0,e 2,e 3],![e 4,e 1,e 5],![e 6,off,-e 0-e 1]] i j
+
+theorem transverse_entry_eq {Z : Triple} (hZ : TransverseDirection Z) (i j : Fin 3) :
+    Z i j=∑ k,(entryForm i j k : ℝ)*transverseCoordinates Z k := by
+  have hd := hZ.1
+  have ho := hZ.2
+  unfold averageDiagonal at hd
+  unfold averageOffDiagonal at ho
+  simp only [Fin.sum_univ_succ,Fin.sum_univ_one]
+  fin_cases i <;> fin_cases j <;> norm_num [entryForm,transverseCoordinates,
+    Matrix.cons_val_zero,Matrix.cons_val_succ,Matrix.cons_val_one,Matrix.cons_val_two,
+    Matrix.vecHead,Matrix.vecTail,Matrix.head_cons,Matrix.tail_cons] <;>
+    first | rfl | change Z 2 1 = _; linarith only [ho] | change Z 2 2 = _; linarith only [hd]
+
+def blockRows (X : Triple) : Fin 7 → Fin 3 → ℝ :=
+  ![X 0,X 1,X 0+X 1,X 2,X 0+X 2,X 1+X 2,totalTriple X]
+
+def blockRowForm (r : Fin 7) (j : Fin 3) (k : Fin 7) : ℚ :=
+   let a := entryForm 0 j k
+   let b := entryForm 1 j k
+   let c := entryForm 2 j k
+   ![a,b,a+b,c,a+c,b+c,a+b+c] r
+
+theorem transverse_block_eq {Z : Triple} (hZ : TransverseDirection Z) (r : Fin 7) (j : Fin 3) :
+    blockRows Z r j=∑ k,(blockRowForm r j k : ℝ)*transverseCoordinates Z k := by
+  have H (i : Fin 3) := transverse_entry_eq hZ i j
+  fin_cases r <;> simp [blockRows,blockRowForm,Matrix.vecHead,Matrix.vecTail,
+    HlawkaSchatten.DiagonalRealBundle.totalTriple_eq,Pi.add_apply,Rat.cast_add,add_mul,
+    Finset.sum_add_distrib,←H]
+
+theorem block_rows_not_zero {ell u v w : ℝ} (hEll : 0<ell) (hv : 0<v) (hu : u<2*v)
+    {Y : Triple} (hY : ClosedCyclicBox ell u v w Y) (r : Fin 7) : blockRows Y r≠0 := by
+  have d (i : Fin 3) : Y i i≤ -ell := by
+    have H : -u≤Y i i ∧ Y i i≤ -ell := by simpa only [if_pos (show i=i from rfl),if_true] using hY i i
+    exact H.2
+  have off (i j : Fin 3) (hn : i≠j) : v≤Y i j := by
+    have H : v≤Y i j ∧ Y i j≤w := by simpa only [if_neg hn] using hY i j
+    exact H.1
+  have diag : -u≤Y 0 0 := by
+    have H : -u≤Y 0 0 ∧ Y 0 0≤ -ell := by simpa using hY 0 0
+    exact H.1
+  intro h
+  have H (i : Fin 3) : blockRows Y r i=0 := congrFun h i
+  fin_cases r
+  · have m : Y 0 0=0 := H 0; linarith only [m,d 0,hEll]
+  · have m : Y 1 1=0 := H 1; linarith only [m,d 1,hEll]
+  · have m : Y 0 2+Y 1 2=0 := H 2; linarith only [m,off 0 2 (by decide),off 1 2 (by decide),hv]
+  · have m : Y 2 2=0 := H 2; linarith only [m,d 2,hEll]
+  · have m : Y 0 1+Y 2 1=0 := H 1; linarith only [m,off 0 1 (by decide),off 2 1 (by decide),hv]
+  · have m : Y 1 0+Y 2 0=0 := H 0; linarith only [m,off 1 0 (by decide),off 2 0 (by decide),hv]
+  · have m : totalTriple Y 0=0 := H 0
+    rw [HlawkaSchatten.DiagonalRealBundle.totalTriple_eq] at m
+    change Y 0 0+Y 1 0+Y 2 0=0 at m
+    linarith only [m,diag,off 1 0 (by decide),off 2 0 (by decide),hu]
+
+def signedBlockCoefficient (K : ℝ) : Fin 7 → ℝ :=
+  ![2*K-1,2*K-1,-K,2*K-1,-K,-K,1]
+
+theorem deficitHessian_eq_block_sum (p K : ℝ) (Y Z : Triple) :
+    deficitHessian p K Y Z=∑ r,signedBlockCoefficient K r*normHessian p (blockRows Y r) (blockRows Z r) := by
+  simp only [deficitHessian,Fin.sum_univ_succ,signedBlockCoefficient,blockRows,pairTriple,
+    Matrix.cons_val_zero, Matrix.cons_val_succ]
+  simp only [show (0:Fin 2).succ=(1:Fin 3) by decide,
+    show (0:Fin 1).succ.succ=(2:Fin 3) by decide]
+  try simp only [add_comm (Y 2) (Y 0),add_comm (Y 1) (Y 0),
+    add_comm (Z 2) (Z 0),add_comm (Z 1) (Z 0)]
+  ring
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open scoped BigOperators
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.Threshold HlawkaSchatten.MatrixCertificate
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+set_option maxRecDepth 10000
+set_option maxHeartbeats 6000000
+
+def blockIntervals (X : Fin 3 → Fin 3 → RatInterval) (r : Fin 7) (j : Fin 3) : RatInterval :=
+  let a := X 0 j
+  let b := X 1 j
+  let c := X 2 j
+  ![a,b,a.add b,c,a.add c,b.add c,(a.add b).add c] r
+
+theorem blockIntervals_contains {X : Fin 3 → Fin 3 → RatInterval} {Y : Triple}
+    (hX : ∀ i j,(X i j).Contains (Y i j)) (r : Fin 7) (j : Fin 3) :
+    (blockIntervals X r j).Contains (blockRows Y r j) := by
+  fin_cases r
+  · exact hX _ _
+  · exact hX _ _
+  · exact RatInterval.contains_add (hX _ _) (hX _ _)
+  · exact hX _ _
+  · exact RatInterval.contains_add (hX _ _) (hX _ _)
+  · exact RatInterval.contains_add (hX _ _) (hX _ _)
+  · change (blockIntervals X 6 j).Contains (totalTriple Y j)
+    rw [HlawkaSchatten.DiagonalRealBundle.totalTriple_eq]
+    exact RatInterval.contains_add (RatInterval.contains_add (hX _ _) (hX _ _)) (hX _ _)
+
+def negativeBlock (r : Fin 7) : Bool := decide (r=2 ∨ r=4 ∨ r=5)
+
+noncomputable def blockGain (K : ℝ) (r : Fin 7) : ℝ :=
+  if negativeBlock r then K else if r=6 then 1 else 2*K-1
+
+def blockGainLit (K : RatInterval) (r : Fin 7) : RatInterval :=
+  if negativeBlock r then K else if r=6 then RatInterval.point 1 else
+    ⟨2*K.lo-1,2*K.hi-1⟩
+
+theorem blockGain_positive {K : RatInterval} (hK : 1≤K.lo) (r : Fin 7) :
+    0≤(blockGainLit K r).lo := by
+  unfold blockGainLit
+  split_ifs <;> change _ ≤ _ <;> norm_num [RatInterval.point] <;> linarith only [hK]
+
+theorem blockGain_contains {L : RatInterval} {K : ℝ} (hK : L.Contains K) (r : Fin 7) :
+    (blockGainLit L r).Contains (blockGain K r) := by
+  unfold blockGainLit blockGain
+  split_ifs
+  · exact hK
+  · simpa only [Rat.cast_one] using RatInterval.point_contains 1
+  · change (↑(2*L.lo-1):ℝ)≤2*K-1 ∧ 2*K-1≤(↑(2*L.hi-1):ℝ)
+    push_cast
+    exact ⟨by linarith only [hK.1],by linarith only [hK.2]⟩
+
+theorem signedBlockCoefficient_gain (K : ℝ) (r : Fin 7) :
+    signedBlockCoefficient K r=if negativeBlock r then -blockGain K r else blockGain K r := by
+  fin_cases r <;> rfl
+
+def midpoint (r : RatInterval) : ℚ := (r.lo+r.hi)/2
+def radius (r : RatInterval) : ℚ := (r.hi-r.lo)/2
+
+theorem in_radius {r : RatInterval} {x : ℝ} (h : r.Contains x) : |x-midpoint r|≤radius r := by
+  apply abs_le.mpr
+  unfold midpoint radius
+  push_cast
+  exact ⟨by linarith only [h.1],by linarith only [h.2]⟩
+
+structure TransverseCell where
+  bounds : Fin 3 → Fin 3 → RatInterval
+  powers : Fin 7 → BlockPowers
+  eps : Fin 7 → Fin 3 → ℚ
+  rounded : Fin 7 → Fin 7 → ℤ
+
+structure TransverseBlockModel where
+  bounds : Fin 7 → Fin 3 → RatInterval
+  powers : Fin 7 → BlockPowers
+  eps : Fin 7 → Fin 3 → ℚ
+
+def TransverseCell.block (c : TransverseCell) (r : Fin 7) := blockIntervals c.bounds r
+
+def TransverseCell.toBlocks (c : TransverseCell) : TransverseBlockModel := ⟨c.block,c.powers,c.eps⟩
+
+def TransverseBlockModel.crossGainRange (c : TransverseBlockModel) (K : RatInterval) (r : Fin 7)
+    (j : Fin 3) : RatInterval := (blockGainLit K r).mulNonneg ((c.powers r).gainRange (c.bounds r) j)
+
+def TransverseBlockModel.rationalGain (c : TransverseBlockModel) (K : RatInterval) (r : Fin 7) (j : Fin 3) : ℚ :=
+  let W := c.crossGainRange K r j
+  if negativeBlock r then W.hi else W.lo
+
+def TransverseBlockModel.part (c : TransverseBlockModel) (K : RatInterval) (r : Fin 7) (j : Fin 3) :
+    Fin 7 → Fin 7 → ℚ :=
+  let l := c.bounds r (crossFirst j)
+  let h := c.bounds r (crossSecond j)
+  crossMatrix (negativeBlock r) (midpoint l) (midpoint h) (radius l) (radius h)
+    (c.eps r j) (c.rationalGain K r j) (blockRowForm r (crossFirst j)) (blockRowForm r (crossSecond j))
+
+def TransverseBlockModel.matrix (c : TransverseBlockModel) (K : RatInterval) (i j : Fin 7) : ℚ :=
+  ∑ r,∑ l,c.part K r l i j
+
+abbrev TransverseCell.crossGainRange (c : TransverseCell) := c.toBlocks.crossGainRange
+abbrev TransverseCell.rationalGain (c : TransverseCell) := c.toBlocks.rationalGain
+abbrev TransverseCell.part (c : TransverseCell) := c.toBlocks.part
+abbrev TransverseCell.matrix (c : TransverseCell) := c.toBlocks.matrix
+
+def TransverseBlockModel.Valid (c : TransverseBlockModel) (P K : RatInterval) : Prop :=
+  2<P.lo ∧ 1≤K.lo ∧ (∀ r,(c.powers r).Valid (c.bounds r) P) ∧
+    (∀ r j,0<c.eps r j ∧ c.eps r j≤1)
+
+instance transverseBlockModelValidDecidable (c : TransverseBlockModel) (P K : RatInterval) :
+    Decidable (c.Valid P K) := by
+  unfold TransverseBlockModel.Valid
+  infer_instance
+
+def transverseScale : ℚ := 10^10
+
+def TransverseCell.Valid (c : TransverseCell) (P K : RatInterval) : Prop :=
+  2<P.lo ∧ 1≤K.lo ∧
+  (∀ r,(c.powers r).Valid (c.block r) P) ∧
+  (∀ r j,0<c.eps r j ∧ c.eps r j≤1) ∧
+  (∀ i j,c.rounded i j=c.rounded j i) ∧
+  (∀ i j,|transverseScale*c.matrix K i j-(c.rounded i j:ℚ)|≤1) ∧
+  check 7 (fun i j => c.rounded i j-(if i=j then (7:ℤ) else 0))=true
+
+instance transverseCellValidDecidable (c : TransverseCell) (P K : RatInterval) : Decidable (c.Valid P K) := by
+  unfold TransverseCell.Valid
+  infer_instance
+
+private theorem quadratic_sum {α : Type*} [Fintype α] {n : ℕ}
+    (M : α → Fin n → Fin n → ℝ) (x : Fin n → ℝ) :
+    quadratic (fun i j => ∑ r,M r i j) x=∑ r,quadratic (M r) x := by
+  unfold quadratic
+  simp only [Finset.sum_mul]
+  calc
+    _ = ∑ i,∑ r,∑ j,M r i j*x i*x j := by
+      apply Finset.sum_congr rfl
+      intro i _
+      rw [Finset.sum_comm]
+    _ = _ := Finset.sum_comm
+
+theorem TransverseBlockModel.lower_bound {c : TransverseBlockModel} {P K : RatInterval}
+    (hc : c.Valid P K) {p k : ℝ} (hp : P.Contains p) (hk : K.Contains k)
+    {Y : Triple} (hY : ∀ r j,(c.bounds r j).Contains (blockRows Y r j))
+    (hne : ∀ r,blockRows Y r≠0) {Z : Triple} (hZ : TransverseDirection Z) :
+    (p-1)*quadratic (fun i j => (c.matrix K i j:ℝ)) (transverseCoordinates Z)≤
+      deficitHessian p k Y Z := by
+  have hp₂ : (2:ℝ)<p := (by exact_mod_cast hc.1 : (2:ℝ)<P.lo).trans_le hp.1
+  have hP₀ : 0<P.lo := (by norm_num : (0:ℚ)<2).trans hc.1
+  let x := transverseCoordinates Z
+  have E (r : Fin 7) (j : Fin 3) : quadratic (fun a b => (c.part K r j a b:ℝ)) x ≤
+      signedBlockCoefficient k r * (crossGain p (blockRows Y r) j *
+        (blockRows Y r (crossFirst j)*blockRows Z r (crossSecond j)-
+          blockRows Y r (crossSecond j)*blockRows Z r (crossFirst j))^2) := by
+    let v := blockRows Y r
+    have hV (i : Fin 3) : (c.bounds r i).Contains (v i) := hY r i
+    have hMag := blockGain_contains hk r
+    have hMag₀ := blockGain_positive hc.2.1 r
+    have hG := BlockPowers.gain_contains (b:=c.powers r) (hc.2.2.1 r) hV hp hP₀ j
+    have hG₀ := BlockPowers.gain_lo_nonneg (hc.2.2.1 r) j
+    have hW : (c.crossGainRange K r j).Contains (blockGain k r * crossGain p v j) :=
+      RatInterval.contains_mulNonneg hMag hG hMag₀ hG₀
+    have hW₀ : (0:ℚ) ≤ (c.crossGainRange K r j).lo := mul_nonneg hMag₀ hG₀
+    have hWlo : (0:ℝ) ≤ (c.crossGainRange K r j).lo := by exact_mod_cast hW₀
+    have hB₀ : 0≤c.rationalGain K r j := by
+      unfold TransverseBlockModel.rationalGain
+      split_ifs
+      · have : (0:ℝ)≤(c.crossGainRange K r j).hi := hWlo.trans (hW.1.trans hW.2)
+        exact_mod_cast this
+      · exact hW₀
+    have step := crossMatrix_lower_bound
+      (negative:=negativeBlock r) (ε:=c.eps r j) (bound:=c.rationalGain K r j)
+      (gain:=blockGain k r*crossGain p v j) (blockRowForm r (crossFirst j))
+      (blockRowForm r (crossSecond j)) x (in_radius (hV (crossFirst j))) (in_radius (hV (crossSecond j)))
+      (hc.2.2.2 r j).1 (hc.2.2.2 r j).2 (hWlo.trans hW.1) hB₀ (by
+        unfold TransverseBlockModel.rationalGain
+        split_ifs <;> [exact hW.2; exact hW.1])
+    change quadratic (fun a b => (c.part K r j a b:ℝ)) x≤_ at step
+    rw [← transverse_block_eq hZ r (crossFirst j),← transverse_block_eq hZ r (crossSecond j)] at step
+    rw [signedBlockCoefficient_gain]
+    change _ ≤ _ * (crossGain p v j * _)
+    split_ifs with hn <;> simp only [hn,Bool.false_eq_true,if_true,if_false] at step <;>
+      simpa only [v,neg_mul,mul_assoc] using step
+  have hDef : deficitHessian p k Y Z=(p-1)*∑ r,∑ j,
+      signedBlockCoefficient k r * (crossGain p (blockRows Y r) j *
+        (blockRows Y r (crossFirst j)*blockRows Z r (crossSecond j)-
+          blockRows Y r (crossSecond j)*blockRows Z r (crossFirst j))^2) := by
+    rw [deficitHessian_eq_block_sum]
+    have H (r : Fin 7) := normHessian_crossGain hp₂ (hne r) (blockRows Z r)
+    simp only [H]
+    simp only [Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro r _
+    apply Finset.sum_congr rfl
+    intro j _
+    ring
+  have hMatrix : quadratic (fun i j => (c.matrix K i j:ℝ)) x=
+      ∑ r,∑ j,quadratic (fun a b => (c.part K r j a b:ℝ)) x := by
+    unfold TransverseBlockModel.matrix
+    push_cast
+    rw [quadratic_sum]
+    apply Finset.sum_congr rfl
+    intro r _
+    rw [quadratic_sum]
+  rw [hDef,hMatrix]
+  exact mul_le_mul_of_nonneg_left
+    (Finset.sum_le_sum fun r _ => Finset.sum_le_sum fun j _ => E r j) (by linarith only [hp₂])
+
+theorem TransverseCell.sound {c : TransverseCell} {P K : RatInterval}
+    (hc : c.Valid P K) {p k : ℝ} (hp : P.Contains p) (hk : K.Contains k)
+    {Y : Triple} (hY : ∀ i j,(c.bounds i j).Contains (Y i j))
+    (hne : ∀ r,blockRows Y r≠0) {Z : Triple} (hZ : TransverseDirection Z) :
+    0≤deficitHessian p k Y Z := by
+  have hp₂ : (2:ℝ)<p := (by exact_mod_cast hc.1 : (2:ℝ)<P.lo).trans_le hp.1
+  have hcoeff : c.toBlocks.Valid P K := ⟨hc.1,hc.2.1,hc.2.2.1,hc.2.2.2.1⟩
+  have hLower := c.toBlocks.lower_bound hcoeff hp hk (blockIntervals_contains hY) hne hZ
+  have hRounded := integer_padded_quadratic_nonneg (scale:=(transverseScale:ℝ))
+    (M:=fun i j => (c.matrix K i j:ℝ)) (by norm_num [transverseScale]) c.rounded
+    hc.2.2.2.2.1 (fun i j => by exact_mod_cast hc.2.2.2.2.2.1 i j) hc.2.2.2.2.2.2
+      (transverseCoordinates Z)
+  exact (mul_nonneg (by linarith only [hp₂]) hRounded).trans hLower
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open HlawkaSchatten.Threshold HlawkaSchatten.DiagonalCutoff4
+open HlawkaSchatten.DiagonalConstruction
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+set_option maxRecDepth 10000
+
+def middleP : RatInterval := ⟨349/100,351/100⟩
+def middleK : RatInterval := ⟨25389/20000,27/20⟩
+
+abbrev MiddleBox (X : Triple) := ClosedCyclicBox (113/200) (131/200) (727/1000) (823/1000) X
+
+def middleEntry (i j : Fin 3) : RatInterval :=
+  if i=j then ⟨-131/200,-113/200⟩ else ⟨727/1000,823/1000⟩
+
+def halfInterval (r : RatInterval) (b : Bool) : RatInterval :=
+  if b then ⟨midpoint r,r.hi⟩ else ⟨r.lo,midpoint r⟩
+
+def middleCellBounds (bits : Fin 3 → Fin 3 → Bool) (i j : Fin 3) : RatInterval :=
+  halfInterval (middleEntry i j) (bits i j)
+
+def decodedMiddleCell (code : Fin 512) (i j : Fin 3) : Bool :=
+  code.val.testBit (8-(i.val*3+j.val))
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open HlawkaSchatten.DiagonalCutoff4
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option maxRecDepth 14000
+set_option maxHeartbeats 20000000
+set_option Elab.async false
+
+def middleHessianRepresentative (i : Fin 104) : Fin 512 := Fin.ofNat _ (580581790142969355867696060617024666105321758836200633529120165279791740179083809650578022126274554095666769342602387262139343377268221138595379394381357582311415818216908602884791076542388845924142631391951380681319873752315493687641706464366195842148636532456400294734614676111872 >>> (9*i.val))
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open Set
+open scoped BigOperators
+
+namespace HlawkaSchatten.MiddlePrimal
+
+private noncomputable def weightPrimitive (t : ℝ) : ℝ := t - t^2/2
+
+private theorem weighted_second_derivative_segment {f g h : ℝ → ℝ} {a b L : ℝ}
+    (hab : a≤b) (hb : b≤1)
+    (hDeriv : ∀ t ∈ Icc a b, HasDerivAt f (g t) t ∧ HasDerivAt g (h t) t)
+    (hBound : ∀ t ∈ Icc a b, L≤h t) :
+    L*(weightPrimitive b-weightPrimitive a) ≤
+      (f b+(1-b)*g b)-(f a+(1-a)*g a) := by
+  let F (t : ℝ) := f t+(1-t)*g t-L*weightPrimitive t
+  have hF (t : ℝ) (ht : t ∈ Icc a b) : HasDerivAt F ((1-t)*(h t-L)) t := by
+    have hi := hasDerivAt_id t
+    have hW : HasDerivAt weightPrimitive (1-t) t := by
+      apply (hi.sub ((hi.pow 2).div_const 2)).congr_deriv
+      simp [id_eq]
+    obtain ⟨hd₁,hd₂⟩ := hDeriv t ht
+    apply ((hd₁.add ((hi.const_sub 1).mul hd₂)).sub (hW.const_mul L)).congr_deriv
+    simp only [id_eq]
+    ring
+  have hMono : MonotoneOn F (Icc a b) := by
+    apply monotoneOn_of_deriv_nonneg (convex_Icc a b)
+    · exact fun t ht ↦ (hF t ht).continuousAt.continuousWithinAt
+    · exact fun t ht ↦ (hF t (interior_subset ht)).differentiableAt.differentiableWithinAt
+    · intro t ht
+      have hT : t ∈ Icc a b := interior_subset ht
+      rw [(hF t hT).deriv]
+      exact mul_nonneg (sub_nonneg.mpr (hT.2.trans hb)) (sub_nonneg.mpr (hBound t hT))
+  have h := hMono ⟨le_rfl,hab⟩ ⟨hab,le_rfl⟩ hab
+  dsimp only [F] at h
+  linarith only [h]
+
+/-- Integrate piecewise constant lower bounds on the second derivative with weight `1-t`. -/
+theorem weighted_second_derivative_mesh {f g h : ℝ → ℝ} {n : ℕ} (knot L : ℕ → ℝ)
+    (hStart : knot 0=0) (hEnd : knot n=1)
+    (hMesh : ∀ i<n, 0≤knot i ∧ knot i≤knot (i+1) ∧ knot (i+1)≤1)
+    (hDeriv : ∀ t ∈ Icc (0:ℝ) 1, HasDerivAt f (g t) t ∧ HasDerivAt g (h t) t)
+    (hBound : ∀ i<n, ∀ t ∈ Icc (knot i) (knot (i+1)), L i≤h t) :
+    (∑ i ∈ Finset.range n, L i*(weightPrimitive (knot (i+1))-weightPrimitive (knot i))) ≤
+      f 1-f 0-g 0 := by
+  let P (t : ℝ) := f t+(1-t)*g t
+  have hSum := Finset.sum_le_sum (s:=Finset.range n) (fun i hi ↦ by
+    have hi' := Finset.mem_range.mp hi
+    have hM := hMesh i hi'
+    exact weighted_second_derivative_segment hM.2.1 hM.2.2
+      (fun t ht ↦ hDeriv t ⟨hM.1.trans ht.1,ht.2.trans hM.2.2⟩) (hBound i hi'))
+  change _ ≤ (∑ i ∈ Finset.range n, (P (knot (i+1))-P (knot i))) at hSum
+  rw [Finset.sum_range_sub (fun i ↦ P (knot i)),hStart,hEnd] at hSum
+  dsimp only [P] at hSum
+  linarith only [hSum]
+
+/-- The exact weight of an equal subinterval of `[0,1]` in the Taylor bound. -/
+noncomputable def uniformTaylorWeight (n i : ℕ) : ℝ := (2*((n:ℝ)-i)-1)/(2*(n:ℝ)^2)
+
+theorem weighted_second_derivative_uniform {f g h : ℝ → ℝ} {n : ℕ} (hn : 0<n) (L : ℕ → ℝ)
+    (hDeriv : ∀ t ∈ Icc (0:ℝ) 1, HasDerivAt f (g t) t ∧ HasDerivAt g (h t) t)
+    (hBound : ∀ i<n, ∀ t ∈ Icc (i/(n:ℝ)) ((i+1:ℕ)/(n:ℝ)), L i≤h t) :
+    (∑ i ∈ Finset.range n, L i*uniformTaylorWeight n i) ≤ f 1-f 0-g 0 := by
+  have hN : 0<(n:ℝ) := by exact_mod_cast hn
+  let knot (i : ℕ) : ℝ := i/(n:ℝ)
+  have hMesh (i : ℕ) (hi : i<n) : 0≤knot i ∧ knot i≤knot (i+1) ∧ knot (i+1)≤1 := by
+    refine ⟨by dsimp [knot]; positivity, ?_, (div_le_one hN).2 ?_⟩
+    · exact div_le_div_of_nonneg_right (by exact_mod_cast Nat.le_succ i) hN.le
+    · exact_mod_cast Nat.succ_le_of_lt hi
+  have hSum := weighted_second_derivative_mesh knot L (by simp [knot])
+    (by simp [knot,hN.ne']) hMesh hDeriv hBound
+  refine le_trans (le_of_eq (Finset.sum_congr rfl ?_)) hSum
+  intro i _
+  congr 1
+  unfold uniformTaylorWeight knot weightPrimitive
+  push_cast
+  field_simp
+  ring
+
+theorem weighted_second_derivative_uniform_fin {f g h : ℝ → ℝ} {n : ℕ} (hn : 0<n)
+    (L : Fin n → ℝ)
+    (hDeriv : ∀ t ∈ Icc (0:ℝ) 1, HasDerivAt f (g t) t ∧ HasDerivAt g (h t) t)
+    (hBound : ∀ i : Fin n, ∀ t ∈ Icc (i.val/(n:ℝ)) ((i.val+1:ℕ)/(n:ℝ)), L i≤h t) :
+    (∑ i : Fin n, L i*uniformTaylorWeight n i.val) ≤ f 1-f 0-g 0 := by
+  let L' (i : ℕ) := if hi : i<n then L ⟨i,hi⟩ else 0
+  have H := weighted_second_derivative_uniform hn L' hDeriv
+    (fun i hi t ht ↦ by simpa only [L', dif_pos hi] using hBound ⟨i,hi⟩ t ht)
+  rw [← Fin.sum_univ_eq_sum_range] at H
+  simpa only [L', dif_pos (Fin.isLt _), Fin.eta] using H
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open scoped BigOperators
+open Set
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.Threshold HlawkaSchatten.MatrixCertificate
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+
+structure TransverseTaylorCell (n : ℕ) where
+  path : Fin n → TransverseBlockModel
+  rounded : Fin 7 → Fin 7 → ℤ
+
+def TransverseTaylorCell.weightNumerator {n : ℕ} (i : Fin n) : ℚ := 2*((n:ℚ)-i.val)-1
+
+def TransverseTaylorCell.matrix {n : ℕ} (c : TransverseTaylorCell n) (K : RatInterval)
+    (a b : Fin 7) : ℚ :=
+  ∑ i : Fin n, weightNumerator i * (c.path i).matrix K a b
+
+def TransverseTaylorCell.Valid {n : ℕ} (c : TransverseTaylorCell n) (P K : RatInterval) : Prop :=
+  (∀ i, (c.path i).Valid P K) ∧
+  (∀ a b, c.rounded a b=c.rounded b a) ∧
+  (∀ a b, |transverseScale*c.matrix K a b-(c.rounded a b:ℚ)|≤1) ∧
+  check 7 (fun a b => c.rounded a b-(if a=b then (7:ℤ) else 0))=true
+
+instance transverseTaylorCellValidDecidable {n : ℕ} (c : TransverseTaylorCell n) (P K : RatInterval) :
+    Decidable (c.Valid P K) := by
+  unfold TransverseTaylorCell.Valid
+  infer_instance
+
+private theorem quadratic_weighted_sum {n : ℕ} (w : Fin n → ℝ) (M : Fin n → Fin 7 → Fin 7 → ℝ)
+    (x : Fin 7 → ℝ) :
+    quadratic (fun a b ↦ ∑ i, w i * M i a b) x = ∑ i, w i * quadratic (M i) x := by
+  unfold quadratic
+  simp only [Finset.sum_mul, Finset.mul_sum]
+  calc
+    _ = ∑ a, ∑ i, ∑ b, (w i * M i a b) * x a * x b := by
+      apply Finset.sum_congr rfl
+      intro a _
+      rw [Finset.sum_comm]
+    _ = ∑ i, ∑ a, ∑ b, (w i * M i a b) * x a * x b := Finset.sum_comm
+    _ = _ := by simp only [mul_assoc]
+
+theorem TransverseTaylorCell.sound {n : ℕ} {c : TransverseTaylorCell n} {P K : RatInterval}
+    (hn : 0<n) (hc : c.Valid P K) {p k ell u v w : ℝ} (hp : P.Contains p) (hk : K.Contains k)
+    (hp₂ : 2<p) (hell : 0<ell) (hv : 0<v) (hu : u<2*v)
+    {X : Triple} (hX : ClosedCyclicBox ell u v w X)
+    (hne : ∀ t ∈ Icc (0:ℝ) 1, ∀ r,
+      blockRows (orbitAverage X+t • (X-orbitAverage X)) r≠0)
+    (hPath : ∀ i : Fin n, ∀ t ∈ Icc (i.val/(n:ℝ)) ((i.val+1:ℕ)/(n:ℝ)), ∀ r j,
+      ((c.path i).bounds r j).Contains (blockRows (orbitAverage X+t • (X-orbitAverage X)) r j)) :
+    tripleDeficit p k (orbitAverage X)≤tripleDeficit p k X := by
+  let Z := X-orbitAverage X
+  let x := transverseCoordinates Z
+  let L (i : Fin n) := (p-1)*quadratic (fun a b ↦ ((c.path i).matrix K a b:ℝ)) x
+  have hQ : 0≤quadratic (fun a b ↦ (c.matrix K a b:ℝ)) x :=
+    integer_padded_quadratic_nonneg (scale:=(transverseScale:ℝ))
+      (M:=fun a b ↦ (c.matrix K a b:ℝ)) (by norm_num [transverseScale]) c.rounded
+      hc.2.1 (fun a b ↦ by exact_mod_cast hc.2.2.1 a b) hc.2.2.2 x
+  have hMatrix : quadratic (fun a b ↦ (c.matrix K a b:ℝ)) x =
+      ∑ i, (weightNumerator i:ℝ)*quadratic (fun a b ↦ ((c.path i).matrix K a b:ℝ)) x := by
+    unfold TransverseTaylorCell.matrix
+    push_cast
+    exact quadratic_weighted_sum _ _ x
+  have hN : (0:ℝ)<n := by exact_mod_cast hn
+  have hWeighted : 0≤∑ i : Fin n, L i*uniformTaylorWeight n i.val := by
+    have he : (∑ i : Fin n, L i*uniformTaylorWeight n i.val) =
+        ((p-1)/(2*(n:ℝ)^2))*quadratic (fun a b ↦ (c.matrix K a b:ℝ)) x := by
+      rw [hMatrix,Finset.mul_sum]
+      refine Finset.sum_congr rfl (fun i _ ↦ ?_)
+      unfold L uniformTaylorWeight TransverseTaylorCell.weightNumerator
+      push_cast
+      ring
+    rw [he]
+    exact mul_nonneg (div_nonneg (by linarith only [hp₂]) (by positivity)) hQ
+  have hD := orbit_line_derivatives (K:=k) hp₂ hell hv hu hX
+  dsimp only at hD
+  have hBound (i : Fin n) (t : ℝ) (ht : t ∈ Icc (i.val/(n:ℝ)) ((i.val+1:ℕ)/(n:ℝ))) :
+      L i ≤ deficitHessian p k (orbitAverage X+t • Z) Z := by
+    have ht₀ : (0:ℝ)≤(i.val:ℝ)/n := by positivity
+    have ht₁ : ((i.val+1:ℕ):ℝ)/n≤1 := (div_le_one hN).2 (by exact_mod_cast Nat.succ_le_of_lt i.isLt)
+    exact (c.path i).lower_bound (hc.1 i) hp hk (hPath i t ht)
+      (hne t ⟨ht₀.trans ht.1,ht.2.trans ht₁⟩) (transverse_orbit_difference X)
+  have H := hWeighted.trans (weighted_second_derivative_uniform_fin hn L hD.2.2.2 hBound)
+  rw [hD.1,hD.2.1,hD.2.2.1,sub_zero] at H
+  exact sub_nonneg.mp H
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff4 HlawkaSchatten.Threshold
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+
+def seamTransverseEntry (ell u v w : ℚ) (i j : Fin 3) : RatInterval :=
+  if i=j then ⟨-u,-ell⟩ else ⟨v,w⟩
+
+def seamTransverseGridCell (ell u v w : ℚ) (code : Fin 512) (i j : Fin 3) : RatInterval :=
+  halfInterval (seamTransverseEntry ell u v w i j) (decodedMiddleCell code i j)
+
+def SeamIntegratedGrowthOn (ell u v w : ℚ) (P M : RatInterval) (K : Fin 2 → RatInterval)
+    (B : Fin 3 → Fin 3 → RatInterval) : Prop :=
+  ∀ {p : ℝ}, P.Contains p → ∀ {Y : Triple},
+    (∀ i j,(B i j).Contains (Y i j)) → M.Contains (averageOffDiagonal Y) →
+    ClosedCyclicBox ell u v w Y → ∀ (j : Fin 2),
+      tripleDeficit p (K j).lo (orbitAverage Y)≤tripleDeficit p (K j).lo Y
+
+def SeamIntegratedDiagGrowthOn (ell u v w : ℚ) (P M D : RatInterval) (K : Fin 2 → RatInterval)
+    (B : Fin 3 → Fin 3 → RatInterval) : Prop :=
+  ∀ {p : ℝ}, P.Contains p → ∀ {Y : Triple},
+    (∀ i j,(B i j).Contains (Y i j)) → M.Contains (averageOffDiagonal Y) →
+    D.Contains (averageDiagonal Y) → ClosedCyclicBox ell u v w Y → ∀ (j : Fin 2),
+      tripleDeficit p (K j).lo (orbitAverage Y)≤tripleDeficit p (K j).lo Y
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open scoped BigOperators
+open Set
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.Threshold HlawkaSchatten.MatrixCertificate
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+set_option maxRecDepth 10000
+set_option maxHeartbeats 6000000
+
+def seamTransverseGram (i j : Fin 7) : ℤ :=
+  (if i.val=j.val then 1 else 0) + (if i.val<2 ↔ j.val<2 then 1 else 0)
+
+def seamTransverseSquares (Z : Triple) : ℝ := ∑ i, ∑ j, (Z i j)^2
+
+theorem seamTransverseGram_eq {Z : Triple} (hZ : TransverseDirection Z) :
+    quadratic (fun i j ↦ (seamTransverseGram i j:ℝ)) (transverseCoordinates Z) =
+      seamTransverseSquares Z := by
+  have hd := hZ.1
+  have ho := hZ.2
+  unfold averageDiagonal at hd
+  unfold averageOffDiagonal at ho
+  have hdiag : Z 2 2 = -Z 0 0-Z 1 1 := by linarith only [hd]
+  have hoff : Z 2 1 = -Z 0 1-Z 0 2-Z 1 0-Z 1 2-Z 2 0 := by linarith only [ho]
+  norm_num [quadratic,seamTransverseGram,seamTransverseSquares,transverseCoordinates,
+    Fin.sum_univ_succ,Matrix.cons_val_zero,Matrix.cons_val_succ,Matrix.vecHead,Matrix.vecTail]
+  rw [hdiag,hoff]
+  ring
+
+def TransverseTaylorCell.ShiftValid {n : ℕ} (c : TransverseTaylorCell n)
+    (P K : RatInterval) (g : ℤ) : Prop :=
+  (∀ i, (c.path i).Valid P K) ∧ 0≤g ∧
+  (∀ a b, c.rounded a b=c.rounded b a) ∧
+  (∀ a b, |transverseScale*c.matrix K a b-(c.rounded a b:ℚ)|≤1) ∧
+  check 7 (fun a b => c.rounded a b+g*seamTransverseGram a b-(if a=b then (7:ℤ) else 0))=true
+
+instance transverseTaylorCellShiftValidDecidable {n : ℕ} (c : TransverseTaylorCell n)
+    (P K : RatInterval) (g : ℤ) : Decidable (c.ShiftValid P K g) := by
+  unfold TransverseTaylorCell.ShiftValid
+  infer_instance
+
+private theorem seam_weighted_quadratic {n : ℕ} (w : Fin n → ℝ)
+    (M : Fin n → Fin 7 → Fin 7 → ℝ) (x : Fin 7 → ℝ) :
+    quadratic (fun a b ↦ ∑ i, w i * M i a b) x = ∑ i, w i * quadratic (M i) x := by
+  unfold quadratic
+  simp only [Finset.sum_mul, Finset.mul_sum]
+  calc
+    _ = ∑ a, ∑ i, ∑ b, (w i * M i a b) * x a * x b := by
+      apply Finset.sum_congr rfl
+      intro a _
+      rw [Finset.sum_comm]
+    _ = ∑ i, ∑ a, ∑ b, (w i * M i a b) * x a * x b := Finset.sum_comm
+    _ = _ := by simp only [mul_assoc]
+
+theorem TransverseTaylorCell.sound_shifted {n : ℕ} {c : TransverseTaylorCell n}
+    {P K : RatInterval} {g : ℤ} (hn : 0<n) (hc : c.ShiftValid P K g)
+    {p k ell u v w budget V : ℝ} (hp : P.Contains p) (hk : K.Contains k)
+    (hp₂ : 2<p) (hell : 0<ell) (hv : 0<v) (hu : u<2*v)
+    {X : Triple} (hX : ClosedCyclicBox ell u v w X)
+    (hV : seamTransverseSquares (X-orbitAverage X) ≤ V)
+    (hCost : ((P.hi:ℝ)-1)*(g:ℝ)*V ≤ budget*(2*(n:ℝ)^2*(transverseScale:ℝ)))
+    (hne : ∀ t ∈ Icc (0:ℝ) 1, ∀ r,
+      blockRows (orbitAverage X+t • (X-orbitAverage X)) r≠0)
+    (hPath : ∀ i : Fin n, ∀ t ∈ Icc (i.val/(n:ℝ)) ((i.val+1:ℕ)/(n:ℝ)), ∀ r j,
+      ((c.path i).bounds r j).Contains (blockRows (orbitAverage X+t • (X-orbitAverage X)) r j)) :
+    tripleDeficit p k (orbitAverage X)-budget ≤ tripleDeficit p k X := by
+  let Z := X-orbitAverage X
+  let x := transverseCoordinates Z
+  let S := (transverseScale:ℝ)
+  let A (i j : Fin 7) : ℤ := c.rounded i j+g*seamTransverseGram i j
+  let M (i j : Fin 7) : ℝ := (c.matrix K i j:ℝ)
+  let G (i j : Fin 7) : ℝ := (seamTransverseGram i j:ℝ)
+  let L (i : Fin n) := (p-1)*quadratic (fun a b ↦ ((c.path i).matrix K a b:ℝ)) x
+  have hSym (i j) : A i j=A j i := by
+    simp only [A,hc.2.2.1 i j]
+    have h : seamTransverseGram i j = seamTransverseGram j i := by
+      simp only [seamTransverseGram,eq_comm,iff_comm]
+    rw [h]
+  have hRound (i j) : |1*(S*M i j+(g:ℝ)*G i j)-(A i j:ℝ)|≤1 := by
+    simp only [one_mul,A,G,Int.cast_add,Int.cast_mul,add_sub_add_right_eq_sub]
+    have H : |S*M i j-(c.rounded i j:ℝ)|≤1 := by
+      dsimp [S,M]
+      exact_mod_cast hc.2.2.2.1 i j
+    exact H
+  have hQ := integer_padded_quadratic_nonneg (scale:=(1:ℝ)) (by norm_num)
+    (fun i j ↦ S*M i j+(g:ℝ)*G i j) A hSym hRound hc.2.2.2.2 x
+  have hForm : quadratic (fun i j ↦ S*M i j+(g:ℝ)*G i j) x =
+      S*quadratic M x+(g:ℝ)*quadratic G x := by
+    simp only [quadratic,add_mul,Finset.sum_add_distrib,Finset.mul_sum,mul_assoc]
+  have hGram : quadratic G x = seamTransverseSquares Z :=
+    seamTransverseGram_eq (transverse_orbit_difference X)
+  rw [hForm,hGram] at hQ
+  have hQ' : -((g:ℝ)*seamTransverseSquares Z) ≤ S*quadratic M x := by linarith only [hQ]
+  have hNonneg : (0:ℝ)≤g := by exact_mod_cast hc.2.1
+  have hSquares0 : 0≤seamTransverseSquares Z :=
+    Finset.sum_nonneg fun _ _ ↦ Finset.sum_nonneg fun _ _ ↦ sq_nonneg _
+  have hV0 : 0≤V := hSquares0.trans hV
+  have hLoss : (p-1)*((g:ℝ)*seamTransverseSquares Z) ≤ budget*(2*(n:ℝ)^2*S) := by
+    have hpp : p-1≤(P.hi:ℝ)-1 := sub_le_sub_right hp.2 1
+    calc
+      _ ≤ (p-1)*((g:ℝ)*V) := mul_le_mul_of_nonneg_left
+        (mul_le_mul_of_nonneg_left hV hNonneg) (by linarith only [hp₂])
+      _ ≤ ((P.hi:ℝ)-1)*((g:ℝ)*V) := mul_le_mul_of_nonneg_right hpp (mul_nonneg hNonneg hV0)
+      _ ≤ _ := by simpa only [S,mul_assoc] using hCost
+  have hMatrix : quadratic M x =
+      ∑ i, (TransverseTaylorCell.weightNumerator i:ℝ)*
+        quadratic (fun a b ↦ ((c.path i).matrix K a b:ℝ)) x := by
+    dsimp [M,TransverseTaylorCell.matrix]
+    push_cast
+    exact seam_weighted_quadratic _ _ x
+  have hN : (0:ℝ)<n := by exact_mod_cast hn
+  have hS : 0<S := by norm_num [S,transverseScale]
+  have hWeightedEq : (∑ i : Fin n, L i*uniformTaylorWeight n i.val) =
+      (p-1)/(2*(n:ℝ)^2)*quadratic M x := by
+    rw [hMatrix,Finset.mul_sum]
+    refine Finset.sum_congr rfl (fun i _ ↦ ?_)
+    unfold L uniformTaylorWeight TransverseTaylorCell.weightNumerator
+    push_cast
+    ring
+  have hWeighted : -budget≤∑ i : Fin n, L i*uniformTaylorWeight n i.val := by
+    rw [hWeightedEq,show (p-1)/(2*(n:ℝ)^2)*quadratic M x =
+      ((p-1)*(S*quadratic M x))/(2*(n:ℝ)^2*S) by field_simp [hN.ne',hS.ne']]
+    apply (le_div_iff₀ (by positivity)).2
+    have H := mul_le_mul_of_nonneg_left hQ' (show 0≤p-1 by linarith only [hp₂])
+    linarith only [hLoss,H]
+  have hD := orbit_line_derivatives (K:=k) hp₂ hell hv hu hX
+  dsimp only at hD
+  have hBound (i : Fin n) (t : ℝ) (ht : t ∈ Icc (i.val/(n:ℝ)) ((i.val+1:ℕ)/(n:ℝ))) :
+      L i ≤ deficitHessian p k (orbitAverage X+t • Z) Z := by
+    have ht₀ : (0:ℝ)≤(i.val:ℝ)/n := by positivity
+    have ht₁ : ((i.val+1:ℕ):ℝ)/n≤1 := (div_le_one hN).2 (by exact_mod_cast Nat.succ_le_of_lt i.isLt)
+    exact (c.path i).lower_bound (hc.1 i) hp hk (hPath i t ht)
+      (hne t ⟨ht₀.trans ht.1,ht.2.trans ht₁⟩) (transverse_orbit_difference X)
+  have H := hWeighted.trans (weighted_second_derivative_uniform_fin hn L hD.2.2.2 hBound)
+  rw [hD.1,hD.2.1,hD.2.2.1,sub_zero] at H
+  linarith only [H]
+
+theorem seam_cyclic_deficit_nonneg_of_slack {p lo hi budget : ℝ} {X : Triple}
+    (hlo : lo≤cyclicConstant p) (hhi : cyclicConstant p≤hi)
+    (hAvg : budget≤tripleDeficit p (cyclicConstant p) (orbitAverage X))
+    (hL : tripleDeficit p lo (orbitAverage X)-budget≤tripleDeficit p lo X)
+    (hU : tripleDeficit p hi (orbitAverage X)-budget≤tripleDeficit p hi X) :
+    0≤tripleDeficit p (cyclicConstant p) X := by
+  let K := cyclicConstant p
+  let gap (k : ℝ) := tripleDeficit p k X-tripleDeficit p k (orbitAverage X)+budget
+  have hL' : 0≤gap lo := by unfold gap; linarith only [hL]
+  have hU' : 0≤gap hi := by unfold gap; linarith only [hU]
+  have H : 0≤gap K := by
+    rcases lt_or_eq_of_le (hlo.trans hhi) with h | h
+    · have hMix : (hi-lo)*gap K=(hi-K)*gap lo+(K-lo)*gap hi := by
+        unfold gap tripleDeficit hlawkaDeficit
+        ring
+      have hG : 0≤(hi-lo)*gap K := by
+        rw [hMix]
+        exact add_nonneg (mul_nonneg (sub_nonneg.mpr hhi) hL') (mul_nonneg (sub_nonneg.mpr hlo) hU')
+      exact nonneg_of_mul_nonneg_right hG (sub_pos.mpr h)
+    · have he : K=lo := le_antisymm (hhi.trans h.ge) hlo
+      rwa [he]
+  unfold gap at H
+  exact le_trans (sub_nonneg.mpr hAvg) (by linarith only [H])
+
+private theorem seam_variance_le {n : ℕ} (z : Fin n → ℝ) {μ a b : ℝ}
+    (hsum : ∑ i, z i = (n:ℝ)*μ) (hz : ∀ i, a≤z i ∧ z i≤b) :
+    (∑ i,(z i-μ)^2)≤(n:ℝ)*(b-a)^2/4 := by
+  let mid := (a+b)/2
+  have hzero : ∑ i, (z i-μ) = 0 := by
+    simp [Finset.sum_sub_distrib,hsum,nsmul_eq_mul]
+  have hpoint (i : Fin n) : (z i-mid)^2 = (z i-μ)^2+2*(μ-mid)*(z i-μ)+(μ-mid)^2 := by ring
+  have hsumMid : (∑ i,(z i-mid)^2) = (∑ i,(z i-μ)^2)+(n:ℝ)*(μ-mid)^2 := by
+    simp only [hpoint,Finset.sum_add_distrib,←Finset.mul_sum,hzero,mul_zero,add_zero,
+      Finset.sum_const,Finset.card_univ,Fintype.card_fin,nsmul_eq_mul]
+  have hmax (i : Fin n) : (z i-mid)^2 ≤ (b-a)^2/4 := by
+    dsimp [mid]
+    nlinarith only [mul_nonneg (sub_nonneg.mpr (hz i).1) (sub_nonneg.mpr (hz i).2)]
+  have htotal := Finset.sum_le_sum (s:=Finset.univ) (fun i _ ↦ hmax i)
+  rw [hsumMid] at htotal
+  simp only [Finset.sum_const,Finset.card_univ,Fintype.card_fin,nsmul_eq_mul] at htotal
+  nlinarith only [htotal,mul_nonneg (Nat.cast_nonneg n) (sq_nonneg (μ-mid))]
+
+theorem seamTransverseSquares_le_box {ell u v w : ℝ} {X : Triple}
+    (hX : ClosedCyclicBox ell u v w X) :
+    seamTransverseSquares (X-orbitAverage X) ≤ (3*(u-ell)^2+6*(w-v)^2)/4 := by
+  let d (i : Fin 3) := X i i
+  let o : Fin 6 → ℝ := ![X 0 1,X 0 2,X 1 0,X 1 2,X 2 0,X 2 1]
+  have hdsum : ∑ i, d i = (3:ℝ)*averageDiagonal X := by
+    simp [d,averageDiagonal,Fin.sum_univ_succ]
+    ring
+  have hosum : ∑ i, o i = (6:ℝ)*averageOffDiagonal X := by
+    simp [o,averageOffDiagonal,Fin.sum_univ_succ]
+    ring
+  have hd (i : Fin 3) : -u≤d i ∧ d i≤ -ell := by simpa [d] using hX i i
+  have ho (i : Fin 6) : v≤o i ∧ o i≤w := by
+    fin_cases i
+    · simpa [o] using hX 0 1
+    · simpa [o] using hX 0 2
+    · simpa [o] using hX 1 0
+    · simpa [o] using hX 1 2
+    · simpa [o] using hX 2 0
+    · simpa [o] using hX 2 1
+  have hdVar := seam_variance_le d hdsum hd
+  have hoVar := seam_variance_le o hosum ho
+  have hSquares : seamTransverseSquares (X-orbitAverage X) =
+      (∑ i, (d i-averageDiagonal X)^2)+(∑ i, (o i-averageOffDiagonal X)^2) := by
+    simp [seamTransverseSquares,Pi.sub_apply,orbitAverage_apply,Fin.sum_univ_succ,d,o]
+    ring
+  rw [hSquares]
+  nlinarith only [hdVar,hoVar]
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff4
+open HlawkaSchatten.Threshold HlawkaSchatten.MatrixCertificate
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+
+def SeamIntegratedDiagSlackOn (ell u v w : ℚ) (P M D K : RatInterval) (budget : ℝ)
+    (B : Fin 3 → Fin 3 → RatInterval) : Prop :=
+  ∀ {p k : ℝ}, P.Contains p → K.Contains k → ∀ {Y : Triple},
+    (∀ i j,(B i j).Contains (Y i j)) → M.Contains (averageOffDiagonal Y) →
+    D.Contains (averageDiagonal Y) → ClosedCyclicBox ell u v w Y →
+    tripleDeficit p k (orbitAverage Y)-budget≤tripleDeficit p k Y
+
+private theorem seamTaylorMatrix_swap {n : ℕ} (c : TransverseTaylorCell n)
+    (K : RatInterval) (a b : Fin 7) : c.matrix K a b=c.matrix K b a := by
+  unfold TransverseTaylorCell.matrix
+  apply Finset.sum_congr rfl
+  intro i _
+  congr 1
+  unfold TransverseBlockModel.matrix
+  apply Finset.sum_congr rfl
+  intro r _
+  apply Finset.sum_congr rfl
+  intro l _
+  unfold TransverseBlockModel.part crossMatrix rankOne
+  ring
+
+theorem TransverseTaylorCell.shiftValid_of_upper_rounding {n : ℕ} {c : TransverseTaylorCell n}
+    {P K : RatInterval} {g : ℤ} (hPath : ∀ i, (c.path i).Valid P K) (hg : 0≤g)
+    (hSymm : ∀ a b,c.rounded a b=c.rounded b a)
+    (hRound : ∀ a b,a≤b → |transverseScale*c.matrix K a b-(c.rounded a b:ℚ)|≤1)
+    (hCheck : check 7 (fun a b => c.rounded a b+g*seamTransverseGram a b-
+      (if a=b then (7:ℤ) else 0))=true) : c.ShiftValid P K g := by
+  refine ⟨hPath,hg,hSymm,?_,hCheck⟩
+  intro a b
+  rcases le_total a b with hab | hba
+  · exact hRound a b hab
+  · rw [seamTaylorMatrix_swap c K a b,hSymm a b]
+    exact hRound b a hba
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open scoped BigOperators
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.Threshold
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 5500000
+
+def transverseOrbitBox (B : Fin 3 → Fin 3 → RatInterval) (M : RatInterval) :
+    Fin 3 → Fin 3 → RatInterval :=
+  fun i j => if i=j then (((B 0 0).add (B 1 1)).add (B 2 2)).scale (1/3) else M
+
+theorem transverseOrbitBox_contains {B : Fin 3 → Fin 3 → RatInterval} {M : RatInterval}
+    {Y : Triple} (hY : ∀ i j,(B i j).Contains (Y i j))
+    (hM : M.Contains (averageOffDiagonal Y)) :
+    ∀ i j,(transverseOrbitBox B M i j).Contains (orbitAverage Y i j) := by
+  intro i j
+  rw [transverseOrbitBox,orbitAverage_apply]
+  by_cases h : i=j
+  · rw [if_pos h,if_pos h.symm]
+    have H := RatInterval.contains_scale
+      (RatInterval.contains_add (RatInterval.contains_add (hY 0 0) (hY 1 1)) (hY 2 2)) (1/3)
+    convert H using 1
+    unfold averageDiagonal
+    push_cast
+    ring
+  · simp only [if_neg h,if_neg (Ne.symm h)]
+    exact hM
+
+private theorem transverse_affine_interval {c d t a b : ℝ} (ha : a≤t) (hb : t≤b) :
+    min (c+a*d) (c+b*d)≤c+t*d ∧ c+t*d≤max (c+a*d) (c+b*d) := by
+  rcases le_total (0:ℝ) d with h | h
+  · exact ⟨(min_le_left _ _).trans (add_le_add le_rfl (mul_le_mul_of_nonneg_right ha h)),
+      (add_le_add le_rfl (mul_le_mul_of_nonneg_right hb h)).trans (le_max_right _ _)⟩
+  · exact ⟨(min_le_right _ _).trans (add_le_add le_rfl (mul_le_mul_of_nonpos_right hb h)),
+      (add_le_add le_rfl (mul_le_mul_of_nonpos_right ha h)).trans (le_max_left _ _)⟩
+
+def transverseChordHull (A B T : RatInterval) : RatInterval :=
+  let low (t : ℚ) := (1-t)*A.lo+t*B.lo
+  let high (t : ℚ) := (1-t)*A.hi+t*B.hi
+  ⟨min (low T.lo) (low T.hi),max (high T.lo) (high T.hi)⟩
+
+theorem transverseChordHull_contains {A B T : RatInterval} {x y t : ℝ}
+    (hx : A.Contains x) (hy : B.Contains y) (ht : T.Contains t) (h0 : 0≤t) (h1 : t≤1) :
+    (transverseChordHull A B T).Contains ((1-t)*x+t*y) := by
+  have hC := sub_nonneg.mpr h1
+  have lower := add_le_add (mul_le_mul_of_nonneg_left hx.1 hC) (mul_le_mul_of_nonneg_left hy.1 h0)
+  have upper := add_le_add (mul_le_mul_of_nonneg_left hx.2 hC) (mul_le_mul_of_nonneg_left hy.2 h0)
+  have L := (transverse_affine_interval (c:=(A.lo:ℝ)) (d:=(B.lo:ℝ)-A.lo) ht.1 ht.2).1
+  have U := (transverse_affine_interval (c:=(A.hi:ℝ)) (d:=(B.hi:ℝ)-A.hi) ht.1 ht.2).2
+  have E (u v s : ℝ) : u+s*(v-u)=(1-s)*u+s*v := by ring
+  simp only [E] at L U
+  unfold RatInterval.Contains transverseChordHull
+  push_cast
+  exact ⟨L.trans lower,upper.trans U⟩
+
+def transversePathBlockIntervals (B : Fin 3 → Fin 3 → RatInterval) (M T : RatInterval)
+    (r : Fin 7) (j : Fin 3) : RatInterval :=
+  transverseChordHull (blockIntervals (transverseOrbitBox B M) r j) (blockIntervals B r j) T
+
+theorem transverse_blockRows_orbit_line (Y : Triple) (t : ℝ) (r : Fin 7) (j : Fin 3) :
+    blockRows (orbitAverage Y+t • (Y-orbitAverage Y)) r j =
+      (1-t)*blockRows (orbitAverage Y) r j+t*blockRows Y r j := by
+  fin_cases r <;>
+    simp [blockRows,HlawkaSchatten.DiagonalRealBundle.totalTriple_eq,Pi.add_apply,Pi.sub_apply,
+      Pi.smul_apply,smul_eq_mul,Matrix.vecHead,Matrix.vecTail] <;> ring
+
+theorem transversePathBlockIntervals_contains
+    {B : Fin 3 → Fin 3 → RatInterval} {M T : RatInterval} {Y : Triple} {t : ℝ}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (hM : M.Contains (averageOffDiagonal Y))
+    (ht : T.Contains t) (h0 : 0≤t) (h1 : t≤1) (r : Fin 7) (j : Fin 3) :
+    (transversePathBlockIntervals B M T r j).Contains
+      (blockRows (orbitAverage Y+t • (Y-orbitAverage Y)) r j) := by
+  rw [transverse_blockRows_orbit_line]
+  exact transverseChordHull_contains (blockIntervals_contains (transverseOrbitBox_contains hY hM) r j)
+    (blockIntervals_contains hY r j) ht h0 h1
+
+def transverseMeshInterval {n : ℕ} (i : Fin n) : RatInterval :=
+  ⟨(i.val:ℚ)/n,((i.val:ℚ)+1)/n⟩
+
+def transverseEntrySplit (B : Fin 3 → Fin 3 → RatInterval) (i j : Fin 3)
+    (right : Bool) : Fin 3 → Fin 3 → RatInterval :=
+  let c := ((B i j).lo+(B i j).hi)/2
+  fun a b => if a=i ∧ b=j then
+    if right then ⟨c,(B i j).hi⟩ else ⟨(B i j).lo,c⟩
+  else B a b
+
+theorem transverseEntrySplit_covers {B : Fin 3 → Fin 3 → RatInterval} {Y : Triple}
+    (hY : ∀ a b,(B a b).Contains (Y a b)) (i j : Fin 3) :
+    ∃ right,∀ a b,(transverseEntrySplit B i j right a b).Contains (Y a b) := by
+  let c : ℚ := ((B i j).lo+(B i j).hi)/2
+  rcases le_total (Y i j) (c:ℝ) with h | h
+  · refine ⟨false,fun a b => ?_⟩
+    by_cases e : a=i ∧ b=j
+    · rcases e with ⟨rfl,rfl⟩
+      simpa [transverseEntrySplit,RatInterval.Contains,c] using And.intro (hY a b).1 h
+    · simpa only [transverseEntrySplit,if_neg e] using hY a b
+  · refine ⟨true,fun a b => ?_⟩
+    by_cases e : a=i ∧ b=j
+    · rcases e with ⟨rfl,rfl⟩
+      simpa [transverseEntrySplit,RatInterval.Contains,c] using And.intro h (hY a b).2
+    · simpa only [transverseEntrySplit,if_neg e] using hY a b
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open scoped BigOperators
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.Threshold
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 6500000
+
+private abbrev Entry := Fin 3 × Fin 3
+private abbrev Box := Fin 3 → Fin 3 → RatInterval
+
+private def offPositions : Finset Entry := Finset.univ.filter (fun ij => ij.1≠ij.2)
+
+private def maskRows (r : Fin 7) : Finset (Fin 3) :=
+  ![{0},{1},{0,1},{2},{0,2},{1,2},{0,1,2}] r
+
+private def selected (r : Fin 7) (j : Fin 3) : Finset Entry :=
+  (((maskRows r).erase j).map ⟨fun i => (i,j),fun _ _ h => congrArg Prod.fst h⟩)
+
+private theorem selected_off (r : Fin 7) (j : Fin 3) : selected r j ⊆ offPositions := by
+  intro i hi
+  rcases Finset.mem_map.mp hi with ⟨k,hk,rfl⟩
+  exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,(Finset.mem_erase.mp hk).1⟩
+
+private def entriesSum (Y : Triple) (S : Finset Entry) : ℝ :=
+  ∑ i ∈ S, Y i.1 i.2
+
+private def entriesRange (B : Box) (S : Finset Entry) : RatInterval :=
+  ⟨∑ i ∈ S,(B i.1 i.2).lo, ∑ i ∈ S,(B i.1 i.2).hi⟩
+
+private theorem entriesRange_contains {B : Box} {Y : Triple}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (S : Finset Entry) :
+    (entriesRange B S).Contains (entriesSum Y S) := by
+  unfold entriesRange entriesSum RatInterval.Contains
+  push_cast
+  exact ⟨Finset.sum_le_sum (fun i _ => (hY i.1 i.2).1),
+    Finset.sum_le_sum (fun i _ => (hY i.1 i.2).2)⟩
+
+private theorem offSum_eq (Y : Triple) : entriesSum Y offPositions=6*averageOffDiagonal Y := by
+  unfold entriesSum offPositions averageOffDiagonal
+  rw [Finset.sum_filter,Fintype.sum_prod_type]
+  norm_num [Fin.sum_univ_three]
+  simp only [if_neg (by decide : (0:Fin 3)≠2),if_neg (by decide : (1:Fin 3)≠2),
+    if_neg (by decide : (2:Fin 3)≠0),if_neg (by decide : (2:Fin 3)≠1)]
+  ring
+
+private def totalOffRange (B : Box) (M : RatInterval) : RatInterval :=
+  let all := entriesRange B offPositions
+  ⟨max (6*M.lo) all.lo,min (6*M.hi) all.hi⟩
+
+private theorem totalOff_contains {B : Box} {M : RatInterval} {Y : Triple}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (hM : M.Contains (averageOffDiagonal Y)) :
+    (totalOffRange B M).Contains (entriesSum Y offPositions) := by
+  have H := entriesRange_contains hY offPositions
+  have L : (6:ℝ)*M.lo≤entriesSum Y offPositions := by
+    rw [offSum_eq]
+    exact mul_le_mul_of_nonneg_left hM.1 (by norm_num)
+  have U : entriesSum Y offPositions≤(6:ℝ)*M.hi := by
+    rw [offSum_eq]
+    exact mul_le_mul_of_nonneg_left hM.2 (by norm_num)
+  unfold totalOffRange RatInterval.Contains
+  push_cast
+  exact ⟨max_le L H.1,le_min U H.2⟩
+
+private def offSubsetRange (B : Box) (S : Finset Entry) (T : RatInterval) : RatInterval :=
+  let given := entriesRange B S
+  let other := entriesRange B (offPositions \ S)
+  ⟨max given.lo (T.lo-other.hi),min given.hi (T.hi-other.lo)⟩
+
+private theorem offSubsetRange_contains {B : Box} {T : RatInterval} {Y : Triple} {S : Finset Entry}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (hs : S⊆offPositions)
+    (hT : T.Contains (entriesSum Y offPositions)) :
+    (offSubsetRange B S T).Contains (entriesSum Y S) := by
+  have H := entriesRange_contains hY S
+  have G := entriesRange_contains hY (offPositions \ S)
+  have E : entriesSum Y (offPositions \ S)+entriesSum Y S=entriesSum Y offPositions :=
+    Finset.sum_sdiff hs
+  unfold offSubsetRange RatInterval.Contains
+  push_cast
+  exact ⟨max_le H.1 (by linarith only [G.2,hT.1,E]),le_min H.2 (by linarith only [G.1,hT.2,E])⟩
+
+private theorem blockRows_eq_sums (Y : Triple) (r : Fin 7) (j : Fin 3) :
+    blockRows Y r j=∑ i ∈ maskRows r,Y i j := by
+  fin_cases r <;>
+    simp [blockRows,maskRows,Matrix.vecHead,Matrix.vecTail,Pi.add_apply,
+      HlawkaSchatten.DiagonalRealBundle.totalTriple_eq] <;> ring
+
+private theorem blockRows_eq_diag_off (Y : Triple) (r : Fin 7) (j : Fin 3) :
+    blockRows Y r j=(if j∈maskRows r then Y j j else 0)+entriesSum Y (selected r j) := by
+  rw [blockRows_eq_sums]
+  simp only [entriesSum,selected,Finset.sum_map]
+  by_cases h : j∈maskRows r
+  · rw [if_pos h,add_comm]
+    exact (Finset.sum_erase_add (maskRows r) (fun z => Y z j) h).symm
+  · simp only [if_neg h,zero_add,Finset.erase_eq_self.mpr h]
+    rfl
+
+private def diagAverageRange (B : Box) : RatInterval :=
+  (((B 0 0).add (B 1 1)).add (B 2 2)).scale (1/3)
+
+private theorem diagAverage_contains {B : Box} {Y : Triple} (hY : ∀ i j,(B i j).Contains (Y i j)) :
+    (diagAverageRange B).Contains (averageDiagonal Y) := by
+  unfold diagAverageRange
+  have H := RatInterval.contains_scale
+    (RatInterval.contains_add (RatInterval.contains_add (hY 0 0) (hY 1 1)) (hY 2 2)) (1/3)
+  convert H using 1
+  unfold averageDiagonal
+  push_cast
+  ring
+
+private def meanFromTotal (T : RatInterval) : RatInterval := T.scale (1/6)
+
+private theorem meanFromTotal_contains {T : RatInterval} {Y : Triple} (hT : T.Contains (entriesSum Y offPositions)) :
+    (meanFromTotal T).Contains (averageOffDiagonal Y) := by
+  unfold meanFromTotal
+  have H := RatInterval.contains_scale hT (1/6)
+  rw [offSum_eq] at H
+  convert H using 1
+  push_cast
+  ring
+
+private def coupledPathBlocksFrom (B : Box) (D M T : RatInterval) (r : Fin 7) (j : Fin 3) : RatInterval :=
+  let S := selected r j
+  let off := totalOffRange B M
+  let diag0 := if j∈maskRows r then D else RatInterval.point 0
+  let diag1 := if j∈maskRows r then B j j else RatInterval.point 0
+  let origin := diag0.add ((meanFromTotal off).scale (S.card:ℚ))
+  let target := diag1.add (offSubsetRange B S off)
+  transverseChordHull origin target T
+
+private theorem coupledPathBlocksFrom_contains
+    {B : Box} {D M T : RatInterval} {Y : Triple} {t : ℝ}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (hM : M.Contains (averageOffDiagonal Y))
+    (hD : D.Contains (averageDiagonal Y))
+    (ht : T.Contains t) (h0 : 0≤t) (h1 : t≤1) (r : Fin 7) (j : Fin 3) :
+    (coupledPathBlocksFrom B D M T r j).Contains
+      (blockRows (orbitAverage Y+t • (Y-orbitAverage Y)) r j) := by
+  have hT := totalOff_contains hY hM
+  have hS := offSubsetRange_contains hY (selected_off r j) hT
+  have offMean := meanFromTotal_contains hT
+  have hScale := RatInterval.contains_scale offMean ((selected r j).card:ℚ)
+  have hOff (i : Entry) (hi : i∈selected r j) : orbitAverage Y i.1 i.2=averageOffDiagonal Y := by
+    have h := (Finset.mem_filter.mp (selected_off r j hi)).2
+    rw [orbitAverage_apply,if_neg (Ne.symm h)]
+  have hOffsum : entriesSum (orbitAverage Y) (selected r j)=
+      (((selected r j).card:ℚ):ℝ)*averageOffDiagonal Y := by
+    unfold entriesSum
+    rw [Finset.sum_congr rfl (fun i hi => hOff i hi)]
+    simp
+  rw [transverse_blockRows_orbit_line,blockRows_eq_diag_off Y,blockRows_eq_diag_off (orbitAverage Y),hOffsum]
+  unfold coupledPathBlocksFrom
+  by_cases hh : j∈maskRows r
+  · simp only [if_pos hh,orbitAverage_apply]
+    exact transverseChordHull_contains (RatInterval.contains_add hD hScale)
+      (RatInterval.contains_add (hY j j) hS) ht h0 h1
+  · simp only [if_neg hh]
+    have hZero : (RatInterval.point 0).Contains (0:ℝ) := by
+      simpa only [Rat.cast_zero] using RatInterval.point_contains (0:ℚ)
+    exact transverseChordHull_contains (RatInterval.contains_add hZero hScale)
+      (RatInterval.contains_add hZero hS) ht h0 h1
+
+def transverseCoupledPathBlocks (B : Box) (M T : RatInterval) (r : Fin 7) (j : Fin 3) : RatInterval :=
+  coupledPathBlocksFrom B (diagAverageRange B) M T r j
+
+theorem transverseCoupledPathBlocks_contains
+    {B : Box} {M T : RatInterval} {Y : Triple} {t : ℝ}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (hM : M.Contains (averageOffDiagonal Y))
+    (ht : T.Contains t) (h0 : 0≤t) (h1 : t≤1) (r : Fin 7) (j : Fin 3) :
+    (transverseCoupledPathBlocks B M T r j).Contains
+      (blockRows (orbitAverage Y+t • (Y-orbitAverage Y)) r j) :=
+  coupledPathBlocksFrom_contains hY hM (diagAverage_contains hY) ht h0 h1 r j
+
+def transverseCoupledDiagonalPathBlocks (B : Box) (D M T : RatInterval)
+    (r : Fin 7) (j : Fin 3) : RatInterval :=
+  let J := diagAverageRange B
+  coupledPathBlocksFrom B ⟨max D.lo J.lo,min D.hi J.hi⟩ M T r j
+
+theorem transverseCoupledDiagonalPathBlocks_contains
+    {B : Box} {D M T : RatInterval} {Y : Triple} {t : ℝ}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (hM : M.Contains (averageOffDiagonal Y))
+    (hD : D.Contains (averageDiagonal Y))
+    (ht : T.Contains t) (h0 : 0≤t) (h1 : t≤1) (r : Fin 7) (j : Fin 3) :
+    (transverseCoupledDiagonalPathBlocks B D M T r j).Contains
+      (blockRows (orbitAverage Y+t • (Y-orbitAverage Y)) r j) := by
+  have hJ := diagAverage_contains hY
+  have h : (⟨max D.lo (diagAverageRange B).lo,min D.hi (diagAverageRange B).hi⟩ : RatInterval).Contains
+      (averageDiagonal Y) := by
+    unfold RatInterval.Contains
+    push_cast
+    exact ⟨max_le hD.1 hJ.1,le_min hD.2 hJ.2⟩
+  exact coupledPathBlocksFrom_contains hY hM h ht h0 h1 r j
+
+def transverseDiagMeanBoxAdmissible (B : Box) (D : RatInterval) : Prop :=
+  D.lo≤(diagAverageRange B).hi ∧ (diagAverageRange B).lo≤D.hi
+
+instance (B : Box) (D : RatInterval) : Decidable (transverseDiagMeanBoxAdmissible B D) := by
+  unfold transverseDiagMeanBoxAdmissible
+  infer_instance
+
+theorem transverseDiagMeanBoxAdmissible_of_contains {B : Box} {D : RatInterval} {Y : Triple}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (hD : D.Contains (averageDiagonal Y)) :
+    transverseDiagMeanBoxAdmissible B D := by
+  have hJ := diagAverage_contains hY
+  exact ⟨by exact_mod_cast hD.1.trans hJ.2,by exact_mod_cast hJ.1.trans hD.2⟩
+
+private def diagonalPositions : Finset Entry :=
+  Finset.univ.map ⟨fun i => (i,i),fun _ _ h => congrArg Prod.fst h⟩
+
+private theorem diagonalSum_eq (Y : Triple) :
+    entriesSum Y diagonalPositions=3*averageDiagonal Y := by
+  simp only [entriesSum,diagonalPositions,Finset.sum_map,Fin.sum_univ_three,averageDiagonal]
+  change Y 0 0+Y 1 1+Y 2 2=3*((Y 0 0+Y 1 1+Y 2 2)/3)
+  ring
+
+def transverseDiagMeanContractBox (B : Box) (D : RatInterval) : Box :=
+  fun i j => if i=j then
+    let other := entriesRange B (diagonalPositions.erase (i,j))
+    ⟨max (B i j).lo (3*D.lo-other.hi),min (B i j).hi (3*D.hi-other.lo)⟩
+  else B i j
+
+theorem transverseDiagMeanContractBox_contains {B : Box} {D : RatInterval} {Y : Triple}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (hD : D.Contains (averageDiagonal Y)) :
+    ∀ i j,(transverseDiagMeanContractBox B D i j).Contains (Y i j) := by
+  intro i j
+  by_cases h : i=j
+  · have hm : (i,j)∈diagonalPositions :=
+      Finset.mem_map.mpr ⟨i,Finset.mem_univ _,Prod.ext rfl h⟩
+    have hRest := entriesRange_contains hY (diagonalPositions.erase (i,j))
+    have E : entriesSum Y (diagonalPositions.erase (i,j))+Y i j=entriesSum Y diagonalPositions :=
+      Finset.sum_erase_add diagonalPositions (fun ij => Y ij.1 ij.2) hm
+    rw [diagonalSum_eq] at E
+    unfold transverseDiagMeanContractBox RatInterval.Contains
+    rw [if_pos h]
+    push_cast
+    exact ⟨max_le (hY i j).1 (by linarith only [E,hRest.2,hD.1]),
+      le_min (hY i j).2 (by linarith only [E,hRest.1,hD.2])⟩
+  · simpa only [transverseDiagMeanContractBox,if_neg h] using hY i j
+
+def transverseMeanContractBox (B : Box) (M : RatInterval) : Box :=
+  fun i j => if i=j then B i j else offSubsetRange B {(i,j)} (M.scale 6)
+
+theorem transverseMeanContractBox_contains {B : Box} {M : RatInterval} {Y : Triple}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (hM : M.Contains (averageOffDiagonal Y)) :
+    ∀ i j,(transverseMeanContractBox B M i j).Contains (Y i j) := by
+  intro i j
+  by_cases h : i=j
+  · simpa [transverseMeanContractBox,h] using hY i j
+  have H := RatInterval.contains_scale hM (6:ℚ)
+  have T : (M.scale 6).Contains (entriesSum Y offPositions) := by
+    rw [offSum_eq]
+    simpa only [Rat.cast_ofNat] using H
+  have ss : ({(i,j)}:Finset Entry)⊆offPositions := by
+    rw [Finset.singleton_subset_iff]
+    exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,h⟩
+  simpa only [transverseMeanContractBox,if_neg h,entriesSum,Finset.sum_singleton] using
+    offSubsetRange_contains hY ss T
+
+def transverseMeanBoxAdmissible (B : Box) (M : RatInterval) : Prop :=
+  6*M.lo≤(entriesRange B offPositions).hi ∧ (entriesRange B offPositions).lo≤6*M.hi
+
+instance (B : Box) (M : RatInterval) : Decidable (transverseMeanBoxAdmissible B M) := by
+  unfold transverseMeanBoxAdmissible
+  infer_instance
+
+theorem transverseMeanBoxAdmissible_of_contains {B : Box} {M : RatInterval} {Y : Triple}
+    (hY : ∀ i j,(B i j).Contains (Y i j)) (hM : M.Contains (averageOffDiagonal Y)) :
+    transverseMeanBoxAdmissible B M := by
+  have H := entriesRange_contains hY offPositions
+  rw [offSum_eq] at H
+  have L := (mul_le_mul_of_nonneg_left hM.1 (by norm_num : (0:ℝ)≤6)).trans H.2
+  have U := H.1.trans (mul_le_mul_of_nonneg_left hM.2 (by norm_num : (0:ℝ)≤6))
+  exact ⟨by exact_mod_cast L,by exact_mod_cast U⟩
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.Threshold HlawkaSchatten.MiddlePrimal
+set_option Elab.async false
+set_option maxRecDepth 14000
+set_option maxHeartbeats 30000000
+
+namespace HlawkaSchatten.MiddlePrimal.HlawkaSeam330Band0Slice1
+
+def P : RatInterval := ⟨(33/10:ℚ),(67/20:ℚ)⟩
+def K : RatInterval := ⟨(1199/1000:ℚ),(6089/5000:ℚ)⟩
+def M : RatInterval := ⟨(41/50:ℚ),(41/50:ℚ)⟩
+def D : RatInterval := ⟨(-123/200:ℚ),(-29/50:ℚ)⟩
+def budget : ℝ := ((3/2500:ℚ):ℝ)
+
+def seedBox (i : Fin 104) : Fin 3 → Fin 3 → RatInterval :=
+  seamTransverseGridCell ((21/40:ℚ)) ((18/25:ℚ)) ((18/25:ℚ)) ((91/100:ℚ)) (middleHessianRepresentative i)
+
+abbrev SeedSlack (i : Fin 104) := SeamIntegratedDiagSlackOn ((21/40:ℚ)) ((18/25:ℚ)) ((18/25:ℚ)) ((91/100:ℚ)) P M D K budget (seedBox i)
+
+end HlawkaSchatten.MiddlePrimal.HlawkaSeam330Band0Slice1
+end
+
+section
+
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.Threshold HlawkaSchatten.MiddlePrimal
+set_option Elab.async false
+set_option maxRecDepth 14000
+set_option maxHeartbeats 30000000
+
+namespace HlawkaSchatten.MiddlePrimal.HlawkaSeam330Band0Slice1
+
+local instance : DecidableEq RatInterval :=
+  fun x y => decidable_of_iff (x.lo=y.lo ∧ x.hi=y.hi) (by cases x; cases y; simp)
+private def path46_0 : TransverseBlockModel where
+  bounds := ![![⟨(-513/800:ℚ),(-29/50:ℚ)⟩,⟨(159/200:ℚ),(41/50:ℚ)⟩,⟨(131/160:ℚ),(337/400:ℚ)⟩],![⟨(159/200:ℚ),(41/50:ℚ)⟩,⟨(-987/1600:ℚ),(-453/800:ℚ)⟩,⟨(131/160:ℚ),(337/400:ℚ)⟩],![⟨(123/800:ℚ),(6/25:ℚ)⟩,⟨(57/320:ℚ),(101/400:ℚ)⟩,⟨(41/25:ℚ),(337/200:ℚ)⟩],![⟨(159/200:ℚ),(41/50:ℚ)⟩,⟨(159/200:ℚ),(41/50:ℚ)⟩,⟨(-987/1600:ℚ),(-453/800:ℚ)⟩],![⟨(123/800:ℚ),(6/25:ℚ)⟩,⟨(639/400:ℚ),(41/25:ℚ)⟩,⟨(323/1600:ℚ),(221/800:ℚ)⟩],![⟨(639/400:ℚ),(41/25:ℚ)⟩,⟨(57/320:ℚ),(101/400:ℚ)⟩,⟨(323/1600:ℚ),(221/800:ℚ)⟩],![⟨(153/160:ℚ),(53/50:ℚ)⟩,⟨(1569/1600:ℚ),(857/800:ℚ)⟩,⟨(41/40:ℚ),(179/160:ℚ)⟩]]
+  powers := ![⟨![⟨(1612440799078,1656961351908),(2257052789122,2307758439148)⟩,⟨(4636922966559,4690417748717),(5143709173321,5195001925550)⟩,⟨(5117488772888,5168914314572),(5631955270871,5680423317590)⟩],![⟨(4793224729722,4925568822555),(5488920750691,5612231687828)⟩,⟨(7336613213970,7421253508511),(7649775689057,7726058782793)⟩,⟨(7634037211464,7710751497759),(7934496590967,8002780079197)⟩],⟨(12428530355596,12435734152175),(15983460698920,16003451211394)⟩⟩,⟨![⟨(4636922966559,4690417748717),(5143709173321,5195001925550)⟩,⟨(1487912938570,1530830511009),(1982259553203,2030722875503)⟩,⟨(5117488772888,5168914314572),(5631955270871,5680423317590)⟩],![⟨(7336613213970,7421253508511),(7649775689057,7726058782793)⟩,⟨(4640460606920,4774310712712),(5209141797985,5336497631607)⟩,⟨(7634037211464,7710751497759),(7934496590967,8002780079197)⟩],⟨(12198355910126,12204818201154),(15417663018398,15435463128438)⟩⟩,⟨![⟨(18872553573,20724779123),(83889510395,90094254845)⟩,⟨(30897855595,33681552023),(99443323675,106527702864)⟩,⟨(51166380783643,52447753525589),(55947371463067,57426147544624)⟩],![⟨(798363030447,876717472278),(1456415111044,1564136368821)⟩,⟨(973819763940,1061554609728),(1559742357438,1670858980293)⟩,⟨(19023788215214,19500205802198),(19705155971458,20225993904895)⟩],⟨(159897648917420,161083334969732),(195301323571517,196854448030091)⟩⟩,⟨![⟨(4636922966559,4690417748717),(5143709173321,5195001925550)⟩,⟨(4636922966559,4690417748717),(5143709173321,5195001925550)⟩,⟨(1487912938570,1530830511009),(1982259553203,2030722875503)⟩],![⟨(7336613213970,7421253508511),(7649775689057,7726058782793)⟩,⟨(7336613213970,7421253508511),(7649775689057,7726058782793)⟩,⟨(4640460606920,4774310712712),(5209141797985,5336497631607)⟩],⟨(11326739722932,11330501271302),(14446565719907,14460737062729)⟩⟩,⟨![⟨(18872553573,20724779123),(83889510395,90094254845)⟩,⟨(46919660450491,48031583415277),(51166380783643,52447753525589)⟩,⟨(46992279026,50906399445),(134388671401,143316946350)⟩],![⟨(798363030447,876717472278),(1456415111044,1564136368821)⟩,⟨(18385401858044,18821107281880),(19023788215214,19500205802198)⟩,⟨(1153085281281,1249129030044),(1760994854676,1877988691119)⟩],⟨(138134669274456,139104723876211),(167736389823266,169001758478626)⟩⟩,⟨![⟨(46919660450491,48031583415277),(51166380783643,52447753525589)⟩,⟨(30897855595,33681552023),(99443323675,106527702864)⟩,⟨(46992279026,50906399445),(134388671401,143316946350)⟩],![⟨(18385401858044,18821107281880),(19023788215214,19500205802198)⟩,⟨(973819763940,1061554609728),(1559742357438,1670858980293)⟩,⟨(1153085281281,1249129030044),(1760994854676,1877988691119)⟩],⟨(138194668744933,139165305766016),(167825191652639,169091468738030)⟩⟩,⟨![⟨(8608239694869,8627516110384),(12120187972500,12155550967537)⟩,⟨(9365585201454,9374751640834),(12549885261957,12593147698943)⟩,⟨(10848976183236,10862378933554),(14481683760456,14563163048653)⟩],![⟨(9413940629187,9435021249341),(10786924147828,10818397087520)⟩,⟨(9739328113380,9748860348562),(10935989520923,10973688475747)⟩,⟨(10326211715156,10338968645858),(11570522276697,11635622297853)⟩],⟨(60277936081962,60567226519532),(102067752714616,102701665874219)⟩⟩]
+  eps := ![![(221/5000:ℚ),(4289/100000:ℚ),(1921/100000:ℚ)],![(3909/100000:ℚ),(1921/100000:ℚ),(473/12500:ℚ)],![(5963/25000:ℚ),(3681/100000:ℚ),(3343/100000:ℚ)],![(999/50000:ℚ),(3909/100000:ℚ),(3909/100000:ℚ)],![(1851/50000:ℚ),(22511/100000:ℚ),(167/5000:ℚ)],![(671/20000:ℚ),(167/5000:ℚ),(10017/50000:ℚ)],![(5517/100000:ℚ),(5481/100000:ℚ),(2537/50000:ℚ)]]
+
+private def path46_1 : TransverseBlockModel where
+  bounds := ![![⟨(-267/400:ℚ),(-189/320:ℚ)⟩,⟨(77/100:ℚ),(131/160:ℚ)⟩,⟨(327/400:ℚ),(173/200:ℚ)⟩],![⟨(77/100:ℚ),(131/160:ℚ)⟩,⟨(-99/160:ℚ),(-221/400:ℚ)⟩,⟨(327/400:ℚ),(173/200:ℚ)⟩],![⟨(41/400:ℚ),(73/320:ℚ)⟩,⟨(121/800:ℚ),(53/200:ℚ)⟩,⟨(329/200:ℚ),(173/100:ℚ)⟩],![⟨(77/100:ℚ),(131/160:ℚ)⟩,⟨(77/100:ℚ),(131/160:ℚ)⟩,⟨(-99/160:ℚ),(-221/400:ℚ)⟩],![⟨(41/400:ℚ),(73/320:ℚ)⟩,⟨(311/200:ℚ),(131/80:ℚ)⟩,⟨(159/800:ℚ),(5/16:ℚ)⟩],![⟨(311/200:ℚ),(131/80:ℚ)⟩,⟨(121/800:ℚ),(53/200:ℚ)⟩,⟨(159/800:ℚ),(5/16:ℚ)⟩],![⟨(71/80:ℚ),(67/64:ℚ)⟩,⟨(749/800:ℚ),(433/400:ℚ)⟩,⟨(329/320:ℚ),(471/400:ℚ)⟩]]
+  powers := ![⟨![⟨(1713541458979,1759255936965),(2581735548058,2634445333617)⟩,⟨(4166236595127,4221039274690),(5117488772888,5168914314572)⟩,⟨(5091362277084,5142918148295),(6151824820739,6196595604712)⟩],![⟨(4912142588381,5043190502648),(5794409904605,5912710984564)⟩,⟨(7026879060765,7119310633648),(7634037211464,7710751497759)⟩,⟨(7618307141501,7695451222093),(8221891571037,8281727561511)⟩],⟨(11703237922188,11708144842371),(17699968475134,17726924717689)⟩⟩,⟨![⟨(4166236595127,4221039274690),(5117488772888,5168914314572)⟩,⟨(1370292074613,1411550862676),(2002515839738,2051163120623)⟩,⟨(5091362277084,5142918148295),(6151824820739,6196595604712)⟩],![⟨(7026879060765,7119310633648),(7634037211464,7710751497759)⟩,⟨(4488989413366,4624150570790),(5230528058089,5357593703493)⟩,⟨(7618307141501,7695451222093),(8221891571037,8281727561511)⟩],⟨(11088681498675,11091736029761),(16466807901937,16488712147852)⟩⟩,⟨![⟨(4852046440,5437368362),(70774882011,76202726407)⟩,⟨(17864033895,19633366106),(116915927067,124942843047)⟩,⟨(51682971759697,52985345754499),(61031232483975,62726989621450)⟩],![⟨(461824765385,517536548338),(1359982720594,1464282076165)⟩,⟨(780888033197,858230606299),(1664876141954,1779178968247)⟩,⟨(19099221832649,19580508588983),(20392005240393,20958598557070)⟩],⟨(162499828333924,163711853851109),(226785625291737,228680204174320)⟩⟩,⟨![⟨(4166236595127,4221039274690),(5117488772888,5168914314572)⟩,⟨(4166236595127,4221039274690),(5117488772888,5168914314572)⟩,⟨(1370292074613,1411550862676),(2002515839738,2051163120623)⟩],![⟨(7026879060765,7119310633648),(7634037211464,7710751497759)⟩,⟨(7026879060765,7119310633648),(7634037211464,7710751497759)⟩,⟨(4488989413366,4624150570790),(5230528058089,5357593703493)⟩],⟨(9499545631304,9500842150791),(14383984658530,14397928018147)⟩⟩,⟨![⟨(4852046440,5437368362),(70774882011,76202726407)⟩,⟨(42924999433108,43883051321701),(50909439851540,52180397605384)⟩,⟨(44599389103,48351900972),(203117607611,215280687434)⟩],![⟨(461824765385,517536548338),(1359982720594,1464282076165)⟩,⟨(17752090831611,18148303397071),(18986097258309,19460086514450)⟩,⟨(1129053796405,1224050339043),(2079924301946,2204474239315)⟩],⟨(118724063326168,119509563770107),(166607167300217,167860995232435)⟩⟩,⟨![⟨(42924999433108,43883051321701),(50909439851540,52180397605384)⟩,⟨(17864033895,19633366106),(116915927067,124942843047)⟩,⟨(44599389103,48351900972),(203117607611,215280687434)⟩],![⟨(17752090831611,18148303397071),(18986097258309,19460086514450)⟩,⟨(780888033197,858230606299),(1664876141954,1779178968247)⟩,⟨(1129053796405,1224050339043),(2079924301946,2204474239315)⟩],⟨(118785072052734,119571139862924),(166869872243050,168126383201537)⟩⟩,⟨![⟨(6704463207060,6744590612151),(11631960929411,11658634201674)⟩,⟨(8019783288177,8046241092100),(12990087803127,13041678258086)⟩,⟨(10958510668768,10973718888264),(17146323848737,17286977547603)⟩],![⟨(8511915200394,8562860527230),(10613613715052,10637951813334)⟩,⟨(9149112576329,9179296113454),(11085525276151,11129551713934)⟩,⟨(10367157477129,10381545016752),(12366568018526,12468012710078)⟩],⟨(49562072532109,49773960945110),(114133227945659,114876279810386)⟩⟩]
+  eps := ![![(1587/25000:ℚ),(1217/20000:ℚ),(3797/100000:ℚ)],![(1193/20000:ℚ),(3797/100000:ℚ),(2851/50000:ℚ)],![(313/800:ℚ),(5877/100000:ℚ),(5511/100000:ℚ)],![(3961/100000:ℚ),(1193/20000:ℚ),(1193/20000:ℚ)],![(3063/50000:ℚ),(3443/10000:ℚ),(2841/50000:ℚ)],![(2869/50000:ℚ),(2841/50000:ℚ),(14981/50000:ℚ)],![(8927/100000:ℚ),(1721/20000:ℚ),(4039/50000:ℚ)]]
+
+private def path46_2 : TransverseBlockModel where
+  bounds := ![![⟨(-111/160:ℚ),(-481/800:ℚ)⟩,⟨(149/200:ℚ),(327/400:ℚ)⟩,⟨(653/800:ℚ),(71/80:ℚ)⟩],![⟨(149/200:ℚ),(327/400:ℚ)⟩,⟨(-993/1600:ℚ),(-431/800:ℚ)⟩,⟨(653/800:ℚ),(71/80:ℚ)⟩],![⟨(41/800:ℚ),(173/800:ℚ)⟩,⟨(199/1600:ℚ),(111/400:ℚ)⟩,⟨(33/20:ℚ),(71/40:ℚ)⟩],![⟨(149/200:ℚ),(327/400:ℚ)⟩,⟨(149/200:ℚ),(327/400:ℚ)⟩,⟨(-993/1600:ℚ),(-431/800:ℚ)⟩],![⟨(41/800:ℚ),(173/800:ℚ)⟩,⟨(121/80:ℚ),(327/200:ℚ)⟩,⟨(313/1600:ℚ),(279/800:ℚ)⟩],![⟨(121/80:ℚ),(327/200:ℚ)⟩,⟨(199/1600:ℚ),(111/400:ℚ)⟩,⟨(313/1600:ℚ),(279/800:ℚ)⟩],![⟨(131/160:ℚ),(827/800:ℚ)⟩,⟨(1427/1600:ℚ),(35/32:ℚ)⟩,⟨(33/32:ℚ),(989/800:ℚ)⟩]]
+  powers := ![⟨![⟨(1819007750092,1865871774033),(2937852835167,2992057168515)⟩,⟨(3730126099702,3785434187553),(5091362277084,5142918148295)⟩,⟨(5065329492419,5117013245266),(6704463207060,6744590612151)⟩],![⟨(5031811584749,5161448711668),(6104133802475,6216757041958)⟩,⟨(6720645195627,6820294919241),(7618307141501,7695451222093)⟩,⟨(7602585487521,7680157963294),(8511915200394,8562860527230)⟩],⟨(11064917792656,11067902492265),(19628198649324,19663509976146)⟩⟩,⟨![⟨(3730126099702,3785434187553),(5091362277084,5142918148295)⟩,⟨(1259352760893,1298906931731),(2022916890385,2071746325640)⟩,⟨(5065329492419,5117013245266),(6704463207060,6744590612151)⟩],![⟨(6720645195627,6820294919241),(7618307141501,7695451222093)⟩,⟨(4338831977500,4475107456933),(5251937012651,5378708962371)⟩,⟨(7602585487521,7680157963294),(8511915200394,8562860527230)⟩],⟨(10093185660419,10093435179755),(17612736484280,17639327604034)⟩⟩,⟨![⟨(475854809,552064437),(59170193435,63878569691)⟩,⟨(9275895856,10294830711),(136436637614,145468130879)⟩,⟨(52203186814182,53526791673658),(66428520419574,68361958648249)⟩],![⟨(181170183467,210185150796),(1265291984350,1365975629036)⟩,⟨(599638731223,665507603773),(1771760572880,1889043173477)⟩,⟨(19174724265998,19660896849829),(21084235800697,21697903955010)⟩],⟨(165214342444459,166453964020918),(262366477101330,264661081315727)⟩⟩,⟨![⟨(3730126099702,3785434187553),(5091362277084,5142918148295)⟩,⟨(3730126099702,3785434187553),(5091362277084,5142918148295)⟩,⟨(1259352760893,1298906931731),(2022916890385,2071746325640)⟩],![⟨(6720645195627,6820294919241),(7618307141501,7695451222093)⟩,⟨(6720645195627,6820294919241),(7618307141501,7695451222093)⟩,⟨(4338831977500,4475107456933),(5251937012651,5378708962371)⟩],⟨(7920557769093,7925467498211),(14322156082727,14335874915672)⟩⟩,⟨![⟨(475854809,552064437),(59170193435,63878569691)⟩,⟨(39173715504045,39992590305249),(50653399572493,51913999182337)⟩,⟨(42293301549,45888131178),(293374677057,309240889448)⟩],![⟨(181170183467,210185150796),(1265291984350,1365975629036)⟩,⟨(17123951862979,17481905467769),(18948423560490,19419988658770)⟩,⟨(1105154201513,1199089669316),(2412093797836,2542544022379)⟩],⟨(101647882079404,102278063861485),(165612858579783,166856541672722)⟩⟩,⟨![⟨(39173715504045,39992590305249),(50653399572493,51913999182337)⟩,⟨(9275895856,10294830711),(136436637614,145468130879)⟩,⟨(42293301549,45888131178),(293374677057,309240889448)⟩],![⟨(17123951862979,17481905467769),(18948423560490,19419988658770)⟩,⟨(599638731223,665507603773),(1771760572880,1889043173477)⟩,⟨(1105154201513,1199089669316),(2412093797836,2542544022379)⟩],⟨(101686592012184,102317117613394),(166051635815183,167299793735678)⟩⟩,⟨![⟨(5117488772888,5168914314572),(11157611215687,11176144301882)⟩,⟨(6815824009409,6854932276373),(13440939241184,13501297941054)⟩,⟨(11068813579583,11085856975228),(20134961577249,20349611407315)⟩],![⟨(7634037211464,7710751497759),(10440953926562,10458296626119)⟩,⟨(8568610211851,8617775726571),(11235527986100,11285982931950)⟩,⟨(10408140592739,10424166705816),(13174622985744,13315071755623)⟩],⟨(41106387103973,41261548883190),(128506406055707,129383928717004)⟩⟩]
+  eps := ![![(4129/50000:ℚ),(1953/25000:ℚ),(2839/50000:ℚ)],![(101/1250:ℚ),(2839/50000:ℚ),(1901/25000:ℚ)],![(57629/100000:ℚ),(251/3125:ℚ),(7623/100000:ℚ)],![(599/10000:ℚ),(101/1250:ℚ),(101/1250:ℚ)],![(1729/20000:ℚ),(46653/100000:ℚ),(8071/100000:ℚ)],![(256/3125:ℚ),(8071/100000:ℚ),(4927/12500:ℚ)],![(12539/100000:ℚ),(11751/100000:ℚ),(5519/50000:ℚ)]]
+
+private def path46_3 : TransverseBlockModel where
+  bounds := ![![⟨(-18/25:ℚ),(-979/1600:ℚ)⟩,⟨(18/25:ℚ),(653/800:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(18/25:ℚ),(653/800:ℚ)⟩,⟨(-249/400:ℚ),(-21/40:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(0:ℚ),(327/1600:ℚ)⟩,⟨(39/400:ℚ),(29/100:ℚ)⟩,⟨(331/200:ℚ),(91/50:ℚ)⟩],![⟨(18/25:ℚ),(653/800:ℚ)⟩,⟨(18/25:ℚ),(653/800:ℚ)⟩,⟨(-249/400:ℚ),(-21/40:ℚ)⟩],![⟨(0:ℚ),(327/1600:ℚ)⟩,⟨(147/100:ℚ),(653/400:ℚ)⟩,⟨(77/400:ℚ),(77/200:ℚ)⟩],![⟨(147/100:ℚ),(653/400:ℚ)⟩,⟨(39/400:ℚ),(29/100:ℚ)⟩,⟨(77/400:ℚ),(77/200:ℚ)⟩],![⟨(3/4:ℚ),(1633/1600:ℚ)⟩,⟨(339/400:ℚ),(221/200:ℚ)⟩,⟨(331/320:ℚ),(259/200:ℚ)⟩]]
+  powers := ![⟨![⟨(1928946025374,1976910190894),(3327084745096,3382184058556)⟩,⟨(3327084745096,3382184058556),(5065329492419,5117013245266)⟩,⟨(5039390225503,5091199424118),(7291026290962,7325488563291)⟩],![⟨(5152223063246,5280335553974),(6417987548411,6524274804313)⟩,⟨(6417987548411,6524274804313),(7602585487521,7680157963294)⟩,⟨(7586872257901,7664871728883),(8804523959622,8846140035371)⟩],⟨(10506466304651,10507849872588),(21790420960945,21835703127536)⟩⟩,⟨![⟨(3327084745096,3382184058556),(5065329492419,5117013245266)⟩,⟨(1154871506596,1192684846013),(2043463297672,2092473053985)⟩,⟨(5039390225503,5091199424118),(7291026290962,7325488563291)⟩],![⟨(6417987548411,6524274804313),(7602585487521,7680157963294)⟩,⟨(4190010001259,4327201255371),(5273368617082,5399843367646)⟩,⟨(7586872257901,7664871728883),(8804523959622,8846140035371)⟩],⟨(9199313815792,9201354817682),(18863058865133,18894991196658)⟩⟩,⟨![⟨(0,2),(48970329872,53016571729)⟩,⟨(4103604170,4610151865),(158136926218,168233853596)⟩,⟨(52727040273683,54072107104478),(72149874557729,74342840345699)⟩],![⟨(0,2),(1172404534549,1269276095566)⟩,⟨(431674337532,484960090881),(1880343950292,2000402539770)⟩,⟨(19250295369221,19741370416291),(21781751768423,22443799162451)⟩],⟨(168006523313925,169274655789176),(302452031235773,305212852772064)⟩⟩,⟨![⟨(3327084745096,3382184058556),(5065329492419,5117013245266)⟩,⟨(3327084745096,3382184058556),(5065329492419,5117013245266)⟩,⟨(1154871506596,1192684846013),(2043463297672,2092473053985)⟩],![⟨(6417987548411,6524274804313),(7602585487521,7680157963294)⟩,⟨(6417987548411,6524274804313),(7602585487521,7680157963294)⟩,⟨(4190010001259,4327201255371),(5273368617082,5399843367646)⟩],⟨(6565318397969,6572665891525),(14261077065822,14274574795100)⟩⟩,⟨![⟨(0,2),(48970329872,53016571729)⟩,⟨(35657197347117,36350724523178),(50398258159358,51648556283507)⟩,⟨(40072178973,43513239960),(408595372575,428568658249)⟩],![⟨(0,2),(1172404534549,1269276095566)⟩,⟨(16501086282158,16822029951955),(18910767140227,19379912256452)⟩,⟨(1081387862363,1174248337545),(2756588784459,2891338561293)⟩],⟨(86657238569814,87157411883211),(164769999318016,166005095379636)⟩⟩,⟨![⟨(35657197347117,36350724523178),(50398258159358,51648556283507)⟩,⟨(4103604170,4610151865),(158136926218,168233853596)⟩,⟨(40072178973,43513239960),(408595372575,428568658249)⟩],![⟨(16501086282158,16822029951955),(18910767140227,19379912256452)⟩,⟨(431674337532,484960090881),(1880343950292,2000402539770)⟩,⟨(1081387862363,1174248337545),(2756588784459,2891338561293)⟩],⟨(86674144022101,87174460233047),(165388464487040,166629860327461)⟩⟩,⟨![⟨(3814654702977,3869921621149),(10696913079959,10707837627515)⟩,⟨(5744708785322,5792433181402),(13902583669868,13972162609850)⟩,⟨(11179887953392,11198796471197),(23468764973760,23774080241979)⟩],![⟨(6781608360849,6879860659820),(10268950554300,10279438032121)⟩,⟨(7998132679419,8064577483873),(11385994283383,11442978325465)⟩,⟨(10449160982716,10466833623740),(13994284506050,14176342178548)⟩],⟨(34481666877326,34595615080021),(145540829918152,146583297369309)⟩⟩]
+  eps := ![![(10149/100000:ℚ),(4737/50000:ℚ),(3781/50000:ℚ)],![(2051/20000:ℚ),(3781/50000:ℚ),(949/10000:ℚ)],![(40113/50000:ℚ),(5073/50000:ℚ),(4841/50000:ℚ)],![(1011/12500:ℚ),(2051/20000:ℚ),(2051/20000:ℚ)],![(11263/100000:ℚ),(7363/12500:ℚ),(10507/100000:ℚ)],![(5361/50000:ℚ),(10507/100000:ℚ),(12099/25000:ℚ)],![(16373/100000:ℚ),(3729/25000:ℚ),(6977/50000:ℚ)]]
+
+private def path46 : Fin 4 → TransverseBlockModel := ![path46_0,path46_1,path46_2,path46_3]
+
+private def cell46 : TransverseTaylorCell 4 where
+  path := path46
+  rounded := ![![119692337023,55775380752,42752762772,30548733745,41017654007,6887387275,17530199866],![55775380752,116964726516,23980993447,-10125693006,24504523141,11919176019,-16837449189],![42752762772,23980993447,91082671784,1314729114,42561137807,46120064698,90120447191],![30548733745,-10125693006,1314729114,144542752259,73224890971,110235085194,118403288916],![41017654007,24504523141,42561137807,73224890971,152913464124,31524191487,149111603846],![6887387275,11919176019,46120064698,110235085194,31524191487,151226129135,124455059033],![17530199866,-16837449189,90120447191,118403288916,149111603846,124455059033,242668120787]]
+
+private theorem path46_0_valid : path46_0.Valid P K := by
+  decide +kernel
+
+private theorem path46_1_valid : path46_1.Valid P K := by
+  decide +kernel
+
+private theorem path46_2_valid : path46_2.Valid P K := by
+  decide +kernel
+
+private theorem path46_3_valid : path46_3.Valid P K := by
+  decide +kernel
+
+private theorem cell46_round0 : ∀ (b : Fin 7), 0≤b →
+    |transverseScale*(cell46).matrix K 0 b-((cell46).rounded 0 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell46_round1 : ∀ (b : Fin 7), 1≤b →
+    |transverseScale*(cell46).matrix K 1 b-((cell46).rounded 1 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell46_round2 : ∀ (b : Fin 7), 2≤b →
+    |transverseScale*(cell46).matrix K 2 b-((cell46).rounded 2 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell46_round3 : ∀ (b : Fin 7), 3≤b →
+    |transverseScale*(cell46).matrix K 3 b-((cell46).rounded 3 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell46_round4 : ∀ (b : Fin 7), 4≤b →
+    |transverseScale*(cell46).matrix K 4 b-((cell46).rounded 4 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell46_round5 : ∀ (b : Fin 7), 5≤b →
+    |transverseScale*(cell46).matrix K 5 b-((cell46).rounded 5 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell46_round6 : ∀ (b : Fin 7), 6≤b →
+    |transverseScale*(cell46).matrix K 6 b-((cell46).rounded 6 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell46_valid : (cell46).ShiftValid P K 1976614564 := by
+  refine TransverseTaylorCell.shiftValid_of_upper_rounding ?_ ?_ ?_ ?_ ?_
+  · intro j
+    fin_cases j
+    · exact path46_0_valid
+    · exact path46_1_valid
+    · exact path46_2_valid
+    · exact path46_3_valid
+  · decide +kernel
+  · decide +kernel
+  · intro a
+    fin_cases a
+    · exact cell46_round0
+    · exact cell46_round1
+    · exact cell46_round2
+    · exact cell46_round3
+    · exact cell46_round4
+    · exact cell46_round5
+    · exact cell46_round6
+  · decide +kernel
+
+private def spatial46 : Fin 3 → Fin 3 → RatInterval := ![![⟨(-18/25:ℚ),(-249/400:ℚ)⟩,⟨(18/25:ℚ),(163/200:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(18/25:ℚ),(163/200:ℚ)⟩,⟨(-249/400:ℚ),(-21/40:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(18/25:ℚ),(163/200:ℚ)⟩,⟨(18/25:ℚ),(163/200:ℚ)⟩,⟨(-249/400:ℚ),(-21/40:ℚ)⟩]]
+
+private theorem spatial46_matches : ∀ a b, spatial46 a b =
+    transverseDiagMeanContractBox (transverseMeanContractBox (seedBox 46) M) D a b := by
+  decide +kernel
+
+private theorem cell46_path_matches : ∀ (j : Fin 4) (r : Fin 7) (l : Fin 3),
+    ((cell46).path j).bounds r l =
+      transverseCoupledDiagonalPathBlocks spatial46 D M (transverseMeshInterval j) r l := by
+  decide +kernel
+
+theorem seed46_slack : SeedSlack 46 := by
+  intro p k hp hk Y hY hM hD hBox
+  have hp₂ : 2<p := (by norm_num [P] : (2:ℝ)<P.lo).trans_le hp.1
+  have hLeaf (a b : Fin 3) : (spatial46 a b).Contains (Y a b) := by
+    rw [spatial46_matches]
+    exact transverseDiagMeanContractBox_contains (transverseMeanContractBox_contains hY hM) hD a b
+  apply TransverseTaylorCell.sound_shifted (c:=cell46) (P:=P) (K:=K)
+    (by norm_num) cell46_valid hp hk hp₂ (by norm_num) (by norm_num) (by norm_num) hBox
+  · exact (seamTransverseSquares_le_box hBox).trans (by norm_num : _≤((13227/160000:ℚ):ℝ))
+  · norm_num [P,budget,transverseScale]
+  · intro t ht r
+    exact block_rows_not_zero (by norm_num) (by norm_num) (by norm_num) (orbit_line_mem_box hBox ht) r
+  · intro j t ht r l
+    rw [cell46_path_matches]
+    have ht' : (transverseMeshInterval j).Contains t := by
+      simpa [transverseMeshInterval,RatInterval.Contains,Rat.cast_div] using ht
+    have left : (0:ℝ)≤(j.val:ℝ)/((4:ℕ):ℝ) := by positivity
+    have right : ((j.val+1:ℕ):ℝ)/((4:ℕ):ℝ)≤1 := (div_le_one (by norm_num)).2
+      (by exact_mod_cast Nat.succ_le_of_lt j.isLt)
+    exact transverseCoupledDiagonalPathBlocks_contains hLeaf hM hD ht'
+      (left.trans ht.1) (ht.2.trans right) r l
+
+private def path47_0 : TransverseBlockModel where
+  bounds := ![![⟨(-257/400:ℚ),(-59/100:ℚ)⟩,⟨(59/75:ℚ),(41/50:ℚ)⟩,⟨(491/600:ℚ),(17/20:ℚ)⟩],![⟨(59/75:ℚ),(41/50:ℚ)⟩,⟨(-123/200:ℚ),(-341/600:ℚ)⟩,⟨(491/600:ℚ),(17/20:ℚ)⟩],![⟨(173/1200:ℚ),(23/100:ℚ)⟩,⟨(53/300:ℚ),(1/4:ℚ)⟩,⟨(491/300:ℚ),(17/10:ℚ)⟩],![⟨(59/75:ℚ),(41/50:ℚ)⟩,⟨(491/600:ℚ),(17/20:ℚ)⟩,⟨(-257/400:ℚ),(-59/100:ℚ)⟩],![⟨(173/1200:ℚ),(23/100:ℚ)⟩,⟨(321/200:ℚ),(1001/600:ℚ)⟩,⟨(211/1200:ℚ),(299/1200:ℚ)⟩],![⟨(118/75:ℚ),(41/25:ℚ)⟩,⟨(41/200:ℚ),(169/600:ℚ)⟩,⟨(211/1200:ℚ),(299/1200:ℚ)⟩],![⟨(1117/1200:ℚ),(21/20:ℚ)⟩,⟨(199/200:ℚ),(11/10:ℚ)⟩,⟨(1193/1200:ℚ),(1319/1200:ℚ)⟩]]
+  powers := ![⟨![⟨(1707474549141,1753119976242),(2271825616428,2322636975768)⟩,⟨(4476092024290,4530117526569),(5143709173321,5195001925550)⟩,⟨(5108769516663,5160238774253),(5801675059253,5849011225358)⟩],![⟨(4905126541633,5036253881761),(5503370204374,5626457874045)⟩,⟨(7232984095557,7320284713286),(7649775689057,7726058782793)⟩,⟨(7628792920217,7705650626682),(8030000082012,8095517266930)⟩],⟨(12290583490688,12297341510093),(16362757732064,16384246763233)⟩⟩,⟨![⟨(4476092024290,4530117526569),(5143709173321,5195001925550)⟩,⟨(1506331232237,1549495518189),(1962147438875,2010425027360)⟩,⟨(5108769516663,5160238774253),(5801675059253,5849011225358)⟩],![⟨(7232984095557,7320284713286),(7649775689057,7726058782793)⟩,⟨(4663524080510,4797158491478),(5187778277154,5315420787518)⟩,⟨(7628792920217,7705650626682),(8030000082012,8095517266930)⟩],⟨(11921385545780,11926970993467),(15719478485518,15738440243369)⟩⟩,⟨![⟨(15212383705,16759228736),(72742504678,78289200654)⟩,⟨(30058545369,32780096605),(96183157291,103086555531)⟩,⟨(50823993107567,52091491839913),(57607819949508,59156692824211)⟩],![⟨(731926644310,806351344098),(1375094606410,1479947082277)⟩,⟨(963071941374,1050270094093),(1538930516680,1649384888468)⟩,⟨(18973537440449,19446718180165),(19933501712632,20469443883811)⟩],⟨(158064193011824,159231389035090),(205268994967180,206928838224607)⟩⟩,⟨![⟨(4476092024290,4530117526569),(5143709173321,5195001925550)⟩,⟨(5108769516663,5160238774253),(5801675059253,5849011225358)⟩,⟨(1707474549141,1753119976242),(2271825616428,2322636975768)⟩],![⟨(7232984095557,7320284713286),(7649775689057,7726058782793)⟩,⟨(7628792920217,7705650626682),(8030000082012,8095517266930)⟩,⟨(4905126541633,5036253881761),(5503370204374,5626457874045)⟩],⟨(12290583490688,12297341510093),(16362757732064,16384246763233)⟩⟩,⟨![⟨(15212383705,16759228736),(72742504678,78289200654)⟩,⟨(47650517463433,48791185792711),(54141879683276,55545319700848)⟩,⟨(29586190616,32272602628),(95113312404,101956943959)⟩],![⟨(731926644310,806351344098),(1375094606410,1479947082277)⟩,⟨(18497692166586,18940493897658),(19452152927970,19956382371182)⟩,⟨(956944239547,1043834320477),(1532009371969,1642241130402)⟩],⟨(141694422458141,142699152160149),(184515076169623,185954264353641)⟩⟩,⟨![⟨(44617831077037,45640405267361),(51166380783643,52447753525589)⟩,⟨(49473818847,53553485449),(143421338621,152801282347)⟩,⟨(29586190616,32272602628),(95113312404,101956943959)⟩],![⟨(18024655257708,18437753492453),(19023788215214,19500205802198)⟩,⟨(1177247325364,1274324460375),(1807768702219,1925999147240)⟩,⟨(956944239547,1043834320477),(1532009371969,1642241130402)⟩],⟨(126911477719978,127773856044399),(167851747019337,169118295786913)⟩⟩,⟨![⟨(7865402568652,7893640788710),(11746938280382,11775630015377)⟩,⟨(9833481849327,9835946695148),(13696066657893,13761491153380)⟩,⟨(9805919237557,9808788091341),(13661856311904,13726597234833)⟩],![⟨(9077726660137,9110317343298),(10654819301934,10680843551362)⟩,⟨(9932559126615,9935048806998),(11319063353631,11373133184611)⟩,⟨(9921330492474,9924233111375),(11307917058229,11361503113450)⟩],⟨(55675354674951,55930714461704),(101855726489633,102487754796962)⟩⟩]
+  eps := ![![(1087/25000:ℚ),(261/6250:ℚ),(1281/50000:ℚ)],![(1027/25000:ℚ),(1281/50000:ℚ),(1969/50000:ℚ)],![(6079/25000:ℚ),(4197/100000:ℚ),(959/25000:ℚ)],![(1281/50000:ℚ),(1087/25000:ℚ),(261/6250:ℚ)],![(1069/25000:ℚ),(1523/6250:ℚ),(3907/100000:ℚ)],![(2073/50000:ℚ),(4077/100000:ℚ),(629/3125:ℚ)],![(127/2000:ℚ),(6353/100000:ℚ),(579/10000:ℚ)]]
+
+private def path47_1 : TransverseBlockModel where
+  bounds := ![![⟨(-67/100:ℚ),(-721/1200:ℚ)⟩,⟨(113/150:ℚ),(491/600:ℚ)⟩,⟨(49/60:ℚ),(22/25:ℚ)⟩],![⟨(113/150:ℚ),(491/600:ℚ)⟩,⟨(-61/100:ℚ),(-41/75:ℚ)⟩,⟨(49/60:ℚ),(22/25:ℚ)⟩],![⟨(1/12:ℚ),(87/400:ℚ)⟩,⟨(89/600:ℚ),(27/100:ℚ)⟩,⟨(49/30:ℚ),(44/25:ℚ)⟩],![⟨(113/150:ℚ),(491/600:ℚ)⟩,⟨(49/60:ℚ),(22/25:ℚ)⟩,⟨(-67/100:ℚ),(-721/1200:ℚ)⟩],![⟨(1/12:ℚ),(87/400:ℚ)⟩,⟨(157/100:ℚ),(509/300:ℚ)⟩,⟨(11/75:ℚ),(161/600:ℚ)⟩],![⟨(113/75:ℚ),(491/300:ℚ)⟩,⟨(5/24:ℚ),(1/3:ℚ)⟩,⟨(11/75:ℚ),(161/600:ℚ)⟩],![⟨(251/300:ℚ),(1243/1200:ℚ)⟩,⟨(193/200:ℚ),(23/20:ℚ)⟩,⟨(289/300:ℚ),(689/600:ℚ)⟩]]
+  powers := ![⟨![⟨(1814788265977,1861608107226),(2614270902049,2667146363707)⟩,⟨(3871747867609,3926971131283),(5108769516663,5160238774253)⟩,⟨(5073996686898,5125638083779),(6516538293980,6558323242534)⟩],![⟨(5027104639704,5156799241315),(5823726669748,5941515624205)⟩,⟨(6822329628100,6919637438628),(7628792920217,7705650626682)⟩,⟨(7607825103222,7685254936111),(8414951309375,8468909145834)⟩],⟨(11324550010337,11328304994022),(18535510395305,18566021418518)⟩⟩,⟨![⟨(3871747867609,3926971131283),(5108769516663,5160238774253)⟩,⟨(1322423894107,1362964543018),(1909215481315,1956989319882)⟩,⟨(5073996686898,5125638083779),(6516538293980,6558323242534)⟩],![⟨(6822329628100,6919637438628),(7628792920217,7705650626682)⟩,⟨(4425124571303,4560782602303),(5130920401280,5259310185114)⟩,⟨(7607825103222,7685254936111),(8414951309375,8468909145834)⟩],⟨(10459315094775,10460567050615),(17009607057226,17033705636136)⟩⟩,⟨![⟨(2425173564,2746008570),(60323776930,65105182745)⟩,⟨(16735929335,18411445881),(124471123596,132892484760)⟩,⟨(50483205533363,51736931202169),(64593944167630,66445785087416)⟩],![⟨(349224993415,395425233857),(1275175625457,1376249073717)⟩,⟨(760628021839,836778249791),(1707422820272,1822942177762)⟩,⟨(18923317359444,19393268672201),(20852900364033,21450731239482)⟩],⟨(156134434310439,157282230967049),(249974176691312,252127884591702)⟩⟩,⟨![⟨(3871747867609,3926971131283),(5108769516663,5160238774253)⟩,⟨(5073996686898,5125638083779),(6516538293980,6558323242534)⟩,⟨(1814788265977,1861608107226),(2614270902049,2667146363707)⟩],![⟨(6822329628100,6919637438628),(7628792920217,7705650626682)⟩,⟨(7607825103222,7685254936111),(8414951309375,8468909145834)⟩,⟨(5027104639704,5156799241315),(5823726669748,5941515624205)⟩],⟨(11324550010337,11328304994022),(18535510395305,18566021418518)⟩⟩,⟨![⟨(2425173564,2746008570),(60323776930,65105182745)⟩,⟨(44306643718675,45317280051860),(57235903282734,58769009011895)⟩,⟨(16114256151,17737552417),(121915800873,130204581096)⟩],![⟨(349224993415,395425233857),(1275175625457,1376249073717)⟩,⟨(17975026864649,18385037953614),(19882705777135,20415278662159)⟩,⟨(749113147588,824576300302),(1693209687698,1808327193935)⟩],⟨(125125656404798,125971141834709),(203079771551109,204716061904229)⟩⟩,⟨![⟨(38677348557146,39478219127708),(50823993107567,52091491839913)⟩,⟨(52220599680,56481200196),(252141189128,266378923455)⟩,⟨(16114256151,17737552417),(121915800873,130204581096)⟩],![⟨(17038145949874,17390945461145),(18973537440449,19446718180165)⟩,⟨(1203162616670,1301326852481),(2269270702160,2397410311084)⟩,⟨(749113147588,824576300302),(1693209687698,1808327193935)⟩],⟨(99585740843501,100197664504163),(166694434430974,167949153505648)⟩⟩,⟨![⟨(5502382327921,5551663573202),(11231987528384,11251776752155)⟩,⟨(8874961948766,8890785530620),(15859988685881,15971207980136)⟩,⟨(8823716984631,8840213230004),(15784262906893,15893798567043)⟩],![⟨(7860421414152,7930822075652),(10468316565282,10486760305404)⟩,⟨(9530416332000,9547408553916),(11992430008227,12076527773260)⟩,⟨(9508201872784,9525977786429),(11969840488374,12052905778627)⟩],⟨(41711494132744,41870570707685),(119392110561890,120183828266754)⟩⟩]
+  eps := ![![(3359/50000:ℚ),(1589/25000:ℚ),(5067/100000:ℚ)],![(6673/100000:ℚ),(5067/100000:ℚ),(393/6250:ℚ)],![(43281/100000:ℚ),(7293/100000:ℚ),(3441/50000:ℚ)],![(5067/100000:ℚ),(3359/50000:ℚ),(1589/25000:ℚ)],![(7569/100000:ℚ),(5437/12500:ℚ),(7141/100000:ℚ)],![(1877/25000:ℚ),(7511/100000:ℚ),(31441/100000:ℚ)],![(5559/50000:ℚ),(11127/100000:ℚ),(2527/25000:ℚ)]]
+
+private def path47_2 : TransverseBlockModel where
+  bounds := ![![⟨(-279/400:ℚ),(-367/600:ℚ)⟩,⟨(18/25:ℚ),(49/60:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(18/25:ℚ),(49/60:ℚ)⟩,⟨(-121/200:ℚ),(-21/40:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(9/400:ℚ),(41/200:ℚ)⟩,⟨(3/25:ℚ),(29/100:ℚ)⟩,⟨(163/100:ℚ),(91/50:ℚ)⟩],![⟨(18/25:ℚ),(49/60:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩,⟨(-279/400:ℚ),(-367/600:ℚ)⟩],![⟨(9/400:ℚ),(41/200:ℚ)⟩,⟨(307/200:ℚ),(69/40:ℚ)⟩,⟨(47/400:ℚ),(23/80:ℚ)⟩],![⟨(36/25:ℚ),(49/30:ℚ)⟩,⟨(127/600:ℚ),(77/200:ℚ)⟩,⟨(47/400:ℚ),(23/80:ℚ)⟩],![⟨(297/400:ℚ),(613/600:ℚ)⟩,⟨(187/200:ℚ),(6/5:ℚ)⟩,⟨(373/400:ℚ),(479/400:ℚ)⟩]]
+  powers := ![⟨![⟨(1926746711669,1974689813103),(2991390499449,3045761547363)⟩,⟨(3327084745096,3382184058556),(5073996686898,5125638083779)⟩,⟨(5039390225503,5091199424118),(7291026290962,7325488563291)⟩],![⟨(5149854971090,5277998446174),(6148719568248,6260477737669)⟩,⟨(6417987548411,6524274804313),(7607825103222,7685254936111)⟩,⟨(7586872257901,7664871728883),(8804523959622,8846140035371)⟩],⟨(10502657913942,10504030830575),(21029994111151,21071701067793)⟩⟩,⟨![⟨(3327084745096,3382184058556),(5073996686898,5125638083779)⟩,⟨(1154871506596,1192684846013),(1857293355698,1904551568690)⟩,⟨(5039390225503,5091199424118),(7291026290962,7325488563291)⟩],![⟨(6417987548411,6524274804313),(7607825103222,7685254936111)⟩,⟨(4190010001259,4327201255371),(5074225410010,5203337391406)⟩,⟨(7586872257901,7664871728883),(8804523959622,8846140035371)⟩],⟨(9199313815792,9201354817682),(18469897532941,18500125700805)⟩⟩,⟨![⟨(30186406,36492392),(49473818847,53553485449)⟩,⟨(8227296978,9147409301),(158136926218,168233853596)⟩,⟨(50144013825807,51384066937011),(72149874557729,74342840345699)⟩],![⟨(59627472315,72083733696),(1177247325364,1274324460375)⟩,⟨(571340068030,635236756902),(1880343950292,2000402539770)⟩,⟨(18873128016035,19339857328847),(21781751768423,22443799162451)⟩],⟨(154302135942411,155431572389768),(302455727018725,305216592230746)⟩⟩,⟨![⟨(3327084745096,3382184058556),(5073996686898,5125638083779)⟩,⟨(5039390225503,5091199424118),(7291026290962,7325488563291)⟩,⟨(1926746711669,1974689813103),(2991390499449,3045761547363)⟩],![⟨(6417987548411,6524274804313),(7607825103222,7685254936111)⟩,⟨(7586872257901,7664871728883),(8804523959622,8846140035371)⟩,⟨(5149854971090,5277998446174),(6148719568248,6260477737669)⟩],⟨(10502657913942,10504030830575),(21029994111151,21071701067793)⟩⟩,⟨![⟨(30186406,36492392),(49473818847,53553485449)⟩,⟨(41129899979402,42020679639431),(60451074963387,62121721607144)⟩,⟨(7667024535,8533456125),(153616120929,163495160437)⟩],![⟨(59627472315,72083733696),(1177247325364,1274324460375)⟩,⟨(17455845676623,17833899410894),(20315421117709,20876865064364)⟩,⟨(555329980034,618086455288),(1858493712580,1978013283157)⟩],⟨(110241429536100,110948884677628),(223193033057565,225048021193820)⟩⟩,⟨![⟨(33311656068752,33924569758844),(50483205533363,51736931202169)⟩,⟨(55072624883,59518661087),(408595372575,428568658249)⟩,⟨(7667024535,8533456125),(153616120929,163495160437)⟩],![⟨(16064648952908,16360228471665),(18923317359444,19393268672201)⟩,⟨(1229223445856,1328459172358),(2756588784459,2891338561293)⟩,⟨(555329980034,618086455288),(1858493712580,1978013283157)⟩],⟨(77306622147501,77729166873118),(165838004323171,167083983152929)⟩⟩,⟨![⟨(3688358562859,3743676483600),(10732982954622,10744492346329)⟩,⟨(7983970000269,8010844762527),(18251481054629,18418623661622)⟩,⟨(7912680237081,7940377929995),(18126302477630,18290391393840)⟩],![⟨(6690217212048,6790556942896),(10282577497516,10293603902074)⟩,⟨(9132626040515,9163367282480),(12674639621270,12790710876127)⟩,⟨(9099676113054,9131528788385),(12640323204749,12754750123188)⟩],⟨(31288575653754,31383842662568),(140477523420723,141470372081638)⟩⟩]
+  eps := ![![(9077/100000:ℚ),(8441/100000:ℚ),(3789/50000:ℚ)],![(1871/20000:ℚ),(3789/50000:ℚ),(4313/50000:ℚ)],![(531/800:ℚ),(413/4000:ℚ),(9837/100000:ℚ)],![(3789/50000:ℚ),(9077/100000:ℚ),(8441/100000:ℚ)],![(2183/20000:ℚ),(66951/100000:ℚ),(1299/12500:ℚ)],![(1097/10000:ℚ),(5551/50000:ℚ),(41601/100000:ℚ)],![(16091/100000:ℚ),(1007/6250:ℚ),(14349/100000:ℚ)]]
+
+private def path47 : Fin 3 → TransverseBlockModel := ![path47_0,path47_1,path47_2]
+
+private def cell47 : TransverseTaylorCell 3 where
+  path := path47
+  rounded := ![![68832915078,33481255165,25380822564,17135165419,23100843757,4456086794,10776335013],![33481255165,64252301881,17800409481,-2905070186,18711573580,10391372439,-3865427892],![25380822564,17800409481,45063598360,-4408275671,17438495371,20332605859,42200165914],![17135165419,-2905070186,-4408275671,78188852428,35933309938,56268005862,59412559021],![23100843757,18711573580,17438495371,35933309938,77493465562,11835182526,74012518774],![4456086794,10391372439,20332605859,56268005862,11835182526,79388862892,61647968974],![10776335013,-3865427892,42200165914,59412559021,74012518774,61647968974,124761281173]]
+
+private theorem cell47_valid : (cell47).ShiftValid P K 1111845692 := by
+  refine TransverseTaylorCell.shiftValid_of_upper_rounding ?_ ?_ ?_ ?_ ?_ <;> decide +kernel
+
+private def spatial47 : Fin 3 → Fin 3 → RatInterval := ![![⟨(-279/400:ℚ),(-249/400:ℚ)⟩,⟨(18/25:ℚ),(163/200:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(18/25:ℚ),(163/200:ℚ)⟩,⟨(-3/5:ℚ),(-21/40:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(18/25:ℚ),(163/200:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩,⟨(-279/400:ℚ),(-249/400:ℚ)⟩]]
+
+private theorem spatial47_matches : ∀ a b, spatial47 a b =
+    transverseDiagMeanContractBox (transverseMeanContractBox (seedBox 47) M) D a b := by
+  decide +kernel
+
+private theorem cell47_path_matches : ∀ (j : Fin 3) (r : Fin 7) (l : Fin 3),
+    ((cell47).path j).bounds r l =
+      transverseCoupledDiagonalPathBlocks spatial47 D M (transverseMeshInterval j) r l := by
+  decide +kernel
+
+theorem seed47_slack : SeedSlack 47 := by
+  intro p k hp hk Y hY hM hD hBox
+  have hp₂ : 2<p := (by norm_num [P] : (2:ℝ)<P.lo).trans_le hp.1
+  have hLeaf (a b : Fin 3) : (spatial47 a b).Contains (Y a b) := by
+    rw [spatial47_matches]
+    exact transverseDiagMeanContractBox_contains (transverseMeanContractBox_contains hY hM) hD a b
+  apply TransverseTaylorCell.sound_shifted (c:=cell47) (P:=P) (K:=K)
+    (by norm_num) cell47_valid hp hk hp₂ (by norm_num) (by norm_num) (by norm_num) hBox
+  · exact (seamTransverseSquares_le_box hBox).trans (by norm_num : _≤((13227/160000:ℚ):ℝ))
+  · norm_num [P,budget,transverseScale]
+  · intro t ht r
+    exact block_rows_not_zero (by norm_num) (by norm_num) (by norm_num) (orbit_line_mem_box hBox ht) r
+  · intro j t ht r l
+    rw [cell47_path_matches]
+    have ht' : (transverseMeshInterval j).Contains t := by
+      simpa [transverseMeshInterval,RatInterval.Contains,Rat.cast_div] using ht
+    have left : (0:ℝ)≤(j.val:ℝ)/((3:ℕ):ℝ) := by positivity
+    have right : ((j.val+1:ℕ):ℝ)/((3:ℕ):ℝ)≤1 := (div_le_one (by norm_num)).2
+      (by exact_mod_cast Nat.succ_le_of_lt j.isLt)
+    exact transverseCoupledDiagonalPathBlocks_contains hLeaf hM hD ht'
+      (left.trans ht.1) (ht.2.trans right) r l
+
+private def path48_0 : TransverseBlockModel where
+  bounds := ![![⟨(-159/250:ℚ),(-29/50:ℚ)⟩,⟨(4/5:ℚ),(41/50:ℚ)⟩,⟨(819/1000:ℚ),(419/500:ℚ)⟩],![⟨(4/5:ℚ),(41/50:ℚ)⟩,⟨(-1233/2000:ℚ),(-569/1000:ℚ)⟩,⟨(819/1000:ℚ),(419/500:ℚ)⟩],![⟨(41/250:ℚ),(6/25:ℚ)⟩,⟨(367/2000:ℚ),(1/4:ℚ)⟩,⟨(819/500:ℚ),(419/250:ℚ)⟩],![⟨(4/5:ℚ),(41/50:ℚ)⟩,⟨(819/1000:ℚ),(419/500:ℚ)⟩,⟨(-1233/2000:ℚ),(-569/1000:ℚ)⟩],![⟨(41/250:ℚ),(6/25:ℚ)⟩,⟨(1619/1000:ℚ),(1657/1000:ℚ)⟩,⟨(81/400:ℚ),(269/1000:ℚ)⟩],![⟨(8/5:ℚ),(41/25:ℚ)⟩,⟨(81/400:ℚ),(269/1000:ℚ)⟩,⟨(81/400:ℚ),(269/1000:ℚ)⟩],![⟨(241/250:ℚ),(53/50:ℚ)⟩,⟨(401/400:ℚ),(136/125:ℚ)⟩,⟨(2043/2000:ℚ),(1107/1000:ℚ)⟩]]
+  powers := ![⟨![⟨(1612440799078,1656961351908),(2195742143132,2245993430594)⟩,⟨(4735343155294,4788472052853),(5143709173321,5195001925550)⟩,⟨(5122725334410,5174124515384),(5531812641060,5580913116438)⟩],![⟨(4793224729722,4925568822555),(5428340807160,5552572659787)⟩,⟨(7398973680148,7481987582582),(7649775689057,7726058782793)⟩,⟨(7637184234639,7713812394256),(7877336995490,7947256390140)⟩],⟨(12621472865402,12629307016057),(15653064922432,15671769722296)⟩⟩,⟨![⟨(4735343155294,4788472052853),(5143709173321,5195001925550)⟩,⟨(1512258702602,1555501660676),(1978225615490,2026651932120)⟩,⟨(5122725334410,5174124515384),(5531812641060,5580913116438)⟩],![⟨(7398973680148,7481987582582),(7649775689057,7726058782793)⟩,⟨(4670910648915,4804475093280),(5204867273239,5332280723256)⟩,⟨(7637184234639,7713812394256),(7877336995490,7947256390140)⟩],⟨(12434978153781,12442202887014),(15208271371939,15225274830748)⟩⟩,⟨![⟨(23427550944,25643936841),(83889510395,90094254845)⟩,⟨(34133500570,37153439616),(96183157291,103086555531)⟩,⟨(50960755928513,52233792126500),(54967280037308,56405044720035)⟩],![⟨(871042197539,953447978871),(1456415111044,1564136368821)⟩,⟨(1013698240298,1103384526254),(1538930516680,1649384888468)⟩,⟨(18993634069553,19468108658115),(19568440612275,20080287165158)⟩],⟨(158850941268557,160026064513291),(189445182347972,190936242836186)⟩⟩,⟨![⟨(4735343155294,4788472052853),(5143709173321,5195001925550)⟩,⟨(5122725334410,5174124515384),(5531812641060,5580913116438)⟩,⟨(1512258702602,1555501660676),(1978225615490,2026651932120)⟩],![⟨(7398973680148,7481987582582),(7649775689057,7726058782793)⟩,⟨(7637184234639,7713812394256),(7877336995490,7947256390140)⟩,⟨(4670910648915,4804475093280),(5204867273239,5332280723256)⟩],⟨(12434978153781,12442202887014),(15208271371939,15225274830748)⟩⟩,⟨![⟨(23427550944,25643936841),(83889510395,90094254845)⟩,⟨(49035950829490,50231592088289),(52937603622523,54291320287264)⟩,⟨(47481435700,51428350007),(122933469301,131275150245)⟩],![⟨(871042197539,953447978871),(1456415111044,1564136368821)⟩,⟨(18707721818495,19163871310573),(19280543005505,19773583690875)⟩,⟨(1157907287346,1254158817392),(1698891243933,1814169929162)⟩],⟨(148883753083536,149959241018364),(177751849257354,179120457058869)⟩⟩,⟨![⟨(47162404930613,48283855540688),(51166380783643,52447753525589)⟩,⟨(47481435700,51428350007),(122933469301,131275150245)⟩,⟨(47481435700,51428350007),(122933469301,131275150245)⟩],![⟨(18422814426020,18860881070582),(19023788215214,19500205802198)⟩,⟨(1157907287346,1254158817392),(1698891243933,1814169929162)⟩,⟨(1157907287346,1254158817392),(1698891243933,1814169929162)⟩],⟨(139493621906448,140476885098976),(167893862726101,169160842393514)⟩⟩,⟨![⟨(8844189991978,8860418024227),(12120187972500,12155550967537)⟩,⟨(10082737444500,10083996292455),(13209164682696,13264986107009)⟩,⟨(10727206086828,10738621685560),(13985794701149,14057061016344)⟩],![⟨(9517086043605,9534548759735),(10786924147828,10818397087520)⟩,⟨(10032512180397,10033764757637),(11158801804018,11205958473293)⟩,⟨(10280396906384,10291337023030),(11412792128557,11470947396705)⟩],⟨(63257837970465,63569604674805),(102799050382155,103439473639741)⟩⟩]
+  eps := ![![(1953/50000:ℚ),(119/3125:ℚ),(48/3125:ℚ)],![(3493/100000:ℚ),(48/3125:ℚ),(1699/50000:ℚ)],![(651/3125:ℚ),(3203/100000:ℚ),(2933/100000:ℚ)],![(48/3125:ℚ),(3493/100000:ℚ),(1699/50000:ℚ)],![(1619/50000:ℚ),(3981/20000:ℚ),(1477/50000:ℚ)],![(609/20000:ℚ),(609/20000:ℚ),(8637/50000:ℚ)],![(5093/100000:ℚ),(5047/100000:ℚ),(117/2500:ℚ)]]
+
+private def path48_1 : TransverseBlockModel where
+  bounds := ![![⟨(-657/1000:ℚ),(-1177/2000:ℚ)⟩,⟨(39/50:ℚ),(819/1000:ℚ)⟩,⟨(409/500:ℚ),(107/125:ℚ)⟩],![⟨(39/50:ℚ),(819/1000:ℚ)⟩,⟨(-309/500:ℚ),(-279/500:ℚ)⟩,⟨(409/500:ℚ),(107/125:ℚ)⟩],![⟨(123/1000:ℚ),(461/2000:ℚ)⟩,⟨(81/500:ℚ),(13/50:ℚ)⟩,⟨(409/250:ℚ),(214/125:ℚ)⟩],![⟨(39/50:ℚ),(819/1000:ℚ)⟩,⟨(409/500:ℚ),(107/125:ℚ)⟩,⟨(-309/500:ℚ),(-279/500:ℚ)⟩],![⟨(123/1000:ℚ),(461/2000:ℚ)⟩,⟨(799/500:ℚ),(837/500:ℚ)⟩,⟨(1/5:ℚ),(149/500:ℚ)⟩],![⟨(39/25:ℚ),(819/500:ℚ)⟩,⟨(1/5:ℚ),(149/500:ℚ)⟩,⟨(1/5:ℚ),(149/500:ℚ)⟩],![⟨(903/1000:ℚ),(2099/2000:ℚ)⟩,⟨(49/50:ℚ),(279/250:ℚ)⟩,⟨(509/500:ℚ),(577/500:ℚ)⟩]]
+  powers := ![⟨![⟨(1692975468097,1738454552726),(2448183620783,2500148008078)⟩,⟨(4350277078782,4404657955873),(5122725334410,5174124515384)⟩,⟨(5101801619236,5153305653057),(5940009118524,5986368175406)⟩],![⟨(4888298644142,5019614987413),(5671699971003,5792085717972)⟩,⟨(7150356802732,7239740229902),(7637184234639,7713812394256)⟩,⟨(7624598160036,7701570490755),(8106615641274,8169884072034)⟩],⟨(12019794390540,12025689434636),(16978147349638,17002117468880)⟩⟩,⟨![⟨(4350277078782,4404657955873),(5122725334410,5174124515384)⟩,⟨(1416526052638,1458454404920),(1994395986592,2042969898923)⟩,⟨(5101801619236,5153305653057),(5940009118524,5986368175406)⟩],![⟨(7150356802732,7239740229902),(7637184234639,7713812394256)⟩,⟨(4549421425209,4684081669427),(5221970828208,5349152970019)⟩,⟨(7624598160036,7701570490755),(8106615641274,8169884072034)⟩],⟨(11518232340068,11522572329439),(16025205448551,16045359716060)⟩⟩,⟨![⟨(8936801738,9924002564),(73273614378,78852245994)⟩,⟨(22484089154,24626321674),(109688403567,117330804448)⟩,⟨(50755707720141,52020443778189),(58960669883002,60567213987124)⟩],![⟨(590706704948,655958924102),(1379131744708,1484130904577)⟩,⟨(856732554312,938360069831),(1622609520243,1735662787674)⟩,⟨(18963490967346,19436025227832),(20116614265915,20664746234362)⟩],⟨(157631342269211,158794181410274),(213706043779402,215457240073006)⟩⟩,⟨![⟨(4350277078782,4404657955873),(5122725334410,5174124515384)⟩,⟨(5101801619236,5153305653057),(5940009118524,5986368175406)⟩,⟨(1416526052638,1458454404920),(1994395986592,2042969898923)⟩],![⟨(7150356802732,7239740229902),(7637184234639,7713812394256)⟩,⟨(7624598160036,7701570490755),(8106615641274,8169884072034)⟩,⟨(4549421425209,4684081669427),(5221970828208,5349152970019)⟩],⟨(11518232340068,11522572329439),(16025205448551,16045359716060)⟩⟩,⟨![⟨(8936801738,9924002564),(73273614378,78852245994)⟩,⟨(46968139517130,48081963693160),(54751118669968,56179875153762)⟩,⟨(45546025553,49362709019),(173230550159,184040613135)⟩],![⟨(590706704948,655958924102),(1379131744708,1484130904577)⟩,⟨(18392882967417,18829060297980),(19538089278131,20047945011043)⟩,⟨(1138650638849,1234067725442),(1950706614115,2072436074201)⟩],⟨(138319797086444,139291648963168),(188563015864063,190044768956311)⟩⟩,⟨![⟨(43382160280532,44357535060374),(50960755928513,52233792126500)⟩,⟨(45546025553,49362709019),(173230550159,184040613135)⟩,⟨(45546025553,49362709019),(173230550159,184040613135)⟩],![⟨(17826331476221,18227126504099),(18993634069553,19468108658115)⟩,⟨(1138650638849,1234067725442),(1950706614115,2072436074201)⟩,⟨(1138650638849,1234067725442),(1950706614115,2072436074201)⟩],⟨(121071972466168,121879368314957),(167308192382306,168569182416981)⟩⟩,⟨![⟨(7104834461123,7141173357465),(11728488912615,11756855590146)⟩,⟨(9345603543631,9355048637897),(14364543941873,14443586674128)⟩,⟨(10606391836389,10615856915270),(16042763051589,16158069043676)⟩],![⟨(8713215651438,8757780889670),(10648223932597,10673977867041)⟩,⟨(9730949129145,9740783671280),(11533561957927,11597026851312)⟩,⟨(10234629166543,10243762486703),(12046684917496,12133269438586)⟩],⟨(54145306647771,54389609045277),(115850883464672,116609760307119)⟩⟩]
+  eps := ![![(5451/100000:ℚ),(2631/50000:ℚ),(3037/100000:ℚ)],![(1281/25000:ℚ),(3037/100000:ℚ),(4937/100000:ℚ)],![(32391/100000:ℚ),(5153/100000:ℚ),(2431/50000:ℚ)],![(3037/100000:ℚ),(1281/25000:ℚ),(4937/100000:ℚ)],![(5269/100000:ℚ),(29347/100000:ℚ),(2467/50000:ℚ)],![(2551/50000:ℚ),(2551/50000:ℚ),(24101/100000:ℚ)],![(1007/12500:ℚ),(1581/20000:ℚ),(7359/100000:ℚ)]]
+
+private def path48_2 : TransverseBlockModel where
+  bounds := ![![⟨(-339/500:ℚ),(-597/1000:ℚ)⟩,⟨(19/25:ℚ),(409/500:ℚ)⟩,⟨(817/1000:ℚ),(437/500:ℚ)⟩],![⟨(19/25:ℚ),(409/500:ℚ)⟩,⟨(-1239/2000:ℚ),(-547/1000:ℚ)⟩,⟨(817/1000:ℚ),(437/500:ℚ)⟩],![⟨(41/500:ℚ),(221/1000:ℚ)⟩,⟨(281/2000:ℚ),(27/100:ℚ)⟩,⟨(817/500:ℚ),(437/250:ℚ)⟩],![⟨(19/25:ℚ),(409/500:ℚ)⟩,⟨(817/1000:ℚ),(437/500:ℚ)⟩,⟨(-1239/2000:ℚ),(-547/1000:ℚ)⟩],![⟨(41/500:ℚ),(221/1000:ℚ)⟩,⟨(1577/1000:ℚ),(1691/1000:ℚ)⟩,⟨(79/400:ℚ),(327/1000:ℚ)⟩],![⟨(38/25:ℚ),(409/250:ℚ)⟩,⟨(79/400:ℚ),(327/1000:ℚ)⟩,⟨(79/400:ℚ),(327/1000:ℚ)⟩],![⟨(421/500:ℚ),(1039/1000:ℚ)⟩,⟨(383/400:ℚ),(143/125:ℚ)⟩,⟨(2029/2000:ℚ),(1201/1000:ℚ)⟩]]
+  powers := ![⟨![⟨(1776290566175,1822700416124),(2720316742573,2773690440716)⟩,⟨(3987728058751,4042824179898),(5101801619236,5153305653057)⟩,⟨(5080937928714,5132545245652),(6368883419455,6411914575219)⟩],![⟨(4983854409333,5114069555266),(5917797318536,6033906859311)⟩,⟨(6903961320554,6999349341928),(7624598160036,7701570490755)⟩,⟨(7612017469522,7689333076128),(8337588063318,8393920708621)⟩],⟨(11475735693274,11479946573382),(18433303729123,18463374412923)⟩⟩,⟨![⟨(3987728058751,4042824179898),(5101801619236,5153305653057)⟩,⟨(1325127122726,1365709017261),(2010658855136,2059379215902)⟩,⟨(5080937928714,5132545245652),(6368883419455,6411914575219)⟩],![⟨(6903961320554,6999349341928),(7624598160036,7701570490755)⟩,⟨(4428767592978,4564398187421),(5239088919081,5366037506883)⟩,⟨(7612017469522,7689333076128),(8337588063318,8393920708621)⟩],⟨(10677389482150,10679254866642),(16902203321262,16925863981062)⟩⟩,⟨![⟨(2297610489,2603668645),(63637647526,68626919230)⟩,⟨(13954545182,15393304842),(124471123596,132892484760)⟩,⟨(50551235243382,51807707470348),(63151942464990,64940224371404)⟩],![⟨(341702928392,387220202820),(1302955458062,1405108806718)⟩,⟨(706908229789,779792801043),(1707422820272,1822942177762)⟩,⟨(18933358918042,19403955522245),(20668257172953,21253522944629)⟩],⟨(156476237108715,157627465164146),(240488717012523,242535693257573)⟩⟩,⟨![⟨(3987728058751,4042824179898),(5101801619236,5153305653057)⟩,⟨(5080937928714,5132545245652),(6368883419455,6411914575219)⟩,⟨(1325127122726,1365709017261),(2010658855136,2059379215902)⟩],![⟨(6903961320554,6999349341928),(7624598160036,7701570490755)⟩,⟨(7612017469522,7689333076128),(8337588063318,8393920708621)⟩,⟨(4428767592978,4564398187421),(5239088919081,5366037506883)⟩],⟨(10677389482150,10679254866642),(16902203321262,16925863981062)⟩⟩,⟨![⟨(2297610489,2603668645),(63637647526,68626919230)⟩,⟨(44961893024251,45997705956291),(56607490855271,58114042337691)⟩,⟨(43666640919,47355609416),(236447633335,250038902386)⟩],![⟨(341702928392,387220202820),(1302955458062,1405108806718)⟩,⟨(18079282932584,18495785748726),(19796421397893,20323283259338)⟩,⟨(1119478055967,1214051835659),(2211258249276,2338363796398)⟩],⟨(128413449500607,129290088042673),(199982514730361,201585591805688)⟩⟩,⟨![⟨(39818403225725,40660809409144),(50755707720141,52020443778189)⟩,⟨(43666640919,47355609416),(236447633335,250038902386)⟩,⟨(43666640919,47355609416),(236447633335,250038902386)⟩],![⟨(17234419678723,17599034543432),(18963490967346,19436025227832)⟩,⟨(1119478055967,1214051835659),(2211258249276,2338363796398)⟩,⟨(1119478055967,1214051835659),(2211258249276,2338363796398)⟩],⟨(104698086131147,105355479915139),(166869335488403,168125840963837)⟩⟩,⟨![⟨(5620766014419,5669306043618),(11345700288884,11367424654975)⟩,⟨(8645993841386,8664788824968),(15588555757610,15693766329016)⟩,⟨(10486529176548,10494080034687),(18301720745157,18470092685662)⟩],![⟨(7928140236203,7996606377217),(10509939398015,10530063477204)⟩,⟨(9430557264838,9451057761624),(11911153783200,11991544764579)⟩,⟨(10188908608856,10196245164374),(12688372196883,12805102523960)⟩],⟨(46556800294470,46748046113115),(130957972402988,131858877070576)⟩⟩]
+  eps := ![![(3493/50000:ℚ),(417/6250:ℚ),(227/5000:ℚ)],![(6793/100000:ℚ),(227/5000:ℚ),(1293/20000:ℚ)],![(4583/10000:ℚ),(7081/100000:ℚ),(3379/50000:ℚ)],![(227/5000:ℚ),(6793/100000:ℚ),(1293/20000:ℚ)],![(3661/50000:ℚ),(19523/50000:ℚ),(3453/50000:ℚ)],![(3599/50000:ℚ),(3599/50000:ℚ),(30239/100000:ℚ)],![(5557/50000:ℚ),(5399/50000:ℚ),(1247/12500:ℚ)]]
+
+private def path48_3 : TransverseBlockModel where
+  bounds := ![![⟨(-699/1000:ℚ),(-1211/2000:ℚ)⟩,⟨(37/50:ℚ),(817/1000:ℚ)⟩,⟨(102/125:ℚ),(223/250:ℚ)⟩],![⟨(37/50:ℚ),(817/1000:ℚ)⟩,⟨(-621/1000:ℚ),(-67/125:ℚ)⟩,⟨(102/125:ℚ),(223/250:ℚ)⟩],![⟨(41/1000:ℚ),(423/2000:ℚ)⟩,⟨(119/1000:ℚ),(7/25:ℚ)⟩,⟨(204/125:ℚ),(223/125:ℚ)⟩],![⟨(37/50:ℚ),(817/1000:ℚ)⟩,⟨(102/125:ℚ),(223/250:ℚ)⟩,⟨(-621/1000:ℚ),(-67/125:ℚ)⟩],![⟨(41/1000:ℚ),(423/2000:ℚ)⟩,⟨(389/250:ℚ),(427/250:ℚ)⟩,⟨(39/200:ℚ),(89/250:ℚ)⟩],![⟨(37/25:ℚ),(817/500:ℚ)⟩,⟨(39/200:ℚ),(89/250:ℚ)⟩,⟨(39/200:ℚ),(89/250:ℚ)⟩],![⟨(781/1000:ℚ),(2057/2000:ℚ)⟩,⟨(187/200:ℚ),(293/250:ℚ)⟩,⟨(1011/1000:ℚ),(156/125:ℚ)⟩]]
+  powers := ![⟨![⟨(1862440444085,1909750738676),(3012995886470,3067430135790)⟩,⟨(3646920205756,3702240906811),(5080937928714,5132545245652)⟩,⟨(5060134163803,5111843200289),(6819024678061,6858103253636)⟩],![⟨(5079887554521,5208928446780),(6166577404612,6277985791657)⟩,⟨(6659825065298,6760848989793),(7612017469522,7689333076128)⟩,⟨(7599442167380,7677100154220),(8570231502320,8619345921941)⟩],⟨(10985486617636,10988238894395),(20029474614624,20066590171139)⟩⟩,⟨![⟨(3646920205756,3702240906811),(5080937928714,5132545245652)⟩,⟨(1237946982210,1277155582348),(2027014524339,2075880171404)⟩,⟨(5060134163803,5111843200289),(6819024678061,6858103253636)⟩],![⟨(6659825065298,6760848989793),(7612017469522,7689333076128)⟩,⟨(4308960034985,4445434612202),(5256221522971,5382934313010)⟩,⟨(7599442167380,7677100154220),(8570231502320,8619345921941)⟩],⟨(9906600830192,9906847940229),(17843035495000,17870593054846)⟩⟩,⟨![⟨(225333580,264354513),(54927488929,59364146293)⟩,⟨(7999858781,8898257569),(140598084846,149837839872)⟩,⟨(50347337583429,51595582193103),(67546524054831,69530082971021)⟩],![⟨(134047341910,157260268830),(1227916971094,1327099492901)⟩,⟨(564921882795,628363644320),(1793342918977,1911196937130)⟩,⟨(18903237931109,19371899552270),(21223319156965,21846559279741)⟩],⟨(155365023588286,156505103416731),(269995012035280,272377139725675)⟩⟩,⟨![⟨(3646920205756,3702240906811),(5080937928714,5132545245652)⟩,⟨(5060134163803,5111843200289),(6819024678061,6858103253636)⟩,⟨(1237946982210,1277155582348),(2027014524339,2075880171404)⟩],![⟨(6659825065298,6760848989793),(7612017469522,7689333076128)⟩,⟨(7599442167380,7677100154220),(8570231502320,8619345921941)⟩,⟨(4308960034985,4445434612202),(5256221522971,5382934313010)⟩],⟨(9906600830192,9906847940229),(17843035495000,17870593054846)⟩⟩,⟨![⟨(225333580,264354513),(54927488929,59364146293)⟩,⟨(43016161675170,43977661828105),(58507286831508,60094448274345)⟩,⟨(41842338452,45406101697),(314309489467,330967228576)⟩],![⟨(134047341910,157260268830),(1227916971094,1327099492901)⟩,⟨(17766933239259,18164060931772),(20055533826046,20599592040469)⟩,⟨(1100390228887,1194111813163),(2480033214468,2611469736889)⟩],⟨(119117097090096,119906254128518),(212045836836276,213778985004939)⟩⟩,⟨![⟨(36463945674207,37185767241874),(50551235243382,51807707470348)⟩,⟨(41842338452,45406101697),(314309489467,330967228576)⟩,⟨(41842338452,45406101697),(314309489467,330967228576)⟩],![⟨(16647162926500,16976701626130),(18933358918042,19403955522245)⟩,⟨(1100390228887,1194111813163),(2480033214468,2611469736889)⟩,⟨(1100390228887,1194111813163),(2480033214468,2611469736889)⟩],⟨(90189306262129,90719525233470),(166595102877074,167848807621160)⟩⟩,⟨![⟨(4368989122939,4423320537304),(10971706385358,10987133252758)⟩,⟨(7983970000269,8010844762527),(16883446988573,17017960023666)⟩,⟨(10367613856324,10373286461331),(20773426209566,21004815003394)⟩],![⟨(7162735196085,7251808783355),(10372073480296,10386657228405)⟩,⟨(9132626040515,9163367282480),(12291528576754,12389457087201)⟩,⟨(10143235347208,10148785184269),(13337639074805,13486202926859)⟩],⟨(40256194396711,40405896228222),(148385287745180,149455839047380)⟩⟩]
+  eps := ![![(8509/100000:ℚ),(4019/50000:ℚ),(1209/20000:ℚ)],![(8499/100000:ℚ),(1209/20000:ℚ),(7983/100000:ℚ)],![(12309/20000:ℚ),(2247/25000:ℚ),(8621/100000:ℚ)],![(1209/20000:ℚ),(8499/100000:ℚ),(7983/100000:ℚ)],![(9397/100000:ℚ),(48871/100000:ℚ),(8873/100000:ℚ)],![(1167/12500:ℚ),(1167/12500:ℚ),(35787/100000:ℚ)],![(14271/100000:ℚ),(13723/100000:ℚ),(6267/50000:ℚ)]]
+
+private def path48_4 : TransverseBlockModel where
+  bounds := ![![⟨(-18/25:ℚ),(-307/500:ℚ)⟩,⟨(18/25:ℚ),(102/125:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(18/25:ℚ),(102/125:ℚ)⟩,⟨(-249/400:ℚ),(-21/40:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(0:ℚ),(101/500:ℚ)⟩,⟨(39/400:ℚ),(29/100:ℚ)⟩,⟨(163/100:ℚ),(91/50:ℚ)⟩],![⟨(18/25:ℚ),(102/125:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩,⟨(-249/400:ℚ),(-21/40:ℚ)⟩],![⟨(0:ℚ),(101/500:ℚ)⟩,⟨(307/200:ℚ),(69/40:ℚ)⟩,⟨(77/400:ℚ),(77/200:ℚ)⟩],![⟨(36/25:ℚ),(204/125:ℚ)⟩,⟨(77/400:ℚ),(77/200:ℚ)⟩,⟨(77/400:ℚ),(77/200:ℚ)⟩],![⟨(18/25:ℚ),(509/500:ℚ)⟩,⟨(73/80:ℚ),(6/5:ℚ)⟩,⟨(403/400:ℚ),(259/200:ℚ)⟩]]
+  powers := ![⟨![⟨(1951479724133,1999657538682),(3327084745096,3382184058556)⟩,⟨(3327084745096,3382184058556),(5060134163803,5111843200289)⟩,⟨(5039390225503,5091199424118),(7291026290962,7325488563291)⟩],![⟨(5176393712754,5304187680190),(6417987548411,6524274804313)⟩,⟨(6417987548411,6524274804313),(7599442167380,7677100154220)⟩,⟨(7586872257901,7664871728883),(8804523959622,8846140035371)⟩],⟨(10545518925425,10547011928356),(21778341446402,21823566258031)⟩⟩,⟨![⟨(3327084745096,3382184058556),(5060134163803,5111843200289)⟩,⟨(1154871506596,1192684846013),(2043463297672,2092473053985)⟩,⟨(5039390225503,5091199424118),(7291026290962,7325488563291)⟩],![⟨(6417987548411,6524274804313),(7599442167380,7677100154220)⟩,⟨(4190010001259,4327201255371),(5273368617082,5399843367646)⟩,⟨(7586872257901,7664871728883),(8804523959622,8846140035371)⟩],⟨(9199313815792,9201354817682),(18851674405928,18883557080728)⟩⟩,⟨![⟨(0,2),(47089826210,51010492803)⟩,⟨(4103604170,4610151865),(158136926218,168233853596)⟩,⟨(50144013825807,51384066937011),(72149874557729,74342840345699)⟩],![⟨(0,2),(1154049265049,1250134614280)⟩,⟨(431674337532,484960090881),(1880343950292,2000402539770)⟩,⟨(18873128016035,19339857328847),(21781751768423,22443799162451)⟩],⟨(154280449078845,155409668566330),(302438222789643,305198881142652)⟩⟩,⟨![⟨(3327084745096,3382184058556),(5060134163803,5111843200289)⟩,⟨(5039390225503,5091199424118),(7291026290962,7325488563291)⟩,⟨(1154871506596,1192684846013),(2043463297672,2092473053985)⟩],![⟨(6417987548411,6524274804313),(7599442167380,7677100154220)⟩,⟨(7586872257901,7664871728883),(8804523959622,8846140035371)⟩,⟨(4190010001259,4327201255371),(5273368617082,5399843367646)⟩],⟨(9199313815792,9201354817682),(18851674405928,18883557080728)⟩⟩,⟨![⟨(0,2),(47089826210,51010492803)⟩,⟨(41129899979402,42020679639431),(60451074963387,62121721607144)⟩,⟨(40072178973,43513239960),(408595372575,428568658249)⟩],![⟨(0,2),(1154049265049,1250134614280)⟩,⟨(17455845676623,17833899410894),(20315421117709,20876865064364)⟩,⟨(1081387862363,1174248337545),(2756588784459,2891338561293)⟩],⟨(110388697550681,111097493047640),(224790430167269,226663002697290)⟩⟩,⟨![⟨(33311656068752,33924569758844),(50347337583429,51595582193103)⟩,⟨(40072178973,43513239960),(408595372575,428568658249)⟩,⟨(40072178973,43513239960),(408595372575,428568658249)⟩],![⟨(16064648952908,16360228471665),(18903237931109,19371899552270)⟩,⟨(1081387862363,1174248337545),(2756588784459,2891338561293)⟩,⟨(1081387862363,1174248337545),(2756588784459,2891338561293)⟩],⟨(77375048445311,77798150628351),(166503935005119,167756708922924)⟩⟩,⟨![⟨(3327084745096,3382184058556),(10606391836389,10615856915270)⟩,⟨(7358344642081,7392111028827),(18251481054629,18418623661622)⟩,⟨(10249641629131,10253471618250),(23468764973760,23774080241979)⟩],![⟨(6417987548411,6524274804313),(10234629166543,10243762486703)⟩,⟨(8837193790453,8877746403545),(12674639621270,12790710876127)⟩,⟨(10097609496155,10101382675345),(13994284506050,14176342178548)⟩],⟨(35035974258185,35153248355926),(168425308347995,169697727854566)⟩⟩]
+  eps := ![![(10019/100000:ℚ),(9363/100000:ℚ),(7553/100000:ℚ)],![(2561/25000:ℚ),(7553/100000:ℚ),(949/10000:ℚ)],![(16001/20000:ℚ),(10871/100000:ℚ),(10453/100000:ℚ)],![(7553/100000:ℚ),(2561/25000:ℚ),(949/10000:ℚ)],![(5747/50000:ℚ),(58673/100000:ℚ),(10833/100000:ℚ)],![(5757/50000:ℚ),(5757/50000:ℚ),(1633/4000:ℚ)],![(17531/100000:ℚ),(8339/50000:ℚ),(7517/50000:ℚ)]]
+
+private def path48 : Fin 5 → TransverseBlockModel := ![path48_0,path48_1,path48_2,path48_3,path48_4]
+
+private def cell48 : TransverseTaylorCell 5 where
+  path := path48
+  rounded := ![![187216406269,86374745985,68294505634,48306134815,62298448323,13329975739,29937398936],![86374745985,177780475083,44452508507,-10365574122,46485713936,27165939737,-15699318243],![68294505634,44452508507,135087307361,-8234196401,55845423182,63178961475,131700617496],![48306134815,-10365574122,-8234196401,221968588032,105688315069,163737241580,177882211027],![62298448323,46485713936,55845423182,105688315069,226888487590,38882365726,221131134426],![13329975739,27165939737,63178961475,163737241580,38882365726,228631909733,186916718254],![29937398936,-15699318243,131700617496,177882211027,221131134426,186916718254,373510571736]]
+
+private theorem path48_0_valid : path48_0.Valid P K := by
+  decide +kernel
+
+private theorem path48_1_valid : path48_1.Valid P K := by
+  decide +kernel
+
+private theorem path48_2_valid : path48_2.Valid P K := by
+  decide +kernel
+
+private theorem path48_3_valid : path48_3.Valid P K := by
+  decide +kernel
+
+private theorem path48_4_valid : path48_4.Valid P K := by
+  decide +kernel
+
+private theorem cell48_round0 : ∀ (b : Fin 7), 0≤b →
+    |transverseScale*(cell48).matrix K 0 b-((cell48).rounded 0 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell48_round1 : ∀ (b : Fin 7), 1≤b →
+    |transverseScale*(cell48).matrix K 1 b-((cell48).rounded 1 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell48_round2 : ∀ (b : Fin 7), 2≤b →
+    |transverseScale*(cell48).matrix K 2 b-((cell48).rounded 2 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell48_round3 : ∀ (b : Fin 7), 3≤b →
+    |transverseScale*(cell48).matrix K 3 b-((cell48).rounded 3 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell48_round4 : ∀ (b : Fin 7), 4≤b →
+    |transverseScale*(cell48).matrix K 4 b-((cell48).rounded 4 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell48_round5 : ∀ (b : Fin 7), 5≤b →
+    |transverseScale*(cell48).matrix K 5 b-((cell48).rounded 5 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell48_round6 : ∀ (b : Fin 7), 6≤b →
+    |transverseScale*(cell48).matrix K 6 b-((cell48).rounded 6 b:ℚ)|≤1 := by
+  decide +kernel
+
+private theorem cell48_valid : (cell48).ShiftValid P K 3088460257 := by
+  refine TransverseTaylorCell.shiftValid_of_upper_rounding ?_ ?_ ?_ ?_ ?_
+  · intro j
+    fin_cases j
+    · exact path48_0_valid
+    · exact path48_1_valid
+    · exact path48_2_valid
+    · exact path48_3_valid
+    · exact path48_4_valid
+  · decide +kernel
+  · decide +kernel
+  · intro a
+    fin_cases a
+    · exact cell48_round0
+    · exact cell48_round1
+    · exact cell48_round2
+    · exact cell48_round3
+    · exact cell48_round4
+    · exact cell48_round5
+    · exact cell48_round6
+  · decide +kernel
+
+private def spatial48 : Fin 3 → Fin 3 → RatInterval := ![![⟨(-18/25:ℚ),(-249/400:ℚ)⟩,⟨(18/25:ℚ),(163/200:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(18/25:ℚ),(163/200:ℚ)⟩,⟨(-249/400:ℚ),(-21/40:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩],![⟨(18/25:ℚ),(163/200:ℚ)⟩,⟨(163/200:ℚ),(91/100:ℚ)⟩,⟨(-249/400:ℚ),(-21/40:ℚ)⟩]]
+
+private theorem spatial48_matches : ∀ a b, spatial48 a b =
+    transverseDiagMeanContractBox (transverseMeanContractBox (seedBox 48) M) D a b := by
+  decide +kernel
+
+private theorem cell48_path_matches : ∀ (j : Fin 5) (r : Fin 7) (l : Fin 3),
+    ((cell48).path j).bounds r l =
+      transverseCoupledDiagonalPathBlocks spatial48 D M (transverseMeshInterval j) r l := by
+  decide +kernel
+
+theorem seed48_slack : SeedSlack 48 := by
+  intro p k hp hk Y hY hM hD hBox
+  have hp₂ : 2<p := (by norm_num [P] : (2:ℝ)<P.lo).trans_le hp.1
+  have hLeaf (a b : Fin 3) : (spatial48 a b).Contains (Y a b) := by
+    rw [spatial48_matches]
+    exact transverseDiagMeanContractBox_contains (transverseMeanContractBox_contains hY hM) hD a b
+  apply TransverseTaylorCell.sound_shifted (c:=cell48) (P:=P) (K:=K)
+    (by norm_num) cell48_valid hp hk hp₂ (by norm_num) (by norm_num) (by norm_num) hBox
+  · exact (seamTransverseSquares_le_box hBox).trans (by norm_num : _≤((13227/160000:ℚ):ℝ))
+  · norm_num [P,budget,transverseScale]
+  · intro t ht r
+    exact block_rows_not_zero (by norm_num) (by norm_num) (by norm_num) (orbit_line_mem_box hBox ht) r
+  · intro j t ht r l
+    rw [cell48_path_matches]
+    have ht' : (transverseMeshInterval j).Contains t := by
+      simpa [transverseMeshInterval,RatInterval.Contains,Rat.cast_div] using ht
+    have left : (0:ℝ)≤(j.val:ℝ)/((5:ℕ):ℝ) := by positivity
+    have right : ((j.val+1:ℕ):ℝ)/((5:ℕ):ℝ)≤1 := (div_le_one (by norm_num)).2
+      (by exact_mod_cast Nat.succ_le_of_lt j.isLt)
+    exact transverseCoupledDiagonalPathBlocks_contains hLeaf hM hD ht'
+      (left.trans ht.1) (ht.2.trans right) r l
+
+end HlawkaSchatten.MiddlePrimal.HlawkaSeam330Band0Slice1
+end
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.Threshold HlawkaSchatten.MiddlePrimal
+open HlawkaSchatten.MiddlePrimal.HlawkaSeam330Band0Slice1
+
+private theorem seamPublicOrbit (Y : Triple) : orbitAverage Y=(fun i j => if j=i then (Y 0 0+Y 1 1+Y 2 2)/3 else (Y 0 1+Y 0 2+Y 1 0+Y 1 2+Y 2 0+Y 2 1)/6) := by
+  funext i j
+  exact orbitAverage_apply Y i j
+
+private theorem seamPublicSeed_iff (code : Fin 512) (Y : Triple) :
+    (∀ (i j : Fin 3),
+      let lo : ℚ := if i=j then -(18/25:ℚ) else (18/25:ℚ)
+      let hi : ℚ := if i=j then -(21/40:ℚ) else (91/100:ℚ)
+      let mid := (lo+hi)/2
+      if (code.val:ℕ).testBit (8-(i.val*3+j.val))
+        then (mid:ℝ)≤Y i j ∧ Y i j≤(hi:ℝ)
+        else (lo:ℝ)≤Y i j ∧ Y i j≤(mid:ℝ)) ↔
+    (∀ i j,(seamTransverseGridCell ((21/40:ℚ)) ((18/25:ℚ)) ((18/25:ℚ)) ((91/100:ℚ)) code i j).Contains (Y i j)) := by
+  constructor <;> intro H i j
+  all_goals
+    have h := H i j
+    by_cases he : i=j
+    · subst j
+      cases hb : code.val.testBit (8-(i.val*3+i.val)) <;>
+        simpa [seamTransverseGridCell,seamTransverseEntry,decodedMiddleCell,halfInterval,
+          RatInterval.Contains,HlawkaSchatten.MiddlePrimal.midpoint,hb] using h
+    · cases hb : code.val.testBit (8-(i.val*3+j.val)) <;>
+      simpa [seamTransverseGridCell,seamTransverseEntry,decodedMiddleCell,halfInterval,
+        RatInterval.Contains,HlawkaSchatten.MiddlePrimal.midpoint,he,hb] using h
+
+theorem solution (r : Fin 3) (p k : ℝ) (Y : Fin 3 → Fin 3 → ℝ) :
+    ((33/10:ℚ):ℝ)≤p → p≤((67/20:ℚ):ℝ) → ((1199/1000:ℚ):ℝ)≤k → k≤((6089/5000:ℚ):ℝ) →
+    (∀ i j, if i=j then -((18/25:ℚ):ℝ)≤Y i j ∧ Y i j≤-((21/40:ℚ):ℝ)
+      else ((18/25:ℚ):ℝ)≤Y i j ∧ Y i j≤((91/100:ℚ):ℝ)) → (Y 0 1+Y 0 2+Y 1 0+Y 1 2+Y 2 0+Y 2 1)/6=((41/50:ℚ):ℝ) →
+    (((-123/200:ℚ):ℝ)≤(Y 0 0+Y 1 1+Y 2 2)/3 ∧ (Y 0 0+Y 1 1+Y 2 2)/3≤((-29/50:ℚ):ℝ)) →
+    (∀ (i j : Fin 3),
+      let lo : ℚ := if i=j then -(18/25:ℚ) else (18/25:ℚ)
+      let hi : ℚ := if i=j then -(21/40:ℚ) else (91/100:ℚ)
+      let mid := (lo+hi)/2
+      if ((23901273 >>> (9*r.val)) % 512:ℕ).testBit (8-(i.val*3+j.val))
+        then (mid:ℝ)≤Y i j ∧ Y i j≤(hi:ℝ)
+        else (lo:ℝ)≤Y i j ∧ Y i j≤(mid:ℝ)) →
+    tripleDeficit p k (fun i j => if j=i then (Y 0 0+Y 1 1+Y 2 2)/3 else (Y 0 1+Y 0 2+Y 1 0+Y 1 2+Y 2 0+Y 2 1)/6)-((3/2500:ℚ):ℝ)≤tripleDeficit p k Y := by
+  intro hp0 hp1 hk0 hk1 hb hm hd hSeed
+  have hp : P.Contains p := ⟨hp0,hp1⟩
+  have hk : K.Contains k := ⟨hk0,hk1⟩
+  have hmean : M.Contains (averageOffDiagonal Y) := ⟨le_of_eq hm.symm,le_of_eq hm⟩
+  rw [←seamPublicOrbit Y]
+  fin_cases r
+  · have hs : ∀ a b,(seedBox 46 a b).Contains (Y a b) :=
+      (seamPublicSeed_iff (middleHessianRepresentative 46) Y).mp hSeed
+    exact seed46_slack hp hk hs hmean hd hb
+  · have hs : ∀ a b,(seedBox 47 a b).Contains (Y a b) :=
+      (seamPublicSeed_iff (middleHessianRepresentative 47) Y).mp hSeed
+    exact seed47_slack hp hk hs hmean hd hb
+  · have hs : ∀ a b,(seedBox 48 a b).Contains (Y a b) :=
+      (seamPublicSeed_iff (middleHessianRepresentative 48) Y).mp hSeed
+    exact seed48_slack hp hk hs hmean hd hb
+
+#print axioms solution

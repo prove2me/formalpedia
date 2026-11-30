@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for Formalism.UG.P.lattice_class_set_finite_local_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-24T13:54:52.453966+00:00
+-- url     : https://prove2.me/submissions/84f336df-1aeb-4fa5-b5d9-e7ad61770213
+
+import Definitions.hex_d9.hex_c8.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsAsmHformSmulRight
+import Definitions.hex_6a.hex_2c.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsEasy
+import Definitions.hex_39.hex_b3.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsTrace
+import Definitions.hex_08.hex_92.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsGlob
+import Definitions.hex_7a.hex_db.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_ClassInjectiveOfSpanRecovery
+import Definitions.hex_ed.hex_b1.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsSpan
+import Definitions.hex_26.hex_81.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsApprox
+import Definitions.hex_53.hex_7d.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsEquiv
+import Definitions.hex_ab.hex_e5.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsScale
+import Definitions.hex_3b.hex_a3.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsDual
+import Definitions.hex_e9.hex_a9.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsCovol
+import Definitions.hex_39.hex_35.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_ClassSetFiniteBoundedHolds
+import Definitions.hex_b5.hex_a9.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_ClassSet
+import Theorems.hex_14.hex_24.Thm_Formalism_UG_P_classSetFiniteL_of
+import Theorems.hex_18.hex_3f.Thm_Formalism_UG_P_class_injective_of_span_recovery
+import Theorems.hex_f0.hex_d4.Thm_Formalism_UG_P_class_set_finite_bounded_holds
+import Theorems.hex_83.hex_58.Thm_Formalism_UG_P_covolume_of_dual_holds
+import Theorems.hex_17.hex_8e.Thm_Formalism_UG_P_dual_lattice_bound_holds
+import Theorems.hex_63.hex_17.Thm_Formalism_UG_P_global_lattice_equiv_holds
+import Theorems.hex_1c.hex_c8.Thm_Formalism_UG_P_global_lattice_isLattice_holds
+import Theorems.hex_a7.hex_9d.Thm_Formalism_UG_P_hermitian_form_symmetry_holds
+import Theorems.hex_25.hex_5a.Thm_Formalism_UG_P_integral_adele_approximation_holds
+import Theorems.hex_04.hex_c4.Thm_Formalism_UG_P_scale_bound_holds
+import Theorems.hex_45.hex_d3.Thm_Formalism_UG_P_sigma_involution_holds
+import Theorems.hex_cc.hex_32.Thm_Formalism_UG_P_span_recovery_of_integral_adelic_approx
+import Theorems.hex_63.hex_5c.Thm_Formalism_UG_P_standard_lattice_full_holds
+import Theorems.hex_e2.hex_64.Thm_Formalism_UG_P_trace_form_positive
+import Theorems.hex_50.hex_b3.Thm_Formalism_UG_P_unitary_isometry_lattice_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.UG Formalism.UG.P
+namespace Formalism.UG.P
+theorem _root_.solution : Formalism.UG.ClassSetFiniteL :=
+  have hs := span_recovery_of_integral_adelic_approx integral_adele_approximation_holds
+  classSetFiniteL_of sigma_involution_holds trace_form_positive hermitian_form_symmetry_holds unitary_isometry_lattice_holds
+    global_lattice_isLattice_holds (class_injective_of_span_recovery hs global_lattice_equiv_holds) scale_bound_holds
+    (dual_lattice_bound_holds hs) (class_set_finite_bounded_holds covolume_of_dual_holds) standard_lattice_full_holds
+end Formalism.UG.P

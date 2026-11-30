@@ -1,0 +1,49 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.RL.pd_mor
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T21:07:17.001607+00:00
+-- url     : https://prove2.me/submissions/b5e0c05b-33d0-43c9-9547-06580e6bfcd9
+
+import Mathlib
+import Definitions.hex_31.hex_10.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ComparableQuotientOfValuation
+import Definitions.hex_a1.hex_df.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SurjectivePreservesClosednessComparabilityStatement
+import Definitions.hex_cf.hex_5b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IdempotentLocalInductionStatement
+import Definitions.hex_53.hex_32.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MemIdempotentComplementIffStatement
+import Definitions.hex_c7.hex_9d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IdempotentLocalizationDichotomyStatement
+import Definitions.hex_4a.hex_ba.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ValuationOfLocalDichotomyStatement
+import Definitions.hex_d4.hex_3d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ComparableModSquareLocalizationStatement
+import Definitions.hex_22.hex_e1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DichotomyOfComparableModSquareStatement
+import Definitions.hex_62.hex_a2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PolynomialRootsOfClosedQuotientStatement
+import Definitions.hex_e3.hex_1f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AbsolutelyClosedPolynomialSplitsStatement
+import Definitions.hex_7e.hex_03.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AbsolutelyClosedUnitCoefficientRootStatement
+import Definitions.hex_61.hex_82.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewtonPolygonSlopeExistenceStatement
+import Definitions.hex_51.hex_9f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewtonApproximationOfDichotomyStatement
+import Definitions.hex_a2.hex_0b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewtonApproximationLocalToGlobalStatement
+import Definitions.hex_e1.hex_ff.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PowerDivisibilityRootExtractionStatement
+import Definitions.hex_44.hex_cb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AbsolutelyIntegrallyClosedOfNewtonStatement
+import Definitions.hex_f2.hex_1d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralLocalizationAwayInRingStatement
+import Definitions.hex_e3.hex_5e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalizationPreservesClosednessStatement
+import Definitions.hex_fd.hex_06.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ValuationPowerIffStatement
+import Definitions.hex_de.hex_e5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EtaleSurjectiveLocalSectionStatement
+import Definitions.hex_58.hex_91.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SectionOverIdempotentPropertiesStatement
+import Definitions.hex_05.hex_2a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SectionOrthogonalIdempotentSumStatement
+import Definitions.hex_20.hex_8e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DividedPowerIdealTorsionFree
+import Definitions.hex_81.hex_e9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DividedPowerQuotientExistsStatement
+import Definitions.hex_ff.hex_27.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DividedPowerMorphismCompatibleStatement
+import Definitions.hex_b6.hex_b6.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_Splits
+import Definitions.hex_c8.hex_b3.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_ValuationSquareOfValuationMod
+import Theorems.hex_2d.hex_cb.Thm_GlobalTheory_T_divided_power_morphism_compatible
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry CrystallineSemistableComparison CrystallineSemistableComparison.R
+namespace CrystallineSemistableComparison.RL
+theorem _root_.solution : ∀ {S : Type} [CommRing S] {S' E E' : Type} [CommRing S'] [CommRing E] [CommRing E'] (π : S →+* E) (π' : S' →+* E') (I : Ideal S) (I' : Ideal S') {J : Ideal E} {J' : Ideal E'} (δ : DividedPowers J) (δ' : DividedPowers J') (F₀ : S →+* S') (F : E →+* E'), Function.Surjective π → PdI I → IsPd π I δ → IsPd π' I' δ' → (∀ x ∈ I, F₀ x ∈ I') → (∀ x, F (π x) = π' (F₀ x)) → DividedPowers.IsDPMorphism δ δ' F := GlobalTheory.T.divided_power_morphism_compatible
+end CrystallineSemistableComparison.RL

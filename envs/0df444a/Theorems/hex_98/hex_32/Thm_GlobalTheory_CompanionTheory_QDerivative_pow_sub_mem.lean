@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_98.hex_32.Thm_GlobalTheory_CompanionTheory_QDerivative_pow_sub_mem
+-- name    : GlobalTheory.CompanionTheory.QDerivative.pow_sub_mem
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-29T20:25:09.555364+00:00
+-- url     : https://prove2.me/theorems/98327051-c92a-5110-942c-9dad64b80589
+-- title:
+--   QDerivative: pow sub mem
+-- statement:
+--   The QDerivative construction uses the pow sub mem property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ConnectionOnDividedPowerBasis.lean#L62-L71
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ConnectionOnDividedPowerBasis.lean#L62-L71
+
+import Mathlib
+import Definitions.hex_83.hex_d6.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_ZariskiEtaleLifting_SubThickRees
+import Definitions.hex_15.hex_66.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_WittExactSequences_IsCompl
+import Definitions.hex_ea.hex_d5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConnectionOnDividedPowerBasis
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+open CategoryTheory AlgebraicGeometry Polynomial DividedPowers GlobalTheory.LogCris GlobalTheory.PDA CrystallineSemistableComparison CrystallineSemistableComparison.CH CrystallineSemistableComparison.B
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.QDerivative
+variable {B M : Type} [CommRing B] [AddCommGroup M] [Module B M]
+
+theorem GlobalTheory.CompanionTheory.QDerivative.pow_sub_mem (P : Submodule B M) (V U : Module.End B M) (hP : ∀ y ∈ P, V y ∈ P)
+    (h : ∀ z, (V - U) z ∈ P) (n : ℕ) (z : M) : (V ^ n - U ^ n) z ∈ P := by sorry

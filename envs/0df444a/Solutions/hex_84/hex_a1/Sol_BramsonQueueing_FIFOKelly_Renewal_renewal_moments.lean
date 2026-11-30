@@ -1,0 +1,459 @@
+-- Prove2me | solution 1 for BramsonQueueing.FIFOKelly.Renewal.renewal_moments
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-11-28T00:09:27.702216+00:00
+-- url     : https://prove2.me/submissions/85220889-b02c-4c03-bd15-f601d817e913
+
+import Definitions.hex_72.hex_d7.Def_BramsonQueueing_FIFOKelly_QNEq
+
+open MeasureTheory ProbabilityTheory Set Filter
+open scoped BigOperators ENNReal NNReal
+
+namespace BQ4_RM
+
+set_option linter.unusedSectionVars false
+
+variable {Ω : Type} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+  {ξ : ℕ → Ω → ℝ}
+
+lemma chernoff_pt (θ t : ℝ) (hθ : 0 ≤ θ) (n : ℕ) (ω : Ω) :
+    ({ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t}.indicator (1 : Ω → ℝ≥0∞) ω) ≤
+      ENNReal.ofReal (Real.exp (θ * t)) *
+        ∏ i ∈ Finset.range n, ENNReal.ofReal (Real.exp (-θ * ξ i ω)) := by
+  rw [← ENNReal.ofReal_prod_of_nonneg (fun i _ => (Real.exp_pos _).le), ← Real.exp_sum,
+    ← ENNReal.ofReal_mul (Real.exp_pos _).le, ← Real.exp_add]
+  by_cases h : ∑ i ∈ Finset.range n, ξ i ω ≤ t
+  · rw [Set.indicator_of_mem (by simpa using h)]
+    simp only [Pi.one_apply]
+    rw [ENNReal.one_le_ofReal]
+    apply Real.one_le_exp
+    have : ∑ i ∈ Finset.range n, -θ * ξ i ω = -θ * ∑ i ∈ Finset.range n, ξ i ω := by
+      rw [Finset.mul_sum]
+    rw [this]; nlinarith
+  · rw [Set.indicator_of_notMem (by simpa using h)]; exact zero_le
+
+lemma chernoff (hmeas : ∀ n, Measurable (ξ n)) (hind : iIndepFun ξ μ)
+    (hid : ∀ n, IdentDistrib (ξ n) (ξ 0) μ μ) (θ t : ℝ) (hθ : 0 ≤ θ) (n : ℕ) :
+    μ {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t} ≤
+      ENNReal.ofReal (Real.exp (θ * t)) *
+        (∫⁻ ω, ENNReal.ofReal (Real.exp (-θ * ξ 0 ω)) ∂μ) ^ n := by
+  have hS : MeasurableSet {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t} :=
+    measurableSet_le (Finset.measurable_sum _ (fun i _ => hmeas i)) measurable_const
+  set g : ℝ → ℝ≥0∞ := fun x => ENNReal.ofReal (Real.exp (-θ * x)) with hg
+  have hgm : Measurable g := by
+    simp only [hg]; fun_prop
+  have hX : iIndepFun (fun i => g ∘ ξ i) μ := hind.comp (fun _ => g) (fun _ => hgm)
+  have hXm : ∀ i, Measurable (g ∘ ξ i) := fun i => hgm.comp (hmeas i)
+  have hprod := lintegral_prod_eq_prod_lintegral_of_indepFun (Finset.range n) _ hX hXm
+  have heq : ∀ i, ∫⁻ ω, (g ∘ ξ i) ω ∂μ = ∫⁻ ω, ENNReal.ofReal (Real.exp (-θ * ξ 0 ω)) ∂μ :=
+    fun i => ((hid i).comp hgm).lintegral_eq
+  calc μ {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t}
+      = ∫⁻ ω, {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t}.indicator 1 ω ∂μ :=
+        (lintegral_indicator_one hS).symm
+    _ ≤ ∫⁻ ω, ENNReal.ofReal (Real.exp (θ * t)) *
+          ∏ i ∈ Finset.range n, (g ∘ ξ i) ω ∂μ :=
+        lintegral_mono (fun ω => chernoff_pt θ t hθ n ω)
+    _ = ENNReal.ofReal (Real.exp (θ * t)) * ∫⁻ ω, ∏ i ∈ Finset.range n, (g ∘ ξ i) ω ∂μ :=
+        lintegral_const_mul _ (Finset.measurable_prod _ (fun i _ => hXm i))
+    _ = _ := by
+        rw [hprod, Finset.prod_congr rfl (fun i _ => heq i), Finset.prod_const,
+          Finset.card_range]
+
+lemma mgf_bound (hpos : ∀ᵐ ω ∂μ, 0 < ξ 0 ω) (hm0 : Measurable (ξ 0)) (θ δ : ℝ) (hθ : 0 ≤ θ) :
+    ∫⁻ ω, ENNReal.ofReal (Real.exp (-θ * ξ 0 ω)) ∂μ ≤
+      ENNReal.ofReal (1 - μ.real {ω | δ < ξ 0 ω} +
+        Real.exp (-θ * δ) * μ.real {ω | δ < ξ 0 ω}) := by
+  set B := {ω | δ < ξ 0 ω} with hB
+  have hBm : MeasurableSet B := measurableSet_lt measurable_const hm0
+  set p := μ.real B
+  have hp0 : 0 ≤ p := measureReal_nonneg
+  have hp1 : p ≤ 1 := measureReal_le_one
+  have hpt : ∀ᵐ ω ∂μ, ENNReal.ofReal (Real.exp (-θ * ξ 0 ω)) ≤
+      Bᶜ.indicator 1 ω + ENNReal.ofReal (Real.exp (-θ * δ)) * B.indicator 1 ω := by
+    filter_upwards [hpos] with ω hω
+    by_cases h : δ < ξ 0 ω
+    · rw [Set.indicator_of_mem (show ω ∈ B from h), Set.indicator_of_notMem
+        (show ω ∉ Bᶜ from fun h' => h' h)]
+      simp only [Pi.one_apply, mul_one, zero_add]
+      apply ENNReal.ofReal_le_ofReal
+      apply Real.exp_le_exp.mpr; nlinarith
+    · rw [Set.indicator_of_notMem (show ω ∉ B from h), Set.indicator_of_mem
+        (show ω ∈ Bᶜ from h)]
+      simp only [Pi.one_apply, mul_zero, add_zero]
+      rw [ENNReal.ofReal_le_one]
+      apply Real.exp_le_one_iff.mpr; nlinarith
+  calc _ ≤ ∫⁻ ω, Bᶜ.indicator 1 ω + ENNReal.ofReal (Real.exp (-θ * δ)) * B.indicator 1 ω ∂μ :=
+        lintegral_mono_ae hpt
+    _ = μ Bᶜ + ENNReal.ofReal (Real.exp (-θ * δ)) * μ B := by
+        rw [lintegral_add_left ((measurable_one).indicator hBm.compl),
+          lintegral_const_mul _ ((measurable_one).indicator hBm),
+          lintegral_indicator_one hBm.compl, lintegral_indicator_one hBm]
+    _ = _ := by
+        rw [prob_compl_eq_one_sub hBm, ← ofReal_measureReal (s := B), ← ENNReal.ofReal_one,
+          ← ENNReal.ofReal_sub _ hp0, ← ENNReal.ofReal_mul (Real.exp_pos _).le,
+          ← ENNReal.ofReal_add (by linarith) (mul_nonneg (Real.exp_pos _).le hp0)]
+
+lemma exists_delta (hpos : ∀ᵐ ω ∂μ, 0 < ξ 0 ω) (hm0 : Measurable (ξ 0)) :
+    ∃ δ : ℝ, 0 < δ ∧ 0 < μ.real {ω | δ < ξ 0 ω} := by
+  by_contra hcon
+  push Not at hcon
+  have hnull : ∀ k : ℕ, μ {ω | (1 / ((k : ℝ) + 1)) < ξ 0 ω} = 0 := by
+    intro k
+    have h1 := hcon (1 / ((k : ℝ) + 1)) (by positivity)
+    have h2 : μ.real {ω | (1 / ((k : ℝ) + 1)) < ξ 0 ω} = 0 := le_antisymm h1 measureReal_nonneg
+    rwa [measureReal_eq_zero_iff] at h2
+  have hU : μ (⋃ k : ℕ, {ω | (1 / ((k : ℝ) + 1)) < ξ 0 ω}) = 0 := measure_iUnion_null hnull
+  have hsub : {ω | 0 < ξ 0 ω} ⊆ ⋃ k : ℕ, {ω | (1 / ((k : ℝ) + 1)) < ξ 0 ω} := by
+    intro ω hω
+    obtain ⟨k, hk⟩ := exists_nat_one_div_lt (show (0:ℝ) < ξ 0 ω from hω)
+    exact Set.mem_iUnion.mpr ⟨k, hk⟩
+  have h0 : μ {ω | 0 < ξ 0 ω} = 0 := measure_mono_null hsub hU
+  have h1 : μ {ω | 0 < ξ 0 ω}ᶜ = 0 := by
+    exact ae_iff.mp hpos
+  have := measure_union_null h0 h1
+  rw [Set.union_compl_self, measure_univ] at this
+  exact one_ne_zero this
+
+lemma one_sub_rho (p δ t : ℝ) (hp : 0 < p) (hδ : 0 < δ) (ht : 0 ≤ t) :
+    p * δ / (1 + δ) / (t + 1) ≤ 1 - (1 - p + p * Real.exp (-(δ / (t + 1)))) := by
+  set x := δ / (t + 1) with hx
+  have ht1 : 0 < t + 1 := by linarith
+  have hxt : x * (t + 1) = δ := by rw [hx]; field_simp
+  have hx0 : 0 ≤ x := by positivity
+  set E := Real.exp (-x) with hE
+  have hE1 : (1 + x) * E ≤ 1 := by
+    have h1 : x + 1 ≤ Real.exp x := Real.add_one_le_exp x
+    have h2 : Real.exp x * E = 1 := by rw [hE, ← Real.exp_add]; simp
+    have hE0 : 0 < E := Real.exp_pos _
+    nlinarith
+  have hEle : E ≤ 1 := by rw [hE]; apply Real.exp_le_one_iff.mpr; linarith
+  have h1 : x ≤ (1 - E) * (1 + x) := by nlinarith
+  have h2 : δ ≤ (1 - E) * (1 + δ) * (t + 1) := by
+    have h3 : x * (t + 1) ≤ (1 - E) * (1 + x) * (t + 1) := mul_le_mul_of_nonneg_right h1 ht1.le
+    have h4 : 0 ≤ (1 - E) * (δ * t) := mul_nonneg (by linarith) (mul_nonneg hδ.le ht)
+    nlinarith
+  rw [div_div, div_le_iff₀ (by positivity)]
+  nlinarith [mul_le_mul_of_nonneg_left h2 hp.le]
+
+lemma tail_bound (hmeas : ∀ n, Measurable (ξ n)) (hind : iIndepFun ξ μ)
+    (hid : ∀ n, IdentDistrib (ξ n) (ξ 0) μ μ) (hpos : ∀ᵐ ω ∂μ, 0 < ξ 0 ω)
+    (δ : ℝ) (hδ : 0 < δ) (t : ℝ) (ht : 0 ≤ t) (n : ℕ) :
+    μ {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t} ≤
+      ENNReal.ofReal (Real.exp 1 * (1 - μ.real {ω | δ < ξ 0 ω} +
+        μ.real {ω | δ < ξ 0 ω} * Real.exp (-(δ / (t + 1)))) ^ n) := by
+  set p := μ.real {ω | δ < ξ 0 ω}
+  have hp0 : 0 ≤ p := measureReal_nonneg
+  have hp1 : p ≤ 1 := measureReal_le_one
+  have ht1 : 0 < t + 1 := by linarith
+  have hθ : (0:ℝ) ≤ 1 / (t + 1) := by positivity
+  have hc := chernoff hmeas hind hid (1 / (t + 1)) t hθ n
+  have hm := mgf_bound hpos (hmeas 0) (1 / (t + 1)) δ hθ
+  have hρ0 : 0 ≤ 1 - p + p * Real.exp (-(δ / (t + 1))) := by
+    have := Real.exp_pos (-(δ / (t + 1))); nlinarith
+  have harg : -(1 / (t + 1)) * δ = -(δ / (t + 1)) := by ring
+  rw [harg, mul_comm (Real.exp _) p] at hm
+  refine hc.trans ?_
+  rw [ENNReal.ofReal_mul (Real.exp_pos _).le, ENNReal.ofReal_pow hρ0]
+  gcongr
+  rw [div_mul_eq_mul_div, one_mul, div_le_one ht1]; linarith
+
+lemma sum_weighted (ρ : ℝ) (h0 : 0 ≤ ρ) (h1 : ρ < 1) :
+    Summable (fun n : ℕ => (2 * (n:ℝ) + 1) * ρ ^ n) ∧
+      ∑' n : ℕ, (2 * (n:ℝ) + 1) * ρ ^ n ≤ 2 / (1 - ρ) ^ 2 := by
+  have hn : ‖ρ‖ < 1 := by rw [Real.norm_eq_abs, abs_of_nonneg h0]; exact h1
+  have hs1 : Summable (fun n : ℕ => (n:ℝ) * ρ ^ n) := by
+    simpa using summable_pow_mul_geometric_of_norm_lt_one 1 hn
+  have hs2 : Summable (fun n : ℕ => ρ ^ n) := summable_geometric_of_lt_one h0 h1
+  have heq : (fun n : ℕ => (2 * (n:ℝ) + 1) * ρ ^ n) =
+      fun n : ℕ => 2 * ((n:ℝ) * ρ ^ n) + ρ ^ n := by ext n; ring
+  have hs : Summable (fun n : ℕ => (2 * (n:ℝ) + 1) * ρ ^ n) := by
+    rw [heq]; exact (hs1.mul_left 2).add hs2
+  refine ⟨hs, ?_⟩
+  rw [heq, (hs1.mul_left 2).tsum_add hs2, tsum_mul_left, tsum_coe_mul_geometric_of_norm_lt_one hn,
+    tsum_geometric_of_lt_one h0 h1]
+  have hu : 0 < 1 - ρ := by linarith
+  have hi : (1 - ρ)⁻¹ = (1 - ρ) / (1 - ρ) ^ 2 := by field_simp
+  rw [hi, mul_div_assoc', ← add_div, div_le_div_iff_of_pos_right (by positivity)]
+  linarith
+
+lemma sq_tsum_le (a : ℕ → ℝ≥0∞) (ha : ∀ n, a n ≤ 1) :
+    (∑' n, a n) ^ 2 ≤ ∑' n : ℕ, (2 * (n : ℝ≥0∞) + 1) * a n := by
+  have hexp : (∑' n, a n) ^ 2 = ∑' n, ∑' m, a n * a m := by
+    rw [sq, ← ENNReal.tsum_mul_right]; congr 1; ext n; rw [← ENNReal.tsum_mul_left]
+  have hpt : ∀ n m, a n * a m ≤ (if m ≤ n then a n else 0) + (if n < m then a m else 0) := by
+    intro n m
+    by_cases h : m ≤ n
+    · rw [if_pos h, if_neg (by omega), add_zero]
+      calc a n * a m ≤ a n * 1 := mul_le_mul_right (ha m) _
+        _ = a n := mul_one _
+    · rw [if_neg h, if_pos (by omega), zero_add]
+      calc a n * a m ≤ 1 * a m := mul_le_mul_left (ha n) _
+        _ = a m := one_mul _
+  have hA : ∀ n, ∑' m, (if m ≤ n then a n else 0) = ((n : ℝ≥0∞) + 1) * a n := by
+    intro n
+    rw [tsum_eq_sum (s := Finset.range (n + 1)) (fun m hm => by
+      rw [Finset.mem_range] at hm; rw [if_neg (by omega)])]
+    rw [Finset.sum_congr rfl (fun m hm => if_pos (Nat.lt_succ_iff.mp (Finset.mem_range.mp hm))),
+      Finset.sum_const, Finset.card_range,
+      nsmul_eq_mul]
+    push_cast; ring
+  have hB : ∀ m, ∑' n, (if n < m then a m else 0) = (m : ℝ≥0∞) * a m := by
+    intro m
+    rw [tsum_eq_sum (s := Finset.range m) (fun n hn => by
+      rw [Finset.mem_range] at hn; rw [if_neg hn])]
+    rw [Finset.sum_congr rfl (fun n hn => if_pos (Finset.mem_range.mp hn)), Finset.sum_const, Finset.card_range,
+      nsmul_eq_mul]
+  rw [hexp]
+  calc ∑' n, ∑' m, a n * a m
+      ≤ ∑' n, ∑' m, ((if m ≤ n then a n else 0) + (if n < m then a m else 0)) :=
+        ENNReal.tsum_le_tsum (fun n => ENNReal.tsum_le_tsum (fun m => hpt n m))
+    _ = ∑' n, ∑' m, (if m ≤ n then a n else 0) + ∑' n, ∑' m, (if n < m then a m else 0) := by
+        simp_rw [ENNReal.tsum_add]
+    _ = ∑' n : ℕ, ((n : ℝ≥0∞) + 1) * a n + ∑' m : ℕ, (m : ℝ≥0∞) * a m := by
+        rw [ENNReal.tsum_comm (f := fun n m => if n < m then a m else 0)]
+        simp_rw [hA, hB]
+    _ = _ := by
+        rw [← ENNReal.tsum_add]; congr 1; ext n; ring
+
+lemma lint_ite (hmeas : ∀ n, Measurable (ξ n)) (n : ℕ) (t : ℝ) :
+    ∫⁻ ω, (if ∑ i ∈ Finset.range n, ξ i ω ≤ t then (1:ℝ≥0∞) else 0) ∂μ =
+      μ {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t} := by
+  have hS : MeasurableSet {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t} :=
+    measurableSet_le (Finset.measurable_sum _ (fun i _ => hmeas i)) measurable_const
+  rw [← lintegral_indicator_one hS]
+  congr 1
+
+lemma meas_ite (hmeas : ∀ n, Measurable (ξ n)) (n : ℕ) (t : ℝ) :
+    Measurable (fun ω => if ∑ i ∈ Finset.range n, ξ i ω ≤ t then (1:ℝ≥0∞) else 0) :=
+  Measurable.ite (measurableSet_le (Finset.measurable_sum _ (fun i _ => hmeas i)) measurable_const)
+    measurable_const measurable_const
+
+lemma tail_uniform (hmeas : ∀ n, Measurable (ξ n)) (hind : iIndepFun ξ μ)
+    (hid : ∀ n, IdentDistrib (ξ n) (ξ 0) μ μ) (hpos : ∀ᵐ ω ∂μ, 0 < ξ 0 ω) :
+    ∃ κ : ℝ, 0 < κ ∧ ∀ t : ℝ, 0 ≤ t → ∃ ρ : ℝ, 0 ≤ ρ ∧ κ / (t + 1) ≤ 1 - ρ ∧
+      ∀ n, μ {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t} ≤ ENNReal.ofReal (Real.exp 1 * ρ ^ n) := by
+  obtain ⟨δ, hδ, hp⟩ := exists_delta hpos (hmeas 0)
+  refine ⟨μ.real {ω | δ < ξ 0 ω} * δ / (1 + δ), by positivity, fun t ht => ?_⟩
+  have hp1 : μ.real {ω | δ < ξ 0 ω} ≤ 1 := measureReal_le_one
+  refine ⟨_, ?_, one_sub_rho _ δ t hp hδ ht, tail_bound hmeas hind hid hpos δ hδ t ht⟩
+  have := Real.exp_pos (-(δ / (t + 1))); nlinarith
+
+lemma count_sq (hmeas : ∀ n, Measurable (ξ n)) (κ ρ t : ℝ) (hκ : 0 < κ) (ht : 0 ≤ t)
+    (hρ0 : 0 ≤ ρ) (hρ : κ / (t + 1) ≤ 1 - ρ)
+    (htail : ∀ n, μ {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t} ≤ ENNReal.ofReal (Real.exp 1 * ρ ^ n)) :
+    ∫⁻ ω, (∑' n : ℕ, if ∑ i ∈ Finset.range (n + 1), ξ i ω ≤ t then (1:ℝ≥0∞) else 0) ^ 2 ∂μ ≤
+      ENNReal.ofReal (2 * Real.exp 1 / κ ^ 2 * (t + 1) ^ 2) := by
+  have ht1 : 0 < t + 1 := by linarith
+  have hu : 0 < 1 - ρ := lt_of_lt_of_le (by positivity) hρ
+  have hρ1 : ρ < 1 := by linarith
+  obtain ⟨hsum, hle⟩ := sum_weighted ρ hρ0 hρ1
+  calc _ ≤ ∫⁻ ω, ∑' n : ℕ, (2 * (n : ℝ≥0∞) + 1) *
+          (if ∑ i ∈ Finset.range (n + 1), ξ i ω ≤ t then (1:ℝ≥0∞) else 0) ∂μ := by
+        apply lintegral_mono; intro ω
+        apply sq_tsum_le; intro n; split_ifs <;> simp
+    _ = ∑' n : ℕ, (2 * (n : ℝ≥0∞) + 1) * μ {ω | ∑ i ∈ Finset.range (n + 1), ξ i ω ≤ t} := by
+        rw [lintegral_tsum (fun n => ((meas_ite hmeas (n+1) t).const_mul _).aemeasurable)]
+        congr 1; ext n
+        rw [lintegral_const_mul _ (meas_ite hmeas (n+1) t), lint_ite hmeas]
+    _ ≤ ∑' n : ℕ, ENNReal.ofReal (Real.exp 1 * ((2 * (n:ℝ) + 1) * ρ ^ n)) := by
+        apply ENNReal.tsum_le_tsum; intro n
+        have h2 : (2 * (n : ℝ≥0∞) + 1) = ENNReal.ofReal (2 * (n:ℝ) + 1) := by
+          rw [ENNReal.ofReal_add (by positivity) zero_le_one, ENNReal.ofReal_mul zero_le_two]
+          simp
+        rw [h2]
+        calc ENNReal.ofReal (2 * (n:ℝ) + 1) * μ {ω | ∑ i ∈ Finset.range (n + 1), ξ i ω ≤ t}
+            ≤ ENNReal.ofReal (2 * (n:ℝ) + 1) * ENNReal.ofReal (Real.exp 1 * ρ ^ (n + 1)) :=
+              mul_le_mul_right (htail (n + 1)) _
+          _ ≤ ENNReal.ofReal (2 * (n:ℝ) + 1) * ENNReal.ofReal (Real.exp 1 * ρ ^ n) := by
+              exact mul_le_mul_right (ENNReal.ofReal_le_ofReal (mul_le_mul_of_nonneg_left
+                (pow_le_pow_of_le_one hρ0 hρ1.le (Nat.le_succ n)) (Real.exp_pos _).le)) _
+          _ = _ := by
+              rw [← ENNReal.ofReal_mul (by positivity)]; congr 1; ring
+    _ = ENNReal.ofReal (Real.exp 1 * ∑' n : ℕ, (2 * (n:ℝ) + 1) * ρ ^ n) := by
+        rw [← tsum_mul_left, ENNReal.ofReal_tsum_of_nonneg (fun n => by positivity)
+          (hsum.mul_left _)]
+    _ ≤ _ := by
+        apply ENNReal.ofReal_le_ofReal
+        have h3 : 2 / (1 - ρ) ^ 2 ≤ 2 / κ ^ 2 * (t + 1) ^ 2 := by
+          have h4 : (κ / (t + 1)) ^ 2 ≤ (1 - ρ) ^ 2 := pow_le_pow_left₀ (by positivity) hρ 2
+          rw [div_pow] at h4
+          rw [div_mul_eq_mul_div, div_le_div_iff₀ (by positivity) (by positivity)]
+          rw [div_le_iff₀ (by positivity)] at h4
+          nlinarith
+        calc Real.exp 1 * ∑' n : ℕ, (2 * (n:ℝ) + 1) * ρ ^ n ≤ Real.exp 1 * (2 / (1 - ρ) ^ 2) :=
+              mul_le_mul_of_nonneg_left hle (Real.exp_pos _).le
+          _ ≤ Real.exp 1 * (2 / κ ^ 2 * (t + 1) ^ 2) :=
+              mul_le_mul_of_nonneg_left h3 (Real.exp_pos _).le
+          _ = _ := by ring
+
+lemma sum_meas (κ ρ t : ℝ) (hκ : 0 < κ) (ht : 0 ≤ t)
+    (hρ0 : 0 ≤ ρ) (hρ : κ / (t + 1) ≤ 1 - ρ)
+    (htail : ∀ n, μ {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t} ≤ ENNReal.ofReal (Real.exp 1 * ρ ^ n)) :
+    ∑' n, μ {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t} ≤
+      ENNReal.ofReal (Real.exp 1 / κ * (t + 1)) := by
+  have ht1 : 0 < t + 1 := by linarith
+  have hu : 0 < 1 - ρ := lt_of_lt_of_le (by positivity) hρ
+  have hρ1 : ρ < 1 := by linarith
+  calc _ ≤ ∑' n : ℕ, ENNReal.ofReal (Real.exp 1 * ρ ^ n) := ENNReal.tsum_le_tsum htail
+    _ = ENNReal.ofReal (Real.exp 1 * ∑' n : ℕ, ρ ^ n) := by
+        rw [← tsum_mul_left, ENNReal.ofReal_tsum_of_nonneg (fun n => by positivity)
+          ((summable_geometric_of_lt_one hρ0 hρ1).mul_left _)]
+    _ ≤ _ := by
+        apply ENNReal.ofReal_le_ofReal
+        rw [tsum_geometric_of_lt_one hρ0 hρ1]
+        have h3 : (1 - ρ)⁻¹ ≤ (t + 1) / κ := by
+          rw [inv_eq_one_div, div_le_div_iff₀ hu hκ]
+          rw [div_le_iff₀ ht1] at hρ; linarith
+        calc Real.exp 1 * (1 - ρ)⁻¹ ≤ Real.exp 1 * ((t + 1) / κ) :=
+              mul_le_mul_of_nonneg_left h3 (Real.exp_pos _).le
+          _ = _ := by ring
+
+lemma max_pt (L t : ℝ) (hL : 0 ≤ L) (x : ℕ → ℝ) :
+    (⨆ n : ℕ, if ∑ i ∈ Finset.range n, x i ≤ t then ENNReal.ofReal (x n) else 0) ≤
+      ENNReal.ofReal L + ∑' n : ℕ, (if ∑ i ∈ Finset.range n, x i ≤ t then (1:ℝ≥0∞) else 0) *
+        (if L < x n then ENNReal.ofReal (x n) else 0) := by
+  apply iSup_le; intro n
+  by_cases h1 : ∑ i ∈ Finset.range n, x i ≤ t
+  · rw [if_pos h1]
+    by_cases h2 : L < x n
+    · calc ENNReal.ofReal (x n) ≤ ENNReal.ofReal L + ENNReal.ofReal (x n) := le_add_self
+        _ ≤ _ := by
+          gcongr
+          have := ENNReal.le_tsum (f := fun n : ℕ => (if ∑ i ∈ Finset.range n, x i ≤ t then
+            (1:ℝ≥0∞) else 0) * (if L < x n then ENNReal.ofReal (x n) else 0)) n
+          simpa [h1, h2] using this
+    · calc ENNReal.ofReal (x n) ≤ ENNReal.ofReal L := ENNReal.ofReal_le_ofReal (not_lt.mp h2)
+        _ ≤ _ := le_self_add
+  · rw [if_neg h1]; exact zero_le
+
+lemma max_bound (hmeas : ∀ n, Measurable (ξ n)) (hind : iIndepFun ξ μ)
+    (hid : ∀ n, IdentDistrib (ξ n) (ξ 0) μ μ) (L t : ℝ) (hL : 0 ≤ L) :
+    ∫⁻ ω, (⨆ n : ℕ, if ∑ i ∈ Finset.range n, ξ i ω ≤ t then ENNReal.ofReal (ξ n ω) else 0) ∂μ ≤
+      ENNReal.ofReal L + (∑' n, μ {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t}) *
+        ∫⁻ ω, (if L < ξ 0 ω then ENNReal.ofReal (ξ 0 ω) else 0) ∂μ := by
+  set g : ℝ → ℝ≥0∞ := fun x => if L < x then ENNReal.ofReal x else 0 with hg
+  have hgm : Measurable g :=
+    Measurable.ite (measurableSet_lt measurable_const measurable_id) ENNReal.measurable_ofReal
+      measurable_const
+  set φ : ℝ → ℝ≥0∞ := fun x => if x ≤ t then (1:ℝ≥0∞) else 0 with hφ
+  have hφm : Measurable φ :=
+    Measurable.ite (measurableSet_le measurable_id measurable_const) measurable_const
+      measurable_const
+  have hterm : ∀ n, ∫⁻ ω, (if ∑ i ∈ Finset.range n, ξ i ω ≤ t then (1:ℝ≥0∞) else 0) *
+      g (ξ n ω) ∂μ = μ {ω | ∑ i ∈ Finset.range n, ξ i ω ≤ t} * ∫⁻ ω, g (ξ 0 ω) ∂μ := by
+    intro n
+    have hI : IndepFun (∑ j ∈ Finset.range n, ξ j) (ξ n) μ :=
+      hind.indepFun_finsetSum_of_notMem hmeas (by simp)
+    have hI2 := hI.comp hφm hgm
+    have hfun : (fun ω => (if ∑ i ∈ Finset.range n, ξ i ω ≤ t then (1:ℝ≥0∞) else 0) *
+        g (ξ n ω)) = fun ω => (φ ∘ (∑ j ∈ Finset.range n, ξ j)) ω * (g ∘ ξ n) ω := by
+      ext ω; simp [hφ, Function.comp, Finset.sum_apply]
+    have hSm : Measurable (∑ j ∈ Finset.range n, ξ j) := by
+      have := Finset.measurable_sum (Finset.range n) (fun i _ => hmeas i)
+      convert this using 1; ext ω; simp [Finset.sum_apply]
+    rw [hfun, lintegral_mul_eq_lintegral_mul_lintegral_of_indepFun''
+      (hφm.comp hSm).aemeasurable
+      (hgm.comp (hmeas n)).aemeasurable hI2]
+    congr 1
+    · rw [← lint_ite hmeas n t]; congr 1; ext ω; simp [hφ, Function.comp, Finset.sum_apply]
+    · exact ((hid n).comp hgm).lintegral_eq
+  calc _ ≤ ∫⁻ ω, (ENNReal.ofReal L + ∑' n : ℕ,
+          (if ∑ i ∈ Finset.range n, ξ i ω ≤ t then (1:ℝ≥0∞) else 0) * g (ξ n ω)) ∂μ :=
+        lintegral_mono (fun ω => max_pt L t hL (fun i => ξ i ω))
+    _ = ENNReal.ofReal L + ∑' n : ℕ, ∫⁻ ω,
+          (if ∑ i ∈ Finset.range n, ξ i ω ≤ t then (1:ℝ≥0∞) else 0) * g (ξ n ω) ∂μ := by
+        rw [lintegral_add_left measurable_const, lintegral_tsum (f := fun n ω =>
+          (if ∑ i ∈ Finset.range n, ξ i ω ≤ t then (1:ℝ≥0∞) else 0) * g (ξ n ω)) (fun n =>
+          ((meas_ite hmeas n t).mul (hgm.comp (hmeas n))).aemeasurable)]
+        simp
+    _ = _ := by
+        simp_rw [hterm]; rw [ENNReal.tsum_mul_right]
+
+lemma eta_tendsto (hm0 : Measurable (ξ 0)) (hint : Integrable (ξ 0) μ) :
+    Tendsto (fun L : ℕ => ∫⁻ ω, (if (L:ℝ) < ξ 0 ω then ENNReal.ofReal (ξ 0 ω) else 0) ∂μ)
+      atTop (nhds 0) := by
+  have h := tendsto_lintegral_of_dominated_convergence (μ := μ)
+    (F := fun L : ℕ => fun ω => if (L:ℝ) < ξ 0 ω then ENNReal.ofReal (ξ 0 ω) else 0)
+    (f := fun _ => 0) (fun ω => ENNReal.ofReal (ξ 0 ω))
+    (fun L => Measurable.ite (measurableSet_lt measurable_const hm0)
+      (ENNReal.measurable_ofReal.comp hm0) measurable_const)
+    (fun L => Filter.Eventually.of_forall (fun ω => by
+      dsimp only; split_ifs <;> simp))
+    (hint.lintegral_lt_top).ne
+    (Filter.Eventually.of_forall (fun ω => by
+      apply tendsto_const_nhds.congr'
+      filter_upwards [eventually_ge_atTop ⌈ξ 0 ω⌉₊] with L hL
+      have : ξ 0 ω ≤ (L:ℝ) := (Nat.le_ceil _).trans (by exact_mod_cast hL)
+      simp [not_lt.mpr this]))
+  simpa using h
+
+end BQ4_RM
+
+open BramsonQueueing.FIFOKelly BQ4_RM
+
+theorem solution {Ω : Type} [MeasurableSpace Ω] (μ : Measure Ω)
+    [IsProbabilityMeasure μ] (ξ : ℕ → Ω → ℝ) (hmeas : ∀ n, Measurable (ξ n))
+    (hind : iIndepFun ξ μ) (hid : ∀ n, IdentDistrib (ξ n) (ξ 0) μ μ)
+    (hpos : ∀ᵐ ω ∂μ, 0 < ξ 0 ω) (hint : Integrable (ξ 0) μ) :
+    (∀ t : ℝ, Measurable (fun ω => renewalCount (fun i => ξ i ω) t)) ∧
+    (∀ t : ℝ, Measurable (fun ω => renewalMax (fun i => ξ i ω) t)) ∧
+    (∃ C : ℝ, ∀ t : ℝ, 0 ≤ t →
+      ∫⁻ ω, renewalCount (fun i => ξ i ω) t ^ 2 ∂μ ≤ ENNReal.ofReal (C * (t + 1) ^ 2)) ∧
+    (∃ C : ℝ, ∀ t : ℝ, 0 ≤ t →
+      ∫⁻ ω, renewalMax (fun i => ξ i ω) t ∂μ ≤ ENNReal.ofReal (C * (t + 1))) ∧
+    (∀ δ : ℝ, 0 < δ → ∃ T₀ : ℝ, ∀ t : ℝ, T₀ ≤ t →
+      ∫⁻ ω, renewalMax (fun i => ξ i ω) t ∂μ ≤ ENNReal.ofReal (δ * t)) := by
+  obtain ⟨κ, hκ, hunif⟩ := tail_uniform hmeas hind hid hpos
+  set I : ℝ := (∫⁻ ω, ENNReal.ofReal (ξ 0 ω) ∂μ).toReal with hI
+  have hI0 : 0 ≤ I := ENNReal.toReal_nonneg
+  have hIeq : ∫⁻ ω, ENNReal.ofReal (ξ 0 ω) ∂μ = ENNReal.ofReal I := by
+    rw [hI, ENNReal.ofReal_toReal hint.lintegral_lt_top.ne]
+
+  have hmax : ∀ (L t : ℝ), 0 ≤ L → 0 ≤ t →
+      ∫⁻ ω, renewalMax (fun i => ξ i ω) t ∂μ ≤ ENNReal.ofReal L +
+        ENNReal.ofReal (Real.exp 1 / κ * (t + 1)) *
+          ∫⁻ ω, (if L < ξ 0 ω then ENNReal.ofReal (ξ 0 ω) else 0) ∂μ := by
+    intro L t hL ht
+    obtain ⟨ρ, hρ0, hρ, htail⟩ := hunif t ht
+    refine (max_bound hmeas hind hid L t hL).trans ?_
+    gcongr
+    exact sum_meas κ ρ t hκ ht hρ0 hρ htail
+  refine ⟨fun t => ?_, fun t => ?_, ⟨2 * Real.exp 1 / κ ^ 2, fun t ht => ?_⟩,
+    ⟨Real.exp 1 / κ * I, fun t ht => ?_⟩, fun δ hδ => ?_⟩
+  · show Measurable (fun ω => ∑' n : ℕ,
+      if ∑ i ∈ Finset.range (n + 1), ξ i ω ≤ t then (1:ℝ≥0∞) else 0)
+    exact Measurable.ennreal_tsum (fun n => meas_ite hmeas (n + 1) t)
+  · show Measurable (fun ω => ⨆ n : ℕ,
+      if ∑ i ∈ Finset.range n, ξ i ω ≤ t then ENNReal.ofReal (ξ n ω) else 0)
+    exact Measurable.iSup (fun n => Measurable.ite
+      (measurableSet_le (Finset.measurable_sum _ (fun i _ => hmeas i)) measurable_const)
+      (ENNReal.measurable_ofReal.comp (hmeas n)) measurable_const)
+  · obtain ⟨ρ, hρ0, hρ, htail⟩ := hunif t ht
+    exact count_sq hmeas κ ρ t hκ ht hρ0 hρ htail
+  · refine (hmax 0 t le_rfl ht).trans ?_
+    rw [ENNReal.ofReal_zero, zero_add]
+    calc ENNReal.ofReal (Real.exp 1 / κ * (t + 1)) *
+          ∫⁻ ω, (if (0:ℝ) < ξ 0 ω then ENNReal.ofReal (ξ 0 ω) else 0) ∂μ
+        ≤ ENNReal.ofReal (Real.exp 1 / κ * (t + 1)) * ENNReal.ofReal I := by
+          rw [← hIeq]; gcongr with ω; split_ifs <;> simp
+      _ = _ := by
+          rw [← ENNReal.ofReal_mul (by positivity)]; congr 1; ring
+  · have hε : (0:ℝ≥0∞) < ENNReal.ofReal (δ * κ / (4 * Real.exp 1)) := by
+      rw [ENNReal.ofReal_pos]; positivity
+    obtain ⟨L, hL⟩ := ((ENNReal.tendsto_nhds_zero.mp (eta_tendsto (hmeas 0) hint)) _ hε).exists
+    refine ⟨max 1 (2 * L / δ), fun t ht => ?_⟩
+    have ht1 : 1 ≤ t := (le_max_left _ _).trans ht
+    have ht2 : 2 * L / δ ≤ t := (le_max_right _ _).trans ht
+    refine (hmax L t (Nat.cast_nonneg L) (by linarith)).trans ?_
+    calc ENNReal.ofReal L + ENNReal.ofReal (Real.exp 1 / κ * (t + 1)) *
+          ∫⁻ ω, (if (L:ℝ) < ξ 0 ω then ENNReal.ofReal (ξ 0 ω) else 0) ∂μ
+        ≤ ENNReal.ofReal L + ENNReal.ofReal (Real.exp 1 / κ * (t + 1)) *
+          ENNReal.ofReal (δ * κ / (4 * Real.exp 1)) := by gcongr
+      _ = ENNReal.ofReal (L + δ * (t + 1) / 4) := by
+          rw [← ENNReal.ofReal_mul (by positivity), ← ENNReal.ofReal_add (by positivity)
+            (by positivity)]
+          congr 1; field_simp
+      _ ≤ _ := by
+          apply ENNReal.ofReal_le_ofReal
+          rw [div_le_iff₀ hδ] at ht2
+          nlinarith

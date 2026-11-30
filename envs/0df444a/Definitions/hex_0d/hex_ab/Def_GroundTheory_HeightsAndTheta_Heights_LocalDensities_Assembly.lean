@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_0d.hex_ab.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_Assembly
+-- name    : GroundTheory_HeightsAndTheta_Heights_LocalDensities_Assembly
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-11-28T06:17:32.704686+00:00
+-- url     : https://prove2.me/theorems/0dabb003-b74d-4ed6-a2be-b64d3c8ad1cc
+-- title:
+--   Assembly
+-- statement:
+--   Definitions and structural lemmas for Assembly, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalDensities/Assembly.lean
+
+import Mathlib
+import Definitions.hex_ea.hex_05.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PFlagWeightLevi
+import Definitions.hex_63.hex_2d.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PFlagRootProduct
+import Definitions.hex_03.hex_f2.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PDegreeRatio
+import Definitions.hex_6d.hex_c0.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PRhoBound
+import Definitions.hex_5e.hex_6b.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PHermitianDetMono
+import Definitions.hex_2a.hex_1f.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PMongeAmpereCompactChange
+import Definitions.hex_3c.hex_6a.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PMongeAmpereComparison
+import Definitions.hex_0e.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PFubiniStudyCoverMass
+import Definitions.hex_9b.hex_60.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PIntegralPointThroughPrime
+import Definitions.hex_66.hex_96.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PIntegralOnModel
+import Definitions.hex_aa.hex_68.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PKrullHeightOne
+import Definitions.hex_bf.hex_73.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_PRiemannExtension
+import Definitions.hex_0d.hex_2b.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_Imports
+import Definitions.hex_af.hex_0b.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_OneChartAtlasIndexEq
+import Definitions.hex_41.hex_ff.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_OpenAtlasSymmEventuallyEq
+import Definitions.hex_22.hex_2c.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_OfFubiniStudyCoverMass
+import Definitions.hex_72.hex_1e.Def_GroundTheory_HeightsAndTheta_Heights_LocalDensities_NormLeOneIffIsIntegralElemOfEquiv
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+namespace GroundTheory.Heights₂.Heights.FourB
+end GroundTheory.Heights₂.Heights.FourB
+namespace GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.FourB
+end GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.FourB
+
+

@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.RhoPf.psiH_val
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T18:56:25.627476+00:00
+-- url     : https://prove2.me/submissions/6779598c-8a13-4d0b-b745-b1cfcfb795ef
+
+import Mathlib
+import Definitions.hex_00.hex_81.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_MassClEqSum
+import Definitions.hex_25.hex_b8.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_AdelicIsomorphismStatement
+import Definitions.hex_4c.hex_d1.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_PoincareInHH
+import Definitions.hex_a5.hex_2f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_LinearAdelicActionFixedIff
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Classical TensorProduct
+open Matrix NumberField IsDedekindDomain
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.RhoPf
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.SG.Sub Formalism.L2.SG.TypedSets Formalism.L2.SG.HidaSetting Formalism.L2.SG.AdBridge
+  Formalism.L2.SG.PoincareInHH.PoincareSetting
+variable {D : Formalism.BasicNotions.D7} (X : HidaSetting D) (u : D.what₂.Word)
+namespace Formalism.L2.SG.RhoPf
+theorem _root_.solution (h : Hfin X u) :
+    ((psiH X u h : ↥(Hsub (Formalism.MainNotions.S.Af X.B.I.F) X.B.I.cm.sig X.B.I.J (frameOf X u))) :
+      HA (Formalism.MainNotions.S.Af X.B.I.F) X.B.I.cm.sig X.B.I.J) = psi1 X.B.I h := rfl
+end Formalism.L2.SG.RhoPf

@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for MeasureTheory.Submartingale.tauMesh_lt_top_eq_lt_predictableSeqTop
+-- status  : ACCEPTED   (prove)
+-- author  : @WillR
+-- created : 2026-11-28T14:06:11.001721+00:00
+-- url     : https://prove2.me/submissions/f037bc29-9c43-4099-992c-50aade17d2ba
+
+import Definitions.hex_9b.hex_fa.Def_SourceProof_893f19d4fe718119b87390f0
+import Definitions.hex_bb.hex_d2.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F007
+import Definitions.hex_85.hex_1e.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F009
+
+/-
+Copyright (c) 2025 Rémy Degenne. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Rémy Degenne
+-/
+
+/-! # Doob-Meyer decomposition theorem
+
+-/
+
+
+open MeasureTheory Filter Order ProbabilityTheory Convexity
+open scoped NNReal ENNReal Topology
+
+section DenseMesh
+
+end DenseMesh
+
+
+theorem solution {ι Ω : Type*}
+    [TopologicalSpace ι] [SecondCountableTopology ι] [LinearOrder ι] [OrderBot ι] [OrderTop ι]
+    [OrderTopology ι] {mΩ : MeasurableSpace Ω} {P : Measure Ω} {S : ι → Ω → ℝ} {𝓕 : Filtration ι mΩ}
+    (hs : Submartingale S 𝓕 P) (n : ℕ) {c : ℝ} (hc : 0 ≤ c) :
+    {ω | tauMesh S 𝓕 P n c ω < (⊤ : mesh ι n)} =ᵐ[P] {ω | c < predictableSeqTop S 𝓕 P n ω} := by
+  first
+  | exact Prove2MeSourceProof.h_893f19d4fe718119b87390f0
+  | apply Prove2MeSourceProof.h_893f19d4fe718119b87390f0 <;> assumption

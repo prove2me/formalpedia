@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for unitary_approximation_finite
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-25T11:10:55.132867+00:00
+-- url     : https://prove2.me/submissions/b2eea8c9-fccd-4938-be84-a176a42f6d19
+
+import Mathlib
+import Definitions.hex_a7.hex_9d.Def_Formalism_PeriodIntegrals_UnitaryApprox
+import Definitions.hex_f2.hex_1f.Def_Formalism_PeriodIntegrals_UnitaryApproxFin
+import Definitions.hex_14.hex_b7.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryApproximation_TopStep
+import Definitions.hex_ee.hex_b1.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryApproximation_Assembly
+import Definitions.hex_58.hex_6b.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryApproximation_ApproxE
+import Definitions.hex_07.hex_3b.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryApproximation_WeakApproximationFiniteUnitary
+import Definitions.hex_b6.hex_cc.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryApproximation_BoundedRationalUnitary
+import Definitions.hex_74.hex_77.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryApproximation_UnitaryScalars
+import Definitions.hex_b2.hex_56.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryApproximation_EigenvalueAvoidance
+import Definitions.hex_11.hex_a1.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UnitaryApproxFin
+import Theorems.hex_97.hex_f3.Thm_PI_UnitaryApproxFinWork_approxEStep
+import Theorems.hex_29.hex_a0.Thm_PI_UnitaryApproxFinWork_bounded_rational_unitary
+import Theorems.hex_cc.hex_5e.Thm_PI_UnitaryApproxFinWork_cayleyStep
+import Theorems.hex_9c.hex_5c.Thm_PI_UnitaryApproxFinWork_eigenvalue_avoidance
+import Theorems.hex_51.hex_17.Thm_PI_UnitaryApproxFinWork_topStep
+import Theorems.hex_ae.hex_f9.Thm_PI_UnitaryApproxFinWork_unitaryApproxFin_of
+import Theorems.hex_9a.hex_33.Thm_PI_UnitaryApproxFinWork_unitary_scalars
+import Theorems.hex_e4.hex_7e.Thm_PI_UnitaryApproxFinWork_weak_approximation_finite_unitary
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem _root_.solution : PI.UnitaryApproxFin.UnitaryApproxFin :=
+  PI.UnitaryApproxFinWork.unitaryApproxFin_of PI.UnitaryApproxFinWork.topStep
+    PI.UnitaryApproxFinWork.cayleyStep PI.UnitaryApproxFinWork.approxEStep
+    PI.UnitaryApproxFinWork.weak_approximation_finite_unitary PI.UnitaryApproxFinWork.bounded_rational_unitary
+    PI.UnitaryApproxFinWork.unitary_scalars PI.UnitaryApproxFinWork.eigenvalue_avoidance

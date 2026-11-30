@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_54.hex_0c.Thm_GlobalTheory_TorsionBoundCompare_finOL
+-- name    : GlobalTheory.TorsionBoundCompare.finOL
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-27T17:43:25.013265+00:00
+-- url     : https://prove2.me/theorems/540c327e-e530-5f53-91d3-29969da02c96
+-- title:
+--   Torsion Bound Compare: fin OL
+-- statement:
+--   The Torsion Bound Compare construction uses the fin OL property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FoundationProofs/InclWFrobIter.lean#L193-L195
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FoundationProofs/InclWFrobIter.lean#L193-L195
+
+import Mathlib
+import Definitions.hex_5e.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation
+import Definitions.hex_6d.hex_12.Def_Development_AbelianVarietyTheory_BlockTheory_TorsionBlocks_SelmerWindowSums
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_5c.hex_d0.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocCoh
+import Definitions.hex_8d.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_InclWFrobIter
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.TorsionBoundCompare
+open Formalism.WeaklyAdmissibleFiltrations Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions.N TensorProduct
+open GlobalTheory.IndefiniteRowSideFullHecke.SelmerFiniteUnramified
+variable {l : ℕ} [Fact l.Prime]
+
+theorem GlobalTheory.TorsionBoundCompare.finOL (LL : FinExt l) : Module.Finite ℤ_[l] ↥(OL LL) := by sorry

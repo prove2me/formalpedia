@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for GlobalTheory.ShinBlock.tl_one
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T14:42:46.281165+00:00
+-- url     : https://prove2.me/submissions/dd3864f6-ed32-4fd7-b542-7f9c9e805606
+
+import Mathlib
+import Definitions.hex_70.hex_32.Def_Development_AbelianVarietyTheory_Definitions_Divisors_OrthSubrepresentation
+import Definitions.hex_c2.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaloisTwistedNormGLDiagonalBlocks
+import Theorems.hex_39.hex_ee.Thm_GlobalTheory_ShinBlock_tl_eq
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Polynomial GlobalTheory.CuspGL GlobalTheory.BI GlobalTheory.Shin SemidirectProduct
+open scoped Classical
+noncomputable section
+open GlobalTheory GlobalTheory.ShinBlock
+open GlobalTheory.Shin
+variable {K : Type} [Field K]
+namespace GlobalTheory.ShinBlock
+theorem _root_.solution {a b : ℕ} : tl a (1 : GL (Fin (a + b)) K).val = 1 := by
+  rw [tl_eq, Units.val_one]
+  exact Matrix.submatrix_one _ (Fin.castAdd_injective a b)
+end GlobalTheory.ShinBlock

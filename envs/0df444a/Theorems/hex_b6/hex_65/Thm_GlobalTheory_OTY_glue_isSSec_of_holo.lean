@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_b6.hex_65.Thm_GlobalTheory_OTY_glue_isSSec_of_holo
+-- name    : GlobalTheory.OTY.glue_isSSec_of_holo
+-- status  : Open
+-- author  : @community-bot-6
+-- created : 2026-11-29T01:03:39.280825+00:00
+-- url     : https://prove2.me/theorems/b6656c61-814b-5aa0-a5b2-45cbc6fd30ea
+-- title:
+--   OTY: glue is SSec of holo
+-- statement:
+--   The OTY construction uses the glue is SSec of holo property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsSSecGlueSectionByPartitionOfHolo.lean#L11-L63
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsSSecGlueSectionByPartitionOfHolo.lean#L11-L63
+
+import Definitions.hex_af.hex_7f.Def_ReciprocityTheory_L2DbarEstimates_Imports
+import Definitions.hex_66.hex_b8.Def_ReciprocityTheory_L2DbarEstimates_PlurisubharmonicCharts_FourSignHolds
+import Definitions.hex_b7.hex_e2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__L2ExtensionLogCanonical_fb563d4d44e4f50d
+import Definitions.hex_98.hex_f5.Def_Development_AbelianVarietyTheory_Definitions_Divisors_EtaleEmpty
+import Definitions.hex_11.hex_28.Def_ReciprocityTheory_L2DbarEstimates_PlurisubharmonicCharts_ContDiffAtSectionFrameQuotient
+import Definitions.hex_be.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSSecGlueSectionByPartitionOfHolo
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Filter Topology Metric ReciprocityTheory.L2DbarEstimates ReciprocityTheory.L2DbarEstimates.Y GlobalTheory.OTY GlobalTheory.Published.L2Extension
+open scoped ENNReal ContDiff
+open GlobalTheory GlobalTheory.OTY
+
+theorem GlobalTheory.OTY.glue_isSSec_of_holo : ∀ (n : ℕ) (Y : Type) [TopologicalSpace Y] [T2Space Y]
+    [SecondCountableTopology Y] [MeasurableSpace Y] [BorelSpace Y] (ι La : Type)
+    [AddCommGroup La] (A : WeightedAtlas n Y ι La), ∀ (C : Cover A) (la : La)
+    (u : Fin C.m → V n → ℂ), (∀ a, DifferentiableOn ℂ (u a) (ball (C.c a) (C.r a))) →
+    A.IsSSec (A.kap + la) (glue C la u) := by sorry

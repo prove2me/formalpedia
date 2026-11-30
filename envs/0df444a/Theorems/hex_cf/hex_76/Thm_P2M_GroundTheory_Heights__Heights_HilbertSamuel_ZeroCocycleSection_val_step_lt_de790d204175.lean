@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_cf.hex_76.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_val_step_lt_de790d204175
+-- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_val_step_lt_de790d204175
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-11-28T16:57:13.801042+00:00
+-- url     : https://prove2.me/theorems/cf76a4cf-e96c-4994-9a32-dbdfe3e626a2
+-- title:
+--   P2 M Ground Theory Heights  Heights Hilbert Samuel Zero Cocycle Section val step lt de790d204175: P2 M Ground Theory Heights  Heights Hilbert Samuel Zero Cocycle Section val step lt de790d204175
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Hilbert Samuel Zero Cocycle Section val step lt de790d204175 construction uses the P2 M Ground Theory Heights  Heights Hilbert Samuel Zero Cocycle Section val step lt de790d204175 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HilbertSamuel/PZeroCocycleSection.lean#L347-L415
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HilbertSamuel/PZeroCocycleSection.lean#L347-L415
+
+import Mathlib
+import Definitions.hex_70.hex_41.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsZeroCocycleSection
+import Definitions.hex_93.hex_cd.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PZeroCocycleSection
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.HilbertSamuel
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry
+noncomputable section
+open GroundTheory.Heights₂.Heights.HilbertSamuel.ZeroCocycleSection
+set_option linter.unusedSectionVars false
+open GenOnFibres
+variable {K : Type} [Fintype K] {ι : K → Type} [∀ k, Fintype (ι k)]
+variable {Ω : Type} [Field Ω] {y : (Σ k, ι k) → Ω}
+variable [LinearOrder K] [∀ k, LinearOrder (ι k)]
+variable {a : K → ℤ} {v : KH.CechC ℤ ι (MRing ι ⧸ idealOver y ℤ) 0}
+
+theorem P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_val_step_lt_de790d204175 (hz : KH.cechD ℤ ι _ 0 v = 0) {c d : ∀ k, ι k}
+    (hc : ∀ k, y ⟨k, c k⟩ ≠ 0) (hd : ∀ k, y ⟨k, d k⟩ ≠ 0) (k0 : K) (hcd : ∀ k ≠ k0, c k = d k)
+    (hlt : c k0 < d k0) {s t : Ω}
+    (hs : IsRep y ℤ (KH.cellMon ℤ (chartCell c).1) (v (chartCell c)) c s a)
+    (ht : IsRep y ℤ (KH.cellMon ℤ (chartCell d).1) (v (chartCell d)) d t a) : s = t := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«HilbertSamuel».«ZeroCocycleSection».«val_step_lt» := P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_val_step_lt_de790d204175

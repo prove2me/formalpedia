@@ -1,0 +1,31 @@
+-- Prove2me | Definitions.hex_60.hex_87.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartBundleIntersectionSymmetry
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartBundleIntersectionSymmetry
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-11-29T18:44:47.387598+00:00
+-- url     : https://prove2.me/theorems/6087fa45-8621-50a8-8a5f-76c74fe6e765
+-- title:
+--   Chart Bundle Intersection Symmetry
+-- statement:
+--   Definitions and structural lemmas for Chart Bundle Intersection Symmetry, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ChartBundleIntersectionSymmetry.lean
+
+import Mathlib
+import Definitions.hex_c0.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OriginIdeal
+import Definitions.hex_e5.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocalStageTensorPolynomialOrigin
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open IsLocalRing Polynomial
+open scoped TensorProduct
+noncomputable section
+namespace GlobalTheory.PolyOrigin
+end GlobalTheory.PolyOrigin
+
+

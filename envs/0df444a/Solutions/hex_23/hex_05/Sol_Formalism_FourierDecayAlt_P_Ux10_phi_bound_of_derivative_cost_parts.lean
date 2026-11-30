@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.Ux10.phi_bound_of_derivative_cost_parts
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-28T17:22:13.613178+00:00
+-- url     : https://prove2.me/submissions/20b953c2-8776-43c9-b07d-bb7b84529769
+
+import Definitions.hex_54.hex_af.Def_Formalism_HermitianCurvature_StatementU
+import Definitions.hex_32.hex_80.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DilationUnipotentWeylMeasure
+import Definitions.hex_44.hex_d9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BetaSesquilinearity
+import Definitions.hex_d9.hex_50.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixTranspose
+import Definitions.hex_9a.hex_fe.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixMul
+import Definitions.hex_c1.hex_f8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DirectionsInParabolic
+import Definitions.hex_84.hex_9f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_Block3MulBlocks
+import Definitions.hex_33.hex_84.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateSizesOfHypotheses
+import Definitions.hex_83.hex_b8.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_CayleyTransformPreservesForm
+import Definitions.hex_83.hex_f1.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PhiBoundPartsOfRadicalParametrisation
+import Theorems.hex_24.hex_04.Thm_Formalism_FourierDecayAlt_P_Ux10_phi_bound_of_slice_radical_cost
+import Theorems.hex_3b.hex_cf.Thm_Formalism_FourierDecayAlt_P_radical_parametrisation
+import Theorems.hex_a7.hex_b7.Thm_Formalism_FourierDecayAlt_P_slice_membership
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix MeasureTheory
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.U Formalism.REAL Formalism.QuantumDeterminants
+open MeasureTheory Filter Topology
+open Matrix Filter Topology
+open Matrix MeasureTheory Filter Topology
+open Matrix MeasureTheory Filter Topology
+open Matrix MeasureTheory Filter Topology
+open Matrix MeasureTheory Filter Topology
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.FourierDecayAlt.U
+namespace Formalism.FourierDecayAlt.P
+namespace Ux10
+theorem _root_.solution (hCP : DerivativeCostFromComponents) : PointwiseIntegralBound :=
+  Ux10.phi_bound_of_slice_radical_cost slice_membership radical_parametrisation hCP
+end Ux10
+end Formalism.FourierDecayAlt.P

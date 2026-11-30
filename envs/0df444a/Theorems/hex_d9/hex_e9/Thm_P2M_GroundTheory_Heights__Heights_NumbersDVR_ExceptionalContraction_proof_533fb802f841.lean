@@ -1,0 +1,56 @@
+-- Prove2me | Theorems.hex_d9.hex_e9.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_ExceptionalContraction_proof_533fb802f841
+-- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_ExceptionalContraction_proof_533fb802f841
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-29T08:25:13.988023+00:00
+-- url     : https://prove2.me/theorems/d9e9962e-5714-5089-bd6c-9df2dbf252d4
+-- title:
+--   P2 M Ground Theory Heights  Heights Numbers DVR Exceptional Contraction proof 533fb802f841: P2 M Ground Theory Heights  Heights Numbers DVR Exceptional Contraction proof 533fb802f841
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Numbers DVR Exceptional Contraction proof 533fb802f841 construction uses the P2 M Ground Theory Heights  Heights Numbers DVR Exceptional Contraction proof 533fb802f841 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/RingKrullDimLeOfIsAlgebraicAdjoinSingleton.lean#L60-L184
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/RingKrullDimLeOfIsAlgebraicAdjoinSingleton.lean#L60-L184
+
+import Mathlib
+import Definitions.hex_90.hex_17.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ComapLiftFormConstChartPrimeExample
+import Definitions.hex_c3.hex_c5.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PDivCycleMul
+import Definitions.hex_ab.hex_34.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_LiftFormNotMemBlowUpOf
+import Definitions.hex_3d.hex_d4.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PComponentDim
+import Definitions.hex_a2.hex_94.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTopDimMinimal
+import Definitions.hex_dc.hex_3b.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PDimStrictDrop
+import Definitions.hex_33.hex_61.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_AssemblyDimensionInequality
+import Definitions.hex_05.hex_e2.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_RingKrullDimLeOfIsAlgebraicAdjoinSingleton
+import Theorems.hex_7d.hex_b5.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpDecomposition_proof_b4e6cb9e488f
+import Theorems.hex_f3.hex_6f.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpModel_proof_fb0e574579b4
+import Theorems.hex_28.hex_22.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_ComponentDim_proof_689d3a72ffec
+import Theorems.hex_e8.hex_8b.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DimStrictDrop_proof_15777780f510
+import Theorems.hex_1d.hex_63.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DimensionInequalityOneGenerator_proof_93f0813fac2e
+import Theorems.hex_4a.hex_84.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DimensionInequality_proof_859d4d5804d4
+import Theorems.hex_80.hex_90.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DivCycleMul_proof_5282581d8898
+import Theorems.hex_41.hex_40.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_MultAtPrimeAtMinimal_proof_af70a5a37a53
+import Theorems.hex_8f.hex_a7.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PolynomialDimensionInequality_proof_89ba4b9d3891
+import Theorems.hex_e8.hex_c0.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PolynomialPrimeOverZeroHeight_proof_17c289546d57
+import Theorems.hex_9e.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_QuotientHeightAddOne_proof_4b05c001e684
+import Theorems.hex_70.hex_6e.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_ReesAlgebraDim_proof_1bf2fe786d2b
+import Theorems.hex_07.hex_32.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_TopDimMinimal_proof_02dfc18e0d04
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.NumbersDVR
+open MvPolynomial
+universe u
+noncomputable section
+
+theorem P2M_GroundTheory_Heights__Heights_NumbersDVR_ExceptionalContraction_proof_533fb802f841 (h₁ : BlowUpDecomposition.Statement.{u}) :
+    ExceptionalContraction.Statement.{u} := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«NumbersDVR».«ExceptionalContraction».«proof» := P2M_GroundTheory_Heights__Heights_NumbersDVR_ExceptionalContraction_proof_533fb802f841

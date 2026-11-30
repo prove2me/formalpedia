@@ -1,0 +1,56 @@
+-- Prove2me | solution 1 for dedekind_residue_bound
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-25T16:08:18.254188+00:00
+-- url     : https://prove2.me/submissions/0b6789c7-377a-4b91-9b07-290aab3e4467
+
+import Mathlib
+import Definitions.hex_0f.hex_ae.Def_Formalism_PeriodIntegrals_Residue
+import Definitions.hex_d4.hex_bc.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_ResidueBoundOf
+import Definitions.hex_07.hex_ae.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_HeckeLowerOf
+import Definitions.hex_a4.hex_32.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_BClass
+import Definitions.hex_1f.hex_b4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_BUnfold
+import Definitions.hex_03.hex_b2.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_NormAtPlacePosOfNormPos
+import Definitions.hex_06.hex_f6.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_RealHitIneq
+import Definitions.hex_c8.hex_36.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_DvdSpanOfIdealSet
+import Definitions.hex_56.hex_4e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_IdealEquiv
+import Definitions.hex_19.hex_ce.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_BoxEqConvexBodyLT
+import Definitions.hex_75.hex_32.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_MemSmulNormLeOne
+import Definitions.hex_8f.hex_2c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_UnitMulDetNeZero
+import Definitions.hex_14.hex_55.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_NnrealOfEnnreal
+import Definitions.hex_e9.hex_cd.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_SumRangeLe
+import Definitions.hex_1f.hex_e4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ResidueLatticeCount_ThirdLeLog
+import Definitions.hex_4a.hex_50.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_Residue
+import Theorems.hex_16.hex_88.Thm_PI_Residue_boxVolume
+import Theorems.hex_64.hex_f0.Thm_PI_Residue_classLower_of
+import Theorems.hex_39.hex_d7.Thm_PI_Residue_classSum
+import Theorems.hex_81.hex_39.Thm_PI_Residue_countIntegral_of
+import Theorems.hex_b9.hex_b7.Thm_PI_Residue_heckeLower_of
+import Theorems.hex_17.hex_e6.Thm_PI_Residue_hitBound_of
+import Theorems.hex_45.hex_a1.Thm_PI_Residue_idealSetSum
+import Theorems.hex_a0.hex_68.Thm_PI_Residue_optimise
+import Theorems.hex_44.hex_f4.Thm_PI_Residue_residueBound_of
+import Theorems.hex_18.hex_22.Thm_PI_Residue_shellVolume
+import Theorems.hex_d7.hex_91.Thm_PI_Residue_unfold_of
+import Theorems.hex_a7.hex_75.Thm_PI_Residue_unitPreserving
+import Theorems.hex_16.hex_20.Thm_PI_Residue_zetaLePow
+import Theorems.hex_85.hex_26.Thm_PI_Residue_zetaRLe
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+open PI.Residue
+theorem _root_.solution : PI.ResidueBound :=
+  residueBound_of zetaLePow zetaRLe
+    (heckeLower_of
+      (classLower_of (countIntegral_of boxVolume) shellVolume (unfold_of unitPreserving)
+        (hitBound_of boxVolume) idealSetSum)
+      classSum)
+    optimise

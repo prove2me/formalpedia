@@ -1,0 +1,12 @@
+-- Prove2me | solution 1 for PinwheelDensity.ExactRange.Cover.certOK_m5D9p8_w39
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-11-29T20:25:38.648614+00:00
+-- url     : https://prove2.me/submissions/da0ece0e-cfa3-4fe6-881e-1734d12460f8
+
+import Definitions.hex_52.hex_12.Def_PinwheelDensity_ExactRange_Cert_m5D9p8_w39
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 1000000
+
+theorem solution : PinwheelDensity.ExactRange.Cover.btOK PinwheelDensity.ExactRange.Cover.certM5D9p8W39 = true := by decide +kernel

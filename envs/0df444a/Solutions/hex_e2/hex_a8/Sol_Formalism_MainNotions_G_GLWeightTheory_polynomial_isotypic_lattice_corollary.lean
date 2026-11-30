@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.GLWeightTheory.polynomial_isotypic_lattice_corollary
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-28T21:50:28.177766+00:00
+-- url     : https://prove2.me/submissions/1837cb11-1a44-4617-9dd8-808545eb881b
+
+import Definitions.hex_0f.hex_e0.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_PolynomialIsotypicLatticeOfParts
+import Definitions.hex_e7.hex_71.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_ExistsHighestWeightVectorFindim
+import Definitions.hex_e0.hex_fe.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_ExponentFactorialAddSingleOne
+import Definitions.hex_b1.hex_8e.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_MultidegreePartFinitelyGenerated
+import Definitions.hex_dc.hex_b8.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_IntegralGeneratorsPreserveLattice
+import Definitions.hex_03.hex_f6.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_IntegralPolynomialsEnvelopingStable
+import Theorems.hex_e3.hex_ca.Thm_Formalism_MainNotions_G_GLWeightTheory_integral_formula_lattice_holds
+import Theorems.hex_fa.hex_4e.Thm_Formalism_MainNotions_G_GLWeightTheory_complete_reducibility_of_semisimple
+import Theorems.hex_f9.hex_bf.Thm_Formalism_MainNotions_G_GLWeightTheory_contravariant_orthogonality_holds
+import Theorems.hex_34.hex_f8.Thm_Formalism_MainNotions_G_GLWeightTheory_highest_weight_dominant_holds
+import Theorems.hex_8a.hex_65.Thm_Formalism_MainNotions_G_GLWeightTheory_polynomial_isotypic_lattice_of_parts
+import Theorems.hex_f9.hex_a5.Thm_Formalism_MainNotions_G_GLWeightTheory_polynomial_representation_holds
+import Theorems.hex_e5.hex_b7.Thm_Formalism_MainNotions_G_GLWeightTheory_subrep_restriction_of_reducibility
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MvPolynomial Finset
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.GLWeightTheory
+open Formalism.MainNotions.G Formalism.MainNotions.CovariantDegrees
+namespace Formalism.MainNotions.G.GLWeightTheory
+theorem _root_.solution (D : Formalism.BasicNotions.D7) (h2 : adm2 D) (h13 : IsotypicProjectorTheoremField D) : FilteredProjectorCorollaryField D :=
+  polynomial_isotypic_lattice_of_parts D (complete_reducibility_of_semisimple D h2) contravariant_orthogonality_holds highest_weight_dominant_holds (subrep_restriction_of_reducibility (complete_reducibility_of_semisimple D h2)) polynomial_representation_holds integral_formula_lattice_holds h13
+end Formalism.MainNotions.G.GLWeightTheory

@@ -1,0 +1,44 @@
+-- Prove2me | Theorems.hex_97.hex_a3.Thm_GlobalTheory_SignCount_gram_cons
+-- name    : GlobalTheory.SignCount.gram_cons
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-29T01:57:58.14051+00:00
+-- url     : https://prove2.me/theorems/97a391f6-4e10-55c0-9491-b9a5a584cc34
+-- title:
+--   Sign Count: gram cons
+-- statement:
+--   The Sign Count construction uses the gram cons property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/ExistsSignatureBlocksOfVectorAndFrame.lean#L132-L163
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/ExistsSignatureBlocksOfVectorAndFrame.lean#L132-L163
+
+import Mathlib
+import Definitions.hex_a1.hex_b1.Def_Formalism_LocalRingCardinality_DataCD
+import Definitions.hex_82.hex_b3.Def_Formalism_SharpRestriction_GlobalSchurBounds_GeneralLinearActions_GenusMassVolumes
+import Definitions.hex_59.hex_9e.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_PerpendicularEmbedding
+import Definitions.hex_29.hex_33.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ContinuousMatrixEntryAbsSum
+import Definitions.hex_6d.hex_75.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CdScaleIsTrueScale
+import Definitions.hex_26.hex_3e.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_GaugeUnfold
+import Definitions.hex_b9.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_ContinuousGaussSp
+import Definitions.hex_27.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_HermitianTraceForms_PosIndexMapEqCardOfCongrDiagonal
+import Definitions.hex_4c.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsSignatureBlocksOfVectorAndFrame
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.SignCount
+open MeasureTheory Matrix Filter Topology Formalism.BasicNotions Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.IndefiniteRowSideFullHecke.PerpendicularEmbedding GlobalTheory.CompactDualQuot GlobalTheory.GaugeQuot GlobalTheory.Mem.Vol.Scale
+open scoped ENNReal NNReal
+
+theorem GlobalTheory.SignCount.gram_cons {n : ℕ} {ε : Fin (n + 1) → Bool} {ε' : Fin n → Bool} {s : Bool}
+    {x₀ : Fin (n + 1) → ℂ} {B : Matrix (Fin (n + 1)) (Fin n) ℂ}
+    (h0 : GlobalTheory.GaussMean.qEps ε x₀ = GlobalTheory.GaussMean.sgn ℝ s)
+    (h1 : star x₀ ᵥ* (Formalism.REAL.Jm ε * B) = 0) (h2 : Bᴴ * Formalism.REAL.Jm ε * B = Formalism.REAL.Jm ε') :
+    (Matrix.of fun i => (Fin.cons (x₀ i) (B i) : Fin (n + 1) → ℂ))ᴴ * Formalism.REAL.Jm ε *
+      (Matrix.of fun i => (Fin.cons (x₀ i) (B i) : Fin (n + 1) → ℂ)) =
+      Formalism.REAL.Jm (Fin.cons s ε') := by sorry

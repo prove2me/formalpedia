@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for LateralTheory.CohomologicalPurity.MatPf.dom
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-29T19:45:04.875164+00:00
+-- url     : https://prove2.me/submissions/2a8e1d96-8965-4401-b186-46c64fcd71f2
+
+import Definitions.hex_a6.hex_fe.Def_Development_EtaleCohomology_CohomologicalPurity_LeafClCut
+import Definitions.hex_25.hex_9c.Def_Development_EtaleCohomology_CohomologicalPurity_LeafMatPf
+import Theorems.hex_6e.hex_83.Thm_LateralTheory_CohomologicalPurity_MatPf_fld
+import Theorems.hex_cd.hex_83.Thm_GroundTheory_GroupCoh_cupCochainsTensor_tmul
+import Theorems.hex_8b.hex_c3.Thm_GroundTheory_ProfCoh_isDiscreteRep_apply
+import Theorems.hex_58.hex_aa.Thm_GroundTheory_ProfCoh_mem_stabilizer
+import Theorems.hex_17.hex_c3.Thm_GroundTheory_ProfCoh_nestedLinearEquiv_apply
+import Theorems.hex_9d.hex_3e.Thm_P2M_GroundTheory_GroupCoh_cup__apply_a78771e4f336
+import Theorems.hex_2f.hex_46.Thm_P2M_GroundTheory_ProfCoh_cup_cohomology__693c574bced6
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GroundTheory.GroupCoh.cupCochainsTensor_tmul
+attribute [local simp] GroundTheory.ProfCoh.isDiscreteRep_apply
+attribute [local simp] GroundTheory.ProfCoh.mem_stabilizer
+attribute [local simp] GroundTheory.ProfCoh.nestedLinearEquiv_apply
+attribute [local simp] P2M_GroundTheory_GroupCoh_cup__apply_a78771e4f336
+attribute [local simp] P2M_GroundTheory_ProfCoh_cup_cohomology__693c574bced6
+
+
+
+set_option autoImplicit false
+noncomputable section
+open Matrix
+open LateralTheory LateralTheory.CohomologicalPurity LateralTheory.CohomologicalPurity.MatPf
+namespace LateralTheory.CohomologicalPurity.MatPf
+theorem _root_.solution (d : ℕ) (D : Type) [CommRing D] [IsDomain D] (N E N' : Matrix (Fin d) (Fin d) D)
+    (h : N' * N + E = 1) : ∃ T : Matrix (Fin d) (Fin d) D, (N + T * E).det ≠ 0 := by
+  classical
+  let g := algebraMap D (FractionRing D)
+  obtain ⟨T, hT⟩ := fld (g.mapMatrix N) (g.mapMatrix E) (g.mapMatrix N')
+    (by rw [← map_mul, ← map_add, h, map_one])
+  obtain ⟨b, hb⟩ := IsLocalization.exist_integer_multiples_of_finite (nonZeroDivisors D)
+    (fun ij : Fin d × Fin d => T ij.1 ij.2)
+  choose T' hT' using fun i j => hb (i, j)
+  have h1 : g.mapMatrix (Matrix.of T') = g b • T := by
+    ext i j; simp [g, hT', Algebra.smul_def]
+  have hne : g b ≠ 0 := IsFractionRing.to_map_ne_zero_of_mem_nonZeroDivisors b.2
+  refine ⟨Matrix.of T', fun h0 => hT (g b) hne ?_⟩
+  have := RingHom.map_det g (N + Matrix.of T' * E)
+  rw [h0, map_zero, map_add, map_mul, h1] at this
+  exact this.symm
+end LateralTheory.CohomologicalPurity.MatPf

@@ -1,0 +1,3256 @@
+-- Prove2me | solution 1 for Hlawka350.b2scalar
+-- status  : ACCEPTED   (prove)
+-- author  : @DavidDenisov
+-- created : 2026-11-28T22:49:01.32114+00:00
+-- url     : https://prove2.me/submissions/e908ef55-0981-49de-8f03-4ab4fdac1769
+
+import Definitions.hex_f1.hex_24.Def_HlawkaSchatten_DiagonalConstruction_Basic
+import Definitions.hex_a5.hex_4e.Def_HlawkaSchatten_DiagonalConstruction_Coordinates
+import Definitions.hex_db.hex_77.Def_HlawkaSchatten_DiagonalConstruction_Normalization
+import Definitions.hex_ce.hex_15.Def_HlawkaSchatten_DiagonalCutoff4_Localization
+import Definitions.hex_45.hex_33.Def_HlawkaSchatten_DiagonalCutoff6_Localization
+import Definitions.hex_f1.hex_3a.Def_HlawkaSchatten_GapComparison
+import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+import Mathlib.Analysis.MeanInequalities
+import Mathlib.Analysis.Normed.Lp.PiLp
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Tactic.Abel
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Topology.Order.Compact
+import Theorems.hex_d2.hex_15.Thm_HlawkaSchatten_DiagonalConstruction_antitoneOn_scalarEnvelope
+import Theorems.hex_5c.hex_ab.Thm_HlawkaSchatten_DiagonalConstruction_exists_normalized_failure
+import Theorems.hex_6c.hex_a4.Thm_HlawkaSchatten_DiagonalConstruction_normalized_pair_sum_le
+import Theorems.hex_6f.hex_78.Thm_HlawkaSchatten_DiagonalCutoff21_complex_least_of_real_three
+import Theorems.hex_0e.hex_e0.Thm_HlawkaSchatten_DiagonalCutoff4_cutoff4
+import Theorems.hex_42.hex_3b.Thm_HlawkaSchatten_DiagonalCutoff4_distinct_chart_positive
+import Theorems.hex_86.hex_23.Thm_HlawkaSchatten_DiagonalCutoff4_nonnegative_of_split_curvature_margins
+import Theorems.hex_04.hex_dc.Thm_HlawkaSchatten_DiagonalCutoff4_ordered_main_injective
+import Theorems.hex_52.hex_67.Thm_HlawkaSchatten_DiagonalCutoff4_ordered_majorant
+import Theorems.hex_cc.hex_9e.Thm_HlawkaSchatten_DiagonalCutoff4_positive_chart_ratio
+import Theorems.hex_bc.hex_c2.Thm_HlawkaSchatten_DiagonalCutoff6_signed_majorant
+import Definitions.hex_c4.hex_c4.Def_HlawkaSchatten_DiagonalConstruction_Cyclic
+import Definitions.hex_0b.hex_49.Def_HlawkaSchatten_DiagonalConstruction_ScalarBounds
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.Tactic
+import Mathlib.Data.Rat.Cast.Order
+
+set_option Elab.async false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedTactic false
+section
+
+/- Portions adapted from the accepted Prove2Me proofs e2a20870, 936285f6, 5be64096 and 80c17568 (Apache-2.0). -/
+/- Generic norm facts retain Apache-2.0 attribution to Ezzeri Esa,
+bwdaugherty and Yuxuan Xu. All new numerical implications are checked below. -/
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option maxRecDepth 10000
+set_option linter.unusedSimpArgs false
+namespace HlawkaSchatten.DiagonalConstruction
+
+variable {ι E : Type*} [Fintype ι] [NormedAddCommGroup E]
+
+/-- The coordinate `p`-norm is nonnegative. -/
+theorem lpNorm_nonneg (p : ℝ) (x : ι → E) : 0 ≤ lpNorm p x :=
+  Real.rpow_nonneg (Finset.sum_nonneg fun _ _ ↦ Real.rpow_nonneg (norm_nonneg _) _) _
+
+/-- The coordinate `p`-norm agrees with the `PiLp` norm. -/
+theorem lpNorm_eq_piLp {p : ℝ} (hp : 0 < p) (x : ι → E) :
+    lpNorm p x = ‖WithLp.toLp (ENNReal.ofReal p) x‖ := by
+  rw [PiLp.norm_eq_sum (by simpa only [ENNReal.toReal_ofReal hp.le] using hp)]
+  simp [lpNorm, ENNReal.toReal_ofReal hp.le]
+
+/-- The `p`-norm of zero is zero. -/
+@[simp]
+theorem lpNorm_zero {p : ℝ} (hp : 0 < p) : lpNorm p (0 : ι → E) = 0 := by
+  simp [lpNorm, hp.ne']
+
+/-- The `p`-norm is invariant under negation. -/
+@[simp]
+theorem lpNorm_neg (p : ℝ) (x : ι → E) : lpNorm p (-x) = lpNorm p x := by
+  simp [lpNorm]
+
+/-- Minkowski's inequality for the coordinate `p`-norm. -/
+theorem lpNorm_add {p : ℝ} (hp : 1 ≤ p) (x y : ι → E) :
+    lpNorm p (x + y) ≤ lpNorm p x + lpNorm p y := by
+  have hp0 : 0 < p := lt_of_lt_of_le zero_lt_one hp
+  let : Fact (1 ≤ ENNReal.ofReal p) := ⟨ENNReal.one_le_ofReal.mpr hp⟩
+  simpa only [lpNorm_eq_piLp hp0, ← WithLp.toLp_add] using
+    norm_add_le (WithLp.toLp (ENNReal.ofReal p) x) (WithLp.toLp (ENNReal.ofReal p) y)
+
+/-- Each coordinate norm is at most the `p`-norm. -/
+theorem norm_apply_le_lpNorm {p : ℝ} (hp : 1 ≤ p) (x : ι → E) (i : ι) :
+    ‖x i‖ ≤ lpNorm p x := by
+  have hp0 : 0 < p := lt_of_lt_of_le zero_lt_one hp
+  let : Fact (1 ≤ ENNReal.ofReal p) := ⟨ENNReal.one_le_ofReal.mpr hp⟩
+  rw [lpNorm_eq_piLp hp0]
+  exact PiLp.norm_apply_le (WithLp.toLp (ENNReal.ofReal p) x) i
+
+/-- Raising the `p`-norm to the `p`-th power recovers the sum of `p`-th powers. -/
+theorem lpNorm_rpow {p : ℝ} (hp : 0 < p) (x : ι → E) :
+    lpNorm p x ^ p = ∑ i, ‖x i‖ ^ p := by
+  unfold lpNorm
+  rw [← Real.rpow_mul (Finset.sum_nonneg fun i _ ↦ Real.rpow_nonneg (norm_nonneg _) _)]
+  rw [one_div_mul_cancel hp.ne', Real.rpow_one]
+
+/-- The `p`-norm vanishes iff the vector is zero. -/
+theorem lpNorm_eq_zero_iff {p : ℝ} (hp : 0 < p) (x : ι → E) :
+    lpNorm p x = 0 ↔ x = 0 := by
+  constructor
+  · intro h
+    have hs : (∑ i, ‖x i‖ ^ p) = 0 := by
+      rw [← lpNorm_rpow hp x, h, Real.zero_rpow hp.ne']
+    have hi := (Finset.sum_eq_zero_iff_of_nonneg
+      (fun i (_ : i ∈ Finset.univ) ↦ Real.rpow_nonneg (norm_nonneg (x i)) p)).mp hs
+    funext i
+    exact norm_eq_zero.mp ((Real.rpow_eq_zero (norm_nonneg (x i)) hp.ne').mp
+      (hi i (Finset.mem_univ i)))
+  · rintro rfl
+    exact lpNorm_zero hp
+
+/-- A nonzero vector has strictly positive `p`-norm. -/
+theorem lpNorm_pos {p : ℝ} (hp : 0 < p) {x : ι → E} (hx : x ≠ 0) :
+    0 < lpNorm p x :=
+  lt_of_le_of_ne (lpNorm_nonneg p x) (Ne.symm ((lpNorm_eq_zero_iff hp x).not.mpr hx))
+
+/-- The `p`-norm of a constant vector. -/
+theorem lpNorm_const {p : ℝ} (hp : 0 < p) (x : E) :
+    lpNorm p (fun _ : ι ↦ x) = (Fintype.card ι : ℝ) ^ (1 / p) * ‖x‖ := by
+  unfold lpNorm
+  simp only [Finset.sum_const, Finset.card_univ, nsmul_eq_mul]
+  rw [Real.mul_rpow (Nat.cast_nonneg _) (Real.rpow_nonneg (norm_nonneg _) _),
+    ← Real.rpow_mul (norm_nonneg x), mul_one_div_cancel hp.ne', Real.rpow_one]
+
+/-- The `p`-norm scales homogeneously. -/
+theorem lpNorm_smul [NormedSpace ℝ E] {p : ℝ} (hp : 0 < p)
+    (c : ℝ) (x : ι → E) : lpNorm p (c • x) = |c| * lpNorm p x := by
+  unfold lpNorm
+  simp only [Pi.smul_apply, norm_smul, Real.norm_eq_abs,
+    Real.mul_rpow (abs_nonneg c) (norm_nonneg _), ← Finset.mul_sum]
+  rw [Real.mul_rpow (Real.rpow_nonneg (abs_nonneg c) _)
+    (Finset.sum_nonneg fun i _ ↦ Real.rpow_nonneg (norm_nonneg (x i)) _),
+    ← Real.rpow_mul (abs_nonneg c), mul_one_div_cancel hp.ne', Real.rpow_one]
+
+/-- The coordinate `p`-norm is convex for `p ≥ 1`. -/
+theorem convexOn_lpNorm [NormedSpace ℝ E] {p : ℝ} (hp : 1 ≤ p) :
+    ConvexOn ℝ Set.univ (lpNorm p : (ι → E) → ℝ) := by
+  refine ⟨convex_univ, ?_⟩
+  intro x _ y _ a b ha hb _
+  have hp0 := zero_lt_one.trans_le hp
+  simpa only [lpNorm_smul hp0, abs_of_nonneg ha, abs_of_nonneg hb, smul_eq_mul]
+    using lpNorm_add hp (a • x) (b • y)
+
+/-- The coordinate `p`-norm is continuous. -/
+theorem continuous_lpNorm {p : ℝ} (hp : 0 < p) :
+    Continuous (lpNorm p : (ι → E) → ℝ) := by
+  exact (continuous_finsetSum _ fun i _ ↦
+    (continuous_apply i).norm.rpow_const (fun _ ↦ Or.inr hp.le)).rpow_const
+      (fun _ ↦ Or.inr (one_div_nonneg.mpr hp.le))
+
+/-- The `p`-norm is at most `n^(1/p) * M` when each coordinate norm is at most `M`. -/
+theorem lpNorm_le_card_root_mul {p M : ℝ} (hp : 0 < p) (hM : 0 ≤ M)
+    (x : ι → E) (hx : ∀ i, ‖x i‖ ≤ M) :
+    lpNorm p x ≤ (Fintype.card ι : ℝ) ^ (1 / p) * M := by
+  have hsum : (∑ i, ‖x i‖ ^ p) ≤ (Fintype.card ι : ℝ) * M ^ p := by
+    calc
+      _ ≤ ∑ _ : ι, M ^ p :=
+        Finset.sum_le_sum fun i _ ↦ Real.rpow_le_rpow (norm_nonneg _) (hx i) hp.le
+      _ = _ := by simp
+  have h := Real.rpow_le_rpow
+    (Finset.sum_nonneg fun i _ ↦ Real.rpow_nonneg (norm_nonneg (x i)) p)
+    hsum (one_div_nonneg.mpr hp.le)
+  rw [Real.mul_rpow (Nat.cast_nonneg _) (Real.rpow_nonneg hM _),
+    ← Real.rpow_mul hM, mul_one_div_cancel hp.ne', Real.rpow_one] at h
+  exact h
+
+/-- The `p`-norm of real coordinates equals the `p`-norm of their complex embeddings. -/
+theorem lpNorm_ofReal (p : ℝ) (x : ι → ℝ) :
+    lpNorm p (fun i ↦ (x i : ℂ)) = lpNorm p x := by
+  simp [lpNorm]
+
+/-- Appending zero coordinates does not change the `p`-norm. -/
+theorem lpNorm_fin_append_zero {p : ℝ} (hp : 0 < p) {n : ℕ}
+    (x : Fin n → E) (m : ℕ) :
+    lpNorm p (Fin.append x (0 : Fin m → E)) = lpNorm p x := by
+  simp [lpNorm, Fin.sum_univ_add, hp.ne']
+
+/-- A Hlawka constant in dimension `n` is also admissible in every lower dimension. -/
+theorem hasHlawkaConstant_fin_of_le {p C : ℝ} (hp : 0 < p)
+    {m n : ℕ} (hn : m ≤ n)
+    (hC : HasHlawkaConstant (lpNorm p : (Fin n → E) → ℝ) C) :
+    HasHlawkaConstant (lpNorm p : (Fin m → E) → ℝ) C := by
+  obtain ⟨k, rfl⟩ := Nat.exists_eq_add_of_le hn
+  intro x y z
+  have h := hC (Fin.append x (0 : Fin k → E))
+    (Fin.append y (0 : Fin k → E)) (Fin.append z (0 : Fin k → E))
+  have hadd (u v : Fin m → E) :
+      Fin.append u (0 : Fin k → E) + Fin.append v (0 : Fin k → E) =
+        Fin.append (u + v) (0 : Fin k → E) := by
+    ext i
+    refine Fin.addCases (fun j ↦ ?_) (fun j ↦ ?_) i <;> simp
+  simpa only [tripleGap, pairGapSum, pairGap, hadd, lpNorm_fin_append_zero hp] using h
+
+/-- A Hlawka constant in dimension `n ≥ 3` is admissible in dimension 3. -/
+theorem hasHlawkaConstant_fin_three_of_ge {p C : ℝ} (hp : 0 < p)
+    {n : ℕ} (hn : 3 ≤ n)
+    (hC : HasHlawkaConstant (lpNorm p : (Fin n → E) → ℝ) C) :
+    HasHlawkaConstant (lpNorm p : (Fin 3 → E) → ℝ) C :=
+  hasHlawkaConstant_fin_of_le hp hn hC
+
+/-- The `p`-norm is invariant under coordinate permutation. -/
+theorem lpNorm_comp_equiv {κ : Type*} [Fintype κ]
+    (p : ℝ) (x : κ → E) (e : ι ≃ κ) : lpNorm p (x ∘ e) = lpNorm p x := by
+  unfold lpNorm
+  congr 1
+  exact e.sum_comp (fun i ↦ ‖x i‖ ^ p)
+
+/-- The `p`-norm restricted to a subtype equals the full norm when unsupported entries vanish. -/
+theorem lpNorm_subtype {p : ℝ} (hp : 0 < p) (x : ι → E)
+    (P : ι → Prop) [DecidablePred P] (hx : ∀ i, ¬P i → x i = 0) :
+    lpNorm p (fun i : Subtype P ↦ x i.1) = lpNorm p x := by
+  unfold lpNorm
+  congr 1
+  have hzero : (∑ i : {i : ι // ¬P i}, ‖x i.1‖ ^ p) = 0 := by
+    exact Finset.sum_eq_zero fun i _ ↦ by simp [hx i.1 i.2, hp.ne']
+  rw [← Fintype.sum_subtype_add_sum_subtype P (fun i ↦ ‖x i‖ ^ p), hzero, add_zero]
+
+/-- A Hlawka constant in dimension 3 lifts to any index type of cardinality at most 3. -/
+theorem hasHlawkaConstant_of_card_le_three {p C : ℝ} (hp : 0 < p)
+    (hcard : Fintype.card ι ≤ 3)
+    (hC : HasHlawkaConstant (lpNorm p : (Fin 3 → E) → ℝ) C) :
+    HasHlawkaConstant (lpNorm p : (ι → E) → ℝ) C := by
+  let e := (Fintype.equivFin ι).symm
+  have hf := hasHlawkaConstant_fin_of_le hp hcard hC
+  intro x y z
+  have h := hf (x ∘ e) (y ∘ e) (z ∘ e)
+  have hadd (u v : ι → E) : u ∘ e + v ∘ e = (u + v) ∘ e := rfl
+  simpa only [tripleGap, pairGapSum, pairGap, hadd, lpNorm_comp_equiv] using h
+
+/-- The pair deficit is nonneg for `p ≥ 1` by Minkowski. -/
+theorem pairGap_nonneg {p : ℝ} (hp : 1 ≤ p) (x y : ι → E) :
+    0 ≤ pairGap (lpNorm p) x y := sub_nonneg.mpr (lpNorm_add hp x y)
+
+/-- The sum of pair deficits is nonneg for `p ≥ 1`. -/
+theorem pairGapSum_nonneg {p : ℝ} (hp : 1 ≤ p) (x y z : ι → E) :
+    0 ≤ pairGapSum (lpNorm p) x y z :=
+  add_nonneg (add_nonneg (pairGap_nonneg hp x y) (pairGap_nonneg hp x z))
+    (pairGap_nonneg hp y z)
+
+end HlawkaSchatten.DiagonalConstruction
+namespace HlawkaSchatten.DiagonalRealBundle
+theorem sum3 (f : Fin 3 → ℝ) {i j k : Fin 3} (hij : i ≠ j) (hik : i ≠ k) (hjk : j ≠ k) :
+    ∑ l, f l = f i + f j + f k := by
+  rw [Fin.sum_univ_three]
+  fin_cases i <;> fin_cases j <;> fin_cases k <;> simp_all <;> ring
+theorem lpNorm_eq3 (p : ℝ) (x : Fin 3 → ℝ) {i j k : Fin 3} (hij : i ≠ j) (hik : i ≠ k)
+    (hjk : j ≠ k) : lpNorm p x = (|x i| ^ p + |x j| ^ p + |x k| ^ p) ^ (1/p) := by
+  unfold lpNorm
+  rw [sum3 (fun l ↦ ‖x l‖ ^ p) hij hik hjk]
+  simp [Real.norm_eq_abs]
+end HlawkaSchatten.DiagonalRealBundle
+namespace HlawkaSchatten.DiagonalRealBundle
+theorem le_rpow_of_pow_le {x X : ℝ} (hx : 0 ≤ x) (m k : ℕ) (hk : 0 < k)
+    (h : X ^ k ≤ x ^ m) : X ≤ x ^ ((m : ℝ) / k) := by
+  rcases le_or_gt X 0 with hX | hX
+  · exact hX.trans (Real.rpow_nonneg hx _)
+  · have e : x ^ ((m : ℝ) / k) = (x ^ m) ^ ((k : ℝ)⁻¹) := by
+      rw [div_eq_mul_inv, Real.rpow_mul hx, Real.rpow_natCast]
+    rw [e]
+    calc X = (X ^ k) ^ ((k : ℝ)⁻¹) := (Real.pow_rpow_inv_natCast hX.le hk.ne').symm
+      _ ≤ (x ^ m) ^ ((k : ℝ)⁻¹) := Real.rpow_le_rpow (by positivity) h (by positivity)
+theorem rpow_le_of_pow_le {x X : ℝ} (hx : 0 ≤ x) (hX : 0 ≤ X) (m k : ℕ) (hk : 0 < k)
+    (h : x ^ m ≤ X ^ k) : x ^ ((m : ℝ) / k) ≤ X := by
+  have e : x ^ ((m : ℝ) / k) = (x ^ m) ^ ((k : ℝ)⁻¹) := by
+    rw [div_eq_mul_inv, Real.rpow_mul hx, Real.rpow_natCast]
+  rw [e]
+  calc (x ^ m) ^ ((k : ℝ)⁻¹) ≤ (X ^ k) ^ ((k : ℝ)⁻¹) :=
+        Real.rpow_le_rpow (by positivity) h (by positivity)
+    _ = X := Real.pow_rpow_inv_natCast hX hk.ne'
+end HlawkaSchatten.DiagonalRealBundle
+
+set_option autoImplicit false
+namespace HlawkaSchatten.DiagonalCutoff12
+open HlawkaSchatten.DiagonalConstruction
+open scoped BigOperators
+
+theorem norm_support {ι : Type*} [Fintype ι] {p q : ℝ}
+    (hpq : p.HolderConjugate q) (w x : ι → ℝ)
+    (hw : (∑ i, |w i| ^ q) ≤ 1) :
+    (∑ i, w i*x i) ≤ lpNorm p x := by
+  have h := Real.inner_le_Lp_mul_Lq Finset.univ w x hpq.symm
+  have hq : 0 ≤ 1/q := hpq.symm.one_div_nonneg
+  have hr := Real.rpow_le_rpow
+    (Finset.sum_nonneg fun i _ => Real.rpow_nonneg (abs_nonneg (w i)) q) hw hq
+  rw [Real.one_rpow] at hr
+  have hn := lpNorm_nonneg p x
+  have hm := mul_le_mul_of_nonneg_right hr hn
+  simpa only [lpNorm, Real.norm_eq_abs, one_mul] using h.trans hm
+
+theorem power12over11_upper {x y : ℝ} (hx : 0 ≤ x) (hy : 0 ≤ y)
+    (h : x^12 ≤ y^11) : x^(12/11 : ℝ) ≤ y := by
+  have hr := Real.rpow_le_rpow (pow_nonneg hx 12) h (by norm_num : (0 : ℝ) ≤ 1/11)
+  rw [← Real.rpow_natCast x 12, ← Real.rpow_natCast y 11,
+    ← Real.rpow_mul hx, ← Real.rpow_mul hy] at hr
+  norm_num at hr ⊢
+  exact hr
+
+theorem norm_support12 (w v x : Fin 3 → ℝ)
+    (hv : ∀ i, 0 ≤ v i) (hp : ∀ i, |w i|^12 ≤ (v i)^11)
+    (hs : (∑ i, v i) ≤ 1) : (∑ i, w i*x i) ≤ lpNorm 12 x := by
+  apply norm_support (q := 12/11)
+    (Real.holderConjugate_iff.mpr (by norm_num))
+  exact (Finset.sum_le_sum fun i _ => power12over11_upper (abs_nonneg _) (hv i) (hp i)).trans hs
+
+theorem power_ratio_upper {x y : ℝ} (m n : ℕ) (hn : 0 < n)
+    (hx : 0 ≤ x) (hy : 0 ≤ y) (h : x^m ≤ y^n) :
+    x^((m : ℝ)/(n : ℝ)) ≤ y := by
+  have hn0 : (0 : ℝ) < n := by exact_mod_cast hn
+  have hr := Real.rpow_le_rpow (pow_nonneg hx m) h (one_div_nonneg.mpr hn0.le)
+  rw [← Real.rpow_natCast x m, ← Real.rpow_natCast y n,
+    ← Real.rpow_mul hx, ← Real.rpow_mul hy,
+    mul_one_div_cancel hn0.ne', Real.rpow_one] at hr
+  simpa only [div_eq_mul_inv, one_div, one_mul] using hr
+
+theorem norm_support_interval {p b : ℝ} (hp : 1 < p) (hb : 1 < b)
+    (hpb : p ≤ b) (w x : Fin 3 → ℝ)
+    (hw1 : ∀ i, |w i| ≤ 1)
+    (hw : (∑ i, |w i|^(b/(b-1))) ≤ 1) :
+    (∑ i, w i*x i) ≤ lpNorm p x := by
+  have hqp : b/(b-1) ≤ p/(p-1) := by
+    apply (div_le_div_iff₀ (by linarith) (by linarith)).mpr
+    nlinarith
+  have hq0 : 0 ≤ b/(b-1) := div_nonneg (by linarith) (by linarith)
+  apply norm_support (q := p/(p-1))
+    ((Real.holderConjugate_iff_eq_conjExponent hp).mpr rfl)
+  apply le_trans _ hw
+  exact Finset.sum_le_sum fun i _ => Real.rpow_le_rpow_of_exponent_ge'
+    (abs_nonneg _) (hw1 i) hq0 hqp
+
+theorem norm_support_interval_cert {p b : ℝ} (m n : ℕ) (hn : 0 < n)
+    (hp : 1 < p) (hb : 1 < b) (hpb : p ≤ b)
+    (hconj : b/(b-1) = (m : ℝ)/(n : ℝ))
+    (w v x : Fin 3 → ℝ) (hw1 : ∀ i, |w i| ≤ 1) (hv : ∀ i, 0 ≤ v i)
+    (hpowers : ∀ i, |w i|^m ≤ (v i)^n) (hs : (∑ i, v i) ≤ 1) :
+    (∑ i, w i*x i) ≤ lpNorm p x := by
+  apply norm_support_interval hp hb hpb w x hw1
+  rw [hconj]
+  exact (Finset.sum_le_sum fun i _ =>
+    power_ratio_upper m n hn (abs_nonneg _) (hv i) (hpowers i)).trans hs
+
+end HlawkaSchatten.DiagonalCutoff12
+
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+open HlawkaSchatten.DiagonalConstruction
+open scoped BigOperators
+namespace HlawkaSchatten.DiagonalCutoff6
+
+
+
+
+theorem total_eq (X : Fin 3 → Fin 3 → ℝ) : total X = X 0+X 1+X 2 := by
+  simp [total,Fin.sum_univ_three]
+theorem pair0 (X : Fin 3 → Fin 3 → ℝ) : pair X 0 = X 1+X 2 := by
+  rw [pair,total_eq];abel
+theorem pair1 (X : Fin 3 → Fin 3 → ℝ) : pair X 1 = X 0+X 2 := by
+  rw [pair,total_eq];abel
+theorem pair2 (X : Fin 3 → Fin 3 → ℝ) : pair X 2 = X 0+X 1 := by
+  rw [pair,total_eq];abel
+
+
+theorem oriented_frame {p q k d : ℝ} {X : Fin 3 → Fin 3 → ℝ}
+    (h : RelativeOrientedData p q k d X) : Frame p k (3*q) d X := by
+  constructor
+  · simpa [Fin.sum_univ_three] using h.sum
+  · simpa [total_eq] using h.norm_le_total
+  · simpa [total_eq] using h.total_one
+  · simpa [total_eq] using h.total_cap.le
+  · intro i;fin_cases i
+    · simpa [pair0] using h.main0
+    · simpa [pair1] using h.main1
+    · simpa [pair2] using h.main2
+  · intro i h';fin_cases i
+    · simpa [pair0] using h.max0 h'
+    · simpa [pair1] using h.max1 h'
+    · simpa [pair2] using h.max2 h'
+  · simpa [total_eq,Fin.sum_univ_three,pair0,pair1,pair2] using h.linear_failure
+
+theorem total_relabel (e : Equiv.Perm (Fin 3)) (X : Fin 3 → Fin 3 → ℝ) :
+    total (relabel e X) = total X ∘ e := by
+  ext h
+  simp only [total,Finset.sum_apply,relabel,Function.comp_apply]
+  exact Equiv.sum_comp e (fun j => X j (e h))
+
+theorem pair_relabel (e : Equiv.Perm (Fin 3)) (X : Fin 3 → Fin 3 → ℝ) (i : Fin 3) :
+    pair (relabel e X) i = pair X (e i) ∘ e := by
+  ext h
+  simp [pair,total_relabel,relabel]
+
+theorem frame_relabel {p k A d : ℝ} {X : Fin 3 → Fin 3 → ℝ}
+    (h : Frame p k A d X) (e : Equiv.Perm (Fin 3)) : Frame p k A d (relabel e X) := by
+  have hr (j : Fin 3) : lpNorm p (relabel e X j) = lpNorm p (X (e j)) :=
+    lpNorm_comp_equiv p (X (e j)) e
+  have ht : lpNorm p (total (relabel e X)) = lpNorm p (total X) := by
+    rw [total_relabel,lpNorm_comp_equiv]
+  have hp (i : Fin 3) : lpNorm p (pair (relabel e X) i) = lpNorm p (pair X (e i)) := by
+    rw [pair_relabel,lpNorm_comp_equiv]
+  constructor
+  · simp_rw [hr];rw [Equiv.sum_comp e (fun j => lpNorm p (X j))];exact h.sum
+  · intro j;rw [hr,ht];exact h.row_total (e j)
+  · rw [ht];exact h.total_one
+  · rw [ht];exact h.total_cap
+  · intro i;rw [hp,pair_relabel];exact h.main (e i)
+  · intro i j;rw [pair_relabel];exact h.maximal (e i) (e j)
+  · simp_rw [ht,hp];rw [Equiv.sum_comp e (fun i => lpNorm p (pair X i))];exact h.linear_failure
+
+theorem frame_box_of_base {p k A d ell u v w rho : ℝ}
+    (base : ∀ X : Fin 3 → Fin 3 → ℝ, Frame p k A d X →
+      (∀ i h, i ≠ h → 0 ≤ pair X i h) →
+      (∀ i h, i ≠ h → |pair X i h| ≤ rho*pair X i i) →
+      -u ≤ X 0 0 ∧ X 0 0 ≤ -ell ∧ v ≤ X 0 1 ∧ X 0 1 ≤ w)
+    (X : Fin 3 → Fin 3 → ℝ) (hX : Frame p k A d X)
+    (hsign : ∀ i h, i ≠ h → 0 ≤ pair X i h)
+    (hratio : ∀ i h, i ≠ h → |pair X i h| ≤ rho*pair X i i) :
+    ∀ j i, if j=i then -u ≤ X j i ∧ X j i ≤ -ell else v ≤ X j i ∧ X j i ≤ w := by
+  have permuted (e : Equiv.Perm (Fin 3)) :
+      -u ≤ X (e 0) (e 0) ∧ X (e 0) (e 0) ≤ -ell ∧
+      v ≤ X (e 0) (e 1) ∧ X (e 0) (e 1) ≤ w := by
+    apply base (relabel e X) (frame_relabel hX e)
+    · intro i j hij
+      rw [pair_relabel]
+      exact hsign (e i) (e j) (e.injective.ne hij)
+    · intro i j hij
+      rw [pair_relabel]
+      exact hratio (e i) (e j) (e.injective.ne hij)
+  have h0 := permuted (Equiv.refl (Fin 3))
+  have h01 := permuted (Equiv.swap (0 : Fin 3) 1)
+  have h02 := permuted (Equiv.swap (0 : Fin 3) 2)
+  have h12 := permuted (Equiv.swap (1 : Fin 3) 2)
+  have h120 := permuted ((Equiv.swap (1 : Fin 3) 2).trans (Equiv.swap 0 1))
+  have h201 := permuted ((Equiv.swap (0 : Fin 3) 1).trans (Equiv.swap 1 2))
+  norm_num [Equiv.swap_apply_def] at h0 h01 h02 h12 h120 h201
+  intro j i
+  fin_cases j <;> fin_cases i <;> simp only [ite_true,ite_false]
+  · exact ⟨h0.1,h0.2.1⟩
+  · exact h0.2.2
+  · exact h12.2.2
+  · exact h01.2.2
+  · exact ⟨h01.1,h01.2.1⟩
+  · exact h120.2.2
+  · exact h201.2.2
+  · exact h02.2.2
+  · exact ⟨h02.1,h02.2.1⟩
+
+theorem frame_ratio_of_base {p k A d rho R : ℝ}
+    (base : ∀ X : Fin 3 → Fin 3 → ℝ, Frame p k A d X →
+      (∀ i h, i ≠ h → 0 ≤ pair X i h) →
+      (∀ i h, i ≠ h → |pair X i h| ≤ rho*pair X i i) →
+      pair X 0 1 ≤ R*pair X 0 0)
+    (X : Fin 3 → Fin 3 → ℝ) (hX : Frame p k A d X)
+    (hsign : ∀ i h, i ≠ h → 0 ≤ pair X i h)
+    (hratio : ∀ i h, i ≠ h → |pair X i h| ≤ rho*pair X i i) :
+    ∀ i h, i ≠ h → |pair X i h| ≤ R*pair X i i := by
+  have permuted (e : Equiv.Perm (Fin 3)) :
+      pair X (e 0) (e 1) ≤ R*pair X (e 0) (e 0) := by
+    have hh := base (relabel e X) (frame_relabel hX e)
+      (fun i j hij => by rw [pair_relabel];exact hsign (e i) (e j) (e.injective.ne hij))
+      (fun i j hij => by rw [pair_relabel];exact hratio (e i) (e j) (e.injective.ne hij))
+    simpa only [pair_relabel,Function.comp_apply] using hh
+  have h0 := permuted (Equiv.refl (Fin 3))
+  have h01 := permuted (Equiv.swap (0 : Fin 3) 1)
+  have h02 := permuted (Equiv.swap (0 : Fin 3) 2)
+  have h12 := permuted (Equiv.swap (1 : Fin 3) 2)
+  have h120 := permuted ((Equiv.swap (1 : Fin 3) 2).trans (Equiv.swap 0 1))
+  have h201 := permuted ((Equiv.swap (0 : Fin 3) 1).trans (Equiv.swap 1 2))
+  norm_num [Equiv.swap_apply_def] at h0 h01 h02 h12 h120 h201
+  intro i j hij
+  rw [abs_of_nonneg (hsign i j hij)]
+  fin_cases i <;> fin_cases j <;> try contradiction
+  all_goals first | exact h0 | exact h01 | exact h02 | exact h12 | exact h120 | exact h201
+
+end HlawkaSchatten.DiagonalCutoff6
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+open HlawkaSchatten.DiagonalConstruction
+open scoped BigOperators
+namespace HlawkaSchatten.DiagonalCutoff6
+
+
+theorem pair_eq_of_distinct (X : Fin 3 → Fin 3 → ℝ) (i j l : Fin 3)
+    (hij : i ≠ j) (hil : i ≠ l) (hjl : j ≠ l) : pair X i = X j+X l := by
+  fin_cases i <;> fin_cases j <;> fin_cases l <;> try contradiction
+  all_goals first
+    | exact pair0 X
+    | exact (pair0 X).trans (add_comm _ _)
+    | exact pair1 X
+    | exact (pair1 X).trans (add_comm _ _)
+    | exact pair2 X
+    | exact (pair2 X).trans (add_comm _ _)
+
+theorem frame_linear_data {p k A d : ℝ} (hp : 1 ≤ p) (X : Fin 3 → Fin 3 → ℝ)
+    (h : Frame p k A d X) :
+    LinearData k A d X (fun j => lpNorm p (X j))
+      (fun i => lpNorm p (pair X i)) (lpNorm p (total X)) := by
+  have hn (j : Fin 3) := lpNorm_nonneg p (X j)
+  have hs : lpNorm p (X 0)+lpNorm p (X 1)+lpNorm p (X 2)=3 := by
+    simpa [Fin.sum_univ_three] using h.sum
+  constructor
+  · exact hs
+  · exact hn
+  · exact h.row_total
+  · exact h.total_one
+  · exact h.total_cap
+  · intro j i;exact abs_le.mp (norm_apply_le_lpNorm hp (X j) i)
+  · intro i;simpa [total_eq] using abs_le.mp (norm_apply_le_lpNorm hp (total X) i)
+  · intro i;exact lpNorm_nonneg p (pair X i)
+  · intro i;fin_cases i
+    · change lpNorm p (pair X 0) ≤ 3-lpNorm p (X 0)
+      rw [pair0];linarith only [lpNorm_add hp (X 1) (X 2),hs]
+    · change lpNorm p (pair X 1) ≤ 3-lpNorm p (X 1)
+      rw [pair1];linarith only [lpNorm_add hp (X 0) (X 2),hs]
+    · change lpNorm p (pair X 2) ≤ 3-lpNorm p (X 2)
+      rw [pair2];linarith only [lpNorm_add hp (X 0) (X 1),hs]
+  · exact h.main
+  · exact h.maximal
+  · intro i
+    have hh := lpNorm_add hp (total X) (-X i)
+    simpa [pair,sub_eq_add_neg] using hh
+  · intro i
+    have hh := lpNorm_add hp (pair X i) (X i)
+    simpa [pair] using hh
+  · intro i j l hij hil hjl
+    rw [pair_eq_of_distinct X i j l hij hil hjl]
+    have hh := lpNorm_add hp (X j+X l) (-X l)
+    have he : X j+X l+-X l = X j := by abel
+    rw [he,lpNorm_neg] at hh
+    linarith
+  · simpa [Fin.sum_univ_three] using h.linear_failure
+
+theorem linear_data_bounds {k A d T : ℝ} {X : Fin 3 → Fin 3 → ℝ} {N P : Fin 3 → ℝ}
+    (h : LinearData k A d X N P T) (hA : A ≤ 3) :
+    (∀ j i, -3 ≤ X j i ∧ X j i ≤ 3) ∧
+    (∀ j, -3 ≤ N j ∧ N j ≤ 3) ∧ (∀ i, -3 ≤ P i ∧ P i ≤ 3) ∧ (-3 ≤ T ∧ T ≤ 3) := by
+  have hN (j : Fin 3) : 0 ≤ N j ∧ N j ≤ 3 := by
+    refine ⟨h.Nnonneg j,?_⟩
+    exact ((h.Ntotal j).trans h.Tcap).trans hA
+  refine ⟨?_,?_,?_,?_⟩
+  · intro j i;have hc := h.coord j i;have hn := hN j;constructor <;> linarith
+  · intro j;have hn := hN j;constructor <;> linarith
+  · intro i;have hn := hN i;have ht := h.Ptriangle i
+    have hz := h.Pnonneg i;constructor <;> linarith
+  · constructor <;> linarith only [h.Tone,h.Tcap,hA]
+
+theorem positive_pair_majorant {p a rho alpha : ℝ}
+    (hp : 1 ≤ p) (ha : 0 < a) (hap : a ≤ p)
+    (hrho : 0 < rho) (hrho1 : rho ≤ 1) (halpha : 0 ≤ alpha)
+    (hc1 : 1+rho^a ≤ (1+alpha*rho)^a)
+    (hc2 : 1+2*rho^a ≤ (1+2*alpha*rho)^a)
+    (X : Fin 3 → Fin 3 → ℝ)
+    (hm : ∀ i, 0 ≤ pair X i i)
+    (hsign : ∀ i h, i ≠ h → 0 ≤ pair X i h)
+    (hratio : ∀ i h, i ≠ h → |pair X i h| ≤ rho*pair X i i)
+    (i j l : Fin 3) (hij : i ≠ j) (hil : i ≠ l) (hjl : j ≠ l) :
+    lpNorm p (pair X i) ≤ pair X i i+alpha*(pair X i j+pair X i l) := by
+  rw [HlawkaSchatten.DiagonalRealBundle.lpNorm_eq3 p _ hij hil hjl]
+  have hh := signed_majorant hp ha hap hrho hrho1 halpha hc1 hc2 (hm i)
+    (hratio i j hij) (hratio i l hil)
+  simpa only [abs_of_nonneg (hsign i j hij),abs_of_nonneg (hsign i l hil)] using hh
+
+theorem frame_weaken {p k A d k' A' d' : ℝ} {X : Fin 3 → Fin 3 → ℝ}
+    (hp : 1 ≤ p) (h : Frame p k A d X) (hk : k' ≤ k) (hA : A ≤ A') (hd : d' ≤ d) :
+    Frame p k' A' d' X := by
+  have f := frame_linear_data hp X h
+  have hs : (∑ i, lpNorm p (pair X i)) ≤ 6 := by
+    rw [Fin.sum_univ_three]
+    have hh := f.sum
+    linarith only [f.Ptriangle 0,f.Ptriangle 1,f.Ptriangle 2,hh]
+  constructor
+  · exact h.sum
+  · exact h.row_total
+  · exact h.total_one
+  · exact h.total_cap.trans hA
+  · intro i
+    exact (mul_le_mul_of_nonneg_right hd (lpNorm_nonneg p (pair X i))).trans (h.main i)
+  · exact h.maximal
+  · have hh := mul_le_mul_of_nonneg_right hk (sub_nonneg.mpr hs)
+    linarith only [hh,h.linear_failure]
+
+end HlawkaSchatten.DiagonalCutoff6
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff6
+namespace HlawkaSchatten.DiagonalCutoff4
+theorem raw_linear_data {p k A : ℝ} (hp : 1 ≤ p) (X : Fin 3 → Fin 3 → ℝ)
+    (h : RawFrame p k A X) :
+    RawLinearData k A X (fun j => lpNorm p (X j))
+      (fun i => lpNorm p (pair X i)) (lpNorm p (total X)) := by
+  have hn (j : Fin 3) := lpNorm_nonneg p (X j)
+  have hs : lpNorm p (X 0)+lpNorm p (X 1)+lpNorm p (X 2)=3 := by
+    simpa [Fin.sum_univ_three] using h.sum
+  constructor
+  · exact hs
+  · exact hn
+  · exact h.row_total
+  · exact h.total_one
+  · exact h.total_cap
+  · intro j i;exact abs_le.mp (norm_apply_le_lpNorm hp (X j) i)
+  · intro i;simpa [total_eq] using abs_le.mp (norm_apply_le_lpNorm hp (total X) i)
+  · intro i;exact lpNorm_nonneg p (pair X i)
+  · intro i;fin_cases i
+    · change lpNorm p (pair X 0) ≤ 3-lpNorm p (X 0)
+      rw [pair0];linarith only [lpNorm_add hp (X 1) (X 2),hs]
+    · change lpNorm p (pair X 1) ≤ 3-lpNorm p (X 1)
+      rw [pair1];linarith only [lpNorm_add hp (X 0) (X 2),hs]
+    · change lpNorm p (pair X 2) ≤ 3-lpNorm p (X 2)
+      rw [pair2];linarith only [lpNorm_add hp (X 0) (X 1),hs]
+  · intro i
+    have hh := lpNorm_add hp (total X) (-X i)
+    simpa [pair,sub_eq_add_neg] using hh
+  · intro i
+    have hh := lpNorm_add hp (pair X i) (X i)
+    simpa [pair] using hh
+  · intro i j l hij hil hjl
+    rw [pair_eq_of_distinct X i j l hij hil hjl]
+    have hh := lpNorm_add hp (X j+X l) (-X l)
+    have he : X j+X l+-X l = X j := by abel
+    rw [he,lpNorm_neg] at hh
+    linarith
+  · simpa [Fin.sum_univ_three] using h.linear_failure
+
+theorem raw_linear_data_bounds {k A T : ℝ} {X : Fin 3 → Fin 3 → ℝ} {N P : Fin 3 → ℝ}
+    (h : RawLinearData k A X N P T) (hA : A ≤ 3) :
+    (∀ j i, -3 ≤ X j i ∧ X j i ≤ 3) ∧
+    (∀ j, -3 ≤ N j ∧ N j ≤ 3) ∧ (∀ i, -3 ≤ P i ∧ P i ≤ 3) ∧ (-3 ≤ T ∧ T ≤ 3) := by
+  have hN (j : Fin 3) : 0 ≤ N j ∧ N j ≤ 3 := by
+    refine ⟨h.Nnonneg j,?_⟩
+    exact ((h.Ntotal j).trans h.Tcap).trans hA
+  refine ⟨?_,?_,?_,?_⟩
+  · intro j i;have hc := h.coord j i;have hn := hN j;constructor <;> linarith
+  · intro j;have hn := hN j;constructor <;> linarith
+  · intro i;have hn := hN i;have ht := h.Ptriangle i
+    have hz := h.Pnonneg i;constructor <;> linarith
+  · constructor <;> linarith only [h.Tone,h.Tcap,hA]
+
+
+
+theorem abs_signValue (b : Bool) : |signValue b|=1 := by
+  cases b <;> norm_num [signValue]
+
+theorem abs_signedPair (X : Fin 3 → Fin 3 → ℝ) (signs : Fin 3 → Fin 3 → Bool) (i h : Fin 3) :
+    |signedPair X signs i h|=|pair X i h| := by
+  simp [signedPair,abs_mul,abs_signValue]
+
+theorem chart_majorant {p k A d a rho alpha beta : ℝ}
+    (hp : 1 ≤ p) (ha : 0 < a) (hap : a ≤ p)
+    (hrho : 0 < rho) (hrho1 : rho ≤ 1) (halpha : 0 ≤ alpha) (hbeta : 0 ≤ beta)
+    (hcorner1 : 1+rho^a ≤ (1+alpha*rho)^a)
+    (hcorner2 : 1+2*rho^a ≤ (1+(alpha+beta)*rho)^a)
+    (X : Fin 3 → Fin 3 → ℝ) (orders : Fin 3 → Fin 3 → Fin 3)
+    (signs : Fin 3 → Fin 3 → Bool) (hX : OrderedChart p k A d X orders signs)
+    (i : Fin 3)
+    (hratio : signedPair X signs i (orders i 1) ≤ rho*signedPair X signs i (orders i 0)) :
+    lpNorm p (pair X i) ≤ signedPair X signs i (orders i 0)+
+      alpha*signedPair X signs i (orders i 1)+beta*signedPair X signs i (orders i 2) := by
+  obtain ⟨h2,h21,h10⟩ := hX.ordered i
+  have h1 : 0 ≤ signedPair X signs i (orders i 1) := h2.trans h21
+  have h0 : 0 ≤ signedPair X signs i (orders i 0) := h1.trans h10
+  have hh := ordered_majorant (M := signedPair X signs i (orders i 0))
+    (u := signedPair X signs i (orders i 1)) (v := signedPair X signs i (orders i 2)) hp ha hap hrho hrho1 halpha hbeta hcorner1 hcorner2 h0
+    (by simpa only [abs_of_nonneg h1,abs_of_nonneg h2] using h21)
+    (by simpa only [abs_of_nonneg h1] using hratio)
+  have he := HlawkaSchatten.DiagonalRealBundle.lpNorm_eq3 p (pair X i)
+    (i := orders i 0) (j := orders i 1) (k := orders i 2)
+    ((hX.permutation i).1.ne (by decide)) ((hX.permutation i).1.ne (by decide))
+    ((hX.permutation i).1.ne (by decide))
+  rw [he]
+  calc
+    _ ≤ signedPair X signs i (orders i 0)+alpha*|signedPair X signs i (orders i 1)|+
+        beta*|signedPair X signs i (orders i 2)| := by
+      simpa only [abs_signedPair] using hh
+    _ = _ := by rw [abs_of_nonneg h1,abs_of_nonneg h2]
+
+end HlawkaSchatten.DiagonalCutoff4
+
+set_option autoImplicit false
+namespace HlawkaSchatten.DiagonalCutoff4
+
+theorem rational_powers_le (a b c d m n : ℕ) (hb : 0 < b) (hd : 0 < d)
+    (h : a^m*d^n ≤ c^n*b^m) :
+    ((a : ℝ)/b)^m ≤ ((c : ℝ)/d)^n := by
+  rw [div_pow,div_pow]
+  have hb' : (0 : ℝ) < b := by exact_mod_cast hb
+  have hd' : (0 : ℝ) < d := by exact_mod_cast hd
+  apply (div_le_div_iff₀ (pow_pos hb' m) (pow_pos hd' n)).mpr
+  exact_mod_cast h
+
+theorem rectangle_budgets {a lo hi c alpha pl ph : ℝ}
+    (hl : lo^a ≤ pl) (hh : hi^a ≤ ph)
+    (h00 : 1+2*pl ≤ (c+2*alpha*lo)^a)
+    (h10 : 1+ph+pl ≤ (c+alpha*(hi+lo))^a)
+    (h11 : 1+2*ph ≤ (c+2*alpha*hi)^a) :
+    1+2*lo^a ≤ (c+2*alpha*lo)^a ∧
+    1+hi^a+lo^a ≤ (c+alpha*(hi+lo))^a ∧
+    1+2*hi^a ≤ (c+2*alpha*hi)^a := by
+  constructor
+  · linarith only [hl,h00]
+  constructor
+  · linarith only [hl,hh,h10]
+  · linarith only [hh,h11]
+
+theorem sum_two_bounds {x y X Y z : ℝ} (hx : x ≤ X) (hy : y ≤ Y)
+    (hz : X+2*Y ≤ z) : x+2*y ≤ z := by
+  linarith only [hx,hy,hz]
+
+theorem three_bounds {x X : ℝ} (hx : x ≤ X) (hX : 3*X ≤ 1) : x+x+x ≤ 1 := by
+  linarith only [hx,hX]
+
+end HlawkaSchatten.DiagonalCutoff4
+
+open HlawkaSchatten.DiagonalCutoff4
+namespace HlawkaSchatten.DiagonalConstruction
+variable {ι : Type*} [Fintype ι]
+theorem hlawkaDeficit_eq (p K : ℝ) (x y z : ι → ℝ) :
+    hlawkaDeficit p K x y z =
+      K * pairGapSum (lpNorm p) x y z - tripleGap (lpNorm p) x y z := by
+  unfold hlawkaDeficit pairGapSum pairGap tripleGap
+  ring
+end HlawkaSchatten.DiagonalConstruction
+namespace HlawkaSchatten.DiagonalFailureBundle.Failure
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction
+section Deficit
+variable {ι : Type*} [Fintype ι]
+
+theorem hlawkaDeficit_eq (p K : ℝ) (x y z : ι → ℝ) :
+    hlawkaDeficit p K x y z =
+      K * pairGapSum (lpNorm p) x y z - tripleGap (lpNorm p) x y z := by
+  unfold hlawkaDeficit pairGapSum pairGap tripleGap
+  ring
+
+theorem hlawkaDeficit_swap_left (p K : ℝ) (x y z : ι → ℝ) :
+    hlawkaDeficit p K y x z = hlawkaDeficit p K x y z := by
+  simp only [hlawkaDeficit, add_comm, add_left_comm, add_assoc]
+
+theorem hlawkaDeficit_swap_right (p K : ℝ) (x y z : ι → ℝ) :
+    hlawkaDeficit p K x z y = hlawkaDeficit p K x y z := by
+  simp only [hlawkaDeficit, add_comm, add_left_comm, add_assoc]
+
+theorem hlawkaDeficit_smul {p : ℝ} (hp : 0 < p) (K c : ℝ) (x y z : ι → ℝ) :
+    hlawkaDeficit p K (c • x) (c • y) (c • z) = |c| * hlawkaDeficit p K x y z := by
+  simp only [hlawkaDeficit, ← smul_add, lpNorm_smul hp]
+  ring
+
+theorem scalarEnvelopeRoot_lt_one {p q : ℝ} (hp : 0 < p) (hq : 0 ≤ q) (hq1 : q < 1) :
+    scalarEnvelopeRoot p q < 1 := by
+  have hpow : q ^ p < 1 := by
+    simpa only [Real.one_rpow] using Real.rpow_lt_rpow hq hq1 hp
+  have hbase : 0 ≤ (1 + q ^ p) / 2 := by positivity
+  have hroot := Real.rpow_lt_rpow hbase (show (1 + q ^ p) / 2 < 1 by linarith)
+    (one_div_pos.mpr hp)
+  simpa only [Real.one_rpow, scalarEnvelopeRoot] using hroot
+
+theorem scalarEnvelope_denominator_pos {p q : ℝ} (hp : 0 < p) (hq : 0 ≤ q) (hq1 : q < 1) :
+    0 < 2 * (1 - scalarEnvelopeRoot p q) := by
+  have h := scalarEnvelopeRoot_lt_one hp hq hq1
+  linarith
+
+theorem failure_ne_zero {p K : ℝ} (hp : 1 ≤ p) (hK : 1 ≤ K)
+    (x y z : ι → ℝ) (hf : hlawkaDeficit p K x y z < 0) :
+    x ≠ 0 ∧ y ≠ 0 ∧ z ≠ 0 := by
+  have hfirst (u v w : ι → ℝ) (h : hlawkaDeficit p K u v w < 0) : u ≠ 0 := by
+    intro hu
+    subst u
+    simp only [hlawkaDeficit, lpNorm_zero (zero_lt_one.trans_le hp), zero_add] at h
+    have ht := lpNorm_add hp v w
+    have hm := mul_nonneg (sub_nonneg.mpr hK)
+      (show 0 ≤ lpNorm p v + lpNorm p w - lpNorm p (v + w) by linarith)
+    nlinarith
+  refine ⟨hfirst x y z hf, hfirst y x z ?_, hfirst z x y ?_⟩
+  · rwa [hlawkaDeficit_swap_left]
+  · rwa [hlawkaDeficit_swap_left, hlawkaDeficit_swap_right]
+
+theorem normalized_failure_total_lt_one {p K : ℝ} (hp : 1 ≤ p) (hK : 0 ≤ K)
+    (x y z : ι → ℝ) (hS : lpNorm p x + lpNorm p y + lpNorm p z = 1)
+    (hf : hlawkaDeficit p K x y z < 0) : lpNorm p (x + y + z) < 1 := by
+  rw [hlawkaDeficit_eq, tripleGap, hS] at hf
+  have hprod := mul_nonneg hK (pairGapSum_nonneg hp x y z)
+  linarith
+
+theorem normalized_failure_ratio_lt_envelope {p K : ℝ} (hp : 1 < p) (hK : 1 ≤ K)
+    (x y z : ι → ℝ) (hS : lpNorm p x + lpNorm p y + lpNorm p z = 1)
+    (hf : hlawkaDeficit p K x y z < 0) :
+    K < scalarEnvelope p (lpNorm p (x + y + z)) := by
+  have hp0 := zero_lt_one.trans hp
+  have hn := failure_ne_zero hp.le hK x y z hf
+  have hq0 := lpNorm_nonneg p (x + y + z)
+  have hq1 := normalized_failure_total_lt_one hp.le (by linarith) x y z hS hf
+  have hP := normalized_pair_sum_le hp x y z hn.1 hn.2.1 hn.2.2 hS
+  have hden := scalarEnvelope_denominator_pos hp0 hq0 hq1
+  have hgap : 2 * (1 - scalarEnvelopeRoot p (lpNorm p (x + y + z))) ≤
+      pairGapSum (lpNorm p) x y z := by
+    dsimp only [pairGapSum, pairGap]
+    linarith
+  have hgap0 : 0 < pairGapSum (lpNorm p) x y z := hden.trans_le hgap
+  have hR : K < (1 - lpNorm p (x + y + z)) / pairGapSum (lpNorm p) x y z := by
+    rw [lt_div_iff₀ hgap0]
+    rw [hlawkaDeficit_eq, tripleGap, hS] at hf
+    linarith
+  exact hR.trans_le (div_le_div_of_nonneg_left (by linarith) hden hgap)
+
+/-- The envelope hypothesis at `q` confines the normalized total below `q`. -/
+theorem normalized_failure_total_lt_q {p K q : ℝ} (hp : 1 < p) (hK : 1 ≤ K)
+    (hq0 : 0 < q) (hq1 : q < 1) (henvelope : scalarEnvelope p q < K)
+    (x y z : ι → ℝ) (hS : lpNorm p x + lpNorm p y + lpNorm p z = 1)
+    (hf : hlawkaDeficit p K x y z < 0) :
+    lpNorm p (x + y + z) < q := by
+  have hT1 := normalized_failure_total_lt_one hp.le (by linarith) x y z hS hf
+  have henv := normalized_failure_ratio_lt_envelope hp hK x y z hS hf
+  by_contra hn
+  have hle : q ≤ lpNorm p (x + y + z) := le_of_not_gt hn
+  have hm := antitoneOn_scalarEnvelope hp.le
+    (show q ∈ Set.Ico 0 1 from ⟨hq0.le, hq1⟩)
+    (show lpNorm p (x + y + z) ∈ Set.Ico 0 1 from ⟨lpNorm_nonneg p _, hT1⟩) hle
+  linarith
+
+end Deficit
+
+/-- Scaled normalization: singleton norms sum to 3, each at most the total,
+and the total is below `3q`. -/
+theorem scaled_failure {p K q : ℝ} (hp : 1 < p) (hK : 1 ≤ K)
+    (hq0 : 0 < q) (hq1 : q < 1) (henvelope : scalarEnvelope p q < K)
+    (x y z : Fin 3 → ℝ) (hf : hlawkaDeficit p K x y z < 0) :
+    ∃ x y z : Fin 3 → ℝ, hlawkaDeficit p K x y z < 0 ∧
+      lpNorm p x + lpNorm p y + lpNorm p z = 3 ∧
+      lpNorm p x ≤ lpNorm p (x + y + z) ∧
+      lpNorm p y ≤ lpNorm p (x + y + z) ∧
+      lpNorm p z ≤ lpNorm p (x + y + z) ∧
+      lpNorm p (x + y + z) < 3 * q := by
+  have hp0 : 0 < p := by linarith
+  obtain ⟨x, y, z, hf, hS, hxT, hyT, hzT⟩ := exists_normalized_failure hp0 hK x y z hf
+  have hT := normalized_failure_total_lt_q hp hK hq0 hq1 henvelope x y z hS hf
+  have h3 : |(3 : ℝ)| = 3 := abs_of_pos (by norm_num)
+  have hsum : (3 : ℝ) • x + (3 : ℝ) • y + (3 : ℝ) • z = (3 : ℝ) • (x + y + z) := by
+    rw [smul_add, smul_add]
+  refine ⟨(3 : ℝ) • x, (3 : ℝ) • y, (3 : ℝ) • z, ?_, ?_, ?_, ?_, ?_, ?_⟩
+  · rw [hlawkaDeficit_smul hp0, h3]
+    linarith
+  · rw [lpNorm_smul hp0, lpNorm_smul hp0, lpNorm_smul hp0, h3]
+    linarith
+  · rw [hsum, lpNorm_smul hp0, lpNorm_smul hp0, h3]
+    linarith
+  · rw [hsum, lpNorm_smul hp0, lpNorm_smul hp0, h3]
+    linarith
+  · rw [hsum, lpNorm_smul hp0, lpNorm_smul hp0, h3]
+    linarith
+  · rw [hsum, lpNorm_smul hp0, h3]
+    linarith
+
+
+end HlawkaSchatten.DiagonalFailureBundle.Failure
+namespace HlawkaSchatten.DiagonalFailureBundle
+theorem orient_add (e : Equiv.Perm (Fin 3)) (s x y : Fin 3 → ℝ) :
+    orient e s (x + y) = orient e s x + orient e s y := by
+  ext i
+  exact mul_add _ _ _
+theorem lpNorm_orient (p : ℝ) (e : Equiv.Perm (Fin 3)) (s x : Fin 3 → ℝ)
+    (hs : ∀ i, |s i| = 1) : lpNorm p (orient e s x) = lpNorm p x := by
+  calc
+    _ = lpNorm p (x ∘ e) := by simp [lpNorm, orient, hs, Real.norm_eq_abs]
+    _ = _ := lpNorm_comp_equiv p x e
+theorem hlawkaDeficit_orient (p K : ℝ) (e : Equiv.Perm (Fin 3)) (s x y z : Fin 3 → ℝ)
+    (hs : ∀ i, |s i| = 1) :
+    hlawkaDeficit p K (orient e s x) (orient e s y) (orient e s z) =
+      hlawkaDeficit p K x y z := by
+  simp only [hlawkaDeficit, ← orient_add, lpNorm_orient p e s _ hs]
+end HlawkaSchatten.DiagonalFailureBundle
+namespace HlawkaSchatten.DiagonalCutoff8
+theorem norm_le_three_root_max {p : ℝ} (hp : 0 < p) (x : Fin 3 → ℝ)
+    (i : Fin 3) (hi : ∀ j, |x j| ≤ |x i|) :
+    lpNorm p x ≤ (3 : ℝ) ^ (1 / p) * |x i| := by
+  have hsum : (∑ j, |x j| ^ p) ≤ 3 * |x i| ^ p := by
+    calc
+      _ ≤ ∑ _ : Fin 3, |x i| ^ p :=
+        Finset.sum_le_sum fun j _ ↦ Real.rpow_le_rpow (abs_nonneg _) (hi j) hp.le
+      _ = _ := by simp
+  have h := Real.rpow_le_rpow
+    (Finset.sum_nonneg fun j _ ↦ Real.rpow_nonneg (abs_nonneg (x j)) p)
+    hsum (one_div_nonneg.mpr hp.le)
+  rw [Real.mul_rpow (by norm_num) (Real.rpow_nonneg (abs_nonneg _) _),
+    ← Real.rpow_mul (abs_nonneg (x i)), mul_one_div_cancel hp.ne', Real.rpow_one] at h
+  simpa only [lpNorm, Real.norm_eq_abs] using h
+end HlawkaSchatten.DiagonalCutoff8
+namespace HlawkaSchatten.DiagonalRealBundle
+theorem exists_ordered_indices (a : Fin 3 → ℝ) :
+    ∃ j k l : Fin 3, j ≠ k ∧ j ≠ l ∧ k ≠ l ∧ a k ≤ a l ∧ a l ≤ a j := by
+  by_cases h01 : a 0 ≤ a 1
+  · by_cases h12 : a 1 ≤ a 2
+    · exact ⟨2, 0, 1, by decide, by decide, by decide, h01, h12⟩
+    · by_cases h02 : a 0 ≤ a 2
+      · exact ⟨1, 0, 2, by decide, by decide, by decide, h02, le_of_not_ge h12⟩
+      · exact ⟨1, 2, 0, by decide, by decide, by decide, le_of_not_ge h02, h01⟩
+  · by_cases h02 : a 0 ≤ a 2
+    · exact ⟨2, 1, 0, by decide, by decide, by decide, le_of_not_ge h01, h02⟩
+    · by_cases h12 : a 1 ≤ a 2
+      · exact ⟨0, 1, 2, by decide, by decide, by decide, h12, le_of_not_ge h02⟩
+      · exact ⟨0, 2, 1, by decide, by decide, by decide, le_of_not_ge h12, le_of_not_ge h01⟩
+end HlawkaSchatten.DiagonalRealBundle
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction
+open HlawkaSchatten.DiagonalCutoff6 HlawkaSchatten.DiagonalRealBundle
+open HlawkaSchatten.DiagonalFailureBundle
+namespace HlawkaSchatten.DiagonalCutoff4
+
+theorem exists_raw_failure {p q k : ℝ} (hp : 1 < p)
+    (hq0 : 0 < q) (hq1 : q < 1) (hk : 1 ≤ k)
+    (hlinear : k < cyclicConstant p) (henvelope : scalarEnvelope p q < cyclicConstant p)
+    (x y z : Fin 3 → ℝ) (hf : hlawkaDeficit p (cyclicConstant p) x y z < 0) :
+    ∃ X : Fin 3 → Fin 3 → ℝ, RawFrame p k (3*q) X ∧
+      tripleDeficit p (cyclicConstant p) X < 0 := by
+  obtain ⟨x,y,z,hf,hS,hxT,hyT,hzT,hTq⟩ :=
+    Failure.scaled_failure hp (by linarith) hq0 (by linarith) henvelope x y z hf
+  have hG0 := pairGapSum_nonneg hp.le x y z
+  have hG : k*pairGapSum (lpNorm p) x y z+lpNorm p (x+y+z) < 3 := by
+    have h := hf
+    rw [hlawkaDeficit_eq,tripleGap,hS] at h
+    have hmul := mul_le_mul_of_nonneg_right hlinear.le hG0
+    linarith
+  have hfail : lpNorm p (x+y+z)-k*(lpNorm p (y+z)+lpNorm p (x+z)+lpNorm p (x+y)) ≤ 3-6*k := by
+    dsimp only [pairGapSum,pairGap] at hG
+    nlinarith only [hG,congrArg (fun s : ℝ => k*s) hS]
+  refine ⟨![x,y,z],?_,?_⟩
+  · constructor
+    · simpa [Fin.sum_univ_three] using hS
+    · intro i
+      fin_cases i
+      · simpa [total_eq] using hxT
+      · simpa [total_eq] using hyT
+      · simpa [total_eq] using hzT
+    · simp [total_eq]
+      linarith only [hxT,hyT,hzT,hS]
+    · simpa [total_eq] using hTq.le
+    · simpa [total_eq,pair0,pair1,pair2,Fin.sum_univ_three] using hfail
+  · exact hf
+
+theorem signedPair_choose (X : Fin 3 → Fin 3 → ℝ) (i h : Fin 3) :
+    signedPair X (fun i h => decide (0 ≤ pair X i h)) i h = |pair X i h| := by
+  by_cases hh : 0 ≤ pair X i h
+  · simp [signedPair,signValue,hh,abs_of_nonneg hh]
+  · simp [signedPair,signValue,hh,abs_of_neg (lt_of_not_ge hh)]
+
+theorem exists_ordered_chart {p k A d : ℝ} (hp : 0 < p) (hd : 0 ≤ d)
+    (hdroot : d*(3 : ℝ)^(1/p) ≤ 1)
+    (X : Fin 3 → Fin 3 → ℝ) (hX : RawFrame p k A X) :
+    ∃ orders signs, OrderedChart p k A d X orders signs := by
+  classical
+  have hsort (i : Fin 3) : ∃ o : Fin 3 → Fin 3, Function.Bijective o ∧
+      |pair X i (o 2)| ≤ |pair X i (o 1)| ∧ |pair X i (o 1)| ≤ |pair X i (o 0)| := by
+    obtain ⟨j,k,l,hjk,hjl,hkl,hlo,hhi⟩ := exists_ordered_indices (fun h => |pair X i h|)
+    let o : Fin 3 → Fin 3 := ![j,l,k]
+    have hinj : Function.Injective o := by
+      intro a b hab
+      fin_cases a <;> fin_cases b <;> simp_all [o,Ne.symm hjk,Ne.symm hjl,Ne.symm hkl]
+    exact ⟨o,hinj.bijective_of_finite,hlo,hhi⟩
+  choose orders hperm hsmall hbig using hsort
+  let signs : Fin 3 → Fin 3 → Bool := fun i h => decide (0 ≤ pair X i h)
+  refine ⟨orders,signs,hX,hperm,?_,?_⟩
+  · intro i
+    have hmax (h : Fin 3) : |pair X i h| ≤ |pair X i (orders i 0)| := by
+      obtain ⟨j,rfl⟩ := (hperm i).2 h
+      fin_cases j
+      · exact le_rfl
+      · exact hbig i
+      · exact (hsmall i).trans (hbig i)
+    have hn := HlawkaSchatten.DiagonalCutoff8.norm_le_three_root_max hp (pair X i) (orders i 0) hmax
+    have h1 := mul_le_mul_of_nonneg_left hn hd
+    have h2 := mul_le_mul_of_nonneg_right hdroot (abs_nonneg (pair X i (orders i 0)))
+    change d*lpNorm p (pair X i) ≤ signedPair X (fun i h => decide (0 ≤ pair X i h)) i (orders i 0)
+    rw [signedPair_choose]
+    nlinarith only [h1,h2]
+  · intro i
+    simp only [signs,signedPair_choose]
+    exact ⟨abs_nonneg _,hsmall i,hbig i⟩
+
+def transform (r c : Equiv.Perm (Fin 3)) (s : Fin 3 → Bool)
+    (X : Fin 3 → Fin 3 → ℝ) : Fin 3 → Fin 3 → ℝ :=
+  fun j h => signValue (s h)*X (r j) (c h)
+
+theorem total_transform (r c : Equiv.Perm (Fin 3)) (s : Fin 3 → Bool)
+    (X : Fin 3 → Fin 3 → ℝ) :
+    total (transform r c s X) = fun h => signValue (s h)*total X (c h) := by
+  ext h
+  simp only [total,Finset.sum_apply,transform,← Finset.mul_sum]
+  rw [Equiv.sum_comp r (fun j => X j (c h))]
+
+theorem pair_transform (r c : Equiv.Perm (Fin 3)) (s : Fin 3 → Bool)
+    (X : Fin 3 → Fin 3 → ℝ) (i : Fin 3) :
+    pair (transform r c s X) i = fun h => signValue (s h)*pair X (r i) (c h) := by
+  ext h
+  simp only [pair,Pi.sub_apply,total_transform,transform]
+  ring
+
+theorem norm_transform (p : ℝ) (c : Equiv.Perm (Fin 3)) (s : Fin 3 → Bool)
+    (x : Fin 3 → ℝ) :
+    lpNorm p (fun h => signValue (s h)*x (c h)) = lpNorm p x := by
+  calc
+    _ = lpNorm p (x ∘ c) := by simp [lpNorm, Real.norm_eq_abs, abs_mul, abs_signValue]
+    _ = _ := lpNorm_comp_equiv p x c
+
+theorem rawFrame_transform {p k A : ℝ} {X : Fin 3 → Fin 3 → ℝ}
+    (hX : RawFrame p k A X) (r c : Equiv.Perm (Fin 3)) (s : Fin 3 → Bool) :
+    RawFrame p k A (transform r c s X) := by
+  have hr (j : Fin 3) : lpNorm p (transform r c s X j)=lpNorm p (X (r j)) := norm_transform p c s _
+  have ht : lpNorm p (total (transform r c s X))=lpNorm p (total X) := by
+    rw [total_transform,norm_transform]
+  have hp (i : Fin 3) : lpNorm p (pair (transform r c s X) i)=lpNorm p (pair X (r i)) := by
+    rw [pair_transform,norm_transform]
+  constructor
+  · simp_rw [hr]
+    rw [Equiv.sum_comp r (fun j => lpNorm p (X j))]
+    exact hX.sum
+  · intro j; rw [hr,ht]; exact hX.row_total (r j)
+  · rw [ht]; exact hX.total_one
+  · rw [ht]; exact hX.total_cap
+  · simp_rw [ht,hp]
+    rw [Equiv.sum_comp r (fun j => lpNorm p (pair X j))]
+    exact hX.linear_failure
+
+theorem signValue_beq_mul (a b : Bool) : signValue (a==b)*signValue b=signValue a := by
+  cases a <;> cases b <;> norm_num [signValue]
+
+theorem signedPair_transform (r c : Equiv.Perm (Fin 3)) (s : Fin 3 → Bool)
+    (X : Fin 3 → Fin 3 → ℝ) (signs : Fin 3 → Fin 3 → Bool) (i h : Fin 3) :
+    signedPair (transform r c s X) (fun i h => signs (r i) (c h)==s h) i h =
+      signedPair X signs (r i) (c h) := by
+  simp only [signedPair,pair_transform]
+  rw [← mul_assoc,signValue_beq_mul]
+
+theorem orderedChart_transform {p k A d : ℝ} {X : Fin 3 → Fin 3 → ℝ}
+    {orders : Fin 3 → Fin 3 → Fin 3} {signs : Fin 3 → Fin 3 → Bool}
+    (hX : OrderedChart p k A d X orders signs)
+    (r c : Equiv.Perm (Fin 3)) (s : Fin 3 → Bool) :
+    OrderedChart p k A d (transform r c s X)
+      (fun i h => c.symm (orders (r i) h)) (fun i h => signs (r i) (c h)==s h) := by
+  constructor
+  · exact rawFrame_transform hX.raw r c s
+  · intro i; exact c.symm.bijective.comp (hX.permutation (r i))
+  · intro i
+    rw [signedPair_transform,c.apply_symm_apply,pair_transform,norm_transform]
+    exact hX.main (r i)
+  · intro i
+    simp only [signedPair_transform,c.apply_symm_apply]
+    exact hX.ordered (r i)
+
+
+def permutation3 : Fin 6 → Equiv.Perm (Fin 3) := ![
+  Equiv.refl _, Equiv.swap 1 2, Equiv.swap 0 1,
+  (Equiv.swap 1 2).trans (Equiv.swap 0 1),
+  (Equiv.swap 0 1).trans (Equiv.swap 1 2), Equiv.swap 0 2]
+
+theorem permutation_main_0 (o : Fin 3 → Fin 3) (ho : Function.Bijective o)
+    (h0 : o 0=0) : o=![0,1,2] ∨ o=![0,2,1] := by
+  revert o
+  decide
+
+theorem permutation_main_1 (o : Fin 3 → Fin 3) (ho : Function.Bijective o)
+    (h0 : o 0=1) : o=![1,0,2] ∨ o=![1,2,0] := by
+  revert o
+  decide
+
+theorem permutation_main_2 (o : Fin 3 → Fin 3) (ho : Function.Bijective o)
+    (h0 : o 0=2) : o=![2,0,1] ∨ o=![2,1,0] := by
+  revert o
+  decide
+
+theorem normalize_repeated_main (d : Fin 3 → Fin 3) (hd : ¬ Function.Injective d) :
+    ∃ ri ci : Fin 6,
+      (permutation3 ci).symm (d (permutation3 ri 0)) = 0 ∧
+      (permutation3 ci).symm (d (permutation3 ri 1)) = 0 ∧
+      ((permutation3 ci).symm (d (permutation3 ri 2)) = 0 ∨
+        (permutation3 ci).symm (d (permutation3 ri 2)) = 1) := by
+  revert d
+  decide
+
+
+end HlawkaSchatten.DiagonalCutoff4
+namespace HlawkaSchatten.DiagonalCutoff4
+theorem chart_maximal {p k A d : ℝ} {X : Fin 3 → Fin 3 → ℝ}
+    {orders : Fin 3 → Fin 3 → Fin 3} {signs : Fin 3 → Fin 3 → Bool}
+    (hX : OrderedChart p k A d X orders signs) (i h : Fin 3) :
+    |pair X i h| ≤ signedPair X signs i (orders i 0) := by
+  obtain ⟨j,rfl⟩ := (hX.permutation i).2 h
+  obtain ⟨h0,h1,h2⟩ := hX.ordered i
+  rw [← abs_signedPair X signs i (orders i j)]
+  fin_cases j
+  · change |signedPair X signs i (orders i 0)| ≤ signedPair X signs i (orders i 0)
+    rw [abs_of_nonneg ((h0.trans h1).trans h2)]
+  · change |signedPair X signs i (orders i 1)| ≤ signedPair X signs i (orders i 0)
+    rw [abs_of_nonneg (h0.trans h1)]
+    exact h2
+  · change |signedPair X signs i (orders i 2)| ≤ signedPair X signs i (orders i 0)
+    rw [abs_of_nonneg h0]
+    exact h1.trans h2
+end HlawkaSchatten.DiagonalCutoff4
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff6
+namespace HlawkaSchatten.DiagonalCutoff4
+
+theorem positive_chart_nonnegative {p k A d : ℝ} {X : Fin 3 → Fin 3 → ℝ}
+    {orders : Fin 3 → Fin 3 → Fin 3}
+    (hX : OrderedChart p k A d X orders (fun _ _ => true)) :
+    ∀ i h, 0 ≤ pair X i h := by
+  intro i h
+  obtain ⟨j,rfl⟩ := (hX.permutation i).2 h
+  have hh := hX.ordered i
+  simp only [signedPair,signValue,Bool.true_eq,if_true,one_mul] at hh
+  fin_cases j
+  · exact (hh.1.trans hh.2.1).trans hh.2.2
+  · exact hh.1.trans hh.2.1
+  · exact hh.1
+
+theorem positive_chart_tailratio {p k A d rho : ℝ} {X : Fin 3 → Fin 3 → ℝ}
+    {orders : Fin 3 → Fin 3 → Fin 3}
+    (hX : OrderedChart p k A d X orders (fun _ _ => true))
+    (hm : ∀ i, orders i 0=i)
+    (hbig : ∀ i, pair X i (orders i 1) ≤ rho*pair X i i) :
+    ∀ i h, i ≠ h → |pair X i h| ≤ rho*pair X i i := by
+  intro i h hih
+  rw [abs_of_nonneg (positive_chart_nonnegative hX i h)]
+  obtain ⟨j,rfl⟩ := (hX.permutation i).2 h
+  have hh := hX.ordered i
+  simp only [signedPair,signValue,Bool.true_eq,if_true,one_mul] at hh
+  fin_cases j
+  · exact (hih (hm i).symm).elim
+  · exact hbig i
+  · exact hh.2.1.trans (hbig i)
+
+theorem positive_chart_frame {p k k' A d : ℝ} {X : Fin 3 → Fin 3 → ℝ}
+    {orders : Fin 3 → Fin 3 → Fin 3}
+    (hX : OrderedChart p k A d X orders (fun _ _ => true))
+    (hfine : RawFrame p k' A X) (hm : ∀ i, orders i 0=i) :
+    Frame p k' A d X := by
+  refine ⟨hfine.sum,hfine.row_total,hfine.total_one,hfine.total_cap,?_,?_,hfine.linear_failure⟩
+  · intro i
+    simpa only [signedPair,signValue,Bool.true_eq,if_true,one_mul,hm] using hX.main i
+  · intro i h
+    simpa only [signedPair,signValue,Bool.true_eq,if_true,one_mul,hm] using chart_maximal hX i h
+
+theorem positive_tailratio_transform_back {rho : ℝ} (r : Equiv.Perm (Fin 3))
+    (X : Fin 3 → Fin 3 → ℝ)
+    (hh : ∀ i h, i ≠ h → |pair (transform r r (fun _ => true) X) i h| ≤
+      rho*pair (transform r r (fun _ => true) X) i i) :
+    ∀ i h, i ≠ h → |pair X i h| ≤ rho*pair X i i := by
+  intro i h hih
+  have hne : r.symm i ≠ r.symm h := fun he => hih (r.symm.injective he)
+  have hh := hh (r.symm i) (r.symm h) hne
+  simpa only [pair_transform,signValue,Bool.true_eq,if_true,one_mul,r.apply_symm_apply] using hh
+
+theorem rawFrame_weaken_k {p k k' A : ℝ} {X : Fin 3 → Fin 3 → ℝ}
+    (hp : 1 ≤ p) (hX : RawFrame p k A X) (hk : k' ≤ k) : RawFrame p k' A X := by
+  have f := raw_linear_data hp X hX
+  have hs : (∑ i, lpNorm p (pair X i)) ≤ 6 := by
+    rw [Fin.sum_univ_three]
+    have hh := f.sum
+    linarith only [f.Ptriangle 0,f.Ptriangle 1,f.Ptriangle 2,hh]
+  refine ⟨hX.sum,hX.row_total,hX.total_one,hX.total_cap,?_⟩
+  have hh := mul_le_mul_of_nonneg_right hk (sub_nonneg.mpr hs)
+  linarith only [hh,hX.linear_failure]
+
+end HlawkaSchatten.DiagonalCutoff4
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff6
+open HlawkaSchatten.DiagonalFailureBundle HlawkaSchatten.DiagonalRealBundle
+namespace HlawkaSchatten.DiagonalCutoff4
+
+theorem first_main_root {p : ℝ} (hp : 4 ≤ p) :
+    (37991/50000:ℝ)*(3:ℝ)^(1/p) ≤ 1 := by
+  have hcap : (3:ℝ)^(1/4:ℝ) ≤ (50000/37991:ℝ) := by
+    have h := rpow_le_of_pow_le (x := (3:ℝ)) (X := (50000/37991:ℝ))
+      (by norm_num) (by norm_num) 1 4 (by norm_num) (by norm_num)
+    simpa using h
+  have hmono := Real.rpow_le_rpow_of_exponent_le (by norm_num : (1:ℝ) ≤ 3)
+    (one_div_le_one_div_of_le (by norm_num : (0:ℝ)<4) hp)
+  nlinarith only [hcap,hmono]
+
+end HlawkaSchatten.DiagonalCutoff4
+
+
+namespace HlawkaSchatten.DiagonalCutoff12
+theorem norm_cap_of_power_budget {p a U : ℝ} (hp : 0 < p) (ha : 0 ≤ a)
+    (hap : a ≤ p) (hU : 0 ≤ U) (b x : Fin 3 → ℝ)
+    (hb0 : ∀ i, 0 ≤ b i) (hb1 : ∀ i, b i ≤ 1)
+    (hx : ∀ i, |x i| ≤ U*b i) (hbudget : (∑ i, (b i)^a) ≤ 1) :
+    lpNorm p x ≤ U := by
+  have hs : (∑ i, (b i)^p) ≤ 1 :=
+    (Finset.sum_le_sum fun i _ => Real.rpow_le_rpow_of_exponent_ge'
+      (hb0 i) (hb1 i) ha hap).trans hbudget
+  have hsum : (∑ i, ‖x i‖^p) ≤ U^p := by
+    calc
+      _ ≤ ∑ i, U^p*(b i)^p := by
+        apply Finset.sum_le_sum
+        intro i _
+        rw [Real.norm_eq_abs, ← Real.mul_rpow hU (hb0 i)]
+        exact Real.rpow_le_rpow (abs_nonneg _) (hx i) hp.le
+      _ = U^p*(∑ i, (b i)^p) := by rw [Finset.mul_sum]
+      _ ≤ U^p*1 := mul_le_mul_of_nonneg_left hs (Real.rpow_nonneg hU p)
+      _ = U^p := mul_one _
+  have h := Real.rpow_le_rpow
+    (Finset.sum_nonneg fun i _ => Real.rpow_nonneg (norm_nonneg (x i)) p)
+    hsum (one_div_nonneg.mpr hp.le)
+  rw [one_div, Real.rpow_rpow_inv hU hp.ne'] at h
+  simpa only [lpNorm, one_div] using h
+end HlawkaSchatten.DiagonalCutoff12
+namespace HlawkaSchatten.DiagonalCutoff6
+theorem norm_cap_power_sum {p a C : ℝ} (hp : 0 < p) (ha : 0 ≤ a)
+    (hap : a ≤ p) (hC : 0 < C) (x : Fin 3 → ℝ)
+    (hx : ∀ i, |x i| ≤ C) (hbudget : (∑ i, |x i|^a) ≤ C^a) :
+    lpNorm p x ≤ C := by
+  apply HlawkaSchatten.DiagonalCutoff12.norm_cap_of_power_budget hp ha hap hC.le
+    (fun i => |x i|/C) x
+  · intro i; positivity
+  · intro i; exact (div_le_one hC).mpr (hx i)
+  · intro i; rw [mul_div_cancel₀ _ hC.ne']
+  · simp_rw [Real.div_rpow (abs_nonneg _) hC.le]
+    rw [← Finset.sum_div]
+    exact (div_le_one (Real.rpow_pos_of_pos hC a)).mpr hbudget
+end HlawkaSchatten.DiagonalCutoff6
+
+namespace HlawkaSchatten.DiagonalConstruction
+theorem cyclicA_pos {p t : ℝ} (ht : 0 ≤ t) : 0 < cyclicA p t := by
+  unfold cyclicA
+  exact Real.rpow_pos_of_pos (by positivity) _
+
+/-- The cyclic pair-sum norm is nonneg. -/
+theorem cyclicB_nonneg (p t : ℝ) : 0 ≤ cyclicB p t := by
+  unfold cyclicB
+  positivity
+
+/-- Raising `cyclicA` to the `p`-th power recovers `t^p + 2`. -/
+theorem cyclicA_rpow {p t : ℝ} (hp : 0 < p) (ht : 0 ≤ t) :
+    cyclicA p t ^ p = t ^ p + 2 := by
+  rw [cyclicA, ← Real.rpow_mul (by positivity : 0 ≤ t ^ p + 2),
+    one_div_mul_cancel hp.ne', Real.rpow_one]
+
+/-- Raising `cyclicB` to the `p`-th power recovers `2|1-t|^p + 2^p`. -/
+theorem cyclicB_rpow {p : ℝ} (hp : 0 < p) (t : ℝ) :
+    cyclicB p t ^ p = 2 * |1 - t| ^ p + (2 : ℝ) ^ p := by
+  rw [cyclicB, ← Real.rpow_mul (by positivity :
+    0 ≤ 2 * |1 - t| ^ p + (2 : ℝ) ^ p), one_div_mul_cancel hp.ne', Real.rpow_one]
+
+/-- The denominator of the cyclic ratio is strictly positive for `p > 1`. -/
+theorem cyclic_denominator_pos {p t : ℝ} (hp : 1 < p) (ht : 0 ≤ t) :
+    0 < 6 * cyclicA p t - 3 * cyclicB p t := by
+  have hp0 : 0 < p := zero_lt_one.trans hp
+  have habs : |1 - t| ^ p ≤ 1 + t ^ p := by
+    rcases le_total t 1 with h | h
+    · have hpow := Real.rpow_le_rpow (abs_nonneg (1 - t))
+        (show |1 - t| ≤ 1 by rw [abs_of_nonneg (sub_nonneg.mpr h)]; linarith) hp0.le
+      rw [Real.one_rpow] at hpow
+      linarith [Real.rpow_nonneg ht p]
+    · have hpow := Real.rpow_le_rpow (abs_nonneg (1 - t))
+        (show |1 - t| ≤ t by rw [abs_of_nonpos (sub_nonpos.mpr h)]; linarith) hp0.le
+      linarith
+  have htwo : (2 : ℝ) < (2 : ℝ) ^ p := by
+    simpa using Real.rpow_lt_rpow_of_exponent_lt (by norm_num : (1 : ℝ) < 2) hp
+  have hlt : cyclicB p t ^ p < (2 * cyclicA p t) ^ p := by
+    rw [cyclicB_rpow hp0, Real.mul_rpow (by norm_num) (cyclicA_pos ht).le,
+      cyclicA_rpow hp0 ht]
+    nlinarith [Real.rpow_nonneg ht p]
+  have h := (Real.rpow_lt_rpow_iff (cyclicB_nonneg p t)
+    (mul_nonneg (by norm_num) (cyclicA_pos ht).le) hp0).mp hlt
+  linarith
+
+/-- `cyclicA p` is continuous in `t`. -/
+theorem continuous_cyclicA {p : ℝ} (hp : 0 < p) : Continuous (cyclicA p) := by
+  exact ((Real.continuous_rpow_const hp.le).add continuous_const).rpow_const
+    (fun _ ↦ Or.inr (one_div_nonneg.mpr hp.le))
+
+/-- `cyclicB p` is continuous in `t`. -/
+theorem continuous_cyclicB {p : ℝ} (hp : 0 < p) : Continuous (cyclicB p) := by
+  apply Continuous.rpow_const _ (fun _ ↦ Or.inr (one_div_nonneg.mpr hp.le))
+  exact (continuous_const.mul
+    ((continuous_const.sub continuous_id).abs.rpow_const
+      (fun _ ↦ Or.inr hp.le))).add continuous_const
+
+/-- `cyclicRatio p` is continuous on `[0, ∞)`. -/
+theorem continuousOn_cyclicRatio {p : ℝ} (hp : 1 < p) :
+    ContinuousOn (cyclicRatio p) (Set.Ici 0) := by
+  have hp0 : 0 < p := zero_lt_one.trans hp
+  apply ContinuousOn.div
+  · exact ((continuous_const.mul (continuous_cyclicA hp0)).sub
+      (continuous_const.mul (continuous_const.sub continuous_id).abs)).continuousOn
+  · exact ((continuous_const.mul (continuous_cyclicA hp0)).sub
+      (continuous_const.mul (continuous_cyclicB hp0))).continuousOn
+  · intro t ht
+    exact (cyclic_denominator_pos hp ht).ne'
+
+/-- The cyclic constant is attained at some `t ∈ [1/2, 2]`. -/
+theorem cyclic_maximum_attained {p : ℝ} (hp : 1 < p) :
+    ∃ t ∈ Set.Icc (1 / 2 : ℝ) 2, cyclicRatio p t = cyclicConstant p := by
+  have hc := (continuousOn_cyclicRatio hp).mono
+    (show Set.Icc (1 / 2 : ℝ) 2 ⊆ Set.Ici 0 from fun t ht ↦ by
+      simp only [Set.mem_Ici]; linarith [ht.1])
+  obtain ⟨t, ht, heq⟩ := isCompact_Icc.exists_sSup_image_eq
+    (Set.nonempty_Icc.mpr (by norm_num : (1 / 2 : ℝ) ≤ 2)) hc
+  exact ⟨t, ht, heq.symm⟩
+
+/-- Every cyclic ratio on `[1/2, 2]` is at most `cyclicConstant p`. -/
+theorem cyclicRatio_le_constant {p t : ℝ} (hp : 1 < p)
+    (ht : t ∈ Set.Icc (1 / 2 : ℝ) 2) : cyclicRatio p t ≤ cyclicConstant p := by
+  have hc := (continuousOn_cyclicRatio hp).mono
+    (show Set.Icc (1 / 2 : ℝ) 2 ⊆ Set.Ici 0 from fun s hs ↦ by
+      simp only [Set.mem_Ici]; linarith [hs.1])
+  exact le_csSup (isCompact_Icc.image_of_continuousOn hc).bddAbove
+    (Set.mem_image_of_mem (cyclicRatio p) ht)
+
+/-- At `t = 2`, the cyclic ratio equals 1. -/
+theorem cyclicRatio_two (p : ℝ) : cyclicRatio p 2 = 1 := by
+  have hA : 0 < cyclicA p 2 := cyclicA_pos (by norm_num)
+  have hB : cyclicB p 2 = cyclicA p 2 := by
+    norm_num [cyclicA, cyclicB, add_comm]
+  rw [cyclicRatio, hB]
+  norm_num only [sub_self, abs_zero, mul_zero, sub_zero]
+  have hden : 6 * cyclicA p 2 - 3 * cyclicA p 2 = 3 * cyclicA p 2 := by ring
+  rw [hden, div_self (by positivity)]
+
+/-- The cyclic constant is at least 1. -/
+theorem one_le_cyclicConstant {p : ℝ} (hp : 1 < p) : 1 ≤ cyclicConstant p := by
+  rw [← cyclicRatio_two p]
+  exact cyclicRatio_le_constant hp (by norm_num)
+
+
+end HlawkaSchatten.DiagonalConstruction
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff6
+
+namespace HlawkaSchatten.DiagonalCutoff4
+
+theorem cyclicA_eq_norm {p t : ℝ} (ht : 0 ≤ t) :
+    cyclicA p t = lpNorm p ![t,1,1] := by
+  simp only [cyclicA,lpNorm,Fin.sum_univ_three]
+  congr 1
+  change t^p+2=‖t‖^p+‖(1:ℝ)‖^p+‖(1:ℝ)‖^p
+  simp [Real.norm_eq_abs,abs_of_nonneg ht]
+  ring
+
+theorem cyclicB_eq_norm (p t : ℝ) :
+    cyclicB p t = lpNorm p ![2,1-t,1-t] := by
+  simp only [cyclicB,lpNorm,Fin.sum_univ_three]
+  congr 1
+  change 2*|1-t|^p+2^p=‖(2:ℝ)‖^p+‖1-t‖^p+‖1-t‖^p
+  norm_num only [Real.norm_eq_abs,abs_of_pos (by norm_num : (0:ℝ)<2)]
+  ring
+
+/-- A witness bound retaining the small positive tails in the pair norm. -/
+theorem cyclicConstant_lower_from_bounds {p k t AU CU BL : ℝ}
+    (hp : 1 < p) (ht : t ∈ Set.Icc (1/2 : ℝ) 2) (hk : 1/2 ≤ k)
+    (hA : cyclicA p t ≤ AU) (hC : (3 : ℝ)^(1/p) ≤ CU) (hB : BL ≤ cyclicB p t)
+    (hmargin : (6*k-3)*AU+CU*(2-t) < 3*k*BL) :
+    k < cyclicConstant p := by
+  have hden := cyclic_denominator_pos hp (show 0 ≤ t by linarith [ht.1])
+  have h1 := mul_le_mul_of_nonneg_left hA (show 0 ≤ 6*k-3 by linarith)
+  have h2 := mul_le_mul_of_nonneg_right hC (show 0 ≤ 2-t by linarith [ht.2])
+  have h3 := mul_le_mul_of_nonneg_left hB (show 0 ≤ 3*k by linarith)
+  have hratio : k < cyclicRatio p t := by
+    rw [cyclicRatio,abs_of_nonneg (show 0 ≤ 2-t by linarith [ht.2]),lt_div_iff₀ hden]
+    nlinarith only [h1,h2,h3,hmargin]
+  exact hratio.trans_le (cyclicRatio_le_constant hp ht)
+
+/-- An affine supporting line for the singleton norm and a uniform pair cap
+give a one-dimensional interval bound for the cyclic quotient. -/
+theorem cyclicRatio_upper_from_affine {p t K alpha beta CL BU : ℝ}
+    (hp : 1 < p) (ht : t ∈ Set.Icc (1/2 : ℝ) 2) (hK : 1/2 ≤ K)
+    (hA : alpha*t+beta ≤ cyclicA p t) (hC : CL ≤ (3 : ℝ)^(1/p))
+    (hB : cyclicB p t ≤ BU)
+    (hmargin : 3*K*BU ≤ (6*K-3)*(alpha*t+beta)+CL*(2-t)) :
+    cyclicRatio p t ≤ K := by
+  have hden := cyclic_denominator_pos hp (show 0 ≤ t by linarith [ht.1])
+  have h1 := mul_le_mul_of_nonneg_left hA (show 0 ≤ 6*K-3 by linarith)
+  have h2 := mul_le_mul_of_nonneg_right hC (show 0 ≤ 2-t by linarith [ht.2])
+  have h3 := mul_le_mul_of_nonneg_left hB (show 0 ≤ 3*K by linarith)
+  rw [cyclicRatio,abs_of_nonneg (show 0 ≤ 2-t by linarith [ht.2]),div_le_iff₀ hden]
+  nlinarith only [h1,h2,h3,hmargin]
+
+theorem cyclicConstant_upper_of_ratios {p K : ℝ} (hp : 1 < p)
+    (h : ∀ t ∈ Set.Icc (1/2 : ℝ) 2, cyclicRatio p t ≤ K) :
+    cyclicConstant p ≤ K := by
+  obtain ⟨t,ht,he⟩ := cyclic_maximum_attained hp
+  rw [← he]
+  exact h t ht
+
+theorem cyclicA_cap_from_power {p a t C : ℝ}
+    (hp : 0 < p) (ha : 0 ≤ a) (hap : a ≤ p)
+    (ht : 0 ≤ t) (htC : t ≤ C) (hC : 1 ≤ C)
+    (hbudget : t^a+2 ≤ C^a) : cyclicA p t ≤ C := by
+  rw [cyclicA_eq_norm ht]
+  apply norm_cap_power_sum hp ha hap (by linarith)
+  · intro i; fin_cases i <;> simp [abs_of_nonneg ht] <;> linarith
+  · simp [Fin.sum_univ_three,abs_of_nonneg ht]
+    nlinarith only [hbudget]
+
+theorem cyclicB_cap_from_power {p a t H C : ℝ}
+    (hp : 0 < p) (ha : 0 ≤ a) (hap : a ≤ p)
+    (hH : 0 ≤ H) (hHC : H ≤ C) (hC : 2 ≤ C) (ht : |1-t| ≤ H)
+    (hbudget : (2 : ℝ)^a+2*H^a ≤ C^a) : cyclicB p t ≤ C := by
+  rw [cyclicB_eq_norm]
+  apply norm_cap_power_sum hp ha hap (by linarith)
+  · intro i; fin_cases i <;> simp <;> linarith
+  · have htail := Real.rpow_le_rpow (abs_nonneg (1-t)) ht ha
+    simp [Fin.sum_univ_three]
+    nlinarith only [htail,hbudget]
+
+end HlawkaSchatten.DiagonalCutoff4
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option maxRecDepth 10000
+set_option exponentiation.threshold 40000
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalRealBundle
+namespace HlawkaSchatten.DiagonalCutoff4
+abbrev Matrix3 := Fin 3 → Fin 3 → ℝ
+end HlawkaSchatten.DiagonalCutoff4
+
+end
+
+section
+
+open HlawkaSchatten.DiagonalConstruction
+
+namespace HlawkaSchatten.MiddlePrimal
+
+/-- Differentiate a positive power sum raised to the reciprocal exponent. -/
+theorem hasDerivAt_reciprocal_power {f : ℝ → ℝ} {d p : ℝ}
+    (hf : HasDerivAt f d p) (hFp : 0 < f p) (hp : p ≠ 0) :
+    HasDerivAt (fun x ↦ f x ^ (1 / x))
+      (f p ^ (1 / p) * (p * d / f p - Real.log (f p)) / p ^ 2) p := by
+  have hinv : HasDerivAt (fun x : ℝ ↦ 1 / x) (-(p ^ 2)⁻¹) p := by
+    simpa only [one_div] using hasDerivAt_inv hp
+  apply (hf.rpow hinv hFp).congr_deriv
+  rw [Real.rpow_sub hFp, Real.rpow_one]
+  field_simp
+  ring
+
+theorem hasDerivAt_cyclicA_exponent {p t : ℝ} (hp : p ≠ 0) (ht : 0 < t) :
+    HasDerivAt (fun x ↦ cyclicA x t)
+      (cyclicA p t * (p * (t ^ p * Real.log t) / (t ^ p + 2) - Real.log (t ^ p + 2)) / p ^ 2) p := by
+  have h := (hasDerivAt_id p).const_rpow ht
+  have h' := h.congr_deriv (by simp [mul_comm] : Real.log t * 1 * t ^ p = t ^ p * Real.log t)
+  exact hasDerivAt_reciprocal_power (h'.add_const 2) (by positivity) hp
+
+theorem hasDerivAt_cyclicB_exponent {p t : ℝ} (hp : p ≠ 0) (ht : t ≠ 1) :
+    HasDerivAt (fun x ↦ cyclicB x t)
+      (cyclicB p t * (p * (2 * (|1 - t| ^ p * Real.log |1 - t|) + 2 ^ p * Real.log 2) /
+        (2 * |1 - t| ^ p + 2 ^ p) - Real.log (2 * |1 - t| ^ p + 2 ^ p)) / p ^ 2) p := by
+  have ht' : 0 < |(1:ℝ) - t| := abs_pos.mpr (sub_ne_zero.mpr (Ne.symm ht))
+  have h₁ := (hasDerivAt_id p).const_rpow ht'
+  have h₂ := (hasDerivAt_id p).const_rpow (by norm_num : (0:ℝ) < 2)
+  have h₁' := h₁.congr_deriv (by simp [mul_comm] :
+    Real.log |1-t| * 1 * |1-t| ^ p = |1-t| ^ p * Real.log |1-t|)
+  have h₂' := h₂.congr_deriv (by simp [mul_comm] : Real.log 2 * 1 * 2 ^ p = 2 ^ p * Real.log 2)
+  exact hasDerivAt_reciprocal_power ((h₁'.const_mul 2).add h₂') (by positivity) hp
+
+theorem hasDerivAt_cyclic_uniform_exponent {p t : ℝ} (hp : p ≠ 0) :
+    HasDerivAt (fun x : ℝ ↦ (3:ℝ)^(1/x)*|2-t|/3)
+      (-(3:ℝ)^(1/p)*|2-t|/3*Real.log 3/p^2) p := by
+  have hinv : HasDerivAt (fun x : ℝ ↦ 1 / x) (-(p ^ 2)⁻¹) p := by
+    simpa only [one_div] using hasDerivAt_inv hp
+  have h := (hinv.const_rpow (by norm_num : (0:ℝ)<3)).mul_const |2-t|
+  exact (h.div_const 3).congr_deriv (by ring)
+
+theorem hasDerivAt_affine_inverse {a c s p : ℝ} (hp : p ≠ 0) :
+    HasDerivAt (fun x : ℝ ↦ c - s * (1 / a - 1 / x)) (-s / p ^ 2) p := by
+  have hinv : HasDerivAt (fun x : ℝ ↦ 1 / x) (-(p ^ 2)⁻¹) p := by
+    simpa only [one_div] using hasDerivAt_inv hp
+  exact ((hinv.const_sub (1 / a)).const_mul s).const_sub c |>.congr_deriv (by ring)
+
+theorem hasDerivAt_envelope_root {q : ℝ → ℝ} {d p : ℝ}
+    (hq : HasDerivAt q d p) (hq₀ : 0 < q p) (hp : p ≠ 0) :
+    HasDerivAt (fun x ↦ scalarEnvelopeRoot x (q x))
+      (scalarEnvelopeRoot p (q p) * (p * ((d * p * q p ^ (p - 1) + q p ^ p * Real.log (q p)) / 2) /
+        ((1 + q p ^ p) / 2) - Real.log ((1 + q p ^ p) / 2)) / p ^ 2) p := by
+  have h := hq.rpow (hasDerivAt_id p) hq₀
+  simp only [id_eq, one_mul] at h
+  exact hasDerivAt_reciprocal_power ((h.const_add 1).div_const 2) (by positivity) hp
+
+theorem hasDerivAt_envelope {q m : ℝ → ℝ} {dq dm p : ℝ}
+    (hq : HasDerivAt q dq p) (hm : HasDerivAt m dm p) (hM : m p ≠ 1) :
+    HasDerivAt (fun x ↦ (1 - q x) / (2 * (1 - m x)))
+      ((-dq * (1 - m p) + (1 - q p) * dm) / (2 * (1 - m p)^2)) p := by
+  have hD : 2 * (1 - m p) ≠ 0 := by
+    exact mul_ne_zero (by norm_num) (sub_ne_zero.mpr (Ne.symm hM))
+  apply ((hq.const_sub 1).div ((hm.const_sub 1).const_mul 2) hD).congr_deriv
+  field_simp [sub_ne_zero.mpr (Ne.symm hM)]
+  ring
+
+theorem hasDerivAt_normalized_cyclic_ratio {b c : ℝ → ℝ} {db dc p : ℝ}
+    (hb : HasDerivAt b db p) (hc : HasDerivAt c dc p) (hB : b p ≠ 2) :
+    HasDerivAt (fun x ↦ (1 - c x) / (2 - b x))
+      ((-dc * (2 - b p) + (1 - c p) * db) / (2 - b p)^2) p := by
+  have hD : 2 - b p ≠ 0 := sub_ne_zero.mpr (Ne.symm hB)
+  apply ((hc.const_sub 1).div (hb.const_sub 2) hD).congr_deriv
+  ring
+
+noncomputable def cyclicExponentRateA (p t : ℝ) : ℝ :=
+  p * (t ^ p * Real.log t) / (t ^ p + 2) - Real.log (t ^ p + 2)
+
+noncomputable def cyclicExponentRateB (p t : ℝ) : ℝ :=
+  p * (2 * (|1-t| ^ p * Real.log |1-t|) + 2 ^ p * Real.log 2) /
+    (2 * |1-t| ^ p + 2 ^ p) - Real.log (2 * |1-t| ^ p + 2 ^ p)
+
+noncomputable def normalizedCyclicB (p t : ℝ) : ℝ := cyclicB p t / cyclicA p t
+
+noncomputable def normalizedCyclicC (p t : ℝ) : ℝ := (3:ℝ)^(1/p)*|2-t|/3/cyclicA p t
+
+noncomputable def scaledCyclicExponentRate (p t : ℝ) : ℝ :=
+  let b := normalizedCyclicB p t
+  let c := normalizedCyclicC p t
+  let u := cyclicExponentRateA p t
+  let v := cyclicExponentRateB p t
+  (c*(Real.log 3+u)*(2-b)+(1-c)*b*(v-u))/(2-b)^2
+
+theorem cyclicRatio_eq_normalized {p t : ℝ} (ht : 0<t) :
+    cyclicRatio p t=(1-normalizedCyclicC p t)/(2-normalizedCyclicB p t) := by
+  have hA : 0<cyclicA p t := by
+    unfold cyclicA
+    exact Real.rpow_pos_of_pos (by positivity) _
+  have hmul : 3*cyclicA p t≠0 := mul_ne_zero (by norm_num) hA.ne'
+  rw [← mul_div_mul_left _ _ hmul]
+  unfold cyclicRatio normalizedCyclicC normalizedCyclicB
+  congr 1 <;> field_simp [hA.ne'] <;> ring
+
+theorem hasDerivAt_cyclicRatio_exponent {p t : ℝ} (hp : p≠0) (ht : 0<t) (ht' : t≠1)
+    (hBne : normalizedCyclicB p t≠2) :
+    HasDerivAt (fun x ↦ cyclicRatio x t) (scaledCyclicExponentRate p t/p^2) p := by
+  have hA₀ (x : ℝ) : 0<cyclicA x t := by
+    unfold cyclicA
+    exact Real.rpow_pos_of_pos (by positivity) _
+  have hA := hasDerivAt_cyclicA_exponent hp ht
+  have hB := hasDerivAt_cyclicB_exponent hp ht'
+  have hC := hasDerivAt_cyclic_uniform_exponent (t:=t) hp
+  change HasDerivAt (fun x ↦ cyclicA x t) (cyclicA p t*cyclicExponentRateA p t/p^2) p at hA
+  change HasDerivAt (fun x ↦ cyclicB x t) (cyclicB p t*cyclicExponentRateB p t/p^2) p at hB
+  have hNB : HasDerivAt (fun x ↦ normalizedCyclicB x t)
+      (normalizedCyclicB p t*(cyclicExponentRateB p t-cyclicExponentRateA p t)/p^2) p := by
+    apply (hB.div hA (hA₀ p).ne').congr_deriv
+    unfold normalizedCyclicB
+    field_simp [(hA₀ p).ne', hp]
+  have hNC : HasDerivAt (fun x ↦ normalizedCyclicC x t)
+      (-normalizedCyclicC p t*(Real.log 3+cyclicExponentRateA p t)/p^2) p := by
+    apply (hC.div hA (hA₀ p).ne').congr_deriv
+    unfold normalizedCyclicC
+    field_simp [(hA₀ p).ne', hp]
+    ring
+  have hEq : (fun x ↦ cyclicRatio x t) = fun x ↦ (1-normalizedCyclicC x t)/(2-normalizedCyclicB x t) :=
+    funext fun _ ↦ cyclicRatio_eq_normalized ht
+  rw [hEq]
+  apply (hasDerivAt_normalized_cyclic_ratio hNB hNC hBne).congr_deriv
+  unfold scaledCyclicExponentRate
+  dsimp only
+  field_simp [hp, sub_ne_zero.mpr (Ne.symm hBne)]
+
+noncomputable def affineScalarQ (a q s p : ℝ) : ℝ := q-s*(1/a-1/p)
+
+noncomputable def scaledEnvelopeExponentRate (p q s : ℝ) : ℝ :=
+  let M := (1+q^p)/2
+  let m := scalarEnvelopeRoot p q
+  let rate := (p*(q^p*Real.log q)-s*q^(p-1))/(2*M)-Real.log M
+  (s*(1-m)+(1-q)*m*rate)/(2*(1-m)^2)
+
+private theorem envelope_rate_algebra (p q s m M : ℝ) (hp : p≠0) (hM : M≠0) (hm : 1-m≠0) :
+    (-(-s/p^2)*(1-m)+(1-q)*(m*(p*((-s/p^2*p*q^(p-1)+q^p*Real.log q)/2)/M-Real.log M)/p^2)) /
+      (2*(1-m)^2) =
+    ((s*(1-m)+(1-q)*m*((p*(q^p*Real.log q)-s*q^(p-1))/(2*M)-Real.log M))/(2*(1-m)^2))/p^2 := by
+  field_simp [hp,hM,hm]
+  ring
+
+theorem hasDerivAt_affineEnvelope {a q s p : ℝ} (hp : p≠0) (hq : 0<affineScalarQ a q s p)
+    (hm : scalarEnvelopeRoot p (affineScalarQ a q s p)≠1) :
+    HasDerivAt (fun x ↦ scalarEnvelope x (affineScalarQ a q s x))
+      (scaledEnvelopeExponentRate p (affineScalarQ a q s p) s/p^2) p := by
+  have h := hasDerivAt_affine_inverse (a:=a) (c:=q) (s:=s) hp
+  have hm' := hasDerivAt_envelope_root h hq hp
+  apply (hasDerivAt_envelope h hm' hm).congr_deriv
+  exact envelope_rate_algebra p (affineScalarQ a q s p) s (scalarEnvelopeRoot p (affineScalarQ a q s p))
+    ((1+affineScalarQ a q s p^p)/2) hp (by positivity) (sub_ne_zero.mpr (Ne.symm hm))
+
+
+end HlawkaSchatten.MiddlePrimal
+
+end
+
+section
+namespace HlawkaSchatten.MiddlePrimal
+noncomputable def affineFrameK (a k slope p : ℝ) : ℝ := k+slope*(1/a-1/p)
+
+noncomputable def affineFrameA (a q slope p : ℝ) : ℝ := 3*(q-slope*(1/a-1/p))
+
+
+end HlawkaSchatten.MiddlePrimal
+
+end
+
+section
+
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff4
+open Set
+
+namespace HlawkaSchatten.MiddlePrimal
+
+private theorem strict_positive_of_nonnegative_rate {f rate : ℝ → ℝ} {a b p : ℝ}
+    (hp : p∈Icc a b) (h₀ : 0<f a)
+    (hD : ∀ x∈Icc a b, HasDerivAt f (rate x) x) (hRate : ∀ x∈Icc a b, 0≤rate x) : 0<f p := by
+  have hM : MonotoneOn f (Icc a b) := by
+    apply monotoneOn_of_deriv_nonneg (convex_Icc a b)
+    · exact fun x hx ↦ (hD x hx).continuousAt.continuousWithinAt
+    · exact fun x hx ↦ (hD x (interior_subset hx)).differentiableAt.differentiableWithinAt
+    · intro x hx
+      rw [(hD x (interior_subset hx)).deriv]
+      exact hRate x (interior_subset hx)
+  exact h₀.trans_le (hM ⟨le_rfl,hp.1.trans hp.2⟩ hp hp.1)
+
+theorem affine_frame_scalar_bounds_of_rates {a b k q ks qs t p : ℝ}
+    (ha : 1<a) (ht : t∈Icc (1/2:ℝ) 2) (ht₁ : t≠1) (hp : p∈Icc a b)
+    (hStartK : k<cyclicRatio a t) (hStartQ : scalarEnvelope a q<cyclicRatio a t)
+    (hRates : ∀ x∈Icc a b,
+      0<affineScalarQ a q qs x ∧
+      normalizedCyclicB x t<2 ∧ scalarEnvelopeRoot x (affineScalarQ a q qs x)<1 ∧
+      ks≤scaledCyclicExponentRate x t ∧
+      scaledEnvelopeExponentRate x (affineScalarQ a q qs x) qs≤scaledCyclicExponentRate x t) :
+    affineFrameK a k ks p<cyclicConstant p ∧ scalarEnvelope p (affineScalarQ a q qs p)<cyclicConstant p := by
+  have ht₀ : 0<t := (by norm_num : (0:ℝ)<1/2).trans_le ht.1
+  have hx₀ {x : ℝ} (hx : x∈Icc a b) : 0<x := (zero_lt_one.trans ha).trans_le hx.1
+  have hR (x : ℝ) (hx : x∈Icc a b) :=
+    hasDerivAt_cyclicRatio_exponent (hx₀ hx).ne' ht₀ ht₁ (hRates x hx).2.1.ne
+  have hE (x : ℝ) (hx : x∈Icc a b) :=
+    hasDerivAt_affineEnvelope (hx₀ hx).ne' (hRates x hx).1 (hRates x hx).2.2.1.ne
+  have hK (x : ℝ) (hx : x∈Icc a b) : HasDerivAt (affineFrameK a k ks) (ks/x^2) x := by
+    convert hasDerivAt_affine_inverse (a:=a) (c:=k) (s:=-ks) (hx₀ hx).ne' using 1
+    · funext y
+      unfold affineFrameK
+      ring
+    · ring
+  have baseK : 0<cyclicRatio a t-affineFrameK a k ks a := by
+    simpa [affineFrameK] using sub_pos.mpr hStartK
+  have baseQ : 0<cyclicRatio a t-scalarEnvelope a (affineScalarQ a q qs a) := by
+    simpa [affineScalarQ] using sub_pos.mpr hStartQ
+  have stepK (x : ℝ) (hx : x∈Icc a b) :
+      HasDerivAt (fun y ↦ cyclicRatio y t-affineFrameK a k ks y)
+        ((scaledCyclicExponentRate x t-ks)/x^2) x := by
+    rw [sub_div]
+    exact (hR x hx).sub (hK x hx)
+  have stepQ (x : ℝ) (hx : x∈Icc a b) :
+      HasDerivAt (fun y ↦ cyclicRatio y t-scalarEnvelope y (affineScalarQ a q qs y))
+        ((scaledCyclicExponentRate x t-scaledEnvelopeExponentRate x (affineScalarQ a q qs x) qs)/x^2) x := by
+    rw [sub_div]
+    exact (hR x hx).sub (hE x hx)
+  have K := strict_positive_of_nonnegative_rate hp baseK stepK (fun x hx ↦
+    div_nonneg (sub_nonneg.mpr (hRates x hx).2.2.2.1) (sq_nonneg x))
+  have Q := strict_positive_of_nonnegative_rate hp baseQ stepQ (fun x hx ↦
+    div_nonneg (sub_nonneg.mpr (hRates x hx).2.2.2.2) (sq_nonneg x))
+  have hC := cyclicRatio_le_constant (ha.trans_le hp.1) ht
+  exact ⟨(sub_pos.mp K).trans_le hC,(sub_pos.mp Q).trans_le hC⟩
+
+
+end HlawkaSchatten.MiddlePrimal
+
+end
+
+section
+
+open scoped BigOperators
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+def logScale : ℕ := 10^32
+
+private theorem logScale_pos : 0<logScale := by decide
+
+private theorem logScale_real_pos : 0<(logScale:ℝ) := by exact_mod_cast logScale_pos
+
+def ceilDiv (a b : ℕ) : ℕ := (a+b-1)/b
+
+private theorem le_ceilDiv_mul (a b : ℕ) (hb : 0<b) : a≤ceilDiv a b*b := by
+  have h₁ := Nat.mod_lt (a+b-1) hb
+  have h₂ := Nat.mod_add_div' (a+b-1) b
+  unfold ceilDiv
+  omega
+
+private theorem floorDiv_real (a b : ℕ) (hb : 0<b) :
+    ((a/b:ℕ):ℝ)≤(a:ℝ)/b := by
+  rw [le_div_iff₀ (show (0:ℝ)<b by exact_mod_cast hb)]
+  exact_mod_cast Nat.div_mul_le_self a b
+
+private theorem ceilDiv_real (a b : ℕ) (hb : 0<b) :
+    (a:ℝ)/b≤(ceilDiv a b:ℝ) := by
+  rw [div_le_iff₀ (show (0:ℝ)<b by exact_mod_cast hb)]
+  exact_mod_cast le_ceilDiv_mul a b hb
+
+private noncomputable abbrev logScaled (a : ℕ) : ℝ := (a:ℝ)/logScale
+
+private theorem scaledFloor (a b : ℕ) (hb : 0<b) :
+    logScaled (a*logScale/b)≤(a:ℝ)/b := by
+  calc
+    _ ≤ (((a*logScale:ℕ):ℝ)/b)/logScale :=
+      div_le_div_of_nonneg_right (floorDiv_real (a*logScale) b hb) logScale_real_pos.le
+    _ = _ := by push_cast; field_simp [logScale_real_pos.ne']
+
+private theorem scaledCeil (a b : ℕ) (hb : 0<b) :
+    (a:ℝ)/b≤logScaled (ceilDiv (a*logScale) b) := by
+  calc
+    _ = (((a*logScale:ℕ):ℝ)/b)/logScale := by
+      push_cast
+      field_simp [logScale_real_pos.ne']
+    _ ≤ _ := div_le_div_of_nonneg_right (ceilDiv_real (a*logScale) b hb) logScale_real_pos.le
+
+private theorem scaledFloorMul (a b : ℕ) :
+    logScaled (a*b/logScale)≤logScaled a*logScaled b := by
+  calc
+    _ ≤ (((a*b:ℕ):ℝ)/logScale)/logScale :=
+      div_le_div_of_nonneg_right (floorDiv_real (a*b) logScale logScale_pos) logScale_real_pos.le
+    _ = _ := by push_cast; ring
+
+private theorem scaledCeilMul (a b : ℕ) :
+    logScaled a*logScaled b≤logScaled (ceilDiv (a*b) logScale) := by
+  calc
+    _ = (((a*b:ℕ):ℝ)/logScale)/logScale := by push_cast; ring
+    _ ≤ _ := div_le_div_of_nonneg_right (ceilDiv_real (a*b) logScale logScale_pos) logScale_real_pos.le
+
+def lowerLogPower (a b : ℕ) : ℕ → ℕ
+  | 0 => a
+  | n+1 => lowerLogPower a b n*b/logScale
+
+def upperLogPower (a b : ℕ) : ℕ → ℕ
+  | 0 => a
+  | n+1 => ceilDiv (upperLogPower a b n*b) logScale
+
+private theorem lowerLogPower_sound {a b : ℕ} {r : ℝ} (hr : 0≤r)
+    (ha : logScaled a≤r) (hb : logScaled b≤r^2) (j : ℕ) :
+    logScaled (lowerLogPower a b j)≤r^(2*j+1) := by
+  induction j with
+  | zero => simpa [lowerLogPower] using ha
+  | succ j ih =>
+    rw [lowerLogPower,show 2*(j+1)+1=(2*j+1)+2 by omega,pow_add]
+    exact (scaledFloorMul _ _).trans (mul_le_mul ih hb (by positivity) (by positivity))
+
+private theorem upperLogPower_sound {a b : ℕ} {r : ℝ} (hr : 0≤r)
+    (ha : r≤logScaled a) (hb : r^2≤logScaled b) (j : ℕ) :
+    r^(2*j+1)≤logScaled (upperLogPower a b j) := by
+  induction j with
+  | zero => simpa [upperLogPower] using ha
+  | succ j ih =>
+    rw [upperLogPower,show 2*(j+1)+1=(2*j+1)+2 by omega,pow_add]
+    exact (mul_le_mul ih hb (by positivity) (by positivity)).trans (scaledCeilMul _ _)
+
+private theorem logTerm_floor (a b : ℕ) (hb : 0<b) :
+    logScaled (2*a/b)≤2*logScaled a/b := by
+  calc
+    _ ≤ (((2*a:ℕ):ℝ)/b)/logScale :=
+      div_le_div_of_nonneg_right (floorDiv_real (2*a) b hb) logScale_real_pos.le
+    _ = _ := by push_cast; ring
+
+private theorem logTerm_ceil (m a b : ℕ) (hb : 0<b) :
+    (m:ℝ)*logScaled a/b≤logScaled (ceilDiv (m*a) b) := by
+  calc
+    _ = (((m*a:ℕ):ℝ)/b)/logScale := by push_cast; ring
+    _ ≤ _ := div_le_div_of_nonneg_right (ceilDiv_real (m*a) b hb) logScale_real_pos.le
+
+def normalizedLogBoundsWithTerms (n a b : ℕ) : ℕ × ℕ :=
+  let lo := (a-b)*logScale/(a+b)
+  let hi := ceilDiv ((a-b)*logScale) (a+b)
+  let loSq := lo*lo/logScale
+  let hiSq := ceilDiv (hi*hi) logScale
+  (∑ j ∈ Finset.range n, 2*lowerLogPower lo loSq j/(2*j+1),
+   (∑ j ∈ Finset.range n, ceilDiv (2*upperLogPower hi hiSq j) (2*j+1))+
+           ceilDiv (9*upperLogPower hi hiSq n) 4)
+
+theorem normalizedLogBoundsWithTerms_sound (n a b : ℕ) (hb : 0<b) (hba : b≤a) (hab : a≤2*b) :
+    logScaled (normalizedLogBoundsWithTerms n a b).1≤Real.log ((a:ℝ)/b) ∧
+      Real.log ((a:ℝ)/b)≤logScaled (normalizedLogBoundsWithTerms n a b).2 := by
+  let r := ((a-b:ℕ):ℝ)/((a+b:ℕ):ℝ)
+  let lo := (a-b)*logScale/(a+b)
+  let hi := ceilDiv ((a-b)*logScale) (a+b)
+  let ls := lo*lo/logScale
+  let us := ceilDiv (hi*hi) logScale
+  have hab_pos : 0<a+b := by omega
+  have hr : 0≤r := by dsimp [r]; positivity
+  have hA : (a:ℝ)≤2*(b:ℝ) := by exact_mod_cast hab
+  have hB : (0:ℝ)<b := by exact_mod_cast hb
+  have hA₀ : 0<(a:ℝ) := by exact_mod_cast (hb.trans_le hba)
+  have hr₃ : r≤1/3 := by
+    dsimp [r]
+    rw [Nat.cast_sub hba,Nat.cast_add,div_le_iff₀ (add_pos hA₀ hB)]
+    linarith only [hA]
+  have hr₁ : r<1 := hr₃.trans_lt (by norm_num)
+  have hratio : (1+r)/(1-r)=(a:ℝ)/b := by
+    dsimp [r]
+    rw [Nat.cast_sub hba,Nat.cast_add]
+    field_simp [hB.ne']
+    <;> ring
+  have hlo : logScaled lo≤r := scaledFloor _ _ hab_pos
+  have hhi : r≤logScaled hi := scaledCeil _ _ hab_pos
+  have hls : logScaled ls≤r^2 := by
+    rw [pow_two]
+    exact (scaledFloorMul lo lo).trans (mul_le_mul hlo hlo (by positivity) hr)
+  have hus : r^2≤logScaled us := by
+    rw [pow_two]
+    exact (mul_le_mul hhi hhi hr (by positivity)).trans (scaledCeilMul hi hi)
+  have hLo (j : ℕ) : logScaled (2*lowerLogPower lo ls j/(2*j+1))≤
+      2*(r^(2*j+1))/((2*j+1:ℕ):ℝ) := by
+    exact (logTerm_floor _ _ (by omega)).trans
+      (div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left (lowerLogPower_sound hr hlo hls j)
+        (by norm_num)) (by positivity))
+  have hHi (j : ℕ) : 2*(r^(2*j+1))/((2*j+1:ℕ):ℝ)≤
+      logScaled (ceilDiv (2*upperLogPower hi us j) (2*j+1)) := by
+    refine (div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left
+      (upperLogPower_sound hr hhi hus j) (by norm_num)) (by positivity)).trans ?_
+    exact logTerm_ceil 2 _ _ (by omega)
+  have hmainder : 2*(r^(2*n+1)/(1-r^2))≤logScaled (ceilDiv (9*upperLogPower hi us n) 4) := by
+    have hrsq : r^2≤(1/3:ℝ)^2 := by gcongr
+    have hn : 0<1-r^2 := by linarith only [hrsq]
+    have hp : 0≤r^(2*n+1) := pow_nonneg hr _
+    have hf : (2:ℝ)/(1-r^2)≤9/4 := by
+      rw [div_le_iff₀ hn]
+      linarith only [hrsq]
+    have hrat : 2*(r^(2*n+1)/(1-r^2)) ≤ 9*r^(2*n+1)/4 := by
+      calc
+        _ = (2/(1-r^2))*r^(2*n+1) := by ring
+        _ ≤ (9/4)*r^(2*n+1) := mul_le_mul_of_nonneg_right hf hp
+        _ = _ := by ring
+    refine hrat.trans ((div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left
+      (upperLogPower_sound hr hhi hus n) (by norm_num)) (by norm_num)).trans ?_)
+    exact logTerm_ceil 9 _ 4 (by decide)
+  have C₁ := Real.sum_range_le_log_div hr hr₁ n
+  have C₂ := Real.log_div_le_sum_range_add hr hr₁ n
+  rw [hratio] at C₁ C₂
+  have H₁ := Finset.sum_le_sum (s:=Finset.range n) fun j _ => hLo j
+  have H₂ := Finset.sum_le_sum (s:=Finset.range n) fun j _ => hHi j
+  simp only [logScaled,← Finset.sum_div,← Nat.cast_sum] at H₁ H₂
+  push_cast at H₁ H₂
+  have C (j : ℕ) : 2*r^(2*j+1)/(2*(j:ℝ)+1)=2*(r^(2*j+1)/(2*(j:ℝ)+1)) := by ring
+  simp_rw [C,← Finset.mul_sum] at H₁ H₂
+  constructor
+  · change logScaled (∑ j ∈ Finset.range n,2*lowerLogPower lo ls j/(2*j+1))≤_
+    simp only [logScaled,Nat.cast_sum]
+    linarith only [H₁,C₁]
+  · change _≤logScaled ((∑ j ∈ Finset.range n,ceilDiv (2*upperLogPower hi us j) (2*j+1))+
+        ceilDiv (9*upperLogPower hi us n) 4)
+    simp only [logScaled,Nat.cast_add,add_div,Nat.cast_sum] at hmainder ⊢
+    linarith only [H₂,C₂,hmainder]
+
+def normalizedLogBounds : ℕ → ℕ → ℕ × ℕ := normalizedLogBoundsWithTerms 22
+
+theorem normalizedLogBounds_sound (a b : ℕ) (hb : 0<b) (hba : b≤a) (hab : a≤2*b) :
+    logScaled (normalizedLogBounds a b).1≤Real.log ((a:ℝ)/b) ∧
+      Real.log ((a:ℝ)/b)≤logScaled (normalizedLogBounds a b).2 :=
+  normalizedLogBoundsWithTerms_sound 22 a b hb hba hab
+
+
+end HlawkaSchatten.Threshold
+
+end
+
+section
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+structure LogWitness where
+  num : ℕ
+  den : ℕ
+  shift : ℤ
+
+def LogWitness.rational (a : LogWitness) : ℚ := (a.num:ℚ)/a.den*(2:ℚ)^a.shift
+
+def LogWitness.Valid (a : LogWitness) (x : ℚ) : Prop :=
+  0<a.den ∧ a.den≤a.num ∧ a.num≤2*a.den ∧ x=a.rational
+
+instance (a : LogWitness) (x : ℚ) : Decidable (a.Valid x) := by
+  unfold LogWitness.Valid
+  infer_instance
+
+private def logTwoIntegerBounds : ℕ × ℕ :=
+  (69314718055994530941721528616600,69314718055994530941797688462369)
+
+private theorem exact_log_two_bounds : normalizedLogBounds 2 1=logTwoIntegerBounds := by
+  decide +kernel
+
+def LogWitness.bounds (a : LogWitness) : ℤ × ℤ :=
+  let l := normalizedLogBounds a.num a.den
+  let base := logTwoIntegerBounds
+  if 0≤a.shift then
+    (l.1+a.shift*base.1,l.2+a.shift*base.2)
+  else (l.1+a.shift*base.2,l.2+a.shift*base.1)
+
+private theorem LogWitness.real_eq {a : LogWitness} {x : ℚ} (ha : a.Valid x) :
+    (x:ℝ)=(a.num:ℝ)/a.den*(2:ℝ)^a.shift := by
+  rw [ha.2.2.2]
+  simp [LogWitness.rational]
+
+theorem LogWitness.real_pos {a : LogWitness} {x : ℚ} (ha : a.Valid x) : 0<(x:ℝ) := by
+  rw [LogWitness.real_eq ha]
+  have hn : 0<a.num := ha.1.trans_le ha.2.1
+  have hn' : 0<(a.num:ℝ) := by exact_mod_cast hn
+  have hd' : 0<(a.den:ℝ) := by exact_mod_cast ha.1
+  exact mul_pos (div_pos hn' hd') (zpow_pos (by norm_num) _)
+
+theorem LogWitness.sound {a : LogWitness} {x : ℚ} (ha : a.Valid x) :
+    (a.bounds.1:ℝ)/logScale≤Real.log (x:ℝ) ∧
+      Real.log (x:ℝ)≤(a.bounds.2:ℝ)/logScale := by
+  have hb := normalizedLogBounds_sound a.num a.den ha.1 ha.2.1 ha.2.2.1
+  have ht := normalizedLogBounds_sound 2 1 (by decide) (by decide) (by decide)
+  rw [exact_log_two_bounds] at ht
+  norm_num at ht
+  have hn : (0:ℝ)<a.num := by exact_mod_cast (ha.1.trans_le ha.2.1)
+  have hd : (0:ℝ)<a.den := by exact_mod_cast ha.1
+  rw [LogWitness.real_eq ha,Real.log_mul (div_pos hn hd).ne' (zpow_pos (by norm_num : (0:ℝ)<2) _).ne',
+    Real.log_zpow]
+  by_cases h : 0≤a.shift
+  · rw [LogWitness.bounds,if_pos h]
+    push_cast
+    simp only [add_div,mul_div_assoc]
+    have hE : (0:ℝ)≤a.shift := by exact_mod_cast h
+    exact ⟨add_le_add hb.1 (mul_le_mul_of_nonneg_left ht.1 hE),
+      add_le_add hb.2 (mul_le_mul_of_nonneg_left ht.2 hE)⟩
+  · rw [LogWitness.bounds,if_neg h]
+    push_cast
+    simp only [add_div,mul_div_assoc]
+    have hE : (a.shift:ℝ)≤0 := by exact_mod_cast (le_of_not_ge h)
+    exact ⟨add_le_add hb.1 (mul_le_mul_of_nonpos_left ht.2 hE),
+      add_le_add hb.2 (mul_le_mul_of_nonpos_left ht.1 hE)⟩
+
+private theorem scale_pos : (0:ℝ)<logScale := by norm_num [logScale]
+
+theorem rational_rpow_upper {x y p : ℚ} (a b : LogWitness)
+    (ha : a.Valid x) (hb : b.Valid y) (hp : 0≤p)
+    (test : (p:ℚ)*(a.bounds.2:ℚ)≤(b.bounds.1:ℚ)) :
+    (x:ℝ)^(p:ℝ)≤(y:ℝ) := by
+  have hp' : (0:ℝ)≤p := by exact_mod_cast hp
+  have htest : (p:ℝ)*(a.bounds.2:ℝ)≤(b.bounds.1:ℝ) := by exact_mod_cast test
+  have hs := div_le_div_of_nonneg_right htest scale_pos.le
+  rw [mul_div_assoc] at hs
+  apply (Real.log_le_log_iff (Real.rpow_pos_of_pos (LogWitness.real_pos ha) _) (LogWitness.real_pos hb)).mp
+  rw [Real.log_rpow (LogWitness.real_pos ha)]
+  exact ((mul_le_mul_of_nonneg_left (LogWitness.sound ha).2 hp').trans hs).trans (LogWitness.sound hb).1
+
+theorem rational_rpow_lower {x y p : ℚ} (a b : LogWitness)
+    (ha : a.Valid x) (hb : b.Valid y) (hp : 0≤p)
+    (test : (b.bounds.2:ℚ)≤(p:ℚ)*(a.bounds.1:ℚ)) :
+    (y:ℝ)≤(x:ℝ)^(p:ℝ) := by
+  have hp' : (0:ℝ)≤p := by exact_mod_cast hp
+  have htest : (b.bounds.2:ℝ)≤(p:ℝ)*(a.bounds.1:ℝ) := by exact_mod_cast test
+  have hs := div_le_div_of_nonneg_right htest scale_pos.le
+  rw [mul_div_assoc] at hs
+  apply (Real.log_le_log_iff (LogWitness.real_pos hb) (Real.rpow_pos_of_pos (LogWitness.real_pos ha) _)).mp
+  rw [Real.log_rpow (LogWitness.real_pos ha)]
+  exact ((LogWitness.sound hb).2.trans hs).trans (mul_le_mul_of_nonneg_left (LogWitness.sound ha).1 hp')
+
+
+end HlawkaSchatten.Threshold
+
+end
+
+section
+
+open scoped BigOperators
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+structure RatInterval where
+  lo : ℚ
+  hi : ℚ
+
+def RatInterval.Contains (I : RatInterval) (x : ℝ) : Prop := (I.lo:ℝ)≤x ∧ x≤(I.hi:ℝ)
+
+def RatInterval.scale (b : ℚ) (I : RatInterval) : RatInterval :=
+  if 0≤b then ⟨b*I.lo,b*I.hi⟩ else ⟨b*I.hi,b*I.lo⟩
+
+def RatInterval.sum {ι : Type*} [Fintype ι] (F : ι → RatInterval) : RatInterval :=
+  ⟨∑ i,(F i).lo,∑ i,(F i).hi⟩
+
+def RatInterval.absUpper (I : RatInterval) : ℚ := max (-I.lo) I.hi
+
+theorem RatInterval.contains_scale {x : ℝ} {I : RatInterval} (h : I.Contains x) (b : ℚ) :
+    (I.scale b).Contains ((b:ℝ)*x) := by
+  unfold RatInterval.Contains RatInterval.scale
+  by_cases H : 0≤b
+  · rw [if_pos H]
+    have H' : (0:ℝ)≤b := by exact_mod_cast H
+    simp only [Rat.cast_mul]
+    exact ⟨mul_le_mul_of_nonneg_left h.1 H',mul_le_mul_of_nonneg_left h.2 H'⟩
+  · rw [if_neg H]
+    have H' : (b:ℝ)≤0 := by exact_mod_cast (le_of_not_ge H)
+    simp only [Rat.cast_mul]
+    exact ⟨mul_le_mul_of_nonpos_left h.2 H',mul_le_mul_of_nonpos_left h.1 H'⟩
+
+theorem RatInterval.contains_sum {ι : Type*} [Fintype ι] {F : ι → RatInterval} {f : ι → ℝ}
+    (h : ∀ i,(F i).Contains (f i)) : (RatInterval.sum F).Contains (∑ i,f i) := by
+  unfold RatInterval.sum RatInterval.Contains
+  simp only [Rat.cast_sum]
+  exact ⟨Finset.sum_le_sum fun i _ => (h i).1,Finset.sum_le_sum fun i _ => (h i).2⟩
+
+theorem RatInterval.abs_le_upper {x : ℝ} {I : RatInterval} (h : I.Contains x) :
+    |x|≤(I.absUpper:ℝ) := by
+  have h₁ : -I.lo≤I.absUpper := le_max_left _ _
+  have h₂ : I.hi≤I.absUpper := le_max_right _ _
+  have hL : -(I.lo:ℝ)≤(I.absUpper:ℝ) := by exact_mod_cast h₁
+  have hR : (I.hi:ℝ)≤(I.absUpper:ℝ) := by exact_mod_cast h₂
+  exact abs_le.mpr ⟨(neg_le_neg hL).trans_eq (neg_neg _)|>.trans h.1,h.2.trans hR⟩
+
+
+end HlawkaSchatten.Threshold
+
+end
+
+section
+
+open scoped BigOperators
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+structure PowerIntervalCertificate where
+  values : RatInterval
+  argumentLog : LogWitness
+  lowerLog : LogWitness
+  upperLog : LogWitness
+
+def lowerPowerExponent (x lo hi : ℚ) : ℚ := if x≤1 then hi else lo
+def upperPowerExponent (x lo hi : ℚ) : ℚ := if x≤1 then lo else hi
+
+def PowerIntervalCertificate.Valid (c : PowerIntervalCertificate) (x lo hi : ℚ) : Prop :=
+  if x=0 then c.values.lo≤0 ∧ 0≤c.values.hi
+  else c.argumentLog.Valid x ∧ c.upperLog.Valid c.values.hi ∧
+    upperPowerExponent x lo hi*(c.argumentLog.bounds.2:ℚ)≤(c.upperLog.bounds.1:ℚ) ∧
+    (c.values.lo≤0 ∨ c.lowerLog.Valid c.values.lo ∧
+      (c.lowerLog.bounds.2:ℚ)≤lowerPowerExponent x lo hi*(c.argumentLog.bounds.1:ℚ))
+
+instance (c : PowerIntervalCertificate) (x lo hi : ℚ) : Decidable (c.Valid x lo hi) := by
+  unfold PowerIntervalCertificate.Valid
+  split <;> infer_instance
+
+theorem PowerIntervalCertificate.sound {c : PowerIntervalCertificate} {x lo hi : ℚ}
+    (hc : c.Valid x lo hi) (hlo : 0<lo) {q : ℝ} (hl : (lo:ℝ)≤q) (hh : q≤(hi:ℝ)) :
+    c.values.Contains ((x:ℝ)^q) := by
+  have hLo : (0:ℝ)<lo := by exact_mod_cast hlo
+  have hq := hLo.trans_le hl
+  have hHi : (0:ℝ)<hi := hq.trans_le hh
+  by_cases hzero : x=0
+  · rw [PowerIntervalCertificate.Valid,if_pos hzero] at hc
+    rw [hzero,Rat.cast_zero,Real.zero_rpow hq.ne']
+    exact ⟨by exact_mod_cast hc.1,by exact_mod_cast hc.2⟩
+  rw [PowerIntervalCertificate.Valid,if_neg hzero] at hc
+  obtain ⟨ha,hb,hhigh,hlow⟩ := hc
+  have hpos := LogWitness.real_pos ha
+  have hplo : 0≤lowerPowerExponent x lo hi := by
+    unfold lowerPowerExponent
+    split
+    · exact_mod_cast hHi.le
+    · exact hlo.le
+  have hphi : 0≤upperPowerExponent x lo hi := by
+    unfold upperPowerExponent
+    split
+    · exact hlo.le
+    · exact_mod_cast hHi.le
+  have hleft : (x:ℝ)^((lowerPowerExponent x lo hi):ℝ)≤(x:ℝ)^q := by
+    unfold lowerPowerExponent
+    split
+    · have h : (x:ℝ)≤1 := by exact_mod_cast ‹x≤1›
+      exact Real.rpow_le_rpow_of_exponent_ge' hpos.le h hq.le hh
+    · have h : (1:ℝ)≤x := by exact_mod_cast (le_of_not_ge ‹¬x≤1›)
+      exact Real.rpow_le_rpow_of_exponent_le h hl
+  have hright : (x:ℝ)^q≤(x:ℝ)^((upperPowerExponent x lo hi):ℝ) := by
+    unfold upperPowerExponent
+    split
+    · have h : (x:ℝ)≤1 := by exact_mod_cast ‹x≤1›
+      exact Real.rpow_le_rpow_of_exponent_ge' hpos.le h hLo.le hl
+    · have h : (1:ℝ)≤x := by exact_mod_cast (le_of_not_ge ‹¬x≤1›)
+      exact Real.rpow_le_rpow_of_exponent_le h hh
+  refine ⟨?_,hright.trans (rational_rpow_upper _ _ ha hb hphi hhigh)⟩
+  rcases hlow with h | ⟨h,test⟩
+  · exact (show (c.values.lo:ℝ)≤0 by exact_mod_cast h).trans (Real.rpow_nonneg hpos.le _)
+  · exact (rational_rpow_lower _ _ ha h hplo test).trans hleft
+
+
+end HlawkaSchatten.Threshold
+
+end
+
+section
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+def RatInterval.point (a : ℚ) : RatInterval := ⟨a,a⟩
+def RatInterval.add (a b : RatInterval) : RatInterval := ⟨a.lo+b.lo,a.hi+b.hi⟩
+def RatInterval.sub (a b : RatInterval) : RatInterval := ⟨a.lo-b.hi,a.hi-b.lo⟩
+def RatInterval.mulNonneg (a b : RatInterval) : RatInterval := ⟨a.lo*b.lo,a.hi*b.hi⟩
+def RatInterval.reciprocal (a : RatInterval) : RatInterval := ⟨1/a.hi,1/a.lo⟩
+
+theorem RatInterval.point_contains (a : ℚ) : (RatInterval.point a).Contains (a:ℝ) :=
+  ⟨le_rfl,le_rfl⟩
+
+theorem RatInterval.contains_add {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) : (a.add b).Contains (x+y) := by
+  simp only [RatInterval.add,RatInterval.Contains,Rat.cast_add]
+  exact ⟨add_le_add ha.1 hb.1,add_le_add ha.2 hb.2⟩
+
+theorem RatInterval.contains_sub {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) : (a.sub b).Contains (x-y) := by
+  simp only [RatInterval.sub,RatInterval.Contains,Rat.cast_sub]
+  exact ⟨sub_le_sub ha.1 hb.2,sub_le_sub ha.2 hb.1⟩
+
+def RatInterval.maximum (a b : RatInterval) : RatInterval :=
+  ⟨max a.lo b.lo,max a.hi b.hi⟩
+
+theorem RatInterval.contains_maximum {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) : (a.maximum b).Contains (max x y) := by
+  simp only [RatInterval.maximum,RatInterval.Contains,Rat.cast_max]
+  exact ⟨max_le_max ha.1 hb.1,max_le_max ha.2 hb.2⟩
+
+def RatInterval.absolute (a : RatInterval) : RatInterval :=
+  ⟨max 0 (max a.lo (-a.hi)),a.absUpper⟩
+
+theorem RatInterval.contains_absolute {a : RatInterval} {x : ℝ} (ha : a.Contains x) :
+    a.absolute.Contains |x| := by
+  refine ⟨?_,RatInterval.abs_le_upper ha⟩
+  simp only [RatInterval.absolute,Rat.cast_max,Rat.cast_zero,Rat.cast_neg]
+  exact max_le (abs_nonneg _) (max_le (ha.1.trans (le_abs_self _))
+    ((neg_le_neg ha.2).trans (neg_le_abs _)))
+
+theorem RatInterval.contains_mulNonneg {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) (h₁ : 0≤a.lo) (h₂ : 0≤b.lo) :
+    (a.mulNonneg b).Contains (x*y) := by
+  have h₁' : (0:ℝ)≤a.lo := by exact_mod_cast h₁
+  have h₂' : (0:ℝ)≤b.lo := by exact_mod_cast h₂
+  simp only [RatInterval.mulNonneg,RatInterval.Contains,Rat.cast_mul]
+  exact ⟨mul_le_mul ha.1 hb.1 h₂' (h₁'.trans ha.1),
+    mul_le_mul ha.2 hb.2 (h₂'.trans hb.1) (h₁'.trans (ha.1.trans ha.2))⟩
+
+def RatInterval.mul (a b : RatInterval) : RatInterval :=
+  let lower := b.scale a.lo
+  let upper := b.scale a.hi
+  ⟨min lower.lo upper.lo,max lower.hi upper.hi⟩
+
+theorem RatInterval.contains_mul {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) : (a.mul b).Contains (x*y) := by
+  have lo := RatInterval.contains_scale hb a.lo
+  have hi := RatInterval.contains_scale hb a.hi
+  simp only [RatInterval.mul,RatInterval.Contains,Rat.cast_min,Rat.cast_max] at ⊢
+  rcases le_total 0 y with hy | hy
+  · exact ⟨(min_le_left _ _).trans (lo.1.trans (mul_le_mul_of_nonneg_right ha.1 hy)),
+      (mul_le_mul_of_nonneg_right ha.2 hy).trans (hi.2.trans (le_max_right _ _))⟩
+  · exact ⟨(min_le_right _ _).trans (hi.1.trans (mul_le_mul_of_nonpos_right ha.2 hy)),
+      (mul_le_mul_of_nonpos_right ha.1 hy).trans (lo.2.trans (le_max_left _ _))⟩
+
+theorem RatInterval.contains_reciprocal {a : RatInterval} {x : ℝ}
+    (ha : a.Contains x) (h₁ : 0<a.lo) : a.reciprocal.Contains (1/x) := by
+  have h₁' : (0:ℝ)<a.lo := by exact_mod_cast h₁
+  simp only [RatInterval.reciprocal,RatInterval.Contains,Rat.cast_div,Rat.cast_one]
+  exact ⟨one_div_le_one_div_of_le (h₁'.trans_le ha.1) ha.2,one_div_le_one_div_of_le h₁' ha.1⟩
+
+def RatInterval.divPos (a b : RatInterval) : RatInterval :=
+  a.mul b.reciprocal
+
+theorem RatInterval.contains_divPos {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) (hn : 0<b.lo) :
+    (a.divPos b).Contains (x/y) := by
+  simpa only [RatInterval.divPos,div_eq_mul_inv,one_mul] using
+    RatInterval.contains_mul ha (RatInterval.contains_reciprocal hb hn)
+
+theorem RatInterval.contains_divNonneg {a b : RatInterval} {x y : ℝ}
+    (ha : a.Contains x) (hb : b.Contains y) (h₁ : 0≤a.lo) (h₂ : 0<b.lo)
+    (h₃ : 0≤b.reciprocal.lo) : (a.mulNonneg b.reciprocal).Contains (x/y) := by
+  simpa only [div_eq_mul_inv,one_mul] using
+    RatInterval.contains_mulNonneg ha (RatInterval.contains_reciprocal hb h₂) h₁ h₃
+
+theorem RatInterval.contains_of_endpoints {a b : RatInterval} {x : ℝ}
+    (ha : a.Contains x) (h₁ : b.lo≤a.lo) (h₂ : a.hi≤b.hi) : b.Contains x := by
+  exact ⟨(by exact_mod_cast h₁ : (b.lo:ℝ)≤a.lo).trans ha.1,
+    ha.2.trans (by exact_mod_cast h₂)⟩
+
+theorem RatInterval.contains_rpow_of_certificates {a exponent : RatInterval} {x q : ℝ}
+    (ha : a.Contains x) (he : exponent.Contains q) (hX : 0≤a.lo) (hE : 0<exponent.lo)
+    {left right : PowerIntervalCertificate}
+    (hl : left.Valid a.lo exponent.lo exponent.hi) (hr : right.Valid a.hi exponent.lo exponent.hi) :
+    (⟨left.values.lo,right.values.hi⟩ : RatInterval).Contains (x^q) := by
+  have h0 : (0:ℝ)≤a.lo := by exact_mod_cast hX
+  have h1 : (0:ℝ)<exponent.lo := by exact_mod_cast hE
+  have hq : 0≤q := h1.le.trans he.1
+  have hl' := PowerIntervalCertificate.sound hl hE he.1 he.2
+  have hr' := PowerIntervalCertificate.sound hr hE he.1 he.2
+  exact ⟨hl'.1.trans (Real.rpow_le_rpow h0 ha.1 hq),
+    (Real.rpow_le_rpow (h0.trans ha.1) ha.2 hq).trans hr'.2⟩
+
+
+end HlawkaSchatten.Threshold
+
+end
+
+section
+
+namespace HlawkaSchatten.Threshold
+
+set_option autoImplicit false
+
+def logWitnessFor (x : ℚ) : LogWitness :=
+  if x.num≤0 then ⟨1,1,0⟩ else
+    let a := x.num.natAbs
+    let b := x.den
+    let k := (a.log2:ℤ)-(b.log2:ℤ)
+    let numerator := a <<< (-k).toNat
+    let denominator := b <<< k.toNat
+    if numerator<denominator then ⟨2*numerator,denominator,k-1⟩
+    else ⟨numerator,denominator,k⟩
+
+def packedPowerScale : ℕ := 10^13
+
+def powerIntervalFromScaled (x : ℚ) (data : ℕ × ℕ) : PowerIntervalCertificate :=
+  let lower := (data.1:ℚ)/packedPowerScale
+  let upper := (data.2:ℚ)/packedPowerScale
+  ⟨⟨lower,upper⟩,logWitnessFor x,logWitnessFor lower,logWitnessFor upper⟩
+
+
+end HlawkaSchatten.Threshold
+
+end
+
+section
+
+namespace HlawkaSchatten.Threshold
+
+theorem RatInterval.contains_log_of_witnesses {a out : RatInterval} {x : ℝ}
+    (h : a.Contains x) (wLo wHi : LogWitness) (hLo : wLo.Valid a.lo) (hHi : wHi.Valid a.hi)
+    (bLo : out.lo ≤ (wLo.bounds.1:ℚ)/logScale)
+    (bHi : (wHi.bounds.2:ℚ)/logScale ≤ out.hi) : out.Contains (Real.log x) := by
+  have hPos : 0<x := (LogWitness.real_pos hLo).trans_le h.1
+  have hlo : (out.lo:ℝ) ≤ (wLo.bounds.1:ℝ)/logScale := by exact_mod_cast bLo
+  have hhi : (wHi.bounds.2:ℝ)/logScale ≤ (out.hi:ℝ) := by exact_mod_cast bHi
+  exact ⟨hlo.trans ((LogWitness.sound hLo).1.trans (Real.log_le_log (LogWitness.real_pos hLo) h.1)),
+    (Real.log_le_log hPos h.2).trans ((LogWitness.sound hHi).2.trans hhi)⟩
+
+end HlawkaSchatten.Threshold
+
+end
+
+section
+open HlawkaSchatten.DiagonalConstruction HlawkaSchatten.Threshold Set
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option maxHeartbeats 14000000
+set_option maxRecDepth 12000
+set_option Elab.async false
+
+private theorem anchorFacts :
+    (32779/25000 : ℝ)<cyclicRatio (18/5 : ℝ) (15481/20000 : ℝ) ∧
+    scalarEnvelope (18/5 : ℝ) (16907/25000 : ℝ)<cyclicRatio (18/5 : ℝ) (15481/20000 : ℝ) ∧
+    (368499/500000 : ℝ)*(3:ℝ)^(1/(18/5 : ℝ))≤1 := by
+  let v0 : ℝ := (18/5 : ℝ)
+  have h0 : (⟨(18/5:ℚ), (18/5:ℚ)⟩ : RatInterval).Contains v0 := by simpa [v0,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (18/5:ℚ)
+  let v2 : ℝ := (1 : ℝ)
+  have h2 : (⟨(1:ℚ), (1:ℚ)⟩ : RatInterval).Contains v2 := by simpa [v2,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (1:ℚ)
+  let v4 : ℝ := (2 : ℝ)
+  have h4 : (⟨(2:ℚ), (2:ℚ)⟩ : RatInterval).Contains v4 := by simpa [v4,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (2:ℚ)
+  let v6 : ℝ := (3 : ℝ)
+  have h6 : (⟨(3:ℚ), (3:ℚ)⟩ : RatInterval).Contains v6 := by simpa [v6,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (3:ℚ)
+  let v8 : ℝ := (15481/20000 : ℝ)
+  have h8 : (⟨(15481/20000:ℚ), (15481/20000:ℚ)⟩ : RatInterval).Contains v8 := by simpa [v8,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (15481/20000:ℚ)
+  let v10 : ℝ := (4519/20000 : ℝ)
+  have h10 : (⟨(4519/20000:ℚ), (4519/20000:ℚ)⟩ : RatInterval).Contains v10 := by simpa [v10,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (4519/20000:ℚ)
+  let v12 : ℝ := (24519/20000 : ℝ)
+  have h12 : (⟨(24519/20000:ℚ), (24519/20000:ℚ)⟩ : RatInterval).Contains v12 := by simpa [v12,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (24519/20000:ℚ)
+  let v14 : ℝ := 1/v0
+  have h14 : (⟨(5/18:ℚ), (5/18:ℚ)⟩ : RatInterval).Contains v14 := RatInterval.contains_of_endpoints (RatInterval.contains_reciprocal h0 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v16 : ℝ := (16907/25000 : ℝ)
+  have h16 : (⟨(16907/25000:ℚ), (16907/25000:ℚ)⟩ : RatInterval).Contains v16 := by simpa [v16,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (16907/25000:ℚ)
+  let v18 : ℝ := v8 ^ v0
+  have h18 : (⟨(1988558896233/5000000000000:ℚ), (3977117792469/10000000000000:ℚ)⟩ : RatInterval).Contains v18 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (15481/20000:ℚ) (3977117792466,3977117792469)) (right:=powerIntervalFromScaled (15481/20000:ℚ) (3977117792466,3977117792469)) h8 h0 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v20 : ℝ := v10 ^ v0
+  have h20 : (⟨(23627319209/5000000000000:ℚ), (47254638421/10000000000000:ℚ)⟩ : RatInterval).Contains v20 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (4519/20000:ℚ) (47254638418,47254638421)) (right:=powerIntervalFromScaled (4519/20000:ℚ) (47254638418,47254638421)) h10 h0 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v22 : ℝ := v4 ^ v0
+  have h22 : (⟨(12125732532083/1000000000000:ℚ), (121257325320833/10000000000000:ℚ)⟩ : RatInterval).Contains v22 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (2:ℚ) (121257325320830,121257325320833)) (right:=powerIntervalFromScaled (2:ℚ) (121257325320830,121257325320833)) h4 h0 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v24 : ℝ := v16 ^ v0
+  have h24 : (⟨(2445994962909/10000000000000:ℚ), (76437342591/312500000000:ℚ)⟩ : RatInterval).Contains v24 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (16907/25000:ℚ) (2445994962909,2445994962912)) (right:=powerIntervalFromScaled (16907/25000:ℚ) (2445994962909,2445994962912)) h16 h0 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v26 : ℝ := v18 + v4
+  have h26 : (⟨(11988558896233/5000000000000:ℚ), (23977117792469/10000000000000:ℚ)⟩ : RatInterval).Contains v26 := RatInterval.contains_of_endpoints (RatInterval.contains_add h18 h4) (by decide +kernel) (by decide +kernel)
+  let v28 : ℝ := v4 * v20
+  have h28 : (⟨(23627319209/2500000000000:ℚ), (47254638421/5000000000000:ℚ)⟩ : RatInterval).Contains v28 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h4 h20) (by decide +kernel) (by decide +kernel)
+  let v30 : ℝ := v28 + v22
+  have h30 : (⟨(60675917298833/5000000000000:ℚ), (4854073383907/400000000000:ℚ)⟩ : RatInterval).Contains v30 := RatInterval.contains_of_endpoints (RatInterval.contains_add h28 h22) (by decide +kernel) (by decide +kernel)
+  let v32 : ℝ := v2 + v24
+  have h32 : (⟨(12445994962909/10000000000000:ℚ), (388937342591/312500000000:ℚ)⟩ : RatInterval).Contains v32 := RatInterval.contains_of_endpoints (RatInterval.contains_add h2 h24) (by decide +kernel) (by decide +kernel)
+  let v34 : ℝ := v32 / v4
+  have h34 : (⟨(3111498740727/5000000000000:ℚ), (388937342591/625000000000:ℚ)⟩ : RatInterval).Contains v34 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h32 h4 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v36 : ℝ := v26 ^ v14
+  have h36 : (⟨(12749676346219/10000000000000:ℚ), (12749676346223/10000000000000:ℚ)⟩ : RatInterval).Contains v36 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (11988558896233/5000000000000:ℚ) (12749676346219,12749676346222)) (right:=powerIntervalFromScaled (23977117792469/10000000000000:ℚ) (12749676346220,12749676346223)) h26 h14 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v38 : ℝ := v30 ^ v14
+  have h38 : (⟨(20004328842193/10000000000000:ℚ), (5001082210549/2500000000000:ℚ)⟩ : RatInterval).Contains v38 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (60675917298833/5000000000000:ℚ) (20004328842193,20004328842196)) (right:=powerIntervalFromScaled (4854073383907/400000000000:ℚ) (20004328842193,20004328842196)) h30 h14 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v40 : ℝ := v34 ^ v14
+  have h40 : (⟨(4382759885709/5000000000000:ℚ), (8765519771421/10000000000000:ℚ)⟩ : RatInterval).Contains v40 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (3111498740727/5000000000000:ℚ) (8765519771418,8765519771421)) (right:=powerIntervalFromScaled (388937342591/625000000000:ℚ) (8765519771418,8765519771421)) h34 h14 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v42 : ℝ := v38 / v36
+  have h42 : (⟨(7845033983203/5000000000000:ℚ), (3138013593283/2000000000000:ℚ)⟩ : RatInterval).Contains v42 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h38 h36 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v44 : ℝ := v6 ^ v14
+  have h44 : (⟨(3392139394153/2500000000000:ℚ), (2713711515323/2000000000000:ℚ)⟩ : RatInterval).Contains v44 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (3:ℚ) (13568557576612,13568557576615)) (right:=powerIntervalFromScaled (3:ℚ) (13568557576612,13568557576615)) h6 h14 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v46 : ℝ := v44 * v12
+  have h46 : (⟨(16634373161047/10000000000000:ℚ), (4158593290263/2500000000000:ℚ)⟩ : RatInterval).Contains v46 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h44 h12) (by decide +kernel) (by decide +kernel)
+  let v48 : ℝ := v46 / v6
+  have h48 : (⟨(2772395526841/5000000000000:ℚ), (1386197763421/2500000000000:ℚ)⟩ : RatInterval).Contains v48 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h46 h6 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v50 : ℝ := v48 / v36
+  have h50 : (⟨(2174483062593/5000000000000:ℚ), (434896612519/1000000000000:ℚ)⟩ : RatInterval).Contains v50 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h48 h36 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v52 : ℝ := v4 - v42
+  have h52 : (⟨(861986406717/2000000000000:ℚ), (2154966016797/5000000000000:ℚ)⟩ : RatInterval).Contains v52 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h4 h42) (by decide +kernel) (by decide +kernel)
+  let v54 : ℝ := v2 - v40
+  have h54 : (⟨(1234480228579/10000000000000:ℚ), (617240114291/5000000000000:ℚ)⟩ : RatInterval).Contains v54 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h2 h40) (by decide +kernel) (by decide +kernel)
+  let v56 : ℝ := v2 - v50
+  have h56 : (⟨(565103387481/1000000000000:ℚ), (2825516937407/5000000000000:ℚ)⟩ : RatInterval).Contains v56 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h2 h50) (by decide +kernel) (by decide +kernel)
+  let v58 : ℝ := v56 / v52
+  have h58 : (⟨(819478391823/625000000000:ℚ), (6555827134603/5000000000000:ℚ)⟩ : RatInterval).Contains v58 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h56 h52 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v60 : ℝ := v2 - v16
+  have h60 : (⟨(8093/25000:ℚ), (8093/25000:ℚ)⟩ : RatInterval).Contains v60 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h2 h16) (by decide +kernel) (by decide +kernel)
+  let v62 : ℝ := v4 * v54
+  have h62 : (⟨(1234480228579/5000000000000:ℚ), (617240114291/2500000000000:ℚ)⟩ : RatInterval).Contains v62 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h4 h54) (by decide +kernel) (by decide +kernel)
+  let v64 : ℝ := v60 / v62
+  have h64 : (⟨(13111591117657/10000000000000:ℚ), (1311159111769/1000000000000:ℚ)⟩ : RatInterval).Contains v64 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h60 h62 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  have h58Lo : (819478391823/625000000000 : ℝ)≤v58 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h58.1
+  have h64Hi : v64≤(1311159111769/1000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h64.2
+  have h44Hi : v44≤(2713711515323/2000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h44.2
+  rw [cyclicRatio_eq_normalized (by norm_num : (0:ℝ)<(15481/20000 : ℝ))]
+  refine ⟨?_,?_,?_⟩
+  · simpa only [normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, scalarEnvelope, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num] using ((by norm_num : (32779/25000 : ℝ)<(819478391823/625000000000 : ℝ)).trans_le h58Lo)
+  · simpa only [normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, scalarEnvelope, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num] using (h64Hi.trans_lt ((by norm_num : (1311159111769/1000000000000 : ℝ)<(819478391823/625000000000 : ℝ)).trans_le h58Lo))
+  · have H := mul_le_mul_of_nonneg_left h44Hi (by norm_num : (0:ℝ)≤(368499/500000 : ℝ))
+    exact H.trans (by norm_num)
+private theorem rateCell0 (p : ℝ) (ha : (18/5 : ℝ)≤p) (hb : p≤(577/160 : ℝ)) :
+    0<affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p ∧ normalizedCyclicB p (15481/20000 : ℝ)<2 ∧ scalarEnvelopeRoot p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p)<1 ∧
+    (47/10 : ℝ)≤scaledCyclicExponentRate p (15481/20000 : ℝ) ∧
+    scaledEnvelopeExponentRate p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p) (9/5 : ℝ)≤scaledCyclicExponentRate p (15481/20000 : ℝ) := by
+  have hpI : (⟨(18/5:ℚ), (577/160:ℚ)⟩ : RatInterval).Contains p := by simpa [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using And.intro ha hb
+  let v0 : ℝ := (1 : ℝ)
+  have h0 : (⟨(1:ℚ), (1:ℚ)⟩ : RatInterval).Contains v0 := by simpa [v0,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (1:ℚ)
+  let v2 : ℝ := (2 : ℝ)
+  have h2 : (⟨(2:ℚ), (2:ℚ)⟩ : RatInterval).Contains v2 := by simpa [v2,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (2:ℚ)
+  let v4 : ℝ := (3 : ℝ)
+  have h4 : (⟨(3:ℚ), (3:ℚ)⟩ : RatInterval).Contains v4 := by simpa [v4,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (3:ℚ)
+  let v6 : ℝ := (15481/20000 : ℝ)
+  have h6 : (⟨(15481/20000:ℚ), (15481/20000:ℚ)⟩ : RatInterval).Contains v6 := by simpa [v6,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (15481/20000:ℚ)
+  let v8 : ℝ := (4519/20000 : ℝ)
+  have h8 : (⟨(4519/20000:ℚ), (4519/20000:ℚ)⟩ : RatInterval).Contains v8 := by simpa [v8,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (4519/20000:ℚ)
+  let v10 : ℝ := (24519/20000 : ℝ)
+  have h10 : (⟨(24519/20000:ℚ), (24519/20000:ℚ)⟩ : RatInterval).Contains v10 := by simpa [v10,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (24519/20000:ℚ)
+  let v12 : ℝ := 1/p
+  have h12 : (⟨(160/577:ℚ), (5/18:ℚ)⟩ : RatInterval).Contains v12 := RatInterval.contains_of_endpoints (RatInterval.contains_reciprocal hpI (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v14 : ℝ := (16907/25000 : ℝ)
+  have h14 : (⟨(16907/25000:ℚ), (16907/25000:ℚ)⟩ : RatInterval).Contains v14 := by simpa [v14,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (16907/25000:ℚ)
+  let v16 : ℝ := (9/5 : ℝ)
+  have h16 : (⟨(9/5:ℚ), (9/5:ℚ)⟩ : RatInterval).Contains v16 := by simpa [v16,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (9/5:ℚ)
+  let v18 : ℝ := (5/18 : ℝ)
+  have h18 : (⟨(5/18:ℚ), (5/18:ℚ)⟩ : RatInterval).Contains v18 := by simpa [v18,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (5/18:ℚ)
+  let v20 : ℝ := v18 - v12
+  have h20 : (⟨(0:ℚ), (5/10386:ℚ)⟩ : RatInterval).Contains v20 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h18 h12) (by decide +kernel) (by decide +kernel)
+  let v22 : ℝ := v16 * v20
+  have h22 : (⟨(0:ℚ), (4332755633/5000000000000:ℚ)⟩ : RatInterval).Contains v22 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h20) (by decide +kernel) (by decide +kernel)
+  let v24 : ℝ := v14 - v22
+  have h24 : (⟨(3377067244367/5000000000000:ℚ), (16907/25000:ℚ)⟩ : RatInterval).Contains v24 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h14 h22) (by decide +kernel) (by decide +kernel)
+  let v26 : ℝ := v6 ^ p
+  have h26 : (⟨(992689135877/2500000000000:ℚ), (3977117792469/10000000000000:ℚ)⟩ : RatInterval).Contains v26 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (15481/20000:ℚ) (3970756543508,3977117792469)) (right:=powerIntervalFromScaled (15481/20000:ℚ) (3970756543508,3977117792469)) h6 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v28 : ℝ := v8 ^ p
+  have h28 : (⟨(2926085681/625000000000:ℚ), (47254638421/10000000000000:ℚ)⟩ : RatInterval).Contains v28 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (4519/20000:ℚ) (46817370896,47254638421)) (right:=powerIntervalFromScaled (4519/20000:ℚ) (46817370896,47254638421)) h8 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v30 : ℝ := v2 ^ p
+  have h30 : (⟨(12125732532083/1000000000000:ℚ), (121783772158353/10000000000000:ℚ)⟩ : RatInterval).Contains v30 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (2:ℚ) (121257325320830,121783772158353)) (right:=powerIntervalFromScaled (2:ℚ) (121257325320830,121783772158353)) h2 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v32 : ℝ := v24 ^ p
+  have h32 : (⟨(303595799443/1250000000000:ℚ), (76437342591/312500000000:ℚ)⟩ : RatInterval).Contains v32 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (3377067244367/5000000000000:ℚ) (2428766395544,2434730715776)) (right:=powerIntervalFromScaled (16907/25000:ℚ) (2440022602052,2445994962912)) h24 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v34 : ℝ := v26 + v2
+  have h34 : (⟨(5992689135877/2500000000000:ℚ), (23977117792469/10000000000000:ℚ)⟩ : RatInterval).Contains v34 := RatInterval.contains_of_endpoints (RatInterval.contains_add h26 h2) (by decide +kernel) (by decide +kernel)
+  let v36 : ℝ := v2 * v28
+  have h36 : (⟨(2926085681/312500000000:ℚ), (47254638421/5000000000000:ℚ)⟩ : RatInterval).Contains v36 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h28) (by decide +kernel) (by decide +kernel)
+  let v38 : ℝ := v36 + v30
+  have h38 : (⟨(60675480031311/5000000000000:ℚ), (24375656287039/2000000000000:ℚ)⟩ : RatInterval).Contains v38 := RatInterval.contains_of_endpoints (RatInterval.contains_add h36 h30) (by decide +kernel) (by decide +kernel)
+  let v40 : ℝ := v0 + v32
+  have h40 : (⟨(1553595799443/1250000000000:ℚ), (388937342591/312500000000:ℚ)⟩ : RatInterval).Contains v40 := RatInterval.contains_of_endpoints (RatInterval.contains_add h0 h32) (by decide +kernel) (by decide +kernel)
+  let v42 : ℝ := v40 / v2
+  have h42 : (⟨(1553595799443/2500000000000:ℚ), (388937342591/625000000000:ℚ)⟩ : RatInterval).Contains v42 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h40 h2 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v44 : ℝ := v34 ^ v12
+  have h44 : (⟨(6371686056879/5000000000000:ℚ), (12749676346223/10000000000000:ℚ)⟩ : RatInterval).Contains v44 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (5992689135877/2500000000000:ℚ) (12743372113758,12748736658209)) (right:=powerIntervalFromScaled (23977117792469/10000000000000:ℚ) (12744309778410,12749676346223)) h34 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v46 : ℝ := v38 ^ v12
+  have h46 : (⟨(2497533093677/1250000000000:ℚ), (5007099355517/2500000000000:ℚ)⟩ : RatInterval).Contains v46 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (60675480031311/5000000000000:ℚ) (19980264749416,20004288796718)) (right:=powerIntervalFromScaled (24375656287039/2000000000000:ℚ) (20004302664009,20028397422068)) h38 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v48 : ℝ := v42 ^ v12
+  have h48 : (⟨(8762147582257/10000000000000:ℚ), (4383760813277/5000000000000:ℚ)⟩ : RatInterval).Contains v48 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (1553595799443/2500000000000:ℚ) (8762147582257,8764154511818)) (right:=powerIntervalFromScaled (388937342591/625000000000:ℚ) (8765519771418,8767521626554)) h42 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v50 : ℝ := v46 / v44
+  have h50 : (⟨(7835596844517/5000000000000:ℚ), (1571671708499/1000000000000:ℚ)⟩ : RatInterval).Contains v50 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h46 h44 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v52 : ℝ := v4 ^ v12
+  have h52 : (⟨(13561383186659/10000000000000:ℚ), (2713711515323/2000000000000:ℚ)⟩ : RatInterval).Contains v52 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (3:ℚ) (13561383186659,13568557576615)) (right:=powerIntervalFromScaled (3:ℚ) (13561383186659,13568557576615)) h4 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v54 : ℝ := v52 * v10
+  have h54 : (⟨(4156394429421/2500000000000:ℚ), (4158593290263/2500000000000:ℚ)⟩ : RatInterval).Contains v54 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h52 h10) (by decide +kernel) (by decide +kernel)
+  let v56 : ℝ := v54 / v4
+  have h56 : (⟨(1385464809807/2500000000000:ℚ), (1386197763421/2500000000000:ℚ)⟩ : RatInterval).Contains v56 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h54 h4 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v58 : ℝ := v56 / v44
+  have h58 : (⟨(4346666604497/10000000000000:ℚ), (271944849261/625000000000:ℚ)⟩ : RatInterval).Contains v58 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h56 h44 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v60 : ℝ := v2 - v50
+  have h60 : (⟨(428328291501/1000000000000:ℚ), (2164403155483/5000000000000:ℚ)⟩ : RatInterval).Contains v60 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h2 h50) (by decide +kernel) (by decide +kernel)
+  let v62 : ℝ := v0 - v48
+  have h62 : (⟨(616239186723/5000000000000:ℚ), (1237852417743/10000000000000:ℚ)⟩ : RatInterval).Contains v62 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h48) (by decide +kernel) (by decide +kernel)
+  let v64 : ℝ := Real.log v6
+  have h64 : (⟨(-2561188079957/10000000000000:ℚ), (-640297019989/2500000000000:ℚ)⟩ : RatInterval).Contains v64 := RatInterval.contains_log_of_witnesses h6 ⟨15481, 10000, -1⟩ ⟨15481, 10000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v66 : ℝ := v26 * v64
+  have h66 : (⟨(-509307334133/5000000000000:ℚ), (-1016985432763/10000000000000:ℚ)⟩ : RatInterval).Contains v66 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h26 h64) (by decide +kernel) (by decide +kernel)
+  let v68 : ℝ := p * v66
+  have h68 : (⟨(-734675829487/2000000000000:ℚ), (-1830573778973/5000000000000:ℚ)⟩ : RatInterval).Contains v68 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h66) (by decide +kernel) (by decide +kernel)
+  let v70 : ℝ := v68 / v34
+  have h70 : (⟨(-306488378101/2000000000000:ℚ), (-19086674583/125000000000:ℚ)⟩ : RatInterval).Contains v70 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h68 h34 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v72 : ℝ := Real.log v34
+  have h72 : (⟨(8742495170529/10000000000000:ℚ), (8745148572411/10000000000000:ℚ)⟩ : RatInterval).Contains v72 := RatInterval.contains_log_of_witnesses h34 ⟨5992689135877, 5000000000000, 1⟩ ⟨23977117792469, 20000000000000, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v74 : ℝ := v70 - v72
+  have h74 : (⟨(-2569397615729/2500000000000:ℚ), (-10269429137169/10000000000000:ℚ)⟩ : RatInterval).Contains v74 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h70 h72) (by decide +kernel) (by decide +kernel)
+  let v76 : ℝ := Real.log v8
+  have h76 : (⟨(-14874415431249/10000000000000:ℚ), (-929650964453/625000000000:ℚ)⟩ : RatInterval).Contains v76 := RatInterval.contains_log_of_witnesses h8 ⟨4519, 2500, -3⟩ ⟨4519, 2500, -3⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v78 : ℝ := v28 * v76
+  have h78 : (⟨(-70288512293/10000000000000:ℚ), (-6963810241/1000000000000:ℚ)⟩ : RatInterval).Contains v78 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h28 h76) (by decide +kernel) (by decide +kernel)
+  let v80 : ℝ := v2 * v78
+  have h80 : (⟨(-70288512293/5000000000000:ℚ), (-6963810241/500000000000:ℚ)⟩ : RatInterval).Contains v80 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h78) (by decide +kernel) (by decide +kernel)
+  let v82 : ℝ := Real.log v2
+  have h82 : (⟨(6931471805599/10000000000000:ℚ), (8664339757/12500000000:ℚ)⟩ : RatInterval).Contains v82 := RatInterval.contains_log_of_witnesses h2 ⟨1, 1, 1⟩ ⟨1, 1, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v84 : ℝ := v30 * v82
+  have h84 : (⟨(84049173168367/10000000000000:ℚ), (21103519577381/2500000000000:ℚ)⟩ : RatInterval).Contains v84 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h30 h82) (by decide +kernel) (by decide +kernel)
+  let v86 : ℝ := v80 + v84
+  have h86 : (⟨(83908596143781/10000000000000:ℚ), (658396891443/78125000000:ℚ)⟩ : RatInterval).Contains v86 := RatInterval.contains_of_endpoints (RatInterval.contains_add h80 h84) (by decide +kernel) (by decide +kernel)
+  let v88 : ℝ := p * v86
+  have h88 : (⟨(302070946117611/10000000000000:ℚ), (303916005090089/10000000000000:ℚ)⟩ : RatInterval).Contains v88 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h86) (by decide +kernel) (by decide +kernel)
+  let v90 : ℝ := v88 / v38
+  have h90 : (⟨(24784641082933/10000000000000:ℚ), (12522192034297/5000000000000:ℚ)⟩ : RatInterval).Contains v90 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h88 h38 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v92 : ℝ := Real.log v38
+  have h92 : (⟨(4992203501329/2000000000000:ℚ), (1250218880279/500000000000:ℚ)⟩ : RatInterval).Contains v92 := RatInterval.contains_log_of_witnesses h38 ⟨60675480031311, 40000000000000, 3⟩ ⟨24375656287039, 16000000000000, 3⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v94 : ℝ := v90 - v92
+  have h94 : (⟨(-219736522647/10000000000000:ℚ), (83366561949/10000000000000:ℚ)⟩ : RatInterval).Contains v94 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h90 h92) (by decide +kernel) (by decide +kernel)
+  let v96 : ℝ := Real.log v4
+  have h96 : (⟨(10986122886681/10000000000000:ℚ), (5493061443341/5000000000000:ℚ)⟩ : RatInterval).Contains v96 := RatInterval.contains_log_of_witnesses h4 ⟨3, 2, 1⟩ ⟨3, 2, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v98 : ℝ := v96 + v74
+  have h98 : (⟨(141706484753/2000000000000:ℚ), (716693749513/10000000000000:ℚ)⟩ : RatInterval).Contains v98 := RatInterval.contains_of_endpoints (RatInterval.contains_add h96 h74) (by decide +kernel) (by decide +kernel)
+  let v100 : ℝ := v58 * v98
+  have h100 : (⟨(153987711229/5000000000000:ℚ), (62368375577/2000000000000:ℚ)⟩ : RatInterval).Contains v100 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h58 h98) (by decide +kernel) (by decide +kernel)
+  let v102 : ℝ := v100 * v60
+  have h102 : (⟨(5276583461/400000000000:ℚ), (67495154451/5000000000000:ℚ)⟩ : RatInterval).Contains v102 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h100 h60) (by decide +kernel) (by decide +kernel)
+  let v104 : ℝ := v0 - v58
+  have h104 : (⟨(353055150739/625000000000:ℚ), (5653333395503/10000000000000:ℚ)⟩ : RatInterval).Contains v104 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h58) (by decide +kernel) (by decide +kernel)
+  let v106 : ℝ := v104 * v50
+  have h106 : (⟨(8852473040227/10000000000000:ℚ), (355407366257/400000000000:ℚ)⟩ : RatInterval).Contains v106 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h104 h50) (by decide +kernel) (by decide +kernel)
+  let v108 : ℝ := v94 - v74
+  have h108 : (⟨(5024846307261/5000000000000:ℚ), (2072191404973/2000000000000:ℚ)⟩ : RatInterval).Contains v108 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h94 h74) (by decide +kernel) (by decide +kernel)
+  let v110 : ℝ := v106 * v108
+  have h110 : (⟨(4448231646631/5000000000000:ℚ), (4602950560137/5000000000000:ℚ)⟩ : RatInterval).Contains v110 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h106 h108) (by decide +kernel) (by decide +kernel)
+  let v112 : ℝ := v102 + v110
+  have h112 : (⟨(9028377879787/10000000000000:ℚ), (1167611428647/1250000000000:ℚ)⟩ : RatInterval).Contains v112 := RatInterval.contains_of_endpoints (RatInterval.contains_add h102 h110) (by decide +kernel) (by decide +kernel)
+  let v114 : ℝ := v60 * v60
+  have h114 : (⟨(1834651253001/10000000000000:ℚ), (936928203893/5000000000000:ℚ)⟩ : RatInterval).Contains v114 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h60 h60) (by decide +kernel) (by decide +kernel)
+  let v116 : ℝ := v112 / v114
+  have h116 : (⟨(24090367442973/5000000000000:ℚ), (25456858391743/5000000000000:ℚ)⟩ : RatInterval).Contains v116 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h112 h114 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v118 : ℝ := Real.log v24
+  have h118 : (⟨(-3924302587721/10000000000000:ℚ), (-3911480875133/10000000000000:ℚ)⟩ : RatInterval).Contains v118 := RatInterval.contains_log_of_witnesses h24 ⟨3377067244367, 2500000000000, -1⟩ ⟨16907, 12500, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v120 : ℝ := v32 * v118
+  have h120 : (⟨(-959882436251/10000000000000:ℚ), (-950007330633/10000000000000:ℚ)⟩ : RatInterval).Contains v120 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h32 h118) (by decide +kernel) (by decide +kernel)
+  let v122 : ℝ := p * v120
+  have h122 : (⟨(-3461576035731/10000000000000:ℚ), (-1710013195139/5000000000000:ℚ)⟩ : RatInterval).Contains v122 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h120) (by decide +kernel) (by decide +kernel)
+  let v124 : ℝ := p - v0
+  have h124 : (⟨(13/5:ℚ), (417/160:ℚ)⟩ : RatInterval).Contains v124 := RatInterval.contains_of_endpoints (RatInterval.contains_sub hpI h0) (by decide +kernel) (by decide +kernel)
+  let v126 : ℝ := v24 ^ v124
+  have h126 : (⟨(898992461431/2500000000000:ℚ), (3616837645519/10000000000000:ℚ)⟩ : RatInterval).Contains v126 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (3377067244367/5000000000000:ℚ) (3595969845724,3604800466791)) (right:=powerIntervalFromScaled (16907/25000:ℚ) (3608006450069,3616837645519)) h24 h124 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v128 : ℝ := v16 * v126
+  have h128 : (⟨(6472745722303/10000000000000:ℚ), (1302061552387/2000000000000:ℚ)⟩ : RatInterval).Contains v128 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h126) (by decide +kernel) (by decide +kernel)
+  let v130 : ℝ := v122 - v128
+  have h130 : (⟨(-4985941898833/5000000000000:ℚ), (-9892772112581/10000000000000:ℚ)⟩ : RatInterval).Contains v130 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h122 h128) (by decide +kernel) (by decide +kernel)
+  let v132 : ℝ := v2 * v42
+  have h132 : (⟨(1553595799443/1250000000000:ℚ), (388937342591/312500000000:ℚ)⟩ : RatInterval).Contains v132 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h42) (by decide +kernel) (by decide +kernel)
+  let v134 : ℝ := v130 / v132
+  have h134 : (⟨(-8023228919357/10000000000000:ℚ), (-7948558666511/10000000000000:ℚ)⟩ : RatInterval).Contains v134 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h130 h132 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v136 : ℝ := Real.log v42
+  have h136 : (⟨(-11892965427/25000000000:ℚ), (-592916740153/1250000000000:ℚ)⟩ : RatInterval).Contains v136 := RatInterval.contains_log_of_witnesses h42 ⟨1553595799443, 1250000000000, -1⟩ ⟨388937342591, 312500000000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v138 : ℝ := v134 - v136
+  have h138 : (⟨(-3279894998133/10000000000000:ℚ), (-3191372495711/10000000000000:ℚ)⟩ : RatInterval).Contains v138 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h134 h136) (by decide +kernel) (by decide +kernel)
+  let v140 : ℝ := v16 * v62
+  have h140 : (⟨(1109230536101/5000000000000:ℚ), (1114067175969/5000000000000:ℚ)⟩ : RatInterval).Contains v140 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h62) (by decide +kernel) (by decide +kernel)
+  let v142 : ℝ := v0 - v24
+  have h142 : (⟨(8093/25000:ℚ), (1622932755633/5000000000000:ℚ)⟩ : RatInterval).Contains v142 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h24) (by decide +kernel) (by decide +kernel)
+  let v144 : ℝ := v142 * v48
+  have h144 : (⟨(88640075479/312500000000:ℚ), (711454901673/2500000000000:ℚ)⟩ : RatInterval).Contains v144 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h142 h48) (by decide +kernel) (by decide +kernel)
+  let v146 : ℝ := v144 * v138
+  have h146 : (⟨(-466699474679/5000000000000:ℚ), (-226306799121/2500000000000:ℚ)⟩ : RatInterval).Contains v146 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h144 h138) (by decide +kernel) (by decide +kernel)
+  let v148 : ℝ := v140 + v146
+  have h148 : (⟨(321265530711/2500000000000:ℚ), (661453577727/5000000000000:ℚ)⟩ : RatInterval).Contains v148 := RatInterval.contains_of_endpoints (RatInterval.contains_add h140 h146) (by decide +kernel) (by decide +kernel)
+  let v150 : ℝ := v62 * v62
+  have h150 : (⟨(151900294101/10000000000000:ℚ), (38306965203/2500000000000:ℚ)⟩ : RatInterval).Contains v150 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h62 h62) (by decide +kernel) (by decide +kernel)
+  let v152 : ℝ := v2 * v150
+  have h152 : (⟨(151900294101/5000000000000:ℚ), (38306965203/1250000000000:ℚ)⟩ : RatInterval).Contains v152 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h150) (by decide +kernel) (by decide +kernel)
+  let v154 : ℝ := v148 / v152
+  have h154 : (⟨(41933043900569/10000000000000:ℚ), (43545246679193/10000000000000:ℚ)⟩ : RatInterval).Contains v154 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h148 h152 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  have h24Lo : (3377067244367/5000000000000 : ℝ)≤v24 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h24.1
+  have h50Hi : v50≤(1571671708499/1000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h50.2
+  have h48Hi : v48≤(4383760813277/5000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h48.2
+  have h116Lo : (24090367442973/5000000000000 : ℝ)≤v116 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h116.1
+  have h154Hi : v154≤(43545246679193/10000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h154.2
+  refine ⟨?_,?_,?_,?_,?_⟩
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using ((by norm_num : (0:ℝ)<(3377067244367/5000000000000 : ℝ)).trans_le h24Lo)
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h50Hi.trans_lt (by norm_num : (1571671708499/1000000000000 : ℝ)<(2:ℝ)))
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h48Hi.trans_lt (by norm_num : (4383760813277/5000000000000 : ℝ)<(1:ℝ)))
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using ((by norm_num : (47/10 : ℝ)≤(24090367442973/5000000000000 : ℝ)).trans h116Lo)
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h154Hi.trans ((by norm_num : (43545246679193/10000000000000 : ℝ)≤(24090367442973/5000000000000 : ℝ)).trans h116Lo))
+private theorem rateCell1 (p : ℝ) (ha : (577/160 : ℝ)≤p) (hb : p≤(289/80 : ℝ)) :
+    0<affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p ∧ normalizedCyclicB p (15481/20000 : ℝ)<2 ∧ scalarEnvelopeRoot p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p)<1 ∧
+    (47/10 : ℝ)≤scaledCyclicExponentRate p (15481/20000 : ℝ) ∧
+    scaledEnvelopeExponentRate p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p) (9/5 : ℝ)≤scaledCyclicExponentRate p (15481/20000 : ℝ) := by
+  have hpI : (⟨(577/160:ℚ), (289/80:ℚ)⟩ : RatInterval).Contains p := by simpa [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using And.intro ha hb
+  let v0 : ℝ := (1 : ℝ)
+  have h0 : (⟨(1:ℚ), (1:ℚ)⟩ : RatInterval).Contains v0 := by simpa [v0,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (1:ℚ)
+  let v2 : ℝ := (2 : ℝ)
+  have h2 : (⟨(2:ℚ), (2:ℚ)⟩ : RatInterval).Contains v2 := by simpa [v2,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (2:ℚ)
+  let v4 : ℝ := (3 : ℝ)
+  have h4 : (⟨(3:ℚ), (3:ℚ)⟩ : RatInterval).Contains v4 := by simpa [v4,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (3:ℚ)
+  let v6 : ℝ := (15481/20000 : ℝ)
+  have h6 : (⟨(15481/20000:ℚ), (15481/20000:ℚ)⟩ : RatInterval).Contains v6 := by simpa [v6,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (15481/20000:ℚ)
+  let v8 : ℝ := (4519/20000 : ℝ)
+  have h8 : (⟨(4519/20000:ℚ), (4519/20000:ℚ)⟩ : RatInterval).Contains v8 := by simpa [v8,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (4519/20000:ℚ)
+  let v10 : ℝ := (24519/20000 : ℝ)
+  have h10 : (⟨(24519/20000:ℚ), (24519/20000:ℚ)⟩ : RatInterval).Contains v10 := by simpa [v10,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (24519/20000:ℚ)
+  let v12 : ℝ := 1/p
+  have h12 : (⟨(80/289:ℚ), (160/577:ℚ)⟩ : RatInterval).Contains v12 := RatInterval.contains_of_endpoints (RatInterval.contains_reciprocal hpI (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v14 : ℝ := (16907/25000 : ℝ)
+  have h14 : (⟨(16907/25000:ℚ), (16907/25000:ℚ)⟩ : RatInterval).Contains v14 := by simpa [v14,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (16907/25000:ℚ)
+  let v16 : ℝ := (9/5 : ℝ)
+  have h16 : (⟨(9/5:ℚ), (9/5:ℚ)⟩ : RatInterval).Contains v16 := by simpa [v16,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (9/5:ℚ)
+  let v18 : ℝ := (5/18 : ℝ)
+  have h18 : (⟨(5/18:ℚ), (5/18:ℚ)⟩ : RatInterval).Contains v18 := by simpa [v18,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (5/18:ℚ)
+  let v20 : ℝ := v18 - v12
+  have h20 : (⟨(5/10386:ℚ), (5/5202:ℚ)⟩ : RatInterval).Contains v20 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h18 h12) (by decide +kernel) (by decide +kernel)
+  let v22 : ℝ := v16 * v20
+  have h22 : (⟨(1733102253/2000000000000:ℚ), (17301038063/10000000000000:ℚ)⟩ : RatInterval).Contains v22 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h20) (by decide +kernel) (by decide +kernel)
+  let v24 : ℝ := v14 - v22
+  have h24 : (⟨(6745498961937/10000000000000:ℚ), (1350826897747/2000000000000:ℚ)⟩ : RatInterval).Contains v24 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h14 h22) (by decide +kernel) (by decide +kernel)
+  let v26 : ℝ := v6 ^ p
+  have h26 : (⟨(3964405469127/10000000000000:ℚ), (3970756543511/10000000000000:ℚ)⟩ : RatInterval).Contains v26 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (15481/20000:ℚ) (3964405469127,3970756543511)) (right:=powerIntervalFromScaled (15481/20000:ℚ) (3964405469127,3970756543511)) h6 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v28 : ℝ := v8 ^ p
+  have h28 : (⟨(46384149599/10000000000000:ℚ), (46817370899/10000000000000:ℚ)⟩ : RatInterval).Contains v28 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (4519/20000:ℚ) (46384149599,46817370899)) (right:=powerIntervalFromScaled (4519/20000:ℚ) (46384149599,46817370899)) h8 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v30 : ℝ := v2 ^ p
+  have h30 : (⟨(2435675443167/200000000000:ℚ), (61156252300121/5000000000000:ℚ)⟩ : RatInterval).Contains v30 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (2:ℚ) (121783772158350,122312504600242)) (right:=powerIntervalFromScaled (2:ℚ) (121783772158350,122312504600242)) h2 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v32 : ℝ := v24 ^ p
+  have h32 : (⟨(2411644912657/10000000000000:ℚ), (2428766395549/10000000000000:ℚ)⟩ : RatInterval).Contains v32 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (6745498961937/10000000000000:ℚ) (2411644912657,2417586518802)) (right:=powerIntervalFromScaled (1350826897747/2000000000000:ℚ) (2422816686015,2428766395549)) h24 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v34 : ℝ := v26 + v2
+  have h34 : (⟨(23964405469127/10000000000000:ℚ), (23970756543511/10000000000000:ℚ)⟩ : RatInterval).Contains v34 := RatInterval.contains_of_endpoints (RatInterval.contains_add h26 h2) (by decide +kernel) (by decide +kernel)
+  let v36 : ℝ := v2 * v28
+  have h36 : (⟨(46384149599/5000000000000:ℚ), (46817370899/5000000000000:ℚ)⟩ : RatInterval).Contains v36 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h28) (by decide +kernel) (by decide +kernel)
+  let v38 : ℝ := v36 + v30
+  have h38 : (⟨(30469135114387/2500000000000:ℚ), (3060153483551/250000000000:ℚ)⟩ : RatInterval).Contains v38 := RatInterval.contains_of_endpoints (RatInterval.contains_add h36 h30) (by decide +kernel) (by decide +kernel)
+  let v40 : ℝ := v0 + v32
+  have h40 : (⟨(12411644912657/10000000000000:ℚ), (12428766395549/10000000000000:ℚ)⟩ : RatInterval).Contains v40 := RatInterval.contains_of_endpoints (RatInterval.contains_add h0 h32) (by decide +kernel) (by decide +kernel)
+  let v42 : ℝ := v40 / v2
+  have h42 : (⟨(775727807041/1250000000000:ℚ), (248575327911/400000000000:ℚ)⟩ : RatInterval).Contains v42 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h40 h2 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v44 : ℝ := v34 ^ v12
+  have h44 : (⟨(6368547022479/5000000000000:ℚ), (12743372113761/10000000000000:ℚ)⟩ : RatInterval).Contains v44 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (23964405469127/10000000000000:ℚ) (12737094044958,12742435769450)) (right:=powerIntervalFromScaled (23970756543511/10000000000000:ℚ) (12738028377395,12743372113761)) h34 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v46 : ℝ := v38 ^ v12
+  have h46 : (⟨(9990120554317/5000000000000:ℚ), (10014144937917/5000000000000:ℚ)⟩ : RatInterval).Contains v46 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (30469135114387/2500000000000:ℚ) (19980241108634,20004223425429)) (right:=powerIntervalFromScaled (3060153483551/250000000000:ℚ) (20004237094167,20028289875834)) h38 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v48 : ℝ := v42 ^ v12
+  have h48 : (⟨(8760804981989/10000000000000:ℚ), (219153873857/250000000000:ℚ)⟩ : RatInterval).Contains v48 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (775727807041/1250000000000:ℚ) (8760804981989,8762810455164)) (right:=powerIntervalFromScaled (248575327911/400000000000:ℚ) (8764154511816,8766154954280)) h42 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v50 : ℝ := v46 / v44
+  have h50 : (⟨(7839463891609/5000000000000:ℚ), (7862189682019/5000000000000:ℚ)⟩ : RatInterval).Contains v50 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h46 h44 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v52 : ℝ := v4 ^ v12
+  have h52 : (⟨(3388559348847/2500000000000:ℚ), (6780691593331/5000000000000:ℚ)⟩ : RatInterval).Contains v52 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (3:ℚ) (13554237395388,13561383186662)) (right:=powerIntervalFromScaled (3:ℚ) (13554237395388,13561383186662)) h4 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v54 : ℝ := v52 * v10
+  have h54 : (⟨(132934538679/80000000000:ℚ), (16625577717689/10000000000000:ℚ)⟩ : RatInterval).Contains v54 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h52 h10) (by decide +kernel) (by decide +kernel)
+  let v56 : ℝ := v54 / v4
+  have h56 : (⟨(44311512893/80000000000:ℚ), (554185923923/1000000000000:ℚ)⟩ : RatInterval).Contains v56 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h54 h4 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v58 : ℝ := v56 / v44
+  have h58 : (⟨(2173262721271/5000000000000:ℚ), (271935027903/625000000000:ℚ)⟩ : RatInterval).Contains v58 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h56 h44 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v60 : ℝ := v2 - v50
+  have h60 : (⟨(2137810317981/5000000000000:ℚ), (2160536108391/5000000000000:ℚ)⟩ : RatInterval).Contains v60 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h2 h50) (by decide +kernel) (by decide +kernel)
+  let v62 : ℝ := v0 - v48
+  have h62 : (⟨(30846126143/250000000000:ℚ), (1239195018011/10000000000000:ℚ)⟩ : RatInterval).Contains v62 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h48) (by decide +kernel) (by decide +kernel)
+  let v64 : ℝ := Real.log v6
+  have h64 : (⟨(-2561188079957/10000000000000:ℚ), (-640297019989/2500000000000:ℚ)⟩ : RatInterval).Contains v64 := RatInterval.contains_log_of_witnesses h6 ⟨15481, 10000, -1⟩ ⟨15481, 10000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v66 : ℝ := v26 * v64
+  have h66 : (⟨(-508492716383/5000000000000:ℚ), (-253839700791/2500000000000:ℚ)⟩ : RatInterval).Contains v66 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h26 h64) (by decide +kernel) (by decide +kernel)
+  let v68 : ℝ := p * v66
+  have h68 : (⟨(-918464968967/2500000000000:ℚ), (-366163768391/1000000000000:ℚ)⟩ : RatInterval).Contains v68 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h66) (by decide +kernel) (by decide +kernel)
+  let v70 : ℝ := v68 / v34
+  have h70 : (⟨(-191631077631/1250000000000:ℚ), (-763771822817/5000000000000:ℚ)⟩ : RatInterval).Contains v70 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h68 h34 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v72 : ℝ := Real.log v34
+  have h72 : (⟨(8739845310113/10000000000000:ℚ), (8742495170531/10000000000000:ℚ)⟩ : RatInterval).Contains v72 := RatInterval.contains_log_of_witnesses h34 ⟨23964405469127, 20000000000000, 1⟩ ⟨23970756543511, 20000000000000, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v74 : ℝ := v70 - v72
+  have h74 : (⟨(-10275543791579/10000000000000:ℚ), (-10267388955747/10000000000000:ℚ)⟩ : RatInterval).Contains v74 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h70 h72) (by decide +kernel) (by decide +kernel)
+  let v76 : ℝ := Real.log v8
+  have h76 : (⟨(-14874415431249/10000000000000:ℚ), (-929650964453/625000000000:ℚ)⟩ : RatInterval).Contains v76 := RatInterval.contains_log_of_witnesses h8 ⟨4519, 2500, -3⟩ ⟨4519, 2500, -3⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v78 : ℝ := v28 * v76
+  have h78 : (⟨(-4352381401/625000000000:ℚ), (-4312106941/625000000000:ℚ)⟩ : RatInterval).Contains v78 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h28 h76) (by decide +kernel) (by decide +kernel)
+  let v80 : ℝ := v2 * v78
+  have h80 : (⟨(-4352381401/312500000000:ℚ), (-4312106941/312500000000:ℚ)⟩ : RatInterval).Contains v80 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h78) (by decide +kernel) (by decide +kernel)
+  let v82 : ℝ := Real.log v2
+  have h82 : (⟨(6931471805599/10000000000000:ℚ), (8664339757/12500000000:ℚ)⟩ : RatInterval).Contains v82 := RatInterval.contains_log_of_witnesses h2 ⟨1, 1, 1⟩ ⟨1, 1, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v84 : ℝ := v30 * v82
+  have h84 : (⟨(84414078309509/10000000000000:ℚ), (8478056771089/1000000000000:ℚ)⟩ : RatInterval).Contains v84 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h30 h82) (by decide +kernel) (by decide +kernel)
+  let v86 : ℝ := v80 + v84
+  have h86 : (⟨(84274802104677/10000000000000:ℚ), (42321290144389/5000000000000:ℚ)⟩ : RatInterval).Contains v86 := RatInterval.contains_of_endpoints (RatInterval.contains_add h80 h84) (by decide +kernel) (by decide +kernel)
+  let v88 : ℝ := p * v86
+  have h88 : (⟨(303916005089991/10000000000000:ℚ), (305771321293211/10000000000000:ℚ)⟩ : RatInterval).Contains v88 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h86) (by decide +kernel) (by decide +kernel)
+  let v90 : ℝ := v88 / v38
+  have h90 : (⟨(1241424681489/500000000000:ℚ), (25088611815309/10000000000000:ℚ)⟩ : RatInterval).Contains v90 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h88 h38 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v92 : ℝ := Real.log v38
+  have h92 : (⟨(25004234758957/10000000000000:ℚ), (391368661539/156250000000:ℚ)⟩ : RatInterval).Contains v92 := RatInterval.contains_log_of_witnesses h38 ⟨30469135114387, 20000000000000, 3⟩ ⟨3060153483551, 2000000000000, 3⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v94 : ℝ := v90 - v92
+  have h94 : (⟨(-54775177179/2500000000000:ℚ), (2636783011/312500000000:ℚ)⟩ : RatInterval).Contains v94 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h90 h92) (by decide +kernel) (by decide +kernel)
+  let v96 : ℝ := Real.log v4
+  have h96 : (⟨(10986122886681/10000000000000:ℚ), (5493061443341/5000000000000:ℚ)⟩ : RatInterval).Contains v96 := RatInterval.contains_log_of_witnesses h4 ⟨3, 2, 1⟩ ⟨3, 2, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v98 : ℝ := v96 + v74
+  have h98 : (⟨(355289547551/5000000000000:ℚ), (143746786187/2000000000000:ℚ)⟩ : RatInterval).Contains v98 := RatInterval.contains_of_endpoints (RatInterval.contains_add h96 h74) (by decide +kernel) (by decide +kernel)
+  let v100 : ℝ := v58 * v98
+  have h100 : (⟨(308855011579/10000000000000:ℚ), (156359145251/5000000000000:ℚ)⟩ : RatInterval).Contains v100 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h58 h98) (by decide +kernel) (by decide +kernel)
+  let v102 : ℝ := v100 * v60
+  have h102 : (⟨(66027343051/5000000000000:ℚ), (135127831677/10000000000000:ℚ)⟩ : RatInterval).Contains v102 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h100 h60) (by decide +kernel) (by decide +kernel)
+  let v104 : ℝ := v0 - v58
+  have h104 : (⟨(353064972097/625000000000:ℚ), (2826737278729/5000000000000:ℚ)⟩ : RatInterval).Contains v104 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h58) (by decide +kernel) (by decide +kernel)
+  let v106 : ℝ := v104 * v50
+  have h106 : (⟨(2214272080117/2500000000000:ℚ), (8889737866641/10000000000000:ℚ)⟩ : RatInterval).Contains v106 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h104 h50) (by decide +kernel) (by decide +kernel)
+  let v108 : ℝ := v94 - v74
+  have h108 : (⟨(10048288247031/10000000000000:ℚ), (10359920847931/10000000000000:ℚ)⟩ : RatInterval).Contains v108 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h94 h74) (by decide +kernel) (by decide +kernel)
+  let v110 : ℝ := v106 * v108
+  have h110 : (⟨(8899857647347/10000000000000:ℚ), (4604849032863/5000000000000:ℚ)⟩ : RatInterval).Contains v110 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h106 h108) (by decide +kernel) (by decide +kernel)
+  let v112 : ℝ := v102 + v110
+  have h112 : (⟨(9031912333449/10000000000000:ℚ), (9344825897403/10000000000000:ℚ)⟩ : RatInterval).Contains v112 := RatInterval.contains_of_endpoints (RatInterval.contains_add h102 h110) (by decide +kernel) (by decide +kernel)
+  let v114 : ℝ := v60 * v60
+  have h114 : (⟨(914046591133/5000000000000:ℚ), (373433302053/2000000000000:ℚ)⟩ : RatInterval).Contains v114 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h60 h60) (by decide +kernel) (by decide +kernel)
+  let v116 : ℝ := v112 / v114
+  have h116 : (⟨(48372291832543/10000000000000:ℚ), (25558943023407/5000000000000:ℚ)⟩ : RatInterval).Contains v116 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h112 h114 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v118 : ℝ := Real.log v24
+  have h118 : (⟨(-3937096309871/10000000000000:ℚ), (-1962151293859/5000000000000:ℚ)⟩ : RatInterval).Contains v118 := RatInterval.contains_log_of_witnesses h24 ⟨6745498961937, 5000000000000, -1⟩ ⟨1350826897747, 1000000000000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v120 : ℝ := v32 * v118
+  have h120 : (⟨(-478114360673/5000000000000:ℚ), (-946402437139/10000000000000:ℚ)⟩ : RatInterval).Contains v120 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h32 h118) (by decide +kernel) (by decide +kernel)
+  let v122 : ℝ := p * v120
+  have h122 : (⟨(-3454376255863/10000000000000:ℚ), (-853240947233/2500000000000:ℚ)⟩ : RatInterval).Contains v122 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h120) (by decide +kernel) (by decide +kernel)
+  let v124 : ℝ := p - v0
+  have h124 : (⟨(417/160:ℚ), (209/80:ℚ)⟩ : RatInterval).Contains v124 := RatInterval.contains_of_endpoints (RatInterval.contains_sub hpI h0) (by decide +kernel) (by decide +kernel)
+  let v126 : ℝ := v24 ^ v124
+  have h126 : (⟨(3575191288689/10000000000000:ℚ), (112374057679/312500000000:ℚ)⟩ : RatInterval).Contains v126 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (6745498961937/10000000000000:ℚ) (3575191288689,3583999541685)) (right:=powerIntervalFromScaled (1350826897747/2000000000000:ℚ) (3587160856890,3595969845728)) h24 h124 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v128 : ℝ := v16 * v126
+  have h128 : (⟨(160883607991/250000000000:ℚ), (6472745722311/10000000000000:ℚ)⟩ : RatInterval).Contains v128 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h126) (by decide +kernel) (by decide +kernel)
+  let v130 : ℝ := v122 - v128
+  have h130 : (⟨(-4963560989087/5000000000000:ℚ), (-2462077027143/2500000000000:ℚ)⟩ : RatInterval).Contains v130 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h122 h128) (by decide +kernel) (by decide +kernel)
+  let v132 : ℝ := v2 * v42
+  have h132 : (⟨(775727807041/625000000000:ℚ), (248575327911/200000000000:ℚ)⟩ : RatInterval).Contains v132 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h42) (by decide +kernel) (by decide +kernel)
+  let v134 : ℝ := v130 / v132
+  have h134 : (⟨(-7998232343927/10000000000000:ℚ), (-7923801763703/10000000000000:ℚ)⟩ : RatInterval).Contains v134 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h130 h132 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v136 : ℝ := Real.log v42
+  have h136 : (⟨(-4770971357677/10000000000000:ℚ), (-2378593085397/5000000000000:ℚ)⟩ : RatInterval).Contains v136 := RatInterval.contains_log_of_witnesses h42 ⟨775727807041, 625000000000, -1⟩ ⟨248575327911, 200000000000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v138 : ℝ := v134 - v136
+  have h138 : (⟨(-3241046173133/10000000000000:ℚ), (-1576415203013/5000000000000:ℚ)⟩ : RatInterval).Contains v138 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h134 h136) (by decide +kernel) (by decide +kernel)
+  let v140 : ℝ := v16 * v62
+  have h140 : (⟨(277615135287/1250000000000:ℚ), (111527551621/500000000000:ℚ)⟩ : RatInterval).Contains v140 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h62) (by decide +kernel) (by decide +kernel)
+  let v142 : ℝ := v0 - v24
+  have h142 : (⟨(649173102253/2000000000000:ℚ), (3254501038063/10000000000000:ℚ)⟩ : RatInterval).Contains v142 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h24) (by decide +kernel) (by decide +kernel)
+  let v144 : ℝ := v142 * v48
+  have h144 : (⟨(568727894839/2000000000000:ℚ), (2852946039853/10000000000000:ℚ)⟩ : RatInterval).Contains v144 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h142 h48) (by decide +kernel) (by decide +kernel)
+  let v146 : ℝ := v144 * v138
+  have h146 : (⟨(-924652984463/10000000000000:ℚ), (-896551299801/10000000000000:ℚ)⟩ : RatInterval).Contains v146 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h144 h138) (by decide +kernel) (by decide +kernel)
+  let v148 : ℝ := v140 + v146
+  have h148 : (⟨(1296268097833/10000000000000:ℚ), (1333999732619/10000000000000:ℚ)⟩ : RatInterval).Contains v148 := RatInterval.contains_of_endpoints (RatInterval.contains_add h140 h146) (by decide +kernel) (by decide +kernel)
+  let v150 : ℝ := v62 * v62
+  have h150 : (⟨(38059339921/2500000000000:ℚ), (153560429267/10000000000000:ℚ)⟩ : RatInterval).Contains v150 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h62 h62) (by decide +kernel) (by decide +kernel)
+  let v152 : ℝ := v2 * v150
+  have h152 : (⟨(38059339921/1250000000000:ℚ), (153560429267/5000000000000:ℚ)⟩ : RatInterval).Contains v152 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h150) (by decide +kernel) (by decide +kernel)
+  let v154 : ℝ := v148 / v152
+  have h154 : (⟨(42207100618973/10000000000000:ℚ), (5476644068299/1250000000000:ℚ)⟩ : RatInterval).Contains v154 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h148 h152 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  have h24Lo : (6745498961937/10000000000000 : ℝ)≤v24 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h24.1
+  have h50Hi : v50≤(7862189682019/5000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h50.2
+  have h48Hi : v48≤(219153873857/250000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h48.2
+  have h116Lo : (48372291832543/10000000000000 : ℝ)≤v116 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h116.1
+  have h154Hi : v154≤(5476644068299/1250000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h154.2
+  refine ⟨?_,?_,?_,?_,?_⟩
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using ((by norm_num : (0:ℝ)<(6745498961937/10000000000000 : ℝ)).trans_le h24Lo)
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h50Hi.trans_lt (by norm_num : (7862189682019/5000000000000 : ℝ)<(2:ℝ)))
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h48Hi.trans_lt (by norm_num : (219153873857/250000000000 : ℝ)<(1:ℝ)))
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using ((by norm_num : (47/10 : ℝ)≤(48372291832543/10000000000000 : ℝ)).trans h116Lo)
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h154Hi.trans ((by norm_num : (5476644068299/1250000000000 : ℝ)≤(48372291832543/10000000000000 : ℝ)).trans h116Lo))
+private theorem rateCell2 (p : ℝ) (ha : (289/80 : ℝ)≤p) (hb : p≤(29/8 : ℝ)) :
+    0<affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p ∧ normalizedCyclicB p (15481/20000 : ℝ)<2 ∧ scalarEnvelopeRoot p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p)<1 ∧
+    (47/10 : ℝ)≤scaledCyclicExponentRate p (15481/20000 : ℝ) ∧
+    scaledEnvelopeExponentRate p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p) (9/5 : ℝ)≤scaledCyclicExponentRate p (15481/20000 : ℝ) := by
+  have hpI : (⟨(289/80:ℚ), (29/8:ℚ)⟩ : RatInterval).Contains p := by simpa [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using And.intro ha hb
+  let v0 : ℝ := (1 : ℝ)
+  have h0 : (⟨(1:ℚ), (1:ℚ)⟩ : RatInterval).Contains v0 := by simpa [v0,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (1:ℚ)
+  let v2 : ℝ := (2 : ℝ)
+  have h2 : (⟨(2:ℚ), (2:ℚ)⟩ : RatInterval).Contains v2 := by simpa [v2,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (2:ℚ)
+  let v4 : ℝ := (3 : ℝ)
+  have h4 : (⟨(3:ℚ), (3:ℚ)⟩ : RatInterval).Contains v4 := by simpa [v4,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (3:ℚ)
+  let v6 : ℝ := (15481/20000 : ℝ)
+  have h6 : (⟨(15481/20000:ℚ), (15481/20000:ℚ)⟩ : RatInterval).Contains v6 := by simpa [v6,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (15481/20000:ℚ)
+  let v8 : ℝ := (4519/20000 : ℝ)
+  have h8 : (⟨(4519/20000:ℚ), (4519/20000:ℚ)⟩ : RatInterval).Contains v8 := by simpa [v8,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (4519/20000:ℚ)
+  let v10 : ℝ := (24519/20000 : ℝ)
+  have h10 : (⟨(24519/20000:ℚ), (24519/20000:ℚ)⟩ : RatInterval).Contains v10 := by simpa [v10,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (24519/20000:ℚ)
+  let v12 : ℝ := 1/p
+  have h12 : (⟨(8/29:ℚ), (80/289:ℚ)⟩ : RatInterval).Contains v12 := RatInterval.contains_of_endpoints (RatInterval.contains_reciprocal hpI (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v14 : ℝ := (16907/25000 : ℝ)
+  have h14 : (⟨(16907/25000:ℚ), (16907/25000:ℚ)⟩ : RatInterval).Contains v14 := by simpa [v14,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (16907/25000:ℚ)
+  let v16 : ℝ := (9/5 : ℝ)
+  have h16 : (⟨(9/5:ℚ), (9/5:ℚ)⟩ : RatInterval).Contains v16 := by simpa [v16,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (9/5:ℚ)
+  let v18 : ℝ := (5/18 : ℝ)
+  have h18 : (⟨(5/18:ℚ), (5/18:ℚ)⟩ : RatInterval).Contains v18 := by simpa [v18,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (5/18:ℚ)
+  let v20 : ℝ := v18 - v12
+  have h20 : (⟨(5/5202:ℚ), (1/522:ℚ)⟩ : RatInterval).Contains v20 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h18 h12) (by decide +kernel) (by decide +kernel)
+  let v22 : ℝ := v16 * v20
+  have h22 : (⟨(8650519031/5000000000000:ℚ), (34482758621/10000000000000:ℚ)⟩ : RatInterval).Contains v22 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h20) (by decide +kernel) (by decide +kernel)
+  let v24 : ℝ := v14 - v22
+  have h24 : (⟨(6728317241379/10000000000000:ℚ), (3372749480969/5000000000000:ℚ)⟩ : RatInterval).Contains v24 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h14 h22) (by decide +kernel) (by decide +kernel)
+  let v26 : ℝ := v6 ^ p
+  have h26 : (⟨(246983361189/625000000000:ℚ), (396440546913/1000000000000:ℚ)⟩ : RatInterval).Contains v26 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (15481/20000:ℚ) (3951733779024,3964405469130)) (right:=powerIntervalFromScaled (15481/20000:ℚ) (3951733779024,3964405469130)) h6 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v28 : ℝ := v8 ^ p
+  have h28 : (⟨(2276484813/500000000000:ℚ), (23192074801/5000000000000:ℚ)⟩ : RatInterval).Contains v28 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (4519/20000:ℚ) (45529696260,46384149602)) (right:=powerIntervalFromScaled (4519/20000:ℚ) (45529696260,46384149602)) h8 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v30 : ℝ := v2 ^ p
+  have h30 : (⟨(122312504600239/10000000000000:ℚ), (123376866032637/10000000000000:ℚ)⟩ : RatInterval).Contains v30 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (2:ℚ) (122312504600239,123376866032637)) (right:=powerIntervalFromScaled (2:ℚ) (122312504600239,123376866032637)) h2 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v32 : ℝ := v24 ^ p
+  have h32 : (⟨(1188860569081/5000000000000:ℚ), (2411644912661/10000000000000:ℚ)⟩ : RatInterval).Contains v32 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (6728317241379/10000000000000:ℚ) (2377721138162,2389527802500)) (right:=powerIntervalFromScaled (3372749480969/5000000000000:ℚ) (2399805471833,2411644912661)) h24 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v34 : ℝ := v26 + v2
+  have h34 : (⟨(1496983361189/625000000000:ℚ), (2396440546913/1000000000000:ℚ)⟩ : RatInterval).Contains v34 := RatInterval.contains_of_endpoints (RatInterval.contains_add h26 h2) (by decide +kernel) (by decide +kernel)
+  let v36 : ℝ := v2 * v28
+  have h36 : (⟨(2276484813/250000000000:ℚ), (23192074801/2500000000000:ℚ)⟩ : RatInterval).Contains v36 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h28) (by decide +kernel) (by decide +kernel)
+  let v38 : ℝ := v36 + v30
+  have h38 : (⟨(122403563992759/10000000000000:ℚ), (123469634331841/10000000000000:ℚ)⟩ : RatInterval).Contains v38 := RatInterval.contains_of_endpoints (RatInterval.contains_add h36 h30) (by decide +kernel) (by decide +kernel)
+  let v40 : ℝ := v0 + v32
+  have h40 : (⟨(6188860569081/5000000000000:ℚ), (12411644912661/10000000000000:ℚ)⟩ : RatInterval).Contains v40 := RatInterval.contains_of_endpoints (RatInterval.contains_add h0 h32) (by decide +kernel) (by decide +kernel)
+  let v42 : ℝ := v40 / v2
+  have h42 : (⟨(6188860569081/10000000000000:ℚ), (6205822456331/10000000000000:ℚ)⟩ : RatInterval).Contains v42 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h40 h2 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v44 : ℝ := v34 ^ v12
+  have h44 : (⟨(6362307887207/5000000000000:ℚ), (6368547022481/5000000000000:ℚ)⟩ : RatInterval).Contains v44 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (1496983361189/625000000000:ℚ) (12724615774414,12735229325781)) (right:=powerIntervalFromScaled (2396440546913/1000000000000:ℚ) (12726472514360,12737094044962)) h34 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v46 : ℝ := v38 ^ v12
+  have h46 : (⟨(19956350403493/10000000000000:ℚ), (802087916783/400000000000:ℚ)⟩ : RatInterval).Contains v46 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (122403563992759/10000000000000:ℚ) (19956350403493,20004120587610)) (right:=powerIntervalFromScaled (123469634331841/10000000000000:ℚ) (20004147340053,20052197919575)) h38 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v48 : ℝ := v42 ^ v12
+  have h48 : (⟨(4378086970179/5000000000000:ℚ), (1753360404147/2000000000000:ℚ)⟩ : RatInterval).Contains v48 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (6188860569081/10000000000000:ℚ) (8756173940358,8760185369234)) (right:=powerIntervalFromScaled (6205822456331/10000000000000:ℚ) (8762810455163,8766802020735)) h42 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v50 : ℝ := v46 / v44
+  have h50 : (⟨(1566789907733/1000000000000:ℚ), (246227939647/156250000000:ℚ)⟩ : RatInterval).Contains v50 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h46 h44 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v52 : ℝ := v4 ^ v12
+  have h52 : (⟨(541601237261/400000000000:ℚ), (13554237395391/10000000000000:ℚ)⟩ : RatInterval).Contains v52 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (3:ℚ) (13540030931525,13554237395391)) (right:=powerIntervalFromScaled (3:ℚ) (13540030931525,13554237395391)) h4 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v54 : ℝ := v52 * v10
+  have h54 : (⟨(16599400920503/10000000000000:ℚ), (103855108343/62500000000:ℚ)⟩ : RatInterval).Contains v54 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h52 h10) (by decide +kernel) (by decide +kernel)
+  let v56 : ℝ := v54 / v4
+  have h56 : (⟨(5533133640167/10000000000000:ℚ), (5538939111627/10000000000000:ℚ)⟩ : RatInterval).Contains v56 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h54 h4 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v58 : ℝ := v56 / v44
+  have h58 : (⟨(2172054952501/5000000000000:ℚ), (1088233077097/2500000000000:ℚ)⟩ : RatInterval).Contains v58 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h56 h44 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v60 : ℝ := v2 - v50
+  have h60 : (⟨(66272060353/156250000000:ℚ), (433210092267/1000000000000:ℚ)⟩ : RatInterval).Contains v60 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h2 h50) (by decide +kernel) (by decide +kernel)
+  let v62 : ℝ := v0 - v48
+  have h62 : (⟨(246639595853/2000000000000:ℚ), (621913029821/5000000000000:ℚ)⟩ : RatInterval).Contains v62 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h48) (by decide +kernel) (by decide +kernel)
+  let v64 : ℝ := Real.log v6
+  have h64 : (⟨(-2561188079957/10000000000000:ℚ), (-640297019989/2500000000000:ℚ)⟩ : RatInterval).Contains v64 := RatInterval.contains_log_of_witnesses h6 ⟨15481, 10000, -1⟩ ⟨15481, 10000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v66 : ℝ := v26 * v64
+  have h66 : (⟨(-507679401583/5000000000000:ℚ), (-1012113344999/10000000000000:ℚ)⟩ : RatInterval).Contains v66 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h26 h64) (by decide +kernel) (by decide +kernel)
+  let v68 : ℝ := p * v66
+  have h68 : (⟨(-3680675661477/10000000000000:ℚ), (-457032432351/1250000000000:ℚ)⟩ : RatInterval).Contains v68 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h66) (by decide +kernel) (by decide +kernel)
+  let v70 : ℝ := v68 / v34
+  have h70 : (⟨(-1536705315547/10000000000000:ℚ), (-76285211071/500000000000:ℚ)⟩ : RatInterval).Contains v70 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h68 h34 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v72 : ℝ := Real.log v34
+  have h72 : (⟨(545909762407/625000000000:ℚ), (1747969062023/2000000000000:ℚ)⟩ : RatInterval).Contains v72 := RatInterval.contains_log_of_witnesses h34 ⟨1496983361189, 1250000000000, 1⟩ ⟨2396440546913, 2000000000000, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v74 : ℝ := v70 - v72
+  have h74 : (⟨(-5138275312831/5000000000000:ℚ), (-2565065104983/2500000000000:ℚ)⟩ : RatInterval).Contains v74 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h70 h72) (by decide +kernel) (by decide +kernel)
+  let v76 : ℝ := Real.log v8
+  have h76 : (⟨(-14874415431249/10000000000000:ℚ), (-929650964453/625000000000:ℚ)⟩ : RatInterval).Contains v76 := RatInterval.contains_log_of_witnesses h8 ⟨4519, 2500, -3⟩ ⟨4519, 2500, -3⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v78 : ℝ := v28 * v76
+  have h78 : (⟨(-68993711061/10000000000000:ℚ), (-33861380831/5000000000000:ℚ)⟩ : RatInterval).Contains v78 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h28 h76) (by decide +kernel) (by decide +kernel)
+  let v80 : ℝ := v2 * v78
+  have h80 : (⟨(-68993711061/5000000000000:ℚ), (-33861380831/2500000000000:ℚ)⟩ : RatInterval).Contains v80 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h78) (by decide +kernel) (by decide +kernel)
+  let v82 : ℝ := Real.log v2
+  have h82 : (⟨(6931471805599/10000000000000:ℚ), (8664339757/12500000000:ℚ)⟩ : RatInterval).Contains v82 := RatInterval.contains_log_of_witnesses h2 ⟨1, 1, 1⟩ ⟨1, 1, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v84 : ℝ := v30 * v82
+  have h84 : (⟨(678244541687/80000000000:ℚ), (21379581709213/2500000000000:ℚ)⟩ : RatInterval).Contains v84 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h30 h82) (by decide +kernel) (by decide +kernel)
+  let v86 : ℝ := v80 + v84
+  have h86 : (⟨(84642580288753/10000000000000:ℚ), (10672860164191/1250000000000:ℚ)⟩ : RatInterval).Contains v86 := RatInterval.contains_of_endpoints (RatInterval.contains_add h80 h84) (by decide +kernel) (by decide +kernel)
+  let v88 : ℝ := p * v86
+  have h88 : (⟨(955535379041/31250000000:ℚ), (309512944761539/10000000000000:ℚ)⟩ : RatInterval).Contains v88 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h86) (by decide +kernel) (by decide +kernel)
+  let v90 : ℝ := v88 / v38
+  have h90 : (⟨(6191225132961/2500000000000:ℚ), (5057253803163/2000000000000:ℚ)⟩ : RatInterval).Contains v90 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h88 h38 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v92 : ℝ := Real.log v38
+  have h92 : (⟨(25047383942481/10000000000000:ℚ), (25134101569861/10000000000000:ℚ)⟩ : RatInterval).Contains v92 := RatInterval.contains_log_of_witnesses h38 ⟨122403563992759, 80000000000000, 3⟩ ⟨123469634331841, 80000000000000, 3⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v94 : ℝ := v90 - v92
+  have h94 : (⟨(-369201038017/10000000000000:ℚ), (119442536667/5000000000000:ℚ)⟩ : RatInterval).Contains v94 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h90 h92) (by decide +kernel) (by decide +kernel)
+  let v96 : ℝ := Real.log v4
+  have h96 : (⟨(10986122886681/10000000000000:ℚ), (5493061443341/5000000000000:ℚ)⟩ : RatInterval).Contains v96 := RatInterval.contains_log_of_witnesses h4 ⟨3, 2, 1⟩ ⟨3, 2, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v98 : ℝ := v96 + v74
+  have h98 : (⟨(709572261019/10000000000000:ℚ), (2903449867/40000000000:ℚ)⟩ : RatInterval).Contains v98 := RatInterval.contains_of_endpoints (RatInterval.contains_add h96 h74) (by decide +kernel) (by decide +kernel)
+  let v100 : ℝ := v58 * v98
+  have h100 : (⟨(15412299437/500000000000:ℚ), (315963018297/10000000000000:ℚ)⟩ : RatInterval).Contains v100 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h58 h98) (by decide +kernel) (by decide +kernel)
+  let v102 : ℝ := v100 * v60
+  have h102 : (⟨(130739819323/10000000000000:ℚ), (13687836831/1000000000000:ℚ)⟩ : RatInterval).Contains v102 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h100 h60) (by decide +kernel) (by decide +kernel)
+  let v104 : ℝ := v0 - v58
+  have h104 : (⟨(1411766922903/2500000000000:ℚ), (2827945047499/5000000000000:ℚ)⟩ : RatInterval).Contains v104 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h58) (by decide +kernel) (by decide +kernel)
+  let v106 : ℝ := v104 * v50
+  have h106 : (⟨(4423884333751/5000000000000:ℚ), (1114110531969/1250000000000:ℚ)⟩ : RatInterval).Contains v106 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h104 h50) (by decide +kernel) (by decide +kernel)
+  let v108 : ℝ := v94 - v74
+  have h108 : (⟨(1978211876383/2000000000000:ℚ), (2628858924749/2500000000000:ℚ)⟩ : RatInterval).Contains v108 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h94 h74) (by decide +kernel) (by decide +kernel)
+  let v110 : ℝ := v106 * v108
+  have h110 : (⟨(875138052877/1000000000000:ℚ), (2343071532099/2500000000000:ℚ)⟩ : RatInterval).Contains v110 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h106 h108) (by decide +kernel) (by decide +kernel)
+  let v112 : ℝ := v102 + v110
+  have h112 : (⟨(8882120348093/10000000000000:ℚ), (4754582248353/5000000000000:ℚ)⟩ : RatInterval).Contains v112 := RatInterval.contains_of_endpoints (RatInterval.contains_add h102 h110) (by decide +kernel) (by decide +kernel)
+  let v114 : ℝ := v60 * v60
+  have h114 : (⟨(1798957458813/10000000000000:ℚ), (93835492021/500000000000:ℚ)⟩ : RatInterval).Contains v114 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h60 h60) (by decide +kernel) (by decide +kernel)
+  let v116 : ℝ := v112 / v114
+  have h116 : (⟨(47328149279087/10000000000000:ℚ), (52859307206633/10000000000000:ℚ)⟩ : RatInterval).Contains v116 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h112 h114 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v118 : ℝ := Real.log v24
+  have h118 : (⟨(-123831255947/312500000000:ℚ), (-984274077467/2500000000000:ℚ)⟩ : RatInterval).Contains v118 := RatInterval.contains_log_of_witnesses h24 ⟨6728317241379, 5000000000000, -1⟩ ⟨3372749480969, 2500000000000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v120 : ℝ := v32 * v118
+  have h120 : (⟨(-477819229493/5000000000000:ℚ), (-187226342379/2000000000000:ℚ)⟩ : RatInterval).Contains v120 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h32 h118) (by decide +kernel) (by decide +kernel)
+  let v122 : ℝ := p * v120
+  have h122 : (⟨(-138567576553/400000000000:ℚ), (-169088790461/500000000000:ℚ)⟩ : RatInterval).Contains v122 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h120) (by decide +kernel) (by decide +kernel)
+  let v124 : ℝ := p - v0
+  have h124 : (⟨(209/80:ℚ), (21/8:ℚ)⟩ : RatInterval).Contains v124 := RatInterval.contains_of_endpoints (RatInterval.contains_sub hpI h0) (by decide +kernel) (by decide +kernel)
+  let v126 : ℝ := v24 ^ v124
+  have h126 : (⟨(706780329423/2000000000000:ℚ), (3575191288693/10000000000000:ℚ)⟩ : RatInterval).Contains v126 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (6728317241379/10000000000000:ℚ) (3533901647115,3551449369545)) (right:=powerIntervalFromScaled (3372749480969/5000000000000:ℚ) (3557639672580,3575191288693)) h24 h124 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v128 : ℝ := v16 * v126
+  have h128 : (⟨(6361022964807/10000000000000:ℚ), (201104509989/312500000000:ℚ)⟩ : RatInterval).Contains v128 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h126) (by decide +kernel) (by decide +kernel)
+  let v130 : ℝ := v122 - v128
+  have h130 : (⟨(-9899533733473/10000000000000:ℚ), (-9742798774027/10000000000000:ℚ)⟩ : RatInterval).Contains v130 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h122 h128) (by decide +kernel) (by decide +kernel)
+  let v132 : ℝ := v2 * v42
+  have h132 : (⟨(6188860569081/5000000000000:ℚ), (6205822456331/5000000000000:ℚ)⟩ : RatInterval).Contains v132 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h42) (by decide +kernel) (by decide +kernel)
+  let v134 : ℝ := v130 / v132
+  have h134 : (⟨(-7997864568909/10000000000000:ℚ), (-7849724063639/10000000000000:ℚ)⟩ : RatInterval).Contains v134 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h130 h132 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v136 : ℝ := Real.log v42
+  have h136 : (⟨(-4798340993191/10000000000000:ℚ), (-4770971357671/10000000000000:ℚ)⟩ : RatInterval).Contains v136 := RatInterval.contains_log_of_witnesses h42 ⟨6188860569081, 5000000000000, -1⟩ ⟨6205822456331, 5000000000000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v138 : ℝ := v134 - v136
+  have h138 : (⟨(-1613446605619/5000000000000:ℚ), (-190711441903/625000000000:ℚ)⟩ : RatInterval).Contains v138 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h134 h136) (by decide +kernel) (by decide +kernel)
+  let v140 : ℝ := v16 * v62
+  have h140 : (⟨(2219756362677/10000000000000:ℚ), (559721726839/2500000000000:ℚ)⟩ : RatInterval).Contains v140 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h62) (by decide +kernel) (by decide +kernel)
+  let v142 : ℝ := v0 - v24
+  have h142 : (⟨(1627250519031/5000000000000:ℚ), (3271682758621/10000000000000:ℚ)⟩ : RatInterval).Contains v142 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h24) (by decide +kernel) (by decide +kernel)
+  let v144 : ℝ := v142 * v48
+  have h144 : (⟨(1424848858917/5000000000000:ℚ), (2868219501949/10000000000000:ℚ)⟩ : RatInterval).Contains v144 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h142 h48) (by decide +kernel) (by decide +kernel)
+  let v146 : ℝ := v144 * v138
+  have h146 : (⟨(-462771901959/5000000000000:ℚ), (-869551937209/10000000000000:ℚ)⟩ : RatInterval).Contains v146 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h144 h138) (by decide +kernel) (by decide +kernel)
+  let v148 : ℝ := v140 + v146
+  have h148 : (⟨(1294212558759/10000000000000:ℚ), (1369334970147/10000000000000:ℚ)⟩ : RatInterval).Contains v148 := RatInterval.contains_of_endpoints (RatInterval.contains_add h140 h146) (by decide +kernel) (by decide +kernel)
+  let v150 : ℝ := v62 * v62
+  have h150 : (⟨(76038862803/5000000000000:ℚ), (30942065333/2000000000000:ℚ)⟩ : RatInterval).Contains v150 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h62 h62) (by decide +kernel) (by decide +kernel)
+  let v152 : ℝ := v2 * v150
+  have h152 : (⟨(76038862803/2500000000000:ℚ), (30942065333/1000000000000:ℚ)⟩ : RatInterval).Contains v152 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h150) (by decide +kernel) (by decide +kernel)
+  let v154 : ℝ := v148 / v152
+  have h154 : (⟨(2091348048087/500000000000:ℚ), (11255222984583/2500000000000:ℚ)⟩ : RatInterval).Contains v154 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h148 h152 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  have h24Lo : (6728317241379/10000000000000 : ℝ)≤v24 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h24.1
+  have h50Hi : v50≤(246227939647/156250000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h50.2
+  have h48Hi : v48≤(1753360404147/2000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h48.2
+  have h116Lo : (47328149279087/10000000000000 : ℝ)≤v116 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h116.1
+  have h154Hi : v154≤(11255222984583/2500000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h154.2
+  refine ⟨?_,?_,?_,?_,?_⟩
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using ((by norm_num : (0:ℝ)<(6728317241379/10000000000000 : ℝ)).trans_le h24Lo)
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h50Hi.trans_lt (by norm_num : (246227939647/156250000000 : ℝ)<(2:ℝ)))
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h48Hi.trans_lt (by norm_num : (1753360404147/2000000000000 : ℝ)<(1:ℝ)))
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using ((by norm_num : (47/10 : ℝ)≤(47328149279087/10000000000000 : ℝ)).trans h116Lo)
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h154Hi.trans ((by norm_num : (11255222984583/2500000000000 : ℝ)≤(47328149279087/10000000000000 : ℝ)).trans h116Lo))
+private theorem rateCell3 (p : ℝ) (ha : (29/8 : ℝ)≤p) (hb : p≤(291/80 : ℝ)) :
+    0<affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p ∧ normalizedCyclicB p (15481/20000 : ℝ)<2 ∧ scalarEnvelopeRoot p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p)<1 ∧
+    (47/10 : ℝ)≤scaledCyclicExponentRate p (15481/20000 : ℝ) ∧
+    scaledEnvelopeExponentRate p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p) (9/5 : ℝ)≤scaledCyclicExponentRate p (15481/20000 : ℝ) := by
+  have hpI : (⟨(29/8:ℚ), (291/80:ℚ)⟩ : RatInterval).Contains p := by simpa [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using And.intro ha hb
+  let v0 : ℝ := (1 : ℝ)
+  have h0 : (⟨(1:ℚ), (1:ℚ)⟩ : RatInterval).Contains v0 := by simpa [v0,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (1:ℚ)
+  let v2 : ℝ := (2 : ℝ)
+  have h2 : (⟨(2:ℚ), (2:ℚ)⟩ : RatInterval).Contains v2 := by simpa [v2,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (2:ℚ)
+  let v4 : ℝ := (3 : ℝ)
+  have h4 : (⟨(3:ℚ), (3:ℚ)⟩ : RatInterval).Contains v4 := by simpa [v4,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (3:ℚ)
+  let v6 : ℝ := (15481/20000 : ℝ)
+  have h6 : (⟨(15481/20000:ℚ), (15481/20000:ℚ)⟩ : RatInterval).Contains v6 := by simpa [v6,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (15481/20000:ℚ)
+  let v8 : ℝ := (4519/20000 : ℝ)
+  have h8 : (⟨(4519/20000:ℚ), (4519/20000:ℚ)⟩ : RatInterval).Contains v8 := by simpa [v8,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (4519/20000:ℚ)
+  let v10 : ℝ := (24519/20000 : ℝ)
+  have h10 : (⟨(24519/20000:ℚ), (24519/20000:ℚ)⟩ : RatInterval).Contains v10 := by simpa [v10,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (24519/20000:ℚ)
+  let v12 : ℝ := 1/p
+  have h12 : (⟨(80/291:ℚ), (8/29:ℚ)⟩ : RatInterval).Contains v12 := RatInterval.contains_of_endpoints (RatInterval.contains_reciprocal hpI (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v14 : ℝ := (16907/25000 : ℝ)
+  have h14 : (⟨(16907/25000:ℚ), (16907/25000:ℚ)⟩ : RatInterval).Contains v14 := by simpa [v14,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (16907/25000:ℚ)
+  let v16 : ℝ := (9/5 : ℝ)
+  have h16 : (⟨(9/5:ℚ), (9/5:ℚ)⟩ : RatInterval).Contains v16 := by simpa [v16,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (9/5:ℚ)
+  let v18 : ℝ := (5/18 : ℝ)
+  have h18 : (⟨(5/18:ℚ), (5/18:ℚ)⟩ : RatInterval).Contains v18 := by simpa [v18,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (5/18:ℚ)
+  let v20 : ℝ := v18 - v12
+  have h20 : (⟨(1/522:ℚ), (5/1746:ℚ)⟩ : RatInterval).Contains v20 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h18 h12) (by decide +kernel) (by decide +kernel)
+  let v22 : ℝ := v16 * v20
+  have h22 : (⟨(1724137931/500000000000:ℚ), (51546391753/10000000000000:ℚ)⟩ : RatInterval).Contains v22 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h20) (by decide +kernel) (by decide +kernel)
+  let v24 : ℝ := v14 - v22
+  have h24 : (⟨(6711253608247/10000000000000:ℚ), (336415862069/500000000000:ℚ)⟩ : RatInterval).Contains v24 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h14 h22) (by decide +kernel) (by decide +kernel)
+  let v26 : ℝ := v6 ^ p
+  have h26 : (⟨(3939102592279/10000000000000:ℚ), (3951733779027/10000000000000:ℚ)⟩ : RatInterval).Contains v26 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (15481/20000:ℚ) (3939102592279,3951733779027)) (right:=powerIntervalFromScaled (15481/20000:ℚ) (3939102592279,3951733779027)) h6 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v28 : ℝ := v8 ^ p
+  have h28 : (⟨(44690983007/10000000000000:ℚ), (45529696263/10000000000000:ℚ)⟩ : RatInterval).Contains v28 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (4519/20000:ℚ) (44690983007,45529696263)) (right:=powerIntervalFromScaled (4519/20000:ℚ) (44690983007,45529696263)) h8 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v30 : ℝ := v2 ^ p
+  have h30 : (⟨(61688433016317/5000000000000:ℚ), (124450489520963/10000000000000:ℚ)⟩ : RatInterval).Contains v30 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (2:ℚ) (123376866032634,124450489520963)) (right:=powerIntervalFromScaled (2:ℚ) (123376866032634,124450489520963)) h2 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v32 : ℝ := v24 ^ p
+  have h32 : (⟨(1172109761713/5000000000000:ℚ), (1188860569083/5000000000000:ℚ)⟩ : RatInterval).Contains v32 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (6711253608247/10000000000000:ℚ) (2344219523426,2355934613750)) (right:=powerIntervalFromScaled (336415862069/500000000000:ℚ) (2365972810593,2377721138166)) h24 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v34 : ℝ := v26 + v2
+  have h34 : (⟨(23939102592279/10000000000000:ℚ), (23951733779027/10000000000000:ℚ)⟩ : RatInterval).Contains v34 := RatInterval.contains_of_endpoints (RatInterval.contains_add h26 h2) (by decide +kernel) (by decide +kernel)
+  let v36 : ℝ := v2 * v28
+  have h36 : (⟨(44690983007/5000000000000:ℚ), (45529696263/5000000000000:ℚ)⟩ : RatInterval).Contains v36 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h28) (by decide +kernel) (by decide +kernel)
+  let v38 : ℝ := v36 + v30
+  have h38 : (⟨(15433280999831/1250000000000:ℚ), (124541548913489/10000000000000:ℚ)⟩ : RatInterval).Contains v38 := RatInterval.contains_of_endpoints (RatInterval.contains_add h36 h30) (by decide +kernel) (by decide +kernel)
+  let v40 : ℝ := v0 + v32
+  have h40 : (⟨(6172109761713/5000000000000:ℚ), (6188860569083/5000000000000:ℚ)⟩ : RatInterval).Contains v40 := RatInterval.contains_of_endpoints (RatInterval.contains_add h0 h32) (by decide +kernel) (by decide +kernel)
+  let v42 : ℝ := v40 / v2
+  have h42 : (⟨(6172109761713/10000000000000:ℚ), (6188860569083/10000000000000:ℚ)⟩ : RatInterval).Contains v42 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h40 h2 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v44 : ℝ := v34 ^ v12
+  have h44 : (⟨(12712240298931/10000000000000:ℚ), (12724615774417/10000000000000:ℚ)⟩ : RatInterval).Contains v44 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (23939102592279/10000000000000:ℚ) (12712240298931,12722764261235)) (right:=powerIntervalFromScaled (23951733779027/10000000000000:ℚ) (12714083922800,12724615774417)) h34 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v46 : ℝ := v38 ^ v12
+  have h46 : (⟨(19956390491633/10000000000000:ℚ), (20051905936833/10000000000000:ℚ)⟩ : RatInterval).Contains v46 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (15433280999831/1250000000000:ℚ) (19956390491633,20003995988855)) (right:=powerIntervalFromScaled (124541548913489/10000000000000:ℚ) (20004021980504,20051905936833)) h38 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v48 : ℝ := v42 ^ v12
+  have h48 : (⟨(4376819078761/5000000000000:ℚ), (1095521380873/1250000000000:ℚ)⟩ : RatInterval).Contains v48 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (6172109761713/10000000000000:ℚ) (8753638157522,8757643357309)) (right:=powerIntervalFromScaled (6188860569083/10000000000000:ℚ) (8760185369232,8764171046984)) h42 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v50 : ℝ := v46 / v44
+  have h50 : (⟨(3136659030877/2000000000000:ℚ), (7886849786233/5000000000000:ℚ)⟩ : RatInterval).Contains v50 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h46 h44 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v52 : ℝ := v4 ^ v12
+  have h52 : (⟨(6762968421773/5000000000000:ℚ), (1692503866441/1250000000000:ℚ)⟩ : RatInterval).Contains v52 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (3:ℚ) (13525936843546,13540030931528)) (right:=powerIntervalFromScaled (3:ℚ) (13525936843546,13540030931528)) h4 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v54 : ℝ := v52 * v10
+  have h54 : (⟨(3316424454669/2000000000000:ℚ), (16599400920507/10000000000000:ℚ)⟩ : RatInterval).Contains v54 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h52 h10) (by decide +kernel) (by decide +kernel)
+  let v56 : ℝ := v54 / v4
+  have h56 : (⟨(1105474818223/2000000000000:ℚ), (5533133640169/10000000000000:ℚ)⟩ : RatInterval).Contains v56 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h54 h4 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v58 : ℝ := v56 / v44
+  have h58 : (⟨(4343843609193/10000000000000:ℚ), (870520617933/2000000000000:ℚ)⟩ : RatInterval).Contains v58 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h56 h44 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v60 : ℝ := v2 - v50
+  have h60 : (⟨(2113150213767/5000000000000:ℚ), (863340969123/2000000000000:ℚ)⟩ : RatInterval).Contains v60 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h2 h50) (by decide +kernel) (by decide +kernel)
+  let v62 : ℝ := v0 - v48
+  have h62 : (⟨(154478619127/1250000000000:ℚ), (623180921239/5000000000000:ℚ)⟩ : RatInterval).Contains v62 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h48) (by decide +kernel) (by decide +kernel)
+  let v64 : ℝ := Real.log v6
+  have h64 : (⟨(-2561188079957/10000000000000:ℚ), (-640297019989/2500000000000:ℚ)⟩ : RatInterval).Contains v64 := RatInterval.contains_log_of_witnesses h6 ⟨15481, 10000, -1⟩ ⟨15481, 10000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v66 : ℝ := v26 * v64
+  have h66 : (⟨(-1012113345001/10000000000000:ℚ), (-504439130253/5000000000000:ℚ)⟩ : RatInterval).Contains v66 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h26 h64) (by decide +kernel) (by decide +kernel)
+  let v68 : ℝ := p * v66
+  have h68 : (⟨(-1840781146221/5000000000000:ℚ), (-1828591847167/5000000000000:ℚ)⟩ : RatInterval).Contains v68 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h66) (by decide +kernel) (by decide +kernel)
+  let v70 : ℝ := v68 / v34
+  have h70 : (⟨(-768943254713/5000000000000:ℚ), (-1526897271017/10000000000000:ℚ)⟩ : RatInterval).Contains v70 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h68 h34 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v72 : ℝ := Real.log v34
+  have h72 : (⟨(1745856241461/2000000000000:ℚ), (4367278099257/5000000000000:ℚ)⟩ : RatInterval).Contains v72 := RatInterval.contains_log_of_witnesses h34 ⟨23939102592279, 20000000000000, 1⟩ ⟨23951733779027, 20000000000000, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v74 : ℝ := v70 - v72
+  have h74 : (⟨(-513622135397/500000000000:ℚ), (-5128089239161/5000000000000:ℚ)⟩ : RatInterval).Contains v74 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h70 h72) (by decide +kernel) (by decide +kernel)
+  let v76 : ℝ := Real.log v8
+  have h76 : (⟨(-14874415431249/10000000000000:ℚ), (-929650964453/625000000000:ℚ)⟩ : RatInterval).Contains v76 := RatInterval.contains_log_of_witnesses h8 ⟨4519, 2500, -3⟩ ⟨4519, 2500, -3⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v78 : ℝ := v28 * v76
+  have h78 : (⟨(-16930690417/2500000000000:ℚ), (-66475224727/10000000000000:ℚ)⟩ : RatInterval).Contains v78 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h28 h76) (by decide +kernel) (by decide +kernel)
+  let v80 : ℝ := v2 * v78
+  have h80 : (⟨(-16930690417/1250000000000:ℚ), (-66475224727/5000000000000:ℚ)⟩ : RatInterval).Contains v80 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h78) (by decide +kernel) (by decide +kernel)
+  let v82 : ℝ := Real.log v2
+  have h82 : (⟨(6931471805599/10000000000000:ℚ), (8664339757/12500000000:ℚ)⟩ : RatInterval).Contains v82 := RatInterval.contains_log_of_witnesses h2 ⟨1, 1, 1⟩ ⟨1, 1, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v84 : ℝ := v30 * v82
+  have h84 : (⟨(21379581709209/2500000000000:ℚ), (5391406620673/625000000000:ℚ)⟩ : RatInterval).Contains v84 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h30 h82) (by decide +kernel) (by decide +kernel)
+  let v86 : ℝ := v80 + v84
+  have h86 : (⟨(170765762627/20000000000:ℚ), (43064777740657/5000000000000:ℚ)⟩ : RatInterval).Contains v86 := RatInterval.contains_of_endpoints (RatInterval.contains_add h80 h84) (by decide +kernel) (by decide +kernel)
+  let v88 : ℝ := p * v86
+  have h88 : (⟨(309512944761437/10000000000000:ℚ), (3916203225791/125000000000:ℚ)⟩ : RatInterval).Contains v88 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h86) (by decide +kernel) (by decide +kernel)
+  let v90 : ℝ := v88 / v38
+  have h90 : (⟨(1553261479109/625000000000:ℚ), (3171881618881/1250000000000:ℚ)⟩ : RatInterval).Contains v90 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h88 h38 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v92 : ℝ := Real.log v38
+  have h92 : (⟨(6283456825411/2500000000000:ℚ), (25220542934493/10000000000000:ℚ)⟩ : RatInterval).Contains v92 := RatInterval.contains_log_of_witnesses h38 ⟨15433280999831, 10000000000000, 3⟩ ⟨124541548913489, 80000000000000, 3⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v94 : ℝ := v90 - v92
+  have h94 : (⟨(-368359268749/10000000000000:ℚ), (60306412351/2500000000000:ℚ)⟩ : RatInterval).Contains v94 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h90 h92) (by decide +kernel) (by decide +kernel)
+  let v96 : ℝ := Real.log v4
+  have h96 : (⟨(10986122886681/10000000000000:ℚ), (5493061443341/5000000000000:ℚ)⟩ : RatInterval).Contains v96 := RatInterval.contains_log_of_witnesses h4 ⟨3, 2, 1⟩ ⟨3, 2, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v98 : ℝ := v96 + v74
+  have h98 : (⟨(713680178741/10000000000000:ℚ), (18248610209/250000000000:ℚ)⟩ : RatInterval).Contains v98 := RatInterval.contains_of_endpoints (RatInterval.contains_add h96 h74) (by decide +kernel) (by decide +kernel)
+  let v100 : ℝ := v58 * v98
+  have h100 : (⟨(310011508343/10000000000000:ℚ), (39714478589/1250000000000:ℚ)⟩ : RatInterval).Contains v100 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h58 h98) (by decide +kernel) (by decide +kernel)
+  let v102 : ℝ := v100 * v60
+  have h102 : (⟨(5240807081/400000000000:ℚ), (137148545733/10000000000000:ℚ)⟩ : RatInterval).Contains v102 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h100 h60) (by decide +kernel) (by decide +kernel)
+  let v104 : ℝ := v0 - v58
+  have h104 : (⟨(1129479382067/2000000000000:ℚ), (5656156390807/10000000000000:ℚ)⟩ : RatInterval).Contains v104 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h58) (by decide +kernel) (by decide +kernel)
+  let v106 : ℝ := v104 * v50
+  have h106 : (⟨(4428489629937/5000000000000:ℚ), (2230462791087/2500000000000:ℚ)⟩ : RatInterval).Contains v106 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h104 h50) (by decide +kernel) (by decide +kernel)
+  let v108 : ℝ := v94 - v74
+  have h108 : (⟨(9887819209573/10000000000000:ℚ), (328552136167/312500000000:ℚ)⟩ : RatInterval).Contains v108 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h94 h74) (by decide +kernel) (by decide +kernel)
+  let v110 : ℝ := v106 * v108
+  have h110 : (⟨(8757620966457/10000000000000:ℚ), (4690069213777/5000000000000:ℚ)⟩ : RatInterval).Contains v110 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h106 h108) (by decide +kernel) (by decide +kernel)
+  let v112 : ℝ := v102 + v110
+  have h112 : (⟨(4444320571741/5000000000000:ℚ), (9517286973287/10000000000000:ℚ)⟩ : RatInterval).Contains v112 := RatInterval.contains_of_endpoints (RatInterval.contains_add h102 h110) (by decide +kernel) (by decide +kernel)
+  let v114 : ℝ := v60 * v60
+  have h114 : (⟨(1786161530377/10000000000000:ℚ), (58231064763/312500000000:ℚ)⟩ : RatInterval).Contains v114 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h60 h60) (by decide +kernel) (by decide +kernel)
+  let v116 : ℝ := v112 / v114
+  have h116 : (⟨(596266865599/125000000000:ℚ), (10656692366763/2000000000000:ℚ)⟩ : RatInterval).Contains v116 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h112 h114 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v118 : ℝ := Real.log v24
+  have h118 : (⟨(-199399666299/500000000000:ℚ), (-3962600190301/10000000000000:ℚ)⟩ : RatInterval).Contains v118 := RatInterval.contains_log_of_witnesses h24 ⟨6711253608247, 5000000000000, -1⟩ ⟨336415862069, 250000000000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v120 : ℝ := v32 * v118
+  have h120 : (⟨(-189646720601/2000000000000:ℚ), (-928920472963/10000000000000:ℚ)⟩ : RatInterval).Contains v120 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h32 h118) (by decide +kernel) (by decide +kernel)
+  let v122 : ℝ := p * v120
+  have h122 : (⟨(-3449199730931/10000000000000:ℚ), (-336733671449/1000000000000:ℚ)⟩ : RatInterval).Contains v122 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h120) (by decide +kernel) (by decide +kernel)
+  let v124 : ℝ := p - v0
+  have h124 : (⟨(21/8:ℚ), (211/80:ℚ)⟩ : RatInterval).Contains v124 := RatInterval.contains_of_endpoints (RatInterval.contains_sub hpI h0) (by decide +kernel) (by decide +kernel)
+  let v126 : ℝ := v24 ^ v124
+  have h126 : (⟨(3492968169979/10000000000000:ℚ), (3533901647119/10000000000000:ℚ)⟩ : RatInterval).Contains v126 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (6711253608247/10000000000000:ℚ) (3492968169979,3510424059753)) (right:=powerIntervalFromScaled (336415862069/500000000000:ℚ) (3516440628041,3533901647119)) h24 h124 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v128 : ℝ := v16 * v126
+  have h128 : (⟨(3143671352981/5000000000000:ℚ), (1272204592963/2000000000000:ℚ)⟩ : RatInterval).Contains v128 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h126) (by decide +kernel) (by decide +kernel)
+  let v130 : ℝ := v122 - v128
+  have h130 : (⟨(-4905111347873/5000000000000:ℚ), (-2413669855113/2500000000000:ℚ)⟩ : RatInterval).Contains v130 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h122 h128) (by decide +kernel) (by decide +kernel)
+  let v132 : ℝ := v2 * v42
+  have h132 : (⟨(6172109761713/5000000000000:ℚ), (6188860569083/5000000000000:ℚ)⟩ : RatInterval).Contains v132 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h42) (by decide +kernel) (by decide +kernel)
+  let v134 : ℝ := v130 / v132
+  have h134 : (⟨(-496701243299/625000000000:ℚ), (-3900022998047/5000000000000:ℚ)⟩ : RatInterval).Contains v134 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h130 h132 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v136 : ℝ := Real.log v42
+  have h136 : (⟨(-9424694821/19531250000:ℚ), (-2399170496593/5000000000000:ℚ)⟩ : RatInterval).Contains v136 := RatInterval.contains_log_of_witnesses h42 ⟨6172109761713, 5000000000000, -1⟩ ⟨6188860569083, 5000000000000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v138 : ℝ := v134 - v136
+  have h138 : (⟨(-1574439449799/5000000000000:ℚ), (-1487301123871/5000000000000:ℚ)⟩ : RatInterval).Contains v138 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h134 h136) (by decide +kernel) (by decide +kernel)
+  let v140 : ℝ := v16 * v62
+  have h140 : (⟨(556123028857/2500000000000:ℚ), (2243451316461/10000000000000:ℚ)⟩ : RatInterval).Contains v140 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h62) (by decide +kernel) (by decide +kernel)
+  let v142 : ℝ := v0 - v24
+  have h142 : (⟨(163584137931/500000000000:ℚ), (3288746391753/10000000000000:ℚ)⟩ : RatInterval).Contains v142 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h24) (by decide +kernel) (by decide +kernel)
+  let v144 : ℝ := v142 * v48
+  have h144 : (⟨(715978175879/2500000000000:ℚ), (720578397687/2500000000000:ℚ)⟩ : RatInterval).Contains v144 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h142 h48) (by decide +kernel) (by decide +kernel)
+  let v146 : ℝ := v144 * v138
+  have h146 : (⟨(-453802822397/5000000000000:ℚ), (-851900116521/10000000000000:ℚ)⟩ : RatInterval).Contains v146 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h144 h138) (by decide +kernel) (by decide +kernel)
+  let v148 : ℝ := v140 + v146
+  have h148 : (⟨(658443235317/5000000000000:ℚ), (69577559997/500000000000:ℚ)⟩ : RatInterval).Contains v148 := RatInterval.contains_of_endpoints (RatInterval.contains_add h140 h146) (by decide +kernel) (by decide +kernel)
+  let v150 : ℝ := v62 * v62
+  have h150 : (⟨(152727320111/10000000000000:ℚ), (155341784239/10000000000000:ℚ)⟩ : RatInterval).Contains v150 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h62 h62) (by decide +kernel) (by decide +kernel)
+  let v152 : ℝ := v2 * v150
+  have h152 : (⟨(152727320111/5000000000000:ℚ), (155341784239/5000000000000:ℚ)⟩ : RatInterval).Contains v152 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h150) (by decide +kernel) (by decide +kernel)
+  let v154 : ℝ := v148 / v152
+  have h154 : (⟨(10596685858583/2500000000000:ℚ), (22778360789161/5000000000000:ℚ)⟩ : RatInterval).Contains v154 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h148 h152 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  have h24Lo : (6711253608247/10000000000000 : ℝ)≤v24 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h24.1
+  have h50Hi : v50≤(7886849786233/5000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h50.2
+  have h48Hi : v48≤(1095521380873/1250000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h48.2
+  have h116Lo : (596266865599/125000000000 : ℝ)≤v116 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h116.1
+  have h154Hi : v154≤(22778360789161/5000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h154.2
+  refine ⟨?_,?_,?_,?_,?_⟩
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using ((by norm_num : (0:ℝ)<(6711253608247/10000000000000 : ℝ)).trans_le h24Lo)
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h50Hi.trans_lt (by norm_num : (7886849786233/5000000000000 : ℝ)<(2:ℝ)))
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h48Hi.trans_lt (by norm_num : (1095521380873/1250000000000 : ℝ)<(1:ℝ)))
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using ((by norm_num : (47/10 : ℝ)≤(596266865599/125000000000 : ℝ)).trans h116Lo)
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h154Hi.trans ((by norm_num : (22778360789161/5000000000000 : ℝ)≤(596266865599/125000000000 : ℝ)).trans h116Lo))
+private theorem rateCell4 (p : ℝ) (ha : (291/80 : ℝ)≤p) (hb : p≤(73/20 : ℝ)) :
+    0<affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p ∧ normalizedCyclicB p (15481/20000 : ℝ)<2 ∧ scalarEnvelopeRoot p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p)<1 ∧
+    (47/10 : ℝ)≤scaledCyclicExponentRate p (15481/20000 : ℝ) ∧
+    scaledEnvelopeExponentRate p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p) (9/5 : ℝ)≤scaledCyclicExponentRate p (15481/20000 : ℝ) := by
+  have hpI : (⟨(291/80:ℚ), (73/20:ℚ)⟩ : RatInterval).Contains p := by simpa [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using And.intro ha hb
+  let v0 : ℝ := (1 : ℝ)
+  have h0 : (⟨(1:ℚ), (1:ℚ)⟩ : RatInterval).Contains v0 := by simpa [v0,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (1:ℚ)
+  let v2 : ℝ := (2 : ℝ)
+  have h2 : (⟨(2:ℚ), (2:ℚ)⟩ : RatInterval).Contains v2 := by simpa [v2,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (2:ℚ)
+  let v4 : ℝ := (3 : ℝ)
+  have h4 : (⟨(3:ℚ), (3:ℚ)⟩ : RatInterval).Contains v4 := by simpa [v4,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (3:ℚ)
+  let v6 : ℝ := (15481/20000 : ℝ)
+  have h6 : (⟨(15481/20000:ℚ), (15481/20000:ℚ)⟩ : RatInterval).Contains v6 := by simpa [v6,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (15481/20000:ℚ)
+  let v8 : ℝ := (4519/20000 : ℝ)
+  have h8 : (⟨(4519/20000:ℚ), (4519/20000:ℚ)⟩ : RatInterval).Contains v8 := by simpa [v8,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (4519/20000:ℚ)
+  let v10 : ℝ := (24519/20000 : ℝ)
+  have h10 : (⟨(24519/20000:ℚ), (24519/20000:ℚ)⟩ : RatInterval).Contains v10 := by simpa [v10,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (24519/20000:ℚ)
+  let v12 : ℝ := 1/p
+  have h12 : (⟨(20/73:ℚ), (80/291:ℚ)⟩ : RatInterval).Contains v12 := RatInterval.contains_of_endpoints (RatInterval.contains_reciprocal hpI (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v14 : ℝ := (16907/25000 : ℝ)
+  have h14 : (⟨(16907/25000:ℚ), (16907/25000:ℚ)⟩ : RatInterval).Contains v14 := by simpa [v14,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (16907/25000:ℚ)
+  let v16 : ℝ := (9/5 : ℝ)
+  have h16 : (⟨(9/5:ℚ), (9/5:ℚ)⟩ : RatInterval).Contains v16 := by simpa [v16,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (9/5:ℚ)
+  let v18 : ℝ := (5/18 : ℝ)
+  have h18 : (⟨(5/18:ℚ), (5/18:ℚ)⟩ : RatInterval).Contains v18 := by simpa [v18,RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat,RatInterval.point] using RatInterval.point_contains (5/18:ℚ)
+  let v20 : ℝ := v18 - v12
+  have h20 : (⟨(5/1746:ℚ), (5/1314:ℚ)⟩ : RatInterval).Contains v20 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h18 h12) (by decide +kernel) (by decide +kernel)
+  let v22 : ℝ := v16 * v20
+  have h22 : (⟨(6443298969/1250000000000:ℚ), (13698630137/2000000000000:ℚ)⟩ : RatInterval).Contains v22 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h20) (by decide +kernel) (by decide +kernel)
+  let v24 : ℝ := v14 - v22
+  have h24 : (⟨(1338861369863/2000000000000:ℚ), (838906701031/1250000000000:ℚ)⟩ : RatInterval).Contains v24 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h14 h22) (by decide +kernel) (by decide +kernel)
+  let v26 : ℝ := v6 ^ p
+  have h26 : (⟨(1963255889713/5000000000000:ℚ), (1969551296141/5000000000000:ℚ)⟩ : RatInterval).Contains v26 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (15481/20000:ℚ) (3926511779426,3939102592282)) (right:=powerIntervalFromScaled (15481/20000:ℚ) (3926511779426,3939102592282)) h6 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v28 : ℝ := v8 ^ p
+  have h28 : (⟨(2741732493/625000000000:ℚ), (4469098301/1000000000000:ℚ)⟩ : RatInterval).Contains v28 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (4519/20000:ℚ) (43867719888,44690983010)) (right:=powerIntervalFromScaled (4519/20000:ℚ) (43867719888,44690983010)) h8 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v30 : ℝ := v2 ^ p
+  have h30 : (⟨(388907779753/31250000000:ℚ), (62766727831741/5000000000000:ℚ)⟩ : RatInterval).Contains v30 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (2:ℚ) (124450489520960,125533455663482)) (right:=powerIntervalFromScaled (2:ℚ) (124450489520960,125533455663482)) h2 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v32 : ℝ := v24 ^ p
+  have h32 : (⟨(231113596621/1000000000000:ℚ), (234421952343/1000000000000:ℚ)⟩ : RatInterval).Contains v32 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (1338861369863/2000000000000:ℚ) (2311135966210,2322759130824)) (right:=powerIntervalFromScaled (838906701031/1250000000000:ℚ) (2332562687414,2344219523430)) h24 hpI (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v34 : ℝ := v26 + v2
+  have h34 : (⟨(11963255889713/5000000000000:ℚ), (11969551296141/5000000000000:ℚ)⟩ : RatInterval).Contains v34 := RatInterval.contains_of_endpoints (RatInterval.contains_add h26 h2) (by decide +kernel) (by decide +kernel)
+  let v36 : ℝ := v2 * v28
+  have h36 : (⟨(2741732493/312500000000:ℚ), (4469098301/500000000000:ℚ)⟩ : RatInterval).Contains v36 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h28) (by decide +kernel) (by decide +kernel)
+  let v38 : ℝ := v36 + v30
+  have h38 : (⟨(3891819530023/312500000000:ℚ), (62811418814751/5000000000000:ℚ)⟩ : RatInterval).Contains v38 := RatInterval.contains_of_endpoints (RatInterval.contains_add h36 h30) (by decide +kernel) (by decide +kernel)
+  let v40 : ℝ := v0 + v32
+  have h40 : (⟨(1231113596621/1000000000000:ℚ), (1234421952343/1000000000000:ℚ)⟩ : RatInterval).Contains v40 := RatInterval.contains_of_endpoints (RatInterval.contains_add h0 h32) (by decide +kernel) (by decide +kernel)
+  let v42 : ℝ := v40 / v2
+  have h42 : (⟨(1231113596621/2000000000000:ℚ), (1234421952343/2000000000000:ℚ)⟩ : RatInterval).Contains v42 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h40 h2 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v44 : ℝ := v34 ^ v12
+  have h44 : (⟨(317499160053/250000000000:ℚ), (6356120149467/5000000000000:ℚ)⟩ : RatInterval).Contains v44 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (11963255889713/5000000000000:ℚ) (12699966402120,12710401865866)) (right:=powerIntervalFromScaled (11969551296141/5000000000000:ℚ) (12701797034514,12712240298934)) h34 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v46 : ℝ := v38 ^ v12
+  have h46 : (⟨(19956433244087/10000000000000:ℚ), (20051618957549/10000000000000:ℚ)⟩ : RatInterval).Contains v46 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (3891819530023/312500000000:ℚ) (19956433244087,20003875203136)) (right:=powerIntervalFromScaled (62811418814751/5000000000000:ℚ) (20003900455509,20051618957549)) h38 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v48 : ℝ := v42 ^ v12
+  have h48 : (⟨(8751184506647/10000000000000:ℚ), (4380811468999/5000000000000:ℚ)⟩ : RatInterval).Contains v48 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (1231113596621/2000000000000:ℚ) (8751184506647,8755183273626)) (right:=powerIntervalFromScaled (1234421952343/2000000000000:ℚ) (8757643357307,8761622937998)) h42 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v50 : ℝ := v46 / v44
+  have h50 : (⟨(1569859660831/1000000000000:ℚ), (7894359056809/5000000000000:ℚ)⟩ : RatInterval).Contains v50 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h46 h44 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v52 : ℝ := v4 ^ v12
+  have h52 : (⟨(3377988452721/2500000000000:ℚ), (13525936843549/10000000000000:ℚ)⟩ : RatInterval).Contains v52 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (3:ℚ) (13511953810884,13525936843549)) (right:=powerIntervalFromScaled (3:ℚ) (13511953810884,13525936843549)) h4 h12 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v54 : ℝ := v52 * v10
+  have h54 : (⟨(16564979774453/10000000000000:ℚ), (16582122273349/10000000000000:ℚ)⟩ : RatInterval).Contains v54 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h52 h10) (by decide +kernel) (by decide +kernel)
+  let v56 : ℝ := v54 / v4
+  have h56 : (⟨(5521659924817/10000000000000:ℚ), (5527374091117/10000000000000:ℚ)⟩ : RatInterval).Contains v56 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h54 h4 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v58 : ℝ := v56 / v44
+  have h58 : (⟨(868715473429/2000000000000:ℚ), (174090983113/400000000000:ℚ)⟩ : RatInterval).Contains v58 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h56 h44 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v60 : ℝ := v2 - v50
+  have h60 : (⟨(2105640943191/5000000000000:ℚ), (430140339169/1000000000000:ℚ)⟩ : RatInterval).Contains v60 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h2 h50) (by decide +kernel) (by decide +kernel)
+  let v62 : ℝ := v0 - v48
+  have h62 : (⟨(619188531001/5000000000000:ℚ), (1248815493353/10000000000000:ℚ)⟩ : RatInterval).Contains v62 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h48) (by decide +kernel) (by decide +kernel)
+  let v64 : ℝ := Real.log v6
+  have h64 : (⟨(-2561188079957/10000000000000:ℚ), (-640297019989/2500000000000:ℚ)⟩ : RatInterval).Contains v64 := RatInterval.contains_log_of_witnesses h6 ⟨15481, 10000, -1⟩ ⟨15481, 10000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v66 : ℝ := v26 * v64
+  have h66 : (⟨(-1008878260509/10000000000000:ℚ), (-1005653516527/10000000000000:ℚ)⟩ : RatInterval).Contains v66 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h26 h64) (by decide +kernel) (by decide +kernel)
+  let v68 : ℝ := p * v66
+  have h68 : (⟨(-1841202825429/5000000000000:ℚ), (-1829032333183/5000000000000:ℚ)⟩ : RatInterval).Contains v68 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h66) (by decide +kernel) (by decide +kernel)
+  let v70 : ℝ := v68 / v34
+  have h70 : (⟨(-1539048267799/10000000000000:ℚ), (-152807092591/1000000000000:ℚ)⟩ : RatInterval).Contains v70 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h68 h34 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v72 : ℝ := Real.log v34
+  have h72 : (⟨(4362010153107/5000000000000:ℚ), (8729281207307/10000000000000:ℚ)⟩ : RatInterval).Contains v72 := RatInterval.contains_log_of_witnesses h34 ⟨11963255889713, 10000000000000, 1⟩ ⟨11969551296141, 10000000000000, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v74 : ℝ := v70 - v72
+  have h74 : (⟨(-5134164737553/5000000000000:ℚ), (-2563022808031/2500000000000:ℚ)⟩ : RatInterval).Contains v74 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h70 h72) (by decide +kernel) (by decide +kernel)
+  let v76 : ℝ := Real.log v8
+  have h76 : (⟨(-14874415431249/10000000000000:ℚ), (-929650964453/625000000000:ℚ)⟩ : RatInterval).Contains v76 := RatInterval.contains_log_of_witnesses h8 ⟨4519, 2500, -3⟩ ⟨4519, 2500, -3⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v78 : ℝ := v28 * v76
+  have h78 : (⟨(-66475224733/10000000000000:ℚ), (-65250668963/10000000000000:ℚ)⟩ : RatInterval).Contains v78 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h28 h76) (by decide +kernel) (by decide +kernel)
+  let v80 : ℝ := v2 * v78
+  have h80 : (⟨(-66475224733/5000000000000:ℚ), (-65250668963/5000000000000:ℚ)⟩ : RatInterval).Contains v80 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h78) (by decide +kernel) (by decide +kernel)
+  let v82 : ℝ := Real.log v2
+  have h82 : (⟨(6931471805599/10000000000000:ℚ), (8664339757/12500000000:ℚ)⟩ : RatInterval).Contains v82 := RatInterval.contains_log_of_witnesses h2 ⟨1, 1, 1⟩ ⟨1, 1, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v84 : ℝ := v30 * v82
+  have h84 : (⟨(10530091056/1220703125:ℚ), (87013160859097/10000000000000:ℚ)⟩ : RatInterval).Contains v84 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h30 h82) (by decide +kernel) (by decide +kernel)
+  let v86 : ℝ := v80 + v84
+  have h86 : (⟨(43064777740643/5000000000000:ℚ), (86882659521171/10000000000000:ℚ)⟩ : RatInterval).Contains v86 := RatInterval.contains_of_endpoints (RatInterval.contains_add h80 h84) (by decide +kernel) (by decide +kernel)
+  let v88 : ℝ := p * v86
+  have h88 : (⟨(313296258063177/10000000000000:ℚ), (12684868290091/400000000000:ℚ)⟩ : RatInterval).Contains v88 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h86) (by decide +kernel) (by decide +kernel)
+  let v90 : ℝ := v88 / v38
+  have h90 : (⟨(4987886979391/2000000000000:ℚ), (1018552199061/400000000000:ℚ)⟩ : RatInterval).Contains v90 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h88 h38 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v92 : ℝ := Real.log v38
+  have h92 : (⟨(6305069008961/2500000000000:ℚ), (25306989727717/10000000000000:ℚ)⟩ : RatInterval).Contains v92 := RatInterval.contains_log_of_witnesses h38 ⟨3891819530023, 2500000000000, 3⟩ ⟨62811418814751, 40000000000000, 3⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v94 : ℝ := v90 - v92
+  have h94 : (⟨(-183777415381/5000000000000:ℚ), (243528940681/10000000000000:ℚ)⟩ : RatInterval).Contains v94 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h90 h92) (by decide +kernel) (by decide +kernel)
+  let v96 : ℝ := Real.log v4
+  have h96 : (⟨(10986122886681/10000000000000:ℚ), (5493061443341/5000000000000:ℚ)⟩ : RatInterval).Contains v96 := RatInterval.contains_log_of_witnesses h4 ⟨3, 2, 1⟩ ⟨3, 2, 1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v98 : ℝ := v96 + v74
+  have h98 : (⟨(28711736463/400000000000:ℚ), (367015827279/5000000000000:ℚ)⟩ : RatInterval).Contains v98 := RatInterval.contains_of_endpoints (RatInterval.contains_add h96 h74) (by decide +kernel) (by decide +kernel)
+  let v100 : ℝ := v58 * v98
+  have h100 : (⟨(3897239021/125000000000:ℚ), (159735365473/5000000000000:ℚ)⟩ : RatInterval).Contains v100 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h58 h98) (by decide +kernel) (by decide +kernel)
+  let v102 : ℝ := v100 * v60
+  have h102 : (⟨(128221657/9765625000:ℚ), (34354312141/2500000000000:ℚ)⟩ : RatInterval).Contains v102 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h100 h60) (by decide +kernel) (by decide +kernel)
+  let v104 : ℝ := v0 - v58
+  have h104 : (⟨(225909016887/400000000000:ℚ), (1131284526571/2000000000000:ℚ)⟩ : RatInterval).Contains v104 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h58) (by decide +kernel) (by decide +kernel)
+  let v106 : ℝ := v104 * v50
+  have h106 : (⟨(4433068157861/5000000000000:ℚ), (2232691562041/2500000000000:ℚ)⟩ : RatInterval).Contains v106 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h104 h50) (by decide +kernel) (by decide +kernel)
+  let v108 : ℝ := v94 - v74
+  have h108 : (⟨(4942268200681/5000000000000:ℚ), (10511858415787/10000000000000:ℚ)⟩ : RatInterval).Contains v108 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h94 h74) (by decide +kernel) (by decide +kernel)
+  let v110 : ℝ := v106 * v108
+  have h110 : (⟨(8763764715219/10000000000000:ℚ), (9387895034519/10000000000000:ℚ)⟩ : RatInterval).Contains v110 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h106 h108) (by decide +kernel) (by decide +kernel)
+  let v112 : ℝ := v102 + v110
+  have h112 : (⟨(8895063691987/10000000000000:ℚ), (9525312283083/10000000000000:ℚ)⟩ : RatInterval).Contains v112 := RatInterval.contains_of_endpoints (RatInterval.contains_add h102 h110) (by decide +kernel) (by decide +kernel)
+  let v114 : ℝ := v60 * v60
+  have h114 : (⟨(110843094541/625000000000:ℚ), (370041422761/2000000000000:ℚ)⟩ : RatInterval).Contains v114 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h60 h60) (by decide +kernel) (by decide +kernel)
+  let v116 : ℝ := v112 / v114
+  have h116 : (⟨(2403802154261/500000000000:ℚ), (26854718381779/5000000000000:ℚ)⟩ : RatInterval).Contains v116 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h112 h114 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v118 : ℝ := Real.log v24
+  have h118 : (⟨(-4013276518001/10000000000000:ℚ), (-1993996662989/5000000000000:ℚ)⟩ : RatInterval).Contains v118 := RatInterval.contains_log_of_witnesses h24 ⟨1338861369863, 1000000000000, -1⟩ ⟨838906701031, 625000000000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v120 : ℝ := v32 * v118
+  have h120 : (⟨(-940800116643/10000000000000:ℚ), (-921679480867/10000000000000:ℚ)⟩ : RatInterval).Contains v120 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h32 h118) (by decide +kernel) (by decide +kernel)
+  let v122 : ℝ := p * v120
+  have h122 : (⟨(-3433920425747/10000000000000:ℚ), (-3352609111653/10000000000000:ℚ)⟩ : RatInterval).Contains v122 := RatInterval.contains_of_endpoints (RatInterval.contains_mul hpI h120) (by decide +kernel) (by decide +kernel)
+  let v124 : ℝ := p - v0
+  have h124 : (⟨(211/80:ℚ), (53/20:ℚ)⟩ : RatInterval).Contains v124 := RatInterval.contains_of_endpoints (RatInterval.contains_sub hpI h0) (by decide +kernel) (by decide +kernel)
+  let v126 : ℝ := v24 ^ v124
+  have h126 : (⟨(138095609791/400000000000:ℚ), (3492968169983/10000000000000:ℚ)⟩ : RatInterval).Contains v126 := RatInterval.contains_of_endpoints (RatInterval.contains_rpow_of_certificates (left:=powerIntervalFromScaled (1338861369863/2000000000000:ℚ) (3452390244775,3469753005215)) (right:=powerIntervalFromScaled (838906701031/1250000000000:ℚ) (3475599081143,3492968169983)) h24 h124 (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v128 : ℝ := v16 * v126
+  have h128 : (⟨(1242860488119/2000000000000:ℚ), (628734270597/1000000000000:ℚ)⟩ : RatInterval).Contains v128 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h126) (by decide +kernel) (by decide +kernel)
+  let v130 : ℝ := v122 - v128
+  have h130 : (⟨(-9721263131717/10000000000000:ℚ), (-1195863944031/1250000000000:ℚ)⟩ : RatInterval).Contains v130 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h122 h128) (by decide +kernel) (by decide +kernel)
+  let v132 : ℝ := v2 * v42
+  have h132 : (⟨(1231113596621/1000000000000:ℚ), (1234421952343/1000000000000:ℚ)⟩ : RatInterval).Contains v132 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h42) (by decide +kernel) (by decide +kernel)
+  let v134 : ℝ := v130 / v132
+  have h134 : (⟨(-7896316926723/10000000000000:ℚ), (-7750114565031/10000000000000:ℚ)⟩ : RatInterval).Contains v134 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h130 h132 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  let v136 : ℝ := Real.log v42
+  have h136 : (⟨(-4852280576631/10000000000000:ℚ), (-1206360937087/2500000000000:ℚ)⟩ : RatInterval).Contains v136 := RatInterval.contains_log_of_witnesses h42 ⟨1231113596621, 1000000000000, -1⟩ ⟨1234421952343, 1000000000000, -1⟩ (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+  let v138 : ℝ := v134 - v136
+  have h138 : (⟨(-24566985427/80000000000:ℚ), (-7244584971/25000000000:ℚ)⟩ : RatInterval).Contains v138 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h134 h136) (by decide +kernel) (by decide +kernel)
+  let v140 : ℝ := v16 * v62
+  have h140 : (⟨(2229078711603/10000000000000:ℚ), (561966972009/2500000000000:ℚ)⟩ : RatInterval).Contains v140 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h16 h62) (by decide +kernel) (by decide +kernel)
+  let v142 : ℝ := v0 - v24
+  have h142 : (⟨(411093298969/1250000000000:ℚ), (661138630137/2000000000000:ℚ)⟩ : RatInterval).Contains v142 := RatInterval.contains_of_endpoints (RatInterval.contains_sub h0 h24) (by decide +kernel) (by decide +kernel)
+  let v144 : ℝ := v142 * v48
+  have h144 : (⟨(2878042646979/10000000000000:ℚ), (2896323693503/10000000000000:ℚ)⟩ : RatInterval).Contains v144 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h142 h48) (by decide +kernel) (by decide +kernel)
+  let v146 : ℝ := v144 * v138
+  have h146 : (⟨(-222356068657/2500000000000:ℚ), (-104251122531/1250000000000:ℚ)⟩ : RatInterval).Contains v146 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h144 h138) (by decide +kernel) (by decide +kernel)
+  let v148 : ℝ := v140 + v146
+  have h148 : (⟨(53586177479/400000000000:ℚ), (353464726947/2500000000000:ℚ)⟩ : RatInterval).Contains v148 := RatInterval.contains_of_endpoints (RatInterval.contains_add h140 h146) (by decide +kernel) (by decide +kernel)
+  let v150 : ℝ := v62 * v62
+  have h150 : (⟨(153357774769/10000000000000:ℚ), (38988503411/2500000000000:ℚ)⟩ : RatInterval).Contains v150 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h62 h62) (by decide +kernel) (by decide +kernel)
+  let v152 : ℝ := v2 * v150
+  have h152 : (⟨(153357774769/5000000000000:ℚ), (38988503411/1250000000000:ℚ)⟩ : RatInterval).Contains v152 := RatInterval.contains_of_endpoints (RatInterval.contains_mul h2 h150) (by decide +kernel) (by decide +kernel)
+  let v154 : ℝ := v148 / v152
+  have h154 : (⟨(21475151643629/5000000000000:ℚ), (46096746966943/10000000000000:ℚ)⟩ : RatInterval).Contains v154 := RatInterval.contains_of_endpoints (RatInterval.contains_divPos h148 h152 (by decide +kernel)) (by decide +kernel) (by decide +kernel)
+  have h24Lo : (1338861369863/2000000000000 : ℝ)≤v24 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h24.1
+  have h50Hi : v50≤(7894359056809/5000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h50.2
+  have h48Hi : v48≤(4380811468999/5000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h48.2
+  have h116Lo : (2403802154261/500000000000 : ℝ)≤v116 := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h116.1
+  have h154Hi : v154≤(46096746966943/10000000000000 : ℝ) := by simpa only [RatInterval.Contains,Rat.cast_div,Rat.cast_intCast,Rat.cast_neg,Rat.cast_ofNat] using h154.2
+  refine ⟨?_,?_,?_,?_,?_⟩
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using ((by norm_num : (0:ℝ)<(1338861369863/2000000000000 : ℝ)).trans_le h24Lo)
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h50Hi.trans_lt (by norm_num : (7894359056809/5000000000000 : ℝ)<(2:ℝ)))
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h48Hi.trans_lt (by norm_num : (4380811468999/5000000000000 : ℝ)<(1:ℝ)))
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using ((by norm_num : (47/10 : ℝ)≤(2403802154261/500000000000 : ℝ)).trans h116Lo)
+  · simpa only [affineScalarQ, normalizedCyclicB, normalizedCyclicC, cyclicA, cyclicB, cyclicExponentRateA, cyclicExponentRateB, scaledCyclicExponentRate, scaledEnvelopeExponentRate, scalarEnvelopeRoot, pow_two, show |(1:ℝ)-(15481/20000 : ℝ)|=(4519/20000 : ℝ) by norm_num, show |(2:ℝ)-(15481/20000 : ℝ)|=(24519/20000 : ℝ) by norm_num, show (1:ℝ)/(18/5 : ℝ)=(5/18 : ℝ) by norm_num] using (h154Hi.trans ((by norm_num : (46096746966943/10000000000000 : ℝ)≤(2403802154261/500000000000 : ℝ)).trans h116Lo))
+theorem affine_scalar_bandLower2 (p : ℝ) (ha : (18/5 : ℝ)≤p) (hb : p≤(73/20 : ℝ)) :
+    1<affineFrameK (18/5 : ℝ) (32779/25000 : ℝ) (47/10 : ℝ) p ∧ affineFrameK (18/5 : ℝ) (32779/25000 : ℝ) (47/10 : ℝ) p<cyclicConstant p ∧
+    0<affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p ∧ affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p<1 ∧ scalarEnvelope p (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) p)<cyclicConstant p ∧
+    (368499/500000 : ℝ)*(3:ℝ)^(1/p)≤1 := by
+  have hRates : ∀ x ∈ Icc (18/5 : ℝ) (73/20 : ℝ),
+      0<affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) x ∧
+      normalizedCyclicB x (15481/20000 : ℝ)<2 ∧
+      scalarEnvelopeRoot x (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) x)<1 ∧
+      (47/10 : ℝ)≤scaledCyclicExponentRate x (15481/20000 : ℝ) ∧
+      scaledEnvelopeExponentRate x (affineScalarQ (18/5 : ℝ) (16907/25000 : ℝ) (9/5 : ℝ) x) (9/5 : ℝ)≤
+        scaledCyclicExponentRate x (15481/20000 : ℝ) := by
+    intro x hx
+    by_cases cut0 : x≤(577/160 : ℝ)
+    · exact rateCell0 x hx.1 cut0
+    by_cases cut1 : x≤(289/80 : ℝ)
+    · exact rateCell1 x (le_of_not_ge cut0) cut1
+    by_cases cut2 : x≤(29/8 : ℝ)
+    · exact rateCell2 x (le_of_not_ge cut1) cut2
+    by_cases cut3 : x≤(291/80 : ℝ)
+    · exact rateCell3 x (le_of_not_ge cut2) cut3
+    exact rateCell4 x (le_of_not_ge cut3) hx.2
+  obtain ⟨hK,hE⟩ := affine_frame_scalar_bounds_of_rates (by norm_num) (by norm_num) (by norm_num)
+    ⟨ha,hb⟩ anchorFacts.1 anchorFacts.2.1 hRates
+  have hInv := one_div_le_one_div_of_le (by norm_num : (0:ℝ)<(18/5 : ℝ)) ha
+  have hChange := sub_nonneg.mpr hInv
+  have hQ := (hRates p ⟨ha,hb⟩).1
+  have hPow := Real.rpow_le_rpow_of_exponent_le (by norm_num : (1:ℝ)≤3) hInv
+  refine ⟨?_,hK,hQ,?_,hE,?_⟩
+  · unfold affineFrameK
+    linarith only [hChange]
+  · unfold affineScalarQ
+    linarith only [hChange]
+  · exact (mul_le_mul_of_nonneg_left hPow (by norm_num : (0:ℝ)≤(368499/500000 : ℝ))).trans anchorFacts.2.2
+
+
+end HlawkaSchatten.MiddlePrimal
+
+end
+
+open HlawkaSchatten.DiagonalConstruction
+
+theorem solution (p : ℝ) (ha : (18/5 : ℝ)≤p) (hb : p≤(73/20 : ℝ)) :
+    1<((32779/25000 : ℝ)+(47/10 : ℝ)*(1/(18/5 : ℝ)-1/p)) ∧ ((32779/25000 : ℝ)+(47/10 : ℝ)*(1/(18/5 : ℝ)-1/p))<cyclicConstant p ∧ 0<((16907/25000 : ℝ)-(9/5 : ℝ)*(1/(18/5 : ℝ)-1/p)) ∧ ((16907/25000 : ℝ)-(9/5 : ℝ)*(1/(18/5 : ℝ)-1/p))<1 ∧
+    scalarEnvelope p ((16907/25000 : ℝ)-(9/5 : ℝ)*(1/(18/5 : ℝ)-1/p))<cyclicConstant p ∧ (368499/500000 : ℝ)*(3:ℝ)^(1/p)≤1 :=
+  HlawkaSchatten.MiddlePrimal.affine_scalar_bandLower2 p ha hb
+
+#print axioms solution

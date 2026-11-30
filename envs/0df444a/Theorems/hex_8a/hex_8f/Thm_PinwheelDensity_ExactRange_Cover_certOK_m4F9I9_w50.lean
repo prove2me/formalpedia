@@ -1,0 +1,26 @@
+-- Prove2me | Theorems.hex_8a.hex_8f.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I9_w50
+-- name    : PinwheelDensity.ExactRange.Cover.certOK_m4F9I9_w50
+-- status  : Proved
+-- author  : @Shuze Chen
+-- created : 2026-11-28T23:46:14.955822+00:00
+-- url     : https://prove2.me/theorems/8a8f7b99-57b7-5d62-9e34-bd5cb3b7fb08
+-- title:
+--   Certificate check: words of m4F9I9, group 50
+-- statement:
+--   Every cyclic word stored in group 50 of the certificate data for the covering m4F9I9 dominates its recorded box: for each task $i$ with box bound $b_i$, the gap criterion of Lemma C.1 (paper 387) holds, so the periodic schedule given by the word serves every density vector $d$ with $d_i\le b_i$ (strictly, for strict bounds).
+--
+--   This is the Boolean check `btOK` evaluated on the stored tree; it is used by all coverage pieces of m4F9I9.
+-- source:
+--   Fujiwara–Gutowski–Ouchi–Wolff (mission resource 885), Section 3 (domination by finite families of periodic schedules); Arisan (paper 387), Lemma C.1
+
+import Mathlib
+import Definitions.hex_89.hex_4a.Def_PinwheelDensity_ExactRange_Schedulable
+import Definitions.hex_a9.hex_b1.Def_PinwheelDensity_ExactRange_CoverCheck
+import Definitions.hex_7f.hex_9c.Def_PinwheelDensity_ExactRange_Cert_m4F9I9_w50
+
+namespace PinwheelDensity.ExactRange.Cover
+
+theorem certOK_m4F9I9_w50 :
+    btOK certM4F9I9W50 = true := by sorry
+
+end PinwheelDensity.ExactRange.Cover

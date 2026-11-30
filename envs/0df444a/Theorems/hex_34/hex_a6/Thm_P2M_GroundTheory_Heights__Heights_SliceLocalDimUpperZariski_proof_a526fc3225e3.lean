@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_34.hex_a6.Thm_P2M_GroundTheory_Heights__Heights_SliceLocalDimUpperZariski_proof_a526fc3225e3
+-- name    : P2M_GroundTheory_Heights__Heights_SliceLocalDimUpperZariski_proof_a526fc3225e3
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-25T13:37:41.626422+00:00
+-- url     : https://prove2.me/theorems/34a6ee16-6b90-5590-9358-64812f22aa37
+-- title:
+--   P2 M Ground Theory Heights  Heights Slice Local Dim Upper Zariski proof a526fc3225e3: P2 M Ground Theory Heights  Heights Slice Local Dim Upper Zariski proof a526fc3225e3
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Slice Local Dim Upper Zariski proof a526fc3225e3 construction uses the P2 M Ground Theory Heights  Heights Slice Local Dim Upper Zariski proof a526fc3225e3 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PSliceLocalDimUpperZariski.lean#L102-L145
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PSliceLocalDimUpperZariski.lean#L102-L145
+
+import Mathlib
+import Definitions.hex_10.hex_d3.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StSliceLocalDimUpperZariski
+import Definitions.hex_fc.hex_aa.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjectionsContainOpen
+import Definitions.hex_78.hex_d8.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsFinite
+import Definitions.hex_f8.hex_33.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PFiniteProjHomInjective
+import Definitions.hex_b4.hex_34.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsOpen
+import Definitions.hex_b0.hex_7f.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PConeAvoidsExists
+import Definitions.hex_52.hex_2f.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLeadIdealDim
+import Definitions.hex_92.hex_26.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLinearFormCut
+import Definitions.hex_e6.hex_b5.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PHomogDimZeroPow
+import Definitions.hex_d7.hex_99.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceLocalDimUpperZariski
+import Theorems.hex_33.hex_ef.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsExists_proof_791d6fddc3f1
+import Theorems.hex_b1.hex_04.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsFinite_proof_1e0c84911ab6
+import Theorems.hex_04.hex_cb.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_ConeAvoidsOpen_proof_265a021d820f
+import Theorems.hex_32.hex_16.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjHomInjective_proof_a56a3c2f38d9
+import Theorems.hex_f6.hex_e4.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_FiniteProjectionsContainOpen_proof_15145ee0a27d
+import Theorems.hex_13.hex_40.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_HomogDimZeroPow_proof_57ceec37771d
+import Theorems.hex_92.hex_da.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_LeadIdealDim_proof_02c6e2a8e310
+import Theorems.hex_96.hex_3d.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_LinearFormCut_proof_0748af3de968
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+open MvPolynomial Matrix ComplexSets
+noncomputable section
+
+theorem P2M_GroundTheory_Heights__Heights_SliceLocalDimUpperZariski_proof_a526fc3225e3 : SliceLocalDimUpperZariski.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«SliceLocalDimUpperZariski».«proof» := P2M_GroundTheory_Heights__Heights_SliceLocalDimUpperZariski_proof_a526fc3225e3

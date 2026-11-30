@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.FlagPull.pull_isFlagVB
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T09:39:36.728243+00:00
+-- url     : https://prove2.me/submissions/6bf07b50-4307-4737-ac7e-ce0b6cca45d1
+
+import Mathlib
+import Definitions.hex_2f.hex_db.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_TwTan
+import Definitions.hex_4b.hex_be.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GlueApplyOfNotInFibre
+import Definitions.hex_ca.hex_89.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsHodgeLine
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed
+import Definitions.hex_3a.hex_45.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_GrIsGenAt
+import Definitions.hex_9a.hex_72.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenMapStalkMap
+import Definitions.hex_78.hex_8a.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_StalkSpecializesBijective
+import Theorems.hex_8e.hex_da.Thm_GlobalTheory_CompanionTheory_Ar_FlagPull_flagStep_map_eq
+import Theorems.hex_41.hex_90.Thm_GlobalTheory_CompanionTheory_Ar_FlagPull_pull_isFrameAt
+import Theorems.hex_8d.hex_d8.Thm_GlobalTheory_CompanionTheory_Ar_RegAtDom_regAt_dominates
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.CompanionTheory.Ar
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.FlagPull
+variable {X X' : Scheme.{0}} {Ω Ω' E F : Type} [Field Ω] [Field Ω'] [AddCommGroup E] [Module Ω E] [AddCommGroup F]
+  [Module Ω' F] {ξ : Spec (CommRingCat.of Ω) ⟶ X} {ξ' : Spec (CommRingCat.of Ω') ⟶ X'} {f : X' ⟶ X} {i : Ω →+* Ω'}
+  {j : E →+ F}
+namespace GlobalTheory.CompanionTheory.Ar.FlagPull
+theorem _root_.solution (hd : Dominates ξ' ξ f i) (hj : IsExtOver i j) {L : Lat ξ E} {r : ℕ} {b₀ : Fin r → E}
+    (hL : L.IsFlagVBOn Set.univ b₀) : (L.pull ξ' f j).IsFlagVBOn Set.univ fun k => j (b₀ k) := by
+  intro p' _
+  obtain ⟨hp, -, -⟩ := RegAtDom.regAt_dominates X Ω ξ X' Ω' ξ' f i hd p'
+  obtain ⟨U, hU, b, hb, hfr⟩ := hL ⟨f p'.1, hp⟩ trivial
+  refine ⟨f ⁻¹ᵁ U, hU, fun k => j (b k), flagStep_map_eq hj.1 hb, fun q _ hq => ?_⟩
+  obtain ⟨hq2, -, -⟩ := RegAtDom.regAt_dominates X Ω ξ X' Ω' ξ' f i hd q
+  exact pull_isFrameAt hd hj q hq2 (hfr _ trivial hq)
+end GlobalTheory.CompanionTheory.Ar.FlagPull

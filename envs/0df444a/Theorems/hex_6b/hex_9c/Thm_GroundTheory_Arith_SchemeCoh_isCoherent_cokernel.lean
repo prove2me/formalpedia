@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_6b.hex_9c.Thm_GroundTheory_Arith_SchemeCoh_isCoherent_cokernel
+-- name    : GroundTheory.Arith.SchemeCoh.isCoherent_cokernel
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-11-29T09:18:43.778499+00:00
+-- url     : https://prove2.me/theorems/6b9c89e4-f104-5379-9448-bf3caebd48c6
+-- title:
+--   Scheme Coh: is Coherent cokernel
+-- statement:
+--   The Scheme Coh construction uses the is Coherent cokernel property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/ArithmeticGeometry/SchemeCohomology/ProperCohomology/CokernelCoherent.lean#L111-L120
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/ArithmeticGeometry/SchemeCohomology/ProperCohomology/CokernelCoherent.lean#L111-L120
+
+import Mathlib
+import Definitions.hex_e1.hex_65.Def_GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_SupportMore
+import Definitions.hex_dd.hex_df.Def_GroundTheory_ArithmeticGeometry_SchemeCohomology_ProperCohomology_CokernelCoherent
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Arith GroundTheory.Arith.SchemeCoh
+open AlgebraicGeometry CategoryTheory Opposite TopologicalSpace Limits
+universe u
+noncomputable section
+variable {X : Scheme.{u}} {F G : X.Modules} (φ : F ⟶ G)
+
+theorem GroundTheory.Arith.SchemeCoh.isCoherent_cokernel [F.IsQuasicoherent] (hG : IsCoherent G) :
+    IsCoherent (cokernel φ) := by sorry

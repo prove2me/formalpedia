@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.LocalCountModules.ThetaMbe0GWork.thetaMbe0G_of_split_du
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T09:20:36.317273+00:00
+-- url     : https://prove2.me/submissions/fd9ba03a-d5a7-4924-9110-b93fb6e85c52
+
+import Definitions.hex_3a.hex_4f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_DeterminantUnitTheta_ThetaMbe0GOf
+import Definitions.hex_6c.hex_4f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_DeterminantUnitTheta_SelfDualLatticesOneOrbit
+import Definitions.hex_3e.hex_db.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_DeterminantUnitTheta_CoordGHolds
+import Definitions.hex_d3.hex_40.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_DeterminantUnitTheta_DetAddCor
+import Definitions.hex_e4.hex_fe.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_UnitaryGramLifts_SecondProjConjApply
+import Definitions.hex_09.hex_7f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ThetaModuleTransport_HeadColumnCoordinates_DeterminantUnitTheta_ThetaMbe0GOfSplitDu
+import Theorems.hex_8f.hex_db.Thm_Formalism_L2_SG_LocalCountModules_ThetaMbe0GWork_coordG_holds
+import Theorems.hex_58.hex_ae.Thm_Formalism_L2_SG_LocalCountModules_ThetaMbe0GWork_detG_holds
+import Theorems.hex_e4.hex_df.Thm_Formalism_L2_SG_LocalCountModules_ThetaMbe0GWork_firstIso_backward_holds
+import Theorems.hex_28.hex_34.Thm_Formalism_L2_SG_LocalCountModules_ThetaMbe0GWork_firstIso_forward_holds
+import Theorems.hex_ec.hex_66.Thm_Formalism_L2_SG_LocalCountModules_ThetaMbe0GWork_firstIso_uniqueness_holds
+import Theorems.hex_f7.hex_02.Thm_Formalism_L2_SG_LocalCountModules_ThetaMbe0GWork_splitIsoCount_of_components
+import Theorems.hex_fd.hex_5b.Thm_Formalism_L2_SG_LocalCountModules_ThetaMbe0GWork_stepDuU
+import Theorems.hex_3a.hex_f1.Thm_Formalism_L2_SG_LocalCountModules_ThetaMbe0GWork_stepZsig0
+import Theorems.hex_1d.hex_4f.Thm_Formalism_L2_SG_LocalCountModules_ThetaMbe0GWork_thetaMbe0_of_detG_coordG_splitIsoCount
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open ValuativeRel Formalism.MainNotions.S.Loc Formalism.L2.SG.LsDatumA Formalism.L2.SG.LocalCountModules.LocCntCommon
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.LocalCountModules Formalism.L2.SG.LocalCountModules.ThetaMbe0GWork
+namespace Formalism.L2.SG.LocalCountModules.ThetaMbe0GWork
+theorem _root_.solution (hS : StepSplit) (hD : StepDu) {F : Type} [Field F] [ValuativeRel F]
+    [TopologicalSpace F] {E : Type} [CommRing E] [Algebra F E] [TopologicalSpace E] [MeasurableSpace E]
+    (M : Model F E) (r n : ℕ) : ThetaMbe0 M r n true :=
+  thetaMbe0_of_detG_coordG_splitIsoCount detG_holds coordG_holds
+    (splitIsoCount_of_components stepZsig0 hS firstIso_forward_holds firstIso_backward_holds firstIso_uniqueness_holds hD stepDuU) M r n
+end Formalism.L2.SG.LocalCountModules.ThetaMbe0GWork

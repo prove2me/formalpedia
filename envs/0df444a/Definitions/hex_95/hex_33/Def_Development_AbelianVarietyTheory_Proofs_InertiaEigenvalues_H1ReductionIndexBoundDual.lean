@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_95.hex_33.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_H1ReductionIndexBoundDual
+-- name    : Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_H1ReductionIndexBoundDual
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-11-28T16:04:24.929286+00:00
+-- url     : https://prove2.me/theorems/9533630c-ee94-4744-a414-20f3cf6480fa
+-- title:
+--   H1 Reduction Index Bound Dual
+-- statement:
+--   Definitions and structural lemmas for H1 Reduction Index Bound Dual, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/H1ReductionIndexBoundDual.lean
+
+import Mathlib
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_ab.hex_b9.Def_Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied
+import Definitions.hex_5e.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation
+import Definitions.hex_5c.hex_d0.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocCoh
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_76.hex_87.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticeDualPairingCyclotomic
+import Definitions.hex_c1.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemOfForallAnnihilatorAnnihilatorFieldModInteger
+import Definitions.hex_38.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCyclotomicIntegralLatticeStatement
+import Definitions.hex_ff.hex_34.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteH1ReductionStatement
+import Definitions.hex_8a.hex_79.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_KerReductionH1EqStatement
+import Definitions.hex_ad.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TatePairingLatticeLevelPrimePowStatement
+import Definitions.hex_e5.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BoundedFiniteCohomologyQuotientsStatement
+import Definitions.hex_73.hex_52.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFinsetPrimePowTorsionQuotientStatement
+import Definitions.hex_54.hex_77.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PrimePowInvSmulLiftMemDivisibleCocyclesStatement
+import Definitions.hex_fd.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CardLeOfDoubleAnnihilatorPairingStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations Formalism.MainNotions.N TensorProduct Module
+namespace GlobalTheory.BoundedIndex
+end GlobalTheory.BoundedIndex
+
+

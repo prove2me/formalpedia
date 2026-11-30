@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.DS.UnitB.hasDerivAt_expm
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T16:08:21.940267+00:00
+-- url     : https://prove2.me/submissions/59cec04d-03e5-4634-a55a-679b9ad91ae5
+
+import Definitions.hex_5b.hex_99.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_UnitarizeB
+import Definitions.hex_06.hex_85.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TensorRepresentations_UnitarizeC
+import Theorems.hex_87.hex_ea.Thm_Reformulated_AutPerF_PFlat_coe_smul
+import Theorems.hex_e3.hex_90.Thm_Reformulated_AutPerF_tateModule_coe_smul
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset MeasureTheory
+open scoped Matrix
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.UnitB
+open ReciprocityTheory.ChartRestriction.DS
+variable {n : ℕ} {ε : Fin n → Bool}
+attribute [local instance] Matrix.linftyOpNormedRing Matrix.linftyOpNormedAlgebra
+namespace ReciprocityTheory.ChartRestriction.DS.UnitB
+theorem _root_.solution (X : Matrix (Fin n) (Fin n) ℂ) (t : ℝ) :
+    HasDerivAt (fun t : ℝ => NormedSpace.exp ((t : ℂ) • X)) (NormedSpace.exp ((t : ℂ) • X) * X) t := by
+  have h := hasDerivAt_exp_smul_const X t
+  rw [show (fun s : ℝ => NormedSpace.exp ((s : ℂ) • X)) = fun s : ℝ => NormedSpace.exp (s • X) from
+    funext fun s => by rw [Complex.coe_smul], Complex.coe_smul]
+  exact h
+end ReciprocityTheory.ChartRestriction.DS.UnitB

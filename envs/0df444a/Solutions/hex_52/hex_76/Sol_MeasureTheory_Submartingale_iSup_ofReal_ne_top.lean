@@ -1,0 +1,71 @@
+-- Prove2me | solution 1 for MeasureTheory.Submartingale.iSup_ofReal_ne_top
+-- status  : ACCEPTED   (prove)
+-- author  : @WillR
+-- created : 2026-11-28T22:18:42.153402+00:00
+-- url     : https://prove2.me/submissions/6be38871-3b60-478b-85aa-d287b38e5427
+
+import Definitions.hex_d8.hex_4c.Def_BrownianMotion_StochasticIntegral_Cadlag_F000_BM8fd8dc52
+import Definitions.hex_c4.hex_cf.Def_BrownianMotion_StochasticIntegral_Cadlag_F001_BM8fd8dc52
+import Definitions.hex_32.hex_7c.Def_BrownianMotion_StochasticIntegral_Cadlag_F002
+import Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen
+import Mathlib.Probability.Martingale.Basic
+import Mathlib.Probability.Martingale.OptionalStopping
+import Mathlib.Probability.Process.Adapted
+import Theorems.hex_7b.hex_ea.Thm_ENNReal_ofReal_smul
+import Theorems.hex_ed.hex_72.Thm_ProbabilityTheory_maximal_ineq_countable_ennreal
+open MeasureTheory Filter Finset Function TopologicalSpace
+open scoped ENNReal NNReal Topology
+open ProbabilityTheory
+variable {ι Ω E : Type*} [LinearOrder ι]
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E]
+  {mΩ : MeasurableSpace Ω} {P : Measure Ω} {X : ι → Ω → E} {𝓕 : Filtration ι mΩ}
+  {Y : ι → Ω → ℝ} [IsFiniteMeasure P]
+variable [Countable ι]
+theorem solution (hsub : Submartingale Y 𝓕 P)
+    (hnonneg : 0 ≤ Y) (n : ι) : ∀ᵐ ω ∂P, ⨆ i ≤ n, ENNReal.ofReal (Y i ω) ≠ ∞ := by
+  let supY (ω : Ω) := ⨆ i ≤ n, ENNReal.ofReal (Y i ω)
+  have hmeasY (i : ι) : Measurable (Y i) :=
+    (hsub.stronglyMeasurable i).measurable.mono (𝓕.le _) (le_refl _)
+  change P {ω | ¬supY ω ≠ ∞} = 0
+  push Not
+  convert Antitone.measure_iInter (s := fun ε : ℝ≥0 ↦ {ω | (ε : ℝ≥0∞) ≤ supY ω}) ?_ ?_ ?_
+  · apply Set.ext
+    intro ω
+    change supY ω = ⊤ ↔ ω ∈ ⋂ ε : ℝ≥0, {ω | (ε : ℝ≥0∞) ≤ supY ω}
+    rw [Set.mem_iInter]
+    change supY ω = ⊤ ↔ ∀ ε : ℝ≥0, (ε : ℝ≥0∞) ≤ supY ω
+    constructor
+    · simp +contextual
+    · apply ENNReal.eq_top_of_forall_nnreal_le
+  · symm
+    erw [← le_bot_iff]
+    calc
+      _ ≤ ⨅ ε > (0 : ℝ≥0), ENNReal.ofReal (ε⁻¹ • ∫ ω in {ω | ε ≤ supY ω}, Y n ω ∂P) := by
+        gcongr with ε
+        refine le_iInf fun hε0 ↦ ?_
+        rw [ENNReal.ofReal_smul, le_inv_smul_iff_of_pos hε0, ENNReal.le_ofReal_iff_toReal_le]
+        · simp only [Measure.nnreal_smul_coe_apply, ENNReal.toReal_mul, ENNReal.coe_toReal]
+          exact maximal_ineq_countable_ennreal hsub hnonneg ε n
+        · finiteness
+        · exact setIntegral_nonneg (measurableSet_le measurable_const (by fun_prop))
+            fun ω _ ↦ hnonneg n ω
+      _ ≤ ⨅ ε > (0 : ℝ≥0), ENNReal.ofReal (ε⁻¹ • ∫ ω, Y n ω ∂P) := by
+        gcongr with ε hε0
+        · exact .of_forall (hnonneg n)
+        · exact hsub.integrable n
+        · exact P.restrict_le_self
+      _ = 0 := by
+        apply iInf_eq_of_tendsto
+        · intro ε₁ ε₂ h
+          refine le_iInf fun hε₁ ↦ ?_
+          simp only [iInf_pos (hε₁.trans_le h)]
+          gcongr
+          exact integral_nonneg (hnonneg n)
+        · convert (ENNReal.tendsto_ofReal ((tendsto_inv_atTop_zero (𝕜 := ℝ≥0)).smul_const
+            (∫ ω, Y n ω ∂P))).congr' ?_
+          · simp
+          · filter_upwards [eventually_gt_atTop 0] with ε hε0
+            simp [hε0]
+  · exact Set.monotone_preimage.comp_antitone ENNReal.coe_mono.Ici
+  · exact fun r ↦ (measurableSet_le measurable_const (by fun_prop)).nullMeasurableSet
+  · use 0; finiteness

@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for PI.ZuckTensorWork.discrete_series_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-25T12:09:53.417574+00:00
+-- url     : https://prove2.me/submissions/b8b0fbc4-5fac-447f-ab91-f10a8b0f4f5e
+
+import Mathlib
+import Definitions.hex_57.hex_39.Def_Formalism_PeriodIntegrals_ZuckTensor
+import Definitions.hex_97.hex_48.Def_Formalism_PeriodIntegrals_DSExist
+import Definitions.hex_61.hex_f9.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ZuckermanTensor_ZuckDualOf
+import Definitions.hex_01.hex_b4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ZuckermanTensor_DualDefs
+import Definitions.hex_79.hex_3a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ZuckermanTensor_DualChoice
+import Definitions.hex_29.hex_16.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ZuckermanTensor_DualTop
+import Definitions.hex_24.hex_a7.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ZuckermanTensor_RevNum
+import Definitions.hex_6a.hex_33.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ZuckermanTensor_ConjRep
+import Definitions.hex_72.hex_88.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ZuckermanTensor_SquareIntegrableConj
+import Definitions.hex_2b.hex_fa.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ZuckermanTensor_DiscreteSeriesHolds
+import Theorems.hex_88.hex_49.Thm_PI_ZuckTensorWork_compact_dominant_holds
+import Theorems.hex_f4.hex_73.Thm_PI_ZuckTensorWork_dsConj_of
+import Theorems.hex_0a.hex_29.Thm_PI_ZuckTensorWork_irreducible_conjecture_holds
+import Theorems.hex_ee.hex_c8.Thm_PI_ZuckTensorWork_kTypeConjInv_of
+import Theorems.hex_49.hex_80.Thm_PI_ZuckTensorWork_kTypeConj_of
+import Theorems.hex_49.hex_81.Thm_PI_ZuckTensorWork_lowest_k_type_holds
+import Theorems.hex_56.hex_50.Thm_PI_ZuckTensorWork_square_integrable_conj
+import Theorems.hex_f5.hex_0b.Thm_PI_ZuckTensorWork_unitary_representation_holds
+import Theorems.hex_a0.hex_d6.Thm_PI_ZuckTensorWork_vector_norm_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PI PI.ZuckTensorWork
+open PI.ZuckTensor
+namespace PI.ZuckTensorWork
+theorem _root_.solution : DSConj :=
+  dsConj_of unitary_representation_holds irreducible_conjecture_holds square_integrable_conj (kTypeConj_of compact_dominant_holds) (kTypeConjInv_of compact_dominant_holds)
+    lowest_k_type_holds vector_norm_holds
+end PI.ZuckTensorWork

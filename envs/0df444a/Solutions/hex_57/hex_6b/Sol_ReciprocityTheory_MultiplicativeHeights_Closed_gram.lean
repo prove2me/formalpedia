@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for ReciprocityTheory.MultiplicativeHeights.Closed.gram
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-25T17:09:13.824432+00:00
+-- url     : https://prove2.me/submissions/8942e4a4-b397-4bdd-bbdd-c607826df784
+
+import Definitions.hex_26.hex_45.Def_ReciprocityTheory_SemistableReduction_SJCore
+import Definitions.hex_89.hex_c3.Def_ReciprocityTheory_SemistableReduction_SjHolds
+import Definitions.hex_02.hex_9e.Def_ReciprocityTheory_SemistableReduction_LagrangeIdealLiftsFact
+import Definitions.hex_a5.hex_f4.Def_ReciprocityTheory_SemistableReduction_HeightLowerBound
+import Definitions.hex_50.hex_f4.Def_ReciprocityTheory_SemistableReduction_IntCores
+import Definitions.hex_f4.hex_30.Def_ReciprocityTheory_SemistableReduction_TorusMean
+import Definitions.hex_8b.hex_7f.Def_ReciprocityTheory_SemistableReduction_TorusLex
+import Definitions.hex_32.hex_9c.Def_ReciprocityTheory_SemistableReduction_GramOfLinearOrder
+import Definitions.hex_0b.hex_4a.Def_ReciprocityTheory_SemistableReduction_SphereTorus
+import Definitions.hex_a0.hex_1b.Def_ReciprocityTheory_SemistableReduction_TorusL2CauchyInequality
+import Theorems.hex_4a.hex_5f.Thm_ReciprocityTheory_MultiplicativeHeights_Closed_torusMeanBasic
+import Theorems.hex_5b.hex_60.Thm_ReciprocityTheory_MultiplicativeHeights_Closed_torusLex
+import Theorems.hex_f9.hex_43.Thm_ReciprocityTheory_MultiplicativeHeights_Closed_torus_l2_cauchy_inequality
+import Theorems.hex_44.hex_eb.Thm_ReciprocityTheory_MultiplicativeHeights_gram_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.MultiplicativeHeights ReciprocityTheory.MultiplicativeHeights.Closed
+open ReciprocityTheory.MultiplicativeHeights
+namespace ReciprocityTheory.MultiplicativeHeights.Closed
+theorem _root_.solution : GramStatement := gram_holds torusMeanBasic torusLex torus_l2_cauchy_inequality
+end ReciprocityTheory.MultiplicativeHeights.Closed

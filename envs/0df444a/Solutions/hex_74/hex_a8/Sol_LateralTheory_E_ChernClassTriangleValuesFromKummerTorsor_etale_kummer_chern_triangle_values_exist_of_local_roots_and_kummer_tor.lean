@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for LateralTheory.E.ChernClassTriangleValuesFromKummerTorsor.etale_kummer_chern_triangle_values_exist_of_local_roots_and_kummer_tor
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-29T20:59:46.650729+00:00
+-- url     : https://prove2.me/submissions/5adc6b81-6e75-476a-8c18-ac072ea3ef32
+
+import Definitions.hex_89.hex_cc.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassEvaluation
+import Definitions.hex_5f.hex_07.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassValueFirst
+import Definitions.hex_df.hex_bf.Def_Development_EtaleCohomology_TateTwists_ExistsNaturalEtaleKummerDegreeTwoValueOfRootsKum
+import Definitions.hex_0b.hex_93.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassValueSecond
+import Theorems.hex_ff.hex_57.Thm_LateralTheory_E_ChernClassEdgeValuesFromKummerTorsor_kumT_ex_of
+import Theorems.hex_ed.hex_79.Thm_LateralTheory_E_ChernClassEdgeValuesFromKummerTorsor_prim_loc_of
+import Theorems.hex_4f.hex_e7.Thm_LateralTheory_EtaleFoundations_etale_sheaf_sections_glue_of_forget_isSheaf
+import Theorems.hex_90.hex_25.Thm_LateralTheory_EtaleFoundations_exists_natural_etale_kummer_degree_two_value_of_roots_kummer_gluing
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry Opposite CochainComplex CochainComplex.HomComplex GlobalTheory.EtC
+open LateralTheory LateralTheory.E LateralTheory.E.ChernClassTriangleValuesFromKummerTorsor
+namespace LateralTheory.E.ChernClassTriangleValuesFromKummerTorsor
+theorem _root_.solution (hr : LateralTheory.E.ChernClassRootLocalization.LeafRootLoc) (hk : LateralTheory.E.CupProductRingLaws.LeafKumTExists) :
+    LateralTheory.E.ChernClassExistence.EtaleKummerChernTriangleValuesExistNatural :=
+  LateralTheory.EtaleFoundations.exists_natural_etale_kummer_degree_two_value_of_roots_kummer_gluing (LateralTheory.E.ChernClassEdgeValuesFromKummerTorsor.prim_loc_of hr) (LateralTheory.E.ChernClassEdgeValuesFromKummerTorsor.kumT_ex_of hk)
+    LateralTheory.EtaleFoundations.etale_sheaf_sections_glue_of_forget_isSheaf
+end LateralTheory.E.ChernClassTriangleValuesFromKummerTorsor

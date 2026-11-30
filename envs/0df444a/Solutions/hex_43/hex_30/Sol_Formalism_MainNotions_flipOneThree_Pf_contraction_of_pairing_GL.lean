@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.flipOneThree.Pf.contraction_of_pairing_GL
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-29T14:35:33.838638+00:00
+-- url     : https://prove2.me/submissions/16db717f-f0ba-4743-9961-7c2e1fdffbec
+
+import Definitions.hex_cb.hex_15.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_TheoremIOfTwoLetterClausesContraction
+import Definitions.hex_3c.hex_5c.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_TwoLetterLatticeGaussInverse
+import Definitions.hex_23.hex_1a.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_ContractionOfPairingLemmas
+import Definitions.hex_af.hex_4d.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_SubCoeffP
+import Definitions.hex_60.hex_b0.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_ImportsAlt
+import Definitions.hex_6c.hex_c6.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_SubYDPsiMonomial
+import Definitions.hex_88.hex_70.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_TopLinePOf
+import Definitions.hex_ea.hex_a9.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_DetYNeZero
+import Definitions.hex_b5.hex_5f.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_DetFactsP
+import Definitions.hex_e7.hex_9d.Def_Formalism_SharpRestriction_GrowthBounds_HermitianTensor_ModelIdentificationHolds
+import Theorems.hex_30.hex_6f.Thm_Formalism_MainNotions_flipOneThree_Pf_QB_subCoeffP
+import Theorems.hex_77.hex_26.Thm_Formalism_MainNotions_flipOneThree_Pf_contraction_of_pairing_lemmas
+import Theorems.hex_5b.hex_03.Thm_Formalism_MainNotions_flipOneThree_Pf_detDivP
+import Theorems.hex_50.hex_d4.Thm_Formalism_MainNotions_flipOneThree_Pf_explicit_map_onto_two_letter_space
+import Theorems.hex_7f.hex_ab.Thm_Formalism_MainNotions_flipOneThree_Pf_hwMulP
+import Theorems.hex_92.hex_1c.Thm_Formalism_MainNotions_flipOneThree_Pf_intCapP
+import Theorems.hex_c8.hex_d8.Thm_Formalism_MainNotions_flipOneThree_Pf_lamCoeffP
+import Theorems.hex_ff.hex_7b.Thm_Formalism_MainNotions_flipOneThree_Pf_lamEquivP
+import Theorems.hex_a9.hex_2a.Thm_Formalism_MainNotions_flipOneThree_Pf_lamEvalP
+import Theorems.hex_59.hex_47.Thm_Formalism_MainNotions_flipOneThree_Pf_lamMemP
+import Theorems.hex_4f.hex_16.Thm_Formalism_MainNotions_flipOneThree_Pf_lamMulP
+import Theorems.hex_d2.hex_6f.Thm_Formalism_MainNotions_flipOneThree_Pf_liftP
+import Theorems.hex_be.hex_0c.Thm_Formalism_MainNotions_flipOneThree_Pf_subCoeffP
+import Theorems.hex_61.hex_52.Thm_Formalism_MainNotions_flipOneThree_Pf_subMapP
+import Theorems.hex_09.hex_2c.Thm_Formalism_MainNotions_flipOneThree_Pf_subMuP_of
+import Theorems.hex_be.hex_b8.Thm_Formalism_MainNotions_flipOneThree_Pf_subRowP
+import Theorems.hex_37.hex_fb.Thm_Formalism_MainNotions_flipOneThree_Pf_topLineP_of
+import Theorems.hex_da.hex_fa.Thm_Formalism_MainNotions_flipOneThree_Pf_two_letter_lattice_gauss_inverse
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.flipOneThree Formalism.MainNotions.flipOneThree.Pf
+open Formalism.MainNotions.G Formalism.MainNotions.flipOneThree
+namespace Formalism.MainNotions.flipOneThree.Pf
+theorem _root_.solution (hPh : QPh) (hCO : CartanOnto) : ContractionStandardLattice :=
+  contraction_of_pairing_lemmas hPh subCoeffP subMapP subRowP lamCoeffP lamEquivP lamMulP lamEvalP lamMemP
+    (subMuP_of explicit_map_onto_two_letter_space two_letter_lattice_gauss_inverse hCO) (topLineP_of explicit_map_onto_two_letter_space two_letter_lattice_gauss_inverse hCO) liftP detDivP intCapP hwMulP
+end Formalism.MainNotions.flipOneThree.Pf

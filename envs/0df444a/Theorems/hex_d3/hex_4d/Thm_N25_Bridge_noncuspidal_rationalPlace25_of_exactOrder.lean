@@ -1,0 +1,106 @@
+-- Prove2me | Theorems.hex_d3.hex_4d.Thm_N25_Bridge_noncuspidal_rationalPlace25_of_exactOrder
+-- name    : N25.Bridge.noncuspidal_rationalPlace25_of_exactOrder
+-- status  : Proved
+-- author  : @FormallyCorrect
+-- created : 2026-11-16T19:18:51.656197+00:00
+-- url     : https://prove2.me/theorems/d34db786-6179-4321-89ad-d580efd4d526
+-- title:
+--   A rational point of exact order $25$ gives a rational noncusp on $X_1(25)$
+-- statement:
+--   Let $E/ℚ$ be an elliptic Weierstrass curve and let $x∈E(ℚ)$ be a rational torsion point of additive order exactly $25$. Then there exists a degree-one place $P$ of the level-$25$ modular function field such that $P$ is not a cusp: $$deg(P)=1,\qquad P\notin Cusps(X_1(25)).$$ This is the bridge from a hypothetical elliptic-curve torsion point to the rational place contradicted by the endgame.
+-- source:
+--   B. Mazur, Modular curves and the Eisenstein ideal, Publ. IHES 47 (1977); Lean formalization of the order-25 case for this mission. Modules in the MazurProof/Keystone/Tate families are adapted from anthropics/fermats-last-theorem (Apache-2.0) via the xiangyazi24/FLT fork.
+
+import Mathlib
+import Definitions.hex_f6.hex_2d.Def_N25_CanonicalModularDictionary
+import Definitions.hex_85.hex_d6.Def_N25_CanonicalFunctionCoordinates
+import Definitions.hex_4c.hex_40.Def_N25_CanonicalNoncuspPlace
+import Definitions.hex_37.hex_99.Def_N25_UnitPlanePointPlace
+import Definitions.hex_11.hex_d6.Def_N25_SelectedCusps
+import Definitions.hex_e1.hex_84.Def_N25_Endgame
+import Definitions.hex_d5.hex_fc.Def_AlgebraicCurve_PlaceEvaluation
+import Definitions.hex_24.hex_b0.Def_ModularCurve_ComplexPlaceDictionaryOf
+import Definitions.hex_8d.hex_52.Def_ModularCurve_X0ModL
+import Definitions.hex_c1.hex_33.Def_N25
+import Definitions.hex_21.hex_e2.Def_ModularCurve_JqCoeff
+import Definitions.hex_60.hex_ad.Def_AlgebraicCurve_IsCurveOver
+import Definitions.hex_07.hex_39.Def_AlgebraicCurve_RatFuncPlaces
+import Theorems.hex_09.hex_6b.Thm_ModularCurve_isCurveOver_and_essFiniteType_laurentBaseChange_xHFunctionField
+import Theorems.hex_2a.hex_4e.Thm_ModularCurve_JOneES_exists_transcendental_finiteDimensional_laurentBaseChange
+import Theorems.hex_35.hex_92.Thm_AlgebraicCurve_Place_exists_comap_algebraMap_eq_of_constantFieldExtension
+import Theorems.hex_ba.hex_43.Thm_ModularCurve_jqModC_mem_intFormRatiosC
+import Theorems.hex_08.hex_a0.Thm_ModularCurve_transcendental_and_finiteDimensional_adjoin_laurentBaseChange_qExpFunctionFieldC_of_coe_eq_jqModC
+import Theorems.hex_d1.hex_03.Thm_ModularCurve_finrank_adjoin_jqModC_laurentBaseChange_qExpFunctionFieldC_gammaH_eq_index
+import Theorems.hex_10.hex_14.Thm_ModularCurve_natCard_fibres_jqModC_eq_natCard_doubleCoset_of_finrank_eq_index
+import Theorems.hex_a9.hex_3a.Thm_AlgebraicCurve_finrank_le_and_natCard_places_le_of_constantFieldExtension_adjoin
+import Theorems.hex_b7.hex_6d.Thm_ModularCurve_exists_ringHom_place_order_eq_mul_ord_of_qExpansion_slash
+import Theorems.hex_27.hex_02.Thm_ModularCurve_ord_eq_neg_width_of_order_eq_mul_ord_of_qExpansion_slash
+import Theorems.hex_7e.hex_38.Thm_ModularCurve_modularFunctionFieldFullC_le_qExpFunctionFieldC_gamma0
+import Definitions.hex_e1.hex_cf.Def_ModularForm_HeckeOperator
+import Definitions.hex_23.hex_b2.Def_ModularCurve_X0
+import Theorems.hex_cd.hex_5f.Thm_ModularCurve_hasSum_jNum_qParam
+import Definitions.hex_83.hex_3e.Def_N25_UnitAnalytic
+import Theorems.hex_6b.hex_7b.Thm_ModularCurve_jqModC_eq_qExpansion_E4_cube_div_discriminant
+import Theorems.hex_97.hex_7c.Thm_ModularForm_exists_degeneracy_Gamma0
+import Theorems.hex_e8.hex_40.Thm_ModularCurve_laurent_qParam_coeff_unique
+import Theorems.hex_18.hex_9c.Thm_ModularCurve_realizeOf_eq_div
+import Definitions.hex_ec.hex_76.Def_AlgebraicCurve_ConstantFieldPullback
+import Definitions.hex_74.hex_45.Def_ModularCurve_GeometricBaseChange
+import Theorems.hex_9f.hex_bf.Thm_ModularCurve_ord_qInftyPlaceBar
+import Theorems.hex_f0.hex_dd.Thm_AlgebraicCurve_Place_ord_eq_zero_of_isAlgebraic
+import Theorems.hex_cb.hex_00.Thm_AlgebraicCurve_Place_ramificationIndex_forgetConstants_eq_one_of_isConstantFieldExtension
+import Theorems.hex_e1.hex_e4.Thm_ModularCurve_JOneES_exists_transcendental_finiteDimensional_qExpFunctionFieldC
+import Theorems.hex_e7.hex_ba.Thm_AlgebraicCurve_isCurveOver_of_transcendental_of_perfectField
+import Definitions.hex_10.hex_00.Def_AlgebraicCurve_DivisorClassGroup
+import Definitions.hex_97.hex_84.Def_N25_LocalKummerCharacter
+import Theorems.hex_3f.hex_ed.Thm_ModularCurve_diamondAutHBar_mul_and_diamondAutHBar_one
+import Theorems.hex_59.hex_bd.Thm_ValuationSubring_exists_mem_inertiaSubgroupIn_cyclotomicCharacter_eq
+import Theorems.hex_b1.hex_46.Thm_ValuationSubring_exists_mem_inertiaSubgroupIn_padicIntegers_localGaloisToGlobal_eq
+import Theorems.hex_98.hex_11.Thm_ExtCitation_cycloChar_primeLocalToGlobal_eq_one_of_mem_inertia
+import Theorems.hex_31.hex_3b.Thm_ExtCitation_exists_isFrobeniusAt_apply_primeLocalToGlobal
+import Theorems.hex_6c.hex_3e.Thm_ValuationSubring_cycloChar_eq_unitOfCoprime_of_isFrobeniusAt
+import Theorems.hex_a5.hex_a0.Thm_ExtCitation_liesOverPrime_primeLocalPlace
+import Theorems.hex_08.hex_38.Thm_ModularCurve_diamondAutHBar_eq_refl_of_mem_or_neg_mem
+import Theorems.hex_fe.hex_66.Thm_ModularCurve_exists_monoidHom_gamma0_algEquiv_qExpFunctionFieldC_gammaH_of_charZero
+import Theorems.hex_2f.hex_1b.Thm_ModularCurve_diamondAutHBar_apply_coeffEmb_eq_coeffEmb_ringAut_apply
+import Theorems.hex_3b.hex_f7.Thm_ModularCurve_order_jqModC
+import Theorems.hex_cf.hex_8e.Thm_AlgebraicCurve_exists_finset_sum_neg_ord_eq_finrank_of_isAlgClosed
+import Theorems.hex_6d.hex_a4.Thm_ModularCurve_heckeDiamondInputsHAll
+import Theorems.hex_0d.hex_c5.Thm_ModularCurve_exists_algEquiv_xHFunctionFieldBar_slash_fricke_and_galois_smul
+import Theorems.hex_1f.hex_4c.Thm_ModularCurve_coe_apply_eq_qExpand_jqModC_of_forall_coeffMap_mul_qExpansion_slash_fricke_eq
+import Definitions.hex_c3.hex_f0.Def_ModularCurve_ArithmeticGalois
+import Definitions.hex_49.hex_37.Def_AlgebraicCurve_BaseChangeGalois
+import Theorems.hex_da.hex_7d.Thm_AlgebraicCurve_essFiniteType_of_transcendental_of_finiteDimensional
+import Theorems.hex_70.hex_42.Thm_AlgebraicCurve_Place_sum_deg_fiberConstants_eq_deg_of_isCurveOver
+import Definitions.hex_16.hex_da.Def_FieldTheory_RatAlgClosureGalois
+import Theorems.hex_0f.hex_6e.Thm_AlgebraicCurve_Place_exists_forgetConstants_restrict_eq_of_isConstantFieldExtension
+import Definitions.hex_b9.hex_a1.Def_N25_Units
+import Definitions.hex_5f.hex_b5.Def_N25_UnitOrders
+import Definitions.hex_9f.hex_2a.Def_N25_UnitSeries
+import Definitions.hex_df.hex_67.Def_ModularCurve_LaurentCoeff
+import Theorems.hex_8a.hex_b9.Thm_ModularCurve_exists_tendsto_realizeOf_mul_exp_of_not_mem_toValuationSubring
+import Definitions.hex_33.hex_e4.Def_ModularCurve_SiegelFunction
+import Theorems.hex_08.hex_8c.Thm_ModularCurve_qExpansion_discriminant_eq_map_X_mul_dedekindEtaUnit
+import Theorems.hex_8e.hex_86.Thm_ModularCurve_exists_complexPlaceDictionaryOf
+import Theorems.hex_fe.hex_bd.Thm_ModularCurve_ComplexPlaceDictionaryOf_exists_pt_eq_of_mem
+import Definitions.hex_de.hex_e7.Def_MazurCampaign_group_constraints
+import Definitions.hex_66.hex_11.Def_TorsionDefs
+import Definitions.hex_7f.hex_73.Def_RationalPointsN25CanonicalSourceBridge
+import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Degree
+import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
+import Mathlib.NumberTheory.EllipticDivisibilitySequence
+import Mathlib.Tactic
+import Definitions.hex_78.hex_11.Def_RationalPointsN25CanonicalPoints
+import Definitions.hex_2e.hex_e2.Def_RationalPointsN25QuotientAction
+import Definitions.hex_cc.hex_7c.Def_RationalPointsN25SutherlandBridge
+import Definitions.hex_71.hex_be.Def_TateNFDivision
+import Definitions.hex_59.hex_2f.Def_TateOrder25Factor
+
+open N25
+
+theorem N25.Bridge.noncuspidal_rationalPlace25_of_exactOrder
+    (E : WeierstrassCurve ℚ) [E.IsElliptic]
+    (x : MazurCampaign.RationalTorsion E)
+    (hx : addOrderOf x = 25) :
+    ∃ P : N25.Endgame.QPlace,
+      P.deg = 1 ∧ ¬ ModularCurve.IsCusp N25.Endgame.j25 P := by sorry

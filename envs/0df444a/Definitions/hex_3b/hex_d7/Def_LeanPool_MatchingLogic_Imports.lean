@@ -1,0 +1,72 @@
+-- Prove2me | Definitions.hex_3b.hex_d7.Def_LeanPool_MatchingLogic_Imports
+-- name    : LeanPool_MatchingLogic_Imports
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-22T07:46:49.72473+00:00
+-- url     : https://prove2.me/theorems/3bd7dbd2-2a40-4e86-9aef-9968c107166f
+-- title:
+--   Imports
+-- statement:
+--   Definitions and structural lemmas for Imports, from Aurélien Eveil; Anthropic; OpenAI; LeanPool contributors's pinned Global completeness of one-sorted definedness-free matching logic development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/LeanPool/lean-pool/blob/e110decb9d02249d99fa85a144e6a659dea91440/LeanPool/MatchingLogic/Imports.lean
+
+module
+public import Definitions.hex_10.hex_62.Def_LeanPool_MatchingLogic
+public import Definitions.hex_67.hex_8b.Def_LeanPool_MatchingLogic_Applicative
+public import Definitions.hex_21.hex_55.Def_LeanPool_MatchingLogic_Boxes
+public import Definitions.hex_73.hex_1b.Def_LeanPool_MatchingLogic_BoxesControl
+public import Definitions.hex_78.hex_27.Def_LeanPool_MatchingLogic_Completeness
+public import Definitions.hex_cf.hex_6d.Def_LeanPool_MatchingLogic_Composite
+public import Definitions.hex_fb.hex_4f.Def_LeanPool_MatchingLogic_Core
+public import Definitions.hex_c6.hex_3e.Def_LeanPool_MatchingLogic_Definedness
+public import Definitions.hex_a1.hex_61.Def_LeanPool_MatchingLogic_DoubleCover
+public import Definitions.hex_6a.hex_e7.Def_LeanPool_MatchingLogic_EntryIII_All
+public import Definitions.hex_69.hex_72.Def_LeanPool_MatchingLogic_EntryIII_Alpha
+public import Definitions.hex_0a.hex_e8.Def_LeanPool_MatchingLogic_EntryIII_AlphaFreshWitnessed
+public import Definitions.hex_f1.hex_53.Def_LeanPool_MatchingLogic_EntryIII_CanonicalChoice
+public import Definitions.hex_95.hex_f4.Def_LeanPool_MatchingLogic_EntryIII_CanonicalConstruction
+public import Definitions.hex_d0.hex_6b.Def_LeanPool_MatchingLogic_EntryIII_CanonicalCore
+public import Definitions.hex_eb.hex_de.Def_LeanPool_MatchingLogic_EntryIII_CanonicalExistence
+public import Definitions.hex_f2.hex_f7.Def_LeanPool_MatchingLogic_EntryIII_CaptureAvoiding
+public import Definitions.hex_09.hex_3b.Def_LeanPool_MatchingLogic_EntryIII_Compactness
+public import Definitions.hex_64.hex_31.Def_LeanPool_MatchingLogic_EntryIII_Completion
+public import Definitions.hex_b1.hex_ab.Def_LeanPool_MatchingLogic_EntryIII_Conclusion
+public import Definitions.hex_62.hex_e7.Def_LeanPool_MatchingLogic_EntryIII_Countertheory
+public import Definitions.hex_81.hex_c9.Def_LeanPool_MatchingLogic_EntryIII_EmbeddingSemantics
+public import Definitions.hex_b4.hex_40.Def_LeanPool_MatchingLogic_EntryIII_FiniteReduction
+public import Definitions.hex_ef.hex_a4.Def_LeanPool_MatchingLogic_EntryIII_Fresh
+public import Definitions.hex_ff.hex_7d.Def_LeanPool_MatchingLogic_EntryIII_FreshWitnessElim
+public import Definitions.hex_df.hex_ae.Def_LeanPool_MatchingLogic_EntryIII_Generated
+public import Definitions.hex_19.hex_2b.Def_LeanPool_MatchingLogic_EntryIII_Injection
+public import Definitions.hex_87.hex_26.Def_LeanPool_MatchingLogic_EntryIII_Lindenbaum
+public import Definitions.hex_d7.hex_0d.Def_LeanPool_MatchingLogic_EntryIII_LocalTheory
+public import Definitions.hex_38.hex_e9.Def_LeanPool_MatchingLogic_EntryIII_MCSAlpha
+public import Definitions.hex_ba.hex_ab.Def_LeanPool_MatchingLogic_EntryIII_ModelExistence
+public import Definitions.hex_f4.hex_ca.Def_LeanPool_MatchingLogic_EntryIII_Regression
+public import Definitions.hex_b0.hex_62.Def_LeanPool_MatchingLogic_EntryIII_Renaming
+public import Definitions.hex_34.hex_86.Def_LeanPool_MatchingLogic_EntryIII_SignatureReduction
+public import Definitions.hex_6c.hex_d6.Def_LeanPool_MatchingLogic_EntryIII_SignatureRestriction
+public import Definitions.hex_0a.hex_71.Def_LeanPool_MatchingLogic_EntryIII_SymbolSupport
+public import Definitions.hex_87.hex_ae.Def_LeanPool_MatchingLogic_EntryIII_Truth
+public import Definitions.hex_e5.hex_6a.Def_LeanPool_MatchingLogic_EntryIII_WitnessElim
+public import Definitions.hex_f0.hex_4f.Def_LeanPool_MatchingLogic_EntryIII_WitnessPush
+public import Definitions.hex_2b.hex_77.Def_LeanPool_MatchingLogic_EntryIII_WitnessSupply
+public import Definitions.hex_a5.hex_5a.Def_LeanPool_MatchingLogic_EntryIII_Witnessed
+public import Definitions.hex_28.hex_d7.Def_LeanPool_MatchingLogic_EntryIII_WitnessedCollapse
+public import Definitions.hex_69.hex_7a.Def_LeanPool_MatchingLogic_EntryPoints
+public import Definitions.hex_d1.hex_89.Def_LeanPool_MatchingLogic_Independence
+public import Definitions.hex_69.hex_43.Def_LeanPool_MatchingLogic_Locality
+public import Definitions.hex_e3.hex_b7.Def_LeanPool_MatchingLogic_Localization
+public import Definitions.hex_dc.hex_ca.Def_LeanPool_MatchingLogic_Necessity
+public import Definitions.hex_17.hex_93.Def_LeanPool_MatchingLogic_ProofSystem
+public import Definitions.hex_eb.hex_41.Def_LeanPool_MatchingLogic_Sanity
+public import Definitions.hex_7c.hex_f1.Def_LeanPool_MatchingLogic_Semantics
+public import Definitions.hex_84.hex_83.Def_LeanPool_MatchingLogic_SetVariables
+public import Definitions.hex_93.hex_31.Def_LeanPool_MatchingLogic_Sorted
+public import Definitions.hex_33.hex_e9.Def_LeanPool_MatchingLogic_SortedProof
+public import Definitions.hex_b2.hex_3f.Def_LeanPool_MatchingLogic_Soundness
+set_option autoImplicit true
+@[expose] public section
+
+

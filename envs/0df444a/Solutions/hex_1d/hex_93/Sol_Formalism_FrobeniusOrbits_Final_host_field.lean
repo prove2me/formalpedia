@@ -1,0 +1,74 @@
+-- Prove2me | solution 1 for Formalism.FrobeniusOrbits.Final.host_field
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-25T03:21:22.010246+00:00
+-- url     : https://prove2.me/submissions/4894499c-a6e9-4e33-b9f6-3b2aec372011
+
+import Definitions.hex_53.hex_a4.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CoprimeTwoPow
+import Definitions.hex_59.hex_d6.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_Galois
+import Definitions.hex_6a.hex_d7.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_ConjReal
+import Definitions.hex_fd.hex_75.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_RealCyclotomicSubfield
+import Definitions.hex_a3.hex_6d.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_FrobMulInertia
+import Definitions.hex_7f.hex_a6.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_SplitK
+import Definitions.hex_31.hex_9c.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_MuCardLeTwo
+import Definitions.hex_c1.hex_75.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_Inertia
+import Definitions.hex_4c.hex_bf.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_Decomp
+import Definitions.hex_aa.hex_5a.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CardTrivialFirstComponent
+import Definitions.hex_28.hex_28.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_OrderOfSignGroupDvdTwo
+import Definitions.hex_a5.hex_37.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CardExtendedGaloisGroup
+import Definitions.hex_b5.hex_c3.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_Orbits
+import Definitions.hex_02.hex_13.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_DiscriminantRealSubfield
+import Definitions.hex_04.hex_e9.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_DiscrB
+import Definitions.hex_cb.hex_38.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_Principal
+import Definitions.hex_9e.hex_dc.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_ThickOrbit
+import Definitions.hex_c4.hex_ec.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_ThickFrames
+import Definitions.hex_bc.hex_4c.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_ExistsOpenNormalOrderOf
+import Definitions.hex_af.hex_92.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_OrdUnimod
+import Definitions.hex_dc.hex_fb.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_NcardEqTwoIff
+import Definitions.hex_3a.hex_2f.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_OrbitSg
+import Definitions.hex_4e.hex_40.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_ThickExists
+import Definitions.hex_a8.hex_35.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_EqZeroOfNegEq
+import Definitions.hex_2d.hex_e1.Def_Formalism_FrobeniusOrbits_RealSubfieldLeCompositum
+import Definitions.hex_50.hex_24.Def_Formalism_FrobeniusOrbits_HostCorollaries
+import Theorems.hex_13.hex_3a.Thm_Formalism_FrobeniusOrbits_Final_conj
+import Theorems.hex_22.hex_e9.Thm_Formalism_FrobeniusOrbits_Final_real
+import Theorems.hex_28.hex_ba.Thm_Formalism_FrobeniusOrbits_Final_f1
+import Theorems.hex_0a.hex_5e.Thm_Formalism_FrobeniusOrbits_Final_cmType
+import Theorems.hex_e6.hex_ba.Thm_Formalism_FrobeniusOrbits_Final_frob
+import Theorems.hex_18.hex_c4.Thm_Formalism_FrobeniusOrbits_Final_splitK
+import Theorems.hex_91.hex_f3.Thm_Formalism_FrobeniusOrbits_Final_efgTwo
+import Theorems.hex_ba.hex_84.Thm_Formalism_FrobeniusOrbits_hostDecomp
+import Theorems.hex_ff.hex_7a.Thm_Formalism_FrobeniusOrbits_hostDecompConj
+import Theorems.hex_00.hex_6b.Thm_Formalism_FrobeniusOrbits_hostExample
+import Theorems.hex_c1.hex_8c.Thm_Formalism_FrobeniusOrbits_hostFixed
+import Theorems.hex_45.hex_ba.Thm_Formalism_FrobeniusOrbits_hostGalSpec
+import Theorems.hex_52.hex_d1.Thm_Formalism_FrobeniusOrbits_hostGalois
+import Theorems.hex_79.hex_57.Thm_Formalism_FrobeniusOrbits_hostGroup
+import Theorems.hex_6b.hex_d1.Thm_Formalism_FrobeniusOrbits_hostInertia
+import Theorems.hex_97.hex_a0.Thm_Formalism_FrobeniusOrbits_hostMu
+import Theorems.hex_42.hex_db.Thm_Formalism_FrobeniusOrbits_hostOrders
+import Theorems.hex_52.hex_9e.Thm_Formalism_FrobeniusOrbits_hostRecip
+import Theorems.hex_f1.hex_05.Thm_Formalism_FrobeniusOrbits_hostUnramEF
+import Theorems.hex_63.hex_c5.Thm_Formalism_Q3_hostGalois
+import Theorems.hex_5c.hex_af.Thm_Formalism_Q3_hostInertia
+import Theorems.hex_9d.hex_5d.Thm_Formalism_Q3_hostMu
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FrobeniusOrbits Formalism.FrobeniusOrbits.Final
+open Formalism.FrobeniusOrbits
+namespace Formalism.FrobeniusOrbits.Final
+theorem _root_.solution :
+    HostExample ∧ HostGroup ∧ HostOrders ∧ HostRecip ∧ HostFixed ∧ HostGalois ∧ HostGalSpec ∧
+    HostConj ∧ HostReal ∧ TwoPowerCyclotomicLayerRealSubfieldCharacterization ∧ HostMu ∧ HostFrob ∧ HostInertia ∧ HostUnramEF ∧
+    HostDecomp ∧ HostDecompConj ∧ HostEFGTwo ∧ HostSplitK ∧ HostCMType :=
+  ⟨hostExample, hostGroup, hostOrders, hostRecip, hostFixed, hostGalois, hostGalSpec, conj, real, f1, hostMu,
+    frob, hostInertia, hostUnramEF, hostDecomp, hostDecompConj, efgTwo, splitK, cmType⟩
+end Formalism.FrobeniusOrbits.Final

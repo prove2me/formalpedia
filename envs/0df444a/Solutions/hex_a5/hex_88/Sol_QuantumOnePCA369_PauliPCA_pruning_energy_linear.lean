@@ -1,0 +1,414 @@
+-- Prove2me | solution 1 for QuantumOnePCA369.PauliPCA.pruning_energy_linear
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-11-28T17:25:30.032012+00:00
+-- url     : https://prove2.me/submissions/9cfc8ead-1d12-4ce4-9fc1-5aca5f3390b4
+
+import Mathlib
+import Definitions.hex_b3.hex_2c.Def_QuantumOnePCA369_PauliPCA_Basic
+open scoped ComplexOrder Matrix.Norms.L2Operator MatrixOrder
+open Matrix
+set_option linter.unusedSectionVars false
+namespace QuantumOnePCA369.PauliPCA.SPECaux
+variable {ι : Type} [Fintype ι] [DecidableEq ι]
+lemma braket_eq (a b : ι → ℂ) : braket a b = star a ⬝ᵥ b := rfl
+lemma ip_eq_inner (a b : ι → ℂ) :
+    star a ⬝ᵥ b = inner ℂ (WithLp.toLp 2 a : EuclideanSpace ℂ ι) (WithLp.toLp 2 b) := by
+  rw [EuclideanSpace.inner_eq_star_dotProduct]; simp [dotProduct_comm]
+lemma normSq2_eq_norm (v : ι → ℂ) :
+    normSq2 v = ‖(WithLp.toLp 2 v : EuclideanSpace ℂ ι)‖ ^ 2 := by
+  rw [EuclideanSpace.norm_eq, Real.sq_sqrt (by positivity)]
+  simp [normSq2, Complex.normSq_eq_norm_sq]
+lemma normSq2_nonneg (v : ι → ℂ) : 0 ≤ normSq2 v := by
+  rw [normSq2_eq_norm]; positivity
+lemma ip_self (v : ι → ℂ) : star v ⬝ᵥ v = (normSq2 v : ℂ) := by
+  rw [ip_eq_inner, inner_self_eq_norm_sq_to_K, normSq2_eq_norm]; push_cast; rfl
+lemma norm_mulVec_le (A : Matrix ι ι ℂ) (v : ι → ℂ) :
+    ‖(WithLp.toLp 2 (A *ᵥ v) : EuclideanSpace ℂ ι)‖ ≤ ‖A‖ * ‖(WithLp.toLp 2 v : EuclideanSpace ℂ ι)‖ := by
+  simpa using Matrix.l2_opNorm_mulVec A (WithLp.toLp 2 v)
+lemma norm_ip_le (a b : ι → ℂ) :
+    ‖star a ⬝ᵥ b‖ ≤ ‖(WithLp.toLp 2 a : EuclideanSpace ℂ ι)‖ * ‖(WithLp.toLp 2 b : EuclideanSpace ℂ ι)‖ := by
+  rw [ip_eq_inner]; exact norm_inner_le_norm _ _
+lemma norm_ip_mulVec_le (A : Matrix ι ι ℂ) (a b : ι → ℂ) :
+    ‖star a ⬝ᵥ (A *ᵥ b)‖ ≤ ‖A‖ * (‖(WithLp.toLp 2 a : EuclideanSpace ℂ ι)‖ * ‖(WithLp.toLp 2 b : EuclideanSpace ℂ ι)‖) := by
+  calc ‖star a ⬝ᵥ (A *ᵥ b)‖ ≤ ‖(WithLp.toLp 2 a : EuclideanSpace ℂ ι)‖ * ‖(WithLp.toLp 2 (A *ᵥ b) : EuclideanSpace ℂ ι)‖ := norm_ip_le _ _
+    _ ≤ ‖(WithLp.toLp 2 a : EuclideanSpace ℂ ι)‖ * (‖A‖ * ‖(WithLp.toLp 2 b : EuclideanSpace ℂ ι)‖) := by
+        gcongr; exact norm_mulVec_le A b
+    _ = _ := by ring
+lemma re_ip_mulVec_le (A : Matrix ι ι ℂ) (u : ι → ℂ) :
+    |(star u ⬝ᵥ (A *ᵥ u)).re| ≤ ‖A‖ * normSq2 u := by
+  rw [normSq2_eq_norm, sq]
+  exact (Complex.abs_re_le_norm _).trans (norm_ip_mulVec_le A u u)
+lemma ip_herm {A : Matrix ι ι ℂ} (hA : Aᴴ = A) (a b : ι → ℂ) :
+    star a ⬝ᵥ (A *ᵥ b) = star (A *ᵥ a) ⬝ᵥ b := by
+  rw [dotProduct_mulVec, star_mulVec, hA]
+lemma star_ip (a b : ι → ℂ) : star (star a ⬝ᵥ b) = star b ⬝ᵥ a := by
+  rw [star_dotProduct, star_star, dotProduct_comm]
+lemma trace_eq_rank_of_idem (P : Matrix ι ι ℂ) (h : P * P = P) : P.trace = (P.rank : ℂ) := by
+  have hi : IsIdempotentElem (Matrix.toLin' P) := by
+    unfold IsIdempotentElem; rw [Module.End.mul_eq_comp, ← Matrix.toLin'_mul, h]
+  rw [← Matrix.trace_toLin'_eq, (LinearMap.IsIdempotentElem.isProj_range _ hi).trace]
+  rfl
+lemma psd_cs {N : Matrix ι ι ℂ} (hN : N.PosSemidef) (a b : ι → ℂ) :
+    ‖star a ⬝ᵥ (N *ᵥ b)‖ ^ 2 ≤ (star a ⬝ᵥ (N *ᵥ a)).re * (star b ⬝ᵥ (N *ᵥ b)).re := by
+  obtain ⟨B, rfl⟩ := CStarAlgebra.nonneg_iff_eq_star_mul_self.mp hN.nonneg
+  have key : ∀ x y : ι → ℂ, star x ⬝ᵥ ((star B * B) *ᵥ y) = star (B *ᵥ x) ⬝ᵥ (B *ᵥ y) := by
+    intro x y
+    rw [← mulVec_mulVec, dotProduct_mulVec, star_mulVec, star_eq_conjTranspose]
+  rw [key, key, key, ip_self, ip_self]
+  simp only [Complex.ofReal_re]
+  have := norm_ip_le (B *ᵥ a) (B *ᵥ b)
+  rw [normSq2_eq_norm, normSq2_eq_norm]
+  calc ‖star (B *ᵥ a) ⬝ᵥ (B *ᵥ b)‖ ^ 2 ≤ (‖(WithLp.toLp 2 (B *ᵥ a) : EuclideanSpace ℂ ι)‖ * ‖(WithLp.toLp 2 (B *ᵥ b) : EuclideanSpace ℂ ι)‖) ^ 2 := by
+        gcongr
+    _ = _ := by ring
+lemma psd_rayleigh_le_trace {N : Matrix ι ι ℂ} (hN : N.PosSemidef) (v : ι → ℂ) :
+    (star v ⬝ᵥ (N *ᵥ v)).re ≤ N.trace.re * normSq2 v := by
+  obtain ⟨B, rfl⟩ := CStarAlgebra.nonneg_iff_eq_star_mul_self.mp hN.nonneg
+  have key : star v ⬝ᵥ ((star B * B) *ᵥ v) = star (B *ᵥ v) ⬝ᵥ (B *ᵥ v) := by
+    rw [← mulVec_mulVec, dotProduct_mulVec, star_mulVec, star_eq_conjTranspose]
+  rw [key, ip_self]
+  simp only [Complex.ofReal_re]
+  have htr : (star B * B).trace.re = ∑ i, ∑ j, Complex.normSq (B i j) := by
+    rw [Matrix.trace, Finset.sum_comm]
+    simp only [diag, mul_apply, star_apply, Complex.re_sum]
+    refine Finset.sum_congr rfl (fun i _ => Finset.sum_congr rfl (fun j _ => ?_))
+    rw [Complex.star_def, mul_comm, Complex.mul_conj]; simp
+  rw [htr, normSq2, normSq2, Finset.sum_mul]
+  refine Finset.sum_le_sum (fun i _ => ?_)
+  have := norm_ip_le (fun j => star (B i j)) v
+  have h1 : (B *ᵥ v) i = star (fun j => star (B i j)) ⬝ᵥ v := by
+    simp [mulVec, dotProduct]
+  rw [h1, Complex.normSq_eq_norm_sq]
+  calc ‖star (fun j => star (B i j)) ⬝ᵥ v‖ ^ 2 ≤ (‖(WithLp.toLp 2 (fun j => star (B i j)) : EuclideanSpace ℂ ι)‖ * ‖(WithLp.toLp 2 v : EuclideanSpace ℂ ι)‖) ^ 2 := by gcongr
+    _ = normSq2 (fun j => star (B i j)) * normSq2 v := by rw [normSq2_eq_norm, normSq2_eq_norm]; ring
+    _ = _ := by simp [normSq2]
+end QuantumOnePCA369.PauliPCA.SPECaux
+open scoped ComplexOrder Matrix.Norms.L2Operator MatrixOrder
+open Matrix
+set_option linter.unusedSectionVars false
+namespace QuantumOnePCA369.PauliPCA.SPECaux
+variable {ι : Type} [Fintype ι] [DecidableEq ι]
+lemma vmv_mulVec (a b x : ι → ℂ) : vecMulVec a (star b) *ᵥ x = (star b ⬝ᵥ x) • a := by
+  ext i; simp [mulVec, dotProduct, vecMulVec, Finset.mul_sum, mul_comm, mul_left_comm]
+lemma ip_smul_left (c : ℂ) (a b : ι → ℂ) : star (c • a) ⬝ᵥ b = star c * (star a ⬝ᵥ b) := by
+  rw [star_smul, smul_dotProduct, smul_eq_mul]
+lemma ip_smul_right (c : ℂ) (a b : ι → ℂ) : star a ⬝ᵥ (c • b) = c * (star a ⬝ᵥ b) := by
+  rw [dotProduct_smul, smul_eq_mul]
+lemma normSq2_smul (c : ℂ) (u : ι → ℂ) : normSq2 (c • u) = Complex.normSq c * normSq2 u := by
+  simp [normSq2, Complex.normSq_mul, Finset.mul_sum]
+lemma rayleigh_smul (S : Matrix ι ι ℂ) (c : ℂ) (u : ι → ℂ) :
+    (star (c • u) ⬝ᵥ (S *ᵥ (c • u))).re = Complex.normSq c * (star u ⬝ᵥ (S *ᵥ u)).re := by
+  rw [mulVec_smul, ip_smul_left, ip_smul_right, ← mul_assoc, Complex.star_def,
+    mul_comm ((starRingEnd ℂ) c), Complex.mul_conj]
+  simp
+lemma normSq2_eq_zero {u : ι → ℂ} (h : normSq2 u = 0) : u = 0 := by
+  rw [normSq2_eq_norm] at h
+  have : (WithLp.toLp 2 u : EuclideanSpace ℂ ι) = 0 := by
+    rw [← norm_eq_zero]; nlinarith [norm_nonneg (WithLp.toLp 2 u : EuclideanSpace ℂ ι)]
+  simpa using congrArg WithLp.ofLp this
+lemma exists_unit {u : ι → ℂ} (hu : u ≠ 0) :
+    ∃ c : ℂ, normSq2 (c • u) = 1 ∧ Complex.normSq c * normSq2 u = 1 := by
+  have hpos : 0 < normSq2 u := by
+    rcases (normSq2_nonneg u).lt_or_eq with h | h
+    · exact h
+    · exact absurd (normSq2_eq_zero h.symm) hu
+  have h2 : Complex.normSq (((Real.sqrt (normSq2 u))⁻¹ : ℝ) : ℂ) * normSq2 u = 1 := by
+    rw [Complex.normSq_ofReal]
+    have hs : Real.sqrt (normSq2 u) ^ 2 = normSq2 u := Real.sq_sqrt hpos.le
+    have hs0 : 0 < Real.sqrt (normSq2 u) := Real.sqrt_pos.mpr hpos
+    field_simp
+    nlinarith
+  exact ⟨((Real.sqrt (normSq2 u))⁻¹ : ℝ), by rw [normSq2_smul]; exact h2, h2⟩
+lemma mulVec_eq_of_mul_comm {A B : Matrix ι ι ℂ} (h : A * B = B * A) (x : ι → ℂ) :
+    A *ᵥ (B *ᵥ x) = B *ᵥ (A *ᵥ x) := by
+  rw [mulVec_mulVec, h, ← mulVec_mulVec]
+lemma psd_of_re {M : Matrix ι ι ℂ} (hM : M.IsHermitian) (h : ∀ x, 0 ≤ (star x ⬝ᵥ (M *ᵥ x)).re) :
+    M.PosSemidef := by
+  refine PosSemidef.of_dotProduct_mulVec_nonneg hM (fun x => ?_)
+  have him := hM.im_star_dotProduct_mulVec_self x
+  rw [Complex.nonneg_iff]
+  exact ⟨h x, by simpa using him.symm⟩
+lemma trace_re_nonneg_of_psd {M : Matrix ι ι ℂ} (hM : M.PosSemidef) : 0 ≤ M.trace.re := by
+  have := hM.trace_nonneg
+  exact (Complex.nonneg_iff.mp this).1
+lemma proj_quad {R : Matrix ι ι ℂ} (hRH : Rᴴ = R) (A : Matrix ι ι ℂ) (x : ι → ℂ) :
+    star x ⬝ᵥ ((R * A * R) *ᵥ x) = star (R *ᵥ x) ⬝ᵥ (A *ᵥ (R *ᵥ x)) := by
+  rw [← mulVec_mulVec, ← mulVec_mulVec, ip_herm hRH]
+lemma proj_norm {R : Matrix ι ι ℂ} (hRR : R * R = R) (hRH : Rᴴ = R) (x : ι → ℂ) :
+    star x ⬝ᵥ (R *ᵥ x) = (normSq2 (R *ᵥ x) : ℂ) := by
+  rw [← ip_self]
+  have : R *ᵥ x = R *ᵥ (R *ᵥ x) := by rw [mulVec_mulVec, hRR]
+  conv_lhs => rw [this]
+  rw [ip_herm hRH]
+lemma topk_ker_unit {S P ν ξ : Matrix ι ι ℂ} {v : ι → ℂ} {lam : ℝ} {k : ℕ}
+    (hS : S = (lam : ℂ) • vecMulVec v (star v) + ν + ξ) (hν : ν.PosSemidef) (hξ : ξ.IsHermitian)
+    (hk : 1 ≤ k) (hP : IsTopKProj S P k) (w : ι → ℂ) (hw : P *ᵥ w = 0) (hw1 : normSq2 w = 1) :
+    (star w ⬝ᵥ (S *ᵥ w)).re ≤ ν.trace.re / k + ‖ξ‖ := by
+  obtain ⟨⟨hPP, hPH⟩, hrank, hcomm, htop⟩ := hP
+  simp only [braket_eq] at htop
+  have hSH : Sᴴ = S := by
+    rw [hS]
+    have h1 : (vecMulVec v (star v))ᴴ = vecMulVec v (star v) := by
+      ext i j; simp [vecMulVec, mul_comm]
+    simp [conjTranspose_add, conjTranspose_smul, h1, hν.isHermitian.eq, hξ.eq]
+  set r := (star w ⬝ᵥ (S *ᵥ w)).re with hr
+  have hge : ∀ u, P *ᵥ u = u → r * normSq2 u ≤ (star u ⬝ᵥ (S *ᵥ u)).re := by
+    intro u hu
+    by_cases hu0 : u = 0
+    · subst hu0; simp [normSq2]
+    obtain ⟨c, hc1, hc2⟩ := exists_unit hu0
+    have hPc : P *ᵥ (c • u) = c • u := by rw [mulVec_smul, hu]
+    have := htop (c • u) w hPc hw hc1 hw1
+    rw [rayleigh_smul] at this
+    have hpos : 0 < normSq2 u := by
+      rcases (normSq2_nonneg u).lt_or_eq with h | h
+      · exact h
+      · exact absurd (normSq2_eq_zero h.symm) hu0
+    have hcpos : 0 < Complex.normSq c := by
+      by_contra hcn; push Not at hcn
+      have : Complex.normSq c = 0 := le_antisymm hcn (Complex.normSq_nonneg c)
+      rw [this] at hc2; simp at hc2
+    calc r * normSq2 u ≤ Complex.normSq c * (star u ⬝ᵥ (S *ᵥ u)).re * normSq2 u :=
+          mul_le_mul_of_nonneg_right (hr ▸ this) hpos.le
+      _ = (star u ⬝ᵥ (S *ᵥ u)).re * (Complex.normSq c * normSq2 u) := by ring
+      _ = _ := by rw [hc2, mul_one]
+  set W := vecMulVec w (star w) with hW
+  have hWx : ∀ x, W *ᵥ x = (star w ⬝ᵥ x) • w := fun x => vmv_mulVec w w x
+  have hww : star w ⬝ᵥ w = 1 := by rw [ip_self, hw1]; simp
+  have hPw' : star w ᵥ* P = 0 := by
+    have : star (Pᴴ *ᵥ w) = star w ᵥ* P := by rw [star_mulVec, conjTranspose_conjTranspose]
+    rw [← this, hPH, hw]; simp
+  have hPW : P * W = 0 := by rw [hW, mul_vecMulVec, hw]; ext i j; simp [vecMulVec]
+  have hWP : W * P = 0 := by rw [hW, vecMulVec_mul, hPw']; ext i j; simp [vecMulVec]
+  have hWW : W * W = W := by rw [hW, vecMulVec_mul_vecMulVec, hww, one_smul]
+  have hWH : Wᴴ = W := by ext i j; simp [hW, vecMulVec, mul_comm]
+  set R1 := P + W with hR1
+  have hR1R1 : R1 * R1 = R1 := by
+    rw [hR1, add_mul, mul_add, mul_add, hPP, hPW, hWP, hWW]; abel
+  have hR1H : R1ᴴ = R1 := by rw [hR1, conjTranspose_add, hPH, hWH]
+  have hge1 : ∀ z, R1 *ᵥ z = z → r * normSq2 z ≤ (star z ⬝ᵥ (S *ᵥ z)).re := by
+    intro z hz
+    set p := P *ᵥ z with hp
+    set c := star w ⬝ᵥ z with hc
+    have hzdec : z = p + c • w := by
+      conv_lhs => rw [← hz]
+      rw [hR1, add_mulVec, hWx]
+    have hPp : P *ᵥ p = p := by rw [hp, mulVec_mulVec, hPP]
+    have hpw : star p ⬝ᵥ w = 0 := by
+      rw [hp, ← ip_herm hPH, hw]; simp
+    have hwp : star w ⬝ᵥ p = 0 := by rw [← star_ip, hpw]; simp
+    have hpSw : star p ⬝ᵥ (S *ᵥ w) = 0 := by
+      rw [hp, ← ip_herm hPH, mulVec_eq_of_mul_comm hcomm, hw]; simp
+    have hwSp : star w ⬝ᵥ (S *ᵥ p) = 0 := by
+      rw [ip_herm hSH, ← star_ip, hpSw]; simp
+    have hn : normSq2 z = normSq2 p + Complex.normSq c := by
+      have h1 : (normSq2 z : ℂ) = normSq2 p + Complex.normSq c := by
+        rw [← ip_self, ← ip_self, hzdec, star_add, add_dotProduct, dotProduct_add, dotProduct_add,
+          ip_smul_left, ip_smul_right, ip_smul_right, ip_smul_left, hpw, hwp, hww]
+        rw [Complex.normSq_eq_conj_mul_self, Complex.star_def]; push_cast; ring
+      exact_mod_cast h1
+    have hR : (star z ⬝ᵥ (S *ᵥ z)).re = (star p ⬝ᵥ (S *ᵥ p)).re + Complex.normSq c * r := by
+      have h1 : star z ⬝ᵥ (S *ᵥ z) = star p ⬝ᵥ (S *ᵥ p) + (star c * c) * (star w ⬝ᵥ (S *ᵥ w)) := by
+        rw [hzdec, mulVec_add, mulVec_smul, star_add, add_dotProduct, dotProduct_add, dotProduct_add,
+          ip_smul_left, ip_smul_right, ip_smul_right, ip_smul_left, hpSw, hwSp]
+        ring
+      rw [h1, Complex.add_re, Complex.star_def, mul_comm ((starRingEnd ℂ) c), Complex.mul_conj, hr]
+      simp
+    rw [hR, hn]
+    have := hge p hPp
+    nlinarith [Complex.normSq_nonneg c]
+  set y := R1 *ᵥ v with hy
+  have hR1y : R1 *ᵥ y = y := by rw [hy, mulVec_mulVec, hR1R1]
+  have hR1w : R1 *ᵥ w = w := by rw [hR1, add_mulVec, hw, hWx, hww]; simp
+  obtain ⟨e, he1, hR1e, hev⟩ : ∃ e : ι → ℂ, star e ⬝ᵥ e = 1 ∧ R1 *ᵥ e = e ∧ y = (star e ⬝ᵥ v) • e := by
+    by_cases hy0 : y = 0
+    · refine ⟨w, hww, hR1w, ?_⟩
+      have : star w ⬝ᵥ v = 0 := by
+        have h' : star w ⬝ᵥ v = star w ⬝ᵥ y := by rw [hy, ip_herm hR1H, hR1w]
+        rw [h', hy0]; simp
+      rw [this, hy0, zero_smul]
+    · obtain ⟨c, hc1, hc2⟩ := exists_unit hy0
+      refine ⟨c • y, by rw [ip_self, hc1]; simp, by rw [mulVec_smul, hR1y], ?_⟩
+      have hev : star (c • y) ⬝ᵥ v = star c * (normSq2 y : ℂ) := by
+        have h1 : star y ⬝ᵥ (R1 *ᵥ v) = star y ⬝ᵥ v := by rw [ip_herm hR1H, hR1y]
+        rw [ip_smul_left, ← h1, ← hy, ip_self]
+      rw [hev, smul_smul]
+      have : star c * (normSq2 y : ℂ) * c = 1 := by
+        rw [mul_comm, ← mul_assoc, Complex.star_def, Complex.mul_conj]
+        exact_mod_cast hc2
+      rw [this, one_smul]
+  set E := vecMulVec e (star e) with hE
+  have hEx : ∀ x, E *ᵥ x = (star e ⬝ᵥ x) • e := fun x => vmv_mulVec e e x
+  have hee' : star e ᵥ* R1 = star e := by
+    have : star (R1ᴴ *ᵥ e) = star e ᵥ* R1 := by rw [star_mulVec, conjTranspose_conjTranspose]
+    rw [← this, hR1H, hR1e]
+  have hR1E : R1 * E = E := by rw [hE, mul_vecMulVec, hR1e]
+  have hER1 : E * R1 = E := by rw [hE, vecMulVec_mul, hee']
+  have hEE : E * E = E := by rw [hE, vecMulVec_mul_vecMulVec, he1, one_smul]
+  have hEH : Eᴴ = E := by ext i j; simp [hE, vecMulVec, mul_comm]
+  set R' := R1 - E with hR'
+  have hR'R' : R' * R' = R' := by
+    rw [hR', sub_mul, mul_sub, mul_sub, hR1R1, hR1E, hER1, hEE]; abel
+  have hR'H : R'ᴴ = R' := by rw [hR', conjTranspose_sub, hR1H, hEH]
+  have hR1R' : R1 * R' = R' := by rw [hR', mul_sub, hR1R1, hR1E]
+  have hR'v : R' *ᵥ v = 0 := by rw [hR', sub_mulVec, ← hy, hEx, ← hev, sub_self]
+  have htrP : P.trace = (k : ℂ) := by rw [trace_eq_rank_of_idem P hPP, hrank]
+  have htrR' : R'.trace = (k : ℂ) := by
+    rw [hR', trace_sub, hR1, trace_add, htrP, hW, hE, trace_vecMulVec, trace_vecMulVec,
+      dotProduct_comm, hww, dotProduct_comm, he1]; ring
+  have hRSR : ((R' * S * R').trace).re ≥ r * k := by
+    set M := R' * S * R' - (r : ℂ) • R' with hM
+    have hMH : M.IsHermitian := by
+      unfold IsHermitian
+      rw [hM, conjTranspose_sub, conjTranspose_smul, conjTranspose_mul, conjTranspose_mul, hR'H, hSH]
+      simp [mul_assoc]
+    have hMpsd : M.PosSemidef := by
+      refine psd_of_re hMH (fun x => ?_)
+      have hq : star x ⬝ᵥ (M *ᵥ x) = star (R' *ᵥ x) ⬝ᵥ (S *ᵥ (R' *ᵥ x)) - (r : ℂ) * (normSq2 (R' *ᵥ x) : ℂ) := by
+        rw [hM, sub_mulVec, dotProduct_sub, smul_mulVec, dotProduct_smul, smul_eq_mul,
+          proj_quad hR'H, proj_norm hR'R' hR'H]
+      rw [hq, Complex.sub_re]
+      have hz : R1 *ᵥ (R' *ᵥ x) = R' *ᵥ x := by rw [mulVec_mulVec, hR1R']
+      have := hge1 _ hz
+      have h2 : ((r : ℂ) * (normSq2 (R' *ᵥ x) : ℂ)).re = r * normSq2 (R' *ᵥ x) := by
+        rw [← Complex.ofReal_mul, Complex.ofReal_re]
+      rw [h2]; linarith
+    have := trace_re_nonneg_of_psd hMpsd
+    rw [hM, trace_sub, trace_smul, htrR', Complex.sub_re] at this
+    simp at this
+    linarith
+  have hcyc : (R' * S * R').trace = (R' * S).trace := by
+    rw [trace_mul_cycle, hR'R']
+  have hRv0 : (R' * vecMulVec v (star v)).trace = 0 := by
+    rw [mul_vecMulVec, hR'v, trace_vecMulVec]; simp
+  have hνbd : ((R' * ν).trace).re ≤ ν.trace.re := by
+    have hpsd := hν.conjTranspose_mul_mul_same (1 - R')
+    have h0 := trace_re_nonneg_of_psd hpsd
+    have heq : ((1 - R')ᴴ * ν * (1 - R')).trace = ν.trace - (R' * ν).trace := by
+      rw [trace_mul_cycle, conjTranspose_sub, conjTranspose_one, hR'H]
+      have : (1 - R') * (1 - R') = 1 - R' := IsIdempotentElem.one_sub hR'R'
+      rw [this, sub_mul, one_mul, trace_sub]
+    rw [heq, Complex.sub_re] at h0
+    linarith
+  have hξbd : ((R' * ξ).trace).re ≤ ‖ξ‖ * k := by
+    set M := (‖ξ‖ : ℂ) • R' - R' * ξ * R' with hM
+    have hMH : M.IsHermitian := by
+      unfold IsHermitian
+      rw [hM, conjTranspose_sub, conjTranspose_smul, conjTranspose_mul, conjTranspose_mul, hR'H, hξ.eq]
+      simp [mul_assoc]
+    have hMpsd : M.PosSemidef := by
+      refine psd_of_re hMH (fun x => ?_)
+      have hq : star x ⬝ᵥ (M *ᵥ x) = (‖ξ‖ : ℂ) * (normSq2 (R' *ᵥ x) : ℂ) - star (R' *ᵥ x) ⬝ᵥ (ξ *ᵥ (R' *ᵥ x)) := by
+        rw [hM, sub_mulVec, dotProduct_sub, smul_mulVec, dotProduct_smul, smul_eq_mul,
+          proj_quad hR'H, proj_norm hR'R' hR'H]
+      rw [hq, Complex.sub_re, ← Complex.ofReal_mul, Complex.ofReal_re]
+      have := re_ip_mulVec_le ξ (R' *ᵥ x)
+      have := le_abs_self (star (R' *ᵥ x) ⬝ᵥ (ξ *ᵥ (R' *ᵥ x))).re
+      linarith
+    have h0 := trace_re_nonneg_of_psd hMpsd
+    have hc : (R' * ξ * R').trace = (R' * ξ).trace := by rw [trace_mul_cycle, hR'R']
+    rw [hM, trace_sub, trace_smul, htrR', hc, Complex.sub_re] at h0
+    simp at h0
+    linarith
+  have htot : ((R' * S * R').trace).re ≤ ν.trace.re + ‖ξ‖ * k := by
+    rw [hcyc, hS, mul_add, mul_add, mul_smul_comm, trace_add, trace_add, trace_smul, hRv0]
+    simp only [smul_zero, zero_add, Complex.add_re]
+    linarith
+  have hkpos : (0 : ℝ) < k := by exact_mod_cast hk
+  rw [div_add' _ _ _ hkpos.ne', le_div_iff₀ hkpos]
+  linarith
+lemma normSq2_pos {u : ι → ℂ} (hu : u ≠ 0) : 0 < normSq2 u := by
+  rcases (normSq2_nonneg u).lt_or_eq with h | h
+  · exact h
+  · exact absurd (normSq2_eq_zero h.symm) hu
+lemma topk_ker {S P ν ξ : Matrix ι ι ℂ} {v : ι → ℂ} {lam : ℝ} {k : ℕ}
+    (hS : S = (lam : ℂ) • vecMulVec v (star v) + ν + ξ) (hν : ν.PosSemidef) (hξ : ξ.IsHermitian)
+    (hk : 1 ≤ k) (hP : IsTopKProj S P k) (w : ι → ℂ) (hw : P *ᵥ w = 0) :
+    (star w ⬝ᵥ (S *ᵥ w)).re ≤ (ν.trace.re / k + ‖ξ‖) * normSq2 w := by
+  by_cases hw0 : w = 0
+  · subst hw0; simp [normSq2]
+  obtain ⟨c, hc1, hc2⟩ := exists_unit hw0
+  have hPc : P *ᵥ (c • w) = 0 := by rw [mulVec_smul, hw, smul_zero]
+  have h := topk_ker_unit hS hν hξ hk hP (c • w) hPc hc1
+  rw [rayleigh_smul] at h
+  have hcpos : 0 < Complex.normSq c := by
+    by_contra hcn; push Not at hcn
+    have : Complex.normSq c = 0 := le_antisymm hcn (Complex.normSq_nonneg c)
+    rw [this] at hc2; simp at hc2
+  have hpos := normSq2_pos hw0
+  have e : (star w ⬝ᵥ (S *ᵥ w)).re = (Complex.normSq c * (star w ⬝ᵥ (S *ᵥ w)).re) * normSq2 w := by
+    have : Complex.normSq c * (star w ⬝ᵥ (S *ᵥ w)).re * normSq2 w
+        = (star w ⬝ᵥ (S *ᵥ w)).re * (Complex.normSq c * normSq2 w) := by ring
+    rw [this, hc2, mul_one]
+  rw [e]
+  exact mul_le_mul_of_nonneg_right h hpos.le
+end QuantumOnePCA369.PauliPCA.SPECaux
+open scoped ComplexOrder Matrix.Norms.L2Operator MatrixOrder
+open Matrix
+set_option linter.unusedSectionVars false
+namespace QuantumOnePCA369.PauliPCA.SPECaux
+variable {ι : Type} [Fintype ι] [DecidableEq ι]
+lemma pruning_linear (v : ι → ℂ) (lam t : ℝ) (ν ξ P : Matrix ι ι ℂ) (k : ℕ)
+    (hlam : 0 < lam) (hν : ν.PosSemidef) (hξ : ξ.IsHermitian) (hk : 1 ≤ k)
+    (hP : IsTopKProj ((lam : ℂ) • vecMulVec v (star v) + ν + ξ) P k) (ht : ν.trace.re ≤ t) :
+    normSq2 ((1 - P) *ᵥ v) ≤ t / (lam * k) + 2 * ‖ξ‖ / lam := by
+  set S := (lam : ℂ) • vecMulVec v (star v) + ν + ξ with hS
+  have hP' := hP
+  obtain ⟨⟨hPP, hPH⟩, -, hcomm, -⟩ := hP'
+  set Q := 1 - P with hQ
+  have hQQ : Q * Q = Q := IsIdempotentElem.one_sub hPP
+  have hQH : Qᴴ = Q := by rw [hQ, conjTranspose_sub, conjTranspose_one, hPH]
+  set w := Q *ᵥ v with hw
+  have hPw : P *ᵥ w = 0 := by
+    rw [hw, mulVec_mulVec, hQ, mul_sub, mul_one, hPP, sub_self, zero_mulVec]
+  set x := normSq2 w with hx
+  set T0 := ν.trace.re with hT0
+  set g := ‖ξ‖ with hg
+  have hvw : star v ⬝ᵥ w = (x : ℂ) := by rw [hw, proj_norm hQQ hQH]
+  have hwv : star w ⬝ᵥ v = (x : ℂ) := by
+    rw [← star_ip, hvw]; simp
+  have hF := topk_ker hS hν hξ hk hP w hPw
+  have hSw : star w ⬝ᵥ (S *ᵥ w) = (lam : ℂ) * ((x : ℂ) * (x : ℂ)) + star w ⬝ᵥ (ν *ᵥ w)
+      + star w ⬝ᵥ (ξ *ᵥ w) := by
+    rw [hS, add_mulVec, add_mulVec, smul_mulVec, vmv_mulVec, dotProduct_add, dotProduct_add,
+      dotProduct_smul, dotProduct_smul, smul_eq_mul, smul_eq_mul, hvw, hwv]
+  set a := (star w ⬝ᵥ (ν *ᵥ w)).re with ha
+  have ha0 : 0 ≤ a := (Complex.nonneg_iff.mp (hν.dotProduct_mulVec_nonneg w)).1
+  have hx0 : 0 ≤ x := normSq2_nonneg w
+  have hT00 : 0 ≤ T0 := trace_re_nonneg_of_psd hν
+  have hg0 : 0 ≤ g := norm_nonneg _
+  have H1 : lam * x ^ 2 + a ≤ (T0 / k + 2 * g) * x := by
+    have e := congrArg Complex.re hSw
+    simp only [Complex.add_re] at e
+    have e2 : ((lam : ℂ) * ((x : ℂ) * (x : ℂ))).re = lam * x ^ 2 := by
+      rw [← Complex.ofReal_mul, ← Complex.ofReal_mul, Complex.ofReal_re]; ring
+    rw [e2] at e
+    have hξw := re_ip_mulVec_le ξ w
+    have := neg_abs_le (star w ⬝ᵥ (ξ *ᵥ w)).re
+    nlinarith
+  have hkpos : (0 : ℝ) < k := by exact_mod_cast hk
+  have hTk : T0 / k ≤ t / k := div_le_div_of_nonneg_right ht hkpos.le
+  have hTk0 : 0 ≤ T0 / k := div_nonneg hT00 hkpos.le
+  have hlx : lam * x ≤ t / k + 2 * g := by
+    rcases hx0.lt_or_eq with hxp | hxz
+    · have : lam * x * x ≤ (T0 / k + 2 * g) * x := by nlinarith
+      have := le_of_mul_le_mul_right this hxp
+      linarith
+    · rw [← hxz, mul_zero]; linarith
+  have e : t / (lam * k) + 2 * g / lam = (t / k + 2 * g) / lam := by
+    field_simp
+  rw [e, le_div_iff₀ hlam]
+  linarith
+end QuantumOnePCA369.PauliPCA.SPECaux
+open scoped ComplexOrder
+open QuantumOnePCA369.PauliPCA
+theorem solution :
+    ∀ {ι : Type} [Fintype ι] [DecidableEq ι] (v : ι → ℂ) (lam t : ℝ)
+      (ν ξ Pj : Matrix ι ι ℂ) (k : ℕ),
+      0 < lam → ν.PosSemidef → ξ.IsHermitian → 1 ≤ k →
+      IsTopKProj ((lam : ℂ) • Matrix.vecMulVec v (star v) + ν + ξ) Pj k →
+      (Matrix.trace ν).re ≤ t →
+      normSq2 ((1 - Pj).mulVec v) ≤ t / (lam * k) + 2 * opNorm ξ / lam := by
+  intro ι _ _ v lam t ν ξ Pj k hlam hν hξ hk hP ht
+  exact QuantumOnePCA369.PauliPCA.SPECaux.pruning_linear v lam t ν ξ Pj k hlam hν hξ hk hP ht

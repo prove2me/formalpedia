@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for UpperTheory.KStar.Words.cc_mul_cc
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-27T10:22:50.208167+00:00
+-- url     : https://prove2.me/submissions/c498c0c3-f251-4e65-953e-794cb049f5f8
+
+import Mathlib
+import Definitions.hex_05.hex_60.Def_Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_FrameFacts
+import Definitions.hex_cc.hex_87.Def_Development_AutomorphicArithmetic_CyclotomicBounds_PlaceOfLetterInjective
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+
+
+
+set_option autoImplicit false
+noncomputable section
+open UpperTheory UpperTheory.KStar UpperTheory.KStar.Words
+open Formalism.HC Formalism.FrobeniusOrbits
+variable {φ : Frame}
+namespace UpperTheory.KStar.Words
+theorem _root_.solution : φ.cc * φ.cc = 1 := by
+  show ((c0, (1 : φ.MA)) : G0 × φ.MA) * (c0, 1) = 1
+  simp [c0]
+end UpperTheory.KStar.Words

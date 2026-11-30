@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for Formalism.DworkPowerSeriesWeights.lemmaS
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-25T02:38:13.765965+00:00
+-- url     : https://prove2.me/submissions/705fc691-c3a0-4db2-9ac2-6b89ef5240ac
+
+import Definitions.hex_ba.hex_d3.Def_Formalism_GaussJetBounds_GaussJetProofs_SubstitutionWeightBound
+import Definitions.hex_78.hex_6d.Def_Formalism_GaussJetBounds_GaussJetProofs_LogarithmWeightComparison
+import Definitions.hex_31.hex_18.Def_Formalism_GaussJetBounds_GaussJetProofs_NormNatCastEqPowPadicValNat
+import Definitions.hex_d9.hex_b4.Def_Formalism_GaussJetBounds_GaussJetProofs_OneLetterRadiusIdentity
+import Definitions.hex_3c.hex_57.Def_Formalism_GaussJetBounds_GaussJetProofs_PureCrossTermWeight
+import Definitions.hex_87.hex_5f.Def_Formalism_GaussJetBounds_GaussJetProofs_LogStep
+import Definitions.hex_94.hex_af.Def_Formalism_GaussJetBounds_GaussJetProofs_SwappedParitySeriesBinomialForm
+import Definitions.hex_3c.hex_a2.Def_Formalism_GaussJetBounds_GaussJetProofs_ExistsNeZeroOfFinsumNeZero
+import Definitions.hex_44.hex_64.Def_Formalism_GaussJetBounds_GaussJetProofs_ConstantCoeffEvenDerivativeEqZero
+import Definitions.hex_ed.hex_05.Def_Formalism_GaussJetBounds_GaussJetProofs_AsmRDotAddRight
+import Definitions.hex_21.hex_eb.Def_Formalism_GaussJetBounds_GaussJetProofs_AsmOne
+import Definitions.hex_bf.hex_33.Def_Formalism_GaussJetBounds_OneLetterRadius
+import Theorems.hex_d7.hex_39.Thm_Formalism_DworkPowerSeriesWeights_binomial_coefficient_extraction
+import Theorems.hex_22.hex_cb.Thm_Formalism_DworkPowerSeriesWeights_exponential_derivative_inverse
+import Theorems.hex_df.hex_4a.Thm_Formalism_DworkPowerSeriesWeights_generalized_log_inverse
+import Theorems.hex_bc.hex_22.Thm_Formalism_DworkPowerSeriesWeights_generalized_log_weight
+import Theorems.hex_d5.hex_f6.Thm_Formalism_DworkPowerSeriesWeights_lemmaS_of
+import Theorems.hex_58.hex_3c.Thm_Formalism_DworkPowerSeriesWeights_logarithm_weight_comparison
+import Theorems.hex_19.hex_8e.Thm_Formalism_DworkPowerSeriesWeights_logarithm_weight_induction
+import Theorems.hex_f0.hex_8b.Thm_Formalism_DworkPowerSeriesWeights_substitution_weight_bound
+import Theorems.hex_af.hex_d9.Thm_Formalism_DworkPowerSeriesWeights_weightQuantization
+import Theorems.hex_86.hex_b0.Thm_P2M_UpperTheory_Reformulated_B_Qi22_homW_prod__0e07eaea3260
+import Theorems.hex_35.hex_4e.Thm_P2M_UpperTheory_Reformulated_B_Qk29_wtGe_prod__77285e911b46
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u v
+open Formalism Formalism.DworkPowerSeriesWeights
+namespace Formalism.DworkPowerSeriesWeights
+theorem _root_.solution : LemmaS.{u} :=
+  lemmaS_of generalized_log_weight generalized_log_inverse logarithm_weight_comparison substitution_weight_bound exponential_derivative_inverse
+    weightQuantization logarithm_weight_induction binomial_coefficient_extraction
+end Formalism.DworkPowerSeriesWeights

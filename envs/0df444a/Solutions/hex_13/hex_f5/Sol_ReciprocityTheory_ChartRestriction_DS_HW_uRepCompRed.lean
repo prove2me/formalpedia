@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.DS.HW.uRepCompRed
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-29T14:49:20.513044+00:00
+-- url     : https://prove2.me/submissions/4887df4e-347e-471c-a91f-7d250cecca09
+
+import Definitions.hex_12.hex_b7.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ContinuousRepresentations_RelOpCurve
+import Definitions.hex_0d.hex_8f.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ContinuousRepresentations_Stable
+import Definitions.hex_55.hex_db.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ContinuousRepresentations_EntryEqZeroOfComm
+import Definitions.hex_c8.hex_b3.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ContinuousRepresentations_Decomp
+import Definitions.hex_eb.hex_6b.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ContinuousRepresentations_URepHom
+import Definitions.hex_90.hex_9f.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ContinuousRepresentations_DerivK
+import Definitions.hex_ee.hex_77.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ContinuousRepresentations_URepCompRedOf
+import Definitions.hex_7b.hex_1b.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_FromHC
+import Definitions.hex_2f.hex_69.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_ContinuousRepresentations_URepCompRed
+import Theorems.hex_30.hex_97.Thm_ReciprocityTheory_ChartRestriction_DS_HW_compRed
+import Theorems.hex_e9.hex_06.Thm_ReciprocityTheory_ChartRestriction_DS_HW_derivExists
+import Theorems.hex_87.hex_93.Thm_ReciprocityTheory_ChartRestriction_DS_HW_kRepRel
+import Theorems.hex_85.hex_f2.Thm_ReciprocityTheory_ChartRestriction_DS_HW_uRepCompRed_of
+import Theorems.hex_f8.hex_28.Thm_ReciprocityTheory_ChartRestriction_DS_HW_uRepHom
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.HW
+namespace ReciprocityTheory.ChartRestriction.DS.HW
+theorem _root_.solution : URepCompRedStatement := uRepCompRed_of uRepHom derivExists kRepRel compRed
+end ReciprocityTheory.ChartRestriction.DS.HW

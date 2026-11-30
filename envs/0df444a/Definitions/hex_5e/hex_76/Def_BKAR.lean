@@ -1,0 +1,70 @@
+-- Prove2me | Definitions.hex_5e.hex_76.Def_BKAR
+-- name    : BKAR
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-26T10:10:55.95048+00:00
+-- url     : https://prove2.me/theorems/5e765521-3d27-55a9-b5a7-f778cd0e0957
+-- title:
+--   BKAR
+-- statement:
+--   Definitions and structural lemmas for BKAR, from Scott Armstrong (scottnarmstrong/BKARForestFormula; see pinned Apache-2.0 LICENSE and formalization.yaml)'s pinned BKAR forest interpolation formula development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/scottnarmstrong/BKARForestFormula/blob/a07f44a534240fe6339558951dd78a19e4ef7c51/BKAR.lean
+
+import Definitions.hex_42.hex_13.Def_BKAR_CubePartition
+import Definitions.hex_5e.hex_83.Def_BKAR_CubePartition_Branches
+import Definitions.hex_5f.hex_31.Def_BKAR_CubePartition_CubeIntegral
+import Definitions.hex_b1.hex_56.Def_BKAR_CubePartition_MeasurePartition
+import Definitions.hex_4c.hex_d8.Def_BKAR_CubePartition_MeasureSmoothness
+import Definitions.hex_46.hex_71.Def_BKAR_CubePartition_Orders
+import Definitions.hex_0c.hex_65.Def_BKAR_CubePartition_Prefixed
+import Definitions.hex_99.hex_53.Def_BKAR_CubePartition_SimplexSector
+import Definitions.hex_79.hex_b9.Def_BKAR_CubePartition_SimplexSector_Equiv
+import Definitions.hex_f6.hex_70.Def_BKAR_CubePartition_SimplexSector_Finite
+import Definitions.hex_08.hex_fc.Def_BKAR_CubePartition_SimplexSector_Pair
+import Definitions.hex_fc.hex_79.Def_BKAR_CubePartition_SimplexSector_Singleton
+import Definitions.hex_51.hex_b3.Def_BKAR_CubePartition_Smoothness
+import Definitions.hex_63.hex_d9.Def_BKAR_CubePartition_Support
+import Definitions.hex_96.hex_dc.Def_BKAR_CubePartition_Support_Contribution
+import Definitions.hex_f2.hex_c0.Def_BKAR_CubePartition_Support_Growth
+import Definitions.hex_49.hex_2d.Def_BKAR_CubePartition_Support_Terminal
+import Definitions.hex_c5.hex_4e.Def_BKAR_Differential
+import Definitions.hex_35.hex_8b.Def_BKAR_Forest
+import Definitions.hex_b9.hex_a6.Def_BKAR_ForestGraph
+import Definitions.hex_ed.hex_fd.Def_BKAR_Formula
+import Definitions.hex_a2.hex_5d.Def_BKAR_Interpolation
+import Definitions.hex_df.hex_c5.Def_BKAR_OrderedAssembly
+import Definitions.hex_30.hex_3e.Def_BKAR_OrderedAssembly_AllBranches
+import Definitions.hex_73.hex_1a.Def_BKAR_OrderedAssembly_AllBranchesFiberBridge
+import Definitions.hex_0f.hex_11.Def_BKAR_OrderedAssembly_AllBranchesFiberBridge_Core
+import Definitions.hex_bf.hex_f8.Def_BKAR_OrderedAssembly_AllBranchesFiberBridge_FollowOrder
+import Definitions.hex_c4.hex_d1.Def_BKAR_OrderedAssembly_AllBranchesFiberBridge_LowRank
+import Definitions.hex_70.hex_da.Def_BKAR_OrderedAssembly_AllBranchesFibers
+import Definitions.hex_56.hex_f8.Def_BKAR_OrderedAssembly_AllBranchesFiberSmoothness
+import Definitions.hex_20.hex_d4.Def_BKAR_OrderedAssembly_AllBranchesRegrouping
+import Definitions.hex_c2.hex_93.Def_BKAR_OrderedAssembly_AllBranchesSmoothness
+import Definitions.hex_19.hex_4d.Def_BKAR_OrderedAssembly_AllBranchesTelescoping
+import Definitions.hex_30.hex_83.Def_BKAR_OrderedAssembly_CanonicalForestBridge
+import Definitions.hex_be.hex_15.Def_BKAR_OrderedAssembly_CanonicalSector
+import Definitions.hex_3d.hex_63.Def_BKAR_OrderedAssembly_ChosenGrowth
+import Definitions.hex_54.hex_99.Def_BKAR_OrderedAssembly_CubeFold
+import Definitions.hex_c6.hex_ea.Def_BKAR_OrderedAssembly_ForestIndexCube
+import Definitions.hex_25.hex_65.Def_BKAR_OrderedAssembly_LocalRecursion
+import Definitions.hex_ea.hex_dd.Def_BKAR_OrderedBranch
+import Definitions.hex_99.hex_5b.Def_BKAR_OrderedExpansion
+import Definitions.hex_ba.hex_ca.Def_BKAR_OrderedForest
+import Definitions.hex_6b.hex_2c.Def_BKAR_OrderedTerminalGrowth
+import Definitions.hex_d3.hex_5e.Def_BKAR_OrderedParams
+import Definitions.hex_72.hex_4d.Def_BKAR_OrderedRecursion
+import Definitions.hex_2d.hex_7f.Def_BKAR_OrderedRemainder
+import Definitions.hex_d6.hex_33.Def_BKAR_OrderedSimplex
+import Definitions.hex_fb.hex_c6.Def_BKAR_OrderedTerminal
+import Definitions.hex_e1.hex_e9.Def_BKAR_PartialDeriv
+import Definitions.hex_68.hex_c1.Def_BKAR_PartialDerivSymmetry
+import Definitions.hex_82.hex_9e.Def_BKAR_Smoothness
+import Definitions.hex_14.hex_5f.Def_BKAR_Threshold
+import Definitions.hex_9b.hex_16.Def_BKAR_ThresholdComponents
+import Definitions.hex_dc.hex_80.Def_BKAR_ThresholdLayerCake
+set_option autoImplicit false
+
+

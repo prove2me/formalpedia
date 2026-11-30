@@ -1,0 +1,83 @@
+-- Prove2me | Definitions.hex_4f.hex_b4.Def_SourceProof_071b71aab389525f95f6458b
+-- name    : SourceProof_071b71aab389525f95f6458b
+-- status  : Definition
+-- author  : @WillR
+-- created : 2026-11-28T01:59:30.086151+00:00
+-- url     : https://prove2.me/theorems/4fb4b54d-a6bf-4182-a71e-76465fdab405
+-- title:
+--   Source proof: debut anti
+-- statement:
+--   This module preserves the source proof of debut anti in the Debut development.
+-- source:
+--   https://github.com/RemyDegenne/brownian-motion/blob/8fd8dc52830cdd07cf9cc8eadd533e284425fa6f/BrownianMotion/Choquet/Debut.lean#L120-L121
+
+import Definitions.hex_e0.hex_52.Def_BrownianMotion_Choquet_Debut_F001
+
+/-
+Copyright (c) 2025 Lorenzo Luccioli. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Lorenzo Luccioli, Rémy Degenne
+-/
+
+/-!
+# The debut of a set
+
+The debut after `n` of a set `E ⊆ ι × Ω` is the random time `ω ↦ inf {t ≥ n | (t, ω) ∈ E}`.
+
+## Main definitions
+
+* `MeasureTheory.debut E n`: the debut of `E` after `n`.
+* `MeasureTheory.ProgMeasurableSet E 𝓕`: the set `E` is progressively measurable for the
+  filtration `𝓕`.
+
+## Main statements
+
+* `MeasureTheory.IsPavingAnalytic.nullMeasurable_debut`: the debut of an analytic set is
+  null-measurable with respect to any s-finite measure.
+* `MeasureTheory.isStoppingTime_debut`: **debut theorem**. The debut of a progressively measurable
+  set is a stopping time, for a filtration that is right-continuous and complete with respect to an
+  s-finite measure.
+* `MeasureTheory.IsStronglyProgressive.isStoppingTime_hittingAfter`: the hitting time of a
+  measurable set by a progressively measurable process is a stopping time, under the same
+  assumptions on the filtration.
+
+## Implementation notes
+
+We follow the implementation of hitting times in `Mathlib.Probability.Process.HittingTime`.
+The debut has values in `WithTop ι`, ensuring that it is always well-defined.
+
+## References
+
+* [S. He, J. Wang and J. Yan, *Semimartingale theory and stochastic calculus*][he2019semimartingale]
+-/
+
+@[expose] public section
+
+open Filter
+open scoped ENNReal NNReal Topology
+
+namespace MeasureTheory
+
+variable {Ω ι : Type*} {mΩ : MeasurableSpace Ω} {P : Measure Ω}
+
+section Debut
+
+theorem _root_.Prove2MeSourceProof.h_071b71aab389525f95f6458b [ConditionallyCompleteLinearOrder ι] (n : ι) : Antitone (debut (Ω := Ω) · n) :=
+  hittingAfter_anti _ n
+section Inequalities
+
+variable [ConditionallyCompleteLinearOrder ι] {E : Set (ι × Ω)} {n t : ι} {ω : Ω}
+
+end Inequalities
+
+-- TODO: change the name to reflect the `IsStronglyProgressive` new name
+
+end Debut
+
+section HittingTime
+
+end HittingTime
+
+end MeasureTheory
+
+

@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.iterated_integration_formula
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-25T17:54:05.178349+00:00
+-- url     : https://prove2.me/submissions/d5534b6a-fe10-4c2c-b6b2-c1335ae05241
+
+import Definitions.hex_71.hex_8c.Def_Formalism_HermitianCurvature_WeylElementCommutesLevelOne
+import Definitions.hex_ad.hex_ba.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition
+import Definitions.hex_e4.hex_3e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianLeviVectorBaseOrthogonal
+import Definitions.hex_11.hex_39.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LongWeylElement
+import Theorems.hex_83.hex_8b.Thm_Formalism_FourierDecayAlt_P_bigCellRec_statement
+import Theorems.hex_36.hex_1c.Thm_Formalism_FourierDecayAlt_P_long_weyl_element_commutation
+import Theorems.hex_61.hex_06.Thm_Formalism_FourierDecayAlt_P_unipotent_weyl_recursion
+import Theorems.hex_94.hex_27.Thm_Formalism_FourierDecayAlt_P_iterated_integral_of_parts
+import Theorems.hex_bf.hex_ec.Thm_Formalism_FourierDecayAlt_P_haar_measure_inversion
+import Theorems.hex_ae.hex_68.Thm_Formalism_FourierDecayAlt_P_haar_measure_unique_up_to_scalar
+import Theorems.hex_4d.hex_fe.Thm_Formalism_FourierDecayAlt_P_heisenberg_levi_conjugation_measure
+import Theorems.hex_d9.hex_f4.Thm_Formalism_FourierDecayAlt_P_levi_haar_measure_exists
+import Theorems.hex_eb.hex_a1.Thm_Formalism_FourierDecayAlt_P_opposite_weyl_haar_exists
+import Theorems.hex_81.hex_9c.Thm_Formalism_FourierDecayAlt_P_opposite_weyl_subgroup_closed
+import Theorems.hex_90.hex_ee.Thm_Formalism_FourierDecayAlt_P_stabilizer_integration_formula
+import Theorems.hex_1d.hex_d5.Thm_Formalism_FourierDecayAlt_P_unipotent_haar_base_case
+import Theorems.hex_d2.hex_5c.Thm_Formalism_FourierDecayAlt_P_unipotent_haar_exists
+import Theorems.hex_7b.hex_f1.Thm_Formalism_FourierDecayAlt_P_unipotent_haar_recursion
+import Theorems.hex_df.hex_dc.Thm_Formalism_FourierDecayAlt_P_unipotent_radical_closed
+import Theorems.hex_6e.hex_4b.Thm_Formalism_FourierDecayAlt_P_unitary_group_closed
+import Theorems.hex_46.hex_7e.Thm_Formalism_FourierDecayAlt_P_unitary_group_haar_exists
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix MeasureTheory Filter Topology
+open scoped ComplexConjugate ENNReal NNReal
+open Formalism.FourierDecayAlt.B2 Formalism.FourierDecayAlt.B Formalism.QuantumDeterminants Formalism.REAL
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Formalism.FourierDecayAlt.B2.IterInt :=
+  iterated_integral_of_parts stabilizer_integration_formula haar_measure_unique_up_to_scalar haar_measure_inversion levi_haar_measure_exists unitary_group_closed
+    unipotent_radical_closed opposite_weyl_subgroup_closed unitary_group_haar_exists unipotent_haar_exists opposite_weyl_haar_exists
+    unipotent_haar_recursion unipotent_haar_base_case heisenberg_levi_conjugation_measure bigCellRec_statement long_weyl_element_commutation unipotent_weyl_recursion
+end Formalism.FourierDecayAlt.P

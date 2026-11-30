@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.DS.GraphTrick.rt_rt_inv
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T13:41:38.926416+00:00
+-- url     : https://prove2.me/submissions/a344f95c-4809-43ab-9205-90139ac999bd
+
+import Definitions.hex_2b.hex_a6.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BridgeCSchur
+import Definitions.hex_73.hex_3d.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_SqIntA
+import Theorems.hex_ab.hex_52.Thm_ReciprocityTheory_ChartRestriction_DS_GraphTrick_rt_ae
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Filter Topology
+open scoped InnerProductSpace ENNReal
+noncomputable section
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.GraphTrick
+variable {G : Type*} [Group G] [MeasurableSpace G] {μ : Measure G}
+  {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+variable (ρ : G → (H →L[ℂ] H)) (hR : ∀ h : G, MeasurePreserving (fun g => g * h) μ μ)
+namespace ReciprocityTheory.ChartRestriction.DS.GraphTrick
+theorem _root_.solution (h : G) (f : Lp ℂ 2 μ) : rt hR h (rt hR h⁻¹ f) = f := by
+  apply Lp.ext
+  refine (rt_ae hR h (rt hR h⁻¹ f)).trans
+    (((hR h).quasiMeasurePreserving.ae_eq_comp (rt_ae hR h⁻¹ f)).trans (ae_of_all _ (fun g => ?_)))
+  show f (g * h * h⁻¹) = f g
+  rw [mul_inv_cancel_right]
+end ReciprocityTheory.ChartRestriction.DS.GraphTrick

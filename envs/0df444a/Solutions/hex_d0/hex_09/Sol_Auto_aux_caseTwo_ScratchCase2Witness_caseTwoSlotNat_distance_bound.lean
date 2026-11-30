@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for Auto.aux_caseTwo.ScratchCase2Witness.caseTwoSlotNat_distance_bound
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-29T21:29:02.307567+00:00
+-- url     : https://prove2.me/submissions/b6990840-64a2-440c-91e3-9288565c9de1
+
+module
+public import Definitions.hex_ca.hex_dc.Def_LeanNct_Auto_MainArgument_MultipliersHLN
+public import Definitions.hex_86.hex_94.Def_LeanNct_Auto_Preliminaries_ConvolutionAlongVector
+public import Definitions.hex_eb.hex_83.Def_LeanNct_Auto_MainArgument_GaussianDomination
+public import Theorems.hex_56.hex_23.Thm_Auto_aux_caseTwo_ScratchCase2Witness_caseTwoOccurrence_mem
+public import Theorems.hex_03.hex_d8.Thm_Auto_aux_caseTwo_ScratchCase2Witness_caseTwoExactSlotOf_distance_bound
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open Auto
+open MeasureTheory
+open scoped BigOperators ENNReal Real FourierTransform
+noncomputable section
+open Filter Topology Metric
+open Auto.aux_caseTwo
+open Auto.aux_caseTwo.ScratchCase2Witness
+namespace Auto.aux_caseTwo.ScratchCase2Witness
+theorem _root_.solution {n : ℕ} (γ : GeometricParameters n)
+    (i : Fin γ.k) (lam : ℤ → ℝ) (h : ℕ)
+    (hlam : WithinSequenceDistance (γ.scales i 1) lam (geometricDelta γ + h)) (b : ℕ) :
+    sequencePairDistance (caseTwoSlotNat γ i lam b).1 ≤
+      ((2 * (geometricDelta γ + h) : ℕ) : WithTop ℕ) := by
+  let P : Multiset (SequencePair × Fin 2) := aux_hKernelGaussianMultiset γ i
+  let k : Fin P.card := Fin.cast (aux_hKernelGaussianMultiset_card γ i).symm
+    (caseTwoSlotIndex b).1
+  let q : SequencePair × Fin 2 := caseTwoOccurrence P k
+  have hqmem : q ∈ P := caseTwoOccurrence_mem P k
+  have hslot := caseTwoExactSlotOf_distance_bound γ i lam h hlam q
+    (by simpa [P] using hqmem) (caseTwoSlotIndex b).2
+  simpa [caseTwoSlotNat, P, k, q] using hslot
+end Auto.aux_caseTwo.ScratchCase2Witness

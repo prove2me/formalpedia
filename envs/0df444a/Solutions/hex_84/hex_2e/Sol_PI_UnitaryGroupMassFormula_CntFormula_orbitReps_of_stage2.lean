@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for PI.UnitaryGroupMassFormula.CntFormula.orbitReps_of_stage2
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-29T14:06:29.16094+00:00
+-- url     : https://prove2.me/submissions/b149465a-9a0d-4f2f-95a4-c6c44173471e
+
+import Mathlib
+import Definitions.hex_20.hex_62.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_OFRepTop
+import Definitions.hex_af.hex_9f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_OFRepRank
+import Definitions.hex_e8.hex_bb.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_OFRepFin
+import Definitions.hex_37.hex_da.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_Stage1OfUnipotentIntegralIsGroup
+import Definitions.hex_5b.hex_f8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_TransMemUnipotentIntegral
+import Definitions.hex_53.hex_d4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CountingFormula_OFRepAll
+import Theorems.hex_f2.hex_04.Thm_PI_UnitaryGroupMassFormula_CntFormula_orbit_count_first_stage
+import Theorems.hex_3f.hex_5e.Thm_PI_UnitaryGroupMassFormula_CntFormula_finite_level_index
+import Theorems.hex_7b.hex_0d.Thm_PI_UnitaryGroupMassFormula_CntFormula_good_places_integral
+import Theorems.hex_b3.hex_12.Thm_PI_UnitaryGroupMassFormula_CntFormula_orbitReps_of
+import Theorems.hex_54.hex_23.Thm_PI_UnitaryGroupMassFormula_CntFormula_rank_gram
+import Theorems.hex_6a.hex_4e.Thm_PI_UnitaryGroupMassFormula_CntFormula_unipotent_integral_isGroup
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.UnitaryGroupMassFormula PI.UnitaryGroupMassFormula.CntFormula
+namespace PI.UnitaryGroupMassFormula.CntFormula
+theorem _root_.solution (h2 : Stage2) : OrbitReps :=
+  orbitReps_of unipotent_integral_isGroup rank_gram good_places_integral orbit_count_first_stage h2 finite_level_index
+end PI.UnitaryGroupMassFormula.CntFormula

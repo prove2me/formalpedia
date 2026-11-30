@@ -1,0 +1,30 @@
+-- Prove2me | Theorems.hex_a6.hex_4a.Thm_Formalism_L2_FormalSeriesBounds_ptSelf_of_eig
+-- name    : Formalism.L2.FormalSeriesBounds.ptSelf_of_eig
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-11-29T06:38:07.563123+00:00
+-- url     : https://prove2.me/theorems/a64aaec3-1379-5998-ba99-4f1714ff31c4
+-- title:
+--   Formal Series Bounds: pt Self of eig
+-- statement:
+--   The Formal Series Bounds construction uses the pt Self of eig property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/CharacterGerms/RowTiePPTEig.lean#L17-L18
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/CharacterGerms/RowTiePPTEig.lean#L17-L18
+
+import Definitions.hex_da.hex_bf.Def_Formalism_LocalToGlobal_CharacterGerms_RowTiePPTSelfClose
+import Definitions.hex_ba.hex_aa.Def_Formalism_LocalToGlobal_CharacterGerms_RowTiePProjLieSelf
+import Definitions.hex_76.hex_eb.Def_Formalism_LocalToGlobal_CharacterGerms_ProjFBOfEig
+import Definitions.hex_34.hex_fb.Def_Formalism_LocalToGlobal_CharacterGerms_RowTiePPTEig
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.FormalSeriesBounds
+
+theorem Formalism.L2.FormalSeriesBounds.ptSelf_of_eig (hE : RowTiePKey.KeyEigSt) : PTSelfSt := by sorry

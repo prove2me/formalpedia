@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.ThetaNormsAndLinks.emb_HomI
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T13:06:18.347765+00:00
+-- url     : https://prove2.me/submissions/6b9da263-d861-46f9-83c4-dd291b72e05e
+
+import Mathlib
+import Definitions.hex_39.hex_7e.Def_Formalism_SharpRestriction_Divisibility_LiftErrorLocal
+import Definitions.hex_26.hex_53.Def_Formalism_SharpRestriction_Divisibility_FamilyThetaDenominatorValues
+import Definitions.hex_51.hex_44.Def_Formalism_SharpRestriction_Divisibility_ThetaNormsAndLinks
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.ThetaNormsAndLinks
+open Formalism.BasicNotions NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal
+open scoped TensorProduct
+attribute [instance] QPack.rA QPack.aT QPack.mT QPack.aM QPack.mM
+variable {D : D7} {B : WeightFamilies.Prov D} {P : ModuliIntegralCharts.Prov D} {j : ℕ} (W : WeightAlgebra.PJ D B P j)
+namespace Formalism.MainNotions.ThetaNormsAndLinks
+theorem _root_.solution {w : WeightFamilies.Wt D j} {N : Submodule (𝓞 B.KO) (B.Cusp j w)} (hN : N ≤ B.Mlat j w) {f : W.Forms}
+    (hf : f ∈ W.emb w N) : HomI W f := by
+  obtain ⟨F, hF, rfl⟩ := hf
+  exact ⟨⟨w, F, rfl⟩, (W.Mlat_eq w F).1 (hN hF)⟩
+end Formalism.MainNotions.ThetaNormsAndLinks

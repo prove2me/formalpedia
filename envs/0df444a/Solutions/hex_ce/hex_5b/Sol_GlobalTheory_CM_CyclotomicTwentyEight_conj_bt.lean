@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for GlobalTheory.CM.CyclotomicTwentyEight.conj_bt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-27T10:39:09.096241+00:00
+-- url     : https://prove2.me/submissions/0ad20335-2df7-4097-ac92-d250d39eb16f
+
+import Mathlib
+import Definitions.hex_57.hex_16.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_PrincipalRootReZeroImSq
+import Definitions.hex_40.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_ToricGeometry_ExistsEquivOfSumEq
+import Definitions.hex_76.hex_cc.Def_Development_AbelianVarietyTheory_Definitions_CMLattices_IsCyclotomicExtensionCyclotomicField28
+import Theorems.hex_86.hex_1f.Thm_GlobalTheory_CM_CyclotomicTwentyEight_conj_cyclotomicTwentyEight_eq_neg_pow_thirteen
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo.Tor Polynomial
+open scoped TensorProduct Pointwise
+open GlobalTheory GlobalTheory.CM
+open GlobalTheory.CM.CyclotomicTwentyEight
+namespace GlobalTheory.CM.CyclotomicTwentyEight
+theorem _root_.solution : IsCMField.ringOfIntegersComplexConj CyclotomicFieldTwentyEight bt = (1 - z ^ 7) * (1 + z ^ 10) := by
+  have h28 : z ^ 28 = 1 := z_prim.pow_eq_one
+  have e1 : (-z ^ 13) ^ 7 = -z ^ 7 := by linear_combination -(z ^ 63 + z ^ 35 + z ^ 7) * h28
+  have e2 : (-z ^ 13) ^ 4 = -z ^ 10 := by linear_combination z ^ 24 * h28 + z ^ 10 * z_pow_14
+  rw [bt, map_mul, map_add, map_sub, map_one, map_pow, map_pow, conj_cyclotomicTwentyEight_eq_neg_pow_thirteen, e1, e2]
+  ring
+end GlobalTheory.CM.CyclotomicTwentyEight

@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_19.hex_ee.Thm_PI_LocMassTypM_compl_congruence_tuples
+-- name    : PI.LocMassTypM.compl_congruence_tuples
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-29T04:43:49.564134+00:00
+-- url     : https://prove2.me/theorems/19ee8207-8940-5a97-8562-dc99a3d7f3cd
+-- title:
+--   Loc Mass Typ M: compl congruence tuples
+-- statement:
+--   The Loc Mass Typ M construction uses the compl congruence tuples property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/LocalMassType/IsClosedCongruenceSubgroup.lean#L159-L191
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/LocalMassType/IsClosedCongruenceSubgroup.lean#L159-L191
+
+import Definitions.hex_34.hex_da.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalMassType_UnitaryLocalMassIdentity
+import Definitions.hex_3f.hex_75.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalMassOrder_ContinuousHRRight
+import Definitions.hex_2a.hex_d3.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalMassType_IsClosedCongruenceSubgroup
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.LocMassTypM
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.SG.Sub Formalism.L2.SG.LocVol MeasureTheory NumberField IsDedekindDomain
+  Topology Filter
+open scoped TensorProduct
+open PI.LocMassTypW
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+attribute [local instance] t2Space_fv_tensorProduct sc_tensV lc_tensV borel_tensV
+variable {n : ℕ} (v : HeightOneSpectrum (𝓞 F)) (Λ : Set (Fin n → E))
+
+theorem PI.LocMassTypM.compl_congruence_tuples {g : ℕ} (hgv : (g : 𝓞 F) ∈ v.asIdeal) (a : ℕ) :
+    (P2 v Λ a)ᶜ = {X | ∃ c ∈ Sg (E := E) v g a, (∑ i, c i • X i) ∈ latLoc (E := E) v Λ} := by sorry

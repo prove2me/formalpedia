@@ -1,0 +1,89 @@
+-- Prove2me | solution 1 for LevyStochCalc.Brownian.Ito.integral_abs_vectorItoMartingale_sub_le
+-- status  : ACCEPTED   (prove)
+-- author  : @Barry_Wu
+-- created : 2026-11-29T03:11:36.224491+00:00
+-- url     : https://prove2.me/submissions/4fb8cde9-18ac-4a42-af6a-2b56e4cb7c69
+
+import Definitions.hex_06.hex_76.Def_SourceProof_140014934910d09d0c4cd2c3
+
+import Definitions.hex_4e.hex_13.Def_LevyStochCalc_Brownian_VectorItoProcess_F001
+
+/-
+Copyright (c) 2026 Christian Garry. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Garry
+-/
+
+/-!
+# Vector Itô processes and the moments of their increments
+
+A vector Itô process is `X_t = X₀ + ∫_{[0,t]} b_s ds + ∑ₖ ∫_0^t H^{·,k}_s dWᵏ_s` with values in
+`Fin n → ℝ`, driven by a `d`-dimensional Brownian motion. Each coordinate's increment across a
+window is a drift increment plus a finite sum of Itô-integral increments, so its moments follow
+from the drift bound, the increment moments of the scalar Itô integral and Jensen's inequality
+for sums; the supremum norm on `Fin n → ℝ` is then controlled coordinatewise.
+
+## Main statements
+
+* `LevyStochCalc.Brownian.Ito.vectorItoProcess` — the process itself.
+* `LevyStochCalc.Brownian.Ito.vectorItoProcess_sub` — the coordinate increment splits into a
+  drift part and a sum of Itô-integral increments.
+* `LevyStochCalc.Brownian.Ito.integral_sq_vectorItoProcess_sub_le` — the coordinate second
+  moment `𝔼|ΔXᵐ|² ≤ 2(BΔt)² + 2d²C²Δt`.
+* `LevyStochCalc.Brownian.Ito.integral_abs_vectorItoProcess_sub_le` — the coordinate first
+  absolute moment `𝔼|ΔXᵐ| ≤ BΔt + dC√(Δt)`.
+* `LevyStochCalc.Brownian.Ito.integral_norm_vectorItoProcess_sub_le` and
+  `LevyStochCalc.Brownian.Ito.integral_sq_norm_vectorItoProcess_sub_le` — the same two moments
+  for the supremum norm of the vector increment.
+* `LevyStochCalc.Brownian.Ito.integrable_norm_vectorItoProcess_sub_pow_three` — the cube of the
+  norm of the increment is integrable.
+-/
+
+namespace LevyStochCalc.Brownian.Ito
+
+open MeasureTheory ProbabilityTheory
+open scoped NNReal ENNReal
+
+universe u
+
+section PiNorm
+
+variable {n : ℕ}
+
+end PiNorm
+
+section FiniteSums
+
+variable {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} {ι : Type*} [Fintype ι]
+
+end FiniteSums
+
+section VectorProcess
+
+open LevyStochCalc.Brownian.Multidim
+
+variable {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]
+  {n d : ℕ} (W : Multidim.MultidimBrownianMotion P d)
+  (ℱ : Filtration ℝ ‹MeasurableSpace Ω›)
+  (hcoord : ∀ k : Fin d, IsBrownianFiltration (W.W k) ℱ)
+  (H : Fin n → Fin d → Ω → ℝ → ℝ)
+  (hHm : ∀ m k, Measurable (Function.uncurry (H m k)))
+  (hHp : ∀ m k, Probability.ProgressivelyMeasurable ℱ (H m k))
+  (hHs : ∀ (m : Fin n) (k : Fin d) (T : ℝ), 0 < T → ∫⁻ ω, ∫⁻ s in Set.Icc (0 : ℝ) T,
+    (‖H m k ω s‖₊ : ℝ≥0∞) ^ 2 ∂volume ∂P < ⊤)
+
+variable {C : ℝ} (hC0 : 0 ≤ C)
+  (hCH : ∀ (m : Fin n) (k : Fin d) (ω : Ω) (s : ℝ), |H m k ω s| ≤ C)
+
+include hC0 hCH in
+
+theorem _root_.solution (m : Fin n) {u v : ℝ} (hu : 0 ≤ u) (huv : u < v) :
+    Integrable (fun ω => |vectorItoMartingale W ℱ hcoord H hHm hHp hHs m v ω
+        - vectorItoMartingale W ℱ hcoord H hHm hHp hHs m u ω|) P
+      ∧ ∫ ω, |vectorItoMartingale W ℱ hcoord H hHm hHp hHs m v ω
+          - vectorItoMartingale W ℱ hcoord H hHm hHp hHs m u ω| ∂P
+        ≤ (d : ℝ) * (C * Real.sqrt (v - u)) := by
+  first
+  | exact Prove2MeSourceProof.h_140014934910d09d0c4cd2c3
+  | apply Prove2MeSourceProof.h_140014934910d09d0c4cd2c3 <;> assumption
+

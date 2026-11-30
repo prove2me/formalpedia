@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_a8.hex_0c.Thm_Formalism_MainNotions_BridgeLemma_schur_product_integrable
+-- name    : Formalism.MainNotions.BridgeLemma.schur_product_integrable
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-28T12:12:09.191063+00:00
+-- url     : https://prove2.me/theorems/a80c8949-aa72-5104-82ca-f38ede63e4db
+-- title:
+--   Bridge Lemma: schur product integrable
+-- statement:
+--   The Bridge Lemma construction uses the schur product integrable property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/CuspSpanNormBounds/BruhatCellsKronecker/SphericalFunctionConvolutionIdentity.lean#L97-L106
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/CuspSpanNormBounds/BruhatCellsKronecker/SphericalFunctionConvolutionIdentity.lean#L97-L106
+
+import Definitions.hex_c4.hex_28.Def_Formalism_SharpRestriction_CuspSpanNormBounds_PlaceDegreeData
+import Definitions.hex_7a.hex_0a.Def_Formalism_FlagUnipotentLattices_HalfDeltaL1Bound
+import Definitions.hex_65.hex_43.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_SphericalFunctionConvolutionIdentity
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.BridgeLemma
+open MeasureTheory
+open scoped InnerProductSpace ComplexOrder ENNReal
+variable {G : Type} [Group G] {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+variable [TopologicalSpace G] [IsTopologicalGroup G] [SecondCountableTopology G]
+  [MeasurableSpace G] [BorelSpace G] (μ : Measure G)
+
+theorem Formalism.MainNotions.BridgeLemma.schur_product_integrable (σ : G →* (H →L[ℂ] H)) (hc : ∀ x, Continuous fun g => σ g x) (d : ℝ)
+    (hS : SchurOrthogonalityRelation μ σ d) (x1 x2 y1 y2 : H) :
+    Integrable (fun g => ⟪y1, σ g x1⟫_ℂ * (starRingEnd ℂ) ⟪y2, σ g x2⟫_ℂ) μ := by sorry

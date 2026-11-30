@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for PositivityTheory.KB.SplitAffineSpectral.core
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T17:44:18.141125+00:00
+-- url     : https://prove2.me/submissions/ef41aee4-f188-40b8-9b93-86a85f611da0
+
+import Definitions.hex_72.hex_77.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_AffineSplittingSpan_CoreMain
+import Definitions.hex_98.hex_71.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_AffineSplittingSpan_CoreSplit
+import Definitions.hex_8d.hex_f4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_AffineSplittingSpan_ColKillP
+import Definitions.hex_c1.hex_ae.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_ReductionBoundsTorsion_AffineSplittingSpan_Imports
+import Theorems.hex_ac.hex_4c.Thm_PositivityTheory_KB_SplitAffineSpectral_NormTraceLemmas_core_of
+import Theorems.hex_cc.hex_03.Thm_PositivityTheory_KB_SplitAffineSpectral_NormTraceLemmas_e2s
+import Theorems.hex_35.hex_8b.Thm_PositivityTheory_KB_SplitAffineSpectral_NormTraceLemmas_e2z
+import Theorems.hex_8c.hex_25.Thm_PositivityTheory_KB_SplitAffineSpectral_NormTraceLemmas_splitA
+import Theorems.hex_fb.hex_0e.Thm_PositivityTheory_KB_SplitAffineSpectral_NormTraceLemmas_splitB
+import Theorems.hex_ef.hex_d0.Thm_PositivityTheory_KB_SplitAffineSpectral_NormTraceLemmas_splitS
+import Theorems.hex_e9.hex_6e.Thm_PositivityTheory_KB_SplitAffineSpectral_NormTraceLemmas_zInv
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.KB PositivityTheory.KB.SplitAffineSpectral
+namespace PositivityTheory.KB.SplitAffineSpectral
+theorem _root_.solution : Core :=
+  NormTraceLemmas.core_of NormTraceLemmas.splitA NormTraceLemmas.splitS NormTraceLemmas.splitB NormTraceLemmas.zInv NormTraceLemmas.e2z NormTraceLemmas.e2s
+end PositivityTheory.KB.SplitAffineSpectral

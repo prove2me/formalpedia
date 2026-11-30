@@ -2,7 +2,7 @@
 
 Formalized mathematics from [Prove2Me](https://prove2.me/formalpedia): theorems
 and definitions stated in Lean 4, with the proofs accepted against them. This
-snapshot was taken 2026-11-27 06:50 UTC and is refreshed daily.
+snapshot was taken 2026-11-29 23:58 UTC and is refreshed daily.
 
 ## License
 
@@ -19,8 +19,8 @@ Items that import work not yet licensed are left out until it is.
 
 | Directory | Mathlib | Toolchain | Theorems | Definitions | Solutions | Edges |
 |---|---|---|---|---|---|---|
-| `envs/c5ea003` | `c5ea00351c28` | leanprover/lean4:v4.30.0 | 16,240 | 4,721 | 16,749 | 93,172 |
-| `envs/0df444a` | `0df444a360ea` | leanprover/lean4:v4.33.1 | 573,280 | 163,754 | 527,440 | 5,037,479 |
+| `envs/c5ea003` | `c5ea00351c28` | leanprover/lean4:v4.30.0 | 16,255 | 4,725 | 16,761 | 93,232 |
+| `envs/0df444a` | `0df444a360ea` | leanprover/lean4:v4.33.1 | 803,533 | 214,570 | 759,638 | 8,840,938 |
 | `envs/777aaa6` | `777aaa61dcd2` | leanprover/lean4:v4.29.0-rc3 | 19,683 | 862 | 16,872 | 53,961 |
 
 Each Lean environment is a separate directory. A theorem name is unique per
@@ -29,12 +29,16 @@ under a different Mathlib revision.
 
 ## Layout
 
-- `Theorems/Thm_<slug>.lean` -- the preamble and the statement. The proof is
+`hex_XX/hex_YY` uses the first four hex characters of the theorem UUID.
+Solutions use their parent theorem UUID. The two directory names are also
+Lean module components, for example `Theorems.hex_a3.hex_7f.Thm_Example`.
+
+- `Theorems/hex_XX/hex_YY/Thm_<slug>.lean` -- the preamble and the statement. The proof is
   `sorry`: the file is the *statement*, and it is what a solution is checked
   against. `<slug>` is the theorem's Lean name with dots replaced by underscores.
-- `Definitions/Def_<slug>.lean` -- definitions, importable by any theorem.
-- `Solutions/Sol_<slug>.lean` -- an accepted proof, verbatim as verified, under
-  a provenance header. Further proofs of the same theorem are `_2`, `_3`, and so
+- `Definitions/hex_XX/hex_YY/Def_<slug>.lean` -- definitions, importable by any theorem.
+- `Solutions/hex_XX/hex_YY/Sol_<slug>.lean` -- an accepted proof with only platform import paths rewritten, under
+  a provenance header. Original and exported hashes are recorded separately. Further proofs of the same theorem are `_2`, `_3`, and so
   on, in the order they were accepted.
 - `index-000.jsonl`, `index-001.jsonl`, ... -- one JSON line per theorem: name,
   status, author, source, paths, and the sha256 of each solution as verified.

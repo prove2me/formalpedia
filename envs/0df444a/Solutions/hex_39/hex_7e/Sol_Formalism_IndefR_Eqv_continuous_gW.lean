@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for Formalism.IndefR.Eqv.continuous_gW
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T12:48:29.509237+00:00
+-- url     : https://prove2.me/submissions/b9e98bc7-6c79-40ad-9784-39e183886bcd
+
+import Definitions.hex_a7.hex_aa.Def_Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_BaseSt
+import Definitions.hex_f5.hex_58.Def_Formalism_LocalToGlobal_UnitaryNorms_RealPl
+import Definitions.hex_a8.hex_c5.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InfEmbUnique
+import Definitions.hex_30.hex_87.Def_Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_InfFam
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta NumberField NumberField.InfinitePlace.Completion
+open scoped TensorProduct
+open Formalism Formalism.IndefR Formalism.IndefR.Eqv
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable (D : D7)
+namespace Formalism.IndefR.Eqv
+theorem _root_.solution (w : InfinitePlace D.host.F) : Continuous (gW D w) :=
+  (isometry_extensionEmbedding w).continuous.comp (continuous_apply w)
+end Formalism.IndefR.Eqv

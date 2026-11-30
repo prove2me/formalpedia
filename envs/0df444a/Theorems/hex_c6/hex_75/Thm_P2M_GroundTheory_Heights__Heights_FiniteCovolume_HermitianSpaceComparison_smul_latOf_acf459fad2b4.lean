@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_c6.hex_75.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_HermitianSpaceComparison_smul_latOf_acf459fad2b4
+-- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_HermitianSpaceComparison_smul_latOf_acf459fad2b4
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-29T11:55:45.092686+00:00
+-- url     : https://prove2.me/theorems/c675f128-eacf-5349-8002-72f6ccb9293b
+-- title:
+--   P2 M Ground Theory Heights  Heights Finite Covolume Hermitian Space Comparison smul lat Of acf459fad2b4: P2 M Ground Theory Heights  Heights Finite Covolume Hermitian Space Comparison smul lat Of acf4
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Finite Covolume Hermitian Space Comparison smul lat Of acf459fad2b4 construction uses the P2 M Ground Theory Heights  Heights Finite Covolume Hermitian Space Comparison smul lat Of acf459fad2b4 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/FiniteCovolume/DivisionPairOfAdelicFormsFaceColumnsData.lean#L410-L428
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/FiniteCovolume/DivisionPairOfAdelicFormsFaceColumnsData.lean#L410-L428
+
+import Mathlib
+import Definitions.hex_1b.hex_06.Def_GroundTheory_HeightsAndTheta_Heights_FiniteCovolume_Statements
+import Definitions.hex_ef.hex_1e.Def_GroundTheory_HeightsAndTheta_Heights_FiniteCovolume_IsClosedUnitaryOfComplex
+import Definitions.hex_0c.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_FiniteCovolume_StDualIndexFinite
+import Definitions.hex_da.hex_1f.Def_GroundTheory_HeightsAndTheta_Heights_FiniteCovolume_DivisionPairOfAdelicFormsFaceColumnsData
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.FiniteCovolume GroundTheory.Heights₂.Heights.FiniteCovolume.HermitianSpaceComparison
+open NumberField GroundTheory.Automorphic Module Matrix MeasureTheory
+open scoped ENNReal ComplexOrder Pointwise
+noncomputable section
+set_option linter.unusedSectionVars false
+variable {F : Type*} {E : Type} [Field F] [Field E] [NumberField F] [NumberField E] [Algebra F E]
+  [Algebra.IsQuadraticExtension F E] [IsTotallyReal F] [IsTotallyComplex E]
+variable [IsCMField E]
+variable {W : Type*} [AddCommGroup W] [Module E W] {N : ℕ}
+variable (h : HermitianForm F E W) (v : Basis (Fin N) E W)
+variable {h v}
+
+theorem P2M_GroundTheory_Heights__Heights_FiniteCovolume_HermitianSpaceComparison_smul_latOf_acf459fad2b4 (γ : h.unitaryGroup) (L : Submodule (𝓞 E) (Fin N → E)) :
+    γ • latOf v L = latOf v (IndefiniteRowSideFullHecke.FiniteCovolume.act (unitaryEquiv h v γ : GL (Fin N) E) L) := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«FiniteCovolume».«HermitianSpaceComparison».«smul_latOf» := P2M_GroundTheory_Heights__Heights_FiniteCovolume_HermitianSpaceComparison_smul_latOf_acf459fad2b4

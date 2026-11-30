@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_isSmallGeneratedDatum_fs_f80541e75b56
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-29T11:53:49.646586+00:00
+-- url     : https://prove2.me/submissions/d366a890-3d2e-46ad-8bd1-bd949d2f3d5c
+
+import Mathlib
+import Definitions.hex_b6.hex_a4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ArithRes
+import Definitions.hex_65.hex_0b.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_Objects
+import Definitions.hex_ca.hex_a9.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_StatementsExamples
+import Definitions.hex_db.hex_f4.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_PenHost
+import Definitions.hex_a3.hex_3d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_TargetSt
+import Definitions.hex_f9.hex_88.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_AmpleSt
+import Definitions.hex_a3.hex_6e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_ProjDefs
+import Definitions.hex_29.hex_02.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_EqZeroOfSecTraceMulEqZero
+import Definitions.hex_62.hex_bb.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_ExistsNatMulMemConeRingIntFin
+import Definitions.hex_32.hex_e1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_HSClosing
+import Definitions.hex_46.hex_37.Def_ReciprocityTheory_GeometryOfNumbers_AsymptoticSequences_DefectSt
+import Definitions.hex_28.hex_05.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_PenHSRes
+import Definitions.hex_4a.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt
+import Definitions.hex_00.hex_b8.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AMDefs
+import Definitions.hex_07.hex_91.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsArith
+import Theorems.hex_9d.hex_44.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_isSmallH_coord_cf309642648b
+import Theorems.hex_37.hex_2d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_coord_mem_chartLat_6852cb6ab808
+import Theorems.hex_59.hex_76.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_generatesOn_coords_50c56330d638
+import Theorems.hex_db.hex_49.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_genDeg_fsLine1_9b5b036d3a3b
+import Theorems.hex_80.hex_0a.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_isSemipositiveRel_fs_514db98cb097
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.HilbertSamuel
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry ReciprocityTheory.GeometryOfNumbersTheory Filter Asymptotics MeasureTheory
+  Topology
+noncomputable section
+set_option linter.unusedSectionVars false
+attribute [instance] HSMBlockDatum.meas HSMBlockDatum.borel
+open GroundTheory.Heights₂.Heights.HilbertSamuel.ProjLine
+namespace GroundTheory.Heights₂.Heights.HilbertSamuel.ProjLine
+theorem _root_.solution : IsSmallGeneratedDatum (ι := GlobalTheory (Fin 2)) ⊥ y 1 fsLine1 where
+  normalForm_baseLattice_le_dualSpan_sup_line := bot_le
+  semipos := isSemipositiveRel_fs _ _
+  deg_pos := by rw [genDeg_fsLine1]; exact one_pos
+  gen := ⟨2, fun j => y ⟨(), j⟩, coord_mem_chartLat, generatesOn_coords, isSmallH_coord⟩
+end GroundTheory.Heights₂.Heights.HilbertSamuel.ProjLine

@@ -1,0 +1,62 @@
+-- Prove2me | solution 1 for Formalism.L2.FormalSeriesBounds.ValuationFitting.chart_hypothesis_of_hodge_tate
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-28T17:15:42.697243+00:00
+-- url     : https://prove2.me/submissions/0845183f-6e91-4b78-a9d3-84122b54fd41
+
+import Definitions.hex_0c.hex_31.Def_Formalism_LocalToGlobal_CharacterGerms_CharacteristicFromRanks
+import Definitions.hex_ab.hex_00.Def_ReciprocityTheory_DualLattices_LengthDegreeAbelianVariety
+import Definitions.hex_46.hex_1f.Def_ReciprocityTheory_DualLattices_U10
+import Definitions.hex_9e.hex_96.Def_ReciprocityTheory_DualLattices_KilledGen
+import Definitions.hex_0c.hex_62.Def_ReciprocityTheory_DualLattices_IdemGen
+import Definitions.hex_45.hex_14.Def_ReciprocityTheory_DualLattices_LenEx
+import Definitions.hex_5b.hex_81.Def_Formalism_SharpRestriction_GrowthBounds_FittingIdeal_DetMulMemFitt0
+import Definitions.hex_c3.hex_57.Def_Formalism_LocalToGlobal_CharacterGerms_PlugUP
+import Theorems.hex_37.hex_58.Thm_Formalism_L2_FormalSeriesBounds_ValuationFitting_rank_inputs_of_hodge_tate
+import Theorems.hex_78.hex_06.Thm_Formalism_L2_FormalSeriesBounds_CharacteristicFromRanks_characteristic_of_rank_split
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped BigOperators
+open Classical
+open Formalism Formalism.L2 Formalism.L2.FormalSeriesBounds
+open Formalism.IncomingBounds
+open Formalism.L2.FormalSeriesBounds.ValuationFitting
+open ReciprocityTheory.PGsh.Up CharacteristicFromRanks
+variable {C : Type} [Field C]
+namespace Formalism.L2.FormalSeriesBounds.ValuationFitting
+theorem _root_.solution [IsAlgClosed C] [CharZero C] {V : VF C} {d : ℕ} [NeZero d]
+    {I J : Fin 2 → Type} [∀ g, Fintype (I g)] [∀ g, Fintype (J g)]
+    (G : ∀ g, Cart V d (I g) (J g)) (n j j' rh r : ℕ) (r_eq : r = n + j + j')
+    (big : Fin 2 → ZMod d → Prop) (big_compl : ∀ g a, big (1 - g) a ↔ ¬ big g a)
+    (rk_big : ∀ g a, big g a → pT G g a = n + j)
+    (rk_small : ∀ g a, ¬ big g a → pT G g a = j')
+    (rk_fil : ∀ g a, (Finset.univ.filter fun κ : J g => (G g).ty (Sum.inr κ) = a).card + rh +
+      pT G g a = r)
+    (l_odd : V.l ≠ 2) (h : Fin 2 → ℕ) (hh : ∀ g, h g + rh = r)
+    (ht : ∀ g, Fin (h g) → I g → C) (ht_int : ∀ g i x, V.Ge 0 (ht g i x))
+    (vm : Valuation C NNReal) (R : Type) [CommRing R] [Algebra R C] [Algebra ℤ_[V.l] R]
+    (O : Type) [CommRing O] [Algebra ℤ_[V.l] O] (σ : O ≃ₐ[ℤ_[V.l]] O) (cp : R) (gB : ℕ)
+    (hS : HodgeTateSetting V.l vm R O σ cp)
+    (H : HodgeTateDatum V.l gB vm R O σ cp) (U : UnramData V.l gB vm R O σ cp H)
+    (T : Comparison₂ G big rh h ht vm R O σ cp gB H U)
+    (hGerm : ∀ g (i : Fin (h g)) (S : ∀ g, Sys (G g)) (t : ∀ g, I g → MvPowerSeries (I g) C),
+      (∀ g, (S g).IsT (t g)) →
+      upG g (mvExp (∑ x : I g, ht g i x • (MvPowerSeries.X x : MvPowerSeries (I g) C))) ∈
+        IntGerm V t) :
+    CHProp G n j j' big := by
+  obtain ⟨l1, l2, hD, hAi, hAiii⟩ := rank_inputs_of_hodge_tate G big rh r h ht l_odd
+    (fun g a ha => by
+      rw [rk_big g a ha, rk_small (1 - g) a (fun hh => (big_compl g a).mp hh ha), r_eq]; ring)
+    vm R O σ cp gB hS H U T
+  exact characteristic_of_rank_split G n j j' rh r r_eq big big_compl rk_big rk_small rk_fil l_odd h hh ht ht_int l1 l2
+    hD hAi (fun g a ha => ⟨T.e g a, hAiii g a ha⟩) hGerm
+end Formalism.L2.FormalSeriesBounds.ValuationFitting

@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.L2.Th1.E.facShape
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T08:37:31.510751+00:00
+-- url     : https://prove2.me/submissions/32862dc1-008e-4dc7-9006-da6e1bb70da7
+
+import Definitions.hex_4e.hex_26.Def_Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_NonsingularNorm
+import Definitions.hex_51.hex_4f.Def_Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_Series
+import Definitions.hex_0f.hex_86.Def_Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_ConstantCoeffInvTDen
+import Definitions.hex_40.hex_38.Def_Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_ScaledXEqOffOrigin
+import Definitions.hex_61.hex_3a.Def_Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_ScaledXOffOrigin
+import Definitions.hex_c4.hex_42.Def_Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_ConstantCoeffInVarEqZero
+import Definitions.hex_10.hex_69.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_PhNormFromDatum
+import Definitions.hex_49.hex_60.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_BiextensionHypothesesOfLevelOne
+import Definitions.hex_8e.hex_42.Def_Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_FacShapeZero
+import Theorems.hex_67.hex_04.Thm_Formalism_L2_Th1_E_unitKap
+import Theorems.hex_18.hex_89.Thm_Formalism_L2_Th1_E_unitPsi2
+import Theorems.hex_ef.hex_03.Thm_Formalism_L2_Th1_E_unitDiff
+import Theorems.hex_99.hex_a5.Thm_Formalism_L2_Th1_E_intRules
+import Theorems.hex_36.hex_99.Thm_Formalism_L2_Th1_E_unitAtRules
+import Theorems.hex_80.hex_91.Thm_Formalism_L2_Th1_E_xTShape
+import Theorems.hex_9e.hex_b9.Thm_Formalism_L2_Th1_E_FacShape_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.Th1 Formalism.L2.Th1.E
+namespace Formalism.L2.Th1.E
+theorem _root_.solution : FacShape := FacShape_of intRules unitAtRules unitKap unitPsi2 unitDiff xTShape
+end Formalism.L2.Th1.E

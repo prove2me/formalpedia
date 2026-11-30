@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_ac.hex_66.Thm_GlobalTheory_DetDeriv_derivation_det
+-- name    : GlobalTheory.DetDeriv.derivation_det
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-27T10:52:51.539319+00:00
+-- url     : https://prove2.me/theorems/ac66f867-6b52-44e1-8376-037756315055
+-- title:
+--   Det Deriv: derivation det
+-- statement:
+--   The Det Deriv construction uses the derivation det property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DerivationDetEqDoubleSumAdjugateEntry.lean#L48-L52
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DerivationDetEqDoubleSumAdjugateEntry.lean#L48-L52
+
+import Mathlib
+import Definitions.hex_f7.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DerivationDetEqDoubleSumAdjugateEntry
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Finset
+open GlobalTheory GlobalTheory.DetDeriv
+
+theorem GlobalTheory.DetDeriv.derivation_det {K R : Type} [CommRing K] [CommRing R] [Algebra K R]
+    (δ : Derivation K R R) {ι : Type} [Fintype ι] [DecidableEq ι] (M : Matrix ι ι R) :
+    δ M.det = ∑ i, ∑ j, M.adjugate j i * δ (M i j) := by sorry

@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_c3.hex_a8.Thm_GlobalTheory_ExportFromInputs_baseChange_tower
+-- name    : GlobalTheory.ExportFromInputs.baseChange_tower
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-28T23:21:13.297609+00:00
+-- url     : https://prove2.me/theorems/c3a8bd71-9c38-4c0d-a0b0-0141e9eaa0d3
+-- title:
+--   Export From Inputs: base Change tower
+-- statement:
+--   The Export From Inputs construction uses the base Change tower property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsLatInOfIndexLe.lean#L115-L126
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsLatInOfIndexLe.lean#L115-L126
+
+import Mathlib
+import Definitions.hex_4d.hex_ac.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_GaloisSideTwistedSelmerAuxiliaryPrimes
+import Definitions.hex_8b.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LengthCommensurableOfIsLatIn
+import Definitions.hex_07.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LenRBaseChangeSubquotient
+import Definitions.hex_e5.hex_47.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_LengthCommensurableSpanSpanOfDetNeZero
+import Definitions.hex_c2.hex_95.Def_Development_AbelianVarietyTheory_Counterexamples_NonGaloisSurvey_MemTypeSubspaceIffUnipotentCharacter
+import Definitions.hex_9a.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsLatInOfIndexLe
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.MainNotions.BlochKatoReduction.Gen Formalism.MainNotions.IntegralHeckeForms
+open scoped TensorProduct
+open GlobalTheory GlobalTheory.ExportFromInputs
+variable {O R S W : Type} [CommRing O] [CommRing R] [CommRing S] [Algebra O R] [Algebra R S] [Algebra O S]
+  [IsScalarTower O R S] [AddCommGroup W] [Module O W]
+
+theorem GlobalTheory.ExportFromInputs.baseChange_tower (T : Submodule O W) :
+    T.baseChange S = ((T.baseChange R).baseChange S).map
+      (TensorProduct.AlgebraTensorModule.cancelBaseChange O R S S W).toLinearMap := by sorry

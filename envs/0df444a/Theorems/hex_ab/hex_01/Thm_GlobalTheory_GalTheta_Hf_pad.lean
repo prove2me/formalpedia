@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_ab.hex_01.Thm_GlobalTheory_GalTheta_Hf_pad
+-- name    : GlobalTheory.GalTheta.Hf_pad
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-28T13:42:03.411973+00:00
+-- url     : https://prove2.me/theorems/ab0131d4-6e61-4e55-aebe-2438a305aae8
+-- title:
+--   Gal Theta: Hf pad
+-- statement:
+--   The Gal Theta construction uses the Hf pad property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FoundationProofs/DifferentiableComb.lean#L124-L125
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FoundationProofs/DifferentiableComb.lean#L124-L125
+
+import Mathlib
+import Definitions.hex_bc.hex_e7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm
+import Definitions.hex_f2.hex_b3.Def_Formalism_PairingDivisors_StatementH
+import Definitions.hex_44.hex_52.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_DifferentiableComb
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Classical Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.TaylorLogMetric Formalism.MainNotions.StandardLatticesGL3 GlobalTheory.NormSum
+open scoped BigOperators
+noncomputable section
+open GlobalTheory GlobalTheory.GalTheta
+variable (D : D7) (T : Tor D) {N N' : ℕ}
+
+theorem GlobalTheory.GalTheta.Hf_pad (m : ℕ) (x y : VC D N N') : Hf D T (pad D m x) (pad D m y) = Hf D T x y := by sorry

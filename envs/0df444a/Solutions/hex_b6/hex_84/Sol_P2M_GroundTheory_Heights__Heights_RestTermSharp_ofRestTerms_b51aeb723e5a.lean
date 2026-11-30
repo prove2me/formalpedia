@@ -1,0 +1,91 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_RestTermSharp_ofRestTerms_b51aeb723e5a
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-25T09:56:00.216773+00:00
+-- url     : https://prove2.me/submissions/02a63110-2154-4d75-a9df-a30633f0c552
+
+import Mathlib
+import Definitions.hex_e4.hex_fd.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestTop
+import Definitions.hex_e9.hex_42.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCaseCompare
+import Definitions.hex_6c.hex_c3.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCaseDecomp
+import Definitions.hex_89.hex_d0.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCaseSharp
+import Definitions.hex_97.hex_58.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCompare
+import Definitions.hex_04.hex_9f.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutCompareReal
+import Definitions.hex_19.hex_22.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutFlagKillsIdeal
+import Definitions.hex_21.hex_01.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutHomDecomp
+import Definitions.hex_e6.hex_74.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutIdealSum
+import Definitions.hex_7a.hex_2e.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutIKillsIdeal
+import Definitions.hex_15.hex_a7.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutLieFirst
+import Definitions.hex_08.hex_e8.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutLieLast
+import Definitions.hex_b6.hex_1c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutPrimeEq
+import Definitions.hex_d8.hex_d1.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutPsiFlag
+import Definitions.hex_22.hex_e4.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutRealSyzygy
+import Definitions.hex_2d.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutRestHom
+import Definitions.hex_47.hex_8e.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutStairHom
+import Definitions.hex_63.hex_8e.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutStairNonzero
+import Definitions.hex_f1.hex_5d.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutTermEq
+import Definitions.hex_a3.hex_74.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutTransportFirst
+import Definitions.hex_82.hex_7c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutTransportLast
+import Definitions.hex_e3.hex_54.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRestCutTransportPsum
+import Definitions.hex_eb.hex_54.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_RestAssembly
+import Theorems.hex_5f.hex_d5.Thm_P2M_GroundTheory_Heights__Heights_RestCutCaseCompare_proof_4b6218470eeb
+import Theorems.hex_12.hex_88.Thm_P2M_GroundTheory_Heights__Heights_RestCutCaseDecomp_proof_d6220bae36b6
+import Theorems.hex_26.hex_8b.Thm_P2M_GroundTheory_Heights__Heights_RestCutCaseSharp_proof_8241afad3fa7
+import Theorems.hex_31.hex_f7.Thm_P2M_GroundTheory_Heights__Heights_RestCutCompareReal_proof_cf8effe3c0aa
+import Theorems.hex_a1.hex_fe.Thm_P2M_GroundTheory_Heights__Heights_RestCutCompare_proof_c95c9bdb9801
+import Theorems.hex_1c.hex_76.Thm_P2M_GroundTheory_Heights__Heights_RestCutFlagKillsIdeal_proof_a2f68c015675
+import Theorems.hex_32.hex_4c.Thm_P2M_GroundTheory_Heights__Heights_RestCutHomDecomp_proof_24695a166516
+import Theorems.hex_79.hex_97.Thm_P2M_GroundTheory_Heights__Heights_RestCutIKillsIdeal_proof_5dd502db2c77
+import Theorems.hex_6b.hex_c2.Thm_P2M_GroundTheory_Heights__Heights_RestCutIdealSum_proof_e11103ae0c38
+import Theorems.hex_67.hex_8a.Thm_P2M_GroundTheory_Heights__Heights_RestCutLieFirst_proof_fef809d9072b
+import Theorems.hex_d3.hex_8e.Thm_P2M_GroundTheory_Heights__Heights_RestCutLieLast_proof_29cd00a067fd
+import Theorems.hex_33.hex_d6.Thm_P2M_GroundTheory_Heights__Heights_RestCutPrimeEq_proof_46461b8b04e7
+import Theorems.hex_1e.hex_ea.Thm_P2M_GroundTheory_Heights__Heights_RestCutPsiFlag_proof_1f97f7287ef6
+import Theorems.hex_b3.hex_9b.Thm_P2M_GroundTheory_Heights__Heights_RestCutRealSyzygy_proof_4febf63f2dff
+import Theorems.hex_f2.hex_59.Thm_P2M_GroundTheory_Heights__Heights_RestCutRestHom_proof_eaf4b96a81ce
+import Theorems.hex_12.hex_48.Thm_P2M_GroundTheory_Heights__Heights_RestCutStairHom_proof_1492e3a52bfd
+import Theorems.hex_a5.hex_2a.Thm_P2M_GroundTheory_Heights__Heights_RestCutStairNonzero_proof_88e52650f95b
+import Theorems.hex_37.hex_8f.Thm_P2M_GroundTheory_Heights__Heights_RestCutTermEq_proof_a720b157b2b8
+import Theorems.hex_34.hex_84.Thm_P2M_GroundTheory_Heights__Heights_RestCutTransportFirst_proof_0a5f712247a1
+import Theorems.hex_79.hex_2d.Thm_P2M_GroundTheory_Heights__Heights_RestCutTransportLast_proof_632e76ed1fd3
+import Theorems.hex_cd.hex_e3.Thm_P2M_GroundTheory_Heights__Heights_RestCutTransportPsum_proof_b44550fe9307
+import Theorems.hex_0f.hex_6e.Thm_P2M_GroundTheory_Heights__Heights_RestTermSharp_proof_82d3178e95d1
+import Theorems.hex_07.hex_c9.Thm_P2M_GroundTheory_Heights__Heights_RestTerm_proof_1a24724251bb
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+namespace GroundTheory.Heights₂.Heights
+namespace RestTermSharp
+theorem _root_.solution (h₁ : RestTerms.CoinvariantTopDegree.Statement)
+    (h₂ : RestTerms.FlagIntegralKillsPowerSums.Statement)
+    (h₃ : RestTerms.RestTermWellDefined.Statement) (h₄ : RestTerms.SameFactorBound.Statement)
+    (h₅ : RestTerms.RestBound.Statement) : RestTermSharp.Statement := by
+  have hIdealSum : RestCutIdealSum.Statement := RestCutIdealSum.proof
+  have hPsum : RestCutTransportPsum.Statement := RestCutTransportPsum.proof
+  have hFlagKills : RestCutFlagKillsIdeal.Statement := RestCutFlagKillsIdeal.proof h₂ hIdealSum
+  have hIKills : RestCutIKillsIdeal.Statement := RestCutIKillsIdeal.proof hIdealSum hPsum
+  have hStairNonzero : RestCutStairNonzero.Statement := RestCutStairNonzero.proof h₁ hFlagKills
+  have hCompare : RestCutCompare.Statement :=
+    RestCutCompare.proof h₁ RestCutStairHom.proof hFlagKills hIKills
+  have hCaseCompare : RestCutCaseCompare.Statement :=
+    RestCutCaseCompare.proof h₄ RestCutRestHom.proof hStairNonzero hCompare RestCutCompareReal.proof
+  have hPsiFlag : RestCutPsiFlag.Statement := RestCutPsiFlag.proof
+  have hSyzygy : RestCutRealSyzygy.Statement := RestCutRealSyzygy.proof h₃ hPsiFlag
+  have hTermEq : RestCutTermEq.Statement := RestCutTermEq.proof hSyzygy hPsiFlag hPsum
+  have hCaseDecomp : RestCutCaseDecomp.Statement :=
+    RestCutCaseDecomp.proof RestCutRestHom.proof RestCutHomDecomp.proof hPsum
+  have hCaseSharp : RestCutCaseSharp.Statement :=
+    RestCutCaseSharp.proof h₅ hCaseCompare hCaseDecomp hTermEq RestCutPrimeEq.proof
+  exact RestTermSharp.proof hCaseSharp RestCutTransportLast.proof RestCutTransportFirst.proof
+    RestCutLieLast.proof RestCutLieFirst.proof
+end RestTermSharp
+end GroundTheory.Heights₂.Heights

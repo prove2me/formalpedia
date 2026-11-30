@@ -1,0 +1,175 @@
+-- Prove2me | Definitions.hex_e2.hex_bc.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_all
+-- name    : PinwheelDensity_ExactRange_Cert_m5D9p6_all
+-- status  : Definition
+-- author  : @Shuze Chen
+-- created : 2026-11-29T15:08:19.621131+00:00
+-- url     : https://prove2.me/theorems/e2bcae8a-f384-5cad-be27-4c26de5210b4
+-- title:
+--   Certificate words m5D9p6 (all groups)
+-- statement:
+--   The full certificate data for the covering m5D9p6 (density domain $\mathcal D^{(5)}_{9}$, density $\le 13/15$): the balanced binary tree (`BT`) whose leaves are the 153 word groups `Cert_m5D9p6_w*`, 15060 words in total.
+-- source:
+--   Fujiwara–Gutowski–Ouchi–Wolff (mission resource 885), Section 3 (domination by finite families of periodic schedules); Arisan (paper 387), Lemma C.1
+
+import Definitions.hex_9f.hex_31.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w0
+import Definitions.hex_70.hex_9f.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w1
+import Definitions.hex_55.hex_16.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w2
+import Definitions.hex_0b.hex_9e.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w3
+import Definitions.hex_6e.hex_8d.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w4
+import Definitions.hex_93.hex_e1.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w5
+import Definitions.hex_2b.hex_f5.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w6
+import Definitions.hex_55.hex_7a.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w7
+import Definitions.hex_5b.hex_9f.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w8
+import Definitions.hex_5a.hex_1e.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w9
+import Definitions.hex_ce.hex_1f.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w10
+import Definitions.hex_9f.hex_ea.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w11
+import Definitions.hex_b0.hex_18.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w12
+import Definitions.hex_c7.hex_f7.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w13
+import Definitions.hex_09.hex_e3.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w14
+import Definitions.hex_61.hex_ee.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w15
+import Definitions.hex_29.hex_33.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w16
+import Definitions.hex_3b.hex_80.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w17
+import Definitions.hex_ee.hex_fd.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w18
+import Definitions.hex_88.hex_0a.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w19
+import Definitions.hex_99.hex_cd.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w20
+import Definitions.hex_83.hex_bf.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w21
+import Definitions.hex_90.hex_17.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w22
+import Definitions.hex_b2.hex_06.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w23
+import Definitions.hex_97.hex_75.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w24
+import Definitions.hex_c7.hex_da.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w25
+import Definitions.hex_cb.hex_8e.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w26
+import Definitions.hex_29.hex_d8.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w27
+import Definitions.hex_a1.hex_e4.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w28
+import Definitions.hex_77.hex_f6.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w29
+import Definitions.hex_a1.hex_94.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w30
+import Definitions.hex_aa.hex_e3.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w31
+import Definitions.hex_e6.hex_9c.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w32
+import Definitions.hex_52.hex_33.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w33
+import Definitions.hex_33.hex_c1.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w34
+import Definitions.hex_ea.hex_6b.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w35
+import Definitions.hex_f3.hex_81.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w36
+import Definitions.hex_4b.hex_cf.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w37
+import Definitions.hex_87.hex_a3.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w38
+import Definitions.hex_4a.hex_b6.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w39
+import Definitions.hex_57.hex_5f.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w40
+import Definitions.hex_54.hex_5e.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w41
+import Definitions.hex_ff.hex_ef.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w42
+import Definitions.hex_af.hex_12.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w43
+import Definitions.hex_ff.hex_b1.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w44
+import Definitions.hex_cd.hex_0f.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w45
+import Definitions.hex_8f.hex_b9.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w46
+import Definitions.hex_46.hex_aa.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w47
+import Definitions.hex_13.hex_48.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w48
+import Definitions.hex_5b.hex_dc.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w49
+import Definitions.hex_fa.hex_df.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w50
+import Definitions.hex_24.hex_45.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w51
+import Definitions.hex_4e.hex_8f.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w52
+import Definitions.hex_b1.hex_51.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w53
+import Definitions.hex_4f.hex_aa.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w54
+import Definitions.hex_03.hex_c7.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w55
+import Definitions.hex_07.hex_04.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w56
+import Definitions.hex_2f.hex_19.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w57
+import Definitions.hex_20.hex_1e.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w58
+import Definitions.hex_61.hex_80.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w59
+import Definitions.hex_05.hex_e1.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w60
+import Definitions.hex_dd.hex_d1.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w61
+import Definitions.hex_f8.hex_2a.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w62
+import Definitions.hex_49.hex_7c.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w63
+import Definitions.hex_ac.hex_42.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w64
+import Definitions.hex_08.hex_37.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w65
+import Definitions.hex_0d.hex_cb.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w66
+import Definitions.hex_33.hex_44.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w67
+import Definitions.hex_4f.hex_1c.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w68
+import Definitions.hex_13.hex_ef.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w69
+import Definitions.hex_41.hex_cd.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w70
+import Definitions.hex_3d.hex_85.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w71
+import Definitions.hex_90.hex_bb.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w72
+import Definitions.hex_db.hex_0b.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w73
+import Definitions.hex_15.hex_46.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w74
+import Definitions.hex_3c.hex_cc.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w75
+import Definitions.hex_1c.hex_5d.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w76
+import Definitions.hex_83.hex_d3.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w77
+import Definitions.hex_46.hex_dc.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w78
+import Definitions.hex_ef.hex_1e.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w79
+import Definitions.hex_9e.hex_a3.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w80
+import Definitions.hex_39.hex_af.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w81
+import Definitions.hex_21.hex_1c.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w82
+import Definitions.hex_d8.hex_0d.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w83
+import Definitions.hex_9d.hex_df.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w84
+import Definitions.hex_de.hex_4f.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w85
+import Definitions.hex_29.hex_66.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w86
+import Definitions.hex_bd.hex_0e.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w87
+import Definitions.hex_cf.hex_39.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w88
+import Definitions.hex_e5.hex_c3.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w89
+import Definitions.hex_97.hex_f0.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w90
+import Definitions.hex_78.hex_86.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w91
+import Definitions.hex_cd.hex_29.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w92
+import Definitions.hex_b8.hex_36.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w93
+import Definitions.hex_43.hex_01.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w94
+import Definitions.hex_a1.hex_55.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w95
+import Definitions.hex_49.hex_98.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w96
+import Definitions.hex_66.hex_51.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w97
+import Definitions.hex_55.hex_0d.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w98
+import Definitions.hex_57.hex_9a.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w99
+import Definitions.hex_04.hex_83.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w100
+import Definitions.hex_f4.hex_77.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w101
+import Definitions.hex_b4.hex_a4.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w102
+import Definitions.hex_f6.hex_fc.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w103
+import Definitions.hex_74.hex_72.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w104
+import Definitions.hex_fa.hex_12.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w105
+import Definitions.hex_cb.hex_1e.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w106
+import Definitions.hex_f9.hex_0e.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w107
+import Definitions.hex_6e.hex_3f.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w108
+import Definitions.hex_5b.hex_57.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w109
+import Definitions.hex_73.hex_db.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w110
+import Definitions.hex_b7.hex_f3.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w111
+import Definitions.hex_df.hex_4d.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w112
+import Definitions.hex_96.hex_47.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w113
+import Definitions.hex_f3.hex_a7.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w114
+import Definitions.hex_de.hex_52.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w115
+import Definitions.hex_5f.hex_14.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w116
+import Definitions.hex_fa.hex_93.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w117
+import Definitions.hex_07.hex_63.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w118
+import Definitions.hex_97.hex_d1.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w119
+import Definitions.hex_e1.hex_80.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w120
+import Definitions.hex_0e.hex_11.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w121
+import Definitions.hex_25.hex_61.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w122
+import Definitions.hex_4a.hex_a3.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w123
+import Definitions.hex_c5.hex_38.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w124
+import Definitions.hex_12.hex_71.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w125
+import Definitions.hex_7c.hex_c3.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w126
+import Definitions.hex_40.hex_a7.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w127
+import Definitions.hex_c0.hex_54.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w128
+import Definitions.hex_b5.hex_33.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w129
+import Definitions.hex_6f.hex_13.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w130
+import Definitions.hex_31.hex_5c.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w131
+import Definitions.hex_f7.hex_92.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w132
+import Definitions.hex_c2.hex_41.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w133
+import Definitions.hex_38.hex_ff.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w134
+import Definitions.hex_db.hex_44.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w135
+import Definitions.hex_20.hex_46.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w136
+import Definitions.hex_55.hex_c9.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w137
+import Definitions.hex_cd.hex_a4.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w138
+import Definitions.hex_5d.hex_29.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w139
+import Definitions.hex_5f.hex_3a.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w140
+import Definitions.hex_e1.hex_0a.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w141
+import Definitions.hex_89.hex_16.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w142
+import Definitions.hex_4d.hex_5c.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w143
+import Definitions.hex_fa.hex_8f.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w144
+import Definitions.hex_ed.hex_74.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w145
+import Definitions.hex_72.hex_1a.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w146
+import Definitions.hex_5c.hex_be.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w147
+import Definitions.hex_63.hex_5a.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w148
+import Definitions.hex_78.hex_59.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w149
+import Definitions.hex_15.hex_b7.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w150
+import Definitions.hex_8e.hex_03.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w151
+import Definitions.hex_e4.hex_e0.Def_PinwheelDensity_ExactRange_Cert_m5D9p6_w152
+
+namespace PinwheelDensity.ExactRange.Cover
+
+noncomputable def certM5D9p6All : BT :=
+  (nd (nd (nd (nd (nd (nd (nd certM5D9p6W0 certM5D9p6W1) (nd certM5D9p6W2 certM5D9p6W3)) (nd (nd certM5D9p6W4 certM5D9p6W5) (nd certM5D9p6W6 (nd certM5D9p6W7 certM5D9p6W8)))) (nd (nd (nd certM5D9p6W9 certM5D9p6W10) (nd certM5D9p6W11 (nd certM5D9p6W12 certM5D9p6W13))) (nd (nd certM5D9p6W14 certM5D9p6W15) (nd certM5D9p6W16 (nd certM5D9p6W17 certM5D9p6W18))))) (nd (nd (nd (nd certM5D9p6W19 certM5D9p6W20) (nd certM5D9p6W21 certM5D9p6W22)) (nd (nd certM5D9p6W23 certM5D9p6W24) (nd certM5D9p6W25 (nd certM5D9p6W26 certM5D9p6W27)))) (nd (nd (nd certM5D9p6W28 certM5D9p6W29) (nd certM5D9p6W30 (nd certM5D9p6W31 certM5D9p6W32))) (nd (nd certM5D9p6W33 certM5D9p6W34) (nd certM5D9p6W35 (nd certM5D9p6W36 certM5D9p6W37)))))) (nd (nd (nd (nd (nd certM5D9p6W38 certM5D9p6W39) (nd certM5D9p6W40 certM5D9p6W41)) (nd (nd certM5D9p6W42 certM5D9p6W43) (nd certM5D9p6W44 (nd certM5D9p6W45 certM5D9p6W46)))) (nd (nd (nd certM5D9p6W47 certM5D9p6W48) (nd certM5D9p6W49 (nd certM5D9p6W50 certM5D9p6W51))) (nd (nd certM5D9p6W52 certM5D9p6W53) (nd certM5D9p6W54 (nd certM5D9p6W55 certM5D9p6W56))))) (nd (nd (nd (nd certM5D9p6W57 certM5D9p6W58) (nd certM5D9p6W59 certM5D9p6W60)) (nd (nd certM5D9p6W61 certM5D9p6W62) (nd certM5D9p6W63 (nd certM5D9p6W64 certM5D9p6W65)))) (nd (nd (nd certM5D9p6W66 certM5D9p6W67) (nd certM5D9p6W68 (nd certM5D9p6W69 certM5D9p6W70))) (nd (nd certM5D9p6W71 certM5D9p6W72) (nd certM5D9p6W73 (nd certM5D9p6W74 certM5D9p6W75))))))) (nd (nd (nd (nd (nd (nd certM5D9p6W76 certM5D9p6W77) (nd certM5D9p6W78 certM5D9p6W79)) (nd (nd certM5D9p6W80 certM5D9p6W81) (nd certM5D9p6W82 (nd certM5D9p6W83 certM5D9p6W84)))) (nd (nd (nd certM5D9p6W85 certM5D9p6W86) (nd certM5D9p6W87 (nd certM5D9p6W88 certM5D9p6W89))) (nd (nd certM5D9p6W90 certM5D9p6W91) (nd certM5D9p6W92 (nd certM5D9p6W93 certM5D9p6W94))))) (nd (nd (nd (nd certM5D9p6W95 certM5D9p6W96) (nd certM5D9p6W97 certM5D9p6W98)) (nd (nd certM5D9p6W99 certM5D9p6W100) (nd certM5D9p6W101 (nd certM5D9p6W102 certM5D9p6W103)))) (nd (nd (nd certM5D9p6W104 certM5D9p6W105) (nd certM5D9p6W106 (nd certM5D9p6W107 certM5D9p6W108))) (nd (nd certM5D9p6W109 certM5D9p6W110) (nd certM5D9p6W111 (nd certM5D9p6W112 certM5D9p6W113)))))) (nd (nd (nd (nd (nd certM5D9p6W114 certM5D9p6W115) (nd certM5D9p6W116 certM5D9p6W117)) (nd (nd certM5D9p6W118 certM5D9p6W119) (nd certM5D9p6W120 (nd certM5D9p6W121 certM5D9p6W122)))) (nd (nd (nd certM5D9p6W123 certM5D9p6W124) (nd certM5D9p6W125 (nd certM5D9p6W126 certM5D9p6W127))) (nd (nd certM5D9p6W128 certM5D9p6W129) (nd certM5D9p6W130 (nd certM5D9p6W131 certM5D9p6W132))))) (nd (nd (nd (nd certM5D9p6W133 certM5D9p6W134) (nd certM5D9p6W135 (nd certM5D9p6W136 certM5D9p6W137))) (nd (nd certM5D9p6W138 certM5D9p6W139) (nd certM5D9p6W140 (nd certM5D9p6W141 certM5D9p6W142)))) (nd (nd (nd certM5D9p6W143 certM5D9p6W144) (nd certM5D9p6W145 (nd certM5D9p6W146 certM5D9p6W147))) (nd (nd certM5D9p6W148 certM5D9p6W149) (nd certM5D9p6W150 (nd certM5D9p6W151 certM5D9p6W152))))))))
+
+end PinwheelDensity.ExactRange.Cover
+
+

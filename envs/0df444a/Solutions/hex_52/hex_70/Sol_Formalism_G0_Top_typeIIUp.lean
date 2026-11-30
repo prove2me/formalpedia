@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for Formalism.G0.Top.typeIIUp
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-25T16:58:32.222439+00:00
+-- url     : https://prove2.me/submissions/6935b023-5ac9-450e-bc48-b33ab624e884
+
+import Definitions.hex_d5.hex_f6.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_AllButLESmith
+import Definitions.hex_50.hex_bd.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_ChoiceOfTops
+import Definitions.hex_33.hex_2e.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_LengthLayers
+import Definitions.hex_ad.hex_82.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_ManyOrbits
+import Definitions.hex_fc.hex_a3.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_QVandermonde
+import Definitions.hex_cb.hex_f5.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TopsChoicePartA
+import Definitions.hex_3a.hex_f6.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TopsChoicePartB
+import Definitions.hex_7b.hex_9e.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TopsChoicePartC
+import Definitions.hex_33.hex_2f.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TopsChoiceCount
+import Definitions.hex_da.hex_ac.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_SaturatedMember
+import Definitions.hex_7c.hex_3d.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_SubspaceCount
+import Definitions.hex_eb.hex_57.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TailConcavity
+import Definitions.hex_00.hex_e4.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TailSums
+import Definitions.hex_48.hex_29.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TypeIIDown
+import Definitions.hex_3e.hex_29.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_TypeIIUp
+import Definitions.hex_1b.hex_d4.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_WalkSharp
+import Definitions.hex_c3.hex_5c.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_ManyOrbitsRefined
+import Definitions.hex_83.hex_8f.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_ChoiceOfTopsRefined
+import Definitions.hex_67.hex_01.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_MarkedRun
+import Definitions.hex_7f.hex_20.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_DetDivides
+import Definitions.hex_be.hex_5d.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_DetVal
+import Definitions.hex_5c.hex_4d.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_DetQuotVal
+import Definitions.hex_4d.hex_40.Def_Formalism_SubspaceCounting_SubspaceCountingProofs_CramerCofactor
+import Definitions.hex_d6.hex_41.Def_Formalism_SubspaceCounting_ChoiceOfTopsRefined
+import Theorems.hex_ba.hex_10.Thm_Formalism_G0_type_two_upper
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.G0 Formalism.G0.Top
+namespace Formalism.G0.Top
+theorem _root_.solution : Formalism.G0.TypeIIUp := Formalism.G0.type_two_upper
+end Formalism.G0.Top

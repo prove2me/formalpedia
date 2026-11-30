@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.GL3Columns.theta_isometry_facts_hold
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-29T16:14:35.417144+00:00
+-- url     : https://prove2.me/submissions/ba20e958-b5dc-48dc-8be1-14de7e6884d9
+
+import Definitions.hex_5f.hex_8d.Def_Formalism_SharpRestriction_GlobalSchurBounds_GL3Columns
+import Definitions.hex_da.hex_a4.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_IsoDualPair
+import Definitions.hex_e3.hex_88.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_IsoFunV
+import Definitions.hex_4f.hex_91.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_IsoScaleA
+import Definitions.hex_b7.hex_47.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_IsoInvMetric
+import Definitions.hex_e1.hex_86.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_ScalDeg
+import Definitions.hex_ea.hex_db.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_IsoDerivB
+import Definitions.hex_01.hex_79.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_WwCauchyBinet
+import Definitions.hex_9f.hex_1a.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_WwMinorExpand
+import Definitions.hex_72.hex_c6.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_WwMain
+import Definitions.hex_e1.hex_fa.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_WwEval
+import Definitions.hex_c4.hex_d8.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_WwInjective
+import Definitions.hex_02.hex_4c.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_UnitTraceSumBounds_ThetaIsometryFactsHold
+import Theorems.hex_7e.hex_ce.Thm_Formalism_MainNotions_GL3Columns_dual_pair_isometry
+import Theorems.hex_60.hex_93.Thm_Formalism_MainNotions_GL3Columns_isoFun_holds
+import Theorems.hex_be.hex_d2.Thm_Formalism_MainNotions_GL3Columns_isoScale_holds
+import Theorems.hex_3f.hex_fc.Thm_Formalism_MainNotions_GL3Columns_inverse_metric_isometry
+import Theorems.hex_26.hex_29.Thm_Formalism_MainNotions_GL3Columns_isoB_holds
+import Theorems.hex_0b.hex_9c.Thm_Formalism_MainNotions_GL3Columns_wwCB_holds
+import Theorems.hex_2c.hex_57.Thm_Formalism_MainNotions_GL3Columns_wwKt_holds
+import Theorems.hex_b8.hex_96.Thm_Formalism_MainNotions_GL3Columns_ww_holds
+import Theorems.hex_5d.hex_cb.Thm_Formalism_MainNotions_GL3Columns_wwEv_holds
+import Theorems.hex_0c.hex_a5.Thm_Formalism_MainNotions_GL3Columns_wwInj_holds
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.GL3Columns
+open Formalism.BasicNotions Formalism.MainNotions.G Formalism.MainNotions.GL3Theta Formalism.MainNotions.TaylorLogMetric
+namespace Formalism.MainNotions.GL3Columns
+theorem _root_.solution (D : D7) : ConclusionW D :=
+  ⟨wwCB_holds D, wwInj_holds D, wwKt_holds D, ww_holds D, wwEv_holds D, inverse_metric_isometry D, dual_pair_isometry D, isoB_holds D, isoFun_holds D,
+    isoScale_holds D⟩
+end Formalism.MainNotions.GL3Columns

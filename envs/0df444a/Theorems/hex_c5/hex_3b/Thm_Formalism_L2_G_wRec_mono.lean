@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_c5.hex_3b.Thm_Formalism_L2_G_wRec_mono
+-- name    : Formalism.L2.G.wRec_mono
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-11-28T17:19:15.019365+00:00
+-- url     : https://prove2.me/theorems/c53b089e-9b94-5dd1-a45d-01a8a79b46fd
+-- title:
+--   G: w Rec mono
+-- statement:
+--   The G construction uses the w Rec mono property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/GroupLattices/CloudFilling/LamMEqLamZero.lean#L69-L74
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/GroupLattices/CloudFilling/LamMEqLamZero.lean#L69-L74
+
+import Definitions.hex_09.hex_62.Def_Formalism_LocalToGlobal_GroupLattices_LevelGatherings_LevelGatherings
+import Definitions.hex_b5.hex_8f.Def_Formalism_SharpRestriction_GrowthBounds_DataGChain
+import Definitions.hex_c9.hex_94.Def_Formalism_LocalToGlobal_GroupLattices_CloudFilling_LamMEqLamZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions NumberField IsDedekindDomain Formalism.UG Formalism.MainNotions.G Formalism.FrobeniusOrbits
+open scoped TensorProduct
+open Formalism Formalism.L2 Formalism.L2.G
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+
+theorem Formalism.L2.G.wRec_mono (D : D7) (u : D.what₂.Word) (g : D.R.Psi) (j : ℕ) : wRec D u g j ≤ wRec D u g (j + 1) := by sorry

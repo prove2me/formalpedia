@@ -1,0 +1,72 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_Targets_ResAboveCover_exists_limit_70e448cd799a
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-29T12:16:40.66749+00:00
+-- url     : https://prove2.me/submissions/a91a3fad-faad-4ad6-b8d7-e12bb19456ec
+
+import Mathlib
+import Definitions.hex_54.hex_85.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StatementsResAboveCover
+import Definitions.hex_a0.hex_90.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsNonvanishingDense
+import Definitions.hex_48.hex_d5.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PResAboveCover
+import Theorems.hex_20.hex_37.Thm_P2M_GroundTheory_Heights__Heights_Targets_ResAboveCover_limit_4c2066d515e4
+import Theorems.hex_31.hex_a8.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_add
+import Theorems.hex_44.hex_64.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_mkSection
+import Theorems.hex_91.hex_33.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_neg
+import Theorems.hex_13.hex_f9.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_sub
+import Theorems.hex_69.hex_95.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_zero
+import Theorems.hex_b1.hex_db.Thm_P2M_GroundTheory_Heights__Heights_CP_liftCLM_apply_9967eb0e0ab3
+import Theorems.hex_c8.hex_1a.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_one_661faae583ac
+import Theorems.hex_51.hex_30.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_zero_4f3b615e7508
+import Theorems.hex_46.hex_2d.Thm_ReciprocityTheory_AnForm_M_ima_apply
+import Theorems.hex_6b.hex_e7.Thm_ReciprocityTheory_AnForm_M_rea_apply
+import Theorems.hex_d8.hex_94.Thm_ReciprocityTheory_CA_ModDepthGE_mono
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_add
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_mkSection
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_neg
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_sub
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_zero
+attribute [local simp] P2M_GroundTheory_Heights__Heights_CP_liftCLM_apply_9967eb0e0ab3
+attribute [local simp] P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_one_661faae583ac
+attribute [local simp] P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_zero_4f3b615e7508
+attribute [local simp] ReciprocityTheory.AnForm.M.ima_apply
+attribute [local simp] ReciprocityTheory.AnForm.M.rea_apply
+
+
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.Targets
+open MvPolynomial Topology Filter ReciprocityTheory.ChartRestriction.G.Geo
+variable {K : Type} [Fintype K] {ι : K → Type} [∀ k, Fintype (ι k)]
+omit [Fintype K]
+namespace GroundTheory.Heights₂.Heights.Targets
+namespace ResAboveCover
+theorem _root_.solution {P J : Ideal (MRing ι)} {e : ℕ} (R : AnLogRes P J e) {α : Type*}
+    {l : Filter α} [l.NeBot] {v : α → (Σ k, ι k) → ℂ} {v₀ : (Σ k, ι k) → ℂ}
+    (hv : Tendsto v l (𝓝 v₀)) (hv₀ : ∀ k, ∃ i, v₀ ⟨k, i⟩ ≠ 0)
+    (hex : ∀ᶠ a in l, ∃ x, SameOrbit (v a) (R.lift x x)) :
+    ∃ (F : Ultrafilter α) (x : α → R.X) (x₀ : R.X), (F : Filter α) ≤ l ∧
+      Tendsto x F (𝓝 x₀) ∧ SameOrbit v₀ (R.lift x₀ x₀) ∧
+      ∀ᶠ a in (F : Filter α), x a ∈ R.U x₀ ∧ SameOrbit (v a) (R.lift x₀ (x a)) := by
+  classical
+  obtain ⟨-, x₁, -⟩ := hex.exists
+  let x : α → R.X := fun a => if h : ∃ x, SameOrbit (v a) (R.lift x x) then h.choose else x₁
+  have hvx : ∀ᶠ a in l, SameOrbit (v a) (R.lift (x a) (x a)) :=
+    hex.mono fun a h => by simp only [x, dif_pos h]; exact h.choose_spec
+  let F := Ultrafilter.of l
+  have hFl : (F : Filter α) ≤ l := Ultrafilter.of_le l
+  obtain ⟨x₀, -, hx₀⟩ := isCompact_univ.ultrafilter_le_nhds (F.map x) (by simp)
+  have hx : Tendsto x F (𝓝 x₀) := by
+    rw [Tendsto, ← Ultrafilter.coe_map]
+    exact hx₀
+  exact ⟨F, x, x₀, hFl, hx, ResAboveCover.limit R (hv.mono_left hFl) hx (hvx.filter_mono hFl) hv₀⟩
+end ResAboveCover
+end GroundTheory.Heights₂.Heights.Targets

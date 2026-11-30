@@ -1,0 +1,40 @@
+-- Prove2me | Definitions.hex_c8.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicMatrixDegreeLeTwoMulOfUpperTriangular
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicMatrixDegreeLeTwoMulOfUpperTriangular
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-11-28T14:24:34.090102+00:00
+-- url     : https://prove2.me/theorems/c80c4f30-59d3-595e-b798-ffe4fc756587
+-- title:
+--   Adelic Matrix Degree Le Two Mul Of Upper Triangular
+-- statement:
+--   Definitions and structural lemmas for Adelic Matrix Degree Le Two Mul Of Upper Triangular, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AdelicMatrixDegreeLeTwoMulOfUpperTriangular.lean
+
+import Mathlib
+import Definitions.hex_d3.hex_85.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsAdmissibleIntegralBasisChangeOne
+import Definitions.hex_a8.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistAtOfNe
+import Definitions.hex_3f.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FunctionFieldOneVariableTranscendentalFiniteAndEStatement
+import Definitions.hex_5e.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FunctionFieldPlaceOrderCalculusStatement
+import Definitions.hex_40.hex_84.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FunctionFieldPlaceRestrictionExistsPowStatement
+import Definitions.hex_2c.hex_10.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAdmissibleAdelicMatrixFamilyPullbackExtensionStatement
+import Definitions.hex_8d.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSectionOfLargeAdelicDegreeStatement
+import Definitions.hex_a6.hex_21.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BinaryFormSplitsStatement
+import Definitions.hex_4c.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdmissibleDegreeSymmetricPowerFamily
+import Definitions.hex_8a.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdmissibleDegreeTwistFamilyAtPlaceByScalar
+import Definitions.hex_28.hex_73.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LineDegreeGeOfTwistedSectionStatement
+import Definitions.hex_f5.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussLemmaSymPowMatrixUpperTriangularPlaceOrderStatement
+import Definitions.hex_b5.hex_33.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LineDegreeEqSumOfScalarSplitStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open scoped IntermediateField Polynomial RatFunc
+open GlobalTheory.Nef Polynomial
+
+

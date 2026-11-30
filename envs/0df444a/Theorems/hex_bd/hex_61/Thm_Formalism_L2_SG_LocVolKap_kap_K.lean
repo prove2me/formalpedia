@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_bd.hex_61.Thm_Formalism_L2_SG_LocVolKap_kap_K
+-- name    : Formalism.L2.SG.LocVolKap.kap_K
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-28T18:39:28.148912+00:00
+-- url     : https://prove2.me/theorems/bd618e26-a0a1-4d18-99fb-f39fc9408c01
+-- title:
+--   Loc Vol Kap: kap K
+-- statement:
+--   The Loc Vol Kap construction uses the kap K property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/LocVolKap.lean#L340-L348
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/LocVolKap.lean#L340-L348
+
+import Mathlib
+import Definitions.hex_36.hex_a4.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_LocVol
+import Definitions.hex_2a.hex_b1.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_LocVolKap
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.LocVolKap
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.SG.Sub Formalism.L2.SG.LocVol Formalism.L2.SG.TypedSets Formalism.L2.SG.HidaSetting
+open NumberField IsDedekindDomain Matrix
+open scoped TensorProduct
+variable (I : Formalism.MainNotions.S.AutInst) (v : HeightOneSpectrum (𝓞 I.F))
+
+theorem Formalism.L2.SG.LocVolKap.kap_K (x : I.Gf) (hx : x ∈ I.Kset) :
+    kap I v x ∈ Kv I.cm.sig I.J (I.L : Set (Fin I.n → I.E)) v := by sorry

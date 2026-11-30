@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_cd.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_OfSteps
+-- name    : GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_OfSteps
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-11-25T03:45:23.158586+00:00
+-- url     : https://prove2.me/theorems/cd66b3dd-06c6-4e20-a312-8bde2ba773aa
+-- title:
+--   Of Steps
+-- statement:
+--   Definitions and structural lemmas for Of Steps, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/DiscreteValuationNumbers/OfSteps.lean
+
+import Mathlib
+import Definitions.hex_04.hex_ff.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_AssemblyCN
+import Definitions.hex_76.hex_94.Def_GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_Assembly
+import Definitions.hex_c3.hex_c5.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PDivCycleMul
+import Definitions.hex_f0.hex_da.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PDivCycleFiniteSupport
+import Definitions.hex_96.hex_f5.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PSupSpanMultiHomog
+import Definitions.hex_f2.hex_e4.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PMinimalPrimeMultiHomog
+import Definitions.hex_fa.hex_a5.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PSpecialQuotDim
+import Definitions.hex_be.hex_4e.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PMaximalIdealHeightFG
+import Definitions.hex_99.hex_18.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PGenericDimBound
+import Definitions.hex_08.hex_bf.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PGenericFibProps
+import Definitions.hex_7a.hex_cc.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PGenericCycleCorresp
+import Definitions.hex_5c.hex_33.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PConservationOfNumberLE
+import Definitions.hex_3f.hex_4b.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_MemMinimalPrimesOfDivCycleNeZero
+import Definitions.hex_ad.hex_8d.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_CycEvalEqAddMulOfCycle
+import Definitions.hex_b6.hex_54.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PEffectiveShift
+import Definitions.hex_9d.hex_b5.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ImportsAlt
+import Definitions.hex_53.hex_ea.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PRepresentative
+import Definitions.hex_f4.hex_4d.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PIntNumAddFirstField
+import Definitions.hex_0c.hex_4a.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PCutByEffectiveDivisor
+import Definitions.hex_fa.hex_74.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PVerticalDivisorsCommute
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+namespace GroundTheory.Heights₂.Heights.NumbersDVR
+universe u
+end GroundTheory.Heights₂.Heights.NumbersDVR
+
+

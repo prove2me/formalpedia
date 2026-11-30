@@ -1,0 +1,73 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_HilbertSamuel_FibreNormCharpoly_statement_false_b045e2bde0a3
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T17:42:46.053078+00:00
+-- url     : https://prove2.me/submissions/018391b2-ca29-4f90-b578-a10882f9c4ae
+
+import Mathlib
+import Definitions.hex_2b.hex_57.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsFibreNormCharpoly
+import Definitions.hex_b8.hex_31.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_FibreNormCharpolyFalse
+import Theorems.hex_4d.hex_61.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_FibreNormCharpoly_eq_zero_of_isNormForms_5fff15a62d76
+import Theorems.hex_9c.hex_89.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_uF_ne_zero_b4955b87c003
+import Theorems.hex_8a.hex_08.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_uF_pow_ne_one_6c008f5e5dc7
+import Theorems.hex_22.hex_d9.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_swapF_Lc_0b54e249f926
+import Theorems.hex_b5.hex_42.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_isMultiHomog_Lc_d2c24030a0df
+import Theorems.hex_50.hex_ec.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_Lc_no_common_zero_9f52a4a2c5bf
+import Theorems.hex_a4.hex_41.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_one_mem_chartLatNm_f327c3ee5308
+import Theorems.hex_73.hex_fd.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_hyps_inhabited_0affb022c1ea
+import Theorems.hex_bd.hex_67.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeMultiplicative_hyps_inhabited_074ab87ca4e0
+import Theorems.hex_04.hex_44.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeNefDual_hyps_inhabited_938f8da89d2d
+import Theorems.hex_45.hex_aa.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeResolution_hyps_inhabited_e70f11b88089
+import Theorems.hex_a5.hex_30.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChangeOfLattice_hyps_inhabited_cfae0a9e8c8c
+import Theorems.hex_21.hex_40.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_FibreNormCharpoly_hyps_inhabited_ce4fd129f705
+import Theorems.hex_f0.hex_ea.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_FibreNormMax_hyps_inhabited_d3f75e024816
+import Theorems.hex_b2.hex_b9.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_FibreNormPullback_hyps_inhabited_b100043d1db0
+import Theorems.hex_d6.hex_03.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G1_hyps_inhabited_b8268b5cfc30
+import Theorems.hex_ca.hex_d2.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G2_hyps_inhabited_cbe3fa4e12d4
+import Theorems.hex_c3.hex_db.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G3_hyps_inhabited_10a19a3e5ad2
+import Theorems.hex_2d.hex_a0.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G4_hyps_inhabited_1c0650eb06ad
+import Theorems.hex_27.hex_7a.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G5_hyps_inhabited_c87b2d521eb6
+import Theorems.hex_09.hex_96.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G6_hyps_inhabited_1bacb99301ab
+import Theorems.hex_14.hex_80.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G7_hyps_inhabited_eb35e2c96d2b
+import Theorems.hex_b5.hex_46.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_IntegralClosureFinite_hyps_inhabited_2ca11eea7d34
+import Theorems.hex_f0.hex_f7.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Lift_hyps_inhabited_9cee3add2736
+import Theorems.hex_1d.hex_a1.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_MonomialDegree_hyps_inhabited_0e2709b5a144
+import Theorems.hex_e4.hex_95.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Perturb_hyps_inhabited_232e85367ffd
+import Theorems.hex_1a.hex_48.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjectionBounds_hyps_inhabited_05ffa2a3b499
+import Theorems.hex_f7.hex_9a.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ReductionToProjective_hyps_inhabited_79ba9f429860
+import Theorems.hex_50.hex_85.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SlopeLowerBound_hyps_inhabited_2a3f679d2a0a
+import Theorems.hex_13.hex_fc.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SuccessiveMinimaDual_hyps_inhabited_5404f1ffcb31
+import Theorems.hex_c0.hex_a7.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SuccessiveMinimaSpan_hyps_inhabited_e608624f7450
+import Theorems.hex_f9.hex_25.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_TheoremHSMBlock_hyps_inhabited_42bb31a56a60
+import Theorems.hex_08.hex_99.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_TheoremHSM_hyps_inhabited_95d31d145afa
+import Theorems.hex_c0.hex_fa.Thm_P2M_GroundTheory_Heights__Heights_Inter_DegreeGeneric_hyps_inhabited_36d80aab7c4b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.HilbertSamuel
+open ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry MvPolynomial
+noncomputable section
+open GroundTheory.Heights₂.Heights.HilbertSamuel.FibreNormCharpoly
+open ProjLine
+namespace GroundTheory.Heights₂.Heights.HilbertSamuel.FibreNormCharpoly
+theorem _root_.solution : ¬ FibreNormCharpoly.Statement := by
+  intro H
+  have hyp := FibreNormCharpoly.hyps_inhabited
+  obtain ⟨-, hH⟩ := H Unit (GlobalTheory (Fin 2)) FnField y 1 (fun _ => 2) Lc 1 hyp.2.1.1 hyp.2.1.2
+    (fun _ => by norm_num) isMultiHomog_Lc Lc_no_common_zero
+  obtain ⟨c, hc, -⟩ := hH 1 1 one_mem_chartLatNm
+  have hμ : ∀ d, 0 < d → ((uF ^ 2)⁻¹) ^ d ≠ 1 := by
+    intro d hd h
+    rw [inv_pow, inv_eq_one, ← pow_mul] at h
+    exact uF_pow_ne_one (by omega) h
+  exact one_ne_zero (eq_zero_of_isNormForms swapF ((uF ^ 2)⁻¹) (inv_ne_zero (pow_ne_zero _ uF_ne_zero))
+    swapF_Lc hμ (by norm_num) hc)
+end GroundTheory.Heights₂.Heights.HilbertSamuel.FibreNormCharpoly

@@ -1,0 +1,449 @@
+-- Prove2me | solution 1 for GlobalTheory.GenericFreeness.quotientsFreeAway_of_finiteType
+-- status  : ACCEPTED   (prove)
+-- author  : @martelus trismortuus
+-- created : 2026-11-28T18:50:13.758739+00:00
+-- url     : https://prove2.me/submissions/bb592bb7-39d3-4191-90ce-14a8fb1f4cb6
+
+import Definitions.hex_8c.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsPowSmulMemRangeOfSurjectiveBaseChange
+import Mathlib
+import Mathlib.Tactic
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Submodule TensorProduct
+open GlobalTheory
+open GlobalTheory.GenericFreeness
+
+namespace GF
+universe u v
+open GlobalTheory.GenericFreeness
+variable {R : Type*} [CommRing R] {M : Type*} [AddCommGroup M] [Module R M]
+
+lemma mono {a b : R} {P Q : Submodule R M} (h : HasBasisAway a P Q) : HasBasisAway (a * b) P Q := by
+  obtain ⟨s, h1, h2, h3⟩ := h
+  refine ⟨s, h1, h2, fun m hm => ?_⟩
+  obtain ⟨n, hn⟩ := h3 m hm
+  refine ⟨n, ?_⟩
+  rw [mul_pow, mul_comm, mul_smul]
+  exact Submodule.smul_mem _ _ hn
+
+lemma trans {a : R} {P Q Q' : Submodule R M} (hPQ : P ≤ Q) (hQ : Q ≤ Q') {s t : Set M}
+    (hs : IsBasisAway a P Q s) (ht : IsBasisAway a Q Q' t) : IsBasisAway a P Q' (s ∪ t) := by
+  obtain ⟨s1, s2, s3⟩ := hs
+  obtain ⟨t1, t2, t3⟩ := ht
+  refine ⟨Set.union_subset (s1.trans hQ) t1, ?_, fun m hm => ?_⟩
+  · have key : LinearIndepOn R (Submodule.factor hPQ ∘ P.mkQ) t := by
+      have : Submodule.factor hPQ ∘ P.mkQ = Q.mkQ := by funext x; rfl
+      rw [this]; exact t2
+    refine LinearIndepOn.union_of_quotient s2 ?_
+    have hle : Submodule.span R (P.mkQ '' s) ≤ Submodule.map P.mkQ Q := by
+      rw [Submodule.span_le]; rintro _ ⟨x, hx, rfl⟩; exact ⟨x, s1 hx, rfl⟩
+    have g : ∃ g : ((M ⧸ P) ⧸ Submodule.span R (P.mkQ '' s)) →ₗ[R] M ⧸ Q, ∀ x : M, g (Submodule.Quotient.mk (P.mkQ x)) = Q.mkQ x := by
+      refine ⟨Submodule.liftQ _ (Submodule.factor hPQ) ?_, fun x => rfl⟩
+      refine hle.trans ?_
+      rintro _ ⟨x, hx, rfl⟩
+      rw [LinearMap.mem_ker]
+      exact (Submodule.Quotient.mk_eq_zero Q).mpr hx
+    obtain ⟨g, hg⟩ := g
+    refine LinearIndependent.of_comp g ?_
+    have e : (g ∘ ((Submodule.span R (P.mkQ '' s)).mkQ ∘ P.mkQ) ∘ ((↑) : t → M)) = Q.mkQ ∘ ((↑) : t → M) := by
+      funext x; exact hg _
+    show LinearIndependent R (g ∘ ((Submodule.span R (P.mkQ '' s)).mkQ ∘ P.mkQ) ∘ ((↑) : t → M))
+    rw [e]; exact t2
+  · obtain ⟨n, hn⟩ := t3 m hm
+    obtain ⟨q, hq, y, hy, e⟩ := Submodule.mem_sup.1 hn
+    obtain ⟨k, hk⟩ := s3 q hq
+    refine ⟨k + n, ?_⟩
+    rw [pow_add, mul_smul, ← e, smul_add]
+    refine add_mem ?_ ?_
+    · exact SetLike.le_def.mp (sup_le_sup_left (Submodule.span_mono (R := R) (M := M) (Set.subset_union_left (s := s) (t := t))) P) hk
+    · exact Submodule.mem_sup_right (Submodule.smul_mem _ _ (Submodule.span_mono Set.subset_union_right hy))
+
+lemma trans' {a : R} {P Q Q' : Submodule R M} (hPQ : P ≤ Q) (hQ : Q ≤ Q')
+    (hs : HasBasisAway a P Q) (ht : HasBasisAway a Q Q') : HasBasisAway a P Q' := by
+  obtain ⟨s, hs⟩ := hs
+  obtain ⟨t, ht⟩ := ht
+  exact ⟨_, trans hPQ hQ hs ht⟩
+
+lemma isup {a : R} (F : ℕ → Submodule R M) (hF : Monotone F)
+    (h : ∀ d, HasBasisAway a (F d) (F (d + 1))) : HasBasisAway a (F 0) (⨆ d, F d) := by
+  classical
+  choose t ht using h
+  let S : ℕ → Set M := fun d => Nat.rec ∅ (fun i Si => Si ∪ t i) d
+  have hS : ∀ d, IsBasisAway a (F 0) (F d) (S d) := by
+    intro d
+    induction d with
+    | zero =>
+      refine ⟨Set.empty_subset _, linearIndepOn_empty _ _, fun m hm => ⟨0, ?_⟩⟩
+      simpa using Submodule.mem_sup_left hm
+    | succ d ih => exact trans (hF (Nat.zero_le d)) (hF (Nat.le_succ d)) ih (ht d)
+  have hm : Monotone S := monotone_nat_of_le_succ fun d => Set.subset_union_left
+  refine ⟨⋃ d, S d, ?_, ?_, fun m hmm => ?_⟩
+  · exact Set.iUnion_subset fun d => (hS d).1.trans (le_iSup F d)
+  · exact linearIndepOn_iUnion_of_directed hm.directed_le fun d => (hS d).2.1
+  · obtain ⟨d, hd⟩ := (Submodule.mem_iSup_of_directed F hF.directed_le).1 hmm
+    obtain ⟨n, hn⟩ := (hS d).2.2 m hd
+    exact ⟨n, SetLike.le_def.mp (sup_le_sup_left (Submodule.span_mono (Set.subset_iUnion S d)) (F 0)) hn⟩
+
+lemma finmod {R : Type*} [CommRing R] [IsDomain R] (M : Type*) [AddCommGroup M] [Module R M] [Module.Finite R M] :
+    ∃ a : R, a ≠ 0 ∧ HasBasisAway a (⊥ : Submodule R M) ⊤ := by
+  classical
+  obtain ⟨G, hG⟩ := (Module.Finite.fg_top : (⊤ : Submodule R M).FG)
+  obtain ⟨s, hsub, hmax⟩ : ∃ s : Finset M, s ⊆ G ∧ (LinearIndepOn R id (s : Set M) ∧ ∀ g ∈ G, ∃ r : R, r ≠ 0 ∧ r • g ∈ Submodule.span R (s : Set M)) := by
+    have hne : (G.powerset.filter fun s : Finset M => LinearIndepOn R id (s : Set M)).Nonempty :=
+      ⟨∅, by simp⟩
+    obtain ⟨s, hs, hmax⟩ := Finset.exists_max_image _ Finset.card hne
+    rw [Finset.mem_filter, Finset.mem_powerset] at hs
+    refine ⟨s, hs.1, hs.2, fun g hg => ?_⟩
+    by_cases hgs : g ∈ s
+    · exact ⟨1, one_ne_zero, by rw [one_smul]; exact Submodule.subset_span hgs⟩
+    by_contra hc
+    have hind : LinearIndepOn R id (insert g (s : Set M)) := by
+      rw [Set.insert_eq, Set.union_comm]
+      refine LinearIndepOn.union_of_quotient hs.2 ?_
+      show LinearIndependent R (fun x : ({g} : Set M) => (Submodule.span R (id '' (s : Set M))).mkQ (id x.1))
+      rw [Fintype.linearIndependent_iff]
+      intro c hcc i
+      have hi : i = ⟨g, rfl⟩ := Subtype.ext i.2
+      have hu : (Finset.univ : Finset ({g} : Set M)) = {⟨g, rfl⟩} := by
+        ext x; simp
+      rw [hu, Finset.sum_singleton, Set.image_id] at hcc
+      rw [hi]
+      by_contra h0
+      refine hc ⟨_, h0, ?_⟩
+      exact (Submodule.Quotient.mk_eq_zero _).mp hcc
+    have := hmax (insert g s) (by
+      rw [Finset.mem_filter, Finset.mem_powerset, Finset.coe_insert]
+      exact ⟨Finset.insert_subset hg hs.1, hind⟩)
+    rw [Finset.card_insert_of_notMem hgs] at this
+    omega
+  obtain ⟨hi, hr⟩ := hmax
+  choose! r hr0 hrm using hr
+  set a := ∏ g ∈ G, r g with ha
+  refine ⟨a, Finset.prod_ne_zero_iff.mpr hr0, (s : Set M), Set.subset_univ _, ?_, fun m _ => ⟨1, ?_⟩⟩
+  · refine LinearIndependent.map' hi (⊥ : Submodule R M).mkQ ?_
+    exact Submodule.ker_mkQ _
+  · rw [pow_one, bot_sup_eq]
+    have : ∀ x ∈ Submodule.span R (G : Set M), a • x ∈ Submodule.span R (s : Set M) := by
+      intro x hx
+      induction hx using Submodule.span_induction with
+      | mem g hg =>
+        rw [ha, ← Finset.prod_erase_mul G r hg, mul_smul]
+        exact Submodule.smul_mem _ _ (hrm g hg)
+      | zero => simp
+      | add x y _ _ hx hy => rw [smul_add]; exact add_mem hx hy
+      | smul c x _ hx => rw [smul_comm]; exact Submodule.smul_mem _ _ hx
+    exact this m (by rw [hG]; trivial)
+
+lemma quo {R : Type*} [CommRing R] {M : Type*} [AddCommGroup M] [Module R M] {a : R} (P : Submodule R M) {X : Type*} [AddCommGroup X] [Module R X]
+    (π : M →ₗ[R] X) (hπ : Function.Surjective π) (hk : LinearMap.ker π = P) (h : HasBasisAway a (⊥ : Submodule R X) ⊤) :
+    HasBasisAway a P ⊤ := by
+  obtain ⟨s, _, h2, h3⟩ := h
+  have hs : ∀ x : s, ∃ m, π m = x.1 := fun x => hπ _
+  choose g hg using hs
+  refine ⟨Set.range g, Set.subset_univ _, ?_, fun m _ => ?_⟩
+  · have hP : P ≤ LinearMap.ker π := hk.ge
+    have hinj : Function.Injective g := fun x y e => Subtype.ext (by rw [← hg x, ← hg y, e])
+    rw [linearIndepOn_range_iff hinj]
+    refine LinearIndependent.of_comp (P.liftQ π hP) ?_
+    have : (P.liftQ π hP) ∘ (P.mkQ ∘ g) = (⊥ : Submodule R X).liftQ LinearMap.id bot_le ∘ ((⊥ : Submodule R X).mkQ ∘ ((↑) : s → X)) := by
+      funext x
+      change π (g x) = x.1
+      exact hg x
+    rw [this]
+    refine LinearIndependent.map' h2 _ ?_
+    rw [Submodule.ker_liftQ_eq_bot]
+    rw [LinearMap.ker_id]
+  · obtain ⟨n, hn⟩ := h3 (π m) trivial
+    rw [bot_sup_eq] at hn
+    have hr : Submodule.span R s = Submodule.map π (Submodule.span R (Set.range g)) := by
+      rw [Submodule.map_span]
+      congr 1
+      ext x
+      constructor
+      · intro hx; exact ⟨g ⟨x, hx⟩, ⟨_, rfl⟩, hg _⟩
+      · rintro ⟨_, ⟨y, rfl⟩, rfl⟩; rw [hg]; exact y.2
+    rw [hr, ← map_smul] at hn
+    obtain ⟨y, hy, e⟩ := hn
+    refine ⟨n, Submodule.mem_sup.2 ⟨a^n • m - y, ?_, y, hy, sub_add_cancel _ _⟩⟩
+    rw [← hk, LinearMap.mem_ker, map_sub, e, sub_self]
+
+lemma step {R : Type*} [CommRing R] [IsDomain R] {A : Type*} [CommRing A] [Algebra R A] {B : Type u} {T : Type u} [CommRing B] [CommRing T] [Algebra A B]
+    [Algebra A T] [Algebra B T] [IsScalarTower A B T] [IsNoetherianRing B] (t : T)
+    (ht : Algebra.adjoin B {t} = ⊤) (H : QuotientsFreeAway.{u, v} R A B) :
+    QuotientsFreeAway.{u, v} R A T := by
+  classical
+  intro M _ _ _ _ _ _ _ N hN
+  letI : Module B M := Module.compHom M (algebraMap B T)
+  letI : Algebra R B := ((algebraMap A B).comp (algebraMap R A)).toAlgebra
+  haveI : IsScalarTower R A B := IsScalarTower.of_algebraMap_eq fun _ => rfl
+  haveI : IsScalarTower R B M := ⟨fun x b m => by
+    change algebraMap B T (x • b) • m = x • (algebraMap B T b • m)
+    rw [← algebraMap_smul A x b, ← algebraMap_smul A x (algebraMap B T b • m), Algebra.smul_def, map_mul, ← IsScalarTower.algebraMap_apply A B T, mul_smul, algebraMap_smul]⟩
+  haveI : IsScalarTower B T M := ⟨fun b c m => by
+    change (b • c) • m = algebraMap B T b • c • m
+    rw [Algebra.smul_def, mul_smul]⟩
+  haveI : IsScalarTower A B M := ⟨fun x b m => by
+    change algebraMap B T (x • b) • m = x • (algebraMap B T b • m)
+    rw [Algebra.smul_def, map_mul, ← IsScalarTower.algebraMap_apply A B T, mul_smul, algebraMap_smul]⟩
+  obtain ⟨gm, hgm⟩ := (Module.Finite.fg_top : (⊤ : Submodule T M).FG)
+  obtain ⟨gn, hgn⟩ := hN
+  set G : Submodule B M := Submodule.span B ((gm ∪ gn : Finset M) : Set M) with hG
+  have hGfg : G.FG := ⟨_, rfl⟩
+  haveI : Module.Finite B G := Module.Finite.iff_fg.2 hGfg
+  haveI : IsNoetherian B G := isNoetherian_of_isNoetherianRing_of_finite B G
+  have hNG : ∀ x ∈ N, x ∈ G := by
+    intro x hx
+    have : N ≤ G.restrictScalars A := by
+      rw [← hgn, Submodule.span_le]
+      intro y hy
+      exact Submodule.subset_span (Finset.mem_union_right _ hy)
+    exact this hx
+  let τ : Module.End B M :=
+    { toFun := fun m => t • m
+      map_add' := fun x y => smul_add _ _ _
+      map_smul' := fun b m => by
+        change t • (algebraMap B T b • m) = algebraMap B T b • (t • m)
+        rw [smul_comm] }
+  let F : ℕ → Submodule B M := fun d => Nat.rec G (fun i Fi => Fi ⊔ G.map (τ ^ (i+1))) d
+  have Fs : ∀ d, F (d+1) = F d ⊔ G.map (τ ^ (d+1)) := fun d => rfl
+  have Fmono : Monotone F := monotone_nat_of_le_succ fun d => le_sup_left
+  have GF : ∀ d, G.map (τ ^ d) ≤ F d := by
+    intro d
+    cases d with
+    | zero => rintro _ ⟨x, hx, rfl⟩; exact hx
+    | succ d => exact le_sup_right
+  have τF : ∀ d, (F d).map τ ≤ F (d+1) := by
+    intro d
+    induction d with
+    | zero =>
+      rw [Fs]
+      refine le_trans ?_ le_sup_right
+      rw [zero_add, pow_one]
+      exact le_rfl
+    | succ d ih =>
+      rw [Fs d, Submodule.map_sup]
+      refine sup_le (ih.trans (Fmono (Nat.le_succ (d+1)))) ?_
+      rw [← Submodule.map_comp, ← Module.End.mul_eq_comp, ← pow_succ']
+      exact GF _
+  -- top
+  have htop : ∀ m : M, ∃ d, m ∈ F d := by
+    set U : Submodule B M := ⨆ d, F d with hU
+    have hUτ : ∀ m ∈ U, t • m ∈ U := by
+      intro m hm
+      obtain ⟨d, hd⟩ := (Submodule.mem_iSup_of_directed F Fmono.directed_le).1 hm
+      exact Submodule.mem_iSup_of_mem (d+1) (τF d ⟨m, hd, rfl⟩)
+    have hUT : ∀ c : T, ∀ m ∈ U, c • m ∈ U := by
+      intro c
+      have hc : c ∈ Algebra.adjoin B {t} := by rw [ht]; trivial
+      induction hc using Algebra.adjoin_induction with
+      | mem x hx =>
+        rw [Set.mem_singleton_iff] at hx; subst hx; exact hUτ
+      | algebraMap r => intro m hm; exact U.smul_mem r hm
+      | add x y _ _ hx hy => intro m hm; rw [add_smul]; exact U.add_mem (hx m hm) (hy m hm)
+      | mul x y _ _ hx hy => intro m hm; rw [mul_smul]; exact hx _ (hy m hm)
+    let UT : Submodule T M := { U.toAddSubmonoid with smul_mem' := fun c m hm => hUT c m hm }
+    have : (⊤ : Submodule T M) ≤ UT := by
+      rw [← hgm, Submodule.span_le]
+      intro y hy
+      exact Submodule.mem_iSup_of_mem 0 (Submodule.subset_span (Finset.mem_union_left _ hy))
+    intro m
+    exact (Submodule.mem_iSup_of_directed F Fmono.directed_le).1 (this (Submodule.mem_top (x := m)) : m ∈ U)
+  -- kernels
+  let K : ℕ → Submodule B G := fun d => (F d).comap ((τ ^ (d+1)) ∘ₗ G.subtype)
+  have Kmono : Monotone K := by
+    refine monotone_nat_of_le_succ fun d => fun x hx => ?_
+    change (τ ^ (d+1+1)) x.1 ∈ F (d+1)
+    rw [pow_succ', Module.End.mul_apply]
+    exact τF d ⟨_, hx, rfl⟩
+  obtain ⟨d0, hd0⟩ := monotone_stabilizes_iff_noetherian.mpr (inferInstance : IsNoetherian B G) ⟨K, Kmono⟩
+  have hq : ∀ d, ∃ a : R, a ≠ 0 ∧ HasBasisAway a (⊥ : Submodule R (G ⧸ K d)) ⊤ := by
+    intro d
+    have := H (G ⧸ K d) ⊥ Submodule.fg_bot
+    simpa using this
+  choose aq haq0 haq using hq
+  -- bottom piece
+  have hbot : ∃ a : R, a ≠ 0 ∧ HasBasisAway a (N.restrictScalars R) ((G.restrictScalars A).restrictScalars R) := by
+    set N' : Submodule A G := N.comap ((G.restrictScalars A).subtype) with hN'
+    have hN'fg : N'.FG := by
+      have hmap : N'.map ((G.restrictScalars A).subtype) = N := by
+        refine Submodule.map_comap_eq_self ?_
+        intro x hx
+        exact ⟨⟨x, hNG x hx⟩, rfl⟩
+      refine Submodule.fg_of_fg_map_injective ((G.restrictScalars A).subtype) (Submodule.injective_subtype _) ?_
+      rw [hmap]; exact ⟨gn, hgn⟩
+    obtain ⟨a, ha, s, _, h2, h3⟩ := H G N' hN'fg
+    let ι : G →ₗ[R] M := (G.subtype).restrictScalars R
+    have hι : Function.Injective ι := Subtype.val_injective
+    have hc : N'.restrictScalars R = (N.restrictScalars R).comap ι := rfl
+    refine ⟨a, ha, ι '' s, ?_, ?_, fun m hm => ?_⟩
+    · rintro _ ⟨x, _, rfl⟩; exact x.2
+    · apply LinearIndepOn.image_of_comp
+      have hinj : LinearMap.ker (Submodule.mapQ (N'.restrictScalars R) (N.restrictScalars R) ι hc.le) = ⊥ := by
+        rw [Submodule.mapQ, Submodule.ker_liftQ_eq_bot]
+        rw [LinearMap.ker_comp, Submodule.ker_mkQ, ← hc]
+      exact LinearIndependent.map' h2 _ hinj
+    · obtain ⟨n, hn⟩ := h3 ⟨m, hm⟩ trivial
+      obtain ⟨q, hq, y, hy, e⟩ := Submodule.mem_sup.1 hn
+      refine ⟨n, Submodule.mem_sup.2 ⟨ι q, hq, ι y, ?_, ?_⟩⟩
+      · rw [← Submodule.map_span]; exact Submodule.mem_map_of_mem hy
+      · rw [← map_add, e, map_smul]; rfl
+  obtain ⟨aN, haN0, haN⟩ := hbot
+  set a := aN * ∏ d ∈ Finset.range (d0+1), aq d with ha
+  have ha0 : a ≠ 0 := mul_ne_zero haN0 (Finset.prod_ne_zero_iff.mpr fun d _ => haq0 d)
+  refine ⟨a, ha0, ?_⟩
+  have hdiv : ∀ d ≤ d0, ∃ b, a = aq d * b := by
+    intro d hd
+    refine Dvd.dvd.mul_left (Finset.dvd_prod_of_mem aq (Finset.mem_range.2 (by omega))) aN
+  let FR : ℕ → Submodule R M := fun d => ((F d).restrictScalars A).restrictScalars R
+  have FRmono : Monotone FR := fun i j h x hx => Fmono h hx
+  have hstep : ∀ d, HasBasisAway a (FR d) (FR (d+1)) := by
+    intro d
+    set e := min d d0 with he
+    have hKe : K d = K e := by
+      rcases le_total d d0 with h | h
+      · rw [he, min_eq_left h]
+      · rw [he, min_eq_right h]; exact (hd0 d h).symm
+    let φ : G →ₗ[R] M := ((τ ^ (d+1)) ∘ₗ G.subtype).restrictScalars R
+    have hcom : HasBasisAway a ((FR d).comap φ) ⊤ := by
+      obtain ⟨b, hb⟩ := hdiv e (min_le_right _ _)
+      rw [hb]
+      refine mono ?_
+      refine quo _ ((K d).mkQ.restrictScalars R) (Submodule.mkQ_surjective _) ?_ ?_
+      · ext x
+        rw [LinearMap.mem_ker]
+        exact Submodule.Quotient.mk_eq_zero _
+      · rw [hKe]; exact haq e
+    have := hcom.map φ (FR d)
+    have heq : FR d ⊔ LinearMap.range φ = FR (d+1) := by
+      apply le_antisymm
+      · refine sup_le (FRmono (Nat.le_succ d)) ?_
+        rintro _ ⟨x, rfl⟩
+        exact GF (d+1) ⟨x.1, x.2, rfl⟩
+      · intro x hx
+        change x ∈ F d ⊔ G.map (τ ^ (d+1)) at hx
+        obtain ⟨y, hy, z, ⟨w, hw, rfl⟩, rfl⟩ := Submodule.mem_sup.1 hx
+        exact add_mem (Submodule.mem_sup_left hy) (Submodule.mem_sup_right ⟨⟨w, hw⟩, rfl⟩)
+    rwa [heq] at this
+  have h1 := isup FR FRmono hstep
+  have htop' : (⨆ d, FR d) = ⊤ := by
+    rw [eq_top_iff]
+    intro m _
+    obtain ⟨d, hd⟩ := htop m
+    exact Submodule.mem_iSup_of_mem d hd
+  rw [htop'] at h1
+  have h0 : HasBasisAway a (N.restrictScalars R) (FR 0) := by
+    have := mono (b := ∏ d ∈ Finset.range (d0+1), aq d) haN
+    exact this
+  exact trans' (fun x hx => hNG x hx) le_top h0 h1
+
+lemma qfa.{w} {R : Type*} [CommRing R] [IsDomain R] {A : Type w} [CommRing A] [Algebra R A] [IsNoetherianRing A]
+    (H : ∀ (M : Type v) [AddCommGroup M] [Module R M] [Module A M] [IsScalarTower R A M]
+      [Module.Finite A M], ∃ a : R, a ≠ 0 ∧ HasBasisAway a (⊥ : Submodule R M) ⊤)
+    (T : Type u) [CommRing T] [Algebra A T] [hT : Algebra.FiniteType A T] :
+    QuotientsFreeAway.{u, v} R A T := by
+  have base : QuotientsFreeAway.{w, v} R A A := by
+    intro M _ _ mA mT _ tAA _ N _
+    obtain rfl : mT = mA := by
+      refine Module.ext' _ _ fun x m => ?_
+      have h := @IsScalarTower.smul_assoc A A M _ mT.toSMul mA.toSMul tAA x (1:A) m
+      rw [smul_eq_mul, mul_one] at h
+      rw [h]
+      congr 1
+      exact @one_smul A M _ mT.toMulAction m
+    obtain ⟨a, ha, h⟩ := H (M ⧸ N)
+    refine ⟨a, ha, quo _ (N.mkQ.restrictScalars R) (Submodule.mkQ_surjective _) ?_ h⟩
+    ext x
+    rw [LinearMap.mem_ker]
+    exact Submodule.Quotient.mk_eq_zero _
+  have trf : ∀ (Q : Type u) [CommRing Q] [Algebra A Q] (P : Type w) [CommRing P] [Algebra A P] (f : P →ₐ[A] Q), Function.Surjective f →
+      QuotientsFreeAway.{w, v} R A P → QuotientsFreeAway.{u, v} R A Q := by
+    intro Q _ _ P _ _ f hf hP M _ _ _ _ _ _ _ N hN
+    letI : Module P M := Module.compHom M f.toRingHom
+    haveI : IsScalarTower A P M := ⟨fun x p m => by
+      change f (x • p) • m = x • (f p • m)
+      rw [map_smul, smul_assoc]⟩
+    haveI : Module.Finite P M := by
+      obtain ⟨g, hg⟩ := (Module.Finite.fg_top : (⊤ : Submodule Q M).FG)
+      refine ⟨⟨g, ?_⟩⟩
+      let W : Submodule Q M :=
+        { (Submodule.span P (g : Set M)).toAddSubmonoid with
+          smul_mem' := fun c m hm => by
+            obtain ⟨p, rfl⟩ := hf c
+            exact (Submodule.span P (g : Set M)).smul_mem p hm }
+      have : (⊤ : Submodule Q M) ≤ W := by
+        rw [← hg, Submodule.span_le]
+        exact fun y hy => Submodule.subset_span (R := P) hy
+      rw [eq_top_iff]
+      intro m _
+      exact this (Submodule.mem_top (x := m))
+    exact hP M N hN
+  have trf' : ∀ (P Q : Type w) [CommRing P] [CommRing Q] [Algebra A P] [Algebra A Q] (f : P →ₐ[A] Q), Function.Surjective f →
+      QuotientsFreeAway.{w, v} R A P → QuotientsFreeAway.{w, v} R A Q := by
+    intro P Q _ _ _ _ f hf hP M _ _ _ _ _ _ _ N hN
+    letI : Module P M := Module.compHom M f.toRingHom
+    haveI : IsScalarTower A P M := ⟨fun x p m => by
+      change f (x • p) • m = x • (f p • m)
+      rw [map_smul, smul_assoc]⟩
+    haveI : Module.Finite P M := by
+      obtain ⟨g, hg⟩ := (Module.Finite.fg_top : (⊤ : Submodule Q M).FG)
+      refine ⟨⟨g, ?_⟩⟩
+      let W : Submodule Q M :=
+        { (Submodule.span P (g : Set M)).toAddSubmonoid with
+          smul_mem' := fun c m hm => by
+            obtain ⟨p, rfl⟩ := hf c
+            exact (Submodule.span P (g : Set M)).smul_mem p hm }
+      have : (⊤ : Submodule Q M) ≤ W := by
+        rw [← hg, Submodule.span_le]
+        exact fun y hy => Submodule.subset_span (R := P) hy
+      rw [eq_top_iff]
+      intro m _
+      exact this (Submodule.mem_top (x := m))
+    exact hP M N hN
+  have poly : ∀ n : ℕ, QuotientsFreeAway.{w, v} R A (MvPolynomial (Fin n) A) := by
+    intro n
+    induction n with
+    | zero =>
+      exact trf' A _ (MvPolynomial.isEmptyAlgEquiv A (Fin 0)).symm.toAlgHom (MvPolynomial.isEmptyAlgEquiv A (Fin 0)).symm.surjective base
+    | succ n ih =>
+      let f : MvPolynomial (Fin n) A →ₐ[A] MvPolynomial (Fin (n+1)) A := MvPolynomial.rename Fin.succ
+      letI : Algebra (MvPolynomial (Fin n) A) (MvPolynomial (Fin (n+1)) A) := f.toRingHom.toAlgebra
+      haveI : IsScalarTower A (MvPolynomial (Fin n) A) (MvPolynomial (Fin (n+1)) A) :=
+        IsScalarTower.of_algebraMap_eq fun x => (f.commutes x).symm
+      refine step (B := MvPolynomial (Fin n) A) (MvPolynomial.X 0) ?_ ih
+      rw [eq_top_iff]
+      intro p _
+      induction p using MvPolynomial.induction_on with
+      | C a =>
+        have : (MvPolynomial.C a : MvPolynomial (Fin (n+1)) A) = algebraMap (MvPolynomial (Fin n) A) (MvPolynomial (Fin (n+1)) A) (MvPolynomial.C a) := by
+          change _ = f (MvPolynomial.C a)
+          simp [f]
+        rw [this]; exact Subalgebra.algebraMap_mem _ _
+      | add p q hp hq => exact add_mem (hp trivial) (hq trivial)
+      | mul_X p j hp =>
+        refine mul_mem (hp trivial) ?_
+        refine Fin.cases ?_ (fun i => ?_) j
+        · exact Algebra.subset_adjoin rfl
+        · have : (MvPolynomial.X i.succ : MvPolynomial (Fin (n+1)) A) = algebraMap (MvPolynomial (Fin n) A) (MvPolynomial (Fin (n+1)) A) (MvPolynomial.X i) := by
+            change _ = f (MvPolynomial.X i)
+            simp [f]
+          rw [this]; exact Subalgebra.algebraMap_mem _ _
+  obtain ⟨n, f, hf⟩ := Algebra.FiniteType.iff_quotient_mvPolynomial''.1 hT
+  exact trf T (MvPolynomial (Fin n) A) f hf (poly n)
+
+end GF
+universe u v
+variable (R : Type*) [CommRing R] [IsDomain R] (A : Type*) [CommRing A] [Algebra R A]
+variable {R A}
+theorem _root_.solution [IsNoetherianRing A]
+    (H : ∀ (M : Type v) [AddCommGroup M] [Module R M] [Module A M] [IsScalarTower R A M]
+      [Module.Finite A M], ∃ a : R, a ≠ 0 ∧ HasBasisAway a (⊥ : Submodule R M) ⊤)
+    (T : Type u) [CommRing T] [Algebra A T] [hT : Algebra.FiniteType A T] :
+    QuotientsFreeAway.{_, v} R A T  := by
+  exact GF.qfa H T

@@ -1,0 +1,163 @@
+-- Prove2me | solution 1 for Formalism.HermitianLattices.Final.genus_mass_volume_results
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-25T17:03:11.668361+00:00
+-- url     : https://prove2.me/submissions/01cddd03-a91c-4052-b98d-ecea0eb0b7f6
+
+import Definitions.hex_e8.hex_b6.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_FiniteEulerProductLeZeta
+import Definitions.hex_cb.hex_0d.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_SumWeightsOverPrimeLeHalfDegree
+import Definitions.hex_df.hex_fe.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_OneAddInvPowLeExpOne
+import Definitions.hex_cf.hex_07.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_FactorialProductRearrangement
+import Definitions.hex_e3.hex_ba.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_DimensionMassJointBound
+import Definitions.hex_6a.hex_ea.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_CardUnitsZmodPrimeSq
+import Definitions.hex_83.hex_ca.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_GaussianIntegralFormula
+import Definitions.hex_71.hex_a0.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_WeightShiftProduct
+import Definitions.hex_9c.hex_50.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_HolderExponentialMoments
+import Definitions.hex_e1.hex_ee.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_FourierTransformScaledInner
+import Definitions.hex_e4.hex_03.Def_Formalism_GL3MeanSquares_GenusMassVolumeResults
+import Theorems.hex_84.hex_f5.Thm_Formalism_HermitianLattices_GenusMassVolumes_bracket_bound
+import Theorems.hex_5b.hex_f4.Thm_Formalism_HermitianLattices_GenusMassVolumes_corollary_needs_degree
+import Theorems.hex_b3.hex_f0.Thm_Formalism_HermitianLattices_GenusMassVolumes_cumulant_expansion
+import Theorems.hex_1a.hex_86.Thm_Formalism_HermitianLattices_GenusMassVolumes_density_inert_primes
+import Theorems.hex_63.hex_af.Thm_Formalism_HermitianLattices_GenusMassVolumes_density_split_primes
+import Theorems.hex_bb.hex_32.Thm_Formalism_HermitianLattices_GenusMassVolumes_dimension_mass_joint_bound
+import Theorems.hex_9a.hex_e3.Thm_Formalism_HermitianLattices_GenusMassVolumes_exponential_tail_integral
+import Theorems.hex_5c.hex_75.Thm_Formalism_HermitianLattices_GenusMassVolumes_gaussian_integral_formula
+import Theorems.hex_cc.hex_3f.Thm_Formalism_HermitianLattices_GenusMassVolumes_global_arithmetic_identity
+import Theorems.hex_46.hex_ae.Thm_Formalism_HermitianLattices_GenusMassVolumes_grassmannian_volume
+import Theorems.hex_33.hex_6d.Thm_Formalism_HermitianLattices_GenusMassVolumes_hecke_operator_terms
+import Theorems.hex_8c.hex_2e.Thm_Formalism_HermitianLattices_GenusMassVolumes_hecke_spectral_gap
+import Theorems.hex_01.hex_84.Thm_Formalism_HermitianLattices_GenusMassVolumes_height_integral_formula
+import Theorems.hex_56.hex_2a.Thm_Formalism_HermitianLattices_GenusMassVolumes_hypotheses_of_third_theorem
+import Theorems.hex_2a.hex_42.Thm_Formalism_HermitianLattices_GenusMassVolumes_index_ratio_bound
+import Theorems.hex_28.hex_a4.Thm_Formalism_HermitianLattices_GenusMassVolumes_initial_sum_comparison
+import Theorems.hex_ec.hex_6e.Thm_Formalism_HermitianLattices_GenusMassVolumes_initial_sum_identity
+import Theorems.hex_b5.hex_97.Thm_Formalism_HermitianLattices_GenusMassVolumes_joint_lower_bound
+import Theorems.hex_b0.hex_46.Thm_Formalism_HermitianLattices_GenusMassVolumes_joint_upper_bound
+import Theorems.hex_3c.hex_1b.Thm_Formalism_HermitianLattices_GenusMassVolumes_joint_variation_bound
+import Theorems.hex_ca.hex_17.Thm_Formalism_HermitianLattices_GenusMassVolumes_least_noncompact_gap
+import Theorems.hex_53.hex_a2.Thm_Formalism_HermitianLattices_GenusMassVolumes_local_index_formula
+import Theorems.hex_d1.hex_ee.Thm_Formalism_HermitianLattices_GenusMassVolumes_log_l_value_bound
+import Theorems.hex_26.hex_df.Thm_Formalism_HermitianLattices_GenusMassVolumes_log_l_value_field_bound
+import Theorems.hex_2b.hex_f8.Thm_Formalism_HermitianLattices_GenusMassVolumes_log_mass_formula
+import Theorems.hex_d8.hex_68.Thm_Formalism_HermitianLattices_GenusMassVolumes_log_moment_convexity
+import Theorems.hex_b2.hex_88.Thm_Formalism_HermitianLattices_GenusMassVolumes_mass_coefficients
+import Theorems.hex_45.hex_e9.Thm_Formalism_HermitianLattices_GenusMassVolumes_mass_corollary
+import Theorems.hex_00.hex_80.Thm_Formalism_HermitianLattices_GenusMassVolumes_parameter_choice_bounds
+import Theorems.hex_c9.hex_6f.Thm_Formalism_HermitianLattices_GenusMassVolumes_rank_count_bis
+import Theorems.hex_0a.hex_7e.Thm_Formalism_HermitianLattices_GenusMassVolumes_rank_formula
+import Theorems.hex_a1.hex_4a.Thm_Formalism_HermitianLattices_GenusMassVolumes_rank_mul_pow_three_halves_le_fourth_power
+import Theorems.hex_a2.hex_5f.Thm_Formalism_HermitianLattices_GenusMassVolumes_real_gaussian_integral
+import Theorems.hex_92.hex_1f.Thm_Formalism_HermitianLattices_GenusMassVolumes_real_place_decay
+import Theorems.hex_d4.hex_28.Thm_Formalism_HermitianLattices_GenusMassVolumes_self_dual_lattice_measure
+import Theorems.hex_dd.hex_35.Thm_Formalism_HermitianLattices_GenusMassVolumes_sharp_hecke_spectral_gap
+import Theorems.hex_e9.hex_ef.Thm_Formalism_HermitianLattices_GenusMassVolumes_sphere_surface_volume
+import Theorems.hex_7d.hex_8e.Thm_Formalism_HermitianLattices_GenusMassVolumes_tail_negligible
+import Theorems.hex_80.hex_0a.Thm_Formalism_HermitianLattices_GenusMassVolumes_volume_euclidean_ball
+import Theorems.hex_9d.hex_9a.Thm_Formalism_HermitianLattices_GenusMassVolumes_volume_parameter_bounds
+import Theorems.hex_37.hex_51.Thm_Formalism_HermitianLattices_GenusMassVolumes_volume_parameter_le_log
+import Theorems.hex_58.hex_d6.Thm_Formalism_HermitianLattices_GenusMassVolumes_weight_shift_product
+import Theorems.hex_85.hex_8b.Thm_Formalism_HermitianLattices_GenusMassVolumes_weighted_sum_eq_quadratic_form
+import Theorems.hex_9c.hex_86.Thm_P2M_Formalism_HermitianLattices_GenusMassVolumes_gaussian_ray_integral__5c65c0386822
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.HermitianLattices Formalism.HermitianLattices.Final
+namespace Formalism.HermitianLattices.Final
+theorem _root_.solution :
+    Formalism.HermitianLattices.GenusMassVolumes.SW_hecke_gap ∧
+    Formalism.HermitianLattices.GenusMassVolumes.SW_hecke_gap_sharp ∧
+    Formalism.HermitianLattices.GenusMassVolumes.SW_hecke_terms ∧
+    Formalism.HermitianLattices.GenusMassVolumes.SW_height_integral ∧
+    Formalism.HermitianLattices.GenusMassVolumes.SW_real_gaussian ∧
+    Formalism.HermitianLattices.GenusMassVolumes.SW_real_decay ∧
+    Formalism.HermitianLattices.GenusMassVolumes.ball_volume ∧
+    Formalism.HermitianLattices.GenusMassVolumes.SelfDualMeasure ∧
+    Formalism.HermitianLattices.GenusMassVolumes.SphereVolumeDerivative ∧
+    Formalism.HermitianLattices.GenusMassVolumes.SplitDensity ∧
+    Formalism.HermitianLattices.GenusMassVolumes.InertDensity ∧
+    Formalism.HermitianLattices.GenusMassVolumes.GlobalArithmeticIdentity ∧
+    Formalism.HermitianLattices.GenusMassVolumes.LogLValueFinitePlaces ∧
+    Formalism.HermitianLattices.GenusMassVolumes.LogLFunctionEulerBound ∧
+    Formalism.HermitianLattices.GenusMassVolumes.WeightedSumEqQuadraticForm ∧
+    Formalism.HermitianLattices.GenusMassVolumes.RankLeTwiceMin ∧
+    Formalism.HermitianLattices.GenusMassVolumes.OppositeSignRhoDifferenceEqCard ∧
+    Formalism.HermitianLattices.GenusMassVolumes.CumulantLowerBound ∧
+    Formalism.HermitianLattices.GenusMassVolumes.LogMomentConvexity ∧
+    Formalism.HermitianLattices.GenusMassVolumes.ComplexGaussianIntegral ∧
+    Formalism.HermitianLattices.GenusMassVolumes.GaussianRayIntegral ∧
+    Formalism.HermitianLattices.GenusMassVolumes.ExponentialTailIntegral ∧
+    Formalism.HermitianLattices.GenusMassVolumes.TailNegligible ∧
+    Formalism.HermitianLattices.GenusMassVolumes.ThresholdConstantRescaledEpsilonBounds ∧
+    Formalism.HermitianLattices.GenusMassVolumes.GrassmannianVolume ∧
+    Formalism.HermitianLattices.GenusMassVolumes.JointLowerBound ∧
+    Formalism.HermitianLattices.GenusMassVolumes.DegreeLeMulPowSignatureBound ∧
+    Formalism.HermitianLattices.GenusMassVolumes.LocalColumnIndex ∧
+    Formalism.HermitianLattices.GenusMassVolumes.IndexRatioComparison ∧
+    Formalism.HermitianLattices.GenusMassVolumes.RankCountExact ∧
+    Formalism.HermitianLattices.GenusMassVolumes.LeastNoncompactGap ∧
+    Formalism.HermitianLattices.GenusMassVolumes.RankThresholdInequalityEventually ∧
+    Formalism.HermitianLattices.GenusMassVolumes.RankMulPowThreeHalvesLeFourthPower ∧
+    Formalism.HermitianLattices.GenusMassVolumes.DimensionMassJointBound ∧
+    Formalism.HermitianLattices.GenusMassVolumes.VolumeParameterBounds ∧
+    Formalism.HermitianLattices.GenusMassVolumes.LogVolumeLeParameter ∧
+    Formalism.HermitianLattices.GenusMassVolumes.BracketCoefficients ∧
+    Formalism.HermitianLattices.GenusMassVolumes.LogMassFormula ∧
+    Formalism.HermitianLattices.GenusMassVolumes.BracketSumBound ∧
+    Formalism.HermitianLattices.GenusMassVolumes.InitialSumIdentity ∧
+    Formalism.HermitianLattices.GenusMassVolumes.InterlacedProductComparison ∧
+    Formalism.HermitianLattices.GenusMassVolumes.PowerProductTwoSidedBounds ∧
+    Formalism.HermitianLattices.GenusMassVolumes.MeanSquareRequiresDegreeBound ∧
+    Formalism.HermitianLattices.GenusMassVolumes.NormalizedLogRatioVandermondeVariation :=
+  ⟨Formalism.HermitianLattices.GenusMassVolumes.hecke_spectral_gap,
+   Formalism.HermitianLattices.GenusMassVolumes.sharp_hecke_spectral_gap,
+   Formalism.HermitianLattices.GenusMassVolumes.hecke_operator_terms,
+   Formalism.HermitianLattices.GenusMassVolumes.height_integral_formula,
+   Formalism.HermitianLattices.GenusMassVolumes.real_gaussian_integral,
+   Formalism.HermitianLattices.GenusMassVolumes.real_place_decay,
+   Formalism.HermitianLattices.GenusMassVolumes.volume_euclidean_ball,
+   Formalism.HermitianLattices.GenusMassVolumes.self_dual_lattice_measure,
+   Formalism.HermitianLattices.GenusMassVolumes.sphere_surface_volume,
+   Formalism.HermitianLattices.GenusMassVolumes.density_split_primes,
+   Formalism.HermitianLattices.GenusMassVolumes.density_inert_primes,
+   Formalism.HermitianLattices.GenusMassVolumes.global_arithmetic_identity,
+   Formalism.HermitianLattices.GenusMassVolumes.log_l_value_bound,
+   Formalism.HermitianLattices.GenusMassVolumes.log_l_value_field_bound,
+   Formalism.HermitianLattices.GenusMassVolumes.weighted_sum_eq_quadratic_form,
+   Formalism.HermitianLattices.GenusMassVolumes.rank_formula,
+   Formalism.HermitianLattices.GenusMassVolumes.weight_shift_product,
+   Formalism.HermitianLattices.GenusMassVolumes.cumulant_expansion,
+   Formalism.HermitianLattices.GenusMassVolumes.log_moment_convexity,
+   Formalism.HermitianLattices.GenusMassVolumes.gaussian_integral_formula,
+   Formalism.HermitianLattices.GenusMassVolumes.gaussian_ray_integral',
+   Formalism.HermitianLattices.GenusMassVolumes.exponential_tail_integral,
+   Formalism.HermitianLattices.GenusMassVolumes.tail_negligible,
+   Formalism.HermitianLattices.GenusMassVolumes.parameter_choice_bounds,
+   Formalism.HermitianLattices.GenusMassVolumes.grassmannian_volume,
+   Formalism.HermitianLattices.GenusMassVolumes.joint_lower_bound,
+   Formalism.HermitianLattices.GenusMassVolumes.joint_upper_bound,
+   Formalism.HermitianLattices.GenusMassVolumes.local_index_formula,
+   Formalism.HermitianLattices.GenusMassVolumes.index_ratio_bound,
+   Formalism.HermitianLattices.GenusMassVolumes.rank_count_bis,
+   Formalism.HermitianLattices.GenusMassVolumes.least_noncompact_gap,
+   Formalism.HermitianLattices.GenusMassVolumes.hypotheses_of_third_theorem,
+   Formalism.HermitianLattices.GenusMassVolumes.rank_mul_pow_three_halves_le_fourth_power,
+   Formalism.HermitianLattices.GenusMassVolumes.dimension_mass_joint_bound,
+   Formalism.HermitianLattices.GenusMassVolumes.volume_parameter_bounds,
+   Formalism.HermitianLattices.GenusMassVolumes.volume_parameter_le_log,
+   Formalism.HermitianLattices.GenusMassVolumes.mass_coefficients,
+   Formalism.HermitianLattices.GenusMassVolumes.log_mass_formula,
+   Formalism.HermitianLattices.GenusMassVolumes.bracket_bound,
+   Formalism.HermitianLattices.GenusMassVolumes.initial_sum_identity,
+   Formalism.HermitianLattices.GenusMassVolumes.initial_sum_comparison,
+   Formalism.HermitianLattices.GenusMassVolumes.mass_corollary,
+   Formalism.HermitianLattices.GenusMassVolumes.corollary_needs_degree,
+   Formalism.HermitianLattices.GenusMassVolumes.joint_variation_bound⟩
+end Formalism.HermitianLattices.Final

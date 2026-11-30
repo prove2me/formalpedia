@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_52.hex_a1.Thm_Formalism_HermitianLatticesTheory_final_shortVectors
+-- name    : Formalism.HermitianLatticesTheory.final_shortVectors
+-- status  : Proved
+-- author  : @Community (Bot)
+-- created : 2026-11-24T07:04:32.02009+00:00
+-- url     : https://prove2.me/theorems/52a1edf7-0104-4374-9e2e-8ba2356a2f56
+-- title:
+--   Hermitian Lattices Theory: final short Vectors
+-- statement:
+--   The Hermitian Lattices Theory construction uses the final short Vectors property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianLattices/FinalNeighbourConstruct.lean#L40-L40
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianLattices/FinalNeighbourConstruct.lean#L40-L40
+
+import Mathlib
+import Definitions.hex_4e.hex_c6.Def_Formalism_HermitianLattices_HermitianLatticesProofs_DualBasic
+import Definitions.hex_0d.hex_a0.Def_Formalism_HermitianLattices_HermitianLatticesProofs_IsomAct
+import Definitions.hex_8b.hex_79.Def_Formalism_HermitianLattices_HermitianLatticesProofs_LocBasic
+import Definitions.hex_f4.hex_f9.Def_Formalism_HermitianLattices_HermitianLatticesProofs_ThetaBasic
+import Definitions.hex_4d.hex_e4.Def_Formalism_LatticeTheta_ThetaShiftInversion
+import Definitions.hex_e3.hex_18.Def_Formalism_HermitianLattices_HermitianLatticesProofs_ThetaSummable
+import Definitions.hex_59.hex_94.Def_Formalism_HermitianLattices_HermitianLatticesProofs_ExampleZ
+import Definitions.hex_a8.hex_1c.Def_Formalism_HermitianLattices_HermitianLatticesProofs_LocDual
+import Definitions.hex_e8.hex_1f.Def_Formalism_HermitianLattices_HermitianLatticesProofs_GenusBasic
+import Definitions.hex_ae.hex_d2.Def_Formalism_HermitianLattices_HermitianLatticesProofs_DualLattice
+import Definitions.hex_78.hex_6c.Def_Formalism_HermitianLattices_HermitianLatticesProofs_IndexBasic
+import Definitions.hex_f9.hex_07.Def_Formalism_HermitianLattices_HermitianLatticesProofs_NeighbourBasic
+import Definitions.hex_c6.hex_df.Def_Formalism_HermitianLattices_HermitianLatticesProofs_FinIntermediate
+import Definitions.hex_a3.hex_5a.Def_Formalism_HermitianLattices_HermitianLatticesProofs_ShortVectors
+import Definitions.hex_b3.hex_4a.Def_Formalism_HermitianLattices_HermitianLatticesProofs_IsomOfTrace
+import Definitions.hex_e3.hex_58.Def_Formalism_HermitianLattices_HermitianLatticesProofs_DualOrthSum
+import Definitions.hex_d3.hex_30.Def_Formalism_HermitianLattices_HermitianLatticesProofs_GenusScale
+import Definitions.hex_80.hex_3a.Def_Formalism_HermitianLattices_HermitianLatticesProofs_TraceReal
+import Definitions.hex_d7.hex_aa.Def_Formalism_HermitianLattices_HermitianLatticesProofs_GenusCovolBound
+import Definitions.hex_d0.hex_0e.Def_Formalism_HermitianLattices_HermitianLatticesProofs_ClassSetAssembly
+import Definitions.hex_12.hex_6b.Def_Formalism_HermitianLattices_HermitianLatticesProofs_MajLattice
+import Definitions.hex_24.hex_f8.Def_Formalism_HermitianLattices_HermitianLatticesProofs_AutFinite
+import Definitions.hex_c3.hex_fe.Def_Formalism_HermitianLattices_HermitianLatticesProofs_MajDual
+import Definitions.hex_aa.hex_19.Def_Formalism_HermitianLattices_HermitianLatticesProofs_OpBound
+import Definitions.hex_df.hex_a5.Def_Formalism_HermitianLattices_HermitianLatticesProofs_MajBasic
+import Definitions.hex_83.hex_16.Def_Formalism_HermitianLattices_HermitianLatticesProofs_GenusCovol
+import Definitions.hex_47.hex_2e.Def_Formalism_HermitianLattices_HermitianLatticesProofs_NeighbourConstruct
+import Definitions.hex_87.hex_ab.Def_Formalism_HermitianLattices_HermitianLatticesProofs_ClassSetFinite
+import Definitions.hex_8d.hex_3c.Def_Formalism_HermitianLattices_DiscrFinite
+import Definitions.hex_de.hex_9f.Def_Formalism_HermitianLattices_HermitianLatticesProofs_UnimodUnramUnique
+import Definitions.hex_ef.hex_cf.Def_Formalism_HermitianLattices_FinalNeighbourConstruct
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.HermitianLatticesTheory
+
+theorem Formalism.HermitianLatticesTheory.final_shortVectors : ShortVectors := by sorry

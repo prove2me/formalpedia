@@ -1,0 +1,56 @@
+-- Prove2me | Theorems.hex_70.hex_15.Thm_P2M_GroundTheory_Heights__Heights_VarietyTangentGraphDense_proof_1b42c26139b3
+-- name    : P2M_GroundTheory_Heights__Heights_VarietyTangentGraphDense_proof_1b42c26139b3
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-25T15:23:39.456017+00:00
+-- url     : https://prove2.me/theorems/701533f9-3603-4ac8-af72-f2be792acb35
+-- title:
+--   P2 M Ground Theory Heights  Heights Variety Tangent Graph Dense proof 1b42c26139b3: P2 M Ground Theory Heights  Heights Variety Tangent Graph Dense proof 1b42c26139b3
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Variety Tangent Graph Dense proof 1b42c26139b3 construction uses the P2 M Ground Theory Heights  Heights Variety Tangent Graph Dense proof 1b42c26139b3 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PVarietyTangentGraphDense.lean#L276-L281
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PVarietyTangentGraphDense.lean#L276-L281
+
+import Mathlib
+import Definitions.hex_2d.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StVarietyTangentGraphDense
+import Definitions.hex_57.hex_f7.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StZeroSetOpenMass
+import Definitions.hex_e2.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_StFramePlaneGraph
+import Definitions.hex_b2.hex_bd.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PFramePlaneGraph
+import Definitions.hex_45.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PFrameGraphGeneric
+import Definitions.hex_18.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PFrameJacobianGeneric
+import Definitions.hex_6a.hex_14.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PJacobianRankGeneric
+import Definitions.hex_d6.hex_90.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PConormalGenerationGeneric
+import Definitions.hex_7d.hex_bc.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PFrameImplicitGraph
+import Definitions.hex_fd.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNullSmaller
+import Definitions.hex_5a.hex_e3.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_OsgoodSeparate
+import Definitions.hex_16.hex_1e.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PVarietyTangentGraphDense
+import Theorems.hex_f6.hex_76.Thm_P2M_GroundTheory_Heights__Heights_ConormalGenerationGeneric_proof_f41f288e0b9b
+import Theorems.hex_a0.hex_58.Thm_P2M_GroundTheory_Heights__Heights_FrameGraphGeneric_proof_0d2e8b72cdc7
+import Theorems.hex_dc.hex_0e.Thm_P2M_GroundTheory_Heights__Heights_FrameImplicitGraph_proof_b5407db643ba
+import Theorems.hex_97.hex_b4.Thm_P2M_GroundTheory_Heights__Heights_FrameJacobianGeneric_proof_1ca593bfb056
+import Theorems.hex_de.hex_a5.Thm_P2M_GroundTheory_Heights__Heights_FramePlaneGraph_proof_80ec7a065eb8
+import Theorems.hex_14.hex_54.Thm_P2M_GroundTheory_Heights__Heights_JacobianRankGeneric_proof_63329d51f704
+import Theorems.hex_3a.hex_a0.Thm_P2M_GroundTheory_Heights__Heights_NullSmaller_proof_15fa22cfb07c
+import Theorems.hex_e6.hex_73.Thm_P2M_GroundTheory_Heights__Heights_Regular_RiemannExtensionSlices_proof_5560ddb795d4
+import Theorems.hex_81.hex_52.Thm_P2M_GroundTheory_Heights__Heights_ZeroLocusDimH_proof_0dafe800e45e
+import Theorems.hex_d0.hex_ae.Thm_UpperTheory_Reformulated_B_Qf34_proof
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+open MvPolynomial Topology Filter MeasureTheory
+noncomputable section
+
+theorem P2M_GroundTheory_Heights__Heights_VarietyTangentGraphDense_proof_1b42c26139b3 (hO : IndefiniteRowSideFullHecke.ComplexSets.ZeroSetOpenMass.Statement) :
+    VarietyTangentGraphDense.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«VarietyTangentGraphDense».«proof» := P2M_GroundTheory_Heights__Heights_VarietyTangentGraphDense_proof_1b42c26139b3

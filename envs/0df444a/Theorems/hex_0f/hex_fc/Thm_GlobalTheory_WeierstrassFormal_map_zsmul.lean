@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_0f.hex_fc.Thm_GlobalTheory_WeierstrassFormal_map_zsmul
+-- name    : GlobalTheory.WeierstrassFormal.map_zsmul
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-29T03:21:14.113748+00:00
+-- url     : https://prove2.me/theorems/0ffc765f-4bd9-5544-83fe-07b8fb1f5db0
+-- title:
+--   Weierstrass Formal: map zsmul
+-- statement:
+--   The Weierstrass Formal construction uses the map zsmul property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/ThetaMetrics/InvariantDifferentialMulEqDerivX.lean#L130-L131
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/ThetaMetrics/InvariantDifferentialMulEqDerivX.lean#L130-L131
+
+import Mathlib
+import Definitions.hex_c5.hex_90.Def_Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_FglInvariant
+import Definitions.hex_4b.hex_4e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CocycleRightZeroThd
+import Definitions.hex_76.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_AddXYZOrChordXYZOrOriginXYZNeZero
+import Definitions.hex_83.hex_17.Def_Development_AbelianVarietyTheory_Definitions_ThetaMetrics_InvariantDifferentialMulEqDerivX
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.L2.Th1.A ReciprocityTheory.ChartRestriction.G.Geo.Tor.Germ
+universe u v
+open GlobalTheory GlobalTheory.WeierstrassFormal
+open MvPowerSeries
+variable {R : Type u} {S : Type v} [CommRing R] [CommRing S] (W : WeierstrassCurve R)
+variable {σ : Type*}
+
+theorem GlobalTheory.WeierstrassFormal.map_zsmul (φ : R →+* S) (n : ℤ) : PowerSeries.map φ (zSer W n) = zSer (W.map φ) n := by sorry

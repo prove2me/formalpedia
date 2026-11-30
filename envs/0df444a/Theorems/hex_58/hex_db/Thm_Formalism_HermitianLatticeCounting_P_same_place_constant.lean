@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_58.hex_db.Thm_Formalism_HermitianLatticeCounting_P_same_place_constant
+-- name    : Formalism.HermitianLatticeCounting.P.same_place_constant
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-25T11:41:51.032487+00:00
+-- url     : https://prove2.me/theorems/58dbd64a-766d-43db-a47e-ba227d3def05
+-- title:
+--   P: same place constant
+-- statement:
+--   The P construction uses the same place constant property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/FlagUnipotentLattices/MinkowskiFactorialBounds/IntegerGroupLocalParametrization.lean#L440-L448
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/FlagUnipotentLattices/MinkowskiFactorialBounds/IntegerGroupLocalParametrization.lean#L440-L448
+
+import Mathlib
+import Definitions.hex_05.hex_8c.Def_Formalism_FlagUnipotentLattices_LatticeDeterminantIndexSq
+import Definitions.hex_82.hex_fc.Def_Formalism_FlagUnipotentLattices_SignaturePreservingEntryNorms
+import Definitions.hex_40.hex_eb.Def_Formalism_FlagUnipotentLattices_MinkowskiFactorialBounds_IntegerGroupLocalParametrization
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Module NumberField nonZeroDivisors Finset
+noncomputable section
+open Formalism Formalism.HermitianLatticeCounting Formalism.HermitianLatticeCounting.P
+open Formalism.HermitianLatticeCounting.LocalIntegralStructure Formalism.HermitianLatticeCounting.P.IntegralityLocalGlobal
+set_option linter.all false
+
+theorem Formalism.HermitianLatticeCounting.P.same_place_constant : SamePlaceConst := by sorry

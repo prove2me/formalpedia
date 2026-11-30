@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_3d.hex_d7.Thm_P2M_GroundTheory_Heights__Heights_VarWirtinger_proof_e90c4ed59ddc
+-- name    : P2M_GroundTheory_Heights__Heights_VarWirtinger_proof_e90c4ed59ddc
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-29T12:18:13.176243+00:00
+-- url     : https://prove2.me/theorems/3dd783ee-ff12-5551-ba28-d407c3148cd9
+-- title:
+--   P2 M Ground Theory Heights  Heights Var Wirtinger proof e90c4ed59ddc: P2 M Ground Theory Heights  Heights Var Wirtinger proof e90c4ed59ddc
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Var Wirtinger proof e90c4ed59ddc construction uses the P2 M Ground Theory Heights  Heights Var Wirtinger proof e90c4ed59ddc property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PVarWirtinger.lean#L47-L263
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PVarWirtinger.lean#L47-L263
+
+import Mathlib
+import Definitions.hex_f0.hex_87.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StVarWirtinger
+import Definitions.hex_a1.hex_1b.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StDiscriminantSheetCover
+import Definitions.hex_09.hex_f6.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetComass
+import Definitions.hex_51.hex_d9.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetAreaCompare
+import Definitions.hex_24.hex_d5.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSheetImageAreaSet
+import Definitions.hex_fd.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNullSmaller
+import Definitions.hex_f2.hex_08.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PBadSetSmaller
+import Definitions.hex_70.hex_b1.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PVarWirtinger
+import Theorems.hex_26.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_AreaGraphBound_proof_3141fa364ca4
+import Theorems.hex_d0.hex_fa.Thm_P2M_GroundTheory_Heights__Heights_AreaGraphPartition_proof_c31322cd93c6
+import Theorems.hex_a6.hex_93.Thm_P2M_GroundTheory_Heights__Heights_AreaGraphPiece_proof_78929f66b0bb
+import Theorems.hex_a5.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_AreaGraph_proof_a2628c3abbdd
+import Theorems.hex_33.hex_c2.Thm_P2M_GroundTheory_Heights__Heights_CauchyBinet_proof_066722d63378
+import Theorems.hex_78.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_ComplexSets_BadSetSmaller_proof_2a2d0eb10d77
+import Theorems.hex_cc.hex_97.Thm_P2M_GroundTheory_Heights__Heights_FrameJacobianSum_proof_e6c28fac6da2
+import Theorems.hex_a8.hex_84.Thm_P2M_GroundTheory_Heights__Heights_GraphAreaHolomorphic_proof_d91937b5f060
+import Theorems.hex_e1.hex_63.Thm_P2M_GroundTheory_Heights__Heights_GraphJacContinuous_proof_b323438eeb5d
+import Theorems.hex_3a.hex_a0.Thm_P2M_GroundTheory_Heights__Heights_NullSmaller_proof_15fa22cfb07c
+import Theorems.hex_73.hex_4f.Thm_P2M_GroundTheory_Heights__Heights_ProjectionFormula_proof_7125d6e08770
+import Theorems.hex_c7.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_SheetAreaCompare_proof_7fe9fae1c792
+import Theorems.hex_c5.hex_96.Thm_P2M_GroundTheory_Heights__Heights_SheetComass_proof_69d840e2ed25
+import Theorems.hex_5e.hex_ed.Thm_P2M_GroundTheory_Heights__Heights_SheetImageAreaSet_proof_c8825fc71a8d
+import Theorems.hex_97.hex_65.Thm_P2M_GroundTheory_Heights__Heights_SheetSumMeasurable_proof_de88497bcca1
+import Theorems.hex_18.hex_84.Thm_P2M_GroundTheory_Heights__Heights_TubeFormCompare_proof_7cb0acb45373
+import Theorems.hex_81.hex_52.Thm_P2M_GroundTheory_Heights__Heights_ZeroLocusDimH_proof_0dafe800e45e
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+open MvPolynomial MeasureTheory Filter Topology Matrix ComplexSets ReciprocityTheory.AnForm
+open scoped ENNReal ComplexOrder
+noncomputable section
+open VarWirtinger
+
+theorem P2M_GroundTheory_Heights__Heights_VarWirtinger_proof_e90c4ed59ddc (hDSC : DiscriminantSheetCover.Statement) (hMF : MassFinite.Statement) :
+    VarWirtinger.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«VarWirtinger».«proof» := P2M_GroundTheory_Heights__Heights_VarWirtinger_proof_e90c4ed59ddc

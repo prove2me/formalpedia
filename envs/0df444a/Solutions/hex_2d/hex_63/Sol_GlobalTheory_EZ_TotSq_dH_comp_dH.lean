@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GlobalTheory.EZ.TotSq.dH_comp_dH
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-29T19:37:52.326013+00:00
+-- url     : https://prove2.me/submissions/ebdd0212-7f7e-45a4-839f-3c0e1fdfc68e
+
+import Mathlib
+import Definitions.hex_13.hex_71.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTotalBiChains
+import Definitions.hex_60.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DTCompDT
+import Theorems.hex_f2.hex_ba.Thm_GlobalTheory_EZ_TotSq_bop_comp
+import Theorems.hex_22.hex_a2.Thm_GlobalTheory_EZ_TotSq_alt_double_sum
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits Opposite AlgebraicTopology GlobalTheory.EZ
+noncomputable section
+open GlobalTheory GlobalTheory.EZ GlobalTheory.EZ.TotSq
+namespace GlobalTheory.EZ.TotSq
+theorem _root_.solution (a b x y c d : ℕ) : dH a b x y ≫ dH x y c d = 0 := by
+  unfold dH
+  by_cases h1 : a = x + 1 ∧ b = y
+  · by_cases h2 : x = c + 1 ∧ y = d
+    · obtain ⟨rfl, rfl⟩ := h1
+      obtain ⟨rfl, rfl⟩ := h2
+      rw [if_pos ⟨rfl, rfl⟩, if_pos ⟨rfl, rfl⟩, Preadditive.sum_comp]
+      simp only [Preadditive.comp_sum, Preadditive.zsmul_comp, Preadditive.comp_zsmul, bop_comp, smul_smul]
+      have := alt_double_sum c (fun α => bop α (idc b b ≫ idc b b))
+      simpa only [mul_comm] using this
+    · rw [if_neg h2, comp_zero]
+  · rw [if_neg h1, zero_comp]
+end GlobalTheory.EZ.TotSq

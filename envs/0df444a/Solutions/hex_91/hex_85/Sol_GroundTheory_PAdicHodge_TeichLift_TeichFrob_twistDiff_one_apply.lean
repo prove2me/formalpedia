@@ -1,0 +1,50 @@
+-- Prove2me | solution 1 for GroundTheory.PAdicHodge.TeichLift.TeichFrob.twistDiff_one_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-29T07:53:31.737465+00:00
+-- url     : https://prove2.me/submissions/82ddd894-1c55-4cff-811c-d79466792ec3
+
+import Mathlib
+import Definitions.hex_31.hex_0f.Def_GroundTheory_PAdicHodge_ExtRobbaEigen
+import Definitions.hex_a5.hex_8c.Def_GroundTheory_PAdicHodge_WAFracGlue
+import Theorems.hex_62.hex_ab.Thm_GroundTheory_PAdicHodge_Robba_coeff_single
+import Theorems.hex_c4.hex_28.Thm_GroundTheory_PAdicHodge_Robba_single_zero_one
+import Theorems.hex_5b.hex_4e.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_SeqCauchy_twistFrob
+import Theorems.hex_83.hex_4f.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_coe_powRad
+import Theorems.hex_f2.hex_17.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_coe_powRadRoot
+import Theorems.hex_f1.hex_68.Thm_GroundTheory_PAdicHodge_TeichLift_coeff_ofCoeff
+import Theorems.hex_cc.hex_81.Thm_GroundTheory_PAdicHodge_TeichLift_coeff_zero_elem
+import Theorems.hex_8a.hex_9e.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_coeff___mul_zero_c24e500c7aa0
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GroundTheory.PAdicHodge.Robba.coeff_single
+attribute [local simp] GroundTheory.PAdicHodge.Robba.single_zero_one
+attribute [local simp] GroundTheory.PAdicHodge.TeichLift.TeichFrob.coe_powRad
+attribute [local simp] GroundTheory.PAdicHodge.TeichLift.TeichFrob.coe_powRadRoot
+attribute [local simp] GroundTheory.PAdicHodge.TeichLift.coeff_ofCoeff
+attribute [local simp] GroundTheory.PAdicHodge.TeichLift.coeff_zero_elem
+attribute [local simp] P2M_GroundTheory_PAdicHodge_TeichLift_coeff___mul_zero_c24e500c7aa0
+
+
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+open GroundTheory GroundTheory.PAdicHodge
+open Laurent Filter Topology UniformSpace
+open GroundTheory.PAdicHodge.TeichLift
+variable {p : ℕ} [hp : Fact p.Prime] {L : Type*} [NontriviallyNormedField L] [IsUltrametricDist L]
+  [CharP L p] [PerfectRing L p] {Γ : Type*} [CommRing Γ] {T : TeichLift p L Γ}
+open GroundTheory.PAdicHodge.TeichLift.TeichFrob
+variable {F : T.TeichFrob} {n : ℕ}
+namespace GroundTheory.PAdicHodge.TeichLift.TeichFrob
+theorem _root_.solution {ρ : Set.Ioo (0 : ℝ) 1} (N : ℕ) (w : Fin 1 → T.RobbaExt ρ) :
+    twistDiff (F := F) (1 : Matrix (Fin 1) (Fin 1) (T.RobbaExt ρ)) N w 0 =
+      T.piInvE (F.powRadius ρ) ^ N * F.extFrob ρ (w 0) - T.res (F.powRadius_le_self ρ) (w 0) := by
+  simp [twistDiff, twistFrob, Matrix.one_apply]
+end GroundTheory.PAdicHodge.TeichLift.TeichFrob

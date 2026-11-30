@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_92.hex_46.Thm_GlobalTheory_KeyOriginBCMaps_psi_comp_phi
+-- name    : GlobalTheory.KeyOriginBCMaps.psi_comp_phi
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-29T19:21:12.842804+00:00
+-- url     : https://prove2.me/theorems/92469b21-0aba-5c92-a9ff-08cacf88683a
+-- title:
+--   Key Origin BCMaps: psi comp phi
+-- statement:
+--   The Key Origin BCMaps construction uses the psi comp phi property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsClosureBaseChangeMapsAndRetraction.lean#L295-L305
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsClosureBaseChangeMapsAndRetraction.lean#L295-L305
+
+import Mathlib
+import Definitions.hex_34.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComapMaximalIdealEqOrigin
+import Definitions.hex_6c.hex_53.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsClosureBaseChangeMapsAndRetraction
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open IsLocalRing Polynomial
+open scoped TensorProduct
+open GlobalTheory.LocAcyc GlobalTheory.KeyOriginNoeth GlobalTheory.KeyOriginBC
+noncomputable section
+open GlobalTheory GlobalTheory.KeyOriginBCMaps
+attribute [local instance] closureAlg
+variable {A R A₁ R₁ : Type} [CommRing A] [IsDomain A] [CommRing R] [Algebra A R]
+  [CommRing A₁] [IsDomain A₁] [CommRing R₁] [Algebra A₁ R₁] {f : A →+* A₁}
+  {κ : R →+* R₁} {β : GenFib A R →+* GenFib A₁ R₁}
+  {DA : Type} [CommRing DA] [Algebra (GenFib A R) DA] [Algebra.IsIntegral (GenFib A R) DA]
+  {S : Type} [CommRing S] [Algebra R₁ S] [Algebra R S] [Algebra R₁ (BC β DA)]
+
+theorem GlobalTheory.KeyOriginBCMaps.psi_comp_phi (hf : Function.Injective f) (hκ : κ.comp (algebraMap A R) = (algebraMap A₁ R₁).comp f)
+    (hRS : algebraMap R S = (algebraMap R₁ S).comp κ)
+    (hβ : β.comp (algebraMap R (GenFib A R)) = (algebraMap R₁ (GenFib A₁ R₁)).comp κ)
+    (hD : algebraMap R₁ (BC β DA) = baseHom A₁ R₁ (BC β DA)) :
+    (psi S hf hκ hRS hβ hD).comp (phi hRS hβ hD) = IsScalarTower.toAlgHom S _ _ := by sorry

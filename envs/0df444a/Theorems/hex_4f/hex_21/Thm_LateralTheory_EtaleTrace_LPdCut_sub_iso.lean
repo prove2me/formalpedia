@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_4f.hex_21.Thm_LateralTheory_EtaleTrace_LPdCut_sub_iso
+-- name    : LateralTheory.EtaleTrace.LPdCut.sub_iso
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-29T19:35:02.945691+00:00
+-- url     : https://prove2.me/theorems/4f21d420-21f5-5eb8-b2e9-5735e34887cc
+-- title:
+--   LPd Cut: sub iso
+-- statement:
+--   The LPd Cut construction uses the sub iso property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/EtaleTrace/LPdCut.lean#L64-L68
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/EtaleTrace/LPdCut.lean#L64-L68
+
+import Definitions.hex_70.hex_a1.Def_Development_EtaleCohomology_EtaleTrace_LadicH0LocallyConstant
+import Definitions.hex_ef.hex_35.Def_Development_EtaleCohomology_KummerTheory_InjSlice
+import Definitions.hex_d4.hex_76.Def_Development_EtaleCohomology_EtaleSheaves_LeafTwistPf
+import Definitions.hex_34.hex_77.Def_Development_EtaleCohomology_EtaleTrace_LPdCut
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry GlobalTheory.EtC
+attribute [local instance] MvPolynomial.gradedAlgebra
+open LateralTheory LateralTheory.EtaleTrace LateralTheory.EtaleTrace.LPdCut
+
+theorem LateralTheory.EtaleTrace.LPdCut.sub_iso {R : Type} [CommRing R] {X Y : Scheme.{0}} (a : X ⟶ Y) [IsIso a] (F : Shv R) (n : ℤ)
+    [h : Subsingleton (H R (sch.obj Y) F n)] : Subsingleton (H R (sch.obj X) F n) := by sorry

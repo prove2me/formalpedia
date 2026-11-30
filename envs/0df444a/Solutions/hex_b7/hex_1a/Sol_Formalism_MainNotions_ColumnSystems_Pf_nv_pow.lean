@@ -1,0 +1,26 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.ColumnSystems.Pf.nv_pow
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-28T19:08:13.003944+00:00
+-- url     : https://prove2.me/submissions/488842ad-358e-42bc-9882-398e1546dc0c
+
+import Definitions.hex_c1.hex_80.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_LettersAtUpdate
+import Definitions.hex_15.hex_47.Def_Formalism_SharpRestriction_GrowthBounds_CoarseMultiplicity_ChainEmbInj
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.ColumnSystems Formalism.MainNotions.ColumnSystems.Pf
+open Formalism.MainNotions.G MvPolynomial Formalism.MainNotions.G.GLWeightTheory Formalism.MainNotions.CovariantDegrees
+variable {K σ : Type} [Field K]
+namespace Formalism.MainNotions.ColumnSystems.Pf
+theorem _root_.solution {v : σ} {F : MvPolynomial σ K} (h1 : v ∉ F.vars) (n : ℕ) : v ∉ (F ^ n).vars := by
+  intro h
+  exact h1 (MvPolynomial.vars_pow F n h)
+end Formalism.MainNotions.ColumnSystems.Pf

@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_f0.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BreuilKisinPartCOfPartAPartBFiniteLevel
+-- name    : Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BreuilKisinPartCOfPartAPartBFiniteLevel
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-11-28T16:01:57.529187+00:00
+-- url     : https://prove2.me/theorems/f06b9c8a-ad10-5e82-a033-0bb2bdedceae
+-- title:
+--   Breuil Kisin Part COf Part APart BFinite Level
+-- statement:
+--   Definitions and structural lemmas for Breuil Kisin Part COf Part APart BFinite Level, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/BreuilKisinPartCOfPartAPartBFiniteLevel.lean
+
+import Mathlib
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_ab.hex_b9.Def_Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied
+import Definitions.hex_5e.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation
+import Definitions.hex_5c.hex_d0.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocCoh
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_e3.hex_bb.Def_Formalism_SharpRestriction_LevelLetterCocycles_RamificationTwoAndConjugationAtQAndD
+import Definitions.hex_6a.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticeDualCyclotomicStatement
+import Definitions.hex_55.hex_73.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IoLMk
+import Definitions.hex_10.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemBlochKatoQuotientPowIffReductionStatement
+import Definitions.hex_f3.hex_01.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticeReductionModPowMemLocConstCocyclesStatement
+import Definitions.hex_4d.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticeDivisibleCoboundariesLeLocConstCocyclesAlStatement
+import Definitions.hex_9d.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LatticeQuotientToDivisibleQuotientMemCocyclesStatement
+import Definitions.hex_cc.hex_75.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BlochKatoQuotientOfDivisibleImageMemStatement
+import Definitions.hex_ae.hex_be.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CupDivisibleImageCoboundaryIffFiniteLevelStatement
+import Definitions.hex_5c.hex_94.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteLevelCupSwapCoboundaryIffStatement
+import Definitions.hex_2a.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BlochKatoReductionsOrthogonalModPowStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations Formalism.MainNotions.N TensorProduct Module
+namespace GlobalTheory.BKFinLevel
+end GlobalTheory.BKFinLevel
+
+

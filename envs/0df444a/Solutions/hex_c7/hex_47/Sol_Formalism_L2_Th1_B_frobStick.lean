@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.L2.Th1.B.frobStick
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T19:45:10.683799+00:00
+-- url     : https://prove2.me/submissions/b694fe7a-d4af-40d4-991d-d0415e0c2876
+
+import Definitions.hex_13.hex_46.Def_Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_BridgeTwoMore
+import Definitions.hex_70.hex_c2.Def_Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_FinalC
+import Definitions.hex_bc.hex_f6.Def_Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_LogarithmicSubstitution_XTwoDvdOfRestrictThirdZero
+import Definitions.hex_22.hex_3a.Def_Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_LogarithmicSubstitution_Wp3ApplyEqSqMulSubSqMul
+import Definitions.hex_2d.hex_03.Def_Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_LogarithmicSubstitution_RealAdelicInertTransportTypeFormsEqAlt
+import Definitions.hex_8e.hex_e6.Def_Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_LogarithmicSubstitution_ConstantCoeffLawWithInverseThree
+import Definitions.hex_bd.hex_20.Def_Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_LogarithmicSubstitution_FirstLevelOfThreeVarParallelogram
+import Definitions.hex_52.hex_ac.Def_Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_CurveCocycleIntegralAllResidues
+import Definitions.hex_df.hex_89.Def_Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_FinalD
+import Theorems.hex_fc.hex_bb.Thm_Formalism_L2_Th1_B_frobStickLog
+import Theorems.hex_3a.hex_29.Thm_Formalism_L2_Th1_A_bridgeCurve
+import Theorems.hex_76.hex_99.Thm_Formalism_L2_Th1_A_bridgeCurve3
+import Theorems.hex_f7.hex_51.Thm_Formalism_L2_Th1_A_bridgeLaw
+import Theorems.hex_06.hex_19.Thm_Formalism_L2_Th1_A_bridgeWp
+import Theorems.hex_05.hex_29.Thm_Formalism_L2_Th1_B_Fs_FrobStick_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.Th1 Formalism.L2.Th1.B
+open Formalism.L2.Th1.A (bridgeWp bridgeLaw bridgeCurve bridgeCurve3)
+namespace Formalism.L2.Th1.B
+theorem _root_.solution : FrobStick := Fs.FrobStick_of frobStickLog
+end Formalism.L2.Th1.B

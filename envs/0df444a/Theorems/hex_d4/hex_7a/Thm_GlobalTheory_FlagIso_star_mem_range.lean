@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_d4.hex_7a.Thm_GlobalTheory_FlagIso_star_mem_range
+-- name    : GlobalTheory.FlagIso.star_mem_range
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-28T23:16:59.043268+00:00
+-- url     : https://prove2.me/theorems/d47aa5f5-d05c-5bd6-b980-d1da82e4f23e
+-- title:
+--   Flag Iso: star mem range
+-- statement:
+--   The Flag Iso construction uses the star mem range property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/CanonicalLatticeFlagIsotropicSelfDual.lean#L101-L104
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/CanonicalLatticeFlagIsotropicSelfDual.lean#L101-L104
+
+import Mathlib
+import Definitions.hex_c1.hex_1f.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_LayerProd
+import Definitions.hex_92.hex_96.Def_Formalism_HarderNarasimhan_ShiftInvariance
+import Definitions.hex_38.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_AutPointLatticeIntersectionSelfDualPropertiesStatement
+import Definitions.hex_e4.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_CanonicalLatticeFiltrationSizePropertiesStatement
+import Definitions.hex_a1.hex_6d.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_OrthogonalCanonicalFiltrationStepsAutPointStatement
+import Definitions.hex_78.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_CanonicalLatticeFlagIsotropicSelfDual
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_00.hex_03.Thm_GlobalTheory_Count_PerpStep_star_mem_range
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.Count Formalism.MainNotions.S Formalism.HN Formalism.REAL Matrix NumberField MeasureTheory Finset
+noncomputable section
+open GlobalTheory GlobalTheory.FlagIso
+
+theorem GlobalTheory.FlagIso.star_mem_range {E : Type} [Field E] [StarRing E] {a : E}
+    (h : a ∈ (algebraMap (𝓞 E) E).range) : star a ∈ (algebraMap (𝓞 E) E).range := by sorry

@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Hodge.Prism.cof_P
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-27T08:26:02.469923+00:00
+-- url     : https://prove2.me/submissions/f6337d58-2465-4fa4-97b2-c210f0f95d0c
+
+import Mathlib
+import Definitions.hex_7e.hex_2c.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_HodgeWedgeFields_H1CommutesBaseChange
+import Definitions.hex_01.hex_62.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HtpyStOfCxSt
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TensorProduct Opposite MonoidalCategory CartesianMonoidalCategory MonObj
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.CatCoh GlobalTheory.Cris GlobalTheory.CechDR MainStatements.Hodge
+open Simplicial
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Hodge GlobalTheory.CompanionTheory.Hodge.Prism
+variable {R : Type} [CommRing R] {D : Type} [Category.{0} D] (G : D ⥤ CommAlgCat.{0} R)
+namespace GlobalTheory.CompanionTheory.Hodge.Prism
+theorem _root_.solution {k n : ℕ} (a : ⦋k⦌ ⟶ ⦋n⦌) (l : Fin (k + 1) →o Bool) (i : Fin (n + 2)) (f : Cn (Cyl G) k) :
+    cof G n i (P G a l f) = P G (a ≫ SimplexCategory.δ i) l f := by
+  funext c
+  refine (mp_comp G _ _ _).symm.trans ?_
+  exact congrArg (fun t ↦ mp G t _) ((c.map_comp _ _).symm.trans (congrArg c.map (Subsingleton.elim _ _)))
+end GlobalTheory.CompanionTheory.Hodge.Prism

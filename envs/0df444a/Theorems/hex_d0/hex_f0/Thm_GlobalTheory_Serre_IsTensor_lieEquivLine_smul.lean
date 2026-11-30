@@ -1,0 +1,52 @@
+-- Prove2me | Theorems.hex_d0.hex_f0.Thm_GlobalTheory_Serre_IsTensor_lieEquivLine_smul
+-- name    : GlobalTheory.Serre.IsTensor.lieEquivLine_smul
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-29T01:51:38.031171+00:00
+-- url     : https://prove2.me/theorems/d0f07921-d85e-5609-ba85-82193637a97b
+-- title:
+--   Is Tensor: lie Equiv Line smul
+-- statement:
+--   The Is Tensor construction uses the lie Equiv Line smul property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/HomLieEquivScalarTmul.lean#L371-L379
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/HomLieEquivScalarTmul.lean#L371-L379
+
+import Mathlib
+import Definitions.hex_7d.hex_76.Def_Development_AbelianVarietyTheory_Definitions_ShimuraVarieties_PowObjGeometricallyConnected
+import Definitions.hex_5c.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_LeftEqIffLieVecSmul
+import Definitions.hex_f2.hex_19.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective
+import Definitions.hex_6b.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsPushEquiv
+import Definitions.hex_e1.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedRingOfIntegers
+import Definitions.hex_d4.hex_86.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsLieBasis
+import Definitions.hex_bb.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_HomLieEquivScalarTmul
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory
+  CartesianMonoidalCategory MonObj TensorProduct
+open scoped CategoryTheory.Obj
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor hiding epsScale
+open GlobalTheory.GrpTangent
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.Serre
+variable {R : Type} [CommRing R] {O O' : Type} [CommRing O] [CommRing O']
+  {G H : Over (Sp R)} [GrpObj G] [GrpObj H] [IsCommMonObj G] [IsCommMonObj H]
+open GlobalTheory.Serre.IsTensor
+variable {a : OAct O G} {b : OAct O H} {M : Type} [AddCommGroup M] [Module O M]
+  (h : IsTensor H b G a M) [Algebra O R]
+variable [Algebra O O'] [Module O' M] [IsScalarTower O O' M]
+
+theorem GlobalTheory.Serre.IsTensor.lieEquivLine_smul {v : epsR R ⟶ G} (hv : IsLieBasis ![v])
+    (hτ : ∀ x, (v ≫ a.act x).left = spMap (epsScaleR (algebraMap O R x)) ≫ v.left) (x : O')
+    (z : R ⊗[O] M) :
+    h.lieEquivLine (h.algAct O') hv hτ ((Algebra.lsmul O O M x).lTensor R z) =
+      x • h.lieEquivLine (h.algAct O') hv hτ z := by sorry

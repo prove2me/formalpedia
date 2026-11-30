@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.L2.Th1.D.tilInvariantL
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T08:56:01.991894+00:00
+-- url     : https://prove2.me/submissions/2f2774fc-7a49-425e-bf91-e407dbb4d040
+
+import Definitions.hex_b1.hex_c1.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_ExponentialSpecification
+import Definitions.hex_0f.hex_7a.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_IpNormPowSubPowLe
+import Definitions.hex_56.hex_84.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_EqZeroOfPowEqOne
+import Definitions.hex_da.hex_2b.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_SubstFirstCoboundaryThree
+import Definitions.hex_2a.hex_91.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_SubstZeroOfConstantCoeff
+import Definitions.hex_d6.hex_d9.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_BiextensionHypothesesOfConditions
+import Definitions.hex_59.hex_07.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_TilInvariantLOf
+import Definitions.hex_1b.hex_07.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_FirstMomentIdempotentLaw
+import Definitions.hex_2e.hex_24.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_BiextensionOfExpSpec
+import Definitions.hex_2c.hex_3f.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_AtVariableArtinHasseEqOneLog
+import Definitions.hex_49.hex_60.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_BiextensionHypothesesOfLevelOne
+import Theorems.hex_56.hex_04.Thm_Formalism_L2_Th1_D_frobSq
+import Theorems.hex_f0.hex_9f.Thm_Formalism_L2_Th1_D_ipClosure
+import Theorems.hex_1a.hex_57.Thm_Formalism_L2_Th1_D_teichSigma
+import Theorems.hex_70.hex_7c.Thm_Formalism_L2_Th1_D_shiftIP
+import Theorems.hex_a6.hex_72.Thm_Formalism_L2_Th1_D_substTil
+import Theorems.hex_80.hex_48.Thm_Formalism_L2_Th1_D_pairRules
+import Theorems.hex_7f.hex_4c.Thm_Formalism_L2_Th1_D_torusTil
+import Theorems.hex_10.hex_43.Thm_Formalism_L2_Th1_D_dualExpand
+import Theorems.hex_73.hex_81.Thm_Formalism_L2_Th1_D_TilInvariantL_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.Th1 Formalism.L2.Th1.D
+namespace Formalism.L2.Th1.D
+theorem _root_.solution : TilInvariantL := TilInvariantL_of pairRules substTil torusTil teichSigma shiftIP ipClosure dualExpand frobSq
+end Formalism.L2.Th1.D

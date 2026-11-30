@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for PI.SqPairLocal.sqPairLocal_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T18:22:41.476618+00:00
+-- url     : https://prove2.me/submissions/4679853a-713c-4803-9090-8d47b99a8ac0
+
+import Mathlib
+import Definitions.hex_77.hex_66.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_SqPairLocalOfSteps
+import Definitions.hex_b2.hex_7b.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_MemFixSub
+import Definitions.hex_de.hex_15.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_ExistsDenFg
+import Definitions.hex_26.hex_0a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_IsUnitIffSub
+import Definitions.hex_b2.hex_c1.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_ExistsConjugationFixedUniformizer
+import Definitions.hex_b6.hex_42.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_DetectIdeal
+import Definitions.hex_38.hex_b2.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_IsUnimodularOfIsSDG
+import Definitions.hex_e8.hex_9a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_DivAtOneOfInt
+import Definitions.hex_1c.hex_23.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_IsMaximalComapCj
+import Definitions.hex_2d.hex_5c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_SplitPlaceOf
+import Definitions.hex_10.hex_a0.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_Imports
+import Definitions.hex_be.hex_2f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_SqPairLocalOf
+import Theorems.hex_ec.hex_a8.Thm_PI_SqPairLocal_modelEx
+import Theorems.hex_3a.hex_04.Thm_PI_SqPairLocal_dict
+import Theorems.hex_94.hex_51.Thm_PI_SqPairLocal_glue_of
+import Theorems.hex_ed.hex_48.Thm_PI_SqPairLocal_inertAsm
+import Theorems.hex_13.hex_10.Thm_PI_SqPairLocal_intMul
+import Theorems.hex_2c.hex_72.Thm_PI_SqPairLocal_locGlob
+import Theorems.hex_59.hex_7d.Thm_PI_SqPairLocal_locMat
+import Theorems.hex_5c.hex_d8.Thm_PI_SqPairLocal_powLoc
+import Theorems.hex_f2.hex_b2.Thm_PI_SqPairLocal_splitPlace_of
+import Theorems.hex_6d.hex_28.Thm_PI_SqPairLocal_sqPairLocal_of_steps
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PI PI.SqPairLocal
+namespace PI.SqPairLocal
+theorem _root_.solution (h : PI.SqPair.LocCartanPair) : PI.SqPair.PLocalAll :=
+  sqPairLocal_of_steps h locGlob intMul (glue_of powLoc) (splitPlace_of powLoc) inertAsm modelEx dict locMat
+    powLoc
+end PI.SqPairLocal

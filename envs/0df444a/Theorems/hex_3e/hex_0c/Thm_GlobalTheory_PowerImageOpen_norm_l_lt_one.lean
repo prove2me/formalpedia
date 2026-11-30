@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_3e.hex_0c.Thm_GlobalTheory_PowerImageOpen_norm_l_lt_one
+-- name    : GlobalTheory.PowerImageOpen.norm_l_lt_one
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-28T04:31:36.348057+00:00
+-- url     : https://prove2.me/theorems/3e0ccfb1-df73-425c-892b-13b5bdbddfa1
+-- title:
+--   Power Image Open: norm l lt one
+-- statement:
+--   The Power Image Open construction uses the norm l lt one property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IntegralOfBounded.lean#L56-L56
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IntegralOfBounded.lean#L56-L56
+
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_b8.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_DataNLoc
+import Definitions.hex_5e.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation
+import Definitions.hex_5c.hex_d0.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocCoh
+import Definitions.hex_91.hex_c3.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_HeightTheory_FiniteAlgebraLocalCompletion
+import Definitions.hex_a2.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IntegralOfBounded
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Topology Filter
+open GlobalTheory GlobalTheory.PowerImageOpen
+variable {l : ℕ} [Fact l.Prime] {LL : Type} [Field LL] [Algebra ℚ_[l] LL] [TopologicalSpace LL]
+  {O : Type} [CommRing O] [Algebra O LL]
+
+theorem GlobalTheory.PowerImageOpen.norm_l_lt_one : ‖(l : ℚ_[l])‖ < 1 := by sorry

@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_bc.hex_fc.Thm_GlobalTheory_CompanionTheory_AdmFL_mem_fixed_iff
+-- name    : GlobalTheory.CompanionTheory.AdmFL.mem_fixed_iff
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-28T13:58:45.605971+00:00
+-- url     : https://prove2.me/theorems/bcfc8888-137e-57f0-be29-e9dbeff46dbb
+-- title:
+--   Adm FL: mem fixed iff
+-- statement:
+--   The Adm FL construction uses the mem fixed iff property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/AdmissibleOfFiniteLengthSubquotients.lean#L16-L20
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/AdmissibleOfFiniteLengthSubquotients.lean#L16-L20
+
+import Mathlib
+import Definitions.hex_50.hex_b9.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsSubquotientDetRepParInd
+import Definitions.hex_1d.hex_21.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IwahoriProjSurjective
+import Definitions.hex_84.hex_5e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_NontrivialOfIrreducible
+import Definitions.hex_e7.hex_13.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AdmissibleOfFiniteLengthSubquotients
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.PRep GlobalTheory.SmGL
+open scoped TensorProduct Topology
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.AdmFL
+variable {G X Y Z : Type} [Group G] [AddCommGroup X] [Module ℂ X] [AddCommGroup Y] [Module ℂ Y]
+  [AddCommGroup Z] [Module ℂ Z]
+
+theorem GlobalTheory.CompanionTheory.AdmFL.mem_fixed_iff {α : Representation ℂ G X} {K : Subgroup G} {x : X} :
+    x ∈ fixed α K ↔ ∀ g ∈ K, α g x = x := by sorry

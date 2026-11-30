@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_45.hex_f6.Thm_GlobalTheory_GaussGauge_polyDeriv_exp_mul_dir
+-- name    : GlobalTheory.GaussGauge.polyDeriv_exp_mul_dir
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-11-27T19:47:48.308037+00:00
+-- url     : https://prove2.me/theorems/45f6c96c-4fd6-4ea0-aa21-93d0b5c519ba
+-- title:
+--   Gauss Gauge: poly Deriv exp mul dir
+-- statement:
+--   The Gauss Gauge construction uses the poly Deriv exp mul dir property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/PolyDerivVanishesOfTranslationInvariance.lean#L123-L147
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/CuspFormEvaluations/PolyDerivVanishesOfTranslationInvariance.lean#L123-L147
+
+import Mathlib
+import Definitions.hex_d7.hex_66.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchyStatement
+import Definitions.hex_74.hex_dc.Def_Development_AbelianVarietyTheory_Definitions_ThetaValues_MemAnalyticAtZeroOfEventuallyDifferentiableAt
+import Definitions.hex_8e.hex_e5.Def_Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsWeightedHomogeneousOfMemOrbitSpan
+import Definitions.hex_a9.hex_92.Def_Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_PolyDerivVanishesOfTranslationInvariance
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Filter Topology
+open ReciprocityTheory.ChartRestriction.G.I2 (polyDeriv)
+open GlobalTheory GlobalTheory.GaussGauge
+variable {σ : Type*} [Fintype σ] {W : Type*} [NormedAddCommGroup W] [NormedSpace ℂ W]
+
+theorem GlobalTheory.GaussGauge.polyDeriv_exp_mul_dir (P : MvPolynomial σ ℂ) (β : σ → σ → ℂ)
+    (hP : ∑ s, ∑ t, β s t • MvPolynomial.pderiv s (MvPolynomial.pderiv t P) = 0)
+    (u : σ → W) {B G : W → ℂ} (hBa : AnalyticAt ℂ B 0)
+    (hB : ∀ z : σ → ℂ, B (∑ i, z i • u i) = ∑ s, ∑ t, β s t * z s * z t)
+    (hG : AnalyticAt ℂ G 0) :
+    polyDeriv P u (fun w => Complex.exp (B w) * G w) 0 = polyDeriv P u G 0 := by sorry

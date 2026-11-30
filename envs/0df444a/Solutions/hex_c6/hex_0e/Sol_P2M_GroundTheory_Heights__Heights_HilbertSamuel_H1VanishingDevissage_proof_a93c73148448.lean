@@ -1,0 +1,188 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_HilbertSamuel_H1VanishingDevissage_proof_a93c73148448
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-29T12:03:45.136355+00:00
+-- url     : https://prove2.me/submissions/f91a55fb-c7d2-470d-afd8-e9eac9c4bbf5
+
+import Mathlib
+import Definitions.hex_24.hex_83.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ImportsTail
+import Definitions.hex_4a.hex_41.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PQuotPartGraded
+import Definitions.hex_9c.hex_4c.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_H1VanishGeneratedOfLocalizedSubsingleton
+import Definitions.hex_a1.hex_b8.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_CechHcSubsingletonOfBij
+import Theorems.hex_2f.hex_6c.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_H1VanishingDevissage_cechHc_shift_iff_140f587cad69
+import Theorems.hex_63.hex_6d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_H1VanishingDevissage_isMGraded_shift_8de855010c1d
+import Theorems.hex_9d.hex_e5.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_H1VanishingDevissage_cechHc_subsingleton_of_bij_c8c458268456
+import Theorems.hex_18.hex_12.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_ext
+import Theorems.hex_31.hex_a8.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_add
+import Theorems.hex_44.hex_64.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_mkSection
+import Theorems.hex_91.hex_33.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_neg
+import Theorems.hex_13.hex_f9.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_sub
+import Theorems.hex_69.hex_95.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_zero
+import Theorems.hex_b1.hex_db.Thm_P2M_GroundTheory_Heights__Heights_CP_liftCLM_apply_9967eb0e0ab3
+import Theorems.hex_d4.hex_c2.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_H1GenerationDevissage_proof_680543fabc4b
+import Theorems.hex_c8.hex_1a.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_one_661faae583ac
+import Theorems.hex_51.hex_30.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_zero_4f3b615e7508
+import Theorems.hex_97.hex_22.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_QuotPartGraded_proof_5074117096db
+import Theorems.hex_c7.hex_60.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_h1_vanish_generated_of_localized_subsingleton_ba7e604619d4
+import Theorems.hex_33.hex_37.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_loc_subsingleton_of_kill_b025ae05f975
+import Theorems.hex_46.hex_2d.Thm_ReciprocityTheory_AnForm_M_ima_apply
+import Theorems.hex_6b.hex_e7.Thm_ReciprocityTheory_AnForm_M_rea_apply
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_add
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_mkSection
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_neg
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_sub
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_zero
+attribute [local simp] P2M_GroundTheory_Heights__Heights_CP_liftCLM_apply_9967eb0e0ab3
+attribute [local simp] P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_one_661faae583ac
+attribute [local simp] P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_zero_4f3b615e7508
+attribute [local simp] ReciprocityTheory.AnForm.M.ima_apply
+attribute [local simp] ReciprocityTheory.AnForm.M.rea_apply
+
+
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.HilbertSamuel
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.AI.I1 ReciprocityTheory.ChartRestriction.G.ArakelovGeometry
+noncomputable section
+namespace GroundTheory.Heights₂.Heights.HilbertSamuel
+namespace H1VanishingDevissage
+theorem _root_.solution (hPF : KH.PrimeFiltStatement) (hSES : KH.CechSESStatement)
+    (hGQ : GradedSubquot.Statement) : H1VanishingDevissage.Statement := by
+  intro S _ K _ _ ι _ _ V N hS hP M _ _ _ _ 𝓜 hfin hgr hV e
+  obtain ⟨r, m, c, 𝔭, hm, h𝔭, hcol, hspan⟩ := hPF S K ι M 𝓜 hS hfin hgr
+  let G : ℕ → Set M := fun j => m '' {l | (l : ℕ) < j}
+  let F : ℕ → Submodule (MRingOver S ι) M := fun j => Submodule.span _ (G j)
+  have hGh : ∀ j, ∀ x ∈ G j, ∃ c', x ∈ 𝓜 c' := by
+    rintro j _ ⟨l, -, rfl⟩
+    exact ⟨c l, hm l⟩
+  have hFmono : ∀ {i j : ℕ}, i ≤ j → F i ≤ F j := fun hij =>
+    Submodule.span_mono (Set.image_mono fun l (hl : (l : ℕ) < _) => lt_of_lt_of_le hl hij)
+  have hgrF : ∀ j, KH.IsMGraded S ι (subGrading 𝓜 (F j)) := fun j =>
+    (hGQ S K ι M 𝓜 (G j) (G j) hgr (hGh j) (hGh j) le_rfl).1
+  have key : ∀ j ≤ r, ∃ c₁ : ℕ, ∀ n : ℕ, c₁ ≤ n →
+      Subsingleton (KH.cechHc ι (subGrading 𝓜 (F j)) (e + n • N) 1) := by
+    intro j
+    induction j with
+    | zero =>
+      intro _
+      have hF0 : F 0 = ⊥ := by simp [F, G]
+      refine ⟨0, fun n _ => (h1_vanish_generated_of_localized_subsingleton
+        (fun _ _ => loc_subsingleton_of_kill (Submonoid.one_mem _) fun y => ?_) _ _).1⟩
+      rw [one_smul]
+      have hy : (y : M) ∈ (⊥ : Submodule (MRingOver S ι) M) := by
+        rw [← hF0]
+        exact y.2
+      exact Submodule.coe_eq_zero.mp ((Submodule.mem_bot _).1 hy)
+    | succ j ih =>
+      intro hj
+      obtain ⟨c₀, hc₀⟩ := ih (Nat.le_of_succ_le hj)
+      let l : Fin r := ⟨j, hj⟩
+      let L : Submodule (MRingOver S ι) (F (j + 1)) := (F j).comap (F (j + 1)).subtype
+      have hq := (hGQ S K ι M 𝓜 (G j) (G (j + 1)) hgr (hGh j) (hGh (j + 1)) (hFmono (Nat.le_succ j))).2
+      have hml : m l ∈ F (j + 1) := Submodule.subset_span ⟨l, Nat.lt_succ_self j, rfl⟩
+
+      let ψ : MRingOver S ι →ₗ[MRingOver S ι] (F (j + 1) ⧸ L) :=
+        LinearMap.toSpanSingleton _ _ (L.mkQ ⟨m l, hml⟩)
+      have hψ : ∀ p, ψ p = L.mkQ (p • ⟨m l, hml⟩) := fun p => (L.mkQ.map_smul p _).symm
+      have hker : ∀ p, ψ p = 0 ↔ p ∈ 𝔭 l := by
+        intro p
+        rw [hψ, Submodule.mkQ_apply, Submodule.Quotient.mk_eq_zero]
+        exact hcol l p
+      let φ : (MRingOver S ι ⧸ 𝔭 l) →ₗ[MRingOver S ι] (F (j + 1) ⧸ L) :=
+        (𝔭 l).liftQ ψ fun p hp => (LinearMap.mem_ker).2 ((hker p).2 hp)
+      have hφ : ∀ p, φ (Ideal.Quotient.mk (𝔭 l) p) = ψ p := fun _ => rfl
+      have hinj : Function.Injective φ := LinearMap.ker_eq_bot.1
+        (Submodule.ker_liftQ_eq_bot _ _ _ fun p hp => (hker p).1 (LinearMap.mem_ker.1 hp))
+
+      have hdec : ∀ y ∈ F (j + 1), ∃ p : MRingOver S ι, y - p • m l ∈ F j := by
+        intro y hy
+        induction hy using Submodule.span_induction with
+        | mem x hx =>
+          obtain ⟨l', hl', rfl⟩ := hx
+          rcases Nat.lt_succ_iff_lt_or_eq.1 hl' with h | h
+          · exact ⟨0, by rw [zero_smul, sub_zero]; exact Submodule.subset_span ⟨l', h, rfl⟩⟩
+          · exact ⟨1, by rw [one_smul, show l' = l from Fin.ext h, sub_self]; exact (F j).zero_mem⟩
+        | zero => exact ⟨0, by rw [zero_smul, sub_zero]; exact (F j).zero_mem⟩
+        | add x y _ _ hx hy =>
+          obtain ⟨p, hp⟩ := hx
+          obtain ⟨p', hp'⟩ := hy
+          refine ⟨p + p', ?_⟩
+          have : x + y - (p + p') • m l = (x - p • m l) + (y - p' • m l) := by rw [add_smul]; abel
+          rw [this]
+          exact (F j).add_mem hp hp'
+        | smul a x _ hx =>
+          obtain ⟨p, hp⟩ := hx
+          refine ⟨a * p, ?_⟩
+          rw [mul_smul, ← smul_sub]
+          exact (F j).smul_mem a hp
+      have hsurj : Function.Surjective φ := by
+        intro q
+        obtain ⟨y, rfl⟩ := Submodule.Quotient.mk_surjective L q
+        obtain ⟨p, hp⟩ := hdec y y.2
+        refine ⟨Ideal.Quotient.mk (𝔭 l) p, ?_⟩
+        rw [hφ, hψ, Submodule.mkQ_apply, Submodule.Quotient.eq]
+        show ((p • ⟨m l, hml⟩ - y : F (j + 1)) : M) ∈ F j
+        rw [Submodule.coe_sub, Submodule.coe_smul, ← neg_sub]
+        exact (F j).neg_mem hp
+      obtain ⟨c₂, hc₂⟩ : ∃ c₂ : ℕ, ∀ n : ℕ, c₂ ≤ n →
+          Subsingleton (KH.cechHc ι (quotGrading (subGrading 𝓜 (F (j + 1))) L) (e + n • N) 1) := by
+        by_cases hrel : IsMultiProjPrime (𝔭 l)
+        ·
+          obtain ⟨c₂, hc₂⟩ := hP (𝔭 l) hrel (hV.trans (h𝔭 l).2.2) (e + -c l)
+          have hA := isMGraded_shift (QuotPartGraded.proof S K ι (𝔭 l) (h𝔭 l).2.1) (-c l)
+          have hG : KH.IsMGradedMap S ι (fun d => KH.quotPart S (𝔭 l) (d + -c l))
+              (quotGrading (subGrading 𝓜 (F (j + 1))) L) φ := by
+            intro d x hx
+            refine (Submodule.span_le (p := (quotGrading (subGrading 𝓜 (F (j + 1))) L d).comap
+              (φ.restrictScalars S))).2 ?_ hx
+            rintro _ ⟨p, ⟨h0, hp⟩, rfl⟩
+            refine ⟨p • ⟨m l, hml⟩, ?_, (hψ p).symm⟩
+            have h := hgr.2 _ (c l) p (m l) hp (hm l)
+            have hd : c l + (fun k => (((d + -c l) k).toNat : ℤ)) = d := by
+              funext k
+              have := h0 k
+              simp only [Pi.add_apply, Pi.neg_apply] at this ⊢
+              rw [Int.toNat_of_nonneg this]
+              ring
+            rw [hd] at h
+            exact h
+          refine ⟨c₂, fun n hn => cechHc_subsingleton_of_bij hSES _ _ φ hA hq hG hinj hsurj _ _ ?_⟩
+          rw [cechHc_shift_iff, show e + n • N + -c l = e + -c l + n • N by abel]
+          exact hc₂ n hn
+        · have hirr : ¬ IsRelevant (𝔭 l) := fun h => hrel ⟨(h𝔭 l).1, (h𝔭 l).2.1, h⟩
+          simp only [IsRelevant, not_forall, not_exists, not_not] at hirr
+          obtain ⟨k, hk⟩ := hirr
+          refine ⟨0, fun n _ => (h1_vanish_generated_of_localized_subsingleton (fun _ I => ?_) _ _).1⟩
+          obtain ⟨i, hi⟩ := I.2.1 k
+          refine loc_subsingleton_of_kill (Submonoid.subset_closure ⟨k, i, hi, rfl⟩) fun y => ?_
+          obtain ⟨y, rfl⟩ := hsurj y
+          obtain ⟨p', rfl⟩ := Ideal.Quotient.mk_surjective y
+          rw [← LinearMap.map_smul, show (X ⟨k, i⟩ : MRingOver S ι) • Ideal.Quotient.mk (𝔭 l) p' =
+            Ideal.Quotient.mk (𝔭 l) (X ⟨k, i⟩ * p') from rfl, hφ]
+          exact (hker _).2 (Ideal.mul_mem_right _ _ (hk i))
+      refine ⟨max c₀ c₂, fun n hn => ?_⟩
+      let g := Submodule.inclusion (hFmono (Nat.le_succ j))
+      have hex : LinearMap.range g = LinearMap.ker L.mkQ := by
+        rw [Submodule.range_inclusion, Submodule.ker_mkQ]
+      have hgG : KH.IsMGradedMap S ι (subGrading 𝓜 (F j)) (subGrading 𝓜 (F (j + 1))) g := fun _ _ hx => hx
+      have hhG : KH.IsMGradedMap S ι (subGrading 𝓜 (F (j + 1))) (quotGrading (subGrading 𝓜 (F (j + 1))) L)
+          L.mkQ := fun _ _ hx => Submodule.mem_map_of_mem hx
+      exact (hSES S K ι _ _ _ _ _ _ g L.mkQ (hgrF j) (hgrF (j + 1)) hq hgG hhG
+        (Submodule.inclusion_injective _) (Submodule.mkQ_surjective _) hex (e + n • N) 1).1
+        (hc₀ n (le_of_max_le_left hn)) (hc₂ n (le_of_max_le_right hn))
+  have hFr : F r = ⊤ := by
+    rw [← hspan]
+    simp [F, G]
+  obtain ⟨c₁, hc₁⟩ := key r le_rfl
+  exact ⟨c₁, fun n hn => cechHc_subsingleton_of_bij hSES _ 𝓜 (F r).subtype (hgrF r) hgr (fun _ _ hx => hx)
+    (Submodule.injective_subtype _) (fun y => ⟨⟨y, hFr ▸ Submodule.mem_top⟩, rfl⟩) _ _ (hc₁ n hn)⟩
+end H1VanishingDevissage
+end GroundTheory.Heights₂.Heights.HilbertSamuel

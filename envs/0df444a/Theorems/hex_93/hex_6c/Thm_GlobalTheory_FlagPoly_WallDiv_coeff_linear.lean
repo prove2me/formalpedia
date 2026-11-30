@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_93.hex_6c.Thm_GlobalTheory_FlagPoly_WallDiv_coeff_linear
+-- name    : GlobalTheory.FlagPoly.WallDiv.coeff_linear
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-27T10:40:48.672319+00:00
+-- url     : https://prove2.me/theorems/936cf766-d0d4-4b82-a94f-b8058f72364e
+-- title:
+--   Wall Div: coeff linear
+-- statement:
+--   The Wall Div construction uses the coeff linear property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/VanishingOnWallsDivisible.lean#L185-L187
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/VanishingOnWallsDivisible.lean#L185-L187
+
+import Mathlib
+import Definitions.hex_d7.hex_bf.Def_Formalism_DegreeFormula_PointDegree_PowSum
+import Definitions.hex_c9.hex_07.Def_Formalism_DegreeFormula_PointDegree_PermExpInj
+import Definitions.hex_ca.hex_b0.Def_Development_AbelianVarietyTheory_Definitions_Foundations_CurveCl
+import Definitions.hex_b8.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_XSubXDvdOfVanishOnOpenHyperplane
+import Definitions.hex_57.hex_84.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VanishingOnWallsDivisible
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial Formalism.DegreeFormula GlobalTheory.FlagPoly
+noncomputable section
+open GlobalTheory GlobalTheory.FlagPoly GlobalTheory.FlagPoly.WallDiv
+variable {ι : Type} [Fintype ι] [DecidableEq ι] {N : ℕ}
+
+theorem GlobalTheory.FlagPoly.WallDiv.coeff_linear (c : ι × Fin N → ℝ) (y : ι × Fin N) :
+    eval (Pi.single y 1) (∑ x, c x • X x : Pol ι N) = c y := by sorry

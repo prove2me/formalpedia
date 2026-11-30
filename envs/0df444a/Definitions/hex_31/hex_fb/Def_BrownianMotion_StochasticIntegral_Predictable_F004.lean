@@ -1,0 +1,129 @@
+-- Prove2me | Definitions.hex_31.hex_fb.Def_BrownianMotion_StochasticIntegral_Predictable_F004
+-- name    : BrownianMotion_StochasticIntegral_Predictable_F004
+-- status  : Definition
+-- author  : @WillR
+-- created : 2026-11-27T23:56:17.185742+00:00
+-- url     : https://prove2.me/theorems/31fbac60-1820-4b0d-bf41-32a5138f5d16
+-- title:
+--   BrownianMotion supporting definitions in Predictable
+-- statement:
+--   BrownianMotion supporting definitions in Predictable. The module retains the original source declarations and hypotheses, with the certified source proof where a supporting lemma is required.
+-- source:
+--   https://github.com/RemyDegenne/brownian-motion/blob/8fd8dc52830cdd07cf9cc8eadd533e284425fa6f/BrownianMotion/StochasticIntegral/Predictable.lean#L356-L367
+
+import Mathlib.MeasureTheory.Measure.WithDensityFinite
+import Mathlib.MeasureTheory.SetSemiring
+import Mathlib.Probability.Process.Adapted
+import Mathlib.Probability.Process.Filtration
+import Mathlib.Probability.Process.Predictable
+import Mathlib.Probability.Process.Stopping
+
+/-
+Copyright (c) 2025 Kexing Ying. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Kexing Ying, Greg Neustroev, Shehzad Hathi
+-/
+
+/-!
+# Progressively Measurable σ-algebra
+
+This file defines the progressively measurable σ-algebra associated to a filtration, as well as the
+notion of predictable processes. We prove that predictable processes are progressively measurable
+and adapted. We also give an equivalent characterization of predictability for discrete processes.
+
+## Main definitions
+
+* `Filtration.rightCont`: The right continuation of a filtration.
+* `Filtration.Predictable`: The predictable σ-algebra associated to a filtration.
+* `Filtration.IsPredictable`: A process is predictable if it is measurable with respect to the
+  predictable σ-algebra.
+
+## Main results
+
+* `Filtration.IsPredictable.progMeasurable`: A predictable process is progressively measurable.
+* `Filtration.IsPredictable.measurable_succ`: `u` is a discrete predictable process iff
+  `u (n + 1)` is `𝓕 n`-measurable and `u 0` is `𝓕 0`-measurable.
+* `MeasureTheory.StronglyAdapted.isPredictable_of_leftContinuous`: A left-continuous adapted
+  process is predictable if the index set is `DenselyOrdered`.
+
+## Implementation note
+
+To avoid requiring a `TopologicalSpace` instance on `ι` in the definition of `rightCont`,
+we endow `ι` with the order topology `Preorder.topology` inside the definition.
+Say you write a statement about `𝓕₊` which does not require a `TopologicalSpace` structure on `ι`,
+but you wish to use a statement which requires a topology (such as `rightCont_def`).
+Then you can endow `ι` with the order topology by writing
+```lean
+  letI := Preorder.topology ι
+  haveI : OrderTopology ι := ⟨rfl⟩
+```
+
+## Notation
+
+* Given a filtration `𝓕`, its right continuation is denoted `𝓕₊` (type `₊` with `;_+`).
+-/
+
+@[expose] public section
+
+open Filter Function MeasureTheory Order Set TopologicalSpace
+
+open scoped NNReal ENNReal Topology
+
+namespace MeasureTheory
+
+section IsStronglyPredictable
+
+variable {ι Ω E : Type*} [Preorder ι] [OrderBot ι] [TopologicalSpace E]
+
+end IsStronglyPredictable
+
+variable {ι : Type*} [LinearOrder ι] [OrderBot ι]
+
+variable {Ω : Type*} {mΩ : MeasurableSpace Ω} {𝓕 : Filtration ι mΩ}
+
+variable {β : Type*} {mβ : MeasurableSpace β} [TopologicalSpace β] [PseudoMetrizableSpace β]
+variable {X : ι → Ω → β}
+
+/- a 'rounded down' function is predictable -/
+
+variable [TopologicalSpace ι] [OrderTopology ι] [SecondCountableTopology ι] [DenselyOrdered ι]
+
+section StoppedProcess
+
+variable [MeasurableSpace ι] [BorelSpace ι] [PseudoMetrizableSpace ι] [AddMonoid β]
+  [ContinuousAdd β] {τ : Ω → WithTop ι}
+
+end StoppedProcess
+
+end MeasureTheory
+
+namespace MeasureTheory.Filtration
+
+section BackportFiltrationComplete
+variable {ι Ω : Type*} {m : MeasurableSpace Ω}
+section IsComplete
+
+variable [Preorder ι] {𝓕 : Filtration ι m} {μ ν : Measure Ω}
+
+end IsComplete
+
+end BackportFiltrationComplete
+
+variable {Ω ι : Type*} {m : MeasurableSpace Ω} {E : Type*} [TopologicalSpace E] [PartialOrder ι]
+
+variable {Ω ι : Type*} {m : MeasurableSpace Ω} [LinearOrder ι] [OrderBot ι]
+
+omit [OrderBot ι] in
+private lemma disjoint_Ioc_prod_Ioc_prod {i j k l : ι} {A B : Set Ω} (hjk : j ≤ k) :
+    Disjoint (Set.Ioc i j ×ˢ A) (Set.Ioc k l ×ˢ B) := by
+  rw [Set.disjoint_prod]
+  left
+  exact Set.disjoint_left.mpr fun x hx hx' ↦ by grind
+private lemma disjoint_singletonBot_prod_Ioc_prod {i j : ι} {A B : Set Ω} :
+    Disjoint ({⊥} ×ˢ A) (Set.Ioc i j ×ˢ B) := by
+  rw [Set.disjoint_prod]
+  left
+  exact Set.disjoint_left.mpr fun _ hx hx' ↦ (not_lt_of_ge bot_le) (hx ▸ hx'.1)
+end MeasureTheory.Filtration
+
+

@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_9e.hex_f1.Thm_UpperTheory_V_ZK_sCount
+-- name    : UpperTheory.V.ZK.sCount
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-29T16:30:29.877214+00:00
+-- url     : https://prove2.me/theorems/9ef14fd4-5f20-5ddf-8b43-e702336b0d5e
+-- title:
+--   ZK: s Count
+-- statement:
+--   The ZK construction uses the s Count property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ClassCounting/SelmerOrderCounts.lean#L16-L111
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ClassCounting/SelmerOrderCounts.lean#L16-L111
+
+import Definitions.hex_93.hex_21.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_CardKerEqCoker
+import Definitions.hex_34.hex_16.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_SelInj
+import Definitions.hex_00.hex_10.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_KerFDelNm
+import Definitions.hex_2d.hex_6e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_PCount
+import Definitions.hex_df.hex_a5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_EqHomLe
+import Definitions.hex_b0.hex_36.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_DatEx
+import Definitions.hex_fe.hex_35.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_CountOrdP
+import Definitions.hex_1e.hex_c1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_TorsionExponentBound
+import Definitions.hex_b5.hex_57.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_ActUPow
+import Definitions.hex_b7.hex_a1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_SelLCard
+import Definitions.hex_d3.hex_de.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_CardEQ
+import Definitions.hex_78.hex_b9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts_SelInvLe
+import Definitions.hex_54.hex_2e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_ClassCounting_SelmerOrderCounts
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain UpperTheory.V UpperTheory.V.KL UpperTheory.V.ZK
+
+theorem UpperTheory.V.ZK.sCount :
+    UpperTheory.V.ZK.SCount := by sorry

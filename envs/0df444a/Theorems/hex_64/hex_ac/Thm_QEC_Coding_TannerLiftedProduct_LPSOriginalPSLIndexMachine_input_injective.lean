@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_64.hex_ac.Thm_QEC_Coding_TannerLiftedProduct_LPSOriginalPSLIndexMachine_input_injective
+-- name    : QEC.Coding.TannerLiftedProduct.LPSOriginalPSLIndexMachine.input_injective
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-07T10:42:05.435932+00:00
+-- url     : https://prove2.me/theorems/64ac7032-dd14-4258-bc0e-d82e871ca754
+-- title:
+--   LPSOriginal PSLIndex Machine: input injective
+-- statement:
+--   Five canonical unary fields faithfully distinguish prime and SL matrix.
+--
+--   Source: https://github.com/QudeLeap/Lean-QECert/blob/4a64933303628b4f94c4567347e86636853f64a4/QEC/Coding/ExpanderCodes/LPSOriginalPSLIndexMachine.lean#L396-L414
+-- source:
+--   https://github.com/QudeLeap/Lean-QECert/blob/4a64933303628b4f94c4567347e86636853f64a4/QEC/Coding/ExpanderCodes/LPSOriginalPSLIndexMachine.lean#L396-L414
+
+import Definitions.hex_57.hex_9a.Def_QEC_Coding_BitTuring_CountedFlagLoop
+import Definitions.hex_7e.hex_71.Def_QEC_Coding_ExpanderCodes_LPSOriginalPSLListMachine
+import Definitions.hex_55.hex_59.Def_QEC_Coding_ExpanderCodes_LPSOriginalPSLIndexMachine
+import Theorems.hex_56.hex_e7.Thm_QEC_Coding_BitTuring_UnaryArithmetic_DeterminantPredicate_input_injective
+import Theorems.hex_67.hex_a5.Thm_QEC_Coding_BitTuring_UnaryArithmetic_FieldProjection_input_injective
+import Theorems.hex_8a.hex_2b.Thm_QEC_Coding_BitTuring_UnaryArithmetic_ModularAdjugate_input_injective
+import Theorems.hex_ff.hex_9e.Thm_QEC_Coding_BitTuring_UnaryArithmetic_ModularDot_input_injective
+import Theorems.hex_38.hex_7e.Thm_QEC_Coding_BitTuring_UnaryArithmetic_ModularInverse_input_injective
+import Theorems.hex_60.hex_20.Thm_QEC_Coding_BitTuring_UnaryArithmetic_ModularMatrixProduct_input_injective
+import Theorems.hex_05.hex_e7.Thm_QEC_Coding_BitTuring_UnaryArithmetic_ModularNegation_input_injective
+import Theorems.hex_91.hex_3d.Thm_QEC_Coding_BitTuring_UnaryArithmetic_ModularProduct_input_injective
+import Theorems.hex_81.hex_c9.Thm_QEC_Coding_BitTuring_UnaryArithmetic_ModularSum_input_injective
+import Theorems.hex_f6.hex_94.Thm_QEC_Coding_BitTuring_UnaryArithmetic_PSLComparison_input_injective
+import Theorems.hex_e3.hex_a9.Thm_QEC_Coding_BitTuring_UnaryArithmetic_PrefixProjection_input_injective
+import Theorems.hex_c7.hex_38.Thm_QEC_Coding_BitTuring_UnaryArithmetic_ProductSearch_input_injective
+import Theorems.hex_6d.hex_0c.Thm_QEC_Coding_BitTuring_UnaryArithmetic_QuaternionAssembly_input_injective
+import Theorems.hex_0a.hex_c0.Thm_QEC_Coding_BitTuring_UnaryArithmetic_Remainder_input_injective
+import Theorems.hex_03.hex_ee.Thm_QEC_Coding_BitTuring_UnaryArithmetic_RippleCounter_input_injective
+import Theorems.hex_de.hex_f1.Thm_QEC_Coding_BitTuring_UnaryArithmetic_SquareRoot_input_injective
+import Theorems.hex_95.hex_00.Thm_QEC_Coding_BitTuring_UnaryOutputEquality_input_injective
+import Theorems.hex_78.hex_0c.Thm_QEC_Coding_TannerLiftedProduct_LPSLexicographicCounter_input_injective
+import Theorems.hex_c1.hex_38.Thm_QEC_Coding_TannerLiftedProduct_LPSOriginalPSLListMachine_input_injective
+import Theorems.hex_6f.hex_f3.Thm_QEC_Coding_TannerLiftedProduct_LPSOriginalSLListMachine_input_injective
+import Theorems.hex_07.hex_c3.Thm_QEC_Coding_TannerLiftedProduct_LPSPSLEqualityMachine_input_injective
+import Theorems.hex_d3.hex_76.Thm_QEC_Coding_TannerLiftedProduct_LPSPSLSearchMachine_input_injective
+
+set_option autoImplicit false
+open QEC QEC.Coding QEC.Coding.TannerLiftedProduct QEC.Coding.TannerLiftedProduct.LPSOriginalPSLIndexMachine
+open QEC.Coding.BitTuring QEC.Coding.BitTuring.UnaryArithmetic Turing StateTransition FieldProjection
+open QEC.Coding.TannerLiftedProduct.LPSPSLSearchMachine
+open scoped MatrixGroups
+attribute [local instance] QEC.Coding.TannerLiftedProduct.LPSOriginalPSLIndexMachine._p2m_local_instance_70373be6ef_394
+
+theorem QEC.Coding.TannerLiftedProduct.LPSOriginalPSLIndexMachine.input_injective:Function.Injective input:= by sorry

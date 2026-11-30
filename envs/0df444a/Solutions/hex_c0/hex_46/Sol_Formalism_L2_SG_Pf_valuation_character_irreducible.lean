@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.Pf.valuation_character_irreducible
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-25T17:26:53.036348+00:00
+-- url     : https://prove2.me/submissions/6af32543-a19c-4c37-b413-f0c6447799c3
+
+import Mathlib
+import Definitions.hex_a2.hex_b5.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_ColDictValC
+import Definitions.hex_d5.hex_c8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CayleyIrreducibility_DivClosedOf
+import Definitions.hex_96.hex_bb.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CayleyIrreducibility_IsUnitDetOfUnitary
+import Definitions.hex_3d.hex_eb.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CayleyIrreducibility_DivisorClosedHolds
+import Definitions.hex_be.hex_f3.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CayleyIrreducibility_CayleyIsometry
+import Definitions.hex_18.hex_62.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CayleyIrreducibility_HighExistenceHolds
+import Definitions.hex_d5.hex_c3.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_CayleyIrreducibility_HighestWeightVectorUnique
+import Definitions.hex_8a.hex_cf.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RootLatticeThresholds_ColDictValCPf
+import Theorems.hex_41.hex_f7.Thm_Formalism_L2_SG_Pf_ColDictValCPf_density_holds
+import Theorems.hex_02.hex_76.Thm_Formalism_L2_SG_Pf_ColDictValCPf_divisor_closed_holds
+import Theorems.hex_8e.hex_59.Thm_Formalism_L2_SG_Pf_ColDictValCPf_generation_holds
+import Theorems.hex_93.hex_45.Thm_Formalism_L2_SG_Pf_ColDictValCPf_high_existence_holds
+import Theorems.hex_d3.hex_8e.Thm_Formalism_L2_SG_Pf_ColDictValCPf_highest_weight_vector_unique
+import Theorems.hex_e1.hex_84.Thm_Formalism_L2_SG_Pf_ColDictValCPf_transfer_holds
+import Theorems.hex_f0.hex_6a.Thm_Formalism_L2_SG_Pf_ColDictValCPf_valCIrr_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf
+namespace Formalism.L2.SG.Pf
+theorem _root_.solution : ColDictPf.ValCIrr :=
+  ColDictValCPf.valCIrr_of ColDictValCPf.transfer_holds
+    (ColDictValCPf.divisor_closed_holds ColDictValCPf.density_holds)
+    ColDictValCPf.high_existence_holds ColDictValCPf.highest_weight_vector_unique ColDictValCPf.generation_holds
+end Formalism.L2.SG.Pf

@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for UpperTheory.V.Z.Sym.Wt.wtMain
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T18:29:39.90936+00:00
+-- url     : https://prove2.me/submissions/64c7814c-da3b-4046-a90f-a5b9d7c3412b
+
+import Definitions.hex_76.hex_d5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_WeightTraceProducts_WeightDeterminantTwists_MainOf
+import Definitions.hex_f2.hex_76.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_WeightTraceProducts_WeightDeterminantTwists_FinMH
+import Definitions.hex_7e.hex_4a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_WeightTraceProducts_WeightDeterminantTwists_ThFacts
+import Definitions.hex_ee.hex_68.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_WeightTraceProducts_WeightDeterminantTwists_TwineC
+import Definitions.hex_7e.hex_dd.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_WeightTraceProducts_WeightDeterminantTwists_DetE
+import Definitions.hex_b9.hex_18.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_WeightTraceProducts_WeightDeterminantTwists_Scalars
+import Definitions.hex_44.hex_6f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_WeightTraceProducts_WeightDeterminantTwists_HqKappa
+import Definitions.hex_68.hex_0e.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_SymmetricPowerTransfer_WeightTraceProducts_WeightDeterminantTwists_WtMain
+import Theorems.hex_b9.hex_9f.Thm_UpperTheory_V_Z_Sym_Wt_finMH
+import Theorems.hex_bd.hex_5a.Thm_UpperTheory_V_Z_Sym_Wt_hqKappa
+import Theorems.hex_22.hex_4b.Thm_UpperTheory_V_Z_Sym_Wt_scalars
+import Theorems.hex_1b.hex_36.Thm_UpperTheory_V_Z_Sym_Wt_thFacts
+import Theorems.hex_9a.hex_1e.Thm_UpperTheory_V_Z_Sym_Wt_trDC
+import Theorems.hex_aa.hex_ae.Thm_UpperTheory_V_Z_Sym_Wt_twineC
+import Theorems.hex_ed.hex_d4.Thm_UpperTheory_V_Z_Sym_Wt_wtMain_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+namespace UpperTheory.V.Z.Sym.Wt
+theorem _root_.solution : UpperTheory.V.Z.Sym.Wt.WtMain :=
+  UpperTheory.V.Z.Sym.Wt.wtMain_of UpperTheory.V.Z.Sym.Wt.finMH UpperTheory.V.Z.Sym.Wt.thFacts UpperTheory.V.Z.Sym.Wt.twineC UpperTheory.V.Z.Sym.Wt.trDC
+    UpperTheory.V.Z.Sym.Wt.scalars UpperTheory.V.Z.Sym.Wt.hqKappa
+end UpperTheory.V.Z.Sym.Wt

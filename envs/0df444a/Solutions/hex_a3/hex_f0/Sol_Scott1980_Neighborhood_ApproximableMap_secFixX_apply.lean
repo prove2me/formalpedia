@@ -1,0 +1,22 @@
+-- Prove2me | solution 1 for Scott1980.Neighborhood.ApproximableMap.secFixX_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-29T15:51:45.473897+00:00
+-- url     : https://prove2.me/submissions/16c9b7b0-f204-4515-8cd6-65aa3af47736
+
+import Definitions.hex_f3.hex_d3.Def_Scott1980_Neighborhood_Table55
+import Definitions.hex_0e.hex_ef.Def_Scott1980_Neighborhood_Proposition53
+import Theorems.hex_b1.hex_31.Thm_Scott1980_Neighborhood_ApproximableMap_toElementMap_comp
+import Theorems.hex_f9.hex_49.Thm_Scott1980_Neighborhood_fixMap_toElementMap
+
+
+set_option autoImplicit true
+open Scott1980 Scott1980.Neighborhood
+open NeighborhoodSystem ApproximableMap
+variable {α β : Type*} {V₀ : NeighborhoodSystem α} {V₁ : NeighborhoodSystem β}
+open Scott1980.Neighborhood.ApproximableMap
+namespace Scott1980.Neighborhood.ApproximableMap
+theorem _root_.solution (τ : ApproximableMap (prod V₀ V₁) V₀) (y : V₁.Element) :
+    (secFixX τ).toElementMap y = (sectionX τ y).fixElement := by
+  rw [secFixX, toElementMap_comp, fixMap_toElementMap, sectionX]
+end Scott1980.Neighborhood.ApproximableMap

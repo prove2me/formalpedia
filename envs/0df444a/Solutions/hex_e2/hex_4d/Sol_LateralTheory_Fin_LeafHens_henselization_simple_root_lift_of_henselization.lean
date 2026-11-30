@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for LateralTheory.Fin.LeafHens.henselization_simple_root_lift_of_henselization
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-29T19:45:09.926132+00:00
+-- url     : https://prove2.me/submissions/5ea2ab2a-5843-44ab-b1a0-69a9f5c6b755
+
+import Definitions.hex_de.hex_3c.Def_Development_EtaleCohomology_CohomologicalPurity_LeafCompPf
+import Definitions.hex_9e.hex_42.Def_Development_EtaleCohomology_CohomologicalPurity_LeafInvPf
+import Definitions.hex_60.hex_e9.Def_Development_EtaleCohomology_CohomologicalPurity_LeafRootStdPf
+import Definitions.hex_9d.hex_6a.Def_Development_EtaleCohomology_CohomologicalPurity_LeafRootHensPf
+import Definitions.hex_34.hex_6e.Def_Development_EtaleCohomology_CohomologicalPurity_LeafRootPf
+import Definitions.hex_ce.hex_96.Def_Development_EtaleCohomology_CohomologicalPurity_LeafSupPf
+import Definitions.hex_88.hex_34.Def_Development_EtaleCohomology_CohomologicalPurity_LeafCoeqPf
+import Definitions.hex_f7.hex_e5.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDiagPf
+import Definitions.hex_fa.hex_4c.Def_Development_EtaleCohomology_CohomologicalPurity_LeafStagePf
+import Definitions.hex_8b.hex_1c.Def_Development_EtaleCohomology_CohomologicalPurity_LeafColHensPf
+import Definitions.hex_6a.hex_4d.Def_Development_EtaleCohomology_CohomologicalPurity_LeafColUnivPf
+import Definitions.hex_a0.hex_b7.Def_Development_EtaleCohomology_CohomologicalPurity_LeafHensCut
+import Definitions.hex_56.hex_e2.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafHens
+import Theorems.hex_4c.hex_b7.Thm_LateralTheory_Fin_LeafHens_standard_etale_simple_root_of_henselization
+import Theorems.hex_af.hex_26.Thm_LateralTheory_Fin_LeafHens_henselian_simple_root_lift_of_henselization
+import Theorems.hex_6c.hex_2f.Thm_LateralTheory_CohomologicalPurity_Hz_LeafRoot_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.Fin LateralTheory.Fin.LeafHens
+namespace LateralTheory.Fin.LeafHens
+theorem _root_.solution : LateralTheory.CohomologicalPurity.Hz.LeafRoot := by
+  apply LateralTheory.CohomologicalPurity.Hz.LeafRoot_of <;> first | exact standard_etale_simple_root_of_henselization | exact henselian_simple_root_lift_of_henselization
+end LateralTheory.Fin.LeafHens

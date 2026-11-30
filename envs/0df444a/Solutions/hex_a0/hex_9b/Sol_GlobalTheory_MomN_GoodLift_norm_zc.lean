@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for GlobalTheory.MomN.GoodLift.norm_zc
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-27T13:07:51.403033+00:00
+-- url     : https://prove2.me/submissions/5800884c-7a01-4498-b58a-a57bad3b1543
+
+import Mathlib
+import Definitions.hex_08.hex_4a.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_LatIntZero
+import Definitions.hex_1b.hex_aa.Def_Formalism_LocalToGlobal_KernelLattices_DeterminantCokernelCount_CokernelIndexFactors_StatementB
+import Definitions.hex_22.hex_91.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_ImagQuadraticMaximalOrderArithmeticAtSplitPrime
+import Definitions.hex_0b.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_MkLeContinuumOfDenseRange
+import Definitions.hex_cf.hex_63.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_OpUConstMul
+import Definitions.hex_37.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_CmThetaOperatorInvariantOfLiftCongrOne
+import Definitions.hex_1f.hex_57.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ExistsDualBasisOfUnimodularLatticeAtPrimeStatement
+import Definitions.hex_1e.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_GoodLiftEqIdempotentLift
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.MomN Formalism.L2.Ker.JMB
+open scoped ComplexConjugate
+open GlobalTheory GlobalTheory.MomN GlobalTheory.MomN.GoodLift
+open GlobalTheory.MomOne.LiftChange
+variable {g : ℕ} {q : ℕ} [Fact q.Prime]
+namespace GlobalTheory.MomN.GoodLift
+theorem _root_.solution (a : ℤ_[q]) : ‖GlobalTheory.MomOne.zc a‖ = ‖a‖ := by
+  rw [GlobalTheory.MomOne.zc, norm_algebraMap']; rfl
+end GlobalTheory.MomN.GoodLift

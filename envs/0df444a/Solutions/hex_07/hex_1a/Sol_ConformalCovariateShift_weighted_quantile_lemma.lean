@@ -1,0 +1,187 @@
+-- Prove2me | solution 1 for ConformalCovariateShift.weighted_quantile_lemma
+-- status  : ACCEPTED   (prove)
+-- author  : @Xeroth
+-- created : 2026-11-28T18:09:09.120961+00:00
+-- url     : https://prove2.me/submissions/c15669e8-3a6b-462b-8458-40a9f824128f
+
+import Mathlib
+import Definitions.hex_fc.hex_a2.Def_ConformalCovariateShift_Basic
+
+open MeasureTheory ProbabilityTheory
+
+namespace ConformalCovariateShift
+
+theorem _root_.solution {Omega E : Type*} [MeasurableSpace Omega] [MeasurableSpace E]
+    (P : Measure Omega) [IsProbabilityMeasure P] {n : ℕ} (Z : Fin (n + 1) → Omega → E)
+    (w : Fin (n + 1) → E → ℝ) (hZ : IsWeightedExchangeable P Z w)
+    (S : ScoreFn E) (hS : ∀ i, Measurable (fun z : Fin (n + 1) → E => scores S z i))
+    (β : ℝ) (hβ0 : 0 < β) (hβ1 : β < 1) :
+    ENNReal.ofReal β ≤
+      P {ω | (scores S (fun k => Z k ω) (Fin.last n) : EReal) ≤
+        quantile β (augDist (permWeight w (fun k => Z k ω)) (scores S (fun k => Z k ω)))} := by
+  classical
+  have mass (p : Fin (n+1) → ℝ) (v : Fin (n+1) → ℝ) (t : EReal)
+      (ht : t < (v (Fin.last n) : EReal)) :
+      augDist p v (Set.Iic t) = ∑ i, if (v i : EReal) ≤ t then ENNReal.ofReal (p i) else 0 := by
+    unfold augDist discreteDist
+    simp only [Measure.coe_finset_sum, Finset.sum_apply, Measure.smul_apply, smul_eq_mul]
+    apply Finset.sum_congr rfl
+    intro i _
+    rw [Measure.dirac_apply' _ measurableSet_Iic]
+    by_cases hi : i = Fin.last n
+    · subst i
+      have ht' : ¬ (⊤ : EReal) ≤ t := not_le.mpr (ht.trans_le le_top)
+      simp [ht', not_le.mpr ht, Set.indicator_apply, Set.mem_Iic]
+    · by_cases hv : (v i : EReal) ≤ t <;> simp [hi, hv, Set.indicator_apply, Set.mem_Iic]
+  have sufficient (p : Fin (n+1) → ℝ) (v : Fin (n+1) → ℝ)
+      (hr : (∑ i, if v i < v (Fin.last n) then ENNReal.ofReal (p i) else 0) < ENNReal.ofReal β) :
+      (v (Fin.last n) : EReal) ≤ quantile β (augDist p v) := by
+    apply le_sInf
+    intro t ht
+    by_contra! h
+    change ENNReal.ofReal β ≤ augDist p v (Set.Iic t) at ht
+    rw [mass _ _ _ h] at ht
+    apply (not_le.mpr hr) (ht.trans _)
+    apply Finset.sum_le_sum
+    intro i _
+    split_ifs with ha hb hb
+    · rfl
+    · exact False.elim (hb (EReal.coe_lt_coe_iff.mp (ha.trans_lt h)))
+    all_goals exact bot_le
+  have good_mass (p : Fin (n+1) → ENNReal) (v : Fin (n+1) → ℝ)
+      (hp : ENNReal.ofReal β ≤ ∑ i, p i) :
+      ENNReal.ofReal β ≤ ∑ i, if (∑ j, if v j < v i then p j else 0) < ENNReal.ofReal β
+        then p i else 0 := by
+    let bad := Finset.univ.filter (fun i => ENNReal.ofReal β ≤ ∑ j, if v j < v i then p j else 0)
+    by_cases hb : bad.Nonempty
+    · obtain ⟨i, hi, hmin⟩ := bad.exists_min_image v hb
+      apply (Finset.mem_filter.mp hi).2.trans
+      apply Finset.sum_le_sum
+      intro j _
+      by_cases hj : v j < v i
+      · have hgood : (∑ k, if v k < v j then p k else 0) < ENNReal.ofReal β := by
+          by_contra! h
+          exact hj.not_ge (hmin j (Finset.mem_filter.mpr ⟨Finset.mem_univ _, h⟩))
+        simp [hj, hgood]
+      · simp [hj]
+    · have hgood (i) : (∑ j, if v j < v i then p j else 0) < ENNReal.ofReal β := by
+        by_contra! h
+        exact hb ⟨i, Finset.mem_filter.mpr ⟨Finset.mem_univ _, h⟩⟩
+      simpa only [if_pos (hgood _)] using hp
+  let Q := fun (z : Fin (n+1) → E) (σ : Equiv.Perm (Fin (n+1))) => ∏ j, w j (z (σ j))
+  let T := fun z => ∑ σ, Q z σ
+  let N := fun z (i : Fin (n+1)) =>
+    ∑ σ ∈ Finset.univ.filter (fun σ : Equiv.Perm (Fin (n+1)) => σ (Fin.last n) = i), Q z σ
+  have hQ (z) (σ) : 0 ≤ Q z σ := Finset.prod_nonneg fun j _ => hZ.2.2.1 _ _
+  have hN (z) (i) : 0 ≤ N z i := Finset.sum_nonneg fun σ _ => hQ z σ
+  have hsum (z) : ∑ i, N z i = T z := Finset.sum_fiberwise Finset.univ (fun σ : Equiv.Perm (Fin (n+1)) => σ (Fin.last n)) (Q z)
+  have hpos (z) (i) : 0 ≤ permWeight w z i := div_nonneg (hN z i) (Finset.sum_nonneg fun σ _ => hQ z σ)
+  have hnorm (z) (ht : T z ≠ 0) : ∑ i, ENNReal.ofReal (permWeight w z i) = 1 := by
+    rw [← ENNReal.ofReal_sum_of_nonneg (fun i _ => hpos z i)]
+    change ENNReal.ofReal (∑ i, N z i / T z) = 1
+    rw [← Finset.sum_div, hsum, div_self ht, ENNReal.ofReal_one]
+  have hrank (z) (ht : T z ≠ 0) :=
+    good_mass (fun i => ENNReal.ofReal (permWeight w z i)) (scores S z)
+      (by rw [hnorm z ht]; exact_mod_cast (ENNReal.ofReal_le_ofReal hβ1.le))
+  let l := Fin.last n
+  have hperm (z : Fin (n+1) → E) (σ : Equiv.Perm (Fin (n+1))) (i) :
+      scores S (z ∘ σ) i = scores S z (σ i) := by
+    unfold scores
+    congr 1
+    have he : (Finset.univ.erase i).map σ.toEmbedding = Finset.univ.erase (σ i) := by
+      simp [Finset.map_erase]
+    rw [← he]
+    change _ = Multiset.map z (Multiset.map σ (Finset.univ.erase i).val)
+    rw [Multiset.map_map]
+  have hpperm (z : Fin (n+1) → E) (σ : Equiv.Perm (Fin (n+1))) (i) :
+      permWeight w (z ∘ σ) i = permWeight w z (σ i) := by
+    unfold permWeight
+    congr 1
+    · rw [Finset.sum_filter, Finset.sum_filter]
+      rw [← Equiv.sum_comp (Equiv.mulLeft σ) (fun τ : Equiv.Perm (Fin (n+1)) =>
+        if τ l = σ i then ∏ j, w j (z (τ j)) else 0)]
+      simp [l, Equiv.Perm.mul_apply, Function.comp_apply]
+    · exact Equiv.sum_comp (Equiv.mulLeft σ) (Q z)
+  let rank := fun (z : Fin (n+1) → E) (i : Fin (n+1)) =>
+    ∑ j, if scores S z j < scores S z i then ENNReal.ofReal (permWeight w z j) else 0
+  have hrperm (z : Fin (n+1) → E) (σ : Equiv.Perm (Fin (n+1))) (i) :
+      rank (z ∘ σ) i = rank z (σ i) := by
+    dsimp only [rank]
+    simp only [hperm, hpperm]
+    exact Equiv.sum_comp σ (fun j => if scores S z j < scores S z (σ i) then ENNReal.ofReal (permWeight w z j) else 0)
+  let A := {z : Fin (n+1) → E | rank z l < ENNReal.ofReal β}
+  have hwM (i) : Measurable (fun z : Fin (n+1) → E => permWeight w z i) := by
+    unfold permWeight
+    have h (σ : Equiv.Perm (Fin (n+1))) : Measurable (fun z : Fin (n+1) → E => ∏ j, w j (z (σ j))) :=
+      Finset.measurable_prod _ fun j _ => (hZ.2.1 j).comp (measurable_pi_apply _)
+    exact (Finset.measurable_sum _ fun σ _ => h σ).div (Finset.measurable_sum _ fun σ _ => h σ)
+  have hA : MeasurableSet A :=
+    measurableSet_lt (Finset.measurable_sum _ fun j _ => Measurable.ite (measurableSet_lt (hS j) (hS l))
+      (hwM j).ennreal_ofReal measurable_const) measurable_const
+  let X := fun ω i => Z i ω
+  have hX : Measurable X := measurable_pi_lambda _ hZ.1
+  apply le_trans (b := P (X ⁻¹' A)) _ (measure_mono (fun ω hω => sufficient _ _ hω))
+  rw [← Measure.map_apply hX hA]
+  obtain ⟨_,_,hw,ν,f,g,hinv,hf,hlaw,hfactor,hg⟩ := hZ
+  rw [hlaw, withDensity_apply _ hA, ← lintegral_indicator hA]
+  have horbit (z : Fin (n+1) → E) :
+      ENNReal.ofReal β * ∑ σ : Equiv.Perm (Fin (n+1)), f (z ∘ σ) ≤
+      ∑ σ : Equiv.Perm (Fin (n+1)), A.indicator f (z ∘ σ) := by
+    have hfactor' (σ : Equiv.Perm (Fin (n+1))) :
+        f (z ∘ σ) = ENNReal.ofReal (Q z σ) * g z := by
+      rw [hfactor, hg, ENNReal.ofReal_prod_of_nonneg (fun j _ => hw j _)]
+      rfl
+    have hind' (σ : Equiv.Perm (Fin (n+1))) :
+        A.indicator f (z ∘ σ) = ENNReal.ofReal (if rank z (σ l) < ENNReal.ofReal β then Q z σ else 0) * g z := by
+      simp only [Set.indicator_apply, A, Set.mem_setOf_eq, hrperm, hfactor']
+      split <;> simp
+    simp_rw [hind', hfactor']
+    rw [← Finset.sum_mul, ← Finset.sum_mul, ← mul_assoc]
+    refine mul_le_mul_left ?_ (g z)
+    rw [← ENNReal.ofReal_sum_of_nonneg (fun σ _ => hQ z σ),
+      ← ENNReal.ofReal_sum_of_nonneg (fun σ _ => by split <;> first | exact hQ _ _ | positivity),
+      ← ENNReal.ofReal_mul hβ0.le]
+    apply ENNReal.ofReal_le_ofReal
+    change β * T z ≤ _
+    rw [← Finset.sum_fiberwise (g := fun σ : Equiv.Perm (Fin (n+1)) => σ l)]
+    have hfib (i : Fin (n+1)) :
+        (∑ σ ∈ Finset.univ.filter (fun σ : Equiv.Perm (Fin (n+1)) => σ l = i),
+          if rank z (σ l) < ENNReal.ofReal β then Q z σ else 0) =
+        if rank z i < ENNReal.ofReal β then N z i else 0 := by
+      rw [Finset.sum_congr rfl (g := fun σ => if rank z i < ENNReal.ofReal β then Q z σ else 0)
+        (fun σ hσ => by rw [(Finset.mem_filter.mp hσ).2])]
+      split <;> simp_all [N,l]
+    simp_rw [hfib]
+    by_cases ht : T z = 0
+    · rw [ht, mul_zero]
+      exact Finset.sum_nonneg fun i _ => by split <;> first | exact hN _ _ | positivity
+    have htpos : 0 < T z := lt_of_le_of_ne (Finset.sum_nonneg fun σ _ => hQ z σ) (Ne.symm ht)
+    apply (le_div_iff₀ htpos).mp
+    rw [Finset.sum_div]
+    have hh := hrank z ht
+    change ENNReal.ofReal β ≤ ∑ i, if rank z i < ENNReal.ofReal β then ENNReal.ofReal (permWeight w z i) else 0 at hh
+    have hi (i) : (if rank z i < ENNReal.ofReal β then ENNReal.ofReal (permWeight w z i) else 0) =
+        ENNReal.ofReal ((if rank z i < ENNReal.ofReal β then N z i else 0) / T z) := by
+      split <;> simp [permWeight,N,T,Q]
+    simp_rw [hi] at hh
+    rw [← ENNReal.ofReal_sum_of_nonneg (fun i _ => div_nonneg (by split <;> first | exact hN _ _ | positivity) htpos.le)] at hh
+    exact (ENNReal.ofReal_le_ofReal_iff (Finset.sum_nonneg fun i _ => div_nonneg (by split <;> first | exact hN _ _ | positivity) htpos.le)).mp hh
+  have hmap (σ : Equiv.Perm (Fin (n+1))) : MeasurePreserving (fun z : Fin (n+1) → E => z ∘ σ) ν ν :=
+    ⟨measurable_pi_lambda _ fun i => measurable_pi_apply (σ i), hinv σ⟩
+  have havg (u : (Fin (n+1) → E) → ENNReal) (hu : Measurable u) :
+      (∫⁻ z, ∑ σ : Equiv.Perm (Fin (n+1)), u (z ∘ σ) ∂ν) =
+        (Fintype.card (Equiv.Perm (Fin (n+1))) : ENNReal) * ∫⁻ z, u z ∂ν := by
+    rw [lintegral_finsetSum (f := fun (σ : Equiv.Perm (Fin (n+1))) z => u (z ∘ σ)) Finset.univ fun σ _ => hu.comp (hmap σ).measurable]
+    have he (σ : Equiv.Perm (Fin (n+1))) : (∫⁻ z, u (z ∘ σ) ∂ν) = ∫⁻ z, u z ∂ν := (hmap σ).lintegral_comp hu
+    simp_rw [he]
+    simp [nsmul_eq_mul]
+  have htotal : (∫⁻ z, f z ∂ν) = 1 := by
+    have hh := congrArg (fun μ : Measure (Fin (n+1) → E) => μ Set.univ) hlaw
+    rw [Measure.map_apply hX MeasurableSet.univ, withDensity_apply _ MeasurableSet.univ] at hh
+    simpa using hh.symm
+  have h := lintegral_mono (μ := ν) horbit
+  rw [lintegral_const_mul (f := fun z => ∑ σ : Equiv.Perm (Fin (n+1)), f (z ∘ σ)) _ (Finset.measurable_sum _ fun σ _ => hf.comp (hmap σ).measurable),
+    havg f hf, htotal, mul_one, havg _ (hf.indicator hA), mul_comm (ENNReal.ofReal β)] at h
+  exact (ENNReal.mul_le_mul_iff_right (by exact_mod_cast Fintype.card_ne_zero) (by finiteness)).mp h
+
+end ConformalCovariateShift

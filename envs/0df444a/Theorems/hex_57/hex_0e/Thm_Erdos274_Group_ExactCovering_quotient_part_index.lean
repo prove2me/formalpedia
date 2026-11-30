@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_57.hex_0e.Thm_Erdos274_Group_ExactCovering_quotient_part_index
+-- name    : Erdos274.Group.ExactCovering.quotient_part_index
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-27T14:05:58.674805+00:00
+-- url     : https://prove2.me/theorems/570e1f2b-cebd-41ba-9a77-0c22f3b956e9
+-- title:
+--   Exact Covering: quotient part index
+-- statement:
+--   The index of a part is unchanged on quotienting by a normal subgroup
+--   contained in every part.
+--
+--   Source: https://github.com/Jostamon/erdos274-hs-solvable/blob/d701decf37c225a3e5326fade4bd92121b1f93d4/Erdos274/ExactCovering/Quotient.lean#L234-L238
+-- source:
+--   https://github.com/Jostamon/erdos274-hs-solvable/blob/d701decf37c225a3e5326fade4bd92121b1f93d4/Erdos274/ExactCovering/Quotient.lean#L234-L238
+
+module
+public import Definitions.hex_a4.hex_5b.Def_Erdos274_ExactCovering_FiniteIndex
+public import Definitions.hex_e7.hex_5e.Def_Erdos274_ExactCovering_Quotient
+set_option autoImplicit true
+@[expose] public section
+public section
+universe u v
+open scoped Cardinal Pointwise
+open Erdos274
+variable {G : Type u} [Group G] {ι : Type v} [Fintype ι]
+open Erdos274.Group Erdos274.Group.ExactCovering
+variable (P : Group.ExactCovering G ι)
+variable (P : Group.ExactCovering G ι)
+
+theorem Erdos274.Group.ExactCovering.quotient_part_index (N : Subgroup G) [N.Normal]
+    (hfull : ∀ j, N ≤ P.parts j) (i : ι) :
+    ((P.quotient N hfull).parts i).index = (P.parts i).index := by sorry

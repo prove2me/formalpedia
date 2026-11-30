@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.Qx6.HatData.good_foldr
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-28T11:43:02.27705+00:00
+-- url     : https://prove2.me/submissions/7e5e385c-4515-42ed-9e11-17b8da914380
+
+import Definitions.hex_70.hex_8a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ChainRecursionFromSingleDescent
+import Definitions.hex_20.hex_1d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LemmaDDeterminantIdentity
+import Definitions.hex_58.hex_b4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OperatorPreservesFusionForms
+import Definitions.hex_07.hex_8d.Def_Formalism_FormalDegreeBessel_FormalDegreeRatio_WRWeyl
+import Definitions.hex_79.hex_cf.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_QxChain
+import Theorems.hex_93.hex_38.Thm_Formalism_FourierDecayAlt_P_Qx2_Good_comp
+import Theorems.hex_c4.hex_7e.Thm_Formalism_FourierDecayAlt_P_Qx2_good_id
+import Theorems.hex_58.hex_ec.Thm_Formalism_FourierDecayAlt_P_Qx6_HatData_Good_comp
+import Theorems.hex_6c.hex_dc.Thm_Formalism_FourierDecayAlt_P_Qx6_HatData_good_id
+import Theorems.hex_36.hex_1d.Thm_PI_QnWCellW_cN_val
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] PI.QnWCellW.cN_val
+
+
+
+set_option autoImplicit false
+noncomputable section
+open Matrix Finset Filter Topology
+open scoped ContDiff
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.Qx6
+open Formalism.REAL Formalism.QuantumDeterminants Formalism.FourierDecayAlt.Q
+attribute [local instance] Matrix.normedAddCommGroup Matrix.normedSpace
+open Formalism.FourierDecayAlt.P.Qx6.HatData
+variable {X : Type*} [AddCommGroup X] [Module ℂ X] {H : HatData X}
+namespace Formalism.FourierDecayAlt.P.Qx6.HatData
+theorem _root_.solution (L : List (X → X)) (hL : ∀ T ∈ L, H.Good T) : H.Good (fun x => L.foldr (fun T h => T h) x) := by
+  induction L with
+  | nil => exact good_id
+  | cons T L ih =>
+    exact (hL T (by simp)).comp (ih fun S hS => hL S (by simp [hS]))
+end Formalism.FourierDecayAlt.P.Qx6.HatData

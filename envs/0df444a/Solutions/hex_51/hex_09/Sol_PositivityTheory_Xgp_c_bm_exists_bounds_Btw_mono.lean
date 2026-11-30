@@ -1,0 +1,49 @@
+-- Prove2me | solution 1 for PositivityTheory.Xgp.c_bm_exists_bounds.Btw.mono
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T15:27:43.218163+00:00
+-- url     : https://prove2.me/submissions/f4a6f50c-a61e-43c0-8b6a-17270ce5e5ab
+
+import Mathlib
+import Mathlib
+import Definitions.hex_34.hex_d0.Def_Development_AutomorphicSpectrum_Statements_TowerExistence_GoodTowerExistsX
+import Definitions.hex_5d.hex_21.Def_Development_AutomorphicSpectrum_Statements_MetricStatements_ExistsFlagModelBaseMetric
+import Definitions.hex_e9.hex_19.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_RootOnFund
+import Definitions.hex_c3.hex_bf.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ContDiffUncentre
+import Definitions.hex_5f.hex_55.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_OmHeightslockG
+import Definitions.hex_73.hex_ff.Def_Development_WeilBound_CoreStatements_PluriharmonicCharts_XCBmExistsBounds
+import Theorems.hex_cc.hex_bf.Thm_PositivityTheory_Xgp_c_bm_exists_bounds_scal_psd
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory NumberField Matrix ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Top GlobalTheory.CompanionTheory.Ar.PB GlobalTheory.CompanionTheory.Ar.PB.BMx ReciprocityTheory.AnForm.M ReciprocityTheory.AnForm.P
+open ReciprocityTheory.ChartRestriction.G.Semi
+open scoped ComplexOrder
+open PositivityTheory PositivityTheory.Xgp PositivityTheory.Xgp.c_bm_exists_bounds
+set_option linter.unusedSectionVars false
+variable {m m' : Type} [Fintype m] [DecidableEq m] [Fintype m'] [DecidableEq m']
+namespace PositivityTheory.Xgp.c_bm_exists_bounds
+namespace Btw
+theorem _root_.solution {a b a' b' : ℝ} (ha : a' ≤ a) (hb : b ≤ b') {X : Matrix m m ℂ} (h : Btw a b X) : Btw a' b' X := by
+  obtain ⟨h0, h1, h2⟩ := h
+  refine ⟨h0, ?_, ?_⟩
+  · have e : X - (a' : ℂ) • (1 : Matrix m m ℂ) = (X - (a : ℂ) • 1) + ((a - a' : ℝ) : ℂ) • 1 := by
+      push_cast
+      rw [sub_smul]
+      abel
+    rw [e]
+    exact h1.add (scal_psd (by linarith))
+  · have e : (b' : ℂ) • (1 : Matrix m m ℂ) - X = ((b : ℂ) • 1 - X) + ((b' - b : ℝ) : ℂ) • 1 := by
+      push_cast
+      rw [sub_smul]
+      abel
+    rw [e]
+    exact h2.add (scal_psd (by linarith))
+end Btw
+end PositivityTheory.Xgp.c_bm_exists_bounds

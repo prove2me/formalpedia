@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_4f.hex_88.Thm_Formalism_L2_PairingIndexBounds_Ent_BidetPairing_colH_eq_iff
+-- name    : Formalism.L2.PairingIndexBounds.Ent.BidetPairing.colH_eq_iff
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-28T18:23:19.685599+00:00
+-- url     : https://prove2.me/theorems/4f88cb35-3539-5de7-b3e2-6513740ca20c
+-- title:
+--   Bidet Pairing: col H eq iff
+-- statement:
+--   The Bidet Pairing construction uses the col H eq iff property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/PairingIndexBounds/RowActionCoefficients/AdmissibleInterpolation/EvalIdFrameRowAct.lean#L60-L73
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/PairingIndexBounds/RowActionCoefficients/AdmissibleInterpolation/EvalIdFrameRowAct.lean#L60-L73
+
+import Definitions.hex_24.hex_2e.Def_Formalism_LocalToGlobal_PairingIndexBounds_RowActionCoefficients_WeylComplementInDetCoeffSpan
+import Definitions.hex_36.hex_63.Def_Formalism_LocalToGlobal_PairingIndexBounds_RowActionCoefficients_AdmissibleInterpolation_EvalIdFrameRowAct
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.PairingIndexBounds Formalism.L2.PairingIndexBounds.Ent
+open Formalism.GradedWeylDivisibility Formalism.L2.G.Model.TS Formalism.L2.G.Pend
+open Formalism.L2.PairingIndexBounds.Ent.BidetPairing
+variable {n : ℕ} {ν : Fin n → ℕ}
+
+theorem Formalism.L2.PairingIndexBounds.Ent.BidetPairing.colH_eq_iff (hν : Antitone ν) (k : ℕ) (s : Fin n) : colH ν k = s.val + 1 ↔ nuNext ν s ≤ k ∧ k < ν s := by sorry

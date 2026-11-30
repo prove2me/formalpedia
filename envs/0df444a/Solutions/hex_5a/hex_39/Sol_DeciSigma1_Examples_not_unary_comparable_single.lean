@@ -1,0 +1,129 @@
+-- Prove2me | solution 1 for DeciSigma1.Examples.not_unary_comparable_single
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-22T15:08:07.659975+00:00
+-- url     : https://prove2.me/submissions/164c9f55-fe25-4ce8-82d2-e8325654667d
+
+module
+public import Mathlib.Data.Fin.VecNotation
+public import Definitions.hex_68.hex_df.Def_LeanPool_DeciSigma1_Full_Basic
+public import Definitions.hex_56.hex_80.Def_LeanPool_DeciSigma1_Entailment_Basic
+public import Mathlib.Tactic.FinCases
+public import Definitions.hex_ed.hex_d2.Def_LeanPool_DeciSigma1_Examples_Entailment
+public import Theorems.hex_27.hex_f6.Thm_DeciSigma1_Automata_mem_wordsUpTo
+public import Theorems.hex_ea.hex_55.Thm_DeciSigma1_Constraints_holdsT_map
+public import Theorems.hex_64.hex_2b.Thm_DeciSigma1_Constraints_holds_false
+public import Theorems.hex_91.hex_54.Thm_DeciSigma1_Constraints_sat_false
+public import Theorems.hex_8a.hex_57.Thm_DeciSigma1_Full_Closure_configSet_assignmentOf
+public import Theorems.hex_f1.hex_a0.Thm_DeciSigma1_Full_Models_GroundBound_holds_map
+public import Theorems.hex_1a.hex_e7.Thm_DeciSigma1_Full_Models_PrefixPair_nonBottomPrefixes_realize
+public import Theorems.hex_1f.hex_01.Thm_DeciSigma1_Semantics_FTree_toTree_bot
+public import Theorems.hex_e7.hex_39.Thm_DeciSigma1_Semantics_FTree_toTree_dual
+public import Theorems.hex_8d.hex_30.Thm_DeciSigma1_Semantics_FTree_toTree_node
+public import Theorems.hex_e1.hex_87.Thm_DeciSigma1_Semantics_FTree_toTree_normalize
+public import Theorems.hex_8b.hex_bd.Thm_DeciSigma1_Semantics_FTree_toTree_top
+public import Theorems.hex_17.hex_74.Thm_DeciSigma1_Semantics_PrefixSet_not_node_le_bot
+public import Theorems.hex_48.hex_0d.Thm_DeciSigma1_Semantics_Tree_bot_le
+public import Theorems.hex_8b.hex_0b.Thm_DeciSigma1_Semantics_Tree_descend_bot
+public import Theorems.hex_5c.hex_fe.Thm_DeciSigma1_Semantics_Tree_descend_node
+public import Theorems.hex_9d.hex_14.Thm_DeciSigma1_Semantics_Tree_descend_top
+public import Theorems.hex_ad.hex_0b.Thm_DeciSigma1_Semantics_Tree_hasLabel_bot
+public import Theorems.hex_21.hex_94.Thm_DeciSigma1_Semantics_Tree_hasLabel_nil
+public import Theorems.hex_59.hex_19.Thm_DeciSigma1_Semantics_Tree_hasLabel_top
+public import Theorems.hex_14.hex_77.Thm_DeciSigma1_Semantics_Tree_le_bot_iff
+public import Theorems.hex_3c.hex_e8.Thm_DeciSigma1_Semantics_Tree_le_top
+public import Theorems.hex_2b.hex_27.Thm_DeciSigma1_Semantics_Tree_node_le_node_iff
+public import Theorems.hex_65.hex_ea.Thm_DeciSigma1_Semantics_Tree_top_le_iff
+public import Theorems.hex_44.hex_53.Thm_DeciSigma1_Semantics_Tree_trace_bot
+public import Theorems.hex_c4.hex_db.Thm_DeciSigma1_Semantics_Tree_trace_cons
+public import Theorems.hex_76.hex_87.Thm_DeciSigma1_Semantics_Tree_trace_nil
+public import Theorems.hex_ca.hex_16.Thm_DeciSigma1_Semantics_Tree_trace_top
+public import Theorems.hex_29.hex_61.Thm_DeciSigma1_Semantics_bot_treeLe
+public import Theorems.hex_b3.hex_b9.Thm_DeciSigma1_Semantics_dual_bot
+public import Theorems.hex_10.hex_2a.Thm_DeciSigma1_Semantics_dual_fn
+public import Theorems.hex_12.hex_b7.Thm_DeciSigma1_Semantics_dual_involutive
+public import Theorems.hex_c1.hex_a6.Thm_DeciSigma1_Semantics_dual_le_iff
+public import Theorems.hex_fb.hex_0d.Thm_DeciSigma1_Semantics_dual_node
+public import Theorems.hex_58.hex_36.Thm_DeciSigma1_Semantics_dual_top
+public import Theorems.hex_74.hex_29.Thm_DeciSigma1_Semantics_node_treeLe_node_iff
+public import Theorems.hex_94.hex_f8.Thm_DeciSigma1_Semantics_normalize_bot
+public import Theorems.hex_51.hex_9a.Thm_DeciSigma1_Semantics_normalize_false_variance
+public import Theorems.hex_17.hex_55.Thm_DeciSigma1_Semantics_normalize_fn
+public import Theorems.hex_29.hex_b9.Thm_DeciSigma1_Semantics_normalize_involutive
+public import Theorems.hex_f1.hex_b0.Thm_DeciSigma1_Semantics_normalize_node
+public import Theorems.hex_f3.hex_57.Thm_DeciSigma1_Semantics_normalize_top
+public import Theorems.hex_0b.hex_33.Thm_DeciSigma1_Semantics_normalize_true
+public import Theorems.hex_5b.hex_00.Thm_DeciSigma1_Semantics_top_treeLe_iff
+public import Theorems.hex_02.hex_73.Thm_DeciSigma1_Semantics_treeLe_bot_iff
+public import Theorems.hex_c5.hex_02.Thm_DeciSigma1_Semantics_treeLe_false_iff_le
+public import Theorems.hex_18.hex_5f.Thm_DeciSigma1_Semantics_treeLe_top
+public import Theorems.hex_df.hex_a5.Thm_DeciSigma1_runFrom_cons
+public import Theorems.hex_74.hex_05.Thm_DeciSigma1_runFrom_nil
+public import Theorems.hex_b9.hex_a1.Thm_DeciSigma1_runFrom_snoc
+attribute [local simp] DeciSigma1.Automata.mem_wordsUpTo
+attribute [local simp] DeciSigma1.Constraints.holdsT_map
+attribute [local simp] DeciSigma1.Constraints.holds_false
+attribute [local simp] DeciSigma1.Constraints.sat_false
+attribute [local simp] DeciSigma1.Full.Closure.configSet_assignmentOf
+attribute [local simp] DeciSigma1.Full.Models.GroundBound.holds_map
+attribute [local simp] DeciSigma1.Full.Models.PrefixPair.nonBottomPrefixes_realize
+attribute [local simp] DeciSigma1.Semantics.FTree.toTree_bot
+attribute [local simp] DeciSigma1.Semantics.FTree.toTree_dual
+attribute [local simp] DeciSigma1.Semantics.FTree.toTree_node
+attribute [local simp] DeciSigma1.Semantics.FTree.toTree_normalize
+attribute [local simp] DeciSigma1.Semantics.FTree.toTree_top
+attribute [local simp] DeciSigma1.Semantics.Tree.bot_le
+attribute [local simp] DeciSigma1.Semantics.Tree.descend_bot
+attribute [local simp] DeciSigma1.Semantics.Tree.descend_node
+attribute [local simp] DeciSigma1.Semantics.Tree.descend_top
+attribute [local simp] DeciSigma1.Semantics.Tree.hasLabel_bot
+attribute [local simp] DeciSigma1.Semantics.Tree.hasLabel_nil
+attribute [local simp] DeciSigma1.Semantics.Tree.hasLabel_top
+attribute [local simp] DeciSigma1.Semantics.Tree.le_bot_iff
+attribute [local simp] DeciSigma1.Semantics.Tree.le_top
+attribute [local simp] DeciSigma1.Semantics.Tree.node_le_node_iff
+attribute [local simp] DeciSigma1.Semantics.Tree.top_le_iff
+attribute [local simp] DeciSigma1.Semantics.Tree.trace_bot
+attribute [local simp] DeciSigma1.Semantics.Tree.trace_cons
+attribute [local simp] DeciSigma1.Semantics.Tree.trace_nil
+attribute [local simp] DeciSigma1.Semantics.Tree.trace_top
+attribute [local simp] DeciSigma1.Semantics.bot_treeLe
+attribute [local simp] DeciSigma1.Semantics.dual_bot
+attribute [local simp] DeciSigma1.Semantics.dual_fn
+attribute [local simp] DeciSigma1.Semantics.dual_involutive
+attribute [local simp] DeciSigma1.Semantics.dual_le_iff
+attribute [local simp] DeciSigma1.Semantics.dual_node
+attribute [local simp] DeciSigma1.Semantics.dual_top
+attribute [local simp] DeciSigma1.Semantics.node_treeLe_node_iff
+attribute [local simp] DeciSigma1.Semantics.normalize_bot
+attribute [local simp] DeciSigma1.Semantics.normalize_false_variance
+attribute [local simp] DeciSigma1.Semantics.normalize_fn
+attribute [local simp] DeciSigma1.Semantics.normalize_involutive
+attribute [local simp] DeciSigma1.Semantics.normalize_node
+attribute [local simp] DeciSigma1.Semantics.normalize_top
+attribute [local simp] DeciSigma1.Semantics.normalize_true
+attribute [local simp] DeciSigma1.Semantics.top_treeLe_iff
+attribute [local simp] DeciSigma1.Semantics.treeLe_bot_iff
+attribute [local simp] DeciSigma1.Semantics.treeLe_false_iff_le
+attribute [local simp] DeciSigma1.Semantics.treeLe_top
+attribute [local simp] DeciSigma1.runFrom_cons
+attribute [local simp] DeciSigma1.runFrom_nil
+attribute [local simp] DeciSigma1.runFrom_snoc
+
+
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open DeciSigma1 DeciSigma1.Examples
+open DeciSigma1.Constraints.TopFree DeciSigma1.Semantics DeciSigma1.Constraints
+namespace DeciSigma1.Examples
+theorem _root_.solution (i : Fin 2) :
+    ¬ Entailment.DisjEntailsIn (fun _ => True)
+        ([] : List (TopFree.Lit 1 (Fin 2))) ![swapQueries i] := by
+  intro h
+  let ρ : Fin 2 → PrefixSet 1 :=
+    fun v => if v = (swapQueries i).1 then .node (fun _ => .bot) else .bot
+  obtain ⟨j, hj⟩ := h ρ (fun _ => trivial) (by simp [TopFree.Sat])
+  fin_cases i <;> fin_cases j <;> exact PrefixSet.not_node_le_bot _ hj
+end DeciSigma1.Examples

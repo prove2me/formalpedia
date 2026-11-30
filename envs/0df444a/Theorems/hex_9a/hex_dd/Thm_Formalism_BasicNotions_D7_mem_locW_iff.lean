@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_9a.hex_dd.Thm_Formalism_BasicNotions_D7_mem_locW_iff
+-- name    : Formalism.BasicNotions.D7.mem_locW_iff
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-28T05:07:52.030124+00:00
+-- url     : https://prove2.me/theorems/9addee84-0730-479e-aaf6-68c3f4b8bd4d
+-- title:
+--   D7: mem loc W iff
+-- statement:
+--   The D7 construction uses the mem loc W iff property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalRingCardinality/Lemmas.lean#L1322-L1325
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalRingCardinality/Lemmas.lean#L1322-L1325
+
+import Definitions.hex_af.hex_78.Def_Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow
+import Definitions.hex_80.hex_09.Def_Formalism_LocalRingCardinality_DataDIVDefs
+import Definitions.hex_d2.hex_71.Def_Formalism_LocalRingCardinality_DataLatDefs
+import Definitions.hex_3e.hex_dd.Def_Formalism_LocalRingCardinality_DataKap
+import Definitions.hex_24.hex_b6.Def_Formalism_LocalRingCardinality_DataExtra
+import Definitions.hex_64.hex_09.Def_Formalism_LocalRingCardinality_DataParams
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_77.hex_9f.Def_Formalism_HarderNarasimhan_HarderNarasimhanProofs_Rerealize
+import Definitions.hex_e2.hex_e2.Def_Formalism_LocalRingCardinality_Lemmas
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Module NumberField
+noncomputable section
+open Formalism Formalism.BasicNotions
+open Formalism.BasicNotions.D7
+variable (D : D7)
+
+theorem Formalism.BasicNotions.D7.mem_locW_iff (w : D.what₂.places.Pl) {V : Type} [AddCommGroup V] [Module D.what₂.LL V]
+    [Module (𝓞 D.what₂.LL) V] [IsScalarTower (𝓞 D.what₂.LL) D.what₂.LL V] (A : Submodule (𝓞 D.what₂.LL) V) (y : V) :
+    y ∈ locW D.what₂.places w A ↔ InLoc (D.plEq w) A y := by sorry

@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for P2M_GlobalTheory_CompanionTheory_Ar_LieVB_spec_comp__612e66254efe
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-27T09:30:39.188947+00:00
+-- url     : https://prove2.me/submissions/69e7cfb0-8ad5-404f-90ae-bf9a9af48b0d
+
+import Mathlib
+import Definitions.hex_37.hex_24.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_EigLat
+import Definitions.hex_73.hex_42.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenMapFromSpecStalk
+import Definitions.hex_bd.hex_2a.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsVBOnDualAndBidual
+import Definitions.hex_dc.hex_ca.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieLatticeVectorBundleOfSmooth
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.LieVB
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj
+variable {X : Scheme.{0}} {G : Over X} [GrpObj G] {T T' : Type} [CommRing T] [CommRing T']
+  {A B : Type} [CommRing A] [CommRing B] [Algebra A B]
+  {J : Spec (CommRingCat.of B) ⟶ G.left} [IsOpenImmersion J]
+  {J₀ : Spec (CommRingCat.of A) ⟶ X} [IsOpenImmersion J₀]
+  {x : Spec (CommRingCat.of T) ⟶ X} {ε : B →+* T}
+  {M N : Type} [AddCommGroup M] [Module T M] [Module Tᵐᵒᵖ M] [IsCentralScalar T M]
+  [AddCommGroup N] [Module T N] [Module Tᵐᵒᵖ N] [IsCentralScalar T N]
+namespace GlobalTheory.CompanionTheory.Ar.LieVB
+theorem _root_.solution {P Q R : Type} [CommRing P] [CommRing Q] [CommRing R] (f : P →+* Q) (g : Q →+* R) :
+    Spec.map (CommRingCat.ofHom g) ≫ Spec.map (CommRingCat.ofHom f) = Spec.map (CommRingCat.ofHom (g.comp f)) := by
+  rw [← Spec.map_comp, ← CommRingCat.ofHom_comp]
+end GlobalTheory.CompanionTheory.Ar.LieVB

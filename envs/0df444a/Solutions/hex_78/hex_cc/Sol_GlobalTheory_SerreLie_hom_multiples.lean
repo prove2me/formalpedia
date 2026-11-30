@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GlobalTheory.SerreLie.hom_multiples
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T04:41:49.324532+00:00
+-- url     : https://prove2.me/submissions/1acc9ff5-4350-4077-bcf2-c4e49025dce5
+
+import Mathlib
+import Definitions.hex_7d.hex_76.Def_Development_AbelianVarietyTheory_Definitions_ShimuraVarieties_PowObjGeometricallyConnected
+import Definitions.hex_ba.hex_dc.Def_Development_AbelianVarietyTheory_Statements_PrincipalLattices_LogHermFormOfUnitDiscriminant
+import Definitions.hex_3c.hex_ea.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt
+import Definitions.hex_f2.hex_19.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective
+import Definitions.hex_69.hex_11.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_TensorLieBasisExists
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.Serre
+open scoped CategoryTheory.Obj UpperHalfPlane TensorProduct
+open GlobalTheory.GrpTangent
+open GlobalTheory GlobalTheory.SerreLie
+variable {R : Type} [CommRing R] {G : Over (Sp R)} [GrpObj G]
+variable [IsCommMonObj G] {O : Type} [CommRing O] [Algebra O R]
+namespace GlobalTheory.SerreLie
+theorem _root_.solution (a : OAct O G) {v : epsR R ⟶ G} (hv : IsTangent v)
+    (ha : ∀ c, v ≫ a.act c = GrpTangent.epsScale (algebraMap O R c) ≫ v) (r : R) :
+    (multiples a hv ha r).hom = GrpTangent.epsScale r ≫ v := rfl
+end GlobalTheory.SerreLie

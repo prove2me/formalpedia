@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_MatrixChart_intVecC_smul_c44289067625
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-28T15:23:05.769572+00:00
+-- url     : https://prove2.me/submissions/e7269cec-6476-4525-928e-affaef459a5c
+
+import Mathlib
+import Definitions.hex_91.hex_93.Def_GroundTheory_HeightsAndTheta_Heights_MatrixCharts_Statements
+import Definitions.hex_58.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_MatrixCharts_IsOpenKappaOpenNeighbourhood
+import Definitions.hex_92.hex_86.Def_GroundTheory_HeightsAndTheta_Heights_MatrixCharts_CovolumeLeadingEqGramCovolFirstBlock
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.MatrixChart
+open Matrix
+noncomputable section
+namespace GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.MatrixChart
+theorem _root_.solution {g : ℕ} (c : ℤ) (a : Fin g → ℤ) :
+    GroundTheory.Heights₂.Heights.intVecC (c • a) = c • GroundTheory.Heights₂.Heights.intVecC a := by
+  ext k; simp [GroundTheory.Heights₂.Heights.intVecC]
+end GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.MatrixChart

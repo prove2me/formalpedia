@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for PI.TwistedEisensteinNonvanishing.W.ntAll
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-25T11:12:26.536181+00:00
+-- url     : https://prove2.me/submissions/d2b8bb85-42c9-4aaf-b43c-a54137878501
+
+import Definitions.hex_3b.hex_b4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_TwistedEisensteinCoset_TwistedEisensteinOfHypotheses
+import Definitions.hex_aa.hex_c4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_TwistedEisensteinCoset_ChangeVariablesDeterminantOne
+import Definitions.hex_a6.hex_7f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_TwistedEisensteinCoset_JacobianTransformationLaw
+import Definitions.hex_ce.hex_ff.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_TwistedEisensteinCoset_IntegralApproximationByInteger
+import Definitions.hex_10.hex_00.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_TwistedEisensteinCoset_UnfoldingMatrixFreeCoordinate
+import Definitions.hex_42.hex_41.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_TwistedEisensteinCoset_FreeCoordinateAffineInvertible
+import Definitions.hex_9e.hex_bf.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_TwistedEisensteinCoset_TwistedEisensteinOfRemaining
+import Theorems.hex_ce.hex_8e.Thm_PI_TwistedEisensteinNonvanishing_W_element_eq_prime_power_mul_unit
+import Theorems.hex_e4.hex_9d.Thm_PI_TwistedEisensteinNonvanishing_W_integer_integral_iff_dvd
+import Theorems.hex_1e.hex_52.Thm_PI_TwistedEisensteinNonvanishing_W_integral_approximation_by_integer
+import Theorems.hex_5b.hex_b8.Thm_PI_TwistedEisensteinNonvanishing_W_unit_congruent_to_integer
+import Theorems.hex_ed.hex_63.Thm_PI_TwistedEisensteinNonvanishing_W_valuation_exponent_unique
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PI PI.TwistedEisensteinNonvanishing PI.TwistedEisensteinNonvanishing.W
+namespace PI.TwistedEisensteinNonvanishing.W
+theorem _root_.solution : NTAll := ⟨integer_integral_iff_dvd, integral_approximation_by_integer, element_eq_prime_power_mul_unit, valuation_exponent_unique, unit_congruent_to_integer⟩
+end PI.TwistedEisensteinNonvanishing.W

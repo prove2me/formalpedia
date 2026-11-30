@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.Inj.filR_zero
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-29T19:14:50.242696+00:00
+-- url     : https://prove2.me/submissions/7d28b22c-726a-439e-bb8b-c9fcb50c15ad
+
+import Mathlib
+import Definitions.hex_c8.hex_bf.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_HarishChandraFormulaStatement
+import Definitions.hex_2a.hex_77.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_BocksteinBaseChange_AdmissibleMinors_FilRZero
+import Theorems.hex_18.hex_97.Thm_GlobalTheory_LogCris_fil_zero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry
+open CrystallineSemistableComparison CrystallineSemistableComparison.Inj
+namespace CrystallineSemistableComparison.Inj
+theorem _root_.solution {K : Type} [CommRing K] {X : Scheme.{0}} (p : X ⟶ Spec (CommRingCat.of K)) (n : ℕ) :
+    FilR p n 0 = Set.univ :=
+  GlobalTheory.LogCris.fil_zero _ n
+end CrystallineSemistableComparison.Inj

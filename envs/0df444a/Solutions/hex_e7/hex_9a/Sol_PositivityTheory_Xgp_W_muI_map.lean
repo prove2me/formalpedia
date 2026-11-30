@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for PositivityTheory.Xgp.W.muI_map
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T13:35:28.578609+00:00
+-- url     : https://prove2.me/submissions/54f64266-e9ab-4148-8816-9bda848e754f
+
+import Mathlib
+import Definitions.hex_b9.hex_2f.Def_Development_WeilBound_CoreStatements_PluriharmonicCharts_MinorColsBEqZero
+import Definitions.hex_76.hex_63.Def_Development_WeilBound_CoreStatements_PluriharmonicCharts_ExistsFlagFrame
+import Theorems.hex_90.hex_38.Thm_GlobalTheory_CompanionTheory_Ar_PB_CPts_minorIJ_map
+import Theorems.hex_19.hex_f7.Thm_GlobalTheory_CompanionTheory_Ar_PB_MinorAny_minorIJ_map
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial Matrix ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.AI.I1 ReciprocityTheory.ChartRestriction.G.AI.I4 GlobalTheory.CompanionTheory.Ar.PB GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.LowerBoundFree
+open scoped Classical
+noncomputable section
+set_option linter.unusedSectionVars false
+open PositivityTheory PositivityTheory.Xgp PositivityTheory.Xgp.W
+open GlobalTheory.CompanionTheory.Ar.PB.MinorCalc
+variable {K : Type} [Fintype K] {ι : K → Type} [∀ k, Fintype (ι k)] {Φ : Type} [Field Φ] {L : Type} [Field L]
+  {y : (Σ k, ι k) → Φ} {Ψ : Type} [Fintype Ψ] [DecidableEq Ψ] {N j : ℕ} (M : FlagModel y Ψ N j)
+namespace PositivityTheory.Xgp.W
+theorem _root_.solution {R S : Type} [CommRing R] [CommRing S] (f : R →+* S) (i : Fin N) (T : Matrix (Fin N) (Fin N) R) :
+    muI N j i (T.map f) = f (muI N j i T) := by
+  unfold muI
+  rw [CPts.minorIJ_map]
+  split_ifs <;> simp
+end PositivityTheory.Xgp.W

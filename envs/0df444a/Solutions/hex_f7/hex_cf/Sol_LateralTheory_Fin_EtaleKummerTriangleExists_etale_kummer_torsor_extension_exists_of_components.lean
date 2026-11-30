@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_extension_exists_of_components
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-29T21:56:17.513531+00:00
+-- url     : https://prove2.me/submissions/fe09ff4f-99ee-4623-abbb-f2edb98a8c81
+
+import Definitions.hex_9b.hex_52.Def_Development_EtaleCohomology_TateTwists_MuRootListProductOneSumEtaleLocallyZero
+import Definitions.hex_f9.hex_f6.Def_Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistQuotientOfRootListsLocally
+import Definitions.hex_50.hex_60.Def_Development_EtaleCohomology_TateTwists_MuTwistQuotientEmbedsInUnitTorsorPresheaf
+import Definitions.hex_9f.hex_75.Def_Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistIntoTorsorSheafOfMuQuotientAndPreshe
+import Definitions.hex_5d.hex_ba.Def_Development_EtaleCohomology_TateTwists_EtaleInjectiveResolutionDegreeZeroInjective
+import Definitions.hex_bf.hex_66.Def_Development_EtaleCohomology_TateTwists_EtaleTwistExtendsThroughMonoToResolutionZero
+import Definitions.hex_04.hex_75.Def_Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf
+import Theorems.hex_bb.hex_08.Thm_LateralTheory_EtaleFoundations_etale_twist_extends_through_mono_to_resolution_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.Fin LateralTheory.Fin.EtaleKummerTriangleExists
+namespace LateralTheory.Fin.EtaleKummerTriangleExists
+theorem _root_.solution : LateralTheory.EtaleFoundations.EtaleTwistExtendsThroughMonoToResolutionZero := by
+  apply LateralTheory.EtaleFoundations.etale_twist_extends_through_mono_to_resolution_holds
+end LateralTheory.Fin.EtaleKummerTriangleExists

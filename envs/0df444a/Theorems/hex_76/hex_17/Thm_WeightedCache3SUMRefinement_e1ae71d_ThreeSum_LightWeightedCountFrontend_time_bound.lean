@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_76.hex_17.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedCountFrontend_time_bound
+-- name    : WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedCountFrontend.time_bound
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-04T11:11:51.412061+00:00
+-- url     : https://prove2.me/theorems/7617ad06-cb24-4385-8027-7b1e2c34c1df
+-- title:
+--   time_bound
+-- statement:
+--   Refined weighted-cache 3SUM lemma. Its formal statement preserves the complete source hypotheses and conclusion.
+--
+--   Source: https://github.com/Wang-jiong-han/3sum-weighted-cache/blob/e1ae71db2231f172c6541820e2ce0a54aa14fc64/Submission/Weighted/CountFrontend.lean#L174-L180
+-- source:
+--   https://github.com/Wang-jiong-han/3sum-weighted-cache/blob/e1ae71db2231f172c6541820e2ce0a54aa14fc64/Submission/Weighted/CountFrontend.lean#L174-L180
+
+import Definitions.hex_65.hex_60.Def_Submission_ThreeSum_ReportingHostRelocation
+import Definitions.hex_9b.hex_40.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_GroupBankResources
+import Definitions.hex_c9.hex_f3.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_WantedRows
+import Definitions.hex_14.hex_79.Def_WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_CountFrontend
+import Theorems.hex_08.hex_34.Thm_ThreeSum_LightMaskBits_time_bound
+import Theorems.hex_4f.hex_7b.Thm_ThreeSum_LightSubsetEnumeration_time_bound
+import Theorems.hex_dc.hex_21.Thm_ThreeSum_LightTernaryDivide_time_bound
+import Theorems.hex_d3.hex_b9.Thm_ThreeSum_LightTernaryEnumeration_time_bound
+import Theorems.hex_2c.hex_14.Thm_ThreeSum_LightTernaryEulerMemo_time_bound
+import Theorems.hex_68.hex_27.Thm_ThreeSum_LightTernaryEulerRow_time_bound
+import Theorems.hex_53.hex_e2.Thm_ThreeSum_LightTernaryInversePass_time_bound
+import Theorems.hex_2e.hex_b6.Thm_ThreeSum_LightTernaryLookup_time_bound
+import Theorems.hex_92.hex_3a.Thm_ThreeSum_LightTernaryMetadata_time_bound
+import Theorems.hex_2a.hex_e2.Thm_ThreeSum_LightTernaryPass_time_bound
+import Theorems.hex_91.hex_a0.Thm_ThreeSum_LightTernaryQueryLookup_time_bound
+import Theorems.hex_40.hex_d4.Thm_ThreeSum_LightTernaryRankTable_time_bound
+import Theorems.hex_df.hex_a1.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightCacheEnumeration_time_bound
+import Theorems.hex_ea.hex_4d.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedBankAssembly_time_bound
+import Theorems.hex_d2.hex_b3.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedBankCoordinate_time_bound
+import Theorems.hex_0f.hex_a9.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedBankSweep_time_bound
+import Theorems.hex_f4.hex_ea.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedEulerMetadata_time_bound
+import Theorems.hex_34.hex_8b.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGroupBankStep_time_bound
+import Theorems.hex_d8.hex_59.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedGroupedBanks_time_bound
+import Theorems.hex_f8.hex_70.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedNearEnumeration_time_bound
+import Theorems.hex_f8.hex_14.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedNearSetup_time_bound
+import Theorems.hex_0b.hex_b4.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedNearSource_time_bound
+import Theorems.hex_ed.hex_41.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedPredecessorTable_time_bound
+import Theorems.hex_1e.hex_11.Thm_WeightedCache3SUMRefinement_e1ae71d_ThreeSum_LightWeightedPredecessor_time_bound
+
+set_option autoImplicit false
+open WeightedCache3SUMRefinement_e1ae71d
+open _root_.ThreeSum
+noncomputable section
+open WeightedCache3SUMRefinement_e1ae71d.ThreeSum WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedCountFrontend
+open Light ThreeSum.LightSubsetAddress ThreeSum.TernaryJointType ThreeSum.TernaryBank
+open ThreeSum.WeightedBankEnumeration (cacheCost)
+open ThreeSum.TernaryCodeSemantics ThreeSum.TernaryFrozenQueryStages ThreeSum.WeightedBankStageModel
+open ThreeSum.LightWeightedNearPair ThreeSum.LightWeightedWantedRowDispatch ThreeSum.LightWeightedPreparedState
+set_option maxHeartbeats 8000000
+set_option maxRecDepth 18000
+
+theorem WeightedCache3SUMRefinement_e1ae71d.ThreeSum.LightWeightedCountFrontend.time_bound (groups N L n count t : ℕ) :
+    time groups N L n count t≤40000*(groups+1)*(N+1)*(N+L+1)*(n+1)+(count+1)*(t+1000) := by sorry

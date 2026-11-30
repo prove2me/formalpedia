@@ -1,0 +1,30 @@
+-- Prove2me | Theorems.hex_d4.hex_67.Thm_Formalism_MainNotions_N_Ln34_gamPiCondition
+-- name    : Formalism.MainNotions.N.Ln34.gamPiCondition
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-29T09:45:51.90788+00:00
+-- url     : https://prove2.me/theorems/d467dfd6-708d-5974-94fa-20eee4d80aef
+-- title:
+--   Ln34: gam Pi Condition
+-- statement:
+--   The Ln34 construction uses the gam Pi Condition property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/GamPiPf.lean#L80-L96
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/LevelLetterCocycles/DvrLatticeRank/GamPiPf.lean#L80-L96
+
+import Definitions.hex_4e.hex_75.Def_Formalism_SharpRestriction_LevelLetterCocycles_DeltaInvariantUniformizer
+import Definitions.hex_4e.hex_e0.Def_Formalism_SharpRestriction_LevelLetterCocycles_DvrLatticeRank_GamPiPf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.N Formalism.MainNotions.N.Ln34
+open Formalism.WeaklyAdmissibleFiltrations Formalism.BasicNotions Formalism.BasicNotions.Loc Module Formalism.MainNotions.ElementDenominator Formalism.MainNotions.ElementDenominator.CongruenceModules
+
+theorem Formalism.MainNotions.N.Ln34.gamPiCondition : GamPiStep := by sorry

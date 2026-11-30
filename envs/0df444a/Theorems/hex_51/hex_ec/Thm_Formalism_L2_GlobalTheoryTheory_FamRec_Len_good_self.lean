@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_51.hex_ec.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_Len_good_self
+-- name    : Formalism.L2.GlobalTheoryTheory.FamRec.Len.good_self
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-11-28T17:19:21.117787+00:00
+-- url     : https://prove2.me/theorems/51ec84bc-f8f4-5878-ad1f-551c70b98ebb
+-- title:
+--   Len: good self
+-- statement:
+--   The Len construction uses the good self property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/GlobalTheory/FamRecP.lean#L317-L340
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/GlobalTheory/FamRecP.lean#L317-L340
+
+import Definitions.hex_19.hex_08.Def_Formalism_LocalToGlobal_GlobalTheory_FamRec
+import Definitions.hex_63.hex_73.Def_Formalism_LocalToGlobal_GlobalTheory_FamRecP
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Module NumberField IsDedekindDomain Matrix
+open Module NumberField IsDedekindDomain
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.GlobalTheoryTheory Formalism.L2.GlobalTheoryTheory.FamRec
+open Formalism Formalism.HN Formalism.LFunctionChainParameters Formalism.HN.DualPolygon
+open Formalism.L2.GlobalTheoryTheory.FamRec.Len
+variable {K V : Type} [Field K] [NumberField K] [AddCommGroup V] [Module K V] [Module (𝓞 K) V]
+  [IsScalarTower (𝓞 K) K V] [FiniteDimensional K V]
+
+theorem Formalism.L2.GlobalTheoryTheory.FamRec.Len.good_self (w : slopeLatticeData.FinPl K) : Good V w w.1 1 := by sorry

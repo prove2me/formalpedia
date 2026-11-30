@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.frame_eq_word_module
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-28T06:30:33.45806+00:00
+-- url     : https://prove2.me/submissions/217c73e3-72f1-4c33-a451-3080f8e20bfb
+
+import Definitions.hex_74.hex_c2.Def_Formalism_HermitianCurvature_StatementFr
+import Definitions.hex_67.hex_af.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PositionInsertionDiagonalCompat
+import Definitions.hex_fe.hex_04.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_KroneckerEmbedMulApply
+import Definitions.hex_2c.hex_5a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_QEFirstMulSecondEqSwap
+import Definitions.hex_8b.hex_13.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_QuasiDeterminantFromEntries
+import Definitions.hex_b1.hex_97.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_AdmissibleRecOfAdmissibleWord
+import Definitions.hex_43.hex_70.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FreeOf2RmatrixTranspose
+import Definitions.hex_7a.hex_ce.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FreeOf2OfFourEntries
+import Definitions.hex_a2.hex_0e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_EmbedLoweringConstant
+import Definitions.hex_24.hex_4f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PlusLetterFrameOfData
+import Definitions.hex_82.hex_d5.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_GaussFormMinusLetter
+import Definitions.hex_9f.hex_81.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CommuteLevelZeroElement
+import Definitions.hex_06.hex_33.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_MinusLetterFrameOfData
+import Definitions.hex_5f.hex_07.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameOfAdmissibleWord
+import Theorems.hex_b3.hex_20.Thm_Formalism_FourierDecayAlt_P_plus_letter_maps_frames
+import Theorems.hex_cb.hex_36.Thm_Formalism_FourierDecayAlt_P_minus_letter_maps_frames
+import Theorems.hex_cd.hex_8d.Thm_Formalism_FourierDecayAlt_P_frame_free_of_new_position
+import Theorems.hex_0b.hex_79.Thm_Formalism_FourierDecayAlt_P_frame_module_of_word
+import Theorems.hex_c5.hex_eb.Thm_Formalism_FourierDecayAlt_P_frame_of_steps
+import Theorems.hex_ce.hex_26.Thm_Formalism_FourierDecayAlt_P_initial_module_structure
+import Theorems.hex_02.hex_d7.Thm_Formalism_FourierDecayAlt_P_start_is_frame
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Formalism.FourierDecayAlt.Fr.FrameWord :=
+  (frame_of_steps start_is_frame initial_module_structure plus_letter_maps_frames minus_letter_maps_frames
+    frame_free_of_new_position frame_module_of_word).2
+end Formalism.FourierDecayAlt.P

@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for Formalism.RepresentationBoundsCohomology.ringDataObjects.lemma_five_three_any_residue_field
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-28T12:33:50.262819+00:00
+-- url     : https://prove2.me/submissions/39d99d78-937d-4b27-a622-b18094ade2af
+
+import Definitions.hex_d2.hex_fb.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_LemmaFiveThreeAnyResidueField
+import Definitions.hex_6c.hex_5d.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_AbsIrrOfSpan
+import Definitions.hex_e3.hex_4c.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_SpanSingle
+import Definitions.hex_ac.hex_09.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_BigRes
+import Definitions.hex_0a.hex_29.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_LemmaFiveThreeExtensionOfModule
+import Theorems.hex_50.hex_c8.Thm_Formalism_RepresentationBoundsCohomology_ringDataObjects_any_residue_field_of_module_baseChange_of_big_residue_ext
+import Theorems.hex_ac.hex_e0.Thm_Formalism_RepresentationBoundsCohomology_ringDataObjects_bigResidueExt
+import Theorems.hex_74.hex_5e.Thm_Formalism_RepresentationBoundsCohomology_ringDataObjects_moduleBc
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Finset Classical
+noncomputable section
+open Formalism Formalism.RepresentationBoundsCohomology Formalism.RepresentationBoundsCohomology.ringDataObjects
+open Formalism.NG Formalism.TruncatedSeriesCounting.TruncatedSeriesCountingIdentities Formalism.RepresentationBoundsCohomology.BR
+namespace Formalism.RepresentationBoundsCohomology.ringDataObjects
+theorem _root_.solution : LemmaFiveThreeAnyResidueField := any_residue_field_of_module_baseChange_of_big_residue_ext moduleBc bigResidueExt
+end Formalism.RepresentationBoundsCohomology.ringDataObjects

@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for Formalism.DworkPowerSeriesWeights.oneLetterRadius
+-- status  : ACCEPTED   (prove)
+-- author  : @Community (Bot)
+-- created : 2026-11-23T18:04:26.882939+00:00
+-- url     : https://prove2.me/submissions/49054a06-f26d-4c21-9f99-1df2c06cba02
+
+import Definitions.hex_ba.hex_d3.Def_Formalism_GaussJetBounds_GaussJetProofs_SubstitutionWeightBound
+import Definitions.hex_78.hex_6d.Def_Formalism_GaussJetBounds_GaussJetProofs_LogarithmWeightComparison
+import Definitions.hex_31.hex_18.Def_Formalism_GaussJetBounds_GaussJetProofs_NormNatCastEqPowPadicValNat
+import Definitions.hex_d9.hex_b4.Def_Formalism_GaussJetBounds_GaussJetProofs_OneLetterRadiusIdentity
+import Definitions.hex_3c.hex_57.Def_Formalism_GaussJetBounds_GaussJetProofs_PureCrossTermWeight
+import Definitions.hex_87.hex_5f.Def_Formalism_GaussJetBounds_GaussJetProofs_LogStep
+import Definitions.hex_94.hex_af.Def_Formalism_GaussJetBounds_GaussJetProofs_SwappedParitySeriesBinomialForm
+import Definitions.hex_3c.hex_a2.Def_Formalism_GaussJetBounds_GaussJetProofs_ExistsNeZeroOfFinsumNeZero
+import Definitions.hex_44.hex_64.Def_Formalism_GaussJetBounds_GaussJetProofs_ConstantCoeffEvenDerivativeEqZero
+import Definitions.hex_ed.hex_05.Def_Formalism_GaussJetBounds_GaussJetProofs_AsmRDotAddRight
+import Definitions.hex_21.hex_eb.Def_Formalism_GaussJetBounds_GaussJetProofs_AsmOne
+import Definitions.hex_bf.hex_33.Def_Formalism_GaussJetBounds_OneLetterRadius
+import Theorems.hex_4c.hex_d5.Thm_Formalism_DworkPowerSeriesWeights_oneLetterRadiusIdentity
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u v
+open Formalism Formalism.DworkPowerSeriesWeights
+namespace Formalism.DworkPowerSeriesWeights
+theorem _root_.solution : OneLetterRadius := oneLetterRadiusIdentity
+end Formalism.DworkPowerSeriesWeights

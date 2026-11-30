@@ -1,0 +1,66 @@
+-- Prove2me | Definitions.hex_ee.hex_a5.Def_QEC_Coding_BitTuring
+-- name    : QEC_Coding_BitTuring
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-07T12:39:32.802454+00:00
+-- url     : https://prove2.me/theorems/eea54942-cd0f-4e0f-9f64-d1fa8eba69b2
+-- title:
+--   Bit Turing
+-- statement:
+--   Definitions and structural lemmas for Bit Turing, from The Lean-QECert contributors's pinned Lean-QECert development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/QudeLeap/Lean-QECert/blob/4a64933303628b4f94c4567347e86636853f64a4/QEC/Coding/BitTuring.lean
+
+import Definitions.hex_4a.hex_73.Def_QEC_Coding_BitTuring_UnarySparseEmitterArithmetic
+import Definitions.hex_73.hex_e2.Def_QEC_Coding_BitTuring_UnaryRetainedFieldComputation
+import Definitions.hex_6b.hex_45.Def_QEC_Coding_BitTuring_UnaryFourFieldLookup
+import Definitions.hex_57.hex_9a.Def_QEC_Coding_BitTuring_CountedFlagLoop
+import Definitions.hex_a9.hex_93.Def_QEC_Coding_BitTuring_BooleanSwitch
+import Definitions.hex_ee.hex_42.Def_QEC_Coding_BitTuring_UnarySuffixEmpty
+import Definitions.hex_6a.hex_38.Def_QEC_Coding_BitTuring_SuffixJoin
+import Definitions.hex_ef.hex_00.Def_QEC_Coding_BitTuring_UnaryTailProjection
+import Definitions.hex_d1.hex_56.Def_QEC_Coding_BitTuring_UnaryFourFieldRowsFilter
+import Definitions.hex_ad.hex_f0.Def_QEC_Coding_BitTuring_UnaryCoordinatesCollector
+import Definitions.hex_2f.hex_44.Def_QEC_Coding_BitTuring_UnaryPrefixReverseDrop
+import Definitions.hex_a2.hex_9b.Def_QEC_Coding_BitTuring_UnaryRippleCounter
+import Definitions.hex_48.hex_f1.Def_QEC_Coding_BitTuring_UnaryRippleCounterTraversal
+import Definitions.hex_4e.hex_6c.Def_QEC_Coding_BitTuring_UnaryPrefixProjection
+import Definitions.hex_f2.hex_fd.Def_QEC_Coding_BitTuring_UnaryRetainedPrefixQuery
+import Definitions.hex_63.hex_0b.Def_QEC_Coding_BitTuring_UnaryDeterminantPredicate
+import Definitions.hex_6c.hex_03.Def_QEC_Coding_BitTuring_UnaryPSLComparisonSupport
+import Definitions.hex_87.hex_dc.Def_QEC_Coding_BitTuring_UnaryPSLComparison
+import Definitions.hex_6a.hex_b4.Def_QEC_Coding_BitTuring_UnaryMatrixListQuery
+import Definitions.hex_ca.hex_0a.Def_QEC_Coding_BitTuring_UnaryQuaternionMatrix
+import Definitions.hex_97.hex_4c.Def_QEC_Coding_BitTuring_FixedLiteral
+import Definitions.hex_c7.hex_78.Def_QEC_Coding_BitTuring_UnarySignedCoefficient
+import Definitions.hex_6f.hex_1a.Def_QEC_Coding_BitTuring_ModulusQuery
+import Definitions.hex_be.hex_7c.Def_QEC_Coding_BitTuring_Composition
+import Definitions.hex_db.hex_0e.Def_QEC_Coding_BitTuring_UnaryMultiplication
+import Definitions.hex_8b.hex_4f.Def_QEC_Coding_BitTuring_UnaryComparison
+import Definitions.hex_e8.hex_3c.Def_QEC_Coding_BitTuring_UnaryRemainder
+import Definitions.hex_3a.hex_66.Def_QEC_Coding_BitTuring_UnaryModularProduct
+import Definitions.hex_fb.hex_2a.Def_QEC_Coding_BitTuring_UnaryOutputEquality
+import Definitions.hex_06.hex_87.Def_QEC_Coding_BitTuring_UnaryModularTrial
+import Definitions.hex_47.hex_c7.Def_QEC_Coding_BitTuring_UnarySquareRootTrial
+import Definitions.hex_eb.hex_52.Def_QEC_Coding_BitTuring_UnarySquareRoot
+import Definitions.hex_d4.hex_48.Def_QEC_Coding_BitTuring_UnarySquareRootInput
+import Definitions.hex_ac.hex_7f.Def_QEC_Coding_BitTuring_FlagLoop
+import Definitions.hex_85.hex_5d.Def_QEC_Coding_BitTuring_UnaryFactorTest
+import Definitions.hex_98.hex_70.Def_QEC_Coding_BitTuring_RetainedInput
+import Definitions.hex_a6.hex_d7.Def_QEC_Coding_BitTuring_UnaryFactorTrial
+import Definitions.hex_a0.hex_69.Def_QEC_Coding_BitTuring_UnaryPrimality
+import Definitions.hex_1c.hex_6b.Def_QEC_Coding_BitTuring_UnaryResiduePrime
+import Definitions.hex_c4.hex_34.Def_QEC_Coding_BitTuring_UnaryProductTrial
+import Definitions.hex_92.hex_92.Def_QEC_Coding_BitTuring_UnaryProductSearch
+import Definitions.hex_fa.hex_eb.Def_QEC_Coding_BitTuring_UnaryInverseInput
+import Definitions.hex_b0.hex_fb.Def_QEC_Coding_BitTuring_UnaryFieldInverse
+import Definitions.hex_d9.hex_58.Def_QEC_Coding_BitTuring_UnaryModularSum
+import Definitions.hex_2e.hex_e3.Def_QEC_Coding_BitTuring_UnaryFieldProjection
+import Definitions.hex_4f.hex_24.Def_QEC_Coding_BitTuring_BitDelimiters
+import Definitions.hex_ad.hex_f0.Def_QEC_Coding_BitTuring_UnaryModularDot
+import Definitions.hex_9e.hex_f5.Def_QEC_Coding_BitTuring_UnaryMatrixProduct
+import Definitions.hex_24.hex_1c.Def_QEC_Coding_BitTuring_UnaryModularNegation
+import Definitions.hex_17.hex_2d.Def_QEC_Coding_BitTuring_UnaryModularAdjugate
+set_option autoImplicit false
+
+

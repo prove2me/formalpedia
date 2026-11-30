@@ -1,0 +1,33 @@
+-- Prove2me | Definitions.hex_a9.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FaithfullyFlatAdicCompletionSpan
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_FaithfullyFlatAdicCompletionSpan
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-11-29T18:44:02.412146+00:00
+-- url     : https://prove2.me/theorems/a9f99beb-fe58-5f95-bbad-f56c16153128
+-- title:
+--   Faithfully Flat Adic Completion Span
+-- statement:
+--   Definitions and structural lemmas for Faithfully Flat Adic Completion Span, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FaithfullyFlatAdicCompletionSpan.lean
+
+import Mathlib
+import Definitions.hex_31.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionFreeOver
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open IsLocalRing Polynomial
+open scoped TensorProduct
+namespace GlobalTheory.GoodEtaleSection
+end GlobalTheory.GoodEtaleSection
+namespace GlobalTheory.GoodEtaleSection
+end GlobalTheory.GoodEtaleSection
+namespace GlobalTheory.GoodEtaleSection
+end GlobalTheory.GoodEtaleSection
+
+

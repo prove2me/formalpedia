@@ -1,0 +1,91 @@
+-- Prove2me | Definitions.hex_b2.hex_48.Def_Sendov
+-- name    : Sendov
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-26T20:06:29.833848+00:00
+-- url     : https://prove2.me/theorems/b248e518-4845-5a3f-8d8a-c68f4df7b2a3
+-- title:
+--   Sendov
+-- statement:
+--   Definitions and structural lemmas for Sendov, from Terence Tao (teorth/sendov; see pinned Apache-2.0 LICENSE and formalization.yaml)'s pinned Sendov's conjecture and the Phelps-Rodriguez conjecture development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/teorth/sendov/blob/1ddea92d89f951a0a7cbbffa6c267cf7e6640b1d/Sendov.lean
+
+import Definitions.hex_4f.hex_fb.Def_Sendov_Common_Basic
+import Definitions.hex_27.hex_c6.Def_Sendov_Common_Rpow
+import Definitions.hex_58.hex_af.Def_Sendov_Common_Quadratic
+import Definitions.hex_3b.hex_42.Def_Sendov_Common_Chord
+import Definitions.hex_06.hex_5c.Def_Sendov_FiniteRange_Batch
+import Definitions.hex_3d.hex_d5.Def_Sendov_FiniteRange_Moments
+import Definitions.hex_63.hex_0c.Def_Sendov_FiniteRange_OddBound
+import Definitions.hex_da.hex_c3.Def_Sendov_FiniteRange_Pack
+import Definitions.hex_e9.hex_ce.Def_Sendov_FiniteRange_Recurrence
+import Definitions.hex_c8.hex_8b.Def_Sendov_FiniteRange_PackBridge
+import Definitions.hex_1c.hex_11.Def_Sendov_FiniteRange_Reduce
+import Definitions.hex_a1.hex_85.Def_Sendov_FiniteRange_Degree5
+import Definitions.hex_a8.hex_51.Def_Sendov_FiniteRange_Degree6
+import Definitions.hex_1f.hex_55.Def_Sendov_FiniteRange_Degree7
+import Definitions.hex_10.hex_59.Def_Sendov_FiniteRange_Degree8
+import Definitions.hex_02.hex_d2.Def_Sendov_FiniteRange_Degree20
+import Definitions.hex_1f.hex_dd.Def_Sendov_FiniteRange_Degree20Packed
+import Definitions.hex_71.hex_d4.Def_Sendov_FiniteRange_Degree53Packed
+import Definitions.hex_e2.hex_58.Def_Sendov_FiniteRange_Degree97Packed
+import Definitions.hex_05.hex_ef.Def_Sendov_FiniteRange_Degree6_6
+import Definitions.hex_95.hex_57.Def_Sendov_FiniteRange_Degree8_9
+import Definitions.hex_aa.hex_9e.Def_Sendov_FiniteRange_Degree10_11
+import Definitions.hex_37.hex_b1.Def_Sendov_FiniteRange_Degree12_13
+import Definitions.hex_45.hex_b2.Def_Sendov_FiniteRange_Degree14_15
+import Definitions.hex_08.hex_35.Def_Sendov_FiniteRange_Degree16_18
+import Definitions.hex_27.hex_01.Def_Sendov_FiniteRange_Degree18_20
+import Definitions.hex_04.hex_f6.Def_Sendov_FiniteRange_Degree20_22
+import Definitions.hex_25.hex_7f.Def_Sendov_FiniteRange_Degree22_24
+import Definitions.hex_ea.hex_aa.Def_Sendov_FiniteRange_Degree24_26
+import Definitions.hex_b3.hex_6d.Def_Sendov_FiniteRange_Degree26_27
+import Definitions.hex_ea.hex_34.Def_Sendov_FiniteRange_Degree28_29
+import Definitions.hex_ff.hex_8a.Def_Sendov_FiniteRange_Degree30_31
+import Definitions.hex_e3.hex_c3.Def_Sendov_FiniteRange_Degree32_33
+import Definitions.hex_8b.hex_59.Def_Sendov_FiniteRange_Degree34_35
+import Definitions.hex_ae.hex_38.Def_Sendov_FiniteRange_Degree36_37
+import Definitions.hex_31.hex_71.Def_Sendov_FiniteRange_Degree38_39
+import Definitions.hex_16.hex_91.Def_Sendov_FiniteRange_Degree40_41
+import Definitions.hex_bf.hex_41.Def_Sendov_FiniteRange_Degree42_43
+import Definitions.hex_35.hex_67.Def_Sendov_FiniteRange_Degree44_45
+import Definitions.hex_89.hex_98.Def_Sendov_FiniteRange_Degree46_47
+import Definitions.hex_bd.hex_23.Def_Sendov_FiniteRange_Degree48_49
+import Definitions.hex_5f.hex_83.Def_Sendov_FiniteRange_Degree50_51
+import Definitions.hex_3b.hex_93.Def_Sendov_FiniteRange_Degree52_53
+import Definitions.hex_79.hex_78.Def_Sendov_FiniteRange_Degree54_55
+import Definitions.hex_7d.hex_01.Def_Sendov_FiniteRange_Degree56_58
+import Definitions.hex_9a.hex_7e.Def_Sendov_FiniteRange_Degree58_60
+import Definitions.hex_2c.hex_88.Def_Sendov_FiniteRange_Degree60_63
+import Definitions.hex_ec.hex_2a.Def_Sendov_FiniteRange_Degree64_69
+import Definitions.hex_ba.hex_a6.Def_Sendov_FiniteRange_Degree70_79
+import Definitions.hex_3f.hex_02.Def_Sendov_FiniteRange_Degree80_100
+import Definitions.hex_59.hex_78.Def_Sendov_LargeDegree_Tail
+import Definitions.hex_f1.hex_ce.Def_Sendov_FiniteRange_Cover
+import Definitions.hex_bd.hex_44.Def_Sendov_LargeDegree_Monotone
+import Definitions.hex_05.hex_e4.Def_Sendov_LargeDegree_Endgame
+import Definitions.hex_4a.hex_9a.Def_Sendov_Main
+import Definitions.hex_93.hex_47.Def_Sendov_Common_Sinh
+import Definitions.hex_f4.hex_47.Def_Sendov_Reduction_Setup
+import Definitions.hex_de.hex_1a.Def_Sendov_Reduction_Polar
+import Definitions.hex_72.hex_b0.Def_Sendov_Reduction_BetaBound
+import Definitions.hex_65.hex_b5.Def_Sendov_Reduction_Stat
+import Definitions.hex_f4.hex_5f.Def_Sendov_Reduction_Simplified
+import Definitions.hex_9b.hex_cf.Def_Sendov_Reduction_Alpha17
+import Definitions.hex_46.hex_ff.Def_Sendov_Reduction_Main
+import Definitions.hex_91.hex_96.Def_Sendov_Analytic_Maclaurin
+import Definitions.hex_e6.hex_02.Def_Sendov_Analytic_Defect
+import Definitions.hex_80.hex_f2.Def_Sendov_Counterexample_Factor
+import Definitions.hex_8a.hex_68.Def_Sendov_Counterexample_Identities
+import Definitions.hex_33.hex_80.Def_Sendov_Analytic_Polar
+import Definitions.hex_de.hex_6d.Def_Sendov_Analytic_Origin
+import Definitions.hex_d4.hex_bd.Def_Sendov_Analytic_Jsum
+import Definitions.hex_12.hex_36.Def_Sendov_Analytic_OriginExact
+import Definitions.hex_2a.hex_e0.Def_Sendov_Analytic_LowDegree
+import Definitions.hex_74.hex_96.Def_Sendov_Interior
+import Definitions.hex_35.hex_86.Def_Sendov_Boundary
+import Definitions.hex_3b.hex_bc.Def_Sendov_Conjecture
+set_option autoImplicit false
+
+

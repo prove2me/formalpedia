@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for Formalism.RepresentationBoundsCohomology.N2.prod_eig_dvd
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-27T22:10:37.07858+00:00
+-- url     : https://prove2.me/submissions/681292fc-e8c1-4d13-82c5-c2986c2368bf
+
+import Definitions.hex_e8.hex_18.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_GrothendieckTopDegree
+import Definitions.hex_32.hex_23.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_PhiOnto
+import Definitions.hex_4b.hex_28.Def_Formalism_WachLatticeTwists_LagrangeExtensionCocycles_ExtensionCocycleProofs_LiftExistsSecondCase
+import Theorems.hex_2b.hex_22.Thm_Formalism_RepresentationBoundsCohomology_N2_zero_notMem_JSet
+import Theorems.hex_1f.hex_22.Thm_Formalism_RepresentationBoundsCohomology_N2_eigSet_subset
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.RepresentationBoundsCohomology Formalism.RepresentationBoundsCohomology.N2
+open Polynomial Formalism.CoboundaryTransfers
+variable {ℓ : ℕ} [Fact ℓ.Prime] {A : Type} [CommRing A] [Algebra ℤ_[ℓ] A] {B : Base ℤ_[ℓ] A} {M : ℕ}
+  {D D' : Type} [AddCommGroup D] [Module A D] [Module ℤ_[ℓ] D] [IsScalarTower ℤ_[ℓ] A D]
+  [AddCommGroup D'] [Module A D'] [Module ℤ_[ℓ] D'] [IsScalarTower ℤ_[ℓ] A D']
+namespace Formalism.RepresentationBoundsCohomology.N2
+theorem _root_.solution (jumps : Finset ℤ) (M : ℕ) (f : ℤ → ℤ_[ℓ][X]) :
+    (∏ j ∈ eigSet jumps M, f j) ∣ f 0 * ∏ j ∈ JSet jumps M, f j := by
+  have h := Finset.prod_dvd_prod_of_subset _ _ f (eigSet_subset jumps M)
+  rwa [Finset.prod_insert (zero_notMem_JSet jumps M)] at h
+end Formalism.RepresentationBoundsCohomology.N2

@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_3f.hex_97.Thm_hasDerivAt_integral_of_continuousOn_compact
+-- name    : hasDerivAt_integral_of_continuousOn_compact
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-28T02:01:11.798624+00:00
+-- url     : https://prove2.me/theorems/3f972fbe-db0b-46b9-a456-3ce8665f358f
+-- title:
+--   has Deriv At integral of continuous On compact: has Deriv At integral of continuous On compact
+-- statement:
+--   Differentiation under an integral over a compact set when the integrand and its
+--   pointwise complex derivative are jointly continuous. Compactness supplies domination.
+--
+--   Source: https://github.com/bjbraams/lean-codes/blob/b7ed9a789ef8f1dea50cf82e29b7aded2b07b097/SeveralComplexVariables/ParametricIntegral.lean#L90-L120
+-- source:
+--   https://github.com/bjbraams/lean-codes/blob/b7ed9a789ef8f1dea50cf82e29b7aded2b07b097/SeveralComplexVariables/ParametricIntegral.lean#L90-L120
+
+module
+public import Definitions.hex_ec.hex_32.Def_SeveralComplexVariables_Basic
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+public import Mathlib.Topology.MetricSpace.Thickening
+public import Definitions.hex_e7.hex_e3.Def_SeveralComplexVariables_ParametricIntegral
+set_option autoImplicit true
+@[expose] public section
+public section
+open Filter MeasureTheory Set
+open scoped Topology
+variable {α E : Type*} [MeasurableSpace α]
+  [NormedAddCommGroup E] [NormedSpace ℂ E] [CompleteSpace E]
+omit [CompleteSpace E]
+
+theorem hasDerivAt_integral_of_continuousOn_compact
+    [TopologicalSpace α] [BorelSpace α] [T2Space α]
+    {μ : Measure α} [IsLocallyFiniteMeasure μ] {K : Set α} (hK : IsCompact K)
+    {U : Set ℂ} (hU : IsOpen U) {x : ℂ} (hx : x ∈ U)
+    {F F' : ℂ → α → E}
+    (hF : ContinuousOn (fun p : ℂ × α => F p.1 p.2) (U ×ˢ K))
+    (hF' : ContinuousOn (fun p : ℂ × α => F' p.1 p.2) (U ×ˢ K))
+    (hd : ∀ z ∈ U, ∀ a ∈ K, HasDerivAt (fun w => F w a) (F' z a) z) :
+    HasDerivAt (fun z => ∫ a in K, F z a ∂μ) (∫ a in K, F' x a ∂μ) x := by sorry

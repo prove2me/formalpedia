@@ -1,0 +1,72 @@
+-- Prove2me | solution 1 for NRR.Geometry.planarPerimeter_congr
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-28T14:04:25.856492+00:00
+-- url     : https://prove2.me/submissions/93e71e48-bcc6-439b-a28e-751c49f9ae79
+
+import Definitions.hex_f6.hex_1c.Def_NRR_Geometry_ConvexBody_PlanarCircle
+import Definitions.hex_a1.hex_df.Def_NRR_Geometry_ConvexBody_PlanarPerimeter
+import Theorems.hex_68.hex_70.Thm_NRR_Geometry_planarPerimeter_def
+import Theorems.hex_dc.hex_9b.Thm_NRR_Geometry_ConvexBody_closure_eq
+import Theorems.hex_cd.hex_d2.Thm_NRR_Geometry_ConvexBody_coe_mk
+import Theorems.hex_4c.hex_6a.Thm_NRR_Geometry_ConvexBody_imageLinearEquiv_carrier
+import Theorems.hex_9f.hex_19.Thm_NRR_Geometry_ConvexBody_imageLinearEquiv_id
+import Theorems.hex_64.hex_64.Thm_NRR_Geometry_ConvexBody_imageLinearEquiv_symm
+import Theorems.hex_aa.hex_2e.Thm_NRR_Geometry_ConvexBody_mem_carrier
+import Theorems.hex_81.hex_90.Thm_NRR_Geometry_ConvexBody_mem_coe
+import Theorems.hex_e9.hex_a3.Thm_NRR_Geometry_ConvexBody_mem_imageLinearEquiv
+import Theorems.hex_24.hex_54.Thm_NRR_Geometry_ConvexBody_mem_preimageLinearEquiv
+import Theorems.hex_7e.hex_74.Thm_NRR_Geometry_ConvexBody_mem_scalePos
+import Theorems.hex_54.hex_ae.Thm_NRR_Geometry_ConvexBody_preimageLinearEquiv_carrier
+import Theorems.hex_d1.hex_97.Thm_NRR_Geometry_ConvexBody_scalePos_carrier
+import Theorems.hex_58.hex_c1.Thm_NRR_Geometry_ConvexBody_scalePos_one
+import Theorems.hex_b9.hex_04.Thm_NRR_Geometry_ConvexBody_supportFunction_congr
+import Theorems.hex_c7.hex_0b.Thm_NRR_Geometry_ConvexBody_supportFunction_scalePos
+import Theorems.hex_b9.hex_cb.Thm_NRR_Geometry_ConvexBody_supportFunction_smul_direction_of_nonneg
+import Theorems.hex_60.hex_88.Thm_NRR_Geometry_ConvexBody_supportFunction_translate
+import Theorems.hex_61.hex_b9.Thm_NRR_Geometry_ConvexBody_supportFunction_zero_direction
+import Theorems.hex_a3.hex_85.Thm_NRR_Geometry_ConvexBody_widthFunction_def
+import Theorems.hex_64.hex_2c.Thm_NRR_Geometry_ConvexBody_widthFunction_neg
+import Theorems.hex_49.hex_5e.Thm_NRR_Geometry_ConvexBody_widthFunction_zero
+import Theorems.hex_95.hex_d4.Thm_NRR_Geometry_circleVec_one_coord
+import Theorems.hex_4f.hex_5c.Thm_NRR_Geometry_circleVec_zero_coord
+import Theorems.hex_3a.hex_41.Thm_NRR_Geometry_norm_circleVec
+attribute [local simp] NRR.Geometry.ConvexBody.closure_eq
+attribute [local simp] NRR.Geometry.ConvexBody.coe_mk
+attribute [local simp] NRR.Geometry.ConvexBody.imageLinearEquiv_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.imageLinearEquiv_id
+attribute [local simp] NRR.Geometry.ConvexBody.imageLinearEquiv_symm
+attribute [local simp] NRR.Geometry.ConvexBody.mem_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.mem_coe
+attribute [local simp] NRR.Geometry.ConvexBody.mem_imageLinearEquiv
+attribute [local simp] NRR.Geometry.ConvexBody.mem_preimageLinearEquiv
+attribute [local simp] NRR.Geometry.ConvexBody.mem_scalePos
+attribute [local simp] NRR.Geometry.ConvexBody.preimageLinearEquiv_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.scalePos_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.scalePos_one
+attribute [local simp] NRR.Geometry.ConvexBody.supportFunction_scalePos
+attribute [local simp] NRR.Geometry.ConvexBody.supportFunction_smul_direction_of_nonneg
+attribute [local simp] NRR.Geometry.ConvexBody.supportFunction_translate
+attribute [local simp] NRR.Geometry.ConvexBody.supportFunction_zero_direction
+attribute [local simp] NRR.Geometry.ConvexBody.widthFunction_def
+attribute [local simp] NRR.Geometry.ConvexBody.widthFunction_neg
+attribute [local simp] NRR.Geometry.ConvexBody.widthFunction_zero
+attribute [local simp] NRR.Geometry.circleVec_one_coord
+attribute [local simp] NRR.Geometry.circleVec_zero_coord
+attribute [local simp] NRR.Geometry.norm_circleVec
+
+
+
+set_option autoImplicit true
+open NRR NRR.Geometry
+open Real MeasureTheory ConvexBody
+namespace NRR.Geometry
+theorem _root_.solution
+    {K L : ConvexBody Plane} (h : (K : Set Plane) = (L : Set Plane)) :
+    planarPerimeter K = planarPerimeter L := by
+  simp only [planarPerimeter_def]
+  congr 1
+  apply intervalIntegral.integral_congr
+  intro θ _
+  simp only [widthFunction_def, supportFunction_congr h]
+end NRR.Geometry

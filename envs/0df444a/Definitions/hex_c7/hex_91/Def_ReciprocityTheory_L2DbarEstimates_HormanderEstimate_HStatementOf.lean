@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_c7.hex_91.Def_ReciprocityTheory_L2DbarEstimates_HormanderEstimate_HStatementOf
+-- name    : ReciprocityTheory_L2DbarEstimates_HormanderEstimate_HStatementOf
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-11-25T16:40:13.054865+00:00
+-- url     : https://prove2.me/theorems/c791012a-b1b1-562b-ab41-0fae22986f67
+-- title:
+--   HStatement Of
+-- statement:
+--   Definitions and structural lemmas for HStatement Of, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/ReciprocityTheory/L2DbarEstimates/HormanderEstimate/HStatementOf.lean
+
+import Definitions.hex_a0.hex_c4.Def_ReciprocityTheory_L2DbarEstimates_Localization_SSmooth
+import Definitions.hex_b6.hex_8f.Def_ReciprocityTheory_L2DbarEstimates_Localization_MultAdj
+import Definitions.hex_c2.hex_0b.Def_ReciprocityTheory_L2DbarEstimates_Localization_Cutoff
+import Definitions.hex_aa.hex_a2.Def_ReciprocityTheory_L2DbarEstimates_Localization_UnweightRel
+import Definitions.hex_da.hex_fa.Def_ReciprocityTheory_L2DbarEstimates_Localization_UnweightBack
+import Definitions.hex_02.hex_2a.Def_ReciprocityTheory_L2DbarEstimates_Localization_Localize
+import Definitions.hex_61.hex_22.Def_ReciprocityTheory_L2DbarEstimates_Localization_Extend
+import Definitions.hex_1a.hex_35.Def_ReciprocityTheory_L2DbarEstimates_Localization_IntegrableFd
+import Definitions.hex_9f.hex_e2.Def_ReciprocityTheory_L2DbarEstimates_Localization_ChartFlat
+import Definitions.hex_3a.hex_ba.Def_ReciprocityTheory_L2DbarEstimates_Localization_Imports
+import Definitions.hex_a1.hex_c6.Def_ReciprocityTheory_L2DbarEstimates_Localization_PrimZeroOfNonpos
+import Definitions.hex_41.hex_9b.Def_ReciprocityTheory_L2DbarEstimates_Localization_DerivSmoothTransitionOfOneLt
+import Definitions.hex_73.hex_75.Def_ReciprocityTheory_L2DbarEstimates_Localization_ShellCeilEq
+import Definitions.hex_7a.hex_95.Def_ReciprocityTheory_L2DbarEstimates_Localization_LeviZCoordChart
+import Definitions.hex_6c.hex_b8.Def_ReciprocityTheory_L2DbarEstimates_Localization_Choice
+import Definitions.hex_13.hex_06.Def_ReciprocityTheory_L2DbarEstimates_Localization_Primed
+import Definitions.hex_60.hex_5f.Def_ReciprocityTheory_L2DbarEstimates_Localization_Closure
+import Definitions.hex_bc.hex_ee.Def_ReciprocityTheory_L2DbarEstimates_Localization_KPsiHasCompactSupport
+import Definitions.hex_33.hex_cc.Def_ReciprocityTheory_L2DbarEstimates_Localization_SplitTest
+import Definitions.hex_0d.hex_bb.Def_ReciprocityTheory_L2DbarEstimates_Localization_Locality
+import Definitions.hex_4b.hex_97.Def_ReciprocityTheory_L2DbarEstimates_Localization_TestIneq
+import Definitions.hex_c8.hex_65.Def_ReciprocityTheory_L2DbarEstimates_HormanderEstimate_RegMDbEqZeroOfNotMem
+import Definitions.hex_f8.hex_77.Def_ReciprocityTheory_L2DbarEstimates_HormanderEstimate_Hormander
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace ReciprocityTheory.L2DbarEstimates.F
+end ReciprocityTheory.L2DbarEstimates.F
+
+

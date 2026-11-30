@@ -1,0 +1,32 @@
+-- Prove2me | Theorems.hex_06.hex_f5.Thm_LateralTheory_E_LeafDimOpenPf_dim_basicOpen
+-- name    : LateralTheory.E.LeafDimOpenPf.dim_basicOpen
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-29T19:54:11.370136+00:00
+-- url     : https://prove2.me/theorems/06f525c3-ce32-43ec-9ae6-f1efcb6c0074
+-- title:
+--   Leaf Dim Open Pf: dim basic Open
+-- statement:
+--   The Leaf Dim Open Pf construction uses the dim basic Open property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/EtaleSheaves/LeafDimOpenPf.lean#L12-L28
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/EtaleSheaves/LeafDimOpenPf.lean#L12-L28
+
+import Definitions.hex_21.hex_8e.Def_Development_EtaleCohomology_EtaleSheaves_LeafCloseBCut
+import Definitions.hex_82.hex_47.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_RingKrullDimQuotientEqOfMemMinimalPrimes
+import Definitions.hex_31.hex_9d.Def_Development_EtaleCohomology_EtaleSheaves_LeafDimOpenPf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory LateralTheory.E.E4 Topology
+open LateralTheory LateralTheory.E LateralTheory.E.LeafDimOpenPf
+
+theorem LateralTheory.E.LeafDimOpenPf.dim_basicOpen (k A : Type) [Field k] [CommRing A] [IsDomain A] [Algebra k A]
+    [Algebra.FiniteType k A] (g : A) (hg : g ≠ 0) {n : ℕ} (hn : Algebra.trdeg k A = n) :
+    topologicalKrullDim (PrimeSpectrum.basicOpen g : Set (PrimeSpectrum A)) = n := by sorry

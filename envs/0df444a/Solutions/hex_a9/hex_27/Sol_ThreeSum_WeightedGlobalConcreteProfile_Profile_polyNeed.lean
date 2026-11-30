@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for ThreeSum.WeightedGlobalConcreteProfile.Profile.polyNeed
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-04T00:59:09.124731+00:00
+-- url     : https://prove2.me/submissions/c8e91801-4acf-4a01-a12b-4e2fc6035d19
+
+import Definitions.hex_36.hex_49.Def_Submission_Weighted_GlobalBank
+import Definitions.hex_f4.hex_df.Def_Submission_Weighted_Global_TernaryArenaFixedParameters
+import Definitions.hex_29.hex_35.Def_Submission_Weighted_Global_TernaryExecutableParameters
+import Definitions.hex_c8.hex_14.Def_Submission_Weighted_Global_TernaryColoredSolverNeed
+import Definitions.hex_73.hex_d8.Def_Submission_Weighted_Global_TernaryFastProgramResources
+import Definitions.hex_e7.hex_6c.Def_Submission_Weighted_Global_TernaryActualRuntimeParameters
+import Definitions.hex_9f.hex_17.Def_Submission_Weighted_Global_TernaryConcreteProfile
+import Theorems.hex_87.hex_93.Thm_ThreeSum_WeightedGlobalConcreteProfile_Profile_color_polyNeed
+import Theorems.hex_76.hex_ee.Thm_ThreeSum_TernaryColorPreludeResources_polyNeed
+import Theorems.hex_61.hex_00.Thm_ThreeSum_WeightedFrontendResources_polyNeed
+import Theorems.hex_16.hex_a5.Thm_ThreeSum_WeightedGlobalArenaAllocationResources_polyNeed
+import Theorems.hex_07.hex_c9.Thm_ThreeSum_WeightedGlobalColoredSolverNeed_polyNeed
+import Theorems.hex_8e.hex_0d.Thm_ThreeSum_WeightedGlobalFastProgramResources_polyNeed
+import Theorems.hex_83.hex_14.Thm_ThreeSum_WeightedGlobalFrontendResources_polyNeed
+import Theorems.hex_68.hex_7e.Thm_ThreeSum_WeightedGlobalMomentChannelResources_polyNeed
+import Theorems.hex_08.hex_5c.Thm_ThreeSum_WeightedGlobalMomentDetectorResources_polyNeed
+import Theorems.hex_7a.hex_fd.Thm_ThreeSum_WeightedGlobalPrefixSetupResources_polyNeed
+import Theorems.hex_8a.hex_ae.Thm_ThreeSum_WeightedGlobalTensorWordResources_polyNeed
+
+
+set_option autoImplicit false
+noncomputable section
+open ThreeSum ThreeSum.WeightedGlobalConcreteProfile
+open Light WeightedGlobalLocalParameters WeightedGlobalCoverGoodMaps WeightedGlobalCoverScale
+open WeightedGlobalOversizePrime WeightedGlobalOversizeRates WeightedGlobalOversizeOverhead WeightedGlobalSignedPadding
+open WeightedGlobalArenaFixedParameters WeightedGlobalArenaBudgetExistence
+set_option maxHeartbeats 5000000
+set_option maxRecDepth 24000
+open ThreeSum.WeightedGlobalConcreteProfile.Profile
+variable {κ : ℕ}
+namespace ThreeSum.WeightedGlobalConcreteProfile.Profile
+theorem _root_.solution (P : Profile κ) : PolyNeed P.need :=
+  WeightedGlobalFastProgramResources.polyNeed P.M_gt_one P.radix_gt_one κ P.color_polyNeed
+end ThreeSum.WeightedGlobalConcreteProfile.Profile

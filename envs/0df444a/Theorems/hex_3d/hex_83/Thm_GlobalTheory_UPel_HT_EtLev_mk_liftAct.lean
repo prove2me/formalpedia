@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_3d.hex_83.Thm_GlobalTheory_UPel_HT_EtLev_mk_liftAct
+-- name    : GlobalTheory.UPel.HT.EtLev.mk_liftAct
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-29T22:39:30.636902+00:00
+-- url     : https://prove2.me/theorems/3d830735-38ac-5a8e-b206-43e1badb5a0a
+-- title:
+--   Et Lev: mk lift Act
+-- statement:
+--   The Et Lev construction uses the mk lift Act property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/Divisors/IsEtLevZero.lean#L42-L44
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Definitions/Divisors/IsEtLevZero.lean#L42-L44
+
+import Mathlib
+import Definitions.hex_26.hex_04.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsEtPlace
+import Definitions.hex_a4.hex_cc.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsEtLevZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.UPel GlobalTheory.UPel.HT GlobalTheory.UPel.HT.EtLev
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.UPel.HT
+variable {p : ℕ} [Fact p.Prime] {D : Datum p} {R : Type} [CommRing R] {S : Scheme.{0}}
+variable {b : Base D R} {N : ℕ} {s : S ⟶ Sp R} {o : Obj b N s} {w0 : Ideal (𝓞 D.F)} {r : ℕ}
+  {lv : D.La → (𝟙_ (Over S) ⟶ o.A)}
+
+theorem GlobalTheory.UPel.HT.EtLev.mk_liftAct (g : LevGrp D w0 r) (x : D.La) :
+    Submodule.Quotient.mk (p := wSub D w0 r) (liftAct g x) = g (Submodule.Quotient.mk x) := by sorry

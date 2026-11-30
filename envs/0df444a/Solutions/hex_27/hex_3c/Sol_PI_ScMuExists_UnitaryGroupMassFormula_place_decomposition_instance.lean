@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for PI.ScMuExists.UnitaryGroupMassFormula.place_decomposition_instance
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-25T11:39:15.239951+00:00
+-- url     : https://prove2.me/submissions/f8a3c2e5-2453-42d7-8311-b1b55288bb85
+
+import Mathlib
+import Definitions.hex_a3.hex_ba.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MeasureDecomposition_InstTop
+import Definitions.hex_fc.hex_a3.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MeasureDecomposition_InstPlace
+import Definitions.hex_b8.hex_d8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MeasureDecomposition_InstExp
+import Definitions.hex_e6.hex_88.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MeasureDecomposition_AdaptedBasisInstance
+import Definitions.hex_74.hex_9c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MeasureDecomposition_FrameGramInstance
+import Definitions.hex_8e.hex_5c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MeasureDecomposition_InstAll
+import Theorems.hex_19.hex_e9.Thm_PI_ScMuExists_UnitaryGroupMassFormula_adapted_basis_instance
+import Theorems.hex_80.hex_2c.Thm_PI_ScMuExists_UnitaryGroupMassFormula_exponent_fixed_instance
+import Theorems.hex_a7.hex_f4.Thm_PI_ScMuExists_UnitaryGroupMassFormula_frame_gram_instance
+import Theorems.hex_a8.hex_87.Thm_PI_ScMuExists_UnitaryGroupMassFormula_instDecomp_of
+import Theorems.hex_cd.hex_f0.Thm_PI_ScMuExists_UnitaryGroupMassFormula_placeDecomp_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PI PI.ScMuExists PI.ScMuExists.UnitaryGroupMassFormula
+namespace PI.ScMuExists.UnitaryGroupMassFormula
+theorem _root_.solution : InstDecomp :=
+  instDecomp_of (placeDecomp_of exponent_fixed_instance adapted_basis_instance) frame_gram_instance
+end PI.ScMuExists.UnitaryGroupMassFormula

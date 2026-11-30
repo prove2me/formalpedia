@@ -1,0 +1,85 @@
+-- Prove2me | Theorems.hex_d2.hex_b8.Thm_P2M_GroundTheory_Heights__Heights_ChartDehomog_hypotheses_inhabited_7f5dbf3dd7f1
+-- name    : P2M_GroundTheory_Heights__Heights_ChartDehomog_hypotheses_inhabited_7f5dbf3dd7f1
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-25T13:25:01.869705+00:00
+-- url     : https://prove2.me/theorems/d2b8b4da-2de8-5acd-941e-b722818d19ac
+-- title:
+--   P2 M Ground Theory Heights  Heights Chart Dehomog hypotheses inhabited 7f5dbf3dd7f1: P2 M Ground Theory Heights  Heights Chart Dehomog hypotheses inhabited 7f5dbf3dd7f1
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Chart Dehomog hypotheses inhabited 7f5dbf3dd7f1 construction uses the P2 M Ground Theory Heights  Heights Chart Dehomog hypotheses inhabited 7f5dbf3dd7f1 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ChowForms/StatementsChartMax.lean#L45-L53
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ChowForms/StatementsChartMax.lean#L45-L53
+
+import Mathlib
+import Definitions.hex_33.hex_eb.Def_GroundTheory_HeightsAndTheta_Heights_ChowForms_ImportsBis
+import Definitions.hex_9c.hex_bf.Def_GroundTheory_HeightsAndTheta_Heights_ChowForms_Imports
+import Definitions.hex_ca.hex_75.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_StatementsIncidenceZeroLocus
+import Definitions.hex_b6.hex_79.Def_GroundTheory_HeightsAndTheta_Heights_ChowForms_StatementsChartMax
+import Theorems.hex_1e.hex_44.Thm_P2M_GroundTheory_Heights__Heights_BaseChangeLogBound_hypotheses_inhabited_f0fbc206d3f2
+import Theorems.hex_2d.hex_43.Thm_P2M_GroundTheory_Heights__Heights_ChartChoice_hypotheses_inhabited_7b473aa4310c
+import Theorems.hex_a5.hex_5c.Thm_P2M_GroundTheory_Heights__Heights_ChartFinite_hypotheses_inhabited_7cbc13f55384
+import Theorems.hex_78.hex_14.Thm_P2M_GroundTheory_Heights__Heights_ChartIncDomain_hypotheses_inhabited_e95ae90c984c
+import Theorems.hex_8e.hex_81.Thm_P2M_GroundTheory_Heights__Heights_ChartKernel_hypotheses_inhabited_4718d90c8eca
+import Theorems.hex_a6.hex_b5.Thm_P2M_GroundTheory_Heights__Heights_ChartLength_hypotheses_inhabited_83da0fe4d1d7
+import Theorems.hex_9c.hex_f5.Thm_P2M_GroundTheory_Heights__Heights_ChartLocDomain_hypotheses_inhabited_f6476125a1ac
+import Theorems.hex_20.hex_8c.Thm_P2M_GroundTheory_Heights__Heights_ChartLocalOrder_hypotheses_inhabited_767accea8ae8
+import Theorems.hex_d9.hex_2b.Thm_P2M_GroundTheory_Heights__Heights_ChartMaxIdeals_hypotheses_inhabited_67a4d8b48425
+import Theorems.hex_63.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_ChartNorm_hypotheses_inhabited_d6dbdf78dc79
+import Theorems.hex_10.hex_79.Thm_P2M_GroundTheory_Heights__Heights_ChartResidueDegree_hypotheses_inhabited_02c045a2158a
+import Theorems.hex_8b.hex_56.Thm_P2M_GroundTheory_Heights__Heights_ChowFormBirational_hypotheses_inhabited_e364b4f4f589
+import Theorems.hex_cc.hex_a4.Thm_P2M_GroundTheory_Heights__Heights_ChowFormExists_hypotheses_inhabited_14e3f44c07a9
+import Theorems.hex_cb.hex_49.Thm_P2M_GroundTheory_Heights__Heights_ChowFormMultiHomog_hypotheses_inhabited_5f098e91ca8b
+import Theorems.hex_01.hex_26.Thm_P2M_GroundTheory_Heights__Heights_ChowFormSectionVertical_hypotheses_inhabited_25f0794614ab
+import Theorems.hex_e1.hex_52.Thm_P2M_GroundTheory_Heights__Heights_ChowFormSection_hypotheses_inhabited_b7e6b352f62b
+import Theorems.hex_83.hex_a1.Thm_P2M_GroundTheory_Heights__Heights_ChowFormSwap_hypotheses_inhabited_286c010aa601
+import Theorems.hex_08.hex_93.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightLowerBound_hypotheses_inhabited_32f5e648d58c
+import Theorems.hex_dd.hex_30.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightMul_hypotheses_inhabited_0cc03fe7f1d0
+import Theorems.hex_94.hex_68.Thm_P2M_GroundTheory_Heights__Heights_ChowHeightRecursion_hypotheses_inhabited_a59b12a05d49
+import Theorems.hex_e0.hex_f0.Thm_P2M_GroundTheory_Heights__Heights_ConeDimComponent_hypotheses_inhabited_6ccab7e1ea7a
+import Theorems.hex_fc.hex_4a.Thm_P2M_GroundTheory_Heights__Heights_ConeDimOfChowForm_hypotheses_inhabited_5ea052711d29
+import Theorems.hex_7f.hex_4f.Thm_P2M_GroundTheory_Heights__Heights_EmultiplicityOrd_hypotheses_inhabited_fb1eca77c66a
+import Theorems.hex_b0.hex_dc.Thm_P2M_GroundTheory_Heights__Heights_FGNullstellensatz_hypotheses_inhabited_7f04cfac262e
+import Theorems.hex_08.hex_a4.Thm_P2M_GroundTheory_Heights__Heights_GenericLinearTrdeg_hypotheses_inhabited_9c9f063d7484
+import Theorems.hex_78.hex_bb.Thm_P2M_GroundTheory_Heights__Heights_IncIdealBelow_hypotheses_inhabited_3c2608617fee
+import Theorems.hex_d1.hex_c4.Thm_P2M_GroundTheory_Heights__Heights_IncIdealDim_hypotheses_inhabited_7986e28bcc3e
+import Theorems.hex_cf.hex_05.Thm_P2M_GroundTheory_Heights__Heights_IncIdealPrime_hypotheses_inhabited_84cd1223ff65
+import Theorems.hex_b8.hex_a7.Thm_P2M_GroundTheory_Heights__Heights_IncidenceGeneric_hypotheses_inhabited_d8c47dbf8773
+import Theorems.hex_5b.hex_85.Thm_P2M_GroundTheory_Heights__Heights_IncidenceZeroLocus_hypotheses_inhabited_d50798b8ff57
+import Theorems.hex_2d.hex_b2.Thm_P2M_GroundTheory_Heights__Heights_LengthFiniteAlgebra_hypotheses_inhabited_d43ed208c544
+import Theorems.hex_1f.hex_5c.Thm_P2M_GroundTheory_Heights__Heights_LengthQuotientDet_hypotheses_inhabited_8011761324cd
+import Theorems.hex_3d.hex_93.Thm_P2M_GroundTheory_Heights__Heights_LocalizationPrimeDVR_hypotheses_inhabited_83f9663bf9a9
+import Theorems.hex_15.hex_33.Thm_P2M_GroundTheory_Heights__Heights_MahlerMul_hypotheses_inhabited_95e2ae5d82a5
+import Theorems.hex_2a.hex_06.Thm_P2M_GroundTheory_Heights__Heights_MahlerSection_hypotheses_inhabited_066629c10381
+import Theorems.hex_c0.hex_38.Thm_P2M_GroundTheory_Heights__Heights_MinimalPrimeHomog_hypotheses_inhabited_0ebf35365ba4
+import Theorems.hex_15.hex_fc.Thm_P2M_GroundTheory_Heights__Heights_OrdPolynomialLocalization_hypotheses_inhabited_9d39a36238cc
+import Theorems.hex_d4.hex_90.Thm_P2M_GroundTheory_Heights__Heights_ProjNullstellensatz_hypotheses_inhabited_a6fca8640d3a
+import Theorems.hex_5e.hex_21.Thm_P2M_GroundTheory_Heights__Heights_SectionOrder_hypotheses_inhabited_cb85664a66ad
+import Theorems.hex_d6.hex_f4.Thm_P2M_GroundTheory_Heights__Heights_SpecFirstMemIncIdeal_hypotheses_inhabited_aae9bf088e2e
+import Theorems.hex_2d.hex_8a.Thm_P2M_GroundTheory_Heights__Heights_SpecFirstNe_hypotheses_inhabited_0eb55eab44a3
+import Theorems.hex_b9.hex_a1.Thm_P2M_GroundTheory_Heights__Heights_SphereMeanLinear_hypotheses_inhabited_1fdf021d66be
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+open MvPolynomial
+noncomputable section
+
+theorem P2M_GroundTheory_Heights__Heights_ChartDehomog_hypotheses_inhabited_7f5dbf3dd7f1 :
+    (Ideal.span {(X 0 : MvPolynomial (Fin 2) ℚ)}).IsPrime ∧
+      IsHomogIdeal (Ideal.span {(X 0 : MvPolynomial (Fin 2) ℚ)}) ∧
+      linForm tLine ∉ Ideal.span {(X 0 : MvPolynomial (Fin 2) ℚ)} ∧
+      (X 0 : MvPolynomial (Fin 2) ℚ).IsHomogeneous 1 ∧
+      (X 0 : MvPolynomial (Fin 2) ℚ) ∈
+        Ideal.span {(X 0 : MvPolynomial (Fin 2) ℚ)} ⊔ Ideal.span {linForm tLine - 1} := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«ChartDehomog».«hypotheses_inhabited» := P2M_GroundTheory_Heights__Heights_ChartDehomog_hypotheses_inhabited_7f5dbf3dd7f1

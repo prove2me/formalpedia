@@ -1,0 +1,27 @@
+-- Prove2me | solution 1 for GlobalTheory.Published.SiegelModel.lineLat_fg
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-29T03:34:34.926304+00:00
+-- url     : https://prove2.me/submissions/404740dd-733d-42fb-bb77-6ddf4a708a75
+
+import Mathlib
+import Definitions.hex_86.hex_7b.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8
+import Definitions.hex_80.hex_94.Def_ReciprocityTheory_GeometryOfNumbers_LatticeCovolumes_InhabSt
+import Definitions.hex_9a.hex_40.Def_ReciprocityTheory_GeometryOfNumbers_LatticeCovolumes_CountSt
+import Definitions.hex_87.hex_08.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ConjInvIff_a2aa89bece1d147f
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField ReciprocityTheory.GeometryOfNumbersTheory GlobalTheory.LieHt
+open GlobalTheory GlobalTheory.Published GlobalTheory.Published.SiegelModel
+variable {K : Type} [Field K] [NumberField K] {m : ℕ}
+namespace GlobalTheory.Published.SiegelModel
+theorem _root_.solution {L : Submodule (𝓞 K) (Fin m → K)} (hL : L.FG) (x : Fin m → K) : (lineLat L x).FG :=
+  Submodule.FG.of_le hL inf_le_left
+end GlobalTheory.Published.SiegelModel

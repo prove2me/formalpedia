@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_00.hex_8f.Thm_BookProof_NsScalarFourier_nsScalarFourier_prodMk_eq
+-- name    : BookProof.NsScalarFourier.nsScalarFourier_prodMk_eq
+-- status  : Proved
+-- author  : @leonardopedro
+-- created : 2026-10-10T08:12:50.199377+00:00
+-- url     : https://prove2.me/theorems/008f5ce6-3cee-4a46-ade0-92821a00afb4
+-- title:
+--   `BookProof.NsScalarFourier.nsScalarFourier_prodMk_eq` (a : Lp ℂ 2 (volume : Measure V)) (c : Lp ℂ 2 (volume : Measure W)) : nsScalarFourier V W (prodMk a c) = curryLI (nsPartialFou
+-- statement:
+--   Prove the following Lean 4 theorem from `ChapterNsScalarFourier`.
+--
+--   `BookProof.NsScalarFourier.nsScalarFourier_prodMk_eq` (a : Lp ℂ 2 (volume : Measure V)) (c : Lp ℂ 2 (volume : Measure W)) : nsScalarFourier V W (prodMk a c) = curryLI (nsPartialFourier V W (fibMk a c))
+--
+--   Formalization note: Lean 4 identifier `BookProof.NsScalarFourier.nsScalarFourier_prodMk_eq`.
+
+-- Generated from ChapterNsScalarFourier.lean — theorem BookProof.NsScalarFourier.nsScalarFourier_prodMk_eq
+import Definitions.hex_97.hex_c0.Def_ChapterNsScalarVectorCurry
+import Mathlib
+import Definitions.hex_ee.hex_ae.Def_ChapterNsScalarFourier
+import Definitions.hex_85.hex_d2.Def_ChapterNsPartialFourier
+open BookProof.NsPartialFourier
+open BookProof.NsScalarFourier
+
+
+open MeasureTheory
+
+
+open BookProof.NsPartialFourier BookProof.NsScalarVectorCurry
+
+noncomputable section
+
+variable {V : Type*} [NormedAddCommGroup V] [InnerProductSpace ℝ V] [FiniteDimensional ℝ V]
+  [MeasurableSpace V] [BorelSpace V]
+variable {W : Type*} [NormedAddCommGroup W] [InnerProductSpace ℝ W] [FiniteDimensional ℝ W]
+  [MeasurableSpace W] [BorelSpace W]
+
+theorem BookProof.NsScalarFourier.nsScalarFourier_prodMk_eq (a : Lp ℂ 2 (volume : Measure V))
+    (c : Lp ℂ 2 (volume : Measure W)) :
+    nsScalarFourier V W (prodMk a c) = curryLI (nsPartialFourier V W (fibMk a c)) := by sorry

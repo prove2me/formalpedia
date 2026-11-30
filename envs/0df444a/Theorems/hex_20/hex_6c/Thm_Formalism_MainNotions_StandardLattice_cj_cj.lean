@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_20.hex_6c.Thm_Formalism_MainNotions_StandardLattice_cj_cj
+-- name    : Formalism.MainNotions.StandardLattice.cj_cj
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-28T06:03:18.397328+00:00
+-- url     : https://prove2.me/theorems/206c8f51-3d37-4076-9559-1b1807f2cd71
+-- title:
+--   Standard Lattice: cj cj
+-- statement:
+--   The Standard Lattice construction uses the cj cj property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GlobalSchurBounds/ThickPlacesCorollaryOfAnyTranslate.lean#L1347-L1349
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/SharpRestriction/GlobalSchurBounds/ThickPlacesCorollaryOfAnyTranslate.lean#L1347-L1349
+
+import Definitions.hex_15.hex_c4.Def_Formalism_SharpRestriction_GlobalSchurBounds_StandardLattice
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_7f.hex_c9.Def_Formalism_LogVandermondeBounds_HookGammaAmgmMultinomialBounds
+import Definitions.hex_e4.hex_03.Def_Formalism_GL3MeanSquares_GenusMassVolumeResults
+import Definitions.hex_31.hex_8f.Def_Formalism_GL3MeanSquares_GlobalBoundRefinementResults
+import Definitions.hex_87.hex_76.Def_Formalism_HermitianLattices_FinalMass
+import Definitions.hex_62.hex_ea.Def_Formalism_GL3MeanSquares_FinalB
+import Definitions.hex_1d.hex_42.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_InclusionInjective
+import Definitions.hex_ce.hex_a3.Def_Formalism_LocalRingCardinality_SpanPowerMembership_Spaces
+import Definitions.hex_d9.hex_25.Def_Formalism_SharpRestriction_GlobalSchurBounds_ThickPlacesCorollaryOfAnyTranslate
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.StandardLattice
+open NumberField Formalism.BasicNotions Finset
+open Formalism.HermitianLatticesTheory Formalism.ThetaLiftIndependence
+variable {K V V' : Type} [Field K] [NumberField K] [StarRing K] [AddCommGroup V] [Module K V]
+  [Module (𝓞 K) V] [IsScalarTower (𝓞 K) K V] [AddCommGroup V'] [Module K V'] [Module (𝓞 K) V']
+  [IsScalarTower (𝓞 K) K V']
+
+theorem Formalism.MainNotions.StandardLattice.cj_cj (e : V ≃ₗ[K] V') (g : V ≃ₗ[K] V) : cj e.symm (cj e g) = g := by sorry

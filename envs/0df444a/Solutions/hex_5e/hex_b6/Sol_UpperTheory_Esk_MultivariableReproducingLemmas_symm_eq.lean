@@ -1,0 +1,27 @@
+-- Prove2me | solution 1 for UpperTheory.Esk.MultivariableReproducingLemmas.symm_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T00:14:43.030423+00:00
+-- url     : https://prove2.me/submissions/6e5c14af-0721-4278-ab47-40a5042c72c1
+
+import Definitions.hex_8a.hex_87.Def_PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormula
+import Definitions.hex_7d.hex_df.Def_PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormulaProof
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory
+open scoped ENNReal NNReal ComplexConjugate
+open UpperTheory UpperTheory.Esk UpperTheory.Esk.MultivariableReproducingLemmas
+namespace UpperTheory.Esk.MultivariableReproducingLemmas
+theorem _root_.solution (n : ℕ) (p : P × (Fin n → P)) :
+    (MeasurableEquiv.piFinSuccAbove (fun _ : Fin (n + 1) => P) 0).symm p = Fin.cons p.1 p.2 := by
+  funext j
+  induction j using Fin.cases <;> simp [MeasurableEquiv.piFinSuccAbove_symm_apply]
+end UpperTheory.Esk.MultivariableReproducingLemmas

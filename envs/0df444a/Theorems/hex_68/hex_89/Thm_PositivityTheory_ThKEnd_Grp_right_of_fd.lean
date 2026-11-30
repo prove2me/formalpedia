@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_68.hex_89.Thm_PositivityTheory_ThKEnd_Grp_right_of_fd
+-- name    : PositivityTheory.ThKEnd.Grp.right_of_fd
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-29T05:25:25.097965+00:00
+-- url     : https://prove2.me/theorems/6889bf40-d732-5dec-a81f-d961d93f2711
+-- title:
+--   Grp: right of fd
+-- statement:
+--   The Grp construction uses the right of fd property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/EigenvalueEndgame/UnipotentGroups/KerCocompact.lean#L75-L89
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/EigenvalueEndgame/UnipotentGroups/KerCocompact.lean#L75-L89
+
+import Mathlib
+import Definitions.hex_62.hex_08.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_UnitaryRationalPointsCountableDiscreteFundDomain
+import Definitions.hex_13.hex_09.Def_Development_WeilBound_ThetaLifts_EigenvalueEndgame_UnipotentGroups_KerCocompact
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+set_option linter.unusedSectionVars false
+open PositivityTheory PositivityTheory.ThKEnd PositivityTheory.ThKEnd.Grp
+open MeasureTheory Matrix
+open scoped Pointwise ENNReal
+variable {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G] [MeasurableSpace G] [BorelSpace G]
+  {Γ : Subgroup G} [Countable Γ]
+
+theorem PositivityTheory.ThKEnd.Grp.right_of_fd [LocallyCompactSpace G] [SecondCountableTopology G] (μ : Measure G) [μ.IsHaarMeasure] {𝓕 : Set G}
+    (hm : MeasurableSet 𝓕) (h : IsFundamentalDomain Γ 𝓕 μ) (hf : μ 𝓕 < ⊤) : μ.IsMulRightInvariant := by sorry

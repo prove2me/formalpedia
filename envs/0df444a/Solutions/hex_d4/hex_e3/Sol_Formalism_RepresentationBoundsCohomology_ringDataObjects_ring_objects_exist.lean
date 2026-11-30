@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for Formalism.RepresentationBoundsCohomology.ringDataObjects.ring_objects_exist
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-27T20:31:23.817683+00:00
+-- url     : https://prove2.me/submissions/5e036a6b-de58-4957-93d0-98710f547ff9
+
+import Definitions.hex_02.hex_7d.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_RingObjectsOfMatrixData
+import Definitions.hex_67.hex_12.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_IdemFactor
+import Definitions.hex_26.hex_9e.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_SplitPts
+import Definitions.hex_62.hex_05.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_IdemKO
+import Definitions.hex_b9.hex_f1.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_LocalToDisplayFree
+import Definitions.hex_5f.hex_33.Def_Formalism_WachLatticeTwists_CoprimeLiftBounds_CoprimeLiftProofs_TheoremNFiveTopHolds
+import Definitions.hex_ae.hex_66.Def_Formalism_WachLatticeTwists_RamifiedBlockRings_RamifiedBlockProofs_RingObjectsExist
+import Theorems.hex_8d.hex_1a.Thm_Formalism_RepresentationBoundsCohomology_ringDataObjects_eMat
+import Theorems.hex_d5.hex_a0.Thm_Formalism_RepresentationBoundsCohomology_ringDataObjects_idemKO
+import Theorems.hex_14.hex_b0.Thm_Formalism_RepresentationBoundsCohomology_ringDataObjects_ring_objects_of_matrix_data
+import Theorems.hex_13.hex_35.Thm_Formalism_RepresentationBoundsCohomology_ringDataObjects_splitPts
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.RepresentationBoundsCohomology Formalism.RepresentationBoundsCohomology.ringDataObjects
+namespace Formalism.RepresentationBoundsCohomology.ringDataObjects
+theorem _root_.solution : RingObjectsExist := ring_objects_of_matrix_data eMat splitPts idemKO
+end Formalism.RepresentationBoundsCohomology.ringDataObjects

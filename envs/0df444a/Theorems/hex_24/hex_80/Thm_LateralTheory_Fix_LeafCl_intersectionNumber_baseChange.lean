@@ -1,0 +1,59 @@
+-- Prove2me | Theorems.hex_24.hex_80.Thm_LateralTheory_Fix_LeafCl_intersectionNumber_baseChange
+-- name    : LateralTheory.Fix.LeafCl.intersectionNumber_baseChange
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-29T22:46:23.250133+00:00
+-- url     : https://prove2.me/theorems/24808a80-268f-595d-b635-8984ef8e72da
+-- title:
+--   Leaf Cl: intersection Number base Change
+-- statement:
+--   The Leaf Cl construction uses the intersection Number base Change property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/CohomologicalPurity/FixLeafCl.lean#L31-L60
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/CohomologicalPurity/FixLeafCl.lean#L31-L60
+
+import Definitions.hex_4c.hex_43.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafThom
+import Definitions.hex_af.hex_03.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafChart
+import Definitions.hex_14.hex_a6.Def_Development_EtaleCohomology_CohomologicalPurity_FinLeafExc
+import Definitions.hex_a6.hex_fe.Def_Development_EtaleCohomology_CohomologicalPurity_LeafClCut
+import Definitions.hex_4f.hex_36.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDescOSepPf
+import Definitions.hex_1e.hex_7e.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDescOGluePfP
+import Definitions.hex_6c.hex_33.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDescPfGlue
+import Definitions.hex_13.hex_b1.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDictPfDbl
+import Definitions.hex_6c.hex_bc.Def_Development_EtaleCohomology_CohomologicalPurity_LeafDiscNrmPf
+import Definitions.hex_fb.hex_52.Def_Development_EtaleCohomology_CohomologicalPurity_LeafEvPf
+import Definitions.hex_88.hex_5c.Def_Development_EtaleCohomology_CohomologicalPurity_LeafPairPf
+import Definitions.hex_e3.hex_b9.Def_Development_EtaleCohomology_CohomologicalPurity_LeafZornPf
+import Definitions.hex_fa.hex_2d.Def_Development_EtaleCohomology_CohomologicalPurity_LeafBdAddPf
+import Definitions.hex_9d.hex_5a.Def_Development_EtaleCohomology_CohomologicalPurity_LeafBZPf
+import Definitions.hex_6d.hex_06.Def_Development_EtaleCohomology_CohomologicalPurity_LeafZlocPf
+import Definitions.hex_c2.hex_7b.Def_Development_EtaleCohomology_CohomologicalPurity_LeafZeroPf
+import Definitions.hex_90.hex_82.Def_Development_EtaleCohomology_CohomologicalPurity_LeafStepPf
+import Definitions.hex_6b.hex_8d.Def_Development_EtaleCohomology_CohomologicalPurity_LeafTopPf
+import Definitions.hex_76.hex_c9.Def_Development_EtaleCohomology_CohomologicalPurity_LeafFlqPf
+import Definitions.hex_c2.hex_99.Def_Development_EtaleCohomology_CohomologicalPurity_LeafNbPf
+import Definitions.hex_35.hex_0b.Def_Development_EtaleCohomology_CohomologicalPurity_LeafVanRingPf
+import Definitions.hex_17.hex_d6.Def_Development_EtaleCohomology_CohomologicalPurity_LeafVanPf
+import Definitions.hex_e1.hex_47.Def_Development_EtaleCohomology_CohomologicalPurity_LeafVanFPf
+import Definitions.hex_c0.hex_e7.Def_Development_EtaleCohomology_CohomologicalPurity_LeafOffPf
+import Definitions.hex_25.hex_e0.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGenRingPf
+import Definitions.hex_9c.hex_a1.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGenKerPf
+import Definitions.hex_e4.hex_7e.Def_Development_EtaleCohomology_CohomologicalPurity_LeafGenPf
+import Definitions.hex_25.hex_9c.Def_Development_EtaleCohomology_CohomologicalPurity_LeafMatPf
+import Definitions.hex_6d.hex_ac.Def_Development_EtaleCohomology_CohomologicalPurity_LeafCmpPfAll
+import Definitions.hex_1b.hex_29.Def_Development_EtaleCohomology_CohomologicalPurity_FixLeafCl
+import Theorems.hex_34.hex_84.Thm_LateralTheory_Fin_LeafChart_intersectionNumber_baseChange
+import Theorems.hex_75.hex_48.Thm_LateralTheory_Fin_LeafExc_intersectionNumber_baseChange
+import Theorems.hex_76.hex_ca.Thm_LateralTheory_Fin_LeafThom_intersectionNumber_baseChange
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem LateralTheory.Fix.LeafCl.intersectionNumber_baseChange : LateralTheory.CohomologicalPurity.LeafCl := by sorry

@@ -1,0 +1,29 @@
+-- Prove2me | Definitions.hex_9a.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_QuadraticGelfandInvariantEqNegSumSqDefiniteStatement
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_QuadraticGelfandInvariantEqNegSumSqDefiniteStatement
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-11-28T12:51:40.816762+00:00
+-- url     : https://prove2.me/theorems/9ae1e643-1bb4-5980-8f32-23399ee00efc
+-- title:
+--   Quadratic Gelfand Invariant Eq Neg Sum Sq Definite Statement
+-- statement:
+--   Definitions and structural lemmas for Quadratic Gelfand Invariant Eq Neg Sum Sq Definite Statement, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/QuadraticGelfandInvariantEqNegSumSqDefiniteStatement.lean
+
+import Mathlib
+import Definitions.hex_d5.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_QuadraticGelfandInvariantEqNegSumSqDefinite
+import Definitions.hex_08.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_UnitaryLieGeneratorsRep
+import Definitions.hex_1b.hex_42.Def_Formalism_SatakeDualWeyl_Statement
+import Definitions.hex_46.hex_e5.Def_Formalism_FormalDegreeBessel_StatementG
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix
+
+

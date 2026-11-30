@@ -1,0 +1,29 @@
+-- Prove2me | Theorems.hex_a9.hex_94.Thm_HsVirial_measurePreserving_hardSpherePairCoordinateEquiv
+-- name    : HsVirial.measurePreserving_hardSpherePairCoordinateEquiv
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-29T18:28:36.475467+00:00
+-- url     : https://prove2.me/theorems/a9947432-ebd4-5aa6-938b-3028da4cb5db
+-- title:
+--   Hs Virial: measure Preserving hard Sphere Pair Coordinate Equiv
+-- statement:
+--   The Hs Virial construction uses the measure Preserving hard Sphere Pair Coordinate Equiv property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/ukiyois/hs-virial-nbc-identity/blob/6ff2cea17ea9320d8974b76f26bd502b4a4076a9/lean/HardSphereTreeDifference.lean#L403-L411
+-- source:
+--   https://github.com/ukiyois/hs-virial-nbc-identity/blob/6ff2cea17ea9320d8974b76f26bd502b4a4076a9/lean/HardSphereTreeDifference.lean#L403-L411
+
+import Definitions.hex_ad.hex_08.Def_HardSphereTree
+import Definitions.hex_e2.hex_f4.Def_HardSphereGeometry
+import Mathlib.LinearAlgebra.Matrix.Block
+import Definitions.hex_83.hex_b4.Def_HardSphereTreeDifference
+set_option autoImplicit true
+open HsVirial
+open Set
+open Metric
+open MeasureTheory
+open scoped BigOperators ENNReal
+noncomputable section
+
+theorem HsVirial.measurePreserving_hardSpherePairCoordinateEquiv :
+    MeasurePreserving hardSpherePairCoordinateEquiv := by sorry

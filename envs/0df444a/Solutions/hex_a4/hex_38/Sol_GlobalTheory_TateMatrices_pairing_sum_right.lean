@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for GlobalTheory.TateMatrices.pairing_sum_right
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-28T03:38:08.304782+00:00
+-- url     : https://prove2.me/submissions/7f04f442-833e-41d4-8fb1-49cae4738e31
+
+import Mathlib
+import Definitions.hex_0c.hex_c7.Def_ReciprocityTheory_DualLattices_TowerZeroSurjective
+import Definitions.hex_f4.hex_79.Def_ReciprocityTheory_DualLattices_LinPairStatement
+import Definitions.hex_59.hex_e7.Def_ReciprocityTheory_DualLattices_SubMemOfCompat
+import Definitions.hex_75.hex_83.Def_ReciprocityTheory_DualLattices_CharR
+import Definitions.hex_8c.hex_72.Def_ReciprocityTheory_DualLattices_SubMemSpan
+import Definitions.hex_ac.hex_67.Def_ReciprocityTheory_DualLattices_ThmAAll
+import Definitions.hex_ac.hex_23.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil
+import Definitions.hex_db.hex_39.Def_Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsTateMatricesLink
+import Theorems.hex_e0.hex_d8.Thm_GlobalTheory_TateMatrices_pairing_sum_left
+import Theorems.hex_4c.hex_0e.Thm_ReciprocityTheory_PGsh_BX_pairing_sw
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open TensorProduct Matrix ReciprocityTheory.PGsh ReciprocityTheory.PGsh.Up ReciprocityTheory.PGsh.Be2
+noncomputable section
+open GlobalTheory
+open GlobalTheory.TateMatrices
+variable {R₀ : Type} [CommRing R₀] (B : BX R₀) {R : LAlg R₀}
+namespace GlobalTheory.TateMatrices
+theorem _root_.solution {ι : Type} (s : Finset ι) (N : ℕ) (x : ι → B.G R) (y : B.G R)
+    (ζ : (R : Type)ˣ) (a e : ι → ℕ) (hy : N • y = 0) (h : ∀ i, B.IsPairing N y (x i) (ζ ^ e i)) :
+    B.IsPairing N y (∑ i ∈ s, a i • x i) (ζ ^ ∑ i ∈ s, e i * a i) := by
+  have h1 := pairing_sum_left B s N x y ζ⁻¹ a e hy fun i => by
+    rw [inv_pow]; exact B.pairing_sw N _ _ _ (h i)
+  have h2 := B.pairing_sw N _ _ _ h1
+  rw [inv_pow, inv_inv] at h2
+  simpa only [mul_comm] using h2
+end GlobalTheory.TateMatrices

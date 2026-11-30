@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.DichMod.isUnit_one_sub_mul
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-29T20:28:44.473534+00:00
+-- url     : https://prove2.me/submissions/df2a09e4-36ca-4c5d-8623-e68bd8a157c8
+
+import Mathlib
+import Definitions.hex_b6.hex_b6.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_Splits
+import Definitions.hex_a8.hex_0d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DivisibilityChainPowerFactorization
+import Definitions.hex_79.hex_ac.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DichotomyOfComparableModSquare
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry CrystallineSemistableComparison CrystallineSemistableComparison.R
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.DichMod
+variable {S : Type} [CommRing S]
+namespace GlobalTheory.CompanionTheory.DichMod
+theorem _root_.solution {ϖ : S} (hJ : ϖ ∈ (⊥ : Ideal S).jacobson) (w : S) :
+    IsUnit (1 - w * ϖ) := by
+  have h := Ideal.mem_jacobson_bot.mp hJ (-w)
+  have e : ϖ * -w + 1 = 1 - w * ϖ := by ring
+  rwa [e] at h
+end GlobalTheory.CompanionTheory.DichMod

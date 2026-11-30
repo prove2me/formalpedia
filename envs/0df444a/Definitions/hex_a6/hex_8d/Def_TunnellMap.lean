@@ -1,0 +1,100 @@
+-- Prove2me | Definitions.hex_a6.hex_8d.Def_TunnellMap
+-- name    : TunnellMap
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-29T10:22:33.200645+00:00
+-- url     : https://prove2.me/theorems/a68d778b-9c10-5a8c-b848-bd4eeffc907e
+-- title:
+--   Tunnell Map
+-- statement:
+--   Definitions and structural lemmas for Tunnell Map, from Aakash Gurung (GrgAakash/tunnell-two-to-one-map; see pinned Apache-2.0 LICENSE and formalization.yaml)'s pinned Two-to-one executable map between Tunnell representation sets development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/GrgAakash/tunnell-two-to-one-map/blob/d888a7c73c0ef1695dab8c48ccde629fbebb2d46/TunnellMap.lean
+
+import Definitions.hex_76.hex_4e.Def_TunnellMap_Basic
+import Definitions.hex_4a.hex_25.Def_TunnellMap_PureCoordinates
+import Definitions.hex_09.hex_ca.Def_TunnellMap_Assembly
+import Definitions.hex_f0.hex_93.Def_TunnellMap_GloballyRanked
+import Definitions.hex_ab.hex_de.Def_TunnellMap_PreferenceList
+import Definitions.hex_42.hex_33.Def_TunnellMap_GloballyRankedExistence
+import Definitions.hex_51.hex_cc.Def_TunnellMap_PartialStableMatching
+import Definitions.hex_a9.hex_37.Def_TunnellMap_DeferredAcceptance
+import Definitions.hex_a5.hex_f4.Def_TunnellMap_Parking
+import Definitions.hex_a9.hex_68.Def_TunnellMap_ParkingTotal
+import Definitions.hex_9a.hex_86.Def_TunnellMap_MatchedOrder
+import Definitions.hex_a6.hex_44.Def_TunnellMap_QuarterTurns
+import Definitions.hex_bc.hex_1e.Def_TunnellMap_Midpoint
+import Definitions.hex_a4.hex_52.Def_TunnellMap_Antipodal
+import Definitions.hex_e3.hex_40.Def_TunnellMap_ResidualBalance
+import Definitions.hex_a9.hex_c4.Def_TunnellMap_OrbitLift
+import Definitions.hex_6f.hex_29.Def_TunnellMap_FullAssembly
+import Definitions.hex_eb.hex_8b.Def_TunnellMap_Finiteness
+import Definitions.hex_45.hex_ea.Def_TunnellMap_AffineLattice
+import Definitions.hex_b6.hex_92.Def_TunnellMap_TauLattice
+import Definitions.hex_33.hex_8f.Def_TunnellMap_OrthogonalFrameExistence
+import Definitions.hex_a8.hex_9b.Def_TunnellMap_ShortInterval
+import Definitions.hex_9d.hex_57.Def_TunnellMap_QuadraticRoots
+import Definitions.hex_a4.hex_0b.Def_TunnellMap_PrimitiveDirection
+import Definitions.hex_4a.hex_05.Def_TunnellMap_ProjectiveKey
+import Definitions.hex_7c.hex_1f.Def_TunnellMap_OrbitRanking
+import Definitions.hex_8f.hex_c6.Def_TunnellMap_MidpointBound
+import Definitions.hex_10.hex_92.Def_TunnellMap_MidpointRecord
+import Definitions.hex_4c.hex_10.Def_TunnellMap_GeneratorRecovery
+import Definitions.hex_d4.hex_17.Def_TunnellMap_GeneratorSoundness
+import Definitions.hex_1c.hex_58.Def_TunnellMap_ComputableDirection
+import Definitions.hex_5b.hex_0a.Def_TunnellMap_ResidualTargetTest
+import Definitions.hex_20.hex_a3.Def_TunnellMap_OrderedGenerator
+import Definitions.hex_a1.hex_07.Def_TunnellMap_BlockGenerator
+import Definitions.hex_26.hex_ba.Def_TunnellMap_BlockGeneratorCorrect
+import Definitions.hex_60.hex_75.Def_TunnellMap_BlockGeneratorState
+import Definitions.hex_ce.hex_0b.Def_TunnellMap_RecordDeferredAcceptance
+import Definitions.hex_f6.hex_4d.Def_TunnellMap_RecordDeferredAcceptanceCorrect
+import Definitions.hex_c3.hex_cb.Def_TunnellMap_DeferredAcceptanceAlgorithm
+import Definitions.hex_2d.hex_31.Def_TunnellMap_DeferredAcceptanceCorrectness
+import Definitions.hex_0c.hex_ed.Def_TunnellMap_DeferredAcceptanceOutput
+import Definitions.hex_1f.hex_7d.Def_TunnellMap_DeferredAcceptanceStability
+import Definitions.hex_33.hex_a6.Def_TunnellMap_ResidualDeferredAcceptance
+import Definitions.hex_c1.hex_2c.Def_TunnellMap_ParkingRearrangement
+import Definitions.hex_32.hex_bb.Def_TunnellMap_Sharpness
+import Definitions.hex_7a.hex_19.Def_TunnellMap_PreferenceListPosition
+import Definitions.hex_d1.hex_e0.Def_TunnellMap_DeferredAcceptanceAccounting
+import Definitions.hex_55.hex_57.Def_TunnellMap_ControlCost
+import Definitions.hex_81.hex_3e.Def_TunnellMap_ReducedBasisBound
+import Definitions.hex_99.hex_58.Def_TunnellMap_Examples41
+import Definitions.hex_bc.hex_39.Def_TunnellMap_Examples41Residual
+import Definitions.hex_7a.hex_8d.Def_TunnellMap_Examples41Generator
+import Definitions.hex_a6.hex_8d.Def_TunnellMap_Examples41Matching
+import Definitions.hex_d8.hex_f6.Def_TunnellMap_Examples41GeneratorRun
+import Definitions.hex_36.hex_0c.Def_TunnellMap_CanonicalSignLift
+import Definitions.hex_4e.hex_62.Def_TunnellMap_RecordSign
+import Definitions.hex_ab.hex_42.Def_TunnellMap_InverseByRerun
+import Definitions.hex_c9.hex_25.Def_TunnellMap_Examples41CanonicalRerun
+import Definitions.hex_be.hex_72.Def_TunnellMap_DeterministicFrame
+import Definitions.hex_f8.hex_1a.Def_TunnellMap_LagrangeGauss
+import Definitions.hex_89.hex_5f.Def_TunnellMap_LagrangeGaussTests
+import Definitions.hex_b6.hex_0b.Def_TunnellMap_ComputableRoster
+import Definitions.hex_1f.hex_88.Def_TunnellMap_ComputableDirect
+import Definitions.hex_01.hex_82.Def_TunnellMap_ComputablePipeline
+import Definitions.hex_4e.hex_6b.Def_TunnellMap_ComputableFullMap
+import Definitions.hex_a3.hex_a5.Def_TunnellMap_Examples41Deterministic
+import Definitions.hex_74.hex_69.Def_TunnellMap_KernelArith
+import Definitions.hex_24.hex_5b.Def_TunnellMap_KernelGenerator
+import Definitions.hex_40.hex_65.Def_TunnellMap_KernelPipeline
+import Definitions.hex_42.hex_f7.Def_TunnellMap_KernelFullMap
+import Definitions.hex_e7.hex_7c.Def_TunnellMap_ComputableTargetRoster
+import Definitions.hex_33.hex_c8.Def_TunnellMap_ComputableCounting
+import Definitions.hex_0e.hex_46.Def_TunnellMap_RecordTrace
+import Definitions.hex_da.hex_a8.Def_TunnellMap_N41Representations
+import Definitions.hex_2d.hex_66.Def_TunnellMap_N41Preferences
+import Definitions.hex_f9.hex_71.Def_TunnellMap_N41Trace
+import Definitions.hex_7a.hex_49.Def_TunnellMap_N41Matching
+import Definitions.hex_e2.hex_22.Def_TunnellMap_N41Fibres
+import Definitions.hex_7a.hex_b4.Def_TunnellMap_FallbackFreeMap
+import Definitions.hex_76.hex_13.Def_TunnellMap_BranchSpec
+import Definitions.hex_e3.hex_8d.Def_TunnellMap_Examples5
+import Definitions.hex_67.hex_36.Def_TunnellMap_N41TotalMap
+import Definitions.hex_56.hex_27.Def_TunnellMap_N41AxiomAudit
+import Definitions.hex_99.hex_11.Def_TunnellMap_AxiomAudit
+set_option autoImplicit true
+
+

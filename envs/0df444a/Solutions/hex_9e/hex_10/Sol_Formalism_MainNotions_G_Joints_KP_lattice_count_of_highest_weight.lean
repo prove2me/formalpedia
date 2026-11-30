@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.Joints.KP.lattice_count_of_highest_weight
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-29T13:44:50.566133+00:00
+-- url     : https://prove2.me/submissions/bbb1bfb7-20ca-47b9-bbbd-b0c2f14e8cd2
+
+import Definitions.hex_1b.hex_2d.Def_Formalism_SharpRestriction_GrowthBounds_TableLineDegreeFive
+import Definitions.hex_bb.hex_4c.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_DescendingProdEqFactorialChoose
+import Definitions.hex_e0.hex_fe.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_ExponentFactorialAddSingleOne
+import Definitions.hex_40.hex_35.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_IsotypicProjectorLatticeScaling
+import Definitions.hex_a4.hex_57.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_ValuationNonnegIffIntegral
+import Definitions.hex_f1.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_ProjectionOfIsotypicDecomposition
+import Definitions.hex_12.hex_b1.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_WeightConditionFromIntegralForm
+import Definitions.hex_2b.hex_e3.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_PolynomialMemWeightSpaceIff
+import Definitions.hex_47.hex_ba.Def_Formalism_GrowthSums_FactorialBaseGrowth_Coarse
+import Definitions.hex_14.hex_ae.Def_Formalism_GrowthSums_FactorialBaseGrowth_Harmonic
+import Definitions.hex_7a.hex_64.Def_Formalism_GrowthSums_FactorialBaseGrowth_LogCoef
+import Definitions.hex_d0.hex_82.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_MahPadicGeOfDvd
+import Definitions.hex_0e.hex_54.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_BinomialExpansionCoeffZeroOfDeg
+import Definitions.hex_1a.hex_a3.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_MemBoundedDegreeExponentsIff
+import Definitions.hex_35.hex_bc.Def_Formalism_SharpRestriction_GrowthBounds_CountingStatementReduction
+import Definitions.hex_aa.hex_9f.Def_Formalism_GradedWeylDivisibility_FinalC
+import Definitions.hex_b4.hex_73.Def_Formalism_GradedWeylDivisibility_FinalD
+import Definitions.hex_e7.hex_c7.Def_Lemmata_MiscLemmasE_Imports
+import Definitions.hex_17.hex_be.Def_Formalism_SharpRestriction_GrowthBounds_InitialMinorTransposeMemHighestWeight
+import Theorems.hex_bb.hex_4a.Thm_Formalism_MainNotions_G_Joints_KP_br
+import Theorems.hex_e9.hex_8f.Thm_Formalism_MainNotions_G_Joints_KP_shift_of
+import Theorems.hex_97.hex_57.Thm_Formalism_MainNotions_G_Joints_KP_diff_of
+import Theorems.hex_fd.hex_d5.Thm_Formalism_MainNotions_G_Joints_KP_finrankHB_of
+import Theorems.hex_c5.hex_17.Thm_Formalism_MainNotions_G_Joints_KP_restriction_dimension_of_division
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.Joints Formalism.MainNotions.G.Joints.KP
+open Formalism.MainNotions.G Formalism.MainNotions.flipOneThree
+namespace Formalism.MainNotions.G.Joints.KP
+theorem _root_.solution (D : Formalism.BasicNotions.D7) (hA : PolyHB) (hB1 : BideterminantInHighestWeight) (hB2 : HBLin) (hB3 : HBMul) (hB4 : HBDet)
+    (hC4 : TopRightDivisionDomain) : Formalism.MainNotions.flipOneThree.adm6 D :=
+  restriction_dimension_of_division D hC4 hB2 hB3 hB4 (finrankHB_of hA hB1 hB2 hB3 hB4 (shift_of br)) (diff_of br)
+end Formalism.MainNotions.G.Joints.KP

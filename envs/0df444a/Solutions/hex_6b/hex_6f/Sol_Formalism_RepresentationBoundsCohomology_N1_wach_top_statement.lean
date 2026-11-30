@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for Formalism.RepresentationBoundsCohomology.N1.wach_top_statement
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-28T01:03:23.729602+00:00
+-- url     : https://prove2.me/submissions/a0b12d6c-182b-4bd0-92e3-a6b3118ac2d0
+
+import Definitions.hex_ff.hex_d8.Def_Formalism_WachLatticeTwists_WachProductBases_WachProductProofs_LemmaThreeTameExponent
+import Definitions.hex_9a.hex_89.Def_Formalism_WachLatticeTwists_WachProductBases_WachProductProofs_AffineLineLocalAcyclicityOfStrictHenselianPoints
+import Definitions.hex_ff.hex_0b.Def_Formalism_WachLatticeTwists_WachProductBases_WachProductProofs_FreeMembershipHeightOne
+import Definitions.hex_51.hex_4b.Def_Formalism_WachLatticeTwists_WachProductBases_WachProductProofs_ToWachModuleHolds
+import Definitions.hex_c1.hex_0d.Def_Formalism_WachLatticeTwists_WachProductBases_WachProductProofs_WachTopStatementHolds
+import Definitions.hex_b1.hex_9c.Def_Formalism_WachLatticeTwists_WachProductBases_WachProductProofs_SaturationIntersectionHolds
+import Definitions.hex_d3.hex_17.Def_Formalism_WachLatticeTwists_WachProductBases_WachProductProofs_ConsequenceFourLocal
+import Definitions.hex_b6.hex_ed.Def_Formalism_WachLatticeTwists_WachProductBases_WachProductProofs_ConsequenceTwoTop
+import Definitions.hex_c1.hex_47.Def_Formalism_WachLatticeTwists_WachProductBases_WachProductProofs_InvariantBasisAverage
+import Definitions.hex_b5.hex_68.Def_Formalism_LagrangeIdealLifts_CocyclePolynomialDivision_CoeffSumXPowMulExpand
+import Definitions.hex_b3.hex_46.Def_Formalism_WachLatticeTwists_WachProductBases_WachConsequencesFurther
+import Theorems.hex_90.hex_ac.Thm_Formalism_RepresentationBoundsCohomology_N1_wach_top_statement_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.RepresentationBoundsCohomology Formalism.RepresentationBoundsCohomology.N1
+namespace Formalism.RepresentationBoundsCohomology.N1
+theorem _root_.solution : WachProductBasisTheorem := wach_top_statement_holds
+end Formalism.RepresentationBoundsCohomology.N1

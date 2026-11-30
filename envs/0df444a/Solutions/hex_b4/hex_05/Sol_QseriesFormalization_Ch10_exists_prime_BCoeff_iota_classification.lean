@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for QseriesFormalization.Ch10.exists_prime_BCoeff_iota_classification
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-29T01:36:40.599123+00:00
+-- url     : https://prove2.me/submissions/ef8239cb-c290-4da2-8e7a-9f660a5e7869
+
+import Definitions.hex_52.hex_3b.Def_QseriesFormalization_Ch10_PrimeSignCoherence
+import Definitions.hex_ab.hex_76.Def_QseriesFormalization_Ch10_PrimeIdealInvariant
+import Mathlib.Tactic
+import Definitions.hex_af.hex_5d.Def_QseriesFormalization_Ch10_PrimeCoefficientTheorem
+import Theorems.hex_28.hex_71.Thm_QseriesFormalization_Ch10_prime_BCoeff_natAbs_eq_two_iff_iota_one_unconditional
+import Theorems.hex_95.hex_d7.Thm_QseriesFormalization_Ch10_PrimeFinAtom_norm
+import Theorems.hex_4e.hex_9f.Thm_QseriesFormalization_Ch10_exists_geometricSectorCert
+import Theorems.hex_da.hex_4b.Thm_QseriesFormalization_Ch10_exists_negNormPrimeGenerator
+
+
+set_option autoImplicit true
+open QseriesFormalization
+open QseriesFormalization.Ch10
+namespace QseriesFormalization.Ch10
+theorem _root_.solution
+    {p : Nat} (hp : Nat.Prime p) (hp10 : p % 10 = 1) :
+    ∃ (x : PhiInt) (c : GeometricSectorCert x),
+      PhiInt.norm x = -(p : Int) ∧
+      ((BCoeff ((p - 1) / 10)).natAbs = 2 ↔
+        iotaCert x c.toSectorCert = 1) := by
+  rcases exists_negNormPrimeGenerator hp hp10 with ⟨x, hnorm⟩
+  rcases exists_geometricSectorCert hp hp10 hnorm with ⟨c⟩
+  exact ⟨x, c, hnorm,
+    prime_BCoeff_natAbs_eq_two_iff_iota_one_unconditional hp hp10 hnorm c⟩
+end QseriesFormalization.Ch10

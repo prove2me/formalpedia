@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GroundTheory.Automorphic.RightCosetSpace.isMulRightInvariant_centralizer
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T10:59:26.772245+00:00
+-- url     : https://prove2.me/submissions/990e1da6-2ed8-4840-b896-b8a21354c574
+
+import Mathlib
+import Definitions.hex_90.hex_a2.Def_GroundTheory_AutomorphicForms_TraceFormulaCentralizer
+import Definitions.hex_99.hex_da.Def_GroundTheory_AutomorphicForms_TraceFormulaWeil
+import Theorems.hex_50.hex_1f.Thm_GroundTheory_Automorphic_RightCosetSpace_isMulRightInvariant_of_compactSpace
+import Theorems.hex_3a.hex_55.Thm_GroundTheory_Automorphic_RightCosetSpace_compactSpace_centralizerLattice
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Topology Filter Set Function
+open scoped ENNReal NNReal Pointwise
+open GroundTheory GroundTheory.Automorphic
+noncomputable section
+open GroundTheory.Automorphic.RightCosetSpace
+variable {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G] [LocallyCompactSpace G]
+  [T2Space G] [SecondCountableTopology G] [MeasurableSpace G] [BorelSpace G]
+  (Γ : Subgroup G) [DiscreteTopology Γ] [CompactSpace (RightCosetSpace Γ)]
+namespace GroundTheory.Automorphic.RightCosetSpace
+theorem _root_.solution (γ : Γ)
+    (ν : Measure (Subgroup.centralizer {(γ : G)})) [ν.IsHaarMeasure] : ν.IsMulRightInvariant :=
+  have := compactSpace_centralizerLattice Γ γ
+  isMulRightInvariant_of_compactSpace (centralizerLattice Γ (γ : G)) ν
+end GroundTheory.Automorphic.RightCosetSpace

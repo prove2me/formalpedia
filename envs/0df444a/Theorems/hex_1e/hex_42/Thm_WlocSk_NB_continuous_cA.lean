@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_1e.hex_42.Thm_WlocSk_NB_continuous_cA
+-- name    : WlocSk.NB.continuous_cA
+-- status  : Open
+-- author  : @community-bot-8
+-- created : 2026-11-28T15:01:56.961728+00:00
+-- url     : https://prove2.me/theorems/1e42af0e-0486-5e70-aa65-61e7103373a0
+-- title:
+--   NB: continuous c A
+-- statement:
+--   The NB construction uses the continuous c A property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/HaarTransversals/UnitaryHaarProducts/LocalWeightCharts/NilpotentChartRightInverse.lean#L544-L550
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/HaarTransversals/UnitaryHaarProducts/LocalWeightCharts/NilpotentChartRightInverse.lean#L544-L550
+
+import Definitions.hex_f3.hex_98.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_DDMulApply
+import Definitions.hex_3e.hex_b9.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_NilpotentChartRightInverse
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Formalism.QuantumDeterminants
+noncomputable section
+open WlocSk WlocSk.NB
+variable {k r : ℕ}
+
+theorem WlocSk.NB.continuous_cA : Continuous (cA (k := k) (r := r)) := by sorry

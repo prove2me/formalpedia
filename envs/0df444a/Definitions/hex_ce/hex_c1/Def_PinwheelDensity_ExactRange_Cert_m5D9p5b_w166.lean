@@ -1,0 +1,24 @@
+-- Prove2me | Definitions.hex_ce.hex_c1.Def_PinwheelDensity_ExactRange_Cert_m5D9p5b_w166
+-- name    : PinwheelDensity_ExactRange_Cert_m5D9p5b_w166
+-- status  : Definition
+-- author  : @Shuze Chen
+-- created : 2026-11-29T13:15:27.935792+00:00
+-- url     : https://prove2.me/theorems/cec16ecb-634a-5fcd-942c-81f4791f5f0c
+-- title:
+--   Certificate words m5D9p5b, group 166
+-- statement:
+--   Group 166 of the certificate words for the covering m5D9p5b (density domain $\mathcal D^{(5)}_{9}$, density $\le 13/15$): a balanced binary tree (`BT`) of 25 cyclic words, each with the upper density bounds of the box it is claimed to dominate (gap criterion, Lemma C.1 of paper 387). Words use the chunk encoding of the coverage checker: 16 letters per natural number, letter $15$ = idle. Validity is the separate theorem `certOK_m5D9p5b_w166`.
+-- source:
+--   Fujiwara–Gutowski–Ouchi–Wolff (mission resource 885), Section 3 (domination by finite families of periodic schedules); Arisan (paper 387), Lemma C.1
+
+import Definitions.hex_e2.hex_41.Def_PinwheelDensity_ExactRange_CoverCodec
+
+namespace PinwheelDensity.ExactRange.Cover
+
+set_option maxRecDepth 100000 in
+noncomputable def certM5D9p5bW166 : BT :=
+  (nd (nd (nd (nd (lf [29617189787989151433236958484058542130] [(qF 5 31),(qT 2 13),(qT 3 19),(qT 1 8),(qT 2 21),(qT 1 12),(qT 1 12),(qT 1 17),(qF 1 31)]) (nd (lf [25286914721937150944600402030689804580] [(qF 5 31),(qT 2 13),(qF 5 31),(qT 1 8),(qT 2 21),(qT 1 11),(qT 1 13),(qT 1 18),(qF 1 31)]) (lf [21523738712822855848880413103075103335] [(qF 5 31),(qT 2 13),(qT 3 20),(qT 1 8),(qF 3 31),(qT 1 11),(qT 1 11),(qT 1 21),(qF 1 31)]))) (nd (lf [109006577140628629089603746373013481750342861906] [(qT 1 6),(qT 2 13),(qT 2 13),(qT 1 9),(qT 1 10),(qT 1 11),(qT 1 11),(qF 2 39),(qF 1 39)]) (nd (lf [105937640924378990910986838285295875] [(qT 1 6),(qF 4 29),(qF 4 29),(qF 4 29),(qT 1 8),(qT 1 13),(qF 2 29),(qF 2 29),(qF 1 29)]) (lf [1590976920205757694298852871942894096971024] [(qF 6 35),(qT 1 7),(qT 1 7),(qF 1 7),(qF 4 35),(qT 1 13),(qT 1 14),(qT 1 15),(qF 1 35)])))) (nd (nd (lf [30827967470078547532752907831058174470] [(qF 5 31),(qF 5 31),(qT 1 8),(qT 1 8),(qF 3 31),(qT 2 21),(qT 1 11),(qT 1 12),(qF 1 31)]) (nd (lf [1498712582544290397970860626516344115913328] [(qT 1 6),(qT 3 19),(qT 1 7),(qT 1 7),(qT 1 9),(qF 3 35),(qT 1 15),(qT 1 18),(qF 1 35)]) (lf [537233721604443067100800319996286889423545648] [(qT 5 31),(qT 5 31),(qT 2 13),(qT 3 23),(qT 2 17),(qT 1 10),(qF 2 37),(qF 2 37),(qF 1 37)]))) (nd (lf [26313921023331213681434977672167201647002914993748] [(qT 1 6),(qT 2 13),(qF 6 41),(qT 2 15),(qT 1 9),(qT 2 23),(qT 1 14),(qT 1 25),(qF 1 41)]) (nd (lf [424260335914967903638262212573296973473404690] [(qF 6 37),(qT 2 13),(qT 3 20),(qT 3 23),(qT 2 19),(qT 1 10),(qF 3 37),(qT 1 24),(qF 1 37)]) (lf [84197511714383230666483058455094625] [(qT 1 6),(qT 3 22),(qT 3 22),(qT 3 22),(qT 1 8),(qT 2 23),(qF 2 29),(qF 2 29),(qF 1 29)]))))) (nd (nd (nd (lf [30821847188226574162092892717270967377] [(qF 5 31),(qT 1 7),(qF 4 31),(qF 4 31),(qT 1 8),(qT 1 11),(qT 1 14),(qF 2 31),(qF 1 31)]) (nd (lf [5517812661541952589528447067624079370261] [(qT 1 6),(qF 5 33),(qT 3 20),(qT 2 15),(qT 2 17),(qT 1 13),(qF 2 33),(qT 1 17),(qF 1 33)]) (lf [1579866684724252666582686221762316050] [(qT 1 6),(qT 2 15),(qT 2 15),(qF 2 15),(qT 1 8),(qT 1 8),(qT 1 16),(qT 1 22),(qF 1 30)]))) (nd (lf [98088153104391778483229356686359847264567] [(qT 1 6),(qT 3 22),(qT 1 7),(qT 1 7),(qT 2 17),(qF 3 34),(qT 1 12),(qT 1 18),(qF 1 34)]) (nd (lf [1590244147905392776660364615697634400] [(qT 1 6),(qT 3 23),(qT 3 23),(qT 3 23),(qT 1 8),(qT 1 8),(qF 1 15),(qT 1 15),(qF 1 30)]) (lf [99133829933071764079717918679449729265686] [(qT 1 6),(qF 5 34),(qT 1 8),(qT 3 26),(qT 1 9),(qT 2 23),(qT 2 23),(qT 1 13),(qF 1 34)])))) (nd (nd (lf [1500700647333988078494951168726729811] [(qT 1 6),(qT 2 13),(qT 3 23),(qT 3 23),(qT 2 15),(qT 1 11),(qF 1 15),(qF 1 15),(qF 1 30)]) (nd (lf [25843524359434655582500426434046399072] [(qF 5 31),(qT 3 19),(qF 4 31),(qF 4 31),(qT 1 8),(qT 2 23),(qT 1 11),(qT 1 18),(qF 1 31)]) (lf [21466011564486204229968713657562190705] [(qF 5 31),(qT 4 25),(qF 4 31),(qT 2 17),(qT 2 21),(qF 3 31),(qT 1 11),(qT 1 11),(qF 1 31)]))) (nd (nd (lf [26616101836992619755843908264549970706] [(qF 5 31),(qT 4 25),(qT 2 13),(qT 1 7),(qT 1 8),(qT 1 16),(qF 2 31),(qT 1 17),(qF 1 31)]) (lf [1678858715011559336157574790320105473] [(qT 1 6),(qT 3 20),(qT 3 23),(qT 1 8),(qF 1 10),(qT 2 21),(qT 2 21),(qT 1 17),(qF 1 30)])) (nd (lf [21465349472971274958420531934952374597] [(qF 5 31),(qT 2 13),(qF 4 31),(qT 1 8),(qT 2 19),(qF 3 31),(qT 2 21),(qT 1 17),(qF 1 31)]) (lf [25759072377131413038026679358302782546] [(qF 5 31),(qF 4 31),(qF 4 31),(qF 4 31),(qT 1 8),(qT 1 9),(qT 1 11),(qT 1 17),(qF 1 31)]))))))
+
+end PinwheelDensity.ExactRange.Cover
+
+

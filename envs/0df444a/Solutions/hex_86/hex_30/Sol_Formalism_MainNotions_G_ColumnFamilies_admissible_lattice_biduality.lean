@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.ColumnFamilies.admissible_lattice_biduality
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-11-28T23:53:36.237994+00:00
+-- url     : https://prove2.me/submissions/25cb93ea-5d90-464d-b7a8-5c5251f06402
+
+import Definitions.hex_7f.hex_95.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_NablaDualLatticeOfIrreducibleLowestGenerated
+import Definitions.hex_82.hex_78.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_DividedPowerReverseDividedPowerEqSelf
+import Definitions.hex_82.hex_48.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_HighestWeightSpaceEqSpanHighestWeightVector
+import Definitions.hex_78.hex_aa.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_ContragredientLatticeFGOfIrreducible
+import Definitions.hex_33.hex_0d.Def_Formalism_SharpRestriction_GrowthBounds_BinomialPolynomialIdentities_LatticeGeneratedLowestWeight
+import Theorems.hex_e4.hex_fd.Thm_Formalism_MainNotions_G_ColumnFamilies_lattice_nabla_eq
+import Theorems.hex_9c.hex_7a.Thm_Formalism_MainNotions_G_ColumnFamilies_contragredientIrreducible_generated
+import Theorems.hex_6e.hex_a5.Thm_Formalism_MainNotions_G_ColumnFamilies_contragredientLatticeFG_of_irreducible
+import Theorems.hex_fa.hex_c3.Thm_Formalism_MainNotions_G_ColumnFamilies_integral_lattice_bidual
+import Theorems.hex_2a.hex_06.Thm_Formalism_MainNotions_G_ColumnFamilies_weylDualityLattice_of_nabla_fg_bidual
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.ColumnFamilies
+namespace Formalism.MainNotions.G.ColumnFamilies
+theorem _root_.solution (D : Formalism.BasicNotions.D7) : Formalism.MainNotions.CovariantDegrees.WeylDualityLattice D :=
+  weylDualityLattice_of_nabla_fg_bidual D (lattice_nabla_eq D) (contragredientLatticeFG_of_irreducible (contragredientIrreducible_generated D)) integral_lattice_bidual
+end Formalism.MainNotions.G.ColumnFamilies

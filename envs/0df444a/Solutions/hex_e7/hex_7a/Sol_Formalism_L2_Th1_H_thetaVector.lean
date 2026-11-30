@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for Formalism.L2.Th1.H.thetaVector
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-28T19:27:03.151812+00:00
+-- url     : https://prove2.me/submissions/dda217d9-141d-4fa9-852c-821d90878d8b
+
+import Definitions.hex_6a.hex_c9.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_MatrixFormFourfoldBlock
+import Definitions.hex_3f.hex_f6.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_LocalComponentGL
+import Definitions.hex_74.hex_9d.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_LogarithmEquivalence
+import Definitions.hex_70.hex_26.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_Th0CharMulOpUTh0HalfPeriodEq
+import Definitions.hex_f7.hex_78.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_MatrixFormFourfoldBlockFirstBlockEmb
+import Definitions.hex_fc.hex_9f.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_IteratedDerivLine
+import Definitions.hex_62.hex_b5.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_LineRestrLinSubst
+import Definitions.hex_05.hex_ac.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_QuadraticSemicharactersOfProductThetaMem
+import Definitions.hex_0e.hex_1d.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_NormLtOne
+import Definitions.hex_0b.hex_f8.Def_Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_QuadraticSemicharacterIdentityReformulated2
+import Theorems.hex_e8.hex_0c.Thm_Formalism_L2_Th1_H_thIsom
+import Theorems.hex_f8.hex_95.Thm_Formalism_L2_Th1_H_lineTransport
+import Theorems.hex_d9.hex_24.Thm_Formalism_L2_Th1_H_stdSelfDual
+import Theorems.hex_b7.hex_e1.Thm_Formalism_L2_Th1_H_stdSemiChar
+import Theorems.hex_65.hex_27.Thm_P2M_Formalism_L2_Th1_H_product_theta_mem__287cef1bc27a
+import Theorems.hex_81.hex_4b.Thm_Formalism_L2_Th1_H_thStd
+import Theorems.hex_ec.hex_88.Thm_Formalism_L2_Th1_H_fourthRoot
+import Theorems.hex_2c.hex_18.Thm_Formalism_L2_Th1_H_ThetaVector_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.Th1 Formalism.L2.Th1.H
+namespace Formalism.L2.Th1.H
+theorem _root_.solution : ThetaVector :=
+  ThetaVector_of lineTransport thStd product_theta_mem' stdSelfDual stdSemiChar thIsom fourthRoot
+end Formalism.L2.Th1.H

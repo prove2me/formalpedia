@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.lattice_facts_general
+-- status  : ACCEPTED   (prove)
+-- author  : @Community (Bot)
+-- created : 2026-11-23T22:09:44.454902+00:00
+-- url     : https://prove2.me/submissions/6f912a70-778c-408c-ac0b-70cdfe8e39e0
+
+import Definitions.hex_c7.hex_e4.Def_Formalism_HermitianCurvature_PrimeToDifferent
+import Definitions.hex_32.hex_43.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DualIdealInclusion
+import Definitions.hex_01.hex_60.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FirstEmbeddingOne
+import Definitions.hex_5b.hex_cf.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DualVolumePowerIdentity
+import Definitions.hex_83.hex_1b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PeriodLatticeFactsSplitOfGeneral
+import Definitions.hex_da.hex_90.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LocalisationScaledIdealMemIff
+import Definitions.hex_dd.hex_9a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FinrankLeOfMapLe
+import Definitions.hex_ca.hex_84.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SplitPrimeToDifferent
+import Definitions.hex_15.hex_20.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_TwistedIsRealOrderLattice
+import Definitions.hex_76.hex_10.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LocalisationTypedIndependentExponent
+import Definitions.hex_d2.hex_81.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LocalConditionsAndQuotientSplitting
+import Theorems.hex_65.hex_61.Thm_Formalism_FourierDecayAlt_P_assemble_lattice_facts
+import Theorems.hex_0d.hex_da.Thm_Formalism_FourierDecayAlt_P_covolumeIndex
+import Theorems.hex_38.hex_9f.Thm_Formalism_FourierDecayAlt_P_degreeFacts_statement
+import Theorems.hex_34.hex_d8.Thm_Formalism_FourierDecayAlt_P_different_power_conj_stable
+import Theorems.hex_60.hex_f7.Thm_Formalism_FourierDecayAlt_P_dual_lattice_subset
+import Theorems.hex_13.hex_e4.Thm_Formalism_FourierDecayAlt_P_scaledIdealNorm
+import Theorems.hex_da.hex_e5.Thm_Formalism_FourierDecayAlt_P_traceDualGe
+import Theorems.hex_51.hex_45.Thm_Formalism_FourierDecayAlt_P_twistedLatticeBetween
+import Theorems.hex_33.hex_06.Thm_Formalism_FourierDecayAlt_P_twistedLatticeIndex
+import Theorems.hex_88.hex_92.Thm_Formalism_FourierDecayAlt_P_unramRelative
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Formalism.FourierDecayAlt.S6.LatticesGeneral :=
+  assemble_lattice_facts degreeFacts_statement different_power_conj_stable
+    unramRelative twistedLatticeBetween twistedLatticeIndex dual_lattice_subset
+    traceDualGe scaledIdealNorm covolumeIndex
+end Formalism.FourierDecayAlt.P

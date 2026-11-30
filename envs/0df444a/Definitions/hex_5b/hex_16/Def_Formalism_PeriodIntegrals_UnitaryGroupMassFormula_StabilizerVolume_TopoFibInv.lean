@@ -1,0 +1,51 @@
+-- Prove2me | Definitions.hex_5b.hex_16.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_TopoFibInv
+-- name    : Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_TopoFibInv
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-11-28T15:38:59.695517+00:00
+-- url     : https://prove2.me/theorems/5b16b986-e0e7-533f-a284-1cb6558f78fd
+-- title:
+--   Topo Fib Inv
+-- statement:
+--   Definitions and structural lemmas for Topo Fib Inv, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/PeriodIntegrals/UnitaryGroupMassFormula/StabilizerVolume/TopoFibInv.lean
+
+import Mathlib
+import Definitions.hex_93.hex_94.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_PullLocSt
+import Definitions.hex_c8.hex_f0.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_TopoGram
+import Definitions.hex_8f.hex_ad.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerVolume_RestrProd
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+namespace PI.VolStabS.TopoFibInv
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes MeasureTheory Matrix
+open scoped TensorProduct
+section Abstract
+variable {V Y X : Type} [TopologicalSpace V] [MeasurableSpace V] [BorelSpace V]
+  [TopologicalSpace X] [MeasurableSpace X]
+end Abstract
+section Loc
+variable {F E : Type} [Field F] [Field E] [Algebra F E] [FiniteDimensional F E]
+  (R : Type) [CommRing R] [Algebra F R] [TopologicalSpace R] [IsTopologicalRing R]
+  (σ : E →ₐ[F] E) {M a : ℕ} (J : Matrix (Fin M) (Fin M) E)
+end Loc
+end PI.VolStabS.TopoFibInv
+namespace PI.VolStabS
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.SG.Sub NumberField IsDedekindDomain MeasureTheory PI.VolFromSW
+open scoped TensorProduct
+def MuInvInf : Prop := InCtx fun F E _ _ _ _ _ σ M J a _X0 _hT =>
+  ∀ ψ, IsCharAF F ψ → ∀ μinf, SdW F E σ M J (Ainf F) (psiInf F ψ) a μinf →
+    ∀ h : HA (Ainf F) σ J, μinf.map (fun X => h • X) = μinf
+def MuInvV : Prop := InCtx fun F E _ _ _ _ _ σ M J a _X0 _hT =>
+  ∀ ψ, IsCharAF F ψ → ∀ v : HeightOneSpectrum (𝓞 F), ∀ μv, SdW F E σ M J (Fv F v) (psiV F ψ v) a μv →
+    ∀ h : HA (Fv F v) σ J, μv.map (fun X => h • X) = μv
+end PI.VolStabS
+
+

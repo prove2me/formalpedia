@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_8d.hex_6e.Thm_GlobalTheory_CompanionTheory_NonEll_formB_zero_right
+-- name    : GlobalTheory.CompanionTheory.NonEll.formB_zero_right
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-28T16:36:41.620503+00:00
+-- url     : https://prove2.me/theorems/8d6edee2-36dd-5cca-949b-a7ce12bdf6b0
+-- title:
+--   Non Ell: form B zero right
+-- statement:
+--   The Non Ell construction uses the form B zero right property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/EqZeroOfRight.lean#L71-L71
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/EqZeroOfRight.lean#L71-L71
+
+import Mathlib
+import Definitions.hex_0a.hex_5b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_QuotientVanishing_NonEllFlag
+import Definitions.hex_c2.hex_6b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EqZeroOfRight
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField Matrix
+open PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.D4
+open scoped ComplexConjugate ComplexOrder
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.NonEll
+variable {n : ℕ}
+
+theorem GlobalTheory.CompanionTheory.NonEll.formB_zero_right (D : GL (Fin n) ℂ) (x : Fin n → ℂ) : formB D x 0 = 0 := by sorry

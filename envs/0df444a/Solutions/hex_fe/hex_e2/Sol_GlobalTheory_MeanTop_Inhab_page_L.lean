@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for GlobalTheory.MeanTop.Inhab.page_L
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-28T14:05:16.528232+00:00
+-- url     : https://prove2.me/submissions/3926b7d0-d1cd-428a-8e67-e67a0c1024e4
+
+import Mathlib
+import Definitions.hex_0d.hex_31.Def_Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_SlopeBoundOfConditionsWithErrorForFrames
+import Definitions.hex_33.hex_a2.Def_Formalism_SharpRestriction_Divisibility_WeightThresholdDefs
+import Definitions.hex_05.hex_0d.Def_P2M_Def_Formalism_LocalRingCardinality_DataParams__2f04736ecd6a9218
+import Definitions.hex_8c.hex_ab.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsLimDeg
+import Definitions.hex_6b.hex_9a.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ComponentMean
+import Definitions.hex_31.hex_c3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DividedWeightUnique
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.DV Formalism.MainNotions Formalism.L2.Indef.Tree NumberField
+noncomputable section
+open GlobalTheory GlobalTheory.MeanTop GlobalTheory.MeanTop.Inhab
+open Filter Topology
+namespace GlobalTheory.MeanTop.Inhab
+theorem _root_.solution (D : D7) (N kc : ℕ) (x S η : ℝ) : (page D N kc x S η).L = x := Real.rpow_one x
+end GlobalTheory.MeanTop.Inhab

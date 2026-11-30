@@ -1,0 +1,57 @@
+-- Prove2me | solution 1 for PositivityTheory.HtPt.Unc.reg_iff
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-11-29T09:37:55.442077+00:00
+-- url     : https://prove2.me/submissions/f4b6a20b-7147-4f05-b505-61c0905ab853
+
+import Mathlib
+import Definitions.hex_cc.hex_39.Def_Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_TranslateMemIndOrder
+import Definitions.hex_38.hex_4e.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_ExistsUnitFormLocalizationEtaleNbhd
+import Definitions.hex_28.hex_0a.Def_Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_Models
+import Definitions.hex_ce.hex_26.Def_Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_DualOrder
+import Definitions.hex_4b.hex_4f.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_ValAtRestrict
+import Theorems.hex_27.hex_fa.Thm_PositivityTheory_HtPt_Unc_valHom_apply
+import Theorems.hex_e4.hex_c5.Thm_PositivityTheory_HtPt_Unc_valAt_restrict
+import Theorems.hex_ed.hex_91.Thm_PositivityTheory_HtPt_Unc_top_le_of_le
+import Theorems.hex_e1.hex_a3.Thm_PositivityTheory_HtPt_Unc_top_le_of_mem
+import Theorems.hex_f9.hex_86.Thm_PositivityTheory_HtPt_Unc_sec_inj
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory MonObj TensorProduct
+open GlobalTheory.CompanionTheory.Ar.BT GroundTheory.PAdicHodge
+open PositivityTheory PositivityTheory.HtPt PositivityTheory.HtPt.Unc
+namespace PositivityTheory.HtPt.Unc
+theorem _root_.solution : ∀ (R : Type) [CommRing R] [IsDomain R] (T : Type) [CommGroup T] [Finite T] (Γ : QFGroup R T) (U : Γ.G.left.Opens) (f : T → FractionRing R), (∀ g ∈ U, Γ.RegularAt f g) ↔ ∃ s : Γ(Γ.G.left, U), ∀ (t : T) (h : ⊤ ≤ (Γ.pt t).left ⁻¹ᵁ U), valAt (Γ.pt t).left U h s = f t := by
+  intro R _ _ T _ _ Γ U f
+  refine ⟨fun h => ?_, fun ⟨s, hs⟩ g hg => ⟨U, hg, s, hs⟩⟩
+  choose W hW s hs using fun g : U => h g.1 g.2
+  let V : U → Γ.G.left.Opens := fun g => W g ⊓ U
+  let sf : ∀ g : U, Γ(Γ.G.left, V g) := fun g =>
+    (Γ.G.left.presheaf.map (homOfLE (inf_le_left : V g ≤ W g)).op).hom (s g)
+  have hsf : ∀ (g : U) (t : T) (h : ⊤ ≤ (Γ.pt t).left ⁻¹ᵁ V g), valAt (Γ.pt t).left (V g) h (sf g) = f t :=
+    fun g t h => (valAt_restrict _ _ h (top_le_of_le _ inf_le_left h) _).trans (hs g t _)
+  have hcomp : TopCat.Presheaf.IsCompatible Γ.G.left.sheaf.1 V sf := by
+    intro a b
+    have := sec_inj R T Γ (V a ⊓ V b)
+      ((Γ.G.left.presheaf.map (homOfLE (inf_le_left : V a ⊓ V b ≤ V a)).op).hom (sf a) -
+        (Γ.G.left.presheaf.map (homOfLE (inf_le_right : V a ⊓ V b ≤ V b)).op).hom (sf b)) (fun t h => by
+          rw [← valHom_apply, map_sub, valHom_apply, valHom_apply,
+            valAt_restrict _ _ h (top_le_of_le _ inf_le_left h),
+            valAt_restrict _ _ h (top_le_of_le _ inf_le_right h), hsf, hsf, sub_self])
+    exact sub_eq_zero.1 this
+  obtain ⟨σ, hσ, -⟩ := Γ.G.left.sheaf.existsUnique_gluing' V U (fun g => homOfLE inf_le_right)
+    (fun g hg => TopologicalSpace.Opens.mem_iSup.2 ⟨⟨g, hg⟩, hW ⟨g, hg⟩, hg⟩) sf hcomp
+  refine ⟨σ, fun t ht => ?_⟩
+  let x : Spec (CommRingCat.of (FractionRing R)) := default
+  let g : U := ⟨(Γ.pt t).left x, ht (Set.mem_univ x)⟩
+  have hg : ⊤ ≤ (Γ.pt t).left ⁻¹ᵁ V g := top_le_of_mem (Γ.pt t).left x ⟨hW g, g.2⟩
+  exact (valAt_restrict _ (homOfLE (inf_le_right : V g ≤ U)) hg ht σ).symm.trans
+    ((congrArg (valAt (Γ.pt t).left (V g) hg) (hσ g)).trans (hsf g t hg))
+end PositivityTheory.HtPt.Unc

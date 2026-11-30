@@ -1,0 +1,32 @@
+-- Prove2me | Theorems.hex_be.hex_7e.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_lie_eigenvalue_holds
+-- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.lie_eigenvalue_holds
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-11-28T13:11:55.193392+00:00
+-- url     : https://prove2.me/theorems/be7e5d2c-b00e-5e28-b808-d519ce4eb419
+-- title:
+--   GC: lie eigenvalue holds
+-- statement:
+--   The GC construction uses the lie eigenvalue holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGCoreKLEig.lean#L73-L136
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGCoreKLEig.lean#L73-L136
+
+import Definitions.hex_64.hex_65.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreGTKLineCut
+import Definitions.hex_d8.hex_13.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_NFRadRedF
+import Definitions.hex_d1.hex_b8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutGCoreKLEig
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Formalism.REAL Formalism.QuantumDeterminants Formalism.FourierDecayAlt
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.Gauge Formalism.FourierDecayAlt.P.CutMP.Gauge.GC
+noncomputable section
+open KLEigPf
+
+theorem Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.lie_eigenvalue_holds : KLEig := by sorry

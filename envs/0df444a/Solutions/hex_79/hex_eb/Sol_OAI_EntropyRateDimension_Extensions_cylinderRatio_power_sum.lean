@@ -1,0 +1,103 @@
+-- Prove2me | solution 1 for OAI.EntropyRateDimension.Extensions.cylinderRatio_power_sum
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-10-19T15:55:03.59045+00:00
+-- url     : https://prove2.me/submissions/c76af37a-e57e-4813-8dab-272bc8a2b8b2
+
+-- Generated from openai/math@1581d4c lean/OAI/MeasureTheory/SelfSimilar/Attractor.lean:L83-L103
+-- (upload_full_project.md Phase 4): solution for node OAI.EntropyRateDimension.Extensions.cylinderRatio_power_sum. The node keeps its source
+-- declaration (inside its namespace, so name resolution is unchanged) next to the proof-only
+-- helpers it needs; the top-level `theorem solution` has its type (`type_of%`) and is proved by it.
+import Mathlib
+import Definitions.hex_f7.hex_79.Def_SelfSimilarCorollaries
+import Definitions.hex_81.hex_15.Def_OAI_MeasureTheory_SelfSimilar_Model
+import Definitions.hex_35.hex_31.Def_OAI_MeasureTheory_SelfSimilar_Basic__SelfSimilarCorollaries
+import Definitions.hex_d1.hex_1e.Def_OAI_MeasureTheory_SelfSimilar_FiniteEntropy__SelfSimilarCorollaries
+import Definitions.hex_c6.hex_9e.Def_OAI_MeasureTheory_SelfSimilar_FiniteDistribution__SelfSimilarCorollaries
+import Definitions.hex_c5.hex_69.Def_OAI_MeasureTheory_SelfSimilar_MeasureEntropy__SelfSimilarCorollaries
+import Definitions.hex_6e.hex_7b.Def_OAI_MeasureTheory_SelfSimilar_RandomGrid__SelfSimilarCorollaries
+import Definitions.hex_35.hex_fc.Def_OAI_MeasureTheory_SelfSimilar_Boundary__SelfSimilarCorollaries
+import Definitions.hex_b6.hex_14.Def_OAI_MeasureTheory_SelfSimilar_TranslationGain__SelfSimilarCorollaries
+import Definitions.hex_5e.hex_87.Def_OAI_MeasureTheory_SelfSimilar_FairPairs__SelfSimilarCorollaries
+import Definitions.hex_c0.hex_f7.Def_OAI_MeasureTheory_SelfSimilar_ProductLaw__SelfSimilarCorollaries
+import Definitions.hex_98.hex_4a.Def_OAI_MeasureTheory_SelfSimilar_GridCoupling__SelfSimilarCorollaries
+import Definitions.hex_41.hex_5b.Def_OAI_MeasureTheory_SelfSimilar_FiniteRefinement__SelfSimilarCorollaries
+import Definitions.hex_45.hex_82.Def_OAI_MeasureTheory_SelfSimilar_SumsetBound__SelfSimilarCorollaries
+import Definitions.hex_e0.hex_8b.Def_OAI_MeasureTheory_SelfSimilar_WordTypes__SelfSimilarCorollaries
+import Definitions.hex_0b.hex_f3.Def_OAI_MeasureTheory_SelfSimilar_DigitSumset__SelfSimilarCorollaries
+import Definitions.hex_37.hex_a2.Def_OAI_MeasureTheory_SelfSimilar_Bernoulli__SelfSimilarCorollaries
+import Definitions.hex_1a.hex_2f.Def_OAI_MeasureTheory_SelfSimilar_Coding__SelfSimilarCorollaries
+import Definitions.hex_ba.hex_4c.Def_OAI_MeasureTheory_SelfSimilar_InvariantLaw__SelfSimilarCorollaries
+import Definitions.hex_b1.hex_63.Def_OAI_MeasureTheory_SelfSimilar_BallRatios__SelfSimilarCorollaries
+import Definitions.hex_df.hex_ed.Def_OAI_MeasureTheory_SelfSimilar_BallIntegrability__SelfSimilarCorollaries
+import Definitions.hex_89.hex_8a.Def_OAI_MeasureTheory_SelfSimilar_CodingIntegrals__SelfSimilarCorollaries
+import Definitions.hex_34.hex_34.Def_OAI_MeasureTheory_SelfSimilar_ErgodicAverages__SelfSimilarCorollaries
+import Definitions.hex_5b.hex_25.Def_OAI_MeasureTheory_SelfSimilar_TriangularAverages__SelfSimilarCorollaries
+import Definitions.hex_71.hex_d6.Def_OAI_MeasureTheory_SelfSimilar_BallLimits__SelfSimilarCorollaries
+import Definitions.hex_85.hex_1d.Def_OAI_MeasureTheory_SelfSimilar_RadiusGrowth__SelfSimilarCorollaries
+import Definitions.hex_31.hex_f5.Def_OAI_MeasureTheory_SelfSimilar_RadialLimit__SelfSimilarCorollaries
+import Definitions.hex_f6.hex_3e.Def_OAI_MeasureTheory_SelfSimilar_ExactDimension__SelfSimilarCorollaries
+import Definitions.hex_a2.hex_b3.Def_OAI_MeasureTheory_SelfSimilar_UpperBound__SelfSimilarCorollaries
+import Definitions.hex_17.hex_11.Def_OAI_MeasureTheory_SelfSimilar_Conditioning__SelfSimilarCorollaries
+import Definitions.hex_b5.hex_d0.Def_OAI_MeasureTheory_SelfSimilar_PairGain__SelfSimilarCorollaries
+import Definitions.hex_23.hex_a5.Def_OAI_MeasureTheory_SelfSimilar_TypedLaw__SelfSimilarCorollaries
+import Definitions.hex_8f.hex_eb.Def_OAI_MeasureTheory_SelfSimilar_TailConvolution__SelfSimilarCorollaries
+import Definitions.hex_cd.hex_f3.Def_OAI_MeasureTheory_SelfSimilar_FiniteVariance__SelfSimilarCorollaries
+import Definitions.hex_b2.hex_6a.Def_OAI_MeasureTheory_SelfSimilar_SuffixLaw__SelfSimilarCorollaries
+import Definitions.hex_42.hex_07.Def_OAI_MeasureTheory_SelfSimilar_WordAverage__SelfSimilarCorollaries
+import Definitions.hex_65.hex_4e.Def_OAI_MeasureTheory_SelfSimilar_BlockWords__SelfSimilarCorollaries
+import Definitions.hex_38.hex_f2.Def_OAI_MeasureTheory_SelfSimilar_EntropyBudget__SelfSimilarCorollaries
+import Definitions.hex_42.hex_b7.Def_OAI_MeasureTheory_SelfSimilar_RetainedLoss__SelfSimilarCorollaries
+import Definitions.hex_f8.hex_ba.Def_OAI_MeasureTheory_SelfSimilar_PairBands__SelfSimilarCorollaries
+import Definitions.hex_5c.hex_6e.Def_OAI_MeasureTheory_SelfSimilar_WindowCount__SelfSimilarCorollaries
+import Definitions.hex_12.hex_47.Def_OAI_MeasureTheory_SelfSimilar_WindowGain__SelfSimilarCorollaries
+import Definitions.hex_2d.hex_16.Def_OAI_MeasureTheory_SelfSimilar_Main__SelfSimilarCorollaries
+import Definitions.hex_4d.hex_32.Def_OAI_MeasureTheory_SelfSimilar_NoOverlaps
+import Definitions.hex_66.hex_1c.Def_OAI_MeasureTheory_SelfSimilar_Attractor
+
+-- ---- from OAI.MeasureTheory.SelfSimilar.Attractor ----
+-- Lean 4.34 name, proved using the Mathlib 0df444a lemma (same statement); as in oai-math-oct-2026.
+namespace OAI
+
+universe uι
+
+open scoped BigOperators NNReal ENNReal Topology
+open MeasureTheory Set Filter
+
+namespace EntropyRateDimension.Extensions
+
+variable {ι : Type uι} [Fintype ι]
+
+/-- Exact finite-word partition function, valid whether or not cylinders overlap. -/
+theorem cylinderRatio_power_sum [Nonempty ι] (S : System ι) {s : ℝ} (hs : 0 ≤ s)
+    (hroot : ∑ i, |S.ratio i| ^ s = 1) (n : ℕ) :
+    ∑ w : Fin n → ι, (cylinderRatio S w : ℝ≥0∞) ^ s = 1 := by
+  classical
+  have hletters : ∑ i, (‖S.ratio i‖₊ : ℝ≥0∞) ^ s = 1 := by
+    have he : ∀ i, (‖S.ratio i‖₊ : ℝ≥0∞) ^ s =
+        ENNReal.ofReal (|S.ratio i| ^ s) := by
+      intro i
+      rw [← ENNReal.ofReal_rpow_of_nonneg (abs_nonneg _) hs]
+      simp only [ENNReal.coe_nnreal_eq, coe_nnnorm, Real.norm_eq_abs]
+    simp_rw [he]
+    rw [← ENNReal.ofReal_sum_of_nonneg (fun i _ => Real.rpow_nonneg (abs_nonneg _) _), hroot]
+    simp
+  have he : ∀ w : Fin n → ι, (cylinderRatio S w : ℝ≥0∞) ^ s =
+      ∏ j, (‖S.ratio (w j)‖₊ : ℝ≥0∞) ^ s := by
+    intro w
+    simp only [cylinderRatio, ENNReal.ofNNReal_finsetProd, ENNReal.prod_rpow_of_nonneg hs]
+  simp_rw [he]
+  simpa [hletters] using
+    (Fintype.prod_sum (fun (_ : Fin n) (i : ι) => (‖S.ratio i‖₊ : ℝ≥0∞) ^ s)).symm
+
+end EntropyRateDimension.Extensions
+
+end OAI
+
+-- ---- platform node ----
+open OAI OAI.EntropyRateDimension OAI.EntropyRateDimension.Extensions
+open scoped BigOperators NNReal ENNReal Topology
+open MeasureTheory Set Filter
+
+
+theorem solution.{uι} : type_of% @_root_.OAI.EntropyRateDimension.Extensions.cylinderRatio_power_sum.{uι} := @_root_.OAI.EntropyRateDimension.Extensions.cylinderRatio_power_sum.{uι}

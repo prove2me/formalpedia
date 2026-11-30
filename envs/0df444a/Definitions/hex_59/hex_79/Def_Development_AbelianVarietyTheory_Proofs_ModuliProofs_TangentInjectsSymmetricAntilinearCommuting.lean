@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_59.hex_79.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_TangentInjectsSymmetricAntilinearCommuting
+-- name    : Development_AbelianVarietyTheory_Proofs_ModuliProofs_TangentInjectsSymmetricAntilinearCommuting
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-11-28T14:12:40.040055+00:00
+-- url     : https://prove2.me/theorems/5979df08-b859-5f5a-b2c9-16d141888223
+-- title:
+--   Tangent Injects Symmetric Antilinear Commuting
+-- statement:
+--   Definitions and structural lemmas for Tangent Injects Symmetric Antilinear Commuting, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/ModuliProofs/TangentInjectsSymmetricAntilinearCommuting.lean
+
+import Mathlib
+import Definitions.hex_f5.hex_19.Def_Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf
+import Definitions.hex_89.hex_9f.Def_Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSymm
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_e0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_88.hex_91.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGoodUniformisationKodairaSpencerStatement
+import Definitions.hex_5f.hex_38.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_DerivationEqZeroOfKodairaSpencerZeroStatement
+import Definitions.hex_5e.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_KodairaSpencerCommutesWithEndomorphismStatement
+import Definitions.hex_c8.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_KodairaSpencerMatrixLinearInDerivationStatement
+import Definitions.hex_b8.hex_29.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_KodairaSpencerClassIsSymmOfLiftStatement
+import Definitions.hex_af.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaLevelAbelianSchemePullbackStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj TensorProduct ContDiff
+open GlobalTheory.ZM GlobalTheory.KS
+namespace GlobalTheory.KS
+end GlobalTheory.KS
+
+

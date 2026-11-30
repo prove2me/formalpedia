@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.LemmaBAlt.aux_of_valuationField_of_admB
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-29T21:12:23.571579+00:00
+-- url     : https://prove2.me/submissions/0164ec1f-e95f-4959-b067-2b8926a39e29
+
+import Definitions.hex_7e.hex_61.Def_Formalism_SharpRestriction_GrowthBounds_StatementOfDegreeAndBound
+import Definitions.hex_f2.hex_c4.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths_DividedPowerZeroOfGlActionZero
+import Definitions.hex_b9.hex_b8.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths_ComponentsInFiltrationContractionSingle
+import Definitions.hex_71.hex_7a.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths_AntitoneOfAppend
+import Definitions.hex_b5.hex_06.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths_EqEmptyIffSplit
+import Definitions.hex_f9.hex_95.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths_JointTypeLatticeSaturated
+import Definitions.hex_69.hex_a8.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths_IntegralJointTypeSum
+import Definitions.hex_cb.hex_4d.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths_LiftSubstitutionCoeffDivisible
+import Definitions.hex_5b.hex_d8.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths_CanonicalTranslateJetIdentity
+import Definitions.hex_8a.hex_4f.Def_Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths
+import Theorems.hex_b6.hex_fe.Thm_Formalism_MainNotions_LemmaBAlt_adm_fourteen_of_adm
+import Theorems.hex_8d.hex_f4.Thm_Formalism_MainNotions_LemmaBAlt_adm_sixteen_of_adm
+import Theorems.hex_d6.hex_fb.Thm_Formalism_MainNotions_LemmaBAlt_adm_seventeen_of_adm
+import Theorems.hex_df.hex_04.Thm_Formalism_MainNotions_LemmaBAlt_nested_sets_lemma_of_admitted
+import Theorems.hex_b6.hex_9d.Thm_Formalism_MainNotions_LemmaBAlt_automorphicSideConclusion_of_pathBasis
+import Theorems.hex_4a.hex_eb.Thm_Formalism_MainNotions_LemmaBAlt_canonical_translate_jet_identity
+import Theorems.hex_0f.hex_34.Thm_Formalism_MainNotions_LemmaBAlt_coefficientDependence
+import Theorems.hex_5f.hex_b7.Thm_Formalism_MainNotions_LemmaBAlt_lemma_B2
+import Theorems.hex_9c.hex_4e.Thm_Formalism_MainNotions_LemmaBAlt_prvA3_of_valuationField_of_admB
+import Theorems.hex_38.hex_51.Thm_Formalism_MainNotions_LemmaBAlt_prvB1_of_D7
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MvPolynomial Finset Formalism.MainNotions.G Formalism.MainNotions.CovariantDegrees
+open Formalism Formalism.MainNotions Formalism.MainNotions.LemmaBAlt
+namespace Formalism.MainNotions.LemmaBAlt
+theorem _root_.solution (D : Formalism.BasicNotions.D7) (hV : ValuationLemmaField D) (hB : AdmB D) : Conclusion2 D :=
+  ⟨automorphicSideConclusion_of_pathBasis D (adm_seventeen_of_adm hB), prvA3_of_valuationField_of_admB D hV hB, prvB1_of_D7 D, lemma_B2 D,
+    nested_sets_lemma_of_admitted D (adm_fourteen_of_adm hB) (adm_sixteen_of_adm hB), coefficientDependence D, canonical_translate_jet_identity D⟩
+end Formalism.MainNotions.LemmaBAlt

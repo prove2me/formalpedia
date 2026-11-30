@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_45.hex_ce.Thm_Auto_aux_window_boundary_l1
+-- name    : Auto.aux_window_boundary_l1
+-- status  : Open
+-- author  : @marwahaha
+-- created : 2026-11-29T23:56:49.764132+00:00
+-- url     : https://prove2.me/theorems/45ce1660-ff13-55ee-9e1c-9e8cdf13c033
+-- title:
+--   Auto: aux window boundary l1
+-- statement:
+--   The Auto construction uses the aux window boundary l1 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/roos-j/lean-nct/blob/3e09aa52c478ec69abb02eb250c5e5ed06653c3a/LeanNct/Auto/Reduction/OnDiagonalOffDiagonal.lean#L1846-L1878
+-- source:
+--   https://github.com/roos-j/lean-nct/blob/3e09aa52c478ec69abb02eb250c5e5ed06653c3a/LeanNct/Auto/Reduction/OnDiagonalOffDiagonal.lean#L1846-L1878
+
+module
+public import Definitions.hex_29.hex_ec.Def_LeanNct_Auto_Reduction_OnDiagonalMainArgument
+public import Definitions.hex_5b.hex_d1.Def_LeanNct_Auto_Reduction_WindowsAndPairs
+public import Definitions.hex_19.hex_8d.Def_LeanNct_Auto_Reduction_BumpFunctions
+public import Definitions.hex_65.hex_1d.Def_LeanNct_Auto_Reduction_Miscellany
+public import Definitions.hex_3e.hex_e1.Def_LeanNct_Auto_Reduction_OnDiagonalOffDiagonal
+set_option autoImplicit true
+@[expose] public section
+public section
+open Auto
+open MeasureTheory Set Filter Topology
+open scoped BigOperators ENNReal FourierTransform Real Convolution RealInnerProductSpace
+noncomputable section
+
+theorem Auto.aux_window_boundary_l1 (phi : SchwartzMap ℝ ℝ)
+    (hwin : cnWindow C_uniPair N_uniPair phi) {t : ℝ} (ht : 0 < t) :
+    eLpNorm (aux_liftPlaneKernel (tensorSquare (aux_windowRescale phi t))) 1 volume ≤
+      ENNReal.ofReal (256 * C_uniPair ^ 2) := by sorry

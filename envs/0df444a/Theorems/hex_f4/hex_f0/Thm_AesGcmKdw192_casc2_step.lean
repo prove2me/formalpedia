@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_f4.hex_f0.Thm_AesGcmKdw192_casc2_step
+-- name    : AesGcmKdw192.casc2_step
+-- status  : Proved
+-- author  : @dbenbenn
+-- created : 2026-11-29T18:32:52.148401+00:00
+-- url     : https://prove2.me/theorems/f4f0bcf9-7d1c-59de-8c8b-7681fc132d3d
+-- title:
+--   AesGcmKdw192.casc2_step (intermediate lemma)
+-- statement:
+--   An intermediate lemma of the split of the formal proof of `AesGcmDebian.publicOk_unroll8_eor3_aes_gcm_dec_128_kernel_v2`, `AesGcmDebian.publicOk_unroll8_eor3_aes_gcm_dec_192_kernel_v2` and `AesGcmDebian.publicOk_unroll8_eor3_aes_gcm_dec_256_kernel_v2`, carved for this platform from the Lean development *Machine-code proofs of the AArch64 decrypt kernels unroll8_eor3_aes_gcm_dec_{128,192,256}_kernel (Debian OpenSSL 3.5.9 libcrypto.a) against their AES-GCM bulk contracts kernelSpecNoWrap {16,24,32} false* by the submitter, written with Claude (machine walk ported from the encrypt-kernel batches q487/q499). The statement and its proof are that development's. It formalizes the milestones AesGcmDebian.publicOk_unroll8_eor3_aes_gcm_dec_{128,192,256}_kernel_v2 of the prove2.me mission Debian OpenSSL 3.5.9 AArch64 AES-GCM functional correctness. It compiles with Lean 4.33.1 and Mathlib 0df444a.
+--
+--   **The statement**, as published (namespace `AesGcmKdw192`, with `open Arm64 Arm64.Obj AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197 AesGcmKdw`):
+--
+--   ```lean
+--   theorem casc2_step (hP : opensslDebianAesGcmLib.Placeable pl) (L : Layout g m0)
+--       (h3 : g.r0 3#5 = g.xiP) {k : Nat} {s : State} (I : CIn pl ex g m0 k 2 s) :
+--       Reach (P pl ex) s (fun t => SIn pl ex g m0 k 3 k t ∨ CIn pl ex g m0 k 3 t)
+--   ```
+--
+--   **Definitions.** The statement is written with `AesGcmFw.P`, `AesGcmFw.Reach`, `AesGcmKdw192.CIn`, `AesGcmKdw192.LG`, `AesGcmKdw192.Layout` and `AesGcmKdw192.SIn` (definitions bundle `KdwB000` of this split).
+--
+--   **Used by.** The proof of `AesGcmKdw192.tail_run_nl` of this split imports it.
+-- source:
+--   the submitter, written with Claude (machine walk ported from the encrypt-kernel batches q487/q499), Machine-code proofs of the AArch64 decrypt kernels unroll8_eor3_aes_gcm_dec_{128,192,256}_kernel (Debian OpenSSL 3.5.9 libcrypto.a) against their AES-GCM bulk contracts kernelSpecNoWrap {16,24,32} false; after the milestones AesGcmDebian.publicOk_unroll8_eor3_aes_gcm_dec_{128,192,256}_kernel_v2 of the prove2.me mission Debian OpenSSL 3.5.9 AArch64 AES-GCM functional correctness
+
+import Mathlib.Algebra.Field.ZMod
+import Mathlib.Algebra.Polynomial.Reverse
+import Mathlib.Data.ZMod.Basic
+import Mathlib.RingTheory.AdjoinRoot
+import Mathlib.Tactic.ComputeDegree
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.LinearCombination
+import Definitions.hex_c9.hex_28.Def_AesGcmDebian_Spec
+import Definitions.hex_2b.hex_a8.Def_Arm64_ISA_Semantics
+import Definitions.hex_9c.hex_3c.Def_KdwB000
+
+section
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+namespace AesGcmKdw192
+
+open Arm64 Arm64.Obj AesGcmFw AesGcmDebian AesGcmGh Sp80038D Fips197 AesGcmKdw
+
+attribute [local irreducible] aese mc pmull pmull2 rev32s add4s ext8 trn AesGcmFw.rev64
+  Arm64.Memory.read128 Arm64.polyMul
+
+section
+variable {pl : Placement} {ex : String → Option (State → State)} {g : LG} {m0 : Memory}
+
+theorem casc2_step (hP : opensslDebianAesGcmLib.Placeable pl) (L : Layout g m0)
+    (h3 : g.r0 3#5 = g.xiP) {k : Nat} {s : State} (I : CIn pl ex g m0 k 2 s) :
+    Reach (P pl ex) s (fun t => SIn pl ex g m0 k 3 k t ∨ CIn pl ex g m0 k 3 t) := by
+  sorry
+
+end
+
+end AesGcmKdw192
+end

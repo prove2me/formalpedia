@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for Kourovka.MetabelianEnumeration.EpimorphismEnumeration.kourovka_17_124_via_epimorphisms
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-21T08:41:23.38226+00:00
+-- url     : https://prove2.me/submissions/0ea7aaf5-6b2d-4437-b02b-18d6741d61ca
+
+import Definitions.hex_54.hex_87.Def_Kourovka_Certificates_EpimorphismSemantics
+import Definitions.hex_5e.hex_c8.Def_Kourovka_Enumeration_EnumerationCofinality
+import Definitions.hex_ae.hex_05.Def_Kourovka_Covers_ComputableCoverSemantics
+import Definitions.hex_15.hex_ed.Def_Kourovka_Covers_ComputableCoverBounds
+import Definitions.hex_cd.hex_b8.Def_Kourovka_Enumeration_EpimorphismEnumeration
+import Theorems.hex_e4.hex_bf.Thm_Kourovka_MetabelianEnumeration_EpimorphismEnumeration_check_primrec
+import Theorems.hex_56.hex_f0.Thm_Kourovka_MetabelianEnumeration_EpimorphismEnumeration_check_correct
+import Theorems.hex_e0.hex_1a.Thm_Kourovka_MetabelianEnumeration_ComputableClosure_check_correct
+import Theorems.hex_23.hex_f4.Thm_Kourovka_MetabelianEnumeration_ComputableClosure_check_primrec
+import Theorems.hex_24.hex_10.Thm_Kourovka_MetabelianEnumeration_ComputableCoverData_check_primrec
+import Theorems.hex_f0.hex_b9.Thm_Kourovka_MetabelianEnumeration_ComputableEnumeration_check_primrec
+import Theorems.hex_31.hex_e9.Thm_Kourovka_MetabelianEnumeration_ComputableFourierMotzkin_check_primrec
+import Theorems.hex_d2.hex_c8.Thm_Kourovka_MetabelianEnumeration_FourierMotzkin_check_correct
+import Theorems.hex_5c.hex_fc.Thm_Kourovka_MetabelianEnumeration_completion_of_certificates
+
+
+set_option autoImplicit true
+set_option autoImplicit false
+open Kourovka Kourovka.MetabelianEnumeration Kourovka.MetabelianEnumeration.EpimorphismEnumeration
+namespace Kourovka.MetabelianEnumeration.EpimorphismEnumeration
+theorem _root_.solution : MainClaim :=
+  completion_of_certificates check check_primrec.to_comp check_correct
+end Kourovka.MetabelianEnumeration.EpimorphismEnumeration

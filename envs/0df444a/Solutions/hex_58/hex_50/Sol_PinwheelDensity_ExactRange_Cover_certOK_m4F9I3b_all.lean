@@ -1,0 +1,54 @@
+-- Prove2me | solution 1 for PinwheelDensity.ExactRange.Cover.certOK_m4F9I3b_all
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-11-29T16:10:49.258463+00:00
+-- url     : https://prove2.me/submissions/3528ab90-e91d-4f83-94d1-3ace38150cdf
+
+import Definitions.hex_0d.hex_13.Def_PinwheelDensity_ExactRange_Cert_m4F9I3b_all
+import Theorems.hex_0e.hex_cc.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w0
+import Theorems.hex_ea.hex_1d.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w1
+import Theorems.hex_89.hex_5f.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w2
+import Theorems.hex_e6.hex_bf.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w3
+import Theorems.hex_c4.hex_0f.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w4
+import Theorems.hex_0a.hex_3f.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w5
+import Theorems.hex_ee.hex_b8.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w6
+import Theorems.hex_f5.hex_44.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w7
+import Theorems.hex_e8.hex_97.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w8
+import Theorems.hex_9b.hex_22.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w9
+import Theorems.hex_d3.hex_b1.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w10
+import Theorems.hex_0c.hex_a7.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w11
+import Theorems.hex_5c.hex_05.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w12
+import Theorems.hex_9a.hex_4f.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w13
+import Theorems.hex_2b.hex_b6.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w14
+import Theorems.hex_09.hex_23.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w15
+import Theorems.hex_2b.hex_7e.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w16
+import Theorems.hex_38.hex_4e.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w17
+import Theorems.hex_d2.hex_29.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w18
+import Theorems.hex_61.hex_d1.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w19
+import Theorems.hex_22.hex_73.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w20
+import Theorems.hex_13.hex_0f.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w21
+import Theorems.hex_07.hex_8e.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w22
+import Theorems.hex_83.hex_c5.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w23
+import Theorems.hex_94.hex_71.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w24
+import Theorems.hex_a5.hex_3f.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w25
+import Theorems.hex_a3.hex_19.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w26
+import Theorems.hex_50.hex_29.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w27
+import Theorems.hex_ed.hex_15.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w28
+import Theorems.hex_91.hex_66.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w29
+import Theorems.hex_65.hex_85.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w30
+import Theorems.hex_fc.hex_2d.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w31
+import Theorems.hex_2d.hex_ad.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w32
+import Theorems.hex_a9.hex_8b.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w33
+import Theorems.hex_4b.hex_3d.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w34
+import Theorems.hex_57.hex_ce.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w35
+import Theorems.hex_0e.hex_3a.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w36
+import Theorems.hex_ef.hex_81.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w37
+import Theorems.hex_f8.hex_3e.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w38
+import Theorems.hex_54.hex_05.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w39
+import Theorems.hex_ee.hex_99.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w40
+import Theorems.hex_27.hex_2b.Thm_PinwheelDensity_ExactRange_Cover_certOK_m4F9I3b_w41
+
+open PinwheelDensity.ExactRange.Cover in
+theorem solution : btOK certM4F9I3bAll = true := by
+  have h : ∀ l r : BT, btOK (nd l r) = (btOK l && btOK r) := fun _ _ => rfl
+  simp only [certM4F9I3bAll, h, certOK_m4F9I3b_w0, certOK_m4F9I3b_w1, certOK_m4F9I3b_w2, certOK_m4F9I3b_w3, certOK_m4F9I3b_w4, certOK_m4F9I3b_w5, certOK_m4F9I3b_w6, certOK_m4F9I3b_w7, certOK_m4F9I3b_w8, certOK_m4F9I3b_w9, certOK_m4F9I3b_w10, certOK_m4F9I3b_w11, certOK_m4F9I3b_w12, certOK_m4F9I3b_w13, certOK_m4F9I3b_w14, certOK_m4F9I3b_w15, certOK_m4F9I3b_w16, certOK_m4F9I3b_w17, certOK_m4F9I3b_w18, certOK_m4F9I3b_w19, certOK_m4F9I3b_w20, certOK_m4F9I3b_w21, certOK_m4F9I3b_w22, certOK_m4F9I3b_w23, certOK_m4F9I3b_w24, certOK_m4F9I3b_w25, certOK_m4F9I3b_w26, certOK_m4F9I3b_w27, certOK_m4F9I3b_w28, certOK_m4F9I3b_w29, certOK_m4F9I3b_w30, certOK_m4F9I3b_w31, certOK_m4F9I3b_w32, certOK_m4F9I3b_w33, certOK_m4F9I3b_w34, certOK_m4F9I3b_w35, certOK_m4F9I3b_w36, certOK_m4F9I3b_w37, certOK_m4F9I3b_w38, certOK_m4F9I3b_w39, certOK_m4F9I3b_w40, certOK_m4F9I3b_w41, Bool.and_self]

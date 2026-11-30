@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for PI.SqPairLocal.modelEx
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-28T17:22:48.319361+00:00
+-- url     : https://prove2.me/submissions/ca0669b3-4c02-455e-b6c3-087e25cde864
+
+import Mathlib
+import Definitions.hex_77.hex_66.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_SqPairLocalOfSteps
+import Definitions.hex_b2.hex_7b.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_MemFixSub
+import Definitions.hex_de.hex_15.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_ExistsDenFg
+import Definitions.hex_26.hex_0a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_IsUnitIffSub
+import Definitions.hex_b2.hex_c1.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_ExistsConjugationFixedUniformizer
+import Definitions.hex_b6.hex_42.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_DetectIdeal
+import Definitions.hex_38.hex_b2.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_IsUnimodularOfIsSDG
+import Definitions.hex_e8.hex_9a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_DivAtOneOfInt
+import Definitions.hex_1c.hex_23.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_IsMaximalComapCj
+import Definitions.hex_2d.hex_5c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_SplitPlaceOf
+import Definitions.hex_10.hex_a0.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_Imports
+import Definitions.hex_be.hex_2f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_SquarePairLocal_SqPairLocalOf
+import Theorems.hex_72.hex_96.Thm_PI_SqPairLocal_Mdl_modelEx_of
+import Theorems.hex_cb.hex_00.Thm_PI_SqPairLocal_fixedDVR
+import Theorems.hex_af.hex_af.Thm_PI_SqPairLocal_modelEx_of
+import Theorems.hex_96.hex_0d.Thm_PI_SqPairLocal_realUnif
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PI PI.SqPairLocal
+namespace PI.SqPairLocal
+theorem _root_.solution : ModelEx := modelEx_of fixedDVR realUnif
+end PI.SqPairLocal

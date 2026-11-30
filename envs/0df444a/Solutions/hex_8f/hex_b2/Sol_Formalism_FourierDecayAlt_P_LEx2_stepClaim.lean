@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.LEx2.stepClaim
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-25T01:05:25.162876+00:00
+-- url     : https://prove2.me/submissions/1894fad8-59af-432a-b0ad-d7d99e41ac18
+
+import Definitions.hex_cf.hex_73.Def_Formalism_HermitianCurvature_StatementLE
+import Definitions.hex_8c.hex_69.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ShiftBound
+import Definitions.hex_79.hex_70.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DegreeOfProdLinearLe
+import Definitions.hex_70.hex_a4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_WeightedL2BoundedMul
+import Definitions.hex_61.hex_ba.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_Cauchy
+import Definitions.hex_dc.hex_4b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_Markov
+import Definitions.hex_2b.hex_68.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DerivedCoefficientIntegrable
+import Theorems.hex_19.hex_26.Thm_Formalism_FourierDecayAlt_P_LEx2_A_absorb
+import Theorems.hex_20.hex_3d.Thm_Formalism_FourierDecayAlt_P_LEx2_A_eFinite
+import Theorems.hex_53.hex_14.Thm_Formalism_FourierDecayAlt_P_LEx2_A_energyStep
+import Theorems.hex_44.hex_d8.Thm_Formalism_FourierDecayAlt_P_LEx2_A_geomSum
+import Theorems.hex_f6.hex_23.Thm_Formalism_FourierDecayAlt_P_LEx2_A_shiftBound
+import Theorems.hex_82.hex_18.Thm_Formalism_FourierDecayAlt_P_LEx2_A_stepClaimFromSteps_full
+import Theorems.hex_cd.hex_04.Thm_Formalism_FourierDecayAlt_P_LEx2_A_termBound
+import Theorems.hex_3d.hex_ad.Thm_Formalism_FourierDecayAlt_P_LEx2_A_termZero
+import Theorems.hex_c4.hex_ed.Thm_Formalism_FourierDecayAlt_P_LEx2_A_uniformBound
+import Theorems.hex_d2.hex_ef.Thm_Formalism_FourierDecayAlt_P_LEx2_adj
+import Theorems.hex_ed.hex_cc.Thm_Formalism_FourierDecayAlt_P_LEx2_coefIntegrable
+import Theorems.hex_05.hex_93.Thm_Formalism_FourierDecayAlt_P_LEx2_csTerm
+import Theorems.hex_55.hex_16.Thm_Formalism_FourierDecayAlt_P_LEx2_cutTheta
+import Theorems.hex_77.hex_d0.Thm_Formalism_FourierDecayAlt_P_LEx2_domConv
+import Theorems.hex_5b.hex_1e.Thm_Formalism_FourierDecayAlt_P_LEx2_fatouStep
+import Theorems.hex_36.hex_4b.Thm_Formalism_FourierDecayAlt_P_LEx2_leibniz
+import Theorems.hex_3c.hex_4d.Thm_Formalism_FourierDecayAlt_P_LEx2_markovTerm
+import Theorems.hex_a7.hex_1d.Thm_Formalism_FourierDecayAlt_P_LEx2_thetaBound
+import Theorems.hex_bf.hex_00.Thm_Formalism_FourierDecayAlt_P_LEx2_thetaForm
+import Theorems.hex_19.hex_fc.Thm_Formalism_FourierDecayAlt_P_LEx2_thetaLimit
+import Theorems.hex_8a.hex_9e.Thm_Formalism_FourierDecayAlt_P_LEx2_thetaRange
+import Theorems.hex_b5.hex_9e.Thm_Formalism_FourierDecayAlt_P_LEx2_thetaSmooth
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.LEx2
+open Formalism.FourierDecayAlt.LE
+namespace Formalism.FourierDecayAlt.P.LEx2
+theorem _root_.solution (hC : E.CauchyTheta) (hMV : E.MarkovVector) : StepClaim :=
+  A.stepClaimFromSteps_full hC hMV thetaForm thetaRange thetaSmooth thetaBound thetaLimit cutTheta
+    leibniz A.termZero coefIntegrable adj A.eFinite csTerm A.shiftBound markovTerm A.termBound
+    A.geomSum A.energyStep A.absorb A.uniformBound fatouStep domConv
+end Formalism.FourierDecayAlt.P.LEx2

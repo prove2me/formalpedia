@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for FunctorialResolution.EmbeddedResolution.openImmersionStability
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-28T22:25:42.790808+00:00
+-- url     : https://prove2.me/submissions/dd8f4625-cd91-4e2c-ad15-29ee52c99491
+
+import Mathlib
+import Definitions.hex_6a.hex_16.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_OpenRestriction
+import Definitions.hex_59.hex_01.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossings
+import Definitions.hex_49.hex_ba.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder
+import Definitions.hex_15.hex_8c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_SupportFlatPullback
+import Definitions.hex_b3.hex_89.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformIsolation_SmoothOrderOneCenters
+import Definitions.hex_a0.hex_93.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformIsolation_RestrictionToOpens
+import Definitions.hex_34.hex_96.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformIsolation_VanishingIdealGeometry
+import Definitions.hex_f0.hex_a5.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformIsolation_VanishingIdealAssignment
+import Definitions.hex_ca.hex_20.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformIsolation_VanishingIdealOrderOne
+import Definitions.hex_0d.hex_95.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_CertificateOpenRestriction
+import Definitions.hex_4b.hex_ef.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_PrincipalizationCertificate
+import Definitions.hex_02.hex_71.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrictTransformIsolation_VanishingIdealHypotheses
+import Theorems.hex_e2.hex_eb.Thm_FunctorialResolution_Blowup_IsLocallyGeneratedByNonZeroDivisor_comap_of_isOpenImmersion
+import Theorems.hex_7e.hex_d6.Thm_FunctorialResolution_EmbeddedResolution_NonzeroOnComponents_comap_of_isOpenImmersion
+import Theorems.hex_13.hex_86.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_isOpenImmersion_subschemeMap
+import Theorems.hex_8f.hex_9c.Thm_FunctorialResolution_EmbeddedResolution_OpenImmersionRestriction_isSmoothDivisor_comap
+import Theorems.hex_a1.hex_35.Thm_FunctorialResolution_EmbeddedResolution_OrderCertificate_comap_of_isOpenImmersion
+import Theorems.hex_23.hex_2e.Thm_FunctorialResolution_EmbeddedResolution_comapSubscheme_comp
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u
+open CategoryTheory AlgebraicGeometry TopologicalSpace
+noncomputable section
+open FunctorialResolution FunctorialResolution.EmbeddedResolution
+namespace FunctorialResolution.EmbeddedResolution
+theorem _root_.solution (k : Type u) [Field k] : OpenImmersionStability.{u} k := by
+  refine ⟨?_, ?_, ?_⟩
+  · intro V W f hf J hJ
+    have : IsOpenImmersion f := hf
+    exact NonzeroOnComponents.comap_of_isOpenImmersion hJ f
+  · intro V W f hf D
+    have : IsOpenImmersion f := hf
+    exact OpenImmersionRestriction.isOpenImmersion_subschemeMap f D (comapSubscheme f D) (comapSubscheme_comp f D)
+  · intro V W f hf p D hD
+    have : IsOpenImmersion f := hf
+    exact OpenImmersionRestriction.isSmoothDivisor_comap f p D hD
+end FunctorialResolution.EmbeddedResolution

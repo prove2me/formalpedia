@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_ea.hex_cf.Thm_PositivityTheory_Stage1_PM_stoneVonNeumann
+-- name    : PositivityTheory.Stage1.PM.stoneVonNeumann
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-11-29T08:39:57.903447+00:00
+-- url     : https://prove2.me/theorems/eacf05dd-8c30-5c73-9ae2-9371935f0ffe
+-- title:
+--   PM: stone Von Neumann
+-- statement:
+--   The PM construction uses the stone Von Neumann property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/StandardPublishedResults/StandardTheoremStatements/HermitianHassePrinciple.lean#L18-L19
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/StandardPublishedResults/StandardTheoremStatements/HermitianHassePrinciple.lean#L18-L19
+
+import Definitions.hex_56.hex_ec.Def_Development_AbelianVarietyTheory_PublishedTheorems_GlobalTheta_HermitianHassePrincipleHolds
+import Definitions.hex_7a.hex_43.Def_Development_AbelianVarietyTheory_PublishedTheorems_GlobalTheta_ThetaRationalInvarianceHolds
+import Definitions.hex_65.hex_d7.Def_Development_AbelianVarietyTheory_PublishedTheorems_GlobalTheta_PlaneFormNondegenerate
+import Definitions.hex_28.hex_e5.Def_Development_AbelianVarietyTheory_PublishedTheorems_GlobalTheta_FiniteDimensionalNablaSq
+import Mathlib
+import Definitions.hex_df.hex_f3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__PageThm_f2e9c9300440fc89
+import Definitions.hex_e0.hex_76.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_OrderNeTop
+import Definitions.hex_d5.hex_90.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RiemannZetaNeZeroOfMemIoo
+import Definitions.hex_8d.hex_73.Def_Development_WeilBound_CoreStatements_StandardPublishedResults_StandardTheoremStatements_HermitianHassePrinciple
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Stage1 PositivityTheory.Stage1.PM
+
+theorem PositivityTheory.Stage1.PM.stoneVonNeumann : GlobalTheory.Published.StoneVonNeumann := by sorry

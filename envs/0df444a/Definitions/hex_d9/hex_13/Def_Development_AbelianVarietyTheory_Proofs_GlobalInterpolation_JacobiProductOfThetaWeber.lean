@@ -1,0 +1,37 @@
+-- Prove2me | Definitions.hex_d9.hex_13.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_JacobiProductOfThetaWeber
+-- name    : Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_JacobiProductOfThetaWeber
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-11-27T05:49:03.398629+00:00
+-- url     : https://prove2.me/theorems/d9138768-55ee-4e46-957b-759987e158a1
+-- title:
+--   Jacobi Product Of Theta Weber
+-- statement:
+--   Definitions and structural lemmas for Jacobi Product Of Theta Weber, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/JacobiProductOfThetaWeber.lean
+
+import Mathlib
+import Definitions.hex_22.hex_40.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_ThetaConstantWeber
+import Definitions.hex_0c.hex_3a.Def_Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_ThetaLine
+import Definitions.hex_fc.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_DifferentiableOddTheta
+import Definitions.hex_0b.hex_11.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_JacobiTripleProductTwoVariableThetaStatement
+import Definitions.hex_55.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ThetaConstEqEtaWeberSqOfTripleProductStatement
+import Definitions.hex_be.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_WeberFunctionProductEqSqrtTwoStatement
+import Definitions.hex_ce.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_HasDerivAtOddJacobiThetaZeroEtaCubeStatement
+import Definitions.hex_a1.hex_20.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_GaussianOddJacobiThetaEqDerivMulSgStarStatement
+import Definitions.hex_a5.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_HalfPeriodDiffThetaFourthOfSigmaStarAdditionStatement
+import Definitions.hex_e3.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_WeberFunctionsRootsOfCubicOfHalfPeriodDiffStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.IndefiniteRowSideFullHecke.ThetaConstantWeber
+namespace GlobalTheory.ThetaWeberRoad
+end GlobalTheory.ThetaWeberRoad
+
+

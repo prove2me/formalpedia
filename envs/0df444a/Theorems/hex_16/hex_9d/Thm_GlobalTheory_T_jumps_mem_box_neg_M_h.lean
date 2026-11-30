@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_16.hex_9d.Thm_GlobalTheory_T_jumps_mem_box_neg_M_h
+-- name    : GlobalTheory.T.jumps_mem_box_neg_M_h
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-28T01:17:35.541639+00:00
+-- url     : https://prove2.me/theorems/169dcf8a-e6cb-5499-aac4-526c0223ce92
+-- title:
+--   T: jumps mem box neg M h
+-- statement:
+--   The T construction uses the jumps mem box neg M h property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/JumpsMemBoxNegMHStatement.lean#L8-L9
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/JumpsMemBoxNegMHStatement.lean#L8-L9
+
+import Mathlib
+import Definitions.hex_b2.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_JumpsMemBoxNegMH
+import Definitions.hex_a8.hex_32.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_Alternates
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_50.hex_24.Def_Formalism_FrobeniusOrbits_HostCorollaries
+import Definitions.hex_be.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_JumpsMemBoxNegMHStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.HTW Formalism.BasicNotions Formalism.FrobeniusOrbits
+set_option maxHeartbeats 1000000
+
+theorem GlobalTheory.T.jumps_mem_box_neg_M_h : ∀ {n : ℕ} (W : WordData n), (∀ i, 0 ≤ W.sz i) → W.T1 → ∀ i, ∀ u ∈ W.J1 i, -(W.Mi i : ℤ) ≤ u ∧ u ≤ W.hi i := by sorry

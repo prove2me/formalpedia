@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_fd.hex_55.Thm_GroundTheory_Automorphic_AutomorphicForm_constantTermPar_singleton
+-- name    : GroundTheory.Automorphic.AutomorphicForm.constantTermPar_singleton
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-29T12:26:00.109066+00:00
+-- url     : https://prove2.me/theorems/fd557240-604f-56bf-89bb-0210c69d820c
+-- title:
+--   Automorphic Form: constant Term Par singleton
+-- statement:
+--   The Automorphic Form construction uses the constant Term Par singleton property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/AutomorphicForms/AutomorphicFormSpaces/GKStableParabolic.lean#L187-L191
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/AutomorphicForms/AutomorphicFormSpaces/GKStableParabolic.lean#L187-L191
+
+import Mathlib
+import Definitions.hex_2d.hex_c1.Def_GroundTheory_AutomorphicForms_AutomorphicFormSpaces_ConstantTerm
+import Definitions.hex_2f.hex_14.Def_GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStableParabolic
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Topology Filter Set MeasureTheory
+open scoped NumberField.AdeleRing
+open GroundTheory GroundTheory.Automorphic
+noncomputable section
+open GroundTheory.Automorphic.AutomorphicForm
+set_option linter.unusedSectionVars false
+variable {K : Type*} [Field K] [NumberField K] {n : ℕ} {S : Finset ℕ}
+
+theorem GroundTheory.Automorphic.AutomorphicForm.constantTermPar_singleton (r : ℕ) (φ : AdelicGLn.AdelicGL K n → ℂ)
+    (g : AdelicGLn.AdelicGL K n) : constantTermPar {r} φ g = constantTerm r φ g := by sorry

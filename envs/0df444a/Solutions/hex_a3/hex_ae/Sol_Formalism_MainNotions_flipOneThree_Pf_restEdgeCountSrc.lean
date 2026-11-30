@@ -1,0 +1,152 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.flipOneThree.Pf.restEdgeCountSrc
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-28T23:40:00.383127+00:00
+-- url     : https://prove2.me/submissions/42ca195f-da95-451b-8882-fe84591ec997
+
+import Definitions.hex_c0.hex_8b.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_MapMDetUnit
+import Definitions.hex_ad.hex_c9.Def_Formalism_SharpRestriction_GrowthBounds_ColumnSpanDensity_RhoUpperBoundSmallDepth
+import Theorems.hex_3f.hex_b8.Thm_Formalism_MainNotions_flipOneThree_Pf_RS_res_p
+import Theorems.hex_b8.hex_6b.Thm_Formalism_MainNotions_flipOneThree_Pf_famS
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_61.hex_57.Thm_Formalism_G0_AllButLESmithP_key
+import Theorems.hex_89.hex_2b.Thm_Formalism_G0_TopsConditionalProbabilityWindows_key
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_58.hex_a0.Thm_Formalism_MainNotions_G_HEv_ne_zero
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_92.hex_c2.Thm_Formalism_MainNotions_flipOneThree_Pf_transport
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+
+
+
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.flipOneThree Formalism.MainNotions.flipOneThree.Pf
+open Formalism.MainNotions.G Formalism.MainNotions.flipOneThree Formalism.MainNotions.G.LatticeSystems
+namespace Formalism.MainNotions.flipOneThree.Pf
+theorem _root_.solution : RestEdgeCountSrc := by
+  intro p n' R k hk L hL
+  haveI hmax : (Ideal.span {(p : R.W)}).IsMaximal := PrincipalIdealRing.isMaximal_of_irreducible R.std.1.p_unif
+  letI : Field (R.W ⧸ Ideal.span {(p : R.W)}) := Ideal.Quotient.field _
+  haveI := R.std.1.frac_alt
+  have hcard : Nat.card (R.W ⧸ Ideal.span {(p : R.W)}) = p ^ n' := R.std.1.res_card
+  have hp5 : 5 ≤ p := R.std.1.five_le
+  have hq2 : 2 ≤ p ^ n' := le_trans (by omega) (Nat.le_self_pow (by have := R.std.1.two_le; omega) p)
+  haveI : Finite (R.W ⧸ Ideal.span {(p : R.W)}) := Nat.finite_of_card_ne_zero (by rw [hcard]; omega)
+  haveI : Finite (Projectivization (R.W ⧸ Ideal.span {(p : R.W)}) (Fin k → R.W ⧸ Ideal.span {(p : R.W)})) := by
+    unfold Projectivization
+    infer_instance
+  set Ne := Nat.card (Projectivization (R.W ⧸ Ideal.span {(p : R.W)}) (Fin k → R.W ⧸ Ideal.span {(p : R.W)}))
+  let eqv := Finite.equivFin (Projectivization (R.W ⧸ Ideal.span {(p : R.W)}) (Fin k → R.W ⧸ Ideal.span {(p : R.W)}))
+  set v : Fin Ne → Fin k → R.W ⧸ Ideal.span {(p : R.W)} := fun i => (eqv.symm i).rep with hvdef
+  have hv0 : ∀ i, v i ≠ 0 := fun i => Projectivization.rep_nonzero _
+  choose es he using fun i => famS R (v i) (hv0 i)
+  have hp0 : (p : R.Qq) ≠ 0 := by
+    have h1 : (p : R.W) ≠ 0 := R.std.1.p_unif.ne_zero
+    intro h2
+    apply h1
+    apply IsFractionRing.injective R.W R.Qq
+    rw [map_natCast, map_zero]
+    exact h2
+  have hpp : (p : R.Qq) * (p : R.Qq)⁻¹ = 1 := mul_inv_cancel₀ hp0
+  have hinj : Function.Injective es := by
+    intro i i' hii
+    obtain ⟨-, -, vt, hvt, hmem, -⟩ := he i'
+    obtain ⟨-, -, vt0, hvt0, -, hall⟩ := he i
+    rw [← hii] at hmem
+    obtain ⟨y, s, hys⟩ := hall _ hmem
+    have hW : ∀ l, vt l = vt0 l * y + (p : R.W) * s l := by
+      intro l
+      have e1 := congrFun hys l
+      apply IsFractionRing.injective R.W R.Qq
+      rw [map_add, map_mul, map_mul, map_natCast]
+      linear_combination (p : R.Qq) * e1 -
+        (algebraMap R.W R.Qq (vt l) - algebraMap R.W R.Qq (vt0 l) * algebraMap R.W R.Qq y) * hpp
+    have hv : (R.res y) • v i = v i' := by
+      funext l
+      rw [Pi.smul_apply, ← hvt l, ← hvt0 l, hW l, smul_eq_mul]
+      simp [R.res_p, mul_comm]
+    have key : Projectivization.mk (R.W ⧸ Ideal.span {(p : R.W)}) (v i') (hv0 i') =
+        Projectivization.mk (R.W ⧸ Ideal.span {(p : R.W)}) (v i) (hv0 i) := by
+      have hy0 : R.res y ≠ 0 := fun h0 => hv0 i' (by rw [← hv, h0, zero_smul])
+      exact (Projectivization.mk_eq_mk_iff _ _ _ _ _).2 ⟨Units.mk0 (R.res y) hy0, by rw [Units.smul_def, Units.val_mk0]; exact hv⟩
+    apply eqv.symm.injective
+    rw [← Projectivization.mk_rep (eqv.symm i), ← Projectivization.mk_rep (eqv.symm i')]
+    exact key.symm
+  obtain ⟨es', hinj', hedge', -, hsrc'⟩ := transport R L hL es hinj (fun i => (he i).1)
+  refine ⟨Ne, es', hinj', fun i => ⟨hedge' i, hsrc' i (he i).2.1⟩, ?_⟩
+  have hV : Nat.card (Fin k → R.W ⧸ Ideal.span {(p : R.W)}) = (p ^ n') ^ k := by
+    rw [Nat.card_fun, hcard, Nat.card_fin]
+  have h1 : (p ^ n') ^ k - 1 = Ne * (p ^ n' - 1) := by
+    have h2 := Projectivization.card (R.W ⧸ Ideal.span {(p : R.W)}) (Fin k → R.W ⧸ Ideal.span {(p : R.W)})
+    rwa [hV, hcard] at h2
+  have hqk : 1 ≤ (p ^ n') ^ k := Nat.one_le_pow _ _ (by omega)
+  have h1' : (((p ^ n' : ℕ) : ℝ)) ^ k - 1 = (Ne : ℝ) * (((p ^ n' : ℕ) : ℝ) - 1) := by
+    have h3 := congrArg (Nat.cast : ℕ → ℝ) h1
+    rw [Nat.cast_sub hqk, Nat.cast_mul, Nat.cast_sub (by omega : 1 ≤ p ^ n'), Nat.cast_pow, Nat.cast_one] at h3
+    exact h3
+  have hq2' : (2 : ℝ) ≤ ((p ^ n' : ℕ) : ℝ) := by exact_mod_cast hq2
+  unfold gaussianNumber
+  rw [div_le_iff₀ (by linarith)]
+  linarith
+end Formalism.MainNotions.flipOneThree.Pf

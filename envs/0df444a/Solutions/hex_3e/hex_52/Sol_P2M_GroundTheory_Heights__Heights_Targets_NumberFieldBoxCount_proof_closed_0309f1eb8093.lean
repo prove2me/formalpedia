@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_Targets_NumberFieldBoxCount_proof_closed_0309f1eb8093
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T17:44:49.954211+00:00
+-- url     : https://prove2.me/submissions/a7091932-d8d7-4d0a-9cf8-88a1d3fe83ea
+
+import Mathlib
+import Definitions.hex_1a.hex_f6.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PNumberFieldBoxCount
+import Definitions.hex_e6.hex_05.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLatticeImageZLattice
+import Definitions.hex_4c.hex_a5.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PCovolumeRelIndex
+import Definitions.hex_ed.hex_c2.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PEmbeddingSumPlaces
+import Definitions.hex_98.hex_e3.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PMixedBoxCount
+import Definitions.hex_64.hex_de.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLatticeCountVolume
+import Definitions.hex_e7.hex_a5.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PNumberFieldBoxCountX
+import Theorems.hex_f6.hex_cc.Thm_P2M_GroundTheory_Heights__Heights_Targets_CovolumeRelIndex_proof_7f15c01bcc1f
+import Theorems.hex_df.hex_b3.Thm_P2M_GroundTheory_Heights__Heights_Targets_EmbeddingSumPlaces_proof_c9b249575666
+import Theorems.hex_83.hex_49.Thm_P2M_GroundTheory_Heights__Heights_Targets_LatticeCountVolume_proof_e4215eee0002
+import Theorems.hex_b8.hex_5e.Thm_P2M_GroundTheory_Heights__Heights_Targets_LatticeImageZLattice_proof_ae667ab8332d
+import Theorems.hex_b2.hex_6b.Thm_P2M_GroundTheory_Heights__Heights_Targets_MixedBoxCount_proof_780c66d173f7
+import Theorems.hex_88.hex_8c.Thm_P2M_GroundTheory_Heights__Heights_Targets_NumberFieldBoxCount_proof_1dd73d05bc08
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.Targets
+namespace GroundTheory.Heights₂.Heights.Targets
+namespace NumberFieldBoxCount
+theorem _root_.solution : NumberFieldBoxCount.Statement :=
+  NumberFieldBoxCount.proof LatticeImageZLattice.proof CovolumeRelIndex.proof EmbeddingSumPlaces.proof
+    (MixedBoxCount.proof LatticeCountVolume.proof)
+end NumberFieldBoxCount
+end GroundTheory.Heights₂.Heights.Targets

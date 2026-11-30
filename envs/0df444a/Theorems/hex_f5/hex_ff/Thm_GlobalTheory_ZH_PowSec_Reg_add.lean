@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_f5.hex_ff.Thm_GlobalTheory_ZH_PowSec_Reg_add
+-- name    : GlobalTheory.ZH.PowSec.Reg.add
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-11-29T03:27:24.471984+00:00
+-- url     : https://prove2.me/theorems/f5ff37b3-fa74-5d89-b2b2-3c07477cdadb
+-- title:
+--   Reg: add
+-- statement:
+--   The Reg construction uses the add property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DegenerationProofs/IsUnitOfVal.lean#L115-L121
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DegenerationProofs/IsUnitOfVal.lean#L115-L121
+
+import Mathlib
+import Definitions.hex_cb.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_EqOfValFGeneric
+import Definitions.hex_9c.hex_17.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsLineBundleOfNormOneGenerators
+import Definitions.hex_59.hex_0e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_PrecompleteBases_PsbLb
+import Definitions.hex_e8.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsUnitOfVal
+import Theorems.hex_46.hex_eb.Thm_P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry
+open scoped CategoryTheory.Obj
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.ZH ReciprocityTheory.ChartRestriction.G.Out Classical
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.ZH GlobalTheory.ZH.PowSec
+open GlobalTheory.Points
+variable {X Y : Scheme.{0}} {K : Type} [Field K]
+variable {y : Y} {F F' : ∀ (K : Type) [Field K], (Sp K ⟶ Y) → K}
+
+theorem GlobalTheory.ZH.PowSec.Reg.add (h : Reg y F) (h' : Reg y F') : Reg y fun K _ g => F K g + F' K g := by sorry

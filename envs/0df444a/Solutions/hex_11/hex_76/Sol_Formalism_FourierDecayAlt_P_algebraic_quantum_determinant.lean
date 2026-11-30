@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.algebraic_quantum_determinant
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-27T12:01:47.592021+00:00
+-- url     : https://prove2.me/submissions/62240b72-fb84-4951-bc59-b0055e09ded1
+
+import Definitions.hex_45.hex_98.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_QuantumMinorExpansion
+import Definitions.hex_85.hex_d7.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_QuantumMinorCommutation
+import Definitions.hex_bd.hex_46.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_AlgebraicQuantumDeterminant
+import Definitions.hex_ba.hex_97.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OperatorRepresentations
+import Definitions.hex_fa.hex_ce.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CapelliCoordinates
+import Definitions.hex_ba.hex_62.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftDerivativeCurves
+import Definitions.hex_ff.hex_a0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_AnisotropicColumnSums
+import Definitions.hex_85.hex_44.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftTypeAction
+import Definitions.hex_b3.hex_f3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameEntries
+import Definitions.hex_e9.hex_d2.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DeterminantGeneric
+import Theorems.hex_e1.hex_96.Thm_Formalism_FourierDecayAlt_P_qr_algDetBasis_of
+import Theorems.hex_82.hex_1b.Thm_Formalism_FourierDecayAlt_P_qr_algDet_of
+import Theorems.hex_1c.hex_db.Thm_Formalism_FourierDecayAlt_P_quantum_determinant_vector
+import Theorems.hex_8d.hex_56.Thm_Formalism_FourierDecayAlt_P_quantum_jacobi_identity
+import Theorems.hex_ca.hex_e3.Thm_Formalism_FourierDecayAlt_P_quantum_minor_covariance
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.Q
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Qr.AlgDet :=
+  qr_algDet_of (qr_algDetBasis_of quantum_jacobi_identity quantum_determinant_vector quantum_minor_covariance)
+end Formalism.FourierDecayAlt.P

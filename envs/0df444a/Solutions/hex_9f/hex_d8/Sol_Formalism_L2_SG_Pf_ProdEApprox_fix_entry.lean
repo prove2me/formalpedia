@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for Formalism.L2.SG.Pf.ProdEApprox.fix_entry
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-27T13:08:55.954339+00:00
+-- url     : https://prove2.me/submissions/fd41b7a1-d8ac-40a8-b159-3849bdd761af
+
+import Mathlib
+import Definitions.hex_70.hex_67.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ProdEApproxGen
+import Definitions.hex_7f.hex_e2.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_ProdEApproxMono
+import Theorems.hex_af.hex_fc.Thm_Formalism_L2_SG_Pf_ProdEApprox_mono_mul
+import Theorems.hex_bd.hex_3a.Thm_Formalism_L2_SG_Pf_ProdEApprox_mul_mono
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.ProdEApprox
+variable {A : Type*} [CommRing A] {n : ℕ}
+variable {σ : Fin n → Fin n} (hσ : ∀ a, σ (σ a) = a) (ν : Fin n → A)
+include hσ
+namespace Formalism.L2.SG.Pf.ProdEApprox
+theorem _root_.solution {l c : Matrix (Fin n) (Fin n) A} (h : l * mono σ ν = mono σ ν * c) (i j : Fin n) :
+    l i j * ν j = ν i * c (σ i) (σ j) := by
+  have e := congrFun (congrFun h i) (σ j)
+  rw [mul_mono hσ, mono_mul, hσ] at e
+  exact e
+end Formalism.L2.SG.Pf.ProdEApprox

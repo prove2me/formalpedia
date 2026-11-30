@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for unitary_class_set_finite
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-11-28T08:28:39.932362+00:00
+-- url     : https://prove2.me/submissions/043b2b3b-70c1-4ea7-b658-97d3ab233e6c
+
+import Definitions.hex_96.hex_3e.Def_Formalism_PeriodIntegrals_UJClassFin
+import Definitions.hex_76.hex_93.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassFiniteness_UJClassFinOfLatFin
+import Definitions.hex_8a.hex_ac.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassFiniteness_PosDefOfDefiniteSignatureHolds
+import Definitions.hex_e4.hex_fb.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassFiniteness_LatticeClassesFiniteRefinement
+import Definitions.hex_08.hex_dd.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassFiniteness_AdelicBounds
+import Definitions.hex_e5.hex_ac.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UJClassFin
+import Theorems.hex_21.hex_83.Thm_PI_UnitaryGroupMassFormula_UJClassFin_adelic_bounds
+import Theorems.hex_06.hex_02.Thm_PI_UnitaryGroupMassFormula_UJClassFin_lattice_classes_finite_refinement
+import Theorems.hex_b8.hex_2e.Thm_PI_UnitaryGroupMassFormula_UJClassFin_posDefOfDefiniteSignature_holds
+import Theorems.hex_27.hex_b2.Thm_PI_UnitaryGroupMassFormula_UJClassFin_uJClassFin_of_latFin
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem _root_.solution : PI.UJClassFin.UJClassFin :=
+  PI.UnitaryGroupMassFormula.UJClassFin.uJClassFin_of_latFin PI.UnitaryGroupMassFormula.UJClassFin.posDefOfDefiniteSignature_holds
+    PI.UnitaryGroupMassFormula.UJClassFin.adelic_bounds PI.UnitaryGroupMassFormula.UJClassFin.lattice_classes_finite_refinement

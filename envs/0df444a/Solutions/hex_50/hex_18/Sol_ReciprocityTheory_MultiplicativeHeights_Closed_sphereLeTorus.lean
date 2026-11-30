@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for ReciprocityTheory.MultiplicativeHeights.Closed.sphereLeTorus
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-25T17:22:03.130111+00:00
+-- url     : https://prove2.me/submissions/68b51b68-d9d8-4399-8d1e-dd40c1c1a14e
+
+import Definitions.hex_26.hex_45.Def_ReciprocityTheory_SemistableReduction_SJCore
+import Definitions.hex_89.hex_c3.Def_ReciprocityTheory_SemistableReduction_SjHolds
+import Definitions.hex_02.hex_9e.Def_ReciprocityTheory_SemistableReduction_LagrangeIdealLiftsFact
+import Definitions.hex_a5.hex_f4.Def_ReciprocityTheory_SemistableReduction_HeightLowerBound
+import Definitions.hex_50.hex_f4.Def_ReciprocityTheory_SemistableReduction_IntCores
+import Definitions.hex_f4.hex_30.Def_ReciprocityTheory_SemistableReduction_TorusMean
+import Definitions.hex_8b.hex_7f.Def_ReciprocityTheory_SemistableReduction_TorusLex
+import Definitions.hex_32.hex_9c.Def_ReciprocityTheory_SemistableReduction_GramOfLinearOrder
+import Definitions.hex_0b.hex_4a.Def_ReciprocityTheory_SemistableReduction_SphereTorus
+import Definitions.hex_a0.hex_1b.Def_ReciprocityTheory_SemistableReduction_TorusL2CauchyInequality
+import Theorems.hex_fe.hex_91.Thm_ReciprocityTheory_MultiplicativeHeights_Closed_sphereLogIntegrable
+import Theorems.hex_4a.hex_5f.Thm_ReciprocityTheory_MultiplicativeHeights_Closed_torusMeanBasic
+import Theorems.hex_8d.hex_0b.Thm_ReciprocityTheory_MultiplicativeHeights_sphereTorus_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.MultiplicativeHeights ReciprocityTheory.MultiplicativeHeights.Closed
+open ReciprocityTheory.MultiplicativeHeights
+namespace ReciprocityTheory.MultiplicativeHeights.Closed
+theorem _root_.solution : SphereLeTorusStatement := sphereTorus_holds sphereLogIntegrable torusMeanBasic
+end ReciprocityTheory.MultiplicativeHeights.Closed

@@ -1,0 +1,66 @@
+-- Prove2me | solution 1 for LevyStochCalc.Brownian.Ito.lintegral_stochasticIntegralBrownian_pow_four_le_Ioc
+-- status  : ACCEPTED   (prove)
+-- author  : @Barry_Wu
+-- created : 2026-11-29T03:14:27.070553+00:00
+-- url     : https://prove2.me/submissions/1ebc07a2-8743-46d0-b454-a7ccccbcc93a
+
+import Definitions.hex_f1.hex_52.Def_SourceProof_41de7a563db2024b7deb229d
+
+import Definitions.hex_78.hex_c9.Def_LevyStochCalc_Brownian_ItoIncrementMomentBounds_F000
+
+/-
+Copyright (c) 2026 Christian Garry. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Garry
+-/
+
+/-!
+# Moments of an increment of the Itô integral
+
+The fourth moment of `∫_a^b H dW` for an integrand bounded by `C` is at most
+`(6 + c)·C⁴·(b − a)²`, with `c` the fourth moment of the standard Gaussian, the second moment is
+at most `C²·(b − a)`, and interpolating between the two by `2λ|y|³ ≤ λ²y² + y⁴` at `λ = √(b − a)`
+bounds the third absolute moment. The fourth-moment bound is the per-tile variance budget of
+`LevyStochCalc.Brownian.Ito.SimplePredictable.varClock` applied to simple approximants of
+`1_{(a, b]}·H` that themselves vanish off `(a, b]`.
+
+## Main statements
+
+* `lintegral_stochasticIntegralBrownian_pow_four_le_Ioc` — the fourth-moment bound for an
+  integrand supported in `(a, b]`.
+* `lintegral_stochasticIntegralBrownian_sub_pow_four_le` —
+  `𝔼|∫_a^b H dW|⁴ ≤ (6 + c)·C⁴·(b − a)²` for an integrand bounded by `C`.
+* `lintegral_stochasticIntegralBrownian_sub_sq_le` — `𝔼|∫_a^b H dW|² ≤ C²·(b − a)`.
+* `integral_abs_sub_pow_three_le` —
+  `𝔼|∫_a^b H dW|³ ≤ ((C² + (6 + c)C⁴)/2)·(b − a)·√(b − a)`.
+-/
+
+namespace LevyStochCalc.Brownian.Ito
+
+open MeasureTheory ProbabilityTheory
+open scoped NNReal ENNReal
+
+universe u
+
+variable {Ω : Type u} [MeasurableSpace Ω]
+
+section IncrementBound
+
+variable {P : Measure Ω} [IsProbabilityMeasure P] (W : LevyStochCalc.Brownian.BrownianMotion P)
+  (ℱ : Filtration ℝ ‹MeasurableSpace Ω›) (hℱ : IsBrownianFiltration W ℱ)
+
+include hℱ in
+
+theorem _root_.solution     (F : Ω → ℝ → ℝ) (hm : Measurable (Function.uncurry F))
+    (hp : Probability.ProgressivelyMeasurable ℱ F)
+    (hq : ∀ T, 0 < T → ∫⁻ ω, ∫⁻ s in Set.Icc (0 : ℝ) T,
+      (‖F ω s‖₊ : ℝ≥0∞) ^ 2 ∂volume ∂P < ⊤)
+    {C : ℝ} (hC0 : 0 ≤ C) (hCF : ∀ ω s, |F ω s| ≤ C)
+    {a b : ℝ} (ha : 0 ≤ a) (hab : a < b)
+    (hsupp : ∀ ω s, s ∉ Set.Ioc a b → F ω s = 0) :
+    ∫⁻ ω, (‖stochasticIntegralBrownian W ℱ hℱ F hm hp hq b ω‖₊ : ℝ≥0∞) ^ 4 ∂P
+      ≤ ENNReal.ofReal ((6 + gaussianFourthMoment) * C ^ 4 * (b - a) ^ 2) := by
+  first
+  | exact Prove2MeSourceProof.h_41de7a563db2024b7deb229d
+  | apply Prove2MeSourceProof.h_41de7a563db2024b7deb229d <;> assumption
+

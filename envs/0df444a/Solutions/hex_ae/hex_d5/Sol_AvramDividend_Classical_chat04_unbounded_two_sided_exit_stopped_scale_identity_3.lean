@@ -1,0 +1,40 @@
+-- Prove2me | solution 3 for AvramDividend.Classical.chat04_unbounded_two_sided_exit_stopped_scale_identity
+-- status  : ACCEPTED   (prove)
+-- author  : @WillR
+-- created : 2026-10-27T22:13:03.743408+00:00
+-- url     : https://prove2.me/submissions/3e285e64-3502-462f-a8de-1573e4376bec
+
+import Mathlib
+import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy
+import Definitions.hex_e6.hex_61.Def_AvramDividend_Classical_ScaleFunction
+import Definitions.hex_a1.hex_51.Def_AvramDividend_Classical_TwoSidedExit
+import Theorems.hex_2d.hex_cc.Thm_AvramDividend_Classical_chat04_unbounded_two_sided_exit_expectation_scale_identity
+
+set_option pp.explicit true
+set_option pp.fullNames true
+set_option pp.universes true
+
+open MeasureTheory Filter Set Topology
+open scoped NNReal ENNReal
+open AvramDividend.Classical
+
+theorem solution
+    {Ω : Type*} [mΩ : MeasurableSpace Ω] {P : Measure Ω}
+    {𝓕 : Filtration ℝ≥0 mΩ}
+    (X : SpectrallyNegativeLevy P 𝓕)
+    (q : ℝ) (hq : 0 < q)
+    (W : ℝ → ℝ) (hW : IsScaleFunction X q W)
+    (hnbv : ¬ X.BoundedVariation)
+    (a x : ℝ) (ha : 0 < a) (hx0 : 0 ≤ x) (hxa : x ≤ a) :
+    (∫⁻ ω,
+      if (⨅ (t : ℝ≥0) (_ : a - x < X.X t ω), (t : ℝ≥0∞)) <
+          (⨅ (t : ℝ≥0) (_ : X.X t ω < -x), (t : ℝ≥0∞)) then
+        ENNReal.ofReal
+          (Real.exp (-(q * ENNReal.toReal
+            (⨅ (t : ℝ≥0) (_ : a - x < X.X t ω), (t : ℝ≥0∞)))))
+      else 0 ∂P) * ENNReal.ofReal (W a) =
+      ENNReal.ofReal (W x) := by
+  have h := AvramDividend.Classical.chat04_unbounded_two_sided_exit_expectation_scale_identity
+    X q hq W hW hnbv a x ha hx0 hxa
+  unfold twoSidedExitExpectation twoSidedExitUpTime twoSidedExitDownTime at h
+  exact h

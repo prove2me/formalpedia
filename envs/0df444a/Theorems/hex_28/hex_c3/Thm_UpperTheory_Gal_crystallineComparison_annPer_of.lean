@@ -1,0 +1,32 @@
+-- Prove2me | Theorems.hex_28.hex_c3.Thm_UpperTheory_Gal_crystallineComparison_annPer_of
+-- name    : UpperTheory.Gal.crystallineComparison.annPer_of
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-11-28T02:24:58.800996+00:00
+-- url     : https://prove2.me/theorems/28c38c42-9a1f-448d-8e65-c155f5daf0b0
+-- title:
+--   crystalline Comparison: ann Per of
+-- statement:
+--   The crystalline Comparison construction uses the ann Per of property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/AnnihilatorModels/PAnnPer.lean#L20-L75
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/AnnihilatorModels/PAnnPer.lean#L20-L75
+
+import Mathlib
+import Definitions.hex_e0.hex_52.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_DinvExact
+import Definitions.hex_87.hex_a1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_AnnihilatorModels_PAnnPer
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open TensorProduct Module
+open UpperTheory.Gal.crystallineComparison
+set_option maxHeartbeats 800000
+
+theorem UpperTheory.Gal.crystallineComparison.annPer_of :
+    AnnPer := by sorry

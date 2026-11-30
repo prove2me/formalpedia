@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_78.hex_4c.Thm_GroundTheory_Arith_SchemeCoh_neg_le_ord_of_mem
+-- name    : GroundTheory.Arith.SchemeCoh.neg_le_ord_of_mem
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-27T22:35:13.12419+00:00
+-- url     : https://prove2.me/theorems/784cebce-55b7-4d02-9db0-cfbdc3d64747
+-- title:
+--   Scheme Coh: neg le ord of mem
+-- statement:
+--   The Scheme Coh construction uses the neg le ord of mem property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/ArithmeticGeometry/SchemeCohomology/WeilDivisorSheafIso.lean#L238-L241
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/ArithmeticGeometry/SchemeCohomology/WeilDivisorSheafIso.lean#L238-L241
+
+import Mathlib
+import Definitions.hex_21.hex_85.Def_GroundTheory_ArithmeticGeometry_SchemeCohomology_WeilDivisorSheaf
+import Definitions.hex_53.hex_ec.Def_GroundTheory_ArithmeticGeometry_SchemeCohomology_WeilDivisorSheafIso
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GroundTheory GroundTheory.Arith GroundTheory.Arith.SchemeCoh
+open CategoryTheory AlgebraicGeometry TopologicalSpace Opposite
+universe u
+variable {X : Scheme.{u}}
+variable [IsIntegral X] [IsNoetherian X] [IsLocallyFactorial X]
+
+theorem GroundTheory.Arith.SchemeCoh.neg_le_ord_of_mem (D : WeilDivisor X) {U : X.Opens} (m : divisorSections D U)
+    (Z : PrimeDivisor X) (hZ : Z.point ∈ U) (hm : m.1 ⟨Z.point, hZ⟩ ≠ 0) :
+    -D Z ≤ Z.ord (m.1 ⟨Z.point, hZ⟩) := by sorry

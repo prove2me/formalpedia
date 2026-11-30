@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GlobalTheory.RealPlaceMeasuresProof.realPlaceMeasures
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-11-29T08:00:06.574761+00:00
+-- url     : https://prove2.me/submissions/6660af08-9b32-437b-a527-8d04b353bcb4
+
+import Mathlib
+import Definitions.hex_de.hex_43.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_ActionCoordinates
+import Definitions.hex_59.hex_9e.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_PerpendicularEmbedding
+import Definitions.hex_82.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MeasurePreservingGlue
+import Definitions.hex_82.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_IsCompactMatrixEntryAbsSumSublevel
+import Definitions.hex_f0.hex_02.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_PositiveDefiniteUnitSphereMassProof
+import Definitions.hex_13.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IntegrableMonomialMulConjComplexGaussian
+import Definitions.hex_2a.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_RealPlaceMeasures
+import Theorems.hex_b4.hex_58.Thm_GlobalTheory_RealPlaceMeasuresProof_selfDualReal
+import Theorems.hex_d1.hex_15.Thm_GlobalTheory_CompactDualQuot_compactDualQuotient
+import Theorems.hex_25.hex_28.Thm_GlobalTheory_RealPlaceCompare_typings_agree
+import Theorems.hex_3b.hex_18.Thm_GlobalTheory_SphereMassProof_sphereMass
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.RealPlaceMeasuresProof
+open MeasureTheory FourierTransform Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.IndefiniteRowSideFullHecke
+open scoped ENNReal NNReal
+namespace GlobalTheory.RealPlaceMeasuresProof
+theorem _root_.solution : ActionCoordinates.RealPlaceMeasures :=
+  GlobalTheory.RealPlaceCompare.typings_agree.2.2.2.1
+    ⟨selfDualReal, GlobalTheory.SphereMassProof.sphereMass, GlobalTheory.CompactDualQuot.compactDualQuotient⟩
+end GlobalTheory.RealPlaceMeasuresProof

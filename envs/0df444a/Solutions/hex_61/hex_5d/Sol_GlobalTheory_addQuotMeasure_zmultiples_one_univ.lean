@@ -1,0 +1,62 @@
+-- Prove2me | solution 1 for GlobalTheory.addQuotMeasure_zmultiples_one_univ
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-11-27T04:36:27.643427+00:00
+-- url     : https://prove2.me/submissions/bc25e7e5-f7dd-4560-b0f0-eab298f0f1d3
+
+import Mathlib
+import Definitions.hex_64.hex_02.Def_Development_AbelianVarietyTheory_Proofs_CovolumeBounds_ExistsIsFundamentalDomainAndQuotMeasureEq
+import Theorems.hex_42.hex_c3.Thm_GlobalTheory_isAEAddOrbitSection_zmultiples_Ico
+import Theorems.hex_43.hex_bd.Thm_GlobalTheory_isAEOrbitSection_of_isFundamentalDomain_of_surjective
+import Theorems.hex_14.hex_2e.Thm_GlobalTheory_isFundamentalDomain_of_orbitSection
+import Theorems.hex_63.hex_72.Thm_GlobalTheory_IsAEOrbitSection_isFundamentalDomain
+import Theorems.hex_e3.hex_39.Thm_GlobalTheory_measure_fixed_eq_zero_of_isFundamentalDomain
+import Theorems.hex_8c.hex_c2.Thm_GlobalTheory_quotMeasure_univ_le
+import Theorems.hex_74.hex_fa.Thm_GlobalTheory_IsAEOrbitSection_map_restrict_eq
+import Theorems.hex_e9.hex_a6.Thm_GlobalTheory_IsAEOrbitSection_measurePreserving_mk
+import Theorems.hex_1a.hex_41.Thm_GlobalTheory_IsAEOrbitSection_quotMeasure_apply
+import Theorems.hex_71.hex_f8.Thm_GlobalTheory_IsAEOrbitSection_quotMeasure_univ
+import Theorems.hex_92.hex_19.Thm_GlobalTheory_IsAEOrbitSection_measure_eq
+import Theorems.hex_0d.hex_04.Thm_GlobalTheory_IsAEOrbitSection_lintegral_quotMeasure
+import Theorems.hex_cf.hex_f2.Thm_GlobalTheory_IsAEOrbitSection_integral_quotMeasure
+import Theorems.hex_a1.hex_14.Thm_GlobalTheory_IsAEOrbitSection_integrable_quotMeasure_iff
+import Theorems.hex_73.hex_fa.Thm_GlobalTheory_IsAEOrbitSection_quotMeasure_apply_eq_zero_iff
+import Theorems.hex_e5.hex_a5.Thm_GlobalTheory_IsAEOrbitSection_quotMeasure_eq_zero_iff
+import Theorems.hex_9b.hex_8f.Thm_GlobalTheory_IsAEOrbitSection_quotMeasure_image_le
+import Theorems.hex_ea.hex_50.Thm_GlobalTheory_IsAEOrbitSection_sigmaFinite_quotMeasure
+import Theorems.hex_f1.hex_0f.Thm_GlobalTheory_quotMeasure_univ_eq_covolume
+import Theorems.hex_6b.hex_19.Thm_GlobalTheory_lintegral_eq_lintegral_quotMeasure_tsum
+import Theorems.hex_dd.hex_9c.Thm_GlobalTheory_exists_measurableSet_orbitSection
+import Theorems.hex_9e.hex_0b.Thm_GlobalTheory_exists_isFundamentalDomain_of_free
+import Theorems.hex_b0.hex_e5.Thm_GlobalTheory_exists_isAEOrbitSection
+import Theorems.hex_7b.hex_d0.Thm_GlobalTheory_exists_isFundamentalDomain_of_ae_free
+import Theorems.hex_be.hex_4e.Thm_GlobalTheory_exists_isFundamentalDomain_of_surjective
+import Theorems.hex_a7.hex_0f.Thm_GlobalTheory_exists_isFundamentalDomain_and_quotMeasure_eq
+import Theorems.hex_3c.hex_b6.Thm_GlobalTheory_quotMeasure_eq_zero_iff
+import Theorems.hex_3e.hex_05.Thm_GlobalTheory_countable_of_discrete_subgroup
+import Theorems.hex_37.hex_60.Thm_GlobalTheory_exists_nhds_one_inter_subgroup
+import Theorems.hex_fe.hex_54.Thm_GlobalTheory_exists_isFundamentalDomain_subgroup
+import Theorems.hex_ea.hex_35.Thm_GlobalTheory_exists_isFundamentalDomain_subgroup_op
+import Theorems.hex_a5.hex_ef.Thm_GlobalTheory_hasFundamentalDomain_subgroup
+import Theorems.hex_15.hex_d4.Thm_GlobalTheory_hasFundamentalDomain_subgroup_op
+import Theorems.hex_32.hex_53.Thm_GlobalTheory_exists_isFundamentalDomain_and_quotMeasure_eq_subgroup
+import Theorems.hex_d7.hex_1b.Thm_GlobalTheory_exists_isFundamentalDomain_and_quotMeasure_eq_subgroup_op
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Set Topology Filter
+open scoped Pointwise ENNReal
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution :
+    addQuotMeasure (AddSubgroup.zmultiples (1 : ℝ)) (volume : Measure ℝ) univ = 1 := by
+  rw [isAEAddOrbitSection_zmultiples_Ico.addQuotMeasure_eq,
+    Measure.map_apply (by fun_prop) MeasurableSet.univ]
+  simp
+end GlobalTheory

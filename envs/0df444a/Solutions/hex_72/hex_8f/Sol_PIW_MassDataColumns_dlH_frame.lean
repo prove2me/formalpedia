@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for PIW.MassDataColumns.dlH_frame
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-29T14:42:17.280136+00:00
+-- url     : https://prove2.me/submissions/5b29fc85-9573-4439-9b52-7284e331e423
+
+import Definitions.hex_d0.hex_73.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeColumns_HFrame
+import Definitions.hex_21.hex_b8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeColumns_HSubCmp
+import Definitions.hex_9d.hex_43.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeColumns_IdxCountStepOfModels
+import Definitions.hex_a9.hex_6e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeIndices_ParabolicImageOfFrameBasis
+import Definitions.hex_b5.hex_01.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeIndices_ParabolicImageOfAdapted
+import Definitions.hex_c6.hex_c8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeIndices_MemSsubIffSG
+import Definitions.hex_5d.hex_6e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeColumns_HAdapt
+import Theorems.hex_24.hex_81.Thm_PIW_MassDataColumns_not_isW_inl
+import Theorems.hex_59.hex_eb.Thm_PIW_MassDataColumns_not_isWeightIndex_inr
+import Theorems.hex_38.hex_ce.Thm_PIW_MassDataColumns_not_isW_f
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PIW PIW.MassDataColumns
+open Formalism.BasicNotions Formalism.L2.SG.HidaSetting Formalism.L2.SG.AdBridge Formalism.L2.SG.TypedSets Formalism.L2.SG.Measures Formalism.L2.SG.Sub
+  Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes NumberField IsDedekindDomain Formalism.FourierDecayAlt.S3 MassDataIdxSteps MassDataIdxStIm MassDataIdxSpl
+open scoped Matrix TensorProduct
+variable {E : Type} [Field E] {n r k : ℕ}
+namespace PIW.MassDataColumns
+theorem _root_.solution (s : Idx r k) (hs : ¬ IsW s) : ¬ IsW (dlH s) := by
+  rcases s with a | ((i | u) | c)
+  · exact not_isW_f _
+  · exact absurd ⟨i, rfl⟩ hs
+  · exact not_isWeightIndex_inr u
+  · exact not_isW_inl _
+end PIW.MassDataColumns

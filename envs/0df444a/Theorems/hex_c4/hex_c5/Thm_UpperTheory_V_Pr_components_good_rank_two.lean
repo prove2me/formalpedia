@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_c4.hex_c5.Thm_UpperTheory_V_Pr_components_good_rank_two
+-- name    : UpperTheory.V.Pr.components_good_rank_two
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-11-29T15:45:56.65325+00:00
+-- url     : https://prove2.me/theorems/c4c5b36e-311c-5f53-9f37-c7fe2ab2333a
+-- title:
+--   Pr: components good rank two
+-- statement:
+--   The Pr construction uses the components good rank two property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/CurveDVRSpecialization/ComponentsGoodRankTwo.lean#L129-L163
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/CurveDVRSpecialization/ComponentsGoodRankTwo.lean#L129-L163
+
+import Definitions.hex_85.hex_78.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_PropagationTheoremGL2
+import Definitions.hex_e0.hex_48.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_ExistsNicePrimeAboveOfLargeDim
+import Definitions.hex_2b.hex_af.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_LocProp
+import Definitions.hex_4f.hex_50.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_GlobProp
+import Definitions.hex_47.hex_ca.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_ChartOfFlat
+import Definitions.hex_99.hex_86.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_GlobOfCharts
+import Definitions.hex_0f.hex_ca.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_IsInternalCongr
+import Definitions.hex_48.hex_16.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_MinHom
+import Definitions.hex_0f.hex_29.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_MonMemPow
+import Definitions.hex_26.hex_40.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_FibreClosed
+import Definitions.hex_d2.hex_fc.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_ResEqOf
+import Definitions.hex_d7.hex_19.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_LocFlat
+import Definitions.hex_65.hex_c2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_LocRho
+import Definitions.hex_de.hex_cf.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_PreconnectedRankTwo
+import Definitions.hex_18.hex_2a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_ChainedBot
+import Definitions.hex_4f.hex_19.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_FrobeniusSmoothVectors_Seedpt
+import Definitions.hex_70.hex_11.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_CurveDVRSpecialization_ComponentsGoodRankTwo
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open IsLocalRing UpperTheory.V.Alg UpperTheory.V.Fr UpperTheory.V.Pr
+set_option linter.overlappingInstances false
+
+theorem UpperTheory.V.Pr.components_good_rank_two :
+    UpperTheory.V.Pr.PropagationTheoremGL2 := by sorry

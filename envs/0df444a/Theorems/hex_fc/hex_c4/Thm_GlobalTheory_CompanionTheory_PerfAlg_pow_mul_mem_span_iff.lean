@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_fc.hex_c4.Thm_GlobalTheory_CompanionTheory_PerfAlg_pow_mul_mem_span_iff
+-- name    : GlobalTheory.CompanionTheory.PerfAlg.pow_mul_mem_span_iff
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-29T20:59:32.267859+00:00
+-- url     : https://prove2.me/theorems/fcc40611-73cd-5744-bc52-86891c5cc604
+-- title:
+--   Perf Alg: pow mul mem span iff
+-- statement:
+--   The Perf Alg construction uses the pow mul mem span iff property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/PrimePowAnnihilatorReduction.lean#L12-L23
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/PrimePowAnnihilatorReduction.lean#L12-L23
+
+import Mathlib
+import Definitions.hex_bb.hex_01.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_ConstantCoeffSurjective
+import Definitions.hex_e1.hex_76.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_GaloisTwistIdentitySection
+import Definitions.hex_d1.hex_d9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PerfectoidXiNonZeroDivisorStatement
+import Definitions.hex_a5.hex_9e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PrimePowAnnihilatorReduction
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+open CategoryTheory GroundTheory.PAdicHodge CrystallineSemistableComparison CrystallineSemistableComparison.PAlg
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.PerfAlg
+
+theorem GlobalTheory.CompanionTheory.PerfAlg.pow_mul_mem_span_iff {R : Type*} [CommRing R] {a : R} (ha : a ∈ nonZeroDivisors R) (n m : ℕ) (x : R) :
+    a ^ n * x ∈ Ideal.span {a ^ (n + m)} ↔ x ∈ Ideal.span {a ^ m} := by sorry

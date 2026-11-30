@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for GlobalTheory.K4.IsTopLift.inv_mul_mem_geo
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-29T16:21:59.612283+00:00
+-- url     : https://prove2.me/submissions/9222bc0e-0c18-4086-b236-76e3920cf332
+
+import Mathlib
+import Definitions.hex_1e.hex_4a.Def_Development_AbelianVarietyTheory_Definitions_Foundations_IsTopWTopWOfExists
+import Definitions.hex_57.hex_b4.Def_Development_AbelianVarietyTheory_Definitions_Foundations_Mdl
+import Definitions.hex_15.hex_3e.Def_Development_AbelianVarietyTheory_Definitions_Foundations_HahnPowOrderLeadingCoeff
+import Definitions.hex_70.hex_ae.Def_Development_AbelianVarietyTheory_Definitions_Foundations_CthFac
+import Definitions.hex_50.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Foundations_SgC
+import Definitions.hex_fa.hex_b7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_IsPrimitiveRootTopZeta
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped MatrixGroups
+open GlobalTheory GlobalTheory.K4
+open GlobalTheory.KZ GlobalTheory.NeedB GlobalTheory.KEdge
+variable {Ω : Type} [Field Ω] [Algebra ℚ Ω] {ε : Ω →+* ℂ}
+attribute [local instance] algMdl
+namespace GlobalTheory.K4
+namespace IsTopLift
+theorem _root_.solution {X : Tower Ω ε} {M : ℕ} {σ : Ω ≃ₐ[ℚ] Ω} {φ ψ : topGal X M} (hφ : IsTopLift X M σ φ)
+    (hψ : IsTopLift X M σ ψ) : φ⁻¹ * ψ ∈ geo (topF X M) (topL X M) (topBar X M) := by
+  rw [TopW.mem_geo]
+  intro f
+  obtain ⟨a, ha, h1⟩ := hφ f
+  obtain ⟨b, hb, h2⟩ := hψ f
+  have : a = b := Subtype.ext (ha.trans hb.symm)
+  rw [AlgEquiv.mul_apply, h2, ← this, ← h1, ← AlgEquiv.mul_apply, inv_mul_cancel, AlgEquiv.one_apply]
+end IsTopLift
+end GlobalTheory.K4

@@ -1,0 +1,62 @@
+-- Prove2me | Theorems.hex_bf.hex_d1.Thm_P2M_GroundTheory_Heights__Heights_FlagBundles_FibreIntegralInvariant_full_baf55f91b851
+-- name    : P2M_GroundTheory_Heights__Heights_FlagBundles_FibreIntegralInvariant_full_baf55f91b851
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-11-28T11:19:47.73881+00:00
+-- url     : https://prove2.me/theorems/bfd14ba1-cdbd-52d5-87ab-8947c6985c83
+-- title:
+--   P2 M Ground Theory Heights  Heights Flag Bundles Fibre Integral Invariant full baf55f91b851: P2 M Ground Theory Heights  Heights Flag Bundles Fibre Integral Invariant full baf55f91b851
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Flag Bundles Fibre Integral Invariant full baf55f91b851 construction uses the P2 M Ground Theory Heights  Heights Flag Bundles Fibre Integral Invariant full baf55f91b851 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/FlagBundles/Assembly.lean#L96-L97
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/FlagBundles/Assembly.lean#L96-L97
+
+import Mathlib
+import Definitions.hex_16.hex_d1.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PUnipotentLeadingMinor
+import Definitions.hex_36.hex_72.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PUnipotentCoordinates
+import Definitions.hex_4a.hex_e8.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PPluckerFrameChange
+import Definitions.hex_1e.hex_db.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PGramSumOfMinors
+import Definitions.hex_cc.hex_9a.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_POmitStepPolynomial
+import Definitions.hex_b2.hex_22.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PLineQuotientDeterminant
+import Definitions.hex_73.hex_9e.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PSectionLocalEquation
+import Definitions.hex_7c.hex_55.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PDiagonalQuotient
+import Definitions.hex_a8.hex_e2.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PDiagonalLocalDVR
+import Definitions.hex_e9.hex_10.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PBlochOverlap
+import Definitions.hex_1f.hex_35.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PSectionNormLog
+import Definitions.hex_cf.hex_6c.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PGKernelIdentity
+import Definitions.hex_15.hex_a4.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PMixedCoefficient
+import Definitions.hex_fb.hex_bc.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PSphereHeightUniform
+import Definitions.hex_95.hex_27.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PSphereMoment
+import Definitions.hex_ac.hex_d8.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PFibrePushforward
+import Definitions.hex_98.hex_3c.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PZonalKernel
+import Definitions.hex_03.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PSphereLongitudeCoordinates
+import Definitions.hex_57.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PZonalHeightReduction
+import Definitions.hex_26.hex_20.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PZonalKernelPairing
+import Definitions.hex_b2.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PZonalBilinearFormula
+import Definitions.hex_61.hex_d0.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PGHatIdentity
+import Definitions.hex_8f.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PFibreConstantClosedForm
+import Definitions.hex_2a.hex_24.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PFibreIntegralInvariant
+import Definitions.hex_e2.hex_51.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PCompactPairCurveForm
+import Definitions.hex_4b.hex_82.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PBarCurveForm
+import Definitions.hex_ef.hex_7f.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PTorusInvariantDiagonal
+import Definitions.hex_66.hex_76.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PTopPowerDiagonal
+import Definitions.hex_e4.hex_84.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_PPolarisationDegreeD
+import Definitions.hex_c5.hex_b3.Def_GroundTheory_HeightsAndTheta_Heights_FlagBundles_Assembly
+import Theorems.hex_d6.hex_9e.Thm_P2M_GroundTheory_Heights__Heights_FlagBundles_UnipotentCoordinates_full_d21ffb83c983
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.FlagBundles
+
+theorem P2M_GroundTheory_Heights__Heights_FlagBundles_FibreIntegralInvariant_full_baf55f91b851 : FibreIntegralInvariant.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«FlagBundles».«FibreIntegralInvariant».«full» := P2M_GroundTheory_Heights__Heights_FlagBundles_FibreIntegralInvariant_full_baf55f91b851
