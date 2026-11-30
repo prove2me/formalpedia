@@ -23734,16 +23734,16 @@
 {"parent": "IncentiveFinNet.Supplement.corollary_2", "child": "IncentiveFinNet_Stable", "via": ["statement"]}
 {"parent": "IncentiveFinNet.Supplement.corollary_2", "child": "IncentiveFinNet_Supplement_matK", "via": ["statement"]}
 {"parent": "IncentiveFinNet.Supplement.corollary_2", "child": "IncentiveFinNet_Supplement_sharedSetting", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.proposition_4", "child": "IncentiveFinNet_NetworkSetting", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.proposition_4", "child": "IncentiveFinNet_Q", "via": ["statement"]}
+{"parent": "IncentiveFinNet.Supplement.proposition_4", "child": "IncentiveFinNet_NetworkSetting", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.Supplement.proposition_4", "child": "IncentiveFinNet_Q", "via": ["solution", "statement"]}
 {"parent": "IncentiveFinNet.Supplement.theorem_11", "child": "IncentiveFinNet_Supplement_sampleCov", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_2", "child": "IncentiveFinNet_NetworkSetting", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_2", "child": "IncentiveFinNet_Stable", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_2", "child": "IncentiveFinNet_Supplement_Dominates", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_3", "child": "IncentiveFinNet_NetworkSetting", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_3", "child": "IncentiveFinNet_Stable", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_3", "child": "IncentiveFinNet_Supplement_HigherOrderNashStable", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_3", "child": "IncentiveFinNet_Supplement_ResultingNetwork", "via": ["statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_2", "child": "IncentiveFinNet_NetworkSetting", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_2", "child": "IncentiveFinNet_Stable", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_2", "child": "IncentiveFinNet_Supplement_Dominates", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_3", "child": "IncentiveFinNet_NetworkSetting", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_3", "child": "IncentiveFinNet_Stable", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_3", "child": "IncentiveFinNet_Supplement_HigherOrderNashStable", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_3", "child": "IncentiveFinNet_Supplement_ResultingNetwork", "via": ["solution", "statement"]}
 {"parent": "IncentiveFinNet.Supplement.theorem_4", "child": "DDROCS_frobNorm", "via": ["statement"]}
 {"parent": "IncentiveFinNet.Supplement.theorem_4", "child": "IncentiveFinNet_NetworkSetting", "via": ["statement"]}
 {"parent": "IncentiveFinNet.Supplement.theorem_4", "child": "IncentiveFinNet_Q", "via": ["statement"]}
@@ -23764,20 +23764,20 @@
 {"parent": "IncentiveFinNet.Supplement.theorem_8", "child": "IncentiveFinNet_NetworkSetting", "via": ["statement"]}
 {"parent": "IncentiveFinNet.Supplement.theorem_8", "child": "IncentiveFinNet_Stable", "via": ["statement"]}
 {"parent": "IncentiveFinNet.Supplement.theorem_8", "child": "IncentiveFinNet_Supplement_sharedSetting", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_9", "child": "IncentiveFinNet_NetworkSetting", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_9", "child": "IncentiveFinNet_Q", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_9", "child": "IncentiveFinNet_Supplement_matK", "via": ["statement"]}
-{"parent": "IncentiveFinNet.Supplement.theorem_9", "child": "IncentiveFinNet_Supplement_negotiate", "via": ["statement"]}
-{"parent": "IncentiveFinNet.best_response", "child": "IncentiveFinNet_NetworkSetting", "via": ["statement"]}
-{"parent": "IncentiveFinNet.best_response", "child": "IncentiveFinNet_Q", "via": ["statement"]}
-{"parent": "IncentiveFinNet.disallowed_edges", "child": "IncentiveFinNet_NetworkSetting", "via": ["statement"]}
-{"parent": "IncentiveFinNet.disallowed_edges", "child": "IncentiveFinNet_Q", "via": ["statement"]}
-{"parent": "IncentiveFinNet.disallowed_edges", "child": "IncentiveFinNet_ZF", "via": ["statement"]}
-{"parent": "IncentiveFinNet.disallowed_edges", "child": "IncentiveFinNet_matC", "via": ["statement"]}
-{"parent": "IncentiveFinNet.stable_iff_eq6", "child": "IncentiveFinNet_NetworkSetting", "via": ["statement"]}
-{"parent": "IncentiveFinNet.stable_iff_eq6", "child": "IncentiveFinNet_Q", "via": ["statement"]}
-{"parent": "IncentiveFinNet.stable_iff_eq6", "child": "IncentiveFinNet_Stable", "via": ["statement"]}
-{"parent": "IncentiveFinNet.stable_iff_eq6", "child": "IncentiveFinNet_ZF", "via": ["statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_9", "child": "IncentiveFinNet_NetworkSetting", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_9", "child": "IncentiveFinNet_Q", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_9", "child": "IncentiveFinNet_Supplement_matK", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.Supplement.theorem_9", "child": "IncentiveFinNet_Supplement_negotiate", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.best_response", "child": "IncentiveFinNet_NetworkSetting", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.best_response", "child": "IncentiveFinNet_Q", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.disallowed_edges", "child": "IncentiveFinNet_NetworkSetting", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.disallowed_edges", "child": "IncentiveFinNet_Q", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.disallowed_edges", "child": "IncentiveFinNet_ZF", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.disallowed_edges", "child": "IncentiveFinNet_matC", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.stable_iff_eq6", "child": "IncentiveFinNet_NetworkSetting", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.stable_iff_eq6", "child": "IncentiveFinNet_Q", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.stable_iff_eq6", "child": "IncentiveFinNet_Stable", "via": ["solution", "statement"]}
+{"parent": "IncentiveFinNet.stable_iff_eq6", "child": "IncentiveFinNet_ZF", "via": ["solution", "statement"]}
 {"parent": "IncentiveFinNet.theorem_1", "child": "IncentiveFinNet_NetworkSetting", "via": ["solution", "statement"]}
 {"parent": "IncentiveFinNet.theorem_1", "child": "IncentiveFinNet_Q", "via": ["solution", "statement"]}
 {"parent": "IncentiveFinNet.theorem_1", "child": "IncentiveFinNet_Stable", "via": ["solution", "statement"]}

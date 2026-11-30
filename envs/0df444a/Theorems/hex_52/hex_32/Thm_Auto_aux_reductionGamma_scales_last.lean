@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_32.Thm_Auto_aux_reductionGamma_scales_last
 -- name    : Auto.aux_reductionGamma_scales_last
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:23.082586+00:00
 -- url     : https://prove2.me/theorems/5232bf1e-20ff-5e69-8a78-0b3a35e24fba

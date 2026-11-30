@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_30.Thm_Auto_aux_reductionBracket_positive_majorant
 -- name    : Auto.aux_reductionBracket_positive_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:53.15215+00:00
 -- url     : https://prove2.me/theorems/3c30be21-ccfe-44f0-a412-26922fb536af

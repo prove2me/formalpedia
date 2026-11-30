@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_61.Thm_WlocSk_NB_lmul_coord
 -- name    : WlocSk.NB.lmul_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:27:59.63918+00:00
 -- url     : https://prove2.me/theorems/7d611f3f-be7f-5507-b63b-83d01c7f0f18

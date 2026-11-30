@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_87.Thm_Auto_lOneReduction
 -- name    : Auto.lOneReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:57.115275+00:00
 -- url     : https://prove2.me/theorems/c287295a-e02f-5006-b7bb-aedf8a8f4178

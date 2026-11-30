@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2a.Thm_Auto_aux_reductionGamma_delta_le
 -- name    : Auto.aux_reductionGamma_delta_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:28.000576+00:00
 -- url     : https://prove2.me/theorems/392a0270-8786-568a-b095-8c7ddb238169

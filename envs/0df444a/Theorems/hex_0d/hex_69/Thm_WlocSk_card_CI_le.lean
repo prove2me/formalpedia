@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_69.Thm_WlocSk_card_CI_le
 -- name    : WlocSk.card_CI_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:22:41.75348+00:00
 -- url     : https://prove2.me/theorems/0d695b7f-4a11-5145-aecf-2182ea92b999

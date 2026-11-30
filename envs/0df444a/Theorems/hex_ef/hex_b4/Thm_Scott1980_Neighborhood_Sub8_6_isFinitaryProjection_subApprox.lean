@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b4.Thm_Scott1980_Neighborhood_Sub8_6_isFinitaryProjection_subApprox
 -- name    : Scott1980.Neighborhood.Sub8_6.isFinitaryProjection_subApprox
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:39:02.442456+00:00
 -- url     : https://prove2.me/theorems/efb4df00-ce05-562c-b0f0-469da6e483a5

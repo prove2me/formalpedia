@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6e.Thm_Auto_aux_reductionBracket_zero_majorant
 -- name    : Auto.aux_reductionBracket_zero_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:20.648639+00:00
 -- url     : https://prove2.me/theorems/116e06a3-f4b7-5965-8b93-98a24741288c

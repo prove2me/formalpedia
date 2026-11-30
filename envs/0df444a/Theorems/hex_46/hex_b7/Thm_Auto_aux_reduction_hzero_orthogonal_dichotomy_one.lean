@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b7.Thm_Auto_aux_reduction_hzero_orthogonal_dichotomy_one
 -- name    : Auto.aux_reduction_hzero_orthogonal_dichotomy_one
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:48:52.356756+00:00
 -- url     : https://prove2.me/theorems/46b7a179-034d-5481-8570-5ca170f262a3

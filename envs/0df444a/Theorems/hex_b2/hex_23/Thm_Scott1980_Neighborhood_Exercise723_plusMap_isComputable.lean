@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_23.Thm_Scott1980_Neighborhood_Exercise723_plusMap_isComputable
 -- name    : Scott1980.Neighborhood.Exercise723.plusMap_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:28:53.930383+00:00
 -- url     : https://prove2.me/theorems/b223bbf2-a241-4d53-ac13-2e1395ea645c

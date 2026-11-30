@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_23.Thm_ArrighiStarFree_HalfLevel_lemma_5
 -- name    : ArrighiStarFree.HalfLevel.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T18:06:26.492202+00:00
 -- url     : https://prove2.me/theorems/3b23dd90-b741-492e-879a-d111765d2730

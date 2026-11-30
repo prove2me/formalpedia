@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ce.Thm_Auto_aux_reductionGaussianExpansion_term_integrable
 -- name    : Auto.aux_reductionGaussianExpansion_term_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:12.926129+00:00
 -- url     : https://prove2.me/theorems/a5ce26eb-b3e9-5719-8961-0eda94f06a1f

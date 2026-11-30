@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_27.Thm_Auto_aux_inductPositiveTerms_gaussianPartialTerm_tensorSquareExtension_eq_sum
 -- name    : Auto.aux_inductPositiveTerms.gaussianPartialTerm_tensorSquareExtension_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:20.017571+00:00
 -- url     : https://prove2.me/theorems/23277dc3-c6fa-5a56-bff6-472af95c49fd

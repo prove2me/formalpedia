@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9a.Thm_Auto_aux_nCT_multipleErgodicAverage_eq_aux_ergodicAverage
 -- name    : Auto.aux_nCT_multipleErgodicAverage_eq_aux_ergodicAverage
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:23.892773+00:00
 -- url     : https://prove2.me/theorems/b09a6d5e-97b6-5473-8dfe-acbfca6533b6

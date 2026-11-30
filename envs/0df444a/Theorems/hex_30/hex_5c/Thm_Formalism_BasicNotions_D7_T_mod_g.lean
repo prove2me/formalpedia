@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5c.Thm_Formalism_BasicNotions_D7_T_mod_g
 -- name    : Formalism.BasicNotions.D7.T_mod_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T05:27:44.155866+00:00
 -- url     : https://prove2.me/theorems/305c91d3-a51d-41cd-b157-535492b1684c

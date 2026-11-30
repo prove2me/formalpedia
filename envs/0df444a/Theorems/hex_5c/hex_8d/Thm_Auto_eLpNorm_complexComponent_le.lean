@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8d.Thm_Auto_eLpNorm_complexComponent_le
 -- name    : Auto.eLpNorm_complexComponent_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:38:56.610293+00:00
 -- url     : https://prove2.me/theorems/5c8d203a-b515-5dc6-8fc0-e7537fad77d9

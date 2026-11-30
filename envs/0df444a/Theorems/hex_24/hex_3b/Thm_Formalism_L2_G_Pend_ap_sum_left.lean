@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3b.Thm_Formalism_L2_G_Pend_ap_sum_left
 -- name    : Formalism.L2.G.Pend.ap_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:17:04.239687+00:00
 -- url     : https://prove2.me/theorems/243b6c8e-d7a9-59da-bae9-43cdc015c8bf

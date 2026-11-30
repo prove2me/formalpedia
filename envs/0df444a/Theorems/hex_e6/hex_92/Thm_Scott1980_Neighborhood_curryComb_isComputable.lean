@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_92.Thm_Scott1980_Neighborhood_curryComb_isComputable
 -- name    : Scott1980.Neighborhood.curryComb_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:22:48.212049+00:00
 -- url     : https://prove2.me/theorems/e692ea6b-4022-51be-8a8c-6cc658d00e31

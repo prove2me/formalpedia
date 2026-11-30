@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b3.Thm_Formalism_L2_G_Pend_linS_LkB
 -- name    : Formalism.L2.G.Pend.linS_LkB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:17:38.831041+00:00
 -- url     : https://prove2.me/theorems/0cb3d0ac-c02f-53f9-b8ba-0461847538a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_95.Thm_Auto_fourScale_rpow_sqrt_cancel
 -- name    : Auto.fourScale_rpow_sqrt_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:21.377212+00:00
 -- url     : https://prove2.me/theorems/59959921-f940-5065-8301-bb7691e8ab51

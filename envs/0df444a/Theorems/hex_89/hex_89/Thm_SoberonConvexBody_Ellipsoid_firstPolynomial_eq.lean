@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_89.Thm_SoberonConvexBody_Ellipsoid_firstPolynomial_eq
 -- name    : SoberonConvexBody.Ellipsoid.firstPolynomial_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:55.478644+00:00
 -- url     : https://prove2.me/theorems/8989e5d7-8098-594f-a0bf-94f519282a6f

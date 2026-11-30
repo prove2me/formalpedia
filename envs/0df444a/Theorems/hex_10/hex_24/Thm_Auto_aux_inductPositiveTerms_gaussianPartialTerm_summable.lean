@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_24.Thm_Auto_aux_inductPositiveTerms_gaussianPartialTerm_summable
 -- name    : Auto.aux_inductPositiveTerms.gaussianPartialTerm_summable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:07.032135+00:00
 -- url     : https://prove2.me/theorems/1024352e-7e08-5e74-a3df-e4ec37141f73

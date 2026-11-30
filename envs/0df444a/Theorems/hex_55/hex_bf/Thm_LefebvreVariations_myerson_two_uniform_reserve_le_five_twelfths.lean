@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_bf.Thm_LefebvreVariations_myerson_two_uniform_reserve_le_five_twelfths
 -- name    : LefebvreVariations.myerson_two_uniform_reserve_le_five_twelfths
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:20:25.593955+00:00
 -- url     : https://prove2.me/theorems/55bf6096-1f5f-5be0-9e7e-f0fb78ae33e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4c.Thm_Scott1980_Neighborhood_subsystem_isEffectivelyGiven_of_isEffectivelyGiven
 -- name    : Scott1980.Neighborhood.subsystem_isEffectivelyGiven_of_isEffectivelyGiven
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:20:37.836115+00:00
 -- url     : https://prove2.me/theorems/474c9b6f-0157-5705-b841-9ffd0d397672

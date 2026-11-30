@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_31.Thm_LefebvreVariations_min_frac_prophet_quadratic
 -- name    : LefebvreVariations.min_frac_prophet_quadratic
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:19:24.951239+00:00
 -- url     : https://prove2.me/theorems/d5312070-adc3-4cf1-b69f-dc2235272753

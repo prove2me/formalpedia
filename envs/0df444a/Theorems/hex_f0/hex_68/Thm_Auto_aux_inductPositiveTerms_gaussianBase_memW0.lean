@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_68.Thm_Auto_aux_inductPositiveTerms_gaussianBase_memW0
 -- name    : Auto.aux_inductPositiveTerms.gaussianBase_memW0
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:39.98237+00:00
 -- url     : https://prove2.me/theorems/f068c603-1488-5fdc-8795-c89f4d18dddf

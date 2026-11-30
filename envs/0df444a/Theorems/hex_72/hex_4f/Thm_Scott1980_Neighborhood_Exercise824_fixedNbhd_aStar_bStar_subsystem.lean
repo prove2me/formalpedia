@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4f.Thm_Scott1980_Neighborhood_Exercise824_fixedNbhd_aStar_bStar_subsystem
 -- name    : Scott1980.Neighborhood.Exercise824.fixedNbhd_aStar_bStar_subsystem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:27:23.746476+00:00
 -- url     : https://prove2.me/theorems/724f4509-b22c-5fe4-a999-fe0f86b66cf3

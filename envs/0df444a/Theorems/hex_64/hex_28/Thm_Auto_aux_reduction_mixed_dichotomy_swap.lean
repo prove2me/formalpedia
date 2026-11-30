@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_28.Thm_Auto_aux_reduction_mixed_dichotomy_swap
 -- name    : Auto.aux_reduction_mixed_dichotomy_swap
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:45:49.594476+00:00
 -- url     : https://prove2.me/theorems/64280ffc-701b-5d71-af32-3f7f0fa7dd17

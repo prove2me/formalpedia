@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_32.Thm_Auto_aux_reductionGaussianSum_memW0
 -- name    : Auto.aux_reductionGaussianSum_memW0
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:22.062144+00:00
 -- url     : https://prove2.me/theorems/ea324b3e-c682-48c6-b1c9-6c498b17e331

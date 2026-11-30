@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f0.Thm_AesGcmDebianCt_ctPublicCallOk_aes_v8_ctr32_encrypt_blocks
 -- name    : AesGcmDebianCt.ctPublicCallOk_aes_v8_ctr32_encrypt_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-29T23:50:40.672+00:00
 -- url     : https://prove2.me/theorems/45f01fc7-586f-5c7e-94e1-7e6b504a63bd

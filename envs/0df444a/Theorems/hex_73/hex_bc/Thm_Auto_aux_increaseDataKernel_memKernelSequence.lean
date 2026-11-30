@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_bc.Thm_Auto_aux_increaseDataKernel_memKernelSequence
 -- name    : Auto.aux_increaseDataKernel_memKernelSequence
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:33.124131+00:00
 -- url     : https://prove2.me/theorems/73bc88b6-0df6-5389-be2f-8654703f236d

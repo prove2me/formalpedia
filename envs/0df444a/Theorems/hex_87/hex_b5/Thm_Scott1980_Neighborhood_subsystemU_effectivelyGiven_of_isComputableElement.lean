@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b5.Thm_Scott1980_Neighborhood_subsystemU_effectivelyGiven_of_isComputableElement
 -- name    : Scott1980.Neighborhood.subsystemU_effectivelyGiven_of_isComputableElement
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:24:39.099343+00:00
 -- url     : https://prove2.me/theorems/87b56725-6feb-58e1-908b-f15db8a29bd0

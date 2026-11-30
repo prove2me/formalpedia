@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_41.Thm_SoberonConvexBody_supportBody_subset_linearRadialSet
 -- name    : SoberonConvexBody.supportBody_subset_linearRadialSet
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:45:05.182841+00:00
 -- url     : https://prove2.me/theorems/0441d95c-60c0-5f12-8837-40feba634ce7

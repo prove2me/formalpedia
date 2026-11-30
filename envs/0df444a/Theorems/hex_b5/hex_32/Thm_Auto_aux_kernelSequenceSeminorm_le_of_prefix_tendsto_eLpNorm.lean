@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_32.Thm_Auto_aux_kernelSequenceSeminorm_le_of_prefix_tendsto_eLpNorm
 -- name    : Auto.aux_kernelSequenceSeminorm_le_of_prefix_tendsto_eLpNorm
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:34.295418+00:00
 -- url     : https://prove2.me/theorems/b5327e6c-8009-50a8-8351-56e6f570a757

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_aa.Thm_Auto_aux_diagonalBand_prefix_mem
 -- name    : Auto.aux_diagonalBand_prefix_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:15.321133+00:00
 -- url     : https://prove2.me/theorems/6aaa308b-b809-596e-ac53-eff7c6b77c9e

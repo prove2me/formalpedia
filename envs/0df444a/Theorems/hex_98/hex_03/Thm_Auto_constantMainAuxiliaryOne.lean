@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_03.Thm_Auto_constantMainAuxiliaryOne
 -- name    : Auto.constantMainAuxiliaryOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:36:28.207309+00:00
 -- url     : https://prove2.me/theorems/98039ee3-9f90-4370-82b7-da6ddd1ff55e

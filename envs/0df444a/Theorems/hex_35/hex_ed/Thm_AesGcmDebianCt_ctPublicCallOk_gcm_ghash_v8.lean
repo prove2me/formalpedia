@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ed.Thm_AesGcmDebianCt_ctPublicCallOk_gcm_ghash_v8
 -- name    : AesGcmDebianCt.ctPublicCallOk_gcm_ghash_v8
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-29T23:50:10.23814+00:00
 -- url     : https://prove2.me/theorems/35ed157c-6c30-5314-be4b-9abd1d0a3d03

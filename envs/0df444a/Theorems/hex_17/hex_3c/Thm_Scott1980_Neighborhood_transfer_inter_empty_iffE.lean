@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_3c.Thm_Scott1980_Neighborhood_transfer_inter_empty_iffE
 -- name    : Scott1980.Neighborhood.transfer_inter_empty_iffE
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:51:33.388328+00:00
 -- url     : https://prove2.me/theorems/173c0292-beb4-406b-be45-bb548a5460e4

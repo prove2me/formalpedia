@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_5c.Thm_WlocSk_NB_kof_le
 -- name    : WlocSk.NB.kof_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:22:09.290122+00:00
 -- url     : https://prove2.me/theorems/4f5c4d36-5625-56df-8c97-03df99da0824

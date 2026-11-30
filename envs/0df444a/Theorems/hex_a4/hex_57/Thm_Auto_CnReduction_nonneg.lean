@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_57.Thm_Auto_CnReduction_nonneg
 -- name    : Auto.CnReduction_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:25:06.471501+00:00
 -- url     : https://prove2.me/theorems/a457698e-c34e-4a0f-92e0-aca113e14d09

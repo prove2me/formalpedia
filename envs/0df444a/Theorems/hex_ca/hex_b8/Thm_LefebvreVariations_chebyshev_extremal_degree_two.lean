@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b8.Thm_LefebvreVariations_chebyshev_extremal_degree_two
 -- name    : LefebvreVariations.chebyshev_extremal_degree_two
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:26:10.767813+00:00
 -- url     : https://prove2.me/theorems/cab80464-c2e7-5eb9-abd1-c228fbb6e966

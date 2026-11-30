@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cb.Thm_Auto_aux_reduction_hzero_sum_integral_slots
 -- name    : Auto.aux_reduction_hzero_sum_integral_slots
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:04.444574+00:00
 -- url     : https://prove2.me/theorems/c9cbe9b2-51f8-5353-8621-377e886037b1

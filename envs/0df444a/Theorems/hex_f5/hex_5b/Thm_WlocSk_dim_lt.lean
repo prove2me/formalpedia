@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5b.Thm_WlocSk_dim_lt
 -- name    : WlocSk.dim_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:26:24.128129+00:00
 -- url     : https://prove2.me/theorems/f55bfebc-453d-5da4-8387-9ddcd4d92775

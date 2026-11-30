@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ce.Thm_Auto_aux_bracket_integral_two
 -- name    : Auto.aux_bracket_integral_two
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:30.189459+00:00
 -- url     : https://prove2.me/theorems/95ce818d-b606-500c-b36d-158101e708f1

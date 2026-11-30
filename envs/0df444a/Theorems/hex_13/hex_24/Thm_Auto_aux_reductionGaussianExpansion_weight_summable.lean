@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_24.Thm_Auto_aux_reductionGaussianExpansion_weight_summable
 -- name    : Auto.aux_reductionGaussianExpansion_weight_summable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:56.465784+00:00
 -- url     : https://prove2.me/theorems/1324907b-a302-540d-93a3-add2e5b627ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0c.Thm_Scott1980_Neighborhood_Exercise713_InclStructure_axiom_iv
 -- name    : Scott1980.Neighborhood.Exercise713.InclStructure.axiom_iv
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:06:39.181151+00:00
 -- url     : https://prove2.me/theorems/1c0c9153-34f8-5381-9f7d-ac0eca7a0709

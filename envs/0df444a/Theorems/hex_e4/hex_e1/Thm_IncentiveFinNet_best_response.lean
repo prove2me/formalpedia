@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e1.Thm_IncentiveFinNet_best_response
 -- name    : IncentiveFinNet.best_response
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:18:53.488633+00:00
 -- url     : https://prove2.me/theorems/e4e13993-03b9-4bac-8b9c-e051f96f4f09

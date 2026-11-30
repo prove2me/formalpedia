@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a0.Thm_WlocSk_NB_nilpotent_chart_left_inverse
 -- name    : WlocSk.NB.nilpotent_chart_left_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:01:45.407892+00:00
 -- url     : https://prove2.me/theorems/daa0f1db-835c-50dc-a6b0-eaaca602a356

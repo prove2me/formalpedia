@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ea.Thm_WlocSk_NB_shG_dep
 -- name    : WlocSk.NB.shG_dep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:27:59.638176+00:00
 -- url     : https://prove2.me/theorems/98ea5f86-19f6-52f6-9f68-341af5d5d7f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_21.Thm_Auto_oneScaleEstimateWindow
 -- name    : Auto.oneScaleEstimateWindow
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:57:13.254124+00:00
 -- url     : https://prove2.me/theorems/822188db-e1dd-4f55-9d38-03d545dd1098

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c4.Thm_Auto_constantNonWhitneySkipReduction
 -- name    : Auto.constantNonWhitneySkipReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:34:01.528245+00:00
 -- url     : https://prove2.me/theorems/b1c452f3-c4bb-548a-aac2-c8bf4e87a7e1

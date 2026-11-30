@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c7.Thm_Auto_doublyCauchySchwarzKernel_diagonalBand_eq
 -- name    : Auto.doublyCauchySchwarzKernel_diagonalBand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:34.670127+00:00
 -- url     : https://prove2.me/theorems/59c7d110-5aaf-4ea2-aaa7-99441c4d8735

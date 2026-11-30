@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9b.Thm_Auto_aux_inner_vanishingDiagonalDirection
 -- name    : Auto.aux_inner_vanishingDiagonalDirection
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:09.407035+00:00
 -- url     : https://prove2.me/theorems/449ba344-3707-523a-92c8-8c3913dcc67c

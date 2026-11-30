@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e7.Thm_Scott1980_Neighborhood_smashPaired_isComputable
 -- name    : Scott1980.Neighborhood.smashPaired_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:21:43.637142+00:00
 -- url     : https://prove2.me/theorems/33e74362-0e62-51f5-8f69-2c53530d58b3

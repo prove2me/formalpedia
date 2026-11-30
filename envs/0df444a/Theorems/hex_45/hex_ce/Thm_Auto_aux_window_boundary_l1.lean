@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ce.Thm_Auto_aux_window_boundary_l1
 -- name    : Auto.aux_window_boundary_l1
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:49.764132+00:00
 -- url     : https://prove2.me/theorems/45ce1660-ff13-55ee-9e1c-9e8cdf13c033

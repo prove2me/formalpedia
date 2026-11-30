@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ba.Thm_Scott1980_Neighborhood_Exercise627_strictFun_trianglelefteq_funSpace
 -- name    : Scott1980.Neighborhood.Exercise627.strictFun_trianglelefteq_funSpace
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:34:38.338135+00:00
 -- url     : https://prove2.me/theorems/24ba280f-5d7d-5585-9f46-79c0ff75317c

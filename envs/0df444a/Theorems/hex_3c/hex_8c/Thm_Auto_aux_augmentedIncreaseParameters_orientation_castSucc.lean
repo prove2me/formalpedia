@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_8c.Thm_Auto_aux_augmentedIncreaseParameters_orientation_castSucc
 -- name    : Auto.aux_augmentedIncreaseParameters_orientation_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:43.42982+00:00
 -- url     : https://prove2.me/theorems/3c8ccd4d-73b6-596d-93e5-904c0a21719d

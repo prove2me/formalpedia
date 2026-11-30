@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_11.Thm_P2M_Scott1980_Neighborhood_Q_x_mem_X_bc8466c465f3
 -- name    : P2M_Scott1980_Neighborhood_Q_x_mem_X_bc8466c465f3
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:25:42.129662+00:00
 -- url     : https://prove2.me/theorems/c711e5c4-4c89-4554-a502-3fe11a741df7

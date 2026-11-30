@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c5.Thm_Formalism_L2_G_Pend_subst_linF_linI
 -- name    : Formalism.L2.G.Pend.subst_linF_linI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:17:40.816671+00:00
 -- url     : https://prove2.me/theorems/98c50a91-5331-5c33-81d2-8fdb0c3c8ebb

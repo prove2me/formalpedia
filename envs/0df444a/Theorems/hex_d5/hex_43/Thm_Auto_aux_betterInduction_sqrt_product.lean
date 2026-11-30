@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_43.Thm_Auto_aux_betterInduction_sqrt_product
 -- name    : Auto.aux_betterInduction.sqrt_product
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:40.474136+00:00
 -- url     : https://prove2.me/theorems/d543094e-79a6-499d-9d8d-314e8f97fbdd

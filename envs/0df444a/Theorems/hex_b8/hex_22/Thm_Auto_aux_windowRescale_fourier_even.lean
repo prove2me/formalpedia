@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_22.Thm_Auto_aux_windowRescale_fourier_even
 -- name    : Auto.aux_windowRescale_fourier_even
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:33:46.465874+00:00
 -- url     : https://prove2.me/theorems/b8226c5f-2dac-585f-81cb-d6a918002f78

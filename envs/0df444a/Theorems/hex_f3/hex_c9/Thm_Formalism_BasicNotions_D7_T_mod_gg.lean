@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c9.Thm_Formalism_BasicNotions_D7_T_mod_gg
 -- name    : Formalism.BasicNotions.D7.T_mod_gg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:24:37.226593+00:00
 -- url     : https://prove2.me/theorems/f3c95c4d-05ce-5c07-9927-371c8e122fbd

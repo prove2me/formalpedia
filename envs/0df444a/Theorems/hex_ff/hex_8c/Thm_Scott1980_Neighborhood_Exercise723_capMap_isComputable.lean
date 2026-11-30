@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_8c.Thm_Scott1980_Neighborhood_Exercise723_capMap_isComputable
 -- name    : Scott1980.Neighborhood.Exercise723.capMap_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:27:34.126839+00:00
 -- url     : https://prove2.me/theorems/ff8c1cd8-f83b-5f3d-be64-a3d9cb2be3ec

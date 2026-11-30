@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_82.Thm_Auto_aux_reduction_rho_occurrence_of_loss
 -- name    : Auto.aux_reduction_rho_occurrence_of_loss
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:31:10.002134+00:00
 -- url     : https://prove2.me/theorems/d98201c2-fe59-5738-87a0-7865e100fb6b

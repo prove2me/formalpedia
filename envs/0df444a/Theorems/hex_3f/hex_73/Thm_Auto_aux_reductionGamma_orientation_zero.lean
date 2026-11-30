@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_73.Thm_Auto_aux_reductionGamma_orientation_zero
 -- name    : Auto.aux_reductionGamma_orientation_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:09.540136+00:00
 -- url     : https://prove2.me/theorems/3f739aa8-eee1-5d67-b8a1-26860830891b

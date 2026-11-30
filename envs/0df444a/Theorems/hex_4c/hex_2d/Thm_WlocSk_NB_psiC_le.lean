@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2d.Thm_WlocSk_NB_psiC_le
 -- name    : WlocSk.NB.psiC_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:24:30.658503+00:00
 -- url     : https://prove2.me/theorems/4c2dd3db-196a-5cdd-83ff-a1727f205b83

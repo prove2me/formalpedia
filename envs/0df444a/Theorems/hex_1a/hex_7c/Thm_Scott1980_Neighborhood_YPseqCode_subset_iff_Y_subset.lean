@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7c.Thm_Scott1980_Neighborhood_YPseqCode_subset_iff_Y_subset
 -- name    : Scott1980.Neighborhood.YPseqCode_subset_iff_Y_subset
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:17:07.841786+00:00
 -- url     : https://prove2.me/theorems/1a7c38a7-31ad-5c53-8e14-21f436d0b2b5

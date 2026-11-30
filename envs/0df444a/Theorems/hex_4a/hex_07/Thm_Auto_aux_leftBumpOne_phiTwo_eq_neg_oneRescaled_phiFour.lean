@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_07.Thm_Auto_aux_leftBumpOne_phiTwo_eq_neg_oneRescaled_phiFour
 -- name    : Auto.aux_leftBumpOne_phiTwo_eq_neg_oneRescaled_phiFour
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:50.76737+00:00
 -- url     : https://prove2.me/theorems/4a07a5eb-e28b-55e9-bf49-57fe5d560399

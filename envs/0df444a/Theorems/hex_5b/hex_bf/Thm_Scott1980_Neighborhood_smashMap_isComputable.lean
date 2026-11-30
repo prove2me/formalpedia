@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bf.Thm_Scott1980_Neighborhood_smashMap_isComputable
 -- name    : Scott1980.Neighborhood.smashMap_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:22:29.040761+00:00
 -- url     : https://prove2.me/theorems/5bbf9f7d-a3dc-4e08-83c9-7c96f5c7150b

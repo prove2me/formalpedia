@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_45.Thm_Auto_constantInductPositiveTermsTheorem
 -- name    : Auto.constantInductPositiveTermsTheorem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:42:53.923591+00:00
 -- url     : https://prove2.me/theorems/2a45a208-e0bd-58ce-81a8-80fa024f24de

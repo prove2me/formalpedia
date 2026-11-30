@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ff.Thm_Auto_aux_reduction_diagonal_convolution_cancellation
 -- name    : Auto.aux_reduction_diagonal_convolution_cancellation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:44:24.677714+00:00
 -- url     : https://prove2.me/theorems/d9ffdb9d-a6f0-508e-9eba-49424b240803

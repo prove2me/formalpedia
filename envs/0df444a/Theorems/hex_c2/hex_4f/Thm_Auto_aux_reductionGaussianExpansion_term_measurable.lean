@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4f.Thm_Auto_aux_reductionGaussianExpansion_term_measurable
 -- name    : Auto.aux_reductionGaussianExpansion_term_measurable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:30.872059+00:00
 -- url     : https://prove2.me/theorems/c24fdfae-4a87-40dd-91ed-ba99e85df5fd

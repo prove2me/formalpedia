@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_16.Thm_Auto_aux_reduction_occurrence_zero_pointwise
 -- name    : Auto.aux_reduction_occurrence_zero_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:47:00.436607+00:00
 -- url     : https://prove2.me/theorems/8e1657f6-8b4d-5de6-88e4-5a9f8216b0cd

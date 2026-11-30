@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_06.Thm_WlocSk_NB_continuous_cK
 -- name    : WlocSk.NB.continuous_cK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:53:19.679079+00:00
 -- url     : https://prove2.me/theorems/e00699d4-ae57-5c6a-9d92-6f76b94bd659

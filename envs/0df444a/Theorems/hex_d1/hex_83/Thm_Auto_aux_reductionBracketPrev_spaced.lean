@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_83.Thm_Auto_aux_reductionBracketPrev_spaced
 -- name    : Auto.aux_reductionBracketPrev_spaced
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:47:41.669124+00:00
 -- url     : https://prove2.me/theorems/d18375d4-9c34-51c7-8408-9973bacfcd81

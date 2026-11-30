@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5d.Thm_Auto_aux_mainBumpTwo_C_mainAuxTwo_sharp
 -- name    : Auto.aux_mainBumpTwo_C_mainAuxTwo_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:36:40.293132+00:00
 -- url     : https://prove2.me/theorems/335d3c6a-0d53-5400-a83d-16636b22b5cc

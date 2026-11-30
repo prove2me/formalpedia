@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ca.Thm_Auto_aux_reductionBracketTerm_nonneg
 -- name    : Auto.aux_reductionBracketTerm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:21:49.671277+00:00
 -- url     : https://prove2.me/theorems/9ecac803-9325-5ef4-8651-c2656de86c20

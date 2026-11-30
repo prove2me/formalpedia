@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_88.Thm_Auto_aux_inductPositiveTerms_rpowGrowthBound
 -- name    : Auto.aux_inductPositiveTerms.rpowGrowthBound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:52.247074+00:00
 -- url     : https://prove2.me/theorems/91882895-e857-4cfc-89ce-001879a5fc18

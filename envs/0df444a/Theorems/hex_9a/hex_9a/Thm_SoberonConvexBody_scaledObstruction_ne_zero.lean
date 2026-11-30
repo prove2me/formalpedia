@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9a.Thm_SoberonConvexBody_scaledObstruction_ne_zero
 -- name    : SoberonConvexBody.scaledObstruction_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:47:04.309534+00:00
 -- url     : https://prove2.me/theorems/9a9ab206-6621-5c57-97f3-aa5772cd5979

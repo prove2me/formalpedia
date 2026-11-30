@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_8e.Thm_Auto_increaseDataGaussianExpansion
 -- name    : Auto.increaseDataGaussianExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:27.451138+00:00
 -- url     : https://prove2.me/theorems/e08e0a7e-f98a-556d-9c54-466dabd0fb89

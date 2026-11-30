@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ba.Thm_WlocSk_NB_nilpotent_chart_norm_bound
 -- name    : WlocSk.NB.nilpotent_chart_norm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:24:41.049221+00:00
 -- url     : https://prove2.me/theorems/1dba06a4-6361-5ae0-83f8-d55db6e2147e

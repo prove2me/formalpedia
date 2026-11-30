@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_26.Thm_Auto_realConvolution_fourScaleRho_sigma_eq_band
 -- name    : Auto.realConvolution_fourScaleRho_sigma_eq_band
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:35.928365+00:00
 -- url     : https://prove2.me/theorems/0626d50b-b305-560c-a6e3-f242eb0e12bb

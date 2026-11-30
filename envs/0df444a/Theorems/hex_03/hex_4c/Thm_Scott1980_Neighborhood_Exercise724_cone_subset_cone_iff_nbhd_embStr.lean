@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_4c.Thm_Scott1980_Neighborhood_Exercise724_cone_subset_cone_iff_nbhd_embStr
 -- name    : Scott1980.Neighborhood.Exercise724.cone_subset_cone_iff_nbhd_embStr
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:36:49.873457+00:00
 -- url     : https://prove2.me/theorems/034c2f3a-ba3c-4b79-97df-66ad8e0c3777

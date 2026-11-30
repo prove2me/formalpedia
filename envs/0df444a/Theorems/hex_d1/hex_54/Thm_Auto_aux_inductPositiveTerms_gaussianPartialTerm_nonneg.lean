@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_54.Thm_Auto_aux_inductPositiveTerms_gaussianPartialTerm_nonneg
 -- name    : Auto.aux_inductPositiveTerms.gaussianPartialTerm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:23:34.742519+00:00
 -- url     : https://prove2.me/theorems/d154f91f-bebe-402d-a9b7-c04334f1bfa9

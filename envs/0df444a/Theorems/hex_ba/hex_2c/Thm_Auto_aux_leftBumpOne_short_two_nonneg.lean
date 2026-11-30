@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2c.Thm_Auto_aux_leftBumpOne_short_two_nonneg
 -- name    : Auto.aux_leftBumpOne_short_two_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:47.947302+00:00
 -- url     : https://prove2.me/theorems/ba2c7ab5-30f9-5474-ad40-cea25b4588dc

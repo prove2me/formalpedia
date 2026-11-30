@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_86.Thm_Scott1980_Neighborhood_Exercise714_computableElement_eq_decreasing_iUnion_principal
 -- name    : Scott1980.Neighborhood.Exercise714.computableElement_eq_decreasing_iUnion_principal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:07:07.061143+00:00
 -- url     : https://prove2.me/theorems/d986809e-9674-5c9b-8882-f091c0d22c3e

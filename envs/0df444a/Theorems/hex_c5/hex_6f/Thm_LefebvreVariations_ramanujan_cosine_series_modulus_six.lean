@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6f.Thm_LefebvreVariations_ramanujan_cosine_series_modulus_six
 -- name    : LefebvreVariations.ramanujan_cosine_series_modulus_six
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:49:49.215533+00:00
 -- url     : https://prove2.me/theorems/c56f45d3-5cdb-40e7-b3a4-1fe437571eb8

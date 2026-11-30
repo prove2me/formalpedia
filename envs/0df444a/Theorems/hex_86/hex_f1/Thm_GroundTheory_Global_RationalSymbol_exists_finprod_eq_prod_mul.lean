@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f1.Thm_GroundTheory_Global_RationalSymbol_exists_finprod_eq_prod_mul
 -- name    : GroundTheory.Global.RationalSymbol.exists_finprod_eq_prod_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:38:25.543822+00:00
 -- url     : https://prove2.me/theorems/86f11fee-716f-5757-b2fd-e5bbd6c8e1db

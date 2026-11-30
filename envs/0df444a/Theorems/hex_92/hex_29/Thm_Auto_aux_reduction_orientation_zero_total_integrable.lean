@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_29.Thm_Auto_aux_reduction_orientation_zero_total_integrable
 -- name    : Auto.aux_reduction_orientation_zero_total_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:47:20.415731+00:00
 -- url     : https://prove2.me/theorems/922957f3-f61c-478d-84ed-e26e0ec675f4

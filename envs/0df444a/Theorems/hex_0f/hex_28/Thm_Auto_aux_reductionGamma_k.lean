@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_28.Thm_Auto_aux_reductionGamma_k
 -- name    : Auto.aux_reductionGamma_k
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:39.872375+00:00
 -- url     : https://prove2.me/theorems/0f2803db-13ec-5b36-b4ee-1d03336ce1a9

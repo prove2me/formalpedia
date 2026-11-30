@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d1.Thm_Scott1980_Neighborhood_Exercise724_Lenum_subset_recDecidable
 -- name    : Scott1980.Neighborhood.Exercise724.Lenum_subset_recDecidable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:35:45.686725+00:00
 -- url     : https://prove2.me/theorems/5dd1c9f7-8f63-5800-af74-c9469ba856aa

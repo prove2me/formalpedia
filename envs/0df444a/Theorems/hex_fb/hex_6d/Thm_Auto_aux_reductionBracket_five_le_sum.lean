@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6d.Thm_Auto_aux_reductionBracket_five_le_sum
 -- name    : Auto.aux_reductionBracket_five_le_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:48:23.587683+00:00
 -- url     : https://prove2.me/theorems/fb6df139-b859-5787-af93-1f6c0c0de00e

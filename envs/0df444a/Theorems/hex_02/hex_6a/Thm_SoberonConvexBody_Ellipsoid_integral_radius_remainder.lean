@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6a.Thm_SoberonConvexBody_Ellipsoid_integral_radius_remainder
 -- name    : SoberonConvexBody.Ellipsoid.integral_radius_remainder
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:40.845958+00:00
 -- url     : https://prove2.me/theorems/026a5e24-9e62-464f-8d72-78b1ddbacf83

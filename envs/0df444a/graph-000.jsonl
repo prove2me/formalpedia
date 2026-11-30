@@ -73600,7 +73600,7 @@
 {"parent": "AronszajnRK.Sum.real_part_kernel", "child": "AronszajnRK_Sum_kernelFn", "via": ["statement"]}
 {"parent": "AronszajnRK.Sum.sum_kernel_theorem", "child": "AronszajnRK_Sum_kernelFn", "via": ["solution", "statement"]}
 {"parent": "ArrighiStarFree.HalfLevel.lemma_4", "child": "ArrighiStarFree_HalfLevel_Intersection", "via": ["statement"]}
-{"parent": "ArrighiStarFree.HalfLevel.lemma_5", "child": "ArrighiStarFree_HalfLevel_Words", "via": ["statement"]}
+{"parent": "ArrighiStarFree.HalfLevel.lemma_5", "child": "ArrighiStarFree_HalfLevel_Words", "via": ["solution", "statement"]}
 {"parent": "ArrighiStarFree.HalfLevel.lemma_6", "child": "ArrighiStarFree_HalfLevel_Intersection", "via": ["statement"]}
 {"parent": "ArrighiStarFree.HalfLevel.theorem_3", "child": "ArrighiStarFree_HalfLevel_Intersection", "via": ["statement"]}
 {"parent": "ArrighiStarFree_HalfLevel_AlternatingMachine", "child": "ArrighiStarFree_HalfLevel_SpaceMachine", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_59.Thm_GlobalTheory_SigCong_sigPosH_congr
 -- name    : GlobalTheory.SigCong.sigPosH_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T23:51:21.663133+00:00
 -- url     : https://prove2.me/theorems/6259b346-8416-5121-87c0-7735617ee0b8

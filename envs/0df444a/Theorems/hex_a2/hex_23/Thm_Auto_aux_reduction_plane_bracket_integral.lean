@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_23.Thm_Auto_aux_reduction_plane_bracket_integral
 -- name    : Auto.aux_reduction_plane_bracket_integral
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:34.886008+00:00
 -- url     : https://prove2.me/theorems/a2232d4e-64ed-5745-99aa-76800f79b5e4

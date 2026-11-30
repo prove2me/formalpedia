@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ab.Thm_Auto_aux_reduction_hzero_coordinate_change
 -- name    : Auto.aux_reduction_hzero_coordinate_change
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:14.683343+00:00
 -- url     : https://prove2.me/theorems/a2abb401-2803-5650-b428-aecd4506830e

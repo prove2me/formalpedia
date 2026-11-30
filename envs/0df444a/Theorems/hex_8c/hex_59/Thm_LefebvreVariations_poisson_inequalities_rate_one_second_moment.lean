@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_59.Thm_LefebvreVariations_poisson_inequalities_rate_one_second_moment
 -- name    : LefebvreVariations.poisson_inequalities_rate_one_second_moment
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:26:52.101819+00:00
 -- url     : https://prove2.me/theorems/8c59d069-7905-41a6-8a99-b227fa14a8bf

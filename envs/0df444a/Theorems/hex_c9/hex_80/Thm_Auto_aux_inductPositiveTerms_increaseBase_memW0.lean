@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_80.Thm_Auto_aux_inductPositiveTerms_increaseBase_memW0
 -- name    : Auto.aux_inductPositiveTerms.increaseBase_memW0
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:56.69964+00:00
 -- url     : https://prove2.me/theorems/c9802f6e-ee8f-4d6d-be38-13f98b52479b

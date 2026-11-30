@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_65.Thm_WlocSk_NB_lowId_cA
 -- name    : WlocSk.NB.lowId_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:58:52.179787+00:00
 -- url     : https://prove2.me/theorems/05659f86-c257-53a0-8041-cb50eb26daf4

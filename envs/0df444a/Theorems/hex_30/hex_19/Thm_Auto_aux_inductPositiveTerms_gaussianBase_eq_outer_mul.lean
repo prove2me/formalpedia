@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_19.Thm_Auto_aux_inductPositiveTerms_gaussianBase_eq_outer_mul
 -- name    : Auto.aux_inductPositiveTerms.gaussianBase_eq_outer_mul
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:52.715295+00:00
 -- url     : https://prove2.me/theorems/30197306-6e20-5891-9acc-9d1c43c32219

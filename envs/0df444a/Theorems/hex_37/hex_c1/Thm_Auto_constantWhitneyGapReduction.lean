@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c1.Thm_Auto_constantWhitneyGapReduction
 -- name    : Auto.constantWhitneyGapReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:22:57.087993+00:00
 -- url     : https://prove2.me/theorems/37c1ea98-5106-5f8d-9c2b-e3d98d82a14d

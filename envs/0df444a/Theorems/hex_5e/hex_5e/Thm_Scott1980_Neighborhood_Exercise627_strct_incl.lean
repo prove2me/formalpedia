@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5e.Thm_Scott1980_Neighborhood_Exercise627_strct_incl
 -- name    : Scott1980.Neighborhood.Exercise627.strct_incl
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:25:56.53641+00:00
 -- url     : https://prove2.me/theorems/5e5e1ea5-f371-5698-87b5-27f921336c47

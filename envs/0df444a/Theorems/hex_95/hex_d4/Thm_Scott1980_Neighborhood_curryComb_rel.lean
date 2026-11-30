@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d4.Thm_Scott1980_Neighborhood_curryComb_rel
 -- name    : Scott1980.Neighborhood.curryComb_rel
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:22:46.737798+00:00
 -- url     : https://prove2.me/theorems/95d443ee-c6a1-5c76-b8ff-a364ad4dffd4

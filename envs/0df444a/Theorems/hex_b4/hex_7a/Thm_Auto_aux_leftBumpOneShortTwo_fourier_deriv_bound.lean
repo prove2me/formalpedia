@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7a.Thm_Auto_aux_leftBumpOneShortTwo_fourier_deriv_bound
 -- name    : Auto.aux_leftBumpOneShortTwo_fourier_deriv_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:25.517633+00:00
 -- url     : https://prove2.me/theorems/b47a237b-4dc6-5e82-be2d-8ac75493616d

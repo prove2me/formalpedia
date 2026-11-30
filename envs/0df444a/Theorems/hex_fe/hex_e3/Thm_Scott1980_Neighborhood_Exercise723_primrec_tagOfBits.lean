@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e3.Thm_Scott1980_Neighborhood_Exercise723_primrec_tagOfBits
 -- name    : Scott1980.Neighborhood.Exercise723.primrec_tagOfBits
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:30:53.420144+00:00
 -- url     : https://prove2.me/theorems/fee37991-ab0a-5297-8056-984199e55d09

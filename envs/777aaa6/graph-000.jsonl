@@ -53959,3 +53959,4 @@
 {"parent": "zeta_ne_zero_of_strip_of_two_lt_abs_im", "child": "zeta_ne_zero_of_strip_of_two_lt_im", "via": ["solution"]}
 {"parent": "zeta_ne_zero_of_strip_of_two_lt_im", "child": "zeta_ne_zero_of_mem_strip_of_abs_im_le_five", "via": ["solution"]}
 {"parent": "zeta_ne_zero_of_strip_of_two_lt_im", "child": "zeta_ne_zero_of_strip_of_five_lt_im", "via": ["solution"]}
+{"parent": "TaoFivePrimes.rh_verified_slice_103_104", "child": "TaoFivePrimes.rh14to100_moments_enclosed", "via": ["solution"]}

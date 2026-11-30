@@ -1,0 +1,62 @@
+-- Prove2me | Definitions.hex_7a.hex_27.Def_ColomboGeneralK2
+-- name    : ColomboGeneralK2
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-30T01:50:17.853257+00:00
+-- url     : https://prove2.me/theorems/7a27efe4-2a41-4d9f-870f-6e34a916febb
+-- title:
+--   Colombo General K2
+-- statement:
+--   Definitions and structural lemmas for Colombo General K2, from hkjtsgmc79-boop (see pinned Apache-2.0 LICENSE and CITATION.cff)'s pinned Positivity of Odd Colombo Determinants via B-Spline Collocation and Pfaffian Identities development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/hkjtsgmc79-boop/colombo-odd-lean/blob/250ff20a0c2edae8f37e5733b439bf9128a877bd/ColomboGeneralK2.lean
+
+import Definitions.hex_6a.hex_ff.Def_ColomboGeneralK2_PfAgreement
+import Definitions.hex_d8.hex_42.Def_ColomboGeneralK2_MatrixAdapter
+import Definitions.hex_3d.hex_d1.Def_ColomboGeneralK2_P4Complement
+import Definitions.hex_60.hex_45.Def_ColomboGeneralK2_ComplementaryMinor
+import Definitions.hex_ba.hex_83.Def_ColomboGeneralK2_VandermondeKernel
+import Definitions.hex_ba.hex_a9.Def_ColomboGeneralK2_ColomboP4
+import Definitions.hex_fb.hex_82.Def_ColomboGeneralK2_OddDeBruijnFinite
+import Definitions.hex_a3.hex_58.Def_ColomboGeneralK2_OddDeBruijnSignatures
+import Definitions.hex_92.hex_d8.Def_ColomboGeneralK2_OddDeBruijnShuffle
+import Definitions.hex_9b.hex_c9.Def_ColomboGeneralK2_OddDeBruijnAnalyticTargets
+import Definitions.hex_3a.hex_03.Def_ColomboGeneralK2_OddMVP1Signatures
+import Definitions.hex_5d.hex_89.Def_ColomboGeneralK2_OddBetaIntegral
+import Definitions.hex_62.hex_ea.Def_ColomboGeneralK2_OddDeBruijnIntegral
+import Definitions.hex_fa.hex_5d.Def_ColomboGeneralK2_OddOrderedChamber
+import Definitions.hex_ae.hex_f7.Def_ColomboGeneralK2_OddBetaDeBruijn
+import Definitions.hex_af.hex_a8.Def_ColomboGeneralK2_OddPairedSplitLimit
+import Definitions.hex_71.hex_20.Def_ColomboGeneralK2_OddSeparatedPowers
+import Definitions.hex_93.hex_3f.Def_ColomboGeneralK2_OddCentralSimplex
+import Definitions.hex_0c.hex_78.Def_ColomboGeneralK2_OddCentralStrictness
+import Definitions.hex_f6.hex_e6.Def_ColomboGeneralK2_OddPfaffianSquare
+import Definitions.hex_27.hex_e4.Def_ColomboGeneralK2_OddMVP1Endgame
+import Definitions.hex_66.hex_77.Def_ColomboGeneralK2_OddStaircaseSupport
+import Definitions.hex_13.hex_a8.Def_ColomboGeneralK2_OddDesnanotJacobi
+import Definitions.hex_39.hex_df.Def_ColomboGeneralK2_OddCriticalSplitBridge
+import Definitions.hex_f0.hex_4d.Def_ColomboGeneralK2_OddTwoFanData
+import Definitions.hex_be.hex_33.Def_ColomboGeneralK2_OddTwoFanWindows
+import Definitions.hex_42.hex_88.Def_ColomboGeneralK2_OddTwoFanWidthOne
+import Definitions.hex_e8.hex_49.Def_ColomboGeneralK2_OddPlucker
+import Definitions.hex_88.hex_7a.Def_ColomboGeneralK2_OddTwoFanWindowDJ
+import Definitions.hex_b9.hex_e3.Def_ColomboGeneralK2_OddSlidingRootBasis
+import Definitions.hex_dd.hex_c2.Def_ColomboGeneralK2_OddTwoFanKnotOrder
+import Definitions.hex_ad.hex_17.Def_ColomboGeneralK2_OddTwoFanCondensationSupport
+import Definitions.hex_4d.hex_0f.Def_ColomboGeneralK2_OddStaircasePromotion
+import Definitions.hex_4f.hex_eb.Def_ColomboGeneralK2_OddTwoFanSmallSeam
+import Definitions.hex_6e.hex_fe.Def_ColomboGeneralK2_OddOneFanMinors
+import Definitions.hex_ae.hex_95.Def_ColomboGeneralK2_OddTwoFanLargeSeam
+import Definitions.hex_f8.hex_4e.Def_ColomboGeneralK2_OddTwoFanTN
+import Definitions.hex_c0.hex_b7.Def_ColomboGeneralK2_OddFiniteBSpline
+import Definitions.hex_be.hex_0d.Def_ColomboGeneralK2_OddBSplineRefinement
+import Definitions.hex_65.hex_7f.Def_ColomboGeneralK2_OddBSplineCollocation
+import Definitions.hex_a8.hex_fe.Def_ColomboGeneralK2_OddMarsdenFactorization
+import Definitions.hex_01.hex_d3.Def_ColomboGeneralK2_OddCriticalTieFree
+import Definitions.hex_7d.hex_3f.Def_ColomboGeneralK2_OddCriticalSplit
+import Definitions.hex_44.hex_9a.Def_ColomboGeneralK2_OddDegreeZeroBoundary
+import Definitions.hex_40.hex_d9.Def_ColomboGeneralK2_OddVolterra
+import Definitions.hex_f1.hex_6f.Def_ColomboGeneralK2_OddMainTheorem
+set_option autoImplicit true
+
+

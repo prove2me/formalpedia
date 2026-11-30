@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_79.Thm_Auto_aux_leftBumpOneShortTwo_fourier_deriv_contDiff
 -- name    : Auto.aux_leftBumpOneShortTwo_fourier_deriv_contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:31.142491+00:00
 -- url     : https://prove2.me/theorems/97791f8f-e4ca-5861-a8f3-e6d2471ac5a6

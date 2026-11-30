@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1d.Thm_Auto_diagonalBand_implies_vanishingDiagonal
 -- name    : Auto.diagonalBand_implies_vanishingDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:10.59146+00:00
 -- url     : https://prove2.me/theorems/761d1475-1c81-5999-8f4f-1456c27e7c42

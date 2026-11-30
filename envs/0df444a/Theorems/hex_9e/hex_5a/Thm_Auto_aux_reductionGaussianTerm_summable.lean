@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_5a.Thm_Auto_aux_reductionGaussianTerm_summable
 -- name    : Auto.aux_reductionGaussianTerm_summable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:05.24813+00:00
 -- url     : https://prove2.me/theorems/9e5a9650-f920-578b-b732-46a61e1a3b2d

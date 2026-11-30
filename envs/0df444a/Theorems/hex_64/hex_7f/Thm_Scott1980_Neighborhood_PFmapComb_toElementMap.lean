@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7f.Thm_Scott1980_Neighborhood_PFmapComb_toElementMap
 -- name    : Scott1980.Neighborhood.PFmapComb_toElementMap
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:26:30.182145+00:00
 -- url     : https://prove2.me/theorems/647f2d2d-4e79-4b72-b950-1a700046b9ab

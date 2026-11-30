@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_fa.Thm_Auto_quarterHeightTsum
 -- name    : Auto.quarterHeightTsum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:38.519266+00:00
 -- url     : https://prove2.me/theorems/20fada52-7970-494f-b576-503da521cbac

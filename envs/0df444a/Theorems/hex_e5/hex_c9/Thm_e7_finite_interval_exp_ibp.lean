@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c9.Thm_e7_finite_interval_exp_ibp
 -- name    : e7_finite_interval_exp_ibp
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:54:21.36271+00:00
 -- url     : https://prove2.me/theorems/e5c9f7b2-f0d4-4bb9-a356-2c52ccb54348

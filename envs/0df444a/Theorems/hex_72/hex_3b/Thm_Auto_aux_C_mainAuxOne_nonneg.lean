@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3b.Thm_Auto_aux_C_mainAuxOne_nonneg
 -- name    : Auto.aux_C_mainAuxOne_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:27:18.815945+00:00
 -- url     : https://prove2.me/theorems/723beb41-7de5-5c63-8f1e-71a423657328

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_00.Thm_Formalism_BasicNotions_D7_T_ne_two
 -- name    : Formalism.BasicNotions.D7.T_ne_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:30:24.458067+00:00
 -- url     : https://prove2.me/theorems/d500545d-014e-5046-a164-2882c00f2134

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_7e.Thm_Auto_aux_reduction_hzero_sum_integrable
 -- name    : Auto.aux_reduction_hzero_sum_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:49:58.100142+00:00
 -- url     : https://prove2.me/theorems/487e3a17-37dc-5247-9cd6-e2dfe1087d83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_01.Thm_Scott1980_Neighborhood_ComputableBisection_posIdxFromBisection_congr
 -- name    : Scott1980.Neighborhood.ComputableBisection.posIdxFromBisection_congr
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:17:56.899636+00:00
 -- url     : https://prove2.me/theorems/1d01678a-4810-578a-a8ac-0f7a0c63e02f

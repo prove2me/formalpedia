@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b4.Thm_Auto_aux_inductPositiveTerms_sumGaussianBase_eq
 -- name    : Auto.aux_inductPositiveTerms.sumGaussianBase_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:20.640152+00:00
 -- url     : https://prove2.me/theorems/54b4852a-6453-4144-84e6-c21d337748b7

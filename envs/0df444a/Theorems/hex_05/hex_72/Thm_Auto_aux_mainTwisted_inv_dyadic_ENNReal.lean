@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_72.Thm_Auto_aux_mainTwisted_inv_dyadic_ENNReal
 -- name    : Auto.aux_mainTwisted_inv_dyadic_ENNReal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:58.606753+00:00
 -- url     : https://prove2.me/theorems/05722760-9c38-595d-a474-ddca2372140d

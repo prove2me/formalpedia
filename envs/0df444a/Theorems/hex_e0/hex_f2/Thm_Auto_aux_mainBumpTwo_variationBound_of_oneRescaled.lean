@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f2.Thm_Auto_aux_mainBumpTwo_variationBound_of_oneRescaled
 -- name    : Auto.aux_mainBumpTwo_variationBound_of_oneRescaled
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:36:25.074976+00:00
 -- url     : https://prove2.me/theorems/e0f25821-5588-5ad7-b2bd-d8bd6811e17c

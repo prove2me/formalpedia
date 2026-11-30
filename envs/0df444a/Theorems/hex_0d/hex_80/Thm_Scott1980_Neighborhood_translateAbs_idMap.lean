@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_80.Thm_Scott1980_Neighborhood_translateAbs_idMap
 -- name    : Scott1980.Neighborhood.translateAbs_idMap
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:19:31.076412+00:00
 -- url     : https://prove2.me/theorems/0d809930-be25-42e9-94e8-c116899aed4a

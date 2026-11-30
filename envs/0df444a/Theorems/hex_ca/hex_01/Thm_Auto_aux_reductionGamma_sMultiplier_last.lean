@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_01.Thm_Auto_aux_reductionGamma_sMultiplier_last
 -- name    : Auto.aux_reductionGamma_sMultiplier_last
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:24.018122+00:00
 -- url     : https://prove2.me/theorems/ca01f579-962e-5c28-aeb1-64d824f82e5d

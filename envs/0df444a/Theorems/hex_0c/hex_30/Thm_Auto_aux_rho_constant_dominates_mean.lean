@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_30.Thm_Auto_aux_rho_constant_dominates_mean
 -- name    : Auto.aux_rho_constant_dominates_mean
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:44:01.968131+00:00
 -- url     : https://prove2.me/theorems/0c304ada-5474-57b7-aede-5ab87afa12de

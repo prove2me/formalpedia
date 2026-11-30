@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e5.Thm_Auto_realConvolution_fourScaleRho_sigmaSq_eq_band
 -- name    : Auto.realConvolution_fourScaleRho_sigmaSq_eq_band
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:38.829131+00:00
 -- url     : https://prove2.me/theorems/17e5a528-aa26-57cb-85fb-77fbe72b0b9b

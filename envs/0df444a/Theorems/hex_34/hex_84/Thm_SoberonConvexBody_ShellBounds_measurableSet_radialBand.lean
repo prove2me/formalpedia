@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_84.Thm_SoberonConvexBody_ShellBounds_measurableSet_radialBand
 -- name    : SoberonConvexBody.ShellBounds.measurableSet_radialBand
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:57.679704+00:00
 -- url     : https://prove2.me/theorems/3484ed39-73bb-54e5-a8f3-545658ab05d3

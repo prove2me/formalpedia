@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_71.Thm_Scott1980_Neighborhood_isFinitaryProjection_sub
 -- name    : Scott1980.Neighborhood.isFinitaryProjection_sub
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:38:37.517254+00:00
 -- url     : https://prove2.me/theorems/e671af81-2d34-5ce6-84c5-004d809b6199

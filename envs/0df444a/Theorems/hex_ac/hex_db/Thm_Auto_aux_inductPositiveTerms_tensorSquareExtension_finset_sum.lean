@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_db.Thm_Auto_aux_inductPositiveTerms_tensorSquareExtension_finset_sum
 -- name    : Auto.aux_inductPositiveTerms.tensorSquareExtension_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:42:19.844256+00:00
 -- url     : https://prove2.me/theorems/acdb40b1-77dd-4368-9a1e-fbb5f7445755

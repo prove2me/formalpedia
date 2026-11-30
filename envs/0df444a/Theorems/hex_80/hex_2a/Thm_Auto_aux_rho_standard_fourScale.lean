@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2a.Thm_Auto_aux_rho_standard_fourScale
 -- name    : Auto.aux_rho_standard_fourScale
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:55.419469+00:00
 -- url     : https://prove2.me/theorems/802a6f1d-fc20-5813-b9e8-f9369905cd2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7d.Thm_Auto_aux_reduction_occurrence_one_pointwise
 -- name    : Auto.aux_reduction_occurrence_one_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:46:59.986248+00:00
 -- url     : https://prove2.me/theorems/887d255a-df01-5f99-8131-7fddbbb564b6

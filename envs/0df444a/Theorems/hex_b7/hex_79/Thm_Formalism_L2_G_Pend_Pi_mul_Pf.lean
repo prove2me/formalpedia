@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_79.Thm_Formalism_L2_G_Pend_Pi_mul_Pf
 -- name    : Formalism.L2.G.Pend.Pi_mul_Pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:16:53.128071+00:00
 -- url     : https://prove2.me/theorems/b7797104-d4c1-543e-9ff8-0c0dc030c313

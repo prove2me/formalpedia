@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_69.Thm_Scott1980_Neighborhood_papplyEval_step_witness
 -- name    : Scott1980.Neighborhood.papplyEval_step_witness
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:26:30.180495+00:00
 -- url     : https://prove2.me/theorems/5e6979f2-366c-5760-8aae-15b7d78fc283

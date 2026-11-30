@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7c.Thm_Auto_aux_largeScaleSmoothing_tendsto_zero
 -- name    : Auto.aux_largeScaleSmoothing_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:53.780159+00:00
 -- url     : https://prove2.me/theorems/ac7c5c50-1af6-5ad5-9187-053919884bbe

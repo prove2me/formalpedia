@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_16.Thm_Auto_aux_inductPositiveTerms_memKernelSequence_const_mul_nonneg
 -- name    : Auto.aux_inductPositiveTerms.memKernelSequence_const_mul_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:20.890265+00:00
 -- url     : https://prove2.me/theorems/1f16c615-432e-50cf-a7b9-af65ad651213

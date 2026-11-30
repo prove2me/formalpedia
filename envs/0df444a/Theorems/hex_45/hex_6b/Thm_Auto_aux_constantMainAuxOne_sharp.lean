@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6b.Thm_Auto_aux_constantMainAuxOne_sharp
 -- name    : Auto.aux_constantMainAuxOne_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:26:14.265169+00:00
 -- url     : https://prove2.me/theorems/456b0674-58bd-4051-be0a-968c3a17c99e

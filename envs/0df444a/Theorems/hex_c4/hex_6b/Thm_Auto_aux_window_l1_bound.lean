@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6b.Thm_Auto_aux_window_l1_bound
 -- name    : Auto.aux_window_l1_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:33.093433+00:00
 -- url     : https://prove2.me/theorems/c46b7ba0-aa42-5778-87dc-df0e507695fe

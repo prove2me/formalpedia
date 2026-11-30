@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_70.Thm_Scott1980_Neighborhood_theorem_8_8_c
 -- name    : Scott1980.Neighborhood.theorem_8_8_c
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:15:06.580477+00:00
 -- url     : https://prove2.me/theorems/ec70fc7d-0a04-4a15-a1ae-71b0f503d298

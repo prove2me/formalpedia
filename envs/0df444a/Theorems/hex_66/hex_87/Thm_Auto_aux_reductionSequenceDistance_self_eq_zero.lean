@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_87.Thm_Auto_aux_reductionSequenceDistance_self_eq_zero
 -- name    : Auto.aux_reductionSequenceDistance_self_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:07.358621+00:00
 -- url     : https://prove2.me/theorems/66878370-7303-53aa-bbea-95593fcde84d

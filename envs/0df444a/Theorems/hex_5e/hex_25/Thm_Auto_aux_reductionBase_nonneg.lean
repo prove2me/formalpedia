@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_25.Thm_Auto_aux_reductionBase_nonneg
 -- name    : Auto.aux_reductionBase_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:59.021264+00:00
 -- url     : https://prove2.me/theorems/5e25a289-e2fa-5c95-8c1c-bf1f4784cc97

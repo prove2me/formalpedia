@@ -96315,11 +96315,11 @@
 {"parent": "EulerianLE.lemma_32", "child": "EulerianLE_VNode", "via": ["statement"]}
 {"parent": "EulerianLE.lemma_36", "child": "EulerianLE_relayTrail", "via": ["statement"]}
 {"parent": "EulerianLE.lemma_37", "child": "EulerianLE_program1", "via": ["statement"]}
-{"parent": "EulerianLE.lemma_4", "child": "EulerianLE_SameCircuit", "via": ["statement"]}
+{"parent": "EulerianLE.lemma_4", "child": "EulerianLE_SameCircuit", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.lemma_6", "child": "EulerianLE_IsComposable", "via": ["statement"]}
 {"parent": "EulerianLE.lemma_7", "child": "EulerianLE_IsComposable", "via": ["statement"]}
 {"parent": "EulerianLE.theorem_1", "child": "EulerianLE_IsLeaderElectionFor", "via": ["statement"]}
-{"parent": "EulerianLE.theorem_12", "child": "EulerianLE_ValidConfig", "via": ["statement"]}
+{"parent": "EulerianLE.theorem_12", "child": "EulerianLE_ValidConfig", "via": ["solution", "statement"]}
 {"parent": "EulerianLE.theorem_8", "child": "EulerianLE_IsComposable", "via": ["statement"]}
 {"parent": "EulerianLE.theorem_8", "child": "EulerianLE_LReach", "via": ["statement"]}
 {"parent": "EulerianLE_Code", "child": "EulerianLE_NodeProg", "via": ["statement"]}

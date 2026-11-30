@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d2.Thm_WlocSk_NB_test_vector_mem_schwartz_bruhat
 -- name    : WlocSk.NB.test_vector_mem_schwartz_bruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T15:01:44.395901+00:00
 -- url     : https://prove2.me/theorems/92d249e5-15a0-5b3a-a13e-d408ce4db511

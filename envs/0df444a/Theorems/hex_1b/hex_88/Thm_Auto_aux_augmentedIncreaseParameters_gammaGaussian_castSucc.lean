@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_88.Thm_Auto_aux_augmentedIncreaseParameters_gammaGaussian_castSucc
 -- name    : Auto.aux_augmentedIncreaseParameters_gammaGaussian_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:50.883377+00:00
 -- url     : https://prove2.me/theorems/1b88ee88-b484-5e60-ae17-1646c4d6bfe0

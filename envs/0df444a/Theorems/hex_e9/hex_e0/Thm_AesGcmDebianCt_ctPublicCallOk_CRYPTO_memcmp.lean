@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e0.Thm_AesGcmDebianCt_ctPublicCallOk_CRYPTO_memcmp
 -- name    : AesGcmDebianCt.ctPublicCallOk_CRYPTO_memcmp
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-29T23:38:18.886323+00:00
 -- url     : https://prove2.me/theorems/e9e034e8-63a3-4d79-8a10-a8fba0234c9f

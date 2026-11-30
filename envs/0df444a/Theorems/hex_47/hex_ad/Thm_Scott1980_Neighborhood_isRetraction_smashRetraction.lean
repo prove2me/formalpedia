@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ad.Thm_Scott1980_Neighborhood_isRetraction_smashRetraction
 -- name    : Scott1980.Neighborhood.isRetraction_smashRetraction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:39:41.492286+00:00
 -- url     : https://prove2.me/theorems/47ad0315-a028-59c6-be76-3d15922695d4

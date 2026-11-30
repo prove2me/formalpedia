@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2f.Thm_Auto_aux_mainTwisted_high_dyadic_ENNReal_product
 -- name    : Auto.aux_mainTwisted_high_dyadic_ENNReal_product
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:56.24587+00:00
 -- url     : https://prove2.me/theorems/2a2f61eb-cd87-530f-896b-2b14cf0ad3d6

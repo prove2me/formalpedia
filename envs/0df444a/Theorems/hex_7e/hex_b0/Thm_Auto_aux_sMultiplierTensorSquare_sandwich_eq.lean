@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b0.Thm_Auto_aux_sMultiplierTensorSquare_sandwich_eq
 -- name    : Auto.aux_sMultiplierTensorSquare_sandwich_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:01.794133+00:00
 -- url     : https://prove2.me/theorems/7eb0e7ce-8dec-45c2-b4c4-b7e0e6513458

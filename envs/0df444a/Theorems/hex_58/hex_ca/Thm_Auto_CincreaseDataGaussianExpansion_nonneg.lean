@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ca.Thm_Auto_CincreaseDataGaussianExpansion_nonneg
 -- name    : Auto.CincreaseDataGaussianExpansion_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:44.810328+00:00
 -- url     : https://prove2.me/theorems/58cada63-048a-4f5e-9c6e-638d7b26b903

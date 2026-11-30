@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_77.Thm_Auto_aux_betterInduction_base_zero_bound
 -- name    : Auto.aux_betterInduction.base_zero_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:31.239133+00:00
 -- url     : https://prove2.me/theorems/fc771f71-4e27-5cc0-9cea-0f3c837a9b98

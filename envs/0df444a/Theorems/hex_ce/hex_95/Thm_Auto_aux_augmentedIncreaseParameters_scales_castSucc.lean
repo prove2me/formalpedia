@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_95.Thm_Auto_aux_augmentedIncreaseParameters_scales_castSucc
 -- name    : Auto.aux_augmentedIncreaseParameters_scales_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:08.578347+00:00
 -- url     : https://prove2.me/theorems/ce95a2a6-c81b-4ac8-96a7-eaa88333acac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_83.Thm_WlocSk_NB_uh_mk
 -- name    : WlocSk.NB.uh_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:24:37.117116+00:00
 -- url     : https://prove2.me/theorems/ee83a8ce-3da4-5ea7-a130-fc17b3c5b73b

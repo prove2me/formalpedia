@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_80.Thm_Scott1980_Neighborhood_Proposition77_proj1_isComputable
 -- name    : Scott1980.Neighborhood.Proposition77.proj1_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:23:03.449443+00:00
 -- url     : https://prove2.me/theorems/a1803d85-db57-5537-8150-087d6cd7cb6e

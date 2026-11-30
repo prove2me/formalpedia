@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_77.Thm_Auto_card_tailOf
 -- name    : Auto.card_tailOf
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:14.631131+00:00
 -- url     : https://prove2.me/theorems/f777ba8f-962e-4a3a-bbe0-5badda823ef3

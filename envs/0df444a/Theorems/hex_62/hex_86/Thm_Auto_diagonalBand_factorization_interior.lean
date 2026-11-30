@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_86.Thm_Auto_diagonalBand_factorization_interior
 -- name    : Auto.diagonalBand_factorization_interior
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:45.78724+00:00
 -- url     : https://prove2.me/theorems/62865007-803a-5d27-926e-c4ca02946801

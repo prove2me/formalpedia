@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_62.Thm_Formalism_L2_G_Pend_vB_vJ
 -- name    : Formalism.L2.G.Pend.vB_vJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:17:46.392147+00:00
 -- url     : https://prove2.me/theorems/82620c3a-f660-5e1d-a0b0-2fa29693e823

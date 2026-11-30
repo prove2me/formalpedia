@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_28.Thm_Auto_aux_betterInduction_A_eq
 -- name    : Auto.aux_betterInduction.A_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:29:57.143936+00:00
 -- url     : https://prove2.me/theorems/082893df-183e-574a-a9d4-b5309a3498ef

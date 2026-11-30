@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f4.Thm_Scott1980_Neighborhood_isFinitaryProjection_aSharp
 -- name    : Scott1980.Neighborhood.isFinitaryProjection_aSharp
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:13:49.355781+00:00
 -- url     : https://prove2.me/theorems/60f4a3e3-fba2-4030-a601-f92a85fd71a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4b.Thm_Auto_aux_augmentedLast_sandwich_eq_explicit_tensorSquareExtension
 -- name    : Auto.aux_augmentedLast_sandwich_eq_explicit_tensorSquareExtension
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:58.923316+00:00
 -- url     : https://prove2.me/theorems/f94bac23-87c3-5732-a4de-0e5e695de990

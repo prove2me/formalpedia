@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9b.Thm_Auto_aux_mainAuxOne_scaledWindowSchwartz_fourier
 -- name    : Auto.aux_mainAuxOne_scaledWindowSchwartz_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:20.447502+00:00
 -- url     : https://prove2.me/theorems/d39b2d80-957c-4801-ab26-6cbee42620eb

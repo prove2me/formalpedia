@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_74.Thm_Formalism_BasicNotions_D7_T_ne_d
 -- name    : Formalism.BasicNotions.D7.T_ne_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:24:55.991939+00:00
 -- url     : https://prove2.me/theorems/6b7428f7-4d88-5ec2-835c-6d02632976c3

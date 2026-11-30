@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d2.Thm_SoberonConvexBody_BallReflection_pair_integral_negate_right
 -- name    : SoberonConvexBody.BallReflection.pair_integral_negate_right
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:52.636609+00:00
 -- url     : https://prove2.me/theorems/63d2023b-4089-5392-a749-c85c5d0ed850

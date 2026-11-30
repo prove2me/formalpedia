@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_65.Thm_Scott1980_Neighborhood_Exercise724_L_isEffectivelyGiven
 -- name    : Scott1980.Neighborhood.Exercise724.L_isEffectivelyGiven
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:35:47.446605+00:00
 -- url     : https://prove2.me/theorems/2d65851e-ec06-5537-8768-07fdc57939a1

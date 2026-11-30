@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f5.Thm_Auto_aux_reductionGaussianExpansion_finite_integrable
 -- name    : Auto.aux_reductionGaussianExpansion_finite_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:19.706909+00:00
 -- url     : https://prove2.me/theorems/e0f50ba4-29df-5917-ad67-a2d9741dc27d

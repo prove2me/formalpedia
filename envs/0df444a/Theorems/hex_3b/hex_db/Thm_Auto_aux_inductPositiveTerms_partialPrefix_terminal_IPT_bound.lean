@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_db.Thm_Auto_aux_inductPositiveTerms_partialPrefix_terminal_IPT_bound
 -- name    : Auto.aux_inductPositiveTerms.partialPrefix_terminal_IPT_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:56.700132+00:00
 -- url     : https://prove2.me/theorems/3bdb4f66-38f0-507d-987e-a449db066550

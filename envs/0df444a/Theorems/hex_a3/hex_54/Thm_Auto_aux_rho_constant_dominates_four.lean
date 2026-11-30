@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_54.Thm_Auto_aux_rho_constant_dominates_four
 -- name    : Auto.aux_rho_constant_dominates_four
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:44:14.353135+00:00
 -- url     : https://prove2.me/theorems/a3544325-c72f-501c-9324-fe81a0d58fa8

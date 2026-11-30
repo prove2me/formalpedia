@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f5.Thm_WlocSk_NB_cF_cA
 -- name    : WlocSk.NB.cF_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:28:14.744064+00:00
 -- url     : https://prove2.me/theorems/89f53953-47e2-5499-874b-741793810c1d

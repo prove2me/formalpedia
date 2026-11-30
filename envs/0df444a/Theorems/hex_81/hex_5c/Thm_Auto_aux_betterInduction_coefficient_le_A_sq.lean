@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_5c.Thm_Auto_aux_betterInduction_coefficient_le_A_sq
 -- name    : Auto.aux_betterInduction.coefficient_le_A_sq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:44.181588+00:00
 -- url     : https://prove2.me/theorems/815c4533-2fc8-4e80-bbdb-de688f33d031

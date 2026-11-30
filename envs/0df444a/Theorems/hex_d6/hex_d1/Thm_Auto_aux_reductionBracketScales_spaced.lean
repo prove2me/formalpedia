@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d1.Thm_Auto_aux_reductionBracketScales_spaced
 -- name    : Auto.aux_reductionBracketScales_spaced
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:31:16.490533+00:00
 -- url     : https://prove2.me/theorems/d6d11c8f-cba3-5c07-8360-d6f7dd4d560c

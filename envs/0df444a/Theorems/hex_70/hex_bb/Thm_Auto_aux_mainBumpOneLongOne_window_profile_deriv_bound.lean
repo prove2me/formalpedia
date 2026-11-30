@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_bb.Thm_Auto_aux_mainBumpOneLongOne_window_profile_deriv_bound
 -- name    : Auto.aux_mainBumpOneLongOne_window_profile_deriv_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:35:00.715475+00:00
 -- url     : https://prove2.me/theorems/70bb8bee-8cbd-504e-af11-66f36fcabc22

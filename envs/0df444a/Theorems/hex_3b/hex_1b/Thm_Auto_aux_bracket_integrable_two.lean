@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1b.Thm_Auto_aux_bracket_integrable_two
 -- name    : Auto.aux_bracket_integrable_two
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:55.327169+00:00
 -- url     : https://prove2.me/theorems/3b1b472a-211c-445c-90b6-817e4a3a3abf

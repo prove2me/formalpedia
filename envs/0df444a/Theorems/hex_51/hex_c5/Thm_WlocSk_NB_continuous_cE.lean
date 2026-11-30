@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c5.Thm_WlocSk_NB_continuous_cE
 -- name    : WlocSk.NB.continuous_cE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:14:54.776447+00:00
 -- url     : https://prove2.me/theorems/51c56584-f261-5e05-8289-95e578b6d739

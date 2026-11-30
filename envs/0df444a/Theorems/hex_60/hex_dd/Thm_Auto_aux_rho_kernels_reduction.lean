@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_dd.Thm_Auto_aux_rho_kernels_reduction
 -- name    : Auto.aux_rho_kernels_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:44:17.575139+00:00
 -- url     : https://prove2.me/theorems/60dd3dbf-dfef-5ea0-8efb-d1283413091c

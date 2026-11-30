@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_6b.Thm_HlawkaSchatten_DiagonalCutoff4_activation_min_six_tilt_p020
 -- name    : HlawkaSchatten.DiagonalCutoff4.activation_min_six_tilt_p020
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-11-29T23:56:04.169498+00:00
 -- url     : https://prove2.me/theorems/586b0aa0-5099-5a13-84fe-9c160ac5380f

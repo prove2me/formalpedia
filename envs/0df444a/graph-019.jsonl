@@ -97554,11 +97554,11 @@
 {"parent": "LefebvreVariations.chebyshev_extremal_degree_one", "child": "RobustFcstAgg_IsIvlMinimizer", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.chebyshev_extremal_degree_one", "child": "RobustFcstAgg_chebHat", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.chebyshev_extremal_degree_one", "child": "RobustFcstAgg_ivlSet", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.chebyshev_extremal_degree_two", "child": "RobustFcstAgg_IsIvlMinimizer", "via": ["statement"]}
-{"parent": "LefebvreVariations.chebyshev_extremal_degree_two", "child": "RobustFcstAgg_chebHat", "via": ["statement"]}
-{"parent": "LefebvreVariations.chebyshev_extremal_degree_two", "child": "RobustFcstAgg_ivlSet", "via": ["statement"]}
+{"parent": "LefebvreVariations.chebyshev_extremal_degree_two", "child": "RobustFcstAgg_IsIvlMinimizer", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.chebyshev_extremal_degree_two", "child": "RobustFcstAgg_chebHat", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.chebyshev_extremal_degree_two", "child": "RobustFcstAgg_ivlSet", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.crc_leave_one_out_two_calibration", "child": "ConformalRiskControl_Basic", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.crc_quantile_leave_one_out_two_calibration", "child": "ConformalRiskControl_Basic", "via": ["statement"]}
+{"parent": "LefebvreVariations.crc_quantile_leave_one_out_two_calibration", "child": "ConformalRiskControl_Basic", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.dim4_common_facet_eight_facets", "child": "Hirsch_model", "via": ["statement"]}
 {"parent": "LefebvreVariations.dim4_common_facet_eight_facets", "child": "Hirsch_walk", "via": ["statement"]}
 {"parent": "LefebvreVariations.dim4_common_facet_eight_facets", "child": "SantosHirsch_Counter_Setting", "via": ["statement"]}

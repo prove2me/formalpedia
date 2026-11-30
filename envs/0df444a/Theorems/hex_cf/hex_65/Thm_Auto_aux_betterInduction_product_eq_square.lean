@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_65.Thm_Auto_aux_betterInduction_product_eq_square
 -- name    : Auto.aux_betterInduction.product_eq_square
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:33.884137+00:00
 -- url     : https://prove2.me/theorems/cf654c27-952e-41dd-9206-498cf476e8d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c7.Thm_Auto_aux_reductionGaussianTerm_memW0
 -- name    : Auto.aux_reductionGaussianTerm_memW0
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:32:22.205149+00:00
 -- url     : https://prove2.me/theorems/94c7c0a5-770e-5b3d-8383-0b02a55d91bc

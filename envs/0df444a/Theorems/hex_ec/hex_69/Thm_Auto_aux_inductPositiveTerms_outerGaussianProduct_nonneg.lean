@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_69.Thm_Auto_aux_inductPositiveTerms_outerGaussianProduct_nonneg
 -- name    : Auto.aux_inductPositiveTerms.outerGaussianProduct_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:42:44.160139+00:00
 -- url     : https://prove2.me/theorems/ec697466-b39e-44d9-ba69-a8de8ba2e74c

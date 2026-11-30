@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d8.Thm_Auto_aux_reduction_bracket_product_integrable
 -- name    : Auto.aux_reduction_bracket_product_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:45:13.292958+00:00
 -- url     : https://prove2.me/theorems/a6d8cea8-13d6-5c25-a1f9-bf138eb142d7

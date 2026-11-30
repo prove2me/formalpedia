@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_9e.Thm_Auto_aux_reduction_W_one_kernel_coordinates
 -- name    : Auto.aux_reduction_W_one_kernel_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:48:45.515988+00:00
 -- url     : https://prove2.me/theorems/fd9ee19d-0a22-583e-a04f-9c4537ceacd6

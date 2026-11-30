@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e3.Thm_GlobalTheory_FinTranslate_symplOH_smul_right
 -- name    : GlobalTheory.FinTranslate.symplOH_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:56:35.256709+00:00
 -- url     : https://prove2.me/theorems/c9e3b0f2-5f7d-4e98-9d01-2d732c922d22

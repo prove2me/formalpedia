@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d6.Thm_Scott1980_Neighborhood_atomPairG_splitChoice_eq
 -- name    : Scott1980.Neighborhood.atomPairG_splitChoice_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:15:30.445078+00:00
 -- url     : https://prove2.me/theorems/e7d63837-8182-5e8e-8c62-14a77d09c012

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b1.Thm_Auto_aux_leftBumpOneShort_prism_scaleK_eq_tensor
 -- name    : Auto.aux_leftBumpOneShort_prism_scaleK_eq_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:36:59.292138+00:00
 -- url     : https://prove2.me/theorems/48b1c37d-b7d1-51b3-97e4-b72edaaea313

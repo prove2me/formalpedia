@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2e.Thm_Scott1980_Neighborhood_example84a
 -- name    : Scott1980.Neighborhood.example84a
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:39:26.073283+00:00
 -- url     : https://prove2.me/theorems/122e7be4-4c5b-51a6-83bc-27f7fa960cb9

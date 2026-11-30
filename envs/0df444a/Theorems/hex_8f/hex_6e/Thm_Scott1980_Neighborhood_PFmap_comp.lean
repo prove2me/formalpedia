@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6e.Thm_Scott1980_Neighborhood_PFmap_comp
 -- name    : Scott1980.Neighborhood.PFmap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:25:38.434016+00:00
 -- url     : https://prove2.me/theorems/8f6e5379-113d-59c5-87c1-628b3b0fa240

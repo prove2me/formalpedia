@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ef.Thm_Auto_increaseDataBracketDomination
 -- name    : Auto.increaseDataBracketDomination
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:36.866951+00:00
 -- url     : https://prove2.me/theorems/77ef129c-73d0-5f57-87ce-59f85a63a6dc

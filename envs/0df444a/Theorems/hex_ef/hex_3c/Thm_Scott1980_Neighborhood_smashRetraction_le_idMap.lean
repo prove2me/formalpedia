@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_3c.Thm_Scott1980_Neighborhood_smashRetraction_le_idMap
 -- name    : Scott1980.Neighborhood.smashRetraction_le_idMap
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:39:51.007639+00:00
 -- url     : https://prove2.me/theorems/ef3c68bf-26cd-5874-8353-9e977df0763d

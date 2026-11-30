@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_62.Thm_Scott1980_Neighborhood_Exercise718_iterSys_isomorphic_iterIter
 -- name    : Scott1980.Neighborhood.Exercise718.iterSys_isomorphic_iterIter
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:25:07.248753+00:00
 -- url     : https://prove2.me/theorems/0f62173d-bb1b-5223-aff1-0f91a0edeb63

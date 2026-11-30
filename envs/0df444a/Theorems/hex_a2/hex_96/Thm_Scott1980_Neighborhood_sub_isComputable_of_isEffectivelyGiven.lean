@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_96.Thm_Scott1980_Neighborhood_sub_isComputable_of_isEffectivelyGiven
 -- name    : Scott1980.Neighborhood.sub_isComputable_of_isEffectivelyGiven
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:37:35.077645+00:00
 -- url     : https://prove2.me/theorems/a296d729-97d8-584b-9be0-6f41491ab597

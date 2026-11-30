@@ -36706,10 +36706,10 @@
 {"parent": "ConvexRMDP.Supplement.lemma_6_1", "child": "ConvexRMDP_Supplement_Assumption61", "via": ["statement"]}
 {"parent": "ConvexRMDP.Supplement.lemma_6_1", "child": "ConvexRMDP_Supplement_SRMDP_tOp", "via": ["statement"]}
 {"parent": "ConvexRMDP.Supplement.lemma_6_1", "child": "ConvexRMDP_Supplement_conj", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.proposition_4_1_item_2", "child": "ConvexRMDP_RMDP_regOp", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.proposition_4_1_item_2", "child": "ConvexRMDP_Supplement_robustOp", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.proposition_4_1_item_3", "child": "ConvexRMDP_RMDP_regOp", "via": ["statement"]}
-{"parent": "ConvexRMDP.Supplement.proposition_4_1_item_3", "child": "ConvexRMDP_Supplement_robustOp", "via": ["statement"]}
+{"parent": "ConvexRMDP.Supplement.proposition_4_1_item_2", "child": "ConvexRMDP_RMDP_regOp", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.proposition_4_1_item_2", "child": "ConvexRMDP_Supplement_robustOp", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.proposition_4_1_item_3", "child": "ConvexRMDP_RMDP_regOp", "via": ["solution", "statement"]}
+{"parent": "ConvexRMDP.Supplement.proposition_4_1_item_3", "child": "ConvexRMDP_Supplement_robustOp", "via": ["solution", "statement"]}
 {"parent": "ConvexRMDP.Supplement.proposition_5_1", "child": "ConvexRMDP_Supplement_Assumption51", "via": ["statement"]}
 {"parent": "ConvexRMDP.Supplement.proposition_5_1", "child": "ConvexRMDP_Supplement_Kexp", "via": ["statement"]}
 {"parent": "ConvexRMDP.Supplement.proposition_5_1", "child": "ConvexRMDP_Supplement_geoMean", "via": ["statement"]}

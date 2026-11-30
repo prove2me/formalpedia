@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a8.Thm_Auto_aux_betterInduction_sqrt_c_better
 -- name    : Auto.aux_betterInduction.sqrt_c_better
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:21.826579+00:00
 -- url     : https://prove2.me/theorems/ffa82cc9-c612-50c0-b2bd-ceefc6ee2ff7

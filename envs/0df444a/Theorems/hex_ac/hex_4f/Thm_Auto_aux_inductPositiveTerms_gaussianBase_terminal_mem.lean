@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4f.Thm_Auto_aux_inductPositiveTerms_gaussianBase_terminal_mem
 -- name    : Auto.aux_inductPositiveTerms.gaussianBase_terminal_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:24.045128+00:00
 -- url     : https://prove2.me/theorems/ac4fc4b1-2c0f-5b2c-8e63-a51044089235

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e7.Thm_Auto_fourierReal_standardBumpRescale_sub_integrable
 -- name    : Auto.fourierReal_standardBumpRescale_sub_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:33:15.970258+00:00
 -- url     : https://prove2.me/theorems/78e7a645-af74-4527-a9b0-86d19f17473e

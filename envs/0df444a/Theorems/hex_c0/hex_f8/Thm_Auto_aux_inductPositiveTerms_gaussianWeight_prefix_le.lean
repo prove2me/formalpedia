@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f8.Thm_Auto_aux_inductPositiveTerms_gaussianWeight_prefix_le
 -- name    : Auto.aux_inductPositiveTerms.gaussianWeight_prefix_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:49.734157+00:00
 -- url     : https://prove2.me/theorems/c0f8fa4c-7e18-5fd9-93bf-5d7802eb0401

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cb.Thm_Auto_aux_betterInduction_recursive_step_bound
 -- name    : Auto.aux_betterInduction.recursive_step_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:37.74111+00:00
 -- url     : https://prove2.me/theorems/73cb7a1f-89bc-5984-8348-eb3e4868446c

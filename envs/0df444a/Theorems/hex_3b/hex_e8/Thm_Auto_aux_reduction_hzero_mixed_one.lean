@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e8.Thm_Auto_aux_reduction_hzero_mixed_one
 -- name    : Auto.aux_reduction_hzero_mixed_one
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:49:29.122827+00:00
 -- url     : https://prove2.me/theorems/3be82803-64bb-402c-80ba-60d8d57d3ee6

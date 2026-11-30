@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_86.Thm_Auto_aux_kernelSequenceSeminorm_le_sum_of_positive
 -- name    : Auto.aux_kernelSequenceSeminorm_le_sum_of_positive
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:42:54.873854+00:00
 -- url     : https://prove2.me/theorems/a7868be6-852a-5d71-be79-adaf3b4f093a

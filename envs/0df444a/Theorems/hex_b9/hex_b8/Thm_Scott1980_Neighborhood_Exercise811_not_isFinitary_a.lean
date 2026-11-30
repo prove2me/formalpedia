@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b8.Thm_Scott1980_Neighborhood_Exercise811_not_isFinitary_a
 -- name    : Scott1980.Neighborhood.Exercise811.not_isFinitary_a
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:42:30.153833+00:00
 -- url     : https://prove2.me/theorems/b9b8080d-9181-5ce9-a740-7428a54b2f00

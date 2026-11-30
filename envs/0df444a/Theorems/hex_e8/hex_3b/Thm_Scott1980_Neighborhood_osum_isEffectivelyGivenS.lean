@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3b.Thm_Scott1980_Neighborhood_osum_isEffectivelyGivenS
 -- name    : Scott1980.Neighborhood.osum_isEffectivelyGivenS
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:22:36.956829+00:00
 -- url     : https://prove2.me/theorems/e83bca53-b353-452d-a94f-cb400b1d828a

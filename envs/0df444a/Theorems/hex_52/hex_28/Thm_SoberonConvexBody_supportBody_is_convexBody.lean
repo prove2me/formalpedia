@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_28.Thm_SoberonConvexBody_supportBody_is_convexBody
 -- name    : SoberonConvexBody.supportBody_is_convexBody
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:45:48.791647+00:00
 -- url     : https://prove2.me/theorems/52280dc1-2c49-462e-845b-9765c033f570

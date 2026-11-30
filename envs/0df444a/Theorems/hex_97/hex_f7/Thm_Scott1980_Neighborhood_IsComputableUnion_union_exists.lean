@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f7.Thm_Scott1980_Neighborhood_IsComputableUnion_union_exists
 -- name    : Scott1980.Neighborhood.IsComputableUnion.union_exists
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:17:59.612718+00:00
 -- url     : https://prove2.me/theorems/97f717a2-d2bd-4d51-8199-83e3255be92f

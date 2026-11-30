@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_35.Thm_Formalism_BasicNotions_D7_T_mod_cond
 -- name    : Formalism.BasicNotions.D7.T_mod_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T05:26:53.487991+00:00
 -- url     : https://prove2.me/theorems/be353af9-bce6-47be-bf7a-3a40f9cae2c9

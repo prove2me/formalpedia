@@ -37505,7 +37505,7 @@
 {"parent": "GL2QFT.Circuits.A70_small_blocks", "child": "GL2QFT_Supplement_TotalA", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.canonMbr_Rfix_valid", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.dgate_arithmetic_uniform", "child": "GL2QFT_Circuits_DgateStages", "via": ["statement"]}
-{"parent": "GL2QFT.Circuits.dgate_circuit_matrix_identity", "child": "GL2QFT_Circuits_DgateStages", "via": ["statement"]}
+{"parent": "GL2QFT.Circuits.dgate_circuit_matrix_identity", "child": "GL2QFT_Circuits_DgateStages", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.dlog2_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["statement"]}
 {"parent": "GL2QFT.Circuits.fieldWidths_poly", "child": "GL2QFT_Circuits_Combinators", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.fieldWidths_poly", "child": "QuantumMaxCutFiniteNumericRuntime", "via": ["solution"]}

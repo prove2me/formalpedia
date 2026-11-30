@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_88.Thm_Auto_aux_augmentedIncreaseParameters_scales_last
 -- name    : Auto.aux_augmentedIncreaseParameters_scales_last
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:09.030272+00:00
 -- url     : https://prove2.me/theorems/d1880bdb-0f95-55ae-8778-5366d703cde5

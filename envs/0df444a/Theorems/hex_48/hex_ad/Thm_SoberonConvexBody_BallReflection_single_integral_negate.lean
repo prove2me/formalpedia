@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ad.Thm_SoberonConvexBody_BallReflection_single_integral_negate
 -- name    : SoberonConvexBody.BallReflection.single_integral_negate
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:29.192934+00:00
 -- url     : https://prove2.me/theorems/48adaa34-adee-50b1-b51d-9b0bd538ea7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ee.Thm_Auto_aux_leftBumpOne_long_nonneg
 -- name    : Auto.aux_leftBumpOne_long_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:49.613299+00:00
 -- url     : https://prove2.me/theorems/7feebf51-fd1d-5a6c-b4c8-0981d1f8b0a2

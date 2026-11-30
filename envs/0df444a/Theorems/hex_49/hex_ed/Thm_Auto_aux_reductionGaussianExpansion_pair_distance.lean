@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ed.Thm_Auto_aux_reductionGaussianExpansion_pair_distance
 -- name    : Auto.aux_reductionGaussianExpansion_pair_distance
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:21.737136+00:00
 -- url     : https://prove2.me/theorems/49ed4830-f81e-46ee-85bf-8ff1c821e4db

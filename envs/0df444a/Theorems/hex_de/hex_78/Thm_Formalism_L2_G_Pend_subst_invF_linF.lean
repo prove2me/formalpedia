@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_78.Thm_Formalism_L2_G_Pend_subst_invF_linF
 -- name    : Formalism.L2.G.Pend.subst_invF_linF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:31:47.110667+00:00
 -- url     : https://prove2.me/theorems/de784c44-c2b5-4572-99dd-ac3593eeb119

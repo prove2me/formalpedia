@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_92.Thm_SoberonConvexBody_BallReflection_single_zero_implies_offset_zero
 -- name    : SoberonConvexBody.BallReflection.single_zero_implies_offset_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:29.890236+00:00
 -- url     : https://prove2.me/theorems/f892011d-dcd9-537e-855d-e1c2eb8c6350

@@ -86376,7 +86376,7 @@
 {"parent": "NCFactorClosure607_Circuits_Supplement_FormulaExtraction", "child": "NCFactorClosure607_Circuits_Supplement_Formula", "via": ["statement"]}
 {"parent": "NCFactorClosure607_Circuits_Supplement_FormulaExtraction", "child": "NCFactorClosure607_Circuits_TransitionMatrices", "via": ["statement"]}
 {"parent": "NCFactorClosure607_Circuits_TransitionMatrices", "child": "NCFactorClosure607_Circuits_CofactorNFA", "via": ["statement"]}
-{"parent": "NCGchkpub.import_test", "child": "NCGchkpub_dilog", "via": ["statement"]}
+{"parent": "NCGchkpub.import_test", "child": "NCGchkpub_dilog", "via": ["solution", "statement"]}
 {"parent": "NCLpModules.Principal.bestApproximant_orthogonal", "child": "NCLpModules_Principal_Model", "via": ["statement"]}
 {"parent": "NCLpModules.Principal.columnSum_isLpModule", "child": "NCLpModules_Principal_Model", "via": ["statement"]}
 {"parent": "NCLpModules.Principal.cyclic_isometric_iso", "child": "NCLpModules_Principal_Model", "via": ["statement"]}

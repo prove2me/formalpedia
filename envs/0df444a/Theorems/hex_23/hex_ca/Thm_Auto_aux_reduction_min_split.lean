@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ca.Thm_Auto_aux_reduction_min_split
 -- name    : Auto.aux_reduction_min_split
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:44:55.736121+00:00
 -- url     : https://prove2.me/theorems/23ca7629-2643-5e97-b27f-723c20f6baec

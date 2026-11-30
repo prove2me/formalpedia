@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_39.Thm_Auto_eLpNorm_lift_reductionN_toReal_le
 -- name    : Auto.eLpNorm_lift_reductionN_toReal_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:00.227125+00:00
 -- url     : https://prove2.me/theorems/c9398beb-0aed-41b8-907d-871a47536fc1

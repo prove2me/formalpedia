@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ae.Thm_Scott1980_Neighborhood_YseqE_nonempty_of_mem
 -- name    : Scott1980.Neighborhood.YseqE_nonempty_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:52:47.845136+00:00
 -- url     : https://prove2.me/theorems/aaaea51b-38de-43bb-8fea-8560ee623ee1

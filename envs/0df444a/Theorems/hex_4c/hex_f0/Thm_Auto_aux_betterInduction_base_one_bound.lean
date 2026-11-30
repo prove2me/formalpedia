@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f0.Thm_Auto_aux_betterInduction_base_one_bound
 -- name    : Auto.aux_betterInduction.base_one_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:32.386522+00:00
 -- url     : https://prove2.me/theorems/4cf030a9-9174-53b6-9e17-b893b86e82cb

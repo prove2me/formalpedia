@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2d.Thm_Scott1980_Neighborhood_unionMap_rel_fin
 -- name    : Scott1980.Neighborhood.unionMap_rel_fin
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:26:07.058103+00:00
 -- url     : https://prove2.me/theorems/a32d43d6-9fbf-54a7-a092-3c18b61e2ea2

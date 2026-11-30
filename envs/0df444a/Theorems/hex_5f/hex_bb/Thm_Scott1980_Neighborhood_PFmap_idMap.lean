@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_bb.Thm_Scott1980_Neighborhood_PFmap_idMap
 -- name    : Scott1980.Neighborhood.PFmap_idMap
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:25:28.440575+00:00
 -- url     : https://prove2.me/theorems/5fbb5ed2-ccf2-5920-a5c3-1033ce887efe

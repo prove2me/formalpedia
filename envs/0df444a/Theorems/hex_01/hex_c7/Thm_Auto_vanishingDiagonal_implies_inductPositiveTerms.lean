@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c7.Thm_Auto_vanishingDiagonal_implies_inductPositiveTerms
 -- name    : Auto.vanishingDiagonal_implies_inductPositiveTerms
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:42:55.899476+00:00
 -- url     : https://prove2.me/theorems/01c727e5-6d1c-56a4-a92e-4a2273831705

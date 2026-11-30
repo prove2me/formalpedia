@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_09.Thm_Auto_aux_reduction_mixed_one_bound
 -- name    : Auto.aux_reduction_mixed_one_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:46:07.490201+00:00
 -- url     : https://prove2.me/theorems/fa09e722-230c-57f0-aa65-7fba74e34197

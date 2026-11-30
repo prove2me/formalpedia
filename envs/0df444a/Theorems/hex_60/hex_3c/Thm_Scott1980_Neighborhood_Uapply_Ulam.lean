@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3c.Thm_Scott1980_Neighborhood_Uapply_Ulam
 -- name    : Scott1980.Neighborhood.Uapply_Ulam
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:16:03.785213+00:00
 -- url     : https://prove2.me/theorems/603cb90c-ebf1-53e2-b607-dcdab0022317

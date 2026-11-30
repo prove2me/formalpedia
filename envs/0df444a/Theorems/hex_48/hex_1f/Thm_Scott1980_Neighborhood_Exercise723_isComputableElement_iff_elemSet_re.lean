@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1f.Thm_Scott1980_Neighborhood_Exercise723_isComputableElement_iff_elemSet_re
 -- name    : Scott1980.Neighborhood.Exercise723.isComputableElement_iff_elemSet_re
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:31:55.955065+00:00
 -- url     : https://prove2.me/theorems/481f2b70-2a7f-46fd-a306-28b1531c8beb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f4.Thm_Scott1980_Neighborhood_myFirstBit_le
 -- name    : Scott1980.Neighborhood.myFirstBit_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:18:52.432685+00:00
 -- url     : https://prove2.me/theorems/c3f490a1-fbf0-4827-9ad8-22a9f5a4a7eb

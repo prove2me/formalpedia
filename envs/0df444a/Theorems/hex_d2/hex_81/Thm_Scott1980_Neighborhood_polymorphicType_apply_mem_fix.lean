@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_81.Thm_Scott1980_Neighborhood_polymorphicType_apply_mem_fix
 -- name    : Scott1980.Neighborhood.polymorphicType_apply_mem_fix
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:19:35.880887+00:00
 -- url     : https://prove2.me/theorems/d281dc58-fc0e-4747-95e2-78e99fefd809

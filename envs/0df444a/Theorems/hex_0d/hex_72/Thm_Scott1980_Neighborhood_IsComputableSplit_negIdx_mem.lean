@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_72.Thm_Scott1980_Neighborhood_IsComputableSplit_negIdx_mem
 -- name    : Scott1980.Neighborhood.IsComputableSplit.negIdx_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:15:32.516347+00:00
 -- url     : https://prove2.me/theorems/0d7216f9-96a8-51f7-b3a8-1f89028a0196

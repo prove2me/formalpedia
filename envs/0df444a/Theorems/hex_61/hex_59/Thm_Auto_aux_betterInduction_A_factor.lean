@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_59.Thm_Auto_aux_betterInduction_A_factor
 -- name    : Auto.aux_betterInduction.A_factor
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:27.041776+00:00
 -- url     : https://prove2.me/theorems/6159491a-cc4f-5563-90a0-bcfc24d15cf2

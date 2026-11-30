@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_48.Thm_P2M_Scott1980_Neighborhood_Exercise714_repred__exists_primrec_enum_2cc8dcc3152e
 -- name    : P2M_Scott1980_Neighborhood_Exercise714_repred__exists_primrec_enum_2cc8dcc3152e
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:07:25.734811+00:00
 -- url     : https://prove2.me/theorems/7948bfd4-3786-4d08-9de0-8df5f5b14a3b

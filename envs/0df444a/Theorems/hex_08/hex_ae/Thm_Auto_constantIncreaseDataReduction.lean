@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ae.Thm_Auto_constantIncreaseDataReduction
 -- name    : Auto.constantIncreaseDataReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:04.366133+00:00
 -- url     : https://prove2.me/theorems/08aeaed2-f189-594b-8e7d-0fb8b99ffa2e

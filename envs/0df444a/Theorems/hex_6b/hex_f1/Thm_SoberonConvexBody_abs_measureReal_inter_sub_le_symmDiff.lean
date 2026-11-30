@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f1.Thm_SoberonConvexBody_abs_measureReal_inter_sub_le_symmDiff
 -- name    : SoberonConvexBody.abs_measureReal_inter_sub_le_symmDiff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:44.207579+00:00
 -- url     : https://prove2.me/theorems/6bf1a0f9-f3b7-5222-9e5f-ab118e79062c

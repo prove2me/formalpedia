@@ -35004,13 +35004,13 @@
 {"parent": "PhaseEncodedQGE.Supplement.theorem_B_17", "child": "PhaseEncodedQGE_Supplement_GraphCounts", "via": ["statement"]}
 {"parent": "PhaseEncodedQGE.Supplement.theorem_B_17", "child": "PhaseEncodedQGE_Supplement_Purity", "via": ["statement"]}
 {"parent": "PhaseEncodedQGE.Supplement.theorem_B_22", "child": "PhaseEncodedQGE_Circuit", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.Supplement.theorem_B_22", "child": "PhaseEncodedQGE_Supplement_Purity", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.corollary_A_19", "child": "PhaseEncodedQGE_Circuit", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.corollary_A_19", "child": "PhaseEncodedQGE_Profile", "via": ["statement"]}
+{"parent": "PhaseEncodedQGE.Supplement.theorem_B_22", "child": "PhaseEncodedQGE_Supplement_Purity", "via": ["solution", "statement"]}
+{"parent": "PhaseEncodedQGE.corollary_A_19", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
+{"parent": "PhaseEncodedQGE.corollary_A_19", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.corollary_A_6", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.corollary_A_6", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.eq_2_beta_zero", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
-{"parent": "PhaseEncodedQGE.layer_occupancy", "child": "PhaseEncodedQGE_SortedReadout", "via": ["statement"]}
+{"parent": "PhaseEncodedQGE.layer_occupancy", "child": "PhaseEncodedQGE_SortedReadout", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.lemma_A_1", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.lemma_A_2", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.lemma_A_20", "child": "DiazModulus.hermite_lindemann_holds", "via": ["solution"]}
@@ -35020,8 +35020,8 @@
 {"parent": "PhaseEncodedQGE.lemma_B_19", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.lemma_B_3", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.remark_A_9", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
-{"parent": "PhaseEncodedQGE.theorem_3_2", "child": "PhaseEncodedQGE_Circuit", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.theorem_3_2", "child": "PhaseEncodedQGE_Profile", "via": ["statement"]}
+{"parent": "PhaseEncodedQGE.theorem_3_2", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
+{"parent": "PhaseEncodedQGE.theorem_3_2", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.theorem_A", "child": "DiazModulus.hermite_lindemann_holds", "via": ["solution"]}
 {"parent": "PhaseEncodedQGE.theorem_A", "child": "PhaseEncodedQGE_Circuit", "via": ["solution"]}
 {"parent": "PhaseEncodedQGE.theorem_A", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_26.Thm_Auto_aux_leftBumpOneShortTwo_annulus_abs_upper
 -- name    : Auto.aux_leftBumpOneShortTwo_annulus_abs_upper
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:29.782904+00:00
 -- url     : https://prove2.me/theorems/b526d818-1a25-59fa-a0b9-a7dc915fb207

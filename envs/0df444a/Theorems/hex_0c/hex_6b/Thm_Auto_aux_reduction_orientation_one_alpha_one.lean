@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6b.Thm_Auto_aux_reduction_orientation_one_alpha_one
 -- name    : Auto.aux_reduction_orientation_one_alpha_one
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:45:27.593495+00:00
 -- url     : https://prove2.me/theorems/0c6b3192-5a1e-5e39-89dc-3246fea08c96

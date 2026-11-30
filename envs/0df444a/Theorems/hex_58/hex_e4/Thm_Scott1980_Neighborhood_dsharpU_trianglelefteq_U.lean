@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e4.Thm_Scott1980_Neighborhood_dsharpU_trianglelefteq_U
 -- name    : Scott1980.Neighborhood.dsharpU_trianglelefteq_U
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:10:35.119772+00:00
 -- url     : https://prove2.me/theorems/58e472ea-4938-582a-b66e-e721454fb4b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_4d.Thm_Scott1980_Neighborhood_Exercise724_sigmaBot_le_iff_toElement_inl_embStr
 -- name    : Scott1980.Neighborhood.Exercise724.sigmaBot_le_iff_toElement_inl_embStr
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:36:03.409458+00:00
 -- url     : https://prove2.me/theorems/774ded23-6ef1-5454-aba0-bd19d5d850ba

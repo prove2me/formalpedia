@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_69.Thm_Auto_aux_shortLong_joint_measurable_twistedAverageAtScale
 -- name    : Auto.aux_shortLong_joint_measurable_twistedAverageAtScale
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:36:08.623776+00:00
 -- url     : https://prove2.me/theorems/b069d56b-9bcf-452e-a96d-b43aa2b11381

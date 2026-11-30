@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f7.Thm_Auto_liftPlaneEquiv_measurePreserving
 -- name    : Auto.liftPlaneEquiv_measurePreserving
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:55.533128+00:00
 -- url     : https://prove2.me/theorems/6ff719b5-afe1-53fb-b699-fffdc107195b

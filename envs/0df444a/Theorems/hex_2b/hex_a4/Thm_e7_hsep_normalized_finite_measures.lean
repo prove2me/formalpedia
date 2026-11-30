@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a4.Thm_e7_hsep_normalized_finite_measures
 -- name    : e7_hsep_normalized_finite_measures
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:25:08.8392+00:00
 -- url     : https://prove2.me/theorems/2ba4f217-1b56-466d-8062-0bc2f803da54

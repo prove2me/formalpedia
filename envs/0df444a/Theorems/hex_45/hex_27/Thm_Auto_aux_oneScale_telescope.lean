@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_27.Thm_Auto_aux_oneScale_telescope
 -- name    : Auto.aux_oneScale_telescope
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:50.221933+00:00
 -- url     : https://prove2.me/theorems/45273e5f-0768-5a7f-aee9-4425548419f1

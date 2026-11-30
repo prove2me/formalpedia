@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_50.hex_fb.Thm_Auto_jump_estimates_imply_variation_endpoint
+-- name    : Auto.jump_estimates_imply_variation_endpoint
+-- status  : Open
+-- author  : @marwahaha
+-- created : 2026-11-30T00:19:19.401851+00:00
+-- url     : https://prove2.me/theorems/50fb446d-b24e-5454-8c3e-6659b184a85c
+-- title:
+--   Auto: jump estimates imply variation endpoint
+-- statement:
+--   The endpoint `r₀ = 2` form of `jump_estimates_imply_variation`.
+--
+--   Source: https://github.com/roos-j/lean-nct/blob/3e09aa52c478ec69abb02eb250c5e5ed06653c3a/LeanNct/Auto/RealToErgodic.lean#L1050-L1075
+-- source:
+--   https://github.com/roos-j/lean-nct/blob/3e09aa52c478ec69abb02eb250c5e5ed06653c3a/LeanNct/Auto/RealToErgodic.lean#L1050-L1075
+
+module
+public import Definitions.hex_0a.hex_fb.Def_LeanNct_Defs
+public import Definitions.hex_32.hex_77.Def_LeanNct_Auto_Reduction_TwistedAverages
+public import Definitions.hex_3b.hex_3f.Def_LeanNct_Auto_Reduction_FinalReduction
+public import Definitions.hex_90.hex_1e.Def_LeanNct_Auto_Reduction_VariationSeminorms
+public import Definitions.hex_c1.hex_9f.Def_LeanNct_Auto_CalderonTransference
+public import Definitions.hex_48.hex_21.Def_LeanNct_Auto_MultilinearInterpolation
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Data.Fin.Tuple.Sort
+public import Definitions.hex_a2.hex_9a.Def_LeanNct_Auto_RealToErgodic
+set_option autoImplicit true
+@[expose] public section
+public section
+open Auto
+universe u
+open MeasureTheory Set
+open scoped BigOperators ENNReal
+noncomputable section
+
+theorem Auto.jump_estimates_imply_variation_endpoint {B : Type*} [SeminormedAddCommGroup B]
+    (a : ℕ → B) {D : ℝ} (hD : 0 ≤ D)
+    (hjump : ∀ (L : ℕ), 1 ≤ L → ∀ (M : Fin (L + 1) → ℕ),
+      StrictMono M → (∀ q, 0 < M q) →
+      (∑ q : Fin L, ‖a (M q.succ) - a (M q.castSucc)‖ ^ (2 : ℕ)) ≤
+        D * (L : ℝ) ^ (1 - 2 / (2 : ℝ))) :
+    naturalVariationSeminorm a 2 ≤ ENNReal.ofReal √D := by sorry

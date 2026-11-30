@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_07.Thm_SoberonConvexBody_ShellBounds_high_shell_stability
 -- name    : SoberonConvexBody.ShellBounds.high_shell_stability
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:46.557424+00:00
 -- url     : https://prove2.me/theorems/0707463a-44f7-4aa7-abe0-be49e79b713c

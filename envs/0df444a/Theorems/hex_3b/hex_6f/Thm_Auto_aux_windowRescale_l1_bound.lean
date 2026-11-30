@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6f.Thm_Auto_aux_windowRescale_l1_bound
 -- name    : Auto.aux_windowRescale_l1_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:38.315195+00:00
 -- url     : https://prove2.me/theorems/3b6f2236-6cae-5bf6-b6d4-8fa994ddec09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_82.Thm_Auto_aux_shortLong_energy_of_root_le
 -- name    : Auto.aux_shortLong_energy_of_root_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:35:46.006356+00:00
 -- url     : https://prove2.me/theorems/508255c6-6222-4bbb-adb2-9f4f35a15940

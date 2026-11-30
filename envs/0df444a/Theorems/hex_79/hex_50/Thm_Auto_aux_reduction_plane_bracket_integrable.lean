@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_50.Thm_Auto_aux_reduction_plane_bracket_integrable
 -- name    : Auto.aux_reduction_plane_bracket_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:42.85476+00:00
 -- url     : https://prove2.me/theorems/79507173-ef97-532a-b695-145a9535728d

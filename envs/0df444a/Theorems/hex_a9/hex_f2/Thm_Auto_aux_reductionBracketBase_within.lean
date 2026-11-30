@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f2.Thm_Auto_aux_reductionBracketBase_within
 -- name    : Auto.aux_reductionBracketBase_within
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:48:09.027243+00:00
 -- url     : https://prove2.me/theorems/a9f248cf-77c8-56e6-8fa9-c82a5ceee531

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b1.Thm_Auto_aux_one_le_geometricDelta_rpow
 -- name    : Auto.aux_one_le_geometricDelta_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:15.180523+00:00
 -- url     : https://prove2.me/theorems/2ab1bda0-8ace-5ee7-9557-767467dae84b

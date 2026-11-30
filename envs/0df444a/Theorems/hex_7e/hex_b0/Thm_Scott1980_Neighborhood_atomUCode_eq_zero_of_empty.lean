@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b0.Thm_Scott1980_Neighborhood_atomUCode_eq_zero_of_empty
 -- name    : Scott1980.Neighborhood.atomUCode_eq_zero_of_empty
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:12:52.819164+00:00
 -- url     : https://prove2.me/theorems/7eb001ae-7a20-5cb3-a9aa-965902f957b5

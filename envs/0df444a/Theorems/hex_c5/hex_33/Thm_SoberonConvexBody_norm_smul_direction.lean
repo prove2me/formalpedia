@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_33.Thm_SoberonConvexBody_norm_smul_direction
 -- name    : SoberonConvexBody.norm_smul_direction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:45:37.349132+00:00
 -- url     : https://prove2.me/theorems/c533f2aa-87fd-40be-8456-078aa05d6024

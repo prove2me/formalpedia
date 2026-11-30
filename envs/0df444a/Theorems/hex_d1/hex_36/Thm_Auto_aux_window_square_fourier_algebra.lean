@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_36.Thm_Auto_aux_window_square_fourier_algebra
 -- name    : Auto.aux_window_square_fourier_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:55.891361+00:00
 -- url     : https://prove2.me/theorems/d136c3cd-2d95-5ebb-9e40-636717c40bd3

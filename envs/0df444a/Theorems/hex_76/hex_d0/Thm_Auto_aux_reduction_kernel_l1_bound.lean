@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d0.Thm_Auto_aux_reduction_kernel_l1_bound
 -- name    : Auto.aux_reduction_kernel_l1_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:43.716134+00:00
 -- url     : https://prove2.me/theorems/76d035f5-aaac-5ddd-92f8-397e7bcf60a3

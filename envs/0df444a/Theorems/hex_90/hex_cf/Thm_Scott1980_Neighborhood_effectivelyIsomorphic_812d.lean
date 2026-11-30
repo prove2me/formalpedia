@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cf.Thm_Scott1980_Neighborhood_effectivelyIsomorphic_812d
 -- name    : Scott1980.Neighborhood.effectivelyIsomorphic_812d
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:17:45.831712+00:00
 -- url     : https://prove2.me/theorems/90cf5129-a891-5376-a76c-c4bdd785b7ee

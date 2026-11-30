@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_73.Thm_SoberonConvexBody_BallReflection_pair_zero_implies_inner_zero
 -- name    : SoberonConvexBody.BallReflection.pair_zero_implies_inner_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:53.007362+00:00
 -- url     : https://prove2.me/theorems/8173a1c5-01ad-4bfc-a50a-e00c29eed6b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_52.Thm_Scott1980_Neighborhood_isomorphic_812c
 -- name    : Scott1980.Neighborhood.isomorphic_812c
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:50:33.619253+00:00
 -- url     : https://prove2.me/theorems/9a5299e8-b8c1-528b-bc1f-1e47e79f275a

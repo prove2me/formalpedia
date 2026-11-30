@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_65.Thm_WlocSk_NB_cC_psi
 -- name    : WlocSk.NB.cC_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:22:17.705156+00:00
 -- url     : https://prove2.me/theorems/aa656e9e-a448-52bf-98f1-64d17460d160

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_79.Thm_Auto_aux_rho_move_two_pi_out
 -- name    : Auto.aux_rho_move_two_pi_out
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:57.496146+00:00
 -- url     : https://prove2.me/theorems/4b7914bb-ee65-5797-a60a-69a0a96a8366

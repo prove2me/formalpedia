@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_17.Thm_Auto_aux_betterInduction_recursive_constant_le_better
 -- name    : Auto.aux_betterInduction.recursive_constant_le_better
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:41.464473+00:00
 -- url     : https://prove2.me/theorems/8d178cd7-7792-563c-b974-bbd8f78c0cef

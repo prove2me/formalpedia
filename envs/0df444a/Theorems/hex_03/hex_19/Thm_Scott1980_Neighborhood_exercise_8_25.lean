@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_19.Thm_Scott1980_Neighborhood_exercise_8_25
 -- name    : Scott1980.Neighborhood.exercise_8_25
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:16:05.635037+00:00
 -- url     : https://prove2.me/theorems/0319d6b9-beaf-5b66-ae0e-ef8258a4e0f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b4.Thm_Scott1980_Neighborhood_idxSet_nonempty
 -- name    : Scott1980.Neighborhood.idxSet_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:42:43.363672+00:00
 -- url     : https://prove2.me/theorems/2ab49b3c-1c91-5f52-9479-93445ae9d44f

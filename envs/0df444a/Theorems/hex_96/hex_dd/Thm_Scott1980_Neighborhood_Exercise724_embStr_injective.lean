@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_dd.Thm_Scott1980_Neighborhood_Exercise724_embStr_injective
 -- name    : Scott1980.Neighborhood.Exercise724.embStr_injective
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:36:01.629657+00:00
 -- url     : https://prove2.me/theorems/96dd941f-71d0-58f7-8f12-ab1bef6d9f91

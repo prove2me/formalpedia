@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8c.Thm_P2M_Scott1980_Neighborhood_osumOutMap__isComputable_901f8d1a42cd
 -- name    : P2M_Scott1980_Neighborhood_osumOutMap__isComputable_901f8d1a42cd
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:22:06.700151+00:00
 -- url     : https://prove2.me/theorems/ea8c226b-af6b-539f-bf54-2af613ade107

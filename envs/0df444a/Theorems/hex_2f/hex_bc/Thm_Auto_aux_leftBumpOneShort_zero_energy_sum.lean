@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_bc.Thm_Auto_aux_leftBumpOneShort_zero_energy_sum
 -- name    : Auto.aux_leftBumpOneShort_zero_energy_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:09.258656+00:00
 -- url     : https://prove2.me/theorems/2fbc0a15-6ee3-5084-b6b2-ccd304880971

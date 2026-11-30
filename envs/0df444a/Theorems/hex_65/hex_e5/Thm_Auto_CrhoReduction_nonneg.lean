@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e5.Thm_Auto_CrhoReduction_nonneg
 -- name    : Auto.CrhoReduction_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:32:59.466639+00:00
 -- url     : https://prove2.me/theorems/65e570b3-4a88-5c33-a748-01c32e3b62ef

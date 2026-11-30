@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_41.Thm_Auto_aux_mainBumpTwo_phiThree_eq_rescaled
 -- name    : Auto.aux_mainBumpTwo_phiThree_eq_rescaled
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:36:07.505274+00:00
 -- url     : https://prove2.me/theorems/bf41e0a7-5397-5759-9c66-54926b1c99ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_81.Thm_Auto_aux_diagonalBand_eq_smoothing_sub
 -- name    : Auto.aux_diagonalBand_eq_smoothing_sub
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:37.767163+00:00
 -- url     : https://prove2.me/theorems/e081578c-513e-4a3d-87a9-4fe8524c68ea

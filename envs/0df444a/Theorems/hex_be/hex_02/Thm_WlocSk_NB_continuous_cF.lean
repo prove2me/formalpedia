@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_02.Thm_WlocSk_NB_continuous_cF
 -- name    : WlocSk.NB.continuous_cF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:58:53.551663+00:00
 -- url     : https://prove2.me/theorems/be02d83c-9f58-5d61-b88b-46b99937c462

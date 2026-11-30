@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_96.Thm_Auto_aux_mainTwisted_halfHeightTsum
 -- name    : Auto.aux_mainTwisted_halfHeightTsum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:53.651899+00:00
 -- url     : https://prove2.me/theorems/e1962641-f5c1-5d5c-8825-7a49f725578c

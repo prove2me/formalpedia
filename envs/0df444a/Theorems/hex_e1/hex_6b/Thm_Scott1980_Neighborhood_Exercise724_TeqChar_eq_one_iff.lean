@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6b.Thm_Scott1980_Neighborhood_Exercise724_TeqChar_eq_one_iff
 -- name    : Scott1980.Neighborhood.Exercise724.TeqChar_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:36:07.031033+00:00
 -- url     : https://prove2.me/theorems/e16b1767-a0e7-518a-b8b2-2d068914753f

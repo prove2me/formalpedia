@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ab.Thm_P2M_Scott1980_Neighborhood_primrec_Q_Xcode_3c52982794e2
 -- name    : P2M_Scott1980_Neighborhood_primrec_Q_Xcode_3c52982794e2
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:24:23.581495+00:00
 -- url     : https://prove2.me/theorems/f0abe40d-1283-5218-b32f-17305c2b6fcc

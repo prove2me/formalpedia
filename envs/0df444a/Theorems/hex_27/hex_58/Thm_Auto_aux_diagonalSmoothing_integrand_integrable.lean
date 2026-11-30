@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_58.Thm_Auto_aux_diagonalSmoothing_integrand_integrable
 -- name    : Auto.aux_diagonalSmoothing_integrand_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:04.078371+00:00
 -- url     : https://prove2.me/theorems/27580096-79ca-59ad-84a5-ccd6e63ed124

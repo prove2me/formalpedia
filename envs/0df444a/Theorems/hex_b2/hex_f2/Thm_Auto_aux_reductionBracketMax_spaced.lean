@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f2.Thm_Auto_aux_reductionBracketMax_spaced
 -- name    : Auto.aux_reductionBracketMax_spaced
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:47:55.390121+00:00
 -- url     : https://prove2.me/theorems/b2f2e878-b950-5bfc-a38e-44da2b7871e8

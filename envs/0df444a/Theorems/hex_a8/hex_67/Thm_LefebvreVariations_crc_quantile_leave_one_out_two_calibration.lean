@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_67.Thm_LefebvreVariations_crc_quantile_leave_one_out_two_calibration
 -- name    : LefebvreVariations.crc_quantile_leave_one_out_two_calibration
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:27:30.989743+00:00
 -- url     : https://prove2.me/theorems/a867d25b-13f9-421d-886e-159706586b77

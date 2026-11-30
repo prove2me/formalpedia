@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_42.Thm_WlocSk_NB_continuous_shG
 -- name    : WlocSk.NB.continuous_shG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:14:56.505091+00:00
 -- url     : https://prove2.me/theorems/0e421216-2e97-53b7-9c15-7cdd9b75a1a2

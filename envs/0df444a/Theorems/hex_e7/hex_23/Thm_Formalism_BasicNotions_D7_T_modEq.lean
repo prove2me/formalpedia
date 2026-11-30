@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_23.Thm_Formalism_BasicNotions_D7_T_modEq
 -- name    : Formalism.BasicNotions.D7.T_modEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:24:33.054834+00:00
 -- url     : https://prove2.me/theorems/e7239b51-6187-515c-9e72-6101f6db8d3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_02.Thm_Scott1980_Neighborhood_Exercise713_reconstruct_isomorphic
 -- name    : Scott1980.Neighborhood.Exercise713.reconstruct_isomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:06:40.891025+00:00
 -- url     : https://prove2.me/theorems/f6028e86-2ce5-5fc2-ba93-f7e258453312

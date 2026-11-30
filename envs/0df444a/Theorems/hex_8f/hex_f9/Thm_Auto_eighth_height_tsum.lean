@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f9.Thm_Auto_eighth_height_tsum
 -- name    : Auto.eighth_height_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:36.14383+00:00
 -- url     : https://prove2.me/theorems/8ff9369f-ffb5-5b69-93f1-4d53a130cc4f

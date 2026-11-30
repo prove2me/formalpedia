@@ -75024,7 +75024,7 @@
 {"parent": "OffPolicyDRL.CrossFit.lemma_1", "child": "OffPolicyDRL_CrossFit_Model", "via": ["solution", "statement"]}
 {"parent": "OffPolicyDRL.CrossFit.psi_eq_rho_add_phiEff", "child": "OffPolicyDRL_CrossFit_Model", "via": ["solution", "statement"]}
 {"parent": "OffPolicyDRL.CrossFit.rho_eq_wEta_r", "child": "OffPolicyDRL_CrossFit_Model", "via": ["solution", "statement"]}
-{"parent": "OffPolicyDRL.CrossFit.term_28_op1", "child": "OffPolicyDRL_CrossFit_Estimator", "via": ["statement"]}
+{"parent": "OffPolicyDRL.CrossFit.term_28_op1", "child": "OffPolicyDRL_CrossFit_Estimator", "via": ["solution", "statement"]}
 {"parent": "OffPolicyDRL.CrossFit.term_28_variance_bound", "child": "OffPolicyDRL_CrossFit_Model", "via": ["solution", "statement"]}
 {"parent": "OffPolicyDRL.CrossFit.term_30_bound", "child": "OffPolicyDRL_CrossFit_Model", "via": ["solution", "statement"]}
 {"parent": "OffPolicyDRL.CrossFit.theorem_6", "child": "OffPolicyDRL_CrossFit_Estimator", "via": ["statement"]}

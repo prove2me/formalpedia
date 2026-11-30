@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_39.Thm_Auto_aux_mainBumpOneLong_two_nonneg
 -- name    : Auto.aux_mainBumpOneLong_two_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:35:15.296132+00:00
 -- url     : https://prove2.me/theorems/de3926b5-9459-56a7-879b-7c479315be51

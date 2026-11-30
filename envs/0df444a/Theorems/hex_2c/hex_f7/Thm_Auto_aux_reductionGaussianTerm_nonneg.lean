@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f7.Thm_Auto_aux_reductionGaussianTerm_nonneg
 -- name    : Auto.aux_reductionGaussianTerm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:32:25.9784+00:00
 -- url     : https://prove2.me/theorems/2cf7c39c-c763-5a42-b011-bd8a603799a0

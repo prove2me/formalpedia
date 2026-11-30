@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_35.Thm_Auto_aux_reduction_min_le_rpow_one_third
 -- name    : Auto.aux_reduction_min_le_rpow_one_third
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:45:08.563278+00:00
 -- url     : https://prove2.me/theorems/f535d910-0f2c-452a-a1dd-c3809a7fa268

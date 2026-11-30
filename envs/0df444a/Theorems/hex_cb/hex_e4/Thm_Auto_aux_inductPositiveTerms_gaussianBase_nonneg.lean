@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e4.Thm_Auto_aux_inductPositiveTerms_gaussianBase_nonneg
 -- name    : Auto.aux_inductPositiveTerms.gaussianBase_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:47.186778+00:00
 -- url     : https://prove2.me/theorems/cbe4efe3-995b-5c65-9ae7-74dea5d1a754

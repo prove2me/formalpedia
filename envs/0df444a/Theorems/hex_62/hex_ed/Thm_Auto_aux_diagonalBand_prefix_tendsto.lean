@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ed.Thm_Auto_aux_diagonalBand_prefix_tendsto
 -- name    : Auto.aux_diagonalBand_prefix_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:12.059759+00:00
 -- url     : https://prove2.me/theorems/62ed0c8f-2584-5635-9a00-2023a3319c6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_48.Thm_Auto_aux_augmentedIncreaseParameters_orientation_last
 -- name    : Auto.aux_augmentedIncreaseParameters_orientation_last
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:07.442702+00:00
 -- url     : https://prove2.me/theorems/3048fbe8-d9ec-5939-b16d-099fe275efca

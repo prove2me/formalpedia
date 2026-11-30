@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_66.Thm_Auto_aux_reduction_loss_u0
 -- name    : Auto.aux_reduction_loss_u0
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:45:32.937067+00:00
 -- url     : https://prove2.me/theorems/e366c542-2c16-4055-b691-11917bc64e3f

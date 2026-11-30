@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6a.Thm_AesGcmDebianCt_ctPublicCallOk_unroll8_eor3_aes_gcm_enc_256_kernel
 -- name    : AesGcmDebianCt.ctPublicCallOk_unroll8_eor3_aes_gcm_enc_256_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-29T23:56:54.298129+00:00
 -- url     : https://prove2.me/theorems/2a6aa7ec-edd2-57d1-8b11-73b12047f166

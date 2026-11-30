@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_46.Thm_Scott1980_Neighborhood_projN_isComputable
 -- name    : Scott1980.Neighborhood.projN_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:22:33.604825+00:00
 -- url     : https://prove2.me/theorems/ed46963d-c683-58ee-91e8-237dad8dbb01

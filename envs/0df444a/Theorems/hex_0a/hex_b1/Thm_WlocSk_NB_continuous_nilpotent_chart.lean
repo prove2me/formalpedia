@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b1.Thm_WlocSk_NB_continuous_nilpotent_chart
 -- name    : WlocSk.NB.continuous_nilpotent_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T15:01:55.674289+00:00
 -- url     : https://prove2.me/theorems/0ab17186-eb0f-5438-8f93-a243694f0091

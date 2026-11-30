@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_41.Thm_Auto_aux_reduction_min_scale_third_le
 -- name    : Auto.aux_reduction_min_scale_third_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:30:29.059141+00:00
 -- url     : https://prove2.me/theorems/f44163ae-4e80-5739-9a26-663d69897da2

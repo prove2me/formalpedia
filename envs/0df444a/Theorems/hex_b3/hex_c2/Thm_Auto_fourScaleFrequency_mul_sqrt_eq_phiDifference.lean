@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c2.Thm_Auto_fourScaleFrequency_mul_sqrt_eq_phiDifference
 -- name    : Auto.fourScaleFrequency_mul_sqrt_eq_phiDifference
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:31.057213+00:00
 -- url     : https://prove2.me/theorems/b3c238dc-26b1-5e09-9e9a-23e9cd565166

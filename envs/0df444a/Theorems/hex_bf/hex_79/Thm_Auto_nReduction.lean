@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_79.Thm_Auto_nReduction
 -- name    : Auto.nReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:22:00.311259+00:00
 -- url     : https://prove2.me/theorems/bf791194-806e-5351-bbf7-18287fc38880

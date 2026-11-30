@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_db.Thm_Auto_aux_reduction_orientation_zero_alpha1_integral_bound
 -- name    : Auto.aux_reduction_orientation_zero_alpha1_integral_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:46:31.796166+00:00
 -- url     : https://prove2.me/theorems/9ddb7866-6cc6-5f63-8761-a12887b980a5

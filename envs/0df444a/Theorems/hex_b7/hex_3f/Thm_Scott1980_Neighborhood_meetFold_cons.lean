@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3f.Thm_Scott1980_Neighborhood_meetFold_cons
 -- name    : Scott1980.Neighborhood.meetFold_cons
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:44:43.417943+00:00
 -- url     : https://prove2.me/theorems/b73f83f7-527d-45c9-be66-8161b4b4bd6d

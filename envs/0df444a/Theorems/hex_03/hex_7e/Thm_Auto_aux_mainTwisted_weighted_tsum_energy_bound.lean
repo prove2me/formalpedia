@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7e.Thm_Auto_aux_mainTwisted_weighted_tsum_energy_bound
 -- name    : Auto.aux_mainTwisted_weighted_tsum_energy_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:31:17.102249+00:00
 -- url     : https://prove2.me/theorems/037e3740-463e-4752-aa10-1bec95060f16

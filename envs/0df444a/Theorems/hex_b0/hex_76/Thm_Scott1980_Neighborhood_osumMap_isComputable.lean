@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_76.Thm_Scott1980_Neighborhood_osumMap_isComputable
 -- name    : Scott1980.Neighborhood.osumMap_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:22:20.12522+00:00
 -- url     : https://prove2.me/theorems/b07649e6-1b49-5f27-98d7-6570ee276c19

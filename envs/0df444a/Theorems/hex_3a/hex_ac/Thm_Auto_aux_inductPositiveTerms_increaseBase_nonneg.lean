@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ac.Thm_Auto_aux_inductPositiveTerms_increaseBase_nonneg
 -- name    : Auto.aux_inductPositiveTerms.increaseBase_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:36.671176+00:00
 -- url     : https://prove2.me/theorems/3aac4d0c-736b-55b8-b012-a2ccef01b69d

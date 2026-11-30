@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_33.Thm_WlocSk_NB_mk_blocks
 -- name    : WlocSk.NB.mk_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:22:09.336052+00:00
 -- url     : https://prove2.me/theorems/4a33639a-68f5-53d3-85fe-fdeccd6b18a2

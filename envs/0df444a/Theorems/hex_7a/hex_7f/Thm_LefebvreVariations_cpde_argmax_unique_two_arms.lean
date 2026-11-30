@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7f.Thm_LefebvreVariations_cpde_argmax_unique_two_arms
 -- name    : LefebvreVariations.cpde_argmax_unique_two_arms
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:28:51.273845+00:00
 -- url     : https://prove2.me/theorems/7a7fd084-b8f8-47da-b71d-cc8d85f1fe4b

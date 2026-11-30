@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_8d.Thm_Auto_aux_finiteSandwichLMultiplier_convergesL1
 -- name    : Auto.aux_finiteSandwichLMultiplier_convergesL1
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:03.877966+00:00
 -- url     : https://prove2.me/theorems/738dff79-6c45-5eae-8394-774728b56ff8

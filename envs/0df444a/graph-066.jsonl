@@ -218,16 +218,16 @@
 {"parent": "Formalism.MainNotions.LatticeGluingRadicals.m_thmA_nondeg", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_LocBasic", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LatticeGluingRadicals.m_thmA_nondeg", "child": "Formalism_FlagUnipotentLattices_SignaturePreservingEntryNorms", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LatticeGluingRadicals.m_thmA_nondeg", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_DualLattice", "via": ["solution", "statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980.Neighborhood.Exercise514.tag_cons", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980.Neighborhood.Exercise514.num_succ_left_gt", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980_Neighborhood_Example78", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980.Neighborhood.Exercise514.tag_injective", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980_Neighborhood_Theorem75", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980_Neighborhood_Exercise514", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980_Neighborhood_Theorem74", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980_Neighborhood_Exercise723", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980.Neighborhood.Exercise514.Fun_mono", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980.Neighborhood.Exercise514.tag_nil", "via": ["statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980.Neighborhood.Exercise514.tag_cons", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980.Neighborhood.Exercise514.num_succ_left_gt", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980_Neighborhood_Example78", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980.Neighborhood.Exercise514.tag_injective", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980_Neighborhood_Theorem75", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980_Neighborhood_Exercise514", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980_Neighborhood_Theorem74", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980_Neighborhood_Exercise723", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980.Neighborhood.Exercise514.Fun_mono", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.primrec_tagOfBits", "child": "Scott1980.Neighborhood.Exercise514.tag_nil", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemma.one_le_scale_base_local", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_ParabolicSumAdmissibleOfParabolic", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemma.one_le_scale_base_local", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SettingConstruction", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemma.one_le_scale_base_local", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_LatticeGluingRadicals", "via": ["solution", "statement"]}
@@ -3498,16 +3498,16 @@
 {"parent": "GlobalTheory.Cris.SmallDescent.exists_pow_mul_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsDPMorphismOfComp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cris.SmallDescent.exists_pow_mul_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallDescentH1Surjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cris.SmallDescent.exists_pow_mul_eq_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsKSValueOneOfRetraction", "via": ["solution", "statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980.Neighborhood.Exercise514.tag_cons", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980.Neighborhood.Exercise514.num_succ_left_gt", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980_Neighborhood_Example78", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980.Neighborhood.Exercise514.tag_injective", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980_Neighborhood_Theorem75", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980_Neighborhood_Exercise514", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980_Neighborhood_Theorem74", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980_Neighborhood_Exercise723", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980.Neighborhood.Exercise514.Fun_mono", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980.Neighborhood.Exercise514.tag_nil", "via": ["statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980.Neighborhood.Exercise514.tag_cons", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980.Neighborhood.Exercise514.num_succ_left_gt", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980_Neighborhood_Example78", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980.Neighborhood.Exercise514.tag_injective", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980_Neighborhood_Theorem75", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980_Neighborhood_Exercise514", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980_Neighborhood_Theorem74", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980_Neighborhood_Exercise723", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980.Neighborhood.Exercise514.Fun_mono", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise723.capMap_isComputable", "child": "Scott1980.Neighborhood.Exercise514.tag_nil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KPChains.cstL_jacobi", "child": "GlobalTheory.CompanionTheory.RealMult.BdSqProof.sum_cp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KPChains.cstL_jacobi", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BoundarySquareLeviReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.KPChains.cstL_jacobi", "child": "GlobalTheory.CompanionTheory.RealMult.BdSqProof.d_sq", "via": ["solution", "statement"]}

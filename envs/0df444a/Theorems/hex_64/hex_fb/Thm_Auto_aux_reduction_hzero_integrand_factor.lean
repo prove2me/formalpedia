@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fb.Thm_Auto_aux_reduction_hzero_integrand_factor
 -- name    : Auto.aux_reduction_hzero_integrand_factor
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:49:49.3899+00:00
 -- url     : https://prove2.me/theorems/64fb499c-5fc5-51bb-b4eb-d596f79592f1

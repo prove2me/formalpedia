@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ae.Thm_Auto_aux_reductionGamma_orientation_last
 -- name    : Auto.aux_reductionGamma_orientation_last
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:15.828867+00:00
 -- url     : https://prove2.me/theorems/f3ae670f-5e1e-58eb-9212-878902b436a7

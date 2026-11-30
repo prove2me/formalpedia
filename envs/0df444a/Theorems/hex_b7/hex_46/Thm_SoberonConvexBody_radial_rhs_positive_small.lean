@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_46.Thm_SoberonConvexBody_radial_rhs_positive_small
 -- name    : SoberonConvexBody.radial_rhs_positive_small
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:45:56.675132+00:00
 -- url     : https://prove2.me/theorems/b746f036-9dc4-5ebd-bccd-f261271864cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_4b.Thm_Scott1980_Neighborhood_isFinitaryProjection_piU
 -- name    : Scott1980.Neighborhood.isFinitaryProjection_piU
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:21:43.786604+00:00
 -- url     : https://prove2.me/theorems/044b32a0-186b-53c6-af3c-4759908d6000

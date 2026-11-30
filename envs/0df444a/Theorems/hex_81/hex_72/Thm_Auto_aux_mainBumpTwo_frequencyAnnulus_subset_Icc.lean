@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_72.Thm_Auto_aux_mainBumpTwo_frequencyAnnulus_subset_Icc
 -- name    : Auto.aux_mainBumpTwo_frequencyAnnulus_subset_Icc
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:36:09.321135+00:00
 -- url     : https://prove2.me/theorems/8172fc29-1bad-5cb2-a396-0e473558ca37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fe.Thm_Scott1980_Neighborhood_atomPairJunk_mono
 -- name    : Scott1980.Neighborhood.atomPairJunk_mono
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:16:03.446137+00:00
 -- url     : https://prove2.me/theorems/9bfefdf5-0b01-55f9-9b53-bbfd8f5390a6

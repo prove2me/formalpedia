@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e3.Thm_Auto_aux_reductionBracket_positive_slots_u1
 -- name    : Auto.aux_reductionBracket_positive_slots_u1
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:49:19.394259+00:00
 -- url     : https://prove2.me/theorems/79e3d26b-d5a6-4db6-a03c-c6c928edd478

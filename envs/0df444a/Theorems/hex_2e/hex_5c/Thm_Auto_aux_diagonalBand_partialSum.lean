@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5c.Thm_Auto_aux_diagonalBand_partialSum
 -- name    : Auto.aux_diagonalBand_partialSum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:08.595193+00:00
 -- url     : https://prove2.me/theorems/2e5c856b-c69c-5e18-9b33-3f3a0f9bfff5

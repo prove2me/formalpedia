@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ac.Thm_Scott1980_Neighborhood_decodeRat_surjective
 -- name    : Scott1980.Neighborhood.decodeRat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:37:35.59821+00:00
 -- url     : https://prove2.me/theorems/f3ac4003-978b-5be2-8c78-cf7e9bfdccce

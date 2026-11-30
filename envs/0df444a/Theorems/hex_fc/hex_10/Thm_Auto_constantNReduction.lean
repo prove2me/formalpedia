@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_10.Thm_Auto_constantNReduction
 -- name    : Auto.constantNReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:48.325133+00:00
 -- url     : https://prove2.me/theorems/fc1087b3-f0f4-56c5-8c28-d9b267f164d8

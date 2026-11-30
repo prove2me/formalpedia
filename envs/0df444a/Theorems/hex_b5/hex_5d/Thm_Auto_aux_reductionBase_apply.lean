@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5d.Thm_Auto_aux_reductionBase_apply
 -- name    : Auto.aux_reductionBase_apply
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:49.734564+00:00
 -- url     : https://prove2.me/theorems/b55d05f0-cf04-59a1-be55-3dc8ac693fee

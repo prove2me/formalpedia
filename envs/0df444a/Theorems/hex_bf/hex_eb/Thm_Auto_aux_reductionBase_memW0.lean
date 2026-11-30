@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_eb.Thm_Auto_aux_reductionBase_memW0
 -- name    : Auto.aux_reductionBase_memW0
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:51.559495+00:00
 -- url     : https://prove2.me/theorems/bfebb4b9-39fb-5da1-b630-99fe0452b04e

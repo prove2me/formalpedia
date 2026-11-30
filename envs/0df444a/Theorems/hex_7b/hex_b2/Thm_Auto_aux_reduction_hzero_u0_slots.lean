@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b2.Thm_Auto_aux_reduction_hzero_u0_slots
 -- name    : Auto.aux_reduction_hzero_u0_slots
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:49:37.220342+00:00
 -- url     : https://prove2.me/theorems/7bb249ce-bdf8-5c7c-a1c5-48d5c7d488c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3e.Thm_GlobalTheory_T_harrisTaylor_lie_condition_extends_abelianScheme_dvr
 -- name    : GlobalTheory.T.harrisTaylor_lie_condition_extends_abelianScheme_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T23:51:22.230227+00:00
 -- url     : https://prove2.me/theorems/5b3e7f9e-8cfc-5c2b-896f-ecf2f64b9153

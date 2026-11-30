@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_16.Thm_PhaseEncodedQGE_Supplement_theorem_B_22
 -- name    : PhaseEncodedQGE.Supplement.theorem_B_22
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T10:34:45.168506+00:00
 -- url     : https://prove2.me/theorems/0c16a8a9-b058-4ff8-8910-882e0d50db32

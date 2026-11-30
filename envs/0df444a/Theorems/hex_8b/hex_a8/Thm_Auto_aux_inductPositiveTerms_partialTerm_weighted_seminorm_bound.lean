@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a8.Thm_Auto_aux_inductPositiveTerms_partialTerm_weighted_seminorm_bound
 -- name    : Auto.aux_inductPositiveTerms.partialTerm_weighted_seminorm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:42:03.752081+00:00
 -- url     : https://prove2.me/theorems/8ba8130d-8bef-4d1a-a079-8d20ba968f34

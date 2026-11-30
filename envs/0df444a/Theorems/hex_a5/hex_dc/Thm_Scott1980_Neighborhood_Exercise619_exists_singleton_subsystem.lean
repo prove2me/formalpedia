@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_dc.Thm_Scott1980_Neighborhood_Exercise619_exists_singleton_subsystem
 -- name    : Scott1980.Neighborhood.Exercise619.exists_singleton_subsystem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:26:46.206109+00:00
 -- url     : https://prove2.me/theorems/a5dc2d7b-74c5-5829-b782-9b66ea90eb9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_62.Thm_SoberonConvexBody_highWalsh_centered_onFrame
 -- name    : SoberonConvexBody.highWalsh_centered_onFrame
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:47:06.664926+00:00
 -- url     : https://prove2.me/theorems/5a62c571-e704-5692-95d8-73f5350fb479

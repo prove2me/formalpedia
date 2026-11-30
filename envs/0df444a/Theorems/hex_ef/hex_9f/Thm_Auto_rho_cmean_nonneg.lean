@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_9f.Thm_Auto_rho_cmean_nonneg
 -- name    : Auto.rho_cmean_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:53.41413+00:00
 -- url     : https://prove2.me/theorems/ef9f0605-5c2c-48b1-ada3-c0588b4656e4

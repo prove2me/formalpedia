@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_54.Thm_Auto_reduction_rho_sigma_reconstruct
 -- name    : Auto.reduction_rho_sigma_reconstruct
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:03.579686+00:00
 -- url     : https://prove2.me/theorems/d7540adf-936c-4e8c-a704-4d700dd88c36

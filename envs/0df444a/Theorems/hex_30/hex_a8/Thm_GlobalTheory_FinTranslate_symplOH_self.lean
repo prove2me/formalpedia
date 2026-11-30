@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a8.Thm_GlobalTheory_FinTranslate_symplOH_self
 -- name    : GlobalTheory.FinTranslate.symplOH_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:55:24.560883+00:00
 -- url     : https://prove2.me/theorems/30a82fbb-3130-5218-85ad-bf71287e256c

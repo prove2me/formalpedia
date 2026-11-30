@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_66.Thm_Auto_aux_reductionBracketLambda_spaced
 -- name    : Auto.aux_reductionBracketLambda_spaced
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:47:38.48002+00:00
 -- url     : https://prove2.me/theorems/a9668017-b4d2-5274-824c-8860516d9c4e

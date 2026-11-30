@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_04.Thm_Auto_real_jump_estimate_of_enorm
 -- name    : Auto.real_jump_estimate_of_enorm
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:38:12.317723+00:00
 -- url     : https://prove2.me/theorems/bf044b5b-c84d-55de-b7da-e25767772d65

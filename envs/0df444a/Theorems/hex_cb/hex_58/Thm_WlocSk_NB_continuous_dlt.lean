@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_58.Thm_WlocSk_NB_continuous_dlt
 -- name    : WlocSk.NB.continuous_dlt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:14:57.638952+00:00
 -- url     : https://prove2.me/theorems/cb58d825-1fef-52d4-a77f-d7918944bc73

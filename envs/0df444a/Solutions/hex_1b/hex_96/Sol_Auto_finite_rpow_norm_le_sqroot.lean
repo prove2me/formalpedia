@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for Auto.finite_rpow_norm_le_sqroot
+-- status  : ACCEPTED   (prove)
+-- author  : @DerDachDecker
+-- created : 2026-11-30T01:01:24.524159+00:00
+-- url     : https://prove2.me/submissions/76f0ae07-6d3c-4159-a664-64938fa8335f
+
+import Mathlib
+set_option autoImplicit false
+open MeasureTheory Set
+open scoped BigOperators ENNReal NNReal
+noncomputable section
+
+theorem solution{J : ℕ} (d : Fin J → ℝ)
+    (hd : ∀ i, 0 ≤ d i) {r : ℝ} (hr : 2 ≤ r) :
+    (∑ i, d i ^ r) ^ (1 / r) ≤
+      (∑ i, d i ^ (2 : ℕ)) ^ (1 / (2 : ℝ)) := by
+  set S := ∑ i, d i ^ (2 : ℕ) with hS
+  have hS0 : 0 ≤ S := Finset.sum_nonneg (fun i _ => sq_nonneg _)
+  set t := S ^ (1 / (2 : ℝ)) with ht
+  have ht0 : 0 ≤ t := Real.rpow_nonneg hS0 _
+  have ht2 : t ^ (2 : ℝ) = S := by rw [ht, ← Real.rpow_mul hS0]; norm_num
+  have hdt : ∀ i, d i ≤ t := by
+    intro i
+    have h1 : d i ^ (2 : ℕ) ≤ S := Finset.single_le_sum (f := fun i => d i ^ (2 : ℕ)) (fun j _ => sq_nonneg _) (Finset.mem_univ i)
+    have : d i = (d i ^ (2 : ℕ)) ^ (1 / (2 : ℝ)) := by
+      rw [← Real.rpow_natCast, ← Real.rpow_mul (hd i)]; norm_num
+    rw [this]
+    exact Real.rpow_le_rpow (sq_nonneg _) h1 (by norm_num)
+  have hr0 : r ≠ 0 := by linarith
+  have hpt : ∀ i, d i ^ r ≤ t ^ (r - 2) * d i ^ (2 : ℕ) := by
+    intro i
+    have e : d i ^ r = d i ^ (r - 2) * d i ^ (2 : ℝ) := by
+      rw [← Real.rpow_add' (hd i) (by simpa using hr0)]; ring_nf
+    rw [e, Real.rpow_two]
+    exact mul_le_mul_of_nonneg_right (Real.rpow_le_rpow (hd i) (hdt i) (by linarith)) (sq_nonneg _)
+  have hsum : ∑ i, d i ^ r ≤ t ^ r := by
+    calc ∑ i, d i ^ r ≤ ∑ i, t ^ (r - 2) * d i ^ (2 : ℕ) := Finset.sum_le_sum (fun i _ => hpt i)
+      _ = t ^ (r - 2) * S := by rw [← Finset.mul_sum]
+      _ = t ^ (r - 2) * t ^ (2 : ℝ) := by rw [ht2]
+      _ = t ^ r := by
+          rcases eq_or_lt_of_le ht0 with h0 | h0
+          · rw [← h0, Real.zero_rpow (by norm_num : (2:ℝ) ≠ 0), mul_zero, Real.zero_rpow hr0]
+          · rw [← Real.rpow_add h0]; ring_nf
+  have hpos : 0 ≤ ∑ i, d i ^ r := Finset.sum_nonneg (fun i _ => Real.rpow_nonneg (hd i) _)
+  calc (∑ i, d i ^ r) ^ (1 / r) ≤ (t ^ r) ^ (1 / r) := Real.rpow_le_rpow hpos hsum (by positivity)
+    _ = t := by rw [← Real.rpow_mul ht0, mul_one_div_cancel hr0, Real.rpow_one]

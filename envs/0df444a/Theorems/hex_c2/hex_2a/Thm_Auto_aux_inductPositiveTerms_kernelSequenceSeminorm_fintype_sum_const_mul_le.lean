@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2a.Thm_Auto_aux_inductPositiveTerms_kernelSequenceSeminorm_fintype_sum_const_mul_le
 -- name    : Auto.aux_inductPositiveTerms.kernelSequenceSeminorm_fintype_sum_const_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:29:32.132034+00:00
 -- url     : https://prove2.me/theorems/c22a7003-dc0f-5cd6-b7fb-09aeedf967e4

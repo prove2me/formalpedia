@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_37.Thm_Auto_aux_reduction_orientation_zero_total_integral_bound
 -- name    : Auto.aux_reduction_orientation_zero_total_integral_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:46:32.853387+00:00
 -- url     : https://prove2.me/theorems/4d37f647-e3bb-5510-9e91-f4af6e634d10

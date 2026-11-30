@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fa.Thm_IncentiveFinNet_stable_iff_eq6
 -- name    : IncentiveFinNet.stable_iff_eq6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:19:55.339249+00:00
 -- url     : https://prove2.me/theorems/b9fa012b-348d-42ae-8302-e42247b23d8d

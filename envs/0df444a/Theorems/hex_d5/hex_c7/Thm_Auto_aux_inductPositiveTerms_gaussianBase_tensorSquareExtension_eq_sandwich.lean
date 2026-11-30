@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c7.Thm_Auto_aux_inductPositiveTerms_gaussianBase_tensorSquareExtension_eq_sandwich
 -- name    : Auto.aux_inductPositiveTerms.gaussianBase_tensorSquareExtension_eq_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:29:56.747723+00:00
 -- url     : https://prove2.me/theorems/d5c72c20-9c7e-4abd-80d1-718392c726c4

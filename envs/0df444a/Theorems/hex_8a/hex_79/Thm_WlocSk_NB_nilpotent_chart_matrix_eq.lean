@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_79.Thm_WlocSk_NB_nilpotent_chart_matrix_eq
 -- name    : WlocSk.NB.nilpotent_chart_matrix_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:21:55.187799+00:00
 -- url     : https://prove2.me/theorems/8a79a4e4-3178-5204-9b56-82ecd60257e3

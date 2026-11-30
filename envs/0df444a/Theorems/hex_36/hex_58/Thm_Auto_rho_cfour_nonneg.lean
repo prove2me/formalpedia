@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_58.Thm_Auto_rho_cfour_nonneg
 -- name    : Auto.rho_cfour_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:22.541151+00:00
 -- url     : https://prove2.me/theorems/365820df-4632-43ab-9cb8-d8e271d53720

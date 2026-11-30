@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_08.Thm_Scott1980_Neighborhood_transfer_inter_eq_iffE
 -- name    : Scott1980.Neighborhood.transfer_inter_eq_iffE
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:50:56.819669+00:00
 -- url     : https://prove2.me/theorems/6b086f63-22ee-5289-a219-5a9bce1138c5

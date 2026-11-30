@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e4.Thm_Auto_aux_leftBump_phiOne_eq_scaled_thetaTilde
 -- name    : Auto.aux_leftBump_phiOne_eq_scaled_thetaTilde
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:36:55.574771+00:00
 -- url     : https://prove2.me/theorems/51e432ab-b30e-57a5-87af-03ed5a69fe7a

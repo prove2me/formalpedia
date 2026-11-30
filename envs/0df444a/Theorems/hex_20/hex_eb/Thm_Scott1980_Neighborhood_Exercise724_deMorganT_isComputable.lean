@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_eb.Thm_Scott1980_Neighborhood_Exercise724_deMorganT_isComputable
 -- name    : Scott1980.Neighborhood.Exercise724.deMorganT_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:37:05.812122+00:00
 -- url     : https://prove2.me/theorems/20eb4e41-4a90-53ef-8a47-190ac29aff46

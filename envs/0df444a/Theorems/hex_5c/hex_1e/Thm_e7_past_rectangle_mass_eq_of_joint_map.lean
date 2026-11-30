@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1e.Thm_e7_past_rectangle_mass_eq_of_joint_map
 -- name    : e7_past_rectangle_mass_eq_of_joint_map
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T06:25:34.063081+00:00
 -- url     : https://prove2.me/theorems/5c1ea5fb-7e24-4812-8938-3c8a74f59b21

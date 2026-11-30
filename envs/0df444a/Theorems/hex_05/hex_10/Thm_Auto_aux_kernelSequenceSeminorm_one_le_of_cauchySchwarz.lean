@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_10.Thm_Auto_aux_kernelSequenceSeminorm_one_le_of_cauchySchwarz
 -- name    : Auto.aux_kernelSequenceSeminorm_one_le_of_cauchySchwarz
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:29.908375+00:00
 -- url     : https://prove2.me/theorems/05107246-da97-49cc-accd-544ef9cf91b8

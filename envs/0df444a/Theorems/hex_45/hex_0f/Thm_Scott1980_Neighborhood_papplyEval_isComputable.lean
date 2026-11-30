@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_0f.Thm_Scott1980_Neighborhood_papplyEval_isComputable
 -- name    : Scott1980.Neighborhood.papplyEval_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:26:39.140765+00:00
 -- url     : https://prove2.me/theorems/450f44b6-556e-5dfd-972c-60ad2e3eb6f5

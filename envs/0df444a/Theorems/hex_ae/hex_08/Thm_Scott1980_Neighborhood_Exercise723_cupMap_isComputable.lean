@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_08.Thm_Scott1980_Neighborhood_Exercise723_cupMap_isComputable
 -- name    : Scott1980.Neighborhood.Exercise723.cupMap_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:27:45.947355+00:00
 -- url     : https://prove2.me/theorems/ae081c54-fe0e-5122-9df6-cfd8c509421f

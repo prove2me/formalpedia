@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_dd.Thm_EulerianLE_lemma_4
 -- name    : EulerianLE.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:57:02.339299+00:00
 -- url     : https://prove2.me/theorems/c4ddcfe8-072c-4725-a81f-421fad18f21d

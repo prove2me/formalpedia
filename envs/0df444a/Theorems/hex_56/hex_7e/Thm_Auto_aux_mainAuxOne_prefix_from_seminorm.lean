@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7e.Thm_Auto_aux_mainAuxOne_prefix_from_seminorm
 -- name    : Auto.aux_mainAuxOne_prefix_from_seminorm
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:27:29.627399+00:00
 -- url     : https://prove2.me/theorems/567efd9b-70ff-4cbb-b0b6-74b85d4e28c8

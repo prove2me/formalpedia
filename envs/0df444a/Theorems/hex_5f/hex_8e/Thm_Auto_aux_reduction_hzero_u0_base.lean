@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8e.Thm_Auto_aux_reduction_hzero_u0_base
 -- name    : Auto.aux_reduction_hzero_u0_base
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:49:31.729298+00:00
 -- url     : https://prove2.me/theorems/5f8e7d63-141c-41ce-9dd4-3745b5abaea9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d2.Thm_Auto_sqrt_decay_eighth
 -- name    : Auto.sqrt_decay_eighth
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:20.461184+00:00
 -- url     : https://prove2.me/theorems/9ed2c97a-ced1-585c-9c7b-28e5379520e5

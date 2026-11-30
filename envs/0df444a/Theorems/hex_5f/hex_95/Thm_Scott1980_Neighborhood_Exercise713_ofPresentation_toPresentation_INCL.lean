@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_95.Thm_Scott1980_Neighborhood_Exercise713_ofPresentation_toPresentation_INCL
 -- name    : Scott1980.Neighborhood.Exercise713.ofPresentation_toPresentation_INCL
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:06:40.576205+00:00
 -- url     : https://prove2.me/theorems/5f9589dd-9045-55da-84b3-f27ae1923018

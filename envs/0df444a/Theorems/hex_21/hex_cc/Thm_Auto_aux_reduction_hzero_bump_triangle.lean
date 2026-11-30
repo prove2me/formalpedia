@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cc.Thm_Auto_aux_reduction_hzero_bump_triangle
 -- name    : Auto.aux_reduction_hzero_bump_triangle
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:49:07.087144+00:00
 -- url     : https://prove2.me/theorems/21cc1a18-3697-586a-b283-25486a90565f

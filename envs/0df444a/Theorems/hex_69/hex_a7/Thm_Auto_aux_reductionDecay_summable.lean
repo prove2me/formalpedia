@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a7.Thm_Auto_aux_reductionDecay_summable
 -- name    : Auto.aux_reductionDecay_summable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:46.407783+00:00
 -- url     : https://prove2.me/theorems/69a790c9-01e9-5434-a9e8-69278c648c01

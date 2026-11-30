@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1d.Thm_Auto_aux_reductionBracket_to_gaussian_estimate
 -- name    : Auto.aux_reductionBracket_to_gaussian_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:26.391187+00:00
 -- url     : https://prove2.me/theorems/461d4e9f-2e74-5d09-9591-48fac92c7e1b

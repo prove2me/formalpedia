@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a4.Thm_Auto_aux_mainBumpOne_variationBound_const_mul
 -- name    : Auto.aux_mainBumpOne_variationBound_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:28:16.136251+00:00
 -- url     : https://prove2.me/theorems/87a458b5-aecf-5d94-861d-2276a44d2de3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2e.Thm_SoberonConvexBody_BallReflection_single_integral_centered
 -- name    : SoberonConvexBody.BallReflection.single_integral_centered
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:22.615328+00:00
 -- url     : https://prove2.me/theorems/952e2781-40d2-5646-abdd-8971374ff860

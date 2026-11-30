@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1f.Thm_AesGcmDebianCt_ctPublicCallOk_unroll8_eor3_aes_gcm_dec_192_kernel
 -- name    : AesGcmDebianCt.ctPublicCallOk_unroll8_eor3_aes_gcm_dec_192_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-29T23:58:00.865716+00:00
 -- url     : https://prove2.me/theorems/3e1fdfac-42ef-50d6-b067-b2c602c9c5c8

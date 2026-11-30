@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4d.Thm_Auto_eLpNorm_liftPlaneKernel
 -- name    : Auto.eLpNorm_liftPlaneKernel
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:25:58.76443+00:00
 -- url     : https://prove2.me/theorems/d24d107a-4da6-59a3-9c82-f13fdc73293d

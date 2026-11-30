@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7d.Thm_Auto_map_tailOf
 -- name    : Auto.map_tailOf
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:38:13.146932+00:00
 -- url     : https://prove2.me/theorems/e07d99e3-bd0c-57d8-bd31-3606b767528b

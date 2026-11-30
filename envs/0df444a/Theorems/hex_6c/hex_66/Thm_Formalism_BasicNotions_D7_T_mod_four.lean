@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_66.Thm_Formalism_BasicNotions_D7_T_mod_four
 -- name    : Formalism.BasicNotions.D7.T_mod_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:24:39.391982+00:00
 -- url     : https://prove2.me/theorems/6c668afd-d87b-5c2c-9a06-8f50105b0b97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_fb.Thm_Auto_aux_reductionGaussianTerm_tensor_eq_sum
 -- name    : Auto.aux_reductionGaussianTerm_tensor_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:22.03723+00:00
 -- url     : https://prove2.me/theorems/18fb013f-1d14-4386-9563-53363244bd22

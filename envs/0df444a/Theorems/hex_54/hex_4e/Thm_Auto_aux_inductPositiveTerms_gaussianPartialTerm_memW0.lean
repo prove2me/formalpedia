@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4e.Thm_Auto_aux_inductPositiveTerms_gaussianPartialTerm_memW0
 -- name    : Auto.aux_inductPositiveTerms.gaussianPartialTerm_memW0
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:22:10.640144+00:00
 -- url     : https://prove2.me/theorems/544e2615-40d7-5417-a1db-3259e1bc75bf

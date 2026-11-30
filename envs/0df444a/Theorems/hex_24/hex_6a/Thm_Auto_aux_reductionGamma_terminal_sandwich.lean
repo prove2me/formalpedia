@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6a.Thm_Auto_aux_reductionGamma_terminal_sandwich
 -- name    : Auto.aux_reductionGamma_terminal_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:43.418757+00:00
 -- url     : https://prove2.me/theorems/246a798c-ff3d-46ad-85ec-213ef7052604

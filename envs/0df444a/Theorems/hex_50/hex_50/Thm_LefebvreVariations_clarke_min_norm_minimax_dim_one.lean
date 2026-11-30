@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_50.Thm_LefebvreVariations_clarke_min_norm_minimax_dim_one
 -- name    : LefebvreVariations.clarke_min_norm_minimax_dim_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:24:52.26381+00:00
 -- url     : https://prove2.me/theorems/50508295-e2f7-5d98-b78a-3e197769ac7c

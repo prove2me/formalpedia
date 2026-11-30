@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d0.Thm_Formalism_L2_G_Pend_facS_add_single
 -- name    : Formalism.L2.G.Pend.facS_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:17:37.880571+00:00
 -- url     : https://prove2.me/theorems/6ed0085b-35ec-5f5f-aa73-f0df30f890e8

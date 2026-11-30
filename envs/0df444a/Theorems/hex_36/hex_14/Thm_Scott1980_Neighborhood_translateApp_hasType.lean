@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_14.Thm_Scott1980_Neighborhood_translateApp_hasType
 -- name    : Scott1980.Neighborhood.translateApp_hasType
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:16:24.947127+00:00
 -- url     : https://prove2.me/theorems/36142996-0d1c-507f-a777-efa4d63bb03e

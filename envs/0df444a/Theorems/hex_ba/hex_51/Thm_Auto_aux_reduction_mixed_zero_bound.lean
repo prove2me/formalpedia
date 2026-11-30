@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_51.Thm_Auto_aux_reduction_mixed_zero_bound
 -- name    : Auto.aux_reduction_mixed_zero_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:46:00.85813+00:00
 -- url     : https://prove2.me/theorems/ba51988e-9169-5c02-bbcc-c24d19e16e22

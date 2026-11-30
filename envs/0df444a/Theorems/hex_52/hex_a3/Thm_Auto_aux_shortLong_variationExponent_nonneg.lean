@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a3.Thm_Auto_aux_shortLong_variationExponent_nonneg
 -- name    : Auto.aux_shortLong_variationExponent_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:34:28.426726+00:00
 -- url     : https://prove2.me/theorems/52a3b267-66b0-5767-a4b7-5f694513f8be

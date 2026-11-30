@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d0.Thm_Auto_aux_windowRescale_fourier_zero_of_inv_lt_abs
 -- name    : Auto.aux_windowRescale_fourier_zero_of_inv_lt_abs
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:33:54.377379+00:00
 -- url     : https://prove2.me/theorems/18d076f2-5c82-56df-b46a-0a2a20d2e0ad

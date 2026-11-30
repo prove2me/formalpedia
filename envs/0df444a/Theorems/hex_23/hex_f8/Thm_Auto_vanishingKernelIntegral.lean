@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f8.Thm_Auto_vanishingKernelIntegral
 -- name    : Auto.vanishingKernelIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:42:04.52917+00:00
 -- url     : https://prove2.me/theorems/23f889dc-f5f6-4e42-8b91-857ef028c614

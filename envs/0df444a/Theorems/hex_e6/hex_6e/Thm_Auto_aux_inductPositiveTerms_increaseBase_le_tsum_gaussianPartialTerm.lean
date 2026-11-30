@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_6e.Thm_Auto_aux_inductPositiveTerms_increaseBase_le_tsum_gaussianPartialTerm
 -- name    : Auto.aux_inductPositiveTerms.increaseBase_le_tsum_gaussianPartialTerm
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:08.709133+00:00
 -- url     : https://prove2.me/theorems/e66e90e7-62ce-57a6-869d-7d0ace008e4c

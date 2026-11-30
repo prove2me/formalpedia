@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a9.Thm_SoberonConvexBody_BallReflection_pair_integral_pos
 -- name    : SoberonConvexBody.BallReflection.pair_integral_pos
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:38.606934+00:00
 -- url     : https://prove2.me/theorems/c4a9c751-1993-5880-b509-182386535c83

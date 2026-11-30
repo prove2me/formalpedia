@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_24.Thm_Auto_aux_sandwichLMultiplierPartial_tendsto
 -- name    : Auto.aux_sandwichLMultiplierPartial_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:03.105169+00:00
 -- url     : https://prove2.me/theorems/17247433-152a-5043-a5ea-17b55e8e6df8

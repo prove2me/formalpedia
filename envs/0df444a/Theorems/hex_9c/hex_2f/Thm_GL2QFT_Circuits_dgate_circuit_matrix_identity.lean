@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2f.Thm_GL2QFT_Circuits_dgate_circuit_matrix_identity
 -- name    : GL2QFT.Circuits.dgate_circuit_matrix_identity
--- status  : Open
+-- status  : Disproved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:47:27.948954+00:00
 -- url     : https://prove2.me/theorems/9c2fc607-8b1a-4780-a20e-9508deeff2fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_df.Thm_Auto_aux_reduction_loss_u1
 -- name    : Auto.aux_reduction_loss_u1
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:46:03.116324+00:00
 -- url     : https://prove2.me/theorems/12dff712-0959-4f99-ace3-126383cce17c

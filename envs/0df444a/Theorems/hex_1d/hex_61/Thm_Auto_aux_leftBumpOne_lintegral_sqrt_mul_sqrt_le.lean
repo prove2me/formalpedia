@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_61.Thm_Auto_aux_leftBumpOne_lintegral_sqrt_mul_sqrt_le
 -- name    : Auto.aux_leftBumpOne_lintegral_sqrt_mul_sqrt_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:40.684968+00:00
 -- url     : https://prove2.me/theorems/1d611018-c1d8-5c0e-ba9f-a392fe7a8d07

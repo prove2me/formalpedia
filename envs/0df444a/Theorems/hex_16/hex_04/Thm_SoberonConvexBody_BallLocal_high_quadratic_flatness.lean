@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_04.Thm_SoberonConvexBody_BallLocal_high_quadratic_flatness
 -- name    : SoberonConvexBody.BallLocal.high_quadratic_flatness
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:57:46.660548+00:00
 -- url     : https://prove2.me/theorems/1604cbc0-9b85-5e1e-8c5d-882c022344f4

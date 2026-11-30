@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_24.Thm_Scott1980_Neighborhood_YseqE_zero_eq_master
 -- name    : Scott1980.Neighborhood.YseqE_zero_eq_master
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:51:11.24374+00:00
 -- url     : https://prove2.me/theorems/f824e897-0079-5ae2-98e7-4e11172850d4

@@ -1,0 +1,185 @@
+-- Prove2me | solution 1 for APSCounting893.Main.jacobian_polynomial_evaluation_with_retained_oracle
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-11-30T00:11:26.662884+00:00
+-- url     : https://prove2.me/submissions/dbf366f0-0a5a-4dff-af7f-6f4ee5b4c53d
+
+import Definitions.hex_8d.hex_55.Def_APSCounting893_Main_UniformRationalFormulas
+import Theorems.hex_65.hex_fa.Thm_APSCounting893_Main_derivative_polynomial_evaluation_with_retained_oracle
+import Theorems.hex_7c.hex_8f.Thm_APSCounting893_Main_determinant_evaluation_with_retained_oracle
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 4096
+
+section Component_0
+set_option autoImplicit false
+namespace APSCounting893.Main
+open Turing.MultiTapeTM Turing.MultiTapeTM.ComputableTidilyInPolyTime
+def formulaNodeCode (x : Word) (path : List ℕ) : Word := encPair encBits (encList encNat) (x,path)
+lemma native_formulaNodeCode : ComputableTidilyInPolyTime (fun p : Word × List ℕ=>formulaNodeCode p.1 p.2) (encPair encBits (encList encNat)) encBits := encode (encPair encBits (encList encNat))
+end APSCounting893.Main
+end Component_0
+
+section Component_1
+set_option autoImplicit false
+namespace APSCounting893.Main
+open Turing.MultiTapeTM Turing.MultiTapeTM.ComputableTidilyInPolyTime
+def jacobianEntryWord (q : Word × (ℕ × ℕ)) : Word:=
+  frame q.1++(frame q.2.1.bits++q.2.2.bits)
+def jacobianEntryRow (y : Word) : ℕ:=ofBits (unframe (dropFrame y))
+def jacobianEntryColumn (y : Word) : ℕ:=ofBits (dropFrame (dropFrame y))
+def jacobianCoefficientSource (coeff : Word × (ℕ × ℕ) → Word) (q : Word × ℕ) : Word:=
+  coeff (unframe q.1,(jacobianEntryRow q.1,q.2))
+lemma native_jacobianEntryWord :
+    ComputableTidilyInPolyTime jacobianEntryWord (encPair encBits (encPair encNat encNat)) encBits := by
+  have hi:=id' (encIn:=encPair encBits (encPair encNat encNat))
+  exact bitsAppend ((bitsFrame encBits).comp hi.fst')
+    (bitsAppend ((bitsFrame encBits).comp (natBits.comp hi.snd'.fst')) (natBits.comp hi.snd'.snd'))
+lemma native_jacobianEntryRow :
+    ComputableTidilyInPolyTime jacobianEntryRow encBits encNat :=
+  bitsToNat.comp (ComputableTidilyInPolyTime.unframe.comp ComputableTidilyInPolyTime.dropFrame)
+lemma native_jacobianEntryColumn :
+    ComputableTidilyInPolyTime jacobianEntryColumn encBits encNat :=
+  bitsToNat.comp (ComputableTidilyInPolyTime.dropFrame.comp ComputableTidilyInPolyTime.dropFrame)
+lemma native_jacobianCoefficientSource (coeff : Word × (ℕ × ℕ) → Word)
+    (hCoeff : ComputableTidilyInPolyTime coeff (encPair encBits (encPair encNat encNat)) encBits) :
+    ComputableTidilyInPolyTime (jacobianCoefficientSource coeff) (encPair encBits encNat) encBits :=
+  hCoeff.comp ((ComputableTidilyInPolyTime.unframe.comp (fst encBits encNat)).prod
+    ((native_jacobianEntryRow.comp (fst encBits encNat)).prod (snd encBits encNat)))
+lemma jacobian_entry_word_decode (x : Word) (r c : ℕ) :
+    unframe (jacobianEntryWord (x,(r,c)))=x ∧
+      jacobianEntryRow (jacobianEntryWord (x,(r,c)))=r ∧
+      jacobianEntryColumn (jacobianEntryWord (x,(r,c)))=c := by
+  simp only [jacobianEntryWord,jacobianEntryRow,jacobianEntryColumn,unframe_frame_append,
+    dropFrame_frame_append,ofBits,Nat.foldr_bit_bits,and_self]
+lemma jacobian_entry_word_length (x : Word) (r c : ℕ) :
+    x.length ≤ (jacobianEntryWord (x,(r,c))).length := by
+  simp only [jacobianEntryWord,List.length_append,length_frame]
+  omega
+end APSCounting893.Main
+end Component_1
+
+section Component_2
+set_option autoImplicit false
+set_option maxRecDepth 4096
+set_option backward.isDefEq.respectTransparency false
+set_option backward.isDefEq.respectTransparency.types false
+namespace APSCounting893.Main
+open Turing.MultiTapeTM Turing.MultiTapeTM.ComputableTidilyInPolyTime
+lemma jacobian_polynomial_evaluation_with_retained_oracle_proof
+    (F : Word → ℕ) (coeff : Word × (ℕ × ℕ) → Word) (n B a : Word → ℕ) (j c d : ℕ)
+    (hBits : AtCHLevel j (NaturalBitLanguage F))
+    (hHeight : ∀ x,(F x).bits.length ≤ 2^polyBound c d x.length)
+    (hPositive : RationalNodeDenominatorsPositive F)
+    (hCoeff : ComputableTidilyInPolyTime coeff (encPair encBits (encPair encNat encNat)) encBits)
+    (hn : ComputableTidilyInPolyTime n encBits encNat)
+    (hB : ComputableTidilyInPolyTime B encBits encNat)
+    (ha : ComputableTidilyInPolyTime a encBits encNat)
+    (hDim : ∀ x,n x ≤ x.length) :
+    ∃ (G : Word → ℕ) (C D : ℕ),
+      AtCHLevel (j+31093) (NaturalBitLanguage G) ∧
+      (∀ z,(G z).bits.length ≤ 2^polyBound C D z.length) ∧
+      RationalNodeDenominatorsPositive G ∧
+      (∀ x,G (List.replicate 17 true++x)=F x) ∧
+      ∀ (x : Word) (H : Fin (n x) → MvPolynomial (Fin (n x)) ℚ),
+        0 < B x →
+        (∀ i,∀ e∈(H i).support,∀ k,e k < B x) →
+        (∀ (i : Fin (n x)) (t : Fin ((B x)^(n x))),
+          rationalNodeValue F (coeff (x,(i.val,t.val)))=
+            (H i).coeff (Finsupp.equivFunOnFinite.symm (fun k=>t.val/(B x)^k.val%B x))) →
+        rationalNodeValue G (formulaNodeCode x [])=
+          MvPolynomial.eval (fun k : Fin (n x)=>(a x : ℚ)^((B x)^k.val))
+            (Matrix.of (fun i k : Fin (n x)=>MvPolynomial.pderiv k (H i))).det := by
+  let n' : Word → ℕ:=fun y=>n (unframe y)
+  let B' : Word → ℕ:=fun y=>B (unframe y)
+  let a' : Word → ℕ:=fun y=>a (unframe y)
+  obtain ⟨J,cj,dj,hJ,hJHeight,hJPos,hJCarry,hDerivative⟩:=
+    derivative_polynomial_evaluation_with_retained_oracle F
+      (jacobianCoefficientSource coeff) n' B' jacobianEntryColumn a' j c d
+      hBits hHeight hPositive (native_jacobianCoefficientSource coeff hCoeff)
+      (hn.comp ComputableTidilyInPolyTime.unframe) (hB.comp ComputableTidilyInPolyTime.unframe)
+      native_jacobianEntryColumn (ha.comp ComputableTidilyInPolyTime.unframe)
+  let entry : Word × (ℕ × ℕ) → Word:=fun q=>formulaNodeCode (jacobianEntryWord q) []
+  have hEntry : ComputableTidilyInPolyTime entry
+      (encPair encBits (encPair encNat encNat)) encBits :=
+    native_formulaNodeCode.comp (native_jacobianEntryWord.prod (const (encMid:=encList encNat) []))
+  obtain ⟨G,C,D,hG,hGHeight,hGPos,hGCarry,hValue⟩:=
+    determinant_evaluation_with_retained_oracle J n entry (j+22209) cj dj
+      hJ hJHeight hJPos hn hEntry hDim
+  refine ⟨G,C,D,?_,hGHeight,hGPos,?_,?_⟩
+  · have hLevel : j+22209+8884=j+31093:=by omega
+    rw [hLevel] at hG
+    exact hG
+  · intro x
+    exact (hGCarry (List.replicate 12 true++x)).trans (hJCarry x)
+  · intro x H hBase hSupport hCoeffs
+    have hEntries (i k : Fin (n x)) :
+        rationalNodeValue J (entry (x,(i.val,k.val)))=
+          MvPolynomial.eval (fun v : Fin (n x)=>(a x : ℚ)^((B x)^v.val))
+            (MvPolynomial.pderiv k (H i)) := by
+      let y:=jacobianEntryWord (x,(i.val,k.val))
+      obtain ⟨hRoot,hRow,hCol⟩:=jacobian_entry_word_decode x i.val k.val
+      let Spec (root : Word) : Prop:=
+        ∀ (p : MvPolynomial (Fin (n root)) ℚ) (v : Fin (n root)),
+          n root ≤ y.length → 0 < B root → jacobianEntryColumn y=v.val →
+          (∀ e∈p.support,∀ k,e k < B root) →
+          (∀ t : Fin ((B root)^(n root)),
+            rationalNodeValue F (jacobianCoefficientSource coeff (y,t.val))=
+              p.coeff (Finsupp.equivFunOnFinite.symm (fun k=>t.val/(B root)^k.val%B root))) →
+          rationalNodeValue J (formulaNodeCode y [])=
+            MvPolynomial.eval (fun k : Fin (n root)=>(a root : ℚ)^((B root)^k.val))
+              (MvPolynomial.pderiv v p)
+      have hSpec : Spec (unframe y):=hDerivative y
+      have h : Spec x:=Eq.mp (congrArg Spec hRoot) hSpec
+      have hLen : n x ≤ y.length:=(hDim x).trans (jacobian_entry_word_length x i.val k.val)
+      have hData : ∀ t : Fin ((B x)^(n x)),
+          rationalNodeValue F (jacobianCoefficientSource coeff (y,t.val))=
+            (H i).coeff (Finsupp.equivFunOnFinite.symm (fun v=>t.val/(B x)^v.val%B x)) := by
+        intro t
+        simp only [jacobianCoefficientSource,y,jacobianEntryWord,jacobianEntryRow,
+          unframe_frame_append,dropFrame_frame_append,ofBits,Nat.foldr_bit_bits]
+        exact hCoeffs i t
+      exact h (H i) k hLen hBase hCol (hSupport i) hData
+    have hOut:=hValue x
+    change rationalNodeValue G (formulaNodeCode x [])=_ at hOut
+    rw [hOut]
+    have hMat : (Matrix.of (fun i k : Fin (n x)=>rationalNodeValue J (entry (x,(i.val,k.val)))))=
+        Matrix.of (fun i k : Fin (n x)=>MvPolynomial.eval
+          (fun v : Fin (n x)=>(a x : ℚ)^((B x)^v.val)) (MvPolynomial.pderiv k (H i))) := by
+      apply Matrix.ext
+      intro i k
+      exact hEntries i k
+    rw [hMat]
+    symm
+    rw [RingHom.map_det]
+    rfl
+end APSCounting893.Main
+end Component_2
+
+open APSCounting893.Main
+open Turing.MultiTapeTM
+theorem solution
+    (F : Word → ℕ) (coeff : Word × (ℕ × ℕ) → Word) (n B a : Word → ℕ) (j c d : ℕ)
+    (hBits : AtCHLevel j (NaturalBitLanguage F))
+    (hHeight : ∀ x,(F x).bits.length ≤ 2^polyBound c d x.length)
+    (hPositive : RationalNodeDenominatorsPositive F)
+    (hCoeff : ComputableTidilyInPolyTime coeff (encPair encBits (encPair encNat encNat)) encBits)
+    (hn : ComputableTidilyInPolyTime n encBits encNat)
+    (hB : ComputableTidilyInPolyTime B encBits encNat)
+    (ha : ComputableTidilyInPolyTime a encBits encNat)
+    (hDim : ∀ x,n x ≤ x.length) :
+    ∃ (G : Word → ℕ) (C D : ℕ),
+      AtCHLevel (j+31093) (NaturalBitLanguage G) ∧
+      (∀ z,(G z).bits.length ≤ 2^polyBound C D z.length) ∧
+      RationalNodeDenominatorsPositive G ∧
+      (∀ x,G (List.replicate 17 true++x)=F x) ∧
+      ∀ (x : Word) (H : Fin (n x) → MvPolynomial (Fin (n x)) ℚ),
+        0 < B x →
+        (∀ i,∀ e∈(H i).support,∀ k,e k < B x) →
+        (∀ (i : Fin (n x)) (t : Fin ((B x)^(n x))),
+          rationalNodeValue F (coeff (x,(i.val,t.val)))=
+            (H i).coeff (Finsupp.equivFunOnFinite.symm (fun k=>t.val/(B x)^k.val%B x))) →
+        rationalNodeValue G (encPair encBits (encList encNat) (x,[]))=
+          MvPolynomial.eval (fun k : Fin (n x)=>(a x : ℚ)^((B x)^k.val))
+            (Matrix.of (fun i k : Fin (n x)=>MvPolynomial.pderiv k (H i))).det := by
+  exact jacobian_polynomial_evaluation_with_retained_oracle_proof F coeff n B a j c d hBits hHeight hPositive hCoeff hn hB ha hDim

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d6.Thm_WlocSk_NB_one_le_opn
 -- name    : WlocSk.NB.one_le_opn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:29:39.925825+00:00
 -- url     : https://prove2.me/theorems/58d65fa8-eea1-4f9a-a5b4-7646ad9203ff

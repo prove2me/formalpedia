@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for Auto.aux_reductionGaussianExpansion_term_measurable
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-30T00:52:02.545548+00:00
+-- url     : https://prove2.me/submissions/b1eac2a1-7bee-4e41-bc0c-0fcb78beba6c
+
+module
+public import Definitions.hex_0e.hex_bb.Def_LeanNct_Auto_MainArgument_MainInduction
+public import Definitions.hex_29.hex_ec.Def_LeanNct_Auto_Reduction_OnDiagonalMainArgument
+public import Theorems.hex_c5.hex_74.Thm_Auto_MemW0_aux_continuous
+public import Theorems.hex_ba.hex_4c.Thm_Auto_aux_spacedSequence_pos
+public import Theorems.hex_35.hex_1e.Thm_Auto_aux_twoDimensionalGaussian_memW0
+
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open Auto
+open MeasureTheory Set
+open scoped BigOperators ENNReal FourierTransform Real
+noncomputable section
+namespace Auto
+theorem _root_.solution
+    (p : SequencePair) (hp : ∀ r : Fin 2, SpacedSequence (p r))
+    (u : Fin 2) (j : ℤ) (m : Fin 2 → ℕ) :
+    Measurable (fun v : RealPlane => gaussianExpansionWeight m *
+      twoDimensionalGaussian (fun r => gaussianExpansionPair p m r j) u v) := by
+  apply (aux_twoDimensionalGaussian_memW0
+    (fun r => gaussianExpansionPair p m r j) u ?_).aux_continuous.measurable.const_mul
+  intro r
+  simp only [gaussianExpansionPair]
+  exact mul_pos (pow_pos (by norm_num) _) (aux_spacedSequence_pos (hp r) j)
+end Auto

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d2.Thm_Auto_aux_betterInduction_one_le_A
 -- name    : Auto.aux_betterInduction.one_le_A
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:30:04.574323+00:00
 -- url     : https://prove2.me/theorems/27d25fdf-33ef-52de-bfad-d01e7fc62c9e

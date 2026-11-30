@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0f.Thm_Auto_aux_inductPositiveTerms_partialTerm_seminorm_le_branch_sum
 -- name    : Auto.aux_inductPositiveTerms.partialTerm_seminorm_le_branch_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:59.490455+00:00
 -- url     : https://prove2.me/theorems/cc0fb0d8-1975-4ffc-beb9-045afcdf4c46

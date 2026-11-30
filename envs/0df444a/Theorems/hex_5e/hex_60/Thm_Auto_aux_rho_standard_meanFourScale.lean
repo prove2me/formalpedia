@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_60.Thm_Auto_aux_rho_standard_meanFourScale
 -- name    : Auto.aux_rho_standard_meanFourScale
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:55.021126+00:00
 -- url     : https://prove2.me/theorems/5e606253-1f25-5351-8c60-d6af66ed56bb

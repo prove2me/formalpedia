@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_90.Thm_Scott1980_Neighborhood_DprimeUCode_projectionPair_isComputable
 -- name    : Scott1980.Neighborhood.DprimeUCode_projectionPair_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:24:16.318182+00:00
 -- url     : https://prove2.me/theorems/a290d66a-84fb-4ee7-9281-d3822e4910c9

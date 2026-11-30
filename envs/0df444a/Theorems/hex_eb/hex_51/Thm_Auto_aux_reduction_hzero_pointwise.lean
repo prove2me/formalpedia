@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_51.Thm_Auto_aux_reduction_hzero_pointwise
 -- name    : Auto.aux_reduction_hzero_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:10.209693+00:00
 -- url     : https://prove2.me/theorems/eb51c682-dc40-5beb-bb73-54f8c0e794c8

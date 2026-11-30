@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_75.Thm_Scott1980_Neighborhood_IsComputableSplit_posIdx_mem
 -- name    : Scott1980.Neighborhood.IsComputableSplit.posIdx_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:17:10.111916+00:00
 -- url     : https://prove2.me/theorems/9e759867-1a9e-42dc-b3d6-fa0c1018665e

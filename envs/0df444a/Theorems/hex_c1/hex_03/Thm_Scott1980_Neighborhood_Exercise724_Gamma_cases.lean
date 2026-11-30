@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_03.Thm_Scott1980_Neighborhood_Exercise724_Gamma_cases
 -- name    : Scott1980.Neighborhood.Exercise724.Gamma_cases
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:36:43.337128+00:00
 -- url     : https://prove2.me/theorems/c103a0cc-76b2-4eed-b355-50f750ea52a8

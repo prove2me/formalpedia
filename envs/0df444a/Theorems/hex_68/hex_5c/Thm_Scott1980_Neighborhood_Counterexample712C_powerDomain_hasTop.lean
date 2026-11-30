@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_5c.Thm_Scott1980_Neighborhood_Counterexample712C_powerDomain_hasTop
 -- name    : Scott1980.Neighborhood.Counterexample712C.powerDomain_hasTop
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:05:07.879527+00:00
 -- url     : https://prove2.me/theorems/685c2559-ccda-5706-82f9-45338ee86ddf

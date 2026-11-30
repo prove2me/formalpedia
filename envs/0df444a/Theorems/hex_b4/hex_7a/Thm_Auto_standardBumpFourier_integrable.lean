@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7a.Thm_Auto_standardBumpFourier_integrable
 -- name    : Auto.standardBumpFourier_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:19.583137+00:00
 -- url     : https://prove2.me/theorems/b47a11f9-76e7-5105-9f1d-4af9fe67da58

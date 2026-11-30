@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0e.Thm_Auto_aux_reduction_hzero_kernel_factor_bound
 -- name    : Auto.aux_reduction_hzero_kernel_factor_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:28.584596+00:00
 -- url     : https://prove2.me/theorems/ba0ee488-bd32-40bf-8fe9-497bbad60ec8

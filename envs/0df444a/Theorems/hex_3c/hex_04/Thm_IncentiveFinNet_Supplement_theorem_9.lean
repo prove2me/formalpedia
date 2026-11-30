@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_04.Thm_IncentiveFinNet_Supplement_theorem_9
 -- name    : IncentiveFinNet.Supplement.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T02:35:58.724663+00:00
 -- url     : https://prove2.me/theorems/3c043cd8-432b-5269-a23d-19ee8ceff851

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_80.Thm_Auto_aux_inductPositiveTerms_increaseDataKernel_eq_tensorSquareExtension
 -- name    : Auto.aux_inductPositiveTerms.increaseDataKernel_eq_tensorSquareExtension
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:33.419696+00:00
 -- url     : https://prove2.me/theorems/d780cc2d-1db4-40bf-9ef4-402b7a947051

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ae.Thm_Scott1980_Neighborhood_Exercise722_Ssys_partially_effectively_given
 -- name    : Scott1980.Neighborhood.Exercise722.Ssys_partially_effectively_given
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:27:19.897138+00:00
 -- url     : https://prove2.me/theorems/19ae48a2-cc93-50c7-9120-12b0e6b5f2c6

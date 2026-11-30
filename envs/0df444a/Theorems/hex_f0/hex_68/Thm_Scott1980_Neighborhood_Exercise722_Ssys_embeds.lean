@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_68.Thm_Scott1980_Neighborhood_Exercise722_Ssys_embeds
 -- name    : Scott1980.Neighborhood.Exercise722.Ssys_embeds
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:27:45.526948+00:00
 -- url     : https://prove2.me/theorems/f06832f4-9df6-552a-a012-16f4834c764c

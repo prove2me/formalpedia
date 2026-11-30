@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f2.Thm_Scott1980_Neighborhood_translateAbs_sandwich
 -- name    : Scott1980.Neighborhood.translateAbs_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:17:24.769731+00:00
 -- url     : https://prove2.me/theorems/fef25644-7e82-4219-ad56-3d0fdb3d781b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c0.Thm_SoberonConvexBody_BallLocal_coefficient_estimates
 -- name    : SoberonConvexBody.BallLocal.coefficient_estimates
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:28.441308+00:00
 -- url     : https://prove2.me/theorems/c4c05699-f3aa-5a33-a7f2-e13a9ddae502

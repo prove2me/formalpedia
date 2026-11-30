@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_29.Thm_Auto_aux_mainBumpOneLongTwo_sum_range_two_mul
 -- name    : Auto.aux_mainBumpOneLongTwo_sum_range_two_mul
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:35:09.043207+00:00
 -- url     : https://prove2.me/theorems/c6298d97-2e36-5b8d-bef8-20eb2e35b13b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b5.Thm_Auto_aux_betterInduction_A_nonneg
 -- name    : Auto.aux_betterInduction.A_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:21:30.771747+00:00
 -- url     : https://prove2.me/theorems/67b52609-9e5d-4bbe-94dc-602588735e2d

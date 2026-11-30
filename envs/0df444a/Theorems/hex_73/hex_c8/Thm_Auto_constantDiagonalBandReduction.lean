@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c8.Thm_Auto_constantDiagonalBandReduction
 -- name    : Auto.constantDiagonalBandReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:35:37.787056+00:00
 -- url     : https://prove2.me/theorems/73c8e0ab-0d3b-4fc1-948c-110da031103c

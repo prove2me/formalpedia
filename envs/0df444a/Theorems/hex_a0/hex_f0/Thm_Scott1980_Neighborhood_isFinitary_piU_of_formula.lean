@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f0.Thm_Scott1980_Neighborhood_isFinitary_piU_of_formula
 -- name    : Scott1980.Neighborhood.isFinitary_piU_of_formula
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:20:50.258833+00:00
 -- url     : https://prove2.me/theorems/a0f0d810-2a84-4b7a-9abc-642094db87ac

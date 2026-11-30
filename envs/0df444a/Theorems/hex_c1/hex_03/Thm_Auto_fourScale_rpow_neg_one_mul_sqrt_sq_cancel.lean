@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_03.Thm_Auto_fourScale_rpow_neg_one_mul_sqrt_sq_cancel
 -- name    : Auto.fourScale_rpow_neg_one_mul_sqrt_sq_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:36.79269+00:00
 -- url     : https://prove2.me/theorems/c1030d5d-2681-5f93-a8ec-266592255c1b

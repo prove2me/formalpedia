@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_af.Thm_Auto_aux_reductionNKernel_caseOne_cancellation
 -- name    : Auto.aux_reductionNKernel_caseOne_cancellation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:44:26.830477+00:00
 -- url     : https://prove2.me/theorems/fcaf3c28-269d-54f6-afc4-cc5e594e6878

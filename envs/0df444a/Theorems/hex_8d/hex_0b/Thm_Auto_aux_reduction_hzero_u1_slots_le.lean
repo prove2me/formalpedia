@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0b.Thm_Auto_aux_reduction_hzero_u1_slots_le
 -- name    : Auto.aux_reduction_hzero_u1_slots_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:49:40.483572+00:00
 -- url     : https://prove2.me/theorems/8d0bb360-7cbc-5c1f-a476-00dbea44a4af

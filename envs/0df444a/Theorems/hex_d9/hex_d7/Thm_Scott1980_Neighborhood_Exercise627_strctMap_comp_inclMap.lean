@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d7.Thm_Scott1980_Neighborhood_Exercise627_strctMap_comp_inclMap
 -- name    : Scott1980.Neighborhood.Exercise627.strctMap_comp_inclMap
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:26:13.749572+00:00
 -- url     : https://prove2.me/theorems/d9d77f66-1c89-5e42-8644-36d820df6a33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e1.Thm_Auto_aux_inductPositiveTerms_augmentedDeltaRpowLe
 -- name    : Auto.aux_inductPositiveTerms.augmentedDeltaRpowLe
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:34.980298+00:00
 -- url     : https://prove2.me/theorems/52e10584-cddd-5d01-910b-0675e1f45441

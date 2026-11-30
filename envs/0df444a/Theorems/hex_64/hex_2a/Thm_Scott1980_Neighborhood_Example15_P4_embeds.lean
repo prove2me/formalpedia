@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2a.Thm_Scott1980_Neighborhood_Example15_P4_embeds
 -- name    : Scott1980.Neighborhood.Example15.P4_embeds
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:27:39.561063+00:00
 -- url     : https://prove2.me/theorems/642a7ae1-d358-58c5-97f6-4c45e7ba8e76

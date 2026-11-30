@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_34.Thm_Auto_aux_liftLargeScaleSmoothing_tendsto_zero
 -- name    : Auto.aux_liftLargeScaleSmoothing_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:11.355866+00:00
 -- url     : https://prove2.me/theorems/ba3424f0-1d38-55c4-af2d-c8fcb9faf657

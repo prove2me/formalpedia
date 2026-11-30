@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_95.Thm_Auto_aux_reduction_hzero_mixed_zero
 -- name    : Auto.aux_reduction_hzero_mixed_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:49:00.037445+00:00
 -- url     : https://prove2.me/theorems/6f950812-8086-507a-82e2-924ae8181542

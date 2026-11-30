@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4c.Thm_Scott1980_Neighborhood_Exercise723_nbhd_subset_iff_myLor_eq
 -- name    : Scott1980.Neighborhood.Exercise723.nbhd_subset_iff_myLor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:27:29.097583+00:00
 -- url     : https://prove2.me/theorems/9d4c4c31-dc46-5449-b5b8-8ecebc4daf7a

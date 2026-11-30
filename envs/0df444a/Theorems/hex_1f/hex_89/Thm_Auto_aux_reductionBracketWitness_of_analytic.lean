@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_89.Thm_Auto_aux_reductionBracketWitness_of_analytic
 -- name    : Auto.aux_reductionBracketWitness_of_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:08.734137+00:00
 -- url     : https://prove2.me/theorems/1f89f32a-2964-456c-82d2-e7c18e132bb7

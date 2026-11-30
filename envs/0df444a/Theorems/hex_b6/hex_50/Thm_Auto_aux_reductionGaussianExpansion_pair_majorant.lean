@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_50.Thm_Auto_aux_reductionGaussianExpansion_pair_majorant
 -- name    : Auto.aux_reductionGaussianExpansion_pair_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:13.056878+00:00
 -- url     : https://prove2.me/theorems/b6505d7a-e18d-471a-bc73-2c839382a44b

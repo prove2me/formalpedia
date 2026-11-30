@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1d.Thm_OffPolicyDRL_CrossFit_term_28_op1
 -- name    : OffPolicyDRL.CrossFit.term_28_op1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:19:11.980297+00:00
 -- url     : https://prove2.me/theorems/ec1d5d98-ff7c-4163-a089-b8869e73fb10

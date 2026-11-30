@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b4.Thm_WlocSk_NB_mof_mul
 -- name    : WlocSk.NB.mof_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:22:09.990691+00:00
 -- url     : https://prove2.me/theorems/1bb4b4c5-583a-5169-bab3-e27a7a27a996

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_76.Thm_P2M_Scott1980_Neighborhood_ratLtCode_recDecidable__d515a3f67a72
 -- name    : P2M_Scott1980_Neighborhood_ratLtCode_recDecidable__d515a3f67a72
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:37:51.623587+00:00
 -- url     : https://prove2.me/theorems/2b764c96-75c5-57db-8a74-8b59ae3d9c68

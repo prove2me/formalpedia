@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fb.Thm_Formalism_L2_G_Pend_kron_inv
 -- name    : Formalism.L2.G.Pend.kron_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:52:46.350942+00:00
 -- url     : https://prove2.me/theorems/67fbceab-0bc2-43d8-adb1-f8ac413d7de6

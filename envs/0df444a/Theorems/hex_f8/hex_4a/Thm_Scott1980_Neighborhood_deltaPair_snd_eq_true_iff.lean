@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4a.Thm_Scott1980_Neighborhood_deltaPair_snd_eq_true_iff
 -- name    : Scott1980.Neighborhood.deltaPair_snd_eq_true_iff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:15:47.112506+00:00
 -- url     : https://prove2.me/theorems/f84ac3c9-5198-5a7b-ab4f-86636d476541

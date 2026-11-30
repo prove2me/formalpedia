@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_1f.Thm_Scott1980_Neighborhood_Exercise811_isProjection_a
 -- name    : Scott1980.Neighborhood.Exercise811.isProjection_a
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:42:10.362446+00:00
 -- url     : https://prove2.me/theorems/381f0eba-7404-5ec0-8925-e49c31fa12fe

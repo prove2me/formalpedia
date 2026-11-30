@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_45.Thm_Auto_lift_reductionN_memW0
 -- name    : Auto.lift_reductionN_memW0
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:34:01.327143+00:00
 -- url     : https://prove2.me/theorems/f845b1f2-6dad-4d9c-892c-c525ddfff328

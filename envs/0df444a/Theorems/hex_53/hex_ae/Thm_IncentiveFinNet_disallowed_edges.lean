@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ae.Thm_IncentiveFinNet_disallowed_edges
 -- name    : IncentiveFinNet.disallowed_edges
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:19:49.672676+00:00
 -- url     : https://prove2.me/theorems/53ae984f-093a-4433-a833-eb6f3a2bfa0a

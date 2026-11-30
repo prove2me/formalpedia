@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_79.Thm_Formalism_BasicNotions_D7_T_mod_q
 -- name    : Formalism.BasicNotions.D7.T_mod_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:24:38.044047+00:00
 -- url     : https://prove2.me/theorems/cc791594-bf12-547a-ba75-28bcd497de79

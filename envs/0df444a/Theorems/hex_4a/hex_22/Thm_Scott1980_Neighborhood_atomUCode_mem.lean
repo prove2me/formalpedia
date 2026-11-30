@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_22.Thm_Scott1980_Neighborhood_atomUCode_mem
 -- name    : Scott1980.Neighborhood.atomUCode_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:13:18.572099+00:00
 -- url     : https://prove2.me/theorems/4a22c4d5-6dc2-46cf-b9da-e48e63420ac7

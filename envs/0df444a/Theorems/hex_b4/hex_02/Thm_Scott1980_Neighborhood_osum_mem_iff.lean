@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_02.Thm_Scott1980_Neighborhood_osum_mem_iff
 -- name    : Scott1980.Neighborhood.osum_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:21:51.498964+00:00
 -- url     : https://prove2.me/theorems/b402143b-3c57-55bf-8eb1-b1db0ff5737a

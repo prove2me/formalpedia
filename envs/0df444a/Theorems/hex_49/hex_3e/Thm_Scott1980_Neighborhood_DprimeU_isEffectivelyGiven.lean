@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3e.Thm_Scott1980_Neighborhood_DprimeU_isEffectivelyGiven
 -- name    : Scott1980.Neighborhood.DprimeU_isEffectivelyGiven
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:16:31.485159+00:00
 -- url     : https://prove2.me/theorems/493e17a7-3822-42d5-b2a3-ad3b3ef5083e

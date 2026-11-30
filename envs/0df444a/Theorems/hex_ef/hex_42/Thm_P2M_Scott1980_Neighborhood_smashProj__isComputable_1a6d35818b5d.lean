@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_42.Thm_P2M_Scott1980_Neighborhood_smashProj__isComputable_1a6d35818b5d
 -- name    : P2M_Scott1980_Neighborhood_smashProj__isComputable_1a6d35818b5d
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:21:36.773279+00:00
 -- url     : https://prove2.me/theorems/ef42b2fb-95d8-5faa-bf4d-14f909571a11

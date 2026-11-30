@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_77.Thm_Auto_aux_shortLong_kappa_card_le
 -- name    : Auto.aux_shortLong_kappa_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:34:50.968133+00:00
 -- url     : https://prove2.me/theorems/54777811-b0e9-5242-9e91-93f4798937fe

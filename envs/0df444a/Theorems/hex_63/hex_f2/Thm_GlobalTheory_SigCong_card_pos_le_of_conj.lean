@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f2.Thm_GlobalTheory_SigCong_card_pos_le_of_conj
 -- name    : GlobalTheory.SigCong.card_pos_le_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T23:51:19.101662+00:00
 -- url     : https://prove2.me/theorems/63f23592-83bd-50d2-b0fc-554c23d7472e

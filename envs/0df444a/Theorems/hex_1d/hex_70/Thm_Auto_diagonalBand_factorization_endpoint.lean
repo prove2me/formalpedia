@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_70.Thm_Auto_diagonalBand_factorization_endpoint
 -- name    : Auto.diagonalBand_factorization_endpoint
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:54.347518+00:00
 -- url     : https://prove2.me/theorems/1d70a45d-5c51-584c-8ffc-2a61e36abba3

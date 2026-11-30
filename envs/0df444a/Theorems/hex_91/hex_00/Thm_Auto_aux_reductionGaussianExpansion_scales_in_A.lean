@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_00.Thm_Auto_aux_reductionGaussianExpansion_scales_in_A
 -- name    : Auto.aux_reductionGaussianExpansion_scales_in_A
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:40.724225+00:00
 -- url     : https://prove2.me/theorems/91001089-ef45-5718-ae7c-b59706b7bc1a

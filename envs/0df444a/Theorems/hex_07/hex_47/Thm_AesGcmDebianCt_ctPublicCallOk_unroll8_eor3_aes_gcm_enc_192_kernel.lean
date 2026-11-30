@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_47.Thm_AesGcmDebianCt_ctPublicCallOk_unroll8_eor3_aes_gcm_enc_192_kernel
 -- name    : AesGcmDebianCt.ctPublicCallOk_unroll8_eor3_aes_gcm_enc_192_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-29T23:56:23.011695+00:00
 -- url     : https://prove2.me/theorems/0747840b-e992-55ec-9617-d8ed08c87054

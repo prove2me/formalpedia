@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d9.Thm_Auto_aux_CincreaseDataReduction_nonneg
 -- name    : Auto.aux_CincreaseDataReduction_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:25:41.951359+00:00
 -- url     : https://prove2.me/theorems/b2d904f7-4b1b-409c-b2ea-9350e7208e8a

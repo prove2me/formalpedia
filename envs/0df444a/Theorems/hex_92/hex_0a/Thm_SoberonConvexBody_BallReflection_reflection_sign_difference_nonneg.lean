@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0a.Thm_SoberonConvexBody_BallReflection_reflection_sign_difference_nonneg
 -- name    : SoberonConvexBody.BallReflection.reflection_sign_difference_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:52.485688+00:00
 -- url     : https://prove2.me/theorems/920a601e-7723-5cb5-9fe5-c35821017632

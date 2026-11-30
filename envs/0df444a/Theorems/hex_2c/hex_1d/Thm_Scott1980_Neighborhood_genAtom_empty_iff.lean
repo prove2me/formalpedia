@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1d.Thm_Scott1980_Neighborhood_genAtom_empty_iff
 -- name    : Scott1980.Neighborhood.genAtom_empty_iff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:11:03.794142+00:00
 -- url     : https://prove2.me/theorems/2c1da865-5e31-548e-8e10-f1e57b7cfe68

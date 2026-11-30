@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bf.Thm_Scott1980_Neighborhood_example84b_smash
 -- name    : Scott1980.Neighborhood.example84b_smash
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T18:40:16.689304+00:00
 -- url     : https://prove2.me/theorems/32bff6a0-ae95-58d8-b1ca-f49427a54ff9

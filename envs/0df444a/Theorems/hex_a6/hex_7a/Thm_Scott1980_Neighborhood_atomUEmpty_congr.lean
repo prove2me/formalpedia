@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_7a.Thm_Scott1980_Neighborhood_atomUEmpty_congr
 -- name    : Scott1980.Neighborhood.atomUEmpty_congr
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:12:30.927151+00:00
 -- url     : https://prove2.me/theorems/a67ab86d-df10-5f98-a1f6-6881333ec6d3

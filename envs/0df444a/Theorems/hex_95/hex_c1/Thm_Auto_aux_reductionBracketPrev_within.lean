@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c1.Thm_Auto_aux_reductionBracketPrev_within
 -- name    : Auto.aux_reductionBracketPrev_within
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:48:44.04113+00:00
 -- url     : https://prove2.me/theorems/95c132d8-cedf-4871-b2ff-b4632a3c7f07

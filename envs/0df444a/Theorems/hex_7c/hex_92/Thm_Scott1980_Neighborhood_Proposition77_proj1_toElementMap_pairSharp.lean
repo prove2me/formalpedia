@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_92.Thm_Scott1980_Neighborhood_Proposition77_proj1_toElementMap_pairSharp
 -- name    : Scott1980.Neighborhood.Proposition77.proj1_toElementMap_pairSharp
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:22:50.161009+00:00
 -- url     : https://prove2.me/theorems/7c92f7b0-3889-571b-a305-4e0800a91a51

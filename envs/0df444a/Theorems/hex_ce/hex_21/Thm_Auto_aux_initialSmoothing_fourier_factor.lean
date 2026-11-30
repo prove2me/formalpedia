@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_21.Thm_Auto_aux_initialSmoothing_fourier_factor
 -- name    : Auto.aux_initialSmoothing_fourier_factor
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:30.896317+00:00
 -- url     : https://prove2.me/theorems/ce21db45-420a-4a12-a2b7-c5ca3af8a32f

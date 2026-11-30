@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ae.Thm_Auto_aux_leftBumpOneShort_pair_logIntegral_deriv_bound
 -- name    : Auto.aux_leftBumpOneShort_pair_logIntegral_deriv_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:03.835128+00:00
 -- url     : https://prove2.me/theorems/5baeed1e-00eb-5d2d-9928-ea09590a282e

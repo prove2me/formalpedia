@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0c.Thm_Auto_aux_hMultiplier_seminorm_le_symmetricLMultiplierSum
 -- name    : Auto.aux_hMultiplier_seminorm_le_symmetricLMultiplierSum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:05.145446+00:00
 -- url     : https://prove2.me/theorems/260cabf0-eb6f-5cb0-bf30-62fc552f5eaa

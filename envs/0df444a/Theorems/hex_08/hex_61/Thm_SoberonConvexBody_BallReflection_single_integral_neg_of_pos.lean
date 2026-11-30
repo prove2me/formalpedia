@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_61.Thm_SoberonConvexBody_BallReflection_single_integral_neg_of_pos
 -- name    : SoberonConvexBody.BallReflection.single_integral_neg_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:26.241287+00:00
 -- url     : https://prove2.me/theorems/086198fe-43fd-521b-a53f-15fc5c6e45ae

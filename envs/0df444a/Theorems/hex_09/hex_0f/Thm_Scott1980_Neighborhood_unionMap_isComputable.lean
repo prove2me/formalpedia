@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0f.Thm_Scott1980_Neighborhood_unionMap_isComputable
 -- name    : Scott1980.Neighborhood.unionMap_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:26:09.091254+00:00
 -- url     : https://prove2.me/theorems/090f8b37-d2ae-5898-9b01-51fc2f8733c4

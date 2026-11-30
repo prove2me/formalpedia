@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_2f.Thm_Auto_aux_shortLong_twistedAverageAtScale_contDiffOn
 -- name    : Auto.aux_shortLong_twistedAverageAtScale_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:34:22.812497+00:00
 -- url     : https://prove2.me/theorems/362fbaa6-f3bd-5dbc-bcc1-6b8361f79b4d

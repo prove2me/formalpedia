@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f0.Thm_Auto_aux_shortLong_long_variation_sq_le
 -- name    : Auto.aux_shortLong_long_variation_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:34:44.971754+00:00
 -- url     : https://prove2.me/theorems/7df03e0d-fa99-5dfa-acc7-5fb128e32345

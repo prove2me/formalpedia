@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_73.Thm_SoberonConvexBody_BallReflection_integrable_single
 -- name    : SoberonConvexBody.BallReflection.integrable_single
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:15.428444+00:00
 -- url     : https://prove2.me/theorems/9d73021e-07c8-5db6-8e1c-5392cce3f823

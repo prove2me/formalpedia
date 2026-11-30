@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_42.Thm_Auto_aux_inductPositiveTerms_increaseBase_eq_outer_mul_abs
 -- name    : Auto.aux_inductPositiveTerms.increaseBase_eq_outer_mul_abs
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:51.661131+00:00
 -- url     : https://prove2.me/theorems/9e424aa6-1816-57ca-9971-0679a5d4a453

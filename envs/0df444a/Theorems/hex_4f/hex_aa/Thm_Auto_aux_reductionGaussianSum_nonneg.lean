@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_aa.Thm_Auto_aux_reductionGaussianSum_nonneg
 -- name    : Auto.aux_reductionGaussianSum_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:01.091333+00:00
 -- url     : https://prove2.me/theorems/4faa1bcb-2101-5e04-a21d-0bc9120b3bd7

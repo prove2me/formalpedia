@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9b.Thm_Auto_aux_reduction_min_one_subadd
 -- name    : Auto.aux_reduction_min_one_subadd
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:44:54.697031+00:00
 -- url     : https://prove2.me/theorems/809b7482-f0fd-56aa-b049-d3ddcb429559

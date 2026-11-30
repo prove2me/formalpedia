@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ea.Thm_Auto_aux_reduction_rho_l1_bound
 -- name    : Auto.aux_reduction_rho_l1_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:31.399083+00:00
 -- url     : https://prove2.me/theorems/02ea1174-6a42-5ea9-9e01-75e1fbe9b2a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c8.Thm_AesGcmDebianCt_ctPublicCallOk_gcm_init_v8
 -- name    : AesGcmDebianCt.ctPublicCallOk_gcm_init_v8
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-29T23:47:53.693854+00:00
 -- url     : https://prove2.me/theorems/90c8aac2-5e03-55f8-adbe-aa2a2537945e

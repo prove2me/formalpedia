@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1e.Thm_Scott1980_Neighborhood_Exercise722_Ssys_interEq_computable
 -- name    : Scott1980.Neighborhood.Exercise722.Ssys_interEq_computable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:27:15.459694+00:00
 -- url     : https://prove2.me/theorems/2e1eaa8d-b729-5749-b334-d938288bbd4f

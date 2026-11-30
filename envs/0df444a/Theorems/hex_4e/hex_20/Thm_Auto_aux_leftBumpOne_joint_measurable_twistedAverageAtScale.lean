@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_20.Thm_Auto_aux_leftBumpOne_joint_measurable_twistedAverageAtScale
 -- name    : Auto.aux_leftBumpOne_joint_measurable_twistedAverageAtScale
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:37.580654+00:00
 -- url     : https://prove2.me/theorems/4e2030cc-ee41-5e34-8b6e-7c5064bcf6cd

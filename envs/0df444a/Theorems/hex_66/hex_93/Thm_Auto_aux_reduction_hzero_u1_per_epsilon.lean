@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_93.Thm_Auto_aux_reduction_hzero_u1_per_epsilon
 -- name    : Auto.aux_reduction_hzero_u1_per_epsilon
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:49:23.929583+00:00
 -- url     : https://prove2.me/theorems/6693855a-0e97-54e1-8a20-d803adb0d59d

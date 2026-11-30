@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7a.Thm_Scott1980_Neighborhood_NeighborhoodSystem_IsEffectivelyGiven_toS
 -- name    : Scott1980.Neighborhood.NeighborhoodSystem.IsEffectivelyGiven.toS
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:21:26.211574+00:00
 -- url     : https://prove2.me/theorems/4b7a6055-75d9-5196-8342-4b958d38e046

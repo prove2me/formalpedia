@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b4.Thm_Scott1980_Neighborhood_aSharp_isComputable
 -- name    : Scott1980.Neighborhood.aSharp_isComputable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:10:36.990647+00:00
 -- url     : https://prove2.me/theorems/1fb4aada-9fc3-546f-b505-728e0d3b0c93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ef.Thm_Auto_aux_mainAuxTwo_chain_to_dyadicChain
 -- name    : Auto.aux_mainAuxTwo_chain_to_dyadicChain
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:35:52.022934+00:00
 -- url     : https://prove2.me/theorems/44efb1c4-70e6-5591-b4c0-87b980c6289e

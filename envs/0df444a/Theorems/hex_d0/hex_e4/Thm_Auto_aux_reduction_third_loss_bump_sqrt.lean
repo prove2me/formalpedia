@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e4.Thm_Auto_aux_reduction_third_loss_bump_sqrt
 -- name    : Auto.aux_reduction_third_loss_bump_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:44:44.778127+00:00
 -- url     : https://prove2.me/theorems/d0e48fb0-af09-5c18-a5dd-8918c8d8abcc

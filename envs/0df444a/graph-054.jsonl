@@ -1087,11 +1087,11 @@
 {"parent": "ChenCapacityTerminals.Exact.Checks.ratio_objective_one_cut", "child": "ChenCapacityTerminals_Exact_Specifications", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LeviCoordinates.pj_sepF", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_UnimodularSchurMeasures_PjFdegAllPos", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LeviCoordinates.pj_sepF", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_UnimodularSchurMeasures_LeftTranslateSet", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FinTranslate.symplOH_self", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_StarPurelyImaginaryEqNeg", "via": ["statement"]}
-{"parent": "GlobalTheory.FinTranslate.symplOH_self", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsOpenNsmulAdelicCompletionOfVectorSet", "via": ["statement"]}
-{"parent": "GlobalTheory.FinTranslate.symplOH_self", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsInverseChart", "via": ["statement"]}
-{"parent": "GlobalTheory.FinTranslate.symplOH_self", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SmulEqZeroOfInf", "via": ["statement"]}
-{"parent": "GlobalTheory.FinTranslate.symplOH_self", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["statement"]}
+{"parent": "GlobalTheory.FinTranslate.symplOH_self", "child": "Development_AbelianVarietyTheory_Counterexamples_HeightSurvey_StarPurelyImaginaryEqNeg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinTranslate.symplOH_self", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsOpenNsmulAdelicCompletionOfVectorSet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinTranslate.symplOH_self", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsInverseChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinTranslate.symplOH_self", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SmulEqZeroOfInf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FinTranslate.symplOH_self", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDS.eq_zero_of_eval_zOf", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PosDefOneSubOfSumSqLt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HolDS.eq_zero_of_eval_zOf", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_InstSecondCountable", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsHilbertSchemeRepresentableOfIso", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsHilbRep", "via": ["statement"]}
@@ -6918,8 +6918,8 @@
 {"parent": "Auto.aux_caseTwo.ScratchCase2Cohesive.scratch_caseTwo_kernel_continuous", "child": "LeanNct_Auto_MainArgument_GaussianDomination", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_caseTwo.ScratchCase2Cohesive.scratch_caseTwo_kernel_continuous", "child": "LeanNct_Auto_Preliminaries_ConvolutionAlongVector", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_caseTwo.ScratchCase2Cohesive.scratch_caseTwo_kernel_continuous", "child": "LeanNct_Auto_MainArgument_MultipliersHLN", "via": ["solution", "statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise713.InclStructure.axiom_iii", "child": "Scott1980_Neighborhood_Exercise713", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.Exercise713.InclStructure.axiom_iii", "child": "Scott1980_Neighborhood_Definition71", "via": ["statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise713.InclStructure.axiom_iii", "child": "Scott1980_Neighborhood_Exercise713", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.Exercise713.InclStructure.axiom_iii", "child": "Scott1980_Neighborhood_Definition71", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.InterlacingSignCuts.SP.norm_e", "child": "Formalism_YangianSpanCharacter_YangianRelationFirst", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.InterlacingSignCuts.SP.norm_e", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DualVolumePowerIdentity", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.InterlacingSignCuts.SP.norm_e", "child": "Formalism_FormalDegreeBessel_FinalWR", "via": ["solution", "statement"]}
@@ -36350,8 +36350,8 @@
 {"parent": "GlobalTheory.SgInf.norm_det_of_mem_GG", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_MatrixOfBesselTwoSidedAction", "via": ["solution", "statement"]}
 {"parent": "MassDataIdxStIm.mem_span_single", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeIndices_MemSGIffFlags", "via": ["solution", "statement"]}
 {"parent": "MassDataIdxStIm.mem_span_single", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeIndices_MemSpanSingle", "via": ["solution", "statement"]}
-{"parent": "WlocSk.NB.continuous_cE", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_DDMulApply", "via": ["statement"]}
-{"parent": "WlocSk.NB.continuous_cE", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_NilpotentChartRightInverse", "via": ["statement"]}
+{"parent": "WlocSk.NB.continuous_cE", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_DDMulApply", "via": ["solution", "statement"]}
+{"parent": "WlocSk.NB.continuous_cE", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_NilpotentChartRightInverse", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.GLWeightTheory.isotypic_stable_under_gl_operator", "child": "Formalism_SharpRestriction_GrowthBounds_RootWeights_NontrivialIsotypicWeightZeroKilled", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.GLWeightTheory.isotypic_stable_under_gl_operator", "child": "Formalism_SharpRestriction_GrowthBounds_RootWeights_BinomialPreservesDiagonalStable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Dec.FormF.map_star_star", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_ScalarOfMultOne", "via": ["solution", "statement"]}
@@ -48773,10 +48773,10 @@
 {"parent": "GlobalTheory.FramePartialLawTwo.subst_law", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ExistsTruncatedIntegralChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FramePartialLawTwo.subst_law", "child": "Formalism_LocalToGlobal_ProjectiveLattices_PlaceBelow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FramePartialLawTwo.subst_law", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_GermCut", "via": ["solution", "statement"]}
-{"parent": "P2M_Scott1980_Neighborhood_osumOutMap__isComputable_d82a3d3579ea", "child": "Scott1980_Neighborhood_Exercise316", "via": ["statement"]}
-{"parent": "P2M_Scott1980_Neighborhood_osumOutMap__isComputable_d82a3d3579ea", "child": "Scott1980_Neighborhood_Exercise715", "via": ["statement"]}
-{"parent": "P2M_Scott1980_Neighborhood_osumOutMap__isComputable_d82a3d3579ea", "child": "Scott1980_Neighborhood_Exercise510", "via": ["statement"]}
-{"parent": "P2M_Scott1980_Neighborhood_osumOutMap__isComputable_d82a3d3579ea", "child": "Scott1980_Neighborhood_Theorem74", "via": ["statement"]}
+{"parent": "P2M_Scott1980_Neighborhood_osumOutMap__isComputable_d82a3d3579ea", "child": "Scott1980_Neighborhood_Exercise316", "via": ["solution", "statement"]}
+{"parent": "P2M_Scott1980_Neighborhood_osumOutMap__isComputable_d82a3d3579ea", "child": "Scott1980_Neighborhood_Exercise715", "via": ["solution", "statement"]}
+{"parent": "P2M_Scott1980_Neighborhood_osumOutMap__isComputable_d82a3d3579ea", "child": "Scott1980_Neighborhood_Exercise510", "via": ["solution", "statement"]}
+{"parent": "P2M_Scott1980_Neighborhood_osumOutMap__isComputable_d82a3d3579ea", "child": "Scott1980_Neighborhood_Theorem74", "via": ["solution", "statement"]}
 {"parent": "Hlawka375.curvatureg3", "child": "HlawkaSchatten_DiagonalConstruction_Localization", "via": ["solution", "statement"]}
 {"parent": "Hlawka375.curvatureg3", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.sizes_basic", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ThetaScalarFamilyOfEigenvalue", "via": ["solution", "statement"]}
@@ -58593,9 +58593,9 @@
 {"parent": "PositivityTheory.Rg.Sw.AbsSt.genCore_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_FarRightAlt", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.AbsSt.genCore_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_ContinuousSecondCayleyBlockMap", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.AbsSt.genCore_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_GenCoreP", "via": ["solution", "statement"]}
-{"parent": "Scott1980.Neighborhood.example84a", "child": "Scott1980_Neighborhood_Product", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.example84a", "child": "Scott1980_Neighborhood_Definition83", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.example84a", "child": "Scott1980_Neighborhood_Example84", "via": ["statement"]}
+{"parent": "Scott1980.Neighborhood.example84a", "child": "Scott1980_Neighborhood_Product", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.example84a", "child": "Scott1980_Neighborhood_Definition83", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.example84a", "child": "Scott1980_Neighborhood_Example84", "via": ["solution", "statement"]}
 {"parent": "QseriesFormalization.Ch10.PhiInt.star_zero", "child": "QseriesFormalization_Ch10_NormTheta_Defs", "via": ["solution", "statement"]}
 {"parent": "QseriesFormalization.Ch10.PhiInt.star_zero", "child": "QseriesFormalization_Ch10_PhiIntBridge", "via": ["solution", "statement"]}
 {"parent": "PI.VolStabSW.densAA_of_open", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerOrbitVolume_LocDensHF", "via": ["solution", "statement"]}
@@ -64967,10 +64967,10 @@
 {"parent": "Formalism.ExponentWindows.E.Prim.QQ_p", "child": "Formalism_DistinguishedUnitIdeals_FrobeniusCoboundedArc", "via": ["solution", "statement"]}
 {"parent": "Formalism.ExponentWindows.E.Prim.QQ_p", "child": "Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_GoodOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.ExponentWindows.E.Prim.QQ_p", "child": "Formalism_DistinguishedUnitIdeals_DistinguishedOrderProofs_ThmEFull", "via": ["solution", "statement"]}
-{"parent": "Scott1980.Neighborhood.example84b_smash", "child": "Scott1980_Neighborhood_Definition83", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.example84b_smash", "child": "Scott1980_Neighborhood_Example84", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.example84b_smash", "child": "Scott1980_Neighborhood_Exercise510", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.example84b_smash", "child": "Scott1980_Neighborhood_Example84b", "via": ["statement"]}
+{"parent": "Scott1980.Neighborhood.example84b_smash", "child": "Scott1980_Neighborhood_Definition83", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.example84b_smash", "child": "Scott1980_Neighborhood_Example84", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.example84b_smash", "child": "Scott1980_Neighborhood_Exercise510", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.example84b_smash", "child": "Scott1980_Neighborhood_Example84b", "via": ["solution", "statement"]}
 {"parent": "ProbabilityTheory.dotProduct_covMatrix_mulVec", "child": "BrownianMotion_Gaussian_CovMatrix_F000_BM8fd8dc52", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_CommutativeAlgebra_RepresentedAffineBijective", "child": "Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_BothToSecondRelation", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SncModelFromLocalPatchesStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["statement"]}
@@ -80927,10 +80927,10 @@
 {"parent": "GlobalTheory.RayChar.exists_diag", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteIndexUnitIdlSup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RayChar.exists_diag", "child": "ReciprocityTheory_GaloisValuations_Global", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RayChar.exists_diag", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
-{"parent": "P2M_Scott1980_Neighborhood_osumInMap__isComputable_6e67c6cbcd98", "child": "Scott1980_Neighborhood_Exercise316", "via": ["statement"]}
-{"parent": "P2M_Scott1980_Neighborhood_osumInMap__isComputable_6e67c6cbcd98", "child": "Scott1980_Neighborhood_Exercise715", "via": ["statement"]}
-{"parent": "P2M_Scott1980_Neighborhood_osumInMap__isComputable_6e67c6cbcd98", "child": "Scott1980_Neighborhood_Exercise510", "via": ["statement"]}
-{"parent": "P2M_Scott1980_Neighborhood_osumInMap__isComputable_6e67c6cbcd98", "child": "Scott1980_Neighborhood_Theorem74", "via": ["statement"]}
+{"parent": "P2M_Scott1980_Neighborhood_osumInMap__isComputable_6e67c6cbcd98", "child": "Scott1980_Neighborhood_Exercise316", "via": ["solution", "statement"]}
+{"parent": "P2M_Scott1980_Neighborhood_osumInMap__isComputable_6e67c6cbcd98", "child": "Scott1980_Neighborhood_Exercise715", "via": ["solution", "statement"]}
+{"parent": "P2M_Scott1980_Neighborhood_osumInMap__isComputable_6e67c6cbcd98", "child": "Scott1980_Neighborhood_Exercise510", "via": ["solution", "statement"]}
+{"parent": "P2M_Scott1980_Neighborhood_osumInMap__isComputable_6e67c6cbcd98", "child": "Scott1980_Neighborhood_Theorem74", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PhtSpan.ev_tmul", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSpanningFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PhtSpan.ev_tmul", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_EqZeroOfForallMemFilV", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PhtSpan.ev_tmul", "child": "Formalism_LocalRingCardinality_AdicCompletionLocal_LocTied", "via": ["solution", "statement"]}
@@ -90050,8 +90050,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosureNormOneProductsSubgroupProperties", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_OneMemH0WeightZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosureNormOneProductsSubgroupProperties", "child": "GroundTheory_GlobalFields_IdeleGroups_IdeleNorms", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosureNormOneProductsSubgroupProperties", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_NotIsCompactUnivFv", "via": ["statement"]}
-{"parent": "WlocSk.NB.mk_ws", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_DDMulApply", "via": ["statement"]}
-{"parent": "WlocSk.NB.mk_ws", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_NilpotentChartRightInverse", "via": ["statement"]}
+{"parent": "WlocSk.NB.mk_ws", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_DDMulApply", "via": ["solution", "statement"]}
+{"parent": "WlocSk.NB.mk_ws", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LocalWeightCharts_NilpotentChartRightInverse", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankIInfKerSemilinearStandardBasis", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankIInfKerEqOfIsBaseChangeFamily", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankIInfKerSemilinearStandardBasis", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_BadElt", "via": ["statement"]}
 {"parent": "Formalism.IndefR.Fin.U1.finite_adele_snd_add", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_FiniteAdeleSndAlgebraMap", "via": ["solution", "statement"]}
@@ -94648,10 +94648,10 @@
 {"parent": "Formalism.MainNotions.RamifiedCoefficientChains.S9.GM.qp_smul_gE", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.RamifiedCoefficientChains.S9.GM.qp_smul_gE", "child": "Formalism_SharpRestriction_LevelLetterCocycles_EvaluationAtUniformizerPower", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.RamifiedCoefficientChains.S9.GM.qp_smul_gE", "child": "Formalism_SharpRestriction_LevelLetterCocycles_DvOZeroHigh", "via": ["solution", "statement"]}
-{"parent": "Scott1980.Neighborhood.smashPaired_isComputable", "child": "Scott1980_Neighborhood_Exercise316", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.smashPaired_isComputable", "child": "Scott1980_Neighborhood_Exercise715", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.smashPaired_isComputable", "child": "Scott1980_Neighborhood_Exercise510", "via": ["statement"]}
-{"parent": "Scott1980.Neighborhood.smashPaired_isComputable", "child": "Scott1980_Neighborhood_Theorem74", "via": ["statement"]}
+{"parent": "Scott1980.Neighborhood.smashPaired_isComputable", "child": "Scott1980_Neighborhood_Exercise316", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.smashPaired_isComputable", "child": "Scott1980_Neighborhood_Exercise715", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.smashPaired_isComputable", "child": "Scott1980_Neighborhood_Exercise510", "via": ["solution", "statement"]}
+{"parent": "Scott1980.Neighborhood.smashPaired_isComputable", "child": "Scott1980_Neighborhood_Theorem74", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Asm.hasProd_lF", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_StepsR", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Asm.hasProd_lF", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_Assemble", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.isIso_stackProductMap_of_bijective", "child": "Development_AutomorphicArithmetic_BlowupCategories_SpanScale", "via": ["solution", "statement"]}

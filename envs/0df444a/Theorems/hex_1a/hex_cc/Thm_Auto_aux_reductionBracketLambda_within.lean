@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_cc.Thm_Auto_aux_reductionBracketLambda_within
 -- name    : Auto.aux_reductionBracketLambda_within
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:48:03.248117+00:00
 -- url     : https://prove2.me/theorems/1acc5167-25ce-58e9-8ae3-c94ff86c223d

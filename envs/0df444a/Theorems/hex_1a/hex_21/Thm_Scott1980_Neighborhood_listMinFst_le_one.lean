@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_21.Thm_Scott1980_Neighborhood_listMinFst_le_one
 -- name    : Scott1980.Neighborhood.listMinFst_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:18:45.893235+00:00
 -- url     : https://prove2.me/theorems/1a21b2fb-f7f3-572f-a7af-82b65381c70f

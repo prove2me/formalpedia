@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_54.Thm_P2M_Scott1980_Neighborhood_osumInMap__isComputable_6e67c6cbcd98
 -- name    : P2M_Scott1980_Neighborhood_osumInMap__isComputable_6e67c6cbcd98
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:22:29.013196+00:00
 -- url     : https://prove2.me/theorems/335485c1-1933-45e8-b2a3-d27da0f916e8

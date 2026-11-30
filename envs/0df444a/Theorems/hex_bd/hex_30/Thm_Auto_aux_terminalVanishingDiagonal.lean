@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_30.Thm_Auto_aux_terminalVanishingDiagonal
 -- name    : Auto.aux_terminalVanishingDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:24.422668+00:00
 -- url     : https://prove2.me/theorems/bd30301d-cb34-532c-b673-11833b1f4f8b

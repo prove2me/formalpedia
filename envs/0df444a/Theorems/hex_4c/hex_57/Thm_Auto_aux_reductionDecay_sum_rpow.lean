@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_57.Thm_Auto_aux_reductionDecay_sum_rpow
 -- name    : Auto.aux_reductionDecay_sum_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:03.169285+00:00
 -- url     : https://prove2.me/theorems/4c57df63-cdff-4939-804c-caf46f87d2ba

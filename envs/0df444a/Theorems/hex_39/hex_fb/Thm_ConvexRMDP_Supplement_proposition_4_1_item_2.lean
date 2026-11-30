@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_fb.Thm_ConvexRMDP_Supplement_proposition_4_1_item_2
 -- name    : ConvexRMDP.Supplement.proposition_4_1_item_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T01:55:32.684803+00:00
 -- url     : https://prove2.me/theorems/39fbba80-087b-474a-bcd7-68683cf69434

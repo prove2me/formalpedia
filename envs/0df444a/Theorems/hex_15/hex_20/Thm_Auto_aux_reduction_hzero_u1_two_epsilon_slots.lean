@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_20.Thm_Auto_aux_reduction_hzero_u1_two_epsilon_slots
 -- name    : Auto.aux_reduction_hzero_u1_two_epsilon_slots
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:50:19.648134+00:00
 -- url     : https://prove2.me/theorems/1520fd72-b242-40fc-b3c7-817368bcac14

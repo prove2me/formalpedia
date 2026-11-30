@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_00.Thm_Auto_aux_mainBumpOne_C_long_pos
 -- name    : Auto.aux_mainBumpOne_C_long_pos
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:35:44.707267+00:00
 -- url     : https://prove2.me/theorems/6e009f7e-deab-5a91-8b5f-0ea539a67f8a

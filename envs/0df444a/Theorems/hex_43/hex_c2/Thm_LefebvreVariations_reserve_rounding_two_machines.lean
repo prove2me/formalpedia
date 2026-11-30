@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c2.Thm_LefebvreVariations_reserve_rounding_two_machines
 -- name    : LefebvreVariations.reserve_rounding_two_machines
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:18:26.392703+00:00
 -- url     : https://prove2.me/theorems/43c256a1-05cb-4969-a3a9-3d7e10dba729

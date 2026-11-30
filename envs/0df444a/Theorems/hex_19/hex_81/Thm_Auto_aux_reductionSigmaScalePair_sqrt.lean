@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_81.Thm_Auto_aux_reductionSigmaScalePair_sqrt
 -- name    : Auto.aux_reductionSigmaScalePair_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:05.984412+00:00
 -- url     : https://prove2.me/theorems/198119a6-2169-527d-990d-5d8a596d4d1d

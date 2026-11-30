@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_75.Thm_Auto_aux_leftBumpOneShort_continuous_aToLambda_integralFct
 -- name    : Auto.aux_leftBumpOneShort_continuous_aToLambda_integralFct
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:24.252677+00:00
 -- url     : https://prove2.me/theorems/c37595fc-eac0-4d72-89a8-c7fcbac88fb0

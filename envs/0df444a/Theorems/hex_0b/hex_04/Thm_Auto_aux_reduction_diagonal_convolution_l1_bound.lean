@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_04.Thm_Auto_aux_reduction_diagonal_convolution_l1_bound
 -- name    : Auto.aux_reduction_diagonal_convolution_l1_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:44.380133+00:00
 -- url     : https://prove2.me/theorems/0b048417-4eb4-5126-983d-9ea938ba4fff

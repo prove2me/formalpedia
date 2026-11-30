@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f1.Thm_SoberonConvexBody_abs_cellWalsh_restrict_sub_le_symmDiff
 -- name    : SoberonConvexBody.abs_cellWalsh_restrict_sub_le_symmDiff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:00.583495+00:00
 -- url     : https://prove2.me/theorems/98f1ad7c-425e-4f6c-aeff-09d54aba9016

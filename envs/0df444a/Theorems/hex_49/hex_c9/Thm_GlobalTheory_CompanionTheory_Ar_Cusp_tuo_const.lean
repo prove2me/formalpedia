@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c9.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_tuo_const
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.tuo_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:49:12.1898+00:00
 -- url     : https://prove2.me/theorems/49c9742f-558d-5b1c-97b7-8c4d850e1f4b

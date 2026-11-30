@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_02.Thm_SoberonConvexBody_Tensors_QuantitativeFrame_near_orthonormal
 -- name    : SoberonConvexBody.Tensors.QuantitativeFrame.near_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:00.851199+00:00
 -- url     : https://prove2.me/theorems/f502c982-4231-4a7f-a34b-a0a0d1bad1f9

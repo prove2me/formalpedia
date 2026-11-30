@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c6.Thm_Formalism_BasicNotions_D7_modT_dvd
 -- name    : Formalism.BasicNotions.D7.modT_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:26:59.285966+00:00
 -- url     : https://prove2.me/theorems/27c63b64-3d9c-48f9-afb3-76da34812200

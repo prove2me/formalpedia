@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f3.Thm_Auto_aux_reduction_hzero_orthogonal_dichotomy_zero
 -- name    : Auto.aux_reduction_hzero_orthogonal_dichotomy_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:48:37.617587+00:00
 -- url     : https://prove2.me/theorems/5ef34743-968f-5284-9703-e52fdc39220b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5a.Thm_Auto_aux_inductPositiveTerms_gaussianPartialTerm_eq_outer
 -- name    : Auto.aux_inductPositiveTerms.gaussianPartialTerm_eq_outer
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:22:36.485193+00:00
 -- url     : https://prove2.me/theorems/165a7535-8da1-4c25-90ca-978e53d6ae96

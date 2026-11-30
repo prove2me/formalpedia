@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a9.Thm_WlocSk_NB_adj_eq
 -- name    : WlocSk.NB.adj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:11:31.234049+00:00
 -- url     : https://prove2.me/theorems/9ea9930b-f47f-5caa-9e8d-dbc688d1f44a

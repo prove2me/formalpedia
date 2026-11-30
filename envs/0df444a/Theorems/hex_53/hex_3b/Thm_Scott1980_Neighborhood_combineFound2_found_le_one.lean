@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_3b.Thm_Scott1980_Neighborhood_combineFound2_found_le_one
 -- name    : Scott1980.Neighborhood.combineFound2_found_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:18:03.029307+00:00
 -- url     : https://prove2.me/theorems/533bc1ff-c1ff-4aed-8146-7ba5abd3b5c3

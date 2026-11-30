@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_99.Thm_Auto_aux_reductionBracket_card
 -- name    : Auto.aux_reductionBracket_card
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:48:15.303893+00:00
 -- url     : https://prove2.me/theorems/2b99ccfd-838a-5a25-9b2d-c3b458e744bb

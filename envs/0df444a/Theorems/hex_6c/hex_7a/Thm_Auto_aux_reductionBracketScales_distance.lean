@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_7a.Thm_Auto_aux_reductionBracketScales_distance
 -- name    : Auto.aux_reductionBracketScales_distance
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:31:25.107311+00:00
 -- url     : https://prove2.me/theorems/6c7a6541-38b8-5eef-94b5-697eef54382c

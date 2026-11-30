@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c0.Thm_Scott1980_Neighborhood_Exercise824_fixedDomain_aStar_bStar_iso
 -- name    : Scott1980.Neighborhood.Exercise824.fixedDomain_aStar_bStar_iso
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:27:19.576551+00:00
 -- url     : https://prove2.me/theorems/e3c0811c-43cc-5537-9cae-7d6770bf9bf4

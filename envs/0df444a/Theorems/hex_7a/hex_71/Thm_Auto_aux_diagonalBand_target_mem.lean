@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_71.Thm_Auto_aux_diagonalBand_target_mem
 -- name    : Auto.aux_diagonalBand_target_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:43.880129+00:00
 -- url     : https://prove2.me/theorems/7a7143ed-63cd-4bef-bf04-16f1a53d8db8

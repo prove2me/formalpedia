@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_71.Thm_Auto_aux_leftBumpOneShortTwo_linear_deriv
 -- name    : Auto.aux_leftBumpOneShortTwo_linear_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:28.838596+00:00
 -- url     : https://prove2.me/theorems/a371f5b9-9804-54c6-81d4-9838e689cd3d

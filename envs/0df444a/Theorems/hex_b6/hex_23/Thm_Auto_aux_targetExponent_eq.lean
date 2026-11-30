@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_23.Thm_Auto_aux_targetExponent_eq
 -- name    : Auto.aux_targetExponent_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:16.171192+00:00
 -- url     : https://prove2.me/theorems/b623d085-5007-55e5-90fe-f1bb2c53f367

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_19.Thm_Auto_aux_sequenceDistance_self_eq_zero
 -- name    : Auto.aux_sequenceDistance_self_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:41.776231+00:00
 -- url     : https://prove2.me/theorems/aa19aa13-c6de-5a64-9075-74003ab1b4fc

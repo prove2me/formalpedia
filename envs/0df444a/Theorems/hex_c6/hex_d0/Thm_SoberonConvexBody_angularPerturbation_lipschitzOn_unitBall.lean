@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d0.Thm_SoberonConvexBody_angularPerturbation_lipschitzOn_unitBall
 -- name    : SoberonConvexBody.angularPerturbation_lipschitzOn_unitBall
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:44:25.606056+00:00
 -- url     : https://prove2.me/theorems/c6d0d0c4-5724-517d-82ab-2abc157ffbfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_be.Thm_Auto_aux_reductionBracket_two_le_sum
 -- name    : Auto.aux_reductionBracket_two_le_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:48:29.41088+00:00
 -- url     : https://prove2.me/theorems/2abedadf-b322-5eed-a6e6-3127f315e35d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_90.Thm_SoberonConvexBody_Tensors_exists_tau_obstruction_nonzero
 -- name    : SoberonConvexBody.Tensors.exists_tau_obstruction_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:34.746553+00:00
 -- url     : https://prove2.me/theorems/85908633-1f8f-5278-a319-5250d74884c4

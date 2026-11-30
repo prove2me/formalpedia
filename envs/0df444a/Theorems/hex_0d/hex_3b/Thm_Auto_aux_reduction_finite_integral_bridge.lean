@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3b.Thm_Auto_aux_reduction_finite_integral_bridge
 -- name    : Auto.aux_reduction_finite_integral_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:47:34.287122+00:00
 -- url     : https://prove2.me/theorems/0d3b8a94-7b5e-5d9c-9f38-e2743471880e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_73.Thm_Scott1980_Neighborhood_zero_le_listMaxSnd
 -- name    : Scott1980.Neighborhood.zero_le_listMaxSnd
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:18:53.173249+00:00
 -- url     : https://prove2.me/theorems/fd738795-164b-5b0e-8f0e-d7092e9a7ea7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3b.Thm_Scott1980_Neighborhood_splitU_right_ne
 -- name    : Scott1980.Neighborhood.splitU_right_ne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:10:18.264271+00:00
 -- url     : https://prove2.me/theorems/913b1320-8d26-5ddb-ac31-c2fdd401ba15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c3.Thm_Scott1980_Neighborhood_smash_isEffectivelyGivenS
 -- name    : Scott1980.Neighborhood.smash_isEffectivelyGivenS
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:21:28.792212+00:00
 -- url     : https://prove2.me/theorems/35c3950e-a747-525c-aa52-e38f0c701a0b

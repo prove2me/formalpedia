@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_56.Thm_Auto_aux_diagonalTranslate_integrable
 -- name    : Auto.aux_diagonalTranslate_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:55:18.843573+00:00
 -- url     : https://prove2.me/theorems/0456a4ad-e894-5058-986a-93355619ad9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_df.Thm_Scott1980_Neighborhood_Exercise713_InclStructure_toSystem_isEffectivelyGiven
 -- name    : Scott1980.Neighborhood.Exercise713.InclStructure.toSystem_isEffectivelyGiven
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T21:07:01.867681+00:00
 -- url     : https://prove2.me/theorems/2cdfaa15-3dfb-41de-825a-3a875e4d4b3a

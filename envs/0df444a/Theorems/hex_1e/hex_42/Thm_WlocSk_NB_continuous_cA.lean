@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_42.Thm_WlocSk_NB_continuous_cA
 -- name    : WlocSk.NB.continuous_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:01:56.961728+00:00
 -- url     : https://prove2.me/theorems/1e42af0e-0486-5e70-aa65-61e7103373a0

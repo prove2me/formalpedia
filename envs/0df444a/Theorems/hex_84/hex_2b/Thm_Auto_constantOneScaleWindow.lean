@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2b.Thm_Auto_constantOneScaleWindow
 -- name    : Auto.constantOneScaleWindow
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:55.634846+00:00
 -- url     : https://prove2.me/theorems/842b9ce3-0480-578e-acdb-671eee564fa9

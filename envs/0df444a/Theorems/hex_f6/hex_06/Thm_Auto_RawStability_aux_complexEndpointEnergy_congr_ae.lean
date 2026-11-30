@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_06.Thm_Auto_RawStability_aux_complexEndpointEnergy_congr_ae
 -- name    : Auto.RawStability.aux_complexEndpointEnergy_congr_ae
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:14.890135+00:00
 -- url     : https://prove2.me/theorems/f6064c5b-9d3f-5a73-b4ec-de33bf32c256

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_3b.Thm_Auto_aux_inductPositiveTerms_gaussianWeight_card_factor
 -- name    : Auto.aux_inductPositiveTerms.gaussianWeight_card_factor
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:42.520379+00:00
 -- url     : https://prove2.me/theorems/c73b6cab-d362-5109-a3f1-5720462040a7

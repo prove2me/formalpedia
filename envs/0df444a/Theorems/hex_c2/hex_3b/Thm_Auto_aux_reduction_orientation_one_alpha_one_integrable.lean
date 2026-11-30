@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_3b.Thm_Auto_aux_reduction_orientation_one_alpha_one_integrable
 -- name    : Auto.aux_reduction_orientation_one_alpha_one_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:47:33.416536+00:00
 -- url     : https://prove2.me/theorems/c23b9021-984a-42eb-bafb-665d28c035d3

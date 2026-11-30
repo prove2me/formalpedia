@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_42.Thm_Auto_aux_largeScaleSmoothing_tendsto_integral_norm_atTop
 -- name    : Auto.aux_largeScaleSmoothing_tendsto_integral_norm_atTop
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:52.758048+00:00
 -- url     : https://prove2.me/theorems/57427478-b809-554f-af1b-017953fcde7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_67.Thm_Scott1980_Neighborhood_atomPairIdx0_mem
 -- name    : Scott1980.Neighborhood.atomPairIdx0_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T22:16:13.719564+00:00
 -- url     : https://prove2.me/theorems/b967e1f1-31ab-535c-aa10-8bf3c17866f7

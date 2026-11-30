@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_28.Thm_SoberonConvexBody_abs_cellMass_restrict_sub_le_symmDiff
 -- name    : SoberonConvexBody.abs_cellMass_restrict_sub_le_symmDiff
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:51:44.094398+00:00
 -- url     : https://prove2.me/theorems/f028a4ac-64a5-57c7-85e6-4f24126fc4d7

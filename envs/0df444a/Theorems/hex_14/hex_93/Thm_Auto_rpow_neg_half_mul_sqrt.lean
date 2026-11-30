@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_93.Thm_Auto_rpow_neg_half_mul_sqrt
 -- name    : Auto.rpow_neg_half_mul_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:21.090828+00:00
 -- url     : https://prove2.me/theorems/149373a6-24e3-59a5-a73f-01db9d561a1d

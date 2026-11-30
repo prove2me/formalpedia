@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_99.Thm_Auto_aux_leftBumpOne_whitney_nonneg
 -- name    : Auto.aux_leftBumpOne_whitney_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:28:48.880142+00:00
 -- url     : https://prove2.me/theorems/4499996d-06ea-5577-9571-0b5c0192fd36

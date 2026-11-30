@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_55.Thm_Auto_aux_augmentedLastBaseKernel_eq_explicit
 -- name    : Auto.aux_augmentedLastBaseKernel_eq_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:52.686176+00:00
 -- url     : https://prove2.me/theorems/b055ea69-6fd1-579e-a0b1-8703cb2c6498

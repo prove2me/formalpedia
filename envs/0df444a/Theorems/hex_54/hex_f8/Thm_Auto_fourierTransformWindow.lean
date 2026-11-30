@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f8.Thm_Auto_fourierTransformWindow
 -- name    : Auto.fourierTransformWindow
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:33:38.344451+00:00
 -- url     : https://prove2.me/theorems/54f839e9-849f-5ef8-8b35-8742b0cb62ea

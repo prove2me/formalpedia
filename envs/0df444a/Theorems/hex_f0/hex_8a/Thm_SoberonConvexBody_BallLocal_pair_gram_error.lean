@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_8a.Thm_SoberonConvexBody_BallLocal_pair_gram_error
 -- name    : SoberonConvexBody.BallLocal.pair_gram_error
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:52:09.595337+00:00
 -- url     : https://prove2.me/theorems/f08a9e93-bc00-420c-ac42-2400c4926990

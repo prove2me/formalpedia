@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_29.Thm_Auto_aux_windowRescale_integral_norm_eq
 -- name    : Auto.aux_windowRescale_integral_norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:35.117962+00:00
 -- url     : https://prove2.me/theorems/e129fd6c-c9af-5189-b66b-c6d781de26e9

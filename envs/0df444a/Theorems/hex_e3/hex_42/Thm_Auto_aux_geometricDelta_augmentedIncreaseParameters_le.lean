@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_42.Thm_Auto_aux_geometricDelta_augmentedIncreaseParameters_le
 -- name    : Auto.aux_geometricDelta_augmentedIncreaseParameters_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:40:14.041822+00:00
 -- url     : https://prove2.me/theorems/e34219cd-25bb-531a-82f5-87a28148fe56

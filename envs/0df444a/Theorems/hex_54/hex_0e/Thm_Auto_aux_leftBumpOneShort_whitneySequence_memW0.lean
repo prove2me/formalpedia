@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0e.Thm_Auto_aux_leftBumpOneShort_whitneySequence_memW0
 -- name    : Auto.aux_leftBumpOneShort_whitneySequence_memW0
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:11.940194+00:00
 -- url     : https://prove2.me/theorems/540e8403-6274-5f4f-995a-3d2fb7e6c157
