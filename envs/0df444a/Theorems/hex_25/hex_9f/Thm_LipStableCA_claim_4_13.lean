@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9f.Thm_LipStableCA_claim_4_13
 -- name    : LipStableCA.claim_4_13
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T20:52:07.631678+00:00
 -- url     : https://prove2.me/theorems/259f1990-2873-4ad3-9513-67c14e03d15a

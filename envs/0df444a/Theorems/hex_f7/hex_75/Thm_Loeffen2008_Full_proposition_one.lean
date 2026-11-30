@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_75.Thm_Loeffen2008_Full_proposition_one
 -- name    : Loeffen2008.Full.proposition_one
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T21:58:12.795879+00:00
 -- url     : https://prove2.me/theorems/f7756e0f-b287-52aa-b6dd-c7dc5c6676f1

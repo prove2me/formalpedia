@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f4.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_msLat_nonneg
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.msLat_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:27:38.540001+00:00
 -- url     : https://prove2.me/theorems/8bf44b02-379e-5d65-b4b3-4ff38b3b2e69

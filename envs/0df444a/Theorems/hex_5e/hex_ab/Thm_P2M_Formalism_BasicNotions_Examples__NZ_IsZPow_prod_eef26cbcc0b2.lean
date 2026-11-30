@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ab.Thm_P2M_Formalism_BasicNotions_Examples__NZ_IsZPow_prod_eef26cbcc0b2
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_IsZPow_prod_eef26cbcc0b2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:40:25.052054+00:00
 -- url     : https://prove2.me/theorems/5eabebb2-a4f1-54f9-b56e-d763037f4711

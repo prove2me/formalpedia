@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_4c.Thm_GlobalTheory_IdemModTwo_SplitAt_unique
 -- name    : GlobalTheory.IdemModTwo.SplitAt.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:27:10.526205+00:00
 -- url     : https://prove2.me/theorems/b74c78c5-bc0a-5117-bc6e-74b95d224d17

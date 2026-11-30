@@ -11693,9 +11693,9 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.IsMapOf.trans", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HasSubstEv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.IsMapOf.trans", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_BetaInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.IsMapOf.trans", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_HStable", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Iso.rho_pairing", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Iso.rho_pairing", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalIsomorphismTransport", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Iso.rho_pairing", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_BilinearPartAx3", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Iso.rho_pairing", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Iso.rho_pairing", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalIsomorphismTransport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.Iso.rho_pairing", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_BilinearPartAx3", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.NatAct.act_nat_iterated", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.NatAct.act_nat_iterated", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalModuleActionLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.NatAct.act_nat_iterated", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_Comp1IdentityLeft", "via": ["solution", "statement"]}
@@ -11762,9 +11762,9 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.germ_comp1_zero_point_left", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HasSubstEv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.germ_comp1_zero_point_left", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_BetaInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.germ_comp1_zero_point_left", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_HStable", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.lin_comp_chain", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.lin_comp_chain", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalLinearTermComposition", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.lin_comp_chain", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GermCompOneAssocOfConstantCoeffZero", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.lin_comp_chain", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.lin_comp_chain", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalLinearTermComposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Conj.lin_comp_chain", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GermCompOneAssocOfConstantCoeffZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.lin_pt_eq_one", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_CoeffSyGauge", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.lin_pt_eq_one", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Conj.lin_pt_eq_one", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsSplitGaussChars", "via": ["solution", "statement"]}

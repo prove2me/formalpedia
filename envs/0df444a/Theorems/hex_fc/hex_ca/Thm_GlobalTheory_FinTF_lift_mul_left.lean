@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ca.Thm_GlobalTheory_FinTF_lift_mul_left
 -- name    : GlobalTheory.FinTF.lift_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:16:05.855475+00:00
 -- url     : https://prove2.me/theorems/fccadaa0-eb43-5577-9f2e-38bd92278c6a

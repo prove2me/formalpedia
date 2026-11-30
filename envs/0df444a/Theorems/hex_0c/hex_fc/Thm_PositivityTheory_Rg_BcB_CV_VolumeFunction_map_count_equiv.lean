@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_fc.Thm_PositivityTheory_Rg_BcB_CV_VolumeFunction_map_count_equiv
 -- name    : PositivityTheory.Rg.BcB.CV.VolumeFunction.map_count_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:05:45.234319+00:00
 -- url     : https://prove2.me/theorems/0cfc19a0-b39a-426e-8e5b-fa849ebfbe82

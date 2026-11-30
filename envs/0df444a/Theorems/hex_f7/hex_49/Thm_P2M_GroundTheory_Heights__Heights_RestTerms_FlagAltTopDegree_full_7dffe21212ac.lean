@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_49.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagAltTopDegree_full_7dffe21212ac
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagAltTopDegree_full_7dffe21212ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:14:27.382232+00:00
 -- url     : https://prove2.me/theorems/f7499aaa-5885-4fbd-8890-06f8cdc0f7c4

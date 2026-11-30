@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_Conj_Iso_rho_pairing
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.Iso.rho_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T10:44:01.805994+00:00
 -- url     : https://prove2.me/theorems/7ec74364-acf5-46b7-98ec-7986e6547e25

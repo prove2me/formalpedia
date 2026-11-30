@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b9.Thm_AvramDividend_Classical_avram_integration_p4_original_stopped_source_components_public
 -- name    : AvramDividend.Classical.avram_integration_p4_original_stopped_source_components_public
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-04T08:37:27.26769+00:00
 -- url     : https://prove2.me/theorems/fdb9a6a3-8833-4d25-bb20-d197ce675232

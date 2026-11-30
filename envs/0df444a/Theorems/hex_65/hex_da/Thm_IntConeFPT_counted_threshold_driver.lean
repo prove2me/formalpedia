@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_da.Thm_IntConeFPT_counted_threshold_driver
 -- name    : IntConeFPT.counted_threshold_driver
--- status  : Open
+-- status  : Proved
 -- author  : @ohnesorgefelix
 -- created : 2026-11-25T15:01:58.30451+00:00
 -- url     : https://prove2.me/theorems/65da893b-d04a-5103-82b8-e8af9feb5419

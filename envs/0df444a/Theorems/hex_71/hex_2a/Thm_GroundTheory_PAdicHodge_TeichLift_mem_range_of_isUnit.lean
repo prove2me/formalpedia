@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2a.Thm_GroundTheory_PAdicHodge_TeichLift_mem_range_of_isUnit
 -- name    : GroundTheory.PAdicHodge.TeichLift.mem_range_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:48:47.980395+00:00
 -- url     : https://prove2.me/theorems/712a66de-38aa-5940-be4d-777e2f17f21f

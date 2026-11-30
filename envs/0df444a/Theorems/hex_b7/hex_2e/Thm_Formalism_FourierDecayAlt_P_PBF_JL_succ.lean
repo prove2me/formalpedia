@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2e.Thm_Formalism_FourierDecayAlt_P_PBF_JL_succ
 -- name    : Formalism.FourierDecayAlt.P.PBF.JL_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:50:55.591702+00:00
 -- url     : https://prove2.me/theorems/b72e1824-8f35-5185-9d12-390f6644f367

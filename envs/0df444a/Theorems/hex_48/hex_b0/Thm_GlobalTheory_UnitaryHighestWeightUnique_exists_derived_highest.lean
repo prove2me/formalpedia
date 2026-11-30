@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b0.Thm_GlobalTheory_UnitaryHighestWeightUnique_exists_derived_highest
 -- name    : GlobalTheory.UnitaryHighestWeightUnique.exists_derived_highest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:52:18.834374+00:00
 -- url     : https://prove2.me/theorems/48b05f39-01fc-5da9-8f9d-586e7ac421f7

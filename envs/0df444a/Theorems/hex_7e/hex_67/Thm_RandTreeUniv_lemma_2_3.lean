@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_67.Thm_RandTreeUniv_lemma_2_3
 -- name    : RandTreeUniv.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:11:07.265276+00:00
 -- url     : https://prove2.me/theorems/7e673173-fab1-4ee2-a0a2-999c465343d5

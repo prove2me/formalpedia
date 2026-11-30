@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fb.Thm_Formalism_MainNotions_N_Ln03_Pf_pfMapFl_filV
 -- name    : Formalism.MainNotions.N.Ln03.Pf.pfMapFl_filV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:31:33.155142+00:00
 -- url     : https://prove2.me/theorems/f9fb613b-0346-56d2-8fc3-fef4d92577d8

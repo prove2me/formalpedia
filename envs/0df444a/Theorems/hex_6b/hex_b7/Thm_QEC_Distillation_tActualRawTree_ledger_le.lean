@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b7.Thm_QEC_Distillation_tActualRawTree_ledger_le
 -- name    : QEC.Distillation.tActualRawTree_ledger_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:32:25.393547+00:00
 -- url     : https://prove2.me/theorems/6bb7af7b-cb37-46ce-b3d4-c47863d5d18b

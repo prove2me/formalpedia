@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_80.Thm_PolyEvalDS_LargeChar_Supplement_lemma_5_7
 -- name    : PolyEvalDS.LargeChar.Supplement.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:58:00.193415+00:00
 -- url     : https://prove2.me/theorems/d180a398-c7bd-42a0-8af8-9eb81e2de9e4

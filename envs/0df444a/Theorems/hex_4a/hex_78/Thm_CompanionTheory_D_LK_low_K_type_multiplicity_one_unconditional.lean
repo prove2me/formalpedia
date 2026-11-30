@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_78.Thm_CompanionTheory_D_LK_low_K_type_multiplicity_one_unconditional
 -- name    : CompanionTheory.D.LK.low_K_type_multiplicity_one_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:27:29.501347+00:00
 -- url     : https://prove2.me/theorems/4a7840b2-949d-4c1b-8ec1-ff0c52a39fe1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_69.Thm_GlobalTheory_SW_KernSym_kZero_swap
 -- name    : GlobalTheory.SW.KernSym.kZero_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:45:18.129496+00:00
 -- url     : https://prove2.me/theorems/2c698781-5342-5249-a350-3a8c5db7e992

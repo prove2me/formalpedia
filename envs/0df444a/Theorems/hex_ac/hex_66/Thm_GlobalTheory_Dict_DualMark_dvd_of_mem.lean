@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_66.Thm_GlobalTheory_Dict_DualMark_dvd_of_mem
 -- name    : GlobalTheory.Dict.DualMark.dvd_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:44:22.849758+00:00
 -- url     : https://prove2.me/theorems/ac668399-fe9f-4054-9ac0-d28875dd82e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_69.Thm_Formalism_L2_Pj_pos_frMap
 -- name    : Formalism.L2.Pj.pos_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:55:15.525133+00:00
 -- url     : https://prove2.me/theorems/3469514f-9023-5bd2-8bb9-9691558da7e3

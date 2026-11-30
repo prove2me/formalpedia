@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e2.Thm_Formalism_L2_G_Model_Lin_Pol
 -- name    : Formalism.L2.G.Model.Lin_Pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:00:38.0315+00:00
 -- url     : https://prove2.me/theorems/d2e2b0a5-74ff-5e72-bb35-5d1c21012e44

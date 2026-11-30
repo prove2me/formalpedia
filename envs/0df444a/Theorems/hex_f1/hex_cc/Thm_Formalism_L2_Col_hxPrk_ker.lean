@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_cc.Thm_Formalism_L2_Col_hxPrk_ker
 -- name    : Formalism.L2.Col.hxPrk_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:38:31.685074+00:00
 -- url     : https://prove2.me/theorems/f1cc7d30-a84c-4a6d-97c2-c3e7d703a42d

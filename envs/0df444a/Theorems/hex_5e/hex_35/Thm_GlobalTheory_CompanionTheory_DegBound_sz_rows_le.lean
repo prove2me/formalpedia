@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_35.Thm_GlobalTheory_CompanionTheory_DegBound_sz_rows_le
 -- name    : GlobalTheory.CompanionTheory.DegBound.sz_rows_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:46:04.293878+00:00
 -- url     : https://prove2.me/theorems/5e354861-3085-50dc-b204-d34b00e8b4b4

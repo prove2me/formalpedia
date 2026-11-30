@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ca.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IO_HfInt_closure
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IO.HfInt_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:34:17.912062+00:00
 -- url     : https://prove2.me/theorems/e7ca0e7b-9ce7-5725-93fa-8957d2ac5cad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f2.Thm_GlobalTheory_PlaceDatum_exists_nsmul_of_frMapO
 -- name    : GlobalTheory.PlaceDatum.exists_nsmul_of_frMapO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:13:40.983134+00:00
 -- url     : https://prove2.me/theorems/5df209e8-78ed-55d8-aad7-64a43a4a0f37

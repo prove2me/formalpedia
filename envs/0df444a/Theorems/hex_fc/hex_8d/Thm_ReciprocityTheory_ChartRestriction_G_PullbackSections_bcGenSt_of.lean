@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_8d.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_bcGenSt_of
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.bcGenSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:07:13.859386+00:00
 -- url     : https://prove2.me/theorems/fc8d7fef-fcbc-54c7-8224-e1962fedcd4e

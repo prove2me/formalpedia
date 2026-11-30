@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_29.Thm_RandomReservoir_Static_lemma_1
 -- name    : RandomReservoir.Static.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:23:25.399658+00:00
 -- url     : https://prove2.me/theorems/75291393-7e4c-490c-b2ad-eb8f7f915034

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ff.Thm_PI_VolStabS_red_surj
 -- name    : PI.VolStabS.red_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:02:45.397462+00:00
 -- url     : https://prove2.me/theorems/61ffc746-b0e9-5ddf-9213-d550849fd054

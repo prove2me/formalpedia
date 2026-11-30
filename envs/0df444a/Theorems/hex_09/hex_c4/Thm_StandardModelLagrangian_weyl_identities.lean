@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c4.Thm_StandardModelLagrangian_weyl_identities
 -- name    : StandardModelLagrangian.weyl_identities
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T12:48:43.520126+00:00
 -- url     : https://prove2.me/theorems/09c4dff2-5280-5fde-ab3d-468ffe06c78c

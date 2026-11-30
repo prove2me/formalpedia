@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_68.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_tiedRel_invClosed
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.tiedRel_invClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:50:24.502534+00:00
 -- url     : https://prove2.me/theorems/7768edfc-7fb7-595e-956e-709e21e663ad

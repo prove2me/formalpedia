@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d0.Thm_PI_OmLocU_SdB_b_int_of_sc
 -- name    : PI.OmLocU.SdB.b_int_of_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:53:20.336048+00:00
 -- url     : https://prove2.me/theorems/c0d0d3ec-d4dd-517e-9b65-2a1a28ce5448

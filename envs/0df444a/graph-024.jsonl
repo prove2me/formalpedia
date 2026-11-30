@@ -68017,7 +68017,7 @@
 {"parent": "MonoIncExtrap.theorem_2", "child": "MonoIncExtrap_Setting", "via": ["statement"]}
 {"parent": "MonoIncExtrap.theorem_2", "child": "ThreeOpSplitting_Convergence_MonotoneOperators", "via": ["statement"]}
 {"parent": "MonoIncExtrap.theorem_3", "child": "MonoIncExtrap_Algorithm1", "via": ["statement"]}
-{"parent": "MonoIncExtrap.theorem_3", "child": "MonoIncExtrap_Algorithm2", "via": ["statement"]}
+{"parent": "MonoIncExtrap.theorem_3", "child": "MonoIncExtrap_Algorithm2", "via": ["solution", "statement"]}
 {"parent": "MonoIncExtrap.theorem_3", "child": "MonoIncExtrap_Setting", "via": ["statement"]}
 {"parent": "MonoIncExtrap.theorem_3", "child": "ThreeOpSplitting_Convergence_MonotoneOperators", "via": ["statement"]}
 {"parent": "MonoIncExtrap_Algorithm1", "child": "MonoIncExtrap_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1e.Thm_Formalism_IndefR_SchurOrthogonalityAlt_conj_lie
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.conj_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:39:19.256298+00:00
 -- url     : https://prove2.me/theorems/781e3ea6-12b9-59af-bd94-4f6193b4ee16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8c.Thm_GlobalTheory_HatNF_WordL_BMat_sub
 -- name    : GlobalTheory.HatNF.WordL.BMat.sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:02:34.47974+00:00
 -- url     : https://prove2.me/theorems/568c6970-c186-5c12-b260-611c41eba1ac

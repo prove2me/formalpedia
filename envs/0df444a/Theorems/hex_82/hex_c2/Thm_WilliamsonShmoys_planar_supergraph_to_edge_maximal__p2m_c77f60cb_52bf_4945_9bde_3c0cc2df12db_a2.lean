@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c2.Thm_WilliamsonShmoys_planar_supergraph_to_edge_maximal__p2m_c77f60cb_52bf_4945_9bde_3c0cc2df12db_a2
 -- name    : WilliamsonShmoys.planar_supergraph_to_edge_maximal__p2m_c77f60cb_52bf_4945_9bde_3c0cc2df12db_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T10:39:31.471404+00:00
 -- url     : https://prove2.me/theorems/82c2aaf2-6a2c-4e1e-8fde-a24b1ebfc8b9

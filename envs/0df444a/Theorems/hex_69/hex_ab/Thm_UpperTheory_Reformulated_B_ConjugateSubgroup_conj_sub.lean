@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ab.Thm_UpperTheory_Reformulated_B_ConjugateSubgroup_conj_sub
 -- name    : UpperTheory.Reformulated.B.ConjugateSubgroup.conj_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:50:20.30205+00:00
 -- url     : https://prove2.me/theorems/69ab51b8-ad61-5b29-bb83-f9aa211efdb1

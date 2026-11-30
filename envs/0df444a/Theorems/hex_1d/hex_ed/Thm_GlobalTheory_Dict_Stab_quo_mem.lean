@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ed.Thm_GlobalTheory_Dict_Stab_quo_mem
 -- name    : GlobalTheory.Dict.Stab.quo_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:59:29.735135+00:00
 -- url     : https://prove2.me/theorems/1ded9e06-62f6-401f-ba92-b25a3b2a4ab3

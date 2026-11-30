@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_18.Thm_PositivityTheory_RgBcC_Cxe_contDiff_conjTranspose
 -- name    : PositivityTheory.RgBcC.Cxe.contDiff_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:37:37.953885+00:00
 -- url     : https://prove2.me/theorems/08183c71-1080-5f61-a298-4f681955f977

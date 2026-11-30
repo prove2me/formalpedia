@@ -1,0 +1,1154 @@
+-- Prove2me | Definitions.hex_17.hex_66.Def_NRR_PrimePolyhedron_FoxNeuwirth_ExplicitAffineRelativeCollar
+-- name    : NRR_PrimePolyhedron_FoxNeuwirth_ExplicitAffineRelativeCollar
+-- status  : Definition
+-- author  : @marwahaha
+-- created : 2026-11-30T12:24:50.645273+00:00
+-- url     : https://prove2.me/theorems/1766a8f7-cbd8-58da-89d5-57780acd2ff0
+-- title:
+--   Explicit Affine Relative Collar
+-- statement:
+--   Definitions and structural lemmas for Explicit Affine Relative Collar, from Arseniy Akopyan (akopjan/NRR-AAK; see pinned Apache-2.0 LICENSE and formalization.yaml)'s pinned Planar convex fair partitions with equal area and equal perimeter development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/akopjan/NRR-AAK/blob/9e57be63320f29cbb8d2da7c4a8ad6afdef681eb/NRR/PrimePolyhedron/FoxNeuwirth/ExplicitAffineRelativeCollar.lean
+
+import Definitions.hex_76.hex_30.Def_NRR_PrimePolyhedron_FoxNeuwirth_EquivariantPrismGenericityPolynomials
+import Mathlib.Algebra.MvPolynomial.Eval
+import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+import Theorems.hex_fc.hex_fd.Thm_NRR_AffineSubdivisionDeterminant_iterVertexMatrix_zero
+import Theorems.hex_b0.hex_a7.Thm_NRR_BarredPermutation_TopCell_smul_coe
+import Theorems.hex_b7.hex_a3.Thm_NRR_BarredPermutation_blockCount_relabel
+import Theorems.hex_c8.hex_94.Thm_NRR_BarredPermutation_blockIndex_relabel
+import Theorems.hex_9a.hex_c4.Thm_NRR_BarredPermutation_canonicalConfig_pts
+import Theorems.hex_9b.hex_7d.Thm_NRR_BarredPermutation_dualDimension_relabel
+import Theorems.hex_f5.hex_4f.Thm_NRR_BarredPermutation_isTop_relabel
+import Theorems.hex_7f.hex_b0.Thm_NRR_BarredPermutation_isVertex_relabel
+import Theorems.hex_5d.hex_c8.Thm_NRR_BarredPermutation_orientationSign_ne_zero
+import Theorems.hex_ef.hex_89.Thm_NRR_BarredPermutation_orientationSign_sq
+import Theorems.hex_b4.hex_3d.Thm_NRR_BarredPermutation_orientationTransport_sq
+import Theorems.hex_2f.hex_d8.Thm_NRR_BarredPermutation_prime_smul_def
+import Theorems.hex_0d.hex_32.Thm_NRR_BarredPermutation_sameBlock_relabel
+import Theorems.hex_3f.hex_cc.Thm_NRR_BodySpace_full_body_area
+import Theorems.hex_08.hex_d0.Thm_NRR_BodySpace_full_body_carrier
+import Theorems.hex_ad.hex_be.Thm_NRR_BodySpace_parentAt_body_area
+import Theorems.hex_d9.hex_0a.Thm_NRR_BodySpace_parentAt_body_carrier
+import Theorems.hex_7f.hex_15.Thm_NRR_BodySpace_toGeometryConvexBody_area
+import Theorems.hex_f3.hex_40.Thm_NRR_BodySpace_toGeometryConvexBody_carrier
+import Theorems.hex_2b.hex_ad.Thm_NRR_Config_smul_def
+import Theorems.hex_63.hex_47.Thm_NRR_ConvexSubbody_body_carrier
+import Theorems.hex_8c.hex_c7.Thm_NRR_ConvexSubbody_coe_to_set
+import Theorems.hex_d1.hex_71.Thm_NRR_ConvexSubbody_ext
+import Theorems.hex_11.hex_36.Thm_NRR_ConvexSubbody_toNonemptyCompacts_carrier
+import Theorems.hex_7c.hex_42.Thm_NRR_ConvexSubbody_widthFunction_def
+import Theorems.hex_26.hex_43.Thm_NRR_EMP_NormalizedWeightSpace_coe_zero
+import Theorems.hex_ed.hex_36.Thm_NRR_EMP_NormalizedWeightSpace_ext
+import Theorems.hex_e9.hex_14.Thm_NRR_EMP_VariableBody_WeightBox_ext
+import Theorems.hex_05.hex_60.Thm_NRR_EMP_VariableBody_WeightBox_valContinuous_apply
+import Theorems.hex_82.hex_ba.Thm_NRR_EMP_VariableBody_areaVec_apply
+import Theorems.hex_8e.hex_e4.Thm_NRR_EMP_VariableBody_canonicalCell_carrier
+import Theorems.hex_69.hex_1b.Thm_NRR_EMP_VariableBody_cellArea_def
+import Theorems.hex_76.hex_84.Thm_NRR_EMP_VariableBody_cellSet_def
+import Theorems.hex_61.hex_6b.Thm_NRR_EMP_VariableBody_child_body
+import Theorems.hex_00.hex_ec.Thm_NRR_EMP_VariableBody_normalizedWeightBox_coe
+import Theorems.hex_3b.hex_bb.Thm_NRR_EMP_VariableBody_solidBody_area
+import Theorems.hex_f8.hex_f3.Thm_NRR_EMP_VariableBody_solidBody_carrier
+import Theorems.hex_22.hex_2f.Thm_NRR_EMP_addConstWeight_apply
+import Theorems.hex_54.hex_c8.Thm_NRR_EMP_areaDeviation_apply
+import Theorems.hex_77.hex_1c.Thm_NRR_EMP_areaVec_apply
+import Theorems.hex_8c.hex_5b.Thm_NRR_EMP_augmentedAreaDeviation_apply
+import Theorems.hex_b2.hex_7c.Thm_NRR_EMP_equalAreaTarget_apply
+import Theorems.hex_d7.hex_44.Thm_NRR_EMP_normalizeWeight_apply
+import Theorems.hex_6a.hex_ce.Thm_NRR_EMP_normalizedAreaDeviation_coe
+import Theorems.hex_51.hex_c3.Thm_NRR_EMP_powerPartitionPerimeterVec_apply
+import Theorems.hex_94.hex_7d.Thm_NRR_EMP_powerPartitionPiece_carrier
+import Theorems.hex_fb.hex_4a.Thm_NRR_EMP_weightSum_zero
+import Theorems.hex_34.hex_3e.Thm_NRR_FiniteGenericPerturbation_eval_one_determinantPath
+import Theorems.hex_16.hex_44.Thm_NRR_FiniteIncidenceCycle_orbitQuotient_coefficient
+import Theorems.hex_bd.hex_8c.Thm_NRR_FiniteIncidenceCycle_orbitQuotient_incidence
+import Theorems.hex_95.hex_10.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismGenericityPolynomials_assignmentEvalHom_apply
+import Theorems.hex_f1.hex_c9.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismGenericityPolynomials_codimTwoVertex_ne_first
+import Theorems.hex_4a.hex_3a.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismGenericityPolynomials_eval_codimTwoMinorPolynomial
+import Theorems.hex_e5.hex_7b.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismGenericityPolynomials_eval_deviationPolynomial
+import Theorems.hex_ca.hex_e3.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismGenericityPolynomials_eval_facetDeterminantPolynomial
+import Theorems.hex_b4.hex_51.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismGenericityPolynomials_eval_localVertexPolynomial
+import Theorems.hex_97.hex_bd.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismGenericityPolynomials_eval_scalarPolynomial
+import Theorems.hex_66.hex_1e.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismGenericityPolynomials_eval_vectorPolynomial
+import Theorems.hex_c9.hex_a2.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismGenericityPolynomials_map_codimTwoDeviationMatrixPolynomial
+import Theorems.hex_0a.hex_7d.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismGenericityPolynomials_map_facetMatrixPolynomial
+import Theorems.hex_05.hex_ec.Thm_NRR_FoxNeuwirthOrderComplex_FaceMap_comp_apply
+import Theorems.hex_47.hex_01.Thm_NRR_FoxNeuwirthOrderComplex_FaceMap_id_apply
+import Theorems.hex_6e.hex_ed.Thm_NRR_FoxNeuwirthOrderComplex_FoxNeuwirthChain_topChain_apply
+import Theorems.hex_fa.hex_47.Thm_NRR_FoxNeuwirthOrderComplex_MaximalFlagCode_toSimplex_apply
+import Theorems.hex_6a.hex_e2.Thm_NRR_FoxNeuwirthOrderComplex_Realization_vertex_apply
+import Theorems.hex_4f.hex_17.Thm_NRR_FoxNeuwirthOrderComplex_Realization_vertex_apply_of_ne
+import Theorems.hex_b2.hex_cb.Thm_NRR_FoxNeuwirthOrderComplex_Realization_vertex_self
+import Theorems.hex_c0.hex_48.Thm_NRR_FoxNeuwirthOrderComplex_RefinedAffineMap_segment_one
+import Theorems.hex_7c.hex_33.Thm_NRR_FoxNeuwirthOrderComplex_RefinedAffineMap_segment_zero
+import Theorems.hex_5c.hex_9f.Thm_NRR_FoxNeuwirthOrderComplex_Simplex_refinedPoint_vertex
+import Theorems.hex_10.hex_aa.Thm_NRR_FoxNeuwirthOrderComplex_Simplex_restrict_apply
+import Theorems.hex_4a.hex_0e.Thm_NRR_FoxNeuwirthOrderComplex_Simplex_restrict_comp
+import Theorems.hex_f2.hex_05.Thm_NRR_FoxNeuwirthOrderComplex_Simplex_restrict_id
+import Theorems.hex_9d.hex_d2.Thm_NRR_FoxNeuwirthOrderComplex_Simplex_vertex_injective
+import Theorems.hex_6e.hex_d3.Thm_NRR_FoxNeuwirthOrderComplex_SimplicialChain_relabel_apply
+import Theorems.hex_65.hex_17.Thm_NRR_FoxNeuwirthOrderComplex_SimplicialChain_relabel_one
+import Theorems.hex_67.hex_da.Thm_NRR_FoxNeuwirthOrderComplex_SimplicialChain_single_apply_of_ne
+import Theorems.hex_5b.hex_d7.Thm_NRR_FoxNeuwirthOrderComplex_SimplicialChain_single_self
+import Theorems.hex_46.hex_25.Thm_NRR_FoxNeuwirthOrderComplex_TopFlagSubdivision_barIndicator_of_mem
+import Theorems.hex_e0.hex_22.Thm_NRR_FoxNeuwirthOrderComplex_TopFlagSubdivision_barIndicator_of_not_mem
+import Theorems.hex_99.hex_62.Thm_NRR_FoxNeuwirthOrderComplex_TopFlagSubdivision_chain_apply
+import Theorems.hex_a5.hex_0e.Thm_NRR_FoxNeuwirth_card_shuffleIndex
+import Theorems.hex_f8.hex_6c.Thm_NRR_FoxNeuwirth_cellularBoundary_apply
+import Theorems.hex_fd.hex_fa.Thm_NRR_FoxNeuwirth_cellularObstruction_boundary
+import Theorems.hex_54.hex_60.Thm_NRR_FoxNeuwirth_cellularTopCycle_boundary
+import Theorems.hex_f7.hex_50.Thm_NRR_FoxNeuwirth_cellularTopCycle_coefficient
+import Theorems.hex_76.hex_e0.Thm_NRR_FoxNeuwirth_mem_faces_iff
+import Theorems.hex_a0.hex_dd.Thm_NRR_FoxNeuwirth_mem_facets_iff
+import Theorems.hex_b0.hex_1b.Thm_NRR_FoxNeuwirth_primeTopIncidenceData_boundary
+import Theorems.hex_8b.hex_21.Thm_NRR_FoxNeuwirth_shuffleMultiplicity_self
+import Theorems.hex_26.hex_f0.Thm_NRR_FoxNeuwirth_shuffleMultiplicity_zero
+import Theorems.hex_fb.hex_84.Thm_NRR_FoxNeuwirth_signedIncidence_of_facet
+import Theorems.hex_52.hex_c4.Thm_NRR_FoxNeuwirth_signedIncidence_of_not_facet
+import Theorems.hex_4b.hex_a5.Thm_NRR_FoxNeuwirth_topIncidenceBoundary_orientedTopChain_apply
+import Theorems.hex_c5.hex_3f.Thm_NRR_FoxNeuwirth_uniformWeights_apply
+import Theorems.hex_16.hex_63.Thm_NRR_FoxNeuwirth_unsignedIncidence_of_facet
+import Theorems.hex_d2.hex_eb.Thm_NRR_FoxNeuwirth_unsignedIncidence_of_not_facet
+import Theorems.hex_a7.hex_cb.Thm_NRR_FoxNeuwirth_zeroFacetBoundary_apply
+import Theorems.hex_dc.hex_9b.Thm_NRR_Geometry_ConvexBody_closure_eq
+import Theorems.hex_98.hex_db.Thm_NRR_Geometry_ConvexBody_coe_interHalfspace
+import Theorems.hex_cd.hex_d2.Thm_NRR_Geometry_ConvexBody_coe_mk
+import Theorems.hex_0d.hex_27.Thm_NRR_Geometry_ConvexBody_cutLowerClosed_carrier
+import Theorems.hex_04.hex_89.Thm_NRR_Geometry_ConvexBody_cutUpperClosed_carrier
+import Theorems.hex_01.hex_70.Thm_NRR_Geometry_ConvexBody_ext
+import Theorems.hex_4c.hex_6a.Thm_NRR_Geometry_ConvexBody_imageLinearEquiv_carrier
+import Theorems.hex_9f.hex_19.Thm_NRR_Geometry_ConvexBody_imageLinearEquiv_id
+import Theorems.hex_64.hex_64.Thm_NRR_Geometry_ConvexBody_imageLinearEquiv_symm
+import Theorems.hex_ba.hex_60.Thm_NRR_Geometry_ConvexBody_imageLinearIsometryEquiv_carrier
+import Theorems.hex_aa.hex_2e.Thm_NRR_Geometry_ConvexBody_mem_carrier
+import Theorems.hex_81.hex_90.Thm_NRR_Geometry_ConvexBody_mem_coe
+import Theorems.hex_bb.hex_b1.Thm_NRR_Geometry_ConvexBody_mem_cutLowerClosed
+import Theorems.hex_3a.hex_33.Thm_NRR_Geometry_ConvexBody_mem_cutUpperClosed
+import Theorems.hex_e9.hex_a3.Thm_NRR_Geometry_ConvexBody_mem_imageLinearEquiv
+import Theorems.hex_1e.hex_b5.Thm_NRR_Geometry_ConvexBody_mem_imageLinearIsometryEquiv
+import Theorems.hex_3d.hex_04.Thm_NRR_Geometry_ConvexBody_mem_neg
+import Theorems.hex_24.hex_54.Thm_NRR_Geometry_ConvexBody_mem_preimageLinearEquiv
+import Theorems.hex_7e.hex_74.Thm_NRR_Geometry_ConvexBody_mem_scalePos
+import Theorems.hex_20.hex_c2.Thm_NRR_Geometry_ConvexBody_neg_carrier
+import Theorems.hex_54.hex_ae.Thm_NRR_Geometry_ConvexBody_preimageLinearEquiv_carrier
+import Theorems.hex_d1.hex_97.Thm_NRR_Geometry_ConvexBody_scalePos_carrier
+import Theorems.hex_58.hex_c1.Thm_NRR_Geometry_ConvexBody_scalePos_one
+import Theorems.hex_3f.hex_99.Thm_NRR_Geometry_ConvexBody_supportFunction_neg_body
+import Theorems.hex_c7.hex_0b.Thm_NRR_Geometry_ConvexBody_supportFunction_scalePos
+import Theorems.hex_b9.hex_cb.Thm_NRR_Geometry_ConvexBody_supportFunction_smul_direction_of_nonneg
+import Theorems.hex_60.hex_88.Thm_NRR_Geometry_ConvexBody_supportFunction_translate
+import Theorems.hex_61.hex_b9.Thm_NRR_Geometry_ConvexBody_supportFunction_zero_direction
+import Theorems.hex_e9.hex_5c.Thm_NRR_Geometry_ConvexBody_toMathlib_carrier
+import Theorems.hex_a3.hex_85.Thm_NRR_Geometry_ConvexBody_widthFunction_def
+import Theorems.hex_64.hex_2c.Thm_NRR_Geometry_ConvexBody_widthFunction_neg
+import Theorems.hex_cc.hex_35.Thm_NRR_Geometry_ConvexBody_widthFunction_scalePos_body
+import Theorems.hex_44.hex_25.Thm_NRR_Geometry_ConvexBody_widthFunction_translate
+import Theorems.hex_49.hex_5e.Thm_NRR_Geometry_ConvexBody_widthFunction_zero
+import Theorems.hex_95.hex_d4.Thm_NRR_Geometry_circleVec_one_coord
+import Theorems.hex_4f.hex_5c.Thm_NRR_Geometry_circleVec_zero_coord
+import Theorems.hex_3a.hex_41.Thm_NRR_Geometry_norm_circleVec
+import Theorems.hex_e0.hex_0c.Thm_NRR_Geometry_planarPerimeter_neg
+import Theorems.hex_06.hex_e3.Thm_NRR_Geometry_planarPerimeter_scalePos
+import Theorems.hex_60.hex_60.Thm_NRR_Geometry_planarPerimeter_translate
+import Theorems.hex_b2.hex_a7.Thm_NRR_Geometry_widthFunction_neg_body
+import Theorems.hex_99.hex_83.Thm_NRR_Halfspace_mem_halfspace
+import Theorems.hex_6a.hex_fc.Thm_NRR_Halfspace_of_eq_lowerClosedHalfspace
+import Theorems.hex_24.hex_3e.Thm_NRR_IsPrimeEquivariant_comp
+import Theorems.hex_b3.hex_3d.Thm_NRR_IsPrimeEquivariant_id
+import Theorems.hex_3e.hex_d9.Thm_NRR_NiceMV_eval_def
+import Theorems.hex_54.hex_83.Thm_NRR_NiceMV_ext
+import Theorems.hex_c5.hex_5f.Thm_NRR_NiceMV_ofFunction_eval
+import Theorems.hex_c8.hex_bf.Thm_NRR_NiceMV_reflect_eval
+import Theorems.hex_21.hex_e7.Thm_NRR_NiceMV_zero_iff
+import Theorems.hex_9a.hex_ba.Thm_NRR_PowerDiagram_areaVec_apply
+import Theorems.hex_97.hex_2a.Thm_NRR_PowerDiagram_bodyCellBody_carrier
+import Theorems.hex_6e.hex_8b.Thm_NRR_PowerDiagram_bodyCellSet_def
+import Theorems.hex_c0.hex_1d.Thm_NRR_PowerDiagram_mem_cell
+import Theorems.hex_ad.hex_2e.Thm_NRR_PrimeConfigurationModel_reference_smul
+import Theorems.hex_c3.hex_35.Thm_NRR_PrimeConfigurationModel_scaledReference_apply
+import Theorems.hex_39.hex_7e.Thm_NRR_PrimeConfigurationModel_sites_apply
+import Theorems.hex_ae.hex_76.Thm_NRR_PrimeConfigurationModel_smulBodyPointInterval_one
+import Theorems.hex_48.hex_a5.Thm_NRR_PrimeConfigurationModel_smulBodyPoint_one
+import Theorems.hex_d2.hex_02.Thm_NRR_PrimeConfigurationModel_toConfig_smul
+import Theorems.hex_85.hex_32.Thm_NRR_PrimeSymmetry_smulParamProd_apply
+import Theorems.hex_a0.hex_10.Thm_NRR_PrimeSymmetry_smulParamProd_one
+import Theorems.hex_8c.hex_55.Thm_NRR_PrimeSymmetry_toPerm_apply
+import Theorems.hex_41.hex_77.Thm_NRR_SignedInterval_coe_center
+import Theorems.hex_e5.hex_e3.Thm_NRR_SignedInterval_coe_left
+import Theorems.hex_f3.hex_f6.Thm_NRR_SignedInterval_coe_right
+import Theorems.hex_df.hex_2d.Thm_NRR_SignedInterval_coord_center
+import Theorems.hex_69.hex_a7.Thm_NRR_SignedInterval_coord_left
+import Theorems.hex_a0.hex_d8.Thm_NRR_SignedInterval_coord_right
+import Theorems.hex_a8.hex_8f.Thm_NRR_SolidConvexBody_coe_ofConvexBody
+import Theorems.hex_df.hex_f3.Thm_NRR_TopBottomComplement_toSeparator_carrier
+import Theorems.hex_f1.hex_7d.Thm_NRR_TopBottomComplement_toSeparator_lower
+import Theorems.hex_27.hex_7e.Thm_NRR_TopBottomComplement_toSeparator_upper
+import Theorems.hex_b2.hex_00.Thm_NRR_TopBottomSeparator_signedDistanceMap_apply
+import Theorems.hex_ef.hex_93.Thm_NRR_TopBottomSeparator_toNiceMV_eval
+import Theorems.hex_03.hex_01.Thm_NRR_ZeroSum_smul_def
+import Theorems.hex_1c.hex_0a.Thm_NRR_perimeterNiceMV_eval
+import Theorems.hex_dc.hex_0d.Thm_P2M_SphereOddDegree_AlexanderWhitney___toOrderHom_val_8ce28f5d28dd
+import Theorems.hex_bd.hex_c3.Thm_P2M_SphereOddDegree___up_nat_cd9fe0aa319d
+import Theorems.hex_c2.hex_40.Thm_P2M_SphereOddDegree_singularChain__map_id_551dc785c725
+import Theorems.hex_aa.hex_09.Thm_P2M_SphereOddDegree_singularHomology__map_id_d5c60d7198fc
+import Theorems.hex_fe.hex_fa.Thm_SphereOddDegree_AffineBarycentricSubdivision_affineCompLinear_zero
+import Theorems.hex_78.hex_ac.Thm_SphereOddDegree_AffineBarycentricSubdivision_affineCompMap_zero
+import Theorems.hex_7f.hex_a3.Thm_SphereOddDegree_AffineBarycentricSubdivision_affineConeContinuousMap_apply
+import Theorems.hex_7d.hex_3e.Thm_SphereOddDegree_AffineBarycentricSubdivision_affineSubdivContinuousMap_apply
+import Theorems.hex_b2.hex_12.Thm_SphereOddDegree_AffineBarycentricSubdivision_affineSubdivLinear_apply
+import Theorems.hex_67.hex_e8.Thm_SphereOddDegree_AffineBarycentricSubdivision_affineSubdivMap_apply
+import Theorems.hex_2a.hex_48.Thm_SphereOddDegree_AffineBarycentricSubdivision_barycentricSubdivisionChainMap_f_n
+import Theorems.hex_f5.hex_96.Thm_SphereOddDegree_AffineBarycentricSubdivision_barycentricSubdivisionIterChainMap_zero
+import Theorems.hex_d7.hex_ef.Thm_SphereOddDegree_AffineBarycentricSubdivision_barycentricSubdivisionIterHomotopyLinearMap_zero
+import Theorems.hex_1d.hex_8c.Thm_SphereOddDegree_AffineBarycentricSubdivision_constSimplex0_continuousMap
+import Theorems.hex_38.hex_d2.Thm_SphereOddDegree_AffineBarycentricSubdivision_insertLastPerm_castSucc
+import Theorems.hex_68.hex_c9.Thm_SphereOddDegree_AffineBarycentricSubdivision_insertLastPerm_last
+import Theorems.hex_4c.hex_f5.Thm_SphereOddDegree_AffineBarycentricSubdivision_lastFaceEquiv_apply
+import Theorems.hex_1c.hex_21.Thm_SphereOddDegree_AffineBarycentricSubdivision_lastVertex_val
+import Theorems.hex_db.hex_ec.Thm_SphereOddDegree_AffineBarycentricSubdivision_mvSimplexMap_affineSummandSimplex
+import Theorems.hex_ef.hex_f3.Thm_SphereOddDegree_AffineBarycentricSubdivision_mvSimplexMap_barycentricSubdivSimplex
+import Theorems.hex_8b.hex_9c.Thm_SphereOddDegree_AffineBarycentricSubdivision_sign_extendLastPerm
+import Theorems.hex_93.hex_97.Thm_SphereOddDegree_AlexanderWhitney_awCastLeft_val
+import Theorems.hex_da.hex_3c.Thm_SphereOddDegree_AlexanderWhitney_backFace_apply
+import Theorems.hex_e7.hex_a9.Thm_SphereOddDegree_AlexanderWhitney_frontFace_apply
+import Theorems.hex_d2.hex_59.Thm_SphereOddDegree_AlexanderWhitney_mem_awIndex
+import Theorems.hex_2b.hex_75.Thm_SphereOddDegree_AlexanderWhitney_singularChainTensorSquareMap_id
+import Theorems.hex_13.hex_5f.Thm_SphereOddDegree_BarycentricSubdivisionDiameter_iterVertices_zero
+import Theorems.hex_71.hex_47.Thm_SphereOddDegree_GradedCupPullback_pow_succ
+import Theorems.hex_27.hex_e0.Thm_SphereOddDegree_GradedCupPullback_pow_zero
+import Theorems.hex_ef.hex_c8.Thm_SphereOddDegree_RP_funext
+import Theorems.hex_3d.hex_a1.Thm_SphereOddDegree_RP_hom_ext
+import Theorems.hex_0b.hex_3e.Thm_SphereOddDegree_SphereDegreeSetup_degreeTopCat_id
+import Theorems.hex_b4.hex_42.Thm_SphereOddDegree_SphereDegreeSetup_degree_id
+import Theorems.hex_62.hex_66.Thm_SphereOddDegree_SphereOrientationPos_degree_id
+import Theorems.hex_13.hex_82.Thm_SphereOddDegree_SphereOrientation_degreeTop_id
+import Theorems.hex_af.hex_20.Thm_SphereOddDegree_SphereOrientation_degree_id
+import Theorems.hex_4e.hex_9e.Thm_SphereOddDegree_SphereSuspensionTower_degreeSetup_orientation
+import Theorems.hex_47.hex_47.Thm_SphereOddDegree_SphereSuspensionTower_isoSucc_zero
+import Theorems.hex_ff.hex_2a.Thm_SphereOddDegree_SphereSuspensionTower_orientation_iso
+import Theorems.hex_a1.hex_51.Thm_SphereOddDegree_antipodalHomeomorph_apply
+import Theorems.hex_a4.hex_29.Thm_SphereOddDegree_antipodalHomeomorph_symm
+import Theorems.hex_3e.hex_37.Thm_SphereOddDegree_antipodal_comp_antipodal
+import Theorems.hex_37.hex_62.Thm_SphereOddDegree_aug_generator
+import Theorems.hex_77.hex_72.Thm_SphereOddDegree_classifyingHomAb_of
+import Theorems.hex_82.hex_ae.Thm_SphereOddDegree_cochainCast_cast
+import Theorems.hex_f5.hex_60.Thm_SphereOddDegree_cochainCast_zero
+import Theorems.hex_a9.hex_5f.Thm_SphereOddDegree_cochainCup_eval
+import Theorems.hex_e2.hex_f0.Thm_SphereOddDegree_cochainCup_one
+import Theorems.hex_e5.hex_c6.Thm_SphereOddDegree_cochainCup_zero_left
+import Theorems.hex_71.hex_81.Thm_SphereOddDegree_cochainCup_zero_right
+import Theorems.hex_19.hex_cc.Thm_SphereOddDegree_cochainEval_add
+import Theorems.hex_fe.hex_d9.Thm_SphereOddDegree_cochainEval_smul
+import Theorems.hex_55.hex_5e.Thm_SphereOddDegree_cochainEval_zero
+import Theorems.hex_5b.hex_39.Thm_SphereOddDegree_cochainOne_eval
+import Theorems.hex_0d.hex_ce.Thm_SphereOddDegree_cochainPow_succ
+import Theorems.hex_dd.hex_aa.Thm_SphereOddDegree_cochainPow_zero
+import Theorems.hex_d0.hex_96.Thm_SphereOddDegree_cupPowZMod2_succ
+import Theorems.hex_4c.hex_9e.Thm_SphereOddDegree_cupPowZMod2_zero
+import Theorems.hex_89.hex_e4.Thm_SphereOddDegree_degreeMonoidHomTop_apply
+import Theorems.hex_4e.hex_fa.Thm_SphereOddDegree_degreeOfIsoTop_id
+import Theorems.hex_fa.hex_1d.Thm_SphereOddDegree_degreeOfIso_id
+import Theorems.hex_e8.hex_6a.Thm_SphereOddDegree_degreePos_id
+import Theorems.hex_b7.hex_8b.Thm_SphereOddDegree_degreeRingEquivOfIso_apply
+import Theorems.hex_d6.hex_e1.Thm_SphereOddDegree_frontSimplex_q_zero
+import Theorems.hex_e0.hex_3b.Thm_SphereOddDegree_inducedOnRPFiberEquiv_apply
+import Theorems.hex_90.hex_41.Thm_SphereOddDegree_inducedOnRPFiberMap_coe
+import Theorems.hex_02.hex_11.Thm_SphereOddDegree_inducedOnRP_proj
+import Theorems.hex_46.hex_6b.Thm_SphereOddDegree_mem_proj_fiber
+import Theorems.hex_31.hex_f3.Thm_SphereOddDegree_modelAlpha_pow_succ_eq_zero
+import Theorems.hex_a6.hex_97.Thm_SphereOddDegree_modelAlpha_zero_eq_zero
+import Theorems.hex_d1.hex_02.Thm_SphereOddDegree_modelTopClass_one
+import Theorems.hex_fc.hex_ad.Thm_SphereOddDegree_modelTopClass_zero
+import Theorems.hex_8e.hex_23.Thm_SphereOddDegree_projLiftPath_zero
+import Theorems.hex_00.hex_b2.Thm_SphereOddDegree_projMonodromyEquiv_apply
+import Theorems.hex_c3.hex_48.Thm_SphereOddDegree_projMonodromyHom_apply
+import Theorems.hex_bd.hex_f6.Thm_SphereOddDegree_projMonodromy_symm_apply_left
+import Theorems.hex_ff.hex_39.Thm_SphereOddDegree_projMonodromy_symm_apply_right
+import Theorems.hex_9c.hex_9d.Thm_SphereOddDegree_proj_antipodal
+import Theorems.hex_11.hex_f1.Thm_SphereOddDegree_proj_apply
+import Theorems.hex_63.hex_72.Thm_SphereOddDegree_rpTopPullback_antipodal
+import Theorems.hex_84.hex_da.Thm_SphereOddDegree_rpTopPullback_id
+import Theorems.hex_bb.hex_ca.Thm_SphereOddDegree_singularCochainComplexFunctor_map_id
+import Theorems.hex_30.hex_65.Thm_SphereOddDegree_singularCochainTensorSquareMap_id
+import Theorems.hex_12.hex_4a.Thm_SphereOddDegree_singularCohomologyFunctor_map_id
+import Theorems.hex_5c.hex_d6.Thm_SphereOddDegree_smallChainsInclusion_f_apply
+import Theorems.hex_d7.hex_e7.Thm_SphereOddDegree_sphereTopHomologyIso_of_pos_eq
+import Theorems.hex_47.hex_03.Thm_SphereOddDegree_sphereTopHomologyIso_unconditional_eq
+import Theorems.hex_9e.hex_55.Thm_SphereOddDegree_subChainToSmall_f_apply
+import Theorems.hex_c1.hex_af.Thm_SphereOddDegree_toTopCatSphereMap_apply
+import Theorems.hex_aa.hex_91.Thm_SphereOddDegree_toTopCatSphereMap_id
+import Theorems.hex_6c.hex_5a.Thm_SphereOddDegree_topCatSphereHomeomorph_apply
+import Theorems.hex_a2.hex_16.Thm_SphereOddDegree_topCatSphereHomeomorph_symm_apply
+import Theorems.hex_94.hex_48.Thm_SphereOddDegree_topCatSphereIso_hom_apply
+import Theorems.hex_c0.hex_dd.Thm_SphereOddDegree_topCatSphereIso_inv_apply
+attribute [local ext] NRR.ConvexSubbody.ext
+attribute [local ext] NRR.EMP.NormalizedWeightSpace.ext
+attribute [local ext] NRR.EMP.VariableBody.WeightBox.ext
+attribute [local ext] NRR.Geometry.ConvexBody.ext
+attribute [local ext] NRR.NiceMV.ext
+attribute [local ext] SphereOddDegree.RP.hom_ext
+attribute [local simp] NRR.AffineSubdivisionDeterminant.iterVertexMatrix_zero
+attribute [local simp] NRR.BarredPermutation.TopCell.smul_coe
+attribute [local simp] NRR.BarredPermutation.blockCount_relabel
+attribute [local simp] NRR.BarredPermutation.blockIndex_relabel
+attribute [local simp] NRR.BarredPermutation.canonicalConfig_pts
+attribute [local simp] NRR.BarredPermutation.dualDimension_relabel
+attribute [local simp] NRR.BarredPermutation.isTop_relabel
+attribute [local simp] NRR.BarredPermutation.isVertex_relabel
+attribute [local simp] NRR.BarredPermutation.orientationSign_ne_zero
+attribute [local simp] NRR.BarredPermutation.orientationSign_sq
+attribute [local simp] NRR.BarredPermutation.orientationTransport_sq
+attribute [local simp] NRR.BarredPermutation.prime_smul_def
+attribute [local simp] NRR.BarredPermutation.sameBlock_relabel
+attribute [local simp] NRR.BodySpace.full_body_area
+attribute [local simp] NRR.BodySpace.full_body_carrier
+attribute [local simp] NRR.BodySpace.parentAt_body_area
+attribute [local simp] NRR.BodySpace.parentAt_body_carrier
+attribute [local simp] NRR.BodySpace.toGeometryConvexBody_area
+attribute [local simp] NRR.BodySpace.toGeometryConvexBody_carrier
+attribute [local simp] NRR.Config.smul_def
+attribute [local simp] NRR.ConvexSubbody.body_carrier
+attribute [local simp] NRR.ConvexSubbody.coe_to_set
+attribute [local simp] NRR.ConvexSubbody.toNonemptyCompacts_carrier
+attribute [local simp] NRR.ConvexSubbody.widthFunction_def
+attribute [local simp] NRR.EMP.NormalizedWeightSpace.coe_zero
+attribute [local simp] NRR.EMP.VariableBody.WeightBox.valContinuous_apply
+attribute [local simp] NRR.EMP.VariableBody.areaVec_apply
+attribute [local simp] NRR.EMP.VariableBody.canonicalCell_carrier
+attribute [local simp] NRR.EMP.VariableBody.cellArea_def
+attribute [local simp] NRR.EMP.VariableBody.cellSet_def
+attribute [local simp] NRR.EMP.VariableBody.child_body
+attribute [local simp] NRR.EMP.VariableBody.normalizedWeightBox_coe
+attribute [local simp] NRR.EMP.VariableBody.solidBody_area
+attribute [local simp] NRR.EMP.VariableBody.solidBody_carrier
+attribute [local simp] NRR.EMP.addConstWeight_apply
+attribute [local simp] NRR.EMP.areaDeviation_apply
+attribute [local simp] NRR.EMP.areaVec_apply
+attribute [local simp] NRR.EMP.augmentedAreaDeviation_apply
+attribute [local simp] NRR.EMP.equalAreaTarget_apply
+attribute [local simp] NRR.EMP.normalizeWeight_apply
+attribute [local simp] NRR.EMP.normalizedAreaDeviation_coe
+attribute [local simp] NRR.EMP.powerPartitionPerimeterVec_apply
+attribute [local simp] NRR.EMP.powerPartitionPiece_carrier
+attribute [local simp] NRR.EMP.weightSum_zero
+attribute [local simp] NRR.FiniteGenericPerturbation.eval_one_determinantPath
+attribute [local simp] NRR.FiniteIncidenceCycle.orbitQuotient_coefficient
+attribute [local simp] NRR.FiniteIncidenceCycle.orbitQuotient_incidence
+attribute [local simp] NRR.FoxNeuwirth.card_shuffleIndex
+attribute [local simp] NRR.FoxNeuwirth.cellularBoundary_apply
+attribute [local simp] NRR.FoxNeuwirth.cellularObstruction_boundary
+attribute [local simp] NRR.FoxNeuwirth.cellularTopCycle_boundary
+attribute [local simp] NRR.FoxNeuwirth.cellularTopCycle_coefficient
+attribute [local simp] NRR.FoxNeuwirth.mem_faces_iff
+attribute [local simp] NRR.FoxNeuwirth.mem_facets_iff
+attribute [local simp] NRR.FoxNeuwirth.primeTopIncidenceData_boundary
+attribute [local simp] NRR.FoxNeuwirth.shuffleMultiplicity_self
+attribute [local simp] NRR.FoxNeuwirth.shuffleMultiplicity_zero
+attribute [local simp] NRR.FoxNeuwirth.signedIncidence_of_facet
+attribute [local simp] NRR.FoxNeuwirth.signedIncidence_of_not_facet
+attribute [local simp] NRR.FoxNeuwirth.topIncidenceBoundary_orientedTopChain_apply
+attribute [local simp] NRR.FoxNeuwirth.uniformWeights_apply
+attribute [local simp] NRR.FoxNeuwirth.unsignedIncidence_of_facet
+attribute [local simp] NRR.FoxNeuwirth.unsignedIncidence_of_not_facet
+attribute [local simp] NRR.FoxNeuwirth.zeroFacetBoundary_apply
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.EquivariantPrismGenericityPolynomials.assignmentEvalHom_apply
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.EquivariantPrismGenericityPolynomials.codimTwoVertex_ne_first
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.EquivariantPrismGenericityPolynomials.eval_deviationPolynomial
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.EquivariantPrismGenericityPolynomials.eval_localVertexPolynomial
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.EquivariantPrismGenericityPolynomials.eval_scalarPolynomial
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.EquivariantPrismGenericityPolynomials.eval_vectorPolynomial
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.FaceMap.comp_apply
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.FaceMap.id_apply
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.FoxNeuwirthChain.topChain_apply
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.MaximalFlagCode.toSimplex_apply
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.Realization.vertex_apply
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.Realization.vertex_apply_of_ne
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.Realization.vertex_self
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.RefinedAffineMap.segment_one
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.RefinedAffineMap.segment_zero
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.Simplex.refinedPoint_vertex
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.Simplex.restrict_apply
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.Simplex.restrict_comp
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.Simplex.restrict_id
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.SimplicialChain.relabel_apply
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.SimplicialChain.relabel_one
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.SimplicialChain.single_apply_of_ne
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.SimplicialChain.single_self
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.TopFlagSubdivision.barIndicator_of_mem
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.TopFlagSubdivision.barIndicator_of_not_mem
+attribute [local simp] NRR.FoxNeuwirthOrderComplex.TopFlagSubdivision.chain_apply
+attribute [local simp] NRR.Geometry.ConvexBody.closure_eq
+attribute [local simp] NRR.Geometry.ConvexBody.coe_interHalfspace
+attribute [local simp] NRR.Geometry.ConvexBody.coe_mk
+attribute [local simp] NRR.Geometry.ConvexBody.cutLowerClosed_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.cutUpperClosed_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.imageLinearEquiv_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.imageLinearEquiv_id
+attribute [local simp] NRR.Geometry.ConvexBody.imageLinearEquiv_symm
+attribute [local simp] NRR.Geometry.ConvexBody.imageLinearIsometryEquiv_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.mem_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.mem_coe
+attribute [local simp] NRR.Geometry.ConvexBody.mem_cutLowerClosed
+attribute [local simp] NRR.Geometry.ConvexBody.mem_cutUpperClosed
+attribute [local simp] NRR.Geometry.ConvexBody.mem_imageLinearEquiv
+attribute [local simp] NRR.Geometry.ConvexBody.mem_imageLinearIsometryEquiv
+attribute [local simp] NRR.Geometry.ConvexBody.mem_neg
+attribute [local simp] NRR.Geometry.ConvexBody.mem_preimageLinearEquiv
+attribute [local simp] NRR.Geometry.ConvexBody.mem_scalePos
+attribute [local simp] NRR.Geometry.ConvexBody.neg_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.preimageLinearEquiv_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.scalePos_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.scalePos_one
+attribute [local simp] NRR.Geometry.ConvexBody.supportFunction_neg_body
+attribute [local simp] NRR.Geometry.ConvexBody.supportFunction_scalePos
+attribute [local simp] NRR.Geometry.ConvexBody.supportFunction_smul_direction_of_nonneg
+attribute [local simp] NRR.Geometry.ConvexBody.supportFunction_translate
+attribute [local simp] NRR.Geometry.ConvexBody.supportFunction_zero_direction
+attribute [local simp] NRR.Geometry.ConvexBody.toMathlib_carrier
+attribute [local simp] NRR.Geometry.ConvexBody.widthFunction_def
+attribute [local simp] NRR.Geometry.ConvexBody.widthFunction_neg
+attribute [local simp] NRR.Geometry.ConvexBody.widthFunction_scalePos_body
+attribute [local simp] NRR.Geometry.ConvexBody.widthFunction_translate
+attribute [local simp] NRR.Geometry.ConvexBody.widthFunction_zero
+attribute [local simp] NRR.Geometry.circleVec_one_coord
+attribute [local simp] NRR.Geometry.circleVec_zero_coord
+attribute [local simp] NRR.Geometry.norm_circleVec
+attribute [local simp] NRR.Geometry.planarPerimeter_neg
+attribute [local simp] NRR.Geometry.planarPerimeter_scalePos
+attribute [local simp] NRR.Geometry.planarPerimeter_translate
+attribute [local simp] NRR.Geometry.widthFunction_neg_body
+attribute [local simp] NRR.Halfspace.mem_halfspace
+attribute [local simp] NRR.Halfspace.of_eq_lowerClosedHalfspace
+attribute [local simp] NRR.NiceMV.eval_def
+attribute [local simp] NRR.NiceMV.ofFunction_eval
+attribute [local simp] NRR.NiceMV.reflect_eval
+attribute [local simp] NRR.NiceMV.zero_iff
+attribute [local simp] NRR.PowerDiagram.areaVec_apply
+attribute [local simp] NRR.PowerDiagram.bodyCellBody_carrier
+attribute [local simp] NRR.PowerDiagram.bodyCellSet_def
+attribute [local simp] NRR.PowerDiagram.mem_cell
+attribute [local simp] NRR.PrimeConfigurationModel.reference_smul
+attribute [local simp] NRR.PrimeConfigurationModel.scaledReference_apply
+attribute [local simp] NRR.PrimeConfigurationModel.sites_apply
+attribute [local simp] NRR.PrimeConfigurationModel.smulBodyPointInterval_one
+attribute [local simp] NRR.PrimeConfigurationModel.smulBodyPoint_one
+attribute [local simp] NRR.PrimeConfigurationModel.toConfig_smul
+attribute [local simp] NRR.PrimeSymmetry.smulParamProd_apply
+attribute [local simp] NRR.PrimeSymmetry.smulParamProd_one
+attribute [local simp] NRR.PrimeSymmetry.toPerm_apply
+attribute [local simp] NRR.SignedInterval.coe_center
+attribute [local simp] NRR.SignedInterval.coe_left
+attribute [local simp] NRR.SignedInterval.coe_right
+attribute [local simp] NRR.SignedInterval.coord_center
+attribute [local simp] NRR.SignedInterval.coord_left
+attribute [local simp] NRR.SignedInterval.coord_right
+attribute [local simp] NRR.SolidConvexBody.coe_ofConvexBody
+attribute [local simp] NRR.TopBottomComplement.toSeparator_carrier
+attribute [local simp] NRR.TopBottomComplement.toSeparator_lower
+attribute [local simp] NRR.TopBottomComplement.toSeparator_upper
+attribute [local simp] NRR.TopBottomSeparator.signedDistanceMap_apply
+attribute [local simp] NRR.TopBottomSeparator.toNiceMV_eval
+attribute [local simp] NRR.ZeroSum.smul_def
+attribute [local simp] NRR.perimeterNiceMV_eval
+attribute [local simp] P2M_SphereOddDegree_AlexanderWhitney___toOrderHom_val_8ce28f5d28dd
+attribute [local simp] P2M_SphereOddDegree___up_nat_cd9fe0aa319d
+attribute [local simp] P2M_SphereOddDegree_singularChain__map_id_551dc785c725
+attribute [local simp] P2M_SphereOddDegree_singularHomology__map_id_d5c60d7198fc
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.affineCompLinear_zero
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.affineCompMap_zero
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.affineConeContinuousMap_apply
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.affineSubdivContinuousMap_apply
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.affineSubdivLinear_apply
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.affineSubdivMap_apply
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.barycentricSubdivisionChainMap_f_n
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.barycentricSubdivisionIterChainMap_zero
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.barycentricSubdivisionIterHomotopyLinearMap_zero
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.constSimplex0_continuousMap
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.insertLastPerm_castSucc
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.insertLastPerm_last
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.lastFaceEquiv_apply
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.lastVertex_val
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.mvSimplexMap_affineSummandSimplex
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.mvSimplexMap_barycentricSubdivSimplex
+attribute [local simp] SphereOddDegree.AffineBarycentricSubdivision.sign_extendLastPerm
+attribute [local simp] SphereOddDegree.AlexanderWhitney.awCastLeft_val
+attribute [local simp] SphereOddDegree.AlexanderWhitney.backFace_apply
+attribute [local simp] SphereOddDegree.AlexanderWhitney.frontFace_apply
+attribute [local simp] SphereOddDegree.AlexanderWhitney.mem_awIndex
+attribute [local simp] SphereOddDegree.AlexanderWhitney.singularChainTensorSquareMap_id
+attribute [local simp] SphereOddDegree.BarycentricSubdivisionDiameter.iterVertices_zero
+attribute [local simp] SphereOddDegree.GradedCupPullback.pow_succ
+attribute [local simp] SphereOddDegree.GradedCupPullback.pow_zero
+attribute [local simp] SphereOddDegree.SphereDegreeSetup.degreeTopCat_id
+attribute [local simp] SphereOddDegree.SphereDegreeSetup.degree_id
+attribute [local simp] SphereOddDegree.SphereOrientation.degreeTop_id
+attribute [local simp] SphereOddDegree.SphereOrientation.degree_id
+attribute [local simp] SphereOddDegree.SphereOrientationPos.degree_id
+attribute [local simp] SphereOddDegree.SphereSuspensionTower.degreeSetup_orientation
+attribute [local simp] SphereOddDegree.SphereSuspensionTower.isoSucc_zero
+attribute [local simp] SphereOddDegree.SphereSuspensionTower.orientation_iso
+attribute [local simp] SphereOddDegree.antipodalHomeomorph_apply
+attribute [local simp] SphereOddDegree.antipodalHomeomorph_symm
+attribute [local simp] SphereOddDegree.antipodal_comp_antipodal
+attribute [local simp] SphereOddDegree.aug_generator
+attribute [local simp] SphereOddDegree.classifyingHomAb_of
+attribute [local simp] SphereOddDegree.cochainCast_cast
+attribute [local simp] SphereOddDegree.cochainCast_zero
+attribute [local simp] SphereOddDegree.cochainCup_eval
+attribute [local simp] SphereOddDegree.cochainCup_one
+attribute [local simp] SphereOddDegree.cochainCup_zero_left
+attribute [local simp] SphereOddDegree.cochainCup_zero_right
+attribute [local simp] SphereOddDegree.cochainEval_add
+attribute [local simp] SphereOddDegree.cochainEval_smul
+attribute [local simp] SphereOddDegree.cochainEval_zero
+attribute [local simp] SphereOddDegree.cochainOne_eval
+attribute [local simp] SphereOddDegree.cochainPow_succ
+attribute [local simp] SphereOddDegree.cochainPow_zero
+attribute [local simp] SphereOddDegree.cupPowZMod2_succ
+attribute [local simp] SphereOddDegree.cupPowZMod2_zero
+attribute [local simp] SphereOddDegree.degreeMonoidHomTop_apply
+attribute [local simp] SphereOddDegree.degreeOfIsoTop_id
+attribute [local simp] SphereOddDegree.degreeOfIso_id
+attribute [local simp] SphereOddDegree.degreePos_id
+attribute [local simp] SphereOddDegree.degreeRingEquivOfIso_apply
+attribute [local simp] SphereOddDegree.frontSimplex_q_zero
+attribute [local simp] SphereOddDegree.inducedOnRPFiberEquiv_apply
+attribute [local simp] SphereOddDegree.inducedOnRPFiberMap_coe
+attribute [local simp] SphereOddDegree.inducedOnRP_proj
+attribute [local simp] SphereOddDegree.mem_proj_fiber
+attribute [local simp] SphereOddDegree.modelAlpha_pow_succ_eq_zero
+attribute [local simp] SphereOddDegree.modelAlpha_zero_eq_zero
+attribute [local simp] SphereOddDegree.modelTopClass_one
+attribute [local simp] SphereOddDegree.modelTopClass_zero
+attribute [local simp] SphereOddDegree.projLiftPath_zero
+attribute [local simp] SphereOddDegree.projMonodromyEquiv_apply
+attribute [local simp] SphereOddDegree.projMonodromyHom_apply
+attribute [local simp] SphereOddDegree.projMonodromy_symm_apply_left
+attribute [local simp] SphereOddDegree.projMonodromy_symm_apply_right
+attribute [local simp] SphereOddDegree.proj_antipodal
+attribute [local simp] SphereOddDegree.proj_apply
+attribute [local simp] SphereOddDegree.rpTopPullback_antipodal
+attribute [local simp] SphereOddDegree.rpTopPullback_id
+attribute [local simp] SphereOddDegree.singularCochainComplexFunctor_map_id
+attribute [local simp] SphereOddDegree.singularCochainTensorSquareMap_id
+attribute [local simp] SphereOddDegree.singularCohomologyFunctor_map_id
+attribute [local simp] SphereOddDegree.smallChainsInclusion_f_apply
+attribute [local simp] SphereOddDegree.sphereTopHomologyIso_of_pos_eq
+attribute [local simp] SphereOddDegree.sphereTopHomologyIso_unconditional_eq
+attribute [local simp] SphereOddDegree.subChainToSmall_f_apply
+attribute [local simp] SphereOddDegree.toTopCatSphereMap_apply
+attribute [local simp] SphereOddDegree.toTopCatSphereMap_id
+attribute [local simp] SphereOddDegree.topCatSphereHomeomorph_apply
+attribute [local simp] SphereOddDegree.topCatSphereHomeomorph_symm_apply
+attribute [local simp] SphereOddDegree.topCatSphereIso_hom_apply
+attribute [local simp] SphereOddDegree.topCatSphereIso_inv_apply
+
+
+set_option autoImplicit true
+set_option linter.unusedSectionVars false
+set_option linter.unnecessarySeqFocus false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+set_option linter.unusedSimpArgs false
+set_option linter.unnecessarySimpa false
+set_option linter.unusedVariables false
+namespace NRR
+open scoped BigOperators
+open Geometry
+open FoxNeuwirthOrderComplex
+open MvPolynomial
+open SphereOddDegree
+open SphereOddDegree.AffineBarycentricSubdivision
+namespace FoxNeuwirthOrderComplex
+namespace EquivariantPrismStableRelativeBoundary
+namespace ExplicitAffineRelativeCollar
+open EquivariantCoordinateHomotopy
+open EquivariantPrismVertexParameters
+open EquivariantPrismGenericityPolynomials
+open AffinePositiveRayBoundary
+variable {p : Nat}
+def IsHorizontalPoint (z : CylinderPoint p) : Prop :=
+  z.time.1 = 0 ∨ z.time.1 = 1
+structure RelativeAffineCellSystem
+    (hp : Nat.Prime p) (N₀ N₁ M L : Nat) where
+  lower_le_common : N₀ ≤ M
+  upper_le_common : N₁ ≤ M
+
+  Cell : Type
+  cell_nonempty : Nonempty Cell
+  instCellFintype : Fintype Cell
+  instCellDecidableEq : DecidableEq Cell
+
+  coefficient : Cell → ZMod p
+  vertex : Cell → Fin (p + 1) → CylinderPoint p
+  chart : Cell → Delta p → CylinderPoint p
+
+  chart_vertex : ∀ q i, chart q (stdSimplex.vertex i) = vertex q i
+  chart_spatial_affine : ∀ q w c,
+    (chart q w).spatial c =
+      ∑ i : Fin (p + 1), w i * (vertex q i).spatial c
+  chart_time_affine : ∀ q w,
+    (chart q w).time.1 =
+      ∑ i : Fin (p + 1), w i * (vertex q i).time.1
+  chart_injective : ∀ q, Function.Injective (chart q)
+  vertex_injective : ∀ q, Function.Injective (vertex q)
+  vertex_orbit_injective : ∀ q (g : PrimeSymmetry hp) i j,
+    g • vertex q i = vertex q j → g = 1 ∧ i = j
+attribute [instance]
+  RelativeAffineCellSystem.instCellFintype
+  RelativeAffineCellSystem.instCellDecidableEq
+namespace RelativeAffineCellSystem
+variable {N₀ N₁ M L : Nat}
+variable {hp : Nat.Prime p}
+variable (C : RelativeAffineCellSystem hp N₀ N₁ M L)
+abbrev VertexSlot := C.Cell × Fin (p + 1)
+instance vertexSlotFintype : Fintype C.VertexSlot := inferInstance
+instance vertexSlotDecidableEq : DecidableEq C.VertexSlot := inferInstance
+abbrev FacetOccurrence := C.Cell × Fin (p + 1)
+instance facetOccurrenceFintype : Fintype C.FacetOccurrence := inferInstance
+instance facetOccurrenceDecidableEq : DecidableEq C.FacetOccurrence := inferInstance
+def slotPoint (s : C.VertexSlot) : CylinderPoint p :=
+  C.vertex s.1 s.2
+def facetSignature (o : C.FacetOccurrence) : Fin p → CylinderPoint p :=
+  fun i => C.vertex o.1 (o.2.succAbove i)
+noncomputable def facetSetoid : Setoid C.FacetOccurrence where
+  r a b := ∃ g : PrimeSymmetry hp,
+    (fun i => g • C.facetSignature a i) = C.facetSignature b
+  iseqv := by
+    refine ⟨?_, ?_, ?_⟩
+    · intro a
+      exact ⟨1, by funext i; simp⟩
+    · intro a b hab
+      rcases hab with ⟨g, hg⟩
+      refine ⟨g⁻¹, ?_⟩
+      funext i
+      have hi := congrFun hg i
+      rw [← hi]
+      simp
+    · intro a b c hab hbc
+      rcases hab with ⟨g, hg⟩
+      rcases hbc with ⟨h, hh⟩
+      refine ⟨h * g, ?_⟩
+      funext i
+      rw [mul_smul, congrFun hg i, congrFun hh i]
+abbrev Facet := Quotient C.facetSetoid
+noncomputable instance facetFintype : Fintype C.Facet := Fintype.ofFinite _
+noncomputable instance facetDecidableEq : DecidableEq C.Facet := Classical.decEq _
+noncomputable def facetClass (o : C.FacetOccurrence) : C.Facet :=
+  Quotient.mk _ o
+def alternatingSign (k : Fin (p + 1)) : ZMod p :=
+  (-1 : ZMod p) ^ k.1
+noncomputable def facetIncidence (s : C.Facet) : ZMod p :=
+  ∑ o : C.FacetOccurrence,
+    if C.facetClass o = s then C.coefficient o.1 * alternatingSign o.2 else 0
+def IsLowerFacetOccurrence (o : C.FacetOccurrence) : Prop :=
+  ∀ i : Fin p, (C.facetSignature o i).time.1 = 0
+def IsUpperFacetOccurrence (o : C.FacetOccurrence) : Prop :=
+  ∀ i : Fin p, (C.facetSignature o i).time.1 = 1
+noncomputable def IsLowerFacet : C.Facet → Prop :=
+  Quotient.lift C.IsLowerFacetOccurrence (by
+    intro a b hab
+    rcases hab with ⟨g, hg⟩
+    apply propext
+    have htime : ∀ i : Fin p,
+        (C.facetSignature a i).time.1 = (C.facetSignature b i).time.1 := by
+      intro i
+      have hi := congrArg (fun z : CylinderPoint p => z.time.1) (congrFun hg i)
+      simpa using hi
+    constructor
+    · intro ha i
+      rw [← htime i]
+      exact ha i
+    · intro hb i
+      rw [htime i]
+      exact hb i)
+noncomputable def IsUpperFacet : C.Facet → Prop :=
+  Quotient.lift C.IsUpperFacetOccurrence (by
+    intro a b hab
+    rcases hab with ⟨g, hg⟩
+    apply propext
+    have htime : ∀ i : Fin p,
+        (C.facetSignature a i).time.1 = (C.facetSignature b i).time.1 := by
+      intro i
+      have hi := congrArg (fun z : CylinderPoint p => z.time.1) (congrFun hg i)
+      simpa using hi
+    constructor
+    · intro ha i
+      rw [← htime i]
+      exact ha i
+    · intro hb i
+      rw [htime i]
+      exact hb i)
+def IsHorizontalFacet (s : C.Facet) : Prop :=
+  C.IsLowerFacet s ∨ C.IsUpperFacet s
+end RelativeAffineCellSystem
+structure FoxNeuwirthRelativeAffineCollar
+    (hp : Nat.Prime p) (N₀ N₁ M L : Nat) where
+  cells : RelativeAffineCellSystem hp N₀ N₁ M L
+  lowerBoundaryCoefficient : cells.Facet → ZMod p
+  upperBoundaryCoefficient : cells.Facet → ZMod p
+  lower_zero_of_not_lower : ∀ s, ¬ cells.IsLowerFacet s → lowerBoundaryCoefficient s = 0
+  upper_zero_of_not_upper : ∀ s, ¬ cells.IsUpperFacet s → upperBoundaryCoefficient s = 0
+  incidence_eq_boundary : ∀ s,
+    cells.facetIncidence s = upperBoundaryCoefficient s - lowerBoundaryCoefficient s
+namespace FoxNeuwirthRelativeAffineCollar
+variable {N₀ N₁ M L : Nat}
+variable (C : FoxNeuwirthRelativeAffineCollar hp N₀ N₁ M L)
+end FoxNeuwirthRelativeAffineCollar
+def lowerCylinderPoint (x : Realization p) : CylinderPoint p :=
+  ⟨x, ⟨0, by simp⟩⟩
+def upperCylinderPoint (x : Realization p) : CylinderPoint p :=
+  ⟨x, ⟨1, by simp⟩⟩
+@[simp] theorem lowerCylinderPoint_time (x : Realization p) :
+    (lowerCylinderPoint x).time.1 = 0 := rfl
+@[simp] theorem upperCylinderPoint_time (x : Realization p) :
+    (upperCylinderPoint x).time.1 = 1 := rfl
+structure EndpointIdentifiedRelativeAffineCollar
+    (hp : Nat.Prime p) (N₀ N₁ M L : Nat)
+    extends FoxNeuwirthRelativeAffineCollar hp N₀ N₁ M L where
+  lowerFacet : RefinedAffineMap.TopCell hp N₀ → cells.Facet
+  upperFacet : RefinedAffineMap.TopCell hp N₁ → cells.Facet
+
+  lowerFacet_isLower : ∀ q, cells.IsLowerFacet (lowerFacet q)
+  upperFacet_isUpper : ∀ q, cells.IsUpperFacet (upperFacet q)
+  lowerFacet_exhaustive : ∀ s, cells.IsLowerFacet s → ∃ q, lowerFacet q = s
+  upperFacet_exhaustive : ∀ s, cells.IsUpperFacet s → ∃ q, upperFacet q = s
+
+  lowerBoundaryPairing_eq : ∀ W : cells.Facet → ZMod p,
+    (∑ s : cells.Facet, lowerBoundaryCoefficient s * W s) =
+      ∑ q : RefinedAffineMap.TopCell hp N₀,
+        RefinedAffineMap.coefficient hp N₀ q * W (lowerFacet q)
+  upperBoundaryPairing_eq : ∀ W : cells.Facet → ZMod p,
+    (∑ s : cells.Facet, upperBoundaryCoefficient s * W s) =
+      ∑ q : RefinedAffineMap.TopCell hp N₁,
+        RefinedAffineMap.coefficient hp N₁ q * W (upperFacet q)
+
+  lowerFacetOccurrenceVertex_eq : ∀ q o,
+    cells.facetClass o = lowerFacet q →
+      ∃ g : PrimeSymmetry hp, ∀ i, cells.facetSignature o i =
+        g • lowerCylinderPoint (RefinedAffineMap.vertex hp N₀ q
+          (Fin.cast (Nat.sub_add_cancel hp.pos).symm i))
+  upperFacetOccurrenceVertex_eq : ∀ q o,
+    cells.facetClass o = upperFacet q →
+      ∃ g : PrimeSymmetry hp, ∀ i, cells.facetSignature o i =
+        g • upperCylinderPoint (RefinedAffineMap.vertex hp N₁ q
+          (Fin.cast (Nat.sub_add_cancel hp.pos).symm i))
+namespace EndpointIdentifiedRelativeAffineCollar
+variable {N₀ N₁ M L : Nat}
+variable (C : EndpointIdentifiedRelativeAffineCollar hp N₀ N₁ M L)
+end EndpointIdentifiedRelativeAffineCollar
+def RelativeAffineCollarExists
+    (hp : Nat.Prime p) (N₀ N₁ M L : Nat) : Prop :=
+  Nonempty (EndpointIdentifiedRelativeAffineCollar hp N₀ N₁ M L)
+namespace Parameters
+variable {N₀ N₁ M L : Nat}
+variable (hp : Nat.Prime p)
+variable (C : RelativeAffineCellSystem hp N₀ N₁ M L)
+abbrev CoverVertexSlot := PrimeSymmetry hp × C.VertexSlot
+noncomputable instance coverVertexSlotFintype : Fintype (CoverVertexSlot hp C) := inferInstance
+instance coverVertexSlotDecidableEq : DecidableEq (CoverVertexSlot hp C) := inferInstance
+def coverPoint (s : CoverVertexSlot hp C) : CylinderPoint p :=
+  s.1 • C.slotPoint s.2
+noncomputable def coverVertexSetoid : Setoid (CoverVertexSlot hp C) where
+  r a b := coverPoint hp C a = coverPoint hp C b
+  iseqv := ⟨fun _ => rfl, fun h => h.symm, fun h₁ h₂ => h₁.trans h₂⟩
+abbrev GlobalVertex := Quotient (coverVertexSetoid hp C)
+noncomputable instance globalVertexFintype : Fintype (GlobalVertex hp C) :=
+  Fintype.ofFinite _
+noncomputable instance globalVertexDecidableEq : DecidableEq (GlobalVertex hp C) :=
+  Classical.decEq _
+def actCoverVertex
+    (g : PrimeSymmetry hp) (s : CoverVertexSlot hp C) : CoverVertexSlot hp C :=
+  (g * s.1, s.2)
+@[simp] theorem coverPoint_actCoverVertex
+    (g : PrimeSymmetry hp) (s : CoverVertexSlot hp C) :
+    coverPoint hp C (actCoverVertex hp C g s) = g • coverPoint hp C s := by
+  simp [coverPoint, actCoverVertex, mul_smul]
+noncomputable instance globalVertexAction :
+    MulAction (PrimeSymmetry hp) (GlobalVertex hp C) where
+  smul g := Quotient.map (actCoverVertex hp C g) (by
+    intro a b hab
+    change coverPoint hp C (actCoverVertex hp C g a) =
+      coverPoint hp C (actCoverVertex hp C g b)
+    simpa using congrArg (fun z : CylinderPoint p => g • z) hab)
+  one_smul x := by
+    refine Quotient.inductionOn x ?_
+    intro s
+    apply Quotient.sound
+    change coverPoint hp C (actCoverVertex hp C 1 s) = coverPoint hp C s
+    simp
+  mul_smul g h x := by
+    refine Quotient.inductionOn x ?_
+    intro s
+    apply Quotient.sound
+    change coverPoint hp C (actCoverVertex hp C (g * h) s) =
+      coverPoint hp C (actCoverVertex hp C g (actCoverVertex hp C h s))
+    simp [mul_smul]
+noncomputable def globalPoint : GlobalVertex hp C → CylinderPoint p :=
+  Quotient.lift (coverPoint hp C) (by
+    intro a b hab
+    exact hab)
+@[simp] theorem globalPoint_mk (s : CoverVertexSlot hp C) :
+    globalPoint hp C (Quotient.mk _ s) = coverPoint hp C s := rfl
+@[simp] theorem globalPoint_smul
+    (g : PrimeSymmetry hp) (x : GlobalVertex hp C) :
+    globalPoint hp C (g • x) = g • globalPoint hp C x := by
+  refine Quotient.inductionOn x ?_
+  intro s
+  change coverPoint hp C (actCoverVertex hp C g s) = g • coverPoint hp C s
+  exact coverPoint_actCoverVertex hp C g s
+noncomputable def sampleVertex (s : C.VertexSlot) : GlobalVertex hp C :=
+  Quotient.mk _ ((1 : PrimeSymmetry hp), s)
+@[simp] theorem globalPoint_sampleVertex (s : C.VertexSlot) :
+    globalPoint hp C (sampleVertex hp C s) = C.slotPoint s := by
+  change coverPoint hp C ((1 : PrimeSymmetry hp), s) = C.slotPoint s
+  simp [coverPoint]
+abbrev ScalarSite := GlobalVertex hp C × Fin p
+abbrev Parameter :=
+  MulAction.orbitRel.Quotient (PrimeSymmetry hp) (ScalarSite hp C)
+noncomputable instance parameterFintype : Fintype (Parameter hp C) := Fintype.ofFinite _
+noncomputable instance parameterDecidableEq : DecidableEq (Parameter hp C) := Classical.decEq _
+def IsFrozenVertex (x : GlobalVertex hp C) : Prop :=
+  IsHorizontalPoint (globalPoint hp C x)
+@[simp] theorem isFrozenVertex_smul
+    (g : PrimeSymmetry hp) (x : GlobalVertex hp C) :
+    IsFrozenVertex hp C (g • x) ↔ IsFrozenVertex hp C x := by
+  simp [IsFrozenVertex, IsHorizontalPoint]
+noncomputable def IsFrozenParameter : Parameter hp C → Prop :=
+  Quotient.lift
+    (fun s : ScalarSite hp C => IsFrozenVertex hp C s.1)
+    (by
+      intro a b hab
+      change MulAction.orbitRel (PrimeSymmetry hp) (ScalarSite hp C) a b at hab
+      rw [MulAction.orbitRel_apply] at hab
+      rcases hab with ⟨g, rfl⟩
+      simpa using propext (isFrozenVertex_smul hp C g b.1))
+abbrev FrozenParameter := {q : Parameter hp C // IsFrozenParameter hp C q}
+abbrev MovableParameter := {q : Parameter hp C // ¬ IsFrozenParameter hp C q}
+noncomputable instance frozenParameterFintype : Fintype (FrozenParameter hp C) :=
+  Fintype.ofFinite _
+noncomputable instance movableParameterFintype : Fintype (MovableParameter hp C) :=
+  Fintype.ofFinite _
+abbrev Assignment := Parameter hp C → Real
+noncomputable def replaceMovable
+    (base : Assignment hp C) (move : MovableParameter hp C → Real) : Assignment hp C := by
+  classical
+  exact fun q => if h : IsFrozenParameter hp C q then base q else move ⟨q, h⟩
+@[simp] theorem replaceMovable_eq_base
+    (base : Assignment hp C) (move : MovableParameter hp C → Real)
+    {q : Parameter hp C} (hq : IsFrozenParameter hp C q) :
+    replaceMovable hp C base move q = base q := by
+  simp [replaceMovable, hq]
+@[simp] theorem replaceMovable_eq_move
+    (base : Assignment hp C) (move : MovableParameter hp C → Real)
+    (q : MovableParameter hp C) :
+    replaceMovable hp C base move q.1 = move q := by
+  simp [replaceMovable, q.2]
+abbrev FullPolynomialRing := MvPolynomial (Parameter hp C) Real
+abbrev MovablePolynomialRing := MvPolynomial (MovableParameter hp C) Real
+noncomputable def relativeVariable
+    (base : Assignment hp C) (q : Parameter hp C) : MovablePolynomialRing hp C := by
+  classical
+  exact if h : IsFrozenParameter hp C q then MvPolynomial.C (base q) else X ⟨q, h⟩
+noncomputable def restrictPolynomial
+    (base : Assignment hp C) : FullPolynomialRing hp C →+* MovablePolynomialRing hp C :=
+  MvPolynomial.eval₂Hom MvPolynomial.C (relativeVariable hp C base)
+@[simp] theorem eval_relativeVariable
+    (base : Assignment hp C) (move : MovableParameter hp C → Real)
+    (q : Parameter hp C) :
+    MvPolynomial.eval move (relativeVariable hp C base q) =
+      replaceMovable hp C base move q := by
+  by_cases hq : IsFrozenParameter hp C q
+  · simp [relativeVariable, replaceMovable, hq]
+  · simp [relativeVariable, replaceMovable, hq]
+theorem eval_restrictPolynomial
+    (base : Assignment hp C) (move : MovableParameter hp C → Real)
+    (P : FullPolynomialRing hp C) :
+    MvPolynomial.eval move (restrictPolynomial hp C base P) =
+      MvPolynomial.eval (replaceMovable hp C base move) P := by
+  change ((MvPolynomial.eval move).comp (restrictPolynomial hp C base)) P = _
+  have hhom : (MvPolynomial.eval move).comp (restrictPolynomial hp C base) =
+      MvPolynomial.eval (replaceMovable hp C base move) := by
+    apply MvPolynomial.ringHom_ext
+    · intro r
+      simp [restrictPolynomial]
+    · intro q
+      simp only [RingHom.comp_apply, restrictPolynomial, MvPolynomial.eval₂Hom_X',
+        MvPolynomial.eval_X]
+      exact eval_relativeVariable hp C base move q
+  rw [hhom]
+noncomputable def scalarValue
+    (a : Assignment hp C) (x : GlobalVertex hp C) (j : Fin p) : Real :=
+  a (Quotient.mk _ (x, j))
+noncomputable def vectorValue
+    (a : Assignment hp C) (x : GlobalVertex hp C) : Fin p → Real :=
+  fun j => scalarValue hp C a x j
+noncomputable def endpointAdjustedSiteValue
+    {F₀ F₁ : ZeroFreeMap hp}
+    (H : ZeroFreeHomotopy hp F₀ F₁)
+    (A₀ : RefinedAffineMap.RegularApproximation hp F₀.map)
+    (A₁ : RefinedAffineMap.RegularApproximation hp F₁.map)
+    (s : ScalarSite hp C) : Real :=
+  if h₀ : (globalPoint hp C s.1).time.1 = 0 then
+    A₀.map (globalPoint hp C s.1).spatial s.2
+  else if h₁ : (globalPoint hp C s.1).time.1 = 1 then
+    A₁.map (globalPoint hp C s.1).spatial s.2
+  else
+    H.map (CylinderPoint.toProd (globalPoint hp C s.1)) s.2
+theorem endpointAdjustedSiteValue_eq_of_orbitRel
+    {F₀ F₁ : ZeroFreeMap hp}
+    (H : ZeroFreeHomotopy hp F₀ F₁)
+    (A₀ : RefinedAffineMap.RegularApproximation hp F₀.map)
+    (A₁ : RefinedAffineMap.RegularApproximation hp F₁.map)
+    {a b : ScalarSite hp C}
+    (hab : MulAction.orbitRel (PrimeSymmetry hp) (ScalarSite hp C) a b) :
+    endpointAdjustedSiteValue hp C H A₀ A₁ a =
+      endpointAdjustedSiteValue hp C H A₀ A₁ b := by
+  rw [MulAction.orbitRel_apply] at hab
+  rcases hab with ⟨g, hgab⟩
+  subst a
+  have htime : (globalPoint hp C (g • b).1).time.1 =
+      (globalPoint hp C b.1).time.1 := by
+    change (globalPoint hp C (g • b.1)).time.1 = _
+    rw [globalPoint_smul]
+    rfl
+  simp only [endpointAdjustedSiteValue, Prod.fst, Prod.snd, globalPoint_smul,
+    CylinderPoint.smul_time, CylinderPoint.smul_spatial]
+  rw [htime]
+  split_ifs
+  · have heq := A₀.equivariant g (globalPoint hp C b.1).spatial
+    have hj := congrFun heq (g • b.2)
+    simpa [PrimeSymmetry.smul_coordinate_apply, PrimeSymmetry.smul_label] using hj
+  · have heq := A₁.equivariant g (globalPoint hp C b.1).spatial
+    have hj := congrFun heq (g • b.2)
+    simpa [PrimeSymmetry.smul_coordinate_apply, PrimeSymmetry.smul_label] using hj
+  · have heq := H.equivariant g (globalPoint hp C b.1).spatial
+      (globalPoint hp C b.1).time
+    have hj := congrFun heq (g • b.2)
+    simpa [CylinderPoint.toProd, PrimeSymmetry.smul_coordinate_apply,
+      PrimeSymmetry.smul_label] using hj
+noncomputable def endpointAdjustedAssignment
+    {F₀ F₁ : ZeroFreeMap hp}
+    (H : ZeroFreeHomotopy hp F₀ F₁)
+    (A₀ : RefinedAffineMap.RegularApproximation hp F₀.map)
+    (A₁ : RefinedAffineMap.RegularApproximation hp F₁.map) : Assignment hp C :=
+  fun q => Quotient.liftOn q (endpointAdjustedSiteValue hp C H A₀ A₁) (by
+    intro a b hab
+    exact endpointAdjustedSiteValue_eq_of_orbitRel hp C H A₀ A₁ hab)
+end Parameters
+namespace Polynomials
+variable {N₀ N₁ M L : Nat}
+variable (hp : Nat.Prime p)
+variable (C : RelativeAffineCellSystem hp N₀ N₁ M L)
+open Parameters
+noncomputable def scalarPolynomial
+    (x : GlobalVertex hp C) (j : Fin p) : FullPolynomialRing hp C :=
+  X (Quotient.mk _ (x, j))
+noncomputable def vectorPolynomial
+    (x : GlobalVertex hp C) : Fin p → FullPolynomialRing hp C :=
+  fun j => scalarPolynomial hp C x j
+noncomputable def localVertexPolynomial
+    (q : C.Cell) (i : Fin (p + 1)) : Fin p → FullPolynomialRing hp C :=
+  vectorPolynomial hp C (sampleVertex hp C (q, i))
+noncomputable def deviationPolynomial
+    (y : Fin p → FullPolynomialRing hp C) (r : Fin (p - 1)) :
+    FullPolynomialRing hp C :=
+  y (ReferenceAffineOrbitCount.coordinateLabel hp r) -
+    y (ReferenceAffineOrbitCount.lastLabel hp)
+noncomputable def localVertexMap
+    (a : Assignment hp C) (q : C.Cell) : VertexMap p where
+  value i := vectorValue hp C a (sampleVertex hp C (q, i))
+noncomputable def assignmentEvalHom
+    (a : Assignment hp C) : FullPolynomialRing hp C →+* Real :=
+  MvPolynomial.eval₂Hom (RingHom.id Real) a
+@[simp] theorem eval_scalarPolynomial
+    (a : Assignment hp C) (x : GlobalVertex hp C) (j : Fin p) :
+    MvPolynomial.eval a (scalarPolynomial hp C x j) =
+      Parameters.scalarValue hp C a x j := by
+  simp [scalarPolynomial, Parameters.scalarValue]
+@[simp] theorem eval_vectorPolynomial
+    (a : Assignment hp C) (x : GlobalVertex hp C) (j : Fin p) :
+    MvPolynomial.eval a (vectorPolynomial hp C x j) =
+      Parameters.vectorValue hp C a x j := by
+  simp [vectorPolynomial, Parameters.vectorValue]
+@[simp] theorem eval_localVertexPolynomial
+    (a : Assignment hp C) (q : C.Cell) (i : Fin (p + 1)) (j : Fin p) :
+    MvPolynomial.eval a (localVertexPolynomial hp C q i j) =
+      vectorValue hp C a (sampleVertex hp C (q, i)) j := by
+  simp [localVertexPolynomial]
+@[simp] theorem eval_deviationPolynomial
+    (a : Assignment hp C)
+    (y : Fin p → FullPolynomialRing hp C) (r : Fin (p - 1)) :
+    MvPolynomial.eval a (deviationPolynomial hp C y r) =
+      VertexMap.deviation hp (fun j => MvPolynomial.eval a (y j)) r := by
+  simp [deviationPolynomial, VertexMap.deviation]
+noncomputable def facetMatrixPolynomial
+    (q : C.Cell) (k : Fin (p + 1)) :
+    Matrix (Fin p) (Fin p) (FullPolynomialRing hp C) :=
+  fun r i => Fin.lastCases (MvPolynomial.C (1 : Real))
+    (fun s => deviationPolynomial hp C
+      (localVertexPolynomial hp C q (k.succAbove i)) s)
+    (VertexMap.augmentedRowEquiv hp r)
+noncomputable def facetDeterminantPolynomial
+    (q : C.Cell) (k : Fin (p + 1)) : FullPolynomialRing hp C :=
+  Matrix.det (facetMatrixPolynomial hp C q k)
+theorem map_facetMatrixPolynomial
+    (a : Assignment hp C) (q : C.Cell) (k : Fin (p + 1)) :
+    (assignmentEvalHom hp C a).mapMatrix (facetMatrixPolynomial hp C q k) =
+      VertexMap.facetMatrix hp (localVertexMap hp C a q) k := by
+  ext r i
+  change assignmentEvalHom hp C a
+      (Fin.lastCases (MvPolynomial.C (1 : Real))
+        (fun s => deviationPolynomial hp C
+          (localVertexPolynomial hp C q (k.succAbove i)) s)
+        (VertexMap.augmentedRowEquiv hp r)) =
+    Fin.lastCases (1 : Real)
+      (fun s => VertexMap.deviation hp
+        ((localVertexMap hp C a q).facetValue k i) s)
+      (VertexMap.augmentedRowEquiv hp r)
+  generalize hr : VertexMap.augmentedRowEquiv hp r = r'
+  refine Fin.lastCases ?_ (fun s => ?_) r'
+  · simp [assignmentEvalHom]
+  · simp [VertexMap.facetValue, localVertexMap, assignmentEvalHom]
+theorem eval_facetDeterminantPolynomial
+    (a : Assignment hp C) (q : C.Cell) (k : Fin (p + 1)) :
+    MvPolynomial.eval a (facetDeterminantPolynomial hp C q k) =
+      VertexMap.facetDeterminant hp (localVertexMap hp C a q) k := by
+  change assignmentEvalHom hp C a
+      (Matrix.det (facetMatrixPolynomial hp C q k)) = _
+  rw [RingHom.map_det]
+  rw [map_facetMatrixPolynomial]
+  rfl
+abbrev CodimTwoFace (p : Nat) :=
+  EquivariantPrismGenericityPolynomials.CodimTwoFace p
+def codimTwoVertex
+    (f : CodimTwoFace p) (i : Fin (p - 1)) : Fin (p + 1) :=
+  EquivariantPrismGenericityPolynomials.codimTwoVertex hp f i
+noncomputable def codimTwoDeviationMatrixPolynomial
+    (q : C.Cell) (f : CodimTwoFace p) :
+    Matrix (Fin (p - 1)) (Fin (p - 1)) (FullPolynomialRing hp C) :=
+  fun r i => deviationPolynomial hp C
+    (localVertexPolynomial hp C q (codimTwoVertex hp f i)) r
+noncomputable def codimTwoMinorPolynomial
+    (q : C.Cell) (f : CodimTwoFace p) : FullPolynomialRing hp C :=
+  Matrix.det (codimTwoDeviationMatrixPolynomial hp C q f)
+noncomputable def codimTwoDeviationMatrix
+    (a : Assignment hp C) (q : C.Cell) (f : CodimTwoFace p) :
+    Matrix (Fin (p - 1)) (Fin (p - 1)) Real :=
+  fun r i => VertexMap.deviation hp
+    (vectorValue hp C a (sampleVertex hp C (q, codimTwoVertex hp f i))) r
+theorem map_codimTwoDeviationMatrixPolynomial
+    (a : Assignment hp C) (q : C.Cell) (f : CodimTwoFace p) :
+    (assignmentEvalHom hp C a).mapMatrix
+        (codimTwoDeviationMatrixPolynomial hp C q f) =
+      codimTwoDeviationMatrix hp C a q f := by
+  ext r i
+  simp [codimTwoDeviationMatrixPolynomial, codimTwoDeviationMatrix, assignmentEvalHom]
+theorem eval_codimTwoMinorPolynomial
+    (a : Assignment hp C) (q : C.Cell) (f : CodimTwoFace p) :
+    MvPolynomial.eval a (codimTwoMinorPolynomial hp C q f) =
+      Matrix.det (codimTwoDeviationMatrix hp C a q f) := by
+  change assignmentEvalHom hp C a
+      (Matrix.det (codimTwoDeviationMatrixPolynomial hp C q f)) = _
+  rw [RingHom.map_det]
+  rw [map_codimTwoDeviationMatrixPolynomial]
+noncomputable def restrictedFacetDeterminantPolynomial
+    (base : Assignment hp C) (q : C.Cell) (k : Fin (p + 1)) :
+    MovablePolynomialRing hp C :=
+  restrictPolynomial hp C base (facetDeterminantPolynomial hp C q k)
+noncomputable def restrictedCodimTwoMinorPolynomial
+    (base : Assignment hp C) (q : C.Cell) (f : CodimTwoFace p) :
+    MovablePolynomialRing hp C :=
+  restrictPolynomial hp C base (codimTwoMinorPolynomial hp C q f)
+theorem eval_restrictedFacetDeterminantPolynomial
+    (base : Assignment hp C) (move : MovableParameter hp C → Real)
+    (q : C.Cell) (k : Fin (p + 1)) :
+    MvPolynomial.eval move (restrictedFacetDeterminantPolynomial hp C base q k) =
+      VertexMap.facetDeterminant hp
+        (localVertexMap hp C (replaceMovable hp C base move) q) k := by
+  rw [restrictedFacetDeterminantPolynomial, eval_restrictPolynomial]
+  exact eval_facetDeterminantPolynomial hp C (replaceMovable hp C base move) q k
+theorem eval_restrictedCodimTwoMinorPolynomial
+    (base : Assignment hp C) (move : MovableParameter hp C → Real)
+    (q : C.Cell) (f : CodimTwoFace p) :
+    MvPolynomial.eval move (restrictedCodimTwoMinorPolynomial hp C base q f) =
+      Matrix.det
+        (codimTwoDeviationMatrix hp C (replaceMovable hp C base move) q f) := by
+  rw [restrictedCodimTwoMinorPolynomial, eval_restrictPolynomial]
+  exact eval_codimTwoMinorPolynomial hp C (replaceMovable hp C base move) q f
+def IsLowerHorizontalCodimTwo
+    (q : C.Cell) (f : CodimTwoFace p) : Prop :=
+  ∀ i : Fin (p - 1), (C.vertex q (codimTwoVertex hp f i)).time.1 = 0
+def IsUpperHorizontalCodimTwo
+    (q : C.Cell) (f : CodimTwoFace p) : Prop :=
+  ∀ i : Fin (p - 1), (C.vertex q (codimTwoVertex hp f i)).time.1 = 1
+def IsPurelyHorizontalCodimTwo
+    (q : C.Cell) (f : CodimTwoFace p) : Prop :=
+  IsLowerHorizontalCodimTwo hp C q f ∨ IsUpperHorizontalCodimTwo hp C q f
+abbrev MovableCodimTwoIndex :=
+  {qf : C.Cell × CodimTwoFace p //
+    ¬ IsPurelyHorizontalCodimTwo hp C qf.1 qf.2}
+noncomputable instance movableCodimTwoIndexFintype :
+    Fintype (MovableCodimTwoIndex hp C) := Fintype.ofFinite _
+noncomputable instance movableCodimTwoIndexDecidableEq :
+    DecidableEq (MovableCodimTwoIndex hp C) := Classical.decEq _
+abbrev RelativeGenericityIndex :=
+  (C.Cell × Fin (p + 1)) ⊕ MovableCodimTwoIndex hp C
+noncomputable instance relativeGenericityIndexFintype :
+    Fintype (RelativeGenericityIndex hp C) := inferInstance
+noncomputable instance relativeGenericityIndexDecidableEq :
+    DecidableEq (RelativeGenericityIndex hp C) := Classical.decEq _
+noncomputable def restrictedGenericityPolynomial
+    (base : Assignment hp C) :
+    RelativeGenericityIndex hp C → MovablePolynomialRing hp C
+  | Sum.inl qk => restrictedFacetDeterminantPolynomial hp C base qk.1 qk.2
+  | Sum.inr qf => restrictedCodimTwoMinorPolynomial hp C base qf.1.1 qf.1.2
+noncomputable def genericityValue
+    (a : Assignment hp C) : RelativeGenericityIndex hp C → Real
+  | Sum.inl qk => VertexMap.facetDeterminant hp (localVertexMap hp C a qk.1) qk.2
+  | Sum.inr qf => Matrix.det (codimTwoDeviationMatrix hp C a qf.1.1 qf.1.2)
+theorem eval_restrictedGenericityPolynomial
+    (base : Assignment hp C) (move : MovableParameter hp C → Real)
+    (i : RelativeGenericityIndex hp C) :
+    MvPolynomial.eval move (restrictedGenericityPolynomial hp C base i) =
+      genericityValue hp C (replaceMovable hp C base move) i := by
+  cases i with
+  | inl qk =>
+      exact eval_restrictedFacetDeterminantPolynomial hp C base move qk.1 qk.2
+  | inr qf =>
+      exact eval_restrictedCodimTwoMinorPolynomial hp C base move qf.1.1 qf.1.2
+structure RelativePolynomialAttachment
+    (base : Assignment hp C) where
+  polynomial : RelativeGenericityIndex hp C → MovablePolynomialRing hp C
+  polynomial_eq : polynomial = restrictedGenericityPolynomial hp C base
+  evaluation : ∀ move i,
+    MvPolynomial.eval move (polynomial i) =
+      genericityValue hp C (replaceMovable hp C base move) i
+noncomputable def relativePolynomialAttachment
+    (base : Assignment hp C) : RelativePolynomialAttachment hp C base where
+  polynomial := restrictedGenericityPolynomial hp C base
+  polynomial_eq := rfl
+  evaluation := eval_restrictedGenericityPolynomial hp C base
+end Polynomials
+variable (hp : Nat.Prime p)
+structure AffineRelativeCellAndPolynomialAttachment
+    (hp : Nat.Prime p) (N₀ N₁ M L : Nat) where
+  collar : FoxNeuwirthRelativeAffineCollar hp N₀ N₁ M L
+  base : Parameters.Assignment hp collar.cells
+  attachment : Polynomials.RelativePolynomialAttachment hp collar.cells base
+noncomputable def attachPolynomialsToCollar
+    {N₀ N₁ M L : Nat}
+    (C : FoxNeuwirthRelativeAffineCollar hp N₀ N₁ M L)
+    (base : Parameters.Assignment hp C.cells) :
+    AffineRelativeCellAndPolynomialAttachment hp N₀ N₁ M L where
+  collar := C
+  base := base
+  attachment := Polynomials.relativePolynomialAttachment hp C.cells base
+end ExplicitAffineRelativeCollar
+end EquivariantPrismStableRelativeBoundary
+end FoxNeuwirthOrderComplex
+end NRR
+
+

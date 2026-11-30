@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ec.Thm_GlobalTheory_OrientedHeis_om_fin_pureTensorO
 -- name    : GlobalTheory.OrientedHeis.om_fin_pureTensorO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:35:12.956353+00:00
 -- url     : https://prove2.me/theorems/43eca598-c848-521f-8a4e-cc2de0227d64

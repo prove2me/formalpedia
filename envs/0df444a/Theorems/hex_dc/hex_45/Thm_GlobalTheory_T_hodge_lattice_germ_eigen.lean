@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_45.Thm_GlobalTheory_T_hodge_lattice_germ_eigen
 -- name    : GlobalTheory.T.hodge_lattice_germ_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:22:29.340406+00:00
 -- url     : https://prove2.me/theorems/dc45b70f-e486-5d0b-a53a-cbedb1a43f43

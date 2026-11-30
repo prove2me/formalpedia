@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d6.Thm_Formalism_L2_G_Model_Hd_prod
 -- name    : Formalism.L2.G.Model.Hd_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:47:12.29447+00:00
 -- url     : https://prove2.me/theorems/b0d688e7-0c08-5976-aab5-a282253b97bb

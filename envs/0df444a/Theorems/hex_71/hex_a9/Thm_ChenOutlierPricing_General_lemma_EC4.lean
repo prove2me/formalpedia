@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a9.Thm_ChenOutlierPricing_General_lemma_EC4
 -- name    : ChenOutlierPricing.General.lemma_EC4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T06:40:57.942084+00:00
 -- url     : https://prove2.me/theorems/71a9d429-db89-4e81-b11b-2e7c79105273

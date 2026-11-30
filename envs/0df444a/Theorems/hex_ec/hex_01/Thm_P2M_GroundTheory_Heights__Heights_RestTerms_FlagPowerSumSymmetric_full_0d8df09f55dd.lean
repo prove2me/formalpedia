@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_01.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagPowerSumSymmetric_full_0d8df09f55dd
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagPowerSumSymmetric_full_0d8df09f55dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:01:37.586325+00:00
 -- url     : https://prove2.me/theorems/ec011ae0-1987-5c5a-adf3-598f426da45f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_6a.Thm_CountingLinExt33_neighborhood_split
 -- name    : CountingLinExt33.neighborhood_split
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:25:12.896144+00:00
 -- url     : https://prove2.me/theorems/7e6ab3fe-0806-569c-a157-096d18c33134

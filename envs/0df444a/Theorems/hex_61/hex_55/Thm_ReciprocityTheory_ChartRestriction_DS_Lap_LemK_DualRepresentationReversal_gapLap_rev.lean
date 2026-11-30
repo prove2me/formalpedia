@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_55.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_DualRepresentationReversal_gapLap_rev
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.DualRepresentationReversal.gapLap_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T05:29:31.515132+00:00
 -- url     : https://prove2.me/theorems/61555241-d2d8-5977-b664-549fe5717056

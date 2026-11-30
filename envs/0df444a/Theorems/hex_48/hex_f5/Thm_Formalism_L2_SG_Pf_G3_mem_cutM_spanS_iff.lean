@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f5.Thm_Formalism_L2_SG_Pf_G3_mem_cutM_spanS_iff
 -- name    : Formalism.L2.SG.Pf.G3.mem_cutM_spanS_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:05:10.842388+00:00
 -- url     : https://prove2.me/theorems/48f5a8f6-a8b1-4f18-b21a-821e886d7143

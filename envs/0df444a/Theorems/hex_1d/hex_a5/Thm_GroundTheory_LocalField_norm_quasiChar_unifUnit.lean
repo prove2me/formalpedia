@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a5.Thm_GroundTheory_LocalField_norm_quasiChar_unifUnit
 -- name    : GroundTheory.LocalField.norm_quasiChar_unifUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:07:12.31873+00:00
 -- url     : https://prove2.me/theorems/1da5081f-ff4c-5265-bd23-9dd9d529c0e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e1.Thm_GlobalTheory_CMModel_LocAll_modelAt_of_val
 -- name    : GlobalTheory.CMModel.LocAll.modelAt_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:05:07.783661+00:00
 -- url     : https://prove2.me/theorems/d0e17ce5-1cb0-5262-b091-d567081dacdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_1c.Thm_GlobalTheory_BesselPairing_pairing
 -- name    : GlobalTheory.BesselPairing.pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:31:41.292447+00:00
 -- url     : https://prove2.me/theorems/fe1cc20c-4ecb-5b2b-ba62-1a646b7e4e3d

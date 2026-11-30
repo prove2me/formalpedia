@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d5.Thm_GlobalTheory_BesselNilp_on_real
 -- name    : GlobalTheory.BesselNilp.on_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:30:03.967634+00:00
 -- url     : https://prove2.me/theorems/98d5aa9b-5b99-5b38-93ba-fb3031cd15e2

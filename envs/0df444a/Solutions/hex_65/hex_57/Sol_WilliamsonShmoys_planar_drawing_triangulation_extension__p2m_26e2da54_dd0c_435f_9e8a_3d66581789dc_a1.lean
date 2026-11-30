@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.planar_drawing_triangulation_extension__p2m_26e2da54_dd0c_435f_9e8a_3d66581789dc_a1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:51:47.188521+00:00
 -- url     : https://prove2.me/submissions/32dcbdce-b843-48e5-a7ec-4998c1649932
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn

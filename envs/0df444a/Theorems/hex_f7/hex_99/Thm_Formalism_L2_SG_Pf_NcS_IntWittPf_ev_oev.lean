@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_99.Thm_Formalism_L2_SG_Pf_NcS_IntWittPf_ev_oev
 -- name    : Formalism.L2.SG.Pf.NcS.IntWittPf.ev_oev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:11:47.755257+00:00
 -- url     : https://prove2.me/theorems/f7990309-c6a5-4fbc-b489-617d28d5110c

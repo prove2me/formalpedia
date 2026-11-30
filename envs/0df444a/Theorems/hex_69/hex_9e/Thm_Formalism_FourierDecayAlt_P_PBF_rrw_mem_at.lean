@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9e.Thm_Formalism_FourierDecayAlt_P_PBF_rrw_mem_at
 -- name    : Formalism.FourierDecayAlt.P.PBF.rrw_mem_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:01:09.198477+00:00
 -- url     : https://prove2.me/theorems/699e5a64-9da6-50b7-8826-36dc5e113c94

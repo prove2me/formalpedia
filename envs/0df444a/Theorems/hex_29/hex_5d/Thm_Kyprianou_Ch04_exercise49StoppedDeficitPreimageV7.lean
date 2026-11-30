@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5d.Thm_Kyprianou_Ch04_exercise49StoppedDeficitPreimageV7
 -- name    : Kyprianou.Ch04.exercise49StoppedDeficitPreimageV7
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-26T16:40:27.018902+00:00
 -- url     : https://prove2.me/theorems/295dcfeb-57e6-4078-8df3-20984511ec7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_46.Thm_Formalism_MainNotions_G_CmpJ_embN_rat
 -- name    : Formalism.MainNotions.G.CmpJ.embN_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:57:44.470639+00:00
 -- url     : https://prove2.me/theorems/4d46c711-1db3-5c7d-80c3-8af42ff6f663

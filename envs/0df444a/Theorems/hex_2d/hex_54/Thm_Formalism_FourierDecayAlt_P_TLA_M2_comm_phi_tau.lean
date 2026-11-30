@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_54.Thm_Formalism_FourierDecayAlt_P_TLA_M2_comm_phi_tau
 -- name    : Formalism.FourierDecayAlt.P.TLA.M2.comm_phi_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:00:58.226494+00:00
 -- url     : https://prove2.me/theorems/2d54145d-22cb-55b7-8c15-aca02111586a

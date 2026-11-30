@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a0.Thm_P2M_Formalism_MainNotions_N_Ln03_Pf_pfMapFl___f7c7a51211b8
 -- name    : P2M_Formalism_MainNotions_N_Ln03_Pf_pfMapFl___f7c7a51211b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:13:33.952132+00:00
 -- url     : https://prove2.me/theorems/05a04168-270d-4675-ac70-2e822ecab18a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a5.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_diamond_mul_of_elements_prime_to_bad
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.diamond_mul_of_elements_prime_to_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:22:47.468215+00:00
 -- url     : https://prove2.me/theorems/89a5bd9b-02c1-5e66-a45a-25ca3ded6308

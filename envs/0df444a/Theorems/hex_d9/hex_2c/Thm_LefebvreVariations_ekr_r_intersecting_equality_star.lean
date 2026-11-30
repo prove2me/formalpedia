@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2c.Thm_LefebvreVariations_ekr_r_intersecting_equality_star
 -- name    : LefebvreVariations.ekr_r_intersecting_equality_star
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:50:50.018952+00:00
 -- url     : https://prove2.me/theorems/d92c0c23-5c6b-4089-bef2-d34cc36a79f8

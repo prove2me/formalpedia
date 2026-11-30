@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4a.Thm_GL2QFT_Circuits_lemma_6_8_Fmult
 -- name    : GL2QFT.Circuits.lemma_6_8_Fmult
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:26.079884+00:00
 -- url     : https://prove2.me/theorems/ac4a360e-c708-420f-b341-6fbb00b61290

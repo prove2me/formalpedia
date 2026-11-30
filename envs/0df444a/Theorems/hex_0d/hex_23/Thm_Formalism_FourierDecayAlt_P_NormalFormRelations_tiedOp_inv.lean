@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_23.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_tiedOp_inv
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.tiedOp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:50:24.566311+00:00
 -- url     : https://prove2.me/theorems/0d23b8b0-7000-5c3e-959e-0ee7a76b2cad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e3.Thm_GlobalTheory_CompactHoweJoint_exists_joint_intertwiner
 -- name    : GlobalTheory.CompactHoweJoint.exists_joint_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:49:53.252818+00:00
 -- url     : https://prove2.me/theorems/bce3548e-5311-5617-8f93-84f48a53e50f

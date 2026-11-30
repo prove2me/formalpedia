@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_49.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_projection_quartic_zero
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.projection_quartic_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:48:12.952786+00:00
 -- url     : https://prove2.me/theorems/6e492e2c-497a-5b71-b896-f889e0f08557

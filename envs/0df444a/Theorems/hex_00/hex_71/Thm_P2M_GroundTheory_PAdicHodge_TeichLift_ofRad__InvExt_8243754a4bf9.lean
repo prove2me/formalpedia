@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_ofRad__InvExt_8243754a4bf9
 -- name    : P2M_GroundTheory_PAdicHodge_TeichLift_ofRad__InvExt_8243754a4bf9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:40:39.003979+00:00
 -- url     : https://prove2.me/theorems/00710a2b-5765-48a9-884e-a624e1bc354f

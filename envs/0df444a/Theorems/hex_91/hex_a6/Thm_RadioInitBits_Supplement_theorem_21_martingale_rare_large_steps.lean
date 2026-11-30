@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a6.Thm_RadioInitBits_Supplement_theorem_21_martingale_rare_large_steps
 -- name    : RadioInitBits.Supplement.theorem_21_martingale_rare_large_steps
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T00:06:41.842549+00:00
 -- url     : https://prove2.me/theorems/91a6ce32-70d2-46bd-b423-fc1132fe9a21

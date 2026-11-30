@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_20.Thm_GlobalTheory_Ker_MovLev_mem_lats
 -- name    : GlobalTheory.Ker.MovLev.mem_lats
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:17:08.689696+00:00
 -- url     : https://prove2.me/theorems/8a20d531-227e-529e-8636-4408e3bfdfdd

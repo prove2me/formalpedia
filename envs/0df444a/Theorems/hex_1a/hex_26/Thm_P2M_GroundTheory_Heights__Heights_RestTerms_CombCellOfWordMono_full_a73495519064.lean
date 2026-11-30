@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_26.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombCellOfWordMono_full_a73495519064
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombCellOfWordMono_full_a73495519064
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:14:35.853824+00:00
 -- url     : https://prove2.me/theorems/1a266c80-48f7-5e0b-8863-2de03e01ac5e

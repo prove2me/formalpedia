@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_df.Thm_Formalism_MainNotions_G_CmpJ_mem_ValC_shW
 -- name    : Formalism.MainNotions.G.CmpJ.mem_ValC_shW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:28:04.599989+00:00
 -- url     : https://prove2.me/theorems/87df3f56-357f-5243-8394-6168e43cb0d4

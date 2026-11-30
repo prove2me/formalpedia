@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_24.Thm_RelatedSchedFPTAS796_Main_corollary_6_2
 -- name    : RelatedSchedFPTAS796.Main.corollary_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T07:12:15.914462+00:00
 -- url     : https://prove2.me/theorems/65244a18-f2ce-420c-87b9-1b588e4bb86c

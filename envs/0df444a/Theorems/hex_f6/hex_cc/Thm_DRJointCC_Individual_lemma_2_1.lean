@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_cc.Thm_DRJointCC_Individual_lemma_2_1
 -- name    : DRJointCC.Individual.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T05:34:56.708713+00:00
 -- url     : https://prove2.me/theorems/f6ccf7b8-8a05-4e20-ad87-f7acf58a8da1

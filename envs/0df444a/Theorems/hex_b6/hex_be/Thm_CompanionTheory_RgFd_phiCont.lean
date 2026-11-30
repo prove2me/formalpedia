@@ -1,0 +1,35 @@
+-- Prove2me | Theorems.hex_b6.hex_be.Thm_CompanionTheory_RgFd_phiCont
+-- name    : CompanionTheory.RgFd.phiCont
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-30T16:02:13.50782+00:00
+-- url     : https://prove2.me/theorems/b6be5054-befe-518f-b9d0-a4ece2d2fc5d
+-- title:
+--   Rg Fd: phi Cont
+-- statement:
+--   The Rg Fd construction uses the phi Cont property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/RealGroups/FormalDegrees/ArchimedeanFormalDegrees/PositiveConjugation/PhiCont.lean#L24-L36
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/RealGroups/FormalDegrees/ArchimedeanFormalDegrees/PositiveConjugation/PhiCont.lean#L24-L36
+
+import Definitions.hex_52.hex_ed.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_PositiveConjugation_PhiMul
+import Definitions.hex_39.hex_56.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_LocalA
+import Definitions.hex_7c.hex_cc.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_ContinuousOnFderivPhiP
+import Definitions.hex_e8.hex_fb.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_PositiveConjugation_PhiCont
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset Matrix
+open scoped ComplexOrder
+open CompanionTheory CompanionTheory.RgFd
+open ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.S7
+variable {n : ℕ}
+
+theorem CompanionTheory.RgFd.phiCont : PhiCont := by sorry

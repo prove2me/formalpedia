@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_cf.Thm_Formalism_MainNotions_G_CmpJ_nrm_val_one
 -- name    : Formalism.MainNotions.G.CmpJ.nrm_val_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:28:08.207692+00:00
 -- url     : https://prove2.me/theorems/aecfd4a2-cea8-5208-a7f1-6a50c64075af

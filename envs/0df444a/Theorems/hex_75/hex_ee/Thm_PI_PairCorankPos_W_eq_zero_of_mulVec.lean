@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ee.Thm_PI_PairCorankPos_W_eq_zero_of_mulVec
 -- name    : PI.PairCorankPos.W.eq_zero_of_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:32:19.113467+00:00
 -- url     : https://prove2.me/theorems/75ee79a9-069e-4315-9961-a2b30e09623a

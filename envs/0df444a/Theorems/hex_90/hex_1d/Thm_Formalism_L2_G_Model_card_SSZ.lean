@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1d.Thm_Formalism_L2_G_Model_card_SSZ
 -- name    : Formalism.L2.G.Model.card_SSZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T08:42:14.486183+00:00
 -- url     : https://prove2.me/theorems/901d7947-6961-59e9-99e4-b39ee02231f9

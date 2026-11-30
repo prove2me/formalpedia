@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1b.Thm_Formalism_BasicNotions_SkeletonIndexLemmas_locLen_map
 -- name    : Formalism.BasicNotions.SkeletonIndexLemmas.locLen_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:23:57.658079+00:00
 -- url     : https://prove2.me/theorems/fa1ba735-120f-5509-9e16-91b266651e2e

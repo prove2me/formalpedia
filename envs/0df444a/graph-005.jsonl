@@ -69533,8 +69533,8 @@
 {"parent": "DepthOptQC_Synth_wideThresholdGateSet", "child": "DepthOptQC_Synth_gToffoli", "via": ["statement"]}
 {"parent": "DerandLDT.Supplement.theorem_7_1", "child": "LineVsPoint_VD", "via": ["statement"]}
 {"parent": "DerandLDT.Supplement.theorem_7_1", "child": "LineVsPoint_agr", "via": ["statement"]}
-{"parent": "DerandLDT.corollary_3_12", "child": "DerandLDT_disc", "via": ["statement"]}
-{"parent": "DerandLDT.corollary_3_13", "child": "DerandLDT_disc", "via": ["statement"]}
+{"parent": "DerandLDT.corollary_3_12", "child": "DerandLDT_disc", "via": ["solution", "statement"]}
+{"parent": "DerandLDT.corollary_3_13", "child": "DerandLDT_disc", "via": ["solution", "statement"]}
 {"parent": "DerandLDT.corollary_6_1", "child": "DerandLDT_localAgr", "via": ["statement"]}
 {"parent": "DerandLDT.lemma_2_1", "child": "LineVsPoint_LineTable", "via": ["statement"]}
 {"parent": "DerandLDT.lemma_2_1", "child": "LineVsPoint_lineRestrict", "via": ["statement"]}

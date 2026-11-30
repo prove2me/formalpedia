@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d5.Thm_PositivityTheory_RgBcC_Cxd2_eventually_det
 -- name    : PositivityTheory.RgBcC.Cxd2.eventually_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:16:27.032164+00:00
 -- url     : https://prove2.me/theorems/5fd5c891-3aef-44d7-9dfd-afccb51e3c91

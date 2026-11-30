@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b9.Thm_GlobalTheory_CompanionTheory_PairParam_aeval_mem
 -- name    : GlobalTheory.CompanionTheory.PairParam.aeval_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:06:37.127811+00:00
 -- url     : https://prove2.me/theorems/c8b99e11-f8d4-5dd5-bee0-a66810cefb97

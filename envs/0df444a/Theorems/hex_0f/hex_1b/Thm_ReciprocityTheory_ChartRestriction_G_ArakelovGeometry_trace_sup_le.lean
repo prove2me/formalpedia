@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_1b.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_trace_sup_le
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T15:06:37.637842+00:00
 -- url     : https://prove2.me/theorems/0f1b7311-29fd-4ad3-9a8c-98c3a2a586a3

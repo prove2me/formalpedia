@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a2.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_rhoF_meas
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.rhoF_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T08:27:00.062787+00:00
 -- url     : https://prove2.me/theorems/baa2f899-1cd3-4798-9819-a152588add6a

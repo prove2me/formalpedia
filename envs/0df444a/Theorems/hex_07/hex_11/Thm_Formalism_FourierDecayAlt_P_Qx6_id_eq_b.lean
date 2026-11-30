@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_11.Thm_Formalism_FourierDecayAlt_P_Qx6_id_eq_b
 -- name    : Formalism.FourierDecayAlt.P.Qx6.id_eq_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:59:48.094293+00:00
 -- url     : https://prove2.me/theorems/0711d1c7-a1d0-5a5b-a317-d829db482ffd

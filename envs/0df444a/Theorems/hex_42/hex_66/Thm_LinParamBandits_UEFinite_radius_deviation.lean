@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_66.Thm_LinParamBandits_UEFinite_radius_deviation
 -- name    : LinParamBandits.UEFinite.radius_deviation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T04:03:27.532836+00:00
 -- url     : https://prove2.me/theorems/4266991e-f287-4a4f-8c3e-bbfcadeb05ee

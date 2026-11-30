@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2c.Thm_GlobalTheory_PlaceModel_idem_smul_mem
 -- name    : GlobalTheory.PlaceModel.idem_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:43:23.341054+00:00
 -- url     : https://prove2.me/theorems/6e2c86eb-8c6d-5182-b4f4-37fb0dadd003

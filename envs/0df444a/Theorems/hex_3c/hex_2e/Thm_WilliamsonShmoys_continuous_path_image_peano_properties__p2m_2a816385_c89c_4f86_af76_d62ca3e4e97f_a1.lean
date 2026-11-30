@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2e.Thm_WilliamsonShmoys_continuous_path_image_peano_properties__p2m_2a816385_c89c_4f86_af76_d62ca3e4e97f_a1
 -- name    : WilliamsonShmoys.continuous_path_image_peano_properties__p2m_2a816385_c89c_4f86_af76_d62ca3e4e97f_a1
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:02:27.931748+00:00
 -- url     : https://prove2.me/theorems/3c2e7bbf-7ada-4595-a5f9-d708bf50f324

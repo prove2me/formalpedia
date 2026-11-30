@@ -1,0 +1,128 @@
+-- Prove2me | solution 1 for GlobalTheory.SplitHecke.om_eq_smul_sum
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-11-30T13:48:57.513031+00:00
+-- url     : https://prove2.me/submissions/bc956e9a-69db-4ac2-a3ef-11ae5e938130
+
+import Mathlib
+import Definitions.hex_c4.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_OmVacuumEqSplitFacSmulSum
+import Definitions.hex_73.hex_6d.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame
+import Definitions.hex_48.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_MemLatOIffExistsActO
+import Definitions.hex_bb.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SmulEqZeroOfInf
+import Definitions.hex_4d.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsNormaliseMeanSquareOfCocompact
+import Definitions.hex_c8.hex_76.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HasDerivAtZeroAndIsTheta
+import Definitions.hex_3d.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsInvariantForm
+import Theorems.hex_16.hex_d2.Thm_GlobalTheory_SplitHecke_symplO_actO
+import Theorems.hex_ee.hex_2b.Thm_GlobalTheory_SplitHecke_isHalf_actO
+import Theorems.hex_d0.hex_09.Thm_GlobalTheory_SplitHecke_actO_inv_actO
+import Theorems.hex_a2.hex_46.Thm_P2M_GlobalTheory_SplitHecke_exists_invariant_form__1f6f002531b1
+import Theorems.hex_09.hex_b1.Thm_Formalism_L2_Theta_cA_cA
+import Theorems.hex_a8.hex_f7.Thm_Formalism_MainNotions_Lnk_Mod_he
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+import Theorems.hex_14.hex_21.Thm_GlobalTheory_AdelicLatMove_actO_actO_inv
+import Theorems.hex_a2.hex_9c.Thm_GlobalTheory_DualPairCheck_cA_cA
+import Theorems.hex_0c.hex_db.Thm_GlobalTheory_FinTranslate_isTheta_sum_heisO_fin
+import Theorems.hex_ec.hex_2a.Thm_GlobalTheory_LatVac_cA_cA
+import Theorems.hex_7f.hex_a2.Thm_GlobalTheory_SplitScalar_half_fin
+import Theorems.hex_88.hex_7e.Thm_GlobalTheory_SplitScalar_heisL_apply
+import Theorems.hex_13.hex_3c.Thm_GlobalTheory_SplitScalar_heisO_comm
+import Theorems.hex_31.hex_f6.Thm_GlobalTheory_SplitScalar_heisO_sum
+import Theorems.hex_12.hex_d2.Thm_GlobalTheory_SplitScalar_isHalf_zero
+import Theorems.hex_b6.hex_6b.Thm_GlobalTheory_SplitScalar_isSplitIdem_conj
+import Theorems.hex_24.hex_ec.Thm_GlobalTheory_SplitScalar_sum_reps_invariant
+import Theorems.hex_7b.hex_f3.Thm_GlobalTheory_WeilVacMove_actO_inv_actO
+import Theorems.hex_6c.hex_45.Thm_GlobalTheory_WeilVacMove_isHalf_actO
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum MeasureTheory IsDedekindDomain NumberField Matrix
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.SplitHecke
+open GlobalTheory.SplitScalar
+open scoped ComplexOrder
+variable {D : D7} {ψ : AddChar (AF D.host.F) ℂ} {S T : HSp D}
+namespace GlobalTheory.SplitHecke
+theorem _root_.solution {χS χT : (AE D)ˣ →* Circle} {om : GA D S × GA D T →* Module.End ℂ (WO S T → ℂ)}
+    (hW : IsWeilDatumO ψ S T χS χT om) {e : AE D} (he : IsSplitIdem D e) {Λ : AddSubgroup (WO S T)}
+    (hdd : ∀ u ∈ Λ, ∀ u' ∈ Λ, ψ (symplO S T u u') = 1)
+    (hd : ∀ y, IsHalf e y → y ∉ Λ → ∃ l ∈ Λ, IsHalf (cA D e) l ∧ ψ (symplO S T l y) ≠ 1)
+    (hd' : ∀ y, IsHalf (cA D e) y → y ∉ Λ → ∃ l ∈ Λ, IsHalf e l ∧ ψ (symplO S T l y) ≠ 1)
+    {g : GA D S} {h : GA D T} (hg : SuppAt e S g) (hh : SuppAt e T h) {x y : (AE D)ˣ} (hx : IsDetAt e S g x)
+    (hy : IsDetAt e T h y) {R : Finset (WO S T)} (hR : ∀ u ∈ R, actO S T g⁻¹ h⁻¹ u ∈ Λ ∧ IsHalf e u)
+    (hRu : ∀ w, actO S T g⁻¹ h⁻¹ w ∈ Λ → IsHalf e w → ∃! v, v ∈ R ∧ w - v ∈ Λ)
+    (hle : ∀ w ∈ Λ, IsHalf e w → actO S T g⁻¹ h⁻¹ w ∈ Λ) :
+    ∃ r : ℝ, 0 < r ∧ ∀ f, IsThetaFunO ψ S T f → (∀ u ∈ Λ, IsHalf e u → heisO ψ S T u f = f) →
+      (∀ u ∈ Λ, IsHalf (cA D e) u → heisO ψ S T u f = f) →
+      om (g, h) f = ((r : ℂ) * (splitFacO χS χT x y : ℂ)) • ∑ u ∈ R, heisO ψ S T u f := by
+  have he' := isSplitIdem_conj he
+  have hψ := hW.std.1
+  obtain ⟨r, hr, hrℓ⟩ := hW.om_split e he g h hg hh x y hx hy
+  refine ⟨r, hr, fun f hf hf1 hf2 => ?_⟩
+  obtain ⟨Λ', hΛ'⟩ : ∃ Λ' : AddSubgroup (WO S T), ∀ w, w ∈ Λ' ↔ actO S T g⁻¹ h⁻¹ w ∈ Λ :=
+    ⟨Λ.comap (actAdd S T g⁻¹ h⁻¹), fun _ => Iff.rfl⟩
+  have hdd' : ∀ u ∈ Λ', ∀ u' ∈ Λ', ψ (symplO S T u u') = 1 := fun u hu u' hu' => by
+    rw [← symplO_actO S T g⁻¹ h⁻¹]
+    exact hdd _ ((hΛ' _).1 hu) _ ((hΛ' _).1 hu')
+  have hG : ∀ w ∈ Λ', IsHalf e w ∨ IsHalf (cA D e) w → heisO ψ S T w (om (g, h) f) = om (g, h) f := by
+    intro w hw hwh
+    have h1 := hW.om_heis g h (actO S T g⁻¹ h⁻¹ w) f hf
+    rw [GlobalTheory.AdelicLatMove.actO_actO_inv] at h1
+    rw [← h1]
+    rcases hwh with hwh | hwh
+    · rw [hf1 _ ((hΛ' _).1 hw) (isHalf_actO _ _ hwh)]
+    · rw [hf2 _ ((hΛ' _).1 hw) (isHalf_actO _ _ hwh)]
+  have hF1 : ∀ w ∈ Λ', IsHalf e w → heisO ψ S T w (∑ u ∈ R, heisO ψ S T u f) = ∑ u ∈ R, heisO ψ S T u f :=
+    fun w hw hwh => sum_reps_invariant (Λ := Λ) (Λ' := Λ') he (fun u hu => ⟨(hΛ' _).2 (hR u hu).1, (hR u hu).2⟩)
+      (fun u hu => hRu u ((hΛ' _).1 hu)) (fun d hd _ => hf1 d hd) hw hwh
+  have hF2 : ∀ w ∈ Λ', IsHalf (cA D e) w →
+      heisO ψ S T w (∑ u ∈ R, heisO ψ S T u f) = ∑ u ∈ R, heisO ψ S T u f := by
+    intro w hw hwh
+    have hwΛ : w ∈ Λ := by
+      by_contra hn
+      obtain ⟨l, hl, hlh, hne⟩ := hd' w hwh hn
+      exact hne (hdd' _ ((hΛ' _).2 (hle l hl hlh)) _ hw)
+    rw [heisO_sum]
+    refine Finset.sum_congr rfl fun u hu => ?_
+    rw [heisO_comm, hdd' w hw u ((hΛ' _).2 (hR u hu).1), one_smul, hf2 w hwΛ hwh]
+  rw [← sub_eq_zero]
+  by_contra hne
+  obtain ⟨ℓ, hℓ0, hℓ⟩ := exists_invariant_form' (Λ := Λ') (ψ := ψ) he' (fun w hwh hw => by
+      obtain ⟨l, hl, hlh, hne⟩ := hd' _ (isHalf_actO g⁻¹ h⁻¹ hwh) fun hh => hw ((hΛ' _).2 hh)
+      refine ⟨actO S T g h l, (hΛ' _).2 (by rwa [actO_inv_actO]), ?_, ?_⟩
+      · rw [GlobalTheory.DualPairCheck.cA_cA]
+        exact isHalf_actO _ _ hlh
+      · rwa [← symplO_actO S T g⁻¹ h⁻¹, actO_inv_actO]) hne
+    (fun w hw hwh => by
+      rw [← heisL_apply, map_sub, map_smul, heisL_apply, heisL_apply, hG w hw (Or.inr hwh), hF2 w hw hwh])
+    (fun w hw hwh => by
+      rw [GlobalTheory.DualPairCheck.cA_cA] at hwh
+      rw [← heisL_apply, map_sub, map_smul, heisL_apply, heisL_apply, hG w hw (Or.inl hwh), hF1 w hw hwh])
+  apply hℓ0
+  have hval := hrℓ ℓ (fun u hu φ hφ => hℓ u hu φ hφ) f hf
+  have h0 : actO S T g⁻¹ h⁻¹ 0 ∈ Λ := (hΛ' _).1 (zero_mem _)
+  obtain ⟨v₀, ⟨hv₀, hv₀Λ⟩, hv₀u⟩ := hRu 0 h0 (isHalf_zero e)
+  have hv₀' : v₀ ∈ Λ := by rwa [zero_sub, neg_mem_iff] at hv₀Λ
+  have hsum : ℓ (∑ u ∈ R, heisO ψ S T u f) = ℓ f := by
+    rw [map_sum, Finset.sum_eq_single_of_mem v₀ hv₀, hf1 v₀ hv₀' (hR _ hv₀).2]
+    intro u hu hne
+    have huΛ : u ∉ Λ := fun huΛ => hne (hv₀u u ⟨hu, by rwa [zero_sub, neg_mem_iff]⟩)
+    obtain ⟨l, hl, hlh, hlne⟩ := hd u (hR u hu).2 huΛ
+    have hth : IsThetaFunO ψ S T (heisO ψ S T u f) := by
+      have := GlobalTheory.FinTranslate.isTheta_sum_heisO_fin D ψ S T hψ f hf Unit {()} (fun _ => u) (fun _ => 1)
+        fun _ _ => half_fin he (hR u hu).2
+      rwa [Finset.sum_singleton, one_smul] at this
+    have h2 := hℓ l hlh _ hth
+    rw [heisO_comm, hf2 l hl hlh, map_smul, smul_eq_mul] at h2
+    have h3 : (ψ (symplO S T l u) - 1) * ℓ (heisO ψ S T u f) = 0 := by rw [sub_mul, h2, one_mul, sub_self]
+    exact (mul_eq_zero.1 h3).resolve_left (sub_ne_zero.2 hlne)
+  rw [map_sub, map_smul, hval, hsum, smul_eq_mul, sub_self]
+end GlobalTheory.SplitHecke

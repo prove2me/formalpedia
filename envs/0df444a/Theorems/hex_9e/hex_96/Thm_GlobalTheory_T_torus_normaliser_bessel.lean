@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_96.Thm_GlobalTheory_T_torus_normaliser_bessel
 -- name    : GlobalTheory.T.torus_normaliser_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:32:44.209432+00:00
 -- url     : https://prove2.me/theorems/9e96d6c3-f519-46cd-bf87-b139c43a6d40

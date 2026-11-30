@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8c.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResChiSandwich_quad_upper_pull_82b313356d0d
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResChiSandwich_quad_upper_pull_82b313356d0d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:12:43.940471+00:00
 -- url     : https://prove2.me/theorems/228ccac8-b8eb-5584-9f56-ab6a5ff46fba

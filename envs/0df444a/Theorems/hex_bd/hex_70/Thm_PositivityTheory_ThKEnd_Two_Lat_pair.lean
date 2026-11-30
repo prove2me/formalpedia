@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_70.Thm_PositivityTheory_ThKEnd_Two_Lat_pair
 -- name    : PositivityTheory.ThKEnd.Two.Lat.pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:22:34.953981+00:00
 -- url     : https://prove2.me/theorems/bd7050ab-de5d-58c4-8690-5250f91714b2

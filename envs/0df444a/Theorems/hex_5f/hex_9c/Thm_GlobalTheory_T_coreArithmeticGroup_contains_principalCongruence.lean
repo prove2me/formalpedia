@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9c.Thm_GlobalTheory_T_coreArithmeticGroup_contains_principalCongruence
 -- name    : GlobalTheory.T.coreArithmeticGroup_contains_principalCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:38:47.770099+00:00
 -- url     : https://prove2.me/theorems/5f9c8508-6ec6-5577-8767-e85b6288b44c

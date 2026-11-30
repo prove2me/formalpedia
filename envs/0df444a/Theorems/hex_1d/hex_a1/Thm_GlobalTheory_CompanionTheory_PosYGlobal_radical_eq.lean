@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a1.Thm_GlobalTheory_CompanionTheory_PosYGlobal_radical_eq
 -- name    : GlobalTheory.CompanionTheory.PosYGlobal.radical_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:08:36.091188+00:00
 -- url     : https://prove2.me/theorems/1da11932-2d79-5142-98b3-d1d5df03bfea

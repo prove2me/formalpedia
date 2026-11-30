@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e3.Thm_UpperTheory_N_Num_natLog_le_logb
 -- name    : UpperTheory.N.Num.natLog_le_logb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:32:00.208736+00:00
 -- url     : https://prove2.me/theorems/4ae3c50a-e125-5e14-8d82-7bf99a0e5686

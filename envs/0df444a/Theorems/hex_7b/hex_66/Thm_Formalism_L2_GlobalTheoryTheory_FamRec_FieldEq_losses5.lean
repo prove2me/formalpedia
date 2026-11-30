@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_66.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_FieldEq_losses5
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.FieldEq.losses5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T12:43:42.172829+00:00
 -- url     : https://prove2.me/theorems/7b666a81-38e4-5871-90ae-fe01e02c1727

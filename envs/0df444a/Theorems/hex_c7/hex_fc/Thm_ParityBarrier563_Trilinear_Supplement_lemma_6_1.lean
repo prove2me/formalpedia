@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_fc.Thm_ParityBarrier563_Trilinear_Supplement_lemma_6_1
 -- name    : ParityBarrier563.Trilinear.Supplement.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:44:52.909594+00:00
 -- url     : https://prove2.me/theorems/c7fcb12e-92d1-41b5-a9e9-846c26c54f32

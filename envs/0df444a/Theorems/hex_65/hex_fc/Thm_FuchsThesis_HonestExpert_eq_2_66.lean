@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fc.Thm_FuchsThesis_HonestExpert_eq_2_66
 -- name    : FuchsThesis.HonestExpert.eq_2_66
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T15:22:27.963995+00:00
 -- url     : https://prove2.me/theorems/65fc2ac5-a099-426b-a16f-573ef8dd29b0

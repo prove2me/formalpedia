@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_31.Thm_RSGPaper_cor_5_4_transfer_v2
 -- name    : RSGPaper.cor_5_4_transfer_v2
--- status  : Open
+-- status  : Proved
 -- author  : @sirawit
 -- created : 2026-11-29T03:08:38.137137+00:00
 -- url     : https://prove2.me/theorems/be31cf0e-85c8-50a5-a5fd-13a1111dec9f

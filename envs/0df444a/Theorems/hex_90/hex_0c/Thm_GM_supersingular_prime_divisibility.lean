@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0c.Thm_GM_supersingular_prime_divisibility
 -- name    : GM.supersingular_prime_divisibility
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T21:28:28.888272+00:00
 -- url     : https://prove2.me/theorems/900c17ec-cf1c-4b17-9760-77a91572b873

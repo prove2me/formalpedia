@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4b.Thm_Formalism_CohomologicalDescent_Symmetrization_commute_partial_jucysMurphy_sums
 -- name    : Formalism.CohomologicalDescent.Symmetrization.commute_partial_jucysMurphy_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:34:03.064753+00:00
 -- url     : https://prove2.me/theorems/d04bacc8-79e6-52d9-9732-d2bd92bca667

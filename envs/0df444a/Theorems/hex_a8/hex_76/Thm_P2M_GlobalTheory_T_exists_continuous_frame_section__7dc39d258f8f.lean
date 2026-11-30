@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_76.Thm_P2M_GlobalTheory_T_exists_continuous_frame_section__7dc39d258f8f
 -- name    : P2M_GlobalTheory_T_exists_continuous_frame_section__7dc39d258f8f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:31:41.942748+00:00
 -- url     : https://prove2.me/theorems/a87616cc-98f4-5a64-95f5-dcf7c9c48c15

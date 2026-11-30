@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_bd.Thm_GlobalTheory_SmMapAct_smMap_lin
 -- name    : GlobalTheory.SmMapAct.smMap_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:00:55.191816+00:00
 -- url     : https://prove2.me/theorems/47bd19b7-1a3d-58a8-9f94-c571302aaa68

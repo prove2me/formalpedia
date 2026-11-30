@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d7.Thm_DualTwoStageRO_lp_duality_polyhedron
 -- name    : DualTwoStageRO.lp_duality_polyhedron
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:47:08.510595+00:00
 -- url     : https://prove2.me/theorems/2cd7f8f9-5d77-4283-a62c-f77ff5483efc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_75.Thm_IQPForrelation832_SingleQuery_lemma_1
 -- name    : IQPForrelation832.SingleQuery.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T03:08:07.513188+00:00
 -- url     : https://prove2.me/theorems/ca75d8b9-fe09-4a33-a03b-d1c4a742fe09

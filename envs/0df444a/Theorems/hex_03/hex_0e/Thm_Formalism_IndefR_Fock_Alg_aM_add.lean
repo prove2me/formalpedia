@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0e.Thm_Formalism_IndefR_Fock_Alg_aM_add
 -- name    : Formalism.IndefR.Fock.Alg.aM_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:09:28.117972+00:00
 -- url     : https://prove2.me/theorems/030ecad5-ec4a-57ac-9ccf-6e3398629698

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_35.Thm_GlobalTheory_IndefiniteRowSideFullHecke_SignatureFrame_SignFrame_unitsMap_val
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.SignatureFrame.SignFrame.unitsMap_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T03:52:30.239431+00:00
 -- url     : https://prove2.me/theorems/3f35a59f-99f7-4b46-b64c-7c325c9c6e7f

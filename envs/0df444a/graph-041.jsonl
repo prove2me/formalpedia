@@ -36402,17 +36402,17 @@
 {"parent": "QEC.Distillation.hActualRawTree_leaf_weight_nonneg", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["statement"]}
 {"parent": "QEC.Distillation.hActualRawTree_leaf_weight_nonneg", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["statement"]}
 {"parent": "QEC.Distillation.hActualRawTree_leaf_weight_nonneg", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_Universality_FiniteRegisterUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_Universality_GeneratedUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_Universality_IdealResourceUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Channels_ChoiKraus", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Channels_TraceNorm", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_Universality_FiniteRegisterUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_Universality_GeneratedUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Distillation_Universality_IdealResourceUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Channels_ChoiKraus", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Channels_TraceNorm", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["statement"]}
 {"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
 {"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["statement"]}
@@ -36626,17 +36626,17 @@
 {"parent": "QEC.Distillation.tActualRawTree_aggregate_traceNorm_le", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["statement"]}
 {"parent": "QEC.Distillation.tActualRawTree_aggregate_traceNorm_le", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["statement"]}
 {"parent": "QEC.Distillation.tActualRawTree_aggregate_traceNorm_le", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_Universality_FiniteRegisterUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_Universality_GeneratedUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_Universality_IdealResourceUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Semantics_Channels_ChoiKraus", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Semantics_Channels_TraceNorm", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_Universality_FiniteRegisterUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_Universality_GeneratedUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Distillation_Universality_IdealResourceUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Semantics_Channels_ChoiKraus", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Semantics_Channels_TraceNorm", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_ledger_le", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.tActualRawTree_pairExhaustion_le", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["statement"]}
 {"parent": "QEC.Distillation.tActualRawTree_pairExhaustion_le", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
 {"parent": "QEC.Distillation.tActualRawTree_pairExhaustion_le", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["statement"]}
@@ -36648,17 +36648,17 @@
 {"parent": "QEC.Distillation.tActualRawTree_pairExhaustion_le", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["statement"]}
 {"parent": "QEC.Distillation.tActualRawTree_pairExhaustion_le", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["statement"]}
 {"parent": "QEC.Distillation.tActualRawTree_pairExhaustion_le", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_Universality_FiniteRegisterUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_Universality_GeneratedUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_Universality_IdealResourceUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Semantics_Channels_ChoiKraus", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Semantics_Channels_TraceNorm", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["statement"]}
-{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_Universality_FiniteRegisterUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_Universality_GeneratedUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Distillation_Universality_IdealResourceUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Semantics_Channels_ChoiKraus", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Semantics_Channels_TraceNorm", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.tDiagonalInput_traceNorm_sub_tMagicState_le", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["statement"]}
 {"parent": "QEC.Distillation.tDiagonalInput_traceNorm_sub_tMagicState_le", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
 {"parent": "QEC.Distillation.tDiagonalInput_traceNorm_sub_tMagicState_le", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["statement"]}
@@ -36797,17 +36797,17 @@
 {"parent": "QEC.Distillation.tRejectedDataRaw_discardsFullPair", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.tRejectedDataRaw_discardsFullPair", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.tRejectedDataRaw_discardsFullPair", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["solution", "statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_Universality_FiniteRegisterUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_Universality_GeneratedUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_Universality_IdealResourceUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Semantics_Channels_ChoiKraus", "via": ["statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Semantics_Channels_TraceNorm", "via": ["statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["statement"]}
-{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_Universality_FiniteRegisterUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_Universality_GeneratedUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Distillation_Universality_IdealResourceUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Semantics_Channels_ChoiKraus", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Semantics_Channels_TraceNorm", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.tSupply_freshPair_ledger_increment", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.taggedBasis_apply_eq_product", "child": "QEC.Distillation.assembleTagged_extractBlock", "via": ["solution"]}
 {"parent": "QEC.Distillation.taggedBasis_apply_eq_product", "child": "QEC.Distillation.extractBlock_assembleTagged", "via": ["solution"]}
 {"parent": "QEC.Distillation.taggedBasis_apply_eq_product", "child": "QEC.Distillation.mem_coordinateSupport", "via": ["solution"]}

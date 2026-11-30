@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_28.Thm_GlobalTheory_T_bessel_cayley_side_bound
 -- name    : GlobalTheory.T.bessel_cayley_side_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:19:27.020829+00:00
 -- url     : https://prove2.me/theorems/db2851ef-a047-5eb2-858e-7f64d504ffe3

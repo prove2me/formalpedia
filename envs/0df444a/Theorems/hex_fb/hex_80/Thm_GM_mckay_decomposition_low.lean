@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_80.Thm_GM_mckay_decomposition_low
 -- name    : GM.mckay_decomposition_low
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T20:25:06.828803+00:00
 -- url     : https://prove2.me/theorems/fb801e91-1b2a-4ec6-b296-b4b078b70f60

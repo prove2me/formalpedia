@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_4f.Thm_GlobalTheory_SummandDual_pr_equiv
 -- name    : GlobalTheory.SummandDual.pr_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:52:32.494674+00:00
 -- url     : https://prove2.me/theorems/dd4f0f5e-64fe-5899-9b38-ae71a4fe1888

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_11.Thm_DualFramesAlt_eigenRingInvariants_vp_pow
 -- name    : DualFramesAlt.eigenRingInvariants.vp_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:24:33.651447+00:00
 -- url     : https://prove2.me/theorems/2c11ee01-e9ba-5433-869d-28b2b5b7501f

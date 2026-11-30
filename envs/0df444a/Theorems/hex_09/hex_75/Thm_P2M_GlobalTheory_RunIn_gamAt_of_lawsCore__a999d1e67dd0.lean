@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_75.Thm_P2M_GlobalTheory_RunIn_gamAt_of_lawsCore__a999d1e67dd0
 -- name    : P2M_GlobalTheory_RunIn_gamAt_of_lawsCore__a999d1e67dd0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:43:32.664718+00:00
 -- url     : https://prove2.me/theorems/0975d6de-b7cb-53a1-b69c-a95bd8a1ed7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_08.Thm_Formalism_CohomologicalDescent_Symmetrization_norm_toSym_eq_sum_perm
 -- name    : Formalism.CohomologicalDescent.Symmetrization.norm_toSym_eq_sum_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T05:56:15.256647+00:00
 -- url     : https://prove2.me/theorems/ea082bf9-2bef-4c73-9d41-dc14a4f342ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_87.Thm_ListHashFurstenberg_Main_Supplement_lemma_B_1
 -- name    : ListHashFurstenberg.Main.Supplement.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T11:58:29.436516+00:00
 -- url     : https://prove2.me/theorems/3987ef9b-a705-4ebc-a1b9-a1a2f9b70ad1

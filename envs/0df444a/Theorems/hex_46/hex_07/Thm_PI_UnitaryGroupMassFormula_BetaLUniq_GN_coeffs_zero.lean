@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_07.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_GN_coeffs_zero
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.GN.coeffs_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T19:32:28.990805+00:00
 -- url     : https://prove2.me/theorems/4607e7e8-cf1f-5fae-ba3c-73574d5f1b82

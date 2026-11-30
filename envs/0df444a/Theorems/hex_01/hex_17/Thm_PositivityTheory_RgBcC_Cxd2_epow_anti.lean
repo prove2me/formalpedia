@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_17.Thm_PositivityTheory_RgBcC_Cxd2_epow_anti
 -- name    : PositivityTheory.RgBcC.Cxd2.epow_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:24:33.629518+00:00
 -- url     : https://prove2.me/theorems/0117dde4-3c31-5cd6-801f-de0973675f35

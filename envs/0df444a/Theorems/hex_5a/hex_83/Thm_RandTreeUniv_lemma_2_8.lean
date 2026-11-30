@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_83.Thm_RandTreeUniv_lemma_2_8
 -- name    : RandTreeUniv.lemma_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T23:12:07.983203+00:00
 -- url     : https://prove2.me/theorems/5a83348f-a94a-4456-9edf-aa97f5b560b2

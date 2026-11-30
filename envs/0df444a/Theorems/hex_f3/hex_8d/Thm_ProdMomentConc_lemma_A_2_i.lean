@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_8d.Thm_ProdMomentConc_lemma_A_2_i
 -- name    : ProdMomentConc.lemma_A_2_i
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T09:13:26.521473+00:00
 -- url     : https://prove2.me/theorems/f38d325e-cf71-47b5-a316-616c2b4f01a0

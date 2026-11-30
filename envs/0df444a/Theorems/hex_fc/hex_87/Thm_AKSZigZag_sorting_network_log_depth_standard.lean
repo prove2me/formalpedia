@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_87.Thm_AKSZigZag_sorting_network_log_depth_standard
 -- name    : AKSZigZag.sorting_network_log_depth_standard
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:19:38.408196+00:00
 -- url     : https://prove2.me/theorems/fc878f0c-a5df-43b1-a737-fb0e537877c3

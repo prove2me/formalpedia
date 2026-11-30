@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_72.Thm_PositivityTheory_jumpWindows_ConjugationOnUnits_good_add
 -- name    : PositivityTheory.jumpWindows.ConjugationOnUnits.good_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T05:27:33.306208+00:00
 -- url     : https://prove2.me/theorems/f2722b98-8107-5b5a-86b7-13c5d415ca78

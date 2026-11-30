@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ae.Thm_GM_mckay_decomposition_high
 -- name    : GM.mckay_decomposition_high
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T20:58:23.102412+00:00
 -- url     : https://prove2.me/theorems/03ae5e4d-23bf-5a5f-afe3-4fcb1b2211d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ab.Thm_UpperTheory_N_Num_lamN_le
 -- name    : UpperTheory.N.Num.lamN_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:35:06.359687+00:00
 -- url     : https://prove2.me/theorems/e7ab8ce1-65ca-5aef-ae09-d25af9086531

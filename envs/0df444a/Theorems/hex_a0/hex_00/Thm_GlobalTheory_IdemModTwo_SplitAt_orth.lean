@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_00.Thm_GlobalTheory_IdemModTwo_SplitAt_orth
 -- name    : GlobalTheory.IdemModTwo.SplitAt.orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:06:00.584489+00:00
 -- url     : https://prove2.me/theorems/a000fd1e-fe0b-4cdc-b890-67a0182e0875

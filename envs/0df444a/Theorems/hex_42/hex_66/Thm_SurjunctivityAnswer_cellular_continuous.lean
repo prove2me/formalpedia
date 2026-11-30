@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_66.Thm_SurjunctivityAnswer_cellular_continuous
 -- name    : SurjunctivityAnswer.cellular_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T02:51:36.108063+00:00
 -- url     : https://prove2.me/theorems/42668894-5544-4f6f-8c52-ae4d86bdef3f

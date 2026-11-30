@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_39.Thm_GL2QFT_Circuits_fq2_fplus_uniform
 -- name    : GL2QFT.Circuits.fq2_fplus_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T08:18:42.977197+00:00
 -- url     : https://prove2.me/theorems/463905ff-f32d-4b2d-af6e-61364a53ec42

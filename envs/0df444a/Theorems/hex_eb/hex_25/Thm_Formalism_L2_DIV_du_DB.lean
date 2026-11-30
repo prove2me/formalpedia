@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_25.Thm_Formalism_L2_DIV_du_DB
 -- name    : Formalism.L2.DIV.du_DB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T06:41:45.826699+00:00
 -- url     : https://prove2.me/theorems/eb2565b2-26fd-49f6-b62f-6f74c67d45df

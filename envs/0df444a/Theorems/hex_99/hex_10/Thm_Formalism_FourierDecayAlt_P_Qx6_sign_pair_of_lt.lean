@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_10.Thm_Formalism_FourierDecayAlt_P_Qx6_sign_pair_of_lt
 -- name    : Formalism.FourierDecayAlt.P.Qx6.sign_pair_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:58:18.608157+00:00
 -- url     : https://prove2.me/theorems/991013e6-fe0a-5055-a0f6-e4481734d6f0

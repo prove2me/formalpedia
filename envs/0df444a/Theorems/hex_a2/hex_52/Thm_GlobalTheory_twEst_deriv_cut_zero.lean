@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_52.Thm_GlobalTheory_twEst_deriv_cut_zero
 -- name    : GlobalTheory.twEst_deriv_cut_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:40:59.62716+00:00
 -- url     : https://prove2.me/theorems/a25298cd-282f-5480-9e15-363817709a17

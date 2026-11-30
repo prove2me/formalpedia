@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cb.Thm_Kyprianou_Ch08_StageB_source_technicalCappedStorageVersionInvariance_v2
 -- name    : Kyprianou.Ch08.StageB.source_technicalCappedStorageVersionInvariance_v2
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-18T11:24:29.480441+00:00
 -- url     : https://prove2.me/theorems/e0cb8d99-e181-4ee0-b6cf-1f4e0f7e2c25

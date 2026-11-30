@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b0.Thm_Formalism_IndefR_Mult_isMultMap_smul
 -- name    : Formalism.IndefR.Mult.isMultMap_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:28:35.193561+00:00
 -- url     : https://prove2.me/theorems/0eb0d164-1cbc-52fb-bc57-4142ce778508

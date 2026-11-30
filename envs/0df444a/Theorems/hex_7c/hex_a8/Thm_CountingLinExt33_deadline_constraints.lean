@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a8.Thm_CountingLinExt33_deadline_constraints
 -- name    : CountingLinExt33.deadline_constraints
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:19:31.83408+00:00
 -- url     : https://prove2.me/theorems/7ca84d5d-8889-50a9-8312-1395313e2a7e

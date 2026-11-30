@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7f.Thm_Formalism_MainNotions_UnusedSlot80_BCF_base_change_of_coefficient_jump
 -- name    : Formalism.MainNotions.UnusedSlot80.BCF.base_change_of_coefficient_jump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:10:15.047626+00:00
 -- url     : https://prove2.me/theorems/cd7f298c-fba3-59a7-a309-8733538d5124

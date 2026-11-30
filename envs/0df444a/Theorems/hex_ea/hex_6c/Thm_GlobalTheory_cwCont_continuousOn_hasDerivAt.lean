@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6c.Thm_GlobalTheory_cwCont_continuousOn_hasDerivAt
 -- name    : GlobalTheory.cwCont_continuousOn_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T06:13:51.659372+00:00
 -- url     : https://prove2.me/theorems/ea6c37ce-31a2-404d-a6ae-5b28d404c464

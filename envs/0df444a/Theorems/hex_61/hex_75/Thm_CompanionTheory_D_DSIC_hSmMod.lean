@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_75.Thm_CompanionTheory_D_DSIC_hSmMod
 -- name    : CompanionTheory.D.DSIC.hSmMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T08:49:55.567048+00:00
 -- url     : https://prove2.me/theorems/6175bc8e-116b-51ed-b2df-77c6161cc7ef

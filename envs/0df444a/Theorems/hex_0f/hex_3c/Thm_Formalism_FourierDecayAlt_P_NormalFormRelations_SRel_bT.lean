@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3c.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_SRel_bT
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.SRel.bT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:01:59.996061+00:00
 -- url     : https://prove2.me/theorems/0f3c1cdc-e16e-4f02-ada4-a1100ce68392

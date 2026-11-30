@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_73.Thm_InterimRatImpl_Sufficiency_countable_messages
 -- name    : InterimRatImpl.Sufficiency.countable_messages
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:10:21.105624+00:00
 -- url     : https://prove2.me/theorems/08736765-80d9-47b2-a118-0ee6ba31d45c

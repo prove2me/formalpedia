@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4b.Thm_GlobalTheory_SW_Supp_isVac_wG
 -- name    : GlobalTheory.SW.Supp.isVac_wG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:12:34.16184+00:00
 -- url     : https://prove2.me/theorems/b54b685e-4db9-5f75-92a9-30f3d9d04322

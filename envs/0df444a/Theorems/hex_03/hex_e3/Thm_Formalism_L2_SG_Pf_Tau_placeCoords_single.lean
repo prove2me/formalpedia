@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e3.Thm_Formalism_L2_SG_Pf_Tau_placeCoords_single
 -- name    : Formalism.L2.SG.Pf.Tau.placeCoords_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:43:49.375274+00:00
 -- url     : https://prove2.me/theorems/03e32003-a25b-5638-a8e3-c5fa58f0e0a1

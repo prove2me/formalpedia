@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cf.Thm_Formalism_FourierDecayAlt_P_CutMP_jdc_ckOn_ap
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jdc_ckOn_ap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:41:02.62842+00:00
 -- url     : https://prove2.me/theorems/eccf9583-a22c-5d68-b607-1ff6e5459cd0

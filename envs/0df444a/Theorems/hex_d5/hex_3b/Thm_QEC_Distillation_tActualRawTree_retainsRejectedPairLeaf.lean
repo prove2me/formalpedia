@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3b.Thm_QEC_Distillation_tActualRawTree_retainsRejectedPairLeaf
 -- name    : QEC.Distillation.tActualRawTree_retainsRejectedPairLeaf
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:31:53.527958+00:00
 -- url     : https://prove2.me/theorems/d53bae7f-9334-4b3e-ad91-87d5a0d104cf

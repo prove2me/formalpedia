@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_03.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_ofRad__Ext_fbe22717fa4b
 -- name    : P2M_GroundTheory_PAdicHodge_TeichLift_ofRad__Ext_fbe22717fa4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:47:30.083984+00:00
 -- url     : https://prove2.me/theorems/d303b7b1-f965-5bd4-b684-4e1d884efbac

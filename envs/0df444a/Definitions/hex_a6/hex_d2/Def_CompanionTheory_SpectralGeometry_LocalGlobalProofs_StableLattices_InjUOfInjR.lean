@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_a6.hex_d2.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_InjUOfInjR
+-- name    : CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_InjUOfInjR
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-11-30T16:03:10.255972+00:00
+-- url     : https://prove2.me/theorems/a6d2be31-4421-57dd-9b61-1b30935927c3
+-- title:
+--   Inj UOf Inj R
+-- statement:
+--   Definitions and structural lemmas for Inj UOf Inj R, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/InjUOfInjR.lean
+
+import Mathlib
+import Definitions.hex_cc.hex_c2.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_FarRegularity_LKTExists
+import Definitions.hex_1a.hex_f8.Def_CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_DifferentialBoundedSupport
+import Definitions.hex_ed.hex_bd.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_BoundaryCreationAnticommutatorStatement
+import Definitions.hex_56.hex_1e.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LeviActionUnitaryAdjointStatement
+import Definitions.hex_66.hex_0c.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_FiniteDimInvariantSubspaceAdjointPairStatement
+import Definitions.hex_75.hex_a5.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LocallyFiniteLeviInvariantSubspaceStatement
+import Definitions.hex_35.hex_7c.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HighestWeightVectorKilledByRaisingStatement
+import Definitions.hex_3c.hex_88.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_OrderedCreationCommutesPastLeviStatement
+import Definitions.hex_2a.hex_43.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsOrderedCreationListStatement
+import Definitions.hex_fe.hex_d3.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CreationProductSingleBasisStatement
+import Definitions.hex_b5.hex_bd.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CreationProductSupportDegreeStatement
+import Definitions.hex_9a.hex_aa.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_LeviActionCommutesWithBoundaryStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset CompanionTheory.RgExh CompanionTheory.RgExh.U
+open CompanionTheory.D.LK (Pos Cn ann cre lift bd om cpt allT LocFin)
+open Formalism.REAL (GlRel KHighest IsWeight)
+open CompanionTheory.D.DSIC (KUnit)
+open scoped InnerProductSpace
+namespace GlobalTheory.CompanionTheory.RgExh
+end GlobalTheory.CompanionTheory.RgExh
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d1.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_CU_cS_pow
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.CU.cS_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:48:15.017491+00:00
 -- url     : https://prove2.me/theorems/e4d1fff7-1277-51bb-bd13-de0ea98f8c97

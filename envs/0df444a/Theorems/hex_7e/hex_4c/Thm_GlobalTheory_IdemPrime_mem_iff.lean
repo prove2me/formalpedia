@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4c.Thm_GlobalTheory_IdemPrime_mem_iff
 -- name    : GlobalTheory.IdemPrime.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:26:02.369732+00:00
 -- url     : https://prove2.me/theorems/7e4c9928-4bab-55b9-ae8c-c5df4f39fff9

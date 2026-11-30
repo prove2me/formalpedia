@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3f.Thm_GlobalTheory_Published_AutFin_conj_mem_UH
 -- name    : GlobalTheory.Published.AutFin.conj_mem_UH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:28:38.048219+00:00
 -- url     : https://prove2.me/theorems/933fae89-817f-5043-9b83-2d6b8e65d167

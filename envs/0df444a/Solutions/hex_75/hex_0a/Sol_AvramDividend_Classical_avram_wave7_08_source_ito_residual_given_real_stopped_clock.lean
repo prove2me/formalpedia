@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AvramDividend.Classical.avram_wave7_08_source_ito_residual_given_real_stopped_clock
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-02T16:22:26.983931+00:00
 -- url     : https://prove2.me/submissions/28cae438-0ea5-4c4b-a512-d25fa288e77d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy
 import Definitions.hex_56.hex_1c.Def_AvramDividend_Classical_DividendStrategy

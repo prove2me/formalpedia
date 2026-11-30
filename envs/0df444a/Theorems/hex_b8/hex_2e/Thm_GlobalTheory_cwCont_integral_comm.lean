@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2e.Thm_GlobalTheory_cwCont_integral_comm
 -- name    : GlobalTheory.cwCont_integral_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:38:05.290893+00:00
 -- url     : https://prove2.me/theorems/b82ee780-6163-44c4-bb0f-91881f271b4f

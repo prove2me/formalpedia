@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c3.Thm_LinParamBandits_UEFinite_chernoff_infinite_arms
 -- name    : LinParamBandits.UEFinite.chernoff_infinite_arms
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T04:03:20.331745+00:00
 -- url     : https://prove2.me/theorems/64c345d9-b2ea-4419-938d-686f151c6e74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1f.Thm_AehligSchwichtenberg2002V2_lemma_3_5
 -- name    : AehligSchwichtenberg2002V2.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-20T20:43:05.748026+00:00
 -- url     : https://prove2.me/theorems/481ffeb1-53d7-419c-9af0-32160f7b89ad

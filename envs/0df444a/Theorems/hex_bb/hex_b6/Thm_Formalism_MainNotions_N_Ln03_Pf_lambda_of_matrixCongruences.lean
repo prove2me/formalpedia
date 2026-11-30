@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b6.Thm_Formalism_MainNotions_N_Ln03_Pf_lambda_of_matrixCongruences
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lambda_of_matrixCongruences
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:06:13.760915+00:00
 -- url     : https://prove2.me/theorems/bbb6d798-037c-54a2-8148-8c9e7d58a02f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b6.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_projection_upper_left_block
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.projection_upper_left_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:48:18.240081+00:00
 -- url     : https://prove2.me/theorems/c5b67c84-ad7b-5b1b-bd48-3f800bdd44e7

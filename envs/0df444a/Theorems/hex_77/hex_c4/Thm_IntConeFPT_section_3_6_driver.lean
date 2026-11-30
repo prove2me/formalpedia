@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c4.Thm_IntConeFPT_section_3_6_driver
 -- name    : IntConeFPT.section_3_6_driver
--- status  : Open
+-- status  : Proved
 -- author  : @ohnesorgefelix
 -- created : 2026-11-24T11:16:43.148882+00:00
 -- url     : https://prove2.me/theorems/77c486e1-e9bf-44df-b9a4-3bbd399f08a9

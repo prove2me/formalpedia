@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ab.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_tildeOf__B_91c886d598fc
 -- name    : P2M_GroundTheory_PAdicHodge_TeichLift_tildeOf__B_91c886d598fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:34:42.570252+00:00
 -- url     : https://prove2.me/theorems/77abc00b-16aa-5cd4-ac71-4b57d4edf207

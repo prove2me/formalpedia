@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f1.Thm_GlobalTheory_T_pieri_tensor_decomposition
 -- name    : GlobalTheory.T.pieri_tensor_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:25:50.653443+00:00
 -- url     : https://prove2.me/theorems/4af1f042-d276-55b2-841e-d5b4565bcadc

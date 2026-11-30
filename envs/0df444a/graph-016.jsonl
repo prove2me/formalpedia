@@ -31056,17 +31056,17 @@
 {"parent": "GraphonCheeger.Supplement.theorem_5_6", "child": "GraphonCheeger_Supplement_graphonModularity", "via": ["statement"]}
 {"parent": "GraphonCheeger.Supplement.theorem_5_6", "child": "GraphonCheeger_Supplement_homDens", "via": ["statement"]}
 {"parent": "GraphonCheeger.Supplement.theorem_6_9", "child": "GraphonCheeger_Supplement_graphModularity", "via": ["statement"]}
-{"parent": "GraphonCheeger.eq_4_135", "child": "GraphonCheeger_InWc", "via": ["statement"]}
-{"parent": "GraphonCheeger.eq_4_136", "child": "GraphonCheeger_InWc", "via": ["statement"]}
-{"parent": "GraphonCheeger.eq_4_136", "child": "GraphonCheeger_stepGraphon", "via": ["statement"]}
-{"parent": "GraphonCheeger.eq_A_4", "child": "GraphonCheeger_cutDist", "via": ["statement"]}
-{"parent": "GraphonCheeger.lemma_4_22", "child": "GraphonCheeger_cheegerW", "via": ["statement"]}
+{"parent": "GraphonCheeger.eq_4_135", "child": "GraphonCheeger_InWc", "via": ["solution", "statement"]}
+{"parent": "GraphonCheeger.eq_4_136", "child": "GraphonCheeger_InWc", "via": ["solution", "statement"]}
+{"parent": "GraphonCheeger.eq_4_136", "child": "GraphonCheeger_stepGraphon", "via": ["solution", "statement"]}
+{"parent": "GraphonCheeger.eq_A_4", "child": "GraphonCheeger_cutDist", "via": ["solution", "statement"]}
+{"parent": "GraphonCheeger.lemma_4_22", "child": "GraphonCheeger_cheegerW", "via": ["solution", "statement"]}
 {"parent": "GraphonCheeger.lemma_4_23", "child": "GraphonCheeger_cheegerG", "via": ["statement"]}
 {"parent": "GraphonCheeger.lemma_4_23", "child": "GraphonCheeger_cheegerW", "via": ["statement"]}
 {"parent": "GraphonCheeger.lemma_4_23", "child": "GraphonCheeger_fracCheeger", "via": ["statement"]}
 {"parent": "GraphonCheeger.lemma_4_23", "child": "GraphonCheeger_stepGraphon", "via": ["statement"]}
-{"parent": "GraphonCheeger.lemma_4_24", "child": "GraphonCheeger_cheegerW", "via": ["statement"]}
-{"parent": "GraphonCheeger.lemma_4_24", "child": "GraphonCheeger_cutDist", "via": ["statement"]}
+{"parent": "GraphonCheeger.lemma_4_24", "child": "GraphonCheeger_cheegerW", "via": ["solution", "statement"]}
+{"parent": "GraphonCheeger.lemma_4_24", "child": "GraphonCheeger_cutDist", "via": ["solution", "statement"]}
 {"parent": "GraphonCheeger.lemma_4_25", "child": "GraphonCheeger_InWc", "via": ["statement"]}
 {"parent": "GraphonCheeger.lemma_4_25", "child": "GraphonCheeger_cheegerW", "via": ["statement"]}
 {"parent": "GraphonCheeger.lemma_4_26", "child": "GraphonCheeger_cheegerW", "via": ["statement"]}
@@ -52090,8 +52090,8 @@
 {"parent": "GroundTheory.Automorphic.Spherical.evalAt_permAct", "child": "GroundTheory_AutomorphicForms_SphericalLaurent", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.evalAt_single", "child": "GroundTheory_AutomorphicForms_SphericalLaurent", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.exists_eq_evalAt", "child": "GroundTheory_AutomorphicForms_SphericalLaurent", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.Spherical.exists_gMat", "child": "GroundTheory_AutomorphicForms_SphericalMinuscule", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Spherical.exists_gMat", "child": "GroundTheory_AutomorphicForms_SphericalTriangular", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.Spherical.exists_gMat", "child": "GroundTheory_AutomorphicForms_SphericalMinuscule", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Spherical.exists_gMat", "child": "GroundTheory_AutomorphicForms_SphericalTriangular", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.exists_ker_evalAt_comp_eq", "child": "GroundTheory.Automorphic.Spherical.exists_eq_evalAt", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.Spherical.exists_ker_evalAt_comp_eq", "child": "GroundTheory_AutomorphicForms_SphericalLaurent", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.exists_of_coeff_orbitSum_ne_zero", "child": "GroundTheory.Automorphic.Spherical.coeff_orbitSum", "via": ["solution"]}
@@ -52169,8 +52169,8 @@
 {"parent": "GroundTheory.Automorphic.Spherical.monomial_const_mem", "child": "GroundTheory.Automorphic.Spherical.permAct_single", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.Spherical.monomial_const_mem", "child": "GroundTheory_AutomorphicForms_SatakeSymmetric", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.monomial_const_mem", "child": "GroundTheory_AutomorphicForms_SphericalLaurent", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.Spherical.mul_mem_minusculeSet", "child": "GroundTheory_AutomorphicForms_SphericalMinuscule", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.Spherical.mul_mem_minusculeSet", "child": "GroundTheory_AutomorphicForms_SphericalTriangular", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.Spherical.mul_mem_minusculeSet", "child": "GroundTheory_AutomorphicForms_SphericalMinuscule", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.Spherical.mul_mem_minusculeSet", "child": "GroundTheory_AutomorphicForms_SphericalTriangular", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.mul_mem_of_forall_mem", "child": "GroundTheory_AutomorphicForms_SphericalMinuscule", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.mul_mem_of_forall_mem", "child": "GroundTheory_AutomorphicForms_SphericalTriangular", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.Spherical.natToInt_apply", "child": "GroundTheory_AutomorphicForms_SatakeSymmetric", "via": ["solution", "statement"]}
@@ -70840,8 +70840,8 @@
 {"parent": "GroundTheory.LocalField.localFourier_oneAddValBallIndicator", "child": "GroundTheory_LocalFields_LocalZetaEpsilon", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.localFourier_oneAddValBallIndicator", "child": "GroundTheory_LocalFields_LocalZetaTate", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.localFourier_oneAddValBallIndicator", "child": "GroundTheory_LocalFields_PadicLogHom", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.LocalField.localLFactor_ne_zero", "child": "GroundTheory_LocalFields_LocalZetaChar", "via": ["statement"]}
-{"parent": "GroundTheory.LocalField.localLFactor_ne_zero", "child": "GroundTheory_LocalFields_LocalZetaIntegral", "via": ["statement"]}
+{"parent": "GroundTheory.LocalField.localLFactor_ne_zero", "child": "GroundTheory_LocalFields_LocalZetaChar", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.LocalField.localLFactor_ne_zero", "child": "GroundTheory_LocalFields_LocalZetaIntegral", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.localLFactor_of_isUnramified", "child": "GroundTheory.LocalField.coe_homeomorphOfIsAlgebraic", "via": ["solution"]}
 {"parent": "GroundTheory.LocalField.localLFactor_of_isUnramified", "child": "GroundTheory.LocalField.modulus_eq_zero", "via": ["solution"]}
 {"parent": "GroundTheory.LocalField.localLFactor_of_isUnramified", "child": "GroundTheory.LocalField.modulus_one", "via": ["solution"]}
@@ -71899,10 +71899,10 @@
 {"parent": "GroundTheory.LocalField.norm_quasiChar_apply_eq_one", "child": "GroundTheory_LocalFields_LocalZetaShell", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.norm_quasiChar_mul_modulus_cpow", "child": "GroundTheory_LocalFields_LocalZetaChar", "via": ["statement"]}
 {"parent": "GroundTheory.LocalField.norm_quasiChar_mul_modulus_cpow", "child": "GroundTheory_LocalFields_LocalZetaIntegral", "via": ["statement"]}
-{"parent": "GroundTheory.LocalField.norm_quasiChar_unifUnit", "child": "GroundTheory_LocalFields_LocalZetaChar", "via": ["statement"]}
-{"parent": "GroundTheory.LocalField.norm_quasiChar_unifUnit", "child": "GroundTheory_LocalFields_LocalZetaIntegral", "via": ["statement"]}
-{"parent": "GroundTheory.LocalField.norm_quasiChar_unifUnit_mul_qpow_lt_one", "child": "GroundTheory_LocalFields_LocalZetaChar", "via": ["statement"]}
-{"parent": "GroundTheory.LocalField.norm_quasiChar_unifUnit_mul_qpow_lt_one", "child": "GroundTheory_LocalFields_LocalZetaIntegral", "via": ["statement"]}
+{"parent": "GroundTheory.LocalField.norm_quasiChar_unifUnit", "child": "GroundTheory_LocalFields_LocalZetaChar", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.LocalField.norm_quasiChar_unifUnit", "child": "GroundTheory_LocalFields_LocalZetaIntegral", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.LocalField.norm_quasiChar_unifUnit_mul_qpow_lt_one", "child": "GroundTheory_LocalFields_LocalZetaChar", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.LocalField.norm_quasiChar_unifUnit_mul_qpow_lt_one", "child": "GroundTheory_LocalFields_LocalZetaIntegral", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.normalLattice_antitone", "child": "GroundTheory_LocalFields_Interface", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.normalLattice_antitone", "child": "GroundTheory_LocalFields_NormalLattice", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.normalLattice_antitone", "child": "GroundTheory_LocalFields_UnitsBasic", "via": ["solution", "statement"]}
@@ -71998,8 +71998,8 @@
 {"parent": "GroundTheory.LocalField.one_mem_spanZ_of_mono", "child": "GroundTheory.LocalField.spanZ_mono", "via": ["solution"]}
 {"parent": "GroundTheory.LocalField.one_mem_spanZ_of_mono", "child": "GroundTheory_LocalFields_BrauerInductionAssembly", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.one_mem_spanZ_of_mono", "child": "GroundTheory_LocalFields_BrauerInductionPrime", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.LocalField.one_sub_quasiChar_unifUnit_mul_qpow_ne_zero", "child": "GroundTheory_LocalFields_LocalZetaChar", "via": ["statement"]}
-{"parent": "GroundTheory.LocalField.one_sub_quasiChar_unifUnit_mul_qpow_ne_zero", "child": "GroundTheory_LocalFields_LocalZetaIntegral", "via": ["statement"]}
+{"parent": "GroundTheory.LocalField.one_sub_quasiChar_unifUnit_mul_qpow_ne_zero", "child": "GroundTheory_LocalFields_LocalZetaChar", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.LocalField.one_sub_quasiChar_unifUnit_mul_qpow_ne_zero", "child": "GroundTheory_LocalFields_LocalZetaIntegral", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.openCompletion.apply_eq", "child": "GroundTheory_LocalFields_OpenCompletion", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.openCompletion.denseRange_of", "child": "GroundTheory.LocalField.openCompletion.apply_eq", "via": ["solution"]}
 {"parent": "GroundTheory.LocalField.openCompletion.denseRange_of", "child": "GroundTheory_LocalFields_OpenCompletion", "via": ["solution", "statement"]}

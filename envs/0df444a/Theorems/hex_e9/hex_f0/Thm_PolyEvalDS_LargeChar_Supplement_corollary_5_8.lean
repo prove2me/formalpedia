@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f0.Thm_PolyEvalDS_LargeChar_Supplement_corollary_5_8
 -- name    : PolyEvalDS.LargeChar.Supplement.corollary_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:58:15.764438+00:00
 -- url     : https://prove2.me/theorems/e9f0d6c2-fe9c-49c0-b2ee-db35a00d76e1

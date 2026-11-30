@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_11.Thm_GlobalTheory_RunIn_gamAt_of_lawsM
 -- name    : GlobalTheory.RunIn.gamAt_of_lawsM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:04:56.35928+00:00
 -- url     : https://prove2.me/theorems/7d113e1c-53eb-5000-96f9-6093781aefdc

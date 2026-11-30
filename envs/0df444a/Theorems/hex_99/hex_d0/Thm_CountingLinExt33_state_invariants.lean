@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d0.Thm_CountingLinExt33_state_invariants
 -- name    : CountingLinExt33.state_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:19:55.629261+00:00
 -- url     : https://prove2.me/theorems/99d0ce73-3be6-5c13-bf00-93c3268bc3db

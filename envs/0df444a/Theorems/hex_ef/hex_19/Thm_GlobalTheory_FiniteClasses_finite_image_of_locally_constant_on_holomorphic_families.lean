@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_19.Thm_GlobalTheory_FiniteClasses_finite_image_of_locally_constant_on_holomorphic_families
 -- name    : GlobalTheory.FiniteClasses.finite_image_of_locally_constant_on_holomorphic_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T23:15:52.397885+00:00
 -- url     : https://prove2.me/theorems/ef19242d-7bc5-5caf-9b43-45f8bf1424c1

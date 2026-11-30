@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_aa.Thm_Formalism_FourierDecayAlt_P_PBM_GV_inv_mem
 -- name    : Formalism.FourierDecayAlt.P.PBM.GV_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:57:24.76905+00:00
 -- url     : https://prove2.me/theorems/b2aa97d1-df9d-5413-97df-d30324063c82

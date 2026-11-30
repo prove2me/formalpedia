@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for KhintchineTwoRegime.lemma_5
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:56:53.521036+00:00
 -- url     : https://prove2.me/submissions/16c64c71-1d0c-4ad2-adb9-509ab6209963
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_30.hex_f6.Def_KhintchineTwoRegime_K

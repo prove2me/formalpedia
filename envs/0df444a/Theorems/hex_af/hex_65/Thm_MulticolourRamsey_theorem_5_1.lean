@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_65.Thm_MulticolourRamsey_theorem_5_1
 -- name    : MulticolourRamsey.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T20:56:03.83379+00:00
 -- url     : https://prove2.me/theorems/af65c6d2-0216-5212-8b14-9784b0c6156c

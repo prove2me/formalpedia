@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_50.Thm_AvramDividend_Classical_avram_integration_p4_original_stopped_source_components
 -- name    : AvramDividend.Classical.avram_integration_p4_original_stopped_source_components
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-04T08:32:42.690192+00:00
 -- url     : https://prove2.me/theorems/84502efa-0645-4149-8475-fcfca5734745

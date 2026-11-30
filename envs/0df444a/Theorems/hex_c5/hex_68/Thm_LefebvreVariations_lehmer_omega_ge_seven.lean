@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_68.Thm_LefebvreVariations_lehmer_omega_ge_seven
 -- name    : LefebvreVariations.lehmer_omega_ge_seven
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:46:30.94437+00:00
 -- url     : https://prove2.me/theorems/c5681b98-6f5b-4328-9491-5f69636153e7

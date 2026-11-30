@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9c.Thm_Formalism_L2_DIV_bc_bcPol_span
 -- name    : Formalism.L2.DIV.bc_bcPol_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:34:28.532777+00:00
 -- url     : https://prove2.me/theorems/c29ce337-dcf5-41fa-8e68-8fd7a2305c21

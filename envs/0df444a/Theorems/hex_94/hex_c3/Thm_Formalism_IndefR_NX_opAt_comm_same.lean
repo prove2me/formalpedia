@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c3.Thm_Formalism_IndefR_NX_opAt_comm_same
 -- name    : Formalism.IndefR.NX.opAt_comm_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T12:32:33.655665+00:00
 -- url     : https://prove2.me/theorems/94c3116e-e7b7-5323-b503-513bf84a6e5f

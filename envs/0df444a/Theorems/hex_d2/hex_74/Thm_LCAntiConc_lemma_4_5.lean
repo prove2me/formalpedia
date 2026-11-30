@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_74.Thm_LCAntiConc_lemma_4_5
 -- name    : LCAntiConc.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:50:51.69463+00:00
 -- url     : https://prove2.me/theorems/d274db47-6cc9-4b0f-8227-28b8a446aa7f

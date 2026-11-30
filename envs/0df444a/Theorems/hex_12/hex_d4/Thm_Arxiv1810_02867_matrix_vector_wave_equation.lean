@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d4.Thm_Arxiv1810_02867_matrix_vector_wave_equation
 -- name    : Arxiv1810_02867.matrix_vector_wave_equation
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T05:24:05.918207+00:00
 -- url     : https://prove2.me/theorems/12d477c2-d0d7-4727-965c-f5174f37ac13

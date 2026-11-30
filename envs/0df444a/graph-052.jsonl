@@ -94180,9 +94180,9 @@
 {"parent": "WildeQIT.Activation.theorem_24_8_1", "child": "WildeQIT_Activation_privateInfoChannel", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Activation.theorem_24_8_1", "child": "WildeQIT_Activation_privateInfoEnsemble", "via": ["solution"]}
 {"parent": "WildeQIT.Activation.theorem_24_8_1", "child": "WildeQIT_Degradable_tensorChannel", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_11_2_1", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_11_2_1", "child": "WildeQIT_QMemory_vonNeumann", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_11_2_1", "child": "WildeQIT_partialTrace", "via": ["statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_11_2_1", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_11_2_1", "child": "WildeQIT_QMemory_vonNeumann", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_11_2_1", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_8_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_8_1", "child": "WildeQIT_QChannel", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_8_1", "child": "WildeQIT_QMemory_qRelEntropy", "via": ["statement"]}
@@ -94235,15 +94235,15 @@
 {"parent": "WildeQIT.Compression.Supplement.theorem_9_2_2", "child": "WildeQIT_fidelity", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_9_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_9_3_1", "child": "WildeQIT_fidelity", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.property_14_3_1", "child": "WildeQIT_typicalSet", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.property_14_3_2", "child": "WildeQIT_typicalSet", "via": ["statement"]}
+{"parent": "WildeQIT.Compression.property_14_3_1", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.property_14_3_2", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.property_14_3_3", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.theorem_14_4_1", "child": "WildeQIT_entropy", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.theorem_14_4_1", "child": "WildeQIT_sourceCode", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.Compression.theorem_14_4_1_converse", "child": "WildeQIT_entropy", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.theorem_14_4_1_converse", "child": "WildeQIT_sourceCode", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.theorem_14_4_1_direct", "child": "WildeQIT_entropy", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.theorem_14_4_1_direct", "child": "WildeQIT_sourceCode", "via": ["statement"]}
+{"parent": "WildeQIT.Compression.theorem_14_4_1_converse", "child": "WildeQIT_entropy", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.theorem_14_4_1_converse", "child": "WildeQIT_sourceCode", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.theorem_14_4_1_direct", "child": "WildeQIT_entropy", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.theorem_14_4_1_direct", "child": "WildeQIT_sourceCode", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Covering.lemma_17_2_1", "child": "WildeQIT_Covering_obfuscationError", "via": ["statement"]}
 {"parent": "WildeQIT.Covering.lemma_17_2_1", "child": "WildeQIT_FinDist", "via": ["statement"]}
 {"parent": "WildeQIT.Covering.lemma_17_2_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
@@ -94252,7 +94252,7 @@
 {"parent": "WildeQIT.Covering.lemma_17_3_3", "child": "WildeQIT_Covering_expectation", "via": ["statement"]}
 {"parent": "WildeQIT.Covering.lemma_17_3_3", "child": "WildeQIT_Covering_matrixMeasurableSpace", "via": ["statement"]}
 {"parent": "WildeQIT.Covering.lemma_17_3_3", "child": "WildeQIT_Covering_opNorm", "via": ["statement"]}
-{"parent": "WildeQIT.Covering.lemma_A_0_2", "child": "WildeQIT_traceNorm", "via": ["statement"]}
+{"parent": "WildeQIT.Covering.lemma_A_0_2", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Degradable.corollary_13_4_1", "child": "WildeQIT_Degradable_mutualInfoChannel", "via": ["statement"]}
 {"parent": "WildeQIT.Degradable.corollary_13_4_1", "child": "WildeQIT_Degradable_tensorPower", "via": ["statement"]}
 {"parent": "WildeQIT.Degradable.corollary_13_5_1", "child": "WildeQIT_Degradable_IsDegradable", "via": ["statement"]}
@@ -94350,25 +94350,25 @@
 {"parent": "WildeQIT.EADamping.qMutualInfo_concave", "child": "DattaDiscord_mutualInfo", "via": ["statement"]}
 {"parent": "WildeQIT.EADamping.qMutualInfo_concave", "child": "WildeQIT_EADamping_idTensorApply", "via": ["statement"]}
 {"parent": "WildeQIT.EADamping.qMutualInfo_concave", "child": "WildeQIT_partialTrace", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.adjoint_completelyPositive_unital", "child": "WildeQIT_EntBreaking_IsAdjointMap", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.adjoint_completelyPositive_unital", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.choi_kraus", "child": "WildeQIT_EntBreaking_IsChoiKrausDecomposition", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.choi_kraus", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "WildeQIT_EntBreaking_IsEntanglementBreaking", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "WildeQIT_EntBreaking_cqChannel", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "WildeQIT_EntBreaking_qcChannel", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.entanglementBreaking_iff_unitRank_kraus", "child": "WildeQIT_EntBreaking_IsChoiKrausDecomposition", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.entanglementBreaking_iff_unitRank_kraus", "child": "WildeQIT_EntBreaking_IsEntanglementBreaking", "via": ["statement"]}
-{"parent": "WildeQIT.EntBreaking.entanglementBreaking_iff_unitRank_kraus", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["statement"]}
+{"parent": "WildeQIT.EntBreaking.adjoint_completelyPositive_unital", "child": "WildeQIT_EntBreaking_IsAdjointMap", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.adjoint_completelyPositive_unital", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.choi_kraus", "child": "WildeQIT_EntBreaking_IsChoiKrausDecomposition", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.choi_kraus", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "WildeQIT_EntBreaking_IsEntanglementBreaking", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "WildeQIT_EntBreaking_cqChannel", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "WildeQIT_EntBreaking_qcChannel", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.entanglementBreaking_eq_cq_comp_qc", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.entanglementBreaking_iff_unitRank_kraus", "child": "WildeQIT_EntBreaking_IsChoiKrausDecomposition", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.entanglementBreaking_iff_unitRank_kraus", "child": "WildeQIT_EntBreaking_IsEntanglementBreaking", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntBreaking.entanglementBreaking_iff_unitRank_kraus", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.EntManip.lemma_19_4_1", "child": "WildeQIT_classicalTraceDist", "via": ["statement"]}
-{"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "ObliviousRSP_pureState", "via": ["statement"]}
-{"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "WildeQIT_EntManip_schmidtVec", "via": ["statement"]}
-{"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "WildeQIT_FinDist", "via": ["statement"]}
-{"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "WildeQIT_classicalTraceDist", "via": ["statement"]}
-{"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "WildeQIT_traceNorm", "via": ["statement"]}
+{"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "WildeQIT_EntManip_schmidtVec", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "WildeQIT_FinDist", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "WildeQIT_classicalTraceDist", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.EntManip.lemma_19_4_2", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.EntManip.proposition_19_2_1", "child": "WildeQIT_EntManip_coherentInfoAB", "via": ["statement"]}
 {"parent": "WildeQIT.EntManip.proposition_19_2_1", "child": "WildeQIT_EntManip_coherentInfoBA", "via": ["statement"]}
 {"parent": "WildeQIT.EntManip.proposition_19_2_1", "child": "WildeQIT_EntManip_relEntEntanglement", "via": ["statement"]}
@@ -94455,9 +94455,9 @@
 {"parent": "WildeQIT.HSW.eq_20_64", "child": "WildeQIT_QChannel", "via": ["statement"]}
 {"parent": "WildeQIT.HSW.eq_20_64", "child": "WildeQIT_QMemory_IsPOVM", "via": ["statement"]}
 {"parent": "WildeQIT.HSW.eq_20_64", "child": "WildeQIT_traceNorm", "via": ["statement"]}
-{"parent": "WildeQIT.HSW.property_15_1_1", "child": "HolevoCQ_tensorPowMat", "via": ["statement"]}
-{"parent": "WildeQIT.HSW.property_15_1_1", "child": "WildeQIT_FinDist", "via": ["statement"]}
-{"parent": "WildeQIT.HSW.property_15_1_1", "child": "WildeQIT_Schumacher_typicalProjector", "via": ["statement"]}
+{"parent": "WildeQIT.HSW.property_15_1_1", "child": "HolevoCQ_tensorPowMat", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.HSW.property_15_1_1", "child": "WildeQIT_FinDist", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.HSW.property_15_1_1", "child": "WildeQIT_Schumacher_typicalProjector", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.HSW.theorem_11_10_3", "child": "WildeQIT_AFW_cqState", "via": ["statement"]}
 {"parent": "WildeQIT.HSW.theorem_11_10_3", "child": "WildeQIT_AFW_g2", "via": ["statement"]}
 {"parent": "WildeQIT.HSW.theorem_11_10_3", "child": "WildeQIT_FinDist", "via": ["statement"]}
@@ -94480,8 +94480,8 @@
 {"parent": "WildeQIT.Hashing.hashing_bound", "child": "WildeQIT_Hashing_IsStabilizerEncoder", "via": ["statement"]}
 {"parent": "WildeQIT.Hashing.hashing_bound", "child": "WildeQIT_Hashing_pauliChannelPow", "via": ["statement"]}
 {"parent": "WildeQIT.Hashing.hashing_bound", "child": "WildeQIT_entropy", "via": ["statement"]}
-{"parent": "WildeQIT.Hashing.property_14_3_1", "child": "WildeQIT_typicalSet", "via": ["statement"]}
-{"parent": "WildeQIT.Hashing.property_14_3_2", "child": "WildeQIT_typicalSet", "via": ["statement"]}
+{"parent": "WildeQIT.Hashing.property_14_3_1", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Hashing.property_14_3_2", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Hashing.property_14_3_3", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Hashing.theorem_24_6_1", "child": "QAlgorithms_Defs_QECC", "via": ["statement"]}
 {"parent": "WildeQIT.Packing.corollary_16_5_1", "child": "WildeQIT_FinDist", "via": ["statement"]}
@@ -94571,11 +94571,11 @@
 {"parent": "WildeQIT.QMemory.theorem_11_1_1", "child": "WildeQIT_QMemory_HasRankOneElements", "via": ["statement"]}
 {"parent": "WildeQIT.QMemory.theorem_11_1_1", "child": "WildeQIT_QMemory_IsPOVM", "via": ["statement"]}
 {"parent": "WildeQIT.QMemory.theorem_11_1_1", "child": "WildeQIT_QMemory_vonNeumann", "via": ["statement"]}
-{"parent": "WildeQIT.QMemory.theorem_11_2_2", "child": "WildeQIT_FinDist", "via": ["statement"]}
-{"parent": "WildeQIT.QMemory.theorem_11_2_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "WildeQIT.QMemory.theorem_11_2_2", "child": "WildeQIT_QMemory_cqState", "via": ["statement"]}
-{"parent": "WildeQIT.QMemory.theorem_11_2_2", "child": "WildeQIT_QMemory_vonNeumann", "via": ["statement"]}
-{"parent": "WildeQIT.QMemory.theorem_11_2_2", "child": "WildeQIT_entropy", "via": ["statement"]}
+{"parent": "WildeQIT.QMemory.theorem_11_2_2", "child": "WildeQIT_FinDist", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.QMemory.theorem_11_2_2", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.QMemory.theorem_11_2_2", "child": "WildeQIT_QMemory_cqState", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.QMemory.theorem_11_2_2", "child": "WildeQIT_QMemory_vonNeumann", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.QMemory.theorem_11_2_2", "child": "WildeQIT_entropy", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.QMemory.theorem_11_4_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "WildeQIT.QMemory.theorem_11_4_1", "child": "WildeQIT_QMemory_qCondEntropy", "via": ["statement"]}
 {"parent": "WildeQIT.QMemory.theorem_11_4_1", "child": "WildeQIT_QMemory_vonNeumann", "via": ["statement"]}
@@ -94657,12 +94657,12 @@
 {"parent": "WildeQIT.Schumacher.lemma_9_4_2", "child": "WildeQIT.Gentle.lemma_9_4_2", "via": ["solution"]}
 {"parent": "WildeQIT.Schumacher.lemma_9_4_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "WildeQIT.Schumacher.lemma_9_4_2", "child": "WildeQIT_traceNorm", "via": ["statement"]}
-{"parent": "WildeQIT.Schumacher.property_15_1_1", "child": "WildeQIT_Schumacher_IsSpectralDecomposition", "via": ["statement"]}
-{"parent": "WildeQIT.Schumacher.property_15_1_1", "child": "WildeQIT_Schumacher_tensorPow", "via": ["statement"]}
-{"parent": "WildeQIT.Schumacher.property_15_1_1", "child": "WildeQIT_Schumacher_typicalProjector", "via": ["statement"]}
-{"parent": "WildeQIT.Schumacher.property_15_1_2", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "WildeQIT.Schumacher.property_15_1_2", "child": "WildeQIT_Schumacher_IsSpectralDecomposition", "via": ["statement"]}
-{"parent": "WildeQIT.Schumacher.property_15_1_2", "child": "WildeQIT_Schumacher_typicalProjector", "via": ["statement"]}
+{"parent": "WildeQIT.Schumacher.property_15_1_1", "child": "WildeQIT_Schumacher_IsSpectralDecomposition", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Schumacher.property_15_1_1", "child": "WildeQIT_Schumacher_tensorPow", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Schumacher.property_15_1_1", "child": "WildeQIT_Schumacher_typicalProjector", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Schumacher.property_15_1_2", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Schumacher.property_15_1_2", "child": "WildeQIT_Schumacher_IsSpectralDecomposition", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Schumacher.property_15_1_2", "child": "WildeQIT_Schumacher_typicalProjector", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Schumacher.theorem_11_10_1", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
 {"parent": "WildeQIT.Schumacher.theorem_11_10_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "WildeQIT.Schumacher.theorem_11_10_1", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
@@ -94676,15 +94676,15 @@
 {"parent": "WildeQIT.Schumacher.theorem_18_2_1_direct", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
 {"parent": "WildeQIT.Schumacher.theorem_18_2_1_direct", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "WildeQIT.Schumacher.theorem_18_2_1_direct", "child": "WildeQIT_Schumacher_IsAchievableRate", "via": ["statement"]}
-{"parent": "WildeQIT.ShannonCapacity.property_14_5_1", "child": "WildeQIT_jointTypicalSet", "via": ["statement"]}
-{"parent": "WildeQIT.ShannonCapacity.property_14_5_2", "child": "WildeQIT_jointEntropy", "via": ["statement"]}
-{"parent": "WildeQIT.ShannonCapacity.property_14_5_2", "child": "WildeQIT_jointTypicalSet", "via": ["statement"]}
+{"parent": "WildeQIT.ShannonCapacity.property_14_5_1", "child": "WildeQIT_jointTypicalSet", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.ShannonCapacity.property_14_5_2", "child": "WildeQIT_jointEntropy", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.ShannonCapacity.property_14_5_2", "child": "WildeQIT_jointTypicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.ShannonCapacity.property_14_5_3", "child": "WildeQIT_jointEntropy", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.ShannonCapacity.property_14_5_3", "child": "WildeQIT_jointTypicalSet", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.ShannonCapacity.property_14_5_4", "child": "WildeQIT_jointTypicalSet", "via": ["statement"]}
-{"parent": "WildeQIT.ShannonCapacity.property_14_5_4", "child": "WildeQIT_mutualInfo", "via": ["statement"]}
-{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_2", "child": "WildeQIT_IsMarkovChain", "via": ["statement"]}
-{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_2", "child": "WildeQIT_mutualInfo", "via": ["statement"]}
+{"parent": "WildeQIT.ShannonCapacity.property_14_5_4", "child": "WildeQIT_jointTypicalSet", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.ShannonCapacity.property_14_5_4", "child": "WildeQIT_mutualInfo", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_2", "child": "WildeQIT_IsMarkovChain", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.ShannonCapacity.theorem_10_7_2", "child": "WildeQIT_mutualInfo", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_IsMarkovChain", "via": ["statement"]}
 {"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_ZhangAudenaert_probNe", "via": ["statement"]}
 {"parent": "WildeQIT.ShannonCapacity.theorem_10_7_3", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
@@ -94694,18 +94694,18 @@
 {"parent": "WildeQIT.ShannonCapacity.theorem_14_10_1", "child": "WildeQIT_channelCode", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.ShannonCapacity.theorem_14_10_1_converse", "child": "WildeQIT_channelCode", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.ShannonCapacity.theorem_14_10_1_direct", "child": "WildeQIT_channelCode", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.Wiretap.channelMutualInfo_additive", "child": "WildeQIT_Wiretap_channelMutualInfo", "via": ["statement"]}
-{"parent": "WildeQIT.Wiretap.channelMutualInfo_additive", "child": "WildeQIT_Wiretap_prodChannel", "via": ["statement"]}
-{"parent": "WildeQIT.Wiretap.mutualInfo_concave", "child": "WildeQIT_mutualInfo", "via": ["statement"]}
-{"parent": "WildeQIT.Wiretap.mutualInfo_concave", "child": "WiretapFeedback_jointLaw", "via": ["statement"]}
+{"parent": "WildeQIT.Wiretap.channelMutualInfo_additive", "child": "WildeQIT_Wiretap_channelMutualInfo", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Wiretap.channelMutualInfo_additive", "child": "WildeQIT_Wiretap_prodChannel", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Wiretap.mutualInfo_concave", "child": "WildeQIT_mutualInfo", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Wiretap.mutualInfo_concave", "child": "WiretapFeedback_jointLaw", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Wiretap.privInfo_additive", "child": "WildeQIT_Wiretap_privInfo", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Wiretap.privInfo_additive", "child": "WildeQIT_Wiretap_prodWiretap", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Wiretap.privInfo_degraded", "child": "WildeQIT_Wiretap_IsDegraded", "via": ["statement"]}
 {"parent": "WildeQIT.Wiretap.privInfo_degraded", "child": "WildeQIT_Wiretap_privInfo", "via": ["statement"]}
 {"parent": "WildeQIT.Wiretap.privInfo_degraded", "child": "WiretapFeedback_jointLaw", "via": ["statement"]}
 {"parent": "WildeQIT.Wiretap.privInfo_nonneg", "child": "WildeQIT_Wiretap_privInfo", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.Wiretap.regularized_eq", "child": "WildeQIT_Wiretap_channelMutualInfo", "via": ["statement"]}
-{"parent": "WildeQIT.Wiretap.regularized_eq", "child": "WildeQIT_Wiretap_powChannel", "via": ["statement"]}
+{"parent": "WildeQIT.Wiretap.regularized_eq", "child": "WildeQIT_Wiretap_channelMutualInfo", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Wiretap.regularized_eq", "child": "WildeQIT_Wiretap_powChannel", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.ZhangAudenaert.condEntropy_le_entropy", "child": "WildeQIT.ZhangAudenaert.mutualInfo_nonneg", "via": ["solution"]}
 {"parent": "WildeQIT.ZhangAudenaert.condEntropy_le_entropy", "child": "WildeQIT_condEntropy", "via": ["statement"]}
 {"parent": "WildeQIT.ZhangAudenaert.condEntropy_le_entropy", "child": "WildeQIT_entropy", "via": ["statement"]}
@@ -96230,7 +96230,7 @@
 {"parent": "WilliamsonShmoys.disconnected_planar_drawing_has_proper_drawable_supergraph", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.disconnected_planar_drawing_has_proper_drawable_supergraph", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.disconnected_planar_drawing_has_strict_extension_separated_pair", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.disconnected_planar_drawing_has_strict_planar_supergraph__p2m_c35528ef_9e7a_47ce_ad15_6f32623d8cca_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.disconnected_planar_drawing_has_strict_planar_supergraph__p2m_c35528ef_9e7a_47ce_ad15_6f32623d8cca_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.disconnected_planar_edge_bound__p2m_25b88d59_9c9b_4413_bef8_c3d95089e4b3_a3", "child": "WilliamsonShmoys.connected_planar_edge_bound__p2m_286af89a_075e_437e_a01f_e70735543bba_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.disconnected_planar_edge_bound__p2m_25b88d59_9c9b_4413_bef8_c3d95089e4b3_a3", "child": "WilliamsonShmoys.disconnected_planar_connected_extension__p2m_286af89a_075e_437e_a01f_e70735543bba_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.disconnected_planar_edge_bound__p2m_25b88d59_9c9b_4413_bef8_c3d95089e4b3_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -97693,7 +97693,7 @@
 {"parent": "WilliamsonShmoys.exists_maximal_drawable_supergraph_8e6fe4ee_76fd_4caa_8f38_7058c432af92", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_drawable_supergraph__p2m_05b91864_4011_4912_8401_09994d13f3f6_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_drawable_supergraph__p2m_10381148_6b51_4b84_8aa4_8b409082ba4a_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.exists_maximal_drawable_supergraph__p2m_16f13def_1905_44d4_887c_a7f874e9f4a3_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.exists_maximal_drawable_supergraph__p2m_16f13def_1905_44d4_887c_a7f874e9f4a3_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_drawable_supergraph__p2m_16f13def_1905_44d4_887c_a7f874e9f4a3_a3", "child": "WilliamsonShmoys.finite_graph_exists_maximal_predicate_supergraph__p2m_4dc84fc8_9837_496e_bb19_eb0d0139a4ff_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.exists_maximal_drawable_supergraph__p2m_16f13def_1905_44d4_887c_a7f874e9f4a3_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_drawable_supergraph__p2m_1ccfbc5e_ee72_4561_8bb6_ab9cee0a3a68_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -97883,7 +97883,7 @@
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph__p2m_0edcc40e_6850_49bc_8dd7_6d053c5782bf_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph__p2m_0fdafab4_3fd6_4759_8b58_e983a7df1ef3_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph__p2m_0fdafab4_3fd6_4759_8b58_e983a7df1ef3_a1", "child": "exists_edge_maximal_subgraph_above__p2m_8f0c4e79_82ed_4eab_8262_744ee1ed1865_a1", "via": ["solution"]}
-{"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph__p2m_102f4bfa_075e_4b5b_84e9_4b6c34bfa40c_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph__p2m_102f4bfa_075e_4b5b_84e9_4b6c34bfa40c_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph__p2m_15067ae2_6164_4683_8340_3852ef322251_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph__p2m_155e3131_f4ce_4fb5_b73d_ce5928aca9fe_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph__p2m_1634faf2_3284_496c_bfc9_f8ff236eda71_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -98075,7 +98075,7 @@
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph_on_same_vertices", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph_on_same_vertices_for_edge_bound_719d44f8", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph_on_vertices", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph_pair_count__p2m_4be4105c_73cc_4342_be68_e4f6ac421142_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph_pair_count__p2m_4be4105c_73cc_4342_be68_e4f6ac421142_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph_repair", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph_repair2", "child": "WilliamsonShmoys.exists_maximal_of_finite_predicate", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.exists_maximal_planar_supergraph_repair2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}

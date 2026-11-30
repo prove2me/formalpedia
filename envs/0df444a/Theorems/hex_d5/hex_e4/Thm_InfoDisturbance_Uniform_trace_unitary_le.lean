@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e4.Thm_InfoDisturbance_Uniform_trace_unitary_le
 -- name    : InfoDisturbance.Uniform.trace_unitary_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:25:08.256981+00:00
 -- url     : https://prove2.me/theorems/d5e4fca1-b038-43d0-9fe1-50b52b1a87c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2c.Thm_Formalism_L2_DIV_mkAct_injective
 -- name    : Formalism.L2.DIV.mkAct_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:12:47.311572+00:00
 -- url     : https://prove2.me/theorems/562ca6bf-319b-5cc9-8d82-fa9a7b14b344

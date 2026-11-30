@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_78.Thm_PositivityTheory_RgBcC_Cxd2_sum_single_neg
 -- name    : PositivityTheory.RgBcC.Cxd2.sum_single_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:21:51.077623+00:00
 -- url     : https://prove2.me/theorems/83782abc-0cac-5515-a768-56c8b5557e94

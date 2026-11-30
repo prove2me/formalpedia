@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b5.Thm_WildeQIT_ShannonCapacity_theorem_10_7_2
 -- name    : WildeQIT.ShannonCapacity.theorem_10_7_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T18:36:10.868882+00:00
 -- url     : https://prove2.me/theorems/cfb55e19-b50f-4264-9a72-aaf70c5385bb

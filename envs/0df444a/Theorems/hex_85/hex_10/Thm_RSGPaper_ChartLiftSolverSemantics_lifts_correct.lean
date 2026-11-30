@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_10.Thm_RSGPaper_ChartLiftSolverSemantics_lifts_correct
 -- name    : RSGPaper.ChartLiftSolverSemantics.lifts_correct
--- status  : Open
+-- status  : Proved
 -- author  : @sirawit
 -- created : 2026-11-30T06:17:24.709458+00:00
 -- url     : https://prove2.me/theorems/8510558e-d092-5b2e-8652-52d9569eeec0

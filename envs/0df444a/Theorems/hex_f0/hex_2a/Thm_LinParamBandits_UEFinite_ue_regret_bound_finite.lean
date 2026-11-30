@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2a.Thm_LinParamBandits_UEFinite_ue_regret_bound_finite
 -- name    : LinParamBandits.UEFinite.ue_regret_bound_finite
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T04:03:29.237992+00:00
 -- url     : https://prove2.me/theorems/f02a0dce-e069-4dcd-a645-0b3c0f984a09

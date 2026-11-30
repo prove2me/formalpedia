@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4e.Thm_WeilConjectures_exists_vconj_of_conj_dual
 -- name    : WeilConjectures.exists_vconj_of_conj_dual
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-28T10:04:14.360552+00:00
 -- url     : https://prove2.me/theorems/504ef72a-40af-40fb-bbb3-ea79614013e2

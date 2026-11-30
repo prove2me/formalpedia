@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_8a.Thm_GlobalTheory_Dict_DualMark_exists_dual_sub_mem
 -- name    : GlobalTheory.Dict.DualMark.exists_dual_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:51:02.877754+00:00
 -- url     : https://prove2.me/theorems/c08a7e84-c384-5e2c-bb5d-8d955771f7a7

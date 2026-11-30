@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f2.Thm_GlobalTheory_GLq_FrobRecHC_inPar_inv
 -- name    : GlobalTheory.GLq.FrobRecHC.inPar_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T21:52:31.953558+00:00
 -- url     : https://prove2.me/theorems/f2f26f24-2b8d-593e-a128-a9215d81ca06

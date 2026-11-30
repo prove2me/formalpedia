@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f6.Thm_PositivityTheory_RgBcC_Cxe_rhoW_contDiffOn
 -- name    : PositivityTheory.RgBcC.Cxe.rhoW_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:48:12.043266+00:00
 -- url     : https://prove2.me/theorems/5bf6bb93-8c2e-4921-8c5a-64545705a0ba

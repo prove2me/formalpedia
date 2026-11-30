@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c3.Thm_ReciprocityTheory_ChartRestriction_L1_not_mem_formalGroup_sub
 -- name    : ReciprocityTheory.ChartRestriction.L1.not_mem_formalGroup_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:08:38.351613+00:00
 -- url     : https://prove2.me/theorems/fcc3429e-82bb-5016-a84d-be40e467d33b

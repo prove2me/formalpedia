@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c8.Thm_GlobalTheory_CompanionTheory_PairParam_exists_atoms
 -- name    : GlobalTheory.CompanionTheory.PairParam.exists_atoms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:06:27.17847+00:00
 -- url     : https://prove2.me/theorems/dec83cdb-d69c-5c5b-a48f-5c9d2860c8ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a8.Thm_Formalism_IndefR_SchurOrthogonalityAlt_expS_hasDerivAt
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.expS_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:45:39.080054+00:00
 -- url     : https://prove2.me/theorems/cba8bc0c-be0e-4ed5-b802-b1b66326298c

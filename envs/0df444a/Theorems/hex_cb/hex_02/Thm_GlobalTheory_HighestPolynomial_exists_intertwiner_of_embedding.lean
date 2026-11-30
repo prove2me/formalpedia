@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_02.Thm_GlobalTheory_HighestPolynomial_exists_intertwiner_of_embedding
 -- name    : GlobalTheory.HighestPolynomial.exists_intertwiner_of_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:01:01.726362+00:00
 -- url     : https://prove2.me/theorems/cb02abed-3da1-5f5f-bdc0-594f9fb6e60c

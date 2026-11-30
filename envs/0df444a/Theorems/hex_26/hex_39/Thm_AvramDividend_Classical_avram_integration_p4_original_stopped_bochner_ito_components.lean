@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_39.Thm_AvramDividend_Classical_avram_integration_p4_original_stopped_bochner_ito_components
 -- name    : AvramDividend.Classical.avram_integration_p4_original_stopped_bochner_ito_components
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-04T09:26:41.422921+00:00
 -- url     : https://prove2.me/theorems/26396e12-5815-4cd1-988e-b089bff1962d

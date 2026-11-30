@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fa.Thm_PositivityTheory_HtPt_Ca_pairH_adj
 -- name    : PositivityTheory.HtPt.Ca.pairH_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:02:46.312614+00:00
 -- url     : https://prove2.me/theorems/ddfa6d4c-8a14-4f27-a7c6-44939225c9f3

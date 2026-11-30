@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_29.Thm_GlobalTheory_CompanionTheory_DegBasisGen_degG_reindex
 -- name    : GlobalTheory.CompanionTheory.DegBasisGen.degG_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:54:22.888436+00:00
 -- url     : https://prove2.me/theorems/aa29418a-8eb6-53b4-a81e-7999cc498f62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_82.Thm_WilliamsonShmoys_planar_drawing_euler_certificate__p2m_10555cd3_1e32_4780_a0c9_e859a324fd87_a1
 -- name    : WilliamsonShmoys.planar_drawing_euler_certificate__p2m_10555cd3_1e32_4780_a0c9_e859a324fd87_a1
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-11-01T03:06:35.700784+00:00
 -- url     : https://prove2.me/theorems/b9826506-1130-426b-804b-7110284640a9

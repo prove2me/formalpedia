@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0e.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombCfMonomialPsumOne_full_af2df44ead16
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombCfMonomialPsumOne_full_af2df44ead16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:09:42.384027+00:00
 -- url     : https://prove2.me/theorems/8f0e9153-e84c-507b-813f-f641ed701d4a

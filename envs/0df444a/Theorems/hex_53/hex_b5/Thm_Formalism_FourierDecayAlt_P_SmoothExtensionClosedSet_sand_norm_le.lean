@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b5.Thm_Formalism_FourierDecayAlt_P_SmoothExtensionClosedSet_sand_norm_le
 -- name    : Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet.sand_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:00:23.570119+00:00
 -- url     : https://prove2.me/theorems/53b5f58f-83ca-59fe-891e-5403873f9e3f

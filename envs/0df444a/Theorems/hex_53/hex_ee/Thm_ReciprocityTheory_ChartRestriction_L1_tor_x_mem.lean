@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ee.Thm_ReciprocityTheory_ChartRestriction_L1_tor_x_mem
 -- name    : ReciprocityTheory.ChartRestriction.L1.tor_x_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:08:48.550436+00:00
 -- url     : https://prove2.me/theorems/53ee0a05-6472-52ae-badc-f09db5489124

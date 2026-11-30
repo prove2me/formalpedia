@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_04.Thm_GlobalTheory_SW_dblZ_mem_Hn
 -- name    : GlobalTheory.SW.dblZ_mem_Hn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:20:24.783053+00:00
 -- url     : https://prove2.me/theorems/e804d8da-4035-538e-8a85-68a8e92cddee

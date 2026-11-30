@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a4.Thm_GlobalTheory_CompanionTheory_PairParam_aeval_mapQ
 -- name    : GlobalTheory.CompanionTheory.PairParam.aeval_mapQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:06:23.155376+00:00
 -- url     : https://prove2.me/theorems/b5a4bf2b-0547-51e2-8ba0-1a2f47a77b9f

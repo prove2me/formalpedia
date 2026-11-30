@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_da.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IL_U_cont
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IL.U_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:48:55.110072+00:00
 -- url     : https://prove2.me/theorems/45da8598-624e-56a8-826a-e3855e45e998

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_47.Thm_WilliamsonShmoys_exists_maximal_planar_supergraph__p2m_102f4bfa_075e_4b5b_84e9_4b6c34bfa40c_a1
 -- name    : WilliamsonShmoys.exists_maximal_planar_supergraph__p2m_102f4bfa_075e_4b5b_84e9_4b6c34bfa40c_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T03:11:19.101114+00:00
 -- url     : https://prove2.me/theorems/e34751cd-edcb-44e6-9310-401a78916d54

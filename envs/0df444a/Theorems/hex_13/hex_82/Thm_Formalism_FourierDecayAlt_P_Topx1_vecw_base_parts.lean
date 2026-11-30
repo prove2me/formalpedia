@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_82.Thm_Formalism_FourierDecayAlt_P_Topx1_vecw_base_parts
 -- name    : Formalism.FourierDecayAlt.P.Topx1.vecw_base_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T09:46:54.605973+00:00
 -- url     : https://prove2.me/theorems/138239bd-47d4-5133-aee1-9ef735cc0a79

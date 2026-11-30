@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_10.Thm_GlobalTheory_JSW_LogPos_sum_pow_star
 -- name    : GlobalTheory.JSW.LogPos.sum_pow_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T17:48:14.047134+00:00
 -- url     : https://prove2.me/theorems/5d10d524-32a5-51f3-b3f8-e6d90d7c4d6f

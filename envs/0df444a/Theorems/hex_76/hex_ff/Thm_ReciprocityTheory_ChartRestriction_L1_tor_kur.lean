@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ff.Thm_ReciprocityTheory_ChartRestriction_L1_tor_kur
 -- name    : ReciprocityTheory.ChartRestriction.L1.tor_kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:08:51.721399+00:00
 -- url     : https://prove2.me/theorems/76ff8131-ffeb-5196-9636-b55c5e7779b2

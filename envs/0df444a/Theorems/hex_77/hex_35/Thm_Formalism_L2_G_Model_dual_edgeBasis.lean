@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_35.Thm_Formalism_L2_G_Model_dual_edgeBasis
 -- name    : Formalism.L2.G.Model.dual_edgeBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T09:36:07.199383+00:00
 -- url     : https://prove2.me/theorems/773505b9-fa4d-5241-88ee-e97869f45bdc

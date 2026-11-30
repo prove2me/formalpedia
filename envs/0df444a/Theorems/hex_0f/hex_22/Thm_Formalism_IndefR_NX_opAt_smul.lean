@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_22.Thm_Formalism_IndefR_NX_opAt_smul
 -- name    : Formalism.IndefR.NX.opAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:10:24.388274+00:00
 -- url     : https://prove2.me/theorems/0f22797f-7d2b-5246-8fe8-22f9236ad849

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_87.Thm_GlobalTheory_Ker_HatLat_tens_den
 -- name    : GlobalTheory.Ker.HatLat.tens_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:57:48.288599+00:00
 -- url     : https://prove2.me/theorems/da877907-0bcb-52e6-96ac-2e3b398076f5

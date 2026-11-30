@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_45.Thm_GlobalTheory_T_exists_unitaryGroup_intertwiner_of_highest_weight_polynomial
 -- name    : GlobalTheory.T.exists_unitaryGroup_intertwiner_of_highest_weight_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:33:14.408542+00:00
 -- url     : https://prove2.me/theorems/7a452daf-3c4e-5c9a-a2fc-db448eec2505

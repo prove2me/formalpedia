@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ce.Thm_Formalism_FourierDecayAlt_P_Topx1_vecw_frame_fwd
 -- name    : Formalism.FourierDecayAlt.P.Topx1.vecw_frame_fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T10:23:47.846796+00:00
 -- url     : https://prove2.me/theorems/18cee8a3-912c-5894-a307-f08ad42568cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_65.Thm_GlobalTheory_UnitaryHighestWeight_exists_isHCTypeU
 -- name    : GlobalTheory.UnitaryHighestWeight.exists_isHCTypeU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:42:50.471218+00:00
 -- url     : https://prove2.me/theorems/7a65d8e5-3e2f-43b7-9955-7cc021ee5312

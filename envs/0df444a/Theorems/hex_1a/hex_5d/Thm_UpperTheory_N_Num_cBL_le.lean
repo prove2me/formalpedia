@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_5d.Thm_UpperTheory_N_Num_cBL_le
 -- name    : UpperTheory.N.Num.cBL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:30:23.665147+00:00
 -- url     : https://prove2.me/theorems/1a5ded1a-50c8-4c48-a70e-e132a4a20c7f

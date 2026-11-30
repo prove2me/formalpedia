@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d7.Thm_AbelianCayleySC_Subexp_lemma_4_5
 -- name    : AbelianCayleySC.Subexp.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:46:16.199174+00:00
 -- url     : https://prove2.me/theorems/bdd76457-ce65-46ec-8058-40d1841b5f47

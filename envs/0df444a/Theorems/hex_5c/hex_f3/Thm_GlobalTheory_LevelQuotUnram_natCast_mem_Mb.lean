@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f3.Thm_GlobalTheory_LevelQuotUnram_natCast_mem_Mb
 -- name    : GlobalTheory.LevelQuotUnram.natCast_mem_Mb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:38:28.748196+00:00
 -- url     : https://prove2.me/theorems/5cf3107b-54f1-5ac4-9e3c-bb57e897bef5

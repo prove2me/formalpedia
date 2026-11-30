@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fc.Thm_GlobalTheory_CompactHowe_exists_local_contraction
 -- name    : GlobalTheory.CompactHowe.exists_local_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:49:55.411249+00:00
 -- url     : https://prove2.me/theorems/8dfc2a13-cfc8-5000-9a6d-d21160f1eab6

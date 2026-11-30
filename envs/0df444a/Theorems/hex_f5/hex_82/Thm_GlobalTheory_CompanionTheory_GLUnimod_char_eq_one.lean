@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_82.Thm_GlobalTheory_CompanionTheory_GLUnimod_char_eq_one
 -- name    : GlobalTheory.CompanionTheory.GLUnimod.char_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:25:21.459389+00:00
 -- url     : https://prove2.me/theorems/f582530c-1461-4a6a-9ec4-fc663f0760da

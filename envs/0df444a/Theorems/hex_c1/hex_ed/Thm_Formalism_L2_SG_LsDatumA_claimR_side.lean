@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ed.Thm_Formalism_L2_SG_LsDatumA_claimR_side
 -- name    : Formalism.L2.SG.LsDatumA.claimR_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:32:59.598594+00:00
 -- url     : https://prove2.me/theorems/c1edfa67-aa99-5738-871c-54a696773915

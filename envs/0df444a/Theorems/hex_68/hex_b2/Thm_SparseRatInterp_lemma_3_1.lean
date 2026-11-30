@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b2.Thm_SparseRatInterp_lemma_3_1
 -- name    : SparseRatInterp.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-28T02:08:27.665772+00:00
 -- url     : https://prove2.me/theorems/68b2ffa3-6b56-4af7-9824-f6133053a8d3

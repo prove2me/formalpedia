@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_13.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResChiSandwich_upper_5437ede51265
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResChiSandwich_upper_5437ede51265
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:12:43.718286+00:00
 -- url     : https://prove2.me/theorems/df1367b5-d970-5b5a-a566-76101a4993b4

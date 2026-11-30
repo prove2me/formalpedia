@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c0.Thm_GlobalTheory_ZH_TorusVal_NormIs_unique
 -- name    : GlobalTheory.ZH.TorusVal.NormIs.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:26:00.953753+00:00
 -- url     : https://prove2.me/theorems/a1c0ce54-aacb-5dc0-9297-8f649a32a01c

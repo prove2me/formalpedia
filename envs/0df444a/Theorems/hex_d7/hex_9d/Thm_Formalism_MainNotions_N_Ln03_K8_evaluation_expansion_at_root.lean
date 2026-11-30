@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9d.Thm_Formalism_MainNotions_N_Ln03_K8_evaluation_expansion_at_root
 -- name    : Formalism.MainNotions.N.Ln03.K8.evaluation_expansion_at_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:43:53.918028+00:00
 -- url     : https://prove2.me/theorems/d79d5c3d-cc29-5016-81f2-2f63dac8d026

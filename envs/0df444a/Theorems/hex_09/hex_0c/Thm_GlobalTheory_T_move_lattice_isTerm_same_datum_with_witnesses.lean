@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0c.Thm_GlobalTheory_T_move_lattice_isTerm_same_datum_with_witnesses
 -- name    : GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:18:54.869137+00:00
 -- url     : https://prove2.me/theorems/090c5709-161f-4379-99f5-642d63aa827c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f6.Thm_LCAntiConc_lemma_C_3
 -- name    : LCAntiConc.lemma_C_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:47:20.130979+00:00
 -- url     : https://prove2.me/theorems/2cf6ec89-92ae-44fe-b030-60aa3fe6703d

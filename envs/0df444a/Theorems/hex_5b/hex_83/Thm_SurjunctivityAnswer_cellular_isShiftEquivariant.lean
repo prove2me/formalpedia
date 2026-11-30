@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_83.Thm_SurjunctivityAnswer_cellular_isShiftEquivariant
 -- name    : SurjunctivityAnswer.cellular_isShiftEquivariant
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T02:52:06.171803+00:00
 -- url     : https://prove2.me/theorems/5b831b62-fb39-4300-b0ff-8a9d28d7340a

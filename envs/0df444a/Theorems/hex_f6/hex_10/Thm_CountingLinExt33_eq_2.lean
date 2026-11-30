@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_10.Thm_CountingLinExt33_eq_2
 -- name    : CountingLinExt33.eq_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:17:41.201402+00:00
 -- url     : https://prove2.me/theorems/f610ef6f-e9f7-54ea-88e4-b33c5e9752b8

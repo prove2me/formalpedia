@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_cc.Thm_GlobalTheory_LatNhds_continuous_mt
 -- name    : GlobalTheory.LatNhds.continuous_mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:51:33.655662+00:00
 -- url     : https://prove2.me/theorems/36ccced8-03e1-5a3d-b9d9-d51dda60348b

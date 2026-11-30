@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_44.Thm_GlobalTheory_SmMapAct_dsigW_sigma
 -- name    : GlobalTheory.SmMapAct.dsigW_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:12:42.233308+00:00
 -- url     : https://prove2.me/theorems/49444f7b-be8d-5a0b-9584-2c2690407757

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_82.Thm_GlobalTheory_CompanionTheory_DegAdelicProof_exists_leftInv
 -- name    : GlobalTheory.CompanionTheory.DegAdelicProof.exists_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:39:35.636016+00:00
 -- url     : https://prove2.me/theorems/c382e3bd-ea3b-4cf3-938c-8fa9bf871636

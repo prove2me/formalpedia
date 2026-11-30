@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_2f.Thm_CountingLinExt33_Main_lemma_5
 -- name    : CountingLinExt33.Main.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T13:01:08.731377+00:00
 -- url     : https://prove2.me/theorems/852f8201-967b-40e1-b9d1-af4f3a67b0e6

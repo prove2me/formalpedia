@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_47.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombPcntAppend_full_acc05e03b2d1
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombPcntAppend_full_acc05e03b2d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:11:36.094067+00:00
 -- url     : https://prove2.me/theorems/2547e054-81c1-4a9e-a474-450d79726f22

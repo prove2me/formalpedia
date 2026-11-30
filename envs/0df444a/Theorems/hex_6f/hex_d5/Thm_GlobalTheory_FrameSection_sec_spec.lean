@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d5.Thm_GlobalTheory_FrameSection_sec_spec
 -- name    : GlobalTheory.FrameSection.sec_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:06:23.190218+00:00
 -- url     : https://prove2.me/theorems/6fd50001-cc25-5cac-8774-24e862c76a15

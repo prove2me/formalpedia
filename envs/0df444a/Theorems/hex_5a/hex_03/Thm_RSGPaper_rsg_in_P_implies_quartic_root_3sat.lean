@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_03.Thm_RSGPaper_rsg_in_P_implies_quartic_root_3sat
 -- name    : RSGPaper.rsg_in_P_implies_quartic_root_3sat
--- status  : Open
+-- status  : Proved
 -- author  : @sirawit
 -- created : 2026-11-29T00:24:55.769936+00:00
 -- url     : https://prove2.me/theorems/5a0360f8-d55d-5c69-af2b-d96df7ea6221

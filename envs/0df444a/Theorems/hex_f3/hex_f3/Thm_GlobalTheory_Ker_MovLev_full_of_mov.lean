@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f3.Thm_GlobalTheory_Ker_MovLev_full_of_mov
 -- name    : GlobalTheory.Ker.MovLev.full_of_mov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:35:03.752402+00:00
 -- url     : https://prove2.me/theorems/f3f388ac-8db9-5f5a-987f-6a28b195ccb5

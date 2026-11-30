@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_07.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IL_crD_Mper
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IL.crD_Mper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:11:37.633983+00:00
 -- url     : https://prove2.me/theorems/9a071723-0aad-551f-bf62-f63f45067ba3

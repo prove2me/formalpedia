@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c1.Thm_GlobalTheory_T_bessel_functional_lie_triangular_eq_character_smul
 -- name    : GlobalTheory.T.bessel_functional_lie_triangular_eq_character_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:19:22.06085+00:00
 -- url     : https://prove2.me/theorems/f1c1ae7c-db21-591d-a046-5a4529af2802

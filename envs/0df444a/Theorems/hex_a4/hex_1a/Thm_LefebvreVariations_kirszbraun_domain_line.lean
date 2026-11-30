@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1a.Thm_LefebvreVariations_kirszbraun_domain_line
 -- name    : LefebvreVariations.kirszbraun_domain_line
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:23:46.147559+00:00
 -- url     : https://prove2.me/theorems/a41a4007-4cf4-42a7-858f-835bb084ad5a

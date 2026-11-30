@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a7.Thm_SmallGainISS_OmegaPath_lemma_8_1
 -- name    : SmallGainISS.OmegaPath.lemma_8_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:15:27.178856+00:00
 -- url     : https://prove2.me/theorems/02a79bd7-0bde-4156-b385-985dc05a796a

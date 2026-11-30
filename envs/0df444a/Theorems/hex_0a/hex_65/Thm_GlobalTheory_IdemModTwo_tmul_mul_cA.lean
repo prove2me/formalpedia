@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_65.Thm_GlobalTheory_IdemModTwo_tmul_mul_cA
 -- name    : GlobalTheory.IdemModTwo.tmul_mul_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:07:13.324126+00:00
 -- url     : https://prove2.me/theorems/0a65c5c2-b2ba-5205-9da2-81ce8984fc81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_53.Thm_GlobalTheory_SplitHecke_om_eq_smul_sum
 -- name    : GlobalTheory.SplitHecke.om_eq_smul_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:24:26.811515+00:00
 -- url     : https://prove2.me/theorems/965369f8-5e49-5ac7-8adf-19fea619426e

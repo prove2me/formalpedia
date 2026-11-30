@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_57.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombCfUpdateZero_full_e0a3397cce39
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombCfUpdateZero_full_e0a3397cce39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:11:12.890622+00:00
 -- url     : https://prove2.me/theorems/fb572cf6-239d-45ba-9ca9-0c32ad304773

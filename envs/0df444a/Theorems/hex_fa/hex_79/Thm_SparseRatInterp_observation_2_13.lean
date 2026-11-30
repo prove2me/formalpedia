@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_79.Thm_SparseRatInterp_observation_2_13
 -- name    : SparseRatInterp.observation_2_13
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-28T02:05:46.646623+00:00
 -- url     : https://prove2.me/theorems/fa79a00d-e2f7-445c-815e-87751108c615

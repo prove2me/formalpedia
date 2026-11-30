@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_3a.Thm_GlobalTheory_UnitaryHighestWeight_stable_of_derived
 -- name    : GlobalTheory.UnitaryHighestWeight.stable_of_derived
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:33:48.502327+00:00
 -- url     : https://prove2.me/theorems/0a3a9463-38fa-5bb5-a66c-9114f815d0c5

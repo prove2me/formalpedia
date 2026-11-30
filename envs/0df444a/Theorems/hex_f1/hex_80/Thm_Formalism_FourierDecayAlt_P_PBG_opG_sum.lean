@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_80.Thm_Formalism_FourierDecayAlt_P_PBG_opG_sum
 -- name    : Formalism.FourierDecayAlt.P.PBG.opG_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:41:45.239865+00:00
 -- url     : https://prove2.me/theorems/f1805ba4-1148-41a8-8c0e-df4ce8282f6c

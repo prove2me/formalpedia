@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b8.Thm_GlobalTheory_T_exists_intertwiner_with_highestWeight_vector_in_range
 -- name    : GlobalTheory.T.exists_intertwiner_with_highestWeight_vector_in_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:30:02.000058+00:00
 -- url     : https://prove2.me/theorems/c4b8c234-3655-5d56-acfd-24cc57129313

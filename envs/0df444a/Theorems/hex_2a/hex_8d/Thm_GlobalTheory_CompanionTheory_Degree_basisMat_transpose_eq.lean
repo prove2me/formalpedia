@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8d.Thm_GlobalTheory_CompanionTheory_Degree_basisMat_transpose_eq
 -- name    : GlobalTheory.CompanionTheory.Degree.basisMat_transpose_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:58:13.792105+00:00
 -- url     : https://prove2.me/theorems/2a8dc1d7-72a0-55c2-8be4-bb036ad41865

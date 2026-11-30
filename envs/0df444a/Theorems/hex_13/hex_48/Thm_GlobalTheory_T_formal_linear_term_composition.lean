@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_48.Thm_GlobalTheory_T_formal_linear_term_composition
 -- name    : GlobalTheory.T.formal_linear_term_composition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T11:32:31.438484+00:00
 -- url     : https://prove2.me/theorems/13483c09-a480-4112-9347-c37b760d3daa

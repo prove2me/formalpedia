@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e4.Thm_WildeQIT_Compression_theorem_14_4_1_direct
 -- name    : WildeQIT.Compression.theorem_14_4_1_direct
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T17:20:31.881182+00:00
 -- url     : https://prove2.me/theorems/b4e48b16-91c2-4353-a58c-01e4fd6392b9

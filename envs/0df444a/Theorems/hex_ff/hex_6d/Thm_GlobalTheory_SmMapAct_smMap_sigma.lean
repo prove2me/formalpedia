@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6d.Thm_GlobalTheory_SmMapAct_smMap_sigma
 -- name    : GlobalTheory.SmMapAct.smMap_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T06:33:15.349372+00:00
 -- url     : https://prove2.me/theorems/ff6d867b-37b3-4826-81b2-bbe3115b3156

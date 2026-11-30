@@ -1,10 +1,8 @@
 -- Prove2me | solution 8 for AvramDividend.Classical.admissible_cap_truncated_ubv_stochastic_core_corrected
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T07:44:43.389231+00:00
 -- url     : https://prove2.me/submissions/19b15af2-8bd0-4e1f-97e2-10df3720acdc
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Process.Filtration
 import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy

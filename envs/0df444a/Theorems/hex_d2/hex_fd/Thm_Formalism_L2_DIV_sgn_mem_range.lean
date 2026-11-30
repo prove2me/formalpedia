@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fd.Thm_Formalism_L2_DIV_sgn_mem_range
 -- name    : Formalism.L2.DIV.sgn_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:13:10.068205+00:00
 -- url     : https://prove2.me/theorems/d2fd2098-14f7-5d4d-a2ed-fc4c89bc4bc4

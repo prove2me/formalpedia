@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_2b.Thm_KhintchineTwoRegime_lemma_5
 -- name    : KhintchineTwoRegime.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T06:35:31.889211+00:00
 -- url     : https://prove2.me/theorems/d32ba837-9cd7-4e2a-8637-4682c891275b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_4f.Thm_LefebvreVariations_super_resolution_discrete_single_spike
 -- name    : LefebvreVariations.super_resolution_discrete_single_spike
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:24:36.593182+00:00
 -- url     : https://prove2.me/theorems/c14f2dcf-6d55-4525-9aaf-120dea04346e

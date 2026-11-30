@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_de.Thm_AvramDividend_Classical_avram_redux3_ubv_top_cap_original_stopped_ennreal_budget
 -- name    : AvramDividend.Classical.avram_redux3_ubv_top_cap_original_stopped_ennreal_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-05T23:44:25.168299+00:00
 -- url     : https://prove2.me/theorems/fedea9ac-459f-4ec1-bf83-6a97edfe6475

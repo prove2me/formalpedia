@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_96.Thm_APSCounting893_Main_sampled_coefficient_language_restriction
 -- name    : APSCounting893.Main.sampled_coefficient_language_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T06:05:23.387324+00:00
 -- url     : https://prove2.me/theorems/ef9623b3-6b1e-5f78-b942-9d598b8ec696

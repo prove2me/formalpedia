@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ba.Thm_Formalism_L2_SG_Pf_Tau_linear_comb_injective
 -- name    : Formalism.L2.SG.Pf.Tau.linear_comb_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:39:19.660258+00:00
 -- url     : https://prove2.me/theorems/29bab337-94e7-59c9-942b-522f38113be9

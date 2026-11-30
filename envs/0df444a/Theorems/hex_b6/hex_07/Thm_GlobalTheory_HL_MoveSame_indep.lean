@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_07.Thm_GlobalTheory_HL_MoveSame_indep
 -- name    : GlobalTheory.HL.MoveSame.indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:34:06.224371+00:00
 -- url     : https://prove2.me/theorems/b6071b95-e33d-47fd-b6c8-8064980b5bce

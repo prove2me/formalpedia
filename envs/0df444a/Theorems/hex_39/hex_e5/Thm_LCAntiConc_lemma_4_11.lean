@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e5.Thm_LCAntiConc_lemma_4_11
 -- name    : LCAntiConc.lemma_4_11
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:47:24.620421+00:00
 -- url     : https://prove2.me/theorems/39e58224-b9c6-42b9-bb52-0d4c502a40be

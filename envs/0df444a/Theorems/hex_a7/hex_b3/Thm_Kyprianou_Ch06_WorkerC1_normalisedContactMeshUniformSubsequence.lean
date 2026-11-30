@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b3.Thm_Kyprianou_Ch06_WorkerC1_normalisedContactMeshUniformSubsequence
 -- name    : Kyprianou.Ch06.WorkerC1.normalisedContactMeshUniformSubsequence
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T23:37:57.526537+00:00
 -- url     : https://prove2.me/theorems/a7b36d00-3a37-53dc-801c-7a89b7e0cc3b

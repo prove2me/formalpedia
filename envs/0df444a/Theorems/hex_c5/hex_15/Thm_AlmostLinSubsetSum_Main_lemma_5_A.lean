@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_15.Thm_AlmostLinSubsetSum_Main_lemma_5_A
 -- name    : AlmostLinSubsetSum.Main.lemma_5_A
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:29:40.264769+00:00
 -- url     : https://prove2.me/theorems/c515ec0e-9c10-462c-9798-c0511aea187a

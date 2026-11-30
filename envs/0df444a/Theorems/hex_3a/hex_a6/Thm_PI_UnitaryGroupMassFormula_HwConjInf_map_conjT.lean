@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a6.Thm_PI_UnitaryGroupMassFormula_HwConjInf_map_conjT
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.map_conjT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:25:35.153602+00:00
 -- url     : https://prove2.me/theorems/3aa64c80-41d2-4f4b-8d30-d27a53e9375a

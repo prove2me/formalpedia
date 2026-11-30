@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5c.Thm_SampQueryLB_LSISampling_corollary_8_11
 -- name    : SampQueryLB.LSISampling.corollary_8_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T15:41:57.809033+00:00
 -- url     : https://prove2.me/theorems/ad5c7e70-9904-5eba-b9b6-b6d6ba5a5c71

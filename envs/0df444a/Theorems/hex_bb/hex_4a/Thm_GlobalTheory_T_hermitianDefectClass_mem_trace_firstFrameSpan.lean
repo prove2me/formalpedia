@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_4a.Thm_GlobalTheory_T_hermitianDefectClass_mem_trace_firstFrameSpan
 -- name    : GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:46:41.025462+00:00
 -- url     : https://prove2.me/theorems/bb4a7269-1f8d-45be-ad7c-cd2b5fe0d19d

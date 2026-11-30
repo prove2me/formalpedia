@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_bf.Thm_Formalism_IndefR_Fock_DeltaPf_fockF_mul_of_disjoint
 -- name    : Formalism.IndefR.Fock.DeltaPf.fockF_mul_of_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:42:55.171293+00:00
 -- url     : https://prove2.me/theorems/f5bf48e2-4441-49a4-b2ff-2ae60f074b35

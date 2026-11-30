@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_48.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_HomogeneousComponentMul_full_3a8601b4db8c
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_HomogeneousComponentMul_full_3a8601b4db8c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:00:44.584785+00:00
 -- url     : https://prove2.me/theorems/a2487dbe-c892-5207-bc1b-ded97cdfa807

@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for CompanionTheory.Lime.BM.atFormAdmOne
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-30T16:52:20.643862+00:00
+-- url     : https://prove2.me/submissions/328783b5-47b9-4964-8279-9621fa1a38e0
+
+import Definitions.hex_82.hex_a7.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_DDForm
+import Definitions.hex_11.hex_5a.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_AtFormAdm
+import Definitions.hex_48.hex_3c.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_BesselNonvanishingL2
+import Definitions.hex_4f.hex_59.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_AtFormAdmOne
+import Theorems.hex_9b.hex_01.Thm_CompanionTheory_Lime_BM_shape
+import Theorems.hex_e3.hex_71.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_beBessel
+import Theorems.hex_c8.hex_75.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_beConv
+import Theorems.hex_e4.hex_99.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_kFinForm
+import Theorems.hex_3c.hex_a9.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_normIdSm
+import Theorems.hex_3f.hex_ba.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_zeroCase
+import Theorems.hex_68.hex_8e.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_zeroCaseDD
+import Theorems.hex_ff.hex_d0.Thm_Formalism_FourierDecayAlt_P_UnipotentHaarMeasurability_BM_smooth_admissible_form_one_side
+import Theorems.hex_47.hex_e4.Thm_Formalism_FourierDecayAlt_P_UnipotentHaarMeasurability_G_smooth_admissible_form_one_side
+import Theorems.hex_de.hex_9d.Thm_Formalism_FourierDecayAlt_P_UnipotentHaarMeasurability_smooth_admissible_form_one_side
+import Theorems.hex_2c.hex_0a.Thm_Formalism_MainNotions_DiscreteSeriesInnerProducts_schurH
+import Theorems.hex_70.hex_3c.Thm_PI_WBL_NIS_schurH
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.Lime CompanionTheory.Lime.BM
+open Formalism.FourierDecayAlt.P CompanionTheory.D.Upq
+namespace CompanionTheory.Lime.BM
+theorem _root_.solution (hU : UniqGap) : AtFormAdmOne := by
+  exact Formalism.FourierDecayAlt.P.UnipotentHaarMeasurability.BM.smooth_admissible_form_one_side PI.WBL.NIS.schurH BesselFunctionalConstruction.beConv BesselFunctionalConstruction.normIdSm
+    BesselFunctionalConstruction.beBessel (shape hU) BesselFunctionalConstruction.kFinForm BesselFunctionalConstruction.zeroCase BesselFunctionalConstruction.zeroCaseDD
+end CompanionTheory.Lime.BM

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d0.Thm_Formalism_ExponentWindows_E_GoodPlacesAlt_one_add_pow_sub_one_valuation
 -- name    : Formalism.ExponentWindows.E.GoodPlacesAlt.one_add_pow_sub_one_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:33:33.848346+00:00
 -- url     : https://prove2.me/theorems/a5d0aa3e-db93-549f-8512-0ca70c2f8a92

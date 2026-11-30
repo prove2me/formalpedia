@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_db.Thm_GlobalTheory_SplitDetCharacter_cutDet_conj
 -- name    : GlobalTheory.SplitDetCharacter.cutDet_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:07:41.794131+00:00
 -- url     : https://prove2.me/theorems/06db68d1-50c8-5be2-aecb-73a1c18000bf

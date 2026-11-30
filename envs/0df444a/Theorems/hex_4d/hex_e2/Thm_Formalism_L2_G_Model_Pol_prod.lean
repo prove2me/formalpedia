@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e2.Thm_Formalism_L2_G_Model_Pol_prod
 -- name    : Formalism.L2.G.Model.Pol_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:47:13.978753+00:00
 -- url     : https://prove2.me/theorems/4de21aca-814d-5a77-836e-d1a48c91fa41

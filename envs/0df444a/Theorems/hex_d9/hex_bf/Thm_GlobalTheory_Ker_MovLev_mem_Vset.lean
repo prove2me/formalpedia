@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_bf.Thm_GlobalTheory_Ker_MovLev_mem_Vset
 -- name    : GlobalTheory.Ker.MovLev.mem_Vset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:35:04.410677+00:00
 -- url     : https://prove2.me/theorems/d9bfa00a-2ee9-5a6d-ae2f-163fe7087f8f

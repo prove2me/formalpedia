@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d2.Thm_Formalism_MainNotions_N_Ln03_K8_levelCond_iff
 -- name    : Formalism.MainNotions.N.Ln03.K8.levelCond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:28:23.948153+00:00
 -- url     : https://prove2.me/theorems/bbd25e1e-687f-523f-b34a-a0850e6461ff

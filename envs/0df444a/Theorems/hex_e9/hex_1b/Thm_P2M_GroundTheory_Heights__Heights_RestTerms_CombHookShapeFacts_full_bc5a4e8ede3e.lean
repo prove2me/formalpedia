@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1b.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombHookShapeFacts_full_bc5a4e8ede3e
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombHookShapeFacts_full_bc5a4e8ede3e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:13:50.329184+00:00
 -- url     : https://prove2.me/theorems/e91b093e-bc11-5f09-8317-6842cc854ac2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_26.Thm_SelfCorrect3D_Memory_connected_subgraph_count
 -- name    : SelfCorrect3D.Memory.connected_subgraph_count
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:30:46.161442+00:00
 -- url     : https://prove2.me/theorems/a32657b9-5c77-47af-a328-4b045bfadb41

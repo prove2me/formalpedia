@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_36.Thm_GlobalTheory_T_exists_rankOneCuspLatticeData_of_principal
 -- name    : GlobalTheory.T.exists_rankOneCuspLatticeData_of_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:31:47.654797+00:00
 -- url     : https://prove2.me/theorems/db369a57-d8d8-5428-beb3-295c6c129077

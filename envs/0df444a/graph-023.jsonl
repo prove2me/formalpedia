@@ -2514,8 +2514,8 @@
 {"parent": "MajorityDepthThree.Exact.sharp_threshold_count", "child": "MajorityDepthThree_Exact_Restrictions", "via": ["statement"]}
 {"parent": "MajorityDepthThree.Exact.simultaneous_cover_bounds", "child": "MajorityDepthThree_Exact_Circuits", "via": ["statement"]}
 {"parent": "MajorityDepthThree.Exact.simultaneous_cover_bounds", "child": "MajorityDepthThree_Exact_Restrictions", "via": ["statement"]}
-{"parent": "MajorityDepthThree.Exact.unit_clause_cost", "child": "MajorityDepthThree_Exact_Circuits", "via": ["statement"]}
-{"parent": "MajorityDepthThree.Exact.unit_clause_cost", "child": "MajorityDepthThree_Exact_Restrictions", "via": ["statement"]}
+{"parent": "MajorityDepthThree.Exact.unit_clause_cost", "child": "MajorityDepthThree_Exact_Circuits", "via": ["solution", "statement"]}
+{"parent": "MajorityDepthThree.Exact.unit_clause_cost", "child": "MajorityDepthThree_Exact_Restrictions", "via": ["solution", "statement"]}
 {"parent": "MajorityDepthThree_Exact_Circuits", "child": "MajorityDepthThree_Exact_CNF", "via": ["statement"]}
 {"parent": "MajorityDepthThree_Exact_Covering", "child": "MajorityDepthThree_Exact_CNF", "via": ["statement"]}
 {"parent": "MajorityDepthThree_Exact_Restrictions", "child": "MajorityDepthThree_Exact_Covering", "via": ["statement"]}
@@ -19959,14 +19959,14 @@
 {"parent": "MatSemiBurnside.claim_3_1", "child": "MatSemiBurnside_IsStableSet", "via": ["statement"]}
 {"parent": "MatSemiBurnside.claim_3_2", "child": "MatSemiBurnside_classesMeeting", "via": ["statement"]}
 {"parent": "MatSemiBurnside.claim_A_2", "child": "MatSemiBurnside_rowKer", "via": ["statement"]}
-{"parent": "MatSemiBurnside.diameter_le_card", "child": "MatSemiBurnside_IsProdRepr", "via": ["statement"]}
+{"parent": "MatSemiBurnside.diameter_le_card", "child": "MatSemiBurnside_IsProdRepr", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.eq_10", "child": "MatSemiBurnside_classesMeeting", "via": ["statement"]}
 {"parent": "MatSemiBurnside.eq_10", "child": "MatSemiBurnside_minRank", "via": ["statement"]}
-{"parent": "MatSemiBurnside.eq_7", "child": "MatSemiBurnside_rowKer", "via": ["statement"]}
+{"parent": "MatSemiBurnside.eq_7", "child": "MatSemiBurnside_rowKer", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.eq_8", "child": "MatSemiBurnside_minRank", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.eq_9", "child": "MatSemiBurnside_IsProdRepr", "via": ["statement"]}
 {"parent": "MatSemiBurnside.eq_9", "child": "MatSemiBurnside_minRank", "via": ["statement"]}
-{"parent": "MatSemiBurnside.numerical_bound", "child": "MatSemiBurnside_F", "via": ["statement"]}
+{"parent": "MatSemiBurnside.numerical_bound", "child": "MatSemiBurnside_F", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.proposition_7_cited", "child": "MatSemiBurnside_HasRSTree", "via": ["statement"]}
 {"parent": "MatSemiBurnside.rank_stable_iff", "child": "MatSemiBurnside_IsStableSet", "via": ["solution", "statement"]}
 {"parent": "MatSemiBurnside.theorem_1", "child": "MatSemiBurnside_F", "via": ["statement"]}

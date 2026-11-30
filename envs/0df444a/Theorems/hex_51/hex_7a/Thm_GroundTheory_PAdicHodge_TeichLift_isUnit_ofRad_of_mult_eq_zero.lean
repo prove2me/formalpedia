@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7a.Thm_GroundTheory_PAdicHodge_TeichLift_isUnit_ofRad_of_mult_eq_zero
 -- name    : GroundTheory.PAdicHodge.TeichLift.isUnit_ofRad_of_mult_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:52:42.013047+00:00
 -- url     : https://prove2.me/theorems/517a93ea-f365-4b86-b970-a5fd8e04fe68

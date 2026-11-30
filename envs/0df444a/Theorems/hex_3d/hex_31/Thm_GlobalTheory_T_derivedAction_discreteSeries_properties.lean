@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_31.Thm_GlobalTheory_T_derivedAction_discreteSeries_properties
 -- name    : GlobalTheory.T.derivedAction_discreteSeries_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T05:41:58.857971+00:00
 -- url     : https://prove2.me/theorems/3d31fea7-0a6e-4cbd-8ef4-07b55672d95c

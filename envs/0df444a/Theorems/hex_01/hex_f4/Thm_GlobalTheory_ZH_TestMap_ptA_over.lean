@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f4.Thm_GlobalTheory_ZH_TestMap_ptA_over
 -- name    : GlobalTheory.ZH.TestMap.ptA_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:52:14.923704+00:00
 -- url     : https://prove2.me/theorems/01f4c212-8cad-537f-82a9-f818d85d94e1

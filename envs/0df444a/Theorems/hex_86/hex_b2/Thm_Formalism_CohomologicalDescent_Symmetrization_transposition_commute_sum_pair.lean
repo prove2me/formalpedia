@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b2.Thm_Formalism_CohomologicalDescent_Symmetrization_transposition_commute_sum_pair
 -- name    : Formalism.CohomologicalDescent.Symmetrization.transposition_commute_sum_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:32:01.960061+00:00
 -- url     : https://prove2.me/theorems/86b29323-1937-47ca-bf79-2567a21f823c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_55.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IL_trm_cont
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IL.trm_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:21:28.0568+00:00
 -- url     : https://prove2.me/theorems/4c553749-d9b1-56ce-82c9-3b301e7db8d0

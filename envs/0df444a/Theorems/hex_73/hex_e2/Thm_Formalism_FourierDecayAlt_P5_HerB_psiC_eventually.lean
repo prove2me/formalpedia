@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e2.Thm_Formalism_FourierDecayAlt_P5_HerB_psiC_eventually
 -- name    : Formalism.FourierDecayAlt.P5.HerB.psiC_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:04:27.181297+00:00
 -- url     : https://prove2.me/theorems/73e224ac-fc4b-5a71-a464-ef1dd4780e6b

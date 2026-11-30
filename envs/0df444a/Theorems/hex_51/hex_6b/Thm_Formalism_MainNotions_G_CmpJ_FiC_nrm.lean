@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6b.Thm_Formalism_MainNotions_G_CmpJ_FiC_nrm
 -- name    : Formalism.MainNotions.G.CmpJ.FiC_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:28:01.515991+00:00
 -- url     : https://prove2.me/theorems/516b373e-b315-5e68-b44f-81ab234dbd9e

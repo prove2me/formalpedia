@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5e.Thm_Formalism_L2_Pj_ptOfS_all
 -- name    : Formalism.L2.Pj.ptOfS_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T21:50:08.039507+00:00
 -- url     : https://prove2.me/theorems/3c5e4bbe-bd68-59df-baac-298ea40ce0db

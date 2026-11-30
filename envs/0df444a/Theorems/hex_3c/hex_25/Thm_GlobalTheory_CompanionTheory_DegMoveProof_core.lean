@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_25.Thm_GlobalTheory_CompanionTheory_DegMoveProof_core
 -- name    : GlobalTheory.CompanionTheory.DegMoveProof.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:57:35.682527+00:00
 -- url     : https://prove2.me/theorems/3c256a6d-1a62-511b-afd5-d1ebca41996b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_12.Thm_SepQPTardos_Main_lemma_2_2
 -- name    : SepQPTardos.Main.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T07:12:12.671748+00:00
 -- url     : https://prove2.me/theorems/3112c9e7-12c1-4327-9f65-49c9b50a0910

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a6.Thm_Formalism_L2_DIV_du_tl_span
 -- name    : Formalism.L2.DIV.du_tl_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:50:48.894069+00:00
 -- url     : https://prove2.me/theorems/8fa6373d-173e-470b-b9be-18d2ab090277

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_23.Thm_Formalism_CohomologicalDescent_Symmetrization_jucys_murphy_commute_holds
 -- name    : Formalism.CohomologicalDescent.Symmetrization.jucys_murphy_commute_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:32:57.379303+00:00
 -- url     : https://prove2.me/theorems/8e23eec5-fd92-47dc-848f-4e99d602e72a

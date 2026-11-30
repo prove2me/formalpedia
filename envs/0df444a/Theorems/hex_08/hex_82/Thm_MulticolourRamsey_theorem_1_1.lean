@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_82.Thm_MulticolourRamsey_theorem_1_1
 -- name    : MulticolourRamsey.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T21:02:10.104989+00:00
 -- url     : https://prove2.me/theorems/0882b1ff-9ee7-557e-9505-34ac22ad9afe

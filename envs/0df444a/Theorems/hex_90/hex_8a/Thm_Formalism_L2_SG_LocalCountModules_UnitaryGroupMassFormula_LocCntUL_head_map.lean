@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8a.Thm_Formalism_L2_SG_LocalCountModules_UnitaryGroupMassFormula_LocCntUL_head_map
 -- name    : Formalism.L2.SG.LocalCountModules.UnitaryGroupMassFormula.LocCntUL.head_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:45:27.210218+00:00
 -- url     : https://prove2.me/theorems/908acb67-263e-501c-9c9f-ed8f499fe4cc

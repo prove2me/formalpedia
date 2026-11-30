@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_64.Thm_GM_mckay_thompson_class_function
 -- name    : GM.mckay_thompson_class_function
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T21:52:28.388013+00:00
 -- url     : https://prove2.me/theorems/d764c9c2-a260-4207-ac5c-1f62ecd3628a

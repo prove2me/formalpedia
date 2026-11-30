@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4f.Thm_SparseRatInterp_lemma_2_16
 -- name    : SparseRatInterp.lemma_2_16
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-28T02:07:13.25678+00:00
 -- url     : https://prove2.me/theorems/9d4f92c7-dd2a-5d6e-be46-26a553383f07

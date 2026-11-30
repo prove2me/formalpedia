@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_dc.Thm_Formalism_IndefR_NX_exists_zmod_residue
 -- name    : Formalism.IndefR.NX.exists_zmod_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:09:53.866674+00:00
 -- url     : https://prove2.me/theorems/23dc21ef-ec0c-5878-bf0a-636021e13ea0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_38.Thm_GlobalTheory_SummandDual_ann_stable
 -- name    : GlobalTheory.SummandDual.ann_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:16:13.420507+00:00
 -- url     : https://prove2.me/theorems/76381a87-eaf7-56b5-8261-03a4fbfebba7

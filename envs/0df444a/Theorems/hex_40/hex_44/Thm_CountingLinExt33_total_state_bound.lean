@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_44.Thm_CountingLinExt33_total_state_bound
 -- name    : CountingLinExt33.total_state_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:27:03.446426+00:00
 -- url     : https://prove2.me/theorems/4044a336-155a-435a-a2a6-fd8a8453b126

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a3.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegProd_isHBasis_trans
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegProd.isHBasis_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:55:05.220072+00:00
 -- url     : https://prove2.me/theorems/d2a365a5-8d43-5baa-9ce4-31887ec206cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b2.Thm_AehligSchwichtenberg2002V2_lemma_3_4
 -- name    : AehligSchwichtenberg2002V2.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-20T20:42:55.266034+00:00
 -- url     : https://prove2.me/theorems/84b2b8c0-6fed-42d3-b539-cc726aea7f28

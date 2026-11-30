@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c0.Thm_GlobalTheory_T_fullLevelObject_pullback_exists_and_full
 -- name    : GlobalTheory.T.fullLevelObject_pullback_exists_and_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T14:25:06.786475+00:00
 -- url     : https://prove2.me/theorems/13c0d912-4fb3-58ea-bca7-8663ed363da4

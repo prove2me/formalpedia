@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e6.Thm_PI_IwaMeasEx_Wau_exists_upper
 -- name    : PI.IwaMeasEx.Wau.exists_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:28:23.160284+00:00
 -- url     : https://prove2.me/theorems/e0e6df13-b06a-5175-87b1-6fa5ec798d56

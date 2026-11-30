@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_88.Thm_GlobalTheory_T_valuation_bound_multiplier_sqrt_neg_d
 -- name    : GlobalTheory.T.valuation_bound_multiplier_sqrt_neg_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:53:07.488777+00:00
 -- url     : https://prove2.me/theorems/cd8883c6-7e5d-5b09-970e-b0379a59af04

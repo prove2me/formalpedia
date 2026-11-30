@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6b.Thm_MinVolEllipsoid_Supplement_lemma_6
 -- name    : MinVolEllipsoid.Supplement.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-26T22:33:55.550298+00:00
 -- url     : https://prove2.me/theorems/3c6b3688-0b90-5449-99d2-274546b7041b

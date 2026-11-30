@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_80.Thm_WilliamsonShmoys_planar_drawing_strict_extension_of_disconnected__p2m_120b8d49_099c_4729_927b_decab250b8ce_a2
 -- name    : WilliamsonShmoys.planar_drawing_strict_extension_of_disconnected__p2m_120b8d49_099c_4729_927b_decab250b8ce_a2
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-31T22:11:44.731237+00:00
 -- url     : https://prove2.me/theorems/8b80d452-fe2a-4452-803d-c92a5938bb15

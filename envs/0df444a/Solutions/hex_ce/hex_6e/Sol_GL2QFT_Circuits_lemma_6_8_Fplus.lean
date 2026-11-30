@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.lemma_6_8_Fplus
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dmitry
 -- created : 2026-11-29T16:34:51.948444+00:00
 -- url     : https://prove2.me/submissions/0c589633-419e-4dc8-816f-c03d3b576b5d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fe.hex_3f.Def_GL2QFT_Circuits_Leaves
 import Definitions.hex_37.hex_1b.Def_GL2QFT_Circuits_Combinators

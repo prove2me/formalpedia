@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_94.Thm_PI_UnitaryGroupMassFormula_HwConjInf_ratPt_cay
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.ratPt_cay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:37:40.309779+00:00
 -- url     : https://prove2.me/theorems/1194e0f1-5d9e-53a7-bfc7-dbf668b8e5f9

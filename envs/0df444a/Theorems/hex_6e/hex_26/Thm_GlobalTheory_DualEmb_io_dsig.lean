@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_26.Thm_GlobalTheory_DualEmb_io_dsig
 -- name    : GlobalTheory.DualEmb.io_dsig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:55:02.267426+00:00
 -- url     : https://prove2.me/theorems/6e26f89a-30b8-518f-b576-4c8a9834c1e9

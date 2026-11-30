@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_71.Thm_Formalism_IndefR_principalLevelFrame_linIndep_of_orth
 -- name    : Formalism.IndefR.principalLevelFrame.linIndep_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:22:40.177127+00:00
 -- url     : https://prove2.me/theorems/ba713ee4-cac6-508e-b88a-321f5c737eaa

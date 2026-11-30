@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_43.Thm_GlobalTheory_PlaceDatum_idemAt_mul
 -- name    : GlobalTheory.PlaceDatum.idemAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:52:04.678303+00:00
 -- url     : https://prove2.me/theorems/ed43eb81-f07e-5f6e-a7ea-f024696d0b88

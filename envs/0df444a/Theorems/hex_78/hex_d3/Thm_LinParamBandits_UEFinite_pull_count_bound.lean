@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d3.Thm_LinParamBandits_UEFinite_pull_count_bound
 -- name    : LinParamBandits.UEFinite.pull_count_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T04:03:20.764896+00:00
 -- url     : https://prove2.me/theorems/78d30e98-6b03-4432-a20e-9ffc6f4ce2b2

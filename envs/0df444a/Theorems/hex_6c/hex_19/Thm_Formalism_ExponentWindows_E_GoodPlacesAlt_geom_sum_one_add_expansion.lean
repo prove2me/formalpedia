@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_19.Thm_Formalism_ExponentWindows_E_GoodPlacesAlt_geom_sum_one_add_expansion
 -- name    : Formalism.ExponentWindows.E.GoodPlacesAlt.geom_sum_one_add_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:32:08.979458+00:00
 -- url     : https://prove2.me/theorems/6c199290-bcdc-420b-950f-d465e4adaaae

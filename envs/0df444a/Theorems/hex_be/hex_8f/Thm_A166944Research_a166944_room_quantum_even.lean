@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8f.Thm_A166944Research_a166944_room_quantum_even
 -- name    : A166944Research.a166944_room_quantum_even
--- status  : Open
+-- status  : Proved
 -- author  : @tara_sooo
 -- created : 2026-11-15T10:26:31.778818+00:00
 -- url     : https://prove2.me/theorems/be8f0dea-dc7d-4d2a-8dbe-e291f97990a9

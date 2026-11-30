@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_95.Thm_Formalism_L2_SG_Pf_NcS_KfOrbPf_ev_crd_oev
 -- name    : Formalism.L2.SG.Pf.NcS.KfOrbPf.ev_crd_oev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:40:28.954349+00:00
 -- url     : https://prove2.me/theorems/45951719-1ebe-5929-9769-655fd1945ec9

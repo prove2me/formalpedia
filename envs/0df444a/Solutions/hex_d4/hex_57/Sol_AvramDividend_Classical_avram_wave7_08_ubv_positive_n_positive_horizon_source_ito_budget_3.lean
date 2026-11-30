@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for AvramDividend.Classical.avram_wave7_08_ubv_positive_n_positive_horizon_source_ito_budget
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-05T07:50:18.035194+00:00
 -- url     : https://prove2.me/submissions/ad447835-4ca1-4a20-9532-557e5d67cae5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Process.Stopping
 import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy

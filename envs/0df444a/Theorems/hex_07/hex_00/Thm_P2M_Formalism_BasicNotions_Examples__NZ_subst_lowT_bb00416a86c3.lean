@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_00.Thm_P2M_Formalism_BasicNotions_Examples__NZ_subst_lowT_bb00416a86c3
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_subst_lowT_bb00416a86c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:55:47.45084+00:00
 -- url     : https://prove2.me/theorems/0700d6c1-4073-550c-a709-9f76ebb5f1f4

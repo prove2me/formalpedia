@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5a.Thm_Formalism_L2_SG_Pf_NcS_LocSBPf_locSB_of
 -- name    : Formalism.L2.SG.Pf.NcS.LocSBPf.locSB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:43:32.340666+00:00
 -- url     : https://prove2.me/theorems/835a4338-146d-5ebe-a7b6-5bda857ce70e

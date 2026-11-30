@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d9.Thm_GlobalTheory_HighestWeightMap_exists_intertwiner
 -- name    : GlobalTheory.HighestWeightMap.exists_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:55:31.309209+00:00
 -- url     : https://prove2.me/theorems/fbd9565e-1ffb-540e-bde3-08c2b09177ac

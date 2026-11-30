@@ -11017,7 +11017,7 @@
 {"parent": "SepQPTardos.Main.interface_iii_convex_qp", "child": "SmaleNinth_RealRAM", "via": ["statement"]}
 {"parent": "SepQPTardos.Main.lemma_2_1", "child": "SepQPTardos_Main_Circuits", "via": ["statement"]}
 {"parent": "SepQPTardos.Main.lemma_2_1", "child": "SepQPTardos_Main_Problem", "via": ["statement"]}
-{"parent": "SepQPTardos.Main.lemma_2_2", "child": "SepQPTardos_Main_Circuits", "via": ["statement"]}
+{"parent": "SepQPTardos.Main.lemma_2_2", "child": "SepQPTardos_Main_Circuits", "via": ["solution", "statement"]}
 {"parent": "SepQPTardos.Main.lemma_3_2", "child": "SepQPTardos_Main_Analysis", "via": ["statement"]}
 {"parent": "SepQPTardos.Main.lemma_3_2", "child": "SepQPTardos_Main_Circuits", "via": ["statement"]}
 {"parent": "SepQPTardos.Main.lemma_3_2", "child": "SepQPTardos_Main_Problem", "via": ["statement"]}
@@ -17590,9 +17590,6 @@
 {"parent": "SingleExpBisect.Main.lemma_2_2", "child": "SingleExpBisect_Main_FormalSeries", "via": ["solution", "statement"]}
 {"parent": "SingleExpBisect.Main.lemma_3_1", "child": "SingleExpBisect_Main_Graphs", "via": ["solution", "statement"]}
 {"parent": "SingleExpBisect.Main.lemma_3_1", "child": "SingleExpBisect_Main_NodeData", "via": ["solution", "statement"]}
-{"parent": "SingleExpBisect.Main.lemma_3_10", "child": "MinBisectFPT_cutSize", "via": ["statement"]}
-{"parent": "SingleExpBisect.Main.lemma_3_10", "child": "SingleExpBisect_Main_Graphs", "via": ["statement"]}
-{"parent": "SingleExpBisect.Main.lemma_3_10", "child": "SingleExpBisect_Main_NodeData", "via": ["statement"]}
 {"parent": "SingleExpBisect.Main.lemma_3_10_connected", "child": "MinBisectFPT_cutSize", "via": ["statement"]}
 {"parent": "SingleExpBisect.Main.lemma_3_10_connected", "child": "SingleExpBisect.Main.lemma_3_7", "via": ["solution"]}
 {"parent": "SingleExpBisect.Main.lemma_3_10_connected", "child": "SingleExpBisect.Main.lemma_3_8", "via": ["solution"]}
@@ -17618,8 +17615,6 @@
 {"parent": "SingleExpBisect.Main.lemma_3_6", "child": "SingleExpBisect_Main_Graphs", "via": ["statement"]}
 {"parent": "SingleExpBisect.Main.lemma_3_7", "child": "SingleExpBisect_Main_NodeData", "via": ["solution", "statement"]}
 {"parent": "SingleExpBisect.Main.lemma_3_8", "child": "SingleExpBisect_Main_NodeData", "via": ["solution", "statement"]}
-{"parent": "SingleExpBisect.Main.lemma_3_9", "child": "SingleExpBisect_Main_Graphs", "via": ["statement"]}
-{"parent": "SingleExpBisect.Main.lemma_3_9", "child": "SingleExpBisect_Main_NodeData", "via": ["statement"]}
 {"parent": "SingleExpBisect.Main.lemma_3_9_connected", "child": "SingleExpBisect.Main.lemma_3_7", "via": ["solution"]}
 {"parent": "SingleExpBisect.Main.lemma_3_9_connected", "child": "SingleExpBisect_Main_Graphs", "via": ["solution", "statement"]}
 {"parent": "SingleExpBisect.Main.lemma_3_9_connected", "child": "SingleExpBisect_Main_NodeData", "via": ["solution", "statement"]}
@@ -22643,12 +22638,12 @@
 {"parent": "SmallGainISS.Lyapunov.trigger_chain", "child": "ClarkeGradients_Shared_generalizedGradient", "via": ["statement"]}
 {"parent": "SmallGainISS.Lyapunov.trigger_chain", "child": "SmallGainISS_Lyapunov_Gains", "via": ["statement"]}
 {"parent": "SmallGainISS.Lyapunov.trigger_chain", "child": "SmallGainISS_Lyapunov_Network", "via": ["statement"]}
-{"parent": "SmallGainISS.OmegaPath.lemma_8_1", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
+{"parent": "SmallGainISS.OmegaPath.lemma_8_1", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["solution", "statement"]}
 {"parent": "SmallGainISS.OmegaPath.lemma_8_2", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["solution", "statement"]}
 {"parent": "SmallGainISS.OmegaPath.lemma_8_3", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
 {"parent": "SmallGainISS.OmegaPath.lemma_8_5", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
-{"parent": "SmallGainISS.OmegaPath.lemma_8_6", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
-{"parent": "SmallGainISS.OmegaPath.lemma_8_7", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
+{"parent": "SmallGainISS.OmegaPath.lemma_8_6", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["solution", "statement"]}
+{"parent": "SmallGainISS.OmegaPath.lemma_8_7", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["solution", "statement"]}
 {"parent": "SmallGainISS.OmegaPath.perron_step", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
 {"parent": "SmallGainISS.OmegaPath.proposition_8_10", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
 {"parent": "SmallGainISS.OmegaPath.proposition_8_4", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
@@ -33896,7 +33891,7 @@
 {"parent": "SparseLowFactors.BoundedDeg.corollary_3_6", "child": "SparseLowFactors_BoundedDeg_Machine", "via": ["statement"]}
 {"parent": "SparseLowFactors.BoundedDeg.corollary_3_6", "child": "SparseLowFactors_BoundedDeg_Normalization", "via": ["statement"]}
 {"parent": "SparseLowFactors.BoundedDeg.corollary_3_6", "child": "SparseLowFactors_BoundedDeg_Sparse", "via": ["statement"]}
-{"parent": "SparseLowFactors.BoundedDeg.lemma_2_17", "child": "SparseLowFactors_BoundedDeg_Sylvester", "via": ["statement"]}
+{"parent": "SparseLowFactors.BoundedDeg.lemma_2_17", "child": "SparseLowFactors_BoundedDeg_Sylvester", "via": ["solution", "statement"]}
 {"parent": "SparseLowFactors.BoundedDeg.lemma_2_20", "child": "SparseLowFactors_BoundedDeg_Sylvester", "via": ["statement"]}
 {"parent": "SparseLowFactors.BoundedDeg.lemma_2_23", "child": "SparseLowFactors_BoundedDeg_Normalization", "via": ["statement"]}
 {"parent": "SparseLowFactors.BoundedDeg.lemma_2_24", "child": "SparseLowFactors_BoundedDeg_Normalization", "via": ["statement"]}
@@ -55880,7 +55875,7 @@
 {"parent": "StudentTeacher976.Adaptivity.auxiliary_student_protocol", "child": "StudentTeacher976_Adaptivity_OracleProtocol", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.auxiliary_student_uniform", "child": "StudentTeacher976.Adaptivity.auxiliary_student_protocol", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.auxiliary_student_uniform", "child": "StudentTeacher976.Adaptivity.oracle_protocol_machine", "via": ["solution"]}
-{"parent": "StudentTeacher976.Adaptivity.auxiliary_student_uniform", "child": "StudentTeacher976_Adaptivity_Auxiliary", "via": ["statement"]}
+{"parent": "StudentTeacher976.Adaptivity.auxiliary_student_uniform", "child": "StudentTeacher976_Adaptivity_Auxiliary", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.auxiliary_test_efficient", "child": "StudentTeacher976.Adaptivity.auxiliary_test_protocol", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.auxiliary_test_efficient", "child": "StudentTeacher976.Adaptivity.oracle_protocol_machine", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.auxiliary_test_efficient", "child": "StudentTeacher976_Adaptivity_Auxiliary", "via": ["statement"]}
@@ -69392,20 +69387,20 @@
 {"parent": "SurgeryStepTypeI", "child": "Tablet_surgeryPotential", "via": ["solution", "statement"]}
 {"parent": "SurgeryStepTypeII", "child": "Tablet_SurgeryStepTypeII", "via": ["solution", "statement"]}
 {"parent": "SurgeryStepTypeII", "child": "Tablet_surgeryPotential", "via": ["solution", "statement"]}
-{"parent": "SurjunctivityAnswer.cellular_continuous", "child": "GottschalkSurjunctivity_Defs", "via": ["statement"]}
-{"parent": "SurjunctivityAnswer.cellular_continuous", "child": "OddKaplansky", "via": ["statement"]}
-{"parent": "SurjunctivityAnswer.cellular_isCellularAutomaton", "child": "GottschalkSurjunctivity_Defs", "via": ["statement"]}
-{"parent": "SurjunctivityAnswer.cellular_isCellularAutomaton", "child": "OddKaplansky", "via": ["statement"]}
-{"parent": "SurjunctivityAnswer.cellular_isShiftEquivariant", "child": "GottschalkSurjunctivity_Defs", "via": ["statement"]}
-{"parent": "SurjunctivityAnswer.cellular_isShiftEquivariant", "child": "OddKaplansky", "via": ["statement"]}
+{"parent": "SurjunctivityAnswer.cellular_continuous", "child": "GottschalkSurjunctivity_Defs", "via": ["solution", "statement"]}
+{"parent": "SurjunctivityAnswer.cellular_continuous", "child": "OddKaplansky", "via": ["solution", "statement"]}
+{"parent": "SurjunctivityAnswer.cellular_isCellularAutomaton", "child": "GottschalkSurjunctivity_Defs", "via": ["solution", "statement"]}
+{"parent": "SurjunctivityAnswer.cellular_isCellularAutomaton", "child": "OddKaplansky", "via": ["solution", "statement"]}
+{"parent": "SurjunctivityAnswer.cellular_isShiftEquivariant", "child": "GottschalkSurjunctivity_Defs", "via": ["solution", "statement"]}
+{"parent": "SurjunctivityAnswer.cellular_isShiftEquivariant", "child": "OddKaplansky", "via": ["solution", "statement"]}
 {"parent": "SurjunctivityAnswer.exists_injective_not_surjective_cellularAutomaton", "child": "GottschalkSurjunctivity_Defs", "via": ["statement"]}
 {"parent": "SurjunctivityAnswer.exists_injective_not_surjective_cellularAutomaton", "child": "OAI.OddKaplansky.main_theorem", "via": ["statement"]}
 {"parent": "SurjunctivityAnswer.exists_injective_not_surjective_cellularAutomaton", "child": "OddKaplansky", "via": ["statement"]}
 {"parent": "SurjunctivityAnswer.exists_nonSurjunctive_fg_group", "child": "GottschalkSurjunctivity_Defs", "via": ["statement"]}
 {"parent": "SurjunctivityAnswer.exists_nonSurjunctive_fg_group", "child": "OAI.OddKaplansky.main_theorem", "via": ["statement"]}
 {"parent": "SurjunctivityAnswer.exists_nonSurjunctive_fg_group", "child": "OddKaplansky", "via": ["statement"]}
-{"parent": "SurjunctivityAnswer.isSurjunctive_iff_cellular", "child": "GottschalkSurjunctivity.curtis_hedlund_lyndon", "via": ["statement"]}
-{"parent": "SurjunctivityAnswer.isSurjunctive_iff_cellular", "child": "GottschalkSurjunctivity_Defs", "via": ["statement"]}
+{"parent": "SurjunctivityAnswer.isSurjunctive_iff_cellular", "child": "GottschalkSurjunctivity.curtis_hedlund_lyndon", "via": ["solution", "statement"]}
+{"parent": "SurjunctivityAnswer.isSurjunctive_iff_cellular", "child": "GottschalkSurjunctivity_Defs", "via": ["solution", "statement"]}
 {"parent": "SurjunctivityAnswer.not_every_group_surjunctive", "child": "GottschalkSurjunctivity_Defs", "via": ["statement"]}
 {"parent": "SurjunctivityAnswer.not_every_group_surjunctive", "child": "OAI.OddKaplansky.main_theorem", "via": ["statement"]}
 {"parent": "SurjunctivityAnswer.not_every_group_surjunctive", "child": "OddKaplansky", "via": ["statement"]}
@@ -73098,7 +73093,7 @@
 {"parent": "TIESharp.Supplement.theorem_1_3", "child": "TIESharp_Supplement_decodeOutcome", "via": ["statement"]}
 {"parent": "TIESharp.Supplement.theorem_1_3", "child": "TIESharp_Supplement_inputCode", "via": ["statement"]}
 {"parent": "TIESharp.Supplement.theorem_1_3", "child": "TIESharp_Supplement_ratioBound", "via": ["statement"]}
-{"parent": "TIESharp.bsCol_payment_properties", "child": "TIESharp_bsCol", "via": ["statement"]}
+{"parent": "TIESharp.bsCol_payment_properties", "child": "TIESharp_bsCol", "via": ["solution", "statement"]}
 {"parent": "TIESharp.bsSlotLaw_exists", "child": "TIESharp_IsBSSlotLaw", "via": ["statement"]}
 {"parent": "TIESharp.bsSlotLaw_exists", "child": "TIESharp_Nonneg", "via": ["statement"]}
 {"parent": "TIESharp.bsSlotLaw_scaling", "child": "TIESharp_IsBSSlotLaw", "via": ["statement"]}

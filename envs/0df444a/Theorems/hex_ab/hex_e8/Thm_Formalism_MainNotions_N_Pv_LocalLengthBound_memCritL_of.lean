@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e8.Thm_Formalism_MainNotions_N_Pv_LocalLengthBound_memCritL_of
 -- name    : Formalism.MainNotions.N.Pv.LocalLengthBound.memCritL_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:38:18.548602+00:00
 -- url     : https://prove2.me/theorems/abe8bf16-e89a-522b-9d8a-ced1e844627c

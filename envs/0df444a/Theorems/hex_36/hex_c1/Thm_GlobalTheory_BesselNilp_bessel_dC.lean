@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c1.Thm_GlobalTheory_BesselNilp_bessel_dC
 -- name    : GlobalTheory.BesselNilp.bessel_dC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:30:02.47937+00:00
 -- url     : https://prove2.me/theorems/36c170b2-3f86-546b-8ee6-a9e33ef0a24c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f6.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IO_Hf_neg_right
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IO.Hf_neg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:21:03.599715+00:00
 -- url     : https://prove2.me/theorems/edf6691c-de0e-504a-a63e-7073d2ffec29

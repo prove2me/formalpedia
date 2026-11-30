@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e6.Thm_PositivityTheory_HtPt_Ca_bil_ad_mul
 -- name    : PositivityTheory.HtPt.Ca.bil_ad_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:49:49.620999+00:00
 -- url     : https://prove2.me/theorems/fde65275-5af2-538a-bad3-d1185c551e3b

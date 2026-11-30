@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_19.Thm_MulticolourRamsey_lemma_5_3
 -- name    : MulticolourRamsey.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T20:51:25.084613+00:00
 -- url     : https://prove2.me/theorems/1b19d1f2-7019-5b7c-b52e-350990222283

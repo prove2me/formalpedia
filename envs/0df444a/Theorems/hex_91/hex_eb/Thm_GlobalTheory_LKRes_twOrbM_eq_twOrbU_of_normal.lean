@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_eb.Thm_GlobalTheory_LKRes_twOrbM_eq_twOrbU_of_normal
 -- name    : GlobalTheory.LKRes.twOrbM_eq_twOrbU_of_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:23:35.816163+00:00
 -- url     : https://prove2.me/theorems/91eb6c7d-aace-5c2c-9648-cc688d296359

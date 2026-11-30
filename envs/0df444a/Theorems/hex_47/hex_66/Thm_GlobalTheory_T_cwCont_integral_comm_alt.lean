@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_66.Thm_GlobalTheory_T_cwCont_integral_comm_alt
 -- name    : GlobalTheory.T.cwCont_integral_comm_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:29:09.249501+00:00
 -- url     : https://prove2.me/theorems/476660f4-022f-5039-a168-765f0885036b

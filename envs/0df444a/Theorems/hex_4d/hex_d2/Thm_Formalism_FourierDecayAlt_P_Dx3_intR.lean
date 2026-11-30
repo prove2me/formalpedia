@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d2.Thm_Formalism_FourierDecayAlt_P_Dx3_intR
 -- name    : Formalism.FourierDecayAlt.P.Dx3.intR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T09:38:54.000116+00:00
 -- url     : https://prove2.me/theorems/4dd26b21-e34c-4e4a-babd-9d3c1f3ab756

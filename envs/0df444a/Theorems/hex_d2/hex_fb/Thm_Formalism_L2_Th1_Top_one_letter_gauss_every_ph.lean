@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_d2.hex_fb.Thm_Formalism_L2_Th1_Top_one_letter_gauss_every_ph
+-- name    : Formalism.L2.Th1.Top.one_letter_gauss_every_ph
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-11-30T16:44:24.889458+00:00
+-- url     : https://prove2.me/theorems/d2fbb064-4e57-5f42-b4c1-5d72c191fe65
+-- title:
+--   Top: one letter gauss every ph
+-- statement:
+--   The Top construction uses the one letter gauss every ph property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/TorsionIntegrality/UniformGaussModels/OrthogonalGaussModels/OneLetterGaussEveryPh.lean#L47-L74
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/TorsionIntegrality/UniformGaussModels/OrthogonalGaussModels/OneLetterGaussEveryPh.lean#L47-L74
+
+import Definitions.hex_3f.hex_73.Def_Formalism_LocalToGlobal_TorsionIntegrality_UniformGaussModels_StatementG
+import Definitions.hex_92.hex_01.Def_Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_SingleLetterBiextensionRelation
+import Definitions.hex_f5.hex_3a.Def_Formalism_LocalToGlobal_TorsionIntegrality_CMGoodModels_CmAll
+import Definitions.hex_b3.hex_02.Def_Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_SecondCoeffConsistency
+import Definitions.hex_2d.hex_eb.Def_Formalism_LocalToGlobal_TorsionIntegrality_UniformGaussModels_OrthogonalGaussModels_OneLetterGaussEveryPh
+import Theorems.hex_00.hex_61.Thm_Formalism_L2_Th1_CM_cm4
+import Theorems.hex_21.hex_d5.Thm_ReciprocityTheory_ChartRestriction_L1_cm4
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.L2 Formalism.L2.Th1 Formalism.L2.Th1.Top
+open Formalism.L2.Th1.D
+open Formalism.L2.Th1.CM (cm4)
+
+theorem Formalism.L2.Th1.Top.one_letter_gauss_every_ph : OneLetterGaussEveryPh := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f5.Thm_Formalism_MainNotions_N_Ln03_K8_evaluation_smul
 -- name    : Formalism.MainNotions.N.Ln03.K8.evaluation_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:31:21.402253+00:00
 -- url     : https://prove2.me/theorems/5af5ebd9-8b85-56be-9258-05cb22b316d9

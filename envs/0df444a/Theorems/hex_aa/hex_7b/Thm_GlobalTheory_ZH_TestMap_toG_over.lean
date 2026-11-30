@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_7b.Thm_GlobalTheory_ZH_TestMap_toG_over
 -- name    : GlobalTheory.ZH.TestMap.toG_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:57:47.750446+00:00
 -- url     : https://prove2.me/theorems/aa7b8464-f667-4903-92d4-94c7db3e60a7

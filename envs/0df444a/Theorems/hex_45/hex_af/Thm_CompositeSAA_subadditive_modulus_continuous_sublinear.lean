@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_af.Thm_CompositeSAA_subadditive_modulus_continuous_sublinear
 -- name    : CompositeSAA.subadditive_modulus_continuous_sublinear
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:32:29.282735+00:00
 -- url     : https://prove2.me/theorems/45af30e3-ce1e-4575-b286-e648ce667d2d

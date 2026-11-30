@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0b.Thm_GlobalTheory_OrientedHeis_compAt_mt_of_mem_GfC
 -- name    : GlobalTheory.OrientedHeis.compAt_mt_of_mem_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:44:36.88705+00:00
 -- url     : https://prove2.me/theorems/df0bb807-29eb-4bc0-aff1-a0417a27c216

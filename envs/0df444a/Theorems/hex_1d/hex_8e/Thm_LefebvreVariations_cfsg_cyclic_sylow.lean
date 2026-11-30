@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8e.Thm_LefebvreVariations_cfsg_cyclic_sylow
 -- name    : LefebvreVariations.cfsg_cyclic_sylow
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:59:44.110578+00:00
 -- url     : https://prove2.me/theorems/1d8eec1d-0d8a-4059-b922-eab2f51d13c6

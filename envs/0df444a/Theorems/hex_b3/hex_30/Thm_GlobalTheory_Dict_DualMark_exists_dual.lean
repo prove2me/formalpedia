@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_30.Thm_GlobalTheory_Dict_DualMark_exists_dual
 -- name    : GlobalTheory.Dict.DualMark.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:50:59.726818+00:00
 -- url     : https://prove2.me/theorems/b3309c1a-3084-53a3-859a-4a4354103273

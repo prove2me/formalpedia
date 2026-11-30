@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_26.Thm_SparseRatInterp_claim_2_9
 -- name    : SparseRatInterp.claim_2_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-28T02:04:43.48174+00:00
 -- url     : https://prove2.me/theorems/3226589a-89b9-4e84-a6bc-c095c7c0936f

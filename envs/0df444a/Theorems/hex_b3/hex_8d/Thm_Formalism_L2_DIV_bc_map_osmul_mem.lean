@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8d.Thm_Formalism_L2_DIV_bc_map_osmul_mem
 -- name    : Formalism.L2.DIV.bc_map_osmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:17:44.436729+00:00
 -- url     : https://prove2.me/theorems/b38d7eb7-c993-49fa-92df-5bad3f8874ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_be.Thm_Formalism_IndefR_Mult_heckeOn_indep
 -- name    : Formalism.IndefR.Mult.heckeOn_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:28:41.568385+00:00
 -- url     : https://prove2.me/theorems/56be41a4-6e3f-5b76-bab3-2d3e61e0eceb

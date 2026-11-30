@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_6e.Thm_GlobalTheory_HL_MoveTerm_move_term
 -- name    : GlobalTheory.HL.MoveTerm.move_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:27:32.793868+00:00
 -- url     : https://prove2.me/theorems/836eb47f-1ac0-438e-a0bd-b5cd5ca2f6a1

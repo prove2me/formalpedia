@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_15.Thm_Formalism_FourierDecayAlt_P_CutBP_LimitNormalForms_kbs_arith
 -- name    : Formalism.FourierDecayAlt.P.CutBP.LimitNormalForms.kbs_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:45:54.145912+00:00
 -- url     : https://prove2.me/theorems/7f151ca6-38e8-4b9b-bda4-4a8b689780c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c1.Thm_Formalism_FourierDecayAlt_P_TLA_M2_phi_tau
 -- name    : Formalism.FourierDecayAlt.P.TLA.M2.phi_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:00:59.534478+00:00
 -- url     : https://prove2.me/theorems/d2c13310-2e93-525e-a4c2-ef55042d6480

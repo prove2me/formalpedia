@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_7a.Thm_GlobalTheory_PlaceDatum_exists_den_latRat
 -- name    : GlobalTheory.PlaceDatum.exists_den_latRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:49:25.761128+00:00
 -- url     : https://prove2.me/theorems/867abb36-e1b0-5972-a4ca-fea9300770a8

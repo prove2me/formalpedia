@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ae.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjectionBounds_trace_le_80c0cccd1762
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjectionBounds_trace_le_80c0cccd1762
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T12:02:34.105144+00:00
 -- url     : https://prove2.me/theorems/19ae6e76-9217-5d32-9fd2-eabbfdd6fbad

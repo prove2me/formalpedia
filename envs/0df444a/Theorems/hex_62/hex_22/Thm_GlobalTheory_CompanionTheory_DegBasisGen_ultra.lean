@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_22.Thm_GlobalTheory_CompanionTheory_DegBasisGen_ultra
 -- name    : GlobalTheory.CompanionTheory.DegBasisGen.ultra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:41:16.446123+00:00
 -- url     : https://prove2.me/theorems/6222c94d-9e87-42eb-a20a-673ee628211e

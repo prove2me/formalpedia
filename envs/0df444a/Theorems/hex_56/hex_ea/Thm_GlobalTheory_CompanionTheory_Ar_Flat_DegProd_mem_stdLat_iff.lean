@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ea.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegProd_mem_stdLat_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegProd.mem_stdLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:55:18.83413+00:00
 -- url     : https://prove2.me/theorems/56eab04f-2700-53ca-86b1-bb4fadf8a35a

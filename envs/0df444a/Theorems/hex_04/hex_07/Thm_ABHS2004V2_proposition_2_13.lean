@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_07.Thm_ABHS2004V2_proposition_2_13
 -- name    : ABHS2004V2.proposition_2_13
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T05:20:58.447414+00:00
 -- url     : https://prove2.me/theorems/0407d39d-32d5-4b15-8e15-6a6f80f7eff8

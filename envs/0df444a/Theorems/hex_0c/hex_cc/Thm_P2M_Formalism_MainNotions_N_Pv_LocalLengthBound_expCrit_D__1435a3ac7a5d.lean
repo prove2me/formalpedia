@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_cc.Thm_P2M_Formalism_MainNotions_N_Pv_LocalLengthBound_expCrit_D__1435a3ac7a5d
 -- name    : P2M_Formalism_MainNotions_N_Pv_LocalLengthBound_expCrit_D__1435a3ac7a5d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:28:51.666603+00:00
 -- url     : https://prove2.me/theorems/0ccc5736-f47d-5851-b74f-cfba784d775e

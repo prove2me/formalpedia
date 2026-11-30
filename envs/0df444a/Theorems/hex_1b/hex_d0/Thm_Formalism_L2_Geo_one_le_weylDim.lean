@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d0.Thm_Formalism_L2_Geo_one_le_weylDim
 -- name    : Formalism.L2.Geo.one_le_weylDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:19:13.486644+00:00
 -- url     : https://prove2.me/theorems/1bd028aa-38e5-5596-81ec-07e2d6a921da

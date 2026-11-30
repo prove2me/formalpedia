@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_25.Thm_RSGPaper_thm_5_3_chart_recognition
 -- name    : RSGPaper.thm_5_3_chart_recognition
--- status  : Open
+-- status  : Proved
 -- author  : @sirawit
 -- created : 2026-11-28T23:41:17.174158+00:00
 -- url     : https://prove2.me/theorems/b4256fe1-e238-505c-8b32-27ac25a448f8

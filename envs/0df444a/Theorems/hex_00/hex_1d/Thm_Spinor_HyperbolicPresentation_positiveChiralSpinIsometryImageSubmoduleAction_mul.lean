@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_1d.Thm_Spinor_HyperbolicPresentation_positiveChiralSpinIsometryImageSubmoduleAction_mul
 -- name    : Spinor.HyperbolicPresentation.positiveChiralSpinIsometryImageSubmoduleAction_mul
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T06:32:30.531335+00:00
 -- url     : https://prove2.me/theorems/001d0a60-c371-506a-a0e3-d57d41d25d10

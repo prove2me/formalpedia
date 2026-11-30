@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6c.Thm_GlobalTheory_T_thetaTripleDiagonalData_of_selfDualNeighbourTriple
 -- name    : GlobalTheory.T.thetaTripleDiagonalData_of_selfDualNeighbourTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:53:52.470416+00:00
 -- url     : https://prove2.me/theorems/a96cbb89-fb3c-5f38-af9d-e6a40dcb8271

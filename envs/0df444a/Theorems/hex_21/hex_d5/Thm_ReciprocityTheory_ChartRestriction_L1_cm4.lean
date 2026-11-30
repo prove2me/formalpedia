@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d5.Thm_ReciprocityTheory_ChartRestriction_L1_cm4
 -- name    : ReciprocityTheory.ChartRestriction.L1.cm4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:51:15.926292+00:00
 -- url     : https://prove2.me/theorems/21d5ea4e-8ef8-4a34-8cc4-b90b40b94cc3

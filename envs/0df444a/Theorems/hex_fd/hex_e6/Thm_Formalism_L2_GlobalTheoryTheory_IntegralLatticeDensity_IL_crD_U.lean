@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e6.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IL_crD_U
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IL.crD_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:48:25.952332+00:00
 -- url     : https://prove2.me/theorems/fde6a7de-98aa-5b3e-baf2-5d3e2f49572f

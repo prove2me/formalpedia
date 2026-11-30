@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fe.Thm_GlobalTheory_GLq_FrobRecHC_hcT_adjoint
 -- name    : GlobalTheory.GLq.FrobRecHC.hcT_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T20:14:54.72781+00:00
 -- url     : https://prove2.me/theorems/76fe3d3f-818f-4161-b129-741fee87a231

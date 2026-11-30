@@ -13413,7 +13413,7 @@
 {"parent": "BinaryThreeLCC.Main.dimension_bound_under_expansion", "child": "BinaryThreeLCC_Main_TupleSystem", "via": ["statement"]}
 {"parent": "BinaryThreeLCC.Main.eulerian_expanding_subgraph", "child": "BinaryThreeLCC_Main_Graphs", "via": ["statement"]}
 {"parent": "BinaryThreeLCC.Main.eulerian_short_cycle", "child": "BinaryThreeLCC_Main_Graphs", "via": ["statement"]}
-{"parent": "BinaryThreeLCC.Main.kikuchi_edge_identity", "child": "BinaryThreeLCC_Main_Kikuchi", "via": ["statement"]}
+{"parent": "BinaryThreeLCC.Main.kikuchi_edge_identity", "child": "BinaryThreeLCC_Main_Kikuchi", "via": ["solution", "statement"]}
 {"parent": "BinaryThreeLCC.Main.lazy_random_matrix_mixing", "child": "BinaryThreeLCC_Main_RandomMatrices", "via": ["statement"]}
 {"parent": "BinaryThreeLCC.Main.linear_three_query_length_lower_bound", "child": "BinaryThreeLCC.JM.dimension_bound", "via": ["solution"]}
 {"parent": "BinaryThreeLCC.Main.linear_three_query_length_lower_bound", "child": "BinaryThreeLCC.JM.eulerian_cut_dense_piece", "via": ["solution"]}
@@ -13449,8 +13449,8 @@
 {"parent": "BindingEntChannels.isDistillable_of_copies", "child": "BoundEntPPT_IsDistillable", "via": ["statement"]}
 {"parent": "BindingEntChannels.isDistillable_of_filterLeft", "child": "BindingEntChannels_filterLeft", "via": ["statement"]}
 {"parent": "BindingEntChannels.isDistillable_of_filterLeft", "child": "BoundEntPPT_IsDistillable", "via": ["statement"]}
-{"parent": "BindingEntChannels.isSeparable_filterLeft", "child": "BindingEntChannels_filterLeft", "via": ["statement"]}
-{"parent": "BindingEntChannels.isSeparable_filterLeft", "child": "HorodeckiBoundKey_IsSeparable", "via": ["statement"]}
+{"parent": "BindingEntChannels.isSeparable_filterLeft", "child": "BindingEntChannels_filterLeft", "via": ["solution", "statement"]}
+{"parent": "BindingEntChannels.isSeparable_filterLeft", "child": "HorodeckiBoundKey_IsSeparable", "via": ["solution", "statement"]}
 {"parent": "BindingEntChannels.isSeparable_of_obtainable", "child": "BindingEntChannels_IsObtainable", "via": ["statement"]}
 {"parent": "BindingEntChannels.isSeparable_of_obtainable", "child": "BindingEntChannels_choiState", "via": ["statement"]}
 {"parent": "BindingEntChannels.isSeparable_of_obtainable", "child": "HorodeckiBoundKey_IsSeparable", "via": ["statement"]}
@@ -13660,7 +13660,7 @@
 {"parent": "BipMatchNC.Weighted.lemma_3_7", "child": "AssignmentGame.CoreCorners.worth_le_permutation_bound", "via": ["solution"]}
 {"parent": "BipMatchNC.Weighted.lemma_3_7", "child": "BipMatchNC_Weighted_Bipartite", "via": ["solution", "statement"]}
 {"parent": "BipMatchNC.Weighted.lemma_3_7", "child": "BipMatchNC_Weighted_Graph", "via": ["solution", "statement"]}
-{"parent": "BipMatchNC.Weighted.lemma_3_8", "child": "BipMatchNC_Weighted_Bipartite", "via": ["statement"]}
+{"parent": "BipMatchNC.Weighted.lemma_3_8", "child": "BipMatchNC_Weighted_Bipartite", "via": ["solution", "statement"]}
 {"parent": "BipMatchNC.Weighted.lemma_3_9", "child": "BipMatchNC_Weighted_Folded", "via": ["statement"]}
 {"parent": "BipMatchNC.Weighted.lemma_3_9", "child": "BipMatchNC_Weighted_Graph", "via": ["statement"]}
 {"parent": "BipMatchNC.Weighted.lemma_3_9", "child": "BipMatchNC_Weighted_MatchingMatrix", "via": ["statement"]}

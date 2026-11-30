@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_45.Thm_PositivityTheory_Rg_BcB_CV_VolumeFunction_count_isHaar
 -- name    : PositivityTheory.Rg.BcB.CV.VolumeFunction.count_isHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:20:31.802631+00:00
 -- url     : https://prove2.me/theorems/104577d4-a200-4c4d-86ff-a8d86f64c764

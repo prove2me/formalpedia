@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2e.Thm_PI_VolStabS_v_iO_le
 -- name    : PI.VolStabS.v_iO_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:00:55.522375+00:00
 -- url     : https://prove2.me/theorems/2c2e4536-4aa1-5cdf-9b41-73f7ef24ec30

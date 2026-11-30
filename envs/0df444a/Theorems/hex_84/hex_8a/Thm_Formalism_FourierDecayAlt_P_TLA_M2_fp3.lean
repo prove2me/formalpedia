@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8a.Thm_Formalism_FourierDecayAlt_P_TLA_M2_fp3
 -- name    : Formalism.FourierDecayAlt.P.TLA.M2.fp3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:01:01.422256+00:00
 -- url     : https://prove2.me/theorems/848a267e-71ff-533a-8441-afd491ba077b

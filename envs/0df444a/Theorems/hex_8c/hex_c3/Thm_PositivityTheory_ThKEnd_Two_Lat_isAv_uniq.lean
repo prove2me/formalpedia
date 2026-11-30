@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c3.Thm_PositivityTheory_ThKEnd_Two_Lat_isAv_uniq
 -- name    : PositivityTheory.ThKEnd.Two.Lat.isAv_uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:25:30.639133+00:00
 -- url     : https://prove2.me/theorems/8cc36cac-0f4b-5bbe-9496-d4d401fb74d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_30.Thm_GlobalTheory_CompanionTheory_SignChain_lo_mem
 -- name    : GlobalTheory.CompanionTheory.SignChain.lo_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:52:21.752068+00:00
 -- url     : https://prove2.me/theorems/f2300393-941f-5661-8937-4ee6000a36bc

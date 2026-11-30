@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d8.Thm_UpperTheory_N_Num_one_le_lam
 -- name    : UpperTheory.N.Num.one_le_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:14:45.514955+00:00
 -- url     : https://prove2.me/theorems/5ad84b46-b97b-4ad6-bac9-7d4fc351fda2

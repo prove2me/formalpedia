@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_43.Thm_Formalism_FourierDecayAlt_P_Dx2_dFrameExists
 -- name    : Formalism.FourierDecayAlt.P.Dx2.dFrameExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:46:28.096614+00:00
 -- url     : https://prove2.me/theorems/83439e63-7e5d-545a-ae9e-4f2ba8aa33cd

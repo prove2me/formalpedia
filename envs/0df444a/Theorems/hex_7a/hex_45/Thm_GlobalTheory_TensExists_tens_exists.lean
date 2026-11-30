@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_45.Thm_GlobalTheory_TensExists_tens_exists
 -- name    : GlobalTheory.TensExists.tens_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:55:14.522847+00:00
 -- url     : https://prove2.me/theorems/7a45e931-a4cb-541f-a9a9-40cb4961cdf3

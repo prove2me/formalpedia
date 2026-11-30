@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c2.Thm_GlobalTheory_T_isometric_bessel_memLp_and_integral_inner_eq
 -- name    : GlobalTheory.T.isometric_bessel_memLp_and_integral_inner_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T14:25:02.150485+00:00
 -- url     : https://prove2.me/theorems/94c25520-24ad-5648-ab69-62365da0141f

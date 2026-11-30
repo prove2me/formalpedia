@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e8.Thm_Formalism_IndefR_Fock_Alg_ip_sum_left
 -- name    : Formalism.IndefR.Fock.Alg.ip_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T15:45:03.95333+00:00
 -- url     : https://prove2.me/theorems/66e85492-e4cb-5475-8ee1-5e879bf1aee6

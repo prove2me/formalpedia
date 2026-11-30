@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0d.Thm_Formalism_FourierDecayAlt_P_Qx6_pOp_cbi
 -- name    : Formalism.FourierDecayAlt.P.Qx6.pOp_cbi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:57:58.802195+00:00
 -- url     : https://prove2.me/theorems/b40debd7-49ea-5ad9-a8c1-5ebd995f11e4

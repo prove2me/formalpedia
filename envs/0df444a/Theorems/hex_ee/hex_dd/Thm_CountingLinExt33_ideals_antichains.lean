@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_dd.Thm_CountingLinExt33_ideals_antichains
 -- name    : CountingLinExt33.ideals_antichains
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:14:32.176807+00:00
 -- url     : https://prove2.me/theorems/eedd5a86-32d7-54dd-8814-69c2aeb1ba60

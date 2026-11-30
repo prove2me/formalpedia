@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.fq2_fplus_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dmitry
 -- created : 2026-11-29T17:56:31.473532+00:00
 -- url     : https://prove2.me/submissions/92ccb41f-a900-4fb1-870c-e72e0d2f41ac
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fe.hex_3f.Def_GL2QFT_Circuits_Leaves
 import Definitions.hex_37.hex_1b.Def_GL2QFT_Circuits_Combinators

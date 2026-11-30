@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d7.Thm_Kyprianou_Ch07_regularlyVaryingConvolutionTails
 -- name    : Kyprianou.Ch07.regularlyVaryingConvolutionTails
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T14:48:56.081816+00:00
 -- url     : https://prove2.me/theorems/bcd7e478-c3c2-45c6-a0d8-590e5e62cdb8

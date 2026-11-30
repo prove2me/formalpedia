@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_21.Thm_PI_PairCorankPos_W_linIndep
 -- name    : PI.PairCorankPos.W.linIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T21:56:53.873343+00:00
 -- url     : https://prove2.me/theorems/e621bfb1-b09b-4875-b64b-a687a6f37bcc

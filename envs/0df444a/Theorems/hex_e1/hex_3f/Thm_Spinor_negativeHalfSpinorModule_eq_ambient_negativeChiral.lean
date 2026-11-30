@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3f.Thm_Spinor_negativeHalfSpinorModule_eq_ambient_negativeChiral
 -- name    : Spinor.negativeHalfSpinorModule_eq_ambient_negativeChiral
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T06:32:00.836322+00:00
 -- url     : https://prove2.me/theorems/e13fcf14-f97c-56f7-aaf7-318eda2d9b27

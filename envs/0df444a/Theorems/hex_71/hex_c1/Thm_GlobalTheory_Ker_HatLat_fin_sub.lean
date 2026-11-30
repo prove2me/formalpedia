@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c1.Thm_GlobalTheory_Ker_HatLat_fin_sub
 -- name    : GlobalTheory.Ker.HatLat.fin_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:04:54.560429+00:00
 -- url     : https://prove2.me/theorems/71c17320-9ea1-5095-ae4f-89925230c88c

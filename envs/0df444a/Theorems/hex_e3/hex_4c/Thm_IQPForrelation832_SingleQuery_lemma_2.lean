@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4c.Thm_IQPForrelation832_SingleQuery_lemma_2
 -- name    : IQPForrelation832.SingleQuery.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T03:07:33.408661+00:00
 -- url     : https://prove2.me/theorems/e34c6590-17c7-44a3-95bc-6d3eed28cd16

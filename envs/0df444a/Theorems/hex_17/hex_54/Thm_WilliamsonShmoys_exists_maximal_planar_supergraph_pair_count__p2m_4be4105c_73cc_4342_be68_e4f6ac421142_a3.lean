@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_54.Thm_WilliamsonShmoys_exists_maximal_planar_supergraph_pair_count__p2m_4be4105c_73cc_4342_be68_e4f6ac421142_a3
 -- name    : WilliamsonShmoys.exists_maximal_planar_supergraph_pair_count__p2m_4be4105c_73cc_4342_be68_e4f6ac421142_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:09:05.565213+00:00
 -- url     : https://prove2.me/theorems/1754312f-1a0e-4ba7-b888-5b49fae17caa

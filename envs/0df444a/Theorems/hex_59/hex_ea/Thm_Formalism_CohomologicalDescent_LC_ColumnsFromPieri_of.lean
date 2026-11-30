@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ea.Thm_Formalism_CohomologicalDescent_LC_ColumnsFromPieri_of
 -- name    : Formalism.CohomologicalDescent.LC.ColumnsFromPieri_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:28:57.19488+00:00
 -- url     : https://prove2.me/theorems/59ea28cf-a4ea-564f-b6d4-6cff62dbd0e5

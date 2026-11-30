@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_80.Thm_ProdMomentConc_lemma_A_1
 -- name    : ProdMomentConc.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T09:13:28.772109+00:00
 -- url     : https://prove2.me/theorems/4d809674-a6d9-4ea8-bc70-789a94674db8

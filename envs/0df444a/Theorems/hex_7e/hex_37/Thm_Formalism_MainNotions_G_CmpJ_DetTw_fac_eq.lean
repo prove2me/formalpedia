@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_37.Thm_Formalism_MainNotions_G_CmpJ_DetTw_fac_eq
 -- name    : Formalism.MainNotions.G.CmpJ.DetTw.fac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:38:55.874968+00:00
 -- url     : https://prove2.me/theorems/7e37fe50-3a57-4089-89d9-03ae10a86a8b

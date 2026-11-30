@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7f.Thm_Formalism_CohomologicalDescent_Symmetrization_transposition_commute_sum_shared
 -- name    : Formalism.CohomologicalDescent.Symmetrization.transposition_commute_sum_shared
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:32:04.534186+00:00
 -- url     : https://prove2.me/theorems/6b7fa369-a9b7-54af-9bbb-7810b4f221ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5b.Thm_PositivityTheory_RgBcC_Cxe_swapLaws_of
 -- name    : PositivityTheory.RgBcC.Cxe.swapLaws_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:42:48.956057+00:00
 -- url     : https://prove2.me/theorems/745b34ca-159e-4065-b687-b89d956f3250

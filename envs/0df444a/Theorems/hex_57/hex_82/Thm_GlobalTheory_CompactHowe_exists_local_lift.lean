@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_82.Thm_GlobalTheory_CompactHowe_exists_local_lift
 -- name    : GlobalTheory.CompactHowe.exists_local_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:50:16.020295+00:00
 -- url     : https://prove2.me/theorems/578243fc-89ad-502c-8d72-2d3078d0f072

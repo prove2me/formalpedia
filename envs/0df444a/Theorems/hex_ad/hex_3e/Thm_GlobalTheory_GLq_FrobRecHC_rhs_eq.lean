@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3e.Thm_GlobalTheory_GLq_FrobRecHC_rhs_eq
 -- name    : GlobalTheory.GLq.FrobRecHC.rhs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T21:18:37.803569+00:00
 -- url     : https://prove2.me/theorems/ad3e3e81-c48e-59b3-92c8-0308c5470b3f

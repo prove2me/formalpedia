@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_3b.Thm_GlobalTheory_CompanionTheory_LocVan_Frame_stable_of_diag
 -- name    : GlobalTheory.CompanionTheory.LocVan.Frame.stable_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:03:09.454556+00:00
 -- url     : https://prove2.me/theorems/483b0a93-5b3e-5103-8ac4-bdca32abec2f

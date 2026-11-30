@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0a.Thm_GlobalTheory_CompanionTheory_SignChain_tg_spec_neg
 -- name    : GlobalTheory.CompanionTheory.SignChain.tg_spec_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:19:38.807177+00:00
 -- url     : https://prove2.me/theorems/090aac67-86ba-5df3-9102-b404c3481f08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_45.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchPowerSumAtRootsOfUnity_full_3fd1fd930c4c
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchPowerSumAtRootsOfUnity_full_3fd1fd930c4c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:20:18.15381+00:00
 -- url     : https://prove2.me/theorems/9e4578ca-b191-4d53-8d71-ed7069375b89

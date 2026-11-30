@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d7.Thm_Formalism_L2_G_Model_invT_invT
 -- name    : Formalism.L2.G.Model.invT_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:16:09.150141+00:00
 -- url     : https://prove2.me/theorems/c8d74aeb-bf70-549c-87b3-9ae8162de41e

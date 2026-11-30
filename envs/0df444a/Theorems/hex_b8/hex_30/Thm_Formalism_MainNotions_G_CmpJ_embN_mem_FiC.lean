@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_30.Thm_Formalism_MainNotions_G_CmpJ_embN_mem_FiC
 -- name    : Formalism.MainNotions.G.CmpJ.embN_mem_FiC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:57:44.995261+00:00
 -- url     : https://prove2.me/theorems/b830d5d7-4cae-5c75-84b9-a4677af3e1d7

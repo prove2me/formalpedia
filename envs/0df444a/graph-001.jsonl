@@ -99275,8 +99275,8 @@
 {"parent": "BeliefDominance.Supplement.theorem_1", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["statement"]}
 {"parent": "BeliefDominance.Supplement.theorem_2", "child": "BeliefDominance_DecisionSpace", "via": ["statement"]}
 {"parent": "BeliefDominance.Supplement.theorem_2", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["statement"]}
-{"parent": "BeliefDominance.Supplement.theorem_4", "child": "BeliefDominance_DecisionSpace", "via": ["statement"]}
-{"parent": "BeliefDominance.Supplement.theorem_4", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["statement"]}
+{"parent": "BeliefDominance.Supplement.theorem_4", "child": "BeliefDominance_DecisionSpace", "via": ["solution", "statement"]}
+{"parent": "BeliefDominance.Supplement.theorem_4", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["solution", "statement"]}
 {"parent": "BeliefDominance.branch_identity", "child": "BeliefDominance_Problem", "via": ["solution", "statement"]}
 {"parent": "BeliefDominance.dynamic_consistency", "child": "BeliefDominance.theorem_3", "via": ["solution"]}
 {"parent": "BeliefDominance.dynamic_consistency", "child": "BeliefDominance.theorem_5", "via": ["solution"]}

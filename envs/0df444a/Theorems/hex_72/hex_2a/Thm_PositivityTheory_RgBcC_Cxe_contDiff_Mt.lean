@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_2a.Thm_PositivityTheory_RgBcC_Cxe_contDiff_Mt
 -- name    : PositivityTheory.RgBcC.Cxe.contDiff_Mt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:19:11.362126+00:00
 -- url     : https://prove2.me/theorems/722a7a32-8304-521b-9a59-36e0d42527ac

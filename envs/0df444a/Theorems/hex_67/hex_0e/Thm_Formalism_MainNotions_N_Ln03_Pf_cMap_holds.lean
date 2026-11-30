@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0e.Thm_Formalism_MainNotions_N_Ln03_Pf_cMap_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.cMap_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:05:24.549142+00:00
 -- url     : https://prove2.me/theorems/670ee87a-1908-5019-9faf-36d0f8493287

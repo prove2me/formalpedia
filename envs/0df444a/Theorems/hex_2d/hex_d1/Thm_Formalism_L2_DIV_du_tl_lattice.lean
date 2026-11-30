@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d1.Thm_Formalism_L2_DIV_du_tl_lattice
 -- name    : Formalism.L2.DIV.du_tl_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:37:36.358197+00:00
 -- url     : https://prove2.me/theorems/2dd139fc-ff4e-4835-8fba-5887cc287b69

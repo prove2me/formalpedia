@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c7.Thm_GlobalTheory_T_hermDoubleCosetMoves_finite_targets_split
 -- name    : GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T09:04:40.063533+00:00
 -- url     : https://prove2.me/theorems/8ec79477-a8d3-4657-8a9d-16dc5fe13276

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b8.Thm_PositivityTheory_HtPt_Ca_bil_ad_sy
 -- name    : PositivityTheory.HtPt.Ca.bil_ad_sy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:26:08.474163+00:00
 -- url     : https://prove2.me/theorems/74b83387-2e63-4489-aaf3-4548dafaa67f

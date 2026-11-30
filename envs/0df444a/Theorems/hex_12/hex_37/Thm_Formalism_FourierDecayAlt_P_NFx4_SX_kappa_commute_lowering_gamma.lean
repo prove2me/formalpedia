@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_37.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_kappa_commute_lowering_gamma
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.kappa_commute_lowering_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:58:32.803304+00:00
 -- url     : https://prove2.me/theorems/1237bc8b-13b8-507b-a2b9-e8f2d230ed20

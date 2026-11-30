@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ab.Thm_GlobalTheory_dualTens_io_dC
 -- name    : GlobalTheory.dualTens_io_dC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:38:07.883292+00:00
 -- url     : https://prove2.me/theorems/bbabba2c-ef46-59b5-a013-277797e9c0be

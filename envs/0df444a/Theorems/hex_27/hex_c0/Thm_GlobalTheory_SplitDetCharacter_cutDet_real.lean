@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c0.Thm_GlobalTheory_SplitDetCharacter_cutDet_real
 -- name    : GlobalTheory.SplitDetCharacter.cutDet_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:09:55.903799+00:00
 -- url     : https://prove2.me/theorems/27c0805a-e015-5bcb-9c43-984960fa320c

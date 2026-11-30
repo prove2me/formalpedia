@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7f.Thm_GlobalTheory_CompanionTheory_Ar_Conj_IsoAlpha_hw_rel
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.IsoAlpha.hw_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:53:43.347253+00:00
 -- url     : https://prove2.me/theorems/e57f02a2-bd3b-403e-8a45-af7a5e4736c2

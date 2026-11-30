@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8f.Thm_GlobalTheory_GLm_ParBasic_blocks_mul
 -- name    : GlobalTheory.GLm.ParBasic.blocks_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T18:57:08.268221+00:00
 -- url     : https://prove2.me/theorems/f48fce2b-c02d-50cd-b311-7640bf170827

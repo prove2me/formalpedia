@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d4.Thm_CountingLinExt33_partial_patterns
 -- name    : CountingLinExt33.partial_patterns
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:19:21.688645+00:00
 -- url     : https://prove2.me/theorems/3cd485cf-429d-5dd3-a8ca-030f69c6f4dd

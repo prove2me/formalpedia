@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_16.Thm_GlobalTheory_ModelLatticeCheck_holds_by_value
 -- name    : GlobalTheory.ModelLatticeCheck.holds_by_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:19:12.473204+00:00
 -- url     : https://prove2.me/theorems/0f162fef-82e1-5156-95a3-6c49b337aea2

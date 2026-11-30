@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f9.Thm_UpperTheory_N_Num_eL_le
 -- name    : UpperTheory.N.Num.eL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:33:50.070321+00:00
 -- url     : https://prove2.me/theorems/4ff930df-1c11-502c-9233-709a53fce920

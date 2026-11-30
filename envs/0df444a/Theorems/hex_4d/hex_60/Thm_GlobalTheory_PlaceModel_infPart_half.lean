@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_60.Thm_GlobalTheory_PlaceModel_infPart_half
 -- name    : GlobalTheory.PlaceModel.infPart_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:30:02.294156+00:00
 -- url     : https://prove2.me/theorems/4d602855-9f20-56b4-9b4f-5f8efdfbfb86

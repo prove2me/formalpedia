@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_7c.Thm_GlobalTheory_CompanionTheory_PosYGlobal_comp_of_orth
 -- name    : GlobalTheory.CompanionTheory.PosYGlobal.comp_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:08:24.816349+00:00
 -- url     : https://prove2.me/theorems/787c5b95-6487-5d2c-8d3b-c7db0a50bb0f

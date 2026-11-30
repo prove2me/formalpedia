@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9c.Thm_GlobalTheory_ZH_TorusVal_main
 -- name    : GlobalTheory.ZH.TorusVal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:25:59.822321+00:00
 -- url     : https://prove2.me/theorems/9a9cd6c3-ede2-55fe-bf76-2bc99bb25371

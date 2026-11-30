@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b2.Thm_GlobalTheory_PlaceVec_isSBHalf_of_red
 -- name    : GlobalTheory.PlaceVec.isSBHalf_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:18:44.434128+00:00
 -- url     : https://prove2.me/theorems/c7b2ed3e-a393-5c2b-871c-86dac1041352

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6d.Thm_PositivityTheory_ThKEnd_Two_Lat_isAv_prob
 -- name    : PositivityTheory.ThKEnd.Two.Lat.isAv_prob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:27:34.052059+00:00
 -- url     : https://prove2.me/theorems/0b6d0795-6515-5f2b-9af1-3e20200edd8b

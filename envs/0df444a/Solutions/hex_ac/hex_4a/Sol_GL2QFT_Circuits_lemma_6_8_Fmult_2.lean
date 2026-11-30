@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GL2QFT.Circuits.lemma_6_8_Fmult
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dmitry
 -- created : 2026-11-29T20:54:35.375491+00:00
 -- url     : https://prove2.me/submissions/bd362238-38df-4bd4-8f70-754ab1f5ef2f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fe.hex_3f.Def_GL2QFT_Circuits_Leaves
 import Definitions.hex_8a.hex_31.Def_QuantumMaxCutFiniteNumericRuntime

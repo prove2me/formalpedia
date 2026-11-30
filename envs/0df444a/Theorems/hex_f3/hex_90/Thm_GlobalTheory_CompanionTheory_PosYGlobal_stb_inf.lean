@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_90.Thm_GlobalTheory_CompanionTheory_PosYGlobal_stb_inf
 -- name    : GlobalTheory.CompanionTheory.PosYGlobal.stb_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:08:11.91536+00:00
 -- url     : https://prove2.me/theorems/f39067b6-66dd-5f9f-9e33-d0908c902aaa

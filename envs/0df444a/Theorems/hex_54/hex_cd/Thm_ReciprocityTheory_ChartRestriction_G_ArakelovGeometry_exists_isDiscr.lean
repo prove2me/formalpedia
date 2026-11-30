@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_cd.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_exists_isDiscr
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:11:34.693959+00:00
 -- url     : https://prove2.me/theorems/54cd38fc-74e6-40a3-a539-56c657886c69

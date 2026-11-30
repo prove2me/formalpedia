@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_81.Thm_GlobalTheory_T_hermitianMove_preserves_frameLattice_levels
 -- name    : GlobalTheory.T.hermitianMove_preserves_frameLattice_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T08:07:28.232774+00:00
 -- url     : https://prove2.me/theorems/e8819124-0b34-413b-9e51-47e5df228536

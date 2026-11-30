@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_df.Thm_Formalism_MainNotions_G_Joints_F5_mahlerCoef_eq_mah
 -- name    : Formalism.MainNotions.G.Joints.F5.mahlerCoef_eq_mah
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T15:45:35.140325+00:00
 -- url     : https://prove2.me/theorems/29df8990-9131-5de0-a58a-aa9c4aab3a9e

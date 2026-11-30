@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_13.Thm_GlobalTheory_CompanionTheory_DegBasisGen_degG_mul
 -- name    : GlobalTheory.CompanionTheory.DegBasisGen.degG_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:54:45.623233+00:00
 -- url     : https://prove2.me/theorems/25133ec6-ac12-522f-9978-db6a4b87755d

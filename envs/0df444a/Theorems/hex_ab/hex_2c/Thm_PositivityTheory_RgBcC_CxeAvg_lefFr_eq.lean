@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_2c.Thm_PositivityTheory_RgBcC_CxeAvg_lefFr_eq
 -- name    : PositivityTheory.RgBcC.CxeAvg.lefFr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:40:35.6771+00:00
 -- url     : https://prove2.me/theorems/ab2c06c8-b62e-5a78-81d5-6b9209fa3392

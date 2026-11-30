@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ea.Thm_Formalism_L2_G_Model_lin_Hd
 -- name    : Formalism.L2.G.Model.lin_Hd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:46:40.904726+00:00
 -- url     : https://prove2.me/theorems/bdea52fb-4480-5022-aec5-7fda96ffc11b

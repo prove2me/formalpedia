@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_24.Thm_GlobalTheory_CompanionTheory_LocVan_Frame_mulVec_sum_smul
 -- name    : GlobalTheory.CompanionTheory.LocVan.Frame.mulVec_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:00:04.196179+00:00
 -- url     : https://prove2.me/theorems/67249ffc-7361-589c-89e6-74b58be1c50d

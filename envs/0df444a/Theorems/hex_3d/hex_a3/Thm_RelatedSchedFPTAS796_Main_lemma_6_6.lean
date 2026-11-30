@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a3.Thm_RelatedSchedFPTAS796_Main_lemma_6_6
 -- name    : RelatedSchedFPTAS796.Main.lemma_6_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T07:12:30.33495+00:00
 -- url     : https://prove2.me/theorems/3da3ab18-636e-4523-b6e1-7728d7f86473

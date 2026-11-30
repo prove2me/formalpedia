@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f7.Thm_TwoMasterRoommates_Capped_correction_4_5
 -- name    : TwoMasterRoommates.Capped.correction_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T09:51:32.660365+00:00
 -- url     : https://prove2.me/theorems/6cf7835d-a06f-46cf-ab5e-747802835358

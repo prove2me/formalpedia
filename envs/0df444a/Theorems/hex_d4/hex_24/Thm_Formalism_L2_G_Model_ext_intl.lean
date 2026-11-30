@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_24.Thm_Formalism_L2_G_Model_ext_intl
 -- name    : Formalism.L2.G.Model.ext_intl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:16:00.265096+00:00
 -- url     : https://prove2.me/theorems/d4245969-591b-5d2a-b31a-beb7b235fad1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_03.Thm_MatSemiBurnside_numerical_bound
 -- name    : MatSemiBurnside.numerical_bound
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:38:20.514487+00:00
 -- url     : https://prove2.me/theorems/ae03615f-4eea-4d71-bc3d-c7f4de9f95a8

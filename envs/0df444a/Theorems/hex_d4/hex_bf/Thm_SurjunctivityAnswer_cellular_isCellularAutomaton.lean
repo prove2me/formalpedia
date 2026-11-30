@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_bf.Thm_SurjunctivityAnswer_cellular_isCellularAutomaton
 -- name    : SurjunctivityAnswer.cellular_isCellularAutomaton
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T02:51:01.238727+00:00
 -- url     : https://prove2.me/theorems/d4bfe7e4-61f0-42ea-b81a-3d633cbdaf10

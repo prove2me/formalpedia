@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ad.Thm_ReciprocityTheory_ChartRestriction_DS_IsSmoothVecU_dS
 -- name    : ReciprocityTheory.ChartRestriction.DS.IsSmoothVecU.dS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:39:47.295028+00:00
 -- url     : https://prove2.me/theorems/46ad81e8-1fc4-4726-88af-dfee85d39cc7

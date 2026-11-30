@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_01.Thm_AvramDividend_Classical_avram_p4_f7_original_natural_terminal_integrable_HJB_mean_upper
 -- name    : AvramDividend.Classical.avram_p4_f7_original_natural_terminal_integrable_HJB_mean_upper
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T09:16:19.805394+00:00
 -- url     : https://prove2.me/theorems/76014ee2-11a4-4861-9388-fe7c167179ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_30.Thm_GlobalTheory_PinNum_numerics_of_pins
 -- name    : GlobalTheory.PinNum.numerics_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:10:53.35497+00:00
 -- url     : https://prove2.me/theorems/e4304822-a0bc-5e04-965a-7d29419e75b6

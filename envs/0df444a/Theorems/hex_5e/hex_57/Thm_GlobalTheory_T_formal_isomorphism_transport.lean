@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_57.Thm_GlobalTheory_T_formal_isomorphism_transport
 -- name    : GlobalTheory.T.formal_isomorphism_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T11:33:11.0508+00:00
 -- url     : https://prove2.me/theorems/5e575251-80db-4078-ac4f-ecf10fd52839

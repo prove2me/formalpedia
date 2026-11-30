@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f8.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CoinvIdealComponent_full_19f27b5eed3e
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CoinvIdealComponent_full_19f27b5eed3e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:00:50.04139+00:00
 -- url     : https://prove2.me/theorems/def824a3-b0f9-55fc-a9d2-67d292e45e98

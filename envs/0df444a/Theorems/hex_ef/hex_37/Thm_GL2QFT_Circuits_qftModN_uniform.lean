@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_37.Thm_GL2QFT_Circuits_qftModN_uniform
 -- name    : GL2QFT.Circuits.qftModN_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:30.322149+00:00
 -- url     : https://prove2.me/theorems/ef37bfd7-4f2e-46b4-b021-cbfb4fdf2f95

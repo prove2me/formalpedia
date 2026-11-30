@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_40.Thm_GlobalTheory_ArcCM_exists_dataX_discr_absNorm
 -- name    : GlobalTheory.ArcCM.exists_dataX_discr_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:11:15.497272+00:00
 -- url     : https://prove2.me/theorems/6d40a70e-1065-5401-801b-575861550f98

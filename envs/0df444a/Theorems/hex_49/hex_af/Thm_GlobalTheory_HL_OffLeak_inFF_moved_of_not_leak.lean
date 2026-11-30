@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_af.Thm_GlobalTheory_HL_OffLeak_inFF_moved_of_not_leak
 -- name    : GlobalTheory.HL.OffLeak.inFF_moved_of_not_leak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T08:10:47.622435+00:00
 -- url     : https://prove2.me/theorems/49af19b9-6a42-42d1-aebf-db62f42dd090

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e1.Thm_GlobalTheory_Ker_ONBasis_zR_unitMap
 -- name    : GlobalTheory.Ker.ONBasis.zR_unitMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:35:59.892938+00:00
 -- url     : https://prove2.me/theorems/34e18774-f66e-41d4-aa6d-c105ed9bda64

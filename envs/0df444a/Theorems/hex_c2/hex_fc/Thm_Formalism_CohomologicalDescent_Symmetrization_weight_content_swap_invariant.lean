@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fc.Thm_Formalism_CohomologicalDescent_Symmetrization_weight_content_swap_invariant
 -- name    : Formalism.CohomologicalDescent.Symmetrization.weight_content_swap_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:32:04.063499+00:00
 -- url     : https://prove2.me/theorems/c2fc02d1-8c0b-5008-a536-93eb1cdb23a3

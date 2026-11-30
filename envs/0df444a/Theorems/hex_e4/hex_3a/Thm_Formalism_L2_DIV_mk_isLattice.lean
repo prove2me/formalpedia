@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3a.Thm_Formalism_L2_DIV_mk_isLattice
 -- name    : Formalism.L2.DIV.mk_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:42:55.335407+00:00
 -- url     : https://prove2.me/theorems/e43a8e06-260d-5769-a6a7-d96c7e7981e6

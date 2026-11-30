@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_05.Thm_SmallGainISS_OmegaPath_perron_step
 -- name    : SmallGainISS.OmegaPath.perron_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:15:45.176966+00:00
 -- url     : https://prove2.me/theorems/45052f5d-2a4a-4e58-aae5-845d1314474f

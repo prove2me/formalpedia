@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e7.Thm_Formalism_L2_SG_Pf_NcS_LocSBPf_kv_compact_open
 -- name    : Formalism.L2.SG.Pf.NcS.LocSBPf.kv_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:42:40.355882+00:00
 -- url     : https://prove2.me/theorems/69e70448-9565-5e9c-9393-1b3d64c040bc

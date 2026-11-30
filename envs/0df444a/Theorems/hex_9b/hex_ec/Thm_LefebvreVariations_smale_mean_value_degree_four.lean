@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ec.Thm_LefebvreVariations_smale_mean_value_degree_four
 -- name    : LefebvreVariations.smale_mean_value_degree_four
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:12:46.479394+00:00
 -- url     : https://prove2.me/theorems/9bec0e10-e94f-50d1-a73d-3b96393465d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b4.Thm_GlobalTheory_PlaceVec_half_infPart
 -- name    : GlobalTheory.PlaceVec.half_infPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:09:49.647164+00:00
 -- url     : https://prove2.me/theorems/c7b44191-4c5c-5f4f-a980-17bb05bfe828

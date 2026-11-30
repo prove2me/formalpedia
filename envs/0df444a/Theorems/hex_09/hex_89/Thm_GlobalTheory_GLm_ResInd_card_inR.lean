@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_89.Thm_GlobalTheory_GLm_ResInd_card_inR
 -- name    : GlobalTheory.GLm.ResInd.card_inR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T22:20:53.288343+00:00
 -- url     : https://prove2.me/theorems/09898e9d-86a9-5196-ada3-f79a443c4375

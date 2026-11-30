@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_58.Thm_GlobalTheory_bessel_ev_projector_value
 -- name    : GlobalTheory.bessel_ev_projector_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:31:43.266539+00:00
 -- url     : https://prove2.me/theorems/1258ca74-d8f9-5778-8cb7-bd9d6d2652e4

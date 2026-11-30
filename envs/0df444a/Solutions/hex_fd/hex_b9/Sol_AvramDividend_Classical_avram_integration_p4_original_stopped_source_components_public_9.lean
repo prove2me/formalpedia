@@ -1,10 +1,8 @@
 -- Prove2me | solution 9 for AvramDividend.Classical.avram_integration_p4_original_stopped_source_components_public
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T09:16:51.693132+00:00
 -- url     : https://prove2.me/submissions/f4ae9d3a-4ade-47fa-ad9a-e2752f4f933c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy

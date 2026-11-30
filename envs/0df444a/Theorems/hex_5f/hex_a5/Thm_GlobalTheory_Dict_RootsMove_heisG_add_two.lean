@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a5.Thm_GlobalTheory_Dict_RootsMove_heisG_add_two
 -- name    : GlobalTheory.Dict.RootsMove.heisG_add_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:14:14.44846+00:00
 -- url     : https://prove2.me/theorems/5fa50a91-72a3-5879-8f6a-e59614577cc7

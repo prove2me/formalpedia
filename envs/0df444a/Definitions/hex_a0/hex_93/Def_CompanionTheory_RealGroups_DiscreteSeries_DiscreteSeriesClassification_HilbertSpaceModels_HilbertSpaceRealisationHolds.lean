@@ -1,0 +1,37 @@
+-- Prove2me | Definitions.hex_a0.hex_93.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_HilbertSpaceRealisationHolds
+-- name    : CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_HilbertSpaceRealisationHolds
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-11-30T16:47:04.937155+00:00
+-- url     : https://prove2.me/theorems/a093429c-482b-5c86-bfac-70337b7265a4
+-- title:
+--   Hilbert Space Realisation Holds
+-- statement:
+--   Definitions and structural lemmas for Hilbert Space Realisation Holds, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/RealGroups/DiscreteSeries/DiscreteSeriesClassification/HilbertSpaceModels/HilbertSpaceRealisationHolds.lean
+
+import Definitions.hex_51.hex_97.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_WeightSpaceLeHilbert
+import Definitions.hex_e1.hex_10.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_HilbertStableHolds
+import Definitions.hex_65.hex_58.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_HilbertSignatureHolds
+import Definitions.hex_0b.hex_cf.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_HilbertSquareIntegrableOfSignature
+import Definitions.hex_6e.hex_e9.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_HilbertConeOfStableMollifier
+import Definitions.hex_80.hex_10.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_HilbertLowestWeightOfInputs
+import Mathlib
+import Definitions.hex_2e.hex_c5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MollifierApproximationHilbertStatement
+import Definitions.hex_bb.hex_4b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeightVectorsSpanDenseStatement
+import Definitions.hex_2a.hex_b5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IrreducibleOfDiscreteSeriesDatumStatement
+import Definitions.hex_46.hex_08.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CharacterFormulaOfDiscreteSeriesDatumStatement
+import Definitions.hex_1c.hex_b9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VoganMinimalTypeStatementStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace CompanionTheory.RgDs.Hilb
+end CompanionTheory.RgDs.Hilb
+
+

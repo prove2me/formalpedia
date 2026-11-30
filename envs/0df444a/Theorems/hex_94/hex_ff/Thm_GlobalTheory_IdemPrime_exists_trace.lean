@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ff.Thm_GlobalTheory_IdemPrime_exists_trace
 -- name    : GlobalTheory.IdemPrime.exists_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:06:17.325022+00:00
 -- url     : https://prove2.me/theorems/94ffb783-ce57-5541-8d1e-e76deb5c0345

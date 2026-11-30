@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d4.Thm_Formalism_MainNotions_UnusedSlot80_BCF_isFrac_OL
 -- name    : Formalism.MainNotions.UnusedSlot80.BCF.isFrac_OL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:54:50.416003+00:00
 -- url     : https://prove2.me/theorems/4bd4a5da-194e-5b66-97a4-21a012564cd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f3.Thm_IQPForrelation832_SingleQuery_claim_1
 -- name    : IQPForrelation832.SingleQuery.claim_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T03:07:49.054644+00:00
 -- url     : https://prove2.me/theorems/3bf3a3a6-f8be-4bc9-b022-64c08229a3f4

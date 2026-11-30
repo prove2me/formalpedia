@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_dd.Thm_GlobalTheory_CompanionTheory_LocFlagPf_exists_left
 -- name    : GlobalTheory.CompanionTheory.LocFlagPf.exists_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:03:12.408133+00:00
 -- url     : https://prove2.me/theorems/d0ddcf07-6727-50ca-93d5-f7f9c23e1337

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_6b.Thm_GlobalTheory_IdemModTwo_SplitAt_decomp
 -- name    : GlobalTheory.IdemModTwo.SplitAt.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:59:15.284344+00:00
 -- url     : https://prove2.me/theorems/986b5acd-d668-5040-8fd2-ae0db1500cc5

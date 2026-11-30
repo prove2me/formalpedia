@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e0.Thm_Formalism_MainNotions_N_Pv_LocalLengthBound_lemK_D
 -- name    : Formalism.MainNotions.N.Pv.LocalLengthBound.lemK_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:42:21.072852+00:00
 -- url     : https://prove2.me/theorems/efe06107-5bc1-5f8b-9bf1-ba54671d739a

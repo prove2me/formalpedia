@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_43.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RatioFieldDeg_proof_354d08296a86
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_RatioFieldDeg_proof_354d08296a86
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:22:34.301442+00:00
 -- url     : https://prove2.me/theorems/da43d0f8-4383-5dfe-a7d3-510311e9a91d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ec.Thm_Formalism_L2_SG_Pf_G3_coef_mem
 -- name    : Formalism.L2.SG.Pf.G3.coef_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T11:55:03.277831+00:00
 -- url     : https://prove2.me/theorems/2becc529-c6fd-5c5f-b8ba-f7e2af79fec2

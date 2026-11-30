@@ -30432,7 +30432,7 @@
 {"parent": "CompositeSAA.stability_of_weak_convergence", "child": "CompositeSAA_perturbedObjective", "via": ["statement"]}
 {"parent": "CompositeSAA.stability_of_weak_convergence", "child": "CompositeSAA_riskFunctional", "via": ["statement"]}
 {"parent": "CompositeSAA.stability_of_weak_convergence", "child": "CompositeSAA_solutionSet", "via": ["statement"]}
-{"parent": "CompositeSAA.subadditive_modulus_continuous_sublinear", "child": "CompositeSAA_IsModulus", "via": ["statement"]}
+{"parent": "CompositeSAA.subadditive_modulus_continuous_sublinear", "child": "CompositeSAA_IsModulus", "via": ["solution", "statement"]}
 {"parent": "CompositeSAA_StandingAssumptions", "child": "CompositeSAA_CompositeModel", "via": ["statement"]}
 {"parent": "CompositeSAA_StandingAssumptions", "child": "CompositeSAA_riskFunctional", "via": ["statement"]}
 {"parent": "CompositeSAA_StandingAssumptions", "child": "CompositeSAA_solutionSet", "via": ["statement"]}
@@ -43896,7 +43896,7 @@
 {"parent": "CountingLLL_ReciprocalTransition", "child": "CountingLLL_ReciprocalEncodedLaw", "via": ["statement"]}
 {"parent": "CountingLLL_ReciprocalWalkEpoch", "child": "CountingLLL_ContractedWalk", "via": ["statement"]}
 {"parent": "CountingLLL_ReciprocalWalkEpoch", "child": "CountingLLL_ReciprocalAllSuppressed", "via": ["statement"]}
-{"parent": "CountingLinExt33.Main.lemma_4", "child": "CountingLinExt33_Main_Orders", "via": ["statement"]}
+{"parent": "CountingLinExt33.Main.lemma_4", "child": "CountingLinExt33_Main_Orders", "via": ["solution", "statement"]}
 {"parent": "CountingLinExt33.Main.lemma_5", "child": "CountingLinExt33_Main_Orders", "via": ["statement"]}
 {"parent": "CountingLinExt33_Main_Orders", "child": "FCP_LinearExtensions", "via": ["statement"]}
 {"parent": "CountingMatroid.Analysis.AbortTapeBound.abort_tape_mass_bound", "child": "CountingMatroid.Analysis.FiniteTapeLowerTail.finite_tape_lower_tail_bound", "via": ["solution"]}
@@ -83211,7 +83211,7 @@
 {"parent": "CubicTurning_unit_disk", "child": "CubicTurning_finite_balanced", "via": ["statement"]}
 {"parent": "CubicTurning_unit_disk", "child": "DerivativeChainPrivate_foundations", "via": ["statement"]}
 {"parent": "CumulativeBlockCode.capacity_and_fidelity", "child": "CumulativeCrossingBlocks", "via": ["solution", "statement"]}
-{"parent": "CurbEmissions.ExactStandard.arbitrator_standard", "child": "CurbEmissions_ExactStandard_Model", "via": ["statement"]}
+{"parent": "CurbEmissions.ExactStandard.arbitrator_standard", "child": "CurbEmissions_ExactStandard_Model", "via": ["solution", "statement"]}
 {"parent": "CurbEmissions.ExactStandard.increment", "child": "CurbEmissions_ExactStandard_Model", "via": ["statement"]}
 {"parent": "CurbEmissions.ExactStandard.lemma_1", "child": "CurbEmissions_ExactStandard_Model", "via": ["statement"]}
 {"parent": "CurbEmissions.ExactStandard.lemma_A1_1", "child": "CurbEmissions_ExactStandard_Model", "via": ["statement"]}

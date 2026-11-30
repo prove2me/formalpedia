@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_38.Thm_GlobalTheory_KappaDual_kappa_dual
 -- name    : GlobalTheory.KappaDual.kappa_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T12:57:24.331112+00:00
 -- url     : https://prove2.me/theorems/43387f02-a768-562a-8171-a53cd3528731

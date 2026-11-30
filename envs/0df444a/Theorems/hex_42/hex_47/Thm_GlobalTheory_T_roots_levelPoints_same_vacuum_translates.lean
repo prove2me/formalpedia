@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_47.Thm_GlobalTheory_T_roots_levelPoints_same_vacuum_translates
 -- name    : GlobalTheory.T.roots_levelPoints_same_vacuum_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:33:07.757505+00:00
 -- url     : https://prove2.me/theorems/4247890e-8b38-4a6f-91c0-78d159ef76bc

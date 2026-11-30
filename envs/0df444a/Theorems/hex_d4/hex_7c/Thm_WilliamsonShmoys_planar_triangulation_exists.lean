@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7c.Thm_WilliamsonShmoys_planar_triangulation_exists
 -- name    : WilliamsonShmoys.planar_triangulation_exists
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-27T04:03:10.424809+00:00
 -- url     : https://prove2.me/theorems/d47c52e0-25bc-4a91-9927-796873755464

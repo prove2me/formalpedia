@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_78.Thm_GlobalTheory_HL_TraceRep_class_from_trace
 -- name    : GlobalTheory.HL.TraceRep.class_from_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:52:24.92473+00:00
 -- url     : https://prove2.me/theorems/5c787ba8-9f10-55da-8782-ea198bf653af

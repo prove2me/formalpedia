@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ed.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_path_shape_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.path_shape_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:31:22.521301+00:00
 -- url     : https://prove2.me/theorems/b7ed2358-a334-5b5c-b315-c3d9bb09dd0d

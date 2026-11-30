@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_17.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_br_card_tau
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.br_card_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:46:58.361632+00:00
 -- url     : https://prove2.me/theorems/1a176b29-c90b-5175-bf93-ce69b7d41947

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6b.Thm_ReciprocityTheory_ChartRestriction_L1_tor_lift
 -- name    : ReciprocityTheory.ChartRestriction.L1.tor_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:08:46.078112+00:00
 -- url     : https://prove2.me/theorems/b26badec-b696-5fb3-86fe-383cd23e4011

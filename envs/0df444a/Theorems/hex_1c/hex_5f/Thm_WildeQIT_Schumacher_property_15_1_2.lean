@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5f.Thm_WildeQIT_Schumacher_property_15_1_2
 -- name    : WildeQIT.Schumacher.property_15_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T18:37:03.884149+00:00
 -- url     : https://prove2.me/theorems/1c5f4d0d-158d-4583-ad28-d6b63b9fd0a0

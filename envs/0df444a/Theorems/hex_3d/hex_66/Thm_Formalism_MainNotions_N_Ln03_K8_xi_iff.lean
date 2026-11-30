@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_66.Thm_Formalism_MainNotions_N_Ln03_K8_xi_iff
 -- name    : Formalism.MainNotions.N.Ln03.K8.xi_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:48:29.525556+00:00
 -- url     : https://prove2.me/theorems/3d664435-09f0-5e64-af1d-b52a61c7c9ba

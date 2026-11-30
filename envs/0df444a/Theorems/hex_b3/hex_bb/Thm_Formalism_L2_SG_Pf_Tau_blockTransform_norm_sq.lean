@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_bb.Thm_Formalism_L2_SG_Pf_Tau_blockTransform_norm_sq
 -- name    : Formalism.L2.SG.Pf.Tau.blockTransform_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:34:04.572293+00:00
 -- url     : https://prove2.me/theorems/b3bb5893-2fb9-563c-9f63-623363c08b20

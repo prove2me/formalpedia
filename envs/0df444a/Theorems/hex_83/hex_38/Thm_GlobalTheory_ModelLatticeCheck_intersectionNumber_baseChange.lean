@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_38.Thm_GlobalTheory_ModelLatticeCheck_intersectionNumber_baseChange
 -- name    : GlobalTheory.ModelLatticeCheck.intersectionNumber_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:55:17.65113+00:00
 -- url     : https://prove2.me/theorems/83382023-c5b4-5efd-8b6f-02184947a2e0

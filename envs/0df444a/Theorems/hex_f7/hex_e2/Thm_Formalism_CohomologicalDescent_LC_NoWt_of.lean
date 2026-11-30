@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e2.Thm_Formalism_CohomologicalDescent_LC_NoWt_of
 -- name    : Formalism.CohomologicalDescent.LC.NoWt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:28:48.506667+00:00
 -- url     : https://prove2.me/theorems/f7e2ee18-89c7-5849-ba2e-8bcde645707f

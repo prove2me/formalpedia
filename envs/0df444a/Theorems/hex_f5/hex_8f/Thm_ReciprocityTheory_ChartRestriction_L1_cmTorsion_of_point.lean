@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8f.Thm_ReciprocityTheory_ChartRestriction_L1_cmTorsion_of_point
 -- name    : ReciprocityTheory.ChartRestriction.L1.cmTorsion_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:08:36.547558+00:00
 -- url     : https://prove2.me/theorems/f58f2f89-372a-513f-95cc-eecb4a2e1fe4

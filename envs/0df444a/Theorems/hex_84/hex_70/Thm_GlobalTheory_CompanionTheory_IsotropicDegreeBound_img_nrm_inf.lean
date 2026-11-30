@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_70.Thm_GlobalTheory_CompanionTheory_IsotropicDegreeBound_img_nrm_inf
 -- name    : GlobalTheory.CompanionTheory.IsotropicDegreeBound.img_nrm_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:00:46.926392+00:00
 -- url     : https://prove2.me/theorems/84708a7b-2d95-59d0-8905-5656f3f1f108

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9a.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagIntegralVandermondeMul_full_531c027ba1bb
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagIntegralVandermondeMul_full_531c027ba1bb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:10:12.0184+00:00
 -- url     : https://prove2.me/theorems/5f9a5368-5695-4145-b028-5504d51c7806

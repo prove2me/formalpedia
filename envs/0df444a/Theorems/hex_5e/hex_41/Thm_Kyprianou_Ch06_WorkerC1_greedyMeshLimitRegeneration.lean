@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_41.Thm_Kyprianou_Ch06_WorkerC1_greedyMeshLimitRegeneration
 -- name    : Kyprianou.Ch06.WorkerC1.greedyMeshLimitRegeneration
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T23:16:28.054342+00:00
 -- url     : https://prove2.me/theorems/5e41fa37-426e-5439-9d9e-aa6c136f4d82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4e.Thm_Formalism_FourierDecayAlt_P5_HerC_opL_eq_zero_of_eventually
 -- name    : Formalism.FourierDecayAlt.P5.HerC.opL_eq_zero_of_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:05:29.541499+00:00
 -- url     : https://prove2.me/theorems/fd4e3b17-c832-5607-8ec9-2ec5c704b85f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3a.Thm_GlobalTheory_T_symplecticForm_unitaryPairAction
 -- name    : GlobalTheory.T.symplecticForm_unitaryPairAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:59:53.116836+00:00
 -- url     : https://prove2.me/theorems/e03a82d3-5dcc-56b8-bfd3-855644af2e56

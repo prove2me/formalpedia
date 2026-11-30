@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2e.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_itD_le
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.itD_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T12:41:54.229003+00:00
 -- url     : https://prove2.me/theorems/f32e3402-9aa7-5340-b0ef-dd5c97ff6eb3

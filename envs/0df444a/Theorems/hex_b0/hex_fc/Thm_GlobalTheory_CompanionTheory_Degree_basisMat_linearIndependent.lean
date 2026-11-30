@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_fc.Thm_GlobalTheory_CompanionTheory_Degree_basisMat_linearIndependent
 -- name    : GlobalTheory.CompanionTheory.Degree.basisMat_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:44:31.687176+00:00
 -- url     : https://prove2.me/theorems/b0fc31a1-f180-469d-8b46-b218d9de5018

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_47.Thm_GlobalTheory_BesselMove_bessel_transport
 -- name    : GlobalTheory.BesselMove.bessel_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:20:46.446+00:00
 -- url     : https://prove2.me/theorems/204786ea-550c-5e91-a104-e563fed4a19d

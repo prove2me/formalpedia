@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e3.Thm_LipStableCA_lemma_2_8_part_1
 -- name    : LipStableCA.lemma_2_8_part_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T20:48:01.512205+00:00
 -- url     : https://prove2.me/theorems/fee34137-74f6-44bd-b3c4-b934cca1d746

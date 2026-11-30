@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_72.Thm_MajorityDepthThree_Exact_unit_clause_cost
 -- name    : MajorityDepthThree.Exact.unit_clause_cost
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:23:18.414331+00:00
 -- url     : https://prove2.me/theorems/a37264a7-fc7e-4a51-bb11-1ba985034a1f

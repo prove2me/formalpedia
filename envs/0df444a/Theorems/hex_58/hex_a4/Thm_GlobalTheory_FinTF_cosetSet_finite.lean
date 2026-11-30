@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a4.Thm_GlobalTheory_FinTF_cosetSet_finite
 -- name    : GlobalTheory.FinTF.cosetSet_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:35:53.996291+00:00
 -- url     : https://prove2.me/theorems/58a4ca9d-7ac2-5c86-a3ab-9704c72de072

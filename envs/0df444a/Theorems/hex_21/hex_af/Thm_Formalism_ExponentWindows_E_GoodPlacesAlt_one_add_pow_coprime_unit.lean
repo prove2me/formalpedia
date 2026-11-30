@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_af.Thm_Formalism_ExponentWindows_E_GoodPlacesAlt_one_add_pow_coprime_unit
 -- name    : Formalism.ExponentWindows.E.GoodPlacesAlt.one_add_pow_coprime_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:32:29.468266+00:00
 -- url     : https://prove2.me/theorems/21afb3f0-49a5-54de-98d6-3421ef1b933a

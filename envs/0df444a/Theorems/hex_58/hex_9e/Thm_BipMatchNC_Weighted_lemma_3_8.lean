@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9e.Thm_BipMatchNC_Weighted_lemma_3_8
 -- name    : BipMatchNC.Weighted.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:12:31.729506+00:00
 -- url     : https://prove2.me/theorems/589e35ab-d616-436b-85b7-82522fd58cfb

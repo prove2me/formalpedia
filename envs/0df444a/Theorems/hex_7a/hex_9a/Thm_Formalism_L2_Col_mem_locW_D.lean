@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9a.Thm_Formalism_L2_Col_mem_locW_D
 -- name    : Formalism.L2.Col.mem_locW_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:29:55.590133+00:00
 -- url     : https://prove2.me/theorems/7a9a5fd3-1d59-5064-9cbd-ae1a74c423bf

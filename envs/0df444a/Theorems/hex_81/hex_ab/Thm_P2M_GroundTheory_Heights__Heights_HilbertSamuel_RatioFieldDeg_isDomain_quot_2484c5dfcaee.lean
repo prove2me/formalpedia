@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ab.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RatioFieldDeg_isDomain_quot_2484c5dfcaee
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_RatioFieldDeg_isDomain_quot_2484c5dfcaee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:24:20.121698+00:00
 -- url     : https://prove2.me/theorems/81abd56b-7d68-5b28-9ae7-02b62d6ddd33

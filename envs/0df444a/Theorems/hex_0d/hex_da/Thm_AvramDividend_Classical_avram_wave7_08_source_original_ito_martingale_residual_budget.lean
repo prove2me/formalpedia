@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_da.Thm_AvramDividend_Classical_avram_wave7_08_source_original_ito_martingale_residual_budget
 -- name    : AvramDividend.Classical.avram_wave7_08_source_original_ito_martingale_residual_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-02T16:21:04.232068+00:00
 -- url     : https://prove2.me/theorems/0dda1be7-9d8b-41e0-ae51-55fab5c38e22

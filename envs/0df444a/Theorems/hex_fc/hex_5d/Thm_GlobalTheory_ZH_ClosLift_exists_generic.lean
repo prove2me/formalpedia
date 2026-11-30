@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5d.Thm_GlobalTheory_ZH_ClosLift_exists_generic
 -- name    : GlobalTheory.ZH.ClosLift.exists_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:25:42.035407+00:00
 -- url     : https://prove2.me/theorems/fc5da8c5-be70-569e-8838-18a1de3100a6

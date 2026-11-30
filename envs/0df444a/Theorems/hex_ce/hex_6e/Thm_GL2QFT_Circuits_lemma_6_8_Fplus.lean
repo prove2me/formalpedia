@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6e.Thm_GL2QFT_Circuits_lemma_6_8_Fplus
 -- name    : GL2QFT.Circuits.lemma_6_8_Fplus
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:36.654802+00:00
 -- url     : https://prove2.me/theorems/ce6eec6f-78ab-40a6-9dcf-52ac1f34c644

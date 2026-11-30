@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_65.Thm_PositivityTheory_jumpWindows_ConjugationOnUnits_rapidFam_span
 -- name    : PositivityTheory.jumpWindows.ConjugationOnUnits.rapidFam_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T05:26:18.614637+00:00
 -- url     : https://prove2.me/theorems/7065bf5e-6691-504c-84b7-816420226949

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_72.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_key_bwd
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.key_bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:34:13.009133+00:00
 -- url     : https://prove2.me/theorems/7672f1fc-9b10-561b-92d2-043719dca5b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ae.Thm_GlobalTheory_SmMapAct_dsig_lin
 -- name    : GlobalTheory.SmMapAct.dsig_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:01:27.999611+00:00
 -- url     : https://prove2.me/theorems/5fae57b5-c945-5a08-a9aa-7125835556c3

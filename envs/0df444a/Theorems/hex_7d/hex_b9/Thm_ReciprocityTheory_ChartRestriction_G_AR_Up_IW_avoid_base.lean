@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b9.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_IW_avoid_base
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.IW.avoid_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:09:20.826265+00:00
 -- url     : https://prove2.me/theorems/7db91c63-b92b-4d01-8b79-a5f32ce141ea

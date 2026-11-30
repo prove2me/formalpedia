@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_08.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_upper_lower_diagonal_product
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.upper_lower_diagonal_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:48:35.807743+00:00
 -- url     : https://prove2.me/theorems/7708ac38-1e91-5913-8a80-6791d654545c

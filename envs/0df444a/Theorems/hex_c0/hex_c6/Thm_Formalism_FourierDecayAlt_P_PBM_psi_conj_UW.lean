@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c6.Thm_Formalism_FourierDecayAlt_P_PBM_psi_conj_UW
 -- name    : Formalism.FourierDecayAlt.P.PBM.psi_conj_UW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T09:10:58.821031+00:00
 -- url     : https://prove2.me/theorems/c0c67d73-c952-4aa9-96ed-0e02b9c23e05

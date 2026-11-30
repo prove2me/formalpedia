@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_32.Thm_FixedMachinePrec_reverse_frame_family
 -- name    : FixedMachinePrec.reverse_frame_family
--- status  : Open
+-- status  : Proved
 -- author  : @kj
 -- created : 2026-11-27T11:19:57.180541+00:00
 -- url     : https://prove2.me/theorems/5632f3f3-4f65-4caf-9137-46c78e646301

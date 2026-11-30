@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8d.Thm_CountingLinExt33_lemma_6_decomposition
 -- name    : CountingLinExt33.lemma_6_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:23:00.83636+00:00
 -- url     : https://prove2.me/theorems/5d8d8bb3-bcbd-45bf-af52-3ae461429022

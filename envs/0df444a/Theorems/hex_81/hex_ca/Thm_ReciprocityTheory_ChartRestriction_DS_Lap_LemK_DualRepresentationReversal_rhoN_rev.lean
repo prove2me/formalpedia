@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ca.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_DualRepresentationReversal_rhoN_rev
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.DualRepresentationReversal.rhoN_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T05:36:23.493833+00:00
 -- url     : https://prove2.me/theorems/81ca5b66-6ed8-5ef6-94ef-1253d16b7848

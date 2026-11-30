@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_61.Thm_GlobalTheory_SW_Supp_epsW_mul
 -- name    : GlobalTheory.SW.Supp.epsW_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:13:57.67116+00:00
 -- url     : https://prove2.me/theorems/7c6153c5-82ad-507d-8514-3b0274696c77

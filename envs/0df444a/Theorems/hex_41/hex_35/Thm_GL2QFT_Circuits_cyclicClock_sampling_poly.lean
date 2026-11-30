@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_35.Thm_GL2QFT_Circuits_cyclicClock_sampling_poly
 -- name    : GL2QFT.Circuits.cyclicClock_sampling_poly
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T06:21:44.654214+00:00
 -- url     : https://prove2.me/theorems/4135e343-0db8-5b6f-bf40-72bdc9aa01b9

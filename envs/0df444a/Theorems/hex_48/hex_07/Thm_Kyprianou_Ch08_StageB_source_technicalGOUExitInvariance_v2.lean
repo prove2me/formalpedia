@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_07.Thm_Kyprianou_Ch08_StageB_source_technicalGOUExitInvariance_v2
 -- name    : Kyprianou.Ch08.StageB.source_technicalGOUExitInvariance_v2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-18T11:24:38.291061+00:00
 -- url     : https://prove2.me/theorems/4807f126-4ea8-493c-b35e-431443483aef

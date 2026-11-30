@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_91.Thm_PI_IwaMeasEx_Wau_exists_den_lattice
 -- name    : PI.IwaMeasEx.Wau.exists_den_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:44:11.336127+00:00
 -- url     : https://prove2.me/theorems/c291e424-43fb-53b8-8edc-e41efc72f7eb

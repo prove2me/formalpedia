@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_91.Thm_AbelianCayleySC_Subexp_trace_bound
 -- name    : AbelianCayleySC.Subexp.trace_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:43:01.881033+00:00
 -- url     : https://prove2.me/theorems/8091a840-9095-400e-8a74-c006ee183881

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_53.Thm_GroundTheory_Arith_SchemeCoh_biproduct_app_eq_sum
 -- name    : GroundTheory.Arith.SchemeCoh.biproduct_app_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:25:17.712258+00:00
 -- url     : https://prove2.me/theorems/77532c05-4ae9-5bd3-85df-f2938668fd38

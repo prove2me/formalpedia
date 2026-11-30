@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_57.Thm_Formalism_CohomologicalDescent_LR_rowDiv_one
 -- name    : Formalism.CohomologicalDescent.LR.rowDiv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:31:55.945434+00:00
 -- url     : https://prove2.me/theorems/b1577fc3-a088-579c-b518-06f86f3b6948

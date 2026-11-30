@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_27.Thm_Formalism_CohomologicalDescent_Symmetrization_mixedCasimir_apply
 -- name    : Formalism.CohomologicalDescent.Symmetrization.mixedCasimir_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:37:19.356203+00:00
 -- url     : https://prove2.me/theorems/b2272c00-9891-443a-970d-4a63ef92faea

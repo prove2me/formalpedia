@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6d.Thm_GlobalTheory_T_exists_intertwiner_of_same_harishChandraParam_unitary
 -- name    : GlobalTheory.T.exists_intertwiner_of_same_harishChandraParam_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:29:58.350514+00:00
 -- url     : https://prove2.me/theorems/a96d8a6c-07c1-56e0-8b7f-736ff70c934e

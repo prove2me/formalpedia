@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d9.Thm_GlobalTheory_LKRes_TOHT_gl_one
 -- name    : GlobalTheory.LKRes.TOHT_gl_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:25:25.258733+00:00
 -- url     : https://prove2.me/theorems/74d9ef21-5d2d-51b9-ab41-8006c47b7fe1

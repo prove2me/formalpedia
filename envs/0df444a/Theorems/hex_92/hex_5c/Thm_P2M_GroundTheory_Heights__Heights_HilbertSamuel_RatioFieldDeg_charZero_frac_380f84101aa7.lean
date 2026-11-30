@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5c.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_RatioFieldDeg_charZero_frac_380f84101aa7
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_RatioFieldDeg_charZero_frac_380f84101aa7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:24:16.716308+00:00
 -- url     : https://prove2.me/theorems/925cdbd8-087f-5229-98f1-2cd2f030cb1a

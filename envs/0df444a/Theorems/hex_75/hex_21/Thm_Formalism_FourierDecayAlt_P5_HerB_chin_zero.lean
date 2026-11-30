@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_21.Thm_Formalism_FourierDecayAlt_P5_HerB_chin_zero
 -- name    : Formalism.FourierDecayAlt.P5.HerB.chin_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:03:56.866971+00:00
 -- url     : https://prove2.me/theorems/752178b7-31f3-5ec2-93a9-56933fa746a9

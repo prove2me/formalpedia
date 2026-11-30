@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_0a.Thm_CountingLinExt33_state_count
 -- name    : CountingLinExt33.state_count
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:25:53.809297+00:00
 -- url     : https://prove2.me/theorems/c50a3f1f-a39a-4c24-a2c8-3b9942e2d736

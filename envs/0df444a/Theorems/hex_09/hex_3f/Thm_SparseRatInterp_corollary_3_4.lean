@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3f.Thm_SparseRatInterp_corollary_3_4
 -- name    : SparseRatInterp.corollary_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-28T02:09:55.777481+00:00
 -- url     : https://prove2.me/theorems/093fa93e-b1de-45b8-b298-8c6b1495c904

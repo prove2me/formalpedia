@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_18.Thm_CountingLinExt33_lemma_3
 -- name    : CountingLinExt33.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:16:26.160986+00:00
 -- url     : https://prove2.me/theorems/1518bf40-dbe2-4099-977f-637e35c79ac3

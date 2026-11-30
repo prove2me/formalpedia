@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_05.Thm_GlobalTheory_FrameSection_exists_continuous_frame_section
 -- name    : GlobalTheory.FrameSection.exists_continuous_frame_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:06:15.728845+00:00
 -- url     : https://prove2.me/theorems/91058ec4-86a2-54bb-ad20-2fcb4553c314

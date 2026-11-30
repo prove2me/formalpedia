@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c7.Thm_Formalism_L2_SG_Pf_NcS_SplitPf_splitOm_of_intWitt
 -- name    : Formalism.L2.SG.Pf.NcS.SplitPf.splitOm_of_intWitt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:44:04.194779+00:00
 -- url     : https://prove2.me/theorems/41c7ed2e-1afe-54b5-991f-0bf5a17a5b7f

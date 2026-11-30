@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_54.Thm_PI_UnitaryGroupMassFormula_HwConjInf_cay_skewL_mem
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.cay_skewL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:02:56.959284+00:00
 -- url     : https://prove2.me/theorems/1c540219-e5d4-43ab-9ca0-d46d828efd41

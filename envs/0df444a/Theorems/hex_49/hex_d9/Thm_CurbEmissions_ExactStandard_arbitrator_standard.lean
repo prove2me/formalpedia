@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d9.Thm_CurbEmissions_ExactStandard_arbitrator_standard
 -- name    : CurbEmissions.ExactStandard.arbitrator_standard
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:18:21.974003+00:00
 -- url     : https://prove2.me/theorems/49d901d8-bca0-4789-9d37-1dd669fbdab3

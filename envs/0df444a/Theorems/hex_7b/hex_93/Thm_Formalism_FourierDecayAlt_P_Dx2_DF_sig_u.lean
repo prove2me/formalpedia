@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_93.Thm_Formalism_FourierDecayAlt_P_Dx2_DF_sig_u
 -- name    : Formalism.FourierDecayAlt.P.Dx2.DF.sig_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T08:23:26.334521+00:00
 -- url     : https://prove2.me/theorems/7b93b8f0-fcd6-47c9-9afe-17e22d1fc0fb

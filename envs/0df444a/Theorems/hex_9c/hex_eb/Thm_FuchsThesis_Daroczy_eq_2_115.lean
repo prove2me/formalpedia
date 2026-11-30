@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_eb.Thm_FuchsThesis_Daroczy_eq_2_115
 -- name    : FuchsThesis.Daroczy.eq_2_115
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T15:22:20.081153+00:00
 -- url     : https://prove2.me/theorems/9ceb3625-ccc3-4bc5-a023-5e3fa2047cea

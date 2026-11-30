@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2c.Thm_GlobalTheory_CompanionTheory_LocVan_Frame_coord_zero
 -- name    : GlobalTheory.CompanionTheory.LocVan.Frame.coord_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:02:50.193301+00:00
 -- url     : https://prove2.me/theorems/b52c3d37-0965-58bb-aeb4-9b3a898bbbb6

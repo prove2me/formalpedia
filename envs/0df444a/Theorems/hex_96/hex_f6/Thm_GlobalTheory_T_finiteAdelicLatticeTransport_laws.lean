@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f6.Thm_GlobalTheory_T_finiteAdelicLatticeTransport_laws
 -- name    : GlobalTheory.T.finiteAdelicLatticeTransport_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:49:35.802023+00:00
 -- url     : https://prove2.me/theorems/96f61f6e-21d3-5930-8112-c1717d028d86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_18.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartLatQCech_locPart_liftOfLE_0696e274e3f4
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartLatQCech_locPart_liftOfLE_0696e274e3f4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:32:22.534364+00:00
 -- url     : https://prove2.me/theorems/f118a26c-5c6b-5a40-b26b-056ee1eaf0e9

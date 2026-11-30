@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_00.Thm_GlobalTheory_CompanionTheory_TorusCh_lam_sum
 -- name    : GlobalTheory.CompanionTheory.TorusCh.lam_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:20:12.688132+00:00
 -- url     : https://prove2.me/theorems/17000830-f716-5d93-b466-9874c9db1006

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_95.Thm_GlobalTheory_UnfoldNormal_unfold_zero_mean
 -- name    : GlobalTheory.UnfoldNormal.unfold_zero_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:33:50.294625+00:00
 -- url     : https://prove2.me/theorems/cc957900-d924-5b93-8116-7ef50cdde727

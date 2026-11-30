@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3e.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchSchurHomogeneous_full_d2b01cbe5f9c
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchSchurHomogeneous_full_d2b01cbe5f9c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:12:50.694196+00:00
 -- url     : https://prove2.me/theorems/ff3ec807-96dc-4441-ac17-25d156ba6638

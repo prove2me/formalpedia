@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_6c.Thm_SparseRatInterp_lemma_4_8_system
 -- name    : SparseRatInterp.lemma_4_8_system
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T02:36:36.408309+00:00
 -- url     : https://prove2.me/theorems/f46ccfbe-5d7b-5616-8b3a-4fa9b6303b75

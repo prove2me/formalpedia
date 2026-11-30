@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ad.Thm_Formalism_IndefR_Mult_isAutFunSm_smul
 -- name    : Formalism.IndefR.Mult.isAutFunSm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T15:49:21.932427+00:00
 -- url     : https://prove2.me/theorems/f1adac38-14c7-5023-93eb-2057623cc082

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c4.Thm_Formalism_MainNotions_N_Ln03_Pf_pfMapFl_dcrisL
 -- name    : Formalism.MainNotions.N.Ln03.Pf.pfMapFl_dcrisL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:31:28.557024+00:00
 -- url     : https://prove2.me/theorems/9bc44d2a-432f-5eb1-b2c2-770d830fd93a

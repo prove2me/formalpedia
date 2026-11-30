@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fb.Thm_ReciprocityTheory_ChartRestriction_L1_good_int
 -- name    : ReciprocityTheory.ChartRestriction.L1.good_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:28:16.489416+00:00
 -- url     : https://prove2.me/theorems/41fbfaac-8e14-5822-9ee9-1689c80a4e84

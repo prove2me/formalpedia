@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_49.Thm_Formalism_IndefR_NX_conv_twist
 -- name    : Formalism.IndefR.NX.conv_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:09:54.745723+00:00
 -- url     : https://prove2.me/theorems/61499a34-2a57-518e-bdce-e5d92e8af7ce

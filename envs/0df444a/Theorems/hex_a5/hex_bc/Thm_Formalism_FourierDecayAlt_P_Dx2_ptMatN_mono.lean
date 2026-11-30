@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_bc.Thm_Formalism_FourierDecayAlt_P_Dx2_ptMatN_mono
 -- name    : Formalism.FourierDecayAlt.P.Dx2.ptMatN_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T08:24:35.445605+00:00
 -- url     : https://prove2.me/theorems/a5bc08d4-45a8-46f6-9ec4-e78d9b881b55

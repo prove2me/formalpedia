@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_08.hex_31.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_frameE_glRep
+-- name    : ReciprocityTheory.ChartRestriction.DS.Lap.frameE_glRep
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-11-30T16:31:24.839922+00:00
+-- url     : https://prove2.me/theorems/0831e8b8-4e11-50ef-88cb-1af4156abe0b
+-- title:
+--   Lap: frame E gl Rep
+-- statement:
+--   The Lap construction uses the frame E gl Rep property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/ReciprocityTheory/ReductiveGroups/DiscreteSeries/LaplaceOperators/LaplaceEstimates/EvalMD.lean#L148-L151
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/ReciprocityTheory/ReductiveGroups/DiscreteSeries/LaplaceOperators/LaplaceEstimates/EvalMD.lean#L148-L151
+
+import Definitions.hex_54.hex_a0.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_EvalMC
+import Definitions.hex_25.hex_4d.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_EvalMD
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Finset
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.Lap
+open Matrix ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.Lap.EvalC
+universe u
+variable {M : Type*} [AddCommGroup M] [Module ℂ M]
+
+theorem ReciprocityTheory.ChartRestriction.DS.Lap.frameE_glRep {n : ℕ} (Q : Matrix (Fin n) (Fin n) ℂ) (hQ : Q * Q⁻¹ = 1)
+    (E : Fin n → Fin n → Module.End ℂ M) (hE : IsGlRep E) : IsGlRep (frameE Q E) := by sorry

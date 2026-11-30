@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c3.Thm_VehShare_SeqBounds_Bseq_strictMono
 -- name    : VehShare.SeqBounds.Bseq_strictMono
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:54:10.384536+00:00
 -- url     : https://prove2.me/theorems/5ac3bb06-441d-4d26-8b1f-47dd5ea4b277

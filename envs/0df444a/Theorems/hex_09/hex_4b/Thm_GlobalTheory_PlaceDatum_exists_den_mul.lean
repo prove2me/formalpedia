@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_4b.Thm_GlobalTheory_PlaceDatum_exists_den_mul
 -- name    : GlobalTheory.PlaceDatum.exists_den_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:16:40.838395+00:00
 -- url     : https://prove2.me/theorems/094bcc5a-dbf4-4231-9cbb-7ddc070db31e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_cd.Thm_GlobalTheory_SW_Lev_cong_lin_iff
 -- name    : GlobalTheory.SW.Lev.cong_lin_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:24:14.125769+00:00
 -- url     : https://prove2.me/theorems/a9cd592e-66d9-55cf-bd8f-bb69394c60af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e1.Thm_P2M_Formalism_BasicNotions_SkeletonIndexLemmas_localization_map__65f7b521f7c8
 -- name    : P2M_Formalism_BasicNotions_SkeletonIndexLemmas_localization_map__65f7b521f7c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T06:05:32.389536+00:00
 -- url     : https://prove2.me/theorems/70e1900a-3bbf-4617-9046-c7532dfc5820

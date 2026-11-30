@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_74.Thm_GlobalTheory_PlaceDatum_exists_den_latO
 -- name    : GlobalTheory.PlaceDatum.exists_den_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:51:36.747922+00:00
 -- url     : https://prove2.me/theorems/3574f0d7-924a-4f45-a8bd-750bdeeab873

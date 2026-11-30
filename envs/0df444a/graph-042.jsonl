@@ -20046,7 +20046,7 @@
 {"parent": "QRetrieval.Adaptive.Supplement.theorem_8", "child": "QRetrieval_Adaptive_Supplement_NonAdaptiveCompressionScheme", "via": ["statement"]}
 {"parent": "QRetrieval.Adaptive.eq_3_recurrence", "child": "QRetrieval_Adaptive_CompressionScheme", "via": ["statement"]}
 {"parent": "QRetrieval.Adaptive.lemma_3", "child": "QRetrieval_Adaptive_neighbors", "via": ["statement"]}
-{"parent": "QRetrieval.Adaptive.lemma_3_remark", "child": "QRetrieval_Adaptive_neighbors", "via": ["statement"]}
+{"parent": "QRetrieval.Adaptive.lemma_3_remark", "child": "QRetrieval_Adaptive_neighbors", "via": ["solution", "statement"]}
 {"parent": "QRetrieval.Adaptive.lemma_6", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "QRetrieval.Adaptive.lemma_6", "child": "QRetrieval_Adaptive_B", "via": ["statement"]}
 {"parent": "QRetrieval.Adaptive.theorem_1", "child": "QRetrieval_Adaptive_CompressionScheme", "via": ["statement"]}

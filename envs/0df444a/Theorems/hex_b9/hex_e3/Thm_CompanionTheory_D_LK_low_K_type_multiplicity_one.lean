@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e3.Thm_CompanionTheory_D_LK_low_K_type_multiplicity_one
 -- name    : CompanionTheory.D.LK.low_K_type_multiplicity_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:11:02.25842+00:00
 -- url     : https://prove2.me/theorems/b9e38da5-556a-53b7-8f1e-08bbd7b8d40e

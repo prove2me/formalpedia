@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_77.Thm_CountingLinExt33_eq_7_sum
 -- name    : CountingLinExt33.eq_7_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:20:36.139455+00:00
 -- url     : https://prove2.me/theorems/6b77bcb7-ffcc-50ef-8072-30a8cf1d8ddf

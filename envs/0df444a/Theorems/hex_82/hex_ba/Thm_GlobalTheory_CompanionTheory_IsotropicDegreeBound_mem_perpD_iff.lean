@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ba.Thm_GlobalTheory_CompanionTheory_IsotropicDegreeBound_mem_perpD_iff
 -- name    : GlobalTheory.CompanionTheory.IsotropicDegreeBound.mem_perpD_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:36:41.727681+00:00
 -- url     : https://prove2.me/theorems/82ba9146-9506-598a-9e54-19c8f66c4c08

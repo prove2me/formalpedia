@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_44.Thm_GlobalTheory_ZH_ClosLift_gPt_j
 -- name    : GlobalTheory.ZH.ClosLift.gPt_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:25:00.453556+00:00
 -- url     : https://prove2.me/theorems/25446f32-ce12-5a03-922a-86b9c9505d88

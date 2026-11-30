@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_03.Thm_Formalism_L2_G_Model_Hd_mul
 -- name    : Formalism.L2.G.Model.Hd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:15:14.773524+00:00
 -- url     : https://prove2.me/theorems/6303e0da-f38e-59a7-bc42-941173694b20

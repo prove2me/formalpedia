@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_11.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_continuous_radial_phi
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.continuous_radial_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T08:31:33.813154+00:00
 -- url     : https://prove2.me/theorems/f311f000-2511-5734-8409-771120429ff4

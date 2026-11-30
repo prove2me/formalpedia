@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_22.Thm_QEC_Distillation_BK05T_fiveQubitAcceptedOutput_toOperator
 -- name    : QEC.Distillation.BK05T.fiveQubitAcceptedOutput_toOperator
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T08:47:34.114075+00:00
 -- url     : https://prove2.me/theorems/4c2218e5-eeba-4990-abf2-fe65af6a9fbe

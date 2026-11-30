@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1d.Thm_GlobalTheory_Mom_Ex_isHHNorm_det
 -- name    : GlobalTheory.Mom.Ex.isHHNorm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:48:31.264523+00:00
 -- url     : https://prove2.me/theorems/781d9542-c197-4518-8088-32db3c4af34d

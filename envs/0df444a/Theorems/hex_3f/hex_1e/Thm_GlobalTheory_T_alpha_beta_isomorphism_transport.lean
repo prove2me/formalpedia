@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1e.Thm_GlobalTheory_T_alpha_beta_isomorphism_transport
 -- name    : GlobalTheory.T.alpha_beta_isomorphism_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:03:31.336857+00:00
 -- url     : https://prove2.me/theorems/3f1e9ec1-036f-50ef-bf67-a6556321ae3b

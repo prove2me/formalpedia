@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d8.Thm_Formalism_L2_DIV_du_dualFr_lattice
 -- name    : Formalism.L2.DIV.du_dualFr_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T06:32:14.186068+00:00
 -- url     : https://prove2.me/theorems/24d8e9c1-ed68-44d3-8f78-bf7cd6aa39f8

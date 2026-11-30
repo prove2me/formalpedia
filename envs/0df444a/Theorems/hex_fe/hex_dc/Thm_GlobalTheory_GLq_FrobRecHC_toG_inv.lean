@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_dc.Thm_GlobalTheory_GLq_FrobRecHC_toG_inv
 -- name    : GlobalTheory.GLq.FrobRecHC.toG_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:15:20.446896+00:00
 -- url     : https://prove2.me/theorems/fedc4426-c087-49c6-ac9a-fb4976ab2bed

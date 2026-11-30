@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_9e.Thm_GlobalTheory_exists_kFin_ne_zero_of_cwCont
 -- name    : GlobalTheory.exists_kFin_ne_zero_of_cwCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:29:59.826097+00:00
 -- url     : https://prove2.me/theorems/0a9e6752-be41-55d5-bb57-adbd394bcb84

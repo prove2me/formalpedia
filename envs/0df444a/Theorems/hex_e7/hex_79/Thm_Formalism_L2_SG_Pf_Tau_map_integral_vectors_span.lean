@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_79.Thm_Formalism_L2_SG_Pf_Tau_map_integral_vectors_span
 -- name    : Formalism.L2.SG.Pf.Tau.map_integral_vectors_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:39:19.976329+00:00
 -- url     : https://prove2.me/theorems/e77982e7-eb90-5d26-b285-35d1db4e305f

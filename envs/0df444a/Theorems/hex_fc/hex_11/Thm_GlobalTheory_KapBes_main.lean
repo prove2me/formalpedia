@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_11.Thm_GlobalTheory_KapBes_main
 -- name    : GlobalTheory.KapBes.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:16:54.777751+00:00
 -- url     : https://prove2.me/theorems/fc113196-caa0-5c0e-87be-9066e748e10d

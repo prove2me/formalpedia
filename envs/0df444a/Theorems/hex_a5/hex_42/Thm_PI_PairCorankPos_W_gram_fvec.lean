@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_42.Thm_PI_PairCorankPos_W_gram_fvec
 -- name    : PI.PairCorankPos.W.gram_fvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:35:11.822616+00:00
 -- url     : https://prove2.me/theorems/a5424ef1-0b88-42ef-b70f-39548299339d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_20.Thm_GlobalTheory_CompanionTheory_DegBound_neg_log_fin
 -- name    : GlobalTheory.CompanionTheory.DegBound.neg_log_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:54:32.670597+00:00
 -- url     : https://prove2.me/theorems/1e20d49b-60ea-51eb-aefe-1c81aa4ef1f6

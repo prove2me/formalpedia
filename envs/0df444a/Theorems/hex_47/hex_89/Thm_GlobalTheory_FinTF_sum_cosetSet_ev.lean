@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_89.Thm_GlobalTheory_FinTF_sum_cosetSet_ev
 -- name    : GlobalTheory.FinTF.sum_cosetSet_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:15:17.660567+00:00
 -- url     : https://prove2.me/theorems/47898dff-a98b-5422-9301-09976d993b49

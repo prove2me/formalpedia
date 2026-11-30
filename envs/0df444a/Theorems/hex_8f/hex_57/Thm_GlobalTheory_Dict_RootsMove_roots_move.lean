@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_57.Thm_GlobalTheory_Dict_RootsMove_roots_move
 -- name    : GlobalTheory.Dict.RootsMove.roots_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:14:10.564149+00:00
 -- url     : https://prove2.me/theorems/8f57e173-72f2-56bf-a928-fb3c1ae5b18a

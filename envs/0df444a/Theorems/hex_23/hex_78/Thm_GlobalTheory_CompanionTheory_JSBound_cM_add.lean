@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_23.hex_78.Thm_GlobalTheory_CompanionTheory_JSBound_cM_add
+-- name    : GlobalTheory.CompanionTheory.JSBound.cM_add
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-11-30T15:51:57.68283+00:00
+-- url     : https://prove2.me/theorems/237813aa-f332-5a15-933a-89d949402ab3
+-- title:
+--   JSBound: c M add
+-- statement:
+--   The JSBound construction uses the c M add property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ColumnMirabolicHolds.lean#L25-L31
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ColumnMirabolicHolds.lean#L25-L31
+
+import Mathlib
+import Definitions.hex_18.hex_02.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaBound_FormQuasiInvariantMirabolic
+import Definitions.hex_c2.hex_38.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ColumnMirabolicHolds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix GroundTheory.Automorphic GroundTheory.Automorphic.Iwasawa PositivityTheory.JacquetShalikaLocal
+open scoped ValuativeRel
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.JSBound
+variable {F : Type} [Field F] {n : ℕ}
+
+theorem GlobalTheory.CompanionTheory.JSBound.cM_add (k : ℕ) (x y : Fin (k + 1) → F) :
+    cM n k (x + y) = cM n k x + cM n k y := by sorry

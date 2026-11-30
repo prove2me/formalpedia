@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_dc.Thm_GlobalTheory_TorsionBoundCompare_cf_basis
 -- name    : GlobalTheory.TorsionBoundCompare.cf_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:56:22.268412+00:00
 -- url     : https://prove2.me/theorems/7adc22bd-6a31-4bc5-905b-eeab0a08b0aa

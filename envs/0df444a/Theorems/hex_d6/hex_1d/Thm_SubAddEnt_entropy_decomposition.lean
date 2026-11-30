@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_d6.hex_1d.Thm_SubAddEnt_entropy_decomposition
+-- name    : SubAddEnt.entropy_decomposition
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-30T12:21:14.765751+00:00
+-- url     : https://prove2.me/theorems/d61daa38-3ec9-5963-b5e8-23fdd6f8c80b
+-- title:
+--   Sub Add Ent: entropy decomposition
+-- statement:
+--   **Entropy Decomposition**: Ent(f) = E[Ent^{(i)}(f)] + Ent(E^{(i)}[f]).
+--
+--   Source: https://github.com/YuanheZ/lean-stat-learning-theory/blob/d0f506f0a695018265dccb33bcb05e2f5ca1c876/SLT/GaussianLSI/SubAddEnt/Decomposition.lean#L73-L87
+-- source:
+--   https://github.com/YuanheZ/lean-stat-learning-theory/blob/d0f506f0a695018265dccb33bcb05e2f5ca1c876/SLT/GaussianLSI/SubAddEnt/Decomposition.lean#L73-L87
+
+import Definitions.hex_06.hex_0e.Def_SLT_GaussianLSI_SubAddEnt_Basic
+import Definitions.hex_11.hex_4c.Def_SLT_GaussianLSI_SubAddEnt_Decomposition
+set_option autoImplicit false
+open MeasureTheory ProbabilityTheory Real Set Filter
+open scoped ENNReal NNReal BigOperators
+noncomputable section
+open SubAddEnt
+variable {n : ℕ} {Ω : Type*} [MeasurableSpace Ω]
+variable {μs : Fin n → Measure Ω} [∀ i, IsProbabilityMeasure (μs i)]
+local notation "μˢ" => Measure.pi μs
+
+theorem SubAddEnt.entropy_decomposition (i : Fin n) (f : (Fin n → Ω) → ℝ)
+    (hf_int : Integrable f μˢ)
+    (hf_log_int : Integrable (fun x => f x * log (f x)) μˢ)
+    (hEf_log_int : Integrable (fun x => condExpExceptCoord (μs := μs) i f x *
+                                        log (condExpExceptCoord (μs := μs) i f x)) μˢ) :
+    LogSobolev.entropy μˢ f =
+    ∫ x, condEntExceptCoord (μs := μs) i f x ∂μˢ +
+    LogSobolev.entropy μˢ (condExpExceptCoord (μs := μs) i f) := by sorry

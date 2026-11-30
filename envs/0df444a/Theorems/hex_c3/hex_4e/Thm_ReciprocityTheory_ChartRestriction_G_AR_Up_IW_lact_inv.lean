@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4e.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_IW_lact_inv
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.IW.lact_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:06:02.23111+00:00
 -- url     : https://prove2.me/theorems/c34e185f-7de6-5814-b983-519622d992e3

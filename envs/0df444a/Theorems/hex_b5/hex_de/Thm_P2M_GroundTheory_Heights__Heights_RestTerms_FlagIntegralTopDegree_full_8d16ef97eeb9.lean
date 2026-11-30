@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_de.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagIntegralTopDegree_full_8d16ef97eeb9
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagIntegralTopDegree_full_8d16ef97eeb9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:01:30.168181+00:00
 -- url     : https://prove2.me/theorems/b5deefbc-69ad-5982-8292-c7010a9e6a15

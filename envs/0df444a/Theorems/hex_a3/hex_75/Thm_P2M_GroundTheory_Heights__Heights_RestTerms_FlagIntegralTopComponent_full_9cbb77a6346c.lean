@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_75.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagIntegralTopComponent_full_9cbb77a6346c
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagIntegralTopComponent_full_9cbb77a6346c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:07:54.428679+00:00
 -- url     : https://prove2.me/theorems/a375af01-0d2b-5678-8433-2711bc8d468a

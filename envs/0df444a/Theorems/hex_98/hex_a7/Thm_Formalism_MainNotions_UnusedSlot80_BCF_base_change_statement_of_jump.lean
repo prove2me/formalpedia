@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a7.Thm_Formalism_MainNotions_UnusedSlot80_BCF_base_change_statement_of_jump
 -- name    : Formalism.MainNotions.UnusedSlot80.BCF.base_change_statement_of_jump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:50:55.947977+00:00
 -- url     : https://prove2.me/theorems/98a738a6-c538-5b3d-8390-cf1ce7f25d9f

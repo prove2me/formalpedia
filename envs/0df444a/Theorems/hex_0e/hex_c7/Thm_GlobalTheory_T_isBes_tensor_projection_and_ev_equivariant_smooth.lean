@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c7.Thm_GlobalTheory_T_isBes_tensor_projection_and_ev_equivariant_smooth
 -- name    : GlobalTheory.T.isBes_tensor_projection_and_ev_equivariant_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:39:55.421339+00:00
 -- url     : https://prove2.me/theorems/0ec7afb3-cc5a-5f4e-a000-4c2485dd479a

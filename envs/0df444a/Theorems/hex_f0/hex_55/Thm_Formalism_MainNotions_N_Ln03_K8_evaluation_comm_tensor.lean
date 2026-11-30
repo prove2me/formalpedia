@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_55.Thm_Formalism_MainNotions_N_Ln03_K8_evaluation_comm_tensor
 -- name    : Formalism.MainNotions.N.Ln03.K8.evaluation_comm_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:31:21.021713+00:00
 -- url     : https://prove2.me/theorems/f0555568-a745-5396-9448-c2a143f03552

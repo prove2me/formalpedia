@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_cf.Thm_GlobalTheory_CompanionTheory_Degree_span_basisMat
 -- name    : GlobalTheory.CompanionTheory.Degree.span_basisMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:56:09.134039+00:00
 -- url     : https://prove2.me/theorems/b0cfa66c-3680-539f-a491-53fd5a6352d4

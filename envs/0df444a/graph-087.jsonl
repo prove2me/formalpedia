@@ -76636,10 +76636,10 @@
 {"parent": "GroundTheory.ProfCoh.shapiroMap_inv_apply", "child": "GroundTheory_ProfiniteCohomology_CupProducts_Functoriality", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.shapiroMap_inv_apply", "child": "GroundTheory_ProfiniteCohomology_CupProducts_Projection", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.shapiroMap_inv_apply", "child": "GroundTheory_ProfiniteCohomology_Shapiro", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch06.WorkerC1.greedyMeshLimitRegeneration", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.WorkerC1.greedyMeshLimitRegeneration", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.WorkerC1.greedyMeshLimitRegeneration", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.WorkerC1.greedyMeshLimitRegeneration", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["statement"]}
+{"parent": "Kyprianou.Ch06.WorkerC1.greedyMeshLimitRegeneration", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.WorkerC1.greedyMeshLimitRegeneration", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.WorkerC1.greedyMeshLimitRegeneration", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.WorkerC1.greedyMeshLimitRegeneration", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafCl.etale_chart_neighborhood_property_holds", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafWEqvRPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafCl.etale_chart_neighborhood_property_holds", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafBdCut", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafCl.etale_chart_neighborhood_property_holds", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafPickPf", "via": ["solution", "statement"]}
@@ -93048,9 +93048,9 @@
 {"parent": "GlobalTheory.EtC.ProdCoh.cpull_bijective_of_isIso", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsSpecProdBijectiveStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.ProdCoh.cpull_bijective_of_isIso", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeEtaleSheafBiprodDescIsIsoOfResBijectiveStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.ProdCoh.cpull_bijective_of_isIso", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HypercohomologyPullbackBiprodInlInrBijective", "via": ["solution", "statement"]}
-{"parent": "Loeffen2008.Full.proposition_one", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.proposition_one", "child": "AvramDividend_Classical_ScaleFunction", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.proposition_one", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
+{"parent": "Loeffen2008.Full.proposition_one", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.proposition_one", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.proposition_one", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "HKOT23Verified_HKOT23TensorAlgebra", "child": "IncoherentPurity_Adaptive_Estimators", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MappingConeResolutionLocalChaseOnSupportStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HypercohomologyMappingConeSecondVariableExactStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MappingConeResolutionLocalChaseOnSupportStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MappingConeResolutionLocalChaseOnSupport", "via": ["statement"]}

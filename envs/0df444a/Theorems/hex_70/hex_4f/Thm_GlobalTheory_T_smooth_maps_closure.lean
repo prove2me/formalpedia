@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4f.Thm_GlobalTheory_T_smooth_maps_closure
 -- name    : GlobalTheory.T.smooth_maps_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T07:48:55.66337+00:00
 -- url     : https://prove2.me/theorems/704f3854-0b74-4318-861c-981692903a22

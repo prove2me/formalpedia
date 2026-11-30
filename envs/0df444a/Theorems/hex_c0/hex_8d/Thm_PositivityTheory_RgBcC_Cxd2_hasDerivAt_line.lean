@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_8d.Thm_PositivityTheory_RgBcC_Cxd2_hasDerivAt_line
 -- name    : PositivityTheory.RgBcC.Cxd2.hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:50:46.095477+00:00
 -- url     : https://prove2.me/theorems/c08d3088-f626-5992-a95a-3e4cc9fc6a5b

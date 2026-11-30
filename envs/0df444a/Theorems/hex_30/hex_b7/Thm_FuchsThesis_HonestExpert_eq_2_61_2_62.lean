@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b7.Thm_FuchsThesis_HonestExpert_eq_2_61_2_62
 -- name    : FuchsThesis.HonestExpert.eq_2_61_2_62
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T15:22:33.681684+00:00
 -- url     : https://prove2.me/theorems/30b74775-3e8f-43c5-bb28-6c3b9acb2f67

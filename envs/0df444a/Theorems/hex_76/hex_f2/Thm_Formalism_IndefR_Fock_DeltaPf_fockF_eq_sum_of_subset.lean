@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f2.Thm_Formalism_IndefR_Fock_DeltaPf_fockF_eq_sum_of_subset
 -- name    : Formalism.IndefR.Fock.DeltaPf.fockF_eq_sum_of_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:35:54.018587+00:00
 -- url     : https://prove2.me/theorems/76f2aca0-ceef-5a16-9cbc-0f9d56f10c23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_85.Thm_PositivityTheory_RgBcC_eigLocal
 -- name    : PositivityTheory.RgBcC.eigLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T05:24:41.284182+00:00
 -- url     : https://prove2.me/theorems/6d85c9b9-1800-5ea8-bbe4-a30b7c003cde

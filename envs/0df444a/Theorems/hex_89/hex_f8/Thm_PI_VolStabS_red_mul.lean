@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f8.Thm_PI_VolStabS_red_mul
 -- name    : PI.VolStabS.red_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:02:31.222591+00:00
 -- url     : https://prove2.me/theorems/89f87d6b-d414-5042-8a17-914ab2d567d8

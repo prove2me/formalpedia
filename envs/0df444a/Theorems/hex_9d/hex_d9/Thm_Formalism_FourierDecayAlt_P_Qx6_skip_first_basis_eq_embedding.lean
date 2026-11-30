@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d9.Thm_Formalism_FourierDecayAlt_P_Qx6_skip_first_basis_eq_embedding
 -- name    : Formalism.FourierDecayAlt.P.Qx6.skip_first_basis_eq_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:58:18.612934+00:00
 -- url     : https://prove2.me/theorems/9dd9263e-758c-5a09-8167-6fcc79e9e8e2

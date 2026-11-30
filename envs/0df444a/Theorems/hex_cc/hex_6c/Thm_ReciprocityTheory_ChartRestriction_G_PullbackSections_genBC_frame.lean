@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_genBC_frame
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.genBC_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:41:15.378935+00:00
 -- url     : https://prove2.me/theorems/cc6c98d6-b8a7-4834-9789-f38c4331cbb8

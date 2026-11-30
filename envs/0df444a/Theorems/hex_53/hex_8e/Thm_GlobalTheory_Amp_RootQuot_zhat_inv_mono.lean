@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8e.Thm_GlobalTheory_Amp_RootQuot_zhat_inv_mono
 -- name    : GlobalTheory.Amp.RootQuot.zhat_inv_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T21:39:44.816889+00:00
 -- url     : https://prove2.me/theorems/538e3dc8-8951-504b-af84-d0c3ca7f3110

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_91.Thm_CountingLinExt33_core_split
 -- name    : CountingLinExt33.core_split
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:18:15.828949+00:00
 -- url     : https://prove2.me/theorems/6691c765-ecfb-4992-b21d-c0e5be79ebe6

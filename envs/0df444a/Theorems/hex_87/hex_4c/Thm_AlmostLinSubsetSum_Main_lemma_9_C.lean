@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4c.Thm_AlmostLinSubsetSum_Main_lemma_9_C
 -- name    : AlmostLinSubsetSum.Main.lemma_9_C
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:29:00.398516+00:00
 -- url     : https://prove2.me/theorems/874c9e1d-36d5-43d8-84c8-835c643b332a

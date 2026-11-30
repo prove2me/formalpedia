@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4f.Thm_SurjunctivityAnswer_isSurjunctive_iff_cellular
 -- name    : SurjunctivityAnswer.isSurjunctive_iff_cellular
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T02:52:39.000119+00:00
 -- url     : https://prove2.me/theorems/564fb7b8-d967-4e65-9bf8-6b2ac5fbba92

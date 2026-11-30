@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5a.Thm_FuchsVdGraaf_convex_H2_g
 -- name    : FuchsVdGraaf.convex_H2_g
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T03:14:35.358117+00:00
 -- url     : https://prove2.me/theorems/2f5a9fa9-7a8a-4aa3-ae65-54a079f5019b

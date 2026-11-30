@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_73.Thm_InterimRatImpl_Sufficiency_fixed_point
 -- name    : InterimRatImpl.Sufficiency.fixed_point
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:09:21.451596+00:00
 -- url     : https://prove2.me/theorems/3d73973a-55e0-442c-96a4-094225e777ce

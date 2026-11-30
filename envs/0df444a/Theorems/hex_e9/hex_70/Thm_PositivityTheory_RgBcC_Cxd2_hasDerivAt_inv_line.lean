@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_70.Thm_PositivityTheory_RgBcC_Cxd2_hasDerivAt_inv_line
 -- name    : PositivityTheory.RgBcC.Cxd2.hasDerivAt_inv_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:23:22.603207+00:00
 -- url     : https://prove2.me/theorems/e970b2e3-5f00-5d5c-a94b-d329d3b9ecfc

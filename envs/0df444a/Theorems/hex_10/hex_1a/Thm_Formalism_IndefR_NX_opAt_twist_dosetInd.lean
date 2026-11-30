@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_1a.Thm_Formalism_IndefR_NX_opAt_twist_dosetInd
 -- name    : Formalism.IndefR.NX.opAt_twist_dosetInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:10:26.691849+00:00
 -- url     : https://prove2.me/theorems/101ae589-6231-5bf7-851f-a458d29b3c51

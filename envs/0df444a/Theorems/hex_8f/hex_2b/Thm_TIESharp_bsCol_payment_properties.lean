@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_2b.Thm_TIESharp_bsCol_payment_properties
 -- name    : TIESharp.bsCol_payment_properties
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:20:30.92962+00:00
 -- url     : https://prove2.me/theorems/8f2bf777-3ebc-4b1a-88f0-9197e5985e5b

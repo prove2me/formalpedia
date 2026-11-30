@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0b.Thm_Formalism_L2_DIV_dualFr_tauLat_isLattice
 -- name    : Formalism.L2.DIV.dualFr_tauLat_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T10:22:09.220899+00:00
 -- url     : https://prove2.me/theorems/e40be5ae-c141-43e0-a26f-cd876288d616

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ee.Thm_GlobalTheory_Dict_DualMark_smul_eq_nsmul
 -- name    : GlobalTheory.Dict.DualMark.smul_eq_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:40:10.753409+00:00
 -- url     : https://prove2.me/theorems/c3eec5c0-9d65-5d4d-a330-6b19af2caf7d

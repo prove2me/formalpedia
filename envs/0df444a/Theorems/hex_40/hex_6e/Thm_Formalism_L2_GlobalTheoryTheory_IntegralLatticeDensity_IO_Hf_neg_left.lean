@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_6e.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IO_Hf_neg_left
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IO.Hf_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:20:58.689464+00:00
 -- url     : https://prove2.me/theorems/406ed5e7-1883-5b0d-85fc-b3930d1c879d

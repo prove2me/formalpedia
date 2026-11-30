@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_5e.Thm_Formalism_IndefR_NX_psiXi_mul
 -- name    : Formalism.IndefR.NX.psiXi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:53:10.189084+00:00
 -- url     : https://prove2.me/theorems/4d5ecedb-33e1-5451-a360-8031500f6fed

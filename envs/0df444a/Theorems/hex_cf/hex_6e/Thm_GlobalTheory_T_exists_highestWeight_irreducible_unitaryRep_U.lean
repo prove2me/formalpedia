@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6e.Thm_GlobalTheory_T_exists_highestWeight_irreducible_unitaryRep_U
 -- name    : GlobalTheory.T.exists_highestWeight_irreducible_unitaryRep_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:30:05.260597+00:00
 -- url     : https://prove2.me/theorems/cf6e0cf1-308a-56eb-aba6-cc767fbc33b1

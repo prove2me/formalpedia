@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_36.Thm_GlobalTheory_PlaceModel_isSelfDualC_latFrame
 -- name    : GlobalTheory.PlaceModel.isSelfDualC_latFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:55:31.029719+00:00
 -- url     : https://prove2.me/theorems/9e36b62f-57b3-4daa-a396-3d7862a65b6c

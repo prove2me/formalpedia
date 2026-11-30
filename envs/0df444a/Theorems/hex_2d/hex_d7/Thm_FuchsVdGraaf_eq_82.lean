@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d7.Thm_FuchsVdGraaf_eq_82
 -- name    : FuchsVdGraaf.eq_82
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T03:14:32.024328+00:00
 -- url     : https://prove2.me/theorems/2dd74fcd-f9c8-465f-bea9-6ac7c07b5cc8

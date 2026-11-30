@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ba.Thm_Formalism_MainNotions_UnusedSlot80_base_change_every_theory
 -- name    : Formalism.MainNotions.UnusedSlot80.base_change_every_theory
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:09:31.705942+00:00
 -- url     : https://prove2.me/theorems/d8ba1d44-d3cc-5cee-819d-27e2b40c03d6

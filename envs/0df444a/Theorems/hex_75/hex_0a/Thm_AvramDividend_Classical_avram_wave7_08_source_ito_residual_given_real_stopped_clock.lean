@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0a.Thm_AvramDividend_Classical_avram_wave7_08_source_ito_residual_given_real_stopped_clock
 -- name    : AvramDividend.Classical.avram_wave7_08_source_ito_residual_given_real_stopped_clock
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-02T16:15:59.370355+00:00
 -- url     : https://prove2.me/theorems/750ad13b-b7b6-437b-b4e8-a85bc23de9b5

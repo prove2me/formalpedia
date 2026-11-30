@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b2.Thm_Formalism_IndefR_principalLevelFrame_iSupIndep_of_orth
 -- name    : Formalism.IndefR.principalLevelFrame.iSupIndep_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:11:17.50075+00:00
 -- url     : https://prove2.me/theorems/1bb261b5-221d-5ac5-8564-a16466759941

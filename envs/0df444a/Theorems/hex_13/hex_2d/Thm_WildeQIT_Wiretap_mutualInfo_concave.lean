@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2d.Thm_WildeQIT_Wiretap_mutualInfo_concave
 -- name    : WildeQIT.Wiretap.mutualInfo_concave
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:27:10.777234+00:00
 -- url     : https://prove2.me/theorems/132dd51b-5f53-430e-9734-bc090567387d

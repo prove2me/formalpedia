@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0c.Thm_Formalism_CohomologicalDescent_LR_closed_of_der
 -- name    : Formalism.CohomologicalDescent.LR.closed_of_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:37:27.730949+00:00
 -- url     : https://prove2.me/theorems/8b0cadd3-d4cd-5fc8-8a1a-0157ec907359

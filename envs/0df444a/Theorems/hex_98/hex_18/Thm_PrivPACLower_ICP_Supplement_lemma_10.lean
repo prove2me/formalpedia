@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_18.Thm_PrivPACLower_ICP_Supplement_lemma_10
 -- name    : PrivPACLower.ICP.Supplement.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:11:49.164953+00:00
 -- url     : https://prove2.me/theorems/9818e5d0-5caf-46a0-b086-4fe709f31c8d

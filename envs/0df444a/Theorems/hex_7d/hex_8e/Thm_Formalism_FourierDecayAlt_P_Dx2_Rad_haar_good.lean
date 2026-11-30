@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8e.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_haar_good
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.haar_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T08:23:36.069048+00:00
 -- url     : https://prove2.me/theorems/7d8e3c13-4896-40cb-b94c-1c64a9729386

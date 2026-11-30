@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ee.Thm_GlobalTheory_UnipMean_om_one
 -- name    : GlobalTheory.UnipMean.om_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:48:09.765304+00:00
 -- url     : https://prove2.me/theorems/68eeff4a-724a-507b-9d9b-039b85b855f6

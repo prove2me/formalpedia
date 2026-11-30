@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e7.Thm_GlobalTheory_LatNhds_continuous_actO
 -- name    : GlobalTheory.LatNhds.continuous_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:26:33.307135+00:00
 -- url     : https://prove2.me/theorems/dce7af36-9593-508a-890a-1b5b2e1facb4

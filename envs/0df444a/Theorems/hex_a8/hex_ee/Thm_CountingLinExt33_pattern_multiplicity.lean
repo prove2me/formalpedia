@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ee.Thm_CountingLinExt33_pattern_multiplicity
 -- name    : CountingLinExt33.pattern_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:18:52.249255+00:00
 -- url     : https://prove2.me/theorems/a8eebae8-6b23-52bd-ab7a-9e637d72f55d

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch07.regularlyVaryingConvolutionTails
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-16T21:24:52.026579+00:00
 -- url     : https://prove2.me/submissions/4dab6ce2-bd15-430e-9e59-fe7f250bb8be
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_2d.hex_1e.Thm_Kyprianou_Ch07_regularVariationConvolutionTwofold_v2

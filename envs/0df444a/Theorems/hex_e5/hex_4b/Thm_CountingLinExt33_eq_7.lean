@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_4b.Thm_CountingLinExt33_eq_7
 -- name    : CountingLinExt33.eq_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:20:46.630844+00:00
 -- url     : https://prove2.me/theorems/e54b6376-dec4-5ee6-9a4c-2f15cc9ff406

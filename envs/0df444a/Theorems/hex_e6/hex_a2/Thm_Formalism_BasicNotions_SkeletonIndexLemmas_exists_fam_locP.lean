@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a2.Thm_Formalism_BasicNotions_SkeletonIndexLemmas_exists_fam_locP
 -- name    : Formalism.BasicNotions.SkeletonIndexLemmas.exists_fam_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:28:03.647956+00:00
 -- url     : https://prove2.me/theorems/e6a26b2f-4e80-5563-91a2-962256a1d5bf

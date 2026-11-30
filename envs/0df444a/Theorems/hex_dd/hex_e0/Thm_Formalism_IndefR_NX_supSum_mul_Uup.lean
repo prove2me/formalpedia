@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e0.Thm_Formalism_IndefR_NX_supSum_mul_Uup
 -- name    : Formalism.IndefR.NX.supSum_mul_Uup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:53:01.022067+00:00
 -- url     : https://prove2.me/theorems/dde078be-cacb-516f-9ada-9b482f5fce02

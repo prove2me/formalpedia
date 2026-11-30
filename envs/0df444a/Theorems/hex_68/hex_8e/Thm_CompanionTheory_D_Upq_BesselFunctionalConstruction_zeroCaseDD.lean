@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_68.hex_8e.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_zeroCaseDD
+-- name    : CompanionTheory.D.Upq.BesselFunctionalConstruction.zeroCaseDD
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-11-30T16:42:43.246952+00:00
+-- url     : https://prove2.me/theorems/688e81b5-1c65-5cd4-8c88-c026294f5807
+-- title:
+--   Bessel Functional Construction: zero Case DD
+-- statement:
+--   The Bessel Functional Construction construction uses the zero Case DD property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/HarishChandraModules/BesselParameterIntegrals/BesselOrbitConvolutions/BesselNonvanishingL2.lean#L26-L26
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/HarishChandraModules/BesselParameterIntegrals/BesselOrbitConvolutions/BesselNonvanishingL2.lean#L26-L26
+
+import Definitions.hex_8b.hex_f6.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_DoubleCosetDecomposition
+import Definitions.hex_c0.hex_a8.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_BeConv
+import Definitions.hex_ad.hex_3c.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_BeBessel
+import Definitions.hex_b3.hex_3d.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_NormId
+import Definitions.hex_89.hex_d5.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_DDForm
+import Definitions.hex_89.hex_19.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_AtForm
+import Definitions.hex_5a.hex_d9.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_VanishingOfL2Equivariant
+import Definitions.hex_1c.hex_34.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_AtFormAdm
+import Definitions.hex_3e.hex_8f.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_QuadAOf
+import Definitions.hex_d9.hex_9f.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_QuadBOf
+import Definitions.hex_5c.hex_c3.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_BesselNonvanishingFromL2
+import Definitions.hex_71.hex_56.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_KFinFormOf
+import Definitions.hex_3f.hex_88.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BesselFunctionalOfSigmaContinuity
+import Definitions.hex_48.hex_3c.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_BesselNonvanishingL2
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.D CompanionTheory.D.Upq CompanionTheory.D.Upq.BesselFunctionalConstruction
+open Formalism.FourierDecayAlt.P
+
+theorem CompanionTheory.D.Upq.BesselFunctionalConstruction.zeroCaseDD : ZeroCaseDD := by sorry

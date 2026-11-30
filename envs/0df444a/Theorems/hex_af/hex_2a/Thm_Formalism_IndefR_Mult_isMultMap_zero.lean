@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2a.Thm_Formalism_IndefR_Mult_isMultMap_zero
 -- name    : Formalism.IndefR.Mult.isMultMap_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:28:36.171819+00:00
 -- url     : https://prove2.me/theorems/af2a48a8-d98f-55b0-b058-c9110a0273f0

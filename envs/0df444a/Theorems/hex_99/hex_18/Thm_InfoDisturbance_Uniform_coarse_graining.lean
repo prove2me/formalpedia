@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_18.Thm_InfoDisturbance_Uniform_coarse_graining
 -- name    : InfoDisturbance.Uniform.coarse_graining
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:24:25.393111+00:00
 -- url     : https://prove2.me/theorems/991873c6-6323-4d32-a83b-4dea7e5af38e

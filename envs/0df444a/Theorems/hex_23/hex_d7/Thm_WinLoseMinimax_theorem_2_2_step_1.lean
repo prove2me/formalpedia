@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d7.Thm_WinLoseMinimax_theorem_2_2_step_1
 -- name    : WinLoseMinimax.theorem_2_2_step_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:25:37.34914+00:00
 -- url     : https://prove2.me/theorems/23d73dbe-daac-4b65-976b-197e62793b41

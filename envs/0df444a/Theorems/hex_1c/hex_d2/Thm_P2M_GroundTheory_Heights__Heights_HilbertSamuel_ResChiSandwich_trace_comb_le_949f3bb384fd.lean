@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d2.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResChiSandwich_trace_comb_le_949f3bb384fd
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ResChiSandwich_trace_comb_le_949f3bb384fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:13:22.271226+00:00
 -- url     : https://prove2.me/theorems/1cd2e229-b0c4-4141-b67e-328a658de748

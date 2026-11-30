@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_dd.Thm_GlobalTheory_CompanionTheory_PairParam_invariant_eq_ker
 -- name    : GlobalTheory.CompanionTheory.PairParam.invariant_eq_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:06:42.900569+00:00
 -- url     : https://prove2.me/theorems/a8ddc03a-e399-555e-8799-bc2339d9bbe4

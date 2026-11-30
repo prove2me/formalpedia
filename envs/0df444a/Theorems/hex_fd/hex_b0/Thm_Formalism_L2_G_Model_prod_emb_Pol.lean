@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b0.Thm_Formalism_L2_G_Model_prod_emb_Pol
 -- name    : Formalism.L2.G.Model.prod_emb_Pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:50:36.284221+00:00
 -- url     : https://prove2.me/theorems/fdb0371e-1c49-44d6-9e4c-f086408e06de

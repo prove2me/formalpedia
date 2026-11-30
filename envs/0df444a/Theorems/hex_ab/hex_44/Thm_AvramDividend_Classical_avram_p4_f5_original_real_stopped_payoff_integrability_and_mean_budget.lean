@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_44.Thm_AvramDividend_Classical_avram_p4_f5_original_real_stopped_payoff_integrability_and_mean_budget
 -- name    : AvramDividend.Classical.avram_p4_f5_original_real_stopped_payoff_integrability_and_mean_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-05T23:44:29.114274+00:00
 -- url     : https://prove2.me/theorems/ab44462d-a82c-4672-bd26-df07ee75815f

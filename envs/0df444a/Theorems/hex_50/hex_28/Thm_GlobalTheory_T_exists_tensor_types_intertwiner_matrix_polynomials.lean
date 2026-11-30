@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_28.Thm_GlobalTheory_T_exists_tensor_types_intertwiner_matrix_polynomials
 -- name    : GlobalTheory.T.exists_tensor_types_intertwiner_matrix_polynomials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:35:03.256489+00:00
 -- url     : https://prove2.me/theorems/50280725-6ed1-5857-b566-eb79c7fd9010

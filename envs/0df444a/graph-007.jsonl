@@ -66068,7 +66068,7 @@
 {"parent": "FiniteEnergyPlane.exists_subseq_tendstoUniformly_of_intervalIntegral_sq_le", "child": "TeschlODE.IVP.arzela_ascoli", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_subseq_tendsto_atTop_of_unbounded_on_compact", "child": "FiniteEnergyPlane_Setting", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_subseq_tendsto_disk_round", "child": "FiniteEnergyPlane_DiskFoliation", "via": ["statement"]}
-{"parent": "FiniteEnergyPlane.exists_subseq_tendsto_halfDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["statement"]}
+{"parent": "FiniteEnergyPlane.exists_subseq_tendsto_halfDisk", "child": "FiniteEnergyPlane_SpanningDisk", "via": ["solution", "statement"]}
 {"parent": "FiniteEnergyPlane.exists_subseq_tendsto_of_fastPlaneSet", "child": "FiniteEnergyPlane.dlambdaEnergy_univ_eq_of_isNondegenerateEnd", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_subseq_tendsto_of_fastPlaneSet", "child": "FiniteEnergyPlane.energy_univ_eq_dlambdaEnergy_of_plane", "via": ["solution"]}
 {"parent": "FiniteEnergyPlane.exists_subseq_tendsto_of_fastPlaneSet", "child": "FiniteEnergyPlane.exists_eq_singleton_of_dlambdaEnergy_eq_zero", "via": ["solution"]}
@@ -80474,7 +80474,7 @@
 {"parent": "FixedMachinePrec.recursive_marks_and_qualifier_groups", "child": "FixedMachinePrec_Hierarchy", "via": ["statement"]}
 {"parent": "FixedMachinePrec.recursive_marks_and_qualifier_groups", "child": "FixedMachinePrec_Separator", "via": ["statement"]}
 {"parent": "FixedMachinePrec.replace_middle_block", "child": "FixedMachinePrec_Separator", "via": ["solution", "statement"]}
-{"parent": "FixedMachinePrec.reverse_frame_family", "child": "FixedMachinePrec_GenerateFamily", "via": ["statement"]}
+{"parent": "FixedMachinePrec.reverse_frame_family", "child": "FixedMachinePrec_GenerateFamily", "via": ["solution", "statement"]}
 {"parent": "FixedMachinePrec.serialSchedule_meets_job_count", "child": "FixedMachinePrec_Deadline", "via": ["solution", "statement"]}
 {"parent": "FixedMachinePrec.spare_slot_group_bound", "child": "FixedMachinePrec_Separator", "via": ["statement"]}
 {"parent": "FixedMachinePrec.theorem_1_1", "child": "FixedMachinePrec.proposition_6_5", "via": ["solution"]}

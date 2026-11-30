@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_93.Thm_Formalism_IndefR_NX_opAt_eq_hAct
 -- name    : Formalism.IndefR.NX.opAt_eq_hAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:10:22.915842+00:00
 -- url     : https://prove2.me/theorems/8693b2c8-4731-51a2-995f-956190aaae2c

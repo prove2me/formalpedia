@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_38.Thm_PositivityTheory_HtPt_Ca_bil_compR
 -- name    : PositivityTheory.HtPt.Ca.bil_compR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:22:18.904108+00:00
 -- url     : https://prove2.me/theorems/9338df30-a817-420b-8aa5-7eb24f62c77b

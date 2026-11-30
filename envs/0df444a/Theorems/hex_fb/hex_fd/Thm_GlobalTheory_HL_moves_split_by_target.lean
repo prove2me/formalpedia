@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fd.Thm_GlobalTheory_HL_moves_split_by_target
 -- name    : GlobalTheory.HL.moves_split_by_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T08:51:20.332111+00:00
 -- url     : https://prove2.me/theorems/fbfda73d-a612-507e-80b2-4f7497a76ba8

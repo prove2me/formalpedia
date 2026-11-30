@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ce.Thm_LinParamBandits_UEFinite_chernoff_finite_arms
 -- name    : LinParamBandits.UEFinite.chernoff_finite_arms
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T04:03:32.048007+00:00
 -- url     : https://prove2.me/theorems/52cefcb1-1209-482a-822f-defb49f39cd1

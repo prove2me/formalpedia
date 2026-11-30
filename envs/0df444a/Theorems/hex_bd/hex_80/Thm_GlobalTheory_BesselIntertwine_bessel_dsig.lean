@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_80.Thm_GlobalTheory_BesselIntertwine_bessel_dsig
 -- name    : GlobalTheory.BesselIntertwine.bessel_dsig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:29:44.742123+00:00
 -- url     : https://prove2.me/theorems/bd80cbac-a0b1-5eff-8630-bf437f8f118a

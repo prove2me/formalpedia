@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_db.Thm_KhintchineTwoRegime_head_two_average_bound
 -- name    : KhintchineTwoRegime.head_two_average_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:31:31.915044+00:00
 -- url     : https://prove2.me/theorems/b6dbc7bc-787e-412d-b439-ab9391785191

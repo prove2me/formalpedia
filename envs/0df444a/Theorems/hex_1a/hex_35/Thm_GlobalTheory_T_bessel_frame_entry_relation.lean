@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_35.Thm_GlobalTheory_T_bessel_frame_entry_relation
 -- name    : GlobalTheory.T.bessel_frame_entry_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:19:19.932747+00:00
 -- url     : https://prove2.me/theorems/1a35ffce-ab71-52d6-840f-86e8b74d6866

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_37.Thm_GlobalTheory_SmMapAct_dsigW_lin
 -- name    : GlobalTheory.SmMapAct.dsigW_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:01:31.054267+00:00
 -- url     : https://prove2.me/theorems/76378a0f-772b-5c2b-a895-06b9f7a399a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ae.Thm_RSGPaper_thm_5_2_fourth_root_reduction
 -- name    : RSGPaper.thm_5_2_fourth_root_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @sirawit
 -- created : 2026-11-28T23:29:23.433736+00:00
 -- url     : https://prove2.me/theorems/dfaeb465-c0d8-5f2a-a515-96b454e781f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_cc.Thm_GlobalTheory_CompanionTheory_DegMoveProof_fin_step
 -- name    : GlobalTheory.CompanionTheory.DegMoveProof.fin_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:57:37.142221+00:00
 -- url     : https://prove2.me/theorems/06cc3879-05c8-55e5-b45b-b822d28c7eea

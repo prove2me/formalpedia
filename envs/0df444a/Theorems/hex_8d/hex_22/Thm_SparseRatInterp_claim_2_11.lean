@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_22.Thm_SparseRatInterp_claim_2_11
 -- name    : SparseRatInterp.claim_2_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-28T02:05:06.455779+00:00
 -- url     : https://prove2.me/theorems/8d221a09-e321-5183-b078-b9ee84afcb70

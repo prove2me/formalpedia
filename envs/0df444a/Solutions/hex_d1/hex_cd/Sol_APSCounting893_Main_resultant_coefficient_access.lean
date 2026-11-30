@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for APSCounting893.Main.resultant_coefficient_access
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-11-30T06:11:54.65501+00:00
 -- url     : https://prove2.me/submissions/906caab4-8660-4538-9b11-af5e50bca508
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_11.hex_03.Def_APSCounting893_Main_PackedCoefficientRepresentations
 import Theorems.hex_0d.hex_a2.Thm_APSCounting893_Main_packed_coefficient_representation_bits

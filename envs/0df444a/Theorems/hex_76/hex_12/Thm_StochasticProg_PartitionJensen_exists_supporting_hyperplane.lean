@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_12.Thm_StochasticProg_PartitionJensen_exists_supporting_hyperplane
 -- name    : StochasticProg.PartitionJensen.exists_supporting_hyperplane
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:43:34.371045+00:00
 -- url     : https://prove2.me/theorems/7612ed8f-6a5b-45a8-bfc5-0dc448bb48f8

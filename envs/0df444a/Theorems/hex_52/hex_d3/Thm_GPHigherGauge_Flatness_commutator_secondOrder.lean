@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d3.Thm_GPHigherGauge_Flatness_commutator_secondOrder
 -- name    : GPHigherGauge.Flatness.commutator_secondOrder
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T17:55:47.855674+00:00
 -- url     : https://prove2.me/theorems/52d3bb9e-b990-4cfe-9b13-d3a6172fa8cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_84.Thm_AvramDividend_Classical_avram_redux4_ubv_original_stopped_ennreal_budget_only
 -- name    : AvramDividend.Classical.avram_redux4_ubv_original_stopped_ennreal_budget_only
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T00:05:51.973975+00:00
 -- url     : https://prove2.me/theorems/ee849d53-aec7-40ab-80dd-baa5a52a96b5

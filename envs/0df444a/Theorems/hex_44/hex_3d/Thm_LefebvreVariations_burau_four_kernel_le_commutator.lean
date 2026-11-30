@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3d.Thm_LefebvreVariations_burau_four_kernel_le_commutator
 -- name    : LefebvreVariations.burau_four_kernel_le_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:35:04.483581+00:00
 -- url     : https://prove2.me/theorems/443db1f4-ca08-4a25-bd8f-81c133dc499e

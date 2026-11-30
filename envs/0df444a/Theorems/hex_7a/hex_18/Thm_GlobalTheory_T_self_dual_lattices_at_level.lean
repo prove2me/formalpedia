@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_18.Thm_GlobalTheory_T_self_dual_lattices_at_level
 -- name    : GlobalTheory.T.self_dual_lattices_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:31:00.631164+00:00
 -- url     : https://prove2.me/theorems/7a18ef1b-2f92-560a-9155-007c1b2614b5

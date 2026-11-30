@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_08.Thm_QEC_Distillation_tSupply_freshPair_ledger_increment
 -- name    : QEC.Distillation.tSupply_freshPair_ledger_increment
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:31:51.347123+00:00
 -- url     : https://prove2.me/theorems/e408c0fb-0547-4260-8159-4e00845c2ffd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_77.Thm_Formalism_L2_SG_Pf_NcS_KfOrbPf_ev_latLoc_std
 -- name    : Formalism.L2.SG.Pf.NcS.KfOrbPf.ev_latLoc_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:47:40.56383+00:00
 -- url     : https://prove2.me/theorems/af77d3f6-5052-45cc-9788-32022b9fc384

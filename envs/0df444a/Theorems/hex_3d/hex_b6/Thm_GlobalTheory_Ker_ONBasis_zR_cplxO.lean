@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b6.Thm_GlobalTheory_Ker_ONBasis_zR_cplxO
 -- name    : GlobalTheory.Ker.ONBasis.zR_cplxO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:17:32.606801+00:00
 -- url     : https://prove2.me/theorems/3db6221b-413e-566c-8b8a-78892ee16a4c

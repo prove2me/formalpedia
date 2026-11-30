@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RSGPaper.rsg_in_P_implies_quartic_root_3sat
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @sirawit
 -- created : 2026-11-30T03:33:34.01251+00:00
 -- url     : https://prove2.me/submissions/657160df-958c-4584-acb8-f023ff7296cc
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_c3.hex_dd.Def_rsg_paper_complexity

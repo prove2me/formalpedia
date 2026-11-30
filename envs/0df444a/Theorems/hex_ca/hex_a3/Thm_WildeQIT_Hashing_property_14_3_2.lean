@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a3.Thm_WildeQIT_Hashing_property_14_3_2
 -- name    : WildeQIT.Hashing.property_14_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T17:20:38.812106+00:00
 -- url     : https://prove2.me/theorems/caa3d42a-7e7a-4404-897f-f8cb8c522483

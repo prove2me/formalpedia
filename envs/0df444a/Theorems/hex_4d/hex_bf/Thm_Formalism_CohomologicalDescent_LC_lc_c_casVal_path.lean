@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bf.Thm_Formalism_CohomologicalDescent_LC_lc_c_casVal_path
 -- name    : Formalism.CohomologicalDescent.LC.lc_c_casVal_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:32:47.146062+00:00
 -- url     : https://prove2.me/theorems/4dbf81d5-c9d1-4153-afd7-a33ce685f93d

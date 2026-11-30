@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_65.Thm_GlobalTheory_VacuumFrameCompare_unram_global
 -- name    : GlobalTheory.VacuumFrameCompare.unram_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T20:10:04.102802+00:00
 -- url     : https://prove2.me/theorems/49652462-4a68-5c63-a5a9-168ab6f29079

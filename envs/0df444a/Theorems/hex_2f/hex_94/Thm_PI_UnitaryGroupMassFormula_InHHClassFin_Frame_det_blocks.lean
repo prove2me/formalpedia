@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_94.Thm_PI_UnitaryGroupMassFormula_InHHClassFin_Frame_det_blocks
 -- name    : PI.UnitaryGroupMassFormula.InHHClassFin.Frame.det_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:33:17.484341+00:00
 -- url     : https://prove2.me/theorems/2f94c57d-5720-48ea-b9d2-caa5ddeb7f65

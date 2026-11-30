@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a8.Thm_GroundTheory_PAdicHodge_TeichLift_isUnit_iff
 -- name    : GroundTheory.PAdicHodge.TeichLift.isUnit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:49:13.263134+00:00
 -- url     : https://prove2.me/theorems/aba85333-24cf-5d56-afe3-e8f5dd61e315

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_64.Thm_Spinor_HyperbolicPresentation_spinIsometryImageSubmoduleAction_mul
 -- name    : Spinor.HyperbolicPresentation.spinIsometryImageSubmoduleAction_mul
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T06:32:08.734692+00:00
 -- url     : https://prove2.me/theorems/14643969-a125-5ce9-afcf-7b5cbe894a2b

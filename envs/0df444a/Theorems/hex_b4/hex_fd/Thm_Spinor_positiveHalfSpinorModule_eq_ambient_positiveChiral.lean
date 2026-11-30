@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fd.Thm_Spinor_positiveHalfSpinorModule_eq_ambient_positiveChiral
 -- name    : Spinor.positiveHalfSpinorModule_eq_ambient_positiveChiral
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T06:31:56.803948+00:00
 -- url     : https://prove2.me/theorems/b4fd50c1-fdb8-5faf-acc5-956676952c66

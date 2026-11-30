@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6c.Thm_PositivityTheory_HtPt_Ca_iso_rho
 -- name    : PositivityTheory.HtPt.Ca.iso_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:46:49.666404+00:00
 -- url     : https://prove2.me/theorems/496cc5e8-f22e-522d-95c9-5aee665f0108

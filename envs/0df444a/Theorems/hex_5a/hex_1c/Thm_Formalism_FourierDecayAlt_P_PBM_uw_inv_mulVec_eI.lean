@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_1c.Thm_Formalism_FourierDecayAlt_P_PBM_uw_inv_mulVec_eI
 -- name    : Formalism.FourierDecayAlt.P.PBM.uw_inv_mulVec_eI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:09:51.345725+00:00
 -- url     : https://prove2.me/theorems/5a1cae7d-eb5b-42de-9f6a-1b82f3bc1c4a

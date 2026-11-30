@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c3.Thm_GlobalTheory_Ker_MovLev_selfD_of_mov
 -- name    : GlobalTheory.Ker.MovLev.selfD_of_mov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:35:05.057581+00:00
 -- url     : https://prove2.me/theorems/0bc38bfb-e177-5720-8dce-37c8593a020c

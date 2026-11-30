@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_27.Thm_GlobalTheory_RunIn_gamAt_of_lawsJ
 -- name    : GlobalTheory.RunIn.gamAt_of_lawsJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:18:13.817241+00:00
 -- url     : https://prove2.me/theorems/a5275910-0a6a-5dd1-aba1-5f5aac7b8d47

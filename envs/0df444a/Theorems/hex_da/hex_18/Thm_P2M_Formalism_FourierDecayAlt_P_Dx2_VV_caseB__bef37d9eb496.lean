@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_18.Thm_P2M_Formalism_FourierDecayAlt_P_Dx2_VV_caseB__bef37d9eb496
 -- name    : P2M_Formalism_FourierDecayAlt_P_Dx2_VV_caseB__bef37d9eb496
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:57:25.406448+00:00
 -- url     : https://prove2.me/theorems/da18468a-4964-53a6-947c-2043d43d5fcb

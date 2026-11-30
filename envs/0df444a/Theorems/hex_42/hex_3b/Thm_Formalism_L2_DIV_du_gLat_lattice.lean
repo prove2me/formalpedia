@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_3b.Thm_Formalism_L2_DIV_du_gLat_lattice
 -- name    : Formalism.L2.DIV.du_gLat_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:12:29.386213+00:00
 -- url     : https://prove2.me/theorems/423ba58a-785b-53eb-b355-850bd45954d2

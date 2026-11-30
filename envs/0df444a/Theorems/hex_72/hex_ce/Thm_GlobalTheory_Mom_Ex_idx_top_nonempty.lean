@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ce.Thm_GlobalTheory_Mom_Ex_idx_top_nonempty
 -- name    : GlobalTheory.Mom.Ex.idx_top_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:55:19.582706+00:00
 -- url     : https://prove2.me/theorems/72ce7048-a123-55ed-abf1-6aa9a6819459

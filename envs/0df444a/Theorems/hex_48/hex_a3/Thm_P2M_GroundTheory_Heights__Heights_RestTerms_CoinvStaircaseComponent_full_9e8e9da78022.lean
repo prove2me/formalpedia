@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a3.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CoinvStaircaseComponent_full_9e8e9da78022
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CoinvStaircaseComponent_full_9e8e9da78022
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:01:06.671693+00:00
 -- url     : https://prove2.me/theorems/48a3dfe5-3310-5106-9e15-975aa132cfbe

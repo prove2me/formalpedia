@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5c.Thm_Formalism_CohomologicalDescent_LC_lca_content_inj
 -- name    : Formalism.CohomologicalDescent.LC.lca_content_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:31:23.828254+00:00
 -- url     : https://prove2.me/theorems/065ce98e-f67f-576c-9e66-78323688cf57

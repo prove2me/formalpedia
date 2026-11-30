@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_15.Thm_Formalism_FourierDecayAlt_P_CompactCoefficientAppend_perm_app
 -- name    : Formalism.FourierDecayAlt.P.CompactCoefficientAppend.perm_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:51:25.120004+00:00
 -- url     : https://prove2.me/theorems/d11554ec-c0de-4d42-b464-cb2a5c638615

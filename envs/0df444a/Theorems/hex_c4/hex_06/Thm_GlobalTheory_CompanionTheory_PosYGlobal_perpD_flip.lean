@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_06.Thm_GlobalTheory_CompanionTheory_PosYGlobal_perpD_flip
 -- name    : GlobalTheory.CompanionTheory.PosYGlobal.perpD_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:14:12.111497+00:00
 -- url     : https://prove2.me/theorems/c406b0c2-4640-46c8-a8d9-45c03b75362e

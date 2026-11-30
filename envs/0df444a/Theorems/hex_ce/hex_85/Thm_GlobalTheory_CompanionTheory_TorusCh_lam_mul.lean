@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_85.Thm_GlobalTheory_CompanionTheory_TorusCh_lam_mul
 -- name    : GlobalTheory.CompanionTheory.TorusCh.lam_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:26:19.437131+00:00
 -- url     : https://prove2.me/theorems/ce85a3ff-ca3a-5bc1-8943-4398abe8de80

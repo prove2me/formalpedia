@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7b.Thm_InfoDisturbance_Uniform_proposition_6
 -- name    : InfoDisturbance.Uniform.proposition_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:24:27.999142+00:00
 -- url     : https://prove2.me/theorems/997b9a0a-fc70-42bb-986c-662fe8949a51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d7.Thm_AbelianCayleySC_Subexp_lemma_3_4
 -- name    : AbelianCayleySC.Subexp.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:46:05.630729+00:00
 -- url     : https://prove2.me/theorems/8ad77459-0c55-414a-a09a-2dae3284db1d

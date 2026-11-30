@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d0.Thm_P2M_Formalism_BasicNotions_Examples__NZ_natAct_inv_lowT_108c9e2ede16
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_natAct_inv_lowT_108c9e2ede16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:55:40.845699+00:00
 -- url     : https://prove2.me/theorems/f9d0a513-3b3e-58b4-ad76-d938b8547821

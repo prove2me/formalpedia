@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a6.Thm_GlobalTheory_CayleyTens_algTens_cayley
 -- name    : GlobalTheory.CayleyTens.algTens_cayley
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:55:44.91714+00:00
 -- url     : https://prove2.me/theorems/3ca60092-c269-4ca6-ab90-a7bbd637687d

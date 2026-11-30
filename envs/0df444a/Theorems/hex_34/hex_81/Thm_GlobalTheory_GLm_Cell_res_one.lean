@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_81.Thm_GlobalTheory_GLm_Cell_res_one
 -- name    : GlobalTheory.GLm.Cell.res_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T22:12:17.133723+00:00
 -- url     : https://prove2.me/theorems/3481d82e-b69f-5ddf-9b35-538fb3e2bafe

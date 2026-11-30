@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_15.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_DualRepresentationReversal_lowK_rev
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.DualRepresentationReversal.lowK_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:29:20.115722+00:00
 -- url     : https://prove2.me/theorems/921515a0-9357-5fdd-8be2-834f337bf4a4

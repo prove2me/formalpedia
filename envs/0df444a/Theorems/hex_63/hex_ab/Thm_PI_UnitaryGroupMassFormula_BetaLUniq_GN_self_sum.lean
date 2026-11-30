@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ab.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_GN_self_sum
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.GN.self_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:08:50.52546+00:00
 -- url     : https://prove2.me/theorems/63abceaa-6eda-5e60-b87a-7ccdcbae8181

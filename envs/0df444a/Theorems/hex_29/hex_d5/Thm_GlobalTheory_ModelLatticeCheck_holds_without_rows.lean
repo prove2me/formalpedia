@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d5.Thm_GlobalTheory_ModelLatticeCheck_holds_without_rows
 -- name    : GlobalTheory.ModelLatticeCheck.holds_without_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:55:18.081657+00:00
 -- url     : https://prove2.me/theorems/29d58da0-ff79-50db-b805-48438c9326ec

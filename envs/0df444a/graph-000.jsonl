@@ -22,14 +22,14 @@
 {"parent": "A166944Research.a166944_record_is_greater_twin_prime", "child": "a166944_factors_abbrev", "via": ["solution"]}
 {"parent": "A166944Research.a166944_record_is_greater_twin_prime", "child": "a166944_moving_horizon", "via": ["solution"]}
 {"parent": "A166944Research.a166944_record_is_greater_twin_prime", "child": "a166944_record_core", "via": ["solution", "statement"]}
-{"parent": "A166944Research.a166944_record_step", "child": "a166944_B", "via": ["statement"]}
-{"parent": "A166944Research.a166944_record_step", "child": "a166944_factor_layer", "via": ["statement"]}
-{"parent": "A166944Research.a166944_record_step", "child": "a166944_moving_horizon", "via": ["statement"]}
-{"parent": "A166944Research.a166944_record_step", "child": "a166944_record_core", "via": ["statement"]}
+{"parent": "A166944Research.a166944_record_step", "child": "a166944_B", "via": ["solution", "statement"]}
+{"parent": "A166944Research.a166944_record_step", "child": "a166944_factor_layer", "via": ["solution", "statement"]}
+{"parent": "A166944Research.a166944_record_step", "child": "a166944_moving_horizon", "via": ["solution", "statement"]}
+{"parent": "A166944Research.a166944_record_step", "child": "a166944_record_core", "via": ["solution", "statement"]}
 {"parent": "A166944Research.a166944_relaxed_index_cap", "child": "a166944_moving_horizon", "via": ["statement"]}
-{"parent": "A166944Research.a166944_room_quantum", "child": "a166944_moving_horizon", "via": ["statement"]}
-{"parent": "A166944Research.a166944_room_quantum_even", "child": "a166944_moving_horizon", "via": ["statement"]}
-{"parent": "A166944Research.a166944_room_quantum_odd", "child": "a166944_moving_horizon", "via": ["statement"]}
+{"parent": "A166944Research.a166944_room_quantum", "child": "a166944_moving_horizon", "via": ["solution", "statement"]}
+{"parent": "A166944Research.a166944_room_quantum_even", "child": "a166944_moving_horizon", "via": ["solution", "statement"]}
+{"parent": "A166944Research.a166944_room_quantum_odd", "child": "a166944_moving_horizon", "via": ["solution", "statement"]}
 {"parent": "A166944Research.a166944_target_of_travel", "child": "a166944_moving_horizon", "via": ["solution", "statement"]}
 {"parent": "A166944Research.a166944_target_of_travel", "child": "a166944_record_core", "via": ["solution"]}
 {"parent": "A166944Research.a166944_target_of_two_caps", "child": "a166944_moving_horizon", "via": ["solution", "statement"]}
@@ -653,8 +653,8 @@
 {"parent": "ABHS2004V2.corollary_2_22", "child": "ABHS2004V2_TermSystem", "via": ["statement"]}
 {"parent": "ABHS2004V2.corollary_4_11", "child": "ABHS2004V2_Realizability", "via": ["statement"]}
 {"parent": "ABHS2004V2.corollary_4_8", "child": "ABHS2004V2_Realizability", "via": ["statement"]}
-{"parent": "ABHS2004V2.lemma_2_11", "child": "ABHS2004V2_TermSystem", "via": ["statement"]}
-{"parent": "ABHS2004V2.proposition_2_13", "child": "ABHS2004V2_TermSystem", "via": ["statement"]}
+{"parent": "ABHS2004V2.lemma_2_11", "child": "ABHS2004V2_TermSystem", "via": ["solution", "statement"]}
+{"parent": "ABHS2004V2.proposition_2_13", "child": "ABHS2004V2_TermSystem", "via": ["solution", "statement"]}
 {"parent": "ABHS2004V2.theorem_2_25", "child": "ABHS2004V2_TermSystem", "via": ["statement"]}
 {"parent": "ABHS2004V2.theorem_4_7", "child": "ABHS2004V2_Realizability", "via": ["statement"]}
 {"parent": "ABHS2004V2.theorem_4_9", "child": "ABHS2004V2_Realizability", "via": ["statement"]}
@@ -1544,8 +1544,8 @@
 {"parent": "AKSZigZag.section8_theorem", "child": "AKSZigZag_IsStandard", "via": ["statement"]}
 {"parent": "AKSZigZag.section8_theorem", "child": "AKSZigZag_RegisterAssignment", "via": ["statement"]}
 {"parent": "AKSZigZag.section8_theorem", "child": "AKSZigZag_zigzag", "via": ["statement"]}
-{"parent": "AKSZigZag.sorting_network_log_depth_standard", "child": "AKSSorting_Core_ComparatorNetwork", "via": ["statement"]}
-{"parent": "AKSZigZag.sorting_network_log_depth_standard", "child": "AKSZigZag_IsStandard", "via": ["statement"]}
+{"parent": "AKSZigZag.sorting_network_log_depth_standard", "child": "AKSSorting_Core_ComparatorNetwork", "via": ["solution", "statement"]}
+{"parent": "AKSZigZag.sorting_network_log_depth_standard", "child": "AKSZigZag_IsStandard", "via": ["solution", "statement"]}
 {"parent": "AKSZigZag.zigzag_sorts", "child": "AKSSorting_Core_ComparatorNetwork", "via": ["statement"]}
 {"parent": "AKSZigZag.zigzag_sorts", "child": "AKSZigZag_Errors", "via": ["statement"]}
 {"parent": "AKSZigZag.zigzag_sorts", "child": "AKSZigZag_IsNearsort", "via": ["statement"]}
@@ -8265,7 +8265,7 @@
 {"parent": "APSCounting893.Main.approximate_vanishing_iff", "child": "Ideal.exists_isPrime_le_and_le_and_ringKrullDim_quotient_eq_one", "via": ["solution"]}
 {"parent": "APSCounting893.Main.approximate_vanishing_iff", "child": "ValuationSubring.exists_ringHom_comp_eq_of_moduleFinite_of_flat", "via": ["solution"]}
 {"parent": "APSCounting893.Main.aps_in_counting_hierarchy", "child": "APSCounting893_Main_CircuitInputs", "via": ["statement"]}
-{"parent": "APSCounting893.Main.aps_in_counting_hierarchy", "child": "APSCounting893_Main_CountingHierarchy", "via": ["statement"]}
+{"parent": "APSCounting893.Main.aps_in_counting_hierarchy", "child": "APSCounting893_Main_CountingHierarchy", "via": ["solution", "statement"]}
 {"parent": "APSCounting893.Main.bounded_least_witness_graph_in_ch", "child": "APSCounting893.Main.bounded_majority_oracle_pp", "via": ["solution"]}
 {"parent": "APSCounting893.Main.bounded_least_witness_graph_in_ch", "child": "APSCounting893.Main.bounded_quantification_oracle_pp", "via": ["solution"]}
 {"parent": "APSCounting893.Main.bounded_least_witness_graph_in_ch", "child": "APSCounting893.Main.native_polynomial_oracle_preimage", "via": ["solution"]}
@@ -11864,18 +11864,18 @@
 {"parent": "AbelianCayleyHDX_normAdj", "child": "ReplParity_Vec", "via": ["statement"]}
 {"parent": "AbelianCayleyHDX_relationComplex", "child": "ReplParity_Vec", "via": ["statement"]}
 {"parent": "AbelianCayleyHDX_triCount", "child": "ReplParity_Vec", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.fact_3_3", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.fact_3_3", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.lemma_3_4", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.lemma_3_4", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.lemma_4_4", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.lemma_4_4", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.lemma_4_5", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.lemma_4_5", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
+{"parent": "AbelianCayleySC.Subexp.fact_3_3", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["solution", "statement"]}
+{"parent": "AbelianCayleySC.Subexp.fact_3_3", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["solution", "statement"]}
+{"parent": "AbelianCayleySC.Subexp.lemma_3_4", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["solution", "statement"]}
+{"parent": "AbelianCayleySC.Subexp.lemma_3_4", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["solution", "statement"]}
+{"parent": "AbelianCayleySC.Subexp.lemma_4_4", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["solution", "statement"]}
+{"parent": "AbelianCayleySC.Subexp.lemma_4_4", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["solution", "statement"]}
+{"parent": "AbelianCayleySC.Subexp.lemma_4_5", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["solution", "statement"]}
+{"parent": "AbelianCayleySC.Subexp.lemma_4_5", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["solution", "statement"]}
 {"parent": "AbelianCayleySC.Subexp.proposition_4_2", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["statement"]}
 {"parent": "AbelianCayleySC.Subexp.proposition_4_2", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.proposition_4_3", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.proposition_4_3", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
+{"parent": "AbelianCayleySC.Subexp.proposition_4_3", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["solution", "statement"]}
+{"parent": "AbelianCayleySC.Subexp.proposition_4_3", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["solution", "statement"]}
 {"parent": "AbelianCayleySC.Subexp.sweep_le_three_beta", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["statement"]}
 {"parent": "AbelianCayleySC.Subexp.sweep_le_three_beta", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
 {"parent": "AbelianCayleySC.Subexp.theorem_1_2", "child": "AbelianCayleySC_Subexp_Encoding", "via": ["statement"]}
@@ -11888,7 +11888,7 @@
 {"parent": "AbelianCayleySC.Subexp.theorem_4_1", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
 {"parent": "AbelianCayleySC.Subexp.theorem_4_6", "child": "AbelianCayleySC_Subexp_Cayley", "via": ["statement"]}
 {"parent": "AbelianCayleySC.Subexp.theorem_4_6", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
-{"parent": "AbelianCayleySC.Subexp.trace_bound", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
+{"parent": "AbelianCayleySC.Subexp.trace_bound", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["solution", "statement"]}
 {"parent": "AbelianCayleySC_Subexp_Cayley", "child": "AbelianCayleySC_Subexp_RegularGraph", "via": ["statement"]}
 {"parent": "AbelianCayleySC_Subexp_Encoding", "child": "OnlineCRS_Combine_Sym", "via": ["statement"]}
 {"parent": "AbelianLieExt.Integrability.lemma_III_7", "child": "AbelianLieExt_Integrability_Setting", "via": ["statement"]}
@@ -20958,14 +20958,14 @@
 {"parent": "AehligSchwichtenberg2002.lemma_4_7", "child": "AehligSchwichtenberg2002_Bounds", "via": ["statement"]}
 {"parent": "AehligSchwichtenberg2002.proposition_3_6", "child": "AehligSchwichtenberg2002_Syntax", "via": ["solution", "statement"]}
 {"parent": "AehligSchwichtenberg2002.theorem_4_8", "child": "AehligSchwichtenberg2002_Bounds", "via": ["statement"]}
-{"parent": "AehligSchwichtenberg2002V2.corollary_4_4", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["statement"]}
+{"parent": "AehligSchwichtenberg2002V2.corollary_4_4", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["solution", "statement"]}
 {"parent": "AehligSchwichtenberg2002V2.corollary_4_9", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["statement"]}
-{"parent": "AehligSchwichtenberg2002V2.lemma_3_4", "child": "AehligSchwichtenberg2002V2_Syntax", "via": ["statement"]}
-{"parent": "AehligSchwichtenberg2002V2.lemma_3_5", "child": "AehligSchwichtenberg2002V2_Syntax", "via": ["statement"]}
-{"parent": "AehligSchwichtenberg2002V2.lemma_4_3", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["statement"]}
-{"parent": "AehligSchwichtenberg2002V2.lemma_4_7", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["statement"]}
-{"parent": "AehligSchwichtenberg2002V2.proposition_3_6", "child": "AehligSchwichtenberg2002V2_Syntax", "via": ["statement"]}
-{"parent": "AehligSchwichtenberg2002V2.theorem_4_8", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["statement"]}
+{"parent": "AehligSchwichtenberg2002V2.lemma_3_4", "child": "AehligSchwichtenberg2002V2_Syntax", "via": ["solution", "statement"]}
+{"parent": "AehligSchwichtenberg2002V2.lemma_3_5", "child": "AehligSchwichtenberg2002V2_Syntax", "via": ["solution", "statement"]}
+{"parent": "AehligSchwichtenberg2002V2.lemma_4_3", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["solution", "statement"]}
+{"parent": "AehligSchwichtenberg2002V2.lemma_4_7", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["solution", "statement"]}
+{"parent": "AehligSchwichtenberg2002V2.proposition_3_6", "child": "AehligSchwichtenberg2002V2_Syntax", "via": ["solution", "statement"]}
+{"parent": "AehligSchwichtenberg2002V2.theorem_4_8", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["solution", "statement"]}
 {"parent": "AehligSchwichtenberg2002V2_Bounds", "child": "AehligSchwichtenberg2002V2_Syntax", "via": ["statement"]}
 {"parent": "AehligSchwichtenberg2002_Bounds", "child": "AehligSchwichtenberg2002_Syntax", "via": ["statement"]}
 {"parent": "AffDisp4n.affine_reparameterisation", "child": "AffDisp4n_Acyclic", "via": ["statement"]}
@@ -64675,20 +64675,20 @@
 {"parent": "AlmostKing.Query.theorem_12", "child": "AlmostKing_Query_Regularity", "via": ["solution", "statement"]}
 {"parent": "AlmostKing.Query.theorem_13", "child": "AlmostKing_Query_Regularity", "via": ["statement"]}
 {"parent": "AlmostKing_Query_Regularity", "child": "AlmostKing_Query_Goal", "via": ["statement"]}
-{"parent": "AlmostLinSubsetSum.Main.lemma_4_1", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
-{"parent": "AlmostLinSubsetSum.Main.lemma_4_3", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
+{"parent": "AlmostLinSubsetSum.Main.lemma_4_1", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["solution", "statement"]}
+{"parent": "AlmostLinSubsetSum.Main.lemma_4_3", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["solution", "statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_5_3", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
-{"parent": "AlmostLinSubsetSum.Main.lemma_5_3", "child": "AlmostLinSubsetSum_Main_Geometry", "via": ["statement"]}
-{"parent": "AlmostLinSubsetSum.Main.lemma_5_7", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
+{"parent": "AlmostLinSubsetSum.Main.lemma_5_3", "child": "AlmostLinSubsetSum_Main_Geometry", "via": ["solution", "statement"]}
+{"parent": "AlmostLinSubsetSum.Main.lemma_5_7", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["solution", "statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_5_A", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
-{"parent": "AlmostLinSubsetSum.Main.lemma_5_A", "child": "AlmostLinSubsetSum_Main_Geometry", "via": ["statement"]}
-{"parent": "AlmostLinSubsetSum.Main.lemma_6_2", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
+{"parent": "AlmostLinSubsetSum.Main.lemma_5_A", "child": "AlmostLinSubsetSum_Main_Geometry", "via": ["solution", "statement"]}
+{"parent": "AlmostLinSubsetSum.Main.lemma_6_2", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["solution", "statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_6_4", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
-{"parent": "AlmostLinSubsetSum.Main.lemma_6_4", "child": "AlmostLinSubsetSum_Main_Geometry", "via": ["statement"]}
+{"parent": "AlmostLinSubsetSum.Main.lemma_6_4", "child": "AlmostLinSubsetSum_Main_Geometry", "via": ["solution", "statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_7_1", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_9_2", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_9_2", "child": "AlmostLinSubsetSum_Main_GAP", "via": ["statement"]}
-{"parent": "AlmostLinSubsetSum.Main.lemma_9_C", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
+{"parent": "AlmostLinSubsetSum.Main.lemma_9_C", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["solution", "statement"]}
 {"parent": "AlmostLinSubsetSum.Main.theorem_9_A", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
 {"parent": "AlmostLinSubsetSum.Main.theorem_9_A", "child": "AlmostLinSubsetSum_Main_GAP", "via": ["statement"]}
 {"parent": "AlmostLinSubsetSum_Main_GAP", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
@@ -77494,7 +77494,7 @@
 {"parent": "Arxiv1810_02867.convolution_reciprocity", "child": "Arxiv1810_02867_Basic", "via": ["statement"]}
 {"parent": "Arxiv1810_02867.correlation_reciprocity", "child": "Arxiv1810_02867_Basic", "via": ["statement"]}
 {"parent": "Arxiv1810_02867.em_constitutive_reorganisation", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv1810_02867.matrix_vector_wave_equation", "child": "Arxiv1810_02867_Basic", "via": ["statement"]}
+{"parent": "Arxiv1810_02867.matrix_vector_wave_equation", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1810_02867.one_dimensional_solutions", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1810_02867.operator_eigendecomposition", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1810_02867.same_medium_correlation_reciprocity", "child": "Arxiv1810_02867_Basic", "via": ["solution", "statement"]}

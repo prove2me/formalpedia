@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_83.Thm_PositivityTheory_RgBcC_Cxd2_hasDerivAt_rm_theta
 -- name    : PositivityTheory.RgBcC.Cxd2.hasDerivAt_rm_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:23:23.518608+00:00
 -- url     : https://prove2.me/theorems/1483b158-61d5-57b5-a2d0-0ab6b6421d38

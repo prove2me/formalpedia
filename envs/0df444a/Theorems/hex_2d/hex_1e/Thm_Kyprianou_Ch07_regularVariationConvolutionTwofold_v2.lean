@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1e.Thm_Kyprianou_Ch07_regularVariationConvolutionTwofold_v2
 -- name    : Kyprianou.Ch07.regularVariationConvolutionTwofold_v2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:22:00.760841+00:00
 -- url     : https://prove2.me/theorems/2d1edcc2-4b6e-4cc7-b3fc-b4a07c8b6ecc

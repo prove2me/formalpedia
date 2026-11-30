@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5d.Thm_LefebvreVariations_ekr_r_intersecting_bound
 -- name    : LefebvreVariations.ekr_r_intersecting_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:50:34.084422+00:00
 -- url     : https://prove2.me/theorems/3b5dc813-f701-46c7-9fda-dd82b566b636

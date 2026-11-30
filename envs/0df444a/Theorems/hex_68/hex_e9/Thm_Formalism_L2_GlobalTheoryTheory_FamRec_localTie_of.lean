@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e9.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_localTie_of
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.localTie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:19:36.39854+00:00
 -- url     : https://prove2.me/theorems/68e9963e-e666-5a21-af43-39703b9f51d3

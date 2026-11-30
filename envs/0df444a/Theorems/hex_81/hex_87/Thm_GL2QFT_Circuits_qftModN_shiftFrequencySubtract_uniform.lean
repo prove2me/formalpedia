@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_87.Thm_GL2QFT_Circuits_qftModN_shiftFrequencySubtract_uniform
 -- name    : GL2QFT.Circuits.qftModN_shiftFrequencySubtract_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T03:14:07.829297+00:00
 -- url     : https://prove2.me/theorems/8187abd7-8327-5906-b81e-f22c7bcd8a00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9d.Thm_GlobalTheory_T_tensor_moment_weighted
 -- name    : GlobalTheory.T.tensor_moment_weighted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:51:04.4107+00:00
 -- url     : https://prove2.me/theorems/219dc5d3-f2d0-5ee2-ad6e-f6c01fb2b391

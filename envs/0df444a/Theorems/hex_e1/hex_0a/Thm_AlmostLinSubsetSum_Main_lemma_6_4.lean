@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0a.Thm_AlmostLinSubsetSum_Main_lemma_6_4
 -- name    : AlmostLinSubsetSum.Main.lemma_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:29:48.062736+00:00
 -- url     : https://prove2.me/theorems/e10a6329-8f36-4c57-8dc3-1943b70ce914

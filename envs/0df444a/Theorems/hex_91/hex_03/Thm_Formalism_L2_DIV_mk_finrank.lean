@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_03.Thm_Formalism_L2_DIV_mk_finrank
 -- name    : Formalism.L2.DIV.mk_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:12:47.345055+00:00
 -- url     : https://prove2.me/theorems/91037890-033d-5565-86ad-b256b152bb25

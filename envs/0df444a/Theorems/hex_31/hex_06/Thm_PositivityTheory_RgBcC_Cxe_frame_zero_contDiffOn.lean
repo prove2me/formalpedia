@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_06.Thm_PositivityTheory_RgBcC_Cxe_frame_zero_contDiffOn
 -- name    : PositivityTheory.RgBcC.Cxe.frame_zero_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:19:13.490417+00:00
 -- url     : https://prove2.me/theorems/31060d7b-b998-5b93-8e28-9f1b5d3b0cd5

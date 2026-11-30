@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_9f.Thm_GlobalTheory_HL_MoveSame_move_same
 -- name    : GlobalTheory.HL.MoveSame.move_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:38:28.445848+00:00
 -- url     : https://prove2.me/theorems/e49fc35c-4772-4792-94d1-8dd243047255

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f4.Thm_GM_norton_rule_conway_norton_reduction
 -- name    : GM.norton_rule_conway_norton_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T22:13:34.019641+00:00
 -- url     : https://prove2.me/theorems/aaf42048-81ef-513a-9c70-673c77efc486

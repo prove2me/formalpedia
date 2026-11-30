@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_42.Thm_GlobalTheory_CompanionTheory_Ar_Conj_lin_comp_chain
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.lin_comp_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T10:18:07.48182+00:00
 -- url     : https://prove2.me/theorems/bb42e876-a577-5979-b009-d16161a47640

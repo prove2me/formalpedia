@@ -13446,12 +13446,12 @@
 {"parent": "GlobalTheory.T.formal_hermitian_action_pairing", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["statement"]}
 {"parent": "GlobalTheory.T.formal_hermitian_action_pairing", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalHermitianActionPairing", "via": ["statement"]}
 {"parent": "GlobalTheory.T.formal_hermitian_action_pairing", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalHermitianActionPairingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.formal_isomorphism_transport", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.T.formal_isomorphism_transport", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalIsomorphismTransport", "via": ["statement"]}
-{"parent": "GlobalTheory.T.formal_isomorphism_transport", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalIsomorphismTransportStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.formal_linear_term_composition", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.T.formal_linear_term_composition", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalLinearTermComposition", "via": ["statement"]}
-{"parent": "GlobalTheory.T.formal_linear_term_composition", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalLinearTermCompositionStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.formal_isomorphism_transport", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.formal_isomorphism_transport", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalIsomorphismTransport", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.formal_isomorphism_transport", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalIsomorphismTransportStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.formal_linear_term_composition", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.formal_linear_term_composition", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalLinearTermComposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.formal_linear_term_composition", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FormalLinearTermCompositionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.formallyEtale_away_of_etale_off_maximalIdeal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FormallyEtaleAwayOfEtaleOffMaximalIdeal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.formallyEtale_away_of_etale_off_maximalIdeal", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FormallyEtaleAwayOfEtaleOffMaximalIdealStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.formallyEtale_away_of_etale_off_maximalIdeal", "child": "GlobalTheory.EtaleAway.formallyEtale_away", "via": ["solution"]}
@@ -15567,13 +15567,13 @@
 {"parent": "GlobalTheory.T.hermDoubleCosetMoveKernel_symm", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermDoubleCosetMoveKernelSymm", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hermDoubleCosetMoveKernel_symm", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermDoubleCosetMoveKernelSymmStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hermDoubleCosetMoveKernel_symm", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_Cint", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_NoLeak", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermDoubleCosetMovesFiniteTargetsSplit", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermDoubleCosetMovesFiniteTargetsSplitStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_Cint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_NoLeak", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermDoubleCosetMovesFiniteTargetsSplit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermDoubleCosetMovesFiniteTargetsSplitStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermDoubleCosetMoves_finite_targets_split", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermFlagPairLatticeSumDiscriminant_eq_norm_minor", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ChartGen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermFlagPairLatticeSumDiscriminant_eq_norm_minor", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_FlagPairDefinitePartLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermFlagPairLatticeSumDiscriminant_eq_norm_minor", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_NormalFormDualOrthogonalLast", "via": ["solution", "statement"]}
@@ -15638,11 +15638,11 @@
 {"parent": "GlobalTheory.T.hermitianDatum_eq_of_same_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDatumEqOfSameLattice", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hermitianDatum_eq_of_same_lattice", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDatumEqOfSameLatticeStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hermitianDatum_eq_of_same_lattice", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_IsTermOver", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDefectClassMemTraceFirstFrameSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDefectClassMemTraceFirstFrameSpanStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDefectClassMemTraceFirstFrameSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDefectClassMemTraceFirstFrameSpanStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDefectClass_mem_trace_firstFrameSpan", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCosetFrameClass_properties", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCosetFrameClass_properties", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCosetFrameClass_properties", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetFrameClassProperties", "via": ["solution", "statement"]}
@@ -15660,11 +15660,11 @@
 {"parent": "GlobalTheory.T.hermitianDoubleCosetFrames_level_le_iff_congr_flagSteps", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetFramesLevelLeIffCongrFlagSteStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCosetFrames_level_le_iff_congr_flagSteps", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCosetFrames_level_le_iff_congr_flagSteps", "child": "GlobalTheory.FrameLevel.main", "via": ["solution"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetInFamilyMovedOfNotLeak", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetInFamilyMovedOfNotLeakStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetInFamilyMovedOfNotLeak", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetInFamilyMovedOfNotLeakStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_kernel_bound_by_weight", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_kernel_bound_by_weight", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_Cint", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_kernel_bound_by_weight", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
@@ -15684,11 +15684,11 @@
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFinite", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMassLeAndFiniteStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hermitianDoubleCoset_mass_le_and_finite", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMoveTermWeightCharacter", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMoveTermWeightCharacterStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMoveTermWeightCharacter", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianDoubleCosetMoveTermWeightCharacterStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDual_invAlgBaseChangeUnramified_iff", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HermitianDualInvAlgBaseChangeUnramifiedIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDual_invAlgBaseChangeUnramified_iff", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HermitianDualInvAlgBaseChangeUnramifiedIffStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianDual_invAlgBaseChangeUnramified_iff", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemRangeOfValNonneg", "via": ["solution", "statement"]}
@@ -15854,11 +15854,11 @@
 {"parent": "GlobalTheory.T.hermitianModels_conj_unitary_of_norm_class", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianModelsConjUnitaryOfNormClassStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianModels_conj_unitary_of_norm_class", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPlaceKappaOrbitalUnitEqSignedLatticeSumImpo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianModels_conj_unitary_of_norm_class", "child": "GlobalTheory.InertUnitOrb.conj_of_norm_class", "via": ["solution"]}
-{"parent": "GlobalTheory.T.hermitianMove_preserves_frameLattice_levels", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianMove_preserves_frameLattice_levels", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianMove_preserves_frameLattice_levels", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMovePreservesFrameLatticeLevels", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianMove_preserves_frameLattice_levels", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMovePreservesFrameLatticeLevelsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hermitianMove_preserves_frameLattice_levels", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hermitianMove_preserves_frameLattice_levels", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianMove_preserves_frameLattice_levels", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianMove_preserves_frameLattice_levels", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMovePreservesFrameLatticeLevels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianMove_preserves_frameLattice_levels", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianMovePreservesFrameLatticeLevelsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hermitianMove_preserves_frameLattice_levels", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hermitianMoves_total_measure_estimates", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hermitianMoves_total_measure_estimates", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_Cint", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hermitianMoves_total_measure_estimates", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
@@ -20856,11 +20856,11 @@
 {"parent": "GlobalTheory.T.monomial_eq_of_upperUnipotent_double_coset", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MonomialEqOfUpperUnipotentDoubleCoset", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.monomial_eq_of_upperUnipotent_double_coset", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_MonomialEqOfUpperUnipotentDoubleCosetStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.monomial_eq_of_upperUnipotent_double_coset", "child": "GlobalTheory.BadShare.monomial_eq_of_unipotent_double_coset", "via": ["solution"]}
-{"parent": "GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["statement"]}
-{"parent": "GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MoveLatticeIsTermSameDatumWithWitnesses", "via": ["statement"]}
-{"parent": "GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MoveLatticeIsTermSameDatumWithWitnessesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["statement"]}
+{"parent": "GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsHermND", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_ComplementReferenceCompactSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MoveLatticeIsTermSameDatumWithWitnesses", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_MoveLatticeIsTermSameDatumWithWitnessesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.move_lattice_isTerm_same_datum_with_witnesses", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_FractionFieldToGenericStalkAlgebraMapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mu_cocycle_coboundary_lift", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MuCocycleCoboundaryLift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mu_cocycle_coboundary_lift", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MuCocycleCoboundaryLiftStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mu_cocycle_coboundary_lift", "child": "Formalism_GaloisCohomology_Statement", "via": ["solution", "statement"]}
@@ -26665,9 +26665,9 @@
 {"parent": "GlobalTheory.T.thickening_very_ample_opens_exist", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SubPairRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thickening_very_ample_opens_exist", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThickeningVeryAmpleOpensExist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.thickening_very_ample_opens_exist", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThickeningVeryAmpleOpensExistStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.tiltFrobeniusIntegerPower_laws", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ImportsAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.tiltFrobeniusIntegerPower_laws", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TiltFrobeniusIntegerPowerLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.T.tiltFrobeniusIntegerPower_laws", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TiltFrobeniusIntegerPowerLawsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.tiltFrobeniusIntegerPower_laws", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ImportsAlt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.tiltFrobeniusIntegerPower_laws", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TiltFrobeniusIntegerPowerLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.tiltFrobeniusIntegerPower_laws", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TiltFrobeniusIntegerPowerLawsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.toPos_mem_Z1_of_isCoc", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechOneCochainToPosetCochainMemCocycles", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.toPos_mem_Z1_of_isCoc", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechOneCochainToPosetCochainMemCocyclesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.toPos_mem_Z1_of_isCoc", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RestrictCapFBijective", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_30.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IL_crD_shift
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IL.crD_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:48:27.77892+00:00
 -- url     : https://prove2.me/theorems/7f30cf0b-55f8-5c26-a041-089bdb1cf2e5

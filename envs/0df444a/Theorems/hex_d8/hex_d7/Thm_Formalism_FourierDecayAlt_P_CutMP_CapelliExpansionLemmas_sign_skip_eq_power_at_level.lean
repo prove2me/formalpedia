@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d7.Thm_Formalism_FourierDecayAlt_P_CutMP_CapelliExpansionLemmas_sign_skip_eq_power_at_level
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapelliExpansionLemmas.sign_skip_eq_power_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:41:33.138055+00:00
 -- url     : https://prove2.me/theorems/d8d75088-7e5c-564e-ae65-816b20f20963

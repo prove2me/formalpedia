@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6e.Thm_GlobalTheory_PlaceModel_placeIdem_smul_mem
 -- name    : GlobalTheory.PlaceModel.placeIdem_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:44:26.451051+00:00
 -- url     : https://prove2.me/theorems/8a6e60ab-2904-5d01-a1a8-c2ef61230e4f

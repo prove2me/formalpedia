@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c9.Thm_NoStretch1PRS_lemma_5_3
 -- name    : NoStretch1PRS.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T04:05:29.310334+00:00
 -- url     : https://prove2.me/theorems/58c97962-2208-4ad9-84fe-38bcf762630e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_2a.Thm_GlobalTheory_ZH_TorusVal_gtN_iff
 -- name    : GlobalTheory.ZH.TorusVal.gtN_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:28:43.003793+00:00
 -- url     : https://prove2.me/theorems/1e2a3326-94f2-59bc-b580-bec88c47fd2a

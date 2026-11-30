@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_85.Thm_UpperTheory_N_Num_natLog_le_lam
 -- name    : UpperTheory.N.Num.natLog_le_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T02:27:23.241308+00:00
 -- url     : https://prove2.me/theorems/6e85e025-4ab5-5e09-aca6-dca44d4353a3

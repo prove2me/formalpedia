@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a6.Thm_TreeMultiflow_lemma_A_1
 -- name    : TreeMultiflow.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T23:58:13.421268+00:00
 -- url     : https://prove2.me/theorems/78a6029c-5e74-4baf-84a9-c4d6af4a98c5

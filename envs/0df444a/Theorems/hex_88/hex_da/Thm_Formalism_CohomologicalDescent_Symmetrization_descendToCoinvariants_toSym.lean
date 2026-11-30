@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_da.Thm_Formalism_CohomologicalDescent_Symmetrization_descendToCoinvariants_toSym
 -- name    : Formalism.CohomologicalDescent.Symmetrization.descendToCoinvariants_toSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:31:28.996344+00:00
 -- url     : https://prove2.me/theorems/88da13dd-4d3d-5b9e-af95-76859cf70d42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a1.Thm_ReciprocityTheory_ChartRestriction_L1_good_model
 -- name    : ReciprocityTheory.ChartRestriction.L1.good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:15:17.8853+00:00
 -- url     : https://prove2.me/theorems/9ca10fc2-1451-431a-9cdb-327e7f424cd9

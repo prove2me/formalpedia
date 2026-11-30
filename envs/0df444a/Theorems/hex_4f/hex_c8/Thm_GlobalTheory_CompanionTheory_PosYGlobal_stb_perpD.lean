@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c8.Thm_GlobalTheory_CompanionTheory_PosYGlobal_stb_perpD
 -- name    : GlobalTheory.CompanionTheory.PosYGlobal.stb_perpD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:08:31.154714+00:00
 -- url     : https://prove2.me/theorems/4fc8828c-d16c-55b4-b1ea-82950b6382ec

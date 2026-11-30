@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_47.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagAltCoeffInjective_full_cc62cf5fa985
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagAltCoeffInjective_full_cc62cf5fa985
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:10:51.369093+00:00
 -- url     : https://prove2.me/theorems/2c47e86b-ad36-5350-b2e5-ac9557d901a1

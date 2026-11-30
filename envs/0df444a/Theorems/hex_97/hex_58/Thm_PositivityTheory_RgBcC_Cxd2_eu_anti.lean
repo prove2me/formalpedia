@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_58.Thm_PositivityTheory_RgBcC_Cxd2_eu_anti
 -- name    : PositivityTheory.RgBcC.Cxd2.eu_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:16:48.92812+00:00
 -- url     : https://prove2.me/theorems/97581ba4-3158-5a80-997e-0fa9dfc1b769

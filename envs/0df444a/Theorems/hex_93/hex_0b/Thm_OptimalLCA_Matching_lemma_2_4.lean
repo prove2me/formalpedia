@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0b.Thm_OptimalLCA_Matching_lemma_2_4
 -- name    : OptimalLCA.Matching.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:46:13.418206+00:00
 -- url     : https://prove2.me/theorems/930b90e2-14f3-4330-9a75-edc0a3d3bcfc

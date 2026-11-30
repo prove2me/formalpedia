@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_70.Thm_PositivityTheory_RgBcC_Cxe_fr0Laws_of
 -- name    : PositivityTheory.RgBcC.Cxe.fr0Laws_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:33:30.066771+00:00
 -- url     : https://prove2.me/theorems/20702926-3964-5e18-bb23-e97db2f759d7

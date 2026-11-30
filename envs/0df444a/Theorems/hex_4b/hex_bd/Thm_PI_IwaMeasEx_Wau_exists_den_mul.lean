@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bd.Thm_PI_IwaMeasEx_Wau_exists_den_mul
 -- name    : PI.IwaMeasEx.Wau.exists_den_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:33:04.446805+00:00
 -- url     : https://prove2.me/theorems/4bbd2c1f-6ddf-46f5-9ccc-6b6a65afa1b5

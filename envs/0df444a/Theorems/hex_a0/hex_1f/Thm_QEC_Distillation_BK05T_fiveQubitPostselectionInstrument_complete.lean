@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_1f.Thm_QEC_Distillation_BK05T_fiveQubitPostselectionInstrument_complete
 -- name    : QEC.Distillation.BK05T.fiveQubitPostselectionInstrument_complete
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T07:20:57.901179+00:00
 -- url     : https://prove2.me/theorems/a01f11cc-c9cf-4f6d-9035-a66d800efe2f

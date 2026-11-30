@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f9.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_GN_key
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.GN.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:07:42.009123+00:00
 -- url     : https://prove2.me/theorems/ebf98fc3-2e47-4bd1-9508-edd4ecc1bd9a

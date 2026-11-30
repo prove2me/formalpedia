@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f5.Thm_Formalism_IndefR_flipTwoThree_scalar_mul
 -- name    : Formalism.IndefR.flipTwoThree.scalar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:11:01.95582+00:00
 -- url     : https://prove2.me/theorems/cdf511d2-1e46-5a31-9591-dfb2ca0844f0

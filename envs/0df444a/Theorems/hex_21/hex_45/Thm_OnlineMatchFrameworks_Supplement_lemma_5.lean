@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_45.Thm_OnlineMatchFrameworks_Supplement_lemma_5
 -- name    : OnlineMatchFrameworks.Supplement.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T00:27:34.151335+00:00
 -- url     : https://prove2.me/theorems/2145720b-f981-5937-a6e6-4c33d1365572

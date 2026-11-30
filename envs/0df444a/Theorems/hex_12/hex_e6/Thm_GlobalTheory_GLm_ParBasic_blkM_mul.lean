@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e6.Thm_GlobalTheory_GLm_ParBasic_blkM_mul
 -- name    : GlobalTheory.GLm.ParBasic.blkM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T19:03:19.520857+00:00
 -- url     : https://prove2.me/theorems/12e66628-82b9-43ee-8870-c2a4f242de7b

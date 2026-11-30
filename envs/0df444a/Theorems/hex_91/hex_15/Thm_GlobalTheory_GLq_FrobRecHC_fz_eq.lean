@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_15.Thm_GlobalTheory_GLq_FrobRecHC_fz_eq
 -- name    : GlobalTheory.GLq.FrobRecHC.fz_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T21:05:43.076146+00:00
 -- url     : https://prove2.me/theorems/9115f20d-4cea-520f-8c80-bf9590929d01

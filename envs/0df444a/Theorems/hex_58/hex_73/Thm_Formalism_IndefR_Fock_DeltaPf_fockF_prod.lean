@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_73.Thm_Formalism_IndefR_Fock_DeltaPf_fockF_prod
 -- name    : Formalism.IndefR.Fock.DeltaPf.fockF_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:09:43.815185+00:00
 -- url     : https://prove2.me/theorems/587305d2-4665-5f00-8527-8fba1d8b7061

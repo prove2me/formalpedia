@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_32.Thm_Formalism_L2_SG_Pf_NcS_KfOrbPf_finite_orbit_holds
 -- name    : Formalism.L2.SG.Pf.NcS.KfOrbPf.finite_orbit_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:42:02.358248+00:00
 -- url     : https://prove2.me/theorems/7d32bc53-1667-5135-ae50-1b05e75736ee

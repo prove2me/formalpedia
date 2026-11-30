@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_27.Thm_Formalism_IndefR_Mult_isAutFunSm_zero
 -- name    : Formalism.IndefR.Mult.isAutFunSm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T15:49:16.851551+00:00
 -- url     : https://prove2.me/theorems/ed277aaf-566b-5083-a838-97c5d1365fb0

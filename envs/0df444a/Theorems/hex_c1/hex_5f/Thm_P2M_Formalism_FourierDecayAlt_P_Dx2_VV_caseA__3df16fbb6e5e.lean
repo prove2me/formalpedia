@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5f.Thm_P2M_Formalism_FourierDecayAlt_P_Dx2_VV_caseA__3df16fbb6e5e
 -- name    : P2M_Formalism_FourierDecayAlt_P_Dx2_VV_caseA__3df16fbb6e5e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:57:22.939425+00:00
 -- url     : https://prove2.me/theorems/c15f63e8-db6d-5b21-9fb6-3334eadcb651

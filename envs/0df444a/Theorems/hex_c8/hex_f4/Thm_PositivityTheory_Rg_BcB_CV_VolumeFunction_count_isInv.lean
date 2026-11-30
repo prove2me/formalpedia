@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f4.Thm_PositivityTheory_Rg_BcB_CV_VolumeFunction_count_isInv
 -- name    : PositivityTheory.Rg.BcB.CV.VolumeFunction.count_isInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:10:08.929219+00:00
 -- url     : https://prove2.me/theorems/c8f427b9-3ac2-5ff9-b897-fdcd0fb202cb

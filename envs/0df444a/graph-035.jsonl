@@ -23844,8 +23844,8 @@
 {"parent": "ParityBarrier563.Trilinear.Supplement.lemma_5_7", "child": "ParityBarrier563_Trilinear_Supplement_HashedEvaluation", "via": ["statement"]}
 {"parent": "ParityBarrier563.Trilinear.Supplement.lemma_5_8", "child": "ParityBarrier563_Trilinear_Supplement_InverseTrace", "via": ["statement"]}
 {"parent": "ParityBarrier563.Trilinear.Supplement.lemma_5_9", "child": "ParityBarrier563_Trilinear_Supplement_InverseTrace", "via": ["statement"]}
-{"parent": "ParityBarrier563.Trilinear.Supplement.lemma_6_1", "child": "ParityBarrier563_Trilinear_Correlation", "via": ["statement"]}
-{"parent": "ParityBarrier563.Trilinear.Supplement.lemma_6_1", "child": "ParityBarrier563_Trilinear_Supplement_DecisionTree", "via": ["statement"]}
+{"parent": "ParityBarrier563.Trilinear.Supplement.lemma_6_1", "child": "ParityBarrier563_Trilinear_Correlation", "via": ["solution", "statement"]}
+{"parent": "ParityBarrier563.Trilinear.Supplement.lemma_6_1", "child": "ParityBarrier563_Trilinear_Supplement_DecisionTree", "via": ["solution", "statement"]}
 {"parent": "ParityBarrier563.Trilinear.Supplement.lemma_6_2", "child": "ParityBarrier563_Trilinear_Correlation", "via": ["statement"]}
 {"parent": "ParityBarrier563.Trilinear.Supplement.lemma_6_2", "child": "ParityBarrier563_Trilinear_Supplement_Layering", "via": ["statement"]}
 {"parent": "ParityBarrier563.Trilinear.Supplement.lemma_6_3", "child": "ParityBarrier563_Trilinear_Supplement_Layering", "via": ["statement"]}
@@ -33535,8 +33535,8 @@
 {"parent": "PersuasionNetworks.lemma_3", "child": "PersuasionNetworks_Quantile", "via": ["statement"]}
 {"parent": "PersuasionNetworks.lemma_4", "child": "PersuasionNetworks_Mechanism", "via": ["statement"]}
 {"parent": "PersuasionNetworks.lemma_4", "child": "PersuasionNetworks_OPT", "via": ["statement"]}
-{"parent": "PersuasionNetworks.lemma_4_c1", "child": "PersuasionNetworks_Mechanism", "via": ["statement"]}
-{"parent": "PersuasionNetworks.lemma_4_c1", "child": "PersuasionNetworks_OPT", "via": ["statement"]}
+{"parent": "PersuasionNetworks.lemma_4_c1", "child": "PersuasionNetworks_Mechanism", "via": ["solution", "statement"]}
+{"parent": "PersuasionNetworks.lemma_4_c1", "child": "PersuasionNetworks_OPT", "via": ["solution", "statement"]}
 {"parent": "PersuasionNetworks.lemma_4_c2", "child": "PersuasionNetworks_Mechanism", "via": ["statement"]}
 {"parent": "PersuasionNetworks.lemma_4_c2", "child": "PersuasionNetworks_OPT", "via": ["statement"]}
 {"parent": "PersuasionNetworks.lemma_4_c3", "child": "PersuasionNetworks_Mechanism", "via": ["statement"]}
@@ -45966,14 +45966,14 @@
 {"parent": "PositivityTheory.HtPt.Ca.bil_comp", "child": "P2M_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_coeff_ev_swap__ca766616f6db", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ca.bil_comp", "child": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.coeff_ev_zero_left", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ca.bil_comp", "child": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.coeff_ev_zero_right", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.bil_compL", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_BilinearPartAx3", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.bil_compL", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_Comp1IdentityLeft", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.bil_compL", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.CZ.pt", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.bil_compL", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_CanonA", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.bil_compR", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_BilinearPartAx3", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.bil_compR", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_Comp1IdentityLeft", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.bil_compR", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.CZ.pt", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.bil_compR", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_CanonA", "via": ["statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.bil_compL", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_BilinearPartAx3", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.bil_compL", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_Comp1IdentityLeft", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.bil_compL", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.CZ.pt", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.bil_compL", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_CanonA", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.bil_compR", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_BilinearPartAx3", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.bil_compR", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_Comp1IdentityLeft", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.bil_compR", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.CZ.pt", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.bil_compR", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_CanonA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ca.bil_dd", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_Comp1IdentityLeft", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ca.bil_dd", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GermCompOneAssocOfConstantCoeffZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ca.bil_dd", "child": "P2M_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_coeff_ev_swap__ca766616f6db", "via": ["solution", "statement"]}
@@ -46069,9 +46069,9 @@
 {"parent": "PositivityTheory.HtPt.Ca.germComp1_zero_of_noConstantCoeff", "child": "PositivityTheory.HtPt.Ca.Z_zero", "via": ["solution"]}
 {"parent": "PositivityTheory.HtPt.Ca.germComp1_zero_of_noConstantCoeff", "child": "PositivityTheory.HtPt.Ca.cechDeRhamTotalCocyclesOne", "via": ["solution"]}
 {"parent": "PositivityTheory.HtPt.Ca.germComp1_zero_of_noConstantCoeff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ChartChgPfTP", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.lin_comp", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.lin_comp", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GermCompOneAssocOfConstantCoeffZero", "via": ["statement"]}
-{"parent": "PositivityTheory.HtPt.Ca.lin_comp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ChartChgPfTP", "via": ["statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.lin_comp", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.lin_comp", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GermCompOneAssocOfConstantCoeffZero", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.HtPt.Ca.lin_comp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ChartChgPfTP", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ca.lin_comp1", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ca.lin_comp1", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GermCompOneAssocOfConstantCoeffZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ca.lin_comp1", "child": "PositivityTheory.HtPt.Ca.cc_d_ev", "via": ["solution"]}
@@ -88582,46 +88582,46 @@
 {"parent": "ProdMixedTomo_TraceDistance", "child": "ProdMixedTomo_States", "via": ["statement"]}
 {"parent": "ProdMixedTomo_Weights", "child": "ProdMixedTomo_BinaryProduct", "via": ["statement"]}
 {"parent": "ProdMixedTomo_Weights", "child": "ProdMixedTomo_States", "via": ["statement"]}
-{"parent": "ProdMomentConc.Supplement.theorem_3_1", "child": "LaconicBarrier_KWiseIndep", "via": ["statement"]}
-{"parent": "ProdMomentConc.Supplement.theorem_3_1", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["statement"]}
-{"parent": "ProdMomentConc.Supplement.theorem_3_2", "child": "LaconicBarrier_KWiseIndep", "via": ["statement"]}
-{"parent": "ProdMomentConc.Supplement.theorem_3_2", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["statement"]}
-{"parent": "ProdMomentConc.Supplement.theorem_3_4", "child": "LaconicBarrier_KWiseIndep", "via": ["statement"]}
-{"parent": "ProdMomentConc.Supplement.theorem_3_4", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["statement"]}
-{"parent": "ProdMomentConc.Supplement.theorem_5_1", "child": "FiniteTD_Markov_Chain", "via": ["statement"]}
-{"parent": "ProdMomentConc.Supplement.theorem_5_1", "child": "ProdMomentConc_Supplement_SpectralNorm", "via": ["statement"]}
-{"parent": "ProdMomentConc.azuma_Lk", "child": "ProdMomentConc_Lk", "via": ["statement"]}
-{"parent": "ProdMomentConc.azuma_Lk", "child": "ProdMomentConc_kSubsetLaw", "via": ["statement"]}
-{"parent": "ProdMomentConc.eq_13", "child": "OAIQWLLH000", "via": ["statement"]}
-{"parent": "ProdMomentConc.eq_13", "child": "ProdMomentConc_Lk", "via": ["statement"]}
-{"parent": "ProdMomentConc.eq_13", "child": "ProdMomentConc_auxGraph", "via": ["statement"]}
-{"parent": "ProdMomentConc.eq_13", "child": "ProdMomentConc_kSubsetLaw", "via": ["statement"]}
+{"parent": "ProdMomentConc.Supplement.theorem_3_1", "child": "LaconicBarrier_KWiseIndep", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.Supplement.theorem_3_1", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.Supplement.theorem_3_2", "child": "LaconicBarrier_KWiseIndep", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.Supplement.theorem_3_2", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.Supplement.theorem_3_4", "child": "LaconicBarrier_KWiseIndep", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.Supplement.theorem_3_4", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.Supplement.theorem_5_1", "child": "FiniteTD_Markov_Chain", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.Supplement.theorem_5_1", "child": "ProdMomentConc_Supplement_SpectralNorm", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.azuma_Lk", "child": "ProdMomentConc_Lk", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.azuma_Lk", "child": "ProdMomentConc_kSubsetLaw", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.eq_13", "child": "OAIQWLLH000", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.eq_13", "child": "ProdMomentConc_Lk", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.eq_13", "child": "ProdMomentConc_auxGraph", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.eq_13", "child": "ProdMomentConc_kSubsetLaw", "via": ["solution", "statement"]}
 {"parent": "ProdMomentConc.expect_Lk_le", "child": "ProdMomentConc_Lk", "via": ["solution", "statement"]}
 {"parent": "ProdMomentConc.expect_Lk_le", "child": "ProdMomentConc_edgeCount", "via": ["solution", "statement"]}
 {"parent": "ProdMomentConc.expect_Lk_le", "child": "ProdMomentConc_kSubsetLaw", "via": ["solution", "statement"]}
 {"parent": "ProdMomentConc.exponent_gap", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["solution", "statement"]}
 {"parent": "ProdMomentConc.lemma_2_3", "child": "ProdMomentConc_kSubsetLaw", "via": ["solution", "statement"]}
-{"parent": "ProdMomentConc.lemma_A_1", "child": "ProdMomentConc_IsNegAssoc", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_i", "child": "LaconicBarrier_KWiseIndep", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_i", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_i", "child": "ProdMomentConc_Lk", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_i", "child": "ProdMomentConc_kSubsetLaw", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_i", "child": "ProdMomentConc_maxInducedDeg", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_ii_eps_L", "child": "OAIQWLLH000", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_ii_eps_L", "child": "ProdMomentConc_Lk", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_ii_eps_L", "child": "ProdMomentConc_auxGraph", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_ii_eps_L", "child": "ProdMomentConc_edgeCount", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_ii_eps_L", "child": "ProdMomentConc_kSubsetLaw", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_ii_eps_Lambda", "child": "ProdMomentConc_edgeCount", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_ii_eps_Lambda", "child": "ProdMomentConc_kSubsetLaw", "via": ["statement"]}
-{"parent": "ProdMomentConc.lemma_A_2_ii_eps_Lambda", "child": "ProdMomentConc_maxInducedDeg", "via": ["statement"]}
-{"parent": "ProdMomentConc.negAssoc_subset_indicators", "child": "ProdMomentConc_IsNegAssoc", "via": ["statement"]}
-{"parent": "ProdMomentConc.negAssoc_subset_indicators", "child": "ProdMomentConc_kSubsetLaw", "via": ["statement"]}
-{"parent": "ProdMomentConc.theorem_3_5", "child": "LaconicBarrier_KWiseIndep", "via": ["statement"]}
-{"parent": "ProdMomentConc.theorem_3_5", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["statement"]}
-{"parent": "ProdMomentConc.theorem_3_5", "child": "OAIQWLLH000", "via": ["statement"]}
-{"parent": "ProdMomentConc.theorem_3_5", "child": "ProdMomentConc_auxGraph", "via": ["statement"]}
-{"parent": "ProdMomentConc.theorem_3_5", "child": "ProdMomentConc_edgeCount", "via": ["statement"]}
+{"parent": "ProdMomentConc.lemma_A_1", "child": "ProdMomentConc_IsNegAssoc", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_i", "child": "LaconicBarrier_KWiseIndep", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_i", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_i", "child": "ProdMomentConc_Lk", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_i", "child": "ProdMomentConc_kSubsetLaw", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_i", "child": "ProdMomentConc_maxInducedDeg", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_ii_eps_L", "child": "OAIQWLLH000", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_ii_eps_L", "child": "ProdMomentConc_Lk", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_ii_eps_L", "child": "ProdMomentConc_auxGraph", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_ii_eps_L", "child": "ProdMomentConc_edgeCount", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_ii_eps_L", "child": "ProdMomentConc_kSubsetLaw", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_ii_eps_Lambda", "child": "ProdMomentConc_edgeCount", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_ii_eps_Lambda", "child": "ProdMomentConc_kSubsetLaw", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.lemma_A_2_ii_eps_Lambda", "child": "ProdMomentConc_maxInducedDeg", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.negAssoc_subset_indicators", "child": "ProdMomentConc_IsNegAssoc", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.negAssoc_subset_indicators", "child": "ProdMomentConc_kSubsetLaw", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.theorem_3_5", "child": "LaconicBarrier_KWiseIndep", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.theorem_3_5", "child": "LimitedPriceChanges_LowerBound_KL", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.theorem_3_5", "child": "OAIQWLLH000", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.theorem_3_5", "child": "ProdMomentConc_auxGraph", "via": ["solution", "statement"]}
+{"parent": "ProdMomentConc.theorem_3_5", "child": "ProdMomentConc_edgeCount", "via": ["solution", "statement"]}
 {"parent": "ProductFraming.Nest.corollary_5", "child": "ProductFraming.Nest.lemma_7", "via": ["solution"]}
 {"parent": "ProductFraming.Nest.corollary_5", "child": "ProductFraming_Nest_Model", "via": ["solution", "statement"]}
 {"parent": "ProductFraming.Nest.corollary_6", "child": "ProductFraming.Nest.corollary_5", "via": ["solution"]}

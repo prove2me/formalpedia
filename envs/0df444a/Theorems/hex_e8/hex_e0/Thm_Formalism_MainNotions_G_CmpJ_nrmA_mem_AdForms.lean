@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e0.Thm_Formalism_MainNotions_G_CmpJ_nrmA_mem_AdForms
 -- name    : Formalism.MainNotions.G.CmpJ.nrmA_mem_AdForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:28:08.171115+00:00
 -- url     : https://prove2.me/theorems/e8e0483c-434c-5dd4-949f-9bf632106bb2

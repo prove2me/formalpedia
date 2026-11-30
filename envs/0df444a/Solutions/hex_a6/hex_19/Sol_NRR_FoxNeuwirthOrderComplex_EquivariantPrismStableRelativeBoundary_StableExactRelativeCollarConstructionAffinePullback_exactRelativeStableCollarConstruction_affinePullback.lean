@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.StableExactRelativeCollarConstructionAffinePullback.exactRelativeStableCollarConstruction_affinePullback
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-30T14:28:34.671609+00:00
+-- url     : https://prove2.me/submissions/7e298f19-7e8c-459b-ae79-adf706947001
+
+import Definitions.hex_90.hex_65.Def_NRR_PrimePolyhedron_FoxNeuwirth_StableFullCollarRouteBInstantiation
+import Definitions.hex_22.hex_b2.Def_NRR_PrimePolyhedron_FoxNeuwirth_StableCollarRelativeSubdivisionExact
+import Definitions.hex_aa.hex_e0.Def_NRR_PrimePolyhedron_FoxNeuwirth_StableExactRelativeCollarConstructionAffinePullback
+
+set_option autoImplicit true
+open NRR
+open NRR.FoxNeuwirthOrderComplex
+open NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary
+open NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.StableExactRelativeCollarConstructionAffinePullback
+open EquivariantCoordinateHomotopy
+open RefinedAffineMap
+open ExplicitAffineRelativeCollar
+open ExplicitAffineRelativeCollar.Parameters
+open ExplicitAffineRelativeCollar.Polynomials
+open AffinePositiveRayBoundary
+open AffinePositiveRayBoundary.VertexMap
+open ExplicitAffineRelativeCollar.RouteB
+open StableFullCollarRouteB
+open StableFullCollarRouteBComplete
+open StableFullCollarRouteBInstantiation
+open StableCollarRelativeSubdivisionExact
+variable {p : Nat}
+namespace NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.StableExactRelativeCollarConstructionAffinePullback
+theorem _root_.solution :
+    ExactRelativeStableCollarConstructionTheorem := by
+  intro p hp F₀ F₁ H A₀ A₁
+  exact ⟨exactRelativeStableCollarData_affinePullback hp F₀ F₁ H A₀ A₁⟩
+end NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.StableExactRelativeCollarConstructionAffinePullback

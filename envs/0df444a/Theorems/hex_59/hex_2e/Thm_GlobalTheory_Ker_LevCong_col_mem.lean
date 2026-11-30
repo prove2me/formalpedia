@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_2e.Thm_GlobalTheory_Ker_LevCong_col_mem
 -- name    : GlobalTheory.Ker.LevCong.col_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:16:02.770129+00:00
 -- url     : https://prove2.me/theorems/592ed8ce-de76-5679-952a-12baa05f43c9

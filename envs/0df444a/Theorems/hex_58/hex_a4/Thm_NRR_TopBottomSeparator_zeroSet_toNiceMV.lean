@@ -1,0 +1,26 @@
+-- Prove2me | Theorems.hex_58.hex_a4.Thm_NRR_TopBottomSeparator_zeroSet_toNiceMV
+-- name    : NRR.TopBottomSeparator.zeroSet_toNiceMV
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-30T11:03:30.153423+00:00
+-- url     : https://prove2.me/theorems/58a433b7-a1e7-5984-be35-400588525057
+-- title:
+--   Top Bottom Separator: zero Set to Nice MV
+-- statement:
+--   The Top Bottom Separator construction uses the zero Set to Nice MV property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/akopjan/NRR-AAK/blob/9e57be63320f29cbb8d2da7c4a8ad6afdef681eb/NRR/Multivalued/Separator/ToNiceMV.lean#L51-L56
+-- source:
+--   https://github.com/akopjan/NRR-AAK/blob/9e57be63320f29cbb8d2da7c4a8ad6afdef681eb/NRR/Multivalued/Separator/ToNiceMV.lean#L51-L56
+
+import Definitions.hex_3d.hex_e6.Def_NRR_Multivalued_Separator_SignedDistance
+import Definitions.hex_f0.hex_fc.Def_NRR_Multivalued_Operations
+import Definitions.hex_6e.hex_08.Def_NRR_Multivalued_Separator_ToNiceMV
+set_option autoImplicit true
+open NRR
+open NRR.TopBottomSeparator
+variable {X : Type*} [MetricSpace X] [Nonempty X]
+
+theorem NRR.TopBottomSeparator.zeroSet_toNiceMV
+    (S : TopBottomSeparator X) :
+    S.toNiceMV.zeroSet = S.carrier := by sorry

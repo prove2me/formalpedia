@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_be.Thm_Formalism_L2_locPl_iff
 -- name    : Formalism.L2.locPl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:19:17.731207+00:00
 -- url     : https://prove2.me/theorems/fabe0774-03d0-49c8-a55b-c3d5b7d2498b

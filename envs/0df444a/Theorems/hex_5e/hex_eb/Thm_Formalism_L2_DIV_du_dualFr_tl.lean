@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_eb.Thm_Formalism_L2_DIV_du_dualFr_tl
 -- name    : Formalism.L2.DIV.du_dualFr_tl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T06:31:41.766666+00:00
 -- url     : https://prove2.me/theorems/5eebd01a-3491-4666-adba-be43ece38ea1

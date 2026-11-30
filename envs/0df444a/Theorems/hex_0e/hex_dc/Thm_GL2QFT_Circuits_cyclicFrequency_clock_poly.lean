@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_dc.Thm_GL2QFT_Circuits_cyclicFrequency_clock_poly
 -- name    : GL2QFT.Circuits.cyclicFrequency_clock_poly
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T06:12:32.280572+00:00
 -- url     : https://prove2.me/theorems/0edca3a3-f3a3-50da-ab7a-538980095f40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2d.Thm_P2M_GlobalTheory_SW_Lev_lin_inv__7138958e0013
 -- name    : P2M_GlobalTheory_SW_Lev_lin_inv__7138958e0013
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:20:31.348491+00:00
 -- url     : https://prove2.me/theorems/de2dc375-4bc4-586f-93ba-8f3f4b518195

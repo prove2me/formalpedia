@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_50.Thm_GlobalTheory_CompanionTheory_TwUnfold_orbPt_injective
 -- name    : GlobalTheory.CompanionTheory.TwUnfold.orbPt_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:26:33.856539+00:00
 -- url     : https://prove2.me/theorems/48509956-f2c4-4f02-a555-b7c8d1fb151b

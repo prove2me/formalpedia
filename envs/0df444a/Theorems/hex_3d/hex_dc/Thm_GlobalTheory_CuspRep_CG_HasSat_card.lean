@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_dc.Thm_GlobalTheory_CuspRep_CG_HasSat_card
 -- name    : GlobalTheory.CuspRep.CG.HasSat.card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:38:53.164504+00:00
 -- url     : https://prove2.me/theorems/3ddcc0aa-7dc3-5f07-ae4b-e39ee780e741

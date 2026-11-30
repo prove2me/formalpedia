@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_12.Thm_Formalism_FourierDecayAlt_P_CutMP_CapelliExpansionLemmas_sign_antisymmetric
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapelliExpansionLemmas.sign_antisymmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:41:39.739636+00:00
 -- url     : https://prove2.me/theorems/531285cd-480d-5307-9bdb-1eb88f3681a8

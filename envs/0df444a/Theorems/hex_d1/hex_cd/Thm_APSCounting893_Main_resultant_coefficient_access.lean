@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_cd.Thm_APSCounting893_Main_resultant_coefficient_access
 -- name    : APSCounting893.Main.resultant_coefficient_access
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T07:27:19.289918+00:00
 -- url     : https://prove2.me/theorems/d1cd8656-dc6f-41fa-bb1e-a064b3660cbe

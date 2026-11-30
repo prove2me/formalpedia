@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_b1.hex_71.Thm_Spinor_negativeHalfSpinorSubmodule_map_spinRepresentation_eq_of_spinIsometryRepresentation_eq
+-- name    : Spinor.negativeHalfSpinorSubmodule_map_spinRepresentation_eq_of_spinIsometryRepresentation_eq
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-30T06:35:00.966698+00:00
+-- url     : https://prove2.me/theorems/b171c54a-9f9a-5465-b6bf-16b2f97c1120
+-- title:
+--   Spinor: negative Half Spinor Submodule map spin Representation eq of spin Isometry Representation eq
+-- statement:
+--   If two spin elements induce the same isometry, their negative half-spin actions agree on all
+--   projective subspaces.
+--
+--   Source: https://github.com/Arthur742Ramos/SpinorLean/blob/5c890f3466da7433a133eb45c5372a55fbdab1da/Spinor/Presentation.lean#L2434-L2443
+-- source:
+--   https://github.com/Arthur742Ramos/SpinorLean/blob/5c890f3466da7433a133eb45c5372a55fbdab1da/Spinor/Presentation.lean#L2434-L2443
+
+import Definitions.hex_f6.hex_06.Def_Spinor_Chiral
+import Definitions.hex_c6.hex_15.Def_Spinor_HyperbolicAction
+import Definitions.hex_ee.hex_dc.Def_Spinor_OrthogonalAction
+import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.LinearAlgebra.Matrix.ToLin
+import Definitions.hex_e1.hex_4c.Def_Spinor_Presentation
+import Theorems.hex_3e.hex_30.Thm_QuadraticForm_IsMaximalTotallyIsotropic_map
+
+set_option autoImplicit false
+open Spinor
+universe uK uV
+variable {K : Type uK} [Field K]
+variable {V : Type uV} [AddCommGroup V] [Module K V]
+variable [FiniteDimensional K V]
+variable {Q : QuadraticForm K V}
+variable [Invertible (2 : K)]
+
+theorem Spinor.negativeHalfSpinorSubmodule_map_spinRepresentation_eq_of_spinIsometryRepresentation_eq
+    (Q : QuadraticForm K V) (hQ : Q.Nondegenerate)
+    (hsplit : Module.finrank K V = 2 * Q.wittIndex) {x y : spinGroup Q}
+    (hxy : spinIsometryRepresentation (Q := Q) x = spinIsometryRepresentation (Q := Q) y)
+    (L : Submodule K (negativeHalfSpinorModule (K := K) Q)) :
+    L.map (negativeHalfSpinRepresentation (K := K) Q hQ hsplit x) =
+      L.map (negativeHalfSpinRepresentation (K := K) Q hQ hsplit y) := by sorry

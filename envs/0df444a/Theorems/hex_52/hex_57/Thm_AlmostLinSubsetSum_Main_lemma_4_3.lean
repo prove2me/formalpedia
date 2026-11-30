@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_57.Thm_AlmostLinSubsetSum_Main_lemma_4_3
 -- name    : AlmostLinSubsetSum.Main.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:29:06.144794+00:00
 -- url     : https://prove2.me/theorems/52575d5d-c799-4d72-ae81-a60883439708

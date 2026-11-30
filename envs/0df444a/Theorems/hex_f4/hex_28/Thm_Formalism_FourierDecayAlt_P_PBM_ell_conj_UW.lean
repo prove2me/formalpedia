@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_28.Thm_Formalism_FourierDecayAlt_P_PBM_ell_conj_UW
 -- name    : Formalism.FourierDecayAlt.P.PBM.ell_conj_UW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:57:23.422345+00:00
 -- url     : https://prove2.me/theorems/f428124c-c772-5da0-997d-258fe8c8f172

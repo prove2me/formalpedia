@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e3.Thm_GlobalTheory_LatticeData_exists_dataX_of_hasPrinc
 -- name    : GlobalTheory.LatticeData.exists_dataX_of_hasPrinc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:31:10.824988+00:00
 -- url     : https://prove2.me/theorems/75e3e788-a5a2-516f-b722-27630882d565

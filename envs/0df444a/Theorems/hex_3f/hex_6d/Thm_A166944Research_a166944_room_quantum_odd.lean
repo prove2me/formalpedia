@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6d.Thm_A166944Research_a166944_room_quantum_odd
 -- name    : A166944Research.a166944_room_quantum_odd
--- status  : Open
+-- status  : Proved
 -- author  : @tara_sooo
 -- created : 2026-11-15T10:26:35.437943+00:00
 -- url     : https://prove2.me/theorems/3f6d1b1a-6698-4d0a-a367-71e54dc0770c

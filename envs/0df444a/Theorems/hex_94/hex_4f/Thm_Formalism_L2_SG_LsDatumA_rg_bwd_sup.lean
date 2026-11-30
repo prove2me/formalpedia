@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4f.Thm_Formalism_L2_SG_LsDatumA_rg_bwd_sup
 -- name    : Formalism.L2.SG.LsDatumA.rg_bwd_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:02:43.756453+00:00
 -- url     : https://prove2.me/theorems/944fa4af-f62f-5544-8116-a89e2b414a12

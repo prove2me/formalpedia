@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a1.Thm_GlobalTheory_CompanionTheory_Ar_Conj_alpha_beta_of_isIso
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.alpha_beta_of_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:50:21.918542+00:00
 -- url     : https://prove2.me/theorems/ada17e39-fe53-5d5f-89a1-20fb5674960b

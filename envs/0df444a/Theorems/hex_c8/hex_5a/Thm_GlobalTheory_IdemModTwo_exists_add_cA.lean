@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5a.Thm_GlobalTheory_IdemModTwo_exists_add_cA
 -- name    : GlobalTheory.IdemModTwo.exists_add_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:07:08.939222+00:00
 -- url     : https://prove2.me/theorems/c85a43c1-6e48-505c-9c02-d14d82c24f8a

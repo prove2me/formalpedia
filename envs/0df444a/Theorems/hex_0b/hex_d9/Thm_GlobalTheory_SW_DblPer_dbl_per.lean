@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d9.Thm_GlobalTheory_SW_DblPer_dbl_per
 -- name    : GlobalTheory.SW.DblPer.dbl_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:46:30.115831+00:00
 -- url     : https://prove2.me/theorems/0bd9a6e8-37f1-527d-b7e2-53865aa42af1

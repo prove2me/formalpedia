@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f1.Thm_PositivityTheory_HtPt_Ca_bil_compL
 -- name    : PositivityTheory.HtPt.Ca.bil_compL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:21:24.679668+00:00
 -- url     : https://prove2.me/theorems/20f1b495-4eb9-461d-a6ca-4c0c73431106

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_af.Thm_Formalism_IndefR_SchurOrthogonalityAlt_sobCont_smul
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.sobCont_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:22:09.886079+00:00
 -- url     : https://prove2.me/theorems/70af8baa-582c-56e0-ac5a-c79359948ea4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_40.Thm_UpperTheory_N_Num_cyclotomicWeightExponent_le
 -- name    : UpperTheory.N.Num.cyclotomicWeightExponent_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:35:52.361439+00:00
 -- url     : https://prove2.me/theorems/ca403057-8186-5820-a04c-eed4e49e4ee3

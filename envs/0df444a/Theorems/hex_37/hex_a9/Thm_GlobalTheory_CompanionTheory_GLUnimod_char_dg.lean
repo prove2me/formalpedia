@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a9.Thm_GlobalTheory_CompanionTheory_GLUnimod_char_dg
 -- name    : GlobalTheory.CompanionTheory.GLUnimod.char_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:16:28.105736+00:00
 -- url     : https://prove2.me/theorems/37a92f18-f47d-57b7-95f8-a2d8a117641d

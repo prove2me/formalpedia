@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_96.Thm_GlobalTheory_HOneTwoLevel_hOneTwo_holds
 -- name    : GlobalTheory.HOneTwoLevel.hOneTwo_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T00:50:23.87075+00:00
 -- url     : https://prove2.me/theorems/2896d80a-0181-5dcb-9452-3222f2c4b84a

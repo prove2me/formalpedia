@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_24.Thm_GroundTheory_Automorphic_Spherical_exists_gMat
 -- name    : GroundTheory.Automorphic.Spherical.exists_gMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:36:35.817989+00:00
 -- url     : https://prove2.me/theorems/5f243f39-0469-4343-aa7a-64ad943a35a1

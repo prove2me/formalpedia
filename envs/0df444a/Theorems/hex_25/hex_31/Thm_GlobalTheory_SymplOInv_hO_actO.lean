@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_31.Thm_GlobalTheory_SymplOInv_hO_actO
 -- name    : GlobalTheory.SymplOInv.hO_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:16:21.889562+00:00
 -- url     : https://prove2.me/theorems/2531186e-aa46-5975-9531-871b67e0f619

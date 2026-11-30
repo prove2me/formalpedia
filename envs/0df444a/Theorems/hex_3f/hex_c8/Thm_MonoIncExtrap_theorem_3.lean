@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c8.Thm_MonoIncExtrap_theorem_3
 -- name    : MonoIncExtrap.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:30:04.882205+00:00
 -- url     : https://prove2.me/theorems/3fc8c962-260f-4d35-bc69-38114aa10501

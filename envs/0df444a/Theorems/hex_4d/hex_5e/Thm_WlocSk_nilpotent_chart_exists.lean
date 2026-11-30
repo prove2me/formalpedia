@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_5e.Thm_WlocSk_nilpotent_chart_exists
 -- name    : WlocSk.nilpotent_chart_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:27:13.534434+00:00
 -- url     : https://prove2.me/theorems/4d5e6ce5-f7c7-5fef-8bb4-ef882f8b3045

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ed.Thm_Formalism_FourierDecayAlt_P_PBM_exists_frame_level_zero
 -- name    : Formalism.FourierDecayAlt.P.PBM.exists_frame_level_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:00:50.95154+00:00
 -- url     : https://prove2.me/theorems/2ced4b7d-3736-478f-810a-473732599ca2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_3e.Thm_GlobalTheory_T_tensor_moment_transfer
 -- name    : GlobalTheory.T.tensor_moment_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:50:43.273142+00:00
 -- url     : https://prove2.me/theorems/073e400e-b440-5c7c-83b0-1d33b932182e

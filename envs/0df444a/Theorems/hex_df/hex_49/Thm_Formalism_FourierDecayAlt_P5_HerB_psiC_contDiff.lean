@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_49.Thm_Formalism_FourierDecayAlt_P5_HerB_psiC_contDiff
 -- name    : Formalism.FourierDecayAlt.P5.HerB.psiC_contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:04:26.962233+00:00
 -- url     : https://prove2.me/theorems/df49a431-d7d9-5b93-9668-5ed4baba8f8c

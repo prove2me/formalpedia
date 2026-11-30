@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_43.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_IntegralIsDividedDifference_full_92f90ea3fcaf
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_IntegralIsDividedDifference_full_92f90ea3fcaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:08:04.501863+00:00
 -- url     : https://prove2.me/theorems/0743d4d1-d42c-5ed7-957c-739e3da128a3

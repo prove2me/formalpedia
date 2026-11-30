@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_05.Thm_GlobalTheory_isoBessel_polarised
 -- name    : GlobalTheory.isoBessel_polarised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:35:36.072409+00:00
 -- url     : https://prove2.me/theorems/d90507de-32d0-5227-b9fe-f72a40c2ed7d

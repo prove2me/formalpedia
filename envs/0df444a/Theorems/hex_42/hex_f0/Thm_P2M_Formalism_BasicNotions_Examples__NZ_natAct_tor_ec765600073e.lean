@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f0.Thm_P2M_Formalism_BasicNotions_Examples__NZ_natAct_tor_ec765600073e
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_natAct_tor_ec765600073e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:42:22.143954+00:00
 -- url     : https://prove2.me/theorems/42f07d98-c0e2-5383-95df-c5be247732a9

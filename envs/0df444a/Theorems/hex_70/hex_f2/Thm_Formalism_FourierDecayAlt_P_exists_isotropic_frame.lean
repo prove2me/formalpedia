@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f2.Thm_Formalism_FourierDecayAlt_P_exists_isotropic_frame
 -- name    : Formalism.FourierDecayAlt.P.exists_isotropic_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T08:23:55.990982+00:00
 -- url     : https://prove2.me/theorems/70f2798f-9fc0-461e-bfcb-a28b3a0539d5

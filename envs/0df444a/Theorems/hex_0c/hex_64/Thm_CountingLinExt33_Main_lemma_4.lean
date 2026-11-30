@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_64.Thm_CountingLinExt33_Main_lemma_4
 -- name    : CountingLinExt33.Main.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T13:01:28.610174+00:00
 -- url     : https://prove2.me/theorems/0c645549-7caf-434e-a9b9-ac9037e3fb23

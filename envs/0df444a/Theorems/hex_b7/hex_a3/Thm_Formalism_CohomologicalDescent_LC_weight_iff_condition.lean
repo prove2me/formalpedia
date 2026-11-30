@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a3.Thm_Formalism_CohomologicalDescent_LC_weight_iff_condition
 -- name    : Formalism.CohomologicalDescent.LC.weight_iff_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:30:51.063674+00:00
 -- url     : https://prove2.me/theorems/b7a38bb9-6a2c-58c8-bb37-6fe81e953fb8

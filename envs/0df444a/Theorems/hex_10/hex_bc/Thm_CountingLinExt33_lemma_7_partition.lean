@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bc.Thm_CountingLinExt33_lemma_7_partition
 -- name    : CountingLinExt33.lemma_7_partition
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:23:38.495622+00:00
 -- url     : https://prove2.me/theorems/10bc6f95-b8e9-5661-ae63-5f2a7f577cb9

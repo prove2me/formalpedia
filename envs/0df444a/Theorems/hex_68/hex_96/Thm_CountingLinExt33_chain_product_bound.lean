@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_96.Thm_CountingLinExt33_chain_product_bound
 -- name    : CountingLinExt33.chain_product_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:17:13.974622+00:00
 -- url     : https://prove2.me/theorems/689699a4-d935-4e87-bea3-7356624f1e4a

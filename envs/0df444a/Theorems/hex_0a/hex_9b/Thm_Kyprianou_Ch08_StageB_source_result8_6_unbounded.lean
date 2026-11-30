@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_9b.Thm_Kyprianou_Ch08_StageB_source_result8_6_unbounded
 -- name    : Kyprianou.Ch08.StageB.source_result8_6_unbounded
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T23:57:37.898254+00:00
 -- url     : https://prove2.me/theorems/0a9ba1f1-d6c3-42aa-914d-f80e8d9bb628

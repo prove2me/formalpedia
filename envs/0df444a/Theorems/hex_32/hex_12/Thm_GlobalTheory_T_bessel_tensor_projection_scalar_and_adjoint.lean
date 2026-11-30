@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_12.Thm_GlobalTheory_T_bessel_tensor_projection_scalar_and_adjoint
 -- name    : GlobalTheory.T.bessel_tensor_projection_scalar_and_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T13:12:34.900348+00:00
 -- url     : https://prove2.me/theorems/3212c9d4-d995-5087-90a4-81bceccb33b7

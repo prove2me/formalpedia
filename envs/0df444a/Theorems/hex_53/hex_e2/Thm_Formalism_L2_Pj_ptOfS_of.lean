@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e2.Thm_Formalism_L2_Pj_ptOfS_of
 -- name    : Formalism.L2.Pj.ptOfS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:46:35.003354+00:00
 -- url     : https://prove2.me/theorems/53e246cd-0b21-5d34-9a0e-5a82144a6290

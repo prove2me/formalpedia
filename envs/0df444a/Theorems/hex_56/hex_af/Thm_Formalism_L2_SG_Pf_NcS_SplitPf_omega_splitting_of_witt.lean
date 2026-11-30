@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_af.Thm_Formalism_L2_SG_Pf_NcS_SplitPf_omega_splitting_of_witt
 -- name    : Formalism.L2.SG.Pf.NcS.SplitPf.omega_splitting_of_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:43:49.406136+00:00
 -- url     : https://prove2.me/theorems/56af716d-1647-535d-a887-7d5fd135c994

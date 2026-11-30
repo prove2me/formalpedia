@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_14.Thm_Spinor_HyperbolicPresentation_isotropicSubmodule_isTotallyIsotropic
 -- name    : Spinor.HyperbolicPresentation.isotropicSubmodule_isTotallyIsotropic
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T06:32:01.548135+00:00
 -- url     : https://prove2.me/theorems/fc143e00-9702-5b96-b970-6cee9e1d5a1e

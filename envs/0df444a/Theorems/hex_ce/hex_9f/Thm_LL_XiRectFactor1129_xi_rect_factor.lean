@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9f.Thm_LL_XiRectFactor1129_xi_rect_factor
 -- name    : LL_XiRectFactor1129.xi_rect_factor
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-11-29T15:52:54.12413+00:00
 -- url     : https://prove2.me/theorems/ce9f539f-64c0-5126-bbaf-e07a07569dfa

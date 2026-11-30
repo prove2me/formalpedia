@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1a.Thm_PolyEvalDS_LargeChar_Supplement_lemma_5_6
 -- name    : PolyEvalDS.LargeChar.Supplement.lemma_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:57:43.87652+00:00
 -- url     : https://prove2.me/theorems/0c1a6ee3-1ddf-4acb-bd0d-398933b99b1b

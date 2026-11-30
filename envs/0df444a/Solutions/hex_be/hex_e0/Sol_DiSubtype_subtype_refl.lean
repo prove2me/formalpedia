@@ -1,0 +1,19 @@
+-- Prove2me | solution 1 for DiSubtype.subtype_refl
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-30T08:34:54.494558+00:00
+-- url     : https://prove2.me/submissions/6ccff193-8b69-4571-873a-8ce979d1494b
+
+import Definitions.hex_3a.hex_20.Def_Lean4_fundamental_category
+import Definitions.hex_17.hex_a7.Def_Lean4_dipath_subtype
+
+set_option autoImplicit true
+open Set
+open scoped FundamentalCategory unitInterval
+attribute [local instance] Dipath.Dihomotopic.setoid
+open DiSubtype
+variable {X : dTopCat} {X₀ : Set X}
+variable {x y z : X}
+namespace DiSubtype
+theorem _root_.solution {x : X} (hx : x ∈ X₀) : (SubtypeDipath (Dipath.refl x) (range_refl_subset_of_mem hx)) = Dipath.refl (⟨x, hx⟩ : X₀) := rfl
+end DiSubtype

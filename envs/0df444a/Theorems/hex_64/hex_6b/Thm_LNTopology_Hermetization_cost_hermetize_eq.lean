@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_6b.Thm_LNTopology_Hermetization_cost_hermetize_eq
 -- name    : LNTopology.Hermetization.cost_hermetize_eq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:29:20.030675+00:00
 -- url     : https://prove2.me/theorems/646bee0d-5e14-4e94-a844-2881d5052e91

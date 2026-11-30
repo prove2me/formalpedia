@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_87.Thm_Formalism_MainNotions_N_Ln03_Pf_pfMapFl_filCris
 -- name    : Formalism.MainNotions.N.Ln03.Pf.pfMapFl_filCris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:31:29.93768+00:00
 -- url     : https://prove2.me/theorems/3d8735f5-fe4d-5e34-bc3e-75526e6832dc

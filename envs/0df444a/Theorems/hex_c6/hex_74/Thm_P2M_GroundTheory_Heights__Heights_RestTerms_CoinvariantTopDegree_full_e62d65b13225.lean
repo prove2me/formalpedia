@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_74.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CoinvariantTopDegree_full_e62d65b13225
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CoinvariantTopDegree_full_e62d65b13225
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:00:57.088568+00:00
 -- url     : https://prove2.me/theorems/c674833a-e788-5109-89b5-1f16f5f0de2c

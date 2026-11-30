@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ad.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_exists_eigenvector
 -- name    : GroundTheory.PAdicHodge.TeichLift.TeichFrob.exists_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:20:09.134187+00:00
 -- url     : https://prove2.me/theorems/5bad6a64-ae64-59dd-9948-53422c46b068

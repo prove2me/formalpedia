@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_85.Thm_Formalism_L2_G_Model_latDual_latDual
 -- name    : Formalism.L2.G.Model.latDual_latDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:32:03.333676+00:00
 -- url     : https://prove2.me/theorems/f4853787-10e2-44e8-baf0-8046b47a2289

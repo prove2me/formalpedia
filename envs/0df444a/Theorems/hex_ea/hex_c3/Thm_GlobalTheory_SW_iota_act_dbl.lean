@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c3.Thm_GlobalTheory_SW_iota_act_dbl
 -- name    : GlobalTheory.SW.iota_act_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:44:48.938383+00:00
 -- url     : https://prove2.me/theorems/eac31a22-94dd-5740-aefa-f4c8728ecfb9

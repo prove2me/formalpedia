@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_96.Thm_GlobalTheory_CompanionTheory_NonEll_eigSum_orth
 -- name    : GlobalTheory.CompanionTheory.NonEll.eigSum_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:04:27.263142+00:00
 -- url     : https://prove2.me/theorems/c4964101-e227-574b-969a-27296f9b6dcc

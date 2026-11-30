@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_88.Thm_ProdMomentConc_eq_13
 -- name    : ProdMomentConc.eq_13
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T09:13:42.899401+00:00
 -- url     : https://prove2.me/theorems/90889a6c-ea38-4e40-b5cb-673693ae652e

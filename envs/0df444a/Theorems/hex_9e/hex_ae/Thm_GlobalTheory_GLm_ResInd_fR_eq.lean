@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ae.Thm_GlobalTheory_GLm_ResInd_fR_eq
 -- name    : GlobalTheory.GLm.ResInd.fR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T22:22:53.670717+00:00
 -- url     : https://prove2.me/theorems/9eaebade-4fd9-5c39-807a-d9cf7b6d9dad

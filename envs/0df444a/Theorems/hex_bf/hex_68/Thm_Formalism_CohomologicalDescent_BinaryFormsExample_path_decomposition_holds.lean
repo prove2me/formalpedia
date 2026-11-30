@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_68.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_path_decomposition_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.path_decomposition_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:34:13.313414+00:00
 -- url     : https://prove2.me/theorems/bf686069-0af9-4017-9703-c356671999d6

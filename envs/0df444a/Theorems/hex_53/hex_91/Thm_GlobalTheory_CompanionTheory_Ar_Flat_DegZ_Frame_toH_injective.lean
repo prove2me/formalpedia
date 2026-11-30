@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_91.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_Frame_toH_injective
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.Frame.toH_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:22:21.977799+00:00
 -- url     : https://prove2.me/theorems/53914cae-f53b-56a6-92ab-e9ab775bde06

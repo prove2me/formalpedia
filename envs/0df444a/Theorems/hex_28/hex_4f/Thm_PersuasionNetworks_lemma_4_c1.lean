@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_4f.Thm_PersuasionNetworks_lemma_4_c1
 -- name    : PersuasionNetworks.lemma_4_c1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:30:16.570271+00:00
 -- url     : https://prove2.me/theorems/284fb706-c110-40fc-9350-f678ea811dd9

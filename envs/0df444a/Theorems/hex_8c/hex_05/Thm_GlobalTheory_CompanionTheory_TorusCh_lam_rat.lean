@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_05.Thm_GlobalTheory_CompanionTheory_TorusCh_lam_rat
 -- name    : GlobalTheory.CompanionTheory.TorusCh.lam_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:20:11.022133+00:00
 -- url     : https://prove2.me/theorems/8c05c179-907b-5d40-b52f-de3c9a8b3251

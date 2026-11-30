@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f2.Thm_GlobalTheory_bessel_orth_of_param_ne
 -- name    : GlobalTheory.bessel_orth_of_param_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:41:35.557887+00:00
 -- url     : https://prove2.me/theorems/8af25f93-9bf6-46e3-a1f8-66a6abaacd1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_93.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_lattice_N_prime_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.lattice_N_prime_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T12:54:02.952166+00:00
 -- url     : https://prove2.me/theorems/4993f9ed-aef3-424d-a6e5-e5f6fb2c3f12

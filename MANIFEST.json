@@ -2,7 +2,7 @@
   "generated_by": "scripts/export/dump_formalpedia.py",
   "format_version": 2,
   "path_layout": "uuid-hex-2x2",
-  "generated_at": "2026-11-30T06:32:30.873055+00:00",
+  "generated_at": "2026-11-30T18:32:14.543733+00:00",
   "licensing": {
     "terms_version": "public-content-v3",
     "effective_at": "2026-09-24T15:55:00Z",
@@ -16,6 +16,16 @@
   "unresolved_statement_imports": [],
   "environments": [
     {
+      "dir": "0df444a",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "is_default": true,
+      "theorems": 817703,
+      "definitions": 216496,
+      "solutions": 776181,
+      "edges": 9192448
+    },
+    {
       "dir": "c5ea003",
       "mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
       "toolchain": "leanprover/lean4:v4.30.0",
@@ -26,24 +36,14 @@
       "edges": 93232
     },
     {
-      "dir": "0df444a",
-      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
-      "toolchain": "leanprover/lean4:v4.33.1",
-      "is_default": true,
-      "theorems": 807262,
-      "definitions": 215113,
-      "solutions": 764632,
-      "edges": 8880898
-    },
-    {
       "dir": "777aaa6",
       "mathlib_rev": "777aaa61dcd2a1258d2b4962dbe983ede4d23b2e",
       "toolchain": "leanprover/lean4:v4.29.0-rc3",
       "is_default": false,
       "theorems": 19683,
       "definitions": 862,
-      "solutions": 16875,
-      "edges": 53964
+      "solutions": 16877,
+      "edges": 53967
     }
   ],
   "license": "Apache-2.0"

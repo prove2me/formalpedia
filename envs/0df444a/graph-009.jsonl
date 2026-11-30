@@ -99260,8 +99260,8 @@
 {"parent": "Formalism.L2.SG.Pf.G2.two_le_absNorm", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_ExistsSubDivMemSP", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.G3.absorb", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_HermitianCoefficientIdentityOne", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.G3.absorb", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_ImportsAlt", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.G3.coef_mem", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MemSpanIffSpanS", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.G3.coef_mem", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SplitAtOf", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.G3.coef_mem", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MemSpanIffSpanS", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.G3.coef_mem", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SplitAtOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.G3.core_empty", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MemSpanIffSpanS", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.G3.core_empty", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MemSpanSSelf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.G3.core_of_split", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MemSpanIffSpanS", "via": ["solution", "statement"]}
@@ -99299,10 +99299,10 @@
 {"parent": "Formalism.L2.SG.Pf.G3.jordan_span_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SplitAtOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.G3.local_span_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_JordanSpanHolds", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.G3.local_span_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SplitAtOf", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.G3.mem_cutM_spanS_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MemSpanIffSpanS", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.G3.mem_cutM_spanS_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SplitAtOf", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.G3.mem_cutW_span_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MemSpanIffSpanS", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.G3.mem_cutW_span_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SplitAtOf", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.G3.mem_cutM_spanS_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MemSpanIffSpanS", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.G3.mem_cutM_spanS_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SplitAtOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.G3.mem_cutW_span_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MemSpanIffSpanS", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.G3.mem_cutW_span_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SplitAtOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.G3.mem_spanS_iff_sub", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_MemSpanIffSpanS", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.G3.mem_spanS_iff_sub", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SplitAtOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.G3.mem_spanS_self", "child": "Formalism.H.dualEquiv_apply", "via": ["solution"]}

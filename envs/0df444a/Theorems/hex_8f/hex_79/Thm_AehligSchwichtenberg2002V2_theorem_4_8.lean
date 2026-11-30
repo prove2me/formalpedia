@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_79.Thm_AehligSchwichtenberg2002V2_theorem_4_8
 -- name    : AehligSchwichtenberg2002V2.theorem_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T06:58:06.81339+00:00
 -- url     : https://prove2.me/theorems/8f793c17-e1b1-4aa8-9ab4-06907a36cc9a

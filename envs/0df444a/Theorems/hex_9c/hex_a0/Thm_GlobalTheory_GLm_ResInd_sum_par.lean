@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a0.Thm_GlobalTheory_GLm_ResInd_sum_par
 -- name    : GlobalTheory.GLm.ResInd.sum_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T21:11:18.487598+00:00
 -- url     : https://prove2.me/theorems/9ca0b372-6de0-5de4-9486-e25fd73386c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5c.Thm_WildeQIT_Compression_Supplement_theorem_11_2_1
 -- name    : WildeQIT.Compression.Supplement.theorem_11_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T04:13:07.284718+00:00
 -- url     : https://prove2.me/theorems/995cd737-3840-59df-99fc-61e2e144dfc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9a.Thm_GraphonCheeger_lemma_4_22
 -- name    : GraphonCheeger.lemma_4_22
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T04:58:18.617178+00:00
 -- url     : https://prove2.me/theorems/289a4b9b-7533-4e0f-a1d1-7834577ab583

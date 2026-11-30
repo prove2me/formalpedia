@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e4.Thm_Formalism_FourierDecayAlt_P_Qx6_int_intCast
 -- name    : Formalism.FourierDecayAlt.P.Qx6.int_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:26:23.191011+00:00
 -- url     : https://prove2.me/theorems/bfe448f7-5384-594b-bd2e-417bf2021c4f

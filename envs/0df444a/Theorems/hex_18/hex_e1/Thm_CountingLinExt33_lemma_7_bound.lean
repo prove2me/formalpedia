@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e1.Thm_CountingLinExt33_lemma_7_bound
 -- name    : CountingLinExt33.lemma_7_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:24:18.025712+00:00
 -- url     : https://prove2.me/theorems/18e1c285-5976-5a02-9703-72ea4f150c6b

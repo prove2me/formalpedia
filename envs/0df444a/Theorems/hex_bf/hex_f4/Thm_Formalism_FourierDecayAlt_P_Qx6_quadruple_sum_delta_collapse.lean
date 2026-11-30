@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f4.Thm_Formalism_FourierDecayAlt_P_Qx6_quadruple_sum_delta_collapse
 -- name    : Formalism.FourierDecayAlt.P.Qx6.quadruple_sum_delta_collapse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:07:47.046201+00:00
 -- url     : https://prove2.me/theorems/bff4ffd7-54f3-40e8-aa5d-65340c43e747

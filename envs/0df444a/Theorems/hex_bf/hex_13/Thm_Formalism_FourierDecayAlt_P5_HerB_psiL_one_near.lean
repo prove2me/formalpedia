@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_13.Thm_Formalism_FourierDecayAlt_P5_HerB_psiL_one_near
 -- name    : Formalism.FourierDecayAlt.P5.HerB.psiL_one_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:03:26.768057+00:00
 -- url     : https://prove2.me/theorems/bf13b262-cd21-53a0-9e32-2793df7dfe4d

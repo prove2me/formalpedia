@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2c.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchSchurRowsToK_full_6807e5702aa2
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchSchurRowsToK_full_6807e5702aa2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:09:14.177166+00:00
 -- url     : https://prove2.me/theorems/462c3d96-f192-4a9f-a4d8-7e58b0374412

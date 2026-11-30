@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LinParamBandits.UEFinite.pull_count_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-05T20:48:41.01517+00:00
 -- url     : https://prove2.me/submissions/3d67ce23-395a-4307-8150-b8f08a370d03
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_ec.hex_77.Def_LinParamBandits_UEFinite_Model

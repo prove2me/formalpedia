@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ea.Thm_GlobalTheory_Ker_HatLat_eq_sum_of_fin
 -- name    : GlobalTheory.Ker.HatLat.eq_sum_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:16:56.92368+00:00
 -- url     : https://prove2.me/theorems/2bea87a0-a980-5d69-bb03-f2f56b19a2ad

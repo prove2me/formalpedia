@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_07.hex_8d.Thm_Formalism_L2_SG_Closed_level_subgroup_is_group
+-- name    : Formalism.L2.SG.Closed.level_subgroup_is_group
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-11-30T15:10:51.89078+00:00
+-- url     : https://prove2.me/theorems/078d8868-833f-5d13-8ea1-03ebca1365de
+-- title:
+--   Closed: level subgroup is group
+-- statement:
+--   The Closed construction uses the level subgroup is group property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedVolumeStatements/LevelSubgroupProperties.lean#L58-L59
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedVolumeStatements/LevelSubgroupProperties.lean#L58-L59
+
+import Definitions.hex_88.hex_1f.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_FoldBound
+import Definitions.hex_2f.hex_d5.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_PoincareSeriesSquareIntegrable
+import Definitions.hex_2b.hex_f7.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_ProjRows
+import Definitions.hex_7d.hex_56.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_RowsDef
+import Definitions.hex_3b.hex_62.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_ExplicitFormulaBoundHolds
+import Definitions.hex_51.hex_28.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_RowsProj
+import Definitions.hex_b6.hex_f0.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_RowsBij
+import Definitions.hex_c5.hex_b0.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_RegUnitary
+import Definitions.hex_90.hex_13.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_PoincareSeriesFinite
+import Definitions.hex_eb.hex_f3.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_PoincareSeriesMemLp
+import Definitions.hex_5d.hex_fc.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_PoincareSeriesInner
+import Definitions.hex_80.hex_03.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_PhSchurConv
+import Definitions.hex_c5.hex_d5.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_PhConvProj
+import Definitions.hex_6c.hex_52.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_PhProdConv
+import Definitions.hex_cd.hex_6b.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_LatCountG
+import Definitions.hex_3e.hex_04.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_SymDist
+import Definitions.hex_58.hex_e3.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_ExpTri
+import Definitions.hex_82.hex_99.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_AdIndexEq
+import Definitions.hex_29.hex_ab.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicUnimodularity_ConstructionA
+import Definitions.hex_a2.hex_57.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicUnimodularity_ConstructionB
+import Definitions.hex_e1.hex_d8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicUnimodularity_ConstructionD
+import Definitions.hex_51.hex_fa.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_HidaSetting
+import Definitions.hex_e7.hex_cd.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LevelSubgroupCharacterUnitary
+import Definitions.hex_d4.hex_bb.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedVolumeStatements_LevelSubgroupProperties
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Formalism.MainNotions.S
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Closed
+
+theorem Formalism.L2.SG.Closed.level_subgroup_is_group {D : Formalism.BasicNotions.D7} (X : Formalism.L2.SG.HidaSetting.HidaSetting D) : X.LevelSubgroupCharacter := by sorry

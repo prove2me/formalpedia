@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c9.Thm_GlobalTheory_Ker_ONBasis_mat_xB
 -- name    : GlobalTheory.Ker.ONBasis.mat_xB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:57:38.696835+00:00
 -- url     : https://prove2.me/theorems/13c9e35d-a0e3-562c-bdfc-1fbb61532b69

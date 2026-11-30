@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_71.Thm_PositivityTheory_HtPt_Ca_lin_comp
 -- name    : PositivityTheory.HtPt.Ca.lin_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T10:11:53.340821+00:00
 -- url     : https://prove2.me/theorems/ae71fcbc-8971-449e-9996-a978d03bfa5d

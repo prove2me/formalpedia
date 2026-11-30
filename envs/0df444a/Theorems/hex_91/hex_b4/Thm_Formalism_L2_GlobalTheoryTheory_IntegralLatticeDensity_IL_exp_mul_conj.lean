@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b4.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IL_exp_mul_conj
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IL.exp_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:21:11.505756+00:00
 -- url     : https://prove2.me/theorems/91b4cad5-0fda-5607-abf2-c10eecf85ea9

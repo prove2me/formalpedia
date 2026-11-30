@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_27.Thm_GlobalTheory_FinTF_lift_add
 -- name    : GlobalTheory.FinTF.lift_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:16:02.358258+00:00
 -- url     : https://prove2.me/theorems/fe279e82-2c6e-5414-9223-96b617a8481b

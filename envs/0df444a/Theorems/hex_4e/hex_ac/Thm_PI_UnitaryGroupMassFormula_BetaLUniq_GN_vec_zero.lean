@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ac.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_GN_vec_zero
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.GN.vec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:06:42.018581+00:00
 -- url     : https://prove2.me/theorems/4eacc580-03ac-4092-a2f1-5c486ac47c19

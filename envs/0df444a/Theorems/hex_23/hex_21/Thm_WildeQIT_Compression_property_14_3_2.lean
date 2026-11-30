@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_21.Thm_WildeQIT_Compression_property_14_3_2
 -- name    : WildeQIT.Compression.property_14_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T17:20:31.285343+00:00
 -- url     : https://prove2.me/theorems/23214839-e52e-47c5-a057-9299b6bc6509

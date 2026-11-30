@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_8f.Thm_P2M_Formalism_BasicNotions_Examples__NZ_tor_mem_d0b49080fd71
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_tor_mem_d0b49080fd71
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:07:56.278505+00:00
 -- url     : https://prove2.me/theorems/b18f13d6-746d-4345-b707-04ff6c454422

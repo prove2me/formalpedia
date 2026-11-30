@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7f.Thm_CountingLinExt33_duality
 -- name    : CountingLinExt33.duality
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:18:27.369024+00:00
 -- url     : https://prove2.me/theorems/397f0ca8-4345-5e0a-b8aa-c6e4a018fa13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_99.Thm_ABHS2004V2_lemma_2_11
 -- name    : ABHS2004V2.lemma_2_11
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T05:20:48.303187+00:00
 -- url     : https://prove2.me/theorems/29999186-28de-4ca2-88fa-949a6c4b9ad1

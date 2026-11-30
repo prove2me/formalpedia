@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_22.Thm_GlobalTheory_Ker_DCos_conj_mem_latHat
 -- name    : GlobalTheory.Ker.DCos.conj_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:45:38.297522+00:00
 -- url     : https://prove2.me/theorems/8022e227-6b08-53c3-9c30-e33aa437ae78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_29.Thm_PI_OmLocU_SdB_oEv_basis
 -- name    : PI.OmLocU.SdB.oEv_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:48:34.646159+00:00
 -- url     : https://prove2.me/theorems/91299abd-6d15-5f4b-b570-67540718cb4d

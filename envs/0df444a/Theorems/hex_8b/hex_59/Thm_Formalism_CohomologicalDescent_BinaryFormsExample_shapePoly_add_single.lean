@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_59.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_shapePoly_add_single
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.shapePoly_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:32:23.169037+00:00
 -- url     : https://prove2.me/theorems/8b5986f4-17c2-5af5-99a6-c742f3f6f4df

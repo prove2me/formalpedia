@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ec.Thm_PositivityTheory_ThKEnd_Two_IsAv_cont
 -- name    : PositivityTheory.ThKEnd.Two.IsAv.cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:22:34.138145+00:00
 -- url     : https://prove2.me/theorems/c8ec7aea-8f1a-5248-8616-5745950d60b1

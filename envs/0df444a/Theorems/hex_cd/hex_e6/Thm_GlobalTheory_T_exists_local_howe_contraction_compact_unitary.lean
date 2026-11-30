@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e6.Thm_GlobalTheory_T_exists_local_howe_contraction_compact_unitary
 -- name    : GlobalTheory.T.exists_local_howe_contraction_compact_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:46:46.430135+00:00
 -- url     : https://prove2.me/theorems/cde6a759-1038-5120-8514-cf134f43926e

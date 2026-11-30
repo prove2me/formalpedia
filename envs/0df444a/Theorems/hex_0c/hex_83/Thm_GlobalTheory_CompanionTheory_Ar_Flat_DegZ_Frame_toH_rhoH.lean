@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_83.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_Frame_toH_rhoH
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.Frame.toH_rhoH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:21:37.158211+00:00
 -- url     : https://prove2.me/theorems/0c83288b-60b7-5ec3-b95c-67567688d848

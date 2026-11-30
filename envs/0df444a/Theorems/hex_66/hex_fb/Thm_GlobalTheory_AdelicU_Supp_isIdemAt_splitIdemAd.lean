@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_fb.Thm_GlobalTheory_AdelicU_Supp_isIdemAt_splitIdemAd
 -- name    : GlobalTheory.AdelicU.Supp.isIdemAt_splitIdemAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:24:45.73333+00:00
 -- url     : https://prove2.me/theorems/66fb267d-3c8b-5cbe-ab24-adafecd0d0cd

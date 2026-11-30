@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_69.Thm_WilliamsonShmoys_maximal_planar_augmentation__p2m_5324d67d_14ae_438c_82d4_e1293378ffbf_a1
 -- name    : WilliamsonShmoys.maximal_planar_augmentation__p2m_5324d67d_14ae_438c_82d4_e1293378ffbf_a1
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:35:27.705204+00:00
 -- url     : https://prove2.me/theorems/0e6910fa-4f99-44c6-b0a3-c431dbc27fef

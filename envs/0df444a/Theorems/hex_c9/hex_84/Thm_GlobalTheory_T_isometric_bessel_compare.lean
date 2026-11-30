@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_84.Thm_GlobalTheory_T_isometric_bessel_compare
 -- name    : GlobalTheory.T.isometric_bessel_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:43:48.440328+00:00
 -- url     : https://prove2.me/theorems/c9842bf1-e6a7-5167-8a8c-b5905787c2d4

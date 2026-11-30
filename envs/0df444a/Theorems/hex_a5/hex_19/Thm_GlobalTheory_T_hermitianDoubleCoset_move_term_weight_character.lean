@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_19.Thm_GlobalTheory_T_hermitianDoubleCoset_move_term_weight_character
 -- name    : GlobalTheory.T.hermitianDoubleCoset_move_term_weight_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T08:36:39.900806+00:00
 -- url     : https://prove2.me/theorems/a519018b-1648-5154-913b-e1311c04f307

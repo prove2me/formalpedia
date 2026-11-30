@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5f.Thm_GlobalTheory_SplitDetCharacter_cutDet_eq_one
 -- name    : GlobalTheory.SplitDetCharacter.cutDet_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:01:18.184619+00:00
 -- url     : https://prove2.me/theorems/0f5f36d9-ee9e-58a2-9a41-4fb2761285ee

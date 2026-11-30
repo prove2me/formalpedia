@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_76.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_unit_matrix_first_column
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.unit_matrix_first_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:35:13.141831+00:00
 -- url     : https://prove2.me/theorems/a776c2ea-422d-514d-9f34-44f51d06b108

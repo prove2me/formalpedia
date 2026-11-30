@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_35.Thm_Formalism_FourierDecayAlt_P_Dx2_DF_caseB
 -- name    : Formalism.FourierDecayAlt.P.Dx2.DF.caseB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:43:08.727099+00:00
 -- url     : https://prove2.me/theorems/02358316-e9c3-5dce-9679-3fb36c78cc83

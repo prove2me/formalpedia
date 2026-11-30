@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_0c.Thm_AbelianCayleySC_Subexp_fact_3_3
 -- name    : AbelianCayleySC.Subexp.fact_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:46:00.172006+00:00
 -- url     : https://prove2.me/theorems/4f0cc770-8137-40c2-b59a-4d5a43a97cf3

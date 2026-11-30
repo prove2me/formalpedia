@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3a.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_gamma_rounding
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.gamma_rounding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:19:33.402155+00:00
 -- url     : https://prove2.me/theorems/dd3ab43f-e84d-5b87-b3cd-f98cb887d93f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_3c.Thm_Formalism_L2_SG_Pf_G3_mem_cutW_span_iff
 -- name    : Formalism.L2.SG.Pf.G3.mem_cutW_span_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T11:59:42.777874+00:00
 -- url     : https://prove2.me/theorems/033cae05-2c01-460a-9d36-a68aa9c0bba3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5a.Thm_AehligSchwichtenberg2002V2_corollary_4_4
 -- name    : AehligSchwichtenberg2002V2.corollary_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T06:57:10.863046+00:00
 -- url     : https://prove2.me/theorems/675a1963-57c1-406a-8618-7615bc4fb4e5

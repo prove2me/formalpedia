@@ -1,0 +1,37 @@
+-- Prove2me | Definitions.hex_cc.hex_a5.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_EquivariantSections_KeyIdentityHolds
+-- name    : CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_EquivariantSections_KeyIdentityHolds
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-11-30T16:05:53.724893+00:00
+-- url     : https://prove2.me/theorems/cca5d3ff-2cdb-5267-9a38-d1cdaf0c1f6f
+-- title:
+--   Key Identity Holds
+-- statement:
+--   Definitions and structural lemmas for Key Identity Holds, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/RealGroups/DiscreteSeries/DiscreteSeriesClassification/EquivariantSections/KeyIdentityHolds.lean
+
+import Mathlib
+import Definitions.hex_b4.hex_4c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LowDegreeAlgebraFactsStatement
+import Definitions.hex_b2.hex_9f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HolomorphicFunctionFactsStatement
+import Definitions.hex_52.hex_33.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_RhoRepresentations_EquivSection
+import Definitions.hex_e8.hex_6e.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_RhoRepresentations_RhoRep
+import Definitions.hex_df.hex_b9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TorusRestrictionRepresentationStatement
+import Definitions.hex_51.hex_e1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TorusWeightDecompositionStatement
+import Definitions.hex_95.hex_2e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ActionEquivarianceStatementStatement
+import Definitions.hex_e7.hex_a8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CompactExhaustionStatementStatement
+import Definitions.hex_b2.hex_8f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BetaWeightOfTorusFactsStatement
+import Definitions.hex_c8.hex_aa.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TransferStatementStatement
+import Definitions.hex_e1.hex_b0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_KeyPropositionOfComponentsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace CompanionTheory.RgDs.K
+end CompanionTheory.RgDs.K
+
+

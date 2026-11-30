@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_21.Thm_Formalism_IndefR_SchurOrthogonalityAlt_rep_exp
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.rep_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:39:46.167315+00:00
 -- url     : https://prove2.me/theorems/8e214b41-5cce-52d7-91b1-ed66bc25ec96

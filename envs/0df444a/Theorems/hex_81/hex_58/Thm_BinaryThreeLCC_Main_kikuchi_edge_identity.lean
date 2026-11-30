@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_58.Thm_BinaryThreeLCC_Main_kikuchi_edge_identity
 -- name    : BinaryThreeLCC.Main.kikuchi_edge_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T13:03:47.683443+00:00
 -- url     : https://prove2.me/theorems/8158602e-c0f5-4f85-91f0-e03d85c4c034

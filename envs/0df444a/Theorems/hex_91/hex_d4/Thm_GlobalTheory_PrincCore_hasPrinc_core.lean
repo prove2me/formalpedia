@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d4.Thm_GlobalTheory_PrincCore_hasPrinc_core
 -- name    : GlobalTheory.PrincCore.hasPrinc_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:08:08.860804+00:00
 -- url     : https://prove2.me/theorems/91d4c301-5b80-5180-8dd8-e963015cc3a8

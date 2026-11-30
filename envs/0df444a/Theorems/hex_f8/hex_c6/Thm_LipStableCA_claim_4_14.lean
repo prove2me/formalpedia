@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c6.Thm_LipStableCA_claim_4_14
 -- name    : LipStableCA.claim_4_14
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T20:51:42.040471+00:00
 -- url     : https://prove2.me/theorems/f8c680ab-89dd-4f33-9510-b2449e665793

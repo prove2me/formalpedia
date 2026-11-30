@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_30.Thm_CompanionTheory_D_LK_hKModExists
 -- name    : CompanionTheory.D.LK.hKModExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T10:20:42.927494+00:00
 -- url     : https://prove2.me/theorems/0930174d-bd20-59c3-9f51-07ae410cd949

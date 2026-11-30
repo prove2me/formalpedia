@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_65.Thm_GlobalTheory_T_dual_tensor_cayley_weighted
 -- name    : GlobalTheory.T.dual_tensor_cayley_weighted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:22:54.615299+00:00
 -- url     : https://prove2.me/theorems/b865df0d-7753-527a-8707-7b3b913ac20b

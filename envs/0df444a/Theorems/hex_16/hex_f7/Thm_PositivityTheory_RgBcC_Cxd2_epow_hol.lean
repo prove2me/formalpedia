@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f7.Thm_PositivityTheory_RgBcC_Cxd2_epow_hol
 -- name    : PositivityTheory.RgBcC.Cxd2.epow_hol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:23:22.369519+00:00
 -- url     : https://prove2.me/theorems/16f75646-196a-5a27-87c3-8e889c7a3d46

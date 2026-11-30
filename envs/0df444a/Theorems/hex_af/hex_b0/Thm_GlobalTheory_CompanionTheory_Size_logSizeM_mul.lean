@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b0.Thm_GlobalTheory_CompanionTheory_Size_logSizeM_mul
 -- name    : GlobalTheory.CompanionTheory.Size.logSizeM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:19:22.487629+00:00
 -- url     : https://prove2.me/theorems/afb00c59-f1d7-5ec5-814c-910d32802fd8

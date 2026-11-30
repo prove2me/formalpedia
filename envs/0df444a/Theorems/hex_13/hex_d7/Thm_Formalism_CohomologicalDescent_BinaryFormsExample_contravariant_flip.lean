@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d7.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_contravariant_flip
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.contravariant_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:30:01.586691+00:00
 -- url     : https://prove2.me/theorems/13d7f2dd-6f26-5e0a-9bf5-86e000c0542b

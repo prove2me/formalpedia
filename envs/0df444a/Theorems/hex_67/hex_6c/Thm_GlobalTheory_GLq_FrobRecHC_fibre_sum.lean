@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6c.Thm_GlobalTheory_GLq_FrobRecHC_fibre_sum
 -- name    : GlobalTheory.GLq.FrobRecHC.fibre_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T21:38:13.960488+00:00
 -- url     : https://prove2.me/theorems/676ca00b-42ce-5e70-9345-bce67075c9f9

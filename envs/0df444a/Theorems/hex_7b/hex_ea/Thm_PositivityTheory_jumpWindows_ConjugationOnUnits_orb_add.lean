@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ea.Thm_PositivityTheory_jumpWindows_ConjugationOnUnits_orb_add
 -- name    : PositivityTheory.jumpWindows.ConjugationOnUnits.orb_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T05:26:19.690128+00:00
 -- url     : https://prove2.me/theorems/7bea444b-ed78-577f-9ea9-d646cdd320a0

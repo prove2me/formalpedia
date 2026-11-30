@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1d.Thm_Formalism_CohomologicalDescent_Symmetrization_jucysMurphy_apply
 -- name    : Formalism.CohomologicalDescent.Symmetrization.jucysMurphy_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:57:38.047761+00:00
 -- url     : https://prove2.me/theorems/b41d40f4-e0b5-4524-91f1-f8388d2d6e3b

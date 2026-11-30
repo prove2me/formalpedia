@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f9.Thm_LenstraIP_Hyperplanes_latDet_eq_hgt_mul
 -- name    : LenstraIP.Hyperplanes.latDet_eq_hgt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T05:03:19.833984+00:00
 -- url     : https://prove2.me/theorems/5af971ff-f60e-4076-8350-4af2f44ecf86

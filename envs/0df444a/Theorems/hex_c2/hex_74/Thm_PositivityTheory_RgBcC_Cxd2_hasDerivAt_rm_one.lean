@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_74.Thm_PositivityTheory_RgBcC_Cxd2_hasDerivAt_rm_one
 -- name    : PositivityTheory.RgBcC.Cxd2.hasDerivAt_rm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:23:23.39335+00:00
 -- url     : https://prove2.me/theorems/c2749a1a-abac-500c-beee-eb681381bea1

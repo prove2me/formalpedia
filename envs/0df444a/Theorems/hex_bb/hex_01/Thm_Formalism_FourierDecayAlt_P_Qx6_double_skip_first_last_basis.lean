@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_01.Thm_Formalism_FourierDecayAlt_P_Qx6_double_skip_first_last_basis
 -- name    : Formalism.FourierDecayAlt.P.Qx6.double_skip_first_last_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:59:59.901836+00:00
 -- url     : https://prove2.me/theorems/bb014026-f191-5245-8721-3e2b9d9def2b

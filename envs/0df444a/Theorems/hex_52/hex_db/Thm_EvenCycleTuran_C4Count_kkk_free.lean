@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_db.Thm_EvenCycleTuran_C4Count_kkk_free
 -- name    : EvenCycleTuran.C4Count.kkk_free
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:24:07.832999+00:00
 -- url     : https://prove2.me/theorems/52dbb704-2f13-49ce-b663-d5e373c4cfbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_68.Thm_WilliamsonShmoys_exists_maximal_drawable_supergraph__p2m_16f13def_1905_44d4_887c_a7f874e9f4a3_a2
 -- name    : WilliamsonShmoys.exists_maximal_drawable_supergraph__p2m_16f13def_1905_44d4_887c_a7f874e9f4a3_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T11:43:36.385547+00:00
 -- url     : https://prove2.me/theorems/7d68d987-db7d-4975-b61e-7d5cb057947a

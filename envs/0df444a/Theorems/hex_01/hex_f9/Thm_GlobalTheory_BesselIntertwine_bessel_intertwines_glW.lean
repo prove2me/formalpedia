@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f9.Thm_GlobalTheory_BesselIntertwine_bessel_intertwines_glW
 -- name    : GlobalTheory.BesselIntertwine.bessel_intertwines_glW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:29:47.251232+00:00
 -- url     : https://prove2.me/theorems/01f9aef5-b263-556f-907a-677134bfbece

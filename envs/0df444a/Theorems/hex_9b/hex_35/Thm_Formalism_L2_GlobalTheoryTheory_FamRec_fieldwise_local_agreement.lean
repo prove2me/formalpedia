@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_35.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_fieldwise_local_agreement
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.fieldwise_local_agreement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:34:38.56895+00:00
 -- url     : https://prove2.me/theorems/9b3503a5-15a4-5250-a02a-dc9e58ec7032

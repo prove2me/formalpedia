@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_99.Thm_GlobalTheory_CompanionTheory_FlagCent_commute_norm
 -- name    : GlobalTheory.CompanionTheory.FlagCent.commute_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:37:11.292213+00:00
 -- url     : https://prove2.me/theorems/9799d9c2-6009-47f5-9204-b18a6b528778

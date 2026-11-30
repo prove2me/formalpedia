@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_bd.Thm_Spinor_HyperbolicPresentation_positiveChiralSpinRepresentation_apply_of_coe_eq_algebraMap
 -- name    : Spinor.HyperbolicPresentation.positiveChiralSpinRepresentation_apply_of_coe_eq_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T06:32:15.968103+00:00
 -- url     : https://prove2.me/theorems/67bdf99a-d7e8-5bba-aea5-acb4d17d623e

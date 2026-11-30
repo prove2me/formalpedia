@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ff.Thm_Formalism_FourierDecayAlt_P_Qx6_pOp_gamma
 -- name    : Formalism.FourierDecayAlt.P.Qx6.pOp_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:44:29.602375+00:00
 -- url     : https://prove2.me/theorems/aaff2daf-05cf-4287-8c0b-2b08a2f4e6d6

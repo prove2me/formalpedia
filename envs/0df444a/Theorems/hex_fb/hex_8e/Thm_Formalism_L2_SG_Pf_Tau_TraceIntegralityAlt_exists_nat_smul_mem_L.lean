@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8e.Thm_Formalism_L2_SG_Pf_Tau_TraceIntegralityAlt_exists_nat_smul_mem_L
 -- name    : Formalism.L2.SG.Pf.Tau.TraceIntegralityAlt.exists_nat_smul_mem_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:09:04.798813+00:00
 -- url     : https://prove2.me/theorems/fb8efa4c-9e5d-50c9-9af3-e288b891f15b

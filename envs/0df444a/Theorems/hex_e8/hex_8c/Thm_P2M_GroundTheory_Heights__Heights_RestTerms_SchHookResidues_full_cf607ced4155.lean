@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8c.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchHookResidues_full_cf607ced4155
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchHookResidues_full_cf607ced4155
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:46:08.929672+00:00
 -- url     : https://prove2.me/theorems/e88c69e8-20fa-47f2-bdae-fada0d1384f9

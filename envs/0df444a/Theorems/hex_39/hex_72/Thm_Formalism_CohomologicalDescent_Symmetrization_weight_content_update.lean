@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_72.Thm_Formalism_CohomologicalDescent_Symmetrization_weight_content_update
 -- name    : Formalism.CohomologicalDescent.Symmetrization.weight_content_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:32:05.33304+00:00
 -- url     : https://prove2.me/theorems/3972856f-d871-5fbb-a50e-a1af713b6291

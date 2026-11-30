@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_63.Thm_CountingLinExt33_order_ideal_dp
 -- name    : CountingLinExt33.order_ideal_dp
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:15:41.197134+00:00
 -- url     : https://prove2.me/theorems/9f639aa1-1aad-4ff7-ae21-7f90cdc5e3f2

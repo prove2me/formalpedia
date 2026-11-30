@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for EfronSteinApp.Z_minus_condExp_eps_pos
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-30T12:00:23.798561+00:00
+-- url     : https://prove2.me/submissions/6f24a5e9-9bbf-4554-973f-19454b8e47ab
+
+import Definitions.hex_13.hex_cd.Def_SLT_GaussianPoincare_RademacherApprox
+import Definitions.hex_5b.hex_55.Def_SLT_EfronStein
+import Mathlib.Analysis.Calculus.ContDiff.Basic
+import Mathlib.Topology.Algebra.Support
+import Mathlib.Analysis.Normed.Group.Bounded
+import Definitions.hex_99.hex_42.Def_SLT_GaussianPoincare_EfronSteinApp
+
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory ProbabilityTheory Real Filter
+open scoped ENNReal Topology
+open EfronSteinApp
+open RademacherApprox
+variable {Ω : Type*} {n : ℕ}
+namespace EfronSteinApp
+theorem _root_.solution (f : ℝ → ℝ) (ε : ℕ → Ω → ℝ) (i : Fin n) (ω : Ω)
+    (h : ε i ω = 1) :
+    f (rademacherSum ε n ω) = ZPlus f ε i ω := by
+  unfold ZPlus rademacherSum
+  congr 1
+  rw [← Finset.sum_erase_add Finset.univ _ (Finset.mem_univ i)]
+  simp [h]
+end EfronSteinApp

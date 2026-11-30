@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c4.Thm_GlobalTheory_Dict_DualMark_mark_eq_of_dual
 -- name    : GlobalTheory.Dict.DualMark.mark_eq_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:52:50.379575+00:00
 -- url     : https://prove2.me/theorems/12c493d3-87c6-5920-bd77-da7c7ad33bcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagIntegralViaQuotient_full_8c89c17f3e8d
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagIntegralViaQuotient_full_8c89c17f3e8d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:01:36.165692+00:00
 -- url     : https://prove2.me/theorems/a7d83fe3-81f2-58a3-86a2-bdcbf78e2ab6

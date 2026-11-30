@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ed.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_Frame_exists_basis_frame
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.Frame.exists_basis_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:20:03.836134+00:00
 -- url     : https://prove2.me/theorems/f6ed0864-091e-5aa3-99ba-1577ee86791e

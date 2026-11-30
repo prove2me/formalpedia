@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_36.Thm_GlobalTheory_VacuumFrameCompare_local_eq_one
 -- name    : GlobalTheory.VacuumFrameCompare.local_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T20:10:09.464279+00:00
 -- url     : https://prove2.me/theorems/a636cd0e-39f4-5e2c-92c0-744ebc5f57ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4e.Thm_GlobalTheory_AdelicU_Supp_finPart_fj_mem_iff
 -- name    : GlobalTheory.AdelicU.Supp.finPart_fj_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:24:43.317321+00:00
 -- url     : https://prove2.me/theorems/cc4e9f3a-3f51-530f-a1f8-e244336efecb

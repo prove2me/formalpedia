@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_62.Thm_BeliefDominance_Supplement_theorem_4
 -- name    : BeliefDominance.Supplement.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T01:31:15.67848+00:00
 -- url     : https://prove2.me/theorems/ed62893f-29f3-4341-92c1-257b49b3686f

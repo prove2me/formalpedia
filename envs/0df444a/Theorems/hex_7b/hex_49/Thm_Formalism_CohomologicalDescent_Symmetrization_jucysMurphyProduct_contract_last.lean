@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_49.Thm_Formalism_CohomologicalDescent_Symmetrization_jucysMurphyProduct_contract_last
 -- name    : Formalism.CohomologicalDescent.Symmetrization.jucysMurphyProduct_contract_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:37:33.425079+00:00
 -- url     : https://prove2.me/theorems/7b496a18-aa6e-5bdc-80ba-bc28f13212a0

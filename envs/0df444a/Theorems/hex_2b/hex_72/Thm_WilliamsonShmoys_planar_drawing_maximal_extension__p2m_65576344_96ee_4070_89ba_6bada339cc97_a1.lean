@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_72.Thm_WilliamsonShmoys_planar_drawing_maximal_extension__p2m_65576344_96ee_4070_89ba_6bada339cc97_a1
 -- name    : WilliamsonShmoys.planar_drawing_maximal_extension__p2m_65576344_96ee_4070_89ba_6bada339cc97_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:40:17.149902+00:00
 -- url     : https://prove2.me/theorems/2b72ef1b-a6e4-48f4-be00-773195a8c334

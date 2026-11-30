@@ -79778,14 +79778,14 @@
 {"parent": "OptimalBAI_TrackStop_OptimalProportions", "child": "OptimalBAI_TrackStop_ExpFamily", "via": ["statement"]}
 {"parent": "OptimalBAI_TrackStop_Tracking", "child": "OptimalBAI_TrackStop_OptimalProportions", "via": ["statement"]}
 {"parent": "OptimalBAI_TrackStop_Tracking", "child": "TrackAndStop", "via": ["statement"]}
-{"parent": "OptimalLCA.Matching.corollary_2_2", "child": "MatousekLP_Integrality_BipartiteGraph", "via": ["statement"]}
-{"parent": "OptimalLCA.Matching.corollary_2_2", "child": "OptimalLCA_Matching_Graph", "via": ["statement"]}
+{"parent": "OptimalLCA.Matching.corollary_2_2", "child": "MatousekLP_Integrality_BipartiteGraph", "via": ["solution", "statement"]}
+{"parent": "OptimalLCA.Matching.corollary_2_2", "child": "OptimalLCA_Matching_Graph", "via": ["solution", "statement"]}
 {"parent": "OptimalLCA.Matching.corollary_7_3", "child": "OptimalLCA_Matching_Graph", "via": ["statement"]}
 {"parent": "OptimalLCA.Matching.corollary_7_3", "child": "OptimalLCA_Matching_Proposals", "via": ["statement"]}
 {"parent": "OptimalLCA.Matching.corollary_7_3", "child": "OptimalLCA_Matching_SaddlePoint", "via": ["statement"]}
 {"parent": "OptimalLCA.Matching.lemma_2_3", "child": "MatousekLP_Integrality_BipartiteGraph", "via": ["statement"]}
 {"parent": "OptimalLCA.Matching.lemma_2_3", "child": "OptimalLCA_Matching_Graph", "via": ["statement"]}
-{"parent": "OptimalLCA.Matching.lemma_2_4", "child": "OptimalLCA_Matching_Graph", "via": ["statement"]}
+{"parent": "OptimalLCA.Matching.lemma_2_4", "child": "OptimalLCA_Matching_Graph", "via": ["solution", "statement"]}
 {"parent": "OptimalLCA.Matching.lemma_3_1", "child": "OptimalLCA_Matching_Graph", "via": ["statement"]}
 {"parent": "OptimalLCA.Matching.lemma_3_1", "child": "OptimalLCA_Matching_SaddlePoint", "via": ["statement"]}
 {"parent": "OptimalLCA.Matching.lemma_4_2", "child": "OptimalLCA_Matching_SaddlePoint", "via": ["statement"]}

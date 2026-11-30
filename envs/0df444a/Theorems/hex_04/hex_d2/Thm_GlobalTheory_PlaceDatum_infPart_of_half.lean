@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d2.Thm_GlobalTheory_PlaceDatum_infPart_of_half
 -- name    : GlobalTheory.PlaceDatum.infPart_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:13:27.254374+00:00
 -- url     : https://prove2.me/theorems/04d2f3b9-bde9-4169-ab86-374ee34b737e

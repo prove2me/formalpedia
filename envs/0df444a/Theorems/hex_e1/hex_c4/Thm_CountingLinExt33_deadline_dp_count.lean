@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c4.Thm_CountingLinExt33_deadline_dp_count
 -- name    : CountingLinExt33.deadline_dp_count
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:19:44.235941+00:00
 -- url     : https://prove2.me/theorems/e1c4dc37-df32-5d17-8713-4bc106100470

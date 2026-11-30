@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f1.Thm_HodgeComputer_CycleQ2_normalChart_X2_cubed_relPrime
 -- name    : HodgeComputer.CycleQ2.normalChart_X2_cubed_relPrime
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T17:50:09.293827+00:00
 -- url     : https://prove2.me/theorems/11f1098f-ccc0-4af1-8acd-95e5ff544bc3

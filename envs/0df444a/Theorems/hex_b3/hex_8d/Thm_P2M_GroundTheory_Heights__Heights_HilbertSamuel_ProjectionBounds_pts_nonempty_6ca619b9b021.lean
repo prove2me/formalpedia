@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjectionBounds_pts_nonempty_6ca619b9b021
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjectionBounds_pts_nonempty_6ca619b9b021
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T12:02:44.033938+00:00
 -- url     : https://prove2.me/theorems/b38d081f-c9c4-52d7-ac2c-e805be858a35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_13.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_blk_21_12
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.blk_21_12
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:35:59.863719+00:00
 -- url     : https://prove2.me/theorems/8f131d77-2306-5db1-93ba-0fe1e5a6cbab

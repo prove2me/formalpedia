@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5b.Thm_PI_UnitaryGroupMassFormula_HwConjInf_map_cay
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.map_cay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T18:42:36.284377+00:00
 -- url     : https://prove2.me/theorems/745b9943-3f94-4818-ab3b-36d186be661e

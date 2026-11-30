@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_42.Thm_GlobalTheory_T_exists_howeDuality_intertwiner_unitaryPair_local
 -- name    : GlobalTheory.T.exists_howeDuality_intertwiner_unitaryPair_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:30:11.713131+00:00
 -- url     : https://prove2.me/theorems/42428fa5-5f71-58cc-83fc-364acd9c4b63

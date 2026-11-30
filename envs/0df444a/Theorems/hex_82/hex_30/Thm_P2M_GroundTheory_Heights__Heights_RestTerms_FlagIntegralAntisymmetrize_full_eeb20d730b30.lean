@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_30.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagIntegralAntisymmetrize_full_eeb20d730b30
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagIntegralAntisymmetrize_full_eeb20d730b30
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:07:53.9478+00:00
 -- url     : https://prove2.me/theorems/8230abbc-9d92-590d-8739-80183e15a698

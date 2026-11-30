@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0e.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_mem_eigen_piece_of_mem_iSup
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.mem_eigen_piece_of_mem_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:30:32.939952+00:00
 -- url     : https://prove2.me/theorems/1d0eed56-89eb-4eb2-bc15-62f5355c0518

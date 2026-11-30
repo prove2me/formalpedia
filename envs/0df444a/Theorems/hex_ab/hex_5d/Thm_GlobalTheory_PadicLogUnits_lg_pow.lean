@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5d.Thm_GlobalTheory_PadicLogUnits_lg_pow
 -- name    : GlobalTheory.PadicLogUnits.lg_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T21:46:20.680016+00:00
 -- url     : https://prove2.me/theorems/ab5d816b-8dcc-4461-afdb-5231688686ce

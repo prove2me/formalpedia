@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_43.Thm_CountingLinExt33_order_ideal_recurrence
 -- name    : CountingLinExt33.order_ideal_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:14:56.17135+00:00
 -- url     : https://prove2.me/theorems/d9432023-cbf0-52c3-a1a8-93e1f29a6789

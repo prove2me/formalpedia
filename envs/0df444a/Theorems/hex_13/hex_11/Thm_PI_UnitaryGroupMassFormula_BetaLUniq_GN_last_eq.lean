@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_11.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_GN_last_eq
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.GN.last_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:35:26.984665+00:00
 -- url     : https://prove2.me/theorems/1311c858-3d2b-5b83-a5f0-45e8fe0b08a9

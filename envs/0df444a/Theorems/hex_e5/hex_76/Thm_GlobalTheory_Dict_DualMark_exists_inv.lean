@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_76.Thm_GlobalTheory_Dict_DualMark_exists_inv
 -- name    : GlobalTheory.Dict.DualMark.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:52:59.033794+00:00
 -- url     : https://prove2.me/theorems/e576c868-8fd8-502e-93c0-be1e53bd5f52

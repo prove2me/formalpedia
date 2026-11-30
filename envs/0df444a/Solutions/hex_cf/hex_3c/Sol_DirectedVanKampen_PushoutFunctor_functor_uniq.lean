@@ -1,0 +1,59 @@
+-- Prove2me | solution 1 for DirectedVanKampen.PushoutFunctor.functor_uniq
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-30T08:59:40.277252+00:00
+-- url     : https://prove2.me/submissions/a34dcab7-745c-4726-a84f-902e6882191e
+
+import Mathlib.CategoryTheory.CommSq
+import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
+import Definitions.hex_2e.hex_0f.Def_Lean4_dihomotopy_cover
+import Definitions.hex_b9.hex_73.Def_Lean4_pushout_alternative
+import Definitions.hex_cc.hex_b6.Def_Lean4_dihomotopy_to_path_dihomotopy
+import Definitions.hex_dc.hex_f6.Def_Lean4_morphism_aux
+import Definitions.hex_0c.hex_75.Def_Lean4_path_descent_helpers
+import Theorems.hex_d4.hex_b6.Thm_DirectedVanKampen_PushoutFunctor_functor_uniq_aux_map
+import Theorems.hex_29.hex_a5.Thm_Dipath_covered_partwise_has_subpaths
+import Theorems.hex_0a.hex_f6.Thm_DirectedMap_ext
+import Theorems.hex_5e.hex_fd.Thm_P2M_SplitProperties_AuxEqualities_h__a0146e1123b1
+import Theorems.hex_f8.hex_3b.Thm_P2M_SplitProperties_AuxEqualities_h__d78dd5b921d0
+
+
+set_option autoImplicit true
+set_option backward.isDefEq.respectTransparency false
+universe u v
+open Set
+open scoped unitInterval Classical FundamentalCategory
+attribute [local instance] Dipath.Dihomotopic.setoid
+noncomputable section
+open DirectedVanKampen
+open FundamentalCategory DiSubtype CategoryTheory
+variable {X : dTopCat.{u}} {X₁ X₂ : Set X}
+variable (hX : X₁ ∪ X₂ = Set.univ)
+variable (X₁_open : IsOpen X₁) (X₂_open : IsOpen X₂)
+local notation "i₁" => dTopCat.DirectedSubsetHom $ Set.inter_subset_left
+local notation "i₂" => dTopCat.DirectedSubsetHom $ Set.inter_subset_right
+local notation "j₁" => dTopCat.DirectedSubtypeHom X₁
+local notation "j₂" => dTopCat.DirectedSubtypeHom X₂
+open DirectedVanKampen.PushoutFunctor
+open Dipath Dipath.covered Dipath.covered_partwise
+variable {x y : X} {C : CategoryTheory.Cat.{u, u}}
+variable (F₁ : (dπₓ (dTopCat.of X₁) ⟶ C)) (F₂ : (dπₓ (dTopCat.of X₂) ⟶ C))
+variable (h_comm : (dπₘ (dTopCat.DirectedSubsetHom $ Set.inter_subset_left)) ≫ F₁ =
+                  ((dπₘ (dTopCat.DirectedSubsetHom $ Set.inter_subset_right)) ≫ F₂))
+local notation "F_obj" => FunctorOnObj hX F₁ F₂
+variable {F₁ F₂}
+local notation "F₀" => FunctorOnHomOfCovered hX h_comm
+local notation "Fₙ" => FunctorOnHomOfCoveredPartwise hX h_comm
+local notation "Fh_aux" => FunctorOnHomAux hX X₁_open X₂_open h_comm
+local notation "F_hom" => FunctorOnHom hX X₁_open X₂_open h_comm
+local notation "F" => Functor hX X₁_open X₂_open h_comm
+namespace DirectedVanKampen.PushoutFunctor
+theorem _root_.solution (F' : (dπₓ X) ⟶ C) (h₁ : (dπₘ j₁) ≫ F' = F₁) (h₂ : (dπₘ j₂) ≫ F' = F₂) : F' = F := by
+  apply CategoryTheory.Cat.ext
+  apply CategoryTheory.Functor.ext
+  intros x y f
+  rw [←Quotient.out_eq f]
+  cases has_subpaths hX X₁_open X₂_open (Quotient.out f)
+  rename_i n hn
+  exact functor_uniq_aux_map hX X₁_open X₂_open h_comm F' h₁ h₂ hn
+end DirectedVanKampen.PushoutFunctor

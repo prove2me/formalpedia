@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_03.Thm_ROGCones_theorem_5
 -- name    : ROGCones.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T20:20:13.046708+00:00
 -- url     : https://prove2.me/theorems/a8032d57-9eac-462e-8be2-058b84ea3cfa

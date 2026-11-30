@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e6.Thm_Formalism_CohomologicalDescent_LR_der_pow
 -- name    : Formalism.CohomologicalDescent.LR.der_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T21:37:22.208606+00:00
 -- url     : https://prove2.me/theorems/41e604d6-2513-5c90-9e09-e09b4b24cd8e

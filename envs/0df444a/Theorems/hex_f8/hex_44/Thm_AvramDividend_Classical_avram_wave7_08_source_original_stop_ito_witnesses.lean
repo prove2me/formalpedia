@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_44.Thm_AvramDividend_Classical_avram_wave7_08_source_original_stop_ito_witnesses
 -- name    : AvramDividend.Classical.avram_wave7_08_source_original_stop_ito_witnesses
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-02T15:01:33.285323+00:00
 -- url     : https://prove2.me/theorems/f8445859-9d16-4058-bbcf-a6e87e02864c

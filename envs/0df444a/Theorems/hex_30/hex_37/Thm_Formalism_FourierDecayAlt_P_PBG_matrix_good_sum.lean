@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_37.Thm_Formalism_FourierDecayAlt_P_PBG_matrix_good_sum
 -- name    : Formalism.FourierDecayAlt.P.PBG.matrix_good_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:41:57.81231+00:00
 -- url     : https://prove2.me/theorems/3037c003-553f-4232-b055-cfdc8119f7e0

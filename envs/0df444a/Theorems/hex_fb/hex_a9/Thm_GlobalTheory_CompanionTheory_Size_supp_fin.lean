@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a9.Thm_GlobalTheory_CompanionTheory_Size_supp_fin
 -- name    : GlobalTheory.CompanionTheory.Size.supp_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:40:15.045624+00:00
 -- url     : https://prove2.me/theorems/fba99fce-902c-50b4-9dc7-93bb23787bd3

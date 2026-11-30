@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_49.Thm_PI_UnitaryGroupMassFormula_HwConjInf_inv_diag
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.inv_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:58:44.854942+00:00
 -- url     : https://prove2.me/theorems/2049832f-46d7-4b8c-9f58-effa6d6701da

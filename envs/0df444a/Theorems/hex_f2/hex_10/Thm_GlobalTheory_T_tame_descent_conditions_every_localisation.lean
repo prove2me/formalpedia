@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_10.Thm_GlobalTheory_T_tame_descent_conditions_every_localisation
 -- name    : GlobalTheory.T.tame_descent_conditions_every_localisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:37:49.822811+00:00
 -- url     : https://prove2.me/theorems/f2100dae-4dc8-50c3-a995-34eb3f0854ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fa.Thm_GlobalTheory_Ker_LevCong_sq_mul_finPart
 -- name    : GlobalTheory.Ker.LevCong.sq_mul_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:16:19.342307+00:00
 -- url     : https://prove2.me/theorems/b8fa85c1-d0ae-50d7-9ddb-8dd7be47839a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ad.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagRestrictSymmetric_full_1bf5886415b0
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagRestrictSymmetric_full_1bf5886415b0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:14:28.644866+00:00
 -- url     : https://prove2.me/theorems/51ad9c5a-564e-5f9f-bf35-d4e3d968ed8b

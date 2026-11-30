@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_67.Thm_GlobalTheory_CompanionTheory_TwUnfold_lintegral_kernel_ne_top
 -- name    : GlobalTheory.CompanionTheory.TwUnfold.lintegral_kernel_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:26:56.169595+00:00
 -- url     : https://prove2.me/theorems/d167e342-2d07-5af5-9366-bbe0956e6952

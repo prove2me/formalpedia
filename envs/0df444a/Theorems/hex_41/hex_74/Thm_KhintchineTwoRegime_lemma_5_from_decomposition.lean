@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_74.Thm_KhintchineTwoRegime_lemma_5_from_decomposition
 -- name    : KhintchineTwoRegime.lemma_5_from_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:48:26.10664+00:00
 -- url     : https://prove2.me/theorems/4174218d-bbc7-4775-b063-d7826fc4c00b

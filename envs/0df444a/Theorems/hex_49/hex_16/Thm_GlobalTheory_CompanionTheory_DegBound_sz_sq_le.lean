@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_16.Thm_GlobalTheory_CompanionTheory_DegBound_sz_sq_le
 -- name    : GlobalTheory.CompanionTheory.DegBound.sz_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:57:16.786929+00:00
 -- url     : https://prove2.me/theorems/491602ea-27df-5a73-9353-13270529882d

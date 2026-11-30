@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_51.Thm_Formalism_L2_G_Cmp_tEL_emb
 -- name    : Formalism.L2.G.Cmp.tEL_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:14:44.629157+00:00
 -- url     : https://prove2.me/theorems/da519fa2-dc83-4ba1-8969-cfdc4f1ba48a

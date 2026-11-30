@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f4.Thm_Formalism_FourierDecayAlt_P_TLA_M2_kMat_star
 -- name    : Formalism.FourierDecayAlt.P.TLA.M2.kMat_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:00:59.549047+00:00
 -- url     : https://prove2.me/theorems/37f426a2-85fe-534f-9c02-b347c9e4e42c

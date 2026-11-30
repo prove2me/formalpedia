@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e2.Thm_Formalism_ExponentWindows_E_GoodPlacesAlt_one_add_pow_prime_unit
 -- name    : Formalism.ExponentWindows.E.GoodPlacesAlt.one_add_pow_prime_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:37:43.129149+00:00
 -- url     : https://prove2.me/theorems/ffe2d0aa-dc35-5d6e-8e38-d23024280c6d

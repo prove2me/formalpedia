@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_42.Thm_AvramDividend_Classical_avram_p4_f5_original_natural_clock_expected_ennreal_budget
 -- name    : AvramDividend.Classical.avram_p4_f5_original_natural_clock_expected_ennreal_budget
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-05T23:40:06.960611+00:00
 -- url     : https://prove2.me/theorems/2e420bda-14b7-4e40-b6b8-e6d9910a8cde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ee.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombCellOfWordMem_full_238d88853157
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombCellOfWordMem_full_238d88853157
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:19:00.849397+00:00
 -- url     : https://prove2.me/theorems/c7ee25dc-208f-5621-b7bf-6fad532af50a

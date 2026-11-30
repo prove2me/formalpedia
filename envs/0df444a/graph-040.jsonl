@@ -72167,7 +72167,7 @@
 {"parent": "QEC.Distillation.BK05T.fiveQubitAcceptedOutput_tInputError", "child": "QEC.Distillation.BK05T.tInputError_diagonalInput", "via": ["solution"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitAcceptedOutput_tInputError", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitAcceptedOutput_tInputError", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
-{"parent": "QEC.Distillation.BK05T.fiveQubitAcceptedOutput_toOperator", "child": "QECert_BK05T_AcceptedOutput", "via": ["statement"]}
+{"parent": "QEC.Distillation.BK05T.fiveQubitAcceptedOutput_toOperator", "child": "QECert_BK05T_AcceptedOutput", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitAcceptedOutput_toOperator_qecertIndependent", "child": "QECert_BK05T_AcceptedOutputIndependent", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitDistillationRun_acceptedOutput", "child": "QEC.Coding.ChainComplexData.pureZLogicalQuotientEquivMiddleHomology_mk", "via": ["solution"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitDistillationRun_acceptedOutput", "child": "QEC.Coding.PauliSymplectic.jointStabilizerConditionalDensity_toOperator", "via": ["solution"]}
@@ -72252,7 +72252,7 @@
 {"parent": "QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput", "child": "QEC_Semantics_Entropy_Purification", "via": ["statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput_tInputError_of_tFidelity", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput_tInputError_of_tFidelity", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
-{"parent": "QEC.Distillation.BK05T.fiveQubitPostselectionInstrument_complete", "child": "QEC_Distillation_FiveQubitT_Postselection_Part1_QECert", "via": ["statement"]}
+{"parent": "QEC.Distillation.BK05T.fiveQubitPostselectionInstrument_complete", "child": "QEC_Distillation_FiveQubitT_Postselection_Part1_QECert", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitPostselectionInstrument_complete_QECertThin", "child": "QECert_BK05T_InstrumentThin", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitSourceDecision_eq_discard_iff", "child": "QEC.Coding.ChainComplexData.pureZLogicalQuotientEquivMiddleHomology_mk", "via": ["solution"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitSourceDecision_eq_discard_iff", "child": "QEC.Coding.PauliSymplectic.jointStabilizerConditionalDensity_toOperator", "via": ["solution"]}

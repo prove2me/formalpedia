@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7a.Thm_Formalism_MainNotions_G_CmpJ_detF_fnOf_one
 -- name    : Formalism.MainNotions.G.CmpJ.detF_fnOf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:16:56.377461+00:00
 -- url     : https://prove2.me/theorems/597a5f0e-beb0-4176-9ce8-8cda737ed72b

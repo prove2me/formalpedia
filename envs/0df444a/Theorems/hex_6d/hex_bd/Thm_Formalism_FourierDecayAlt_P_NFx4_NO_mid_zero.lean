@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bd.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_mid_zero
 -- name    : Formalism.FourierDecayAlt.P.NFx4.NO.mid_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:36:34.351889+00:00
 -- url     : https://prove2.me/theorems/6dbd82b0-ad7a-5bbc-bcf0-e145257f41da

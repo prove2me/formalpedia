@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2b.Thm_GlobalTheory_SW_DblPoint_det_aAnti_ne_zero
 -- name    : GlobalTheory.SW.DblPoint.det_aAnti_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:20:24.463256+00:00
 -- url     : https://prove2.me/theorems/012be216-ce44-57ed-bb17-b61a4e1521d7

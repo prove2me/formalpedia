@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d2.Thm_Formalism_FourierDecayAlt_P_PBG_matrix_good_mul
 -- name    : Formalism.FourierDecayAlt.P.PBG.matrix_good_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T07:23:28.832682+00:00
 -- url     : https://prove2.me/theorems/7bd25e94-6dd6-569e-b215-fc2d6962cb0e

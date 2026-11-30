@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_78.Thm_GlobalTheory_NormalApprox_mem_norm
 -- name    : GlobalTheory.NormalApprox.mem_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:17:39.332485+00:00
 -- url     : https://prove2.me/theorems/f1787603-fc46-42cc-be2d-548a566204f7

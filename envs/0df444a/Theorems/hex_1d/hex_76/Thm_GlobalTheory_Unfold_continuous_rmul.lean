@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_76.Thm_GlobalTheory_Unfold_continuous_rmul
 -- name    : GlobalTheory.Unfold.continuous_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:22:54.390271+00:00
 -- url     : https://prove2.me/theorems/1d762dc8-80a1-4ae8-a918-4734b1e1be37

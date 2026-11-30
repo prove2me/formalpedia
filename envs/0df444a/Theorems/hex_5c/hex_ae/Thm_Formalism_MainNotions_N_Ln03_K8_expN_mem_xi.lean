@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ae.Thm_Formalism_MainNotions_N_Ln03_K8_expN_mem_xi
 -- name    : Formalism.MainNotions.N.Ln03.K8.expN_mem_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:31:22.310873+00:00
 -- url     : https://prove2.me/theorems/5caed888-f76a-5e86-a45e-b2599d306ba5

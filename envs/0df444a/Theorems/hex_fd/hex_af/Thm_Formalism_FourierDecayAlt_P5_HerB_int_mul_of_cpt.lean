@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_af.Thm_Formalism_FourierDecayAlt_P5_HerB_int_mul_of_cpt
 -- name    : Formalism.FourierDecayAlt.P5.HerB.int_mul_of_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:04:05.404057+00:00
 -- url     : https://prove2.me/theorems/fdaf32b7-9e15-5c5d-b75c-ca59fe6dc0c1

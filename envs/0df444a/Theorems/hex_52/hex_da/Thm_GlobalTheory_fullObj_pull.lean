@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_da.Thm_GlobalTheory_fullObj_pull
 -- name    : GlobalTheory.fullObj_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T12:23:53.834708+00:00
 -- url     : https://prove2.me/theorems/52da0db6-3cb1-5396-8acc-3cd4acc4f943

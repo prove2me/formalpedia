@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e9.Thm_AbelianCayleySC_Subexp_lemma_4_4
 -- name    : AbelianCayleySC.Subexp.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T06:46:24.726344+00:00
 -- url     : https://prove2.me/theorems/44e9afcc-8a4c-4b30-b48f-ab41c9665af4

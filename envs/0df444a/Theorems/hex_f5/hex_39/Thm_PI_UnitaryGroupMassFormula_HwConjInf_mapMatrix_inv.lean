@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_39.Thm_PI_UnitaryGroupMassFormula_HwConjInf_mapMatrix_inv
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.mapMatrix_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:26:24.884206+00:00
 -- url     : https://prove2.me/theorems/f539dca3-b44b-4ad4-a658-51d310dabf1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c8.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_contravariant_iota_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.contravariant_iota_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:30:02.13432+00:00
 -- url     : https://prove2.me/theorems/30c8321f-d143-5552-9c6e-4cc810ac0faf

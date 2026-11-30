@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_dc.Thm_AggNash_Existence_lemma_5_4_starr
 -- name    : AggNash.Existence.lemma_5_4_starr
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T12:36:18.923135+00:00
 -- url     : https://prove2.me/theorems/02dc3b63-349e-44e8-837c-8cc34528681e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d7.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchRootOfUnityVandermondeNe_full_af13e13f16b7
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchRootOfUnityVandermondeNe_full_af13e13f16b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:37:55.030138+00:00
 -- url     : https://prove2.me/theorems/86d76607-5e6e-57f6-85f5-2f316d5b5958

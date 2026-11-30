@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_10.Thm_Formalism_L2_SG_Pf_Tau_blockTransform_single
 -- name    : Formalism.L2.SG.Pf.Tau.blockTransform_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:34:06.327157+00:00
 -- url     : https://prove2.me/theorems/581054da-d244-56ee-a2e9-12ddbe9cf8bf

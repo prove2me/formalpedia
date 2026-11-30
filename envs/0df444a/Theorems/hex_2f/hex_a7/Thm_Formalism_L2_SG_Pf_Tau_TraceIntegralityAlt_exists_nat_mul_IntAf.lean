@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a7.Thm_Formalism_L2_SG_Pf_Tau_TraceIntegralityAlt_exists_nat_mul_IntAf
 -- name    : Formalism.L2.SG.Pf.Tau.TraceIntegralityAlt.exists_nat_mul_IntAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:09:37.374421+00:00
 -- url     : https://prove2.me/theorems/2fa79595-ed66-584d-833f-351021ab06fd

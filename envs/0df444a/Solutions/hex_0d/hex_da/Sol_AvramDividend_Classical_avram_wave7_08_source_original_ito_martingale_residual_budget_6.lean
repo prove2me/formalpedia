@@ -1,10 +1,8 @@
 -- Prove2me | solution 6 for AvramDividend.Classical.avram_wave7_08_source_original_ito_martingale_residual_budget
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-06T19:03:33.510093+00:00
 -- url     : https://prove2.me/submissions/9c27e1f1-2e9b-418d-93ed-b2b5db4b33ed
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Process.Stopping
 import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy

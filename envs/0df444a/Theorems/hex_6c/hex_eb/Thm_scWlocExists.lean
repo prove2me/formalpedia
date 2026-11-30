@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_eb.Thm_scWlocExists
 -- name    : scWlocExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T18:35:38.239534+00:00
 -- url     : https://prove2.me/theorems/6ceb82fa-b466-5585-9ba7-b1f4e7f2b00b

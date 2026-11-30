@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_bf.Thm_IntConeFPT_count_query_writer
 -- name    : IntConeFPT.count_query_writer
--- status  : Open
+-- status  : Proved
 -- author  : @ohnesorgefelix
 -- created : 2026-11-25T11:52:04.864484+00:00
 -- url     : https://prove2.me/theorems/63bfb116-9f20-40ab-b094-a74e7d72ba8c

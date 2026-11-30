@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.StableCollarRelativeSubdivision.relativeStableCollarExistence_of_construction
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-30T13:30:14.943344+00:00
+-- url     : https://prove2.me/submissions/dd09c052-93ed-4eb8-9d78-90b85fc13251
+
+import Definitions.hex_7f.hex_39.Def_NRR_PrimePolyhedron_FoxNeuwirth_StableCollarExistenceAudit
+import Definitions.hex_08.hex_61.Def_NRR_PrimePolyhedron_FoxNeuwirth_ExplicitAffineRelativeCollarGenericity
+import Definitions.hex_d9.hex_ce.Def_NRR_PrimePolyhedron_FoxNeuwirth_RelativeCollarMiddlePrismEndpoints
+import Definitions.hex_b7.hex_f4.Def_NRR_OddSphereDegree_AlgebraicTopology_BarycentricSubdivisionIter
+import Definitions.hex_c9.hex_fc.Def_NRR_PrimePolyhedron_FoxNeuwirth_StableCollarRelativeSubdivision
+import Theorems.hex_49.hex_34.Thm_NRR_FoxNeuwirthOrderComplex_EquivariantPrismStableRelativeBoundary_StableCollarRelativeSubdivision_RelativeStableCollarConstructionData_certificate_nonempty
+
+set_option autoImplicit true
+open NRR
+open CategoryTheory AlgebraicTopology Simplicial SimplexCategory Limits
+open FoxNeuwirthOrderComplex
+open SphereOddDegree
+open SphereOddDegree.AffineBarycentricSubdivision
+open NRR.FoxNeuwirthOrderComplex
+open NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary
+open NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.StableCollarRelativeSubdivision
+open EquivariantCoordinateHomotopy
+open RefinedAffineMap
+variable {p : Nat}
+open ExplicitAffineRelativeCollar
+open ExplicitAffineRelativeCollar.Parameters
+open ExplicitAffineRelativeCollar.Polynomials
+open ExplicitAffineRelativeCollar.RelativeGenericity
+open AffinePositiveRayBoundary
+open AffinePositiveRayBoundary.VertexMap
+namespace NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.StableCollarRelativeSubdivision
+theorem _root_.solution
+    (HC : RelativeStableCollarConstructionTheorem) :
+    RelativeStableCollarExistenceTheorem := by
+  intro p hp F₀ F₁ H A₀ A₁
+  exact (Classical.choice (HC hp F₀ F₁ H A₀ A₁)).certificate_nonempty
+end NRR.FoxNeuwirthOrderComplex.EquivariantPrismStableRelativeBoundary.StableCollarRelativeSubdivision

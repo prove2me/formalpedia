@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_0a.Thm_WilliamsonShmoys_maximal_planar_supergraph_by_edges__p2m_934089cc_df1f_4da4_b973_c115b2e35af8_a5
 -- name    : WilliamsonShmoys.maximal_planar_supergraph_by_edges__p2m_934089cc_df1f_4da4_b973_c115b2e35af8_a5
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:28:09.513543+00:00
 -- url     : https://prove2.me/theorems/270af860-12f4-4e91-b85d-8c33e87aac59

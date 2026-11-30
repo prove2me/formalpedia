@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_58.Thm_GlobalTheory_VacuumFrameCompare_cut_int
 -- name    : GlobalTheory.VacuumFrameCompare.cut_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T20:10:01.189179+00:00
 -- url     : https://prove2.me/theorems/8858c7ec-4321-51e0-9a1c-0f56bd1345ba

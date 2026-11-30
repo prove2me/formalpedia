@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_71.Thm_Kyprianou_Ch07_regularVariationConvolutionStep_v2
 -- name    : Kyprianou.Ch07.regularVariationConvolutionStep_v2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-16T21:22:11.693533+00:00
 -- url     : https://prove2.me/theorems/50713275-588f-4752-a824-2d79d071ec14

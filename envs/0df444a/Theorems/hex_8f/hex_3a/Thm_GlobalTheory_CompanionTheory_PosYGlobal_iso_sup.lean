@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3a.Thm_GlobalTheory_CompanionTheory_PosYGlobal_iso_sup
 -- name    : GlobalTheory.CompanionTheory.PosYGlobal.iso_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:08:30.715398+00:00
 -- url     : https://prove2.me/theorems/8f3ac0da-d294-5ac8-ae3e-fe7e8e43b6f4

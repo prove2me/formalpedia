@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_59.Thm_GlobalTheory_CompanionTheory_DegBound_nF_eq_of_mem
 -- name    : GlobalTheory.CompanionTheory.DegBound.nF_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:54:30.293916+00:00
 -- url     : https://prove2.me/theorems/88593b26-c00d-5001-90e3-c346b27a1441

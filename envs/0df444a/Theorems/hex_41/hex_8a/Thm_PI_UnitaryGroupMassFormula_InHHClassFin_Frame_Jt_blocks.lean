@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8a.Thm_PI_UnitaryGroupMassFormula_InHHClassFin_Frame_Jt_blocks
 -- name    : PI.UnitaryGroupMassFormula.InHHClassFin.Frame.Jt_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T16:11:41.137771+00:00
 -- url     : https://prove2.me/theorems/418a2d67-a1c6-433a-86aa-e5c85ef49eb0

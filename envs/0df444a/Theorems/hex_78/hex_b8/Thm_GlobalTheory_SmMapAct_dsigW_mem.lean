@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b8.Thm_GlobalTheory_SmMapAct_dsigW_mem
 -- name    : GlobalTheory.SmMapAct.dsigW_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T14:20:56.844378+00:00
 -- url     : https://prove2.me/theorems/78b80fe9-4124-5da3-8949-db7053b9bff2

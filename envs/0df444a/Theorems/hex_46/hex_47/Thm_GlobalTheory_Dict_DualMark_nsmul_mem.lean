@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_47.Thm_GlobalTheory_Dict_DualMark_nsmul_mem
 -- name    : GlobalTheory.Dict.DualMark.nsmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:40:08.505055+00:00
 -- url     : https://prove2.me/theorems/4647468d-d201-5728-8c85-b75523955e8c

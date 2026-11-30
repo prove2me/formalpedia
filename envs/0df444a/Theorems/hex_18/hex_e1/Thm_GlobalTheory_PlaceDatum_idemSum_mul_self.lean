@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e1.Thm_GlobalTheory_PlaceDatum_idemSum_mul_self
 -- name    : GlobalTheory.PlaceDatum.idemSum_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:04:40.516863+00:00
 -- url     : https://prove2.me/theorems/18e141e4-ddc8-58ff-b50c-9c61e1ffa20f

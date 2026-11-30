@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5d.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_rhs_diag
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.rhs_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:48:15.664277+00:00
 -- url     : https://prove2.me/theorems/1f5dbaa2-c76f-5db3-88c8-d394f238e361

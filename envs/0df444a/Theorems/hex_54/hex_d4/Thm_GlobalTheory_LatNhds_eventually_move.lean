@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d4.Thm_GlobalTheory_LatNhds_eventually_move
 -- name    : GlobalTheory.LatNhds.eventually_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:59:03.815412+00:00
 -- url     : https://prove2.me/theorems/54d492e3-1a7d-5fdf-8f90-89ab31d2cc48

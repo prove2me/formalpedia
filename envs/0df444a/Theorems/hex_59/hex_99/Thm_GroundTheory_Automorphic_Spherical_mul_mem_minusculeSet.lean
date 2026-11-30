@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_99.Thm_GroundTheory_Automorphic_Spherical_mul_mem_minusculeSet
 -- name    : GroundTheory.Automorphic.Spherical.mul_mem_minusculeSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:35:55.744785+00:00
 -- url     : https://prove2.me/theorems/5999b936-9230-44a1-b837-3a8d9d027580

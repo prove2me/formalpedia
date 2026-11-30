@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_01.Thm_Formalism_IndefR_principalLevelFrame_cong_nat_denom
 -- name    : Formalism.IndefR.principalLevelFrame.cong_nat_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:19:15.828268+00:00
 -- url     : https://prove2.me/theorems/a601b218-1192-4339-ae73-10c90e7fcb18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2e.Thm_WalledBrauer_SuperSchurWeyl_equation_2_1_2_2
 -- name    : WalledBrauer.SuperSchurWeyl.equation_2_1_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T07:16:23.72989+00:00
 -- url     : https://prove2.me/theorems/832e3ea6-b3b9-4c1d-abb4-14c8aeca328c

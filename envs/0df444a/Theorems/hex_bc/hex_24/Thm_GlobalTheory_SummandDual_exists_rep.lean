@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_24.Thm_GlobalTheory_SummandDual_exists_rep
 -- name    : GlobalTheory.SummandDual.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:16:13.40922+00:00
 -- url     : https://prove2.me/theorems/bc244c1d-2712-5fbf-a9f0-d8770589cc09

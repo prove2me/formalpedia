@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6d.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_scal_eq_iff
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.scal_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:40:11.844184+00:00
 -- url     : https://prove2.me/theorems/dd6de991-ac68-5fac-b939-6d84fc6eaed0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7e.Thm_GlobalTheory_IdemPrime_singleV_add
 -- name    : GlobalTheory.IdemPrime.singleV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:05:52.722395+00:00
 -- url     : https://prove2.me/theorems/3c7eb71b-89f8-5019-8090-dab2be28521f

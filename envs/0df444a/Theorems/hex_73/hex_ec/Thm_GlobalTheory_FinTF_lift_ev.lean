@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ec.Thm_GlobalTheory_FinTF_lift_ev
 -- name    : GlobalTheory.FinTF.lift_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:16:02.443831+00:00
 -- url     : https://prove2.me/theorems/73ec66ac-c6a2-5471-9597-057f36eadf10

@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for SYK.partitionFunction_differentiable
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-30T10:59:19.6203+00:00
+-- url     : https://prove2.me/submissions/fb391f3e-8782-4e80-83a0-076ba1ba91ff
+
+module
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.Calculus.LogDeriv
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.SpecialFunctions.Complex.Log
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.Analysis.Calculus.SmoothSeries
+public import Mathlib.Analysis.Complex.CauchyIntegral
+public import Mathlib.Analysis.Matrix.Order
+public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+public import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
+public import Definitions.hex_3b.hex_e3.Def_SYK_Model_FiniteDimensionalGibbs
+public import Theorems.hex_4d.hex_a9.Thm_SYK_partitionFunction_has_deriv_at
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open scoped BigOperators ComplexOrder ENNReal NNReal
+open scoped MatrixOrder
+open scoped Matrix.Norms.Operator
+open SYK
+variable {d : Type*} [Fintype d] [DecidableEq d]
+namespace SYK
+theorem _root_.solution (H : Matrix d d ℂ) :
+    Differentiable ℂ (fun z : ℂ ↦ partitionFunction z H) :=
+  fun z ↦ (partitionFunction_has_deriv_at H z).differentiableAt
+end SYK

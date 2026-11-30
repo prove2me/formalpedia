@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fa.Thm_GraphonCheeger_eq_A_4
 -- name    : GraphonCheeger.eq_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T04:49:57.152267+00:00
 -- url     : https://prove2.me/theorems/0efacf3b-76eb-4abd-b2cd-27d92206f453

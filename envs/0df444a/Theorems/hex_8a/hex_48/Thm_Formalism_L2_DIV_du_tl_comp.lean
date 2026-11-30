@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_48.Thm_Formalism_L2_DIV_du_tl_comp
 -- name    : Formalism.L2.DIV.du_tl_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:50:42.868935+00:00
 -- url     : https://prove2.me/theorems/8a48fa77-6f00-44a9-b55c-b33c6f7f0aff

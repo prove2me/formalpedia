@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b9.Thm_GlobalTheory_SummandDual_pr_single
 -- name    : GlobalTheory.SummandDual.pr_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:16:03.20563+00:00
 -- url     : https://prove2.me/theorems/afb975d8-0946-5471-abd0-e5ce3c7d12c4

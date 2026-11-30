@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_40.Thm_GlobalTheory_RatioMoment_ratio_moment
 -- name    : GlobalTheory.RatioMoment.ratio_moment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:48:57.96249+00:00
 -- url     : https://prove2.me/theorems/79405c54-05b1-4168-b942-7868b05f5a8d

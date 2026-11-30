@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_65.Thm_GlobalTheory_CompanionTheory_PosYGlobal_bform_nrm_nrm
 -- name    : GlobalTheory.CompanionTheory.PosYGlobal.bform_nrm_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:08:11.539887+00:00
 -- url     : https://prove2.me/theorems/4165d0c4-7669-578a-8670-47af3b16f54f

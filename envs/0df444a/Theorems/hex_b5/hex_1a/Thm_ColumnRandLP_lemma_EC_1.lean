@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1a.Thm_ColumnRandLP_lemma_EC_1
 -- name    : ColumnRandLP.lemma_EC_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T11:23:22.97354+00:00
 -- url     : https://prove2.me/theorems/b51aa82e-ceb3-44f5-b2fb-ee898b67f914

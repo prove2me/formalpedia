@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_aa.Thm_Formalism_MainNotions_UnusedSlot80_BCF_bcAt_fin
 -- name    : Formalism.MainNotions.UnusedSlot80.BCF.bcAt_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:50:55.960553+00:00
 -- url     : https://prove2.me/theorems/d3aaa85c-5ae0-5691-92d6-3822744b7540

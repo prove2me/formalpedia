@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3b.Thm_GlobalTheory_CompanionTheory_LocFlagPf_locSub_perp
 -- name    : GlobalTheory.CompanionTheory.LocFlagPf.locSub_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:03:04.47491+00:00
 -- url     : https://prove2.me/theorems/da3ba367-e141-57dc-819f-57504363ce97

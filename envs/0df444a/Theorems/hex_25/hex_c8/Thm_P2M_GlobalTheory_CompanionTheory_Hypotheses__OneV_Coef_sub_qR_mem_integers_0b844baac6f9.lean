@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c8.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Coef_sub_qR_mem_integers_0b844baac6f9
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__OneV_Coef_sub_qR_mem_integers_0b844baac6f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:09:13.486321+00:00
 -- url     : https://prove2.me/theorems/25c8dbae-a215-58ae-895e-91313d7dab0e

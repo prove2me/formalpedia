@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_04.Thm_AehligSchwichtenberg2002V2_proposition_3_6
 -- name    : AehligSchwichtenberg2002V2.proposition_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T06:56:47.633459+00:00
 -- url     : https://prove2.me/theorems/e7040f13-938e-403b-9e6d-b9da26e65b89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_35.Thm_FuchsThesis_Helstrom_eq_3_11
 -- name    : FuchsThesis.Helstrom.eq_3_11
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T15:56:39.346999+00:00
 -- url     : https://prove2.me/theorems/b2350cdc-2652-4b57-8d56-8db69a8066d6

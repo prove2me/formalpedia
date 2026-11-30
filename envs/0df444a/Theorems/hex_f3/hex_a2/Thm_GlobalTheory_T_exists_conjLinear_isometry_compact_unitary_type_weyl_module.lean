@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a2.Thm_GlobalTheory_T_exists_conjLinear_isometry_compact_unitary_type_weyl_module
 -- name    : GlobalTheory.T.exists_conjLinear_isometry_compact_unitary_type_weyl_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:54:18.037275+00:00
 -- url     : https://prove2.me/theorems/f3a2e869-c4f4-40f6-a98e-bf69adbaa73d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5d.Thm_GlobalTheory_wlocExists_real
 -- name    : GlobalTheory.wlocExists_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T18:36:30.010185+00:00
 -- url     : https://prove2.me/theorems/7a5d3b59-59ec-5d47-99b8-f487436c853c

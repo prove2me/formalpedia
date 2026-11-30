@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_70.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombCardYoungCells_full_a2deb8bdcff0
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombCardYoungCells_full_a2deb8bdcff0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:43:39.802585+00:00
 -- url     : https://prove2.me/theorems/a6709da7-599c-4ddc-8c03-c526e0713034

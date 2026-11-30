@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IntConeFPT.section_3_6_driver
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ohnesorgefelix
 -- created : 2026-11-25T11:52:37.512859+00:00
 -- url     : https://prove2.me/submissions/8df6f603-45dc-413b-9c35-d6abf6697aac
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_6f.hex_d3.Thm_IntConeFPT_runsWithin_chain
 import Theorems.hex_ab.hex_95.Thm_IntConeFPT_runsWithin_thread

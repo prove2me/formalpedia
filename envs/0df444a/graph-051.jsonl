@@ -37234,7 +37234,7 @@
 {"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_Bseq", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_IsFeasible2", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_LamOverMu", "via": ["statement"]}
-{"parent": "VehShare.SeqBounds.Bseq_strictMono", "child": "VehShare_SeqBounds_Bseq", "via": ["statement"]}
+{"parent": "VehShare.SeqBounds.Bseq_strictMono", "child": "VehShare_SeqBounds_Bseq", "via": ["solution", "statement"]}
 {"parent": "VehShare.SeqBounds.arrival_theorem_identity", "child": "VehShare_SeqBounds_FlowStronglyConnected", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.arrival_theorem_identity", "child": "VehShare_SeqBounds_IsFeasible2", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.arrival_theorem_identity", "child": "VehShare_SeqBounds_IsStationary", "via": ["statement"]}
@@ -40267,7 +40267,7 @@
 {"parent": "WalledBrauer.LevelTwo.lemma_8_5", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.LevelTwo.lemma_8_7", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.LevelTwo.proposition_4_2", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
-{"parent": "WalledBrauer.SuperSchurWeyl.equation_2_1_2_2", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
+{"parent": "WalledBrauer.SuperSchurWeyl.equation_2_1_2_2", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_1", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_3", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_4", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}

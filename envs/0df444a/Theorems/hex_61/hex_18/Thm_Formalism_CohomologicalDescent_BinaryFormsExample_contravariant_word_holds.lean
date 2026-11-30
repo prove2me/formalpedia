@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_18.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_contravariant_word_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.contravariant_word_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:29:44.522168+00:00
 -- url     : https://prove2.me/theorems/6118d984-2d14-53ec-aebb-9c0b8eabf013

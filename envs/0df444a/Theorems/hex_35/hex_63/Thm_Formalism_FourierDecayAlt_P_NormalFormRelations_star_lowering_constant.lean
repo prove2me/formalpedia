@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_63.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_star_lowering_constant
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.star_lowering_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:50:22.77703+00:00
 -- url     : https://prove2.me/theorems/356383fb-8f1d-510a-8d3d-1171ef7c473a

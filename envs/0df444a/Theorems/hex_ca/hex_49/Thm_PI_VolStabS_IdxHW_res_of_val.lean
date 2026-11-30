@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_49.Thm_PI_VolStabS_IdxHW_res_of_val
 -- name    : PI.VolStabS.IdxHW.res_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:37:58.879893+00:00
 -- url     : https://prove2.me/theorems/ca493f38-3452-547a-81fc-df6be99bf06c

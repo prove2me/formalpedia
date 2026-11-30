@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ab.Thm_Kyprianou_Ch08_StageB_source_technicalGOUVersionUniqueness_v2
 -- name    : Kyprianou.Ch08.StageB.source_technicalGOUVersionUniqueness_v2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-18T11:24:24.634319+00:00
 -- url     : https://prove2.me/theorems/6cabe3cb-cc5b-4437-94a2-c9ec0cac9476

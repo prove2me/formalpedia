@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0b.Thm_DualFramesAlt_eigenRingInvariants_Tp_sub_PRt
 -- name    : DualFramesAlt.eigenRingInvariants.Tp_sub_PRt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:16:27.881588+00:00
 -- url     : https://prove2.me/theorems/7c0bee43-16b1-46c7-8a54-10ebaefed291

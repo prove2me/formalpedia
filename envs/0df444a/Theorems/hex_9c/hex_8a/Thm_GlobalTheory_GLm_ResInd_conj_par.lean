@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8a.Thm_GlobalTheory_GLm_ResInd_conj_par
 -- name    : GlobalTheory.GLm.ResInd.conj_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:46:08.230939+00:00
 -- url     : https://prove2.me/theorems/9c8ae4c2-d37b-5057-9971-9f28b3895770

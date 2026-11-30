@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4d.Thm_PI_UnitaryGroupMassFormula_InHHClassFin_Frame_Jt_12
 -- name    : PI.UnitaryGroupMassFormula.InHHClassFin.Frame.Jt_12
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T06:19:16.657176+00:00
 -- url     : https://prove2.me/theorems/bc4d1bdc-453e-50fb-8d32-89192af7f64d

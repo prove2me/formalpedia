@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_8f.Thm_GlobalTheory_Ker_MovLev_agree_of_mov
 -- name    : GlobalTheory.Ker.MovLev.agree_of_mov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:35:45.224456+00:00
 -- url     : https://prove2.me/theorems/548fcec3-8951-543a-8743-d519b1e7e632

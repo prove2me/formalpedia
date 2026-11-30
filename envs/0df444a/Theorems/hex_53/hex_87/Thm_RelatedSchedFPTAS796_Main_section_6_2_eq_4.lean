@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_87.Thm_RelatedSchedFPTAS796_Main_section_6_2_eq_4
 -- name    : RelatedSchedFPTAS796.Main.section_6_2_eq_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T07:12:19.084419+00:00
 -- url     : https://prove2.me/theorems/538700bb-bd45-40cc-9002-5a75ff923062

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d9.Thm_P2M_Formalism_BasicNotions_Examples__NZ_IsZPow_mul_ff60357e3300
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_IsZPow_mul_ff60357e3300
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:40:16.436834+00:00
 -- url     : https://prove2.me/theorems/29d9d22f-f967-51f8-8813-fe21de7ddca4

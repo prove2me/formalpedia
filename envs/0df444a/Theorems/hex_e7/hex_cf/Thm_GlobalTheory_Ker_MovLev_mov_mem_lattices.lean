@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cf.Thm_GlobalTheory_Ker_MovLev_mov_mem_lattices
 -- name    : GlobalTheory.Ker.MovLev.mov_mem_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:17:14.373136+00:00
 -- url     : https://prove2.me/theorems/e7cf8060-15d7-58f1-a5d4-1360cb723a3e

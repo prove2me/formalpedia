@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f9.Thm_GroundTheory_LocalField_localLFactor_ne_zero
 -- name    : GroundTheory.LocalField.localLFactor_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:08:03.982885+00:00
 -- url     : https://prove2.me/theorems/c5f9a09d-379a-4e78-b67d-10561dcbb6f3

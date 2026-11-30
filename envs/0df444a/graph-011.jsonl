@@ -16837,27 +16837,27 @@
 {"parent": "FuchsThesis.Coding.lemma_2_3_existence", "child": "FuchsThesis_Coding_IsInstantaneous", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Coding.theorem_2_8", "child": "BBPSSW_Distill_shannonBits", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Coding.theorem_2_8", "child": "FuchsThesis_Coding_minLength", "via": ["solution", "statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_115", "child": "FuchsThesis_Daroczy_IsDist", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_115", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_115", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_115", "child": "FuchsThesis_Daroczy_IsDist", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_115", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_115", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Daroczy.eq_2_119", "child": "FuchsThesis_Daroczy_IsDist", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Daroczy.eq_2_119", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Daroczy.eq_2_119", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Daroczy.eq_2_120", "child": "FuchsThesis_Daroczy_IsDist", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Daroczy.eq_2_120", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Daroczy.eq_2_120", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["solution", "statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_122", "child": "FuchsThesis_Daroczy_IsDist", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_122", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_122", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_124", "child": "FuchsThesis_Daroczy_IsDist", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_124", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_124", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_130", "child": "FuchsThesis_Daroczy_IsDist", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_130", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.eq_2_130", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.theorem_2_7", "child": "FuchsThesis_Daroczy_IsDist", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.theorem_2_7", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["statement"]}
-{"parent": "FuchsThesis.Daroczy.theorem_2_7", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_122", "child": "FuchsThesis_Daroczy_IsDist", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_122", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_122", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_124", "child": "FuchsThesis_Daroczy_IsDist", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_124", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_124", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_130", "child": "FuchsThesis_Daroczy_IsDist", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_130", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.eq_2_130", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.theorem_2_7", "child": "FuchsThesis_Daroczy_IsDist", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.theorem_2_7", "child": "FuchsThesis_Daroczy_IsSymmetric", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Daroczy.theorem_2_7", "child": "FuchsThesis_Daroczy_SatisfiesRecursion", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Fidelity.attaining_basis", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
 {"parent": "FuchsThesis.Fidelity.attaining_basis", "child": "FuchsVdGraaf_bhattacharyya", "via": ["statement"]}
 {"parent": "FuchsThesis.Fidelity.attaining_basis", "child": "FuchsVdGraaf_outcomeDist", "via": ["statement"]}
@@ -16945,10 +16945,10 @@
 {"parent": "FuchsThesis.Fidelity.real_trace_polar_iff", "child": "WildeQIT_traceDist", "via": ["solution"]}
 {"parent": "FuchsThesis.Fidelity.real_trace_polar_iff", "child": "WildeQIT_traceNorm", "via": ["solution"]}
 {"parent": "FuchsThesis.Helstrom.eq_2_11", "child": "FuchsVdGraaf_IsProbDist", "via": ["solution", "statement"]}
-{"parent": "FuchsThesis.Helstrom.eq_3_11", "child": "FuchsThesis_Helstrom_bayesError", "via": ["statement"]}
-{"parent": "FuchsThesis.Helstrom.eq_3_11", "child": "FuchsThesis_Helstrom_binaryError", "via": ["statement"]}
-{"parent": "FuchsThesis.Helstrom.eq_3_11", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "FuchsThesis.Helstrom.eq_3_11", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "FuchsThesis.Helstrom.eq_3_11", "child": "FuchsThesis_Helstrom_bayesError", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Helstrom.eq_3_11", "child": "FuchsThesis_Helstrom_binaryError", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Helstrom.eq_3_11", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Helstrom.eq_3_11", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Helstrom.eq_3_15", "child": "FuchsThesis_Helstrom_binaryError", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Helstrom.eq_3_15", "child": "FuchsThesis_Helstrom_gammaOp", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Helstrom.eq_3_15", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
@@ -17003,18 +17003,18 @@
 {"parent": "FuchsThesis.Holevo.eq_3_189", "child": "FuchsThesis_Holevo_phi", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.HonestExpert.eq_2_50", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.HonestExpert.eq_2_54_2_56", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["solution", "statement"]}
-{"parent": "FuchsThesis.HonestExpert.eq_2_61_2_62", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["statement"]}
-{"parent": "FuchsThesis.HonestExpert.eq_2_66", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["statement"]}
-{"parent": "FuchsThesis.HonestExpert.eq_2_67_2_69", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["statement"]}
-{"parent": "FuchsThesis.HonestExpert.theorem_2_3", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["statement"]}
+{"parent": "FuchsThesis.HonestExpert.eq_2_61_2_62", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.HonestExpert.eq_2_66", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.HonestExpert.eq_2_67_2_69", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.HonestExpert.theorem_2_3", "child": "FuchsThesis_HonestExpert_KeepsHonest", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Types.card_types_le", "child": "ModernOnlineLearning_Portfolio_Types", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Types.corollary_2_1", "child": "FuchsThesis_Types_entropy", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Types.corollary_2_1", "child": "HolevoCQ_wordProb", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Types.corollary_2_1", "child": "ModernOnlineLearning_Portfolio_Types", "via": ["solution", "statement"]}
-{"parent": "FuchsThesis.Types.lemma_2_2", "child": "FuchsThesis_Types_entropy", "via": ["statement"]}
-{"parent": "FuchsThesis.Types.lemma_2_2", "child": "ModernOnlineLearning_Portfolio_Types", "via": ["statement"]}
-{"parent": "FuchsThesis.Types.theorem_2_4", "child": "FuchsThesis_Types_probEvent", "via": ["statement"]}
-{"parent": "FuchsThesis.Types.theorem_2_4", "child": "ModernOnlineLearning_Portfolio_Types", "via": ["statement"]}
+{"parent": "FuchsThesis.Types.lemma_2_2", "child": "FuchsThesis_Types_entropy", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Types.lemma_2_2", "child": "ModernOnlineLearning_Portfolio_Types", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Types.theorem_2_4", "child": "FuchsThesis_Types_probEvent", "via": ["solution", "statement"]}
+{"parent": "FuchsThesis.Types.theorem_2_4", "child": "ModernOnlineLearning_Portfolio_Types", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Types.theorem_2_5", "child": "FuchsThesis_Types_entropy", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Types.theorem_2_5", "child": "GraphAlignment_Impossible_InfoMeasures", "via": ["solution", "statement"]}
 {"parent": "FuchsThesis.Types.theorem_2_5", "child": "HolevoCQ_wordProb", "via": ["solution", "statement"]}
@@ -17053,8 +17053,8 @@
 {"parent": "FuchsThesis_Holevo_vnEntropy", "child": "FuchsThesis_Holevo_eigval", "via": ["statement"]}
 {"parent": "FuchsThesis_HonestExpert_KeepsHonest", "child": "FuchsThesis_HonestExpert_IsPosDist", "via": ["statement"]}
 {"parent": "FuchsThesis_Types_probEvent", "child": "HolevoCQ_wordProb", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.convex_H2_g", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.eq_82", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
+{"parent": "FuchsVdGraaf.convex_H2_g", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.eq_82", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
 {"parent": "FuchsVdGraaf.proposition_1", "child": "FuchsVdGraaf_qErrorProb", "via": ["solution", "statement"]}
 {"parent": "FuchsVdGraaf.proposition_1", "child": "FuchsVdGraaf_qKolmogorov", "via": ["solution"]}
 {"parent": "FuchsVdGraaf.proposition_1", "child": "QAlgorithms_Papers_Independent_Information100_P50", "via": ["solution"]}
@@ -17075,14 +17075,14 @@
 {"parent": "FuchsVdGraaf.proposition_5_43", "child": "FuchsVdGraaf_IsProbDist", "via": ["solution", "statement"]}
 {"parent": "FuchsVdGraaf.proposition_5_43", "child": "FuchsVdGraaf_bhattacharyya", "via": ["solution", "statement"]}
 {"parent": "FuchsVdGraaf.proposition_5_43", "child": "FuchsVdGraaf_kolmogorov", "via": ["solution", "statement"]}
-{"parent": "FuchsVdGraaf.proposition_5_44", "child": "FuchsVdGraaf_IsProbDist", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.proposition_5_44", "child": "FuchsVdGraaf_errorProb", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.proposition_5_44", "child": "FuchsVdGraaf_shannonDist", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.proposition_5_44", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.proposition_5_45", "child": "FuchsVdGraaf_IsProbDist", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.proposition_5_45", "child": "FuchsVdGraaf_bhattacharyya", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.proposition_5_45", "child": "FuchsVdGraaf_shannonDist", "via": ["statement"]}
-{"parent": "FuchsVdGraaf.proposition_5_45", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
+{"parent": "FuchsVdGraaf.proposition_5_44", "child": "FuchsVdGraaf_IsProbDist", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.proposition_5_44", "child": "FuchsVdGraaf_errorProb", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.proposition_5_44", "child": "FuchsVdGraaf_shannonDist", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.proposition_5_44", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.proposition_5_45", "child": "FuchsVdGraaf_IsProbDist", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.proposition_5_45", "child": "FuchsVdGraaf_bhattacharyya", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.proposition_5_45", "child": "FuchsVdGraaf_shannonDist", "via": ["solution", "statement"]}
+{"parent": "FuchsVdGraaf.proposition_5_45", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
 {"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qBhattacharyya", "via": ["statement"]}
 {"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qErrorProb", "via": ["statement"]}
 {"parent": "FuchsVdGraaf.theorem_1", "child": "FuchsVdGraaf_qKolmogorov", "via": ["statement"]}

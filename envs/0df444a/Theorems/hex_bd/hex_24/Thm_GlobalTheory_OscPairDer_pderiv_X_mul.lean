@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_24.Thm_GlobalTheory_OscPairDer_pderiv_X_mul
 -- name    : GlobalTheory.OscPairDer.pderiv_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:46:33.829165+00:00
 -- url     : https://prove2.me/theorems/bd24e41f-355a-5f67-b1c3-cb9f06422caf

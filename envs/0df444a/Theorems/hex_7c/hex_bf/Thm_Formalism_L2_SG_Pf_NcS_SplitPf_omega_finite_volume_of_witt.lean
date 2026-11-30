@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_bf.Thm_Formalism_L2_SG_Pf_NcS_SplitPf_omega_finite_volume_of_witt
 -- name    : Formalism.L2.SG.Pf.NcS.SplitPf.omega_finite_volume_of_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:53:36.591219+00:00
 -- url     : https://prove2.me/theorems/7cbf67ac-e743-4bf6-b14f-e99c7161ffa1

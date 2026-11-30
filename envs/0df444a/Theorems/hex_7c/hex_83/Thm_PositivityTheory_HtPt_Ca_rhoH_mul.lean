@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_83.Thm_PositivityTheory_HtPt_Ca_rhoH_mul
 -- name    : PositivityTheory.HtPt.Ca.rhoH_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T00:03:35.3257+00:00
 -- url     : https://prove2.me/theorems/7c833dc6-b88d-5eea-ab81-99f0a6ae0b97

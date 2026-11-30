@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4e.Thm_GlobalTheory_CompanionTheory_DegMoveProof_inf_step
 -- name    : GlobalTheory.CompanionTheory.DegMoveProof.inf_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:57:36.261743+00:00
 -- url     : https://prove2.me/theorems/154e7205-3af8-5ade-9524-f11306b9ce27

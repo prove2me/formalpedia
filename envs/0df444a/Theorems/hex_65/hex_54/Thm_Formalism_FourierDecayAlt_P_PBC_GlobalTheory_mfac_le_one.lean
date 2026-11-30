@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_54.Thm_Formalism_FourierDecayAlt_P_PBC_GlobalTheory_mfac_le_one
 -- name    : Formalism.FourierDecayAlt.P.PBC.GlobalTheory.mfac_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:57:17.195449+00:00
 -- url     : https://prove2.me/theorems/655432d8-a704-4ae2-a958-d9a22b6df643

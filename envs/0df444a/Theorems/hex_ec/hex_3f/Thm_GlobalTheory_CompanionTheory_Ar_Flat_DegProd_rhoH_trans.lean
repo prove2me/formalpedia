@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3f.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegProd_rhoH_trans
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegProd.rhoH_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:59:13.547056+00:00
 -- url     : https://prove2.me/theorems/ec3f08cd-37d8-40d5-a912-a6d327d37d8a

@@ -1,10 +1,8 @@
 -- Prove2me | solution 10 for AvramDividend.Classical.admissible_cap_dividendValue_le_unbounded_variation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-07T09:04:08.52548+00:00
 -- url     : https://prove2.me/submissions/73fdf14a-864d-429d-bdac-ce89e624c634
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Process.Stopping
 import Definitions.hex_93.hex_3c.Def_AvramDividend_Classical_SpectrallyNegativeLevy

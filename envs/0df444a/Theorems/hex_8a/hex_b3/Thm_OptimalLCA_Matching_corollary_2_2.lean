@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b3.Thm_OptimalLCA_Matching_corollary_2_2
 -- name    : OptimalLCA.Matching.corollary_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:46:05.571927+00:00
 -- url     : https://prove2.me/theorems/8ab38776-6483-4ed4-af82-3825e0056e07

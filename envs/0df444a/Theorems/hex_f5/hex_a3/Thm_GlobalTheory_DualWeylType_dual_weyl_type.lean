@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a3.Thm_GlobalTheory_DualWeylType_dual_weyl_type
 -- name    : GlobalTheory.DualWeylType.dual_weyl_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:33:14.822538+00:00
 -- url     : https://prove2.me/theorems/f5a328a5-bc6a-5f76-a8ea-5078e023323c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a5.Thm_RSGPaper_cor_5_4_chart_upper_bound
 -- name    : RSGPaper.cor_5_4_chart_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @sirawit
 -- created : 2026-11-28T23:47:50.222227+00:00
 -- url     : https://prove2.me/theorems/0ca5d0cd-e266-58a1-bc8c-4f1448cbdd90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e7.Thm_LNTopology_Hermetization_lemma_B_1_hermetizable
 -- name    : LNTopology.Hermetization.lemma_B_1_hermetizable
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:30:56.582529+00:00
 -- url     : https://prove2.me/theorems/cae7d416-742e-44e5-a562-08ce065cd09c

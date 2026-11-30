@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_45.Thm_GlobalTheory_TameDesign_main
 -- name    : GlobalTheory.TameDesign.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T20:19:19.953883+00:00
 -- url     : https://prove2.me/theorems/c1459c37-da3d-48f8-8437-c76f2f142d78

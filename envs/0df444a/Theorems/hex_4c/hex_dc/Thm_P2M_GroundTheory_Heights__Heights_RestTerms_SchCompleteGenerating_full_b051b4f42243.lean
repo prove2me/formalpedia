@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_dc.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchCompleteGenerating_full_b051b4f42243
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchCompleteGenerating_full_b051b4f42243
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:41:50.989184+00:00
 -- url     : https://prove2.me/theorems/4cdcb19e-1631-4d20-9ca4-5d6cc06794da

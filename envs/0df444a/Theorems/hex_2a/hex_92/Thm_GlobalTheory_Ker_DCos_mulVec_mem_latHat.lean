@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_92.Thm_GlobalTheory_Ker_DCos_mulVec_mem_latHat
 -- name    : GlobalTheory.Ker.DCos.mulVec_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:16:57.117343+00:00
 -- url     : https://prove2.me/theorems/2a926b34-0044-5e2c-a506-e3685fb1dc96

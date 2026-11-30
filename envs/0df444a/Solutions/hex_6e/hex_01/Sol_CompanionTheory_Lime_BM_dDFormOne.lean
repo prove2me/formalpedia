@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for CompanionTheory.Lime.BM.dDFormOne
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-11-30T16:52:30.262296+00:00
+-- url     : https://prove2.me/submissions/0f9dbd80-3ee9-40b6-8a85-93aae179ce8b
+
+import Definitions.hex_82.hex_a7.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_DDForm
+import Definitions.hex_11.hex_5a.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_AtFormAdm
+import Definitions.hex_48.hex_3c.Def_CompanionTheory_HarishChandraModules_BesselParameterIntegrals_BesselOrbitConvolutions_BesselNonvanishingL2
+import Definitions.hex_4f.hex_59.Def_CompanionTheory_AutomorphicTheory_LocalBesselUniqueness_BesselModels_AtFormAdmOne
+import Theorems.hex_9b.hex_01.Thm_CompanionTheory_Lime_BM_shape
+import Theorems.hex_e3.hex_71.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_beBessel
+import Theorems.hex_c8.hex_75.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_beConv
+import Theorems.hex_fd.hex_a2.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_decDD
+import Theorems.hex_3c.hex_a9.Thm_CompanionTheory_D_Upq_BesselFunctionalConstruction_normIdSm
+import Theorems.hex_b8.hex_6f.Thm_Formalism_FourierDecayAlt_P_DDSmoothness_BM_discrete_form_one_side
+import Theorems.hex_14.hex_5d.Thm_Formalism_FourierDecayAlt_P_DDSmoothness_G_discrete_form_one_side
+import Theorems.hex_a6.hex_1b.Thm_Formalism_FourierDecayAlt_P_DDSmoothness_discrete_form_one_side
+import Theorems.hex_e8.hex_b0.Thm_Formalism_FourierDecayAlt_P_growth_group_bound
+import Theorems.hex_ba.hex_b2.Thm_Formalism_FourierDecayAlt_P_growth_spherical_bound
+import Theorems.hex_30.hex_f0.Thm_Formalism_FourierDecayAlt_P_norm_inverse_bound
+import Theorems.hex_2c.hex_0a.Thm_Formalism_MainNotions_DiscreteSeriesInnerProducts_schurH
+import Theorems.hex_29.hex_d9.Thm_Formalism_MainNotions_InverseNormDecayBounds_decDD
+import Theorems.hex_70.hex_3c.Thm_PI_WBL_NIS_schurH
+import Theorems.hex_f2.hex_d9.Thm_PI_WBL_S5_psiConst
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.Lime CompanionTheory.Lime.BM
+open Formalism.FourierDecayAlt.P CompanionTheory.D.Upq
+namespace CompanionTheory.Lime.BM
+theorem _root_.solution (hU : UniqGap) : DDFormOne := by
+  exact Formalism.FourierDecayAlt.P.DDSmoothness.BM.discrete_form_one_side PI.WBL.S5.psiConst PI.WBL.NIS.schurH
+    Formalism.FourierDecayAlt.P.norm_inverse_bound Formalism.FourierDecayAlt.P.growth_spherical_bound Formalism.FourierDecayAlt.P.growth_group_bound BesselFunctionalConstruction.decDD BesselFunctionalConstruction.beConv
+    BesselFunctionalConstruction.normIdSm BesselFunctionalConstruction.beBessel (shape hU)
+end CompanionTheory.Lime.BM

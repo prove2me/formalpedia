@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_23.Thm_Spinor_HyperbolicPresentation_finrank_spinorModule
 -- name    : Spinor.HyperbolicPresentation.finrank_spinorModule
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T06:32:10.147619+00:00
 -- url     : https://prove2.me/theorems/8623c482-e798-509c-9e16-d0adfde7086f

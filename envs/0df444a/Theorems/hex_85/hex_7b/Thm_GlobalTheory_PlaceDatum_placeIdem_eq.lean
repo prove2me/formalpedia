@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_7b.Thm_GlobalTheory_PlaceDatum_placeIdem_eq
 -- name    : GlobalTheory.PlaceDatum.placeIdem_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:54:26.655923+00:00
 -- url     : https://prove2.me/theorems/857b0336-92f5-5bf9-a6fe-ac4746c10f64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_de.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_path_bounds_and_shapePoly
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.path_bounds_and_shapePoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:32:21.091065+00:00
 -- url     : https://prove2.me/theorems/f1de866e-4e6e-5056-a292-189f93682129

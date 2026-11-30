@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_44.Thm_Formalism_L2_DIV_lc_mem_colLat
 -- name    : Formalism.L2.DIV.lc_mem_colLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:42:51.333213+00:00
 -- url     : https://prove2.me/theorems/d1449dbc-c0a1-5b08-83a2-a4e23d92bcad

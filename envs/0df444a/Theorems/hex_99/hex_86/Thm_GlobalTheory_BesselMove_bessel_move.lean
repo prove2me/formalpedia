@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_86.Thm_GlobalTheory_BesselMove_bessel_move
 -- name    : GlobalTheory.BesselMove.bessel_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:19:19.818352+00:00
 -- url     : https://prove2.me/theorems/9986f2ce-ad33-542b-8565-535a3fcd3f62

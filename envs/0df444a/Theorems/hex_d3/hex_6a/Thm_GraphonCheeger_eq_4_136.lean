@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6a.Thm_GraphonCheeger_eq_4_136
 -- name    : GraphonCheeger.eq_4_136
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T04:53:25.72702+00:00
 -- url     : https://prove2.me/theorems/d36a9d48-96af-47c0-9c1d-1980b42b2e64

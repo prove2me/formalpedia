@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e0.Thm_GlobalTheory_CompanionTheory_PairParam_aeval_intertwine
 -- name    : GlobalTheory.CompanionTheory.PairParam.aeval_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:58:29.02683+00:00
 -- url     : https://prove2.me/theorems/84e00f95-46e7-5c23-a20c-fbbd38e6d08b

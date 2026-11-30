@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7f.Thm_SampQueryLB_LSISampling_proposition_8_9
 -- name    : SampQueryLB.LSISampling.proposition_8_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T15:41:38.781203+00:00
 -- url     : https://prove2.me/theorems/877f24fd-dcfe-42bb-be26-a591526dd816

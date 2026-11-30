@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ab.Thm_ReciprocityTheory_ChartRestriction_L1_tor_y_unit
 -- name    : ReciprocityTheory.ChartRestriction.L1.tor_y_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:17:23.12092+00:00
 -- url     : https://prove2.me/theorems/28ab3e8e-844f-5c2d-9778-6bd0c2c57b4c

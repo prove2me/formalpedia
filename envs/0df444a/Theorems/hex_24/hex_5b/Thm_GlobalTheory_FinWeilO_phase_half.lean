@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5b.Thm_GlobalTheory_FinWeilO_phase_half
 -- name    : GlobalTheory.FinWeilO.phase_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T19:56:12.972651+00:00
 -- url     : https://prove2.me/theorems/245b1089-99f4-5cf6-9997-8fe999b3c8d2

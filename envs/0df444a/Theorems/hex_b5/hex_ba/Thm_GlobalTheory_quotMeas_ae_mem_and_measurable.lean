@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ba.Thm_GlobalTheory_quotMeas_ae_mem_and_measurable
 -- name    : GlobalTheory.quotMeas_ae_mem_and_measurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T07:42:10.515097+00:00
 -- url     : https://prove2.me/theorems/b5ba3d21-a1a5-4eec-973e-fc67605fb4bc

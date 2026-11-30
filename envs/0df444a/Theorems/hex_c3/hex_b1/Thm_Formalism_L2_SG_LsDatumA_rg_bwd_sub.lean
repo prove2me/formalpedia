@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b1.Thm_Formalism_L2_SG_LsDatumA_rg_bwd_sub
 -- name    : Formalism.L2.SG.LsDatumA.rg_bwd_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:02:45.167348+00:00
 -- url     : https://prove2.me/theorems/c3b11dd8-4925-57c6-bed8-7b8394ee9f83

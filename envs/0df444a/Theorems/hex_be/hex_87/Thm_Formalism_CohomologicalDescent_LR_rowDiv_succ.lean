@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_87.Thm_Formalism_CohomologicalDescent_LR_rowDiv_succ
 -- name    : Formalism.CohomologicalDescent.LR.rowDiv_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T07:02:59.775155+00:00
 -- url     : https://prove2.me/theorems/be87376b-b913-4f22-bd31-b1dc25d34172

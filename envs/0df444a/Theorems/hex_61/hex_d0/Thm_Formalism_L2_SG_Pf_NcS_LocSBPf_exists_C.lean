@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d0.Thm_Formalism_L2_SG_Pf_NcS_LocSBPf_exists_C
 -- name    : Formalism.L2.SG.Pf.NcS.LocSBPf.exists_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:35:54.469605+00:00
 -- url     : https://prove2.me/theorems/61d015f4-eb6d-5a28-a006-b20c7ccd830e

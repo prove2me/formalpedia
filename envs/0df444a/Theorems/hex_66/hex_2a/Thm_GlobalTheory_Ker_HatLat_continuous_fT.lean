@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_2a.Thm_GlobalTheory_Ker_HatLat_continuous_fT
 -- name    : GlobalTheory.Ker.HatLat.continuous_fT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:46:27.963308+00:00
 -- url     : https://prove2.me/theorems/662a2cf3-309b-5897-8f59-2724362d42e8

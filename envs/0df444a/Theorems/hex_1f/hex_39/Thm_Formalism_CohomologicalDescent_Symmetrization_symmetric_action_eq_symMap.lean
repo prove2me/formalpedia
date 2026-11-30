@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_39.Thm_Formalism_CohomologicalDescent_Symmetrization_symmetric_action_eq_symMap
 -- name    : Formalism.CohomologicalDescent.Symmetrization.symmetric_action_eq_symMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:32:00.933628+00:00
 -- url     : https://prove2.me/theorems/1f39c20f-3e76-5991-8313-254974f56448

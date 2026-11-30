@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_59.Thm_Spinor_HyperbolicPresentation_finrank_isotropicSubmodule
 -- name    : Spinor.HyperbolicPresentation.finrank_isotropicSubmodule
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T06:32:02.293918+00:00
 -- url     : https://prove2.me/theorems/5d5925d5-cd3a-5403-a83b-0b7207ba7f88

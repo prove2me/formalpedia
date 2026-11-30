@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_49.Thm_Formalism_FourierDecayAlt_P_PBF_basisP_succ_eq_map
 -- name    : Formalism.FourierDecayAlt.P.PBF.basisP_succ_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:11:40.32917+00:00
 -- url     : https://prove2.me/theorems/4149ace5-f3f0-42fa-baf3-ad07146dfb0e

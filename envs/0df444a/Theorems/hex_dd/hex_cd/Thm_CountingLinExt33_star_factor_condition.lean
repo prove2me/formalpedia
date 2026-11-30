@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_cd.Thm_CountingLinExt33_star_factor_condition
 -- name    : CountingLinExt33.star_factor_condition
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:24:47.184186+00:00
 -- url     : https://prove2.me/theorems/ddcd27f4-8121-4751-95aa-72049d912873

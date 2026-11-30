@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_2b.Thm_GlobalTheory_SplitHecke_isHalf_actO
 -- name    : GlobalTheory.SplitHecke.isHalf_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:24:24.549624+00:00
 -- url     : https://prove2.me/theorems/ee2b0802-fa43-516d-baf2-2a2fbf2cce18

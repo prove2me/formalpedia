@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e1.Thm_GlobalTheory_T_dual_tensor_cayley_compatible
 -- name    : GlobalTheory.T.dual_tensor_cayley_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:23:24.886074+00:00
 -- url     : https://prove2.me/theorems/34e17fc4-5572-518a-8498-aef476e98407

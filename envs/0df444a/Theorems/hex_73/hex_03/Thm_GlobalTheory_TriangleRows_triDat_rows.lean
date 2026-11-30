@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_03.Thm_GlobalTheory_TriangleRows_triDat_rows
 -- name    : GlobalTheory.TriangleRows.triDat_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:07:30.996103+00:00
 -- url     : https://prove2.me/theorems/7303ee16-4b3f-5e61-8cac-e23e23c4c0cb

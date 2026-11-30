@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_04.Thm_GlobalTheory_SW_Lev_cong_lin
 -- name    : GlobalTheory.SW.Lev.cong_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:22:19.816375+00:00
 -- url     : https://prove2.me/theorems/1004bf4f-1a72-5c2f-a812-968419d72532

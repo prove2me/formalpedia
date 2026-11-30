@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1f.Thm_GroundTheory_PAdicHodge_TeichLift_ofRad_piE
 -- name    : GroundTheory.PAdicHodge.TeichLift.ofRad_piE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:51:10.661567+00:00
 -- url     : https://prove2.me/theorems/021fab5c-be90-43de-9bb3-a7b9106f5750

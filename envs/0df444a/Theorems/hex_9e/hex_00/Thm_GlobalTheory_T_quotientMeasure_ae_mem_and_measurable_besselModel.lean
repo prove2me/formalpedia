@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_00.Thm_GlobalTheory_T_quotientMeasure_ae_mem_and_measurable_besselModel
 -- name    : GlobalTheory.T.quotientMeasure_ae_mem_and_measurable_besselModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T08:15:38.326134+00:00
 -- url     : https://prove2.me/theorems/9e0041f0-bfa4-45d2-984f-687072e95303

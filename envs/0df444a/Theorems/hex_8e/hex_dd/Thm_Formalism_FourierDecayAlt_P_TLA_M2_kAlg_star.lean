@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_dd.Thm_Formalism_FourierDecayAlt_P_TLA_M2_kAlg_star
 -- name    : Formalism.FourierDecayAlt.P.TLA.M2.kAlg_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:01:01.04191+00:00
 -- url     : https://prove2.me/theorems/8edd2948-a3d0-55f2-ab70-9fa122d2173d

@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.DS.Lap.Base.b3
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-11-30T15:30:34.529318+00:00
+-- url     : https://prove2.me/submissions/2e335aae-bee8-4608-a718-4788d59548b9
+
+import Definitions.hex_65.hex_a3.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_NoncompactLoweringNormSmall
+import Definitions.hex_30.hex_d8.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_MatrixCoeffBoundsImplyBound
+import Definitions.hex_b9.hex_8d.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_InvMulSelfOfMemIndefiniteUnitary
+import Definitions.hex_6b.hex_fc.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_B3b
+import Definitions.hex_cc.hex_d8.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_NormMatrixTripleProductLe
+import Definitions.hex_1e.hex_7d.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_SmInfUnitary
+import Definitions.hex_05.hex_0d.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceFoundations_Imports
+import Theorems.hex_87.hex_ca.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_Base_b2
+import Theorems.hex_3b.hex_7b.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_Base_b3a
+import Theorems.hex_88.hex_e5.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_Base_b3b
+import Theorems.hex_f7.hex_4c.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_Base_b3c
+import Theorems.hex_4a.hex_8c.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_Base_matrixCoeffBounds_imply_bound
+import Theorems.hex_8f.hex_c7.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_Base_smInfUnitary
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.Lap ReciprocityTheory.ChartRestriction.DS.Lap.Base
+namespace ReciprocityTheory.ChartRestriction.DS.Lap.Base
+theorem _root_.solution : TangentPairingStatement :=
+  matrixCoeffBounds_imply_bound b2 b3a b3b b3c smInfUnitary
+end ReciprocityTheory.ChartRestriction.DS.Lap.Base

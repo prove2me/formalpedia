@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5d.Thm_GlobalTheory_T_dual_tensor_bessel_moment
 -- name    : GlobalTheory.T.dual_tensor_bessel_moment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:34:27.580912+00:00
 -- url     : https://prove2.me/theorems/df5d3dc5-b69e-571a-bd29-1c72aa370947

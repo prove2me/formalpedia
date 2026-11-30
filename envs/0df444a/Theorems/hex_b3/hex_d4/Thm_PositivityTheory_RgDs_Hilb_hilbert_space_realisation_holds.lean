@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_b3.hex_d4.Thm_PositivityTheory_RgDs_Hilb_hilbert_space_realisation_holds
+-- name    : PositivityTheory.RgDs.Hilb.hilbert_space_realisation_holds
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-11-30T16:48:43.43321+00:00
+-- url     : https://prove2.me/theorems/b3d45507-5548-55fc-88de-ca9271aad241
+-- title:
+--   Hilb: hilbert space realisation holds
+-- statement:
+--   The Hilb construction uses the hilbert space realisation holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/DiscreteSeries/DiscreteSeriesCovers/DiscreteSeriesHilbert/HilbertSpaceRealisationHolds.lean#L15-L17
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/DiscreteSeries/DiscreteSeriesCovers/DiscreteSeriesHilbert/HilbertSpaceRealisationHolds.lean#L15-L17
+
+import Definitions.hex_6e.hex_80.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesHilbert_WeightSpaceLeHilbert
+import Definitions.hex_69.hex_ff.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesHilbert_HilbertStableHolds
+import Definitions.hex_78.hex_da.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesHilbert_HilbertSignatureHolds
+import Definitions.hex_b1.hex_4c.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesHilbert_HilbertSquareIntegrableOfSignature
+import Definitions.hex_72.hex_65.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesHilbert_HilbertConeOfStableMollifier
+import Definitions.hex_71.hex_ad.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesHilbert_HilbertLowestWeightOfInputs
+import Definitions.hex_2e.hex_c5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MollifierApproximationHilbertStatement
+import Definitions.hex_bb.hex_4b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeightVectorsSpanDenseStatement
+import Definitions.hex_2a.hex_b5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IrreducibleOfDiscreteSeriesDatumStatement
+import Definitions.hex_46.hex_08.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CharacterFormulaOfDiscreteSeriesDatumStatement
+import Definitions.hex_1c.hex_b9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VoganMinimalTypeStatementStatement
+import Definitions.hex_b8.hex_02.Def_Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesHilbert_HilbertSpaceRealisationHolds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgDs PositivityTheory.RgDs.Hilb
+
+theorem PositivityTheory.RgDs.Hilb.hilbert_space_realisation_holds : PositivityTheory.RgDs.Hilb := by sorry

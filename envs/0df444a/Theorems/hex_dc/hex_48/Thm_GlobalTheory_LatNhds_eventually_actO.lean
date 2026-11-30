@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_48.Thm_GlobalTheory_LatNhds_eventually_actO
 -- name    : GlobalTheory.LatNhds.eventually_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:39:31.178614+00:00
 -- url     : https://prove2.me/theorems/dc48a653-86cf-4a68-960a-695065905eb3

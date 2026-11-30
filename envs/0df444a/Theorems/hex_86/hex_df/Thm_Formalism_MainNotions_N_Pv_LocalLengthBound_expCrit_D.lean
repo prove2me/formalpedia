@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_df.Thm_Formalism_MainNotions_N_Pv_LocalLengthBound_expCrit_D
 -- name    : Formalism.MainNotions.N.Pv.LocalLengthBound.expCrit_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:10:47.658357+00:00
 -- url     : https://prove2.me/theorems/86df40d5-e7df-5449-8f03-2fc510318c44

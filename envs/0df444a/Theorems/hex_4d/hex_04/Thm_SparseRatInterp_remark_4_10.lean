@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_04.Thm_SparseRatInterp_remark_4_10
 -- name    : SparseRatInterp.remark_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T02:59:06.728507+00:00
 -- url     : https://prove2.me/theorems/4d04e110-8a6e-5209-9b2e-390e34cc2b3e

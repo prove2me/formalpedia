@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_63.Thm_Spinor_HyperbolicPresentation_isotropicSubmodule_isMaximalTotallyIsotropic
 -- name    : Spinor.HyperbolicPresentation.isotropicSubmodule_isMaximalTotallyIsotropic
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T06:32:06.111289+00:00
 -- url     : https://prove2.me/theorems/ab63fc53-f2ca-5cba-b1e2-f69097e45c20

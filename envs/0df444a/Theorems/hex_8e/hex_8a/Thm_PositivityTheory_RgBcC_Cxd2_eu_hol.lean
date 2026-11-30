@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8a.Thm_PositivityTheory_RgBcC_Cxd2_eu_hol
 -- name    : PositivityTheory.RgBcC.Cxd2.eu_hol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:02:33.561327+00:00
 -- url     : https://prove2.me/theorems/8e8ac56a-feb9-591d-b575-cca45a555757

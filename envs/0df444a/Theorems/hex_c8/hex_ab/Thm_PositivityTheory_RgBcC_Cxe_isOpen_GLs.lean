@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ab.Thm_PositivityTheory_RgBcC_Cxe_isOpen_GLs
 -- name    : PositivityTheory.RgBcC.Cxe.isOpen_GLs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:19:14.114295+00:00
 -- url     : https://prove2.me/theorems/c8abbdf4-3e95-52d5-b1c5-b105a6457504

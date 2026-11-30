@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8d.Thm_Formalism_L2_SG_Pf_NcS_KfOrbPf_ev_int
 -- name    : Formalism.L2.SG.Pf.NcS.KfOrbPf.ev_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:40:29.801293+00:00
 -- url     : https://prove2.me/theorems/1a8da456-04fd-5893-8430-9364643c104d

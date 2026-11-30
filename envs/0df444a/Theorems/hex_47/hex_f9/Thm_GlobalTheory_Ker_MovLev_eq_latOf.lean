@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f9.Thm_GlobalTheory_Ker_MovLev_eq_latOf
 -- name    : GlobalTheory.Ker.MovLev.eq_latOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:35:01.391235+00:00
 -- url     : https://prove2.me/theorems/47f90683-46e0-5629-b4e4-4ccb3f8a42a0

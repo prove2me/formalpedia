@@ -8942,10 +8942,10 @@
 {"parent": "LinParamBandits.PEGE.sq_norm_diff_bound", "child": "LinParamBandits_PEGE_Model", "via": ["statement"]}
 {"parent": "LinParamBandits.PEGE.unit_ball_sbar", "child": "LinParamBandits_PEGE_Model", "via": ["solution", "statement"]}
 {"parent": "LinParamBandits.PEGE.unit_sphere_sbar", "child": "LinParamBandits_PEGE_Model", "via": ["solution", "statement"]}
-{"parent": "LinParamBandits.UEFinite.chernoff_finite_arms", "child": "LinParamBandits_UEFinite_Model", "via": ["statement"]}
-{"parent": "LinParamBandits.UEFinite.chernoff_finite_arms", "child": "LinParamBandits_UEFinite_UEPolicy", "via": ["statement"]}
-{"parent": "LinParamBandits.UEFinite.chernoff_infinite_arms", "child": "LinParamBandits_UEFinite_Model", "via": ["statement"]}
-{"parent": "LinParamBandits.UEFinite.chernoff_infinite_arms", "child": "LinParamBandits_UEFinite_UEPolicy", "via": ["statement"]}
+{"parent": "LinParamBandits.UEFinite.chernoff_finite_arms", "child": "LinParamBandits_UEFinite_Model", "via": ["solution", "statement"]}
+{"parent": "LinParamBandits.UEFinite.chernoff_finite_arms", "child": "LinParamBandits_UEFinite_UEPolicy", "via": ["solution", "statement"]}
+{"parent": "LinParamBandits.UEFinite.chernoff_infinite_arms", "child": "LinParamBandits_UEFinite_Model", "via": ["solution", "statement"]}
+{"parent": "LinParamBandits.UEFinite.chernoff_infinite_arms", "child": "LinParamBandits_UEFinite_UEPolicy", "via": ["solution", "statement"]}
 {"parent": "LinParamBandits.UEFinite.gap_min_expectation_bound", "child": "LinParamBandits_UEFinite_Model", "via": ["solution", "statement"]}
 {"parent": "LinParamBandits.UEFinite.gap_min_expectation_bound", "child": "LinParamBandits_UEFinite_UEPolicy", "via": ["solution", "statement"]}
 {"parent": "LinParamBandits.UEFinite.pull_count_bound", "child": "LinParamBandits.UEFinite.chernoff_finite_arms", "via": ["solution"]}
@@ -17137,8 +17137,8 @@
 {"parent": "LipBernoulli_MultiUtility_Setting", "child": "RWPI_SqrtLasso_transportCost", "via": ["statement"]}
 {"parent": "LipStableCA.claim_3_4_part_1", "child": "LipStableCA_weightedVCG", "via": ["statement"]}
 {"parent": "LipStableCA.claim_4_10", "child": "LipStableCA_discountIndex", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_13", "child": "LipStableCA_hardProfile", "via": ["statement"]}
-{"parent": "LipStableCA.claim_4_14", "child": "LipStableCA_hardProfile", "via": ["statement"]}
+{"parent": "LipStableCA.claim_4_13", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
+{"parent": "LipStableCA.claim_4_14", "child": "LipStableCA_hardProfile", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.claim_4_16", "child": "LipStableCA_hardProfile", "via": ["statement"]}
 {"parent": "LipStableCA.claim_4_16", "child": "LipStableCA_profileDist", "via": ["statement"]}
 {"parent": "LipStableCA.claim_4_18", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
@@ -17155,7 +17155,7 @@
 {"parent": "LipStableCA.claim_5_11", "child": "LipStableCA_randomBlock", "via": ["statement"]}
 {"parent": "LipStableCA.fact_2_10", "child": "LipStableCA_IsMIDR", "via": ["statement"]}
 {"parent": "LipStableCA.fact_2_10", "child": "LipStableCA_Mechanism", "via": ["statement"]}
-{"parent": "LipStableCA.lemma_2_8_part_1", "child": "LipStableCA_emd", "via": ["statement"]}
+{"parent": "LipStableCA.lemma_2_8_part_1", "child": "LipStableCA_emd", "via": ["solution", "statement"]}
 {"parent": "LipStableCA.lemma_2_8_part_2", "child": "LipStableCA_emd", "via": ["statement"]}
 {"parent": "LipStableCA.lemma_2_8_part_3", "child": "LipStableCA_IsLipschitz", "via": ["statement"]}
 {"parent": "LipStableCA.lemma_3_2", "child": "LipStableCA_weightedVCG", "via": ["statement"]}

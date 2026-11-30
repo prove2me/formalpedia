@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3e.Thm_GlobalTheory_T_hermitianDoubleCoset_inFamily_moved_of_not_leak
 -- name    : GlobalTheory.T.hermitianDoubleCoset_inFamily_moved_of_not_leak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T08:20:23.471863+00:00
 -- url     : https://prove2.me/theorems/3c3e9783-9a7b-40f2-b344-d311ee033818

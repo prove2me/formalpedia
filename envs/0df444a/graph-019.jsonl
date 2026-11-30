@@ -29226,25 +29226,25 @@
 {"parent": "LNChannels_RateBounds_ClosedForms", "child": "LNChannels_Exact_uniCost", "via": ["statement"]}
 {"parent": "LNChannels_SmallRate_minSymCost", "child": "LNChannels_RateBounds_ClosedForms", "via": ["statement"]}
 {"parent": "LNChannels_SmallRate_minUniCost", "child": "LNChannels_Exact_uniCost", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.cost_hermetize_eq", "child": "LNTopology_Hermetization_IsLN", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.cost_hermetize_eq", "child": "LNTopology_Hermetization_cost", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.cost_hermetize_eq", "child": "LNTopology_Hermetization_hermetize", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.eq_7_node_inequality", "child": "LNTopology_Hermetization_CostAxioms", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.eq_7_node_inequality", "child": "LNTopology_Hermetization_IsLN", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.eq_7_node_inequality", "child": "LNTopology_Hermetization_SIn", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.eq_7_node_inequality", "child": "LNTopology_Hermetization_degIn", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.eq_7_node_inequality", "child": "LNTopology_Hermetization_sIn", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_CostAxioms", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_Hermetizable", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_IsLN", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_SIn", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_degIn", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_sIn", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_2_hermetizable", "child": "LNTopology_Hermetization_CostAxioms", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_2_hermetizable", "child": "LNTopology_Hermetization_Hermetizable", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_2_hermetizable", "child": "LNTopology_Hermetization_IsLN", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_2_hermetizable", "child": "LNTopology_Hermetization_degIn", "via": ["statement"]}
-{"parent": "LNTopology.Hermetization.lemma_B_2_hermetizable", "child": "LNTopology_Hermetization_discIn", "via": ["statement"]}
+{"parent": "LNTopology.Hermetization.cost_hermetize_eq", "child": "LNTopology_Hermetization_IsLN", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.cost_hermetize_eq", "child": "LNTopology_Hermetization_cost", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.cost_hermetize_eq", "child": "LNTopology_Hermetization_hermetize", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.eq_7_node_inequality", "child": "LNTopology_Hermetization_CostAxioms", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.eq_7_node_inequality", "child": "LNTopology_Hermetization_IsLN", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.eq_7_node_inequality", "child": "LNTopology_Hermetization_SIn", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.eq_7_node_inequality", "child": "LNTopology_Hermetization_degIn", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.eq_7_node_inequality", "child": "LNTopology_Hermetization_sIn", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_CostAxioms", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_Hermetizable", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_IsLN", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_SIn", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_degIn", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_1_hermetizable", "child": "LNTopology_Hermetization_sIn", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_2_hermetizable", "child": "LNTopology_Hermetization_CostAxioms", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_2_hermetizable", "child": "LNTopology_Hermetization_Hermetizable", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_2_hermetizable", "child": "LNTopology_Hermetization_IsLN", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_2_hermetizable", "child": "LNTopology_Hermetization_degIn", "via": ["solution", "statement"]}
+{"parent": "LNTopology.Hermetization.lemma_B_2_hermetizable", "child": "LNTopology_Hermetization_discIn", "via": ["solution", "statement"]}
 {"parent": "LNTopology.Hermetization.lemma_B_3_peeling", "child": "LNTopology_Hermetization_WellFormedAdj", "via": ["statement"]}
 {"parent": "LNTopology.Hermetization.lemma_B_3_peeling", "child": "LNTopology_Hermetization_listDegIn", "via": ["statement"]}
 {"parent": "LNTopology.Hermetization.lemma_B_3_peeling", "child": "LNTopology_Hermetization_peel", "via": ["statement"]}
@@ -97544,7 +97544,7 @@
 {"parent": "LefebvreVariations.bk_balanced_kneser_chromatic_r3_le_fourteen", "child": "BalancedKneser_KG", "via": ["statement"]}
 {"parent": "LefebvreVariations.bk_balanced_kneser_g43_chromatic_number", "child": "BalancedKneser_KG", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.burau_four_injective_on_braid_three", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
-{"parent": "LefebvreVariations.burau_four_kernel_le_commutator", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
+{"parent": "LefebvreVariations.burau_four_kernel_le_commutator", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.burau_injective_on_center_le_four", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
 {"parent": "LefebvreVariations.caccettaHaggkvist_semicomplete", "child": "TenChallenges_CaccettaHaggkvist", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.caccetta_haggkvist_three_card_le_nine", "child": "TenChallenges_CaccettaHaggkvist", "via": ["statement"]}
@@ -97693,7 +97693,7 @@
 {"parent": "LefebvreVariations.steiner_witt_s5_6_12", "child": "SteinerSystem", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.steiner_witt_s5_8_24", "child": "SteinerSystem", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.sunflower_two_three", "child": "Erdos20_defs", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.super_resolution_discrete_single_spike", "child": "SuperResolution_Basic", "via": ["statement"]}
+{"parent": "LefebvreVariations.super_resolution_discrete_single_spike", "child": "SuperResolution_Basic", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.suzuki_no_definable_reinhardt_nonempty", "child": "CH_SetTheoryLanguage", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.suzuki_no_definable_reinhardt_nonempty", "child": "KunenZF.suzuki_no_definable_reinhardt_nonempty", "via": ["solution"]}
 {"parent": "LefebvreVariations.suzuki_no_definable_reinhardt_nonempty", "child": "KunenZF_language", "via": ["solution", "statement"]}
@@ -98604,8 +98604,8 @@
 {"parent": "LenstraIP.Hyperplanes.hgt_bounds", "child": "LenstraIP_Hyperplanes_LatticeData", "via": ["statement"]}
 {"parent": "LenstraIP.Hyperplanes.hitIndices_card_le", "child": "KannanLattice_Core_Lattice", "via": ["statement"]}
 {"parent": "LenstraIP.Hyperplanes.hitIndices_card_le", "child": "LenstraIP_Hyperplanes_LatticeData", "via": ["statement"]}
-{"parent": "LenstraIP.Hyperplanes.latDet_eq_hgt_mul", "child": "KannanLattice_Core_Lattice", "via": ["statement"]}
-{"parent": "LenstraIP.Hyperplanes.latDet_eq_hgt_mul", "child": "LenstraIP_Hyperplanes_LatticeData", "via": ["statement"]}
+{"parent": "LenstraIP.Hyperplanes.latDet_eq_hgt_mul", "child": "KannanLattice_Core_Lattice", "via": ["solution", "statement"]}
+{"parent": "LenstraIP.Hyperplanes.latDet_eq_hgt_mul", "child": "LenstraIP_Hyperplanes_LatticeData", "via": ["solution", "statement"]}
 {"parent": "LenstraIP.Hyperplanes.radius_lt_of_disjoint", "child": "KannanLattice_Core_Lattice", "via": ["statement"]}
 {"parent": "LenstraIP.Hyperplanes.radius_lt_of_disjoint", "child": "LenstraIP_Hyperplanes_LatticeData", "via": ["statement"]}
 {"parent": "LenstraIP.Rounding.ball_subset_model_simplex", "child": "LenstraIP_Rounding_SimplexData", "via": ["statement"]}

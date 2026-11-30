@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_aa.Thm_GlobalTheory_CompanionTheory_TwUnfold_cls_mem_of_ne
 -- name    : GlobalTheory.CompanionTheory.TwUnfold.cls_mem_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:26:55.728361+00:00
 -- url     : https://prove2.me/theorems/0faa6e0a-0e80-55b7-b20e-307602a37d26

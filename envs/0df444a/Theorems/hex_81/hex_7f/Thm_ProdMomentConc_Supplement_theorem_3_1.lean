@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7f.Thm_ProdMomentConc_Supplement_theorem_3_1
 -- name    : ProdMomentConc.Supplement.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T14:33:23.143782+00:00
 -- url     : https://prove2.me/theorems/817fa252-a1f0-4d10-ac3f-1b8f0f2fa3d2

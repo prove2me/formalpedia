@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_76.Thm_QEC_Distillation_hActualRawTree_retainsComplementLeaf
 -- name    : QEC.Distillation.hActualRawTree_retainsComplementLeaf
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:33:24.798175+00:00
 -- url     : https://prove2.me/theorems/a2760940-1f26-4e88-8b5b-b21531371b16

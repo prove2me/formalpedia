@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b4.Thm_SparseRatInterp_claim_3_3
 -- name    : SparseRatInterp.claim_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-28T02:09:19.603413+00:00
 -- url     : https://prove2.me/theorems/96b4efc0-085c-55cf-ab28-f2d07748f502

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ef.Thm_GlobalTheory_T_numerical_consequences_of_pins
 -- name    : GlobalTheory.T.numerical_consequences_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:31:02.764503+00:00
 -- url     : https://prove2.me/theorems/d7ef36d6-6de7-5149-972b-7104f7cff155

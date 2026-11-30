@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_45.Thm_GlobalTheory_Harm_fg_Ha
 -- name    : GlobalTheory.Harm.fg_Ha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T00:47:15.069646+00:00
 -- url     : https://prove2.me/theorems/a145de32-4f1f-4ed9-b0ad-64a7dd6fdde4

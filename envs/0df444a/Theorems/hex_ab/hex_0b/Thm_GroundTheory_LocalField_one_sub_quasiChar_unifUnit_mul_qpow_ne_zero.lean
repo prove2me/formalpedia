@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_0b.Thm_GroundTheory_LocalField_one_sub_quasiChar_unifUnit_mul_qpow_ne_zero
 -- name    : GroundTheory.LocalField.one_sub_quasiChar_unifUnit_mul_qpow_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:12:25.930475+00:00
 -- url     : https://prove2.me/theorems/ab0bd960-fdda-4691-b95f-b536eab0ccb4

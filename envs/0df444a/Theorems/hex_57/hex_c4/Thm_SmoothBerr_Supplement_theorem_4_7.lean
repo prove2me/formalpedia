@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c4.Thm_SmoothBerr_Supplement_theorem_4_7
 -- name    : SmoothBerr.Supplement.theorem_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T03:56:13.757432+00:00
 -- url     : https://prove2.me/theorems/57c4242a-428d-4778-a8a2-27fbea5c0e3e

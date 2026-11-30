@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_15.Thm_GlobalTheory_CompanionTheory_DegAdelicProof_degAdelic_of
 -- name    : GlobalTheory.CompanionTheory.DegAdelicProof.degAdelic_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:54:35.314516+00:00
 -- url     : https://prove2.me/theorems/88152624-96df-5d3d-84e6-69e16e4b8c8b

@@ -96479,7 +96479,7 @@
 {"parent": "EvenCycleTuran.BipC6C8.theorem_12", "child": "EvenCycleTuran_BipC6C8_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.C4Count.claim_2", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.C4Count.fat_c4_le", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}
-{"parent": "EvenCycleTuran.C4Count.kkk_free", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}
+{"parent": "EvenCycleTuran.C4Count.kkk_free", "child": "EvenCycleTuran_C4Count_Setting", "via": ["solution", "statement"]}
 {"parent": "EvenCycleTuran.C4Count.lower_bound_bipartite", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.C4Count.nonfat_c4_le", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.C4Count.theorem_1", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}

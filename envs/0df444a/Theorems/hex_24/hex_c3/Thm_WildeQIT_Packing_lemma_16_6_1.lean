@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c3.Thm_WildeQIT_Packing_lemma_16_6_1
 -- name    : WildeQIT.Packing.lemma_16_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T17:56:08.04218+00:00
 -- url     : https://prove2.me/theorems/24c3b859-1a6e-427b-a949-7ed9c0bb478c

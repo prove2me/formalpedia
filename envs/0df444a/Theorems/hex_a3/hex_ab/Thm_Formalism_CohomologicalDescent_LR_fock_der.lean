@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ab.Thm_Formalism_CohomologicalDescent_LR_fock_der
 -- name    : Formalism.CohomologicalDescent.LR.fock_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:37:09.600147+00:00
 -- url     : https://prove2.me/theorems/a3ab85ac-7a1c-5b08-ab82-5c90b6148941

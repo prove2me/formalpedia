@@ -20498,7 +20498,7 @@
 {"parent": "RandOrderKnapGAP.Integral.lemma_B_7", "child": "RandOrderKnapGAP_Integral_Constants", "via": ["statement"]}
 {"parent": "RandOrderKnapGAP.Integral.sec_5_gap_in_gpap", "child": "RandOrderKnapGAP_Integral_Instances", "via": ["statement"]}
 {"parent": "RandOrderKnapGAP.Integral.sec_B_10_2", "child": "RandOrderKnapGAP_Integral_DummyInsertion", "via": ["statement"]}
-{"parent": "RandOrderKnapGAP.Integral.sec_B_9_4", "child": "RandOrderKnapGAP_Integral_Constants", "via": ["statement"]}
+{"parent": "RandOrderKnapGAP.Integral.sec_B_9_4", "child": "RandOrderKnapGAP_Integral_Constants", "via": ["solution", "statement"]}
 {"parent": "RandOrderKnapGAP.Integral.theorem_1_1", "child": "RandOrderKnapGAP_Integral_Instances", "via": ["statement"]}
 {"parent": "RandOrderKnapGAP.Integral.theorem_1_1", "child": "RandOrderKnapGAP_Integral_OnlineModel", "via": ["statement"]}
 {"parent": "RandOrderKnapGAP.Integral.theorem_1_1_gpap", "child": "RandOrderKnapGAP_Integral_Instances", "via": ["statement"]}
@@ -20804,9 +20804,9 @@
 {"parent": "RandTreeUniv.Supplement.theorem_4", "child": "RandTreeUniv_IsUniversal", "via": ["statement"]}
 {"parent": "RandTreeUniv.Supplement.theorem_4", "child": "RandTreeUniv_Supplement_IsCycleFactorOfGirth", "via": ["statement"]}
 {"parent": "RandTreeUniv.corollary_2_4", "child": "RandTreeUniv_bipNbr", "via": ["solution", "statement"]}
-{"parent": "RandTreeUniv.lemma_2_3", "child": "RandTreeUniv_bipNbr", "via": ["statement"]}
-{"parent": "RandTreeUniv.lemma_2_8", "child": "RandTreeUniv_IsExpander", "via": ["statement"]}
-{"parent": "RandTreeUniv.lemma_2_8", "child": "RandTreeUniv_IsFMatching", "via": ["statement"]}
+{"parent": "RandTreeUniv.lemma_2_3", "child": "RandTreeUniv_bipNbr", "via": ["solution", "statement"]}
+{"parent": "RandTreeUniv.lemma_2_8", "child": "RandTreeUniv_IsExpander", "via": ["solution", "statement"]}
+{"parent": "RandTreeUniv.lemma_2_8", "child": "RandTreeUniv_IsFMatching", "via": ["solution", "statement"]}
 {"parent": "RandTreeUniv.lemma_3_2", "child": "RandTreeUniv_IsExchangeableLaw", "via": ["statement"]}
 {"parent": "RandTreeUniv.lemma_3_2", "child": "RandTreeUniv_IsLinkingSystemIn", "via": ["statement"]}
 {"parent": "RandTreeUniv.lemma_3_2", "child": "RandTreeUniv_IsPathSystemIn", "via": ["statement"]}
@@ -20824,8 +20824,8 @@
 {"parent": "RandTreeUniv.theorem_1_tree_universality", "child": "RandTreeUniv_IsUniversal", "via": ["statement"]}
 {"parent": "RandTreeUniv.theorem_2_16", "child": "RandTreeUniv_IsSpreadMeasure", "via": ["statement"]}
 {"parent": "RandTreeUniv.theorem_2_16", "child": "RandTreeUniv_binomialSubsetProb", "via": ["statement"]}
-{"parent": "RandTreeUniv.theorem_2_6", "child": "RandTreeUniv_IsFMatching", "via": ["statement"]}
-{"parent": "RandTreeUniv.theorem_2_6", "child": "RandTreeUniv_bipNbr", "via": ["statement"]}
+{"parent": "RandTreeUniv.theorem_2_6", "child": "RandTreeUniv_IsFMatching", "via": ["solution", "statement"]}
+{"parent": "RandTreeUniv.theorem_2_6", "child": "RandTreeUniv_bipNbr", "via": ["solution", "statement"]}
 {"parent": "RandTreeUniv.theorem_2_9", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
 {"parent": "RandTreeUniv.theorem_2_9", "child": "RandTreeUniv_InTreeFamily", "via": ["statement"]}
 {"parent": "RandTreeUniv.theorem_3_3", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
@@ -21746,7 +21746,7 @@
 {"parent": "RandomReservoir.Static.eq_21", "child": "RandomReservoir_Static_Setting", "via": ["statement"]}
 {"parent": "RandomReservoir.Static.eq_25", "child": "RandomReservoir_Static_Setting", "via": ["solution", "statement"]}
 {"parent": "RandomReservoir.Static.eq_26", "child": "RandomReservoir_Static_Setting", "via": ["statement"]}
-{"parent": "RandomReservoir.Static.lemma_1", "child": "RandomReservoir_Static_Setting", "via": ["statement"]}
+{"parent": "RandomReservoir.Static.lemma_1", "child": "RandomReservoir_Static_Setting", "via": ["solution", "statement"]}
 {"parent": "RandomReservoir.Static.step1_real_and_19", "child": "RandomReservoir_Static_Setting", "via": ["statement"]}
 {"parent": "RandomReservoir.Static.theorem_1", "child": "RandomReservoir_Static_Setting", "via": ["statement"]}
 {"parent": "RandomSearch", "child": "Coefficients", "via": ["statement"]}
@@ -59755,11 +59755,11 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_indep_sections", "child": "P2M_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_TraceNormBounds_exists_indep_sections__5ad999176174", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_indep_sections", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_EqZeroOfSecTraceMulEqZero", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_indep_sections", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_XZeroPowDvdOfIsHomogeneousAeval", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_EqZeroOfSecTraceMulEqZero", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_FibreSt", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_FibreStE", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_IsBergDensity", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_LemCone", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_EqZeroOfSecTraceMulEqZero", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_FibreSt", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_FibreStE", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_IsBergDensity", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isDiscr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_LemCone", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isParam", "child": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.gbap_analyticAt_apply", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isParam", "child": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.gbap_cut", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_isParam", "child": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.gbap_indep_grads", "via": ["solution"]}
@@ -60784,12 +60784,12 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.traceMat_injective", "child": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.eq_zero_of_secTrace_mul_eq_zero", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.traceMat_injective", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_CSandwichStA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.traceMat_injective", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_CSandwichStB", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_GeometryOfNumbers_SphericalMonomials_SupStMonoNormSqPos", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_CNormSt", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_ChooseLePowDivFactorial", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_FibreSt", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_SupLeL2NormSections", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_LemCone", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_GeometryOfNumbers_SphericalMonomials_SupStMonoNormSqPos", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_CNormSt", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_ChooseLePowDivFactorial", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_FibreSt", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_SupLeL2NormSections", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.trace_sup_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_LemCone", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.two_le_krullDim_of_chain", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_CardPieceIrrelevantIdeal", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.two_le_krullDim_of_chain", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_TwoLeKrullDimOfRelevantPrime", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.two_le_krullDim_of_chain", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_LengthCokerEqKerAddDimOneOrderSum", "via": ["solution", "statement"]}

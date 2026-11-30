@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_26.Thm_Formalism_MainNotions_N_Ln03_K8_mem_baseChange_iff
 -- name    : Formalism.MainNotions.N.Ln03.K8.mem_baseChange_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:28:22.472345+00:00
 -- url     : https://prove2.me/theorems/a226f213-f92f-5157-aced-d8fbe6c61890

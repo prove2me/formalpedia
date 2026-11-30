@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c4.Thm_Formalism_IndefR_SchurOrthogonalityAlt_conj_back_mem
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.conj_back_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:46:08.890043+00:00
 -- url     : https://prove2.me/theorems/4ec41472-3bd9-4a49-85d3-e175da02201f

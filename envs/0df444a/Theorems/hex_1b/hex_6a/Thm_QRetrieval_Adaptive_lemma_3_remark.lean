@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_6a.Thm_QRetrieval_Adaptive_lemma_3_remark
 -- name    : QRetrieval.Adaptive.lemma_3_remark
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:52:55.282277+00:00
 -- url     : https://prove2.me/theorems/1b6accf6-c8e6-473b-b249-a428e51b3d68

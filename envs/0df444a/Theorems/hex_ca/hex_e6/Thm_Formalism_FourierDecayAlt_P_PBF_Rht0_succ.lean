@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e6.Thm_Formalism_FourierDecayAlt_P_PBF_Rht0_succ
 -- name    : Formalism.FourierDecayAlt.P.PBF.Rht0_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:09:56.257773+00:00
 -- url     : https://prove2.me/theorems/cae676b9-aff2-4c61-b7d9-8cb64d79e7eb

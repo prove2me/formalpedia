@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d8.Thm_GlobalTheory_CompanionTheory_SignChain_lo_sle
 -- name    : GlobalTheory.CompanionTheory.SignChain.lo_sle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:19:50.099895+00:00
 -- url     : https://prove2.me/theorems/0dd88dbd-c5d9-5590-a1b6-b2c10e0bbfca

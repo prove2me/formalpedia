@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0d.Thm_P2M_Formalism_MainNotions_N_Ln03_Pf_pfMapFl__pow_8fa77c2e451e
 -- name    : P2M_Formalism_MainNotions_N_Ln03_Pf_pfMapFl__pow_8fa77c2e451e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:58:17.87295+00:00
 -- url     : https://prove2.me/theorems/1f0dce8e-97bd-5503-b14c-e1eada138300

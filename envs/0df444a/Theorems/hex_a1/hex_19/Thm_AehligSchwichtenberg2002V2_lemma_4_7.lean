@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_19.Thm_AehligSchwichtenberg2002V2_lemma_4_7
 -- name    : AehligSchwichtenberg2002V2.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T06:57:58.82708+00:00
 -- url     : https://prove2.me/theorems/a11993db-5bb2-4e87-8f53-b769806a3d3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0b.Thm_WildeQIT_ShannonCapacity_property_14_5_1
 -- name    : WildeQIT.ShannonCapacity.property_14_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T18:35:57.939075+00:00
 -- url     : https://prove2.me/theorems/b40bc74a-7567-470b-97bd-c15c69d0b94a

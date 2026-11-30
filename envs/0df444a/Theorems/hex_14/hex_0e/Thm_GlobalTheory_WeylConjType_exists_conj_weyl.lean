@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0e.Thm_GlobalTheory_WeylConjType_exists_conj_weyl
 -- name    : GlobalTheory.WeylConjType.exists_conj_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:24:04.369573+00:00
 -- url     : https://prove2.me/theorems/140e8754-f5c4-5a92-a8c9-4da3c882db4b

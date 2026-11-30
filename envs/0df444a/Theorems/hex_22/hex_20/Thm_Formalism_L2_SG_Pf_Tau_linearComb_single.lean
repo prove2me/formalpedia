@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_20.Thm_Formalism_L2_SG_Pf_Tau_linearComb_single
 -- name    : Formalism.L2.SG.Pf.Tau.linearComb_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:09:16.901577+00:00
 -- url     : https://prove2.me/theorems/2220aa55-52d2-5b67-a970-068e497182e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_5c.Thm_GlobalTheory_CompanionTheory_NonEll_formB_add_right
 -- name    : GlobalTheory.CompanionTheory.NonEll.formB_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:36:19.807167+00:00
 -- url     : https://prove2.me/theorems/695c7e28-ce48-5d9a-9c6a-5fbd8483e53d

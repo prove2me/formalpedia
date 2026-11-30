@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_47.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombTableauRowLattice_full_a0c208ada94d
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombTableauRowLattice_full_a0c208ada94d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T08:04:23.465939+00:00
 -- url     : https://prove2.me/theorems/47475a04-28ee-4f97-9edc-699650a75f5c

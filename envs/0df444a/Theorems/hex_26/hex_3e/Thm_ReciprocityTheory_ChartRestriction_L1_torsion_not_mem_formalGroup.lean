@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3e.Thm_ReciprocityTheory_ChartRestriction_L1_torsion_not_mem_formalGroup
 -- name    : ReciprocityTheory.ChartRestriction.L1.torsion_not_mem_formalGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:18:02.574049+00:00
 -- url     : https://prove2.me/theorems/263e0b31-89ae-42ab-9be8-71ffefa8fab9

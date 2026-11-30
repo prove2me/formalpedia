@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3c.Thm_GlobalTheory_T_finite_dim_unitary_K_type_eq_dual_weyl_module
 -- name    : GlobalTheory.T.finite_dim_unitary_K_type_eq_dual_weyl_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:06:54.653126+00:00
 -- url     : https://prove2.me/theorems/593c5cde-fb83-5d20-8bea-cbb9147144e5

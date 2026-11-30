@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_64.Thm_Formalism_L2_DIV_du_transpose_dot
 -- name    : Formalism.L2.DIV.du_transpose_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:12:14.177824+00:00
 -- url     : https://prove2.me/theorems/02647d19-9075-5bb5-9eaa-42f0a25b7f70

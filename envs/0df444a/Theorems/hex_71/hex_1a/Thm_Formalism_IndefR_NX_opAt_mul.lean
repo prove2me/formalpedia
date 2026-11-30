@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1a.Thm_Formalism_IndefR_NX_opAt_mul
 -- name    : Formalism.IndefR.NX.opAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:10:22.996578+00:00
 -- url     : https://prove2.me/theorems/711a617f-5a70-53b5-8beb-491020b8e2a7

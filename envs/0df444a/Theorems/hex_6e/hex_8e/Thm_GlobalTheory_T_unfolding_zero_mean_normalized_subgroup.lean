@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8e.Thm_GlobalTheory_T_unfolding_zero_mean_normalized_subgroup
 -- name    : GlobalTheory.T.unfolding_zero_mean_normalized_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:02:12.232433+00:00
 -- url     : https://prove2.me/theorems/6e8ea64e-ad2f-5b6f-8a53-26c3574104c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7e.Thm_GlobalTheory_Chain_StepVac_placeModel_wave
 -- name    : GlobalTheory.Chain.StepVac.placeModel_wave
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:42:23.178258+00:00
 -- url     : https://prove2.me/theorems/0e7e43bb-1ea3-5f26-a689-e64696184f9c

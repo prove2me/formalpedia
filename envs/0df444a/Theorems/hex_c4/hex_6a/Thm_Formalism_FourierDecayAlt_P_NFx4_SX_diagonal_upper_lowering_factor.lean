@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6a.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_diagonal_upper_lowering_factor
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.diagonal_upper_lowering_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:49:57.38927+00:00
 -- url     : https://prove2.me/theorems/c46a9efe-fc68-5c50-b7d2-d2289ef4f8c8

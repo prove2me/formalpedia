@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_35.Thm_GlobalTheory_MomentPointwise_pointwise
 -- name    : GlobalTheory.MomentPointwise.pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:56:27.758129+00:00
 -- url     : https://prove2.me/theorems/3735790b-9031-567f-aa05-dfff075bfa24

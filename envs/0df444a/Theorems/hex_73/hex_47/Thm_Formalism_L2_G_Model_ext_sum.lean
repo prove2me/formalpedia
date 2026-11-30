@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_47.Thm_Formalism_L2_G_Model_ext_sum
 -- name    : Formalism.L2.G.Model.ext_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T08:35:45.661605+00:00
 -- url     : https://prove2.me/theorems/7347dbe6-d31d-46a9-9813-e768d51532fe

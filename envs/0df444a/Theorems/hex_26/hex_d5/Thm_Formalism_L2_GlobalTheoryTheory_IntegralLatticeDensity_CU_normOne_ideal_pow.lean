@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d5.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_CU_normOne_ideal_pow
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.CU.normOne_ideal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:27:25.490347+00:00
 -- url     : https://prove2.me/theorems/26d5b66a-a227-5286-99b0-d433c6ee8963

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_20.Thm_GlobalTheory_HL_MoveWit_main
 -- name    : GlobalTheory.HL.MoveWit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:05:54.060129+00:00
 -- url     : https://prove2.me/theorems/2b209c71-5c6d-4114-8ca2-0ed95a2a3935

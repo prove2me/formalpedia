@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_aa.Thm_GlobalTheory_T_frechetContinuous_continuousOn_orbit_hasDerivAt
 -- name    : GlobalTheory.T.frechetContinuous_continuousOn_orbit_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T07:13:06.261115+00:00
 -- url     : https://prove2.me/theorems/4eaabce8-88d9-5cf6-a96f-b3ac9516c5c3

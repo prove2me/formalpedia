@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_89.Thm_GlobalTheory_CompanionTheory_SplitTwo_cV_conjAd
 -- name    : GlobalTheory.CompanionTheory.SplitTwo.cV_conjAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:39:51.552054+00:00
 -- url     : https://prove2.me/theorems/64896e45-70df-5495-b50c-fbae5f5f4dd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_34.Thm_Formalism_FourierDecayAlt_P_SmoothExtensionClosedSet_sand_cont
 -- name    : Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet.sand_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:00:21.000049+00:00
 -- url     : https://prove2.me/theorems/6834056d-88e6-5822-bc04-31b488d7a411

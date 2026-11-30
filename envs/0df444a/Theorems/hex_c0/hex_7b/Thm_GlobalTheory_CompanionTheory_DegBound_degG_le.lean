@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_7b.Thm_GlobalTheory_CompanionTheory_DegBound_degG_le
 -- name    : GlobalTheory.CompanionTheory.DegBound.degG_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:54:17.441873+00:00
 -- url     : https://prove2.me/theorems/c07bd45c-b067-5f35-8451-548c526576c9

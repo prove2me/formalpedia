@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_18.Thm_GlobalTheory_PlaceDatum_exists_den_frMapO
 -- name    : GlobalTheory.PlaceDatum.exists_den_frMapO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:51:25.087233+00:00
 -- url     : https://prove2.me/theorems/af18502a-9cdd-5675-83ce-06c3f7590995

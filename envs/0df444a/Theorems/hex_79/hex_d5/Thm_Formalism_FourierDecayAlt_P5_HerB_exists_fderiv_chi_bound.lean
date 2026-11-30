@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d5.Thm_Formalism_FourierDecayAlt_P5_HerB_exists_fderiv_chi_bound
 -- name    : Formalism.FourierDecayAlt.P5.HerB.exists_fderiv_chi_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:04:08.819218+00:00
 -- url     : https://prove2.me/theorems/79d50385-289c-51a2-a9b9-ef773b896de6

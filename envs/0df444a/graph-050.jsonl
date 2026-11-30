@@ -45119,11 +45119,11 @@
 {"parent": "TimeScaleAvg.eq_32_33", "child": "TimeScaleAvg_IsRescaledSDSolution", "via": ["solution", "statement"]}
 {"parent": "TimeScaleAvg.eq_32_33", "child": "TimeScaleAvg_yTraj", "via": ["solution", "statement"]}
 {"parent": "TimeScaleAvg.eq_32_33", "child": "TimeScaleAvg_yTrajDeriv", "via": ["solution", "statement"]}
-{"parent": "TimeScaleAvg.eq_39", "child": "TimeScaleAvg_AssumptionA", "via": ["statement"]}
-{"parent": "TimeScaleAvg.eq_39", "child": "TimeScaleAvg_IsImplicitHessianSolution", "via": ["statement"]}
-{"parent": "TimeScaleAvg.eq_39", "child": "TimeScaleAvg_muS", "via": ["statement"]}
-{"parent": "TimeScaleAvg.eq_39", "child": "TimeScaleAvg_xi", "via": ["statement"]}
-{"parent": "TimeScaleAvg.eq_39", "child": "TimeScaleAvg_yTraj", "via": ["statement"]}
+{"parent": "TimeScaleAvg.eq_39", "child": "TimeScaleAvg_AssumptionA", "via": ["solution", "statement"]}
+{"parent": "TimeScaleAvg.eq_39", "child": "TimeScaleAvg_IsImplicitHessianSolution", "via": ["solution", "statement"]}
+{"parent": "TimeScaleAvg.eq_39", "child": "TimeScaleAvg_muS", "via": ["solution", "statement"]}
+{"parent": "TimeScaleAvg.eq_39", "child": "TimeScaleAvg_xi", "via": ["solution", "statement"]}
+{"parent": "TimeScaleAvg.eq_39", "child": "TimeScaleAvg_yTraj", "via": ["solution", "statement"]}
 {"parent": "TimeScaleAvg.eq_41_42", "child": "TimeScaleAvg_AssumptionA", "via": ["statement"]}
 {"parent": "TimeScaleAvg.eq_41_42", "child": "TimeScaleAvg_IsPerturbedSDSolution", "via": ["statement"]}
 {"parent": "TimeScaleAvg.eq_44", "child": "TimeScaleAvg_AssumptionA", "via": ["statement"]}
@@ -45135,11 +45135,11 @@
 {"parent": "TimeScaleAvg.eq_52", "child": "TimeScaleAvg_muS", "via": ["statement"]}
 {"parent": "TimeScaleAvg.eq_52", "child": "TimeScaleAvg_xi", "via": ["statement"]}
 {"parent": "TimeScaleAvg.eq_52", "child": "TimeScaleAvg_yTraj", "via": ["statement"]}
-{"parent": "TimeScaleAvg.eq_53", "child": "TimeScaleAvg_AssumptionA", "via": ["statement"]}
-{"parent": "TimeScaleAvg.eq_53", "child": "TimeScaleAvg_muS", "via": ["statement"]}
-{"parent": "TimeScaleAvg.eq_after_50", "child": "TimeScaleAvg_AssumptionA", "via": ["statement"]}
-{"parent": "TimeScaleAvg.eq_after_50", "child": "TimeScaleAvg_IsImplicitHessianSolution", "via": ["statement"]}
-{"parent": "TimeScaleAvg.eq_after_50", "child": "TimeScaleAvg_yTrajDeriv", "via": ["statement"]}
+{"parent": "TimeScaleAvg.eq_53", "child": "TimeScaleAvg_AssumptionA", "via": ["solution", "statement"]}
+{"parent": "TimeScaleAvg.eq_53", "child": "TimeScaleAvg_muS", "via": ["solution", "statement"]}
+{"parent": "TimeScaleAvg.eq_after_50", "child": "TimeScaleAvg_AssumptionA", "via": ["solution", "statement"]}
+{"parent": "TimeScaleAvg.eq_after_50", "child": "TimeScaleAvg_IsImplicitHessianSolution", "via": ["solution", "statement"]}
+{"parent": "TimeScaleAvg.eq_after_50", "child": "TimeScaleAvg_yTrajDeriv", "via": ["solution", "statement"]}
 {"parent": "TimeScaleAvg.theorem_1", "child": "InertialAVD_Traj_Setting", "via": ["statement"]}
 {"parent": "TimeScaleAvg.theorem_1", "child": "TimeScaleAvg_AssumptionA", "via": ["statement"]}
 {"parent": "TimeScaleAvg.theorem_1", "child": "TimeScaleAvg_IsPerturbedSDStrongSolution", "via": ["statement"]}
@@ -71828,7 +71828,7 @@
 {"parent": "TwoMasterRoommates.Capped.Supplement.theorem_D_1", "child": "TwoMasterRoommates_Capped_Supplement_Hardness", "via": ["statement"]}
 {"parent": "TwoMasterRoommates.Capped.Supplement.theorem_D_6", "child": "TwoMasterRoommates_Capped_Supplement_Hardness", "via": ["statement"]}
 {"parent": "TwoMasterRoommates.Capped.cap_compression", "child": "TwoMasterRoommates_Capped_Compression", "via": ["solution", "statement"]}
-{"parent": "TwoMasterRoommates.Capped.correction_4_5", "child": "TwoMasterRoommates_Capped_Residual", "via": ["statement"]}
+{"parent": "TwoMasterRoommates.Capped.correction_4_5", "child": "TwoMasterRoommates_Capped_Residual", "via": ["solution", "statement"]}
 {"parent": "TwoMasterRoommates.Capped.hall_3", "child": "TwoMasterRoommates_Capped_Residual", "via": ["statement"]}
 {"parent": "TwoMasterRoommates.Capped.lemma_4_1", "child": "TwoMasterRoommates_Capped_NormalForm", "via": ["solution", "statement"]}
 {"parent": "TwoMasterRoommates.Capped.lemma_A_2", "child": "TwoMasterRoommates_Capped_Residual", "via": ["statement"]}

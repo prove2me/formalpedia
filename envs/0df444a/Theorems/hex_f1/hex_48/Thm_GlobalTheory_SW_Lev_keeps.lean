@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_48.Thm_GlobalTheory_SW_Lev_keeps
 -- name    : GlobalTheory.SW.Lev.keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:21:01.837821+00:00
 -- url     : https://prove2.me/theorems/f148bbc9-e4af-5340-8f5c-3d1140629751

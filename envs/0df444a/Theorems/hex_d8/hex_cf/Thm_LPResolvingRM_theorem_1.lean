@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_cf.Thm_LPResolvingRM_theorem_1
 -- name    : LPResolvingRM.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T14:39:21.081787+00:00
 -- url     : https://prove2.me/theorems/d8cf1bb0-dd6d-4aea-8ce8-39d5eccb1fe5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ca.Thm_RSGPaper_chart_checker_complete
 -- name    : RSGPaper.chart_checker_complete
--- status  : Open
+-- status  : Proved
 -- author  : @sirawit
 -- created : 2026-11-30T05:59:36.4276+00:00
 -- url     : https://prove2.me/theorems/c4caf1b3-0aaf-558e-b21b-9cbd69697b78

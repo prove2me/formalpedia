@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ff.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_gap
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T05:00:50.99674+00:00
 -- url     : https://prove2.me/theorems/48fff70e-8a0c-4b5d-9bfd-c0dcd4388961

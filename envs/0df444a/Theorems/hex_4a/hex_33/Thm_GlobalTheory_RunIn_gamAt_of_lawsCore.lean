@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_33.Thm_GlobalTheory_RunIn_gamAt_of_lawsCore
 -- name    : GlobalTheory.RunIn.gamAt_of_lawsCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:46:02.96268+00:00
 -- url     : https://prove2.me/theorems/4a33977b-0516-535b-b4c5-9e01a48dc9bb

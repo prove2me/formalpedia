@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8a.Thm_GlobalTheory_Ker_HatLat_sum_fT
 -- name    : GlobalTheory.Ker.HatLat.sum_fT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:46:41.344132+00:00
 -- url     : https://prove2.me/theorems/e38a936c-4003-5dfc-b55c-ff53355ad0a3

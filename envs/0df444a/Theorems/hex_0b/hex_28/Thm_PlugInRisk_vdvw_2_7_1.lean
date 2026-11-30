@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_28.Thm_PlugInRisk_vdvw_2_7_1
 -- name    : PlugInRisk.vdvw_2_7_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:25:43.479533+00:00
 -- url     : https://prove2.me/theorems/0b28ad27-40ff-4c7b-899b-c08944a080cd

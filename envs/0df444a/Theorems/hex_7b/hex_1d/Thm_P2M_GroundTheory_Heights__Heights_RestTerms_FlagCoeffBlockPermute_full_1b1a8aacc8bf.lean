@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_1d.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagCoeffBlockPermute_full_1b1a8aacc8bf
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagCoeffBlockPermute_full_1b1a8aacc8bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:27:47.807611+00:00
 -- url     : https://prove2.me/theorems/7b1dabbf-65d6-5f5b-bcfa-ed14a0696357

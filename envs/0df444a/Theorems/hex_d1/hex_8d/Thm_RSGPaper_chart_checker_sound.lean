@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8d.Thm_RSGPaper_chart_checker_sound
 -- name    : RSGPaper.chart_checker_sound
--- status  : Open
+-- status  : Proved
 -- author  : @sirawit
 -- created : 2026-11-30T05:59:36.678192+00:00
 -- url     : https://prove2.me/theorems/d18d4955-1952-5385-a493-2a5ec3c752d8

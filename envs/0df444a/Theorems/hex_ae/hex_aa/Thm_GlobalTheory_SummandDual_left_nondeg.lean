@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_aa.Thm_GlobalTheory_SummandDual_left_nondeg
 -- name    : GlobalTheory.SummandDual.left_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:17:22.888805+00:00
 -- url     : https://prove2.me/theorems/aeaad64c-f79b-57c1-9c6f-01e236d347d7

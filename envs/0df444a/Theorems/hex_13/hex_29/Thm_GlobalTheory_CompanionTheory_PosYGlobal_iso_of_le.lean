@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_29.Thm_GlobalTheory_CompanionTheory_PosYGlobal_iso_of_le
 -- name    : GlobalTheory.CompanionTheory.PosYGlobal.iso_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:43:27.329974+00:00
 -- url     : https://prove2.me/theorems/13298bfb-a88a-4672-9a94-ddcadd860e07

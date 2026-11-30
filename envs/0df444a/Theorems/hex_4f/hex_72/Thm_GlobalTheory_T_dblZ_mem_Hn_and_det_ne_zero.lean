@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_72.Thm_GlobalTheory_T_dblZ_mem_Hn_and_det_ne_zero
 -- name    : GlobalTheory.T.dblZ_mem_Hn_and_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:20:52.925976+00:00
 -- url     : https://prove2.me/theorems/4f727406-706d-571a-893a-d7bb9dd52e77

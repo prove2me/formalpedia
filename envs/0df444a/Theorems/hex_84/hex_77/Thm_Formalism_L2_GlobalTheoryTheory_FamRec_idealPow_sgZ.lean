@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_77.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_idealPow_sgZ
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.idealPow_sgZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:19:35.569053+00:00
 -- url     : https://prove2.me/theorems/8477ac63-c2e3-5370-a4b5-fd6e77ab3067

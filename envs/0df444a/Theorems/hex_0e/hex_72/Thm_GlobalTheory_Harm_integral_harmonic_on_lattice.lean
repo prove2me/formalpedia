@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_72.Thm_GlobalTheory_Harm_integral_harmonic_on_lattice
 -- name    : GlobalTheory.Harm.integral_harmonic_on_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:02:04.803276+00:00
 -- url     : https://prove2.me/theorems/0e72bbd1-78ba-4f1b-b95c-9545d6d96d14

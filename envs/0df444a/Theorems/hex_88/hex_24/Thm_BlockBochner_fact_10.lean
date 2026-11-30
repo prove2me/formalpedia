@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_24.Thm_BlockBochner_fact_10
 -- name    : BlockBochner.fact_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T01:36:02.613473+00:00
 -- url     : https://prove2.me/theorems/88241f20-3378-499f-b631-702abcfcd391

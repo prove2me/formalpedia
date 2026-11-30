@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e2.Thm_GlobalTheory_CompanionTheory_TwUnfold_exists_orbPt
 -- name    : GlobalTheory.CompanionTheory.TwUnfold.exists_orbPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:27:00.854135+00:00
 -- url     : https://prove2.me/theorems/8ee21e6a-575e-57fb-b364-9af926f8a9b8

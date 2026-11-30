@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_37.Thm_GlobalTheory_HL_KernSym_mvTo_flip
 -- name    : GlobalTheory.HL.KernSym.mvTo_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T09:02:35.537797+00:00
 -- url     : https://prove2.me/theorems/eb37ed6b-8b0a-44fb-ab81-e8db1a067f50

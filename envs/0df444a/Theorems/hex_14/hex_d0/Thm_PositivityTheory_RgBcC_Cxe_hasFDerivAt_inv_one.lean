@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d0.Thm_PositivityTheory_RgBcC_Cxe_hasFDerivAt_inv_one
 -- name    : PositivityTheory.RgBcC.Cxe.hasFDerivAt_inv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:19:11.268901+00:00
 -- url     : https://prove2.me/theorems/14d0e14f-0d2a-566b-9f4a-8e237ef404b9

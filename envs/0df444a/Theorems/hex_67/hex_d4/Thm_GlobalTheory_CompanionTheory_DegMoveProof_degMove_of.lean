@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d4.Thm_GlobalTheory_CompanionTheory_DegMoveProof_degMove_of
 -- name    : GlobalTheory.CompanionTheory.DegMoveProof.degMove_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:57:35.334221+00:00
 -- url     : https://prove2.me/theorems/67d4a875-57b0-5127-b5d2-6f461e5ed782

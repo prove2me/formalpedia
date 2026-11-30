@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_08.Thm_GlobalTheory_TensOrth_tensH_of_raw
 -- name    : GlobalTheory.TensOrth.tensH_of_raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:55:28.481106+00:00
 -- url     : https://prove2.me/theorems/5d08655f-1351-5966-b2c3-e40e7e4002fe

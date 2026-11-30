@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6a.Thm_SparseLowFactors_BoundedDeg_lemma_2_17
 -- name    : SparseLowFactors.BoundedDeg.lemma_2_17
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:23:23.677452+00:00
 -- url     : https://prove2.me/theorems/d76a924a-9ae2-4cff-8932-85146df8ca0f

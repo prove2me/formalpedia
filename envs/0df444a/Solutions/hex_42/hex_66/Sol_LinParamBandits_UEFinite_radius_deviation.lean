@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LinParamBandits.UEFinite.radius_deviation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-05T20:32:18.396198+00:00
 -- url     : https://prove2.me/submissions/1963a72a-8682-487f-91ef-3fed03e5d6f3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_ec.hex_77.Def_LinParamBandits_UEFinite_Model

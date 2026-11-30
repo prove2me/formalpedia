@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.qftModN_shiftFrequencySubtract_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-11-30T06:20:19.235597+00:00
 -- url     : https://prove2.me/submissions/7f36694e-74b8-48c3-9f1e-b5d16bdcaa03
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6f.hex_27.Def_GL2QFT_Circuits_CyclicFrequency
 import Mathlib.Analysis.Fourier.ZMod

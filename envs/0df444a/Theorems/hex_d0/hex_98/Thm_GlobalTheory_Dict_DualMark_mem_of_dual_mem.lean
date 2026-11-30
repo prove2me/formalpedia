@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_98.Thm_GlobalTheory_Dict_DualMark_mem_of_dual_mem
 -- name    : GlobalTheory.Dict.DualMark.mem_of_dual_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:52:53.536242+00:00
 -- url     : https://prove2.me/theorems/d098a2a6-bc09-5827-8bb6-ff8100330cea

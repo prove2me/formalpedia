@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_41.Thm_GlobalTheory_CellRed_monomial_of_pt
 -- name    : GlobalTheory.CellRed.monomial_of_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:13:16.912568+00:00
 -- url     : https://prove2.me/theorems/d841e780-3c07-5398-929e-47d062d73c74

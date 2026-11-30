@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5b.Thm_Formalism_FourierDecayAlt_P_PBF_word_transfer_mem_entrywise
 -- name    : Formalism.FourierDecayAlt.P.PBF.word_transfer_mem_entrywise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:36:40.777247+00:00
 -- url     : https://prove2.me/theorems/f35bae9c-9118-54a0-8e56-212525173b5b

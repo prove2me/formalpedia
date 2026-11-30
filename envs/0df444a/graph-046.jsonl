@@ -28712,9 +28712,9 @@
 {"parent": "RelatedSchedFPTAS796.Main.lemma_3_4", "child": "RelatedSchedFPTAS796_Main_Machine", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_3_4", "child": "RelatedSchedFPTAS796_Main_Model", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_3_4", "child": "RelatedSchedFPTAS796_Main_Problems", "via": ["statement"]}
-{"parent": "RelatedSchedFPTAS796.Main.lemma_4_1", "child": "RelatedSchedFPTAS796_Main_RandomPartition", "via": ["statement"]}
-{"parent": "RelatedSchedFPTAS796.Main.lemma_4_2", "child": "RelatedSchedFPTAS796_Main_RandomPartition", "via": ["statement"]}
-{"parent": "RelatedSchedFPTAS796.Main.lemma_4_3", "child": "RelatedSchedFPTAS796_Main_RandomPartition", "via": ["statement"]}
+{"parent": "RelatedSchedFPTAS796.Main.lemma_4_1", "child": "RelatedSchedFPTAS796_Main_RandomPartition", "via": ["solution", "statement"]}
+{"parent": "RelatedSchedFPTAS796.Main.lemma_4_2", "child": "RelatedSchedFPTAS796_Main_RandomPartition", "via": ["solution", "statement"]}
+{"parent": "RelatedSchedFPTAS796.Main.lemma_4_3", "child": "RelatedSchedFPTAS796_Main_RandomPartition", "via": ["solution", "statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_4_4", "child": "RelatedSchedFPTAS796_Main_Algorithm1", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_4_4", "child": "RelatedSchedFPTAS796_Main_Machine", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_4_4", "child": "RelatedSchedFPTAS796_Main_Model", "via": ["statement"]}
@@ -28723,21 +28723,21 @@
 {"parent": "RelatedSchedFPTAS796.Main.lemma_5_3", "child": "RelatedSchedFPTAS796_Main_Machine", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_5_3", "child": "RelatedSchedFPTAS796_Main_Model", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_5_3", "child": "RelatedSchedFPTAS796_Main_Problems", "via": ["statement"]}
-{"parent": "RelatedSchedFPTAS796.Main.lemma_5_6", "child": "RelatedSchedFPTAS796_Main_Model", "via": ["statement"]}
+{"parent": "RelatedSchedFPTAS796.Main.lemma_5_6", "child": "RelatedSchedFPTAS796_Main_Model", "via": ["solution", "statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_5_9", "child": "MatroidSensOracle_WordRAM", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_5_9", "child": "RelatedSchedFPTAS796_Main_Machine", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_5_9", "child": "RelatedSchedFPTAS796_Main_Model", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.lemma_5_9", "child": "RelatedSchedFPTAS796_Main_Problems", "via": ["statement"]}
-{"parent": "RelatedSchedFPTAS796.Main.lemma_6_3", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["statement"]}
-{"parent": "RelatedSchedFPTAS796.Main.lemma_6_6", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["statement"]}
-{"parent": "RelatedSchedFPTAS796.Main.lemma_6_7", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["statement"]}
-{"parent": "RelatedSchedFPTAS796.Main.section_6_2_eq_4", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["statement"]}
+{"parent": "RelatedSchedFPTAS796.Main.lemma_6_3", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["solution", "statement"]}
+{"parent": "RelatedSchedFPTAS796.Main.lemma_6_6", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["solution", "statement"]}
+{"parent": "RelatedSchedFPTAS796.Main.lemma_6_7", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["solution", "statement"]}
+{"parent": "RelatedSchedFPTAS796.Main.section_6_2_eq_4", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["solution", "statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.theorem_1_1_randomized_fptas", "child": "MatroidSensOracle_WordRAM", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.theorem_1_1_randomized_fptas", "child": "RelatedSchedFPTAS796_Main_Machine", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.theorem_1_1_randomized_fptas", "child": "RelatedSchedFPTAS796_Main_Model", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796.Main.theorem_1_1_randomized_fptas", "child": "RelatedSchedFPTAS796_Main_Problems", "via": ["statement"]}
-{"parent": "RelatedSchedFPTAS796.Main.theorem_1_3", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["statement"]}
-{"parent": "RelatedSchedFPTAS796.Main.theorem_1_5", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["statement"]}
+{"parent": "RelatedSchedFPTAS796.Main.theorem_1_3", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["solution", "statement"]}
+{"parent": "RelatedSchedFPTAS796.Main.theorem_1_5", "child": "RelatedSchedFPTAS796_Main_Lattice", "via": ["solution", "statement"]}
 {"parent": "RelatedSchedFPTAS796_Main_Algorithm1", "child": "RelatedSchedFPTAS796_Main_Machine", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796_Main_Algorithm1", "child": "RelatedSchedFPTAS796_Main_Model", "via": ["statement"]}
 {"parent": "RelatedSchedFPTAS796_Main_Machine", "child": "MatroidSensOracle_WordRAM", "via": ["statement"]}

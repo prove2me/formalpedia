@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f4.Thm_LNTopology_Hermetization_eq_7_node_inequality
 -- name    : LNTopology.Hermetization.eq_7_node_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:29:52.867561+00:00
 -- url     : https://prove2.me/theorems/01f4db7d-e4a1-49d0-970c-1491b9af588f

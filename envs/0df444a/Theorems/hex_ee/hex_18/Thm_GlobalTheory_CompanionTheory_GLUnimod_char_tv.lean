@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_18.Thm_GlobalTheory_CompanionTheory_GLUnimod_char_tv
 -- name    : GlobalTheory.CompanionTheory.GLUnimod.char_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:23:55.181534+00:00
 -- url     : https://prove2.me/theorems/ee18e4c4-435e-58a3-96be-8e08097c1c0e

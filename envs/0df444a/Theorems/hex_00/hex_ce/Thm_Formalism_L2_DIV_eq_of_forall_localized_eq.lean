@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ce.Thm_Formalism_L2_DIV_eq_of_forall_localized_eq
 -- name    : Formalism.L2.DIV.eq_of_forall_localized_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T06:12:45.175147+00:00
 -- url     : https://prove2.me/theorems/00ce4a7f-73dd-5b57-8fcb-4660db408040

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_34.Thm_Formalism_MainNotions_N_Ln03_K8_tensor_sum_single_eval
 -- name    : Formalism.MainNotions.N.Ln03.K8.tensor_sum_single_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:28:23.982459+00:00
 -- url     : https://prove2.me/theorems/1e345bb6-5042-5523-b348-362a41ec48aa
