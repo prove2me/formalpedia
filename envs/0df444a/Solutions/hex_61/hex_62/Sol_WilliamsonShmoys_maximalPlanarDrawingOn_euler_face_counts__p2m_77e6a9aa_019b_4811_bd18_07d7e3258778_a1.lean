@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.maximalPlanarDrawingOn_euler_face_counts__p2m_77e6a9aa_019b_4811_bd18_07d7e3258778_a1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-11-01T17:16:32.936821+00:00
 -- url     : https://prove2.me/submissions/c22822a0-d82d-45b7-9264-d112de26a488
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn
 import Mathlib

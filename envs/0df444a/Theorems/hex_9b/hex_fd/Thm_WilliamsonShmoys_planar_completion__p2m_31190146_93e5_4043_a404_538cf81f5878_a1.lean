@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fd.Thm_WilliamsonShmoys_planar_completion__p2m_31190146_93e5_4043_a404_538cf81f5878_a1
 -- name    : WilliamsonShmoys.planar_completion__p2m_31190146_93e5_4043_a404_538cf81f5878_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:54:34.360699+00:00
 -- url     : https://prove2.me/theorems/9bfda91a-9bda-408b-a2fd-6ab368fb7e28

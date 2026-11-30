@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_fb.Thm_Auto_jump_estimates_imply_variation_endpoint
 -- name    : Auto.jump_estimates_imply_variation_endpoint
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:19:19.401851+00:00
 -- url     : https://prove2.me/theorems/50fb446d-b24e-5454-8c3e-6659b184a85c

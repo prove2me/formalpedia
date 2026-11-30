@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d6.Thm_Auto_aux_naturalVariationSeminorm_mono_two
 -- name    : Auto.aux_naturalVariationSeminorm_mono_two
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:19:27.888661+00:00
 -- url     : https://prove2.me/theorems/0bd63a56-9fbe-53e1-a743-7838f82f28c3

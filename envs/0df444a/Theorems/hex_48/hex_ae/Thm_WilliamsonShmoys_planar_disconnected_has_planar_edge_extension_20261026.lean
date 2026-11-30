@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ae.Thm_WilliamsonShmoys_planar_disconnected_has_planar_edge_extension_20261026
 -- name    : WilliamsonShmoys.planar_disconnected_has_planar_edge_extension_20261026
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T01:43:10.220359+00:00
 -- url     : https://prove2.me/theorems/48ae92f5-8a28-4345-9778-b029b12955d6

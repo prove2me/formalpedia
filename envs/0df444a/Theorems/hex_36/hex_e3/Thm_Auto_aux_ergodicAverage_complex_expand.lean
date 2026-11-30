@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e3.Thm_Auto_aux_ergodicAverage_complex_expand
 -- name    : Auto.aux_ergodicAverage_complex_expand
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:23:14.211667+00:00
 -- url     : https://prove2.me/theorems/36e386c1-41db-496c-ac94-39cca41b7feb

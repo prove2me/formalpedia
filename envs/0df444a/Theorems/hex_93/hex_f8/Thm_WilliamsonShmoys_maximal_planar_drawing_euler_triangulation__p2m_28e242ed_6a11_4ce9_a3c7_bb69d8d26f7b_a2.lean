@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f8.Thm_WilliamsonShmoys_maximal_planar_drawing_euler_triangulation__p2m_28e242ed_6a11_4ce9_a3c7_bb69d8d26f7b_a2
 -- name    : WilliamsonShmoys.maximal_planar_drawing_euler_triangulation__p2m_28e242ed_6a11_4ce9_a3c7_bb69d8d26f7b_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T20:59:03.157516+00:00
 -- url     : https://prove2.me/theorems/93f8b8d0-4b83-43fb-8fbd-8c60dcb96c79

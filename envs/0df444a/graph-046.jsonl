@@ -29461,7 +29461,7 @@
 {"parent": "RennerKoenig.lemma_4_7", "child": "RennerKoenig_chosenBasis", "via": ["solution", "statement"]}
 {"parent": "RennerKoenig.lemma_4_7", "child": "RennerKoenig_hsNonUnif", "via": ["solution", "statement"]}
 {"parent": "RennerKoenig.lemma_4_7", "child": "ScutaruFid_IsDensityOperator", "via": ["solution", "statement"]}
-{"parent": "RennerKoenig.lemma_A_1", "child": "RennerKoenig_tr", "via": ["statement"]}
+{"parent": "RennerKoenig.lemma_A_1", "child": "RennerKoenig_tr", "via": ["solution", "statement"]}
 {"parent": "RennerKoenig.lemma_A_2", "child": "QAlgorithms_Papers_Independent_Dependency50_P13", "via": ["solution", "statement"]}
 {"parent": "RennerKoenig.lemma_A_2", "child": "RennerKoenig_rankOp", "via": ["solution", "statement"]}
 {"parent": "RennerKoenig.lemma_A_2", "child": "RennerKoenig_tr", "via": ["solution", "statement"]}
@@ -49106,7 +49106,7 @@
 {"parent": "SP4Table22.certified_common_differential_obstruction", "child": "Smooth4AlgebraHomology", "via": ["solution", "statement"]}
 {"parent": "SP4TauCeti.HEP_exists_extension_of_isClosed", "child": "SP4TauCetiHEP", "via": ["solution", "statement"]}
 {"parent": "SP4TauCeti.HEP_isClosed", "child": "SP4TauCetiHEP", "via": ["solution", "statement"]}
-{"parent": "SP4TauCeti.compressionHyp_of_cellCompressible", "child": "SP4Compression", "via": ["statement"]}
+{"parent": "SP4TauCeti.compressionHyp_of_cellCompressible", "child": "SP4Compression", "via": ["solution", "statement"]}
 {"parent": "SP4TauCeti.exists_homotopicRel_cellMap", "child": "SP4TauCeti", "via": ["solution", "statement"]}
 {"parent": "SP4TauCeti.exists_homotopicRel_cellMap", "child": "SP4TauCeti.HEP_exists_extension_of_isClosed", "via": ["solution"]}
 {"parent": "SP4TauCeti.exists_homotopicRel_cellMap", "child": "SP4TauCeti.HEP_isClosed", "via": ["solution"]}
@@ -49640,10 +49640,10 @@
 {"parent": "SPQPoly.p32_not_sos", "child": "SPQPoly_p32", "via": ["solution", "statement"]}
 {"parent": "SPQPoly.p33_multiplier_sos", "child": "SPQPoly_p33", "via": ["solution", "statement"]}
 {"parent": "SPQPoly.p33_not_sos", "child": "SPQPoly_p33", "via": ["solution", "statement"]}
-{"parent": "SPQPoly.theorem_1_1", "child": "NieYangPareto_nonnegCone", "via": ["statement"]}
-{"parent": "SPQPoly.theorem_1_1", "child": "SPQPoly_NPoly", "via": ["statement"]}
-{"parent": "SPQPoly.theorem_1_1", "child": "SPQPoly_SigmaPoly", "via": ["statement"]}
-{"parent": "SPQPoly.theorem_1_1", "child": "SPQPoly_SigmaPolyLe", "via": ["statement"]}
+{"parent": "SPQPoly.theorem_1_1", "child": "NieYangPareto_nonnegCone", "via": ["solution", "statement"]}
+{"parent": "SPQPoly.theorem_1_1", "child": "SPQPoly_NPoly", "via": ["solution", "statement"]}
+{"parent": "SPQPoly.theorem_1_1", "child": "SPQPoly_SigmaPoly", "via": ["solution", "statement"]}
+{"parent": "SPQPoly.theorem_1_1", "child": "SPQPoly_SigmaPolyLe", "via": ["solution", "statement"]}
 {"parent": "SPQPoly.theorem_3_1", "child": "SPQPoly_NSPQ", "via": ["solution", "statement"]}
 {"parent": "SPQPoly.theorem_3_1", "child": "SPQPoly_NSPQle", "via": ["statement"]}
 {"parent": "SPQPoly.theorem_3_1", "child": "SPQPoly_SigmaSPQ", "via": ["solution", "statement"]}
@@ -53000,11 +53000,11 @@
 {"parent": "SampleCRS.AlmostGreedy.eq_hS_ge_hZ", "child": "StaticProphetSec_pbE", "via": ["statement"]}
 {"parent": "SampleCRS.AlmostGreedy.eq_hS_ge_hZ", "child": "StaticProphetSec_poisE", "via": ["statement"]}
 {"parent": "SampleCRS.AlmostGreedy.feasibility", "child": "SampleCRS_AlmostGreedy_run", "via": ["solution", "statement"]}
-{"parent": "SampleCRS.AlmostGreedy.first_correction", "child": "SampleCRS_AlmostGreedy_experiment", "via": ["statement"]}
-{"parent": "SampleCRS.AlmostGreedy.first_correction", "child": "SampleCRS_AlmostGreedy_h", "via": ["statement"]}
-{"parent": "SampleCRS.AlmostGreedy.first_correction", "child": "StaticProphetSec_gamma", "via": ["statement"]}
-{"parent": "SampleCRS.AlmostGreedy.first_correction", "child": "StaticProphetSec_pbE", "via": ["statement"]}
-{"parent": "SampleCRS.AlmostGreedy.first_correction", "child": "StaticProphetSec_poisE", "via": ["statement"]}
+{"parent": "SampleCRS.AlmostGreedy.first_correction", "child": "SampleCRS_AlmostGreedy_experiment", "via": ["solution", "statement"]}
+{"parent": "SampleCRS.AlmostGreedy.first_correction", "child": "SampleCRS_AlmostGreedy_h", "via": ["solution", "statement"]}
+{"parent": "SampleCRS.AlmostGreedy.first_correction", "child": "StaticProphetSec_gamma", "via": ["solution", "statement"]}
+{"parent": "SampleCRS.AlmostGreedy.first_correction", "child": "StaticProphetSec_pbE", "via": ["solution", "statement"]}
+{"parent": "SampleCRS.AlmostGreedy.first_correction", "child": "StaticProphetSec_poisE", "via": ["solution", "statement"]}
 {"parent": "SampleCRS.AlmostGreedy.hoeffding_interval", "child": "SampleCRS_AlmostGreedy_experiment", "via": ["statement"]}
 {"parent": "SampleCRS.AlmostGreedy.hoeffding_interval", "child": "SampleCRS_AlmostGreedy_h", "via": ["statement"]}
 {"parent": "SampleCRS.AlmostGreedy.hoeffding_interval", "child": "StaticProphetSec_gamma", "via": ["statement"]}
@@ -53015,11 +53015,11 @@
 {"parent": "SampleCRS.AlmostGreedy.poisson_h", "child": "StaticProphetSec_gamma", "via": ["solution", "statement"]}
 {"parent": "SampleCRS.AlmostGreedy.poisson_h", "child": "StaticProphetSec_pbE", "via": ["solution", "statement"]}
 {"parent": "SampleCRS.AlmostGreedy.poisson_h", "child": "StaticProphetSec_poisE", "via": ["solution", "statement"]}
-{"parent": "SampleCRS.AlmostGreedy.second_correction", "child": "SampleCRS_AlmostGreedy_experiment", "via": ["statement"]}
-{"parent": "SampleCRS.AlmostGreedy.second_correction", "child": "SampleCRS_AlmostGreedy_h", "via": ["statement"]}
-{"parent": "SampleCRS.AlmostGreedy.second_correction", "child": "StaticProphetSec_gamma", "via": ["statement"]}
-{"parent": "SampleCRS.AlmostGreedy.second_correction", "child": "StaticProphetSec_pbE", "via": ["statement"]}
-{"parent": "SampleCRS.AlmostGreedy.second_correction", "child": "StaticProphetSec_poisE", "via": ["statement"]}
+{"parent": "SampleCRS.AlmostGreedy.second_correction", "child": "SampleCRS_AlmostGreedy_experiment", "via": ["solution", "statement"]}
+{"parent": "SampleCRS.AlmostGreedy.second_correction", "child": "SampleCRS_AlmostGreedy_h", "via": ["solution", "statement"]}
+{"parent": "SampleCRS.AlmostGreedy.second_correction", "child": "StaticProphetSec_gamma", "via": ["solution", "statement"]}
+{"parent": "SampleCRS.AlmostGreedy.second_correction", "child": "StaticProphetSec_pbE", "via": ["solution", "statement"]}
+{"parent": "SampleCRS.AlmostGreedy.second_correction", "child": "StaticProphetSec_poisE", "via": ["solution", "statement"]}
 {"parent": "SampleCRS.AlmostGreedy.theorem_4_1", "child": "SampleCRS_AlmostGreedy_experiment", "via": ["statement"]}
 {"parent": "SampleCRS.AlmostGreedy.theorem_4_1", "child": "SampleCRS_AlmostGreedy_h", "via": ["statement"]}
 {"parent": "SampleCRS.AlmostGreedy.theorem_4_1", "child": "StaticProphetSec_gamma", "via": ["statement"]}

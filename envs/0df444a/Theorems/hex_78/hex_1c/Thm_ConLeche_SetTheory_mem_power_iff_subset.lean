@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1c.Thm_ConLeche_SetTheory_mem_power_iff_subset
 -- name    : ConLeche.SetTheory.mem_power_iff_subset
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-29T14:22:25.721875+00:00
 -- url     : https://prove2.me/theorems/781c7500-f1e7-5dd3-8f14-fa8a154d9490

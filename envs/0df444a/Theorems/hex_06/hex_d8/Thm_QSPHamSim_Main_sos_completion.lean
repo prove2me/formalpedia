@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d8.Thm_QSPHamSim_Main_sos_completion
 -- name    : QSPHamSim.Main.sos_completion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T21:26:19.188858+00:00
 -- url     : https://prove2.me/theorems/06d86686-b950-461e-ae86-16f3d87165a9

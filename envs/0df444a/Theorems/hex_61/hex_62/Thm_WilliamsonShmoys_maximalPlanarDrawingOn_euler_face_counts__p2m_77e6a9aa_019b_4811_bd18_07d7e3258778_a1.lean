@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_62.Thm_WilliamsonShmoys_maximalPlanarDrawingOn_euler_face_counts__p2m_77e6a9aa_019b_4811_bd18_07d7e3258778_a1
 -- name    : WilliamsonShmoys.maximalPlanarDrawingOn_euler_face_counts__p2m_77e6a9aa_019b_4811_bd18_07d7e3258778_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T16:44:30.375195+00:00
 -- url     : https://prove2.me/theorems/6162c346-56e0-4291-a049-fac9204b7241

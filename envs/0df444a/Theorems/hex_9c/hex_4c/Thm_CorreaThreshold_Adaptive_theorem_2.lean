@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4c.Thm_CorreaThreshold_Adaptive_theorem_2
 -- name    : CorreaThreshold.Adaptive.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:37:48.694985+00:00
 -- url     : https://prove2.me/theorems/9c4c47c7-6b5c-4e6c-8c6c-6fdd47bce4aa

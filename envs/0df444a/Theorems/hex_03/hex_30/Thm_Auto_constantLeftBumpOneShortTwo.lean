@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_30.Thm_Auto_constantLeftBumpOneShortTwo
 -- name    : Auto.constantLeftBumpOneShortTwo
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T01:43:40.953561+00:00
 -- url     : https://prove2.me/theorems/033090d1-0081-4bd9-8c68-07d39f9ee251

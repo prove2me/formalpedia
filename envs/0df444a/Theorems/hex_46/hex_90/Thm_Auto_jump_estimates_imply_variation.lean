@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_90.Thm_Auto_jump_estimates_imply_variation
 -- name    : Auto.jump_estimates_imply_variation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:19:11.721496+00:00
 -- url     : https://prove2.me/theorems/4690a7a6-6a82-5bd7-84dd-429807e2509e

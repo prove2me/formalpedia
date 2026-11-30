@@ -11705,7 +11705,7 @@
 {"parent": "HMBinPacking_Oracles", "child": "ExponomialAssortment_FPTAS_Machine", "via": ["statement"]}
 {"parent": "HMBinPacking_Oracles", "child": "HMBinPacking_Casts", "via": ["statement"]}
 {"parent": "HMBinPacking_Oracles", "child": "HMBinPacking_Encoding", "via": ["statement"]}
-{"parent": "HMS.elliptic_curve_self_mirror", "child": "HMS", "via": ["statement"]}
+{"parent": "HMS.elliptic_curve_self_mirror", "child": "HMS", "via": ["solution", "statement"]}
 {"parent": "HMS.k3_betti_poincare_duality", "child": "HMS", "via": ["statement"]}
 {"parent": "HMS.mirror_diamond_involutive", "child": "HMS", "via": ["statement"]}
 {"parent": "HMS.mirror_exchange_preserves_calabi_yau", "child": "HMS", "via": ["statement"]}
@@ -23205,7 +23205,7 @@
 {"parent": "HarmonicRanking.Main.rounded_flow_transfer", "child": "AppliedComb.Flows.max_flow_min_cut", "via": ["solution"]}
 {"parent": "HarmonicRanking.Main.rounded_flow_transfer", "child": "HarmonicRanking_Main_ExplicitScore", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking.Main.section_cutoffs", "child": "HarmonicRanking_Main_Cutoffs", "via": ["statement"]}
-{"parent": "HarmonicRanking.Main.vertex_insertion", "child": "HarmonicRanking_Main_Scan", "via": ["statement"]}
+{"parent": "HarmonicRanking.Main.vertex_insertion", "child": "HarmonicRanking_Main_Scan", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking_Main_ArcNetwork", "child": "CombOpt_MinCostFlow_Digraph", "via": ["statement"]}
 {"parent": "HarmonicRanking_Main_Cutoffs", "child": "HarmonicRanking_Main_Scan", "via": ["statement"]}
 {"parent": "HarmonicRanking_Main_ExplicitScore", "child": "HarmonicRanking_Main_Network", "via": ["statement"]}

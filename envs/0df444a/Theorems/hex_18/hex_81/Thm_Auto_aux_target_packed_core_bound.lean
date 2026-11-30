@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_81.Thm_Auto_aux_target_packed_core_bound
 -- name    : Auto.aux_target_packed_core_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:44.080777+00:00
 -- url     : https://prove2.me/theorems/1881ff99-1479-5503-ba42-f25328655b0f

@@ -37504,9 +37504,9 @@
 {"parent": "GL2QFT.Circuits.A70_small_blocks", "child": "GL2QFT_Circuits_Combinators", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.A70_small_blocks", "child": "GL2QFT_Supplement_TotalA", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.canonMbr_Rfix_valid", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
-{"parent": "GL2QFT.Circuits.dgate_arithmetic_uniform", "child": "GL2QFT_Circuits_DgateStages", "via": ["statement"]}
+{"parent": "GL2QFT.Circuits.dgate_arithmetic_uniform", "child": "GL2QFT_Circuits_DgateStages", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.dgate_circuit_matrix_identity", "child": "GL2QFT_Circuits_DgateStages", "via": ["solution", "statement"]}
-{"parent": "GL2QFT.Circuits.dlog2_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["statement"]}
+{"parent": "GL2QFT.Circuits.dlog2_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.fieldWidths_poly", "child": "GL2QFT_Circuits_Combinators", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.fieldWidths_poly", "child": "QuantumMaxCutFiniteNumericRuntime", "via": ["solution"]}
 {"parent": "GL2QFT.Circuits.fq2_fplus_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
@@ -37515,12 +37515,12 @@
 {"parent": "GL2QFT.Circuits.gamma_mark_phase_and_unmark", "child": "QuantumMaxCutFiniteNumericRuntime", "via": ["solution"]}
 {"parent": "GL2QFT.Circuits.lemma_6_8_Fmult", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.lemma_6_8_Fplus", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
-{"parent": "GL2QFT.Circuits.lemma_6_8_log_g", "child": "GL2QFT_Circuits_Leaves", "via": ["statement"]}
+{"parent": "GL2QFT.Circuits.lemma_6_8_log_g", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.mackeyEnc_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["statement"]}
 {"parent": "GL2QFT.Circuits.mackeyNop_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.mackeyReindex_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.nonHardLocal_uniform", "child": "GL2QFT_Circuits_NonHardStages", "via": ["statement"]}
-{"parent": "GL2QFT.Circuits.nonHardRouting_uniform", "child": "GL2QFT_Circuits_NonHardStages", "via": ["statement"]}
+{"parent": "GL2QFT.Circuits.nonHardRouting_uniform", "child": "GL2QFT_Circuits_NonHardStages", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.perm_FB_out_uniform", "child": "GL2QFT_Circuits_Combinators", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.perm_FB_out_uniform", "child": "QuantumMaxCutFiniteNumericRuntime", "via": ["solution"]}
 {"parent": "GL2QFT.Circuits.phi_isometries", "child": "GL2QFT_Circuits_Combinators", "via": ["solution", "statement"]}
@@ -37547,7 +37547,7 @@
 {"parent": "GL2QFT.Circuits.qftGL2_of_mackey_bridge", "child": "GL2QFT_Circuits_Combinators", "via": ["statement"]}
 {"parent": "GL2QFT.Circuits.qftGL2_of_mackey_bridge", "child": "GL2QFT_Circuits_Leaves", "via": ["solution"]}
 {"parent": "GL2QFT.Circuits.qftGL2_of_mackey_bridge", "child": "GL2QFT_Supplement_TotalA", "via": ["statement"]}
-{"parent": "GL2QFT.Circuits.qftModN_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["statement"]}
+{"parent": "GL2QFT.Circuits.qftModN_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.sk_uniform_u2", "child": "GL2QFT_Circuits_Combinators", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.stage_Bgate_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["statement"]}
 {"parent": "GL2QFT.Circuits.stage_Dgate_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
@@ -37561,13 +37561,13 @@
 {"parent": "GL2QFT.Circuits.stage_FxDag_uniform", "child": "GL2QFT.Circuits.uniformlyImplementsOn_mono", "via": ["solution"]}
 {"parent": "GL2QFT.Circuits.stage_FxDag_uniform", "child": "GL2QFT.Circuits.uniformlyImplementsOn_seq", "via": ["solution"]}
 {"parent": "GL2QFT.Circuits.stage_FxDag_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
-{"parent": "GL2QFT.Circuits.stage_Mbr_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["statement"]}
+{"parent": "GL2QFT.Circuits.stage_Mbr_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.stage_Rexc_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["statement"]}
 {"parent": "GL2QFT.Circuits.stage_Rfix_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["statement"]}
 {"parent": "GL2QFT.Circuits.totalA_hard_entry", "child": "GL2QFT.Circuits.A70_eq_AGamma", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.totalA_hard_entry", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.totalA_hard_route_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["solution", "statement"]}
-{"parent": "GL2QFT.Circuits.totalA_nonhard_stage_correct", "child": "GL2QFT_Circuits_NonHardStages", "via": ["statement"]}
+{"parent": "GL2QFT.Circuits.totalA_nonhard_stage_correct", "child": "GL2QFT_Circuits_NonHardStages", "via": ["solution", "statement"]}
 {"parent": "GL2QFT.Circuits.totalA_nonhard_uniform", "child": "GL2QFT_Circuits_Leaves", "via": ["statement"]}
 {"parent": "GL2QFT.Circuits.totalA_q2_uniform", "child": "GL2QFT.Circuits.A70_small_blocks", "via": ["solution"]}
 {"parent": "GL2QFT.Circuits.totalA_q2_uniform", "child": "GL2QFT.Circuits.sk_uniform_u2", "via": ["solution"]}

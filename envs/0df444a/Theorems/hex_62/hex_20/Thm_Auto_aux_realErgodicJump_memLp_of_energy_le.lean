@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_20.Thm_Auto_aux_realErgodicJump_memLp_of_energy_le
 -- name    : Auto.aux_realErgodicJump_memLp_of_energy_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:27:01.70133+00:00
 -- url     : https://prove2.me/theorems/62203657-eed8-54c8-8529-452764b72151

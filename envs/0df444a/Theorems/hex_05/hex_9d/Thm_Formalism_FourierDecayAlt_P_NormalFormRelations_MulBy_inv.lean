@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_9d.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_MulBy_inv
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.MulBy.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:53:35.095981+00:00
 -- url     : https://prove2.me/theorems/059d8c3e-63b5-42d5-8584-2a7c249f1a5a

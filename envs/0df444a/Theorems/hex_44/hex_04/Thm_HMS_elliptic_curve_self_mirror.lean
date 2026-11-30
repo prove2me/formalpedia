@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_04.Thm_HMS_elliptic_curve_self_mirror
 -- name    : HMS.elliptic_curve_self_mirror
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T14:44:00.478611+00:00
 -- url     : https://prove2.me/theorems/440480d4-4f3a-5dea-87c7-42eb18dab85f

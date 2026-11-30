@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_89.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_ta_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.ta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:14:47.947778+00:00
 -- url     : https://prove2.me/theorems/3389c8a3-5e11-5cdc-a85c-d56f8d2ecc95

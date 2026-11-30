@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1b.Thm_Auto_leftBumpOneLong
 -- name    : Auto.leftBumpOneLong
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:13:05.063695+00:00
 -- url     : https://prove2.me/theorems/da1b277f-ed16-4da3-b982-e9595e788b35

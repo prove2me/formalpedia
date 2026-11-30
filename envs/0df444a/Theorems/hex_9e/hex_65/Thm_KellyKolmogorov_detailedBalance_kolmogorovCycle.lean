@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_65.Thm_KellyKolmogorov_detailedBalance_kolmogorovCycle
 -- name    : KellyKolmogorov.detailedBalance_kolmogorovCycle
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:41:56.613498+00:00
 -- url     : https://prove2.me/theorems/9e651987-4401-4502-b1c8-6432c5ff25d3

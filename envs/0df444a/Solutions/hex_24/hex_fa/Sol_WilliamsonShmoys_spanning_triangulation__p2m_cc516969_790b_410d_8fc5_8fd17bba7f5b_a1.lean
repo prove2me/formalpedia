@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.spanning_triangulation__p2m_cc516969_790b_410d_8fc5_8fd17bba7f5b_a1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:23:41.722198+00:00
 -- url     : https://prove2.me/submissions/ed583a33-4b35-4b9a-9148-1ff649315931
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn

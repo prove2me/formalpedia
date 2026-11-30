@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_26.Thm_PI_IwaMeasEx_Wau_emb_neg
 -- name    : PI.IwaMeasEx.Wau.emb_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:43:57.933161+00:00
 -- url     : https://prove2.me/theorems/5726fd7c-049f-5fe4-baf5-b949f0ac05f9

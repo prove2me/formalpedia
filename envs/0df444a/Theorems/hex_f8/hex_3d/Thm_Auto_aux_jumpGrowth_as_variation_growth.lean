@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_3d.Thm_Auto_aux_jumpGrowth_as_variation_growth
 -- name    : Auto.aux_jumpGrowth_as_variation_growth
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:28:00.664872+00:00
 -- url     : https://prove2.me/theorems/f83d4d70-a040-5cd7-ace6-184e73012895

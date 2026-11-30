@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_4f.Thm_Auto_aux_mainAuxOne_rescaled_sequence_bound
 -- name    : Auto.aux_mainAuxOne_rescaled_sequence_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:02:46.4414+00:00
 -- url     : https://prove2.me/theorems/d64f0b87-24df-5e17-ade7-93b88bdc2802

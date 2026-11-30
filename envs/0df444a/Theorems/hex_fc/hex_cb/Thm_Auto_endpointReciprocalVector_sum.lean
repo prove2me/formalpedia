@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cb.Thm_Auto_endpointReciprocalVector_sum
 -- name    : Auto.endpointReciprocalVector_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:38:40.614491+00:00
 -- url     : https://prove2.me/theorems/fccb6bfe-5f77-5b3f-addc-5e8547a19816

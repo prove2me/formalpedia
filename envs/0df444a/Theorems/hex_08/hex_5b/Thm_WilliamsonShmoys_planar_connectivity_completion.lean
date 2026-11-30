@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5b.Thm_WilliamsonShmoys_planar_connectivity_completion
 -- name    : WilliamsonShmoys.planar_connectivity_completion
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T08:38:10.908773+00:00
 -- url     : https://prove2.me/theorems/085be6a9-0970-468f-8c62-5139d0d2aa22

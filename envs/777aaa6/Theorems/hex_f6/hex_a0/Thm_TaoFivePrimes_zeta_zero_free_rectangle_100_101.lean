@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a0.Thm_TaoFivePrimes_zeta_zero_free_rectangle_100_101
 -- name    : TaoFivePrimes.zeta_zero_free_rectangle_100_101
--- status  : Open
+-- status  : Proved
 -- author  : @Ethan Cheung Wang
 -- created : 2026-10-22T11:41:55.159163+00:00
 -- url     : https://prove2.me/theorems/f6a03ba0-c655-438c-a610-9ce0bf96f843

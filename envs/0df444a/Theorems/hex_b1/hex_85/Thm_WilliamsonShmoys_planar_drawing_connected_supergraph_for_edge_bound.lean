@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_85.Thm_WilliamsonShmoys_planar_drawing_connected_supergraph_for_edge_bound
 -- name    : WilliamsonShmoys.planar_drawing_connected_supergraph_for_edge_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T13:56:49.803722+00:00
 -- url     : https://prove2.me/theorems/b1854fdb-fd2a-4adc-a8a5-dfb1cdfc2f81

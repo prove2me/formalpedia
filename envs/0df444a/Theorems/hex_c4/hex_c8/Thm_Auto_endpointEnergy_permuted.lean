@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c8.Thm_Auto_endpointEnergy_permuted
 -- name    : Auto.endpointEnergy_permuted
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:35.71813+00:00
 -- url     : https://prove2.me/theorems/c4c86fed-5b6c-5a8d-9622-26c611e54ffc

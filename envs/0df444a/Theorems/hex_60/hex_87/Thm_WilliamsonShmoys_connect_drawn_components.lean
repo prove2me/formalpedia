@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_87.Thm_WilliamsonShmoys_connect_drawn_components
 -- name    : WilliamsonShmoys.connect_drawn_components
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T12:12:54.095693+00:00
 -- url     : https://prove2.me/theorems/6087d785-1502-4951-be5d-3cd62c7daaaa

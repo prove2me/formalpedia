@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_22.Thm_Auto_constantWhitneyProductReduction
 -- name    : Auto.constantWhitneyProductReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T01:21:26.39766+00:00
 -- url     : https://prove2.me/theorems/e3223d3c-2caa-57c0-8160-79cb47f3e1bc

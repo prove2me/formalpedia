@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f8.Thm_WilliamsonShmoys_exists_drawable_strict_supergraph_of_not_connected
 -- name    : WilliamsonShmoys.exists_drawable_strict_supergraph_of_not_connected
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T16:04:07.824571+00:00
 -- url     : https://prove2.me/theorems/15f889c3-2e0e-4106-aa2c-3a5f9bf4a647

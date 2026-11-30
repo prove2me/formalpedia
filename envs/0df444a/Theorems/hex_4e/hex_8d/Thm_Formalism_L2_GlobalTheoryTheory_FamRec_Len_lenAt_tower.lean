@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8d.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_Len_lenAt_tower
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.Len.lenAt_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T12:43:41.857197+00:00
 -- url     : https://prove2.me/theorems/4e8d5670-0752-52ea-9a37-877f990a3a00

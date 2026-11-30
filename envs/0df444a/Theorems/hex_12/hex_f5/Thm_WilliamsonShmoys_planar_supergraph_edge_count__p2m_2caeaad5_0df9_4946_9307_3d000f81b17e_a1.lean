@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f5.Thm_WilliamsonShmoys_planar_supergraph_edge_count__p2m_2caeaad5_0df9_4946_9307_3d000f81b17e_a1
 -- name    : WilliamsonShmoys.planar_supergraph_edge_count__p2m_2caeaad5_0df9_4946_9307_3d000f81b17e_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T17:00:39.404192+00:00
 -- url     : https://prove2.me/theorems/12f5c168-d721-449d-bfa4-74e61d52c450

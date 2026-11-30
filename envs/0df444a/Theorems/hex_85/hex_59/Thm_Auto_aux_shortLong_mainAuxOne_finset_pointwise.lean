@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_59.Thm_Auto_aux_shortLong_mainAuxOne_finset_pointwise
 -- name    : Auto.aux_shortLong_mainAuxOne_finset_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:03:31.456139+00:00
 -- url     : https://prove2.me/theorems/8559d5ed-45c5-56e1-9d9e-e6f9d4918a80

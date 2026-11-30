@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_fc.Thm_Auto_ergodic_jump_estimate_interpolation
 -- name    : Auto.ergodic_jump_estimate_interpolation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:27:31.160132+00:00
 -- url     : https://prove2.me/theorems/2afcedac-4f69-56ce-9124-39b46c70120a

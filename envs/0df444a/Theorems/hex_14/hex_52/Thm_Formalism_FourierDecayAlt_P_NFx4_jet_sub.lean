@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_52.Thm_Formalism_FourierDecayAlt_P_NFx4_jet_sub
 -- name    : Formalism.FourierDecayAlt.P.NFx4.jet_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:48:27.129112+00:00
 -- url     : https://prove2.me/theorems/14523ece-73e0-5dbb-b1e1-e02e1d9058d8

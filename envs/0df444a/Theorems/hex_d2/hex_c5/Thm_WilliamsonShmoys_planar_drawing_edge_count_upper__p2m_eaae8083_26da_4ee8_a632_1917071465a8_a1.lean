@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c5.Thm_WilliamsonShmoys_planar_drawing_edge_count_upper__p2m_eaae8083_26da_4ee8_a632_1917071465a8_a1
 -- name    : WilliamsonShmoys.planar_drawing_edge_count_upper__p2m_eaae8083_26da_4ee8_a632_1917071465a8_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:12:17.447167+00:00
 -- url     : https://prove2.me/theorems/d2c50861-0fd8-4da0-94ee-613d34c69ea2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f1.Thm_GlobalTheory_CompanionTheory_TorusCh_mul_eq_of_range_le
 -- name    : GlobalTheory.CompanionTheory.TorusCh.mul_eq_of_range_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:57:32.480868+00:00
 -- url     : https://prove2.me/theorems/cff14437-577b-42b4-8d21-8dc7963af063

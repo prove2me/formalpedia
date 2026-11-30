@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_30.Thm_PI_IwaMeasEx_Wau_intC_sum
 -- name    : PI.IwaMeasEx.Wau.intC_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:28:17.298151+00:00
 -- url     : https://prove2.me/theorems/5830d429-dedc-53f1-8fbb-3ff05ed9695b

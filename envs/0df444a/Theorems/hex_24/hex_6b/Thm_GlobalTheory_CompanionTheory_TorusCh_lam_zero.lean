@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6b.Thm_GlobalTheory_CompanionTheory_TorusCh_lam_zero
 -- name    : GlobalTheory.CompanionTheory.TorusCh.lam_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:26:09.086141+00:00
 -- url     : https://prove2.me/theorems/246bb99e-fdf2-58df-88bf-f175a61fce42

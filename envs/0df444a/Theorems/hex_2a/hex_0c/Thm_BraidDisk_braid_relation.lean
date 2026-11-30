@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0c.Thm_BraidDisk_braid_relation
 -- name    : BraidDisk.braid_relation
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T02:03:04.545212+00:00
 -- url     : https://prove2.me/theorems/2a0c6ebd-0c82-5294-934c-390de19fe431

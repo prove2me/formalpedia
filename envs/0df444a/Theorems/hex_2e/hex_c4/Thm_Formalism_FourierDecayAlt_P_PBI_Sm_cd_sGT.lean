@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c4.Thm_Formalism_FourierDecayAlt_P_PBI_Sm_cd_sGT
 -- name    : Formalism.FourierDecayAlt.P.PBI.Sm.cd_sGT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:53:37.269125+00:00
 -- url     : https://prove2.me/theorems/2ec43990-6d11-5e77-af21-839bea197066

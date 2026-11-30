@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c8.Thm_Auto_endpointReciprocalVector_lower
 -- name    : Auto.endpointReciprocalVector_lower
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:21:54.903143+00:00
 -- url     : https://prove2.me/theorems/b3c865b1-e6b6-4779-bc9f-fd733bdf3cae

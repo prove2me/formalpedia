@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b7.Thm_Auto_shortLongFtcReduction
 -- name    : Auto.shortLongFtcReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:34:59.767522+00:00
 -- url     : https://prove2.me/theorems/94b733f7-9ee5-51ee-bcf0-24343e050cdd

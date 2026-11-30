@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_21.Thm_Auto_aux_nCT_main_ergodic_theorem
 -- name    : Auto.aux_nCT_main_ergodic_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:31.136676+00:00
 -- url     : https://prove2.me/theorems/3f21c626-cacf-57e2-89f5-42e30bd2c4f5

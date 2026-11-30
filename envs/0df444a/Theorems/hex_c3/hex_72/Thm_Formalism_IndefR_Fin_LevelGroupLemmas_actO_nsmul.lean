@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_72.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_actO_nsmul
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.actO_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:08:09.439516+00:00
 -- url     : https://prove2.me/theorems/c3728053-71d7-502b-a60c-9802231fe05a

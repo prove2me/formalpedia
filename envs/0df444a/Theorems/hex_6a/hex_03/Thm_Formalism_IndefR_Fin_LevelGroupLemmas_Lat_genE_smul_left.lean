@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_03.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_genE_smul_left
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.genE_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:08:25.756393+00:00
 -- url     : https://prove2.me/theorems/6a03fb95-652d-53a3-90c2-e2e4952832ee

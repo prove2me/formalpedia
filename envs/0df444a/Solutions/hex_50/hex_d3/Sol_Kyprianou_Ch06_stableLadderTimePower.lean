@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.stableLadderTimePower
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-29T14:37:14.520274+00:00
 -- url     : https://prove2.me/submissions/f7592bc5-c41e-48ef-981f-344c1e24366d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_04.hex_47.Thm_Kyprianou_Ch06_WorkerA_realLevyTripletExists
 import Theorems.hex_23.hex_c1.Thm_Kyprianou_Ch06_stableLaplaceLawNoPositiveLevyMass

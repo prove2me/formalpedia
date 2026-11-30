@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_69.Thm_Auto_aux_rv_unitIntervalKernel_integrable
 -- name    : Auto.aux_rv_unitIntervalKernel_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:24.285997+00:00
 -- url     : https://prove2.me/theorems/f869181b-5f08-5b6f-a018-38efc56ba4a2

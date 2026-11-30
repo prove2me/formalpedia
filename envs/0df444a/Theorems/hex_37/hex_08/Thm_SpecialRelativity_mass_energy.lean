@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_08.Thm_SpecialRelativity_mass_energy
 -- name    : SpecialRelativity.mass_energy
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T01:50:08.279435+00:00
 -- url     : https://prove2.me/theorems/3708a7d0-9a6d-5d01-a788-c87b6ba82840

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3f.Thm_WilliamsonShmoys_planar_drawingOn_connected_extension
 -- name    : WilliamsonShmoys.planar_drawingOn_connected_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T04:12:46.40799+00:00
 -- url     : https://prove2.me/theorems/293fa574-3531-47b1-a6d4-29c7bc8057c8

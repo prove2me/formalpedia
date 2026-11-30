@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_66.Thm_WilliamsonShmoys_planar_drawing_connected_augmentation_repair_483a97fb_9b30_4df1_b13e_ac9cf6a4e518
 -- name    : WilliamsonShmoys.planar_drawing_connected_augmentation_repair_483a97fb_9b30_4df1_b13e_ac9cf6a4e518
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T11:10:08.005658+00:00
 -- url     : https://prove2.me/theorems/21668f8b-47f2-43f2-9d10-1a4cb968509f

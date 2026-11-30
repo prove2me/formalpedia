@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PalomarZF207.provC_hbl_box_exists
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @fl-39
 -- created : 2026-11-27T18:46:38.503393+00:00
 -- url     : https://prove2.me/submissions/a6088c6a-53ae-4d89-9560-bbc2a6ec6848
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_ad.hex_83.Def_palomar_zf207_history
 import Definitions.hex_eb.hex_f3.Def_palomar_zf207_zf

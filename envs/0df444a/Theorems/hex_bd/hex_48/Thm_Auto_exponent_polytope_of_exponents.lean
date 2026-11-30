@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_48.Thm_Auto_exponent_polytope_of_exponents
 -- name    : Auto.exponent_polytope_of_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:25:27.583131+00:00
 -- url     : https://prove2.me/theorems/bd48aeb8-9a40-5316-805c-6d52577f7c3d

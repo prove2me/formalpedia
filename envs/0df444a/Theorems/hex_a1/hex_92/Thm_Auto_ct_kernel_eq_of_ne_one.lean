@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_92.Thm_Auto_ct_kernel_eq_of_ne_one
 -- name    : Auto.ct_kernel_eq_of_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:27:07.49044+00:00
 -- url     : https://prove2.me/theorems/a1927d76-6122-5343-ab4a-2fd70bd756ee

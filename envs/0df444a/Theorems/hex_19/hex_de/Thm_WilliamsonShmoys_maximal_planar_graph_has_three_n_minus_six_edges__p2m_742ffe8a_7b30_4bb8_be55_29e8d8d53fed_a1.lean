@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_de.Thm_WilliamsonShmoys_maximal_planar_graph_has_three_n_minus_six_edges__p2m_742ffe8a_7b30_4bb8_be55_29e8d8d53fed_a1
 -- name    : WilliamsonShmoys.maximal_planar_graph_has_three_n_minus_six_edges__p2m_742ffe8a_7b30_4bb8_be55_29e8d8d53fed_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:44:20.539088+00:00
 -- url     : https://prove2.me/theorems/19dec27f-df1a-4e90-89f3-8f6e92e830e3

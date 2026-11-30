@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_40.Thm_ITPIRPreproc_MatchVec_lemma_4_2_privacy_transfer
 -- name    : ITPIRPreproc.MatchVec.lemma_4_2_privacy_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:46:03.050927+00:00
 -- url     : https://prove2.me/theorems/8b406fa7-a6ba-4857-a8e8-41f20bd1fa97

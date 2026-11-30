@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_86.Thm_ScalableMARL_lemma_18_shifted_azuma
 -- name    : ScalableMARL.lemma_18_shifted_azuma
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:46:34.301624+00:00
 -- url     : https://prove2.me/theorems/25867248-d04d-471f-ae2a-010b0325aae3

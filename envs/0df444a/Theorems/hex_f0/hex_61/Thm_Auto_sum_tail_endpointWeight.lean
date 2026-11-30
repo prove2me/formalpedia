@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_61.Thm_Auto_sum_tail_endpointWeight
 -- name    : Auto.sum_tail_endpointWeight
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:38:22.924131+00:00
 -- url     : https://prove2.me/theorems/f06112e2-2604-5a78-8af5-4b6bac57b4f8

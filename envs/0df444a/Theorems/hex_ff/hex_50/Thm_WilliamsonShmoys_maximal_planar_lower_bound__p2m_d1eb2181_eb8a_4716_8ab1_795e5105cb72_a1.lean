@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_50.Thm_WilliamsonShmoys_maximal_planar_lower_bound__p2m_d1eb2181_eb8a_4716_8ab1_795e5105cb72_a1
 -- name    : WilliamsonShmoys.maximal_planar_lower_bound__p2m_d1eb2181_eb8a_4716_8ab1_795e5105cb72_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:38:34.847463+00:00
 -- url     : https://prove2.me/theorems/ff509257-2aef-46e4-8d24-c01568aee116

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c1.Thm_Formalism_FourierDecayAlt_P_CutMP_CapelliExpansionLemmas_base_index_ne_first_index
 -- name    : Formalism.FourierDecayAlt.P.CutMP.CapelliExpansionLemmas.base_index_ne_first_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:41:31.220849+00:00
 -- url     : https://prove2.me/theorems/f9c1730e-2f76-5ab2-ac03-4e1635d0d900

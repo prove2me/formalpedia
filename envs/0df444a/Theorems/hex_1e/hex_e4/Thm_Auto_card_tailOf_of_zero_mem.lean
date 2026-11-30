@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e4.Thm_Auto_card_tailOf_of_zero_mem
 -- name    : Auto.card_tailOf_of_zero_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:41.370415+00:00
 -- url     : https://prove2.me/theorems/1ee4e886-2f46-5600-9818-4601523bb9c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_5f.Thm_SP4TauCeti_compressionHyp_of_cellCompressible
 -- name    : SP4TauCeti.compressionHyp_of_cellCompressible
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-11-26T12:50:26.628056+00:00
 -- url     : https://prove2.me/theorems/235f17b3-8a52-4c4a-a254-180503a91890

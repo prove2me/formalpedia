@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3f.Thm_SKHessianAscent_lemma_3_4
 -- name    : SKHessianAscent.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-22T20:03:51.694803+00:00
 -- url     : https://prove2.me/theorems/323f8740-87b4-4b9a-9dff-77b9429108c6

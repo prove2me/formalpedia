@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7e.Thm_NullConeLastCut_fixed_cut_recovery_of_cycle_columns
 -- name    : NullConeLastCut.fixed_cut_recovery_of_cycle_columns
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-29T21:09:17.67226+00:00
 -- url     : https://prove2.me/theorems/007e2a81-3e17-5355-baeb-f801b6c0925c

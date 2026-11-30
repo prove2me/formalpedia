@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for CorreaThreshold.Adaptive.theorem_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-04T20:56:04.77608+00:00
 -- url     : https://prove2.me/submissions/6588ab94-dd8c-438f-b815-841e2dd0c017
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d5.hex_0b.Def_CorreaThreshold_Adaptive_Setting

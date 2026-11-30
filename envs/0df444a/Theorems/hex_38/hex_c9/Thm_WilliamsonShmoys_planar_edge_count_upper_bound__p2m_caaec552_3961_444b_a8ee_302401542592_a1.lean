@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c9.Thm_WilliamsonShmoys_planar_edge_count_upper_bound__p2m_caaec552_3961_444b_a8ee_302401542592_a1
 -- name    : WilliamsonShmoys.planar_edge_count_upper_bound__p2m_caaec552_3961_444b_a8ee_302401542592_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T17:39:45.001346+00:00
 -- url     : https://prove2.me/theorems/38c95c82-19cb-4f35-865d-2ac0628174cb

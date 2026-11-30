@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PalomarZF207.zf_consistent_has_provC1_model
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @fl-39
 -- created : 2026-11-27T00:04:40.342807+00:00
 -- url     : https://prove2.me/submissions/d91dbd94-403b-48f4-b451-308b76fe1c85
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_ad.hex_83.Def_palomar_zf207_history
 import Definitions.hex_eb.hex_f3.Def_palomar_zf207_zf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_fc.Thm_Formalism_FourierDecayAlt_P_JCTx5_continuous_projL
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.continuous_projL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:46:57.702342+00:00
 -- url     : https://prove2.me/theorems/87fc7e23-6b43-575c-ae6c-ee07b3a30bb3

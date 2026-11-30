@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ea.Thm_Arxiv2507_18491_negative_kappa_reduction
 -- name    : Arxiv2507_18491.negative_kappa_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:03:42.617404+00:00
 -- url     : https://prove2.me/theorems/19eae1e7-e9eb-53c1-a1d5-9e5bd5ac2c2d

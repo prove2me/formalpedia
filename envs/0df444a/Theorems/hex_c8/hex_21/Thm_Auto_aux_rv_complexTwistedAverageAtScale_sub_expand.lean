@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_21.Thm_Auto_aux_rv_complexTwistedAverageAtScale_sub_expand
 -- name    : Auto.aux_rv_complexTwistedAverageAtScale_sub_expand
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:20.853758+00:00
 -- url     : https://prove2.me/theorems/c8216332-44b5-408a-b416-19569b37ce7c

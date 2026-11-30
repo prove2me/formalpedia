@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f3.Thm_HurewiczSketchV2_exists_hurewicz_hom
 -- name    : HurewiczSketchV2.exists_hurewicz_hom
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-11-26T10:01:54.764151+00:00
 -- url     : https://prove2.me/theorems/30f36e43-c8d2-4d54-9384-f08e30824eab

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.wienerHopfFactorisationAllFourPartsV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-29T08:17:11.553067+00:00
 -- url     : https://prove2.me/submissions/a8ddca7c-a7ae-4752-b481-869529e3bb9d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_20.hex_55.Thm_Kyprianou_Ch06_wienerHopfCanonicalEpochLawsV2
 import Theorems.hex_ef.hex_e0.Thm_Kyprianou_Ch06_wienerHopfIndependentAdmissibleFactorsV2

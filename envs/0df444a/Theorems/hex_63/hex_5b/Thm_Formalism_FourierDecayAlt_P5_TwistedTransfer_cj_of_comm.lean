@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5b.Thm_Formalism_FourierDecayAlt_P5_TwistedTransfer_cj_of_comm
 -- name    : Formalism.FourierDecayAlt.P5.TwistedTransfer.cj_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:04:25.698829+00:00
 -- url     : https://prove2.me/theorems/635b8672-e44d-52e3-983b-f755136d7cbf

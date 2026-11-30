@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_db.Thm_GlobalTheory_SatakeInv_tinv_val
 -- name    : GlobalTheory.SatakeInv.tinv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:59:39.567268+00:00
 -- url     : https://prove2.me/theorems/abdbb014-2128-5935-9612-0f0e2d911233

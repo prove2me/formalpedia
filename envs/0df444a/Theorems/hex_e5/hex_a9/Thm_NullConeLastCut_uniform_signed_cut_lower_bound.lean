@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a9.Thm_NullConeLastCut_uniform_signed_cut_lower_bound
 -- name    : NullConeLastCut.uniform_signed_cut_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-29T21:09:18.454455+00:00
 -- url     : https://prove2.me/theorems/e5a915ff-cd37-59ee-9880-aadc19704353

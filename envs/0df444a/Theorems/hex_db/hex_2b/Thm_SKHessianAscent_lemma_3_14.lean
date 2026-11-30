@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2b.Thm_SKHessianAscent_lemma_3_14
 -- name    : SKHessianAscent.lemma_3_14
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-22T20:09:20.854589+00:00
 -- url     : https://prove2.me/theorems/db2b69ed-431d-4e06-90b2-66162bfbbea8

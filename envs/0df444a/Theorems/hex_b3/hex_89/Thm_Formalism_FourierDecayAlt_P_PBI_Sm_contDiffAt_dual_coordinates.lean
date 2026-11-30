@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_89.Thm_Formalism_FourierDecayAlt_P_PBI_Sm_contDiffAt_dual_coordinates
 -- name    : Formalism.FourierDecayAlt.P.PBI.Sm.contDiffAt_dual_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:13:40.999585+00:00
 -- url     : https://prove2.me/theorems/b389aaa9-c022-514d-bd55-0546d161e465

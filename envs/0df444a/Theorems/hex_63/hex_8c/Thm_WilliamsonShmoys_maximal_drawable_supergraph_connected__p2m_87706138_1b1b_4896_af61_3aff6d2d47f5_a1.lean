@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8c.Thm_WilliamsonShmoys_maximal_drawable_supergraph_connected__p2m_87706138_1b1b_4896_af61_3aff6d2d47f5_a1
 -- name    : WilliamsonShmoys.maximal_drawable_supergraph_connected__p2m_87706138_1b1b_4896_af61_3aff6d2d47f5_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T23:20:47.428527+00:00
 -- url     : https://prove2.me/theorems/638cd013-f422-4f43-912d-3f97f91e2a69

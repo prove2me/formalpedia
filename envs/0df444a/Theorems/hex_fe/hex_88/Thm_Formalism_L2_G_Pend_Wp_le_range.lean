@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_88.Thm_Formalism_L2_G_Pend_Wp_le_range
 -- name    : Formalism.L2.G.Pend.Wp_le_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:07:27.952278+00:00
 -- url     : https://prove2.me/theorems/fe88dbdc-040f-543d-be6a-925f3112842e

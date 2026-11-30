@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_38.Thm_DefinableSaturated_definable_up_to_isomorphism_without_od_copy_consistent
 -- name    : DefinableSaturated.definable_up_to_isomorphism_without_od_copy_consistent
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-23T22:49:40.40616+00:00
 -- url     : https://prove2.me/theorems/98382bcb-b0f5-4ea0-b75f-baf63feb5507

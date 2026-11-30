@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e1.Thm_WilliamsonShmoys_planar_augmentation_across_components__p2m_cc5cc3f2_db05_4ace_b001_4997052bea6e_a1
 -- name    : WilliamsonShmoys.planar_augmentation_across_components__p2m_cc5cc3f2_db05_4ace_b001_4997052bea6e_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:13:54.001455+00:00
 -- url     : https://prove2.me/theorems/39e1387e-c6b4-4e32-ad1b-235228b03693

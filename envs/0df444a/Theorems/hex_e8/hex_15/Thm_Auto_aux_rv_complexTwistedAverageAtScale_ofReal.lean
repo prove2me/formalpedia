@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_15.Thm_Auto_aux_rv_complexTwistedAverageAtScale_ofReal
 -- name    : Auto.aux_rv_complexTwistedAverageAtScale_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:41.689589+00:00
 -- url     : https://prove2.me/theorems/e8156b68-2e7c-539a-b352-992877dc9dd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a5.Thm_Auto_scaleKernel_memLp
 -- name    : Auto.scaleKernel_memLp
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:23:42.813157+00:00
 -- url     : https://prove2.me/theorems/41a58906-db70-4618-8f39-5e66ea6262a2

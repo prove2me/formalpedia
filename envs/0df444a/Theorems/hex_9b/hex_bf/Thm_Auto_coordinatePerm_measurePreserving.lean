@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_bf.Thm_Auto_coordinatePerm_measurePreserving
 -- name    : Auto.coordinatePerm_measurePreserving
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:12.501491+00:00
 -- url     : https://prove2.me/theorems/9bbfdd17-d0f0-4945-bb1f-d79d10c55acd

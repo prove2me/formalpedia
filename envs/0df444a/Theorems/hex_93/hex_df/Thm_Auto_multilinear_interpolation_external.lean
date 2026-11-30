@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_df.Thm_Auto_multilinear_interpolation_external
 -- name    : Auto.multilinear_interpolation_external
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:21.833001+00:00
 -- url     : https://prove2.me/theorems/93dfe225-08bc-5007-a81d-3136e5b32b72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_12.Thm_GroundTheory_Global_RationalSymbol_coe_primeUnit
 -- name    : GroundTheory.Global.RationalSymbol.coe_primeUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:37:38.982054+00:00
 -- url     : https://prove2.me/theorems/ac120aa2-b31d-5154-a8cf-a96e300b3f27

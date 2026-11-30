@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d6.Thm_GlobalTheory_CompanionTheory_TorusCh_chi_isUnit
 -- name    : GlobalTheory.CompanionTheory.TorusCh.chi_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:46:38.381671+00:00
 -- url     : https://prove2.me/theorems/b9d6bf24-e76c-539c-b3a9-0e8adc57c597

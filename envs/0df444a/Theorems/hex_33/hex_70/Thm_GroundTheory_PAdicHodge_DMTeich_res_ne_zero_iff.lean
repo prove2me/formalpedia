@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_70.Thm_GroundTheory_PAdicHodge_DMTeich_res_ne_zero_iff
 -- name    : GroundTheory.PAdicHodge.DMTeich.res_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:49:20.944567+00:00
 -- url     : https://prove2.me/theorems/3370fef2-263f-5a5f-8185-1215734b929e

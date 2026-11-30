@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_02.Thm_GlobalTheory_PlaceModel_hO_smul_left
 -- name    : GlobalTheory.PlaceModel.hO_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:43:13.406525+00:00
 -- url     : https://prove2.me/theorems/2f026f40-3dc5-53d5-93f3-5f927e0e4c1e

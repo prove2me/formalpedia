@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_95.Thm_GlobalTheory_SW_Lev_idq_mapL
 -- name    : GlobalTheory.SW.Lev.idq_mapL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:55:55.320316+00:00
 -- url     : https://prove2.me/theorems/2d95268c-9a0c-5dbb-bf47-8165ad2743cc

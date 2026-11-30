@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0b.Thm_GL2QFT_Circuits_totalA_nonhard_stage_correct
 -- name    : GL2QFT.Circuits.totalA_nonhard_stage_correct
--- status  : Open
+-- status  : Disproved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T04:01:44.130363+00:00
 -- url     : https://prove2.me/theorems/dc0b99ea-d5dd-4c9a-a531-73d709c0d467

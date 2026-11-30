@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1d.Thm_Auto_exists_perm_dot_le_of_upper_subset_bounds
 -- name    : Auto.exists_perm_dot_le_of_upper_subset_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:18.378228+00:00
 -- url     : https://prove2.me/theorems/db1df5bd-a71a-51e6-994d-b837c6aee7d9

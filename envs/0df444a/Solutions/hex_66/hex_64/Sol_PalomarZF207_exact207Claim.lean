@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PalomarZF207.exact207Claim
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @fl-39
 -- created : 2026-11-26T17:52:36.541135+00:00
 -- url     : https://prove2.me/submissions/95aee6df-f3aa-4df4-af56-71b29f43c2c8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_ad.hex_83.Def_palomar_zf207_history
 import Definitions.hex_eb.hex_f3.Def_palomar_zf207_zf

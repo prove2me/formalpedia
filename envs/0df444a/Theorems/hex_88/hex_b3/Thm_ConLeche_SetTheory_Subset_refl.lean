@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b3.Thm_ConLeche_SetTheory_Subset_refl
 -- name    : ConLeche.SetTheory.Subset.refl
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-29T02:57:49.107233+00:00
 -- url     : https://prove2.me/theorems/88b34e03-8f95-523d-96d9-57f6ffe68734

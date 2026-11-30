@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_41.Thm_Auto_aux_sMultiplier_augmentedIncreaseParameters_last
 -- name    : Auto.aux_sMultiplier_augmentedIncreaseParameters_last
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:29:17.048286+00:00
 -- url     : https://prove2.me/theorems/db41b043-af95-55ea-aa25-e433662c286f

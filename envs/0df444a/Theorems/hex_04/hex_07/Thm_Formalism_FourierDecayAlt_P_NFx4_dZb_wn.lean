@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_07.Thm_Formalism_FourierDecayAlt_P_NFx4_dZb_wn
 -- name    : Formalism.FourierDecayAlt.P.NFx4.dZb_wn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:50:39.756187+00:00
 -- url     : https://prove2.me/theorems/04077cf8-1db8-4b9f-9cf3-b518b437faed

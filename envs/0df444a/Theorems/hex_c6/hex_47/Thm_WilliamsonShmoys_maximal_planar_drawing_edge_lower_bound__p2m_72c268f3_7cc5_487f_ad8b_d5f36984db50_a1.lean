@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_47.Thm_WilliamsonShmoys_maximal_planar_drawing_edge_lower_bound__p2m_72c268f3_7cc5_487f_ad8b_d5f36984db50_a1
 -- name    : WilliamsonShmoys.maximal_planar_drawing_edge_lower_bound__p2m_72c268f3_7cc5_487f_ad8b_d5f36984db50_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T22:09:08.925632+00:00
 -- url     : https://prove2.me/theorems/c6470163-a9cd-431f-b992-62a6706eed9c

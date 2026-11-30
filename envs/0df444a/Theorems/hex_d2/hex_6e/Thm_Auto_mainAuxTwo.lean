@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6e.Thm_Auto_mainAuxTwo
 -- name    : Auto.mainAuxTwo
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:28.048266+00:00
 -- url     : https://prove2.me/theorems/d26e9059-4b37-41e9-a1f5-d6bd509d0c0b

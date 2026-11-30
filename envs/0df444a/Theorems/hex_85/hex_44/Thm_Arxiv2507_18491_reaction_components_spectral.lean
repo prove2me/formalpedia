@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_44.Thm_Arxiv2507_18491_reaction_components_spectral
 -- name    : Arxiv2507_18491.reaction_components_spectral
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:00:09.271391+00:00
 -- url     : https://prove2.me/theorems/85448cfb-59e4-57dc-879e-f1fded4459a2

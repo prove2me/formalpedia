@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_60.Thm_Auto_aux_reduction_partial_bound
 -- name    : Auto.aux_reduction_partial_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:03.230723+00:00
 -- url     : https://prove2.me/theorems/c560d0df-e894-58c6-9c94-3adab3214817

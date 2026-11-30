@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_26.Thm_Auto_mainBumpOneLongTwo
 -- name    : Auto.mainBumpOneLongTwo
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:06:04.368948+00:00
 -- url     : https://prove2.me/theorems/1d266dbe-8d43-4ae2-ae26-aff98c8d7067

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d6.Thm_RennerKoenig_lemma_A_1
 -- name    : RennerKoenig.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-04T06:46:17.404546+00:00
 -- url     : https://prove2.me/theorems/a4d67469-3965-4f52-9db3-48b82dc99b5e

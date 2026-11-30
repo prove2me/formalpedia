@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9b.Thm_KellyKolmogorov_potential_path_independent
 -- name    : KellyKolmogorov.potential_path_independent
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:43:13.122002+00:00
 -- url     : https://prove2.me/theorems/519b6fff-808a-4815-88fa-378ee8a12ff6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2c.Thm_KnotsInsideFractals_corollary2
 -- name    : KnotsInsideFractals.corollary2
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-26T15:08:40.673799+00:00
 -- url     : https://prove2.me/theorems/8b2c4281-3791-5159-bef3-77bb3f4d024c

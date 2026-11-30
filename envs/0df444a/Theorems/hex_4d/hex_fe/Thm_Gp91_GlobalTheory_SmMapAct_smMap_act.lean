@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_fe.Thm_Gp91_GlobalTheory_SmMapAct_smMap_act
 -- name    : Gp91.GlobalTheory.SmMapAct.smMap_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T01:44:12.746528+00:00
 -- url     : https://prove2.me/theorems/4dfe6df9-a0db-5188-8aec-bf1037537716

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_bc.Thm_WilliamsonShmoys_maximal_drawable_connected
 -- name    : WilliamsonShmoys.maximal_drawable_connected
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T15:45:32.093884+00:00
 -- url     : https://prove2.me/theorems/40bc06c5-ba1c-40a5-af8f-0371cc5f2c2d

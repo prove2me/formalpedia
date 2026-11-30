@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_52.Thm_WilliamsonShmoys_planar_extension_adds_edge_of_not_connected__p2m_28f50d30_117d_4a63_8d20_afb26b4b003d_a1
 -- name    : WilliamsonShmoys.planar_extension_adds_edge_of_not_connected__p2m_28f50d30_117d_4a63_8d20_afb26b4b003d_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:52:54.251411+00:00
 -- url     : https://prove2.me/theorems/0d5204bf-176f-424e-aee7-a71e09390474

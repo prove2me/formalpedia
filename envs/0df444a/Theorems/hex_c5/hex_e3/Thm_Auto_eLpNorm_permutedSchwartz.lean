@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e3.Thm_Auto_eLpNorm_permutedSchwartz
 -- name    : Auto.eLpNorm_permutedSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:21:31.631809+00:00
 -- url     : https://prove2.me/theorems/c5e3ee21-46b1-511c-9cf0-b8cfb709da0d

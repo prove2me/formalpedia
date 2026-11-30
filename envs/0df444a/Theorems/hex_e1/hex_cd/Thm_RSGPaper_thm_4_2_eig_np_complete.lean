@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_cd.Thm_RSGPaper_thm_4_2_eig_np_complete
 -- name    : RSGPaper.thm_4_2_eig_np_complete
--- status  : Open
+-- status  : Proved
 -- author  : @sirawit
 -- created : 2026-11-28T23:23:01.707367+00:00
 -- url     : https://prove2.me/theorems/e1cd4096-ec5a-4804-afa8-6d0357598633

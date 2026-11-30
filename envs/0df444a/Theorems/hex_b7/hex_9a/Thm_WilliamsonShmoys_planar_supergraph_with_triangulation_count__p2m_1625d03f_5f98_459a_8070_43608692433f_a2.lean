@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9a.Thm_WilliamsonShmoys_planar_supergraph_with_triangulation_count__p2m_1625d03f_5f98_459a_8070_43608692433f_a2
 -- name    : WilliamsonShmoys.planar_supergraph_with_triangulation_count__p2m_1625d03f_5f98_459a_8070_43608692433f_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:12:14.723205+00:00
 -- url     : https://prove2.me/theorems/b79a3d22-514c-40c6-b0d9-3192cd4e6368

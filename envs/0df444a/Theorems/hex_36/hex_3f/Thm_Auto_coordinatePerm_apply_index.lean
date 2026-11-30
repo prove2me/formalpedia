@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3f.Thm_Auto_coordinatePerm_apply_index
 -- name    : Auto.coordinatePerm_apply_index
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:21:14.054129+00:00
 -- url     : https://prove2.me/theorems/363f14bf-5356-5d78-9dc9-4d4e51e439ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b5.Thm_AvramDividend_Classical_avram_wave6_chat05_ubv_positive_core_minimal_429e
 -- name    : AvramDividend.Classical.avram_wave6_chat05_ubv_positive_core_minimal_429e
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-13T23:43:57.230198+00:00
 -- url     : https://prove2.me/theorems/f6b58900-32e0-4639-bef2-697c677c3916

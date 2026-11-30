@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_cb.Thm_Arxiv2507_18491_different_layers_direct_component
 -- name    : Arxiv2507_18491.different_layers_direct_component
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:02:18.79428+00:00
 -- url     : https://prove2.me/theorems/d4cb68c0-64b7-5895-9169-8780d40d235d

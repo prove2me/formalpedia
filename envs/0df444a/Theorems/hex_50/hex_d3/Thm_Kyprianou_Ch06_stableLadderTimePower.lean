@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d3.Thm_Kyprianou_Ch06_stableLadderTimePower
 -- name    : Kyprianou.Ch06.stableLadderTimePower
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T10:25:20.279571+00:00
 -- url     : https://prove2.me/theorems/50d314d7-e3f3-5ce3-8e30-f2b42377b19d

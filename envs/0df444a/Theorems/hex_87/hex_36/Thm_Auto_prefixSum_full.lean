@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_36.Thm_Auto_prefixSum_full
 -- name    : Auto.prefixSum_full
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:10.493147+00:00
 -- url     : https://prove2.me/theorems/87366749-ae9b-5cc8-9105-951977ed9d23

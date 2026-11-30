@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_96.Thm_Auto_constantIncreaseDataGaussianExpansion
 -- name    : Auto.constantIncreaseDataGaussianExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:52:29.363124+00:00
 -- url     : https://prove2.me/theorems/f396d9e6-4c63-5e7f-a145-6c05a1631444

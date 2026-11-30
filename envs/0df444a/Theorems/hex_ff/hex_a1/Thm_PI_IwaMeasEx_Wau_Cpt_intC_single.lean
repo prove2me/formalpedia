@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a1.Thm_PI_IwaMeasEx_Wau_Cpt_intC_single
 -- name    : PI.IwaMeasEx.Wau.Cpt.intC_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:43:57.026134+00:00
 -- url     : https://prove2.me/theorems/ffa18408-b4fa-5d45-b2b0-7266246f54b0

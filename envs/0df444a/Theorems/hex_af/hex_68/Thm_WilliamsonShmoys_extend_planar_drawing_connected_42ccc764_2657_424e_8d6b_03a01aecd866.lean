@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_68.Thm_WilliamsonShmoys_extend_planar_drawing_connected_42ccc764_2657_424e_8d6b_03a01aecd866
 -- name    : WilliamsonShmoys.extend_planar_drawing_connected_42ccc764_2657_424e_8d6b_03a01aecd866
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T20:01:27.150833+00:00
 -- url     : https://prove2.me/theorems/af68788c-c245-4ed0-bdac-e187db779974

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a3.Thm_Auto_aux_rv_complex_product_expand_vec
 -- name    : Auto.aux_rv_complex_product_expand_vec
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:51.547196+00:00
 -- url     : https://prove2.me/theorems/9aa38750-5590-4329-b72e-5db154247119

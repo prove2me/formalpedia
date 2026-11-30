@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_cb.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_heisO_add_of_iso
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.heisO_add_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:08:13.850525+00:00
 -- url     : https://prove2.me/theorems/92cb9fc6-a980-53ed-9b07-7291d101570c

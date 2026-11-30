@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a6.Thm_SmoothedPlanted_FFK_lemma_42
 -- name    : SmoothedPlanted.FFK.lemma_42
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T22:34:40.722657+00:00
 -- url     : https://prove2.me/theorems/b5a68230-3237-4852-9254-43ed79d16d86

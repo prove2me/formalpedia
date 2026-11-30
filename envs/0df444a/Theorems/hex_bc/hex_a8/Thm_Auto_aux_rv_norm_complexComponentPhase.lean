@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a8.Thm_Auto_aux_rv_norm_complexComponentPhase
 -- name    : Auto.aux_rv_norm_complexComponentPhase
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:16.784905+00:00
 -- url     : https://prove2.me/theorems/bca81a82-c257-479a-b2f6-ec7ea1d1648a

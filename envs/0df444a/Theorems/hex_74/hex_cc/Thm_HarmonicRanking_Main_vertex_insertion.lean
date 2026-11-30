@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_cc.Thm_HarmonicRanking_Main_vertex_insertion
 -- name    : HarmonicRanking.Main.vertex_insertion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:33:22.799803+00:00
 -- url     : https://prove2.me/theorems/74cc67bc-cd3b-4b26-8c9a-e81916a41997

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0b.Thm_Auto_mem_convexHull_perm_of_upper_subset_bounds
 -- name    : Auto.mem_convexHull_perm_of_upper_subset_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:58.394775+00:00
 -- url     : https://prove2.me/theorems/4c0b8c3b-27c1-4dc2-a684-46ed63057ff2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_01.Thm_WilliamsonShmoys_planar_bridge_extension__p2m_0bc9c97a_babf_49ce_aa25_e06a76bb47e2_a2
 -- name    : WilliamsonShmoys.planar_bridge_extension__p2m_0bc9c97a_babf_49ce_aa25_e06a76bb47e2_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T22:17:58.999959+00:00
 -- url     : https://prove2.me/theorems/5b011f3a-cb0c-4217-84d6-286f15b556e3

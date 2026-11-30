@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c5.Thm_GroundTheory_BlockD_ThmBHecke_continuous_adeleEquiv
 -- name    : GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:55:18.530615+00:00
 -- url     : https://prove2.me/theorems/4fc5aeb0-5e34-57f5-848f-76e01d621236

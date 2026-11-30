@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_85.Thm_Auto_mainTwistedTheoremReductionBound
 -- name    : Auto.mainTwistedTheoremReductionBound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:38:01.28348+00:00
 -- url     : https://prove2.me/theorems/9285fb17-8a51-5974-b964-ca52821bbfcf

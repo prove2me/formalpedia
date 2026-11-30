@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1d.Thm_WilliamsonShmoys_planar_drawing_completion_edge_bound__p2m_c6470163_a9cd_431f_b992_62a6706eed9c_a1
 -- name    : WilliamsonShmoys.planar_drawing_completion_edge_bound__p2m_c6470163_a9cd_431f_b992_62a6706eed9c_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T22:18:43.421976+00:00
 -- url     : https://prove2.me/theorems/8a1de5a7-e6e0-49bf-bc1c-04323822a27c

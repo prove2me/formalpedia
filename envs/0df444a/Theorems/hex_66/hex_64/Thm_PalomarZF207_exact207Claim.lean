@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_64.Thm_PalomarZF207_exact207Claim
 -- name    : PalomarZF207.exact207Claim
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-21T17:15:04.517969+00:00
 -- url     : https://prove2.me/theorems/66647b73-c38b-444d-992b-e4668147d19f

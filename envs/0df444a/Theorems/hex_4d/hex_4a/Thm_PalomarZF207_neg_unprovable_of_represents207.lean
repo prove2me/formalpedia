@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_4a.Thm_PalomarZF207_neg_unprovable_of_represents207
 -- name    : PalomarZF207.neg_unprovable_of_represents207
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-21T17:14:34.220845+00:00
 -- url     : https://prove2.me/theorems/4d4a92a8-65ed-4dc9-83c0-8712a4bcaa5f

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.planar_triangulation_supergraph_edge_bound__p2m_ab59570c_fffd_4137_a2d3_71557bc91725_a1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-31T22:23:01.361332+00:00
 -- url     : https://prove2.me/submissions/20b5c264-6991-4cb8-8323-3ac4259b5e97
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn
 import Theorems.hex_46.hex_50.Thm_WilliamsonShmoys_exists_maximal_planar_supergraph__p2m_9d5f7223_cd8c_4132_84b7_b2c8e47aeadb_a1

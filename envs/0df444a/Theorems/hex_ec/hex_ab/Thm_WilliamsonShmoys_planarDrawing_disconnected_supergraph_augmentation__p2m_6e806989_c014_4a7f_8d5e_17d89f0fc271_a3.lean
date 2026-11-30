@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ab.Thm_WilliamsonShmoys_planarDrawing_disconnected_supergraph_augmentation__p2m_6e806989_c014_4a7f_8d5e_17d89f0fc271_a3
 -- name    : WilliamsonShmoys.planarDrawing_disconnected_supergraph_augmentation__p2m_6e806989_c014_4a7f_8d5e_17d89f0fc271_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:45:19.535692+00:00
 -- url     : https://prove2.me/theorems/ecabda78-d401-4f6a-900f-746421d84865

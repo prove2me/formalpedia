@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ab.Thm_GlobalTheory_SW_Lev_EF_lin
 -- name    : GlobalTheory.SW.Lev.EF_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:21:19.548515+00:00
 -- url     : https://prove2.me/theorems/74ab5f97-8547-54cb-8c4d-d421af844bad

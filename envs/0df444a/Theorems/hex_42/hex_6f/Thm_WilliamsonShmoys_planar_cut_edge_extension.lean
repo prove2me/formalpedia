@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_6f.Thm_WilliamsonShmoys_planar_cut_edge_extension
 -- name    : WilliamsonShmoys.planar_cut_edge_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T05:15:42.842692+00:00
 -- url     : https://prove2.me/theorems/426f5976-5385-4824-8d9a-b659257f6fa1

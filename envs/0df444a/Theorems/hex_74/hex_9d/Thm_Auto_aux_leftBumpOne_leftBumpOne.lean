@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9d.Thm_Auto_aux_leftBumpOne_leftBumpOne
 -- name    : Auto.aux_leftBumpOne_leftBumpOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:14:31.995156+00:00
 -- url     : https://prove2.me/theorems/749da518-8694-5014-8164-ff60304ac50f

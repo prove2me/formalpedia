@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_74.Thm_PositivityTheory_Rg_BcB_CV_LocalPlacePositivity_map_inv_val
 -- name    : PositivityTheory.Rg.BcB.CV.LocalPlacePositivity.map_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:59:15.238042+00:00
 -- url     : https://prove2.me/theorems/c07446ff-00ba-51f6-ad27-68ede400dca0

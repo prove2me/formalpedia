@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_47.Thm_WilliamsonShmoys_drawable_graph_has_connected_completion__p2m_0fddcf0a_fce4_46f9_ad91_85458f71373c_a1
 -- name    : WilliamsonShmoys.drawable_graph_has_connected_completion__p2m_0fddcf0a_fce4_46f9_ad91_85458f71373c_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T23:51:13.347787+00:00
 -- url     : https://prove2.me/theorems/89476783-ab1a-4442-845c-f76f70f7bf06

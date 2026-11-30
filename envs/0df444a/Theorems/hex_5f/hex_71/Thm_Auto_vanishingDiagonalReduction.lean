@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_71.Thm_Auto_vanishingDiagonalReduction
 -- name    : Auto.vanishingDiagonalReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:33:37.189388+00:00
 -- url     : https://prove2.me/theorems/5f717192-de6f-5a37-bdc5-8763795302d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_27.Thm_Formalism_FourierDecayAlt_P_PBI_secM_contDiffOn
 -- name    : Formalism.FourierDecayAlt.P.PBI.secM_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:11:54.408128+00:00
 -- url     : https://prove2.me/theorems/f627d729-b8ae-58a3-9f07-5da9640f6f08

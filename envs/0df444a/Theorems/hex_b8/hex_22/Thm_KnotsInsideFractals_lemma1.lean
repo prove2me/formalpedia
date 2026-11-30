@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_22.Thm_KnotsInsideFractals_lemma1
 -- name    : KnotsInsideFractals.lemma1
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-26T15:07:56.841838+00:00
 -- url     : https://prove2.me/theorems/b8229774-d6df-52d5-82be-5ef9a5e0c550

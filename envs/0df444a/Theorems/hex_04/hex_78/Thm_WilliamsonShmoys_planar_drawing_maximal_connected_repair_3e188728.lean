@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_78.Thm_WilliamsonShmoys_planar_drawing_maximal_connected_repair_3e188728
 -- name    : WilliamsonShmoys.planar_drawing_maximal_connected_repair_3e188728
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T15:11:46.758088+00:00
 -- url     : https://prove2.me/theorems/0478d2c4-3ddc-4214-b3ac-6ca7564d2e8e

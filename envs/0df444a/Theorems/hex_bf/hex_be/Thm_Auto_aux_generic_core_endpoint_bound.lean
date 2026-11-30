@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_be.Thm_Auto_aux_generic_core_endpoint_bound
 -- name    : Auto.aux_generic_core_endpoint_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:28.586381+00:00
 -- url     : https://prove2.me/theorems/bfbe450e-1315-46a8-8155-06fec9e260ab

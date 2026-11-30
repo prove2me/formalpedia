@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ad.Thm_GlobalTheory_PlaceModel_mem_latFrame
 -- name    : GlobalTheory.PlaceModel.mem_latFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:56:22.309917+00:00
 -- url     : https://prove2.me/theorems/b2ad3050-d3a1-406a-911b-7adef250b593

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6e.Thm_WilliamsonShmoys_planar_triangulation_extension__p2m_f073101b_bf91_4d7c_9d90_d062f14a8fca_a1
 -- name    : WilliamsonShmoys.planar_triangulation_extension__p2m_f073101b_bf91_4d7c_9d90_d062f14a8fca_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T17:34:18.073194+00:00
 -- url     : https://prove2.me/theorems/286e63bc-1c87-47a6-a335-926848b9bcdc

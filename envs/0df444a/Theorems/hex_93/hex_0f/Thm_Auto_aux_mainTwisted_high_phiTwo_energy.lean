@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0f.Thm_Auto_aux_mainTwisted_high_phiTwo_energy
 -- name    : Auto.aux_mainTwisted_high_phiTwo_energy
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:17:19.474553+00:00
 -- url     : https://prove2.me/theorems/930fc62c-ea00-5692-8509-adec83fbd57c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b1.Thm_Auto_aux_rv_complexEndpointEnergy_complexification_bound
 -- name    : Auto.aux_rv_complexEndpointEnergy_complexification_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:22.192271+00:00
 -- url     : https://prove2.me/theorems/0fb1cf1b-bdc9-53ab-9a00-07ca926fb5d5

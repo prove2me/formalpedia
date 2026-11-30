@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_93.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_frMapO_mapLiftE
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.frMapO_mapLiftE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:07:55.250057+00:00
 -- url     : https://prove2.me/theorems/489385d6-d103-58ee-ab9d-609a622cec4b

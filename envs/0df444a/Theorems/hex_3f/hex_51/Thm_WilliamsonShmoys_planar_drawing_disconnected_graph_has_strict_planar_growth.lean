@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_51.Thm_WilliamsonShmoys_planar_drawing_disconnected_graph_has_strict_planar_growth
 -- name    : WilliamsonShmoys.planar_drawing_disconnected_graph_has_strict_planar_growth
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T15:15:36.139619+00:00
 -- url     : https://prove2.me/theorems/3f511b85-c912-45f3-a8e4-d03a9f62236e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5a.Thm_MaxEntSampling_lemma_11
 -- name    : MaxEntSampling.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:57:00.153262+00:00
 -- url     : https://prove2.me/theorems/705a8db4-bd38-438e-90c5-209e0dc61492

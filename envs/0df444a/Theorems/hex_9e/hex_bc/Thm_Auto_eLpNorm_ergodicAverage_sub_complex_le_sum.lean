@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_bc.Thm_Auto_eLpNorm_ergodicAverage_sub_complex_le_sum
 -- name    : Auto.eLpNorm_ergodicAverage_sub_complex_le_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:23:10.733287+00:00
 -- url     : https://prove2.me/theorems/9ebc23fc-463a-5f44-b89d-bcfe0ad18809

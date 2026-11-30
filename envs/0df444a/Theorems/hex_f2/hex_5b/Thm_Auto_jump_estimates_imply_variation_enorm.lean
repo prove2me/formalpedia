@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5b.Thm_Auto_jump_estimates_imply_variation_enorm
 -- name    : Auto.jump_estimates_imply_variation_enorm
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:19:42.605516+00:00
 -- url     : https://prove2.me/theorems/f25b748a-31d2-5236-b1f6-5368ff470ab0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b9.Thm_Auto_RawStability_aux_eLpNorm_sq_packDifferenceCMLM_eq_sum_raw
 -- name    : Auto.RawStability.aux_eLpNorm_sq_packDifferenceCMLM_eq_sum_raw
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:24:03.837452+00:00
 -- url     : https://prove2.me/theorems/ebb98067-7173-557c-9a27-c03e2b5eecd2

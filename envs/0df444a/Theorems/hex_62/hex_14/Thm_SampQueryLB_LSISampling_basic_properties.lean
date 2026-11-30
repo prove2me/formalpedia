@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_14.Thm_SampQueryLB_LSISampling_basic_properties
 -- name    : SampQueryLB.LSISampling.basic_properties
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T15:39:08.565169+00:00
 -- url     : https://prove2.me/theorems/6214ab21-cbde-5cf3-a89f-a4ca66ecd6f0

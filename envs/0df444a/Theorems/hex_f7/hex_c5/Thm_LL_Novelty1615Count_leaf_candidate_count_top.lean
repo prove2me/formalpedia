@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c5.Thm_LL_Novelty1615Count_leaf_candidate_count_top
 -- name    : LL_Novelty1615Count.leaf_candidate_count_top
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-11-25T03:56:42.19979+00:00
 -- url     : https://prove2.me/theorems/f7c594f4-5176-4ab4-86b6-c0957e74eb34

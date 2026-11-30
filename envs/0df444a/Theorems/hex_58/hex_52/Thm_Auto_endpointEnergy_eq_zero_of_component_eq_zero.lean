@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_52.Thm_Auto_endpointEnergy_eq_zero_of_component_eq_zero
 -- name    : Auto.endpointEnergy_eq_zero_of_component_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:50.31504+00:00
 -- url     : https://prove2.me/theorems/58522bbb-5f21-4742-87f9-34ac312aebc0

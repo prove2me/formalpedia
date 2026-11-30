@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2c.Thm_Auto_mem_convexHull_perm_iff_lower_subset_bounds
 -- name    : Auto.mem_convexHull_perm_iff_lower_subset_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:33.854071+00:00
 -- url     : https://prove2.me/theorems/4e2ca86e-58a3-596b-b64c-8a683d794bcc

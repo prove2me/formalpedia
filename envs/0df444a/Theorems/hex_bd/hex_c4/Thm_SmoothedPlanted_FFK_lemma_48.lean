@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c4.Thm_SmoothedPlanted_FFK_lemma_48
 -- name    : SmoothedPlanted.FFK.lemma_48
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T22:35:13.865052+00:00
 -- url     : https://prove2.me/theorems/bdc4b161-bdd6-4376-8d75-0c7f2a2cff5f

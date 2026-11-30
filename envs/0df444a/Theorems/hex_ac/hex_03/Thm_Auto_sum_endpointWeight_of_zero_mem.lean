@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_03.Thm_Auto_sum_endpointWeight_of_zero_mem
 -- name    : Auto.sum_endpointWeight_of_zero_mem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:39.02626+00:00
 -- url     : https://prove2.me/theorems/ac03809b-eee2-59f8-9991-7933c2095e91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9b.Thm_Auto_diagonalBandReduction
 -- name    : Auto.diagonalBandReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:52.25998+00:00
 -- url     : https://prove2.me/theorems/a49b92fa-2c20-5998-a5ab-bfd59632f2c8

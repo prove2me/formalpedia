@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b1.Thm_Formalism_L2_FormalSeriesBounds_IndAr_v_mul
 -- name    : Formalism.L2.FormalSeriesBounds.IndAr.v_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:15:13.281628+00:00
 -- url     : https://prove2.me/theorems/4ab13258-f93c-42bc-b29b-cb2b2dfc0f4f

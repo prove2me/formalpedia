@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_50.Thm_Auto_aux_endpoint_core_bound_from_schwartz
 -- name    : Auto.aux_endpoint_core_bound_from_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:03.4685+00:00
 -- url     : https://prove2.me/theorems/c35020aa-6fee-5662-8fd0-e22b4ded395e

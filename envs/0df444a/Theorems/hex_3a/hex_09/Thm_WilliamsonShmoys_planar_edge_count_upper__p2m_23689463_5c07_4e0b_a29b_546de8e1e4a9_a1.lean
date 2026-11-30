@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_09.Thm_WilliamsonShmoys_planar_edge_count_upper__p2m_23689463_5c07_4e0b_a29b_546de8e1e4a9_a1
 -- name    : WilliamsonShmoys.planar_edge_count_upper__p2m_23689463_5c07_4e0b_a29b_546de8e1e4a9_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:52:27.320138+00:00
 -- url     : https://prove2.me/theorems/3a09bc7c-d04d-46ee-862f-d512ce00caa0

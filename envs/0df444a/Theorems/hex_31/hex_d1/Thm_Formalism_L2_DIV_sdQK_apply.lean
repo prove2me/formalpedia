@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d1.Thm_Formalism_L2_DIV_sdQK_apply
 -- name    : Formalism.L2.DIV.sdQK_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:13:09.266794+00:00
 -- url     : https://prove2.me/theorems/31d16cc3-3202-517c-afe6-4e877b22fa6a

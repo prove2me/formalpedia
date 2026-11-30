@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_51.Thm_Formalism_MainNotions_G_CmpJ_cTw_zero
 -- name    : Formalism.MainNotions.G.CmpJ.cTw_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:57:43.201599+00:00
 -- url     : https://prove2.me/theorems/9051796b-84ae-5589-b177-821db18afbd4

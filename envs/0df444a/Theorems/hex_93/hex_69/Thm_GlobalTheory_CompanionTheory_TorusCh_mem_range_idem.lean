@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_69.Thm_GlobalTheory_CompanionTheory_TorusCh_mem_range_idem
 -- name    : GlobalTheory.CompanionTheory.TorusCh.mem_range_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:49:50.996803+00:00
 -- url     : https://prove2.me/theorems/93695693-5070-43d3-911f-4ca961e444d3

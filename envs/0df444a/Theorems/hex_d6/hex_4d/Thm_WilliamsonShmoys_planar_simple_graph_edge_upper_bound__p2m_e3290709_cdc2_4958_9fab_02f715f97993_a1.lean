@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_4d.Thm_WilliamsonShmoys_planar_simple_graph_edge_upper_bound__p2m_e3290709_cdc2_4958_9fab_02f715f97993_a1
 -- name    : WilliamsonShmoys.planar_simple_graph_edge_upper_bound__p2m_e3290709_cdc2_4958_9fab_02f715f97993_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T04:37:36.946984+00:00
 -- url     : https://prove2.me/theorems/d64d875f-ca91-4b99-90b7-6f6b1ae2c52d

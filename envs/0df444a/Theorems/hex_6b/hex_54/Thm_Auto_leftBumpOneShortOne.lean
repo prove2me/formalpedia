@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_54.Thm_Auto_leftBumpOneShortOne
 -- name    : Auto.leftBumpOneShortOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:10:14.297748+00:00
 -- url     : https://prove2.me/theorems/6b544448-a6ba-5243-8c3c-ebeea39caf95

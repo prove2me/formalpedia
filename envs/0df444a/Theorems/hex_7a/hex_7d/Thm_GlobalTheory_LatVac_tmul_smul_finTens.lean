@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7d.Thm_GlobalTheory_LatVac_tmul_smul_finTens
 -- name    : GlobalTheory.LatVac.tmul_smul_finTens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:33:54.300686+00:00
 -- url     : https://prove2.me/theorems/7a7df162-b3fd-5d3c-b1b5-e73513144571

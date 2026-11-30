@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c9.Thm_Formalism_FourierDecayAlt_P_NFx4_contDiffOn_wn
 -- name    : Formalism.FourierDecayAlt.P.NFx4.contDiffOn_wn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:48:31.388717+00:00
 -- url     : https://prove2.me/theorems/43c99671-076d-5678-974f-ba090d34d806

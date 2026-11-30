@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_55.Thm_Auto_aux_endpointExponent_eq_of_reciprocal
 -- name    : Auto.aux_endpointExponent_eq_of_reciprocal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:12.441104+00:00
 -- url     : https://prove2.me/theorems/db55e6dd-0b2a-5205-8b50-4c3f7ce9e315

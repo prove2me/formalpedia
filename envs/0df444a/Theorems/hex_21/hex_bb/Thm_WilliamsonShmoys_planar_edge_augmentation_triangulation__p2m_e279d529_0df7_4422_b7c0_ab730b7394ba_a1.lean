@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_bb.Thm_WilliamsonShmoys_planar_edge_augmentation_triangulation__p2m_e279d529_0df7_4422_b7c0_ab730b7394ba_a1
 -- name    : WilliamsonShmoys.planar_edge_augmentation_triangulation__p2m_e279d529_0df7_4422_b7c0_ab730b7394ba_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T12:39:37.191176+00:00
 -- url     : https://prove2.me/theorems/21bb6f97-2922-436c-8d92-71f0b7399afd

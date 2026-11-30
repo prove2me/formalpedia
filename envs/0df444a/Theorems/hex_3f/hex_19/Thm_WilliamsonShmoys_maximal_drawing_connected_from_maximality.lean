@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_19.Thm_WilliamsonShmoys_maximal_drawing_connected_from_maximality
 -- name    : WilliamsonShmoys.maximal_drawing_connected_from_maximality
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T04:21:09.100959+00:00
 -- url     : https://prove2.me/theorems/3f191f74-7c0a-4182-adef-ae56688b2b94

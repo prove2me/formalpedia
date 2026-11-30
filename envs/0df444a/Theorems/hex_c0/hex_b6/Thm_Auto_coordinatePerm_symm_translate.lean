@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b6.Thm_Auto_coordinatePerm_symm_translate
 -- name    : Auto.coordinatePerm_symm_translate
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:18.00253+00:00
 -- url     : https://prove2.me/theorems/c0b63582-9f60-47a8-b7e6-b148862a1d3b

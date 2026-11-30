@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.stableLadderTimePowerAndSurvival
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-29T10:33:34.578163+00:00
 -- url     : https://prove2.me/submissions/91e96045-4ab3-430b-aa58-f42e46a55529
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_f2.hex_98.Thm_Kyprianou_Ch06_WorkerC_ladderBoundedSupremumZeroOne
 import Theorems.hex_77.hex_45.Thm_Kyprianou_Ch06_WorkerC_unboundedSupremumInverseFinite

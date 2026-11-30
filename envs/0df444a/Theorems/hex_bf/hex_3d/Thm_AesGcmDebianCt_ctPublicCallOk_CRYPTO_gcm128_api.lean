@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3d.Thm_AesGcmDebianCt_ctPublicCallOk_CRYPTO_gcm128_api
 -- name    : AesGcmDebianCt.ctPublicCallOk_CRYPTO_gcm128_api
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T00:04:43.98122+00:00
 -- url     : https://prove2.me/theorems/bf3d3d0c-b56a-519b-ac96-83f60162b7a5

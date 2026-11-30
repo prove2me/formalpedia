@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_45.Thm_Auto_ct_twistedAverageAtScale_eq
 -- name    : Auto.ct_twistedAverageAtScale_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:27:16.269828+00:00
 -- url     : https://prove2.me/theorems/1445fd8b-2f9d-530e-926d-a7d2d7bdc437

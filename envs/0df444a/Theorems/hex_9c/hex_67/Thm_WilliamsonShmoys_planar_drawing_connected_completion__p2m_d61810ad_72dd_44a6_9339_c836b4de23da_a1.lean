@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_67.Thm_WilliamsonShmoys_planar_drawing_connected_completion__p2m_d61810ad_72dd_44a6_9339_c836b4de23da_a1
 -- name    : WilliamsonShmoys.planar_drawing_connected_completion__p2m_d61810ad_72dd_44a6_9339_c836b4de23da_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T22:26:25.49791+00:00
 -- url     : https://prove2.me/theorems/9c676d6c-6d6d-407a-ad73-9f103d372166

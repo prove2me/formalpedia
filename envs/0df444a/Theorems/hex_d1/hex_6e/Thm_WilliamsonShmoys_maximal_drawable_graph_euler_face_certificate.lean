@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_6e.Thm_WilliamsonShmoys_maximal_drawable_graph_euler_face_certificate
 -- name    : WilliamsonShmoys.maximal_drawable_graph_euler_face_certificate
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T01:35:03.743031+00:00
 -- url     : https://prove2.me/theorems/d16ecd9e-f113-4126-9c1f-74e1c3cba310

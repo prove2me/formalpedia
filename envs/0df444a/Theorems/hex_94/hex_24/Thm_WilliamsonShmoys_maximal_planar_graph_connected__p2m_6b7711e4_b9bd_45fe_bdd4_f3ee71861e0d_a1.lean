@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_24.Thm_WilliamsonShmoys_maximal_planar_graph_connected__p2m_6b7711e4_b9bd_45fe_bdd4_f3ee71861e0d_a1
 -- name    : WilliamsonShmoys.maximal_planar_graph_connected__p2m_6b7711e4_b9bd_45fe_bdd4_f3ee71861e0d_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T23:49:01.831507+00:00
 -- url     : https://prove2.me/theorems/94246a03-8a78-4230-8fb4-c95831f5b666

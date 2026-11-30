@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_22.Thm_Auto_aux_shortLong_mainAuxOne_finset_log_lintegral
 -- name    : Auto.aux_shortLong_mainAuxOne_finset_log_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:03:52.573056+00:00
 -- url     : https://prove2.me/theorems/7e225dc6-2e7e-5ac1-beb3-2c7a4bfb56eb

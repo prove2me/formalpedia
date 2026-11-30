@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9d.Thm_PalomarZF207_zf_consistent_has_provC1_model
 -- name    : PalomarZF207.zf_consistent_has_provC1_model
--- status  : Open
+-- status  : Proved
 -- author  : @fl-39
 -- created : 2026-11-27T00:03:58.185799+00:00
 -- url     : https://prove2.me/theorems/269d3faa-bde5-4103-b507-364d8b118dcb

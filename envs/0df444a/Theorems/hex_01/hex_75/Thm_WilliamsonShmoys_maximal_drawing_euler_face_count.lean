@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_75.Thm_WilliamsonShmoys_maximal_drawing_euler_face_count
 -- name    : WilliamsonShmoys.maximal_drawing_euler_face_count
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T15:31:41.047452+00:00
 -- url     : https://prove2.me/theorems/0175589f-c958-49a1-a73d-93f23477c1eb

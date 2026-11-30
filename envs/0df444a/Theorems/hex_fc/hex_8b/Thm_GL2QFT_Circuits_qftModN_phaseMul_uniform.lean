@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_8b.Thm_GL2QFT_Circuits_qftModN_phaseMul_uniform
 -- name    : GL2QFT.Circuits.qftModN_phaseMul_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-29T20:36:46.535192+00:00
 -- url     : https://prove2.me/theorems/fc8b25e5-d327-54a7-ac5b-18dc237af502

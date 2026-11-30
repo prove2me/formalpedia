@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_4f.Thm_Auto_aux_multilinear_interpolation_endpointPolytope_sq_of_packed_of_reciprocal
 -- name    : Auto.aux_multilinear_interpolation_endpointPolytope_sq_of_packed_of_reciprocal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:57.775492+00:00
 -- url     : https://prove2.me/theorems/d54f8b75-e00d-46ac-81a8-46d93b0b6670

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4c.Thm_GroundTheory_PAdicHodge_DMTeich_isInt_iff
 -- name    : GroundTheory.PAdicHodge.DMTeich.isInt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T13:18:49.964365+00:00
 -- url     : https://prove2.me/theorems/f04cd1d2-a975-543b-893c-6620030fab4f

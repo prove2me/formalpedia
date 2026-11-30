@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_7e.Thm_Formalism_FourierDecayAlt_P_first_expansion_of_parts
 -- name    : Formalism.FourierDecayAlt.P.first_expansion_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:02:54.555164+00:00
 -- url     : https://prove2.me/theorems/197e664c-e35e-5cad-876c-a2a311636c27

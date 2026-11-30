@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_70.Thm_WilliamsonShmoys_planar_add_separated_pair_3f511b85_c912_45f3_a8e4_d03a9f62236e
 -- name    : WilliamsonShmoys.planar_add_separated_pair_3f511b85_c912_45f3_a8e4_d03a9f62236e
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T15:43:02.090456+00:00
 -- url     : https://prove2.me/theorems/427029e2-17da-486a-b6cd-191877c3bdf7

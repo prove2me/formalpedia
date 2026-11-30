@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b8.Thm_Auto_aux_mainEndpointExponent_reciprocal_sum
 -- name    : Auto.aux_mainEndpointExponent_reciprocal_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:23:46.820815+00:00
 -- url     : https://prove2.me/theorems/3db82ba6-5577-5970-b6de-03a81c90b79f

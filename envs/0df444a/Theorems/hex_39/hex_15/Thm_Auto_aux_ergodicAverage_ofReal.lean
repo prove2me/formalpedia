@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_15.Thm_Auto_aux_ergodicAverage_ofReal
 -- name    : Auto.aux_ergodicAverage_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T01:57:43.492998+00:00
 -- url     : https://prove2.me/theorems/3915c536-95b3-528e-a258-c752600c9b31

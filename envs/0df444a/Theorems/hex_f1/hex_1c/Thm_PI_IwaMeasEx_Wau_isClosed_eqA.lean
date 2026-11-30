@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1c.Thm_PI_IwaMeasEx_Wau_isClosed_eqA
 -- name    : PI.IwaMeasEx.Wau.isClosed_eqA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:36:51.270431+00:00
 -- url     : https://prove2.me/theorems/f11c7608-ec9f-4b4d-8386-4db5f613b495

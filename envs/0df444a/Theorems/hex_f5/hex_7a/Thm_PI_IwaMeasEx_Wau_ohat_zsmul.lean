@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7a.Thm_PI_IwaMeasEx_Wau_ohat_zsmul
 -- name    : PI.IwaMeasEx.Wau.ohat_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:44:38.614846+00:00
 -- url     : https://prove2.me/theorems/f57ab77a-87ee-5e0e-ab12-d6df8d86063b

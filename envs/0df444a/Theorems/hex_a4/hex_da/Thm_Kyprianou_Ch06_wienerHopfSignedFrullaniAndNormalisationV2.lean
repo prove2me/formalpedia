@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_da.Thm_Kyprianou_Ch06_wienerHopfSignedFrullaniAndNormalisationV2
 -- name    : Kyprianou.Ch06.wienerHopfSignedFrullaniAndNormalisationV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T00:24:03.882748+00:00
 -- url     : https://prove2.me/theorems/a4da0e02-9dab-5d5d-b3f7-e471ef282a28

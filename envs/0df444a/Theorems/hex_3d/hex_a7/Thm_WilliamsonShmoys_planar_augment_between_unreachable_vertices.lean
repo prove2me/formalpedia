@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a7.Thm_WilliamsonShmoys_planar_augment_between_unreachable_vertices
 -- name    : WilliamsonShmoys.planar_augment_between_unreachable_vertices
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T10:29:47.014584+00:00
 -- url     : https://prove2.me/theorems/3da72a7a-677e-49d0-b879-880f50974f18

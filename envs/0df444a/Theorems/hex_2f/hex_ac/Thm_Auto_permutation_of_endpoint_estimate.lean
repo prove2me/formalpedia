@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ac.Thm_Auto_permutation_of_endpoint_estimate
 -- name    : Auto.permutation_of_endpoint_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:38:52.433425+00:00
 -- url     : https://prove2.me/theorems/2facf8fc-0616-58ae-b522-efa25efafb2b

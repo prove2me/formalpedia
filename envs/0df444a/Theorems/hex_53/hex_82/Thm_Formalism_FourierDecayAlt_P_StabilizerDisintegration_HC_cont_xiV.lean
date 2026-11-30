@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_82.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_cont_xiV
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.cont_xiV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:59:11.895131+00:00
 -- url     : https://prove2.me/theorems/5382bd65-061b-5069-8c48-c682b446f7c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_98.Thm_Auto_aux_rv_complexEndpointEnergy_complexification_schwartz
 -- name    : Auto.aux_rv_complexEndpointEnergy_complexification_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:39.583719+00:00
 -- url     : https://prove2.me/theorems/d5987c94-35f3-567a-b977-84cd189be5e7

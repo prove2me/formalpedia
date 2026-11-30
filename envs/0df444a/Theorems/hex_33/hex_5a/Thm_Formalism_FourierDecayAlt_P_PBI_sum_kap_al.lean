@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5a.Thm_Formalism_FourierDecayAlt_P_PBI_sum_kap_al
 -- name    : Formalism.FourierDecayAlt.P.PBI.sum_kap_al
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:57:25.114959+00:00
 -- url     : https://prove2.me/theorems/335ae785-72e7-5a74-a80f-a4382f7c6bcb

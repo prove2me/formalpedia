@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_34.Thm_WilliamsonShmoys_planar_supergraph_with_exact_maximal_edge_count__p2m_b086cf8e_feab_4218_a571_b7d2828fd0cf_a1
 -- name    : WilliamsonShmoys.planar_supergraph_with_exact_maximal_edge_count__p2m_b086cf8e_feab_4218_a571_b7d2828fd0cf_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T10:55:20.907537+00:00
 -- url     : https://prove2.me/theorems/5b34d21f-5de2-4900-bb56-08556ec4330c

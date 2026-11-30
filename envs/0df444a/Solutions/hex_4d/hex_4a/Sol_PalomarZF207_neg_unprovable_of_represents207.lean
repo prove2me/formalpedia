@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PalomarZF207.neg_unprovable_of_represents207
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @fl-39
 -- created : 2026-11-27T00:04:45.797169+00:00
 -- url     : https://prove2.me/submissions/b918fe18-7100-4269-822c-f0c7875df185
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_ad.hex_83.Def_palomar_zf207_history
 import Definitions.hex_eb.hex_f3.Def_palomar_zf207_zf

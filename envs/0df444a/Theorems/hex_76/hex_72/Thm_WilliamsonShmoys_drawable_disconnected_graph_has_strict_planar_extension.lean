@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_72.Thm_WilliamsonShmoys_drawable_disconnected_graph_has_strict_planar_extension
 -- name    : WilliamsonShmoys.drawable_disconnected_graph_has_strict_planar_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T12:58:23.755806+00:00
 -- url     : https://prove2.me/theorems/767243a5-0f1f-4044-afe3-91019dfcc890

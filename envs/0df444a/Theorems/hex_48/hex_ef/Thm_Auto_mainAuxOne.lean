@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ef.Thm_Auto_mainAuxOne
 -- name    : Auto.mainAuxOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:27:29.604297+00:00
 -- url     : https://prove2.me/theorems/48ef219b-64a3-5eb2-97a9-96b5e118560a

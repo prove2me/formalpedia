@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_15.Thm_WilliamsonShmoys_planar_drawingOn_strict_extension_of_unreachable__p2m_8c53f87a_b244_43b9_9258_2c83805c4d13_a2
 -- name    : WilliamsonShmoys.planar_drawingOn_strict_extension_of_unreachable__p2m_8c53f87a_b244_43b9_9258_2c83805c4d13_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:43:48.773951+00:00
 -- url     : https://prove2.me/theorems/a2150ff6-574b-4cf9-a3b6-63742a3d1c33

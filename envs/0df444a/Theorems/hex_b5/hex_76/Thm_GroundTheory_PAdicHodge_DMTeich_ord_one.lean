@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_76.Thm_GroundTheory_PAdicHodge_DMTeich_ord_one
 -- name    : GroundTheory.PAdicHodge.DMTeich.ord_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T13:19:34.698387+00:00
 -- url     : https://prove2.me/theorems/b5764be1-5d3b-539f-a10b-a43c42b29cc6

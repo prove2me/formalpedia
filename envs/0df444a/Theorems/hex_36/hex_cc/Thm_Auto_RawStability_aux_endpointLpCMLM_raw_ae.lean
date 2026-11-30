@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_cc.Thm_Auto_RawStability_aux_endpointLpCMLM_raw_ae
 -- name    : Auto.RawStability.aux_endpointLpCMLM_raw_ae
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:08.265035+00:00
 -- url     : https://prove2.me/theorems/36ccd333-a669-555a-bcd3-00b70155ecdf

@@ -60898,8 +60898,8 @@
 {"parent": "DeficitPoly", "child": "PHarmonicPoly_DeficitPoly", "via": ["solution", "statement"]}
 {"parent": "DeficitPoly", "child": "PHarmonicPoly_LagrangeDerivCoeffOne", "via": ["solution", "statement"]}
 {"parent": "DeficitPoly", "child": "PHarmonicPoly_LagrangeDerivSigns", "via": ["solution", "statement"]}
-{"parent": "DefinableSaturated.consistent_with_ch", "child": "definable_saturated_arithmetic", "via": ["statement"]}
-{"parent": "DefinableSaturated.definable_up_to_isomorphism_without_od_copy_consistent", "child": "definable_saturated_arithmetic", "via": ["statement"]}
+{"parent": "DefinableSaturated.consistent_with_ch", "child": "definable_saturated_arithmetic", "via": ["solution", "statement"]}
+{"parent": "DefinableSaturated.definable_up_to_isomorphism_without_od_copy_consistent", "child": "definable_saturated_arithmetic", "via": ["solution", "statement"]}
 {"parent": "Deformation.DieudonneDatum.exists_free_cover_of_isNilpotent", "child": "Dieudonne_DatumAndHonda", "via": ["solution", "statement"]}
 {"parent": "Deformation.DieudonneDatum.exists_free_cover_of_isNilpotent", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "Deformation.DieudonneDatum.exists_free_cover_of_isNilpotent_V", "child": "Deformation.DieudonneDatum.exists_free_cover_of_isNilpotent", "via": ["solution"]}

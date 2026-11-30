@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_8d.Thm_GL2QFT_Circuits_stage_Rfix_uniform
 -- name    : GL2QFT.Circuits.stage_Rfix_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:49.776695+00:00
 -- url     : https://prove2.me/theorems/758d6a7f-fbae-47de-ad12-9490950a919c

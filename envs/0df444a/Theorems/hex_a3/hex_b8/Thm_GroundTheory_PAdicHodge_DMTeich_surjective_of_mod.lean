@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b8.Thm_GroundTheory_PAdicHodge_DMTeich_surjective_of_mod
 -- name    : GroundTheory.PAdicHodge.DMTeich.surjective_of_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T13:19:28.016861+00:00
 -- url     : https://prove2.me/theorems/a3b87949-5cfc-4d9b-9ade-0f14aac9ec3e

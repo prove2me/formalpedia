@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e3.Thm_Auto_aux_interpolated_real_variable_estimate_real
 -- name    : Auto.aux_interpolated_real_variable_estimate_real
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:45.980479+00:00
 -- url     : https://prove2.me/theorems/8ee3358f-d5e8-5245-a643-b3e9c88a111c

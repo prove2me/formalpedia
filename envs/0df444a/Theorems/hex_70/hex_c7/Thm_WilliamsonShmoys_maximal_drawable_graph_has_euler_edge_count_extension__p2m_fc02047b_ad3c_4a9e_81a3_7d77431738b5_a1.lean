@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c7.Thm_WilliamsonShmoys_maximal_drawable_graph_has_euler_edge_count_extension__p2m_fc02047b_ad3c_4a9e_81a3_7d77431738b5_a1
 -- name    : WilliamsonShmoys.maximal_drawable_graph_has_euler_edge_count_extension__p2m_fc02047b_ad3c_4a9e_81a3_7d77431738b5_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:36:03.527252+00:00
 -- url     : https://prove2.me/theorems/70c70de9-8cf0-4d12-bcc9-a939b6922eaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d3.Thm_Auto_ergodicJumpEnergy_complexification_le
 -- name    : Auto.ergodicJumpEnergy_complexification_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:24:29.543491+00:00
 -- url     : https://prove2.me/theorems/97d374d3-2d35-4752-a01f-2a43048510f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d2.Thm_Auto_aux_leftBumpOneLong_tensor_whitney_dyadic
 -- name    : Auto.aux_leftBumpOneLong_tensor_whitney_dyadic
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:12:02.379245+00:00
 -- url     : https://prove2.me/theorems/2dd29bc2-2c20-5284-80ab-a2323e4ac115

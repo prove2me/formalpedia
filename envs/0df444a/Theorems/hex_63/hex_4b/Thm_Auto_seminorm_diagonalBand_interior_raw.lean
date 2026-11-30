@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4b.Thm_Auto_seminorm_diagonalBand_interior_raw
 -- name    : Auto.seminorm_diagonalBand_interior_raw
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:19.646266+00:00
 -- url     : https://prove2.me/theorems/634ba323-7b90-5cc3-abe9-2a242cb1af4d

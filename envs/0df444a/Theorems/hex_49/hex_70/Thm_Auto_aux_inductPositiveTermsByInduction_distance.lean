@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_70.Thm_Auto_aux_inductPositiveTermsByInduction_distance
 -- name    : Auto.aux_inductPositiveTermsByInduction.distance
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:14.359787+00:00
 -- url     : https://prove2.me/theorems/497047ca-5b2f-571c-b039-4da836b955aa

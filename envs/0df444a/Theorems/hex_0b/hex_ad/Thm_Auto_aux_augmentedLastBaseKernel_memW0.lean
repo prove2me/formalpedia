@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ad.Thm_Auto_aux_augmentedLastBaseKernel_memW0
 -- name    : Auto.aux_augmentedLastBaseKernel_memW0
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:28:58.064001+00:00
 -- url     : https://prove2.me/theorems/0baddb91-ac42-5632-b319-2e343cb52cd2

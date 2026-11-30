@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e6.Thm_Formalism_L2_DIV_du_f_smul
 -- name    : Formalism.L2.DIV.du_f_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:12:26.172535+00:00
 -- url     : https://prove2.me/theorems/e7e64d58-a269-52c8-a01a-2448a9a92dfc

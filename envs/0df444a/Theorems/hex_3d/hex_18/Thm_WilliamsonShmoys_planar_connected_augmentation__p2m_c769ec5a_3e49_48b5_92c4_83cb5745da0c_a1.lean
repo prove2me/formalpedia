@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_18.Thm_WilliamsonShmoys_planar_connected_augmentation__p2m_c769ec5a_3e49_48b5_92c4_83cb5745da0c_a1
 -- name    : WilliamsonShmoys.planar_connected_augmentation__p2m_c769ec5a_3e49_48b5_92c4_83cb5745da0c_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T22:18:21.730102+00:00
 -- url     : https://prove2.me/theorems/3d18ba84-dae9-4abe-9f72-3fa917a9726c

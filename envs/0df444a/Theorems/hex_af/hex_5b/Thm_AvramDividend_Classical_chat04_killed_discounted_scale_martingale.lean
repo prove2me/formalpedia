@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5b.Thm_AvramDividend_Classical_chat04_killed_discounted_scale_martingale
 -- name    : AvramDividend.Classical.chat04_killed_discounted_scale_martingale
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-21T07:59:05.338018+00:00
 -- url     : https://prove2.me/theorems/af5ba483-8cb2-4d6d-9711-da17e88f4dc5

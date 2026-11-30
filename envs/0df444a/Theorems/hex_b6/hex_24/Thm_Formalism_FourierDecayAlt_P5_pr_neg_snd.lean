@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_24.Thm_Formalism_FourierDecayAlt_P5_pr_neg_snd
 -- name    : Formalism.FourierDecayAlt.P5.pr_neg_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:05:05.320768+00:00
 -- url     : https://prove2.me/theorems/b624b3a4-d470-56d7-b500-c91b4f8de2a5

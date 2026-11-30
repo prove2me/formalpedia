@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3e.Thm_BraidDisk_far_commutativity
 -- name    : BraidDisk.far_commutativity
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T02:03:19.870951+00:00
 -- url     : https://prove2.me/theorems/e33e5e4c-0c04-5f68-bf4f-57b201cf334f

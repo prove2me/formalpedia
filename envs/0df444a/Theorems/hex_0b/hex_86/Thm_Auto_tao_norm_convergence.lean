@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_86.Thm_Auto_tao_norm_convergence
 -- name    : Auto.tao_norm_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:41:13.899145+00:00
 -- url     : https://prove2.me/theorems/0b862e98-3a9e-4380-b635-66c466107051

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_85.Thm_WilliamsonShmoys_disconnected_planar_drawing_edge_extension__p2m_aa360b7d_83e7_4a10_9952_960bd13962a8_a1
 -- name    : WilliamsonShmoys.disconnected_planar_drawing_edge_extension__p2m_aa360b7d_83e7_4a10_9952_960bd13962a8_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:58:17.685185+00:00
 -- url     : https://prove2.me/theorems/d5850897-bb19-4a14-84a1-2d0f5ebfaf1b

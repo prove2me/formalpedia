@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f9.Thm_WilliamsonShmoys_planar_edge_bound__p2m_707bc162_d7c2_4f63_9fb7_a67d4965e3da_a1
 -- name    : WilliamsonShmoys.planar_edge_bound__p2m_707bc162_d7c2_4f63_9fb7_a67d4965e3da_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T20:47:09.01414+00:00
 -- url     : https://prove2.me/theorems/9af9a27b-506f-4127-9aee-1c90d198b1ff

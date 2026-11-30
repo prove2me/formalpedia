@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_dd.Thm_GroundTheory_Arith_SchemeCoh_cechHLinearEquivH_apply
 -- name    : GroundTheory.Arith.SchemeCoh.cechHLinearEquivH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:19:10.379237+00:00
 -- url     : https://prove2.me/theorems/46dd4cf9-29f9-5c66-adab-12e999e3d591

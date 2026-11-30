@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_55.Thm_WilliamsonShmoys_planar_drawingOn_connected_supergraph
 -- name    : WilliamsonShmoys.planar_drawingOn_connected_supergraph
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T12:28:16.314798+00:00
 -- url     : https://prove2.me/theorems/b1551092-8e92-4de5-81e3-e07a2208c508

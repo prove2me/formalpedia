@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6a.Thm_Auto_seminorm_diagonalBand_interior
 -- name    : Auto.seminorm_diagonalBand_interior
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:29.422131+00:00
 -- url     : https://prove2.me/theorems/f26a9b77-dd70-5ecc-aa28-6537fe4b82c1

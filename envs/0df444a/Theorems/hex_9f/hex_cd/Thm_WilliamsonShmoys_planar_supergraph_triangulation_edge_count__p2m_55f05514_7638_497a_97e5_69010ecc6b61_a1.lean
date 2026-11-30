@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_cd.Thm_WilliamsonShmoys_planar_supergraph_triangulation_edge_count__p2m_55f05514_7638_497a_97e5_69010ecc6b61_a1
 -- name    : WilliamsonShmoys.planar_supergraph_triangulation_edge_count__p2m_55f05514_7638_497a_97e5_69010ecc6b61_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:56:04.378038+00:00
 -- url     : https://prove2.me/theorems/9fcd878d-5db4-4b13-99bb-56edaa5c5ac0

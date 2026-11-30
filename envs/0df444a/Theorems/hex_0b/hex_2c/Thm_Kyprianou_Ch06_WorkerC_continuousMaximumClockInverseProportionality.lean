@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_2c.Thm_Kyprianou_Ch06_WorkerC_continuousMaximumClockInverseProportionality
 -- name    : Kyprianou.Ch06.WorkerC.continuousMaximumClockInverseProportionality
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-29T20:42:50.321712+00:00
 -- url     : https://prove2.me/theorems/0b2c6845-54f9-5de1-86b4-71012327ecc9

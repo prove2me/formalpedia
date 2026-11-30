@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_79.Thm_WilliamsonShmoys_planar_edge_augmentation__p2m_56ff2e59_7339_4433_a91a_44d558d3726b_a1
 -- name    : WilliamsonShmoys.planar_edge_augmentation__p2m_56ff2e59_7339_4433_a91a_44d558d3726b_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T12:31:19.386342+00:00
 -- url     : https://prove2.me/theorems/e279d529-0df7-4422-b7c0-ab730b7394ba

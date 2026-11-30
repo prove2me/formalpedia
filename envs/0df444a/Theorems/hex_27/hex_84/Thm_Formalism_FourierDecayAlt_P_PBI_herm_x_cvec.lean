@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_84.Thm_Formalism_FourierDecayAlt_P_PBI_herm_x_cvec
 -- name    : Formalism.FourierDecayAlt.P.PBI.herm_x_cvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:09:42.541479+00:00
 -- url     : https://prove2.me/theorems/2784fb95-669a-42b6-bebe-a42c4642d4d7

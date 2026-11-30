@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.WorkerC.continuousMaximumClockUniquenessCore
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-11-29T20:46:42.088981+00:00
 -- url     : https://prove2.me/submissions/fd6691dd-ca45-420a-acd9-83c9d029f333
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Analysis.Complex.Exponential
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic

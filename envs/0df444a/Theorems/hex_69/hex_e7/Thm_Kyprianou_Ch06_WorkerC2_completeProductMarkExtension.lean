@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e7.Thm_Kyprianou_Ch06_WorkerC2_completeProductMarkExtension
 -- name    : Kyprianou.Ch06.WorkerC2.completeProductMarkExtension
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T23:16:05.715105+00:00
 -- url     : https://prove2.me/theorems/69e73a48-daa8-5bc2-9533-97d73866ec7b

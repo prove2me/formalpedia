@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_69.Thm_Auto_RawStability_aux_rawAverageLpMultilinearMap_raw_ae
 -- name    : Auto.RawStability.aux_rawAverageLpMultilinearMap_raw_ae
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:24:02.643137+00:00
 -- url     : https://prove2.me/theorems/a469d478-4380-55f8-859c-5f7057d2aca4

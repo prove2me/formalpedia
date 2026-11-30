@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_53.Thm_WilliamsonShmoys_planar_drawing_same_vertex_completion_edge_bound__p2m_c80d2f01_7a07_4cb5_848a_3ed178dc77f9_a1
 -- name    : WilliamsonShmoys.planar_drawing_same_vertex_completion_edge_bound__p2m_c80d2f01_7a07_4cb5_848a_3ed178dc77f9_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:44:38.383416+00:00
 -- url     : https://prove2.me/theorems/c8531657-ec59-40f0-b6a5-b2e5a59fa2d0

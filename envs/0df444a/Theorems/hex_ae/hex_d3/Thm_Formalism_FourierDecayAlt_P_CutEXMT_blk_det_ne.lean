@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d3.Thm_Formalism_FourierDecayAlt_P_CutEXMT_blk_det_ne
 -- name    : Formalism.FourierDecayAlt.P.CutEXMT.blk_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:37:32.480857+00:00
 -- url     : https://prove2.me/theorems/aed34120-c5c6-4c13-97a6-3b1bd0e90db6

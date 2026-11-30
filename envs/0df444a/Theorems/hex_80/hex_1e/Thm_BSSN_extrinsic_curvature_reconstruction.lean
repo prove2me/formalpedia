@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1e.Thm_BSSN_extrinsic_curvature_reconstruction
 -- name    : BSSN.extrinsic_curvature_reconstruction
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T13:46:10.198218+00:00
 -- url     : https://prove2.me/theorems/801e6a5e-59d8-426a-b122-57f3a17bd191

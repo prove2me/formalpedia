@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f5.Thm_WilliamsonShmoys_maximal_planar_extension_connected__p2m_c5c73f75_8c1e_44ef_9deb_26150704a428_a1
 -- name    : WilliamsonShmoys.maximal_planar_extension_connected__p2m_c5c73f75_8c1e_44ef_9deb_26150704a428_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:19:57.663707+00:00
 -- url     : https://prove2.me/theorems/28f50d30-117d-4a63-8d20-afb26b4b003d

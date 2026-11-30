@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_bf.Thm_WilliamsonShmoys_exists_planar_supergraph_with_euler_edge_count__p2m_4a9048a5_f8b9_492a_9599_928b8a8a35af_a1
 -- name    : WilliamsonShmoys.exists_planar_supergraph_with_euler_edge_count__p2m_4a9048a5_f8b9_492a_9599_928b8a8a35af_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T23:35:43.181427+00:00
 -- url     : https://prove2.me/theorems/7cbf1ba0-37d6-4547-8de0-56512f488909

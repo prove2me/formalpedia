@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b0.Thm_Auto_twistedAverageAtScale_permuted
 -- name    : Auto.twistedAverageAtScale_permuted
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:21:46.418133+00:00
 -- url     : https://prove2.me/theorems/10b0b1bc-23d4-53bf-b4d7-6d18ab0b18d5

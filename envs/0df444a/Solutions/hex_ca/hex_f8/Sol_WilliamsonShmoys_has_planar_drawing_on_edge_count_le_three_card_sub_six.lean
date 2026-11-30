@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.has_planar_drawing_on_edge_count_le_three_card_sub_six
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-27T19:41:56.223266+00:00
 -- url     : https://prove2.me/submissions/7d445014-77ac-4217-9e43-336ce59b8c32
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn

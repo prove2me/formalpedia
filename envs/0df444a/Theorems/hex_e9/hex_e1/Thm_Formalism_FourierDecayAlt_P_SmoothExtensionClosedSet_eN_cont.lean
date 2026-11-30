@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e1.Thm_Formalism_FourierDecayAlt_P_SmoothExtensionClosedSet_eN_cont
 -- name    : Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet.eN_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:59:58.739467+00:00
 -- url     : https://prove2.me/theorems/e9e1110a-0b78-5289-8903-09050e1843b2

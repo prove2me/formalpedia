@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for Scott1982.InfoSys.LamConN_exists_FunCon
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-30T04:23:51.3438+00:00
+-- url     : https://prove2.me/submissions/60ec4f2a-5879-4975-a3c9-7ea690002bc6
+
+import Definitions.hex_a0.hex_4f.Def_Scott1982_FunctionSpace
+import Definitions.hex_01.hex_00.Def_Scott1982_Sum
+import Mathlib.Data.Finset.Card
+import Definitions.hex_58.hex_89.Def_Scott1982_Factoid82
+
+set_option autoImplicit true
+open Scott1982
+open Scott1982.Constructive
+open Scott1982.InfoSys
+set_option linter.unusedSectionVars false
+variable {α : Type*} [DecidableEq α]
+variable (A : InfoSys α)
+namespace Scott1982.InfoSys
+theorem _root_.solution {n : ℕ} {u : Finset (RawLamToken α)}
+    (hu : LamConN A n u) (hne : lamFunFinset u ≠ ∅) :
+    ∃ k, k + 1 ≤ n ∧ lamAtomFinset u = ∅ ∧
+      (∀ p ∈ lamFunFinset u,
+        LamConN A k (listToFinset p.1) ∧ LamConN A k (listToFinset p.2)) ∧
+      (∀ s ⊆ lamFunFinset u,
+        LamConN A k (lamInputUnion s) → LamConN A k (lamOutputUnion s)) := by
+  induction n generalizing u with
+  | zero => exact False.elim (hne hu.2)
+  | succ n ih =>
+    rcases hu with hu | ⟨hA, hWF, hFun⟩
+    · rcases ih hu hne with ⟨k, hk, H⟩
+      exact ⟨k, Nat.le_succ_of_le hk, H⟩
+    · exact ⟨n, Nat.le_refl _, hA, hWF, hFun⟩
+end Scott1982.InfoSys

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b6.Thm_Auto_convex_lowerBoundSet
 -- name    : Auto.convex_lowerBoundSet
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:06.504397+00:00
 -- url     : https://prove2.me/theorems/1eb6ba7e-2e71-52cf-9068-12de37996eeb

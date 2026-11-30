@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7f.Thm_Kyprianou_Ch06_stableLadderTimePowerAndSurvival
 -- name    : Kyprianou.Ch06.stableLadderTimePowerAndSurvival
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T22:34:21.825674+00:00
 -- url     : https://prove2.me/theorems/1d7fa9bd-2f58-56c0-a09e-ff83ffab519e

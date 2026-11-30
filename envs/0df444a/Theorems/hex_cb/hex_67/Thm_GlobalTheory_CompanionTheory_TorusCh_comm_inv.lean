@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_67.Thm_GlobalTheory_CompanionTheory_TorusCh_comm_inv
 -- name    : GlobalTheory.CompanionTheory.TorusCh.comm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:48:22.320292+00:00
 -- url     : https://prove2.me/theorems/cb67e4f5-d6df-575a-9cb8-6b32012a1b5e

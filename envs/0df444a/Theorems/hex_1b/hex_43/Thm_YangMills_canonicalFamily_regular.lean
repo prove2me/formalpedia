@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_43.Thm_YangMills_canonicalFamily_regular
 -- name    : YangMills.canonicalFamily_regular
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-20T17:33:12.26139+00:00
 -- url     : https://prove2.me/theorems/1b43b2ba-d340-4e90-9186-ddee6ed922dc

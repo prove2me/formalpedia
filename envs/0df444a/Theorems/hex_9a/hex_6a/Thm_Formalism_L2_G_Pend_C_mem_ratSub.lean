@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6a.Thm_Formalism_L2_G_Pend_C_mem_ratSub
 -- name    : Formalism.L2.G.Pend.C_mem_ratSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:46:56.820683+00:00
 -- url     : https://prove2.me/theorems/9a6a5b2d-e894-5360-8a29-88f36b4f9038

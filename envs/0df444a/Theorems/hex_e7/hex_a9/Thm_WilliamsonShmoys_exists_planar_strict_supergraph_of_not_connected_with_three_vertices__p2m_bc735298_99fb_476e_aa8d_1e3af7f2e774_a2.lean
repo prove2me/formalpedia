@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a9.Thm_WilliamsonShmoys_exists_planar_strict_supergraph_of_not_connected_with_three_vertices__p2m_bc735298_99fb_476e_aa8d_1e3af7f2e774_a2
 -- name    : WilliamsonShmoys.exists_planar_strict_supergraph_of_not_connected_with_three_vertices__p2m_bc735298_99fb_476e_aa8d_1e3af7f2e774_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:24:21.2258+00:00
 -- url     : https://prove2.me/theorems/e7a9f78b-3e2a-455c-88a9-bda4a05abdb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ae.Thm_Auto_prefix_endpointWeight
 -- name    : Auto.prefix_endpointWeight
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:55.696749+00:00
 -- url     : https://prove2.me/theorems/c2ae8391-2b7d-5017-9f27-e1afd6ea5daf

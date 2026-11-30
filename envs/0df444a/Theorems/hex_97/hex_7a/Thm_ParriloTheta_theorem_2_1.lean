@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7a.Thm_ParriloTheta_theorem_2_1
 -- name    : ParriloTheta.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:27:21.74478+00:00
 -- url     : https://prove2.me/theorems/977a0380-7b52-467f-b71e-c55c7c0caeeb

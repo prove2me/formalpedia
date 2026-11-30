@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d5.Thm_Arxiv2507_18491_reaction_exponentials_decay
 -- name    : Arxiv2507_18491.reaction_exponentials_decay
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T12:59:40.149705+00:00
 -- url     : https://prove2.me/theorems/30d59b7b-8d9a-4213-a6d8-bd51a275afd0

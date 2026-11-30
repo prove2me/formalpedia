@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_67.Thm_Auto_aux_mainAuxTwo_dyadic
 -- name    : Auto.aux_mainAuxTwo_dyadic
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:06:22.962693+00:00
 -- url     : https://prove2.me/theorems/6767cee2-eb30-5265-a8b1-f66ee9bf7e6c

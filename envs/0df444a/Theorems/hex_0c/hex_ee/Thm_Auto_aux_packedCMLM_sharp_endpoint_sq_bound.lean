@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ee.Thm_Auto_aux_packedCMLM_sharp_endpoint_sq_bound
 -- name    : Auto.aux_packedCMLM_sharp_endpoint_sq_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:58.626293+00:00
 -- url     : https://prove2.me/theorems/0cee47e7-d79e-5fd4-b68f-b7b0f95e465d

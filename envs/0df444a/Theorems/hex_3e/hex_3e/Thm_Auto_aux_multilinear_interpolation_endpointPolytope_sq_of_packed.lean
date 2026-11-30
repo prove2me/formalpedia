@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3e.Thm_Auto_aux_multilinear_interpolation_endpointPolytope_sq_of_packed
 -- name    : Auto.aux_multilinear_interpolation_endpointPolytope_sq_of_packed
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:53.495139+00:00
 -- url     : https://prove2.me/theorems/3e3e8c6e-4cca-42f4-b50b-15fb56fbdcd7

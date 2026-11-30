@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8c.Thm_PalomarZF207_provC_hbl_box_exists
 -- name    : PalomarZF207.provC_hbl_box_exists
--- status  : Open
+-- status  : Proved
 -- author  : @fl-39
 -- created : 2026-11-27T00:03:55.741249+00:00
 -- url     : https://prove2.me/theorems/2d8c072a-61c1-4c89-b70d-db77ab9c2e6d

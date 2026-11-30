@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.edge_maximal_planar_graph_edge_count_lower_bound__p2m_cf44c216_3f6e_4f0d_9ff9_4dc3d94f14d1_a1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-30T11:00:08.16076+00:00
 -- url     : https://prove2.me/submissions/123e62c7-07b0-4aa6-b4ae-8cc063229cc2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn

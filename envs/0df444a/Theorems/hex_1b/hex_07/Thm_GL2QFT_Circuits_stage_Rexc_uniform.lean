@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_07.Thm_GL2QFT_Circuits_stage_Rexc_uniform
 -- name    : GL2QFT.Circuits.stage_Rexc_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:31.968194+00:00
 -- url     : https://prove2.me/theorems/1b07cb13-5ead-42f7-b699-96e331e17da9

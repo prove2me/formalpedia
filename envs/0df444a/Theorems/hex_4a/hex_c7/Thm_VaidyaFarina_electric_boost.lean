@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c7.Thm_VaidyaFarina_electric_boost
 -- name    : VaidyaFarina.electric_boost
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-21T19:51:21.310023+00:00
 -- url     : https://prove2.me/theorems/4ac79658-97b4-4f81-ae52-55598db49c97

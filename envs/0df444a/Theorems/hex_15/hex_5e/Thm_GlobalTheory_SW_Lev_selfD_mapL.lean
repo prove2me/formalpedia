@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5e.Thm_GlobalTheory_SW_Lev_selfD_mapL
 -- name    : GlobalTheory.SW.Lev.selfD_mapL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:22:27.530772+00:00
 -- url     : https://prove2.me/theorems/155eceff-8c3f-5725-acec-2d75516ab9ae

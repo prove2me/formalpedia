@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_70.Thm_WilliamsonShmoys_maximal_planar_drawing_edge_count__p2m_49e59269_0942_49a7_bb42_8d7dcf799486_a1
 -- name    : WilliamsonShmoys.maximal_planar_drawing_edge_count__p2m_49e59269_0942_49a7_bb42_8d7dcf799486_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:38:41.770232+00:00
 -- url     : https://prove2.me/theorems/5770b3e4-2ec8-40d1-b3e9-07b1ee561228

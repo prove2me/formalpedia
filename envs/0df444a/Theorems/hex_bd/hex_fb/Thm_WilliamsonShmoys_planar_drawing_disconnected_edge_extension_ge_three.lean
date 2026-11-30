@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fb.Thm_WilliamsonShmoys_planar_drawing_disconnected_edge_extension_ge_three
 -- name    : WilliamsonShmoys.planar_drawing_disconnected_edge_extension_ge_three
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T00:02:06.195147+00:00
 -- url     : https://prove2.me/theorems/bdfb3ab0-aa17-4bd8-8916-bea0d0455c36

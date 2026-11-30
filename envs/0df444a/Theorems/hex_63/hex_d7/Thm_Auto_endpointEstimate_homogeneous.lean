@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d7.Thm_Auto_endpointEstimate_homogeneous
 -- name    : Auto.endpointEstimate_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:23:06.126981+00:00
 -- url     : https://prove2.me/theorems/63d77efc-4332-460a-b427-23c2d195b2cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c8.Thm_Auto_aux_rv_complexEndpointEnergy_complexification_le
 -- name    : Auto.aux_rv_complexEndpointEnergy_complexification_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:14.135389+00:00
 -- url     : https://prove2.me/theorems/93c859e2-4bc6-5f36-83e2-692710112b90

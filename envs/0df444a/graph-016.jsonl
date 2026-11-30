@@ -55829,8 +55829,8 @@
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.WaveGridLiftGrid.pst_mul_le", "child": "CompanionTheory_AutomorphicTheory_BesselWaveGrids_InterlacingGrids_PstMul", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.WaveGridLiftGrid.pst_mul_le", "child": "GroundTheory.BlockD.FourierDecayAlt.WaveGridLiftGrid.bracket_const_le", "via": ["solution"]}
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.WaveGridLiftGrid.pst_mul_le", "child": "GroundTheory.BlockD.FourierDecayAlt.WaveGridLiftGrid.bracket_le", "via": ["solution"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.IsCMExt.exists_decomp", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.IsCMExt.exists_decomp", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.IsCMExt.exists_decomp", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.IsCMExt.exists_decomp", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.IsCMExt.exists_ne", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.IsCMExt.exists_ne", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.IsCMExt.sigma_sigma", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
@@ -55911,11 +55911,11 @@
 {"parent": "GroundTheory.BlockD.ThmBHecke.coe_ideleEquiv_symm", "child": "GroundTheory_GlobalFields_Adele_BaseChange_FiniteTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.coe_ideleEquiv_symm", "child": "GroundTheory_GlobalFields_IdeleGroups_IdeleNorms_BaseChange", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.coe_ideleEquiv_symm", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv", "child": "Formalism_UnipotentAdelicQuotients_ThmBInHecke", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv", "child": "GroundTheory_GlobalFields_Adele_Approximation", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv", "child": "GroundTheory_GlobalFields_Adele_BaseChange_FiniteTensor", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv", "child": "GroundTheory_GlobalFields_IdeleGroups_IdeleNorms_BaseChange", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv", "child": "Formalism_UnipotentAdelicQuotients_ThmBInHecke", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv", "child": "GroundTheory_GlobalFields_Adele_Approximation", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv", "child": "GroundTheory_GlobalFields_Adele_BaseChange_FiniteTensor", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv", "child": "GroundTheory_GlobalFields_IdeleGroups_IdeleNorms_BaseChange", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv_symm", "child": "Formalism_UnipotentAdelicQuotients_ThmBInHecke", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv_symm", "child": "GroundTheory_GlobalFields_Adele_Approximation", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.continuous_adeleEquiv_symm", "child": "GroundTheory_GlobalFields_Adele_BaseChange_FiniteTensor", "via": ["solution", "statement"]}
@@ -55933,12 +55933,12 @@
 {"parent": "GroundTheory.BlockD.ThmBHecke.exists_basis_isIntegral", "child": "GroundTheory_GlobalFields_Adele_BaseChange_FiniteTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.exists_basis_isIntegral", "child": "GroundTheory_GlobalFields_IdeleGroups_IdeleNorms_BaseChange", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.exists_basis_isIntegral", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.exists_eq_algebraMap_of_cA_eq", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.exists_eq_algebraMap_of_cA_eq", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.exists_eq_algebraMap_of_cA_eq", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.exists_eq_algebraMap_of_cA_eq", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.exists_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.exists_isPrimeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.exists_mem_not_mem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.exists_mem_not_mem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.exists_mem_not_mem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.exists_mem_not_mem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.finEquiv_mem_of_mem_intAE", "child": "Formalism_UnipotentAdelicQuotients_ThmBInHecke", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.finEquiv_mem_of_mem_intAE", "child": "GroundTheory.BlockD.ThmBHecke.algebraMap_mem_integralFiniteAdeles", "via": ["solution"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.finEquiv_mem_of_mem_intAE", "child": "GroundTheory.BlockD.ThmBHecke.finEquiv_tmul", "via": ["solution"]}
@@ -55981,8 +55981,8 @@
 {"parent": "GroundTheory.BlockD.ThmBHecke.finiteAdeleMap_mem_integralFiniteAdeles", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.idemAt_fst", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.idemAt_fst", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.idemAt_mul_self", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.idemAt_mul_self", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.idemAt_mul_self", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.idemAt_mul_self", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.idemAt_snd_of_ne", "child": "GroundTheory.BlockD.ThmBHecke.finSingleOne_of_ne", "via": ["solution"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.idemAt_snd_of_ne", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.idemAt_snd_of_ne", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
@@ -55991,8 +55991,8 @@
 {"parent": "GroundTheory.BlockD.ThmBHecke.inv_mem_adicCompletionIntegers_iff", "child": "GroundTheory.Global.coe_mem_adicCompletionIntegers_iff", "via": ["solution"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.inv_mem_adicCompletionIntegers_iff", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.inv_mem_adicCompletionIntegers_iff", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.isPlaceIdem_mul_self", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.ThmBHecke.isPlaceIdem_mul_self", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.isPlaceIdem_mul_self", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.ThmBHecke.isPlaceIdem_mul_self", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeTensor", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.isPlaceIdem_placeIdem", "child": "GroundTheory.BlockD.ThmBHecke.finSingleOne_of_ne", "via": ["solution"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.isPlaceIdem_placeIdem", "child": "GroundTheory.BlockD.ThmBHecke.finSingleOne_self", "via": ["solution"]}
 {"parent": "GroundTheory.BlockD.ThmBHecke.isPlaceIdem_placeIdem", "child": "GroundTheory_IdeleRoots_TorusPowers_HeckeIdem", "via": ["solution", "statement"]}
@@ -74026,9 +74026,9 @@
 {"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.exists_eq", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.exists_eq", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.exists_eq", "child": "P2M_GroundTheory_PAdicHodge_TeichLift_coeff___mul_zero_c24e500c7aa0", "via": ["solution"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.frob", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.frob", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.frob", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.frob", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.frob", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.frob", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.mono", "child": "GroundTheory.PAdicHodge.TeichLift.PrefixLe.mono", "via": ["statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.mono", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.IsInt.mono", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
@@ -74069,12 +74069,12 @@
 {"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_algebraMap", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_algebraMap", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_algebraMap", "child": "P2M_GroundTheory_PAdicHodge_TeichLift_coeff___mul_zero_c24e500c7aa0", "via": ["solution"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_iff", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_iff", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_iff", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_ord", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_ord", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_ord", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_iff", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_iff", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_iff", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_ord", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_ord", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_ord", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_pow", "child": "GroundTheory.PAdicHodge.TeichLift.coeff_ofCoeff", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_pow", "child": "GroundTheory.PAdicHodge.TeichLift.coeff_zero_elem", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.isInt_pow", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
@@ -74106,12 +74106,12 @@
 {"parent": "GroundTheory.PAdicHodge.DMTeich.ofCoord_eq_zero", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.ofCoord_eq_zero", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.ofCoord_eq_zero", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_one", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_one", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_one", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_pow_mul", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_pow_mul", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_pow_mul", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_one", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_one", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_one", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_pow_mul", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_pow_mul", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.ord_pow_mul", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.ord_spec", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.ord_spec", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.ord_spec", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
@@ -74164,9 +74164,9 @@
 {"parent": "GroundTheory.PAdicHodge.DMTeich.sMod_iff", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.sMod_iff", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.sMod_iff", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.surjective_of_mod", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.surjective_of_mod", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.DMTeich.surjective_of_mod", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.surjective_of_mod", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.surjective_of_mod", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.DMTeich.surjective_of_mod", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.unit_form_lt_false", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.unit_form_lt_false", "child": "GroundTheory_PAdicHodge_ExtRobbaDMRankOne", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.unit_form_lt_false", "child": "GroundTheory_PAdicHodge_SemilinearResidue", "via": ["solution", "statement"]}

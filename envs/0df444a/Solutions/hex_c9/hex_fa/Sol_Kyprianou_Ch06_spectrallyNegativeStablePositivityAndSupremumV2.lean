@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.spectrallyNegativeStablePositivityAndSupremumV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-28T22:37:01.112246+00:00
 -- url     : https://prove2.me/submissions/63b98dc8-252a-42a4-b82e-b6bc032055ba
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_1d.hex_7f.Thm_Kyprianou_Ch06_stableLadderTimePowerAndSurvival
 import Theorems.hex_65.hex_0a.Thm_Kyprianou_Ch06_stablePositiveMarginalProbability

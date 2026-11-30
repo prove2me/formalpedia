@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_87.Thm_SampleCRS_AlmostGreedy_second_correction
 -- name    : SampleCRS.AlmostGreedy.second_correction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:03:15.737644+00:00
 -- url     : https://prove2.me/theorems/02877075-6633-4dd6-a121-4a71c272445f

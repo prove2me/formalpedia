@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for NullConeLastCut.uniform_signed_cut_lower_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-29T21:14:14.063155+00:00
 -- url     : https://prove2.me/submissions/29d15411-bcef-493c-9044-9bc1e2ed67ac
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Analysis.InnerProductSpace.Continuous
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic

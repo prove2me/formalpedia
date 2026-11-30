@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_59.Thm_Formalism_FourierDecayAlt_P_PBI_QRQ_zero
 -- name    : Formalism.FourierDecayAlt.P.PBI.QRQ_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:09:31.381287+00:00
 -- url     : https://prove2.me/theorems/6b591bc5-a263-4825-964f-f4a97f74715c

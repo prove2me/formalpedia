@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c8.Thm_Formalism_FourierDecayAlt_P_PBI_Sm_cd_Heta
 -- name    : Formalism.FourierDecayAlt.P.PBI.Sm.cd_Heta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:57:07.678299+00:00
 -- url     : https://prove2.me/theorems/6ec89e6c-9f7e-5251-97c4-45d45cc572f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_cc.Thm_Auto_exponent_polytope
 -- name    : Auto.exponent_polytope
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:29:33.455353+00:00
 -- url     : https://prove2.me/theorems/36ccbd1e-d95e-5641-9987-f607541554f1

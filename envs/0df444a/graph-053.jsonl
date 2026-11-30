@@ -1,4 +1,4 @@
-{"parent": "WilliamsonShmoys.maximal_drawing_edge_count__p2m_287d45f7_8fd6_4d69_bf9c_a1b2fb389f0f_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_drawing_edge_count__p2m_287d45f7_8fd6_4d69_bf9c_a1b2fb389f0f_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_drawing_edge_count_e9ce3df1_a197_4828_a24c_84c363604464", "child": "WilliamsonShmoys.maximal_drawable_edge_count_e8a894df", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_drawing_edge_count_e9ce3df1_a197_4828_a24c_84c363604464", "child": "WilliamsonShmoys.maximal_drawing_edge_count_lower_bound", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_drawing_edge_count_e9ce3df1_a197_4828_a24c_84c363604464", "child": "WilliamsonShmoys.maximal_drawing_edge_count_upper_bound", "via": ["solution"]}
@@ -156,8 +156,8 @@
 {"parent": "WilliamsonShmoys.maximal_planar_completion_edge_count__p2m_c7da917f_6656_4021_9748_8f0ed1f8ec40_a1", "child": "WilliamsonShmoys.exists_maximal_planar_supergraph__p2m_7ccdbe8d_8a58_4fea_8872_faa4254f94f9_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_completion_edge_count__p2m_c7da917f_6656_4021_9748_8f0ed1f8ec40_a1", "child": "WilliamsonShmoys.maximal_planar_drawing_edge_count__p2m_7ccdbe8d_8a58_4fea_8872_faa4254f94f9_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_completion_edge_count__p2m_c7da917f_6656_4021_9748_8f0ed1f8ec40_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_completion_edge_count__p2m_d2478348_c72f_40e5_ae45_20f8d99d0e8e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_completion_edge_count__p2m_d2478348_c72f_40e5_ae45_20f8d99d0e8e_a1__p2m_d2478348_c72f_40e5_ae45_20f8d99d0e8e_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_completion_edge_count__p2m_d2478348_c72f_40e5_ae45_20f8d99d0e8e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_completion_edge_count__p2m_d2478348_c72f_40e5_ae45_20f8d99d0e8e_a1__p2m_d2478348_c72f_40e5_ae45_20f8d99d0e8e_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_completion_edge_count_c0c3f643_3cd9_4990_9475_5983163d60d3", "child": "WilliamsonShmoys.maximal_planar_edge_count_b24ee22a_ee0a_4874_a748_da2528ed7758", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_completion_edge_count_c0c3f643_3cd9_4990_9475_5983163d60d3", "child": "WilliamsonShmoys.planar_maximal_completion_b24ee22a_ee0a_4874_a748_da2528ed7758", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_completion_edge_count_c0c3f643_3cd9_4990_9475_5983163d60d3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -364,7 +364,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_drawing_connected__p2m_94f9dee3_44c3_4c29_a91e_073301a1623a_a2", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_drawing_connected__p2m_94f9dee3_44c3_4c29_a91e_073301a1623a_a2", "child": "WilliamsonShmoys.planar_edge_extension_of_disconnected_drawing", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_drawing_connected__p2m_94f9dee3_44c3_4c29_a91e_073301a1623a_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_drawing_connected__p2m_984d7be3_d630_4a9d_be8d_9ea0b89ae665_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_drawing_connected__p2m_984d7be3_d630_4a9d_be8d_9ea0b89ae665_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_drawing_connected__p2m_984d7be3_d630_4a9d_be8d_9ea0b89ae665_a3", "child": "WilliamsonShmoys.exists_maximal_planar_supergraph_for_edge_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_drawing_connected__p2m_984d7be3_d630_4a9d_be8d_9ea0b89ae665_a3", "child": "WilliamsonShmoys.exists_planar_strict_edge_extension_of_disconnected_drawing__p2m_eac4b9bf_b9de_453f_87dd_f5b281d0717e_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_drawing_connected__p2m_984d7be3_d630_4a9d_be8d_9ea0b89ae665_a3", "child": "WilliamsonShmoys.exists_planar_strict_edge_extension_of_disconnected_drawing__p2m_eac4b9bf_b9de_453f_87dd_f5b281d0717e_a2", "via": ["solution"]}
@@ -1594,7 +1594,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_bound__p2m_da4fb518_365b_4370_9ab7_15c5771178a5_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_bound__p2m_e8d830f7_8876_4fbd_9d43_eb90e96cd3c0_a1", "child": "WilliamsonShmoys.planar_triangulation_extension__p2m_33fd9cf6_5dff_42ab_8e0f_e49b055267c2_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_bound__p2m_e8d830f7_8876_4fbd_9d43_eb90e96cd3c0_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_bound__p2m_f281671c_d623_4140_b8c6_78197a35da85_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_bound__p2m_f281671c_d623_4140_b8c6_78197a35da85_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_bound__p2m_f480263f_1ac3_4297_8888_36232c8b7a10_a1", "child": "WilliamsonShmoys.maximal_planar_drawing_has_triangulation_counts__p2m_08343436_3ed5_44fc_aeba_2ee2e4a22301_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_bound__p2m_f480263f_1ac3_4297_8888_36232c8b7a10_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_bound_augmentation_1a9e3423_67b8_4196_8909_cc8d9eac42a0", "child": "WilliamsonShmoys.maximal_drawable_edge_bound_for_augmentation_2fefb580", "via": ["solution"]}
@@ -1789,14 +1789,14 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_1bf322db_0dbd_4aed_abd6_bf402bf7bb2f_a2", "child": "WilliamsonShmoys.maximal_planar_edgeSet_ncard_ge_three_mul_card_sub_six__p2m_b8afd70d_5e18_4708_a739_37d2bdc4e576_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_1bf322db_0dbd_4aed_abd6_bf402bf7bb2f_a2", "child": "WilliamsonShmoys.planar_edgeSet_ncard_le_three_mul_card_sub_six__p2m_b8afd70d_5e18_4708_a739_37d2bdc4e576_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_1bf322db_0dbd_4aed_abd6_bf402bf7bb2f_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_1c06af72_8ad5_473e_9376_40ba591256d7_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_1c06af72_8ad5_473e_9376_40ba591256d7_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_1c06af72_8ad5_473e_9376_40ba591256d7_a2", "child": "WilliamsonShmoys.planar_supergraph_with_maximal_edge_count__p2m_b8edd37c_13b1_49cd_ab2a_13ab8a4421f7_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_1c06af72_8ad5_473e_9376_40ba591256d7_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_219a8e3b_c7d8_43b3_9ee1_a4b3ebf8e3f2_a1", "child": "WilliamsonShmoys.planar_triangulation_extension__p2m_5e572803_fbe6_434b_828d_4b1eaacca01f_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_219a8e3b_c7d8_43b3_9ee1_a4b3ebf8e3f2_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_21bb1f42_93f8_4aca_8bd1_86213d966802_a1", "child": "WilliamsonShmoys.maximal_planar_drawing_edge_count_d1156ce4", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_21bb1f42_93f8_4aca_8bd1_86213d966802_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_21bb6f97_2922_436c_8d92_71f0b7399afd_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_21bb6f97_2922_436c_8d92_71f0b7399afd_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2266ad6e_a873_4db0_8a1d_ced08babaea4_a1", "child": "WilliamsonShmoys.planar_completion__p2m_31190146_93e5_4043_a404_538cf81f5878_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2266ad6e_a873_4db0_8a1d_ced08babaea4_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_237d0a74_b3e5_4601_9e6d_1aac4d25b642_a1", "child": "WilliamsonShmoys.maximal_planar_drawing_edge_count__p2m_7ccdbe8d_8a58_4fea_8872_faa4254f94f9_a1", "via": ["solution"]}
@@ -1811,8 +1811,8 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_25a042c7_1a1b_47c9_a392_cae86f15b395_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2732a158_7c47_4798_8446_4021e87baee8_a1", "child": "WilliamsonShmoys.maximal_planar_face_decomposition", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2732a158_7c47_4798_8446_4021e87baee8_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2a77e1c0_132e_4864_a8ba_ceda5e75c647_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2a77e1c0_132e_4864_a8ba_ceda5e75c647_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2a77e1c0_132e_4864_a8ba_ceda5e75c647_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2a77e1c0_132e_4864_a8ba_ceda5e75c647_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2bf11b69_7074_453d_b4a4_93e188db5490_a1", "child": "WilliamsonShmoys.maximal_planar_completion_edge_count__p2m_d2478348_c72f_40e5_ae45_20f8d99d0e8e_a1__p2m_d2478348_c72f_40e5_ae45_20f8d99d0e8e_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2bf11b69_7074_453d_b4a4_93e188db5490_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_2caa5445_5382_49b4_aef1_d1703ac143a6_a1", "child": "WilliamsonShmoys.maximal_drawable_edge_count_e8a894df", "via": ["solution"]}
@@ -1869,7 +1869,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_3fdb186f_984d_4498_b0e7_7fd2238c7ad7_a1", "child": "WilliamsonShmoys.maximal_planar_edge_count_upper__p2m_abdda8c5_f5c1_4e5d_b801_c7084d469782_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_3fdb186f_984d_4498_b0e7_7fd2238c7ad7_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_4144dd03_670b_4445_9630_6cae19c82121_a1", "child": "WilliamsonShmoys.exists_triangulated_planar_extension__p2m_96e9e482_f477_425c_819e_ee0bbf216c74_a1", "via": ["solution"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_4144dd03_670b_4445_9630_6cae19c82121_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_4144dd03_670b_4445_9630_6cae19c82121_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_43062042_0cdc_4c51_9c62_1a9950b577b3_a1", "child": "WilliamsonShmoys.maximal_drawable_edge_count_e8a894df", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_43062042_0cdc_4c51_9c62_1a9950b577b3_a1", "child": "WilliamsonShmoys.maximal_planar_simple_graph_edge_count_lower__p2m_a57dc3db_20ea_40d3_9b0f_dcd4c88e6cc2_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_43062042_0cdc_4c51_9c62_1a9950b577b3_a1", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
@@ -1926,7 +1926,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_56609264_6a9a_4229_a716_b7a8ddd670b3_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_5ab9b52f_fdb8_4eff_9a4e_c2dd12c7a0d0_a1", "child": "WilliamsonShmoys.planar_maximal_supergraph_edge_count__p2m_a3a14366_dd9a_40cc_8d47_64e2f5da9564_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_5ab9b52f_fdb8_4eff_9a4e_c2dd12c7a0d0_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_5adcef95_78da_42fb_a9d7_cfb89d379e66_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_5adcef95_78da_42fb_a9d7_cfb89d379e66_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_5b23b791_8f68_4090_90fa_7eb62c80871a_a1", "child": "WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_32302080_d9f8_461c_9542_c9cd7d932e42_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_5b23b791_8f68_4090_90fa_7eb62c80871a_a1", "child": "WilliamsonShmoys.maximal_planar_edge_count_upper__p2m_32302080_d9f8_461c_9542_c9cd7d932e42_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_5b23b791_8f68_4090_90fa_7eb62c80871a_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -1967,7 +1967,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_63a2cd28_190d_474c_9b63_884183b5c0a6_a1", "child": "WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_cdb0b6f1_a84d_40dd_8abc_1ae801f067a5_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_63a2cd28_190d_474c_9b63_884183b5c0a6_a1", "child": "WilliamsonShmoys.maximal_planar_edge_count_upper__p2m_cdb0b6f1_a84d_40dd_8abc_1ae801f067a5_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_63a2cd28_190d_474c_9b63_884183b5c0a6_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_63f4596f_16e9_46f5_8d7e_b4c7e853b2c9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_63f4596f_16e9_46f5_8d7e_b4c7e853b2c9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_63f4596f_16e9_46f5_8d7e_b4c7e853b2c9_a1__p2m_63f4596f_16e9_46f5_8d7e_b4c7e853b2c9_a2", "child": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_a182218b_7bb5_40ee_89de_81ca71397f53_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_63f4596f_16e9_46f5_8d7e_b4c7e853b2c9_a1__p2m_63f4596f_16e9_46f5_8d7e_b4c7e853b2c9_a2", "child": "WilliamsonShmoys.planar_supergraph_edge_count_lower_bound__p2m_a182218b_7bb5_40ee_89de_81ca71397f53_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_63f4596f_16e9_46f5_8d7e_b4c7e853b2c9_a1__p2m_63f4596f_16e9_46f5_8d7e_b4c7e853b2c9_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -2160,8 +2160,8 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_a8601a7b_3dd5_4a47_bc32_8f856380985e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_a8a0f1d5_6f00_4634_a5ce_7524a9f9c8af_a2", "child": "WilliamsonShmoys.maximal_planar_triangulation_extension__p2m_b4f3c7d0_f80f_4201_8b80_29190a270a03_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_a8a0f1d5_6f00_4634_a5ce_7524a9f9c8af_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_a95b2e09_031c_4e18_b347_423c7cdf2425_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_ac4b6b7c_6a36_45ce_9f61_962873444f22_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_a95b2e09_031c_4e18_b347_423c7cdf2425_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_ac4b6b7c_6a36_45ce_9f61_962873444f22_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_aca1b5ba_75d7_404d_be10_c2c6ea433783_a1", "child": "WilliamsonShmoys.planar_graph_extend_to_maximal_formula__p2m_f926186e_6933_42b8_b492_59096ed06c95_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_aca1b5ba_75d7_404d_be10_c2c6ea433783_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_adb36ea0_1077_447f_b2c5_a4177e2cdb6e_a1", "child": "WilliamsonShmoys.planar_triangulation_completion__p2m_a0f5e8a0_e0da_456d_9ce8_2c77e5e78796_a1", "via": ["solution"]}
@@ -2291,7 +2291,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_efe3e864_4fbd_4f0b_a1f2_70ba02623cb8_a1", "child": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_e54811a8_cc12_4b66_a567_2bf19301ebf6_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_efe3e864_4fbd_4f0b_a1f2_70ba02623cb8_a1", "child": "WilliamsonShmoys.planar_supergraph_lower_bound__p2m_e54811a8_cc12_4b66_a567_2bf19301ebf6_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_efe3e864_4fbd_4f0b_a1f2_70ba02623cb8_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_f36d5627_b6e6_48ed_8d0d_9e5de579a76e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_f36d5627_b6e6_48ed_8d0d_9e5de579a76e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_f36d5627_b6e6_48ed_8d0d_9e5de579a76e_a1__p2m_f36d5627_b6e6_48ed_8d0d_9e5de579a76e_a2", "child": "WilliamsonShmoys.maximal_planar_graph_edge_count__p2m_638a1f84_48cf_416d_8d32_57bed5d6bb46_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_f36d5627_b6e6_48ed_8d0d_9e5de579a76e_a1__p2m_f36d5627_b6e6_48ed_8d0d_9e5de579a76e_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count__p2m_f4d7c237_0776_4adb_8bad_5150d3e32462_a1", "child": "WilliamsonShmoys.planar_drawing_edge_bound__p2m_3b70d152_dbfb_4f09_8d03_767be9da3cd3_a2", "via": ["solution"]}
@@ -2608,7 +2608,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_5253a5b4_e9a3_4062_83c0_61b2b3da7c3e_a1", "child": "WilliamsonShmoys.planar_facial_count_arithmetic__p2m_6cba1714_c930_4f88_92aa_317652cac9b2_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_5253a5b4_e9a3_4062_83c0_61b2b3da7c3e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_620608d3_0799_426b_beeb_eff4e8e41716_a1", "child": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_368c0d6c_27a0_4bf2_9016_cc54673fe776_a1", "via": ["solution"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_620608d3_0799_426b_beeb_eff4e8e41716_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_620608d3_0799_426b_beeb_eff4e8e41716_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_626039db_5057_4194_82d1_e074d68da7fd_a1", "child": "WilliamsonShmoys.planar_graph_has_triangulating_supergraph__p2m_3121b121_e79f_417e_a8b9_78e91a636a8c_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_626039db_5057_4194_82d1_e074d68da7fd_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_count_lower__p2m_630b5c25_00a7_4258_a685_bfcae7eacbce_a2", "child": "WilliamsonShmoys.maximal_planar_drawing_edge_count_lower_bound__p2m_84f2d88d_c1bb_48f4_b85d_8d668d11d624_a1", "via": ["solution"]}
@@ -3248,7 +3248,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_a3e0b5a8_b607_4050_8296_f0effeafa525_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_a656f539_9504_4e65_b2f9_35a6aea29cbf_a1", "child": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_a656f539_9504_4e65_b2f9_35a6aea29cbf_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_a7b1543f_eb9f_42ef_b47d_96ddc7610efd_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_a7b1543f_eb9f_42ef_b47d_96ddc7610efd_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_ac3a3788_6a22_4a7a_9025_c2d661b5eddf_a3", "child": "WilliamsonShmoys.planar_triangulation_completion__p2m_2ae65a7c_57f2_4cef_ba44_e42518b858bb_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_ac3a3788_6a22_4a7a_9025_c2d661b5eddf_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_ac994e54_6c64_49c2_8ec9_d8877c55139c_a1", "child": "WilliamsonShmoys.maximal_drawable_edge_count_e8a894df", "via": ["solution"]}
@@ -3291,14 +3291,14 @@
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_ecbda60a_8d2a_45c5_9b45_1ea246912f4d_a1", "child": "WilliamsonShmoys.maximal_planar_drawing_edge_count_lower_bound__p2m_84f2d88d_c1bb_48f4_b85d_8d668d11d624_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_ecbda60a_8d2a_45c5_9b45_1ea246912f4d_a1", "child": "WilliamsonShmoys.planar_drawing_triangulation_extension__p2m_eaad4d3a_377c_4957_ad25_b7b8620e6c8f_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_ecbda60a_8d2a_45c5_9b45_1ea246912f4d_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a11", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a13", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a15", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a5", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a7", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a9", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a11", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a13", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a15", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a5", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a7", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a9", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f41edfa3_d13d_40ca_8475_768212b4c7c0_a1", "child": "WilliamsonShmoys.maximal_planar_triangulation_extension__p2m_4a0e4ba9_45c9_4065_a5b6_23412bcd7af0_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f41edfa3_d13d_40ca_8475_768212b4c7c0_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f9d76db2_d767_4642_99f4_dff7d260828e_a1", "child": "WilliamsonShmoys.maximal_planar_face_count_identities__p2m_24cd5df2_f06e_484a_a9e0_671b5163ec2a_a1", "via": ["solution"]}
@@ -3692,7 +3692,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_extension_same_vertex_count_20261027", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_extension_same_vertices_c3c27980_9f1d_4b26_ac26_4100a7115914", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_extension_same_vertices_v2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_extension_triangulation__p2m_2a979728_50d2_4a09_b4b8_e239f7e565fc_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_extension_triangulation__p2m_2a979728_50d2_4a09_b4b8_e239f7e565fc_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_face_certificate__p2m_2b02d0f4_e4a5_4246_8c79_3e972b456778_a2", "child": "WilliamsonShmoys.maximal_planar_edge_count__p2m_be551f10_f0c9_4808_ad70_62595a008c11_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_face_certificate__p2m_2b02d0f4_e4a5_4246_8c79_3e972b456778_a2", "child": "WilliamsonShmoys.planar_face_arithmetic__p2m_be551f10_f0c9_4808_ad70_62595a008c11_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_face_certificate__p2m_2b02d0f4_e4a5_4246_8c79_3e972b456778_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -3871,7 +3871,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_graph_connected__p2m_24055289_8edd_427c_8cf4_b86f3a2eaef9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_connected__p2m_39e1387e_c6b4_4e32_ad1b_235228b03693_a4", "child": "WilliamsonShmoys.planar_drawingOn_strict_extension_of_unreachable__p2m_8c53f87a_b244_43b9_9258_2c83805c4d13_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_connected__p2m_39e1387e_c6b4_4e32_ad1b_235228b03693_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_graph_connected__p2m_6b7711e4_b9bd_45fe_bdd4_f3ee71861e0d_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_graph_connected__p2m_6b7711e4_b9bd_45fe_bdd4_f3ee71861e0d_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_connected__p2m_801cf2e4_6b6e_4272_a43f_109c3b8f7482_a2", "child": "WilliamsonShmoys.disconnected_planar_graph_has_planar_strict_extension__p2m_a0a9770d_b636_48de_8b32_1b32b62691e8_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_connected__p2m_801cf2e4_6b6e_4272_a43f_109c3b8f7482_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_connected__p2m_8a0fa7e3_8c55_4972_94d0_0c634143e5ea_a1", "child": "WilliamsonShmoys.exists_planar_strict_supergraph_of_disconnected__p2m_0d71806b_1bff_4247_911b_0bb3ff02c978_a1", "via": ["solution"]}
@@ -3902,7 +3902,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_graph_edge_bound__p2m_53ad4955_ddc8_46da_8c61_33a0a25dd9ed_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_edge_bound__p2m_7e1e673f_b342_4c9b_bd1e_cc03f8c5f53a_a2", "child": "WilliamsonShmoys.maximal_planar_graph_augmentation__p2m_8b750c99_2508_4fa0_8f72_2f809c05bba0_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_edge_bound__p2m_7e1e673f_b342_4c9b_bd1e_cc03f8c5f53a_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_graph_edge_bound__p2m_8878012f_4621_4e20_8c97_e8aa106c5519_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_graph_edge_bound__p2m_8878012f_4621_4e20_8c97_e8aa106c5519_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_edge_bound__p2m_a9c9dbb0_74a5_4e80_aeeb_6c6cfc8d46c4_a1", "child": "WilliamsonShmoys.maximal_planar_graph_edge_bound__p2m_a9c9dbb0_74a5_4e80_aeeb_6c6cfc8d46c4_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_edge_bound__p2m_a9c9dbb0_74a5_4e80_aeeb_6c6cfc8d46c4_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_edge_bound__p2m_a9c9dbb0_74a5_4e80_aeeb_6c6cfc8d46c4_a2", "child": "WilliamsonShmoys.planar_graph_triangulation_extension__p2m_e364c09d_03b7_4604_b246_80ad4b3eeeb7_a4", "via": ["solution"]}
@@ -4313,7 +4313,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_graph_exact_edge_count__p2m_8c081704_c431_4561_a79b_9bf3229669d7_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_exact_edge_count__p2m_cb03d114_7f2d_468d_a111_d39943cc6a95_a1", "child": "WilliamsonShmoys.maximal_planar_graph_edge_bound__p2m_b3b14217_54f7_4da9_9b6d_f0fddbb566d2_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_exact_edge_count__p2m_cb03d114_7f2d_468d_a111_d39943cc6a95_a1", "child": "WilliamsonShmoys.maximal_planar_graph_edge_lower_bound__p2m_b3b14217_54f7_4da9_9b6d_f0fddbb566d2_a1", "via": ["solution"]}
-{"parent": "WilliamsonShmoys.maximal_planar_graph_exact_edge_count__p2m_cb03d114_7f2d_468d_a111_d39943cc6a95_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_graph_exact_edge_count__p2m_cb03d114_7f2d_468d_a111_d39943cc6a95_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_exact_edge_count__p2m_d8025907_d5c3_4b74_a462_234358441f90_a1", "child": "WilliamsonShmoys.maximal_planar_lower_edge_bound__p2m_8c2d67f5_f1e5_4c7d_86ce_91654da8274a_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_exact_edge_count__p2m_d8025907_d5c3_4b74_a462_234358441f90_a1", "child": "WilliamsonShmoys.maximal_planar_upper_edge_bound__p2m_8c2d67f5_f1e5_4c7d_86ce_91654da8274a_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_graph_exact_edge_count__p2m_d8025907_d5c3_4b74_a462_234358441f90_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -4473,7 +4473,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_simple_graph_edge_lower_bound__p2m_04b260ca_6bc4_40b7_9582_99be510cc2b0_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_simple_graph_edge_lower_bound__p2m_0a96650e_3562_4e4d_ac7d_bc404fba85ef_a1", "child": "WilliamsonShmoys.drawable_edge_augmentation_below_planar_bound__p2m_54520c23_fb0c_40a7_a4c0_ad4b1f033824_a1__p2m_54520c23_fb0c_40a7_a4c0_ad4b1f033824_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_simple_graph_edge_lower_bound__p2m_0a96650e_3562_4e4d_ac7d_bc404fba85ef_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_simple_graph_edge_lower_bound__p2m_438c2037_6b64_401b_a3fa_84e1ccf42d6c_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_simple_graph_edge_lower_bound__p2m_438c2037_6b64_401b_a3fa_84e1ccf42d6c_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_simple_graph_edge_lower_bound__p2m_94c3c327_8601_4c2d_adbc_08897459bc6e_a1", "child": "WilliamsonShmoys.planar_supergraph_with_triangulation_edge_count__p2m_b1ccffd4_b471_45dd_901d_142379850b78_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_simple_graph_edge_lower_bound__p2m_94c3c327_8601_4c2d_adbc_08897459bc6e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_simple_graph_edge_lower_bound__p2m_9e9ddd37_2fbe_4f2e_b4a6_63a4b0058d20_a1", "child": "WilliamsonShmoys.planar_strict_edge_augmentation__p2m_97e2a771_8b9b_4035_b979_2c6a9ee02dac_a1", "via": ["solution"]}
@@ -4553,7 +4553,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_supergraph_connected__p2m_a4257fd8_446b_43ed_ae2f_f84ba74a352a_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_supergraph_connected__p2m_bd5a0062_468c_43aa_a2a2_0a304df33140_a2", "child": "WilliamsonShmoys.disconnected_planar_supergraph__p2m_728b0cab_3e49_4ae4_a8bb_3f99be3d53bf_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_supergraph_connected__p2m_bd5a0062_468c_43aa_a2a2_0a304df33140_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_supergraph_connected__p2m_e7a9f78b_3e2a_455c_88a9_bda4a05abdb6_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_supergraph_connected__p2m_e7a9f78b_3e2a_455c_88a9_bda4a05abdb6_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_supergraph_connected__p2m_e7a9f78b_3e2a_455c_88a9_bda4a05abdb6_a3", "child": "WilliamsonShmoys.disconnected_planar_drawing_edge_extension__p2m_aa360b7d_83e7_4a10_9952_960bd13962a8_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_supergraph_connected__p2m_e7a9f78b_3e2a_455c_88a9_bda4a05abdb6_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_supergraph_connected_ge3_c00979a8", "child": "WilliamsonShmoys.disconnected_planar_drawing_has_proper_drawable_supergraph", "via": ["solution"]}
@@ -4775,7 +4775,7 @@
 {"parent": "WilliamsonShmoys.maximal_planar_triangulation_extension__p2m_77d68189_39bf_4e13_b3a3_9f804ba94476_a1", "child": "WilliamsonShmoys.maximal_planar_graph_edge_count__p2m_4d475df2_1a8a_43aa_9ce4_014b937605e8_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_triangulation_extension__p2m_77d68189_39bf_4e13_b3a3_9f804ba94476_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_triangulation_extension__p2m_8c529230_1112_4d69_b114_c8b4c325bece_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.maximal_planar_triangulation_extension__p2m_9f263aab_78fd_4368_8cb7_ace177486954_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.maximal_planar_triangulation_extension__p2m_9f263aab_78fd_4368_8cb7_ace177486954_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.maximal_planar_triangulation_extension__p2m_b4c9393f_ee8c_44c0_9df7_8513af7ec896_a1", "child": "WilliamsonShmoys.maximal_planar_drawing_extension__p2m_18964b7c_c181_43c8_b19b_00116e3fbbcb_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_triangulation_extension__p2m_b4c9393f_ee8c_44c0_9df7_8513af7ec896_a1", "child": "WilliamsonShmoys.maximal_planar_edge_count__p2m_18964b7c_c181_43c8_b19b_00116e3fbbcb_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.maximal_planar_triangulation_extension__p2m_b4c9393f_ee8c_44c0_9df7_8513af7ec896_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -4837,7 +4837,7 @@
 {"parent": "WilliamsonShmoys.nat_sum_component_edge_bounds__p2m_9b39c159_5abf_402e_b341_b70b3524bea9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.ncard_maximal_implies_maximal__p2m_f0ae2a89_338a_4b39_88cf_341f6f611f31_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.no_cross_edge_implies_not_reachable__p2m_806ab279_09f1_47fe_9b7f_fe9caced9bd3_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.no_planar_drawing_complete_fin5__p2m_7c399724_55b1_402e_9f60_aa510efea16b_a6", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.no_planar_drawing_complete_fin5__p2m_7c399724_55b1_402e_9f60_aa510efea16b_a6", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.partition_card_sum_of_disjoint_cover__p2m_9b39c159_5abf_402e_b341_b70b3524bea9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.partition_edge_accounting__p2m_8191f462_9581_40b2_8ed6_f73b850717b9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
 {"parent": "WilliamsonShmoys.partition_edge_count", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution"]}
@@ -5069,7 +5069,7 @@
 {"parent": "WilliamsonShmoys.planarDrawing_connected_edge_upper_bound__p2m_82c54c31_7f79_42ee_8f08_de4d2157b6b0_a1", "child": "WilliamsonShmoys.planar_drawing_face_count__p2m_dda84c13_d09c_47b5_b038_703e6ce3c995_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planarDrawing_connected_edge_upper_bound__p2m_82c54c31_7f79_42ee_8f08_de4d2157b6b0_a1", "child": "WilliamsonShmoys.planar_edge_bound_for_three_or_more_vertices_connected_core", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planarDrawing_connected_edge_upper_bound__p2m_82c54c31_7f79_42ee_8f08_de4d2157b6b0_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planarDrawing_connected_supergraph", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planarDrawing_connected_supergraph", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarDrawing_connected_supergraph_from_edge_step__p2m_dddaee3a_0582_44d9_9566_a5dd1d115710_a1", "child": "WilliamsonShmoys.connect_planar_drawing__p2m_52d80640_fd16_42f7_b63d_2010f98eda2f_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planarDrawing_connected_supergraph_from_edge_step__p2m_dddaee3a_0582_44d9_9566_a5dd1d115710_a1", "child": "WilliamsonShmoys.finite_graph_connected_extension_of_one_edge__p2m_aa9f8502_788d_4376_8cf6_48061960ef49_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planarDrawing_connected_supergraph_from_edge_step__p2m_dddaee3a_0582_44d9_9566_a5dd1d115710_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -5187,9 +5187,9 @@
 {"parent": "WilliamsonShmoys.planarEdgeBound_disconnected__p2m_d0c9e92c_0850_4f5e_91b8_72d4ab522367_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarEdgeCountUpper__p2m_9fa2e1cf_f812_43a2_8937_813b0958a481_a1", "child": "WilliamsonShmoys.planar_drawing_edge_upper_bound_repair3", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planarEdgeCountUpper__p2m_9fa2e1cf_f812_43a2_8937_813b0958a481_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planarEdgeUpperBound__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.planarEdgeUpperBound__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a1__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.planarEdgeUpperBound__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a1__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a5", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planarEdgeUpperBound__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.planarEdgeUpperBound__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a1__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.planarEdgeUpperBound__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a1__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a5", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarEulerData_edgeBound", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarEulerData_edgeBound", "child": "WilliamsonShmoys_PlanarEulerData", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planarGraphCanBeExtended_belowTriangulationBound__p2m_a7addf37_64f9_4244_8efd_795054181733_a2", "child": "WilliamsonShmoys.maximal_planar_edge_count__p2m_8bebbcb3_63fa_47e0_bd08_43c40080b6a9_a1", "via": ["solution"]}
@@ -5272,7 +5272,7 @@
 {"parent": "WilliamsonShmoys.planar_augment_below_triangulation_bound_36583a35", "child": "WilliamsonShmoys.planar_maximal_edge_count_36583a35", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_augment_below_triangulation_bound_36583a35", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_augment_between_unreachable_vertices", "child": "WilliamsonShmoys.planar_connected_augmentation", "via": ["solution"]}
-{"parent": "WilliamsonShmoys.planar_augment_between_unreachable_vertices", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_augment_between_unreachable_vertices", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_augment_edge__p2m_77670b4a_3d82_4709_99a1_b7afb10e3984_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
 {"parent": "WilliamsonShmoys.planar_augment_unreachable_pair_e285668e", "child": "WilliamsonShmoys.exists_maximal_planar_supergraph_for_edge_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_augment_unreachable_pair_e285668e", "child": "WilliamsonShmoys.maximal_planar_drawingOn_connected", "via": ["solution"]}
@@ -5284,7 +5284,7 @@
 {"parent": "WilliamsonShmoys.planar_augment_unreachable_pair_e285668e", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_augmentation_across_components__p2m_cc5cc3f2_db05_4ace_b001_4997052bea6e_a1", "child": "WilliamsonShmoys.maximal_planar_graph_connected__p2m_39e1387e_c6b4_4e32_ad1b_235228b03693_a4", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_augmentation_across_components__p2m_cc5cc3f2_db05_4ace_b001_4997052bea6e_a1", "child": "WilliamsonShmoys.maximal_planar_supergraph_exists__p2m_39e1387e_c6b4_4e32_ad1b_235228b03693_a4", "via": ["solution"]}
-{"parent": "WilliamsonShmoys.planar_augmentation_across_components__p2m_cc5cc3f2_db05_4ace_b001_4997052bea6e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_augmentation_across_components__p2m_cc5cc3f2_db05_4ace_b001_4997052bea6e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_augmentation_adds_missing_edge", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_augmentation_draw_connector", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_augmentation_edge_count", "child": "WilliamsonShmoys.exists_edge_maximal_planar_supergraph_on_vertices", "via": ["solution"]}
@@ -5637,7 +5637,7 @@
 {"parent": "WilliamsonShmoys.planar_connected_augmentation__p2m_dccace07_71ac_4a60_a538_34fe866b4edd_a1", "child": "WilliamsonShmoys.planar_component_bridge__p2m_e3c38815_b74a_4448_8999_9891a739182d_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_connected_augmentation__p2m_dccace07_71ac_4a60_a538_34fe866b4edd_a1", "child": "WilliamsonShmoys.planar_component_bridge__p2m_e3c38815_b74a_4448_8999_9891a739182d_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_connected_augmentation__p2m_dccace07_71ac_4a60_a538_34fe866b4edd_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_connected_completion__p2m_293782c6_00d7_4355_8c95_0afa44404fcb_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_connected_completion__p2m_293782c6_00d7_4355_8c95_0afa44404fcb_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_connected_component_edge_bound__p2m_5598e679_4b8f_483d_bd76_05b90ab9d984_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_connected_component_partition", "child": "WilliamsonShmoys.finite_component_partition", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_connected_component_partition", "child": "WilliamsonShmoys.planar_drawing_induce", "via": ["solution"]}
@@ -5645,7 +5645,7 @@
 {"parent": "WilliamsonShmoys.planar_connected_component_partition__p2m_af6b56d0_9fee_4e0d_9b9d_0f9d0aadcf1d_a2", "child": "WilliamsonShmoys.connected_component_partition__p2m_5617b1c6_c5d8_46d6_8dd2_454c2352497f_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_connected_component_partition__p2m_af6b56d0_9fee_4e0d_9b9d_0f9d0aadcf1d_a2", "child": "WilliamsonShmoys.induced_planar_drawing_restrict__p2m_5617b1c6_c5d8_46d6_8dd2_454c2352497f_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_connected_component_partition__p2m_af6b56d0_9fee_4e0d_9b9d_0f9d0aadcf1d_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_connected_drawing_edge_count__p2m_d2c50861_0fd8_4da0_94ee_613d34c69ea2_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_connected_drawing_edge_count__p2m_d2c50861_0fd8_4da0_94ee_613d34c69ea2_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_connected_drawing_edge_count_upper_bound_06232b3e", "child": "WilliamsonShmoys.maximal_drawable_edge_count_e8a894df", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_connected_drawing_edge_count_upper_bound_06232b3e", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_connected_drawing_edge_count_upper_bound_06232b3e", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -5784,7 +5784,7 @@
 {"parent": "WilliamsonShmoys.planar_connected_simple_graph_edge_bound__p2m_2868a47b_b066_46c0_a57b_16dc6ed3b9ef_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_connected_spanning_augmentation", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_connected_spanning_supergraph", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_connected_spanning_supergraph_of_at_least_three_vertices", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_connected_spanning_supergraph_of_at_least_three_vertices", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_connected_strict_edge_extension__p2m_d4845ee8_5b33_4e78_bf1a_df62eb784c7d_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_connected_supergraph", "child": "WilliamsonShmoys.planar_connected_supergraph_of_proper_augmentation", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_connected_supergraph", "child": "WilliamsonShmoys.planar_proper_supergraph_of_disconnected_planar", "via": ["solution"]}
@@ -5902,7 +5902,7 @@
 {"parent": "WilliamsonShmoys.planar_disconnected_has_drawable_strict_supergraph__p2m_85d53c0c_737c_477f_b1f6_79b2d9e304de_a1", "child": "WilliamsonShmoys.planar_add_edge_across_components__p2m_f334ebf7_af6a_4731_b73d_7440fcdb3338_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_disconnected_has_drawable_strict_supergraph__p2m_85d53c0c_737c_477f_b1f6_79b2d9e304de_a1", "child": "WilliamsonShmoys.planar_disconnected_has_separated_vertices__p2m_f334ebf7_af6a_4731_b73d_7440fcdb3338_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_disconnected_has_drawable_strict_supergraph__p2m_85d53c0c_737c_477f_b1f6_79b2d9e304de_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.planar_disconnected_has_planar_edge_extension_20261026", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_disconnected_has_planar_edge_extension_20261026", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_disconnected_has_planar_extension__p2m_8a5c6ab3_e805_464b_b048_a38e7a7d5336_a1", "child": "WilliamsonShmoys.planar_disconnected_single_edge_extension__p2m_daf0e3ed_d077_4812_b9c0_e81fe888b911_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_disconnected_has_planar_extension__p2m_8a5c6ab3_e805_464b_b048_a38e7a7d5336_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_disconnected_has_planar_extension__p2m_8a5c6ab3_e805_464b_b048_a38e7a7d5336_a2", "child": "WilliamsonShmoys.planar_disconnected_has_bridge_extension__p2m_319c6fe2_72dc_4179_bbfd_8ad17647c43d_a1", "via": ["solution"]}
@@ -6197,7 +6197,7 @@
 {"parent": "WilliamsonShmoys.planar_drawingOn_single_edge_extension__p2m_c8d20c40_a498_43d8_b4ed_abd0723d73a4_a1", "child": "WilliamsonShmoys.planarDrawingOn_component_cut__p2m_bde12a09_c3ff_49b5_827a_2421e10fc278_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawingOn_single_edge_extension__p2m_c8d20c40_a498_43d8_b4ed_abd0723d73a4_a1", "child": "WilliamsonShmoys.planarDrawingOn_glue_bridge__p2m_bde12a09_c3ff_49b5_827a_2421e10fc278_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawingOn_single_edge_extension__p2m_c8d20c40_a498_43d8_b4ed_abd0723d73a4_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawingOn_strict_extension_of_unreachable__p2m_8c53f87a_b244_43b9_9258_2c83805c4d13_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawingOn_strict_extension_of_unreachable__p2m_8c53f87a_b244_43b9_9258_2c83805c4d13_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawingOn_subgraph", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawingOn_subgraph__p2m_67118cd4_2aed_4d90_82ea_b0a7807bb269_a1", "child": "WilliamsonShmoys.planarDrawingOn_subgraph__p2m_cf7c4288_a938_4a87_b27f_3fd599c4349b_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawingOn_subgraph__p2m_67118cd4_2aed_4d90_82ea_b0a7807bb269_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -6212,7 +6212,7 @@
 {"parent": "WilliamsonShmoys.planar_drawingOn_triangulated_supergraph", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawingOn_triangulated_supergraph__p2m_19dec27f_df1a_4e90_89f3_8f6e92e830e3_a1", "child": "WilliamsonShmoys.maximal_planar_edge_count__p2m_ac4b6b7c_6a36_45ce_9f61_962873444f22_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawingOn_triangulated_supergraph__p2m_19dec27f_df1a_4e90_89f3_8f6e92e830e3_a1", "child": "WilliamsonShmoys.maximal_planar_extension__p2m_ac4b6b7c_6a36_45ce_9f61_962873444f22_a2", "via": ["solution"]}
-{"parent": "WilliamsonShmoys.planar_drawingOn_triangulated_supergraph__p2m_19dec27f_df1a_4e90_89f3_8f6e92e830e3_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawingOn_triangulated_supergraph__p2m_19dec27f_df1a_4e90_89f3_8f6e92e830e3_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawingOn_triangulation", "child": "WilliamsonShmoys.maximal_planar_drawingOn_triangular_map", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawingOn_triangulation", "child": "WilliamsonShmoys.planar_drawingOn_maximal_extension", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawingOn_triangulation", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -6677,7 +6677,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_connected_augmentation__p2m_a6e6652d_e481_443f_9c79_230fd6c973a0_a2", "child": "WilliamsonShmoys.exists_maximal_drawable_supergraph__p2m_87706138_1b1b_4896_af61_3aff6d2d47f5_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_augmentation__p2m_a6e6652d_e481_443f_9c79_230fd6c973a0_a2", "child": "WilliamsonShmoys.maximal_drawable_supergraph_connected__p2m_87706138_1b1b_4896_af61_3aff6d2d47f5_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_augmentation__p2m_a6e6652d_e481_443f_9c79_230fd6c973a0_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_connected_augmentation__p2m_c61a4fef_10c9_4ef4_8d71_ebe38bea863d_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_connected_augmentation__p2m_c61a4fef_10c9_4ef4_8d71_ebe38bea863d_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_augmentation__p2m_cb18c991_2437_4ca3_b7e7_f2dc9cdb2f56_a1", "child": "WilliamsonShmoys.maximal_planar_supergraph_connected__p2m_bd5a0062_468c_43aa_a2a2_0a304df33140_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_augmentation__p2m_cb18c991_2437_4ca3_b7e7_f2dc9cdb2f56_a1", "child": "WilliamsonShmoys.maximal_planar_supergraph_extension__p2m_bd5a0062_468c_43aa_a2a2_0a304df33140_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_augmentation__p2m_cb18c991_2437_4ca3_b7e7_f2dc9cdb2f56_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -6779,7 +6779,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_connected_edge_count_upper_bound__p2m_2a3bf938_54d7_4ba6_ba97_85998ae61b74_a4", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_edge_count_upper_bound__p2m_2a3bf938_54d7_4ba6_ba97_85998ae61b74_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_edge_lower_bound__p2m_bc9cd380_c5b9_4141_b573_8fb0410f4911_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_connected_edge_upper_bound__p2m_bc9cd380_c5b9_4141_b573_8fb0410f4911_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_connected_edge_upper_bound__p2m_bc9cd380_c5b9_4141_b573_8fb0410f4911_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_edge_upper_bound__p2m_bc9cd380_c5b9_4141_b573_8fb0410f4911_a2", "child": "WilliamsonShmoys.planar_drawing_facial_walk_data__p2m_7a360dd1_f532_43f5_9311_c0e08115dae5_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_edge_upper_bound__p2m_bc9cd380_c5b9_4141_b573_8fb0410f4911_a2", "child": "WilliamsonShmoys.planar_facial_walk_data_edge_bound__p2m_7a360dd1_f532_43f5_9311_c0e08115dae5_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_edge_upper_bound__p2m_bc9cd380_c5b9_4141_b573_8fb0410f4911_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -6970,7 +6970,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_connected_extension_repair_3e188728", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_extension_same_vertices", "child": "WilliamsonShmoys.connected_planar_augmentation", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_extension_same_vertices", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_connected_extension_step__p2m_50dbeb3a_1765_4569_965c_952b7ed019cf_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_connected_extension_step__p2m_50dbeb3a_1765_4569_965c_952b7ed019cf_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_extension_with_edge_mono", "child": "WilliamsonShmoys.planar_drawing_connected_extension_exists", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_extension_with_edge_mono", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_extension_with_three_vertices__p2m_425c8e2e_b612_4bb5_a030_cd4c3c162389_a2", "child": "WilliamsonShmoys.finite_simpleGraph_extension_to_connected__p2m_50dbeb3a_1765_4569_965c_952b7ed019cf_a2", "via": ["solution"]}
@@ -7014,7 +7014,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph__p2m_35749f10_3b92_4bc3_9d25_6f769792d1fb_a2", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph__p2m_35749f10_3b92_4bc3_9d25_6f769792d1fb_a2", "child": "WilliamsonShmoys.planar_edge_extension_of_disconnected_drawing", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph__p2m_35749f10_3b92_4bc3_9d25_6f769792d1fb_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph__p2m_4a772063d306_45bd_a029_619aef07cba4_a11", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph__p2m_4a772063d306_45bd_a029_619aef07cba4_a11", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph__p2m_4d9d61b3_a3d4_4adb_a77f_fb6a2cb8e8dc_a1", "child": "WilliamsonShmoys.connected_supergraph_from_one_edge_augmentations__p2m_b6f7b032_7d17_4abc_a25e_6614208f3ad2_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph__p2m_4d9d61b3_a3d4_4adb_a77f_fb6a2cb8e8dc_a1", "child": "WilliamsonShmoys.planar_drawing_one_edge_augmentation__p2m_b6f7b032_7d17_4abc_a25e_6614208f3ad2_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph__p2m_4d9d61b3_a3d4_4adb_a77f_fb6a2cb8e8dc_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -7039,7 +7039,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph_a8cccb55", "child": "WilliamsonShmoys.planar_drawing_add_edge_between_components_card_three_a1fa2dac", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph_a8cccb55", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph_c00979a8", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph_edge_ncard", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph_edge_ncard", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph_edge_ncard__p2m_bd178c5a_f4a2_457a_a392_a201150e58c2_a7", "child": "WilliamsonShmoys.planar_drawing_connected_extension__p2m_e750187a_6814_42ad_9805_f7d2cd135631_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph_edge_ncard__p2m_bd178c5a_f4a2_457a_a392_a201150e58c2_a7", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_connected_supergraph_edge_superset__p2m_06aa9184_ad05_46a0_aba1_f0ef97c506a7_a1", "child": "WilliamsonShmoys.planar_connected_extension_of_one_step__p2m_e072abf9_a18d_4ec4_b40d_84b33bde54a7_a1", "via": ["solution"]}
@@ -7170,7 +7170,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_disconnected_graph_has_strict_planar_growth", "child": "WilliamsonShmoys.disconnected_pair_3f511b85_c912_45f3_a8e4_d03a9f62236e", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_disconnected_graph_has_strict_planar_growth", "child": "WilliamsonShmoys.planar_add_separated_pair_3f511b85_c912_45f3_a8e4_d03a9f62236e", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_disconnected_graph_has_strict_planar_growth", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_disconnected_strict_extension__p2m_9c676d6c_6d6d_407a_ad73_9f103d372166_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_disconnected_strict_extension__p2m_9c676d6c_6d6d_407a_ad73_9f103d372166_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_disconnected_strict_extension__p2m_a61b4d52_11af_49e1_8b44_bf89679ad338_a2", "child": "WilliamsonShmoys.disconnected_vertices__p2m_1532c25a_65bb_404f_a90f_83fae1a22778_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_disconnected_strict_extension__p2m_a61b4d52_11af_49e1_8b44_bf89679ad338_a2", "child": "WilliamsonShmoys.planar_add_edge_between_components__p2m_1532c25a_65bb_404f_a90f_83fae1a22778_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_disconnected_strict_extension__p2m_a61b4d52_11af_49e1_8b44_bf89679ad338_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -7560,7 +7560,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_edge_count_upper__p2m_9c5c2913_8662_47f3_b676_c48b7de0b279_a1", "child": "WilliamsonShmoys.planar_drawing_triangulation_supergraph__p2m_44dff1e2_5719_47a8_9ed7_630e7dfea2be_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_count_upper__p2m_9c5c2913_8662_47f3_b676_c48b7de0b279_a1", "child": "WilliamsonShmoys.planar_edge_upper_bound__p2m_ec135dca_b35f_4690_a88a_60012f6a0abd_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_count_upper__p2m_9c5c2913_8662_47f3_b676_c48b7de0b279_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_edge_count_upper__p2m_eaae8083_26da_4ee8_a632_1917071465a8_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_edge_count_upper__p2m_eaae8083_26da_4ee8_a632_1917071465a8_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_count_upper__p2m_edc88f1d_7cba_486d_81b0_878aedf6c669_a2", "child": "WilliamsonShmoys.planar_drawing_edge_count_triangulated_augmentation__p2m_8e79e998_aff8_4ed4_8767_b60047b8c9f0_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_count_upper__p2m_edc88f1d_7cba_486d_81b0_878aedf6c669_a2", "child": "WilliamsonShmoys.planar_drawing_triangulation_completion_retry3_planar_edge_bound", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_count_upper__p2m_edc88f1d_7cba_486d_81b0_878aedf6c669_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -7684,7 +7684,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_edge_growth_step__p2m_c5002bd9_287e_4c4a_8f25_d9d45db0800d_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_insertion__p2m_5b9626d5_69cf_4a0c_aa91_1bfea1462830_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_insertion_step", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_edge_insertion_step__p2m_c9444b85_a41b_41f0_a8c3_e7804df0a8ea_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_edge_insertion_step__p2m_c9444b85_a41b_41f0_a8c3_e7804df0a8ea_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_maximal_augmentation", "child": "WilliamsonShmoys.exists_maximal_planar_supergraph_for_edge_count", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_maximal_augmentation", "child": "WilliamsonShmoys.maximal_planar_edge_count_by_triangulation", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_maximal_augmentation", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -7731,7 +7731,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_edge_upper_bound__p2m_06103664_1c63_47e0_9ef5_c7865ee277ce_a1", "child": "WilliamsonShmoys.planar_drawing_connected_extension_bound__p2m_76736e59_4cf5_41fe_b0de_3723f7df5ba6_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_upper_bound__p2m_06103664_1c63_47e0_9ef5_c7865ee277ce_a1", "child": "WilliamsonShmoys.planar_edge_count_bound_retry3", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_upper_bound__p2m_06103664_1c63_47e0_9ef5_c7865ee277ce_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_edge_upper_bound__p2m_1a017428_1a43_436d_9208_530136878881_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_edge_upper_bound__p2m_1a017428_1a43_436d_9208_530136878881_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_upper_bound__p2m_1df68e30_02cf_4572_bf8a_d78917d2b48a_a1", "child": "WilliamsonShmoys.planar_component_bounds_sum__p2m_fd05939c_3060_4687_b686_08bcaa4f6cdd_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_upper_bound__p2m_1df68e30_02cf_4572_bf8a_d78917d2b48a_a1", "child": "WilliamsonShmoys.planar_drawing_component_partition_edge_bounds__p2m_fd05939c_3060_4687_b686_08bcaa4f6cdd_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_edge_upper_bound__p2m_1df68e30_02cf_4572_bf8a_d78917d2b48a_a1", "child": "WilliamsonShmoys.planar_graph_edge_count_upper_bound", "via": ["solution"]}
@@ -8000,7 +8000,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_exists_maximal_supergraph", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_exists_maximal_supergraph__p2m_94f9dee3_44c3_4c29_a91e_073301a1623a_a2", "child": "WilliamsonShmoys.exists_card_max_drawable_supergraph__p2m_e7afab76_b36c_483c_9361_7e3fa4f8788a_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_exists_maximal_supergraph__p2m_94f9dee3_44c3_4c29_a91e_073301a1623a_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_extend_between_unreachable_vertices", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_extend_between_unreachable_vertices", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_extend_components_fixed_vertices_card_ge_three", "child": "WilliamsonShmoys.exists_safe_bridge", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_extend_components_fixed_vertices_card_ge_three", "child": "WilliamsonShmoys.extend_of_safe_bridge", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_extend_components_fixed_vertices_card_ge_three", "child": "WilliamsonShmoys_HasSafeBridge", "via": ["solution"]}
@@ -8196,7 +8196,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_face_degree_bound__p2m_78694808_3d0f_4e5c_944c_19b55c0ff3fe_a2", "child": "WilliamsonShmoys.planar_drawing_euler_formula__p2m_fab32fe7_d04d_40fd_bd1f_2979d59b61b6_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_face_degree_bound__p2m_78694808_3d0f_4e5c_944c_19b55c0ff3fe_a2", "child": "WilliamsonShmoys.planar_simple_edge_density__p2m_fab32fe7_d04d_40fd_bd1f_2979d59b61b6_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_face_degree_bound__p2m_78694808_3d0f_4e5c_944c_19b55c0ff3fe_a2", "child": "WilliamsonShmoys_PlanarDrawingFaces__p2m_1080ccf9_69ad_46ce_852f_7faab6d5860a_a9", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_face_degree_sum__p2m_7cf11437_ccf4_4d59_ac0e_83c393976ef1_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_face_degree_sum__p2m_7cf11437_ccf4_4d59_ac0e_83c393976ef1_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_face_incidence", "child": "WilliamsonShmoys.planar_drawing_edge_bound_for_face_incidence", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_face_incidence", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_face_incidence_bound__p2m_2fa1cccf_2cb6_486c_a6c5_c4c514b22b8e_a2", "child": "WilliamsonShmoys.planar_drawing_edge_bound__p2m_b3c9bfa4_c900_4902_b62c_e651fcb234b7_a1", "via": ["solution"]}
@@ -8305,7 +8305,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_18203136_f8d0_4c28_bbe0_f08319907a9f_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_368c0d6c_27a0_4bf2_9016_cc54673fe776_a1", "child": "WilliamsonShmoys.maximal_planar_drawing_has_exact_edge_count__p2m_bcf9fc22_a10c_472d_8ae6_0fdb1da6c723_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_368c0d6c_27a0_4bf2_9016_cc54673fe776_a1", "child": "WilliamsonShmoys.planar_drawing_has_maximal_completion__p2m_bcf9fc22_a10c_472d_8ae6_0fdb1da6c723_a1", "via": ["solution"]}
-{"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_368c0d6c_27a0_4bf2_9016_cc54673fe776_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_368c0d6c_27a0_4bf2_9016_cc54673fe776_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_42a68497_1fb0_460d_90d9_a7891ca5f267_a1", "child": "WilliamsonShmoys.maximal_planar_edge_count__p2m_fd3a6d21_9f96_42df_ba7f_14589e74085f_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_42a68497_1fb0_460d_90d9_a7891ca5f267_a1", "child": "WilliamsonShmoys.planar_completion_edge_count__p2m_7126cecb_c28a_4db7_af93_ede0b0cbea72_a5", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_42a68497_1fb0_460d_90d9_a7891ca5f267_a1", "child": "WilliamsonShmoys.planar_supergraph_maximal__p2m_fd3a6d21_9f96_42df_ba7f_14589e74085f_a2", "via": ["solution"]}
@@ -8319,8 +8319,8 @@
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_79b6cb48_7614_4e86_94da_1fe8fbba64b0_a4", "child": "WilliamsonShmoys.edge_maximal_planar_graph_has_exact_edge_count__p2m_c94121e2_adc9_4018_a433_d3dee737ddb5_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_79b6cb48_7614_4e86_94da_1fe8fbba64b0_a4", "child": "WilliamsonShmoys.planar_drawing_has_edge_maximal_completion__p2m_c94121e2_adc9_4018_a433_d3dee737ddb5_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_79b6cb48_7614_4e86_94da_1fe8fbba64b0_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_898ed614_bb9e_4a02_a507_ff39f26b30a9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_96d6d513_f572_4948_a0e6_f6e2c6293162_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_898ed614_bb9e_4a02_a507_ff39f26b30a9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_96d6d513_f572_4948_a0e6_f6e2c6293162_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_9a006411_f424_41be_bae2_b9a9d8f6aac6_a1", "child": "WilliamsonShmoys.exists_planar_edge_count_extension_54a0e51c", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_9a006411_f424_41be_bae2_b9a9d8f6aac6_a1", "child": "WilliamsonShmoys.has_edge_maximal_planar_completion__p2m_ade061e0_083b_4a3b_882e_6784f9579cdf_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_9a006411_f424_41be_bae2_b9a9d8f6aac6_a1", "child": "WilliamsonShmoys.maximal_planar_graph_has_exact_edge_count__p2m_ade061e0_083b_4a3b_882e_6784f9579cdf_a1", "via": ["solution"]}
@@ -9037,7 +9037,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_restrict_induced", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_restrict_induced__p2m_d2c50861_0fd8_4da0_94ee_613d34c69ea2_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_restrict_subgraph__p2m_6d91b10d_a30f_4f1a_8acb_96a7ed12e6b9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_same_vertex_completion_edge_bound__p2m_c80d2f01_7a07_4cb5_848a_3ed178dc77f9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_same_vertex_completion_edge_bound__p2m_c80d2f01_7a07_4cb5_848a_3ed178dc77f9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_same_vertex_edge_completion_bound", "child": "WilliamsonShmoys.maximal_planar_drawing_edge_count_for_completion_bound", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_same_vertex_edge_completion_bound", "child": "WilliamsonShmoys.planar_drawing_has_maximal_supergraph_for_completion_bound", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_same_vertex_edge_completion_bound", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -9284,7 +9284,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_completion__p2m_a893531d_2eaf_40a4_93f3_f4bc4ca725ea_a3", "child": "WilliamsonShmoys.maximal_planar_edge_count__p2m_7cbc47d5_f864_41b7_a55a_235c34cff0ec_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_completion__p2m_a893531d_2eaf_40a4_93f3_f4bc4ca725ea_a3", "child": "WilliamsonShmoys.planar_drawing_maximal_supergraph__p2m_7cbc47d5_f864_41b7_a55a_235c34cff0ec_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_completion__p2m_a893531d_2eaf_40a4_93f3_f4bc4ca725ea_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_triangulation_completion__p2m_cd005786_48c0_47b3_9c83_f93270ee4ea9_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_triangulation_completion__p2m_cd005786_48c0_47b3_9c83_f93270ee4ea9_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_completion__p2m_e26f4eeb_ea90_4bc7_9f3f_02f85b28272b_a1", "child": "WilliamsonShmoys.maximal_planar_drawing_edge_count__p2m_8963bb62_e14c_4266_badc_3102e502f664_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_completion__p2m_e26f4eeb_ea90_4bc7_9f3f_02f85b28272b_a1", "child": "WilliamsonShmoys.planarDrawing_maximal_extension__p2m_8963bb62_e14c_4266_badc_3102e502f664_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_completion__p2m_e26f4eeb_ea90_4bc7_9f3f_02f85b28272b_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -9469,7 +9469,7 @@
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_extension__p2m_b9750e78_67e8_4f3e_9a0d_8a6e9da3267c_a1", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_extension__p2m_b9750e78_67e8_4f3e_9a0d_8a6e9da3267c_a1", "child": "WilliamsonShmoys.planar_edge_extension_of_disconnected_drawing", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_extension__p2m_b9750e78_67e8_4f3e_9a0d_8a6e9da3267c_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_drawing_triangulation_extension__p2m_bb67bec1_b416_47c1_ab52_e6dc48a65437_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_drawing_triangulation_extension__p2m_bb67bec1_b416_47c1_ab52_e6dc48a65437_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_extension__p2m_ce9f6242_56a0_4c10_94b5_7a9007787131_a2", "child": "WilliamsonShmoys.maximal_planar_drawingOn_connected", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_extension__p2m_ce9f6242_56a0_4c10_94b5_7a9007787131_a2", "child": "WilliamsonShmoys.maximal_planar_edge_count__p2m_e52f58d6_33ee_4b8e_a7a8_0fe00cf44d7c_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_drawing_triangulation_extension__p2m_ce9f6242_56a0_4c10_94b5_7a9007787131_a2", "child": "WilliamsonShmoys.maximal_planar_edge_count_for_edge_bound_ef555edc", "via": ["solution"]}
@@ -9709,7 +9709,7 @@
 {"parent": "WilliamsonShmoys.planar_edge_bound__p2m_5e2c5d47_5385_4c28_8f25_877ce4670fc9_a2", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_bound__p2m_5e2c5d47_5385_4c28_8f25_877ce4670fc9_a2", "child": "WilliamsonShmoys.planar_maximal_supergraph_exists__p2m_706d02aa_87d3_4c47_be20_96ce2bbf8d05_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_bound__p2m_5e2c5d47_5385_4c28_8f25_877ce4670fc9_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_edge_bound__p2m_707bc162_d7c2_4f63_9fb7_a67d4965e3da_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_edge_bound__p2m_707bc162_d7c2_4f63_9fb7_a67d4965e3da_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_edge_bound__p2m_714e0d6d_4b4e_4713_bad3_a0723dae3971_a1", "child": "WilliamsonShmoys.planar_edge_bound_for_three_or_more_vertices_connected_core", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_bound__p2m_714e0d6d_4b4e_4713_bad3_a0723dae3971_a1", "child": "WilliamsonShmoys.planar_face_count_data__p2m_5fe05f92_ada3_4dee_b840_4a57db020566_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_bound__p2m_714e0d6d_4b4e_4713_bad3_a0723dae3971_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -10044,7 +10044,7 @@
 {"parent": "WilliamsonShmoys.planar_edge_count_upper__p2m_1d31a56b_8574_4be9_a710_fc2e7a582d14_a1", "child": "WilliamsonShmoys.planar_drawing_connected_completion__p2m_8555a31b_9435_47a6_94cc_80670b8cc7a7_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper__p2m_1d31a56b_8574_4be9_a710_fc2e7a582d14_a1", "child": "WilliamsonShmoys.planar_drawing_connected_completion__p2m_8555a31b_9435_47a6_94cc_80670b8cc7a7_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper__p2m_1d31a56b_8574_4be9_a710_fc2e7a582d14_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_edge_count_upper__p2m_23689463_5c07_4e0b_a29b_546de8e1e4a9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_edge_count_upper__p2m_23689463_5c07_4e0b_a29b_546de8e1e4a9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper__p2m_2a9426af_e394_457d_867f_287403a9288d_a1", "child": "WilliamsonShmoys.connected_induced_planar_edge_count_upper__p2m_30d6faec_b0bf_4bef_98dc_af9f33dfa7ee_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper__p2m_2a9426af_e394_457d_867f_287403a9288d_a1", "child": "WilliamsonShmoys.edge_count_from_connected_induced_bounds__p2m_30d6faec_b0bf_4bef_98dc_af9f33dfa7ee_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper__p2m_2a9426af_e394_457d_867f_287403a9288d_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -10200,7 +10200,7 @@
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_1818e4a7_4acb_4ee2_9cf9_24cae947314c_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_1e4fc4c6_43c4_4ae0_af53_1d46a400a440_a1", "child": "WilliamsonShmoys.maximal_planar_edge_count_upper_bound", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_1e4fc4c6_43c4_4ae0_af53_1d46a400a440_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_26401141_9acd_45a7_9799_c63f2391b494_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_26401141_9acd_45a7_9799_c63f2391b494_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_26401141_9acd_45a7_9799_c63f2391b494_a2__p2m_26401141_9acd_45a7_9799_c63f2391b494_a3", "child": "WilliamsonShmoys.maximal_planar_drawingOn_connected", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_26401141_9acd_45a7_9799_c63f2391b494_a2__p2m_26401141_9acd_45a7_9799_c63f2391b494_a3", "child": "WilliamsonShmoys.maximal_planar_edge_count_for_edge_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_26401141_9acd_45a7_9799_c63f2391b494_a2__p2m_26401141_9acd_45a7_9799_c63f2391b494_a3", "child": "WilliamsonShmoys.maximal_planar_graph_edge_count__p2m_16d3ee06_3460_49bf_bee5_c29e2e73cd73_a2", "via": ["solution"]}
@@ -10325,7 +10325,7 @@
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_c9a3871e_5cc1_4338_ae1f_e59bec6b3362_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_c9f2f72f_e500_46c8_ab0e_7bffe07c2b59_a1", "child": "WilliamsonShmoys.planar_triangulation_completion__p2m_92968d93_3ce8_4b3b_823b_5613f2821c0d_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_c9f2f72f_e500_46c8_ab0e_7bffe07c2b59_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_caaec552_3961_444b_a8ee_302401542592_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_caaec552_3961_444b_a8ee_302401542592_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_d113e12d_71ad_41a3_b6a2_eff564f35d28_a1", "child": "WilliamsonShmoys.planarDrawingOn_edgeSet_ncard_le", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_d113e12d_71ad_41a3_b6a2_eff564f35d28_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_edge_count_upper_bound__p2m_d133570c_99c6_41e5_a60e_ff6fc0c72c59_a1", "child": "WilliamsonShmoys.maximal_planar_drawingOn_connected", "via": ["solution"]}
@@ -10661,7 +10661,7 @@
 {"parent": "WilliamsonShmoys.planar_edge_upper_bound__p2m_513f0e25_8b21_45bc_8db8_f06f4ba42a04_a1", "child": "WilliamsonShmoys.maximal_drawable_graph_edge_count_upper_bound__p2m_117a5bc6_0e8c_496f_accb_a7c904e7cb02_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_upper_bound__p2m_513f0e25_8b21_45bc_8db8_f06f4ba42a04_a1", "child": "WilliamsonShmoys.maximal_planar_face_decomposition__p2m_6d696f5c_d0ea_417d_ad76_7240c2701de0_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_upper_bound__p2m_513f0e25_8b21_45bc_8db8_f06f4ba42a04_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_edge_upper_bound__p2m_53978d9a_ff21_4c38_b5ef_6e6d6a6a4bf9_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_edge_upper_bound__p2m_53978d9a_ff21_4c38_b5ef_6e6d6a6a4bf9_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_edge_upper_bound__p2m_558e4c7b_93a1_4c08_9af2_8975677e8b56_a1", "child": "WilliamsonShmoys.planar_edge_count_bound_retry3", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_upper_bound__p2m_558e4c7b_93a1_4c08_9af2_8975677e8b56_a1", "child": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_ff2dc3a7_bc0c_4f6e_ac65_1b9f4eedc148_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_edge_upper_bound__p2m_558e4c7b_93a1_4c08_9af2_8975677e8b56_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -10861,7 +10861,7 @@
 {"parent": "WilliamsonShmoys.planar_extension_4881293e_7bf5_4184_9f0b_57a8f75b0b6d", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_extension_4881293e_7bf5_4184_9f0b_57a8f75b0b6d", "child": "WilliamsonShmoys.planar_extension_maximal_supergraph", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_extension_4881293e_7bf5_4184_9f0b_57a8f75b0b6d", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_extension_adds_edge_of_not_connected__p2m_28f50d30_117d_4a63_8d20_afb26b4b003d_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_extension_adds_edge_of_not_connected__p2m_28f50d30_117d_4a63_8d20_afb26b4b003d_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_extension_below_maximal_edge_bound", "child": "WilliamsonShmoys.planar_extension_edge_lower_bound_of_maximal_drawable", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_extension_below_maximal_edge_bound", "child": "WilliamsonShmoys.planar_extension_exists_maximal_drawable_supergraph", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_extension_below_maximal_edge_bound", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -11507,7 +11507,7 @@
 {"parent": "WilliamsonShmoys.planar_maximal_completion_exact_edge_count__p2m_55144396_2551_4844_a692_ea08946a9a50_a1", "child": "WilliamsonShmoys.planar_maximal_extension_exists__p2m_e74de359_8181_429e_92f3_9fe027354fb5_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_maximal_completion_exact_edge_count__p2m_55144396_2551_4844_a692_ea08946a9a50_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_maximal_drawable_edge_count_lower_bound__p2m_dbc1909c_e0b1_4b52_8a1f_f063e3dc8217_a1", "child": "WilliamsonShmoys.planar_simple_graph_edge_bound__p2m_dd6ad35b_d06d_4359_826f_34a5efd43246_a1", "via": ["solution"]}
-{"parent": "WilliamsonShmoys.planar_maximal_drawable_edge_count_lower_bound__p2m_dbc1909c_e0b1_4b52_8a1f_f063e3dc8217_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_maximal_drawable_edge_count_lower_bound__p2m_dbc1909c_e0b1_4b52_8a1f_f063e3dc8217_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_maximal_drawable_graph_edge_bound", "child": "WilliamsonShmoys.maximal_drawable_graph_has_triangulated_face_count", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_maximal_drawable_graph_edge_bound", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_maximal_drawable_supergraph__p2m_09b502cd_aaf2_445b_949d_80cdcc13c52d_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -11533,7 +11533,7 @@
 {"parent": "WilliamsonShmoys.planar_maximal_edge_count_8a86a385", "child": "WilliamsonShmoys.maximal_planar_edge_count_lower_bound_9064c577", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_maximal_edge_count_8a86a385", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_9064c577", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_maximal_edge_count_8a86a385", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_maximal_edge_count__p2m_54bfa514_b5d2_470b_aa39_b977e5665440_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_maximal_edge_count__p2m_54bfa514_b5d2_470b_aa39_b977e5665440_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_maximal_edge_count__p2m_9d0fb3ab_d66a_4954_897e_7905864f2bd9_a1", "child": "WilliamsonShmoys.planar_simple_graph_edge_bound__p2m_b04ea11c_8c6a_4b93_ac52_6786df466eaf_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_maximal_edge_count__p2m_9d0fb3ab_d66a_4954_897e_7905864f2bd9_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_maximal_edge_count__p2m_bcbd7a83_d291_4735_8d53_f72682e52b0d_a1", "child": "WilliamsonShmoys.planar_maximal_completion_exact_edge_count__p2m_55144396_2551_4844_a692_ea08946a9a50_a1", "via": ["solution"]}
@@ -12119,7 +12119,7 @@
 {"parent": "WilliamsonShmoys.planar_simple_graph_edge_upper_bound__p2m_d657b208_a585_46f8_ac13_1623c7b09177_a2", "child": "WilliamsonShmoys.connected_planar_supergraph_face_count__p2m_57c3e2f0_3143_4ad3_84d0_92c0d48df09b_a3", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_simple_graph_edge_upper_bound__p2m_d657b208_a585_46f8_ac13_1623c7b09177_a2", "child": "WilliamsonShmoys.face_count_arithmetic__p2m_57c3e2f0_3143_4ad3_84d0_92c0d48df09b_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_simple_graph_edge_upper_bound__p2m_d657b208_a585_46f8_ac13_1623c7b09177_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_simple_graph_edge_upper_bound__p2m_e3290709_cdc2_4958_9fab_02f715f97993_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_simple_graph_edge_upper_bound__p2m_e3290709_cdc2_4958_9fab_02f715f97993_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_simple_graph_edge_upper_bound__p2m_e3290709_cdc2_4958_9fab_02f715f97993_a2", "child": "WilliamsonShmoys.connected_planar_edge_upper_bound__p2m_03ccc876_b6bf_43b7_928a_d41b56ffed25_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_simple_graph_edge_upper_bound__p2m_e3290709_cdc2_4958_9fab_02f715f97993_a2", "child": "WilliamsonShmoys.maximal_planar_drawingOn_connected", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_simple_graph_edge_upper_bound__p2m_e3290709_cdc2_4958_9fab_02f715f97993_a2", "child": "WilliamsonShmoys.maximal_planar_edge_count_for_edge_bound_ef555edc", "via": ["solution"]}
@@ -12189,7 +12189,7 @@
 {"parent": "WilliamsonShmoys.planar_strict_extension_of_disconnected_drawing__p2m_5b4ba625_e76a_490b_a06e_75a37c9ee7a0_a1", "child": "WilliamsonShmoys.exists_separated_vertices_of_disconnected__p2m_0bc9c97a_babf_49ce_aa25_e06a76bb47e2_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_strict_extension_of_disconnected_drawing__p2m_5b4ba625_e76a_490b_a06e_75a37c9ee7a0_a1", "child": "WilliamsonShmoys.planar_bridge_extension__p2m_0bc9c97a_babf_49ce_aa25_e06a76bb47e2_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_strict_extension_of_disconnected_drawing__p2m_5b4ba625_e76a_490b_a06e_75a37c9ee7a0_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_strict_extension_of_separated_pair", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_strict_extension_of_separated_pair", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_strict_extension_of_separated_vertices__p2m_282a2a61_c7fa_4a1e_ac79_616c5409586a_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
 {"parent": "WilliamsonShmoys.planar_strict_supergraph_below_triangulation_bound_3909e30c_a531_4010_a48d_ad4d6b0818e8", "child": "WilliamsonShmoys.planar_completion_edge_bound", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_strict_supergraph_below_triangulation_bound_3909e30c_a531_4010_a48d_ad4d6b0818e8", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -12255,7 +12255,7 @@
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_count_3v_minus_6", "child": "WilliamsonShmoys.maximal_drawable_supergraph_exists", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_count_3v_minus_6", "child": "WilliamsonShmoys.planar_drawing_triangulation_supergraph_2eaf8c58_same_vertex", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_count_3v_minus_6", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_supergraph_edge_count__p2m_2caeaad5_0df9_4946_9307_3d000f81b17e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_supergraph_edge_count__p2m_2caeaad5_0df9_4946_9307_3d000f81b17e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_count_extension_f663d05c", "child": "WilliamsonShmoys.maximal_drawable_edge_count_e8a894df", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_count_extension_f663d05c", "child": "WilliamsonShmoys.maximal_planar_edge_count_f663d05c", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_count_extension_f663d05c", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
@@ -12308,7 +12308,7 @@
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_lower_bound__p2m_85ec4d12_af4e_4e6b_adb3_c8b105f3133d_a1", "child": "WilliamsonShmoys.exists_inclusion_maximal_drawable_supergraph__p2m_d1363084_cb27_469e_84cf_344c4c7f4877_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_lower_bound__p2m_85ec4d12_af4e_4e6b_adb3_c8b105f3133d_a1", "child": "WilliamsonShmoys.maximal_drawable_graph_edge_lower_bound__p2m_d1363084_cb27_469e_84cf_344c4c7f4877_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_lower_bound__p2m_85ec4d12_af4e_4e6b_adb3_c8b105f3133d_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_supergraph_edge_lower_bound__p2m_88a12398_1857_4cda_a49a_bb014d1d3fb8_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_supergraph_edge_lower_bound__p2m_88a12398_1857_4cda_a49a_bb014d1d3fb8_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_lower_bound__p2m_88a12398_1857_4cda_a49a_bb014d1d3fb8_a3", "child": "WilliamsonShmoys.maximal_planar_supergraph_edge_lower_bound__p2m_fcfb21bb_7adb_48c4_98c9_78175b7ac091_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_lower_bound__p2m_88a12398_1857_4cda_a49a_bb014d1d3fb8_a3", "child": "WilliamsonShmoys.planar_maximal_supergraph_extension__p2m_fcfb21bb_7adb_48c4_98c9_78175b7ac091_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_edge_lower_bound__p2m_88a12398_1857_4cda_a49a_bb014d1d3fb8_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -12586,7 +12586,7 @@
 {"parent": "WilliamsonShmoys.planar_supergraph_with_exact_edge_count", "child": "WilliamsonShmoys.edge_count_of_maximal_planar_drawing_exact_edge_count", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_with_exact_edge_count", "child": "WilliamsonShmoys.exists_maximal_planar_supergraph_for_exact_edge_count", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_with_exact_edge_count", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_supergraph_with_exact_maximal_edge_count__p2m_b086cf8e_feab_4218_a571_b7d2828fd0cf_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_supergraph_with_exact_maximal_edge_count__p2m_b086cf8e_feab_4218_a571_b7d2828fd0cf_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_with_maximal_edge_count", "child": "WilliamsonShmoys.maximal_planar_edge_count_a9181169_d523_4da1_8834_b734217e5ad6", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_with_maximal_edge_count", "child": "WilliamsonShmoys.planar_supergraph_extension_a9181169_d523_4da1_8834_b734217e5ad6", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_supergraph_with_maximal_edge_count", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -12733,7 +12733,7 @@
 {"parent": "WilliamsonShmoys.planar_triangulation_completion__p2m_3060859a_0839_41c9_be06_b54269f75aee_a1", "child": "WilliamsonShmoys.planar_maximal_edge_count__p2m_54bfa514_b5d2_470b_aa39_b977e5665440_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_completion__p2m_3060859a_0839_41c9_be06_b54269f75aee_a1", "child": "WilliamsonShmoys.planar_supergraph_with_sharp_edge_count__p2m_4dcc8868_a279_4e00_9c27_a17d1a75556d_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_completion__p2m_3060859a_0839_41c9_be06_b54269f75aee_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_triangulation_completion__p2m_34ce151f_05d3_497c_a88f_b630e2f0d090_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_triangulation_completion__p2m_34ce151f_05d3_497c_a88f_b630e2f0d090_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_completion__p2m_34ce151f_05d3_497c_a88f_b630e2f0d090_a1__p2m_34ce151f_05d3_497c_a88f_b630e2f0d090_a2", "child": "WilliamsonShmoys.planar_triangulation_extension__p2m_9948da09_8892_4f55_9a10_a3a5f578a96b_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_completion__p2m_34ce151f_05d3_497c_a88f_b630e2f0d090_a1__p2m_34ce151f_05d3_497c_a88f_b630e2f0d090_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_completion__p2m_3cf9c867_dcef_4284_9c77_b8f72e798b36_a2", "child": "WilliamsonShmoys.planar_edge_maximal_completion__p2m_aaf33811_225e_424c_a7fa_7688f68b512b_a1", "via": ["solution"]}
@@ -12991,7 +12991,7 @@
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_caacfef8_9dba_490e_9e07_b3138fa16d65_a1", "child": "WilliamsonShmoys.planar_drawing_maximal_extension__p2m_ffd3f69d_18cc_4be0_84fa_2bff696b22a9_a2", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_caacfef8_9dba_490e_9e07_b3138fa16d65_a1", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_caacfef8_9dba_490e_9e07_b3138fa16d65_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_cf998a55_167a_4517_9269_e98de5b379a5_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_cf998a55_167a_4517_9269_e98de5b379a5_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_d281349a_ec75_422c_85cf_c5e8df5de150_a1", "child": "WilliamsonShmoys.edgeFinset_card_instance_irrel__p2m_160c891e_c18d_4863_b495_0a238ee51219_a3", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_d281349a_ec75_422c_85cf_c5e8df5de150_a1", "child": "WilliamsonShmoys.planar_drawable_edge_maximal_extension__p2m_160c891e_c18d_4863_b495_0a238ee51219_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_d281349a_ec75_422c_85cf_c5e8df5de150_a1", "child": "WilliamsonShmoys.planar_edge_bound_of_edge_maximal__p2m_160c891e_c18d_4863_b495_0a238ee51219_a1", "via": ["solution"]}
@@ -13020,7 +13020,7 @@
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_efbdf66e_6b79_4361_98ec_bc960d2ecfa5_a1", "child": "WilliamsonShmoys.maximal_planar_graph_edge_count__p2m_ed86bc60_f31a_467f_bd4d_ab190f9b728c_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_efbdf66e_6b79_4361_98ec_bc960d2ecfa5_a1", "child": "WilliamsonShmoys.planar_supergraph_maximal_extension__p2m_ed86bc60_f31a_467f_bd4d_ab190f9b728c_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_efbdf66e_6b79_4361_98ec_bc960d2ecfa5_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_f073101b_bf91_4d7c_9d90_d062f14a8fca_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_f073101b_bf91_4d7c_9d90_d062f14a8fca_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_f2e67bcd_d844_4f8f_86df_68d56c93483a_a1", "child": "WilliamsonShmoys.edge_maximal_planar_edge_count__p2m_9aae8c1a_0088_4039_a6d9_b99fa0bd700a_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_f2e67bcd_d844_4f8f_86df_68d56c93483a_a1", "child": "WilliamsonShmoys.planar_extension_to_edge_maximal__p2m_9aae8c1a_0088_4039_a6d9_b99fa0bd700a_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension__p2m_f2e67bcd_d844_4f8f_86df_68d56c93483a_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -13049,7 +13049,7 @@
 {"parent": "WilliamsonShmoys.planar_triangulation_extension_b74a49f4", "child": "WilliamsonShmoys.maximal_drawable_edge_count_e8a894df", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension_b74a49f4", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension_b74a49f4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_triangulation_extension_card__p2m_d9ec561c_5413_404b_9cc9_bfd18ae2ee8f_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_triangulation_extension_card__p2m_d9ec561c_5413_404b_9cc9_bfd18ae2ee8f_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension_edge_bound__p2m_3c9e368f_61fd_4a93_9244_4b323cc9e3bc_a2", "child": "WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_74da5e6a_674d_4f79_986e_ea1a1f3184a0_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension_edge_bound__p2m_3c9e368f_61fd_4a93_9244_4b323cc9e3bc_a2", "child": "WilliamsonShmoys.planar_maximal_extension_exists__p2m_74da5e6a_674d_4f79_986e_ea1a1f3184a0_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_extension_edge_bound__p2m_3c9e368f_61fd_4a93_9244_4b323cc9e3bc_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -13207,12 +13207,12 @@
 {"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_30506b39_3246_4bbb_be30_1654e491b341_a4", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_30506b39_3246_4bbb_be30_1654e491b341_a4", "child": "WilliamsonShmoys.planar_edge_maximal_exact_count__p2m_0fb3eb1a_7dcf_4fa9_a911_841bd56bc763_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_30506b39_3246_4bbb_be30_1654e491b341_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
-{"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a11", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a11", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a5", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a5__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a6", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a8", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a5", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a5__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a6", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_46e0438a_7261_453d_aed1_bf3efef6fc1f_a8", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_62da979b_c365_4bf4_9e37_d6d269befee9_a2", "child": "WilliamsonShmoys.planar_edge_count_upper_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_62da979b_c365_4bf4_9e37_d6d269befee9_a2", "child": "WilliamsonShmoys.planar_graph_has_triangulated_supergraph", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.planar_triangulation_supergraph_exact_edge_count__p2m_62da979b_c365_4bf4_9e37_d6d269befee9_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -13615,8 +13615,8 @@
 {"parent": "WilliamsonShmoys_TriangulatedPlanarFaceData", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
 {"parent": "WilliamsonShmoys_carrierPiece__p2m_661a4200_1cbe_4bc5_ae77_621d6b696db1_a6", "child": "WilliamsonShmoys_DrawingCarrier__p2m_e9afcc95_ed4a_4c92_9086_c25618dbb046_a12", "via": ["statement"]}
 {"parent": "WilliamsonShmoys_carrierPiece__p2m_661a4200_1cbe_4bc5_ae77_621d6b696db1_a8", "child": "WilliamsonShmoys_DrawingCarrier__p2m_e9afcc95_ed4a_4c92_9086_c25618dbb046_a12", "via": ["statement"]}
-{"parent": "WilliamsonShmoys_connected_planar_edge_bound__p2m_e9a12d61_586c_475e_b65b_75c2a4e2b868_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys_connected_planar_edge_bound__p2m_e9a12d61_586c_475e_b65b_75c2a4e2b868_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys_connected_planar_edge_bound__p2m_e9a12d61_586c_475e_b65b_75c2a4e2b868_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
+{"parent": "WilliamsonShmoys_connected_planar_edge_bound__p2m_e9a12d61_586c_475e_b65b_75c2a4e2b868_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys_connected_planar_edge_count_bound_add_six", "child": "WilliamsonShmoys.maximal_planar_supergraph_edge_count", "via": ["solution"]}
 {"parent": "WilliamsonShmoys_connected_planar_edge_count_bound_add_six", "child": "WilliamsonShmoys.planar_drawingOn_exists_maximal_planar_supergraph", "via": ["solution"]}
 {"parent": "WilliamsonShmoys_connected_planar_edge_count_bound_add_six", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -13812,7 +13812,7 @@
 {"parent": "WilliamsonShmoys_planar_supergraph_with_euler_edge_count__p2m_47c18254_8e9b_4a76_b436_1915ac92f140_a1", "child": "WilliamsonShmoys_exists_inclusion_maximal_planar_supergraph__p2m_b5bac186_dc32_4d53_bbd2_ff87f7d5377f_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys_planar_supergraph_with_euler_edge_count__p2m_47c18254_8e9b_4a76_b436_1915ac92f140_a1", "child": "WilliamsonShmoys_maximal_planar_graph_has_euler_edge_count__p2m_b5bac186_dc32_4d53_bbd2_ff87f7d5377f_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys_planar_triangulation_augmentation__p2m_0e666a95_297a_413c_b595_00fce77573e5_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys_planar_triangulation_extension__p2m_2d07592e_de05_4bbe_bc2f_be57428238dd_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys_planar_triangulation_extension__p2m_2d07592e_de05_4bbe_bc2f_be57428238dd_a3", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys_planar_triangulation_extension__p2m_c0a47528_8dd1_4805_9086_f86b5f89ff3f_a1", "child": "WilliamsonShmoys.maximal_planar_drawingOn_connected", "via": ["solution"]}
 {"parent": "WilliamsonShmoys_planar_triangulation_extension__p2m_c0a47528_8dd1_4805_9086_f86b5f89ff3f_a1", "child": "WilliamsonShmoys.maximal_planar_edge_count_for_edge_bound_ef555edc", "via": ["solution"]}
 {"parent": "WilliamsonShmoys_planar_triangulation_extension__p2m_c0a47528_8dd1_4805_9086_f86b5f89ff3f_a1", "child": "WilliamsonShmoys.planar_drawing_extension_for_edge_bound_ef555edc", "via": ["solution"]}
@@ -14151,7 +14151,7 @@
 {"parent": "WordProblem.computablePred_of_hasDecidableWordProblem", "child": "BooneHigman", "via": ["solution", "statement"]}
 {"parent": "WordProblem.re_eq_one_of_isFinitelyPresented", "child": "BooneHigman", "via": ["solution", "statement"]}
 {"parent": "WordProblem.re_ne_one_of_isFinitelyPresented_simple", "child": "BooneHigman", "via": ["solution", "statement"]}
-{"parent": "WorldLine.causal_type_invariant", "child": "WorldLine", "via": ["statement"]}
+{"parent": "WorldLine.causal_type_invariant", "child": "WorldLine", "via": ["solution", "statement"]}
 {"parent": "WorldLine.four_velocity_norm", "child": "WorldLine", "via": ["statement"]}
 {"parent": "WorldLine.geodesic_is_straight", "child": "WorldLine", "via": ["statement"]}
 {"parent": "WorldLine.inertial_proper_time", "child": "WorldLine", "via": ["statement"]}
@@ -16992,7 +16992,7 @@
 {"parent": "YM_PublicWilson", "child": "YM_PublicTheory", "via": ["statement"]}
 {"parent": "YM_canonicalFamily", "child": "YM_ChallengeSpec", "via": ["statement"]}
 {"parent": "YangMills.canonicalFamily_core", "child": "YM_canonicalFamily", "via": ["statement"]}
-{"parent": "YangMills.canonicalFamily_regular", "child": "YM_canonicalFamily", "via": ["statement"]}
+{"parent": "YangMills.canonicalFamily_regular", "child": "YM_canonicalFamily", "via": ["solution", "statement"]}
 {"parent": "YangMills.jointExistence", "child": "YM_ChallengeSpec", "via": ["statement"]}
 {"parent": "YangMills.jointExistence", "child": "YM_canonicalFamily", "via": ["solution"]}
 {"parent": "YangMills.jointExistence", "child": "YangMills.canonicalFamily_core", "via": ["solution"]}
@@ -66588,7 +66588,7 @@
 {"parent": "planar_drawing_triangulates_to_maximal_planar__p2m_89c022f5_9981_432e_a40e_914f486e5a7e_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "planar_drawing_triangulates_to_maximal_planar__p2m_89c022f5_9981_432e_a40e_914f486e5a7e_a1", "child": "maximal_planar_drawing_edge_count__p2m_c678df30_9cd8_4fa5_9888_0e5b50f2f715_a1", "via": ["solution"]}
 {"parent": "planar_drawing_triangulates_to_maximal_planar__p2m_89c022f5_9981_432e_a40e_914f486e5a7e_a1", "child": "planar_drawing_has_maximal_planar_extension__p2m_c678df30_9cd8_4fa5_9888_0e5b50f2f715_a1", "via": ["solution"]}
-{"parent": "planar_edge_count_of_maximal__p2m_6869bfe3_2b26_431f_90e7_27fe45b31a3f_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "planar_edge_count_of_maximal__p2m_6869bfe3_2b26_431f_90e7_27fe45b31a3f_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "planar_euler_face_count__p2m_07c458c9_4133_43a0_8b95_3696befe2c71_a1", "child": "WilliamsonShmoys.planar_drawing_euler_face_count_ac816c5dcb924d25", "via": ["solution"]}
 {"parent": "planar_euler_face_count__p2m_07c458c9_4133_43a0_8b95_3696befe2c71_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "planar_euler_face_inequality__p2m_f59b472f_9ebf_44bd_9cfd_4a86892f90a2_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
@@ -91997,9 +91997,9 @@
 {"parent": "GlobalTheory.ThK.Dbl.closed_eq_top", "child": "ReciprocityTheory_NeutralLocalFields_LocalFieldComparison_ExistsPrimeAbsNormOfHasDirichletDensity", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_homog_C_081f4129bd92", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsPerturb", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_homog_C_081f4129bd92", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PGenOnFibres", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.sgw_eq", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRec", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.sgw_eq", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
-{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.sgw_eq", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRecP", "via": ["statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.sgw_eq", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRec", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.sgw_eq", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.GlobalTheoryTheory.FamRec.sgw_eq", "child": "Formalism_LocalToGlobal_GlobalTheory_FamRecP", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.inducedOnRPPullback_eq_of_homotopic", "child": "NRR_OddSphereDegree_RealProjectiveSpace", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.inducedOnRPPullback_eq_of_homotopic", "child": "NRR_OddSphereDegree_AlgebraicTopology_CupProductPowers", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.inducedOnRPPullback_eq_of_homotopic", "child": "NRR_OddSphereDegree_AlgebraicTopology_SingularCohomology", "via": ["solution", "statement"]}
@@ -93322,13 +93322,13 @@
 {"parent": "Formalism.MainNotions.UnusedSlot80.LevM.cc_lev_ps", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LevelSeriesFirstFactorOrderOne", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.LevM.cc_lev_ps", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LevelOneUniformizerCoeffVanish", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.LevM.cc_lev_ps", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ArcCoordinatesOfLevelZeroParts", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_NablaIndependenceHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalToGlobal_Columns_PolyFnLemmas", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_LatticeBasisExistsHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalToGlobal_Divisibility_CoefModLemmas", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalToGlobal_Columns_LocWLemmas", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpanLocalIff", "via": ["statement"]}
+{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_NablaIndependenceHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalToGlobal_Columns_PolyFnLemmas", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_LatticeBasisExistsHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalToGlobal_Divisibility_CoefModLemmas", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Formalism_LocalToGlobal_Columns_LocWLemmas", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.nb_mul_smul", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpanLocalIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_section_of_baseProduct_section", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_section_of_baseProduct_section", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_UnitThetaConstantsGenerateIntegralTorsionImports", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_section_of_baseProduct_section", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSectionOfBaseProductSection", "via": ["solution", "statement"]}

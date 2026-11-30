@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fd.Thm_planar_edge_count_of_maximal__p2m_6869bfe3_2b26_431f_90e7_27fe45b31a3f_a1
 -- name    : planar_edge_count_of_maximal__p2m_6869bfe3_2b26_431f_90e7_27fe45b31a3f_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T22:14:43.521062+00:00
 -- url     : https://prove2.me/theorems/08fd48d6-806c-4668-a545-2d7d492a5c18

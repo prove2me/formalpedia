@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f2.Thm_Formalism_FourierDecayAlt_P_PBC_GlobalTheory_QL_apply
 -- name    : Formalism.FourierDecayAlt.P.PBC.GlobalTheory.QL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:36:18.683919+00:00
 -- url     : https://prove2.me/theorems/33f2fbe3-532d-5e71-ba59-dd66074d80a6

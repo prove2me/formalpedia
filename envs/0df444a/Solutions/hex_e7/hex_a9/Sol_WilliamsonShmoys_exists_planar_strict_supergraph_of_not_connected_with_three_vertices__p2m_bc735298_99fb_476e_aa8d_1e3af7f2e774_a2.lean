@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.exists_planar_strict_supergraph_of_not_connected_with_three_vertices__p2m_bc735298_99fb_476e_aa8d_1e3af7f2e774_a2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:54:40.684746+00:00
 -- url     : https://prove2.me/submissions/539fdc1c-f2c5-4781-ab8c-586c658f16ae
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn

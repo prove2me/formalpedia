@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_2f.Thm_WilliamsonShmoys_planar_completion_edge_count__p2m_9d0243ad_5518_4310_b6ca_96e7e23d454c_a2
 -- name    : WilliamsonShmoys.planar_completion_edge_count__p2m_9d0243ad_5518_4310_b6ca_96e7e23d454c_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:54:13.100506+00:00
 -- url     : https://prove2.me/theorems/102f4bfa-075e-4b5b-84e9-4b6c34bfa40c

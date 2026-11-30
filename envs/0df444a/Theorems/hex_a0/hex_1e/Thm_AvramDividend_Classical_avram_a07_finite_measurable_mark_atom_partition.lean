@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_1e.Thm_AvramDividend_Classical_avram_a07_finite_measurable_mark_atom_partition
 -- name    : AvramDividend.Classical.avram_a07_finite_measurable_mark_atom_partition
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T15:38:56.89548+00:00
 -- url     : https://prove2.me/theorems/a01e8db7-15d8-5696-b9d7-269c89ad7c19

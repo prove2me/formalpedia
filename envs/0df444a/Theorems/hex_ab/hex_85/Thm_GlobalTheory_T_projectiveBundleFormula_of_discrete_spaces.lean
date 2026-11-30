@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_85.Thm_GlobalTheory_T_projectiveBundleFormula_of_discrete_spaces
 -- name    : GlobalTheory.T.projectiveBundleFormula_of_discrete_spaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T01:47:03.165427+00:00
 -- url     : https://prove2.me/theorems/ab85528d-21e5-478f-96f8-3ddb1d601739

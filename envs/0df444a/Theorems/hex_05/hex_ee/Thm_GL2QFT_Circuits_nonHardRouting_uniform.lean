@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ee.Thm_GL2QFT_Circuits_nonHardRouting_uniform
 -- name    : GL2QFT.Circuits.nonHardRouting_uniform
--- status  : Open
+-- status  : Disproved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T04:03:16.118944+00:00
 -- url     : https://prove2.me/theorems/05ee7b95-edc4-4ca0-b81e-8a5a1f131d66

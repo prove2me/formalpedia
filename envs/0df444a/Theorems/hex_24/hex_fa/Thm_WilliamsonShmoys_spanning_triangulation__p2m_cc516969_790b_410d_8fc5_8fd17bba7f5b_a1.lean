@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fa.Thm_WilliamsonShmoys_spanning_triangulation__p2m_cc516969_790b_410d_8fc5_8fd17bba7f5b_a1
 -- name    : WilliamsonShmoys.spanning_triangulation__p2m_cc516969_790b_410d_8fc5_8fd17bba7f5b_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:02:48.86946+00:00
 -- url     : https://prove2.me/theorems/24fa2186-c188-443b-b73b-9b81dd69fcd0

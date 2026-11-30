@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_dc.Thm_Formalism_FourierDecayAlt_P_NFx4_contDiffOn_iter_dZ
 -- name    : Formalism.FourierDecayAlt.P.NFx4.contDiffOn_iter_dZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:48:26.198646+00:00
 -- url     : https://prove2.me/theorems/8bdc0161-c188-59ba-90e2-c1d64ca6155a

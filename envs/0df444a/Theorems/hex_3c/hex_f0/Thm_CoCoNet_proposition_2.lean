@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f0.Thm_CoCoNet_proposition_2
 -- name    : CoCoNet.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:25:17.910873+00:00
 -- url     : https://prove2.me/theorems/3cf0edca-c563-4995-aaa8-e53082af31e4

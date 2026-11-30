@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b5.Thm_AvramDividend_Classical_avram_locmoll_clip_monotone_excess
 -- name    : AvramDividend.Classical.avram_locmoll_clip_monotone_excess
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T23:45:11.46864+00:00
 -- url     : https://prove2.me/theorems/39b53b9a-83af-4a34-ad37-d0383b1b0766

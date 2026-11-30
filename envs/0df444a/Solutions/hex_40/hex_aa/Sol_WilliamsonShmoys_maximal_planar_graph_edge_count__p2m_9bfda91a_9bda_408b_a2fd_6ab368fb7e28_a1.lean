@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.maximal_planar_graph_edge_count__p2m_9bfda91a_9bda_408b_a2fd_6ab368fb7e28_a1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-11-01T15:46:32.175879+00:00
 -- url     : https://prove2.me/submissions/22f233c4-0af7-43b4-8dd7-c3afd7dcd978
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn
 import Theorems.hex_f3.hex_f7.Thm_WilliamsonShmoys_planar_graph_triangulation_completion__p2m_40aa9783_d5dc_4892_8943_41fc2fc5d139_a1

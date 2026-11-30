@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ba.Thm_WilliamsonShmoys_maximal_planar_drawing_connected__p2m_984d7be3_d630_4a9d_be8d_9ea0b89ae665_a2
 -- name    : WilliamsonShmoys.maximal_planar_drawing_connected__p2m_984d7be3_d630_4a9d_be8d_9ea0b89ae665_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T01:59:13.413117+00:00
 -- url     : https://prove2.me/theorems/8aba88f6-a8f8-45f0-8b57-fb6d6c15b61c

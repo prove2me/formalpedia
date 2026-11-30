@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d7.Thm_WilliamsonShmoys_planar_supergraph_exact_edge_count__p2m_4344ea89_6f5a_4717_bdab_0b5d693cf9ed_a3
 -- name    : WilliamsonShmoys.planar_supergraph_exact_edge_count__p2m_4344ea89_6f5a_4717_bdab_0b5d693cf9ed_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T01:59:15.64865+00:00
 -- url     : https://prove2.me/theorems/ffd766b2-d86f-4f00-bea0-c76fad60558a

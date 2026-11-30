@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_43.Thm_WilliamsonShmoys_connected_planar_supergraph_of_drawing_of_card_ge_three
 -- name    : WilliamsonShmoys.connected_planar_supergraph_of_drawing_of_card_ge_three
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T02:25:07.78409+00:00
 -- url     : https://prove2.me/theorems/b64379a3-1a0d-4479-a3ba-0e5902120ace

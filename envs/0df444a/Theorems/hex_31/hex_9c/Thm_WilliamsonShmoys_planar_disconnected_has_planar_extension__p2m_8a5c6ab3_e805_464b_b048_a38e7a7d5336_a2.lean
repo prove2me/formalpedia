@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9c.Thm_WilliamsonShmoys_planar_disconnected_has_planar_extension__p2m_8a5c6ab3_e805_464b_b048_a38e7a7d5336_a2
 -- name    : WilliamsonShmoys.planar_disconnected_has_planar_extension__p2m_8a5c6ab3_e805_464b_b048_a38e7a7d5336_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T04:54:29.753074+00:00
 -- url     : https://prove2.me/theorems/319c6fe2-72dc-4179-bbfd-8ad17647c43d

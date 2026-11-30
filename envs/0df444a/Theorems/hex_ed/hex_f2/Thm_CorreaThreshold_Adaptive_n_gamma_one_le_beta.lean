@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f2.Thm_CorreaThreshold_Adaptive_n_gamma_one_le_beta
 -- name    : CorreaThreshold.Adaptive.n_gamma_one_le_beta
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:37:43.805357+00:00
 -- url     : https://prove2.me/theorems/edf281ff-632e-476f-80b7-f280378721fe

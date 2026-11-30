@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5c.Thm_WilliamsonShmoys_planar_edge_maximal_connected__p2m_84aa0f8d_42a4_4615_a166_b73b4ced676a_a1
 -- name    : WilliamsonShmoys.planar_edge_maximal_connected__p2m_84aa0f8d_42a4_4615_a166_b73b4ced676a_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T01:00:45.874359+00:00
 -- url     : https://prove2.me/theorems/8a5c6ab3-e805-464b-b048-a38e7a7d5336

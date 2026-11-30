@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d3.Thm_WilliamsonShmoys_planar_strict_extension_of_separated_pair
 -- name    : WilliamsonShmoys.planar_strict_extension_of_separated_pair
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T11:40:52.663207+00:00
 -- url     : https://prove2.me/theorems/79d3406a-7865-422c-8f15-3f14054dab50

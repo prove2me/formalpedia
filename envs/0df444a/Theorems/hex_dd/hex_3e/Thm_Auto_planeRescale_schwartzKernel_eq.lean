@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3e.Thm_Auto_planeRescale_schwartzKernel_eq
 -- name    : Auto.planeRescale_schwartzKernel_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T01:13:49.282669+00:00
 -- url     : https://prove2.me/theorems/dd3e296c-57f4-47b1-9742-b6a5bc9e4efe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3c.Thm_SampleCRS_AlmostGreedy_first_correction
 -- name    : SampleCRS.AlmostGreedy.first_correction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:03:29.229076+00:00
 -- url     : https://prove2.me/theorems/193cce8f-cf95-4c64-880b-f4c8eafd69a3

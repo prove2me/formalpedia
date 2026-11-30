@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_72.Thm_GlobalTheory_PlaceModel_halfInd_eq_ind
 -- name    : GlobalTheory.PlaceModel.halfInd_eq_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:42:56.904121+00:00
 -- url     : https://prove2.me/theorems/8f72f5ae-154a-5086-9a17-c0ea8bd5ab45

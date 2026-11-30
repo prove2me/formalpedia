@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ba.Thm_WilliamsonShmoys_connected_planar_drawing_edge_bound__p2m_b05b2ac9_cf86_42cd_81eb_d15df4254060_a1
 -- name    : WilliamsonShmoys.connected_planar_drawing_edge_bound__p2m_b05b2ac9_cf86_42cd_81eb_d15df4254060_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T08:05:08.171431+00:00
 -- url     : https://prove2.me/theorems/1dbaee3e-ce5f-437b-b54c-6804519e37e5

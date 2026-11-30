@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a9.Thm_GlobalTheory_TateDualX_toMat_apply
 -- name    : GlobalTheory.TateDualX.toMat_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:46:34.329973+00:00
 -- url     : https://prove2.me/theorems/cfa9c975-44f0-58e3-97a6-731971dd69d2

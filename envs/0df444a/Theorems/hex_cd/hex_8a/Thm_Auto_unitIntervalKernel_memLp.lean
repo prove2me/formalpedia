@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8a.Thm_Auto_unitIntervalKernel_memLp
 -- name    : Auto.unitIntervalKernel_memLp
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:30.423331+00:00
 -- url     : https://prove2.me/theorems/cd8a25ec-813f-5689-9eec-7f20a8430dd8

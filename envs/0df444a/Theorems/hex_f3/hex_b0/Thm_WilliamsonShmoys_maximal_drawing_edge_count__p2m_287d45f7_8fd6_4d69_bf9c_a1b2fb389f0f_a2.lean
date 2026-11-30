@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b0.Thm_WilliamsonShmoys_maximal_drawing_edge_count__p2m_287d45f7_8fd6_4d69_bf9c_a1b2fb389f0f_a2
 -- name    : WilliamsonShmoys.maximal_drawing_edge_count__p2m_287d45f7_8fd6_4d69_bf9c_a1b2fb389f0f_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T21:32:16.149666+00:00
 -- url     : https://prove2.me/theorems/f3b09488-81b3-4c0a-8ec2-c4e84638c6d1

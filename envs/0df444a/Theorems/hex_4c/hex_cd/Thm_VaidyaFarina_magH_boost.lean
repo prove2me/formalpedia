@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_cd.Thm_VaidyaFarina_magH_boost
 -- name    : VaidyaFarina.magH_boost
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-21T19:50:45.954713+00:00
 -- url     : https://prove2.me/theorems/4ccd2cbd-2003-4eb0-8b03-b58adce451f9

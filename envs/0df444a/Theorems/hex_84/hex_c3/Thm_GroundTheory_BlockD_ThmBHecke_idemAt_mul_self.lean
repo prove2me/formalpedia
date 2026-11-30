@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c3.Thm_GroundTheory_BlockD_ThmBHecke_idemAt_mul_self
 -- name    : GroundTheory.BlockD.ThmBHecke.idemAt_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:42:47.869823+00:00
 -- url     : https://prove2.me/theorems/84c328b1-eae8-5cfd-87f8-4c2bf7414ca5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_40.Thm_WilliamsonShmoys_planar_drawing_connected_augmentation_via_faces
 -- name    : WilliamsonShmoys.planar_drawing_connected_augmentation_via_faces
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T14:26:56.085497+00:00
 -- url     : https://prove2.me/theorems/1240fecd-eebb-44d8-80d8-17f5571baa20

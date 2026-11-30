@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_45.Thm_Auto_permutedSchwartz_apply
 -- name    : Auto.permutedSchwartz_apply
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:21:30.026153+00:00
 -- url     : https://prove2.me/theorems/dd454121-ed9e-5956-aa89-c904423a186b

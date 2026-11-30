@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0a.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_SOf_sat
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.SOf_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:19:21.142959+00:00
 -- url     : https://prove2.me/theorems/ee0a1815-4a3d-53f4-be0e-588c6d9b5e1d

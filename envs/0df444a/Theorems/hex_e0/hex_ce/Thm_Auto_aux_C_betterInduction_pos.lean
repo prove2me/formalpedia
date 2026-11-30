@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ce.Thm_Auto_aux_C_betterInduction_pos
 -- name    : Auto.aux_C_betterInduction_pos
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:34:31.208328+00:00
 -- url     : https://prove2.me/theorems/e0ce132a-bab7-4bd1-963c-5bbe0e6c1159

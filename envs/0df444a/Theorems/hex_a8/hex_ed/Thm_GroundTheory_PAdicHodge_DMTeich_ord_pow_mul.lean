@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ed.Thm_GroundTheory_PAdicHodge_DMTeich_ord_pow_mul
 -- name    : GroundTheory.PAdicHodge.DMTeich.ord_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T13:20:40.955274+00:00
 -- url     : https://prove2.me/theorems/a8ed3146-b841-4a08-b06c-35fc27671e67

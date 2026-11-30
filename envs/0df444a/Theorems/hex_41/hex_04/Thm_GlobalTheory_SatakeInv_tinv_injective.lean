@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_04.Thm_GlobalTheory_SatakeInv_tinv_injective
 -- name    : GlobalTheory.SatakeInv.tinv_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:45:00.362891+00:00
 -- url     : https://prove2.me/theorems/4104974d-569a-56f0-b2b2-e0cff46d94c3

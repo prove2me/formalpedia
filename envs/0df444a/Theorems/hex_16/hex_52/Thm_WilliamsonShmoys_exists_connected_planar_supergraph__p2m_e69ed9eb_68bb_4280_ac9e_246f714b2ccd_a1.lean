@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_52.Thm_WilliamsonShmoys_exists_connected_planar_supergraph__p2m_e69ed9eb_68bb_4280_ac9e_246f714b2ccd_a1
 -- name    : WilliamsonShmoys.exists_connected_planar_supergraph__p2m_e69ed9eb_68bb_4280_ac9e_246f714b2ccd_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T08:51:31.431244+00:00
 -- url     : https://prove2.me/theorems/1652e93a-7659-436b-9a78-8097778e209b

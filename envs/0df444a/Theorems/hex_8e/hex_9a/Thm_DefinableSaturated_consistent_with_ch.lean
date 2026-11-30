@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9a.Thm_DefinableSaturated_consistent_with_ch
 -- name    : DefinableSaturated.consistent_with_ch
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-23T22:49:17.811795+00:00
 -- url     : https://prove2.me/theorems/8e9adb68-9f83-4fdd-92a7-d400b7345e39

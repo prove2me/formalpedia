@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f7.Thm_Auto_aux_rv_complexTwistedAverage_ofReal
 -- name    : Auto.aux_rv_complexTwistedAverage_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:40.818291+00:00
 -- url     : https://prove2.me/theorems/70f7ca53-740f-556a-a46e-7337c8fd52de

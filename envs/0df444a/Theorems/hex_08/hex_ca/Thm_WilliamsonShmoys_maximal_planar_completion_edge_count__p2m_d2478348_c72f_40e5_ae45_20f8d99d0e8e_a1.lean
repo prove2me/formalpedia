@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ca.Thm_WilliamsonShmoys_maximal_planar_completion_edge_count__p2m_d2478348_c72f_40e5_ae45_20f8d99d0e8e_a1
 -- name    : WilliamsonShmoys.maximal_planar_completion_edge_count__p2m_d2478348_c72f_40e5_ae45_20f8d99d0e8e_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T10:24:49.731464+00:00
 -- url     : https://prove2.me/theorems/08ca139c-aa81-496f-99a1-1a35bd0f101a

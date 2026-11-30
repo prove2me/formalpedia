@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_40.Thm_WilliamsonShmoys_maximal_drawable_graph_connected
 -- name    : WilliamsonShmoys.maximal_drawable_graph_connected
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T03:50:34.778997+00:00
 -- url     : https://prove2.me/theorems/af405077-1d40-42c1-bcd1-e732652b284e

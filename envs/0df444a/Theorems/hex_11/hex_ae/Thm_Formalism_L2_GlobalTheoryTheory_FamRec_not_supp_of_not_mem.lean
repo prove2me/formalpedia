@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ae.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_not_supp_of_not_mem
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.not_supp_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T12:51:22.972686+00:00
 -- url     : https://prove2.me/theorems/11ae6873-bc63-49bd-95e7-80d4376a5086

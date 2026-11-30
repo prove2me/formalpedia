@@ -37859,9 +37859,9 @@
 {"parent": "CorreaThreshold.Adaptive.lemma_5", "child": "CorreaThreshold.Adaptive.lemma_4", "via": ["solution"]}
 {"parent": "CorreaThreshold.Adaptive.lemma_5", "child": "CorreaThreshold.Adaptive.rho_equal_iff", "via": ["solution"]}
 {"parent": "CorreaThreshold.Adaptive.lemma_5", "child": "CorreaThreshold_Adaptive_Setting", "via": ["solution", "statement"]}
-{"parent": "CorreaThreshold.Adaptive.lemma_6", "child": "CorreaThreshold_Adaptive_Setting", "via": ["statement"]}
+{"parent": "CorreaThreshold.Adaptive.lemma_6", "child": "CorreaThreshold_Adaptive_Setting", "via": ["solution", "statement"]}
 {"parent": "CorreaThreshold.Adaptive.lemma_7", "child": "CorreaThreshold_Adaptive_Setting", "via": ["solution", "statement"]}
-{"parent": "CorreaThreshold.Adaptive.n_gamma_one_le_beta", "child": "CorreaThreshold_Adaptive_Setting", "via": ["statement"]}
+{"parent": "CorreaThreshold.Adaptive.n_gamma_one_le_beta", "child": "CorreaThreshold_Adaptive_Setting", "via": ["solution", "statement"]}
 {"parent": "CorreaThreshold.Adaptive.prop_D_1", "child": "CorreaThreshold_Adaptive_Setting", "via": ["solution", "statement"]}
 {"parent": "CorreaThreshold.Adaptive.quantile_le_dp", "child": "CorreaThreshold_Adaptive_Setting", "via": ["solution", "statement"]}
 {"parent": "CorreaThreshold.Adaptive.quantile_sandwich", "child": "CorreaThreshold_Adaptive_Setting", "via": ["solution", "statement"]}
@@ -37879,7 +37879,7 @@
 {"parent": "CorreaThreshold.Nonadaptive.lemma_1", "child": "CorreaThreshold_Nonadaptive_Bernoulli", "via": ["solution", "statement"]}
 {"parent": "CorreaThreshold.Nonadaptive.lemma_2", "child": "CorreaThreshold_Nonadaptive_Bernoulli", "via": ["solution", "statement"]}
 {"parent": "CorreaThreshold.Nonadaptive.lemma_3", "child": "CorreaThreshold_Nonadaptive_Bernoulli", "via": ["solution", "statement"]}
-{"parent": "CorreaThreshold.Nonadaptive.prop_A_1", "child": "CorreaThreshold_Nonadaptive_Bernoulli", "via": ["statement"]}
+{"parent": "CorreaThreshold.Nonadaptive.prop_A_1", "child": "CorreaThreshold_Nonadaptive_Bernoulli", "via": ["solution", "statement"]}
 {"parent": "CorreaThreshold.Nonadaptive.theorem_1", "child": "CorreaThreshold_Nonadaptive_Setting", "via": ["solution", "statement"]}
 {"parent": "CorreaThreshold.Tight.bound_K0", "child": "CorreaThreshold_Tight_Setting", "via": ["solution", "statement"]}
 {"parent": "CorreaThreshold.Tight.bound_K1", "child": "CorreaThreshold_Tight_Setting", "via": ["solution", "statement"]}

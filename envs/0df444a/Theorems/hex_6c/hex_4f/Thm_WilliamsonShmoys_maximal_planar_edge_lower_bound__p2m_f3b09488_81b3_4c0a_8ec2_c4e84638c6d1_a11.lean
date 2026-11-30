@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4f.Thm_WilliamsonShmoys_maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a11
 -- name    : WilliamsonShmoys.maximal_planar_edge_lower_bound__p2m_f3b09488_81b3_4c0a_8ec2_c4e84638c6d1_a11
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T22:03:25.797155+00:00
 -- url     : https://prove2.me/theorems/6c4f129e-a856-4379-879b-88b182d53fc0

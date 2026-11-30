@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_03.Thm_WilliamsonShmoys_drawable_graph_has_triangulated_supergraph__p2m_694a8160_ff76_4855_a03b_16e16dbb37d5_a1
 -- name    : WilliamsonShmoys.drawable_graph_has_triangulated_supergraph__p2m_694a8160_ff76_4855_a03b_16e16dbb37d5_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:23:24.070973+00:00
 -- url     : https://prove2.me/theorems/bc038eff-dd8d-4b01-9048-8ba39788938c

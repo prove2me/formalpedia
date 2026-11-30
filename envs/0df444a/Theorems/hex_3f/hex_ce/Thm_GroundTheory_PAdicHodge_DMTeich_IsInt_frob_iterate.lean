@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ce.Thm_GroundTheory_PAdicHodge_DMTeich_IsInt_frob_iterate
 -- name    : GroundTheory.PAdicHodge.DMTeich.IsInt.frob_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:48:46.910739+00:00
 -- url     : https://prove2.me/theorems/3fcec7f0-28cc-4941-b100-a387421b7b7b

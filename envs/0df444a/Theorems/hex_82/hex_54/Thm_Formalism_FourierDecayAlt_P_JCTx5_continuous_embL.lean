@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_54.Thm_Formalism_FourierDecayAlt_P_JCTx5_continuous_embL
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.continuous_embL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:46:56.897789+00:00
 -- url     : https://prove2.me/theorems/8254d48a-d488-522f-8a04-2912356da0b1

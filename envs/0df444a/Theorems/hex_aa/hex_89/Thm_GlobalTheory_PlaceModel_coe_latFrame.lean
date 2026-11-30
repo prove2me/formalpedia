@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_89.Thm_GlobalTheory_PlaceModel_coe_latFrame
 -- name    : GlobalTheory.PlaceModel.coe_latFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:43:23.484053+00:00
 -- url     : https://prove2.me/theorems/aa890776-8614-584a-89a2-af6faaa88ea1

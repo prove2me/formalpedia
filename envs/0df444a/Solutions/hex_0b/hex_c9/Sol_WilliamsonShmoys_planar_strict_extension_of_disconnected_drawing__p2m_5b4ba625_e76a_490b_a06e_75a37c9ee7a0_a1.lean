@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.planar_strict_extension_of_disconnected_drawing__p2m_5b4ba625_e76a_490b_a06e_75a37c9ee7a0_a1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-29T22:18:15.638238+00:00
 -- url     : https://prove2.me/submissions/36c78b7f-72e1-46da-a7ab-b42ac93cea1f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn

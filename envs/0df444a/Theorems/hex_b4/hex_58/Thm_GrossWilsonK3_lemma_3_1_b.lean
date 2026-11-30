@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_58.Thm_GrossWilsonK3_lemma_3_1_b
 -- name    : GrossWilsonK3.lemma_3_1_b
--- status  : Open
+-- status  : Proved
 -- author  : @sideart314
 -- created : 2026-11-29T05:36:42.629662+00:00
 -- url     : https://prove2.me/theorems/b458a31f-c3fe-511c-b1c5-9ce0d5e52f54

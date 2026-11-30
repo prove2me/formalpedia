@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_17.Thm_Auto_RawStability_aux_packDifferenceCMLM_coeFn_ae_of_forall
 -- name    : Auto.RawStability.aux_packDifferenceCMLM_coeFn_ae_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:03.469973+00:00
 -- url     : https://prove2.me/theorems/ee17f16f-2c51-4438-9ce6-ba1d5c8581de

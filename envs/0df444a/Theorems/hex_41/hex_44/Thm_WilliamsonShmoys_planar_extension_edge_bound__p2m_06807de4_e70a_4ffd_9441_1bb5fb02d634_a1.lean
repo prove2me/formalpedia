@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_44.Thm_WilliamsonShmoys_planar_extension_edge_bound__p2m_06807de4_e70a_4ffd_9441_1bb5fb02d634_a1
 -- name    : WilliamsonShmoys.planar_extension_edge_bound__p2m_06807de4_e70a_4ffd_9441_1bb5fb02d634_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T01:37:53.077791+00:00
 -- url     : https://prove2.me/theorems/4144dd03-670b-4445-9630-6cae19c82121

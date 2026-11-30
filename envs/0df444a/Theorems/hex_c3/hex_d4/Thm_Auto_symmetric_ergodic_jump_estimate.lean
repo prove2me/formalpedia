@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d4.Thm_Auto_symmetric_ergodic_jump_estimate
 -- name    : Auto.symmetric_ergodic_jump_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:28:16.668906+00:00
 -- url     : https://prove2.me/theorems/c3d4acbb-cc55-4223-8f81-5aee0aa88747

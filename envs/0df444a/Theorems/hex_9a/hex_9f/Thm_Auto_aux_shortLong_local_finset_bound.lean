@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9f.Thm_Auto_aux_shortLong_local_finset_bound
 -- name    : Auto.aux_shortLong_local_finset_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:03:56.348159+00:00
 -- url     : https://prove2.me/theorems/9a9fea5e-8aa8-5eff-aaa3-f7025897f05e

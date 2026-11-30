@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c2.Thm_WilliamsonShmoys_drawable_connectivity_completion
 -- name    : WilliamsonShmoys.drawable_connectivity_completion
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T18:06:15.849997+00:00
 -- url     : https://prove2.me/theorems/12c27be4-76f6-4221-ae64-4fb88426c69b

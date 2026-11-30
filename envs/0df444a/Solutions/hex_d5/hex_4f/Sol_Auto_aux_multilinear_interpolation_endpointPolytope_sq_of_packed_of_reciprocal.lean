@@ -1,0 +1,60 @@
+-- Prove2me | solution 1 for Auto.aux_multilinear_interpolation_endpointPolytope_sq_of_packed_of_reciprocal
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-30T02:21:43.795967+00:00
+-- url     : https://prove2.me/submissions/6872cb74-5bab-4659-bffc-8f0ab6fed338
+
+module
+public import Definitions.hex_0a.hex_fb.Def_LeanNct_Defs
+public import Definitions.hex_32.hex_77.Def_LeanNct_Auto_Reduction_TwistedAverages
+public import Definitions.hex_3b.hex_3f.Def_LeanNct_Auto_Reduction_FinalReduction
+public import Definitions.hex_90.hex_1e.Def_LeanNct_Auto_Reduction_VariationSeminorms
+public import Definitions.hex_c1.hex_9f.Def_LeanNct_Auto_CalderonTransference
+public import Definitions.hex_48.hex_21.Def_LeanNct_Auto_MultilinearInterpolation
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Data.Fin.Tuple.Sort
+public import Definitions.hex_a2.hex_9a.Def_LeanNct_Auto_RealToErgodic
+public import Theorems.hex_db.hex_55.Thm_Auto_aux_endpointExponent_eq_of_reciprocal
+public import Theorems.hex_a2.hex_15.Thm_Auto_aux_endpointReciprocal_box_of_reciprocal
+public import Theorems.hex_3e.hex_3e.Thm_Auto_aux_multilinear_interpolation_endpointPolytope_sq_of_packed
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open Auto
+universe u
+open MeasureTheory Set
+open scoped BigOperators ENNReal
+noncomputable section
+namespace Auto
+theorem _root_.solution
+    {m : ℕ} {X Y : Type*} [MeasurableSpace X] [MeasurableSpace Y]
+    {μ : Measure X} {ν : Measure Y} [SigmaFinite ν]
+    (p : Fin (m + 1) → ℝ≥0∞) (hp : ∀ i, 1 ≤ p i)
+    (hptop : ∀ i, p i ≠ ∞)
+    (hpoly : (fun i ↦ ((p i)⁻¹).toReal) ∈ endpointPolytope (m + 1))
+    (B : MultilinearMap ℂ (fun _ : Fin (m + 1) ↦ SimpleFunc X ℂ) (Lp ℂ 2 ν))
+    (D : ℝ) (hD : 0 < D)
+    (hreciprocal : ∀ i : Fin (m + 1),
+      ((mainEndpointExponent (m + 1) i)⁻¹).toReal =
+        endpointReciprocalVector (m + 1) i)
+    (hendpoint : ∀ (π : Equiv.Perm (Fin (m + 1)))
+        (g : Fin (m + 1) → SimpleFunc X ℂ),
+      (∀ i, Integrable (g i : X → ℂ) μ) →
+        ‖B g‖ₑ ^ 2 ≤ ENNReal.ofReal D * ∏ i,
+          eLpNorm (g i : X → ℂ) (mainEndpointExponent (m + 1) (π i)) μ ^ 2)
+    (hzero : ∀ (u : Fin (m + 1) → ℝ), (∀ i, 0 < u i ∧ u i ≤ 1) →
+      ∀ (g : Fin (m + 1) → SimpleFunc X ℂ) (i : Fin (m + 1)),
+        eLpNorm (g i : X → ℂ) (Auto.multilinearExponentOfReciprocal u i) μ = 0 →
+          ‖B g‖ₑ = 0)
+    (g : Fin (m + 1) → SimpleFunc X ℂ)
+    (hg : ∀ i, Integrable (g i : X → ℂ) μ) :
+    ‖B g‖ₑ ^ 2 ≤ ENNReal.ofReal D * ∏ i,
+      eLpNorm (g i : X → ℂ) (p i) μ ^ 2 := by
+  exact aux_multilinear_interpolation_endpointPolytope_sq_of_packed
+    p hp hptop hpoly B D hD
+    (aux_endpointReciprocal_box_of_reciprocal hreciprocal)
+    (aux_endpointExponent_eq_of_reciprocal hreciprocal)
+    hendpoint hzero g hg
+end Auto

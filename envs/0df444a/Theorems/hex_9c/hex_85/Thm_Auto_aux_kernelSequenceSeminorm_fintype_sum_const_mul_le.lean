@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_85.Thm_Auto_aux_kernelSequenceSeminorm_fintype_sum_const_mul_le
 -- name    : Auto.aux_kernelSequenceSeminorm_fintype_sum_const_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:34:01.001954+00:00
 -- url     : https://prove2.me/theorems/9c85b3ab-f3b4-54ea-991a-0bdd448ea09f

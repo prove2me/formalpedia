@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_5d.Thm_GroundTheory_BlockD_ThmBHecke_exists_mem_not_mem
 -- name    : GroundTheory.BlockD.ThmBHecke.exists_mem_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T09:42:16.485208+00:00
 -- url     : https://prove2.me/theorems/fa5dcd87-5507-5abb-8485-49f33815f588

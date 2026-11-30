@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f0.Thm_Auto_aux_ergodicAverage_sub_complex_expand
 -- name    : Auto.aux_ergodicAverage_sub_complex_expand
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:23:01.461767+00:00
 -- url     : https://prove2.me/theorems/dff0f0ec-2c85-5041-876c-ef35ae0e9ef8

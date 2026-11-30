@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ac.Thm_WilliamsonShmoys_has_planar_drawing_on_connected_supergraph_for_edge_count_bound_caf89453_fefb_49cf_ad04_ba4468da8e18
 -- name    : WilliamsonShmoys.has_planar_drawing_on_connected_supergraph_for_edge_count_bound_caf89453_fefb_49cf_ad04_ba4468da8e18
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T19:26:54.258448+00:00
 -- url     : https://prove2.me/theorems/50ac38a7-9b82-4fb4-8c14-f392c3fb0320

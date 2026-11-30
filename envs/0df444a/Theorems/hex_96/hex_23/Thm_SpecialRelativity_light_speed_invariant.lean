@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_23.Thm_SpecialRelativity_light_speed_invariant
 -- name    : SpecialRelativity.light_speed_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T01:48:32.92462+00:00
 -- url     : https://prove2.me/theorems/96230221-e64f-5c0a-b3f8-77a69c5b619e

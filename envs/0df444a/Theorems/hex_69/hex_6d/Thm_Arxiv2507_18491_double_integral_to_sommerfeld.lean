@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6d.Thm_Arxiv2507_18491_double_integral_to_sommerfeld
 -- name    : Arxiv2507_18491.double_integral_to_sommerfeld
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:03:18.624495+00:00
 -- url     : https://prove2.me/theorems/696d46b5-ebe2-578c-a844-e13b656b79ef

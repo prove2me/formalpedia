@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for NullConeLastCut.finite_dimensional_of_recovering_gram_comparison
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-29T22:01:07.391722+00:00
 -- url     : https://prove2.me/submissions/853b8ee8-cafb-497a-8292-30b1ef702398
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_e5.hex_a9.Thm_NullConeLastCut_uniform_signed_cut_lower_bound
 import Theorems.hex_e2.hex_63.Thm_NullConeLastCut_finite_dimensional_of_uniform_signed_cut_bound

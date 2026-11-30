@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_86.Thm_GlobalTheory_SW_Lev_isUn_inv
 -- name    : GlobalTheory.SW.Lev.isUn_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:20:58.770144+00:00
 -- url     : https://prove2.me/theorems/0e863265-cb8c-5233-a2f8-5a990a677417

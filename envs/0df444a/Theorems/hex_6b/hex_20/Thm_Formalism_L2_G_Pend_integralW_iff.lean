@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_20.Thm_Formalism_L2_G_Pend_integralW_iff
 -- name    : Formalism.L2.G.Pend.integralW_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:47:04.788188+00:00
 -- url     : https://prove2.me/theorems/6b20e964-9a48-576f-888a-2e679e4e0169

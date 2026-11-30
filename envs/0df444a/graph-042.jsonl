@@ -20229,7 +20229,7 @@
 {"parent": "QSDMixing_GU_tMix", "child": "QSDMixing_GU_densityIn", "via": ["statement"]}
 {"parent": "QSDMixing_GU_tMix", "child": "WildeQIT_traceNorm", "via": ["statement"]}
 {"parent": "QSDMixing_GU_tensorVec", "child": "GaussTesting_Ell2", "via": ["statement"]}
-{"parent": "QSPHamSim.Main.achievable_AC", "child": "QSPHamSim_Main_Setting", "via": ["statement"]}
+{"parent": "QSPHamSim.Main.achievable_AC", "child": "QSPHamSim_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "QSPHamSim.Main.error_and_success", "child": "QSPHamSim_Main_Setting", "via": ["statement"]}
 {"parent": "QSPHamSim.Main.pauli_decomposition", "child": "QSPHamSim_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "QSPHamSim.Main.plus_block_eq", "child": "QSPHamSim_Main_Setting", "via": ["solution", "statement"]}
@@ -20237,7 +20237,7 @@
 {"parent": "QSPHamSim.Main.rescale_bound", "child": "QSPHamSim_Main_Setting", "via": ["statement"]}
 {"parent": "QSPHamSim.Main.rotated_satisfies_thm1", "child": "QSPHamSim_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "QSPHamSim.Main.rotation_bound", "child": "QSPHamSim_Main_Setting", "via": ["statement"]}
-{"parent": "QSPHamSim.Main.sos_completion", "child": "QSPHamSim_Main_Setting", "via": ["statement"]}
+{"parent": "QSPHamSim.Main.sos_completion", "child": "QSPHamSim_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "QSVT19.Main.corollary_10", "child": "QSVT19.Main.theorem_5", "via": ["solution"]}
 {"parent": "QSVT19.Main.corollary_10", "child": "QSVT19_Main_Setting", "via": ["solution", "statement"]}
 {"parent": "QSVT19.Main.corollary_18", "child": "QSVT19.Main.corollary_10", "via": ["solution"]}

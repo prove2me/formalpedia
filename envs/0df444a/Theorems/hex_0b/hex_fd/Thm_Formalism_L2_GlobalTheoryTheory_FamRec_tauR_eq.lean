@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fd.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_tauR_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.tauR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:14:47.8013+00:00
 -- url     : https://prove2.me/theorems/0bfd8c88-bc92-5c28-b31b-dce5cf309a38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6a.Thm_WilliamsonShmoys_planar_maximal_drawable_edge_count_lower_bound__p2m_dbc1909c_e0b1_4b52_8a1f_f063e3dc8217_a1
 -- name    : WilliamsonShmoys.planar_maximal_drawable_edge_count_lower_bound__p2m_dbc1909c_e0b1_4b52_8a1f_f063e3dc8217_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:49:44.448567+00:00
 -- url     : https://prove2.me/theorems/dd6ad35b-d06d-4359-826f-34a5efd43246

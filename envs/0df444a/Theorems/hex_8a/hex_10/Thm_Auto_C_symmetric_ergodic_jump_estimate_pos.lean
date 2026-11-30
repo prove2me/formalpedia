@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_10.Thm_Auto_C_symmetric_ergodic_jump_estimate_pos
 -- name    : Auto.C_symmetric_ergodic_jump_estimate_pos
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:27:38.541302+00:00
 -- url     : https://prove2.me/theorems/8a100e80-983c-59d1-878d-dd97b13a3530

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_80.Thm_WilliamsonShmoys_planar_drawing_connected_supergraph_edge_ncard
 -- name    : WilliamsonShmoys.planar_drawing_connected_supergraph_edge_ncard
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T03:09:37.268553+00:00
 -- url     : https://prove2.me/theorems/43806dc5-6d07-43bd-8ff5-bb34f7ace9cd

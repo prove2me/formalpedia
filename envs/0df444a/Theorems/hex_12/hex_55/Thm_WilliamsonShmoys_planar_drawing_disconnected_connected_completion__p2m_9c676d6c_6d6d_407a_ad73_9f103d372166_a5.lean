@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_55.Thm_WilliamsonShmoys_planar_drawing_disconnected_connected_completion__p2m_9c676d6c_6d6d_407a_ad73_9f103d372166_a5
 -- name    : WilliamsonShmoys.planar_drawing_disconnected_connected_completion__p2m_9c676d6c_6d6d_407a_ad73_9f103d372166_a5
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:03:35.037447+00:00
 -- url     : https://prove2.me/theorems/1255de6e-c2e2-4421-8273-0a953cf555dd

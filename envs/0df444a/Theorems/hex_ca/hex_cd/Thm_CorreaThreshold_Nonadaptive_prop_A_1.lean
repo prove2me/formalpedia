@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cd.Thm_CorreaThreshold_Nonadaptive_prop_A_1
 -- name    : CorreaThreshold.Nonadaptive.prop_A_1
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:37:13.841409+00:00
 -- url     : https://prove2.me/theorems/cacdc1f0-5420-4071-a8b4-c02b6d4d0edf

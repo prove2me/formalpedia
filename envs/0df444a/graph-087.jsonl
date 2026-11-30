@@ -72833,14 +72833,14 @@
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.frobenius_idempotent_succ", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExpRules", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.frobenius_idempotent_succ", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_H2Bound", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.frobenius_idempotent_succ", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LemmasUnramifiedOfRingCondition", "via": ["solution", "statement"]}
-{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_WindowsAndPairs", "via": ["statement"]}
-{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_BumpFunctions", "via": ["statement"]}
-{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_FinalReduction", "via": ["statement"]}
-{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_AToLambda", "via": ["statement"]}
-{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_TwistedAverages", "via": ["statement"]}
-{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_SmoothingDecomposition", "via": ["statement"]}
-{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_Miscellany", "via": ["statement"]}
-{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_OnDiagonalOffDiagonal", "via": ["statement"]}
+{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_WindowsAndPairs", "via": ["solution", "statement"]}
+{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_BumpFunctions", "via": ["solution", "statement"]}
+{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_FinalReduction", "via": ["solution", "statement"]}
+{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_AToLambda", "via": ["solution", "statement"]}
+{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_TwistedAverages", "via": ["solution", "statement"]}
+{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_SmoothingDecomposition", "via": ["solution", "statement"]}
+{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_Miscellany", "via": ["solution", "statement"]}
+{"parent": "Auto.mainAuxOne", "child": "LeanNct_Auto_Reduction_OnDiagonalOffDiagonal", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.adelicHeight_infGL_le_opNorm", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_AdelicHeightInfGLLeOpNorm", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.adelicHeight_infGL_le_opNorm", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_SiegelHeights_SiegelHeight", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.primrec_wY", "child": "Scott1980_Neighborhood_Theorem88b", "via": ["solution", "statement"]}
@@ -80119,10 +80119,10 @@
 {"parent": "GlobalTheory.EtC.KummerSeq.unitSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlue", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.KummerSeq.unitSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSectionsLocallyGeneratedStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.KummerSeq.unitSec_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerSequenceEtaleTateTwist", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch06.WorkerC1.regularDelayedMeshLocallyUniformLimit", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.WorkerC1.regularDelayedMeshLocallyUniformLimit", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.WorkerC1.regularDelayedMeshLocallyUniformLimit", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.WorkerC1.regularDelayedMeshLocallyUniformLimit", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["statement"]}
+{"parent": "Kyprianou.Ch06.WorkerC1.regularDelayedMeshLocallyUniformLimit", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.WorkerC1.regularDelayedMeshLocallyUniformLimit", "child": "Kyprianou_Ch06_RunningMaximumAndContact", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.WorkerC1.regularDelayedMeshLocallyUniformLimit", "child": "Kyprianou_Ch06_RegularityAtFirstEntrance", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.WorkerC1.regularDelayedMeshLocallyUniformLimit", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_UnitTestFunctions_TestFun", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RealComponentCoe", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_UnitTestFunctions_TestFun", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HasCompactSupportSmallF", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_UnitTestFunctions_TestFun", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ValEqOneOfMulEq", "via": ["statement"]}
@@ -83273,7 +83273,7 @@
 {"parent": "GlobalTheory.UPel.HT.Datum.compact_of_a_eq_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Clauses", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.Datum.compact_of_a_eq_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsLieBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.Datum.compact_of_a_eq_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_NotCompactOfMEqOne", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch06.WorkerC2.completeProductMarkExtension", "child": "Kyprianou.Ch06.WorkerC.independentExponentialMarkProduct", "via": ["statement"]}
+{"parent": "Kyprianou.Ch06.WorkerC2.completeProductMarkExtension", "child": "Kyprianou.Ch06.WorkerC.independentExponentialMarkProduct", "via": ["solution", "statement"]}
 {"parent": "NRR_EMP_EqualAreaWeightCoercivity", "child": "NRR.Geometry.ConvexBody.mem_imageLinearEquiv", "via": ["statement"]}
 {"parent": "NRR_EMP_EqualAreaWeightCoercivity", "child": "NRR.Geometry.ConvexBody.closure_eq", "via": ["statement"]}
 {"parent": "NRR_EMP_EqualAreaWeightCoercivity", "child": "NRR.Geometry.ConvexBody.supportFunction_neg_body", "via": ["statement"]}
@@ -87897,13 +87897,13 @@
 {"parent": "GlobalTheory.UPel.HT.BaseChange.gen_ker_push", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_RelAmpleOfLocallyOnBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.BaseChange.gen_ker_push", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeOfIsGrpPullback", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.BaseChange.gen_ker_push", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
-{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_Reduction_VariationSeminorms", "via": ["statement"]}
-{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_RealToErgodic", "via": ["statement"]}
-{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_CalderonTransference", "via": ["statement"]}
-{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Defs", "via": ["statement"]}
-{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_Reduction_FinalReduction", "via": ["statement"]}
-{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_Reduction_TwistedAverages", "via": ["statement"]}
-{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_MultilinearInterpolation", "via": ["statement"]}
+{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_Reduction_VariationSeminorms", "via": ["solution", "statement"]}
+{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_RealToErgodic", "via": ["solution", "statement"]}
+{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_CalderonTransference", "via": ["solution", "statement"]}
+{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Defs", "via": ["solution", "statement"]}
+{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_Reduction_FinalReduction", "via": ["solution", "statement"]}
+{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_Reduction_TwistedAverages", "via": ["solution", "statement"]}
+{"parent": "Auto.exponent_polytope_of_exponents", "child": "LeanNct_Auto_MultilinearInterpolation", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.isProjection_aSharp", "child": "Scott1980_Neighborhood_Exercise821", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.isProjection_aSharp", "child": "Scott1980_Neighborhood_Proposition810b", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.isProjection_aSharp", "child": "Scott1980_Neighborhood_Lemma615", "via": ["solution", "statement"]}
@@ -89544,11 +89544,11 @@
 {"parent": "Scott1980.Neighborhood.primrec_atomBase", "child": "Scott1980_Neighborhood_RecursiveCross", "via": ["solution", "statement"]}
 {"parent": "Hlawka320.advB0Span33p43", "child": "HlawkaSchatten_DiagonalCutoff4_Localization", "via": ["statement"]}
 {"parent": "PinwheelDensity_ExactRange_Cert_m5D9p7_w57", "child": "PinwheelDensity_ExactRange_CoverCodec", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2", "child": "Kyprianou_Ch07_LevyMeanAndTailTests", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2", "child": "Kyprianou_Ch07_DriftOscillationObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2", "child": "Kyprianou_Ch07_LevyTailTestsV2", "via": ["statement"]}
+{"parent": "Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2", "child": "Kyprianou_Ch07_LevyMeanAndTailTests", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2", "child": "Kyprianou_Ch06_LevyKhintchineTriple", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2", "child": "Kyprianou_Ch07_DriftOscillationObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch07.undefinedMeanEricksonLevyTrichotomyV2", "child": "Kyprianou_Ch07_LevyTailTestsV2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.LieLin.matAct_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MatActApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.LieLin.matAct_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieRankAt", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.trianglelefteq_of_isomorphic_left", "child": "Scott1980_Neighborhood_Proposition612", "via": ["solution", "statement"]}

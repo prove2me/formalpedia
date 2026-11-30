@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_be.Thm_Auto_schwartz_eq_zero_of_eLpNorm_eq_zero
 -- name    : Auto.schwartz_eq_zero_of_eLpNorm_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:18.934377+00:00
 -- url     : https://prove2.me/theorems/0bbed0ce-267d-5b96-b8db-7417e9d5ba2a

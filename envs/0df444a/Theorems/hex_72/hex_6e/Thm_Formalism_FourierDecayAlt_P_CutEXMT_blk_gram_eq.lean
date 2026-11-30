@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6e.Thm_Formalism_FourierDecayAlt_P_CutEXMT_blk_gram_eq
 -- name    : Formalism.FourierDecayAlt.P.CutEXMT.blk_gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:46:38.030147+00:00
 -- url     : https://prove2.me/theorems/726eb7f5-9fc4-5369-bcd8-569941e3a2a4

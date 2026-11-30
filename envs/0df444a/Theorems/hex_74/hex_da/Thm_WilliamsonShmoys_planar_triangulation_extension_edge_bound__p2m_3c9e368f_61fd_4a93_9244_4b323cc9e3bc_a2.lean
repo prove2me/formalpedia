@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_da.Thm_WilliamsonShmoys_planar_triangulation_extension_edge_bound__p2m_3c9e368f_61fd_4a93_9244_4b323cc9e3bc_a2
 -- name    : WilliamsonShmoys.planar_triangulation_extension_edge_bound__p2m_3c9e368f_61fd_4a93_9244_4b323cc9e3bc_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:48:12.382596+00:00
 -- url     : https://prove2.me/theorems/74da5e6a-674d-4f79-986e-ea1a1f3184a0

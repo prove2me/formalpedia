@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_04.Thm_Auto_increaseDataReduction
 -- name    : Auto.increaseDataReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:32:39.627503+00:00
 -- url     : https://prove2.me/theorems/81049dc1-2b29-541a-92bd-197834a45d8c

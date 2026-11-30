@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_69.Thm_Gp91_GlobalTheory_SmMapAct_cw_comp
 -- name    : Gp91.GlobalTheory.SmMapAct.cw_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T01:44:27.526372+00:00
 -- url     : https://prove2.me/theorems/4669bf73-1c5b-54e8-9705-f3504d830c92

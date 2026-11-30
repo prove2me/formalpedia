@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_50.Thm_ProdMomentConc_readFamily_mgf_le
 -- name    : ProdMomentConc.readFamily_mgf_le
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T09:12:14.106169+00:00
 -- url     : https://prove2.me/theorems/a6500409-573a-43bf-9626-8a29454987fe

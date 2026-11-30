@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b4.Thm_WilliamsonShmoys_maximal_planar_graph_edge_lower_bound__p2m_b2b84f5d_edb7_4ceb_baef_13a00af24ad7_a1
 -- name    : WilliamsonShmoys.maximal_planar_graph_edge_lower_bound__p2m_b2b84f5d_edb7_4ceb_baef_13a00af24ad7_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T06:07:06.847403+00:00
 -- url     : https://prove2.me/theorems/4ab45211-21f9-4ad7-bbd8-2b8655cad493

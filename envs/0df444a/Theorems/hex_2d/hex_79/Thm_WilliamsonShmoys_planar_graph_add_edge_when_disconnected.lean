@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_79.Thm_WilliamsonShmoys_planar_graph_add_edge_when_disconnected
 -- name    : WilliamsonShmoys.planar_graph_add_edge_when_disconnected
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T14:25:27.446782+00:00
 -- url     : https://prove2.me/theorems/2d79a091-ef79-41d3-a17f-b65da239aa65

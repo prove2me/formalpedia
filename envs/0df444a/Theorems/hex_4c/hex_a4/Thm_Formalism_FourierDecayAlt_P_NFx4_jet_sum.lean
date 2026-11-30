@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a4.Thm_Formalism_FourierDecayAlt_P_NFx4_jet_sum
 -- name    : Formalism.FourierDecayAlt.P.NFx4.jet_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:48:33.359123+00:00
 -- url     : https://prove2.me/theorems/4ca48417-c566-5601-9040-ee19763adf3c

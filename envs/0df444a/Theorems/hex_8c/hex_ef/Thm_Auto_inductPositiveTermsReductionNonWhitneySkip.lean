@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ef.Thm_Auto_inductPositiveTermsReductionNonWhitneySkip
 -- name    : Auto.inductPositiveTermsReductionNonWhitneySkip
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:33:56.469048+00:00
 -- url     : https://prove2.me/theorems/8cefcc9b-7bb3-5edf-a068-6958be626116

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a9.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_A_prW_xiV
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.A.prW_xiV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:35:29.877048+00:00
 -- url     : https://prove2.me/theorems/aba9d0b3-93c3-5795-82d6-bacbe393fb7d

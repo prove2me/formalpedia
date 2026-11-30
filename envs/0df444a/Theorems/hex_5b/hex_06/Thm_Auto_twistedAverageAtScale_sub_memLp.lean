@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_06.Thm_Auto_twistedAverageAtScale_sub_memLp
 -- name    : Auto.twistedAverageAtScale_sub_memLp
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:38:37.840359+00:00
 -- url     : https://prove2.me/theorems/5b06cf21-43ae-5f86-9c39-8edb8b55b8e5

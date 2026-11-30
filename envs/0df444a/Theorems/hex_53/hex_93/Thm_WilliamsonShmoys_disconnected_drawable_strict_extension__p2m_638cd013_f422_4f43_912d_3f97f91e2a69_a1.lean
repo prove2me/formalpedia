@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_93.Thm_WilliamsonShmoys_disconnected_drawable_strict_extension__p2m_638cd013_f422_4f43_912d_3f97f91e2a69_a1
 -- name    : WilliamsonShmoys.disconnected_drawable_strict_extension__p2m_638cd013_f422_4f43_912d_3f97f91e2a69_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T23:24:37.816982+00:00
 -- url     : https://prove2.me/theorems/5393d3db-4535-4872-a14a-1f35d96c3cd8

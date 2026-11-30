@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_31.Thm_Auto_aux_symmetricExponent_mem_endpointPolytope
 -- name    : Auto.aux_symmetricExponent_mem_endpointPolytope
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:21:12.853028+00:00
 -- url     : https://prove2.me/theorems/3f31be9c-c577-54e4-ae92-0c27cd153fca

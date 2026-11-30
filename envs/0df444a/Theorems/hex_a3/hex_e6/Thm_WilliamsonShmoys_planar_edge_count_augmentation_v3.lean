@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e6.Thm_WilliamsonShmoys_planar_edge_count_augmentation_v3
 -- name    : WilliamsonShmoys.planar_edge_count_augmentation_v3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T14:42:39.690441+00:00
 -- url     : https://prove2.me/theorems/a3e63dcd-0c79-4158-90ac-b76a05de521f

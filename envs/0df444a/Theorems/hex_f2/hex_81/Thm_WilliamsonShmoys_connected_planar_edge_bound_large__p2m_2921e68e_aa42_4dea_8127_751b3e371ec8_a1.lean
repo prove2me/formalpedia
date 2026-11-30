@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_81.Thm_WilliamsonShmoys_connected_planar_edge_bound_large__p2m_2921e68e_aa42_4dea_8127_751b3e371ec8_a1
 -- name    : WilliamsonShmoys.connected_planar_edge_bound_large__p2m_2921e68e_aa42_4dea_8127_751b3e371ec8_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T11:41:48.589203+00:00
 -- url     : https://prove2.me/theorems/f281671c-d623-4140-b8c6-78197a35da85

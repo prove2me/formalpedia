@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_4a.Thm_WilliamsonShmoys_maximal_planar_graph_edge_count__p2m_aebf59bd_f6b5_46a8_a852_f6c4896d39c8_a1
 -- name    : WilliamsonShmoys.maximal_planar_graph_edge_count__p2m_aebf59bd_f6b5_46a8_a852_f6c4896d39c8_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:18:56.568064+00:00
 -- url     : https://prove2.me/theorems/694a8160-ff76-4855-a03b-16e16dbb37d5

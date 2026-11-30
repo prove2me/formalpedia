@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c1.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_sum_SOf
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.sum_SOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T12:41:50.886049+00:00
 -- url     : https://prove2.me/theorems/b6c15489-2993-5363-8843-ca7cf8018e55

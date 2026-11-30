@@ -53873,8 +53873,8 @@
 {"parent": "AvramDividend.Classical.avram_wave6_chat05_bv_drift_envelope_complement_core", "child": "AvramDividend.Classical.avram_wave8_04_original_BV_positive_time_complete_stieltjes_supermartingale", "via": ["solution"]}
 {"parent": "AvramDividend.Classical.avram_wave6_chat05_bv_drift_envelope_complement_core", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_wave6_chat05_bv_drift_envelope_complement_core", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
-{"parent": "AvramDividend.Classical.avram_wave6_chat05_ubv_positive_core_minimal_429e", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_wave6_chat05_ubv_positive_core_minimal_429e", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
+{"parent": "AvramDividend.Classical.avram_wave6_chat05_ubv_positive_core_minimal_429e", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_wave6_chat05_ubv_positive_core_minimal_429e", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_wave6_chat05_ubv_positive_initial_uniform_ruin_clock_budget", "child": "AvramDividend.Classical.avram_ubv_hor3_original_zero_n_all_horizon_pointwise_full_stieltjes_le", "via": ["solution"]}
 {"parent": "AvramDividend.Classical.avram_wave6_chat05_ubv_positive_initial_uniform_ruin_clock_budget", "child": "AvramDividend.Classical.avram_wave7_08_all_n_zero_horizon_bounded_clock_budget", "via": ["solution"]}
 {"parent": "AvramDividend.Classical.avram_wave6_chat05_ubv_positive_initial_uniform_ruin_clock_budget", "child": "AvramDividend.Classical.avram_wave7_08_positive_clock_diagonal_ito_budget", "via": ["solution"]}
@@ -61547,8 +61547,8 @@
 {"parent": "AvramDividend.Classical.chat04_killed_discounted_condExp_time_split", "child": "AvramDividend.Classical.chat04_lower_killed_condExp_markov_factorisation", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.chat04_killed_discounted_condExp_time_split", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.chat04_killed_discounted_scale_initial_value_nonnegative", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
-{"parent": "AvramDividend.Classical.chat04_killed_discounted_scale_martingale", "child": "AvramDividend_Classical_ScaleFunction", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.chat04_killed_discounted_scale_martingale", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
+{"parent": "AvramDividend.Classical.chat04_killed_discounted_scale_martingale", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.chat04_killed_discounted_scale_martingale", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.chat04_killed_discounted_scale_pathwise_cocycle", "child": "AvramDividend.Classical.chat04_lower_killing_indicator_factorisation", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.chat04_killed_discounted_scale_pathwise_cocycle", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.chat04_killed_ennreal_scale_payoff_measurable", "child": "AvramDividend.Classical.chat03_scale_function_borel_measurable", "via": ["solution", "statement"]}
@@ -87197,7 +87197,7 @@
 {"parent": "BSSFeasibility", "child": "BSSComplexity", "via": ["statement"]}
 {"parent": "BSSN.auxiliary_traceless", "child": "BSSN", "via": ["statement"]}
 {"parent": "BSSN.evolution_equation_auxiliary_variables", "child": "BSSN", "via": ["statement"]}
-{"parent": "BSSN.extrinsic_curvature_reconstruction", "child": "BSSN", "via": ["statement"]}
+{"parent": "BSSN.extrinsic_curvature_reconstruction", "child": "BSSN", "via": ["solution", "statement"]}
 {"parent": "BSSN.gtrace_conformal_rescale", "child": "BSSN", "via": ["statement"]}
 {"parent": "BSSN.hamiltonian_constraint_auxiliary_variables", "child": "BSSN", "via": ["statement"]}
 {"parent": "BSSSampleRobust.Asymptotic.lemma_EC1", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["statement"]}

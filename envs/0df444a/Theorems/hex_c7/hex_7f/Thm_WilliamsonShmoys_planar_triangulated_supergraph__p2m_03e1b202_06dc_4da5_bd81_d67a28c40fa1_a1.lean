@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_7f.Thm_WilliamsonShmoys_planar_triangulated_supergraph__p2m_03e1b202_06dc_4da5_bd81_d67a28c40fa1_a1
 -- name    : WilliamsonShmoys.planar_triangulated_supergraph__p2m_03e1b202_06dc_4da5_bd81_d67a28c40fa1_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:55:26.76399+00:00
 -- url     : https://prove2.me/theorems/c77f60cb-52bf-4945-9bde-3c0cc2df12db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7b.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_alg_mul
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.alg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:50:35.738665+00:00
 -- url     : https://prove2.me/theorems/fb7b38e7-e2a4-4e26-9004-8ad4b6ee722b

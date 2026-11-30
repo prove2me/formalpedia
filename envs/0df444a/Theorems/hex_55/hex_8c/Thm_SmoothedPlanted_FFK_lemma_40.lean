@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_8c.Thm_SmoothedPlanted_FFK_lemma_40
 -- name    : SmoothedPlanted.FFK.lemma_40
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T22:33:54.282464+00:00
 -- url     : https://prove2.me/theorems/558c84fb-88aa-49be-83f3-a33cbdd8c3b8

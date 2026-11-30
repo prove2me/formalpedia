@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_00.Thm_GlobalTheory_FinTranslate_symplOH_real_fin
 -- name    : GlobalTheory.FinTranslate.symplOH_real_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:52:09.183928+00:00
 -- url     : https://prove2.me/theorems/6600fd12-864c-5c78-8b63-62dcd4f85301

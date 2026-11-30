@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_14.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_sgw_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.sgw_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:19:45.483749+00:00
 -- url     : https://prove2.me/theorems/001499fb-f865-5f94-b8f9-be80082d1fb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9d.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_cont_tauU
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.cont_tauU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T10:31:36.704783+00:00
 -- url     : https://prove2.me/theorems/de9de483-d42a-4a36-ac86-122bf4a52ff5

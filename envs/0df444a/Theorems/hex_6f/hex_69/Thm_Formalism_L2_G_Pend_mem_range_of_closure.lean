@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_69.Thm_Formalism_L2_G_Pend_mem_range_of_closure
 -- name    : Formalism.L2.G.Pend.mem_range_of_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:08:42.003402+00:00
 -- url     : https://prove2.me/theorems/6f69eff7-f9e1-5ec9-875f-6992e9791bc0

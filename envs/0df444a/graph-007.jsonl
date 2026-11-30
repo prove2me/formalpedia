@@ -63129,8 +63129,8 @@
 {"parent": "Fermion.Dirac.isLeast_size_isCliffordFamily", "child": "minkowskiMatrix", "via": ["solution", "statement"]}
 {"parent": "FermionDirac_IsCliffordFamily", "child": "minkowskiMatrix", "via": ["statement"]}
 {"parent": "FermionModewise.annihilator_of_fcm", "child": "FermionModewise_fcm", "via": ["statement"]}
-{"parent": "FermionModewise.clifford", "child": "FermionModewise_IsCAR", "via": ["statement"]}
-{"parent": "FermionModewise.clifford", "child": "FermionModewise_majorana", "via": ["statement"]}
+{"parent": "FermionModewise.clifford", "child": "FermionModewise_IsCAR", "via": ["solution", "statement"]}
+{"parent": "FermionModewise.clifford", "child": "FermionModewise_majorana", "via": ["solution", "statement"]}
 {"parent": "FermionModewise.eq_18", "child": "FermionModewise_J2", "via": ["statement"]}
 {"parent": "FermionModewise.eq_18", "child": "FermionModewise_williamson", "via": ["statement"]}
 {"parent": "FermionModewise.eq_20a", "child": "FermionModewise_williamson", "via": ["statement"]}

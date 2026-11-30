@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_15.Thm_Auto_aux_endpointReciprocal_box_of_reciprocal
 -- name    : Auto.aux_endpointReciprocal_box_of_reciprocal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:13.281176+00:00
 -- url     : https://prove2.me/theorems/a2151397-0d4c-5a59-a8fc-c353719d76ff

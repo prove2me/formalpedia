@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d6.Thm_Auto_ct_scaled_kernel_ae_eq
 -- name    : Auto.ct_scaled_kernel_ae_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:27:12.408083+00:00
 -- url     : https://prove2.me/theorems/65d655b5-19d4-5790-bcce-dc301103bcc1

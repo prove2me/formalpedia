@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4b.Thm_WilliamsonShmoys_planar_connected_spanning_supergraph_of_at_least_three_vertices
 -- name    : WilliamsonShmoys.planar_connected_spanning_supergraph_of_at_least_three_vertices
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T01:48:10.958267+00:00
 -- url     : https://prove2.me/theorems/1d4beccf-a492-4c0d-bd7a-352b7e8f65ab

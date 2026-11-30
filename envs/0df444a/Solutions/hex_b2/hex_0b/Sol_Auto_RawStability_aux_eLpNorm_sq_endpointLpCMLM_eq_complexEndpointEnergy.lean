@@ -1,0 +1,57 @@
+-- Prove2me | solution 1 for Auto.RawStability.aux_eLpNorm_sq_endpointLpCMLM_eq_complexEndpointEnergy
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-11-30T02:17:44.335328+00:00
+-- url     : https://prove2.me/submissions/f20cb615-ae2a-4292-a346-0a88151b0c13
+
+module
+public import Definitions.hex_0a.hex_fb.Def_LeanNct_Defs
+public import Definitions.hex_32.hex_77.Def_LeanNct_Auto_Reduction_TwistedAverages
+public import Definitions.hex_3b.hex_3f.Def_LeanNct_Auto_Reduction_FinalReduction
+public import Definitions.hex_90.hex_1e.Def_LeanNct_Auto_Reduction_VariationSeminorms
+public import Definitions.hex_c1.hex_9f.Def_LeanNct_Auto_CalderonTransference
+public import Definitions.hex_48.hex_21.Def_LeanNct_Auto_MultilinearInterpolation
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Data.Fin.Tuple.Sort
+public import Definitions.hex_a2.hex_9a.Def_LeanNct_Auto_RealToErgodic
+public import Theorems.hex_ab.hex_08.Thm_Auto_RawStability_aux_rawAverageLpCMLM_raw_ae
+public import Theorems.hex_eb.hex_b9.Thm_Auto_RawStability_aux_eLpNorm_sq_packDifferenceCMLM_eq_sum_raw
+public import Theorems.hex_76.hex_3c.Thm_Auto_aux_packLpCMLM_apply
+attribute [local simp] Auto.aux_packLpCMLM_apply
+
+
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open Auto
+universe u
+open MeasureTheory Set
+open scoped BigOperators ENNReal
+noncomputable section
+open Auto.RawStability
+namespace Auto.RawStability
+theorem _root_.solution
+    {n J : ℕ} (p : Fin n → ENNReal) [∀ i, Fact (1 ≤ p i)]
+    (hp_top : ∀ i, p i ≠ ∞)
+    (hsum : ∑ i, (p i)⁻¹ = (2 : ENNReal)⁻¹)
+    (t : Fin (J + 1) → ℝ) (htpos : ∀ k, 0 < t k)
+    (m : ∀ i, Lp ℂ (p i) (volume : Measure (rteRealVector n))) :
+    eLpNorm ((aux_endpointLpCMLM p hp_top hsum t htpos m :
+      Lp ℂ 2 ((Measure.count : Measure (Fin J)).prod
+        (volume : Measure (rteRealVector n)))) : Fin J × rteRealVector n → ℂ) 2
+        ((Measure.count : Measure (Fin J)).prod (volume : Measure (rteRealVector n))) ^ 2 =
+      complexEndpointEnergy J t unitIntervalKernel (fun i x ↦ m i x) := by
+  unfold aux_endpointLpCMLM complexEndpointEnergy
+  refine aux_eLpNorm_sq_packDifferenceCMLM_eq_sum_raw
+    (fun k ↦ aux_averageAtScaleLpCMLM p hp_top hsum t htpos k) m
+    (fun k x ↦ complexTwistedAverageAtScale (t k) unitIntervalKernel
+      (fun i y ↦ m i y) x) ?_
+  intro k
+  simpa [aux_averageAtScaleLpCMLM, complexTwistedAverageAtScale] using
+    (aux_rawAverageLpCMLM_raw_ae p hp_top hsum
+      (scaleKernel (t k) unitIntervalKernel)
+      (aux_scaleKernel_unitInterval_integrable (htpos k))
+      (aux_scaleKernel_unitInterval_nonneg (htpos k)) m)
+end Auto.RawStability

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d7.Thm_Auto_aux_rv_scaleKernel_integrable
 -- name    : Auto.aux_rv_scaleKernel_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:29.093792+00:00
 -- url     : https://prove2.me/theorems/15d7b325-3709-585b-8c45-45a8d4122078

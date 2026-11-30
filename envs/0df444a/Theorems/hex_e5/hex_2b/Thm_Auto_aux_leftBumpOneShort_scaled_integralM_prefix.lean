@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2b.Thm_Auto_aux_leftBumpOneShort_scaled_integralM_prefix
 -- name    : Auto.aux_leftBumpOneShort_scaled_integralM_prefix
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:37:19.297151+00:00
 -- url     : https://prove2.me/theorems/e52b9400-b8c8-59e0-80ae-c2d68efc4a79

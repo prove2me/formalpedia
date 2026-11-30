@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_14.Thm_PubFrequency_lemma_EC_6
 -- name    : PubFrequency.lemma_EC_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:30:03.411423+00:00
 -- url     : https://prove2.me/theorems/2114b063-5b25-4238-8e7c-091e8e2c549a

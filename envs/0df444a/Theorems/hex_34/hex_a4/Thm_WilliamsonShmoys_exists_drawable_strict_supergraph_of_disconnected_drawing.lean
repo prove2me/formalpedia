@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a4.Thm_WilliamsonShmoys_exists_drawable_strict_supergraph_of_disconnected_drawing
 -- name    : WilliamsonShmoys.exists_drawable_strict_supergraph_of_disconnected_drawing
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T02:43:19.506881+00:00
 -- url     : https://prove2.me/theorems/34a43dbc-488e-44ec-bac5-5fafefe41c67

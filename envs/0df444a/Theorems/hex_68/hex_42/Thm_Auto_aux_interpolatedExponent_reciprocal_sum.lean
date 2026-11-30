@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_42.Thm_Auto_aux_interpolatedExponent_reciprocal_sum
 -- name    : Auto.aux_interpolatedExponent_reciprocal_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:23:32.969729+00:00
 -- url     : https://prove2.me/theorems/684271e2-f676-5edc-8080-caa21e8c49c3

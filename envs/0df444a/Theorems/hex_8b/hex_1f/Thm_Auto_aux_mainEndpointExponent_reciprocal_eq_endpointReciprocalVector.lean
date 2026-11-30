@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1f.Thm_Auto_aux_mainEndpointExponent_reciprocal_eq_endpointReciprocalVector
 -- name    : Auto.aux_mainEndpointExponent_reciprocal_eq_endpointReciprocalVector
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:38:58.575874+00:00
 -- url     : https://prove2.me/theorems/8b1fe7e1-24b8-5830-b1c8-55a316977c6e

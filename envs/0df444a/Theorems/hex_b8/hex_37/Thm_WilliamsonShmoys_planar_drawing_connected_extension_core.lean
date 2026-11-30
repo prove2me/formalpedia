@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_37.Thm_WilliamsonShmoys_planar_drawing_connected_extension_core
 -- name    : WilliamsonShmoys.planar_drawing_connected_extension_core
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T01:18:42.177186+00:00
 -- url     : https://prove2.me/theorems/b837152a-765e-4e30-8f05-4765469f71be

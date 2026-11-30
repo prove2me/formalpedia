@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_17.Thm_WilliamsonShmoys_maximal_drawable_graph_has_triangulation__p2m_4eb14725_e37b_413a_b3b4_00357af41eb8_a1
 -- name    : WilliamsonShmoys.maximal_drawable_graph_has_triangulation__p2m_4eb14725_e37b_413a_b3b4_00357af41eb8_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T08:14:53.595797+00:00
 -- url     : https://prove2.me/theorems/d5177853-4df8-41a7-94e3-cb1253738394

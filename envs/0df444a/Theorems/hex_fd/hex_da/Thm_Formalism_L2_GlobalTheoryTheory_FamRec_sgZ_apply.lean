@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_da.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_sgZ_apply
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.sgZ_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T12:41:15.897452+00:00
 -- url     : https://prove2.me/theorems/fddac5c5-4369-55ad-b2ec-8cdc0061533a

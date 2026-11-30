@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_57.Thm_Auto_aux_leftBumpOne_leftBumpOne_local_finset_bound
 -- name    : Auto.aux_leftBumpOne_leftBumpOne_local_finset_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:14:12.720578+00:00
 -- url     : https://prove2.me/theorems/cf578549-3915-451f-8c07-56c20471279c

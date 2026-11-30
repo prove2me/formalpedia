@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_66.Thm_Kyprianou_Ch06_WorkerC_continuousMaximumClockUniquenessCore
 -- name    : Kyprianou.Ch06.WorkerC.continuousMaximumClockUniquenessCore
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-29T20:20:49.540134+00:00
 -- url     : https://prove2.me/theorems/ef665b7d-5c2c-544b-8bb9-4e4e1f4a137b

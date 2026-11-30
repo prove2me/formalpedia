@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_6a.Thm_Auto_ct_energy_eq
 -- name    : Auto.ct_energy_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:27:50.755883+00:00
 -- url     : https://prove2.me/theorems/836ac977-0f5f-42f0-b760-74127d3a18aa

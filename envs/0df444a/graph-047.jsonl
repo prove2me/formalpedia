@@ -24033,18 +24033,18 @@
 {"parent": "SmoothedPlanted.FFK.corollary_45", "child": "SmoothedPlanted_FFK_Dual", "via": ["solution", "statement"]}
 {"parent": "SmoothedPlanted.FFK.lemma_38", "child": "SmoothedPlanted_FFK_Incompatibility", "via": ["statement"]}
 {"parent": "SmoothedPlanted.FFK.lemma_38", "child": "SmoothedPlanted_FFK_Theta", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_39", "child": "SmoothedPlanted_FFK_Consistent", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_39", "child": "SmoothedPlanted_FFK_Incompatibility", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_39", "child": "SmoothedPlanted_FFK_Theta", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_40", "child": "SmoothedPlanted_FFK_Consistent", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_40", "child": "SmoothedPlanted_FFK_Incompatibility", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_40", "child": "SmoothedPlanted_FFK_Theta", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_42", "child": "SmoothedPlanted_FFK_Consistent", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_42", "child": "SmoothedPlanted_FFK_Incompatibility", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_42", "child": "SmoothedPlanted_FFK_Rounding", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_44", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_44", "child": "SmoothedPlanted_FFK_Dual", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_48", "child": "SmoothedPlanted_FFK_Reweighted", "via": ["statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_39", "child": "SmoothedPlanted_FFK_Consistent", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_39", "child": "SmoothedPlanted_FFK_Incompatibility", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_39", "child": "SmoothedPlanted_FFK_Theta", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_40", "child": "SmoothedPlanted_FFK_Consistent", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_40", "child": "SmoothedPlanted_FFK_Incompatibility", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_40", "child": "SmoothedPlanted_FFK_Theta", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_42", "child": "SmoothedPlanted_FFK_Consistent", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_42", "child": "SmoothedPlanted_FFK_Incompatibility", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_42", "child": "SmoothedPlanted_FFK_Rounding", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_44", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_44", "child": "SmoothedPlanted_FFK_Dual", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_48", "child": "SmoothedPlanted_FFK_Reweighted", "via": ["solution", "statement"]}
 {"parent": "SmoothedPlanted.FFK.lemma_51", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["statement"]}
 {"parent": "SmoothedPlanted.FFK.lemma_51", "child": "SmoothedPlanted_FFK_Reweighted", "via": ["statement"]}
 {"parent": "SmoothedPlanted.FFK.lemma_52", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["statement"]}
@@ -40723,9 +40723,9 @@
 {"parent": "SpecExtremalConj_IsTuranPlusO1", "child": "SpecExtremalConj_ContainsSpanningTuran", "via": ["statement"]}
 {"parent": "SpecExtremalConj_heavySet", "child": "SpecExtremalConj_degIn", "via": ["statement"]}
 {"parent": "SpecExtremalConj_heavySet", "child": "SpecExtremalConj_part", "via": ["statement"]}
-{"parent": "SpecialRelativity.light_speed_invariant", "child": "SpecialRelativity", "via": ["statement"]}
+{"parent": "SpecialRelativity.light_speed_invariant", "child": "SpecialRelativity", "via": ["solution", "statement"]}
 {"parent": "SpecialRelativity.lorentz_group", "child": "SpecialRelativity", "via": ["statement"]}
-{"parent": "SpecialRelativity.mass_energy", "child": "SpecialRelativity", "via": ["statement"]}
+{"parent": "SpecialRelativity.mass_energy", "child": "SpecialRelativity", "via": ["solution", "statement"]}
 {"parent": "SpecialRelativity.relativity_of_simultaneity", "child": "SpecialRelativity", "via": ["statement"]}
 {"parent": "SpecialRelativity.time_dilation", "child": "SpecialRelativity", "via": ["statement"]}
 {"parent": "Spectral", "child": "Spectral_Cayley_Basic", "via": ["statement"]}
@@ -69059,7 +69059,7 @@
 {"parent": "SupplyCorr.theorem_2", "child": "SupplyCorr_Model", "via": ["solution", "statement"]}
 {"parent": "SupplyCorr.theorem_2_extension_monotone", "child": "SupplyCorr_Model", "via": ["statement"]}
 {"parent": "SupplyCorr.theorem_2_opt_eq_subdiff", "child": "SupplyCorr_Model", "via": ["statement"]}
-{"parent": "SupplyCorr.theorem_2_opt_homogeneous", "child": "SupplyCorr_Model", "via": ["statement"]}
+{"parent": "SupplyCorr.theorem_2_opt_homogeneous", "child": "SupplyCorr_Model", "via": ["solution", "statement"]}
 {"parent": "SupplyCorr.theorem_2_opt_maximal_monotone", "child": "SupplyCorr_Model", "via": ["statement"]}
 {"parent": "SupplyCorr.theorem_2_profitFn_proper_lsc", "child": "RockafellarMaxMono_Shared_ProperConvex", "via": ["statement"]}
 {"parent": "SupplyCorr.theorem_2_profitFn_proper_lsc", "child": "SupplyCorr_Model", "via": ["statement"]}
@@ -73103,9 +73103,9 @@
 {"parent": "TIESharp.bsSlotLaw_exists", "child": "TIESharp_Nonneg", "via": ["statement"]}
 {"parent": "TIESharp.bsSlotLaw_scaling", "child": "TIESharp_IsBSSlotLaw", "via": ["statement"]}
 {"parent": "TIESharp.bsSlotLaw_scaling", "child": "TIESharp_opt", "via": ["statement"]}
-{"parent": "TIESharp.bsSlotLaw_zero_opt_support", "child": "TIESharp_IsBSSlotLaw", "via": ["statement"]}
-{"parent": "TIESharp.bsSlotLaw_zero_opt_support", "child": "TIESharp_Nonneg", "via": ["statement"]}
-{"parent": "TIESharp.bsSlotLaw_zero_opt_support", "child": "TIESharp_opt", "via": ["statement"]}
+{"parent": "TIESharp.bsSlotLaw_zero_opt_support", "child": "TIESharp_IsBSSlotLaw", "via": ["solution", "statement"]}
+{"parent": "TIESharp.bsSlotLaw_zero_opt_support", "child": "TIESharp_Nonneg", "via": ["solution", "statement"]}
+{"parent": "TIESharp.bsSlotLaw_zero_opt_support", "child": "TIESharp_opt", "via": ["solution", "statement"]}
 {"parent": "TIESharp.consistent_family_locality", "child": "TIESharp_IsConsistentFamily", "via": ["statement"]}
 {"parent": "TIESharp.consistent_family_locality", "child": "TIESharp_IsFeasible", "via": ["statement"]}
 {"parent": "TIESharp.consistent_family_locality", "child": "TIESharp_IsRApprox", "via": ["statement"]}

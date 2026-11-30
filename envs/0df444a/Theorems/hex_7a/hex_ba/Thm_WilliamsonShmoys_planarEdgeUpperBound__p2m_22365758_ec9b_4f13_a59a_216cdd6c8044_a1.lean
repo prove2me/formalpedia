@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ba.Thm_WilliamsonShmoys_planarEdgeUpperBound__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a1
 -- name    : WilliamsonShmoys.planarEdgeUpperBound__p2m_22365758_ec9b_4f13_a59a_216cdd6c8044_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T11:40:07.658708+00:00
 -- url     : https://prove2.me/theorems/7aba0fb5-3fb8-41a1-bd51-7eebe593bbaa

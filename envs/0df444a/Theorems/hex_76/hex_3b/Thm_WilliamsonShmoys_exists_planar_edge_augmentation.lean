@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_3b.Thm_WilliamsonShmoys_exists_planar_edge_augmentation
 -- name    : WilliamsonShmoys.exists_planar_edge_augmentation
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T11:39:59.60244+00:00
 -- url     : https://prove2.me/theorems/763b388f-d64b-4f62-8af1-3391fd90b369

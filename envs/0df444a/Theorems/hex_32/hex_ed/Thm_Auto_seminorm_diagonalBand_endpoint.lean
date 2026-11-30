@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ed.Thm_Auto_seminorm_diagonalBand_endpoint
 -- name    : Auto.seminorm_diagonalBand_endpoint
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:54:59.051521+00:00
 -- url     : https://prove2.me/theorems/32ed0306-22e3-4130-87e2-c49fcaf724d7

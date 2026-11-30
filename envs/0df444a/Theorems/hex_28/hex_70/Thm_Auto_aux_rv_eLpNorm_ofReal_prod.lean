@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_70.Thm_Auto_aux_rv_eLpNorm_ofReal_prod
 -- name    : Auto.aux_rv_eLpNorm_ofReal_prod
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:29.673358+00:00
 -- url     : https://prove2.me/theorems/2870479d-08f0-4bf7-9895-f02ff69bd366

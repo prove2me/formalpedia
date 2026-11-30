@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a8.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_liftE_sum
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.liftE_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T15:48:09.00566+00:00
 -- url     : https://prove2.me/theorems/b3a8efcf-d700-5ed2-8f4b-6297f1adbc10

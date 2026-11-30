@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ed.Thm_Auto_eLpNorm_normalize
 -- name    : Auto.eLpNorm_normalize
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:18.165659+00:00
 -- url     : https://prove2.me/theorems/62ed58ea-6b2e-539a-a641-7beb86983828

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7c.Thm_Auto_constantMainAuxiliaryTwo
 -- name    : Auto.constantMainAuxiliaryTwo
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T01:30:49.346416+00:00
 -- url     : https://prove2.me/theorems/b87ce29e-b6ce-5728-a312-c4ab20f033f6

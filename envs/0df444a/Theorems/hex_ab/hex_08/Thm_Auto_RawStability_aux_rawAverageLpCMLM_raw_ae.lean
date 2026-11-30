@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_08.Thm_Auto_RawStability_aux_rawAverageLpCMLM_raw_ae
 -- name    : Auto.RawStability.aux_rawAverageLpCMLM_raw_ae
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:05.826574+00:00
 -- url     : https://prove2.me/theorems/ab089a51-ba2b-586c-980b-55893474d793

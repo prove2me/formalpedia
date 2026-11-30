@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_46.Thm_WilliamsonShmoys_planar_connected_completion__p2m_293782c6_00d7_4355_8c95_0afa44404fcb_a1
 -- name    : WilliamsonShmoys.planar_connected_completion__p2m_293782c6_00d7_4355_8c95_0afa44404fcb_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T10:39:05.27048+00:00
 -- url     : https://prove2.me/theorems/f6468396-3527-4419-8a9e-63046a838de6

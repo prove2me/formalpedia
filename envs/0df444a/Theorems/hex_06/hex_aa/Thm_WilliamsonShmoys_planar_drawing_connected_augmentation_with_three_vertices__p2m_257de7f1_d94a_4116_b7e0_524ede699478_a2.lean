@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_aa.Thm_WilliamsonShmoys_planar_drawing_connected_augmentation_with_three_vertices__p2m_257de7f1_d94a_4116_b7e0_524ede699478_a2
 -- name    : WilliamsonShmoys.planar_drawing_connected_augmentation_with_three_vertices__p2m_257de7f1_d94a_4116_b7e0_524ede699478_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:37:48.92348+00:00
 -- url     : https://prove2.me/theorems/06aa9184-ad05-46a0-aba1-f0ef97c506a7

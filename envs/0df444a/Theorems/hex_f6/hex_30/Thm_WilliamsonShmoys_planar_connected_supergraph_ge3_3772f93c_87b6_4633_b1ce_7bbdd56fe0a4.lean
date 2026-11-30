@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_30.Thm_WilliamsonShmoys_planar_connected_supergraph_ge3_3772f93c_87b6_4633_b1ce_7bbdd56fe0a4
 -- name    : WilliamsonShmoys.planar_connected_supergraph_ge3_3772f93c_87b6_4633_b1ce_7bbdd56fe0a4
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T09:21:41.37285+00:00
 -- url     : https://prove2.me/theorems/f630f804-3de0-4080-af2a-09c2c9e64cec

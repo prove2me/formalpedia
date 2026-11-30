@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b6.Thm_PI_VolStabS_mem_O_iO
 -- name    : PI.VolStabS.mem_O_iO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:00:56.328467+00:00
 -- url     : https://prove2.me/theorems/52b604af-1ccd-5fda-ad01-35b468eb3d34

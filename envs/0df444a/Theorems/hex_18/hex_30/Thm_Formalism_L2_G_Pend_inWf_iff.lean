@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_30.Thm_Formalism_L2_G_Pend_inWf_iff
 -- name    : Formalism.L2.G.Pend.inWf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:27:30.171331+00:00
 -- url     : https://prove2.me/theorems/1830d940-2487-5ced-941d-d23aa02622b2

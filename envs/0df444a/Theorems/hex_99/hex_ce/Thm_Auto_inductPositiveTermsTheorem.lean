@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ce.Thm_Auto_inductPositiveTermsTheorem
 -- name    : Auto.inductPositiveTermsTheorem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:47.251597+00:00
 -- url     : https://prove2.me/theorems/99cef595-bdaf-52e6-b09b-5ae242880f2d

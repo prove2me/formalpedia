@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c3.Thm_AssocRealizations_SantosClass_lemma_2_2
 -- name    : AssocRealizations.SantosClass.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T10:18:12.71862+00:00
 -- url     : https://prove2.me/theorems/81c34601-b19a-4c9b-a5ca-78b25d7b8b26

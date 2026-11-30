@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_dd.Thm_Formalism_FourierDecayAlt_P5_HerA_reflection_transpose_entries_mem
 -- name    : Formalism.FourierDecayAlt.P5.HerA.reflection_transpose_entries_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:34:05.321456+00:00
 -- url     : https://prove2.me/theorems/09dd0748-b6d4-5768-981d-6172edc3d279

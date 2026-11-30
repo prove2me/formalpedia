@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9e.Thm_GlobalTheory_PlaceModel_isHalf_iff
 -- name    : GlobalTheory.PlaceModel.isHalf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:45:53.775752+00:00
 -- url     : https://prove2.me/theorems/899e2f59-14a7-5113-8ed3-81586e3cd83e

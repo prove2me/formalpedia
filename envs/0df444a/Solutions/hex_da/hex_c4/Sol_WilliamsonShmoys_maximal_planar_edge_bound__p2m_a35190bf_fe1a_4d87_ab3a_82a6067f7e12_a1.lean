@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WilliamsonShmoys.maximal_planar_edge_bound__p2m_a35190bf_fe1a_4d87_ab3a_82a6067f7e12_a1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-29T22:12:01.020288+00:00
 -- url     : https://prove2.me/submissions/b6ab93ab-b1bd-4050-bc0d-bfa0b3d5015b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn
 import Theorems.hex_7f.hex_55.Thm_edgeSet_ncard_mono_of_le__p2m_dac4f87d_ced1_4d69_b072_bd58087807e1_a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c2.Thm_Formalism_L2_G_Pend_mem_Wp_iff
 -- name    : Formalism.L2.G.Pend.mem_Wp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:22:49.97971+00:00
 -- url     : https://prove2.me/theorems/3fc2e1dd-feeb-5010-be76-3b83d77f409e

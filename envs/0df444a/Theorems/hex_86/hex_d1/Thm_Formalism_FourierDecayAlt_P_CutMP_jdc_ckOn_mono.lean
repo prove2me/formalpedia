@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d1.Thm_Formalism_FourierDecayAlt_P_CutMP_jdc_ckOn_mono
 -- name    : Formalism.FourierDecayAlt.P.CutMP.jdc_ckOn_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:41:04.70016+00:00
 -- url     : https://prove2.me/theorems/86d1829d-5d6e-5ec3-baba-74d0d9ef7ce3

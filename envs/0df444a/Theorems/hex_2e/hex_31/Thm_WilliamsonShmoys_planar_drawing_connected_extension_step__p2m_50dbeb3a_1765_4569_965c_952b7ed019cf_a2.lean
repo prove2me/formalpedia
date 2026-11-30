@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_31.Thm_WilliamsonShmoys_planar_drawing_connected_extension_step__p2m_50dbeb3a_1765_4569_965c_952b7ed019cf_a2
 -- name    : WilliamsonShmoys.planar_drawing_connected_extension_step__p2m_50dbeb3a_1765_4569_965c_952b7ed019cf_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T05:09:34.48753+00:00
 -- url     : https://prove2.me/theorems/2e31d8ca-f4cb-4f58-8f6a-f9eae660446e

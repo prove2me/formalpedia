@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7b.Thm_WilliamsonShmoys_planar_connected_drawing_edge_count__p2m_d2c50861_0fd8_4da0_94ee_613d34c69ea2_a4
 -- name    : WilliamsonShmoys.planar_connected_drawing_edge_count__p2m_d2c50861_0fd8_4da0_94ee_613d34c69ea2_a4
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T22:13:39.181406+00:00
 -- url     : https://prove2.me/theorems/767b9b65-fd19-4cff-91fc-43d0a70ca1ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c2.Thm_GL2QFT_Circuits_qftModN_sk_rot_poly
 -- name    : GL2QFT.Circuits.qftModN_sk_rot_poly
--- status  : Open
+-- status  : Disproved
 -- author  : @dmitry
 -- created : 2026-11-29T20:36:47.775382+00:00
 -- url     : https://prove2.me/theorems/9fc22df9-c25f-5080-87a9-6a25b17d15ba

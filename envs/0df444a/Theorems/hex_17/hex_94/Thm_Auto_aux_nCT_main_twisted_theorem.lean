@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_94.Thm_Auto_aux_nCT_main_twisted_theorem
 -- name    : Auto.aux_nCT_main_twisted_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:17:24.148359+00:00
 -- url     : https://prove2.me/theorems/17940882-54d4-5fb6-bfe4-11dbe6723bf8

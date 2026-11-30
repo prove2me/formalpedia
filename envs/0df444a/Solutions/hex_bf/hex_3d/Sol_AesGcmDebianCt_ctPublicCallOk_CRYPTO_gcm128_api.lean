@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AesGcmDebianCt.ctPublicCallOk_CRYPTO_gcm128_api
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-11-30T01:20:59.385237+00:00
 -- url     : https://prove2.me/submissions/2c1aa85e-3bf5-42bf-b080-66416d7ea67f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_14.hex_30.Thm_AesGcmDebianCt_ctPublicCallOk_CRYPTO_gcm128_init
 import Theorems.hex_17.hex_a9.Thm_AesGcmDebianCt_ctPublicCallOk_CRYPTO_gcm128_setiv

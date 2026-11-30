@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_54.Thm_Auto_chain_variation_rpow_bound
 -- name    : Auto.chain_variation_rpow_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:11.931883+00:00
 -- url     : https://prove2.me/theorems/e15441a9-d099-4c5c-817d-301c0d9795b6

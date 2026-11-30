@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_46.Thm_CorreaThreshold_Adaptive_lemma_6
 -- name    : CorreaThreshold.Adaptive.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:37:55.048508+00:00
 -- url     : https://prove2.me/theorems/2e46c0f9-23b0-4ca8-945b-ad3f8fedafae

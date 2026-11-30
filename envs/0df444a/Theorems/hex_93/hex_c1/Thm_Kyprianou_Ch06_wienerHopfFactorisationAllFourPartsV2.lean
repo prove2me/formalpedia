@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c1.Thm_Kyprianou_Ch06_wienerHopfFactorisationAllFourPartsV2
 -- name    : Kyprianou.Ch06.wienerHopfFactorisationAllFourPartsV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T20:38:44.898199+00:00
 -- url     : https://prove2.me/theorems/93c1d7ef-b750-5578-83ec-6f46572fa6c5

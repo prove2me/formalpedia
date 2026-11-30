@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0a.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_place_mem_of_twist_prime
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.place_mem_of_twist_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:19:44.958048+00:00
 -- url     : https://prove2.me/theorems/e40aac6f-6340-5765-bbfe-4b93d507f882

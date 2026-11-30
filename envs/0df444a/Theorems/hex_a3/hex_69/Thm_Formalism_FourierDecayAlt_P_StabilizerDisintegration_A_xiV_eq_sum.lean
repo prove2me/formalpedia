@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_69.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_A_xiV_eq_sum
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.A.xiV_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:59:12.475353+00:00
 -- url     : https://prove2.me/theorems/a369f454-4b48-5152-9111-f47f240a2c63

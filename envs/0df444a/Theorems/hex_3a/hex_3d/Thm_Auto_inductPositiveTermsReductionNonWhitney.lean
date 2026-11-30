@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3d.Thm_Auto_inductPositiveTermsReductionNonWhitney
 -- name    : Auto.inductPositiveTermsReductionNonWhitney
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:58:58.298314+00:00
 -- url     : https://prove2.me/theorems/3a3d7112-fabd-584e-a0b2-80ffeaf70a31

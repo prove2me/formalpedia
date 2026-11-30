@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_46.Thm_WilliamsonShmoys_maximal_planar_drawable_graph_connected
 -- name    : WilliamsonShmoys.maximal_planar_drawable_graph_connected
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T14:15:14.81177+00:00
 -- url     : https://prove2.me/theorems/9846273c-8e44-419b-9185-2587bb44d19a

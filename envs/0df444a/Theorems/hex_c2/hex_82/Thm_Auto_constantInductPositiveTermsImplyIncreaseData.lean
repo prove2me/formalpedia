@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_82.Thm_Auto_constantInductPositiveTermsImplyIncreaseData
 -- name    : Auto.constantInductPositiveTermsImplyIncreaseData
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:30:15.533142+00:00
 -- url     : https://prove2.me/theorems/c282f3b7-af3a-5caf-9bc1-c91eaeef6a3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1c.Thm_Auto_aux_complex_product_expand
 -- name    : Auto.aux_complex_product_expand
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:23:47.344996+00:00
 -- url     : https://prove2.me/theorems/751c2cf9-7924-4474-b65e-eee364b6416d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d5.Thm_GL2QFT_Circuits_qftModN_prepN_uniform
 -- name    : GL2QFT.Circuits.qftModN_prepN_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-29T20:36:48.001495+00:00
 -- url     : https://prove2.me/theorems/48d5c2c0-d52c-5e7a-94f7-cd7e323036b3

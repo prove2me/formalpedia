@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c9.Thm_WilliamsonShmoys_disconnected_drawable_has_drawable_extension
 -- name    : WilliamsonShmoys.disconnected_drawable_has_drawable_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T15:14:49.814985+00:00
 -- url     : https://prove2.me/theorems/fec9e808-9f46-47aa-a192-627ce7c10f4a

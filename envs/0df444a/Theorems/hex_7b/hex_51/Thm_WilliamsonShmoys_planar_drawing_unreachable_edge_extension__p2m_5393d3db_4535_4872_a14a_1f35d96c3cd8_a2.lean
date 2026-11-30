@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_51.Thm_WilliamsonShmoys_planar_drawing_unreachable_edge_extension__p2m_5393d3db_4535_4872_a14a_1f35d96c3cd8_a2
 -- name    : WilliamsonShmoys.planar_drawing_unreachable_edge_extension__p2m_5393d3db_4535_4872_a14a_1f35d96c3cd8_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T23:31:08.741483+00:00
 -- url     : https://prove2.me/theorems/7b51bdb4-4dea-43b6-9d51-b05a3b3a7c9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f2.Thm_Formalism_L2_G_Pend_range_wToC
 -- name    : Formalism.L2.G.Pend.range_wToC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:08:45.408359+00:00
 -- url     : https://prove2.me/theorems/7ef26187-95bd-5949-8355-bb79ded747a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ed.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_genL_eq_genE
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.genL_eq_genE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:47:55.855443+00:00
 -- url     : https://prove2.me/theorems/97ed56fb-fdfe-5ab6-816d-c95f92fa59a7

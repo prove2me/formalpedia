@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_78.Thm_WilliamsonShmoys_planar_sparse_extension__p2m_5770b3e4_2ec8_40d1_b3e9_07b1ee561228_a1
 -- name    : WilliamsonShmoys.planar_sparse_extension__p2m_5770b3e4_2ec8_40d1_b3e9_07b1ee561228_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:53:21.717743+00:00
 -- url     : https://prove2.me/theorems/8878012f-4621-4e20-8c97-e8aa106c5519

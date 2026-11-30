@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e5.Thm_Auto_aux_mainAuxOne_scaled_product_bound
 -- name    : Auto.aux_mainAuxOne_scaled_product_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:02:05.548617+00:00
 -- url     : https://prove2.me/theorems/0ce5d882-726a-5dc7-a800-e680f27cd135

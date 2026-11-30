@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_2f.Thm_SPQPoly_sos_cone_closed
 -- name    : SPQPoly.sos_cone_closed
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:36:15.270137+00:00
 -- url     : https://prove2.me/theorems/532f4db0-c90e-4e65-9ff8-d69f24b74689

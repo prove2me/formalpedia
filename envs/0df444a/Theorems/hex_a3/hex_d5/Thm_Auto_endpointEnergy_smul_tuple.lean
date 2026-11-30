@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d5.Thm_Auto_endpointEnergy_smul_tuple
 -- name    : Auto.endpointEnergy_smul_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:11.354133+00:00
 -- url     : https://prove2.me/theorems/a3d5a159-1563-54b6-9e40-b3e3a5152f4a

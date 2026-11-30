@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_80.Thm_WilliamsonShmoys_maximal_drawable_graph_has_planar_edge_lower_bound__p2m_9940682f_4c7e_48c3_97b4_7cba95f9fa9e_a1
 -- name    : WilliamsonShmoys.maximal_drawable_graph_has_planar_edge_lower_bound__p2m_9940682f_4c7e_48c3_97b4_7cba95f9fa9e_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:49:49.9923+00:00
 -- url     : https://prove2.me/theorems/ff80ea5d-6957-43f8-9fdf-8205a3dcb374

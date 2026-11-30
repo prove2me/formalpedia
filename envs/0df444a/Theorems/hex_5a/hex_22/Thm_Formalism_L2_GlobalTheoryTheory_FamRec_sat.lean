@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_22.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_sat
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:19:42.418513+00:00
 -- url     : https://prove2.me/theorems/5a22d3a0-6f15-55c9-8238-6d50685d53ff

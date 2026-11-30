@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d7.Thm_Auto_aux_rv_complexEndpointEnergy_ofReal
 -- name    : Auto.aux_rv_complexEndpointEnergy_ofReal
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:45.324579+00:00
 -- url     : https://prove2.me/theorems/03d7c243-bfcb-5a3a-b668-b798b55d1b8f

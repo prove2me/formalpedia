@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_31.Thm_WilliamsonShmoys_maximal_planar_supergraph_connected__p2m_e7a9f78b_3e2a_455c_88a9_bda4a05abdb6_a1
 -- name    : WilliamsonShmoys.maximal_planar_supergraph_connected__p2m_e7a9f78b_3e2a_455c_88a9_bda4a05abdb6_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:31:29.386665+00:00
 -- url     : https://prove2.me/theorems/eb3156e0-5c6e-45fb-84b4-4b38a1e94046

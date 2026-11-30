@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_9b.Thm_GlobalTheory_PlaceModel_hO_herm
 -- name    : GlobalTheory.PlaceModel.hO_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:42:56.452905+00:00
 -- url     : https://prove2.me/theorems/e49bcbef-568d-5e0b-b706-9b245f250537

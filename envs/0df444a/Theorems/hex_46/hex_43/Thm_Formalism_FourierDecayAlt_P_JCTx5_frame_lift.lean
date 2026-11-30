@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_43.Thm_Formalism_FourierDecayAlt_P_JCTx5_frame_lift
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.frame_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:47:00.405804+00:00
 -- url     : https://prove2.me/theorems/4643a43c-09bc-5150-8570-8061db285e2b

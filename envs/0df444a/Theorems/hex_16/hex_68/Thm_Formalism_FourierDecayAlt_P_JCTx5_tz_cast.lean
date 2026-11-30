@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_68.Thm_Formalism_FourierDecayAlt_P_JCTx5_tz_cast
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.tz_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:54:24.506912+00:00
 -- url     : https://prove2.me/theorems/16683650-14d7-49bb-a77f-b0eac14b453f

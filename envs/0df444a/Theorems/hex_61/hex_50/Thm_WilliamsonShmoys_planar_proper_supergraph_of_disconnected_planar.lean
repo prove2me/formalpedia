@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_50.Thm_WilliamsonShmoys_planar_proper_supergraph_of_disconnected_planar
 -- name    : WilliamsonShmoys.planar_proper_supergraph_of_disconnected_planar
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T09:05:28.052793+00:00
 -- url     : https://prove2.me/theorems/61502e58-7e3c-4bf1-bc30-f39e420a70f9

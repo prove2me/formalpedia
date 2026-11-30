@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d5.Thm_GlobalTheory_SW_Lev_red_congr
 -- name    : GlobalTheory.SW.Lev.red_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:20:24.36998+00:00
 -- url     : https://prove2.me/theorems/fbd5e72d-b900-57e3-9bfd-f6c296fb1c6b

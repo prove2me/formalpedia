@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a6.Thm_Kyprianou_Ch06_wienerHopfActualLadderRatiosV2
 -- name    : Kyprianou.Ch06.wienerHopfActualLadderRatiosV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T00:24:04.784681+00:00
 -- url     : https://prove2.me/theorems/d4a65ce7-e30c-5e22-abeb-31ef90ed01b5

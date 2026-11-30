@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_30.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_cT_gram
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.cT_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T15:47:26.957705+00:00
 -- url     : https://prove2.me/theorems/8830b1c8-03fc-5884-9080-80884e405edb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ee.Thm_Formalism_FourierDecayAlt_P_PBI_Sm_ms_Qm
 -- name    : Formalism.FourierDecayAlt.P.PBI.Sm.ms_Qm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:36:51.000582+00:00
 -- url     : https://prove2.me/theorems/f8ee828d-c06b-5baa-abdf-8f568b0b0377

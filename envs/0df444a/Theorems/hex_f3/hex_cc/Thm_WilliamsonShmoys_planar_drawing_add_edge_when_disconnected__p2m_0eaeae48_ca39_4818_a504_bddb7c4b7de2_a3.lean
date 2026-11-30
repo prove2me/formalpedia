@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_cc.Thm_WilliamsonShmoys_planar_drawing_add_edge_when_disconnected__p2m_0eaeae48_ca39_4818_a504_bddb7c4b7de2_a3
 -- name    : WilliamsonShmoys.planar_drawing_add_edge_when_disconnected__p2m_0eaeae48_ca39_4818_a504_bddb7c4b7de2_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T08:10:33.359412+00:00
 -- url     : https://prove2.me/theorems/f3cc24e6-d1b8-4aae-a4a3-597bfb5e0269

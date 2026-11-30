@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_0d.Thm_Auto_prefix_endpointReciprocalVector
 -- name    : Auto.prefix_endpointReciprocalVector
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:58.642671+00:00
 -- url     : https://prove2.me/theorems/0a0d4a49-c5d8-58d4-9aca-b8f02cc92b28

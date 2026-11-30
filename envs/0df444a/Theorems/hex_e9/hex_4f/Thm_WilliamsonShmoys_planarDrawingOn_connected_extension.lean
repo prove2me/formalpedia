@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_4f.Thm_WilliamsonShmoys_planarDrawingOn_connected_extension
 -- name    : WilliamsonShmoys.planarDrawingOn_connected_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T17:21:11.884036+00:00
 -- url     : https://prove2.me/theorems/e94ffa9f-3e6d-4dc4-89d5-b73f094dba37

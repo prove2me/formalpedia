@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a1.Thm_Auto_aux_target_packed_core_bound_of_totalized
 -- name    : Auto.aux_target_packed_core_bound_of_totalized
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:29.60218+00:00
 -- url     : https://prove2.me/theorems/c8a18e04-6f47-5ade-8b4c-ddbb43295dee

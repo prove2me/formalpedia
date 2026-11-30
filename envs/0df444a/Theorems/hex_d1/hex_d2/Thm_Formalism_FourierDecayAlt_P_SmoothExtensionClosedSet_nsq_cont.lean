@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d2.Thm_Formalism_FourierDecayAlt_P_SmoothExtensionClosedSet_nsq_cont
 -- name    : Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet.nsq_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:00:16.659815+00:00
 -- url     : https://prove2.me/theorems/d1d2a713-f618-51dc-aead-52ba38dc51e1

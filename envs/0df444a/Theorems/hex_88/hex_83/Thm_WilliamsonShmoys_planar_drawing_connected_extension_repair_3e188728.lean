@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_83.Thm_WilliamsonShmoys_planar_drawing_connected_extension_repair_3e188728
 -- name    : WilliamsonShmoys.planar_drawing_connected_extension_repair_3e188728
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T14:17:51.078741+00:00
 -- url     : https://prove2.me/theorems/8883c6ae-f4e9-406d-a326-4315586c1a92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d0.Thm_NCGchk_graviton_pair_closed_form
 -- name    : NCGchk.graviton_pair_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-26T12:21:30.989535+00:00
 -- url     : https://prove2.me/theorems/3ad0c1be-2c86-41e0-bb4a-9c98aefc0492

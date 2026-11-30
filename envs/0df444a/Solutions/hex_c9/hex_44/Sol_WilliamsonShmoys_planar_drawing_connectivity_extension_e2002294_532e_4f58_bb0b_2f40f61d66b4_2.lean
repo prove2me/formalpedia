@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for WilliamsonShmoys.planar_drawing_connectivity_extension_e2002294_532e_4f58_bb0b_2f40f61d66b4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-10-29T09:54:44.867931+00:00
 -- url     : https://prove2.me/submissions/7268d9dc-0ca0-4670-84e5-7f4acc6bcbd8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_1d.hex_d7.Def_WilliamsonShmoys_PlanarDrawingOn

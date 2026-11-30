@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1d.Thm_Kyprianou_Ch07_Bridges_lagProductDivergenceQuadraticBlocks
 -- name    : Kyprianou.Ch07.Bridges.lagProductDivergenceQuadraticBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T23:20:26.299134+00:00
 -- url     : https://prove2.me/theorems/ab1dea89-c989-5c2e-b96b-8970602d79ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a9.Thm_Auto_inductPositiveTermsReductionWhitney
 -- name    : Auto.inductPositiveTermsReductionWhitney
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:29:03.591221+00:00
 -- url     : https://prove2.me/theorems/f4a967f4-2f63-4bee-bba6-9ae5c0db0845

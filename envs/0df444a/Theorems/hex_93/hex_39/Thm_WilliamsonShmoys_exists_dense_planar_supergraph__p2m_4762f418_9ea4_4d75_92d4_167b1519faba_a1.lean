@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_39.Thm_WilliamsonShmoys_exists_dense_planar_supergraph__p2m_4762f418_9ea4_4d75_92d4_167b1519faba_a1
 -- name    : WilliamsonShmoys.exists_dense_planar_supergraph__p2m_4762f418_9ea4_4d75_92d4_167b1519faba_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T22:26:19.984256+00:00
 -- url     : https://prove2.me/theorems/9339270d-9fc9-4b81-a23b-72e2e50fd8a3

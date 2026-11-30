@@ -20513,8 +20513,8 @@
 {"parent": "HurewiczSketchV2.collapse_contractible_skeleton", "child": "SP4Homology", "via": ["statement"]}
 {"parent": "HurewiczSketchV2.cw_approximation_skeleton", "child": "HurewiczSketchV2", "via": ["statement"]}
 {"parent": "HurewiczSketchV2.cw_approximation_skeleton", "child": "SP4Homology", "via": ["statement"]}
-{"parent": "HurewiczSketchV2.exists_hurewicz_hom", "child": "HurewiczSketchV2", "via": ["statement"]}
-{"parent": "HurewiczSketchV2.exists_hurewicz_hom", "child": "SP4Homology", "via": ["statement"]}
+{"parent": "HurewiczSketchV2.exists_hurewicz_hom", "child": "HurewiczSketchV2", "via": ["solution", "statement"]}
+{"parent": "HurewiczSketchV2.exists_hurewicz_hom", "child": "SP4Homology", "via": ["solution", "statement"]}
 {"parent": "HurewiczSketchV2.hurewicz_injective_of_reduced_cw", "child": "HurewiczSketchV2", "via": ["statement"]}
 {"parent": "HurewiczSketchV2.hurewicz_injective_of_reduced_cw", "child": "SP4Homology", "via": ["statement"]}
 {"parent": "HurewiczSketchV2.hurewicz_surjective_of_reduced_cw", "child": "HurewiczSketchV2", "via": ["statement"]}
@@ -22310,10 +22310,10 @@
 {"parent": "ITPIRPreproc.MatchVec.lemma_4_2", "child": "ITPIRPreproc.MatchVec.private_of_stepPrivate", "via": ["solution"]}
 {"parent": "ITPIRPreproc.MatchVec.lemma_4_2", "child": "ITPIRPreproc_MatchVec_Efficiency", "via": ["solution", "statement"]}
 {"parent": "ITPIRPreproc.MatchVec.lemma_4_2", "child": "ITPIRPreproc_MatchVec_Model", "via": ["solution", "statement"]}
-{"parent": "ITPIRPreproc.MatchVec.lemma_4_2_correctness_transfer", "child": "ITPIRPreproc_MatchVec_CompilerRoundModels", "via": ["statement"]}
+{"parent": "ITPIRPreproc.MatchVec.lemma_4_2_correctness_transfer", "child": "ITPIRPreproc_MatchVec_CompilerRoundModels", "via": ["solution", "statement"]}
 {"parent": "ITPIRPreproc.MatchVec.lemma_4_2_operational_core", "child": "ITPIRPreproc_MatchVec_CompilerRoundModels", "via": ["statement"]}
 {"parent": "ITPIRPreproc.MatchVec.lemma_4_2_operational_core", "child": "ITPIRPreproc_MatchVec_Efficiency", "via": ["statement"]}
-{"parent": "ITPIRPreproc.MatchVec.lemma_4_2_privacy_transfer", "child": "ITPIRPreproc_MatchVec_CompilerRoundModels", "via": ["statement"]}
+{"parent": "ITPIRPreproc.MatchVec.lemma_4_2_privacy_transfer", "child": "ITPIRPreproc_MatchVec_CompilerRoundModels", "via": ["solution", "statement"]}
 {"parent": "ITPIRPreproc.MatchVec.lemma_6_2", "child": "ITPIRPreproc.MatchVec.claim_6_2_1", "via": ["solution"]}
 {"parent": "ITPIRPreproc.MatchVec.lemma_6_2", "child": "ITPIRPreproc.MatchVec.claim_6_2_2", "via": ["solution"]}
 {"parent": "ITPIRPreproc.MatchVec.lemma_6_2", "child": "ITPIRPreproc.MatchVec.claim_6_2_3", "via": ["solution"]}
@@ -55646,8 +55646,8 @@
 {"parent": "KedlayaUmans_Multimodular_ExtensionRing", "child": "KedlayaUmans_Multimodular_Algorithm", "via": ["statement"]}
 {"parent": "KedlayaUmans_Reduction_Algorithm", "child": "KedlayaUmans_Reduction_PolyOps", "via": ["statement"]}
 {"parent": "KedlayaUmans_Reduction_Algorithm", "child": "KedlayaUmans_Reduction_Psi", "via": ["statement"]}
-{"parent": "KellyKolmogorov.detailedBalance_kolmogorovCycle", "child": "KellyKolmogorov_DetailedBalance", "via": ["statement"]}
-{"parent": "KellyKolmogorov.detailedBalance_kolmogorovCycle", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["statement"]}
+{"parent": "KellyKolmogorov.detailedBalance_kolmogorovCycle", "child": "KellyKolmogorov_DetailedBalance", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.detailedBalance_kolmogorovCycle", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["solution", "statement"]}
 {"parent": "KellyKolmogorov.equilibriumEq_pos_summable", "child": "KellyKolmogorov_EquilibriumEq", "via": ["statement"]}
 {"parent": "KellyKolmogorov.equilibriumEq_pos_summable", "child": "KellyKolmogorov_IsStationary", "via": ["statement"]}
 {"parent": "KellyKolmogorov.equilibriumEq_pos_summable", "child": "KellyKolmogorov_IsTransitionRate", "via": ["statement"]}
@@ -55663,10 +55663,10 @@
 {"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["statement"]}
 {"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_fwdProd", "via": ["statement"]}
 {"parent": "KellyKolmogorov.potential_detailedBalance_equilibriumEq", "child": "KellyKolmogorov_revProd", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_IsPathFromTo", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_fwdProd", "via": ["statement"]}
-{"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_revProd", "via": ["statement"]}
+{"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_IsPathFromTo", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_fwdProd", "via": ["solution", "statement"]}
+{"parent": "KellyKolmogorov.potential_path_independent", "child": "KellyKolmogorov_revProd", "via": ["solution", "statement"]}
 {"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_IsPathFromTo", "via": ["statement"]}
 {"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_KolmogorovCycle", "via": ["statement"]}
 {"parent": "KellyKolmogorov.potential_pos", "child": "KellyKolmogorov_fwdProd", "via": ["statement"]}
@@ -58726,10 +58726,10 @@
 {"parent": "KnodelPrimeCordial_PrimeCordial", "child": "KnodelPrimeCordial_IsPrimeCordialLabeling", "via": ["statement"]}
 {"parent": "KnotsInsideFractals.conjecture1", "child": "KnotsInsideFractals_fractals", "via": ["statement"]}
 {"parent": "KnotsInsideFractals.conjecture1", "child": "KnotsInsideFractals_knots", "via": ["statement"]}
-{"parent": "KnotsInsideFractals.corollary2", "child": "KnotsInsideFractals_fractals", "via": ["statement"]}
-{"parent": "KnotsInsideFractals.corollary2", "child": "KnotsInsideFractals_knots", "via": ["statement"]}
-{"parent": "KnotsInsideFractals.lemma1", "child": "KnotsInsideFractals_fractals", "via": ["statement"]}
-{"parent": "KnotsInsideFractals.lemma1", "child": "KnotsInsideFractals_knots", "via": ["statement"]}
+{"parent": "KnotsInsideFractals.corollary2", "child": "KnotsInsideFractals_fractals", "via": ["solution", "statement"]}
+{"parent": "KnotsInsideFractals.corollary2", "child": "KnotsInsideFractals_knots", "via": ["solution", "statement"]}
+{"parent": "KnotsInsideFractals.lemma1", "child": "KnotsInsideFractals_fractals", "via": ["solution", "statement"]}
+{"parent": "KnotsInsideFractals.lemma1", "child": "KnotsInsideFractals_knots", "via": ["solution", "statement"]}
 {"parent": "KnotsInsideFractals.lemma3", "child": "KnotsInsideFractals_fractals", "via": ["statement"]}
 {"parent": "KnotsInsideFractals.lemma3", "child": "KnotsInsideFractals_knots", "via": ["statement"]}
 {"parent": "KnotsInsideFractals.theorem1", "child": "KnotsInsideFractals_fractals", "via": ["statement"]}

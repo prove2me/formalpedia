@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c2.Thm_WilliamsonShmoys_planar_drawing_has_exact_edge_count_completion__p2m_96d6d513_f572_4948_a0e6_f6e2c6293162_a1
 -- name    : WilliamsonShmoys.planar_drawing_has_exact_edge_count_completion__p2m_96d6d513_f572_4948_a0e6_f6e2c6293162_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T10:33:31.197117+00:00
 -- url     : https://prove2.me/theorems/7ac292bd-eb81-4fbd-9c7b-9e536c56a231

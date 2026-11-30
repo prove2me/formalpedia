@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_72.Thm_WilliamsonShmoys_planar_drawing_connected_supergraph_edge_superset__p2m_06aa9184_ad05_46a0_aba1_f0ef97c506a7_a1
 -- name    : WilliamsonShmoys.planar_drawing_connected_supergraph_edge_superset__p2m_06aa9184_ad05_46a0_aba1_f0ef97c506a7_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:51:42.024539+00:00
 -- url     : https://prove2.me/theorems/e072abf9-a18d-4ec4-b40d-84b33bde54a7

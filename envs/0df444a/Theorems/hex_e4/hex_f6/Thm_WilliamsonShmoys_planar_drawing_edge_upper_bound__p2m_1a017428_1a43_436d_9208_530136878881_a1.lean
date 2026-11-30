@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f6.Thm_WilliamsonShmoys_planar_drawing_edge_upper_bound__p2m_1a017428_1a43_436d_9208_530136878881_a1
 -- name    : WilliamsonShmoys.planar_drawing_edge_upper_bound__p2m_1a017428_1a43_436d_9208_530136878881_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T21:40:18.103335+00:00
 -- url     : https://prove2.me/theorems/e4f60b04-c635-4cd7-9005-1b8d26489bf8

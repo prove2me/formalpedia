@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_44.Thm_WilliamsonShmoys_planar_drawing_connectivity_extension_e2002294_532e_4f58_bb0b_2f40f61d66b4
 -- name    : WilliamsonShmoys.planar_drawing_connectivity_extension_e2002294_532e_4f58_bb0b_2f40f61d66b4
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T16:50:45.179083+00:00
 -- url     : https://prove2.me/theorems/c9444b85-a41b-41f0-a8c3-e7804df0a8ea

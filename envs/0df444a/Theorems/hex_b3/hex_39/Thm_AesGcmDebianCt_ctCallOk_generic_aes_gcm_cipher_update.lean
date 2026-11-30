@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_39.Thm_AesGcmDebianCt_ctCallOk_generic_aes_gcm_cipher_update
 -- name    : AesGcmDebianCt.ctCallOk_generic_aes_gcm_cipher_update
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T00:06:07.689138+00:00
 -- url     : https://prove2.me/theorems/b33952c9-cee3-5e34-be60-6a2810c82645

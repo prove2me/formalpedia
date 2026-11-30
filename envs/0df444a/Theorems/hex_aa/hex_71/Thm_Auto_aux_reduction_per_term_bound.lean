@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_71.Thm_Auto_aux_reduction_per_term_bound
 -- name    : Auto.aux_reduction_per_term_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:53:20.108031+00:00
 -- url     : https://prove2.me/theorems/aa71754b-2400-4385-9a2d-c06c14e5346a

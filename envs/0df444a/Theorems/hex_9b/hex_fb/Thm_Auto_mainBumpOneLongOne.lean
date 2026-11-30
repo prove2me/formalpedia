@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fb.Thm_Auto_mainBumpOneLongOne
 -- name    : Auto.mainBumpOneLongOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:04:25.826666+00:00
 -- url     : https://prove2.me/theorems/9bfbfec5-9a98-5b0f-9d9e-7703c67c7a7c

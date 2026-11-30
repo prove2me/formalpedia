@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f5.Thm_GlobalTheory_PlaceModel_mem_half
 -- name    : GlobalTheory.PlaceModel.mem_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:45:55.124346+00:00
 -- url     : https://prove2.me/theorems/eff51a27-f053-5663-8c23-42a0a8d9a0c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a9.Thm_AesGcmDebianCt_ctPublicCallOk_CRYPTO_gcm128_setiv
 -- name    : AesGcmDebianCt.ctPublicCallOk_CRYPTO_gcm128_setiv
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T01:13:08.941131+00:00
 -- url     : https://prove2.me/theorems/17a98584-bdb6-50a7-b6de-663ec54626fd

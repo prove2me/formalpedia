@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_46.Thm_GlobalTheory_SW_Lev_mem_mapL
 -- name    : GlobalTheory.SW.Lev.mem_mapL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:22:13.003289+00:00
 -- url     : https://prove2.me/theorems/8446f635-6326-43ec-bf77-1cf3a850e48f

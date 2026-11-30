@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_87.Thm_Auto_aux_augmentedLastBaseKernel_nonneg
 -- name    : Auto.aux_augmentedLastBaseKernel_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:29:02.697441+00:00
 -- url     : https://prove2.me/theorems/09874a4e-406d-55c8-99a0-2d02ded9dc99

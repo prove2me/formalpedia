@@ -1,0 +1,255 @@
+-- Prove2me | solution 1 for APSCounting893.Main.specialized_resultant_input_coefficients
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-11-30T04:23:42.337913+00:00
+-- url     : https://prove2.me/submissions/ddd5c514-ddca-405a-9c72-8afa11afb5d9
+
+import Definitions.hex_44.hex_ad.Def_APSCounting893_Main_AuxiliaryResultantData
+import Definitions.hex_19.hex_c9.Def_APSCounting893_Main_Resultant
+import Definitions.hex_9d.hex_93.Def_APSCounting893_Main_SampledResultant
+import Theorems.hex_fd.hex_8b.Thm_APSCounting893_Main_homogenized_perturbation_coefficient
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 4096
+
+section Component_0
+set_option autoImplicit false
+set_option maxHeartbeats 500000
+open MvPolynomial
+namespace APSCounting893.Main
+
+lemma homogenizeAll_coefficient_map {K L : Type} [CommRing K] [CommRing L] {n : ℕ}
+    (f : K →+* L) (d : ℕ) (p : MvPolynomial (Fin n) K) :
+    MvPolynomial.map f (homogenizeAll d p)=homogenizeAll d (MvPolynomial.map f p) := by
+  classical
+  unfold homogenizeAll
+  rw [map_sum]
+  simp only [MvPolynomial.map_monomial,MvPolynomial.coeff_map]
+  apply (Finset.sum_subset (MvPolynomial.support_map_subset f p) ?_).symm
+  intro e he hne
+  have hz : f (p.coeff e)=0 := by
+    by_contra hn
+    exact hne (by simpa only [MvPolynomial.mem_support_iff,MvPolynomial.coeff_map] using hn)
+  rw [hz]
+  exact MvPolynomial.monomial_zero
+
+end APSCounting893.Main
+end Component_0
+
+section Component_1
+set_option autoImplicit false
+set_option maxHeartbeats 800000
+open MvPolynomial
+namespace APSCounting893.Main
+
+
+lemma equationWithAux_eq_auxiliaryEquation (F : RawMap) (c alpha : Fin F.n → ℂ)
+    (i : Fin (F.n+(F.n+1))) : equationWithAux F c alpha i=auxiliaryEquation F.F c alpha i := by
+  unfold equationWithAux affineLineEquations auxiliaryEquation
+  generalize Fin.cast (Nat.add_comm _ _) i = j
+  refine Fin.addCases ?_ ?_ j
+  · intro j
+    simp only [Fin.addCases_left,map_sub,MvPolynomial.map_X,MvPolynomial.map_rename,MvPolynomial.map_map]
+    congr 2
+    apply congrArg (fun f => MvPolynomial.map f (F.F j))
+    ext z
+    simp
+  · intro j
+    simp [Fin.addCases_right]
+
+lemma auxiliaryEquation_map {K L : Type} [CommRing K] [CommRing L] {n : ℕ}
+    (f : K →+* L) (F : Fin (n+1) → MvPolynomial (Fin n) K) (c alpha : Fin n → K)
+    (i : Fin (n+(n+1))) :
+    MvPolynomial.map (MvPolynomial.map f) (auxiliaryEquation F c alpha i)=
+      auxiliaryEquation (fun j => MvPolynomial.map f (F j)) (fun j => f (c j)) (fun j => f (alpha j)) i := by
+  unfold auxiliaryEquation
+  generalize Fin.cast (Nat.add_comm _ _) i = j
+  refine Fin.addCases ?_ ?_ j
+  · intro j
+    simp only [Fin.addCases_left,map_sub,MvPolynomial.map_X,MvPolynomial.map_rename,MvPolynomial.map_map]
+    congr 2
+    apply congrArg (fun g => MvPolynomial.map g (F j))
+    ext z
+    simp
+  · intro j
+    simp [Fin.addCases_right]
+
+
+lemma auxiliaryHForm_map {K L : Type} [CommRing K] [CommRing L] {n : ℕ}
+    (f : K →+* L) (lambda : Fin (n+1) → K) :
+    MvPolynomial.map (MvPolynomial.map f) (auxiliaryHForm lambda)=auxiliaryHForm (fun j => f (lambda j)) := by
+  simp [auxiliaryHForm,map_sum]
+
+end APSCounting893.Main
+end Component_1
+
+section Component_2
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency.types false
+namespace APSCounting893.Main
+lemma castAddExponent_eq_iff {n m : ℕ} (a : Fin (n+m) →₀ ℕ) (e : Fin n →₀ ℕ)
+    (he : ∀ i,e i=a (i.castAdd m)) :
+    e.mapDomain (fun i=>i.castAdd m)=a ↔ ∀ j : Fin m,a (j.natAdd n)=0 := by
+  classical
+  have hOutside (j : Fin m) : (e.mapDomain (fun i=>i.castAdd m)) (j.natAdd n)=0 := by
+    apply Finsupp.mapDomain_of_notMem_range
+    rintro ⟨i,h⟩
+    have hh:=congrArg Fin.val h
+    simp only [Fin.val_castAdd,Fin.val_natAdd] at hh
+    omega
+  constructor
+  · intro h j
+    rw [←h,hOutside]
+  · intro h
+    apply Finsupp.ext
+    intro i
+    refine Fin.addCases (fun j=>?_) (fun j=>?_) i
+    · rw [Finsupp.mapDomain_apply (Fin.castAdd_injective n m) e j,he]
+    · rw [hOutside,h]
+lemma renamedPolynomial_coefficient_lookup {K : Type} [CommRing K] {n m : ℕ}
+    (p : MvPolynomial (Fin n) K) (a : Fin (n+m) →₀ ℕ) (e : Fin n →₀ ℕ)
+    (he : ∀ i,e i=a (i.castAdd m)) :
+    (MvPolynomial.rename (fun i=>i.castAdd m) p).coeff a=
+      if ∀ j : Fin m,a (j.natAdd n)=0 then p.coeff e else 0 := by
+  classical
+  by_cases h : ∀ j : Fin m,a (j.natAdd n)=0
+  · rw [if_pos h,←(castAddExponent_eq_iff a e he).mpr h]
+    exact MvPolynomial.coeff_rename_mapDomain _ (Fin.castAdd_injective n m) p e
+  · rw [if_neg h]
+    apply MvPolynomial.coeff_rename_eq_zero
+    intro f hf
+    have hfe : f=e := by
+      apply Finsupp.ext
+      intro i
+      have hh:=congrArg (fun v : Fin (n+m) →₀ ℕ=>v (i.castAdd m)) hf
+      rw [Finsupp.mapDomain_apply (Fin.castAdd_injective n m) f i] at hh
+      exact hh.trans (he i).symm
+    subst f
+    exact (h ((castAddExponent_eq_iff a e he).mp hf)).elim
+end APSCounting893.Main
+end Component_2
+
+section Component_3
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency.types false
+namespace APSCounting893.Main
+lemma auxiliaryEquation_coefficient_lookup {K : Type} [CommRing K] {n : ℕ}
+    (F : Fin (n+1) → MvPolynomial (Fin n) K) (c alpha : Fin n → K)
+    (i : Fin (n+(n+1))) (a : Fin (n+(n+1)) →₀ ℕ) (e : Fin n →₀ ℕ)
+    (he : ∀ j,e j=a (j.castAdd (n+1))) :
+    (auxiliaryEquation F c alpha i).coeff a=
+      Fin.addCases
+        (fun j : Fin (n+1)=>
+          (if Finsupp.single (j.natAdd n) 1=a then 1 else 0)-
+          (if ∀ k : Fin (n+1),a (k.natAdd n)=0 then MvPolynomial.C ((F j).coeff e) else 0))
+        (fun j : Fin n=>
+          (if Finsupp.single (j.castSucc.natAdd n) 1=a then 1 else 0)-
+          (if Finsupp.single ((Fin.last n).natAdd n) 1=a then MvPolynomial.C (c j) else 0)-
+          (if 0=a then MvPolynomial.C (alpha j)*MvPolynomial.X 2 else 0))
+        (Fin.cast (Nat.add_comm _ _) i) := by
+  classical
+  unfold auxiliaryEquation
+  generalize Fin.cast (Nat.add_comm _ _) i=j
+  refine Fin.addCases (fun j=>?_) (fun j=>?_) j
+  · simp only [Fin.addCases_left,MvPolynomial.coeff_sub]
+    rw [renamedPolynomial_coefficient_lookup _ a e he,MvPolynomial.coeff_map]
+    simp only [MvPolynomial.coeff_X]
+  · simp only [Fin.addCases_right,MvPolynomial.coeff_sub,MvPolynomial.coeff_C_mul,
+      MvPolynomial.coeff_X,MvPolynomial.coeff_C]
+    simp only [mul_ite,mul_one,mul_zero]
+
+end APSCounting893.Main
+end Component_3
+
+section Component_4
+set_option autoImplicit false
+namespace APSCounting893.Main
+lemma specialized_resultant_input_coefficients_proof {K : Type} [CommRing K] {n : ℕ}
+    (F : Fin (n+1) → MvPolynomial (Fin n) K) (c alpha : Fin n → K)
+    (lambda : Fin (n+1) → K) (degrees : Fin (n+(n+1)) → ℕ) (v : Fin 4 → K) :
+    (∀ (i : Fin (n+(n+1))) (a : Fin (n+(n+1)+1) →₀ ℕ)
+      (b : Fin (n+(n+1)) →₀ ℕ) (e : Fin n →₀ ℕ)
+      (hb : ∀ j,b j=a j.succ) (he : ∀ j,e j=b (j.castAdd (n+1))),
+      (MvPolynomial.map (MvPolynomial.eval v) (auxiliaryPerturbedEquation F c alpha degrees i)).coeff a=
+        (if a 0=degrees i-b.sum (fun _ k=>k) then
+          Fin.addCases
+            (fun j : Fin (n+1)=>
+              (if Finsupp.single (j.natAdd n) 1=b then 1 else 0)-
+              (if ∀ k : Fin (n+1),b (k.natAdd n)=0 then (F j).coeff e else 0))
+            (fun j : Fin n=>
+              (if Finsupp.single (j.castSucc.natAdd n) 1=b then 1 else 0)-
+              (if Finsupp.single ((Fin.last n).natAdd n) 1=b then c j else 0)-
+              (if 0=b then alpha j*v 2 else 0))
+            (Fin.cast (Nat.add_comm _ _) i)
+          else 0)+
+        (if Finsupp.single i.succ (degrees i)=a then v 0 else 0)) ∧
+    (∀ a : Fin (n+(n+1)+1) →₀ ℕ,
+      (MvPolynomial.map (MvPolynomial.eval v) (auxiliaryHForm lambda)).coeff a=
+        (if Finsupp.single 0 2=a then v 3 else 0)-
+        (∑ j : Fin (n+1),
+          if Finsupp.single 0 1+Finsupp.single (j.natAdd n).succ 1=a then lambda j else 0)+
+        (∑ j : Fin (n+(n+1)),
+          if Finsupp.single j.succ 2=a then v 1^(j.val+1) else 0)) := by
+  classical
+  constructor
+  · intro i a b e hb he
+    rw [MvPolynomial.coeff_map]
+    unfold auxiliaryPerturbedEquation
+    rw [homogenized_perturbation_coefficient _ _ _ _ a b hb,
+      auxiliaryEquation_coefficient_lookup F c alpha i b e he]
+    generalize Fin.cast (Nat.add_comm _ _) i=j
+    refine Fin.addCases (fun j=>?_) (fun j=>?_) j <;>
+      simp only [Fin.addCases_left,Fin.addCases_right,map_add,map_sub,map_mul,apply_ite,map_zero,map_one,
+        MvPolynomial.eval_C,MvPolynomial.eval_X]
+    all_goals split_ifs <;> rfl
+  · intro a
+    have hLinear (j : Fin (n+1)) :
+        (MvPolynomial.X 0 : MvPolynomial (Fin (n+(n+1)+1)) (MvPolynomial (Fin 4) K))*
+          (MvPolynomial.C (MvPolynomial.C (lambda j))*MvPolynomial.X (j.natAdd n).succ)=
+        MvPolynomial.monomial (Finsupp.single 0 1+Finsupp.single (j.natAdd n).succ 1)
+          (MvPolynomial.C (lambda j)) := by
+      rw [MvPolynomial.X,MvPolynomial.X,MvPolynomial.C_mul_monomial,MvPolynomial.monomial_mul]
+      simp only [mul_one,one_mul]
+    have hCoefficient : (auxiliaryHForm lambda).coeff a=
+        (if Finsupp.single 0 2=a then MvPolynomial.X 3 else 0)-
+        (∑ j : Fin (n+1),if Finsupp.single 0 1+Finsupp.single (j.natAdd n).succ 1=a
+          then MvPolynomial.C (lambda j) else 0)+
+        (∑ j : Fin (n+(n+1)),if Finsupp.single j.succ 2=a
+          then MvPolynomial.X 1^(j.val+1) else 0) := by
+      unfold auxiliaryHForm
+      rw [MvPolynomial.coeff_add,MvPolynomial.coeff_sub,Finset.mul_sum,MvPolynomial.coeff_sum,
+        MvPolynomial.coeff_sum]
+      simp only [MvPolynomial.C_mul_X_pow_eq_monomial,hLinear,MvPolynomial.coeff_monomial]
+    rw [MvPolynomial.coeff_map,hCoefficient]
+    simp only [map_add,map_sub,map_sum,apply_ite,map_zero,map_pow,MvPolynomial.eval_X,MvPolynomial.eval_C]
+end APSCounting893.Main
+end Component_4
+
+open APSCounting893.Main
+theorem solution {K : Type} [CommRing K] {n : ℕ}
+    (F : Fin (n+1) → MvPolynomial (Fin n) K) (c alpha : Fin n → K)
+    (lambda : Fin (n+1) → K) (degrees : Fin (n+(n+1)) → ℕ) (v : Fin 4 → K) :
+    (∀ (i : Fin (n+(n+1))) (a : Fin (n+(n+1)+1) →₀ ℕ)
+      (b : Fin (n+(n+1)) →₀ ℕ) (e : Fin n →₀ ℕ)
+      (hb : ∀ j,b j=a j.succ) (he : ∀ j,e j=b (j.castAdd (n+1))),
+      (MvPolynomial.map (MvPolynomial.eval v) (auxiliaryPerturbedEquation F c alpha degrees i)).coeff a=
+        (if a 0=degrees i-b.sum (fun _ k=>k) then
+          Fin.addCases
+            (fun j : Fin (n+1)=>
+              (if Finsupp.single (j.natAdd n) 1=b then 1 else 0)-
+              (if ∀ k : Fin (n+1),b (k.natAdd n)=0 then (F j).coeff e else 0))
+            (fun j : Fin n=>
+              (if Finsupp.single (j.castSucc.natAdd n) 1=b then 1 else 0)-
+              (if Finsupp.single ((Fin.last n).natAdd n) 1=b then c j else 0)-
+              (if 0=b then alpha j*v 2 else 0))
+            (Fin.cast (Nat.add_comm _ _) i)
+          else 0)+
+        (if Finsupp.single i.succ (degrees i)=a then v 0 else 0)) ∧
+    (∀ a : Fin (n+(n+1)+1) →₀ ℕ,
+      (MvPolynomial.map (MvPolynomial.eval v) (auxiliaryHForm lambda)).coeff a=
+        (if Finsupp.single 0 2=a then v 3 else 0)-
+        (∑ j : Fin (n+1),
+          if Finsupp.single 0 1+Finsupp.single (j.natAdd n).succ 1=a then lambda j else 0)+
+        (∑ j : Fin (n+(n+1)),
+          if Finsupp.single j.succ 2=a then v 1^(j.val+1) else 0)) := by
+  exact specialized_resultant_input_coefficients_proof F c alpha lambda degrees v

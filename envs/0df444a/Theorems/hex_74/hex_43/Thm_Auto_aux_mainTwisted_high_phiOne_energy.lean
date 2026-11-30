@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_43.Thm_Auto_aux_mainTwisted_high_phiOne_energy
 -- name    : Auto.aux_mainTwisted_high_phiOne_energy
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:16:33.259279+00:00
 -- url     : https://prove2.me/theorems/74435fad-2c14-549d-843a-77b882966424

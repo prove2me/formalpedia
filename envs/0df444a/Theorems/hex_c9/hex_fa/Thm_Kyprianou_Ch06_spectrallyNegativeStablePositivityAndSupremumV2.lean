@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_fa.Thm_Kyprianou_Ch06_spectrallyNegativeStablePositivityAndSupremumV2
 -- name    : Kyprianou.Ch06.spectrallyNegativeStablePositivityAndSupremumV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T20:48:43.785756+00:00
 -- url     : https://prove2.me/theorems/c9fab2ac-5467-5424-89c7-fa7bbddaad2b

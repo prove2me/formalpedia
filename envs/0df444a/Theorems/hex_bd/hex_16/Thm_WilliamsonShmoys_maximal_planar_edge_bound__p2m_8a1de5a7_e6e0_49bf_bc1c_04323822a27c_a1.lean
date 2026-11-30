@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_16.Thm_WilliamsonShmoys_maximal_planar_edge_bound__p2m_8a1de5a7_e6e0_49bf_bc1c_04323822a27c_a1
 -- name    : WilliamsonShmoys.maximal_planar_edge_bound__p2m_8a1de5a7_e6e0_49bf_bc1c_04323822a27c_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T22:28:07.873465+00:00
 -- url     : https://prove2.me/theorems/bd16beb0-3303-4ae5-9997-6d1ead4b529d

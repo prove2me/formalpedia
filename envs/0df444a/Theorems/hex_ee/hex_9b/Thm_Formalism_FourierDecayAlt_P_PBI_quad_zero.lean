@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9b.Thm_Formalism_FourierDecayAlt_P_PBI_quad_zero
 -- name    : Formalism.FourierDecayAlt.P.PBI.quad_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:11:50.205134+00:00
 -- url     : https://prove2.me/theorems/ee9b0352-8448-51ee-98fe-c5b2b12a37ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_83.Thm_Formalism_FourierDecayAlt_P_NFx4_jet_ite
 -- name    : Formalism.FourierDecayAlt.P.NFx4.jet_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:48:37.16205+00:00
 -- url     : https://prove2.me/theorems/f583dbae-8fed-5baf-b9c7-607ec43bac7a

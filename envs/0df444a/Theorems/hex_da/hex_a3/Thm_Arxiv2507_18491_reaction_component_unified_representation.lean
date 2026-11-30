@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a3.Thm_Arxiv2507_18491_reaction_component_unified_representation
 -- name    : Arxiv2507_18491.reaction_component_unified_representation
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:01:04.386787+00:00
 -- url     : https://prove2.me/theorems/daa374dc-b9f9-48c9-8b88-a13597e2db16

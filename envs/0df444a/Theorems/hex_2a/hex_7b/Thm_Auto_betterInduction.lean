@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_7b.Thm_Auto_betterInduction
 -- name    : Auto.betterInduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:43:46.706429+00:00
 -- url     : https://prove2.me/theorems/2a7b4e5f-4daf-592e-98cd-862aa0927e97

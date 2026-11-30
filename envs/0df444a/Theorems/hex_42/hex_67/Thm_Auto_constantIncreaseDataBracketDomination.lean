@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_67.Thm_Auto_constantIncreaseDataBracketDomination
 -- name    : Auto.constantIncreaseDataBracketDomination
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:51:11.612379+00:00
 -- url     : https://prove2.me/theorems/4267340a-1a2c-57a8-abe6-eaaae8f59bb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a8.Thm_Auto_aux_jumpGrowth_two
 -- name    : Auto.aux_jumpGrowth_two
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:28:00.272103+00:00
 -- url     : https://prove2.me/theorems/f2a87a73-0762-5a8c-8945-a74953c67e2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_56.Thm_WilliamsonShmoys_augmentation_maximal_drawable_connected
 -- name    : WilliamsonShmoys.augmentation_maximal_drawable_connected
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T14:58:07.384377+00:00
 -- url     : https://prove2.me/theorems/dc566a76-5c3d-49ce-8cbf-6d2834a5e2ef

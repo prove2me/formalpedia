@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b9.Thm_Auto_RawStability_aux_complexTwistedAverage_ae_eq_zero_of_component_ae_eq_zero
 -- name    : Auto.RawStability.aux_complexTwistedAverage_ae_eq_zero_of_component_ae_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:23:48.063237+00:00
 -- url     : https://prove2.me/theorems/74b968a4-7f71-57d6-b77b-5ffb3e83bfb9

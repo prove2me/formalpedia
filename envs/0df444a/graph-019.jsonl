@@ -28836,7 +28836,7 @@
 {"parent": "LL_Linnik1536a_EL", "child": "LL_Linnik1536a_Spow", "via": ["statement"]}
 {"parent": "LL_Linnik1536a_devSet", "child": "LL_Linnik1536a_Gpow", "via": ["statement"]}
 {"parent": "LL_Novelty1615Count.leaf_candidate_count_mid", "child": "LL_Novelty1615Count_midList", "via": ["solution", "statement"]}
-{"parent": "LL_Novelty1615Count.leaf_candidate_count_top", "child": "LL_Novelty1615Count_topList", "via": ["statement"]}
+{"parent": "LL_Novelty1615Count.leaf_candidate_count_top", "child": "LL_Novelty1615Count_topList", "via": ["solution", "statement"]}
 {"parent": "LL_Refute1124Lemma11Step.cex_f3_le_1124", "child": "LL_Refute1124Lemma11Step_bjsF306", "via": ["solution", "statement"]}
 {"parent": "LL_S106SplitDecomp93.bracket_A6_lower", "child": "LL_S106SplitDecomp93_A0", "via": ["statement"]}
 {"parent": "LL_S106SplitDecomp93.bracket_A6_lower", "child": "LL_S106SplitDecomp93_A1", "via": ["statement"]}

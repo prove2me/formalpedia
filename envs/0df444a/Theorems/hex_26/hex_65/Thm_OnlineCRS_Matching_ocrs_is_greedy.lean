@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_65.Thm_OnlineCRS_Matching_ocrs_is_greedy
 -- name    : OnlineCRS.Matching.ocrs_is_greedy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:22:27.260331+00:00
 -- url     : https://prove2.me/theorems/2665fc0b-684d-42ab-a428-4acbfd49ab7f

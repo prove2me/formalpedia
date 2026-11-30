@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a4.Thm_WilliamsonShmoys_augment_planar_drawing_across_components__p2m_64b9ded6_6a17_4826_8f9e_3b877457ad0a_a1
 -- name    : WilliamsonShmoys.augment_planar_drawing_across_components__p2m_64b9ded6_6a17_4826_8f9e_3b877457ad0a_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T06:00:43.200978+00:00
 -- url     : https://prove2.me/theorems/fda45bc4-fe61-4043-809d-f4e21b1b9ccb

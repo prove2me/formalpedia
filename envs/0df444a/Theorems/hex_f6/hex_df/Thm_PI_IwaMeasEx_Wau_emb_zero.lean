@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_df.Thm_PI_IwaMeasEx_Wau_emb_zero
 -- name    : PI.IwaMeasEx.Wau.emb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:43:56.194162+00:00
 -- url     : https://prove2.me/theorems/f6dff5e4-fa34-5f02-9e0c-a6f2124d3d38

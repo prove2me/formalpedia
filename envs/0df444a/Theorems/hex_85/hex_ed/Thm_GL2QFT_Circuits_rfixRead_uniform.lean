@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ed.Thm_GL2QFT_Circuits_rfixRead_uniform
 -- name    : GL2QFT.Circuits.rfixRead_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T01:58:05.182687+00:00
 -- url     : https://prove2.me/theorems/85edea3a-83aa-591e-962a-6fa4c1ebcea5

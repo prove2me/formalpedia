@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_86.Thm_Auto_aux_complexComponent_memLp_pi
 -- name    : Auto.aux_complexComponent_memLp_pi
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:28:00.591467+00:00
 -- url     : https://prove2.me/theorems/8f860655-5dae-4bc8-abec-eab6f18e665e

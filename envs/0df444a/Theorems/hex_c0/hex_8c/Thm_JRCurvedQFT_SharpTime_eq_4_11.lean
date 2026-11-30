@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_8c.Thm_JRCurvedQFT_SharpTime_eq_4_11
 -- name    : JRCurvedQFT.SharpTime.eq_4_11
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T18:35:43.322984+00:00
 -- url     : https://prove2.me/theorems/c08c9ef2-052a-43e2-9d24-4a56c3a166e7

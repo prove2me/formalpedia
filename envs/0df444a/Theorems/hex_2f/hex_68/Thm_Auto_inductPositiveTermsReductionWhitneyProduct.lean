@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_68.Thm_Auto_inductPositiveTermsReductionWhitneyProduct
 -- name    : Auto.inductPositiveTermsReductionWhitneyProduct
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:01:49.989694+00:00
 -- url     : https://prove2.me/theorems/2f68d4a5-cfe9-583f-a403-b5a8e0a08b4a

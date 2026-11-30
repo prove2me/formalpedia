@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_45.Thm_WilliamsonShmoys_exists_triangulated_planar_extension__p2m_96e9e482_f477_425c_819e_ee0bbf216c74_a1
 -- name    : WilliamsonShmoys.exists_triangulated_planar_extension__p2m_96e9e482_f477_425c_819e_ee0bbf216c74_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T01:46:42.075533+00:00
 -- url     : https://prove2.me/theorems/1345f058-46fd-4b3f-bd68-5a032464e223

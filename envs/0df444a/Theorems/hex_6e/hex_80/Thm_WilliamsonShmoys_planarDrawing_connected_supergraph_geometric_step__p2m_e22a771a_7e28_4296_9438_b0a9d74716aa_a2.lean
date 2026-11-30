@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_80.Thm_WilliamsonShmoys_planarDrawing_connected_supergraph_geometric_step__p2m_e22a771a_7e28_4296_9438_b0a9d74716aa_a2
 -- name    : WilliamsonShmoys.planarDrawing_connected_supergraph_geometric_step__p2m_e22a771a_7e28_4296_9438_b0a9d74716aa_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T06:08:29.312809+00:00
 -- url     : https://prove2.me/theorems/6e806989-c014-4a7f-8d5e-17d89f0fc271

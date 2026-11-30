@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6c.Thm_Auto_aux_leftBumpOneShortTwo_product_deriv_bound
 -- name    : Auto.aux_leftBumpOneShortTwo_product_deriv_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T01:40:38.6946+00:00
 -- url     : https://prove2.me/theorems/706c5d0e-a40a-5273-ac23-0607abf59d00

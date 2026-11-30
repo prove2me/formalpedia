@@ -3860,9 +3860,9 @@
 {"parent": "GlobalTheory.ShapeUniform.top_excess_at", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThreeLeSplitAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShapeUniform.top_excess_at", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_CapLeWidth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShapeUniform.top_excess_at", "child": "Formalism_SharpRestriction_Divisibility_OrbitPlaces", "via": ["solution", "statement"]}
-{"parent": "PI.IwaMeasEx.Wau.Cpt.intC_single", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_IwasawaMeasureExistence_T2SpaceFiniteAdeleRing", "via": ["statement"]}
-{"parent": "PI.IwaMeasEx.Wau.Cpt.intC_single", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_IwasawaMeasureExistence_ExistsDenLattice", "via": ["statement"]}
-{"parent": "PI.IwaMeasEx.Wau.Cpt.intC_single", "child": "Formalism.NormUnitaryCountingLemmas.Final.h1", "via": ["statement"]}
+{"parent": "PI.IwaMeasEx.Wau.Cpt.intC_single", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_IwasawaMeasureExistence_T2SpaceFiniteAdeleRing", "via": ["solution", "statement"]}
+{"parent": "PI.IwaMeasEx.Wau.Cpt.intC_single", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_IwasawaMeasureExistence_ExistsDenLattice", "via": ["solution", "statement"]}
+{"parent": "PI.IwaMeasEx.Wau.Cpt.intC_single", "child": "Formalism.NormUnitaryCountingLemmas.Final.h1", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaVeryAmple.exists_chart_pow", "child": "Development_AbelianVarietyTheory_Proofs_ToricGeometry_MulVecOfRealVecAddMemSpanPeriodLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaVeryAmple.exists_chart_pow", "child": "Development_AbelianVarietyTheory_Proofs_ToricGeometry_TangentBijectionOfValues", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaVeryAmple.exists_chart_pow", "child": "ReciprocityTheory_ThetaQuasiPeriods_ThetaQuasiPeriodStatement", "via": ["solution", "statement"]}

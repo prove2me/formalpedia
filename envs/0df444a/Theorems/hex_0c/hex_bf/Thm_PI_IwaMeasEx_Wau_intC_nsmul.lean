@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_bf.Thm_PI_IwaMeasEx_Wau_intC_nsmul
 -- name    : PI.IwaMeasEx.Wau.intC_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:36:41.540438+00:00
 -- url     : https://prove2.me/theorems/0cbffb83-02fa-4355-b8b5-087923cb8e07

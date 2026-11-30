@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f3.Thm_WilliamsonShmoys_simple_planar_edge_bound__p2m_034f5ef2_6768_4eb9_83c3_8c1c8d5ce02b_a2
 -- name    : WilliamsonShmoys.simple_planar_edge_bound__p2m_034f5ef2_6768_4eb9_83c3_8c1c8d5ce02b_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:17:12.623268+00:00
 -- url     : https://prove2.me/theorems/f0f39874-5ae5-48cf-ae7d-0d6801141c64

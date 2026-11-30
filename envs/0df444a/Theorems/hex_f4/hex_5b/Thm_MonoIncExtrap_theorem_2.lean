@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5b.Thm_MonoIncExtrap_theorem_2
 -- name    : MonoIncExtrap.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:29:36.148282+00:00
 -- url     : https://prove2.me/theorems/f45be7dc-3831-48f8-8d21-c0310900f997

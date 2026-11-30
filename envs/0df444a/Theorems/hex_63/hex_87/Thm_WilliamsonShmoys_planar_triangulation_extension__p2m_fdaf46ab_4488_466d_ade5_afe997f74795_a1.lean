@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_87.Thm_WilliamsonShmoys_planar_triangulation_extension__p2m_fdaf46ab_4488_466d_ade5_afe997f74795_a1
 -- name    : WilliamsonShmoys.planar_triangulation_extension__p2m_fdaf46ab_4488_466d_ade5_afe997f74795_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T20:58:34.289197+00:00
 -- url     : https://prove2.me/theorems/6387f002-1fd9-417d-811a-77c2c095c6e5

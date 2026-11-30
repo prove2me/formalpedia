@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_67.Thm_Auto_aux_diagonalBand_prefix_bound
 -- name    : Auto.aux_diagonalBand_prefix_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:56:19.764789+00:00
 -- url     : https://prove2.me/theorems/9567a969-1cda-57f4-841e-b4fde59254ae

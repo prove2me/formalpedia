@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_47.Thm_Formalism_FourierDecayAlt_P_NFx4_wn_mono
 -- name    : Formalism.FourierDecayAlt.P.NFx4.wn_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T05:42:11.06589+00:00
 -- url     : https://prove2.me/theorems/56479ff2-f95e-44c3-a98a-38f170c96450

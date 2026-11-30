@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_75.Thm_WilliamsonShmoys_maximal_planar_supergraph_edge_lower_bound__p2m_fcfb21bb_7adb_48c4_98c9_78175b7ac091_a1
 -- name    : WilliamsonShmoys.maximal_planar_supergraph_edge_lower_bound__p2m_fcfb21bb_7adb_48c4_98c9_78175b7ac091_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:24:13.679325+00:00
 -- url     : https://prove2.me/theorems/b575e78e-3e28-4118-93fc-258c931bc299

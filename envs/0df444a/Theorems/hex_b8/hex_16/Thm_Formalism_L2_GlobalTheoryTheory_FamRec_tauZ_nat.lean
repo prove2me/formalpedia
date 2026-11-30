@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_16.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_tauZ_nat
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.tauZ_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T12:41:13.076826+00:00
 -- url     : https://prove2.me/theorems/b816014c-1b45-5dbe-8fed-a39a83ac573e

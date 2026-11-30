@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_93.Thm_AesGcmDebianCt_ctPublicCallOk_CRYPTO_gcm128_decrypt
 -- name    : AesGcmDebianCt.ctPublicCallOk_CRYPTO_gcm128_decrypt
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T01:13:09.366643+00:00
 -- url     : https://prove2.me/theorems/a793d756-5238-5ab8-b597-9a22ece6c8e0

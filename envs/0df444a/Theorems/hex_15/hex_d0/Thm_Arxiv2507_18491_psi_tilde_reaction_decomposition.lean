@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d0.Thm_Arxiv2507_18491_psi_tilde_reaction_decomposition
 -- name    : Arxiv2507_18491.psi_tilde_reaction_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T12:59:07.065553+00:00
 -- url     : https://prove2.me/theorems/15d003c0-fae4-4b1b-99a5-3dd683e145a6

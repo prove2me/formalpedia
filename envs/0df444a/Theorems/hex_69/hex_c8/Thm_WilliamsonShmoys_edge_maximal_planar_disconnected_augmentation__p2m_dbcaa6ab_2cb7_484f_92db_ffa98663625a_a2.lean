@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c8.Thm_WilliamsonShmoys_edge_maximal_planar_disconnected_augmentation__p2m_dbcaa6ab_2cb7_484f_92db_ffa98663625a_a2
 -- name    : WilliamsonShmoys.edge_maximal_planar_disconnected_augmentation__p2m_dbcaa6ab_2cb7_484f_92db_ffa98663625a_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T05:50:47.4085+00:00
 -- url     : https://prove2.me/theorems/69c823a1-26ea-4d61-ada1-9ff7bd41c4c8

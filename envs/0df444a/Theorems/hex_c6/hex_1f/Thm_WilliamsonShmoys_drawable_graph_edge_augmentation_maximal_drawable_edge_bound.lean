@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1f.Thm_WilliamsonShmoys_drawable_graph_edge_augmentation_maximal_drawable_edge_bound
 -- name    : WilliamsonShmoys.drawable_graph_edge_augmentation_maximal_drawable_edge_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T23:58:03.683127+00:00
 -- url     : https://prove2.me/theorems/c61f36e7-b801-48d3-9f7d-6b57b6cb5e6e

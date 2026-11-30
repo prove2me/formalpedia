@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6f.Thm_GroundTheory_BlockD_ThmBHecke_isPlaceIdem_mul_self
 -- name    : GroundTheory.BlockD.ThmBHecke.isPlaceIdem_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:42:31.722055+00:00
 -- url     : https://prove2.me/theorems/396f161a-ab84-5a78-9c36-059c524407d9

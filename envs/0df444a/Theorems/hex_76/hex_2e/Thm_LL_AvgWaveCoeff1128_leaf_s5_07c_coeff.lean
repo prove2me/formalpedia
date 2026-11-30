@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_2e.Thm_LL_AvgWaveCoeff1128_leaf_s5_07c_coeff
 -- name    : LL_AvgWaveCoeff1128.leaf_s5_07c_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-11-28T15:45:31.659053+00:00
 -- url     : https://prove2.me/theorems/762e93ce-191b-415f-a382-7df230f5905e

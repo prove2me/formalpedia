@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5a.Thm_GlobalTheory_SatakeInv_scalGL_val
 -- name    : GlobalTheory.SatakeInv.scalGL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:59:39.360608+00:00
 -- url     : https://prove2.me/theorems/3f5a4fa9-217d-5ef1-89e9-1b5959d7cf5d

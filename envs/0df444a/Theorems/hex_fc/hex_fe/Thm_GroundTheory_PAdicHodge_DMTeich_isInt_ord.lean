@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fe.Thm_GroundTheory_PAdicHodge_DMTeich_isInt_ord
 -- name    : GroundTheory.PAdicHodge.DMTeich.isInt_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T13:19:03.585529+00:00
 -- url     : https://prove2.me/theorems/fcfe9f32-830e-5a22-b953-8fb16bf2cddb

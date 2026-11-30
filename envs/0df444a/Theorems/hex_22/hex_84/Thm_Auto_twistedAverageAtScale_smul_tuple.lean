@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_84.Thm_Auto_twistedAverageAtScale_smul_tuple
 -- name    : Auto.twistedAverageAtScale_smul_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:02.166829+00:00
 -- url     : https://prove2.me/theorems/228408f9-5693-549e-9b6a-35f2d744bd6c

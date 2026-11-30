@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_6e.Thm_GroundTheory_BlockD_ThmBHecke_IsCMExt_exists_decomp
 -- name    : GroundTheory.BlockD.ThmBHecke.IsCMExt.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:41:46.600194+00:00
 -- url     : https://prove2.me/theorems/966e6c90-6cb1-53c3-be04-f0781fc24658

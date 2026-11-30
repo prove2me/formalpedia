@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_94.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_Len_lenAt_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.Len.lenAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T12:42:33.751624+00:00
 -- url     : https://prove2.me/theorems/5894e22b-9eba-5ba5-b05d-b9c4a497789e

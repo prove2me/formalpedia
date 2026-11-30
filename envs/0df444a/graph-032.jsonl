@@ -75027,7 +75027,7 @@
 {"parent": "OffPolicyDRL.CrossFit.term_28_op1", "child": "OffPolicyDRL_CrossFit_Estimator", "via": ["solution", "statement"]}
 {"parent": "OffPolicyDRL.CrossFit.term_28_variance_bound", "child": "OffPolicyDRL_CrossFit_Model", "via": ["solution", "statement"]}
 {"parent": "OffPolicyDRL.CrossFit.term_30_bound", "child": "OffPolicyDRL_CrossFit_Model", "via": ["solution", "statement"]}
-{"parent": "OffPolicyDRL.CrossFit.theorem_6", "child": "OffPolicyDRL_CrossFit_Estimator", "via": ["statement"]}
+{"parent": "OffPolicyDRL.CrossFit.theorem_6", "child": "OffPolicyDRL_CrossFit_Estimator", "via": ["solution", "statement"]}
 {"parent": "OffPolicyDRL_CrossFit_Estimator", "child": "OffPolicyDRL_CrossFit_Model", "via": ["statement"]}
 {"parent": "OffPolicyDRL_CrossFit_Model", "child": "OffPolicyDRL_CrossFit_MDP", "via": ["statement"]}
 {"parent": "OfflineCMC.Minimax.eq_G22", "child": "OfflineCMC_Minimax_CMC", "via": ["statement"]}
@@ -76352,7 +76352,7 @@
 {"parent": "OnlineCRS.Matching.degree_bound", "child": "OnlineCRS_Matching_Model", "via": ["statement"]}
 {"parent": "OnlineCRS.Matching.deterministic_remark", "child": "OnlineCRS_Matching_Model", "via": ["statement"]}
 {"parent": "OnlineCRS.Matching.matching_ocrs", "child": "OnlineCRS_Matching_Model", "via": ["solution", "statement"]}
-{"parent": "OnlineCRS.Matching.ocrs_is_greedy", "child": "OnlineCRS_Matching_Model", "via": ["statement"]}
+{"parent": "OnlineCRS.Matching.ocrs_is_greedy", "child": "OnlineCRS_Matching_Model", "via": ["solution", "statement"]}
 {"parent": "OnlineCRS.Matching.product_formula", "child": "OnlineCRS_Matching_Model", "via": ["statement"]}
 {"parent": "OnlineCRS.Matching.selectability_event", "child": "OnlineCRS_Matching_Model", "via": ["statement"]}
 {"parent": "OnlineCRS.Matroid.S_monotone", "child": "OnlineCRS_Matroid_Construction", "via": ["statement"]}

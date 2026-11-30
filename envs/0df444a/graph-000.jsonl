@@ -77701,19 +77701,19 @@
 {"parent": "Arxiv2507_15035.lagrangian_deriv_sound_speed", "child": "Arxiv2507_15035_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2507_16431.scattered_wavefield_equation", "child": "Arxiv2507_16431_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2507_18491.chebyshev_affine_expansion", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv2507_18491.different_layers_direct_component", "child": "Arxiv2507_18491_Basic", "via": ["statement"]}
-{"parent": "Arxiv2507_18491.double_integral_to_sommerfeld", "child": "Arxiv2507_18491_Basic", "via": ["statement"]}
-{"parent": "Arxiv2507_18491.legendre_product_chebyshev", "child": "Arxiv2507_18491_Basic", "via": ["statement"]}
-{"parent": "Arxiv2507_18491.legendre_product_single_chebyshev", "child": "Arxiv2507_18491_Basic", "via": ["statement"]}
-{"parent": "Arxiv2507_18491.negative_kappa_reduction", "child": "Arxiv2507_18491_Basic", "via": ["statement"]}
-{"parent": "Arxiv2507_18491.psi_tilde_reaction_decomposition", "child": "Arxiv2507_18491_Basic", "via": ["statement"]}
-{"parent": "Arxiv2507_18491.reaction_component_unified_representation", "child": "Arxiv2507_18491_Basic", "via": ["statement"]}
-{"parent": "Arxiv2507_18491.reaction_components_spectral", "child": "Arxiv2507_18491_Basic", "via": ["statement"]}
-{"parent": "Arxiv2507_18491.reaction_exponentials_decay", "child": "Arxiv2507_18491_Basic", "via": ["statement"]}
-{"parent": "Arxiv2507_18491.same_layer_down_down_transmission", "child": "Arxiv2507_18491_Basic", "via": ["statement"]}
+{"parent": "Arxiv2507_18491.different_layers_direct_component", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv2507_18491.double_integral_to_sommerfeld", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv2507_18491.legendre_product_chebyshev", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv2507_18491.legendre_product_single_chebyshev", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv2507_18491.negative_kappa_reduction", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv2507_18491.psi_tilde_reaction_decomposition", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv2507_18491.reaction_component_unified_representation", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv2507_18491.reaction_components_spectral", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv2507_18491.reaction_exponentials_decay", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv2507_18491.same_layer_down_down_transmission", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2507_18491.small_leaf_boxes_not_adjacent", "child": "Arxiv2507_18491_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2509_26304.nonradiating_field_vanishes_outside_circle", "child": "Arxiv2509_26304_Basic", "via": ["statement"]}
-{"parent": "Arxiv2509_26304.scattering_cross_section_eq_far_field_integral", "child": "Arxiv2509_26304_Basic", "via": ["statement"]}
+{"parent": "Arxiv2509_26304.scattering_cross_section_eq_far_field_integral", "child": "Arxiv2509_26304_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2509_26304.trivial_invisible_structure", "child": "Arxiv2509_26304_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2602_07094.alpha_angle_not_amplitude_determined", "child": "Arxiv2602_07094_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv2602_07094.amplitude_only_models_cannot_preserve", "child": "Arxiv2602_07094_Basic", "via": ["solution", "statement"]}
@@ -77943,7 +77943,7 @@
 {"parent": "AssocRealizations.SantosClass.corollary_5_7", "child": "AssocRealizations_SantosClass_Setting", "via": ["solution", "statement"]}
 {"parent": "AssocRealizations.SantosClass.dihedral_same_fan", "child": "AssocRealizations_SantosClass_Setting", "via": ["statement"]}
 {"parent": "AssocRealizations.SantosClass.iso_induces_bijection", "child": "AssocRealizations_SantosClass_Setting", "via": ["statement"]}
-{"parent": "AssocRealizations.SantosClass.lemma_2_2", "child": "AssocRealizations_SantosClass_Setting", "via": ["statement"]}
+{"parent": "AssocRealizations.SantosClass.lemma_2_2", "child": "AssocRealizations_SantosClass_Setting", "via": ["solution", "statement"]}
 {"parent": "AssocRealizations.SantosClass.lemma_5_6", "child": "AssocRealizations_SantosClass_Setting", "via": ["statement"]}
 {"parent": "AssocRealizations.SantosClass.proposition_5_5", "child": "AssocRealizations_SantosClass_Setting", "via": ["statement"]}
 {"parent": "AssocRealizations.SantosFan.g_inequality", "child": "AssocRealizations_SantosFan_Setting", "via": ["solution", "statement"]}

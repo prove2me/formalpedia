@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e2.Thm_Auto_sum_endpointWeight
 -- name    : Auto.sum_endpointWeight
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:38.085804+00:00
 -- url     : https://prove2.me/theorems/5ce2b079-7f2f-5c8f-83c1-7ba3ecd8aac6

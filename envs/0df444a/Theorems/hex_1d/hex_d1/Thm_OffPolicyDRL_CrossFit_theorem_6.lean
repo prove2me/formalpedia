@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d1.Thm_OffPolicyDRL_CrossFit_theorem_6
 -- name    : OffPolicyDRL.CrossFit.theorem_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:19:04.152124+00:00
 -- url     : https://prove2.me/theorems/1dd1fbe3-3615-47d4-b4c6-98ef0a85c6e9

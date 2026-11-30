@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_00.Thm_PI_IwaMeasEx_Wau_ctsA_emb
 -- name    : PI.IwaMeasEx.Wau.ctsA_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:28:15.406811+00:00
 -- url     : https://prove2.me/theorems/15007895-a45b-52e4-8ae9-834c46e2cf7d

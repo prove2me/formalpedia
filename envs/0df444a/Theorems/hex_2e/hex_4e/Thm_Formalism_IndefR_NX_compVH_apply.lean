@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4e.Thm_Formalism_IndefR_NX_compVH_apply
 -- name    : Formalism.IndefR.NX.compVH_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:10:57.875405+00:00
 -- url     : https://prove2.me/theorems/2e4e9550-c1d0-5234-a9b0-8291417fd298

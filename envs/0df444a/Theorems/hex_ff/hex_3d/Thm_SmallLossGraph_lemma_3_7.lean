@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3d.Thm_SmallLossGraph_lemma_3_7
 -- name    : SmallLossGraph.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:52:52.293383+00:00
 -- url     : https://prove2.me/theorems/ff3dbcd6-3224-4eab-94cb-e0b82b5c91e9

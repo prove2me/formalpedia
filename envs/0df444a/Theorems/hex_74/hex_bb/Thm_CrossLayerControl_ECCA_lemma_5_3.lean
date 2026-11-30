@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_bb.Thm_CrossLayerControl_ECCA_lemma_5_3
 -- name    : CrossLayerControl.ECCA.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:37:42.155479+00:00
 -- url     : https://prove2.me/theorems/74bbfcc5-fcd2-4818-835e-bb4f1046147b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_66.Thm_Auto_lower_endpointWeight
 -- name    : Auto.lower_endpointWeight
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:49.534241+00:00
 -- url     : https://prove2.me/theorems/58660c99-2112-530f-b162-efe0fe59e1c2

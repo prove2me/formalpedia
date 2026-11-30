@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ce.Thm_Auto_aux_shortLong_finish_of_local
 -- name    : Auto.aux_shortLong_finish_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T01:24:40.011162+00:00
 -- url     : https://prove2.me/theorems/becefd1a-5e26-57f5-894b-badaecdd6e41

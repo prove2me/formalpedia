@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_72.Thm_Formalism_FourierDecayAlt_P_CutEXMT_gram_mul
 -- name    : Formalism.FourierDecayAlt.P.CutEXMT.gram_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:54:31.538059+00:00
 -- url     : https://prove2.me/theorems/7672bd85-6d53-4a52-b756-430136ba36ae

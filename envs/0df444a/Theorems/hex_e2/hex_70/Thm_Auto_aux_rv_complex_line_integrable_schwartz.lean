@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_70.Thm_Auto_aux_rv_complex_line_integrable_schwartz
 -- name    : Auto.aux_rv_complex_line_integrable_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:35.899278+00:00
 -- url     : https://prove2.me/theorems/e2709188-9c5c-58bf-aec3-371d424881e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4f.Thm_GlobalTheory_PlaceModel_gram_inv_star
 -- name    : GlobalTheory.PlaceModel.gram_inv_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:59:32.541751+00:00
 -- url     : https://prove2.me/theorems/e44f080d-a35f-57e6-9658-d7c888aecb9c

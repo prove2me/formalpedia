@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ec.Thm_Formalism_FourierDecayAlt_P_PBI_xco_gram
 -- name    : Formalism.FourierDecayAlt.P.PBI.xco_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T10:32:45.433656+00:00
 -- url     : https://prove2.me/theorems/dfec4156-cf94-4f6c-bc43-a5bac7d5313e

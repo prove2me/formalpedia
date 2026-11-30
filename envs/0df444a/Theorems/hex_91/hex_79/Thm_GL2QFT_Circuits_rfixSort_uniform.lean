@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_79.Thm_GL2QFT_Circuits_rfixSort_uniform
 -- name    : GL2QFT.Circuits.rfixSort_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T01:58:05.881981+00:00
 -- url     : https://prove2.me/theorems/9179de0d-c5d9-5dda-a504-ef5bbd945c2f

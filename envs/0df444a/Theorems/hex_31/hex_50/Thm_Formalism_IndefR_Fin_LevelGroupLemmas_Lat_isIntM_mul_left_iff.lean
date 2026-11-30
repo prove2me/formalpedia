@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_50.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_isIntM_mul_left_iff
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.isIntM_mul_left_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T15:48:05.021968+00:00
 -- url     : https://prove2.me/theorems/31509219-ba1f-5501-9f7b-2b3926c63a6a

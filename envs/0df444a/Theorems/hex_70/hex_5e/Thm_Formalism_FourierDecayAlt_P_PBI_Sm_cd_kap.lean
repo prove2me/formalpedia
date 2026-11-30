@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5e.Thm_Formalism_FourierDecayAlt_P_PBI_Sm_cd_kap
 -- name    : Formalism.FourierDecayAlt.P.PBI.Sm.cd_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:04:36.823101+00:00
 -- url     : https://prove2.me/theorems/705e2d1a-9c74-50d1-8464-e5848cdb382e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_36.Thm_AesGcmDebianCt_ctPublicCallOk_CRYPTO_gcm128_tag
 -- name    : AesGcmDebianCt.ctPublicCallOk_CRYPTO_gcm128_tag
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T01:13:09.863027+00:00
 -- url     : https://prove2.me/theorems/f236c008-db14-5180-ac7d-daba018ab34c

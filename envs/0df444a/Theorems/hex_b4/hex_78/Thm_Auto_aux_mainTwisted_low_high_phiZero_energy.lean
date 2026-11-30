@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_78.Thm_Auto_aux_mainTwisted_low_high_phiZero_energy
 -- name    : Auto.aux_mainTwisted_low_high_phiZero_energy
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:17:21.853192+00:00
 -- url     : https://prove2.me/theorems/b478b16d-7976-5479-85e8-8191c3f7da70

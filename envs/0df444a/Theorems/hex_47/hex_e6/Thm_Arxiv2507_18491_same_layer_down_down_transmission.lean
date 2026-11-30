@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e6.Thm_Arxiv2507_18491_same_layer_down_down_transmission
 -- name    : Arxiv2507_18491.same_layer_down_down_transmission
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:01:46.996053+00:00
 -- url     : https://prove2.me/theorems/47e63867-16c9-451e-9d38-6a444b6e7504

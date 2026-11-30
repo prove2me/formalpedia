@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6d.Thm_GlobalTheory_PlaceModel_symplO_smul
 -- name    : GlobalTheory.PlaceModel.symplO_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:45:58.791056+00:00
 -- url     : https://prove2.me/theorems/7b6d013f-c4a1-57e3-8039-70d7c8aecb4f

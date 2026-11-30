@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e0.Thm_Auto_calderon_transference_external
 -- name    : Auto.calderon_transference_external
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:27:26.468665+00:00
 -- url     : https://prove2.me/theorems/7fe0e0b0-8dee-50ad-bd44-3332a3167821

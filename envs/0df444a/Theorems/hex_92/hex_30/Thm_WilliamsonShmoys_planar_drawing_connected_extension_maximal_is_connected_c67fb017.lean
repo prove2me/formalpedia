@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_30.Thm_WilliamsonShmoys_planar_drawing_connected_extension_maximal_is_connected_c67fb017
 -- name    : WilliamsonShmoys.planar_drawing_connected_extension_maximal_is_connected_c67fb017
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-25T23:41:04.825002+00:00
 -- url     : https://prove2.me/theorems/9230e872-638d-4e23-b691-a1a34e154f54

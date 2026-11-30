@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_aa.Thm_ForkJoinDelay_sec_3_1_fj_cdf
 -- name    : ForkJoinDelay.sec_3_1_fj_cdf
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:28:47.306893+00:00
 -- url     : https://prove2.me/theorems/10aa34b7-e57d-40cb-85d4-ecf76f6a094b

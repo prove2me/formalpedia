@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_92.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_Drb_Di
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.Drb_Di
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:50:18.883155+00:00
 -- url     : https://prove2.me/theorems/bd925f89-8c74-5a9f-8d70-bd88111d713a

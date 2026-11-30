@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_94.Thm_WilliamsonShmoys_planar_drawing_triangulation_completion__p2m_cd005786_48c0_47b3_9c83_f93270ee4ea9_a2
 -- name    : WilliamsonShmoys.planar_drawing_triangulation_completion__p2m_cd005786_48c0_47b3_9c83_f93270ee4ea9_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T15:56:13.241709+00:00
 -- url     : https://prove2.me/theorems/c094e1ea-128e-405b-80b1-7c29021d62f8

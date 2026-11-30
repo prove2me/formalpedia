@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_87.Thm_PalomarZF207_provC_sigma1_complete
 -- name    : PalomarZF207.provC_sigma1_complete
--- status  : Open
+-- status  : Proved
 -- author  : @fl-39
 -- created : 2026-11-27T18:25:42.436837+00:00
 -- url     : https://prove2.me/theorems/5687e81e-b53d-4d8d-a28f-2e9bf39e6edf

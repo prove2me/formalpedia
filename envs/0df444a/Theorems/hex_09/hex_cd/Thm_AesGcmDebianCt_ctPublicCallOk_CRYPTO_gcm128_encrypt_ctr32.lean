@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_cd.Thm_AesGcmDebianCt_ctPublicCallOk_CRYPTO_gcm128_encrypt_ctr32
 -- name    : AesGcmDebianCt.ctPublicCallOk_CRYPTO_gcm128_encrypt_ctr32
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T01:16:53.671524+00:00
 -- url     : https://prove2.me/theorems/09cdedc2-8108-4eb2-ac48-6ff486d69754

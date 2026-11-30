@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f5.Thm_Auto_aux_rv_eLpNorm_complexTwistedAverageAtScale_sub_le_sum
 -- name    : Auto.aux_rv_eLpNorm_complexTwistedAverageAtScale_sub_le_sum
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:21.461142+00:00
 -- url     : https://prove2.me/theorems/0ff51f38-7cc6-485e-9b5e-8a79e9411cdd

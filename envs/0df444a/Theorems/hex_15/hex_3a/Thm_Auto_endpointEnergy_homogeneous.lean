@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3a.Thm_Auto_endpointEnergy_homogeneous
 -- name    : Auto.endpointEnergy_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:25.785612+00:00
 -- url     : https://prove2.me/theorems/153a6b55-2c43-518a-9023-0eddee63e894

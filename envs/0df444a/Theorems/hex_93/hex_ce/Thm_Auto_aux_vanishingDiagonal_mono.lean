@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ce.Thm_Auto_aux_vanishingDiagonal_mono
 -- name    : Auto.aux_vanishingDiagonal_mono
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:29:55.315996+00:00
 -- url     : https://prove2.me/theorems/93ceec15-03d8-5b7c-bd61-2f8419c4de04

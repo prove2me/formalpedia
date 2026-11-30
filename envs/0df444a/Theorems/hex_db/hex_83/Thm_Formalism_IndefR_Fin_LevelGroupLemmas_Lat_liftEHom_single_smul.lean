@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_83.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_liftEHom_single_smul
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.liftEHom_single_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T15:48:08.617051+00:00
 -- url     : https://prove2.me/theorems/db831456-c12f-5367-9176-294f67064aa3

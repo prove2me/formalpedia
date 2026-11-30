@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a6.Thm_Arxiv2507_18491_legendre_product_chebyshev
 -- name    : Arxiv2507_18491.legendre_product_chebyshev
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:04:47.675379+00:00
 -- url     : https://prove2.me/theorems/f3a62ee7-a3c4-4d7b-845f-4aa6beec5079

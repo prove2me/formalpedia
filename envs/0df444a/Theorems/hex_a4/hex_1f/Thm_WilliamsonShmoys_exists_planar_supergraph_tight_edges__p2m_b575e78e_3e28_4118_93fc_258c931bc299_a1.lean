@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1f.Thm_WilliamsonShmoys_exists_planar_supergraph_tight_edges__p2m_b575e78e_3e28_4118_93fc_258c931bc299_a1
 -- name    : WilliamsonShmoys.exists_planar_supergraph_tight_edges__p2m_b575e78e_3e28_4118_93fc_258c931bc299_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T02:34:31.711027+00:00
 -- url     : https://prove2.me/theorems/a41fea2b-c624-4d83-8365-0ca98a452bee

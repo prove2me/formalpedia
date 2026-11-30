@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ca.Thm_WilliamsonShmoys_planar_one_edge_insertion_of_card_ge_three__p2m_3d18ba84_dae9_4abe_9f72_3fa917a9726c_a3
 -- name    : WilliamsonShmoys.planar_one_edge_insertion_of_card_ge_three__p2m_3d18ba84_dae9_4abe_9f72_3fa917a9726c_a3
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T22:29:59.299878+00:00
 -- url     : https://prove2.me/theorems/30cabda6-8091-40b2-a533-c24aec10a077

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_3f.Thm_Auto_aux_kernelSequenceSeminorm_tensorSquareExtension_le_of_base_majorant
 -- name    : Auto.aux_kernelSequenceSeminorm_tensorSquareExtension_le_of_base_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:42:51.759615+00:00
 -- url     : https://prove2.me/theorems/fd3f45f5-f359-5107-99bd-1e7febd31f19

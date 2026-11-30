@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4b.Thm_Formalism_FourierDecayAlt_P_NFx3_kapOf_apply
 -- name    : Formalism.FourierDecayAlt.P.NFx3.kapOf_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:47:22.3419+00:00
 -- url     : https://prove2.me/theorems/2f4b413d-6894-5e21-a1cb-3fb239f0eeaa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1e.Thm_Auto_inductPositiveTermsReductionWhitneyGap
 -- name    : Auto.inductPositiveTermsReductionWhitneyGap
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:00:57.570011+00:00
 -- url     : https://prove2.me/theorems/d01eed97-b26f-500a-8fd2-d6c1835e1e7d

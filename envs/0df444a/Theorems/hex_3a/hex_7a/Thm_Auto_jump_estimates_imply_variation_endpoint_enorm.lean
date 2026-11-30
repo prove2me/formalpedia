@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7a.Thm_Auto_jump_estimates_imply_variation_endpoint_enorm
 -- name    : Auto.jump_estimates_imply_variation_endpoint_enorm
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:19:43.686626+00:00
 -- url     : https://prove2.me/theorems/3a7a8e7c-830f-5c05-b637-3bf18317c2b2

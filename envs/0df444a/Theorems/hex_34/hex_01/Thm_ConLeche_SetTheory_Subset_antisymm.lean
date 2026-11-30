@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_01.Thm_ConLeche_SetTheory_Subset_antisymm
 -- name    : ConLeche.SetTheory.Subset.antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-29T14:16:16.064344+00:00
 -- url     : https://prove2.me/theorems/34014b3a-87b9-47ce-82a4-c307f4129e3e

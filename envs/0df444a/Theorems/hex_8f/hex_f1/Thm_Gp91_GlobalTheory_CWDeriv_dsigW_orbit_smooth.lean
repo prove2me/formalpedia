@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f1.Thm_Gp91_GlobalTheory_CWDeriv_dsigW_orbit_smooth
 -- name    : Gp91.GlobalTheory.CWDeriv.dsigW_orbit_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T01:46:56.038134+00:00
 -- url     : https://prove2.me/theorems/8ff133fe-e6f5-556d-bcd2-1e66322255ce

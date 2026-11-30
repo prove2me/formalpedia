@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ca.Thm_GlobalTheory_PlaceModel_half_div
 -- name    : GlobalTheory.PlaceModel.half_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:42:56.879052+00:00
 -- url     : https://prove2.me/theorems/a5cae23b-8032-5aeb-88b7-11f0cdffb4e9

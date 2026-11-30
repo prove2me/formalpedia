@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_28.Thm_PI_IwaMeasEx_Wau_intC_neg
 -- name    : PI.IwaMeasEx.Wau.intC_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:44:21.515634+00:00
 -- url     : https://prove2.me/theorems/562824f8-0e15-5aaa-8e1e-c543d6ebbad3

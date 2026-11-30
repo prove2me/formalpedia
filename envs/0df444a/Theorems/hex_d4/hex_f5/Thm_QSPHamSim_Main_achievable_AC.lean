@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f5.Thm_QSPHamSim_Main_achievable_AC
 -- name    : QSPHamSim.Main.achievable_AC
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T21:26:08.937727+00:00
 -- url     : https://prove2.me/theorems/d4f5e1d0-93ea-4412-9f07-950874ebe5d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2f.Thm_WilliamsonShmoys_exists_plane_euler_data_supergraph_of_drawing
 -- name    : WilliamsonShmoys.exists_plane_euler_data_supergraph_of_drawing
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T02:00:32.51854+00:00
 -- url     : https://prove2.me/theorems/de2f6bef-206f-4449-8fd5-c41a163d3767

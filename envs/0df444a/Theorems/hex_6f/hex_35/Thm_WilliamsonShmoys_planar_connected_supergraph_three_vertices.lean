@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_35.Thm_WilliamsonShmoys_planar_connected_supergraph_three_vertices
 -- name    : WilliamsonShmoys.planar_connected_supergraph_three_vertices
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T08:54:28.604728+00:00
 -- url     : https://prove2.me/theorems/6f353edf-aeca-493d-ac2f-9cd7c9a7c158

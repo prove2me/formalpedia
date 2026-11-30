@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_da.Thm_AvramDividend_Classical_avram_a07_measure_halfopen_grid_prefix_sum
 -- name    : AvramDividend.Classical.avram_a07_measure_halfopen_grid_prefix_sum
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T15:38:57.696378+00:00
 -- url     : https://prove2.me/theorems/57daedf5-529b-5a62-9cab-9154f42dd4c1

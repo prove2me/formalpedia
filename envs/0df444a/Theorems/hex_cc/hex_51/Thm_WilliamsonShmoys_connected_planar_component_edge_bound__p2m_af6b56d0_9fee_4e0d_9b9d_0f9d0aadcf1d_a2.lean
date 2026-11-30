@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_51.Thm_WilliamsonShmoys_connected_planar_component_edge_bound__p2m_af6b56d0_9fee_4e0d_9b9d_0f9d0aadcf1d_a2
 -- name    : WilliamsonShmoys.connected_planar_component_edge_bound__p2m_af6b56d0_9fee_4e0d_9b9d_0f9d0aadcf1d_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T22:28:00.8362+00:00
 -- url     : https://prove2.me/theorems/cc516969-790b-410d-8fc5-8fd17bba7f5b

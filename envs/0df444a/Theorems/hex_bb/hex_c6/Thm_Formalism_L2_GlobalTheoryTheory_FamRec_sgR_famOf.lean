@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c6.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_sgR_famOf
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.sgR_famOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T12:54:08.127398+00:00
 -- url     : https://prove2.me/theorems/bbc66db4-2017-4d30-9d1f-8dbac91682a2

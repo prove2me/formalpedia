@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_74.Thm_PhaseEncodedQGE_theorem_A_21
 -- name    : PhaseEncodedQGE.theorem_A_21
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-12T06:51:38.115211+00:00
 -- url     : https://prove2.me/theorems/d3743300-dd03-4964-851b-55e2a4d41c00

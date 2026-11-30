@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_67.Thm_GlobalTheory_CompanionTheory_TorusCh_chi_add
 -- name    : GlobalTheory.CompanionTheory.TorusCh.chi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:26:23.738249+00:00
 -- url     : https://prove2.me/theorems/756725d4-e350-50f1-be02-139673c7083a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_72.Thm_Formalism_FourierDecayAlt_P5_HerA_transfer_word_entries_mem
 -- name    : Formalism.FourierDecayAlt.P5.HerA.transfer_word_entries_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:00:08.987993+00:00
 -- url     : https://prove2.me/theorems/217234ef-2e07-5aae-a96f-8b13c76a575c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d8.Thm_Auto_inductPositiveTermsByInduction
 -- name    : Auto.inductPositiveTermsByInduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:29:55.04077+00:00
 -- url     : https://prove2.me/theorems/2fd819ff-0c5f-54ad-936e-637adb283673

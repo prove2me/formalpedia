@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_81.Thm_Auto_sum_tailOf
 -- name    : Auto.sum_tailOf
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:37.026678+00:00
 -- url     : https://prove2.me/theorems/7a819b87-0e13-5c65-9004-aae018754b0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_25.Thm_TIESharp_bsSlotLaw_zero_opt_support
 -- name    : TIESharp.bsSlotLaw_zero_opt_support
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:22:41.509589+00:00
 -- url     : https://prove2.me/theorems/0925e686-2c73-4c81-9b0a-930bd6bd8fd7

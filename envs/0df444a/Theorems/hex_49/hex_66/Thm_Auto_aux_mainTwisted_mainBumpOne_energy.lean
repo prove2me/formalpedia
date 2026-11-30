@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_66.Thm_Auto_aux_mainTwisted_mainBumpOne_energy
 -- name    : Auto.aux_mainTwisted_mainBumpOne_energy
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:16:42.385204+00:00
 -- url     : https://prove2.me/theorems/49666299-f50f-47e5-85f8-ac766a55477b

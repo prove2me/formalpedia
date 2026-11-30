@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_0a.Thm_WilliamsonShmoys_maximal_planar_extension_triangulation__p2m_2a979728_50d2_4a09_b4b8_e239f7e565fc_a1
 -- name    : WilliamsonShmoys.maximal_planar_extension_triangulation__p2m_2a979728_50d2_4a09_b4b8_e239f7e565fc_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T17:25:07.270038+00:00
 -- url     : https://prove2.me/theorems/a50ae595-8ab2-4824-8fea-00e5def29cc2

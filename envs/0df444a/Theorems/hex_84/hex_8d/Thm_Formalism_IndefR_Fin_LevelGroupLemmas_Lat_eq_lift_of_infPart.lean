@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8d.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_eq_lift_of_infPart
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.Lat.eq_lift_of_infPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:47:54.715072+00:00
 -- url     : https://prove2.me/theorems/848d9d19-0dfe-5c2b-b8e8-130f19933ff7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e9.Thm_Auto_leftBumpOneShortTwo
 -- name    : Auto.leftBumpOneShortTwo
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:11:47.924721+00:00
 -- url     : https://prove2.me/theorems/2fe90e4f-9dfd-5a7a-9e81-4bd71b9b46f7

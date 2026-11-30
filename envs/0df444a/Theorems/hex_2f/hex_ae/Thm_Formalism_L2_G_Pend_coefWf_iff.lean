@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ae.Thm_Formalism_L2_G_Pend_coefWf_iff
 -- name    : Formalism.L2.G.Pend.coefWf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:22:49.987897+00:00
 -- url     : https://prove2.me/theorems/2fae0bfb-ae6a-5da4-a735-72ff1c17ae7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_92.Thm_WorldLine_causal_type_invariant
 -- name    : WorldLine.causal_type_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T02:10:18.266435+00:00
 -- url     : https://prove2.me/theorems/6e92cc62-d11d-5667-862d-5ae74c34a725

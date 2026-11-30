@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_82.Thm_Arxiv2509_26304_scattering_cross_section_eq_far_field_integral
 -- name    : Arxiv2509_26304.scattering_cross_section_eq_far_field_integral
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:06:42.116082+00:00
 -- url     : https://prove2.me/theorems/e382f221-a3ce-4925-aba5-cec5ca52627c

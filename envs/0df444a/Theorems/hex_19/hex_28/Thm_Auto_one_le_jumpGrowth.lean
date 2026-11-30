@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_28.Thm_Auto_one_le_jumpGrowth
 -- name    : Auto.one_le_jumpGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:23:32.23902+00:00
 -- url     : https://prove2.me/theorems/1928fae9-6352-5d4c-b2ec-30e5a7aa7cfc

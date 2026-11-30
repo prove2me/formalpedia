@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_06.Thm_Auto_aux_interpolatedExponent_ne_top
 -- name    : Auto.aux_interpolatedExponent_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:38:57.544538+00:00
 -- url     : https://prove2.me/theorems/7106e7ec-6251-5dd0-aa87-1c3283eb3153

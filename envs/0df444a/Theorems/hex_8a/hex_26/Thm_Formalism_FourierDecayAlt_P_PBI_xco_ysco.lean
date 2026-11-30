@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_26.Thm_Formalism_FourierDecayAlt_P_PBI_xco_ysco
 -- name    : Formalism.FourierDecayAlt.P.PBI.xco_ysco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:38:15.684977+00:00
 -- url     : https://prove2.me/theorems/8a264f49-968a-5074-b4a4-d9a6761cb1d2

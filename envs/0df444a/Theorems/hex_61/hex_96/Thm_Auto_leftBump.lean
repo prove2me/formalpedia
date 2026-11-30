@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_96.Thm_Auto_leftBump
 -- name    : Auto.leftBump
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:08:22.328596+00:00
 -- url     : https://prove2.me/theorems/61962505-6b7d-4475-89bd-d2a152a95fd3

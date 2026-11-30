@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1a.Thm_GlobalTheory_LatVac_hRat_smul
 -- name    : GlobalTheory.LatVac.hRat_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:34:53.24416+00:00
 -- url     : https://prove2.me/theorems/da1ab888-2e08-5c21-b7b6-32a97068c6b2

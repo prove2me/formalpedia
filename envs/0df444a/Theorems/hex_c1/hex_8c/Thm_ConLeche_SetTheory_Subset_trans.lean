@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8c.Thm_ConLeche_SetTheory_Subset_trans
 -- name    : ConLeche.SetTheory.Subset.trans
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-29T03:04:13.156118+00:00
 -- url     : https://prove2.me/theorems/c18cdc4c-12b7-5bbc-a74f-49456b81ac62

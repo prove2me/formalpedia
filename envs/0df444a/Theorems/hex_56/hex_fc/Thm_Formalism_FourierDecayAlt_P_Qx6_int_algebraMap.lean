@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fc.Thm_Formalism_FourierDecayAlt_P_Qx6_int_algebraMap
 -- name    : Formalism.FourierDecayAlt.P.Qx6.int_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:28:31.46544+00:00
 -- url     : https://prove2.me/theorems/56fcba7d-4238-43b2-8e87-f36ea81946df

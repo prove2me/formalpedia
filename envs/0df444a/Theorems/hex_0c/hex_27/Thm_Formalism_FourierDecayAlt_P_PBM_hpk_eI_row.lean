@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_27.Thm_Formalism_FourierDecayAlt_P_PBM_hpk_eI_row
 -- name    : Formalism.FourierDecayAlt.P.PBM.hpk_eI_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:14:05.671574+00:00
 -- url     : https://prove2.me/theorems/0c27a046-5de7-475c-af03-784326149927

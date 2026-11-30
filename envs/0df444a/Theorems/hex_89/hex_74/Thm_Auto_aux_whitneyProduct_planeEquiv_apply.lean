@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_74.Thm_Auto_aux_whitneyProduct_planeEquiv_apply
 -- name    : Auto.aux_whitneyProduct_planeEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T01:20:45.240245+00:00
 -- url     : https://prove2.me/theorems/89745683-0aed-565d-a019-6150343c3748

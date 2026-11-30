@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_69.Thm_planar_supergraph_edge_lower_bound__p2m_dac4f87d_ced1_4d69_b072_bd58087807e1_a1
 -- name    : planar_supergraph_edge_lower_bound__p2m_dac4f87d_ced1_4d69_b072_bd58087807e1_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-29T22:11:35.184321+00:00
 -- url     : https://prove2.me/theorems/6869bfe3-2b26-431f-90e7-27fe45b31a3f

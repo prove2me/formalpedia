@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_83.Thm_SKHessianAscent_lemma_B_2
 -- name    : SKHessianAscent.lemma_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-22T20:43:32.530747+00:00
 -- url     : https://prove2.me/theorems/668317db-2418-4b56-8c1f-ccd445d00ef0

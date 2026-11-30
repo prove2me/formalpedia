@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f3.Thm_Auto_prefixWeight_succ
 -- name    : Auto.prefixWeight_succ
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:20:54.388397+00:00
 -- url     : https://prove2.me/theorems/5ff3fc00-d7ab-5c6d-bd04-4a505c72d71b

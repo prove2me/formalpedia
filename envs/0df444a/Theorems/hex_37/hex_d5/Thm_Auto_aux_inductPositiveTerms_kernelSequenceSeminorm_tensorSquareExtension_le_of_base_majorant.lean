@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d5.Thm_Auto_aux_inductPositiveTerms_kernelSequenceSeminorm_tensorSquareExtension_le_of_base_majorant
 -- name    : Auto.aux_inductPositiveTerms.kernelSequenceSeminorm_tensorSquareExtension_le_of_base_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:29:51.736817+00:00
 -- url     : https://prove2.me/theorems/37d528c1-f3a9-508a-858b-85a2c2da2395

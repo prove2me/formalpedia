@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e2.Thm_Auto_twistedAverageAtScale_eq_zero_of_component_eq_zero
 -- name    : Auto.twistedAverageAtScale_eq_zero_of_component_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:22:21.159152+00:00
 -- url     : https://prove2.me/theorems/d5e20743-c6b6-5677-a63c-84989338bc7f

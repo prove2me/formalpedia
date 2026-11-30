@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_95.Thm_Auto_aux_mainBumpOneLongTwo_nonWhitneySkip_prefix
 -- name    : Auto.aux_mainBumpOneLongTwo_nonWhitneySkip_prefix
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:04:42.358101+00:00
 -- url     : https://prove2.me/theorems/3695fc5c-a739-5ed5-ab3f-eca41c42dba0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a5.Thm_ITPIRPreproc_MatchVec_lemma_4_2_correctness_transfer
 -- name    : ITPIRPreproc.MatchVec.lemma_4_2_correctness_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:47:58.768061+00:00
 -- url     : https://prove2.me/theorems/34a50ece-d973-4385-b512-5e2490afff08

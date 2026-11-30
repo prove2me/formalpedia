@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_da.Thm_WilliamsonShmoys_planarDrawing_connected_supergraph
 -- name    : WilliamsonShmoys.planarDrawing_connected_supergraph
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T11:31:14.276108+00:00
 -- url     : https://prove2.me/theorems/aeda4c22-ea60-4d70-adf4-5224e0d2ce33

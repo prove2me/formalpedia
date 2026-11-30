@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ec.Thm_WilliamsonShmoys_planar_drawing_face_degree_sum__p2m_7cf11437_ccf4_4d59_ac0e_83c393976ef1_a1
 -- name    : WilliamsonShmoys.planar_drawing_face_degree_sum__p2m_7cf11437_ccf4_4d59_ac0e_83c393976ef1_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:15:21.689076+00:00
 -- url     : https://prove2.me/theorems/8cec4366-35b2-432d-b040-b53e5778430a

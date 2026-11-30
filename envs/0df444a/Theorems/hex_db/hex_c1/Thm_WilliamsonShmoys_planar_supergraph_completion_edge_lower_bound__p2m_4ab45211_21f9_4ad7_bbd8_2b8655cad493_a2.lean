@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c1.Thm_WilliamsonShmoys_planar_supergraph_completion_edge_lower_bound__p2m_4ab45211_21f9_4ad7_bbd8_2b8655cad493_a2
 -- name    : WilliamsonShmoys.planar_supergraph_completion_edge_lower_bound__p2m_4ab45211_21f9_4ad7_bbd8_2b8655cad493_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T09:37:25.486822+00:00
 -- url     : https://prove2.me/theorems/dbc1909c-e0b1-4b52-8a1f-f063e3dc8217

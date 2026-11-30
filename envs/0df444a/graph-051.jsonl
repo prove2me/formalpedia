@@ -14169,11 +14169,11 @@
 {"parent": "VaccineAMC.Framework.proposition_2", "child": "VaccineAMC_Framework_Model", "via": ["statement"]}
 {"parent": "VaccineAMC.Framework.proposition_3", "child": "VaccineAMC_Framework_Model", "via": ["solution", "statement"]}
 {"parent": "VaccineAMC_Framework_Model", "child": "VaccineAMC_Framework_DiscountedFlow", "via": ["statement"]}
-{"parent": "VaidyaFarina.electric_boost", "child": "vf_defs", "via": ["statement"]}
+{"parent": "VaidyaFarina.electric_boost", "child": "vf_defs", "via": ["solution", "statement"]}
 {"parent": "VaidyaFarina.electric_covariant", "child": "vf_defs", "via": ["statement"]}
 {"parent": "VaidyaFarina.homogeneous_covariant", "child": "vf_defs", "via": ["statement"]}
 {"parent": "VaidyaFarina.j_boost", "child": "vf_defs", "via": ["statement"]}
-{"parent": "VaidyaFarina.magH_boost", "child": "vf_defs", "via": ["statement"]}
+{"parent": "VaidyaFarina.magH_boost", "child": "vf_defs", "via": ["solution", "statement"]}
 {"parent": "VaidyaFarina.magnetic_covariant", "child": "vf_defs", "via": ["statement"]}
 {"parent": "VaidyaFarina.modified_current_solenoidal", "child": "vf_defs", "via": ["statement"]}
 {"parent": "VaidyaFarina.no_go", "child": "vf_defs", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_6c.Thm_Auto_naturalVariationSeminorm_le_jump_bound
 -- name    : Auto.naturalVariationSeminorm_le_jump_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:19:03.832934+00:00
 -- url     : https://prove2.me/theorems/0d6c4df9-03b6-5a3a-8fac-60d33a7bc624

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fd.Thm_WilliamsonShmoys_planar_drawing_extend_between_unreachable_vertices
 -- name    : WilliamsonShmoys.planar_drawing_extend_between_unreachable_vertices
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T07:53:39.934526+00:00
 -- url     : https://prove2.me/theorems/e6fd6f9c-cb4e-40b6-bfa0-c7938957c670

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8d.Thm_WilliamsonShmoys_disconnected_drawing_has_strict_extension
 -- name    : WilliamsonShmoys.disconnected_drawing_has_strict_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T11:21:12.759636+00:00
 -- url     : https://prove2.me/theorems/138dcbf3-fc2b-43e5-ad95-cffd5fa5f3d0

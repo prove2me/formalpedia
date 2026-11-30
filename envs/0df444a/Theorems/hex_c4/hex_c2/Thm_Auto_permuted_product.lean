@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c2.Thm_Auto_permuted_product
 -- name    : Auto.permuted_product
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:21:45.190455+00:00
 -- url     : https://prove2.me/theorems/c4c2e1da-a889-5c1b-bd3b-6aea72d52036

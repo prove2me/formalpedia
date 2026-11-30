@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5e.Thm_Formalism_L2_SG_Pf_Tau_blockTransform_apply
 -- name    : Formalism.L2.SG.Pf.Tau.blockTransform_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:36:54.388023+00:00
 -- url     : https://prove2.me/theorems/ea5eaf74-efe2-57ef-a1a0-839d02447d1e

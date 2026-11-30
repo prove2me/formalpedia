@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f5.Thm_Auto_coordinatePerm_axis
 -- name    : Auto.coordinatePerm_axis
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:25.132333+00:00
 -- url     : https://prove2.me/theorems/39f5a565-2ad5-4052-83ad-c8ac8bd177da

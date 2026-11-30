@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_92.Thm_Auto_aux_packed_endpoint_schwartz_sq_bound
 -- name    : Auto.aux_packed_endpoint_schwartz_sq_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:24.700713+00:00
 -- url     : https://prove2.me/theorems/4e9270a6-de02-40ca-9fe2-b879189bf12a

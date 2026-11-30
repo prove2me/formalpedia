@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0b.Thm_Auto_RawStability_aux_eLpNorm_sq_endpointLpCMLM_eq_complexEndpointEnergy
 -- name    : Auto.RawStability.aux_eLpNorm_sq_endpointLpCMLM_eq_complexEndpointEnergy
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:39:13.83949+00:00
 -- url     : https://prove2.me/theorems/b20b0f6c-befd-5ea8-a9b7-73b41056cf28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c1.Thm_PI_IwaMeasEx_Wau_emb_sub
 -- name    : PI.IwaMeasEx.Wau.emb_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:28:21.988392+00:00
 -- url     : https://prove2.me/theorems/dac11358-798b-5730-bd91-958139225212

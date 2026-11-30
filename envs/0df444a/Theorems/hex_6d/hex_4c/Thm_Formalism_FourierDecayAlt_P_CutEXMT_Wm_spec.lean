@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4c.Thm_Formalism_FourierDecayAlt_P_CutEXMT_Wm_spec
 -- name    : Formalism.FourierDecayAlt.P.CutEXMT.Wm_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:46:33.976863+00:00
 -- url     : https://prove2.me/theorems/6d4c3dcd-d085-5317-a59d-735512b08a84

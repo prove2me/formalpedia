@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_6b.Thm_Auto_sorted_prefix_energy_bound
 -- name    : Auto.sorted_prefix_energy_bound
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:18:38.353179+00:00
 -- url     : https://prove2.me/theorems/c96b25fa-90c5-59be-803b-84164c96a4de

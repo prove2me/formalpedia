@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7c.Thm_PI_IwaMeasEx_Wau_intC_zero
 -- name    : PI.IwaMeasEx.Wau.intC_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:53:23.446695+00:00
 -- url     : https://prove2.me/theorems/2d7cd8ca-707b-5d2c-947b-64e17f577b7f

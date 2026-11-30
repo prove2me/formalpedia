@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_98.Thm_Auto_aux_leftBumpOneLong_tensor_whitney_prefix
 -- name    : Auto.aux_leftBumpOneLong_tensor_whitney_prefix
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:11:55.107034+00:00
 -- url     : https://prove2.me/theorems/d3987f66-4e7b-5340-af0b-0947533def98

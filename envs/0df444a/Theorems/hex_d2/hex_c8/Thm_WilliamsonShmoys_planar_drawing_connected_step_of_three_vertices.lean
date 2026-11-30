@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c8.Thm_WilliamsonShmoys_planar_drawing_connected_step_of_three_vertices
 -- name    : WilliamsonShmoys.planar_drawing_connected_step_of_three_vertices
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T09:17:29.188451+00:00
 -- url     : https://prove2.me/theorems/d2c8621e-d551-4e15-a503-9876bdc56d4f

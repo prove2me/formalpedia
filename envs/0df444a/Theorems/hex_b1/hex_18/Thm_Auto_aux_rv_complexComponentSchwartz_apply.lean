@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_18.Thm_Auto_aux_rv_complexComponentSchwartz_apply
 -- name    : Auto.aux_rv_complexComponentSchwartz_apply
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:25:32.705164+00:00
 -- url     : https://prove2.me/theorems/b118852c-cf36-5c12-816a-7b4c4232ed0a

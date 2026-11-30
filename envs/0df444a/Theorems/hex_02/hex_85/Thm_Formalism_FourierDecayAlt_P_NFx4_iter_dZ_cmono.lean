@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_85.Thm_Formalism_FourierDecayAlt_P_NFx4_iter_dZ_cmono
 -- name    : Formalism.FourierDecayAlt.P.NFx4.iter_dZ_cmono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:36:07.438412+00:00
 -- url     : https://prove2.me/theorems/028552d2-e749-50b5-8fe3-11636597fbf9

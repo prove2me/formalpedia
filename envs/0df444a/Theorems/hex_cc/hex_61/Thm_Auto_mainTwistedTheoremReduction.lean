@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_61.Thm_Auto_mainTwistedTheoremReduction
 -- name    : Auto.mainTwistedTheoremReduction
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T01:58:02.353485+00:00
 -- url     : https://prove2.me/theorems/cc6111b9-272f-44f3-b624-fb840d59422b

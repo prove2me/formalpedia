@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ae.Thm_WilliamsonShmoys_planar_drawing_connected_supergraph_for_edge_count_c4011bda_e2a2_4391_a47d_b4ea4febecd9
 -- name    : WilliamsonShmoys.planar_drawing_connected_supergraph_for_edge_count_c4011bda_e2a2_4391_a47d_b4ea4febecd9
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-28T11:20:42.654383+00:00
 -- url     : https://prove2.me/theorems/0eaeae48-ca39-4818-a504-bddb7c4b7de2

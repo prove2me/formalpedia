@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.stage_Rfix_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-11-30T01:58:44.78202+00:00
 -- url     : https://prove2.me/submissions/c605e5ba-9b09-475e-af19-5762b36a5603
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_91.hex_79.Thm_GL2QFT_Circuits_rfixSort_uniform
 import Theorems.hex_85.hex_ed.Thm_GL2QFT_Circuits_rfixRead_uniform

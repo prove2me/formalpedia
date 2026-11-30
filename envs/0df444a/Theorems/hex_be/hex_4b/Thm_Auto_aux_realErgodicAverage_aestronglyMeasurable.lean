@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_4b.Thm_Auto_aux_realErgodicAverage_aestronglyMeasurable
 -- name    : Auto.aux_realErgodicAverage_aestronglyMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:26:51.960261+00:00
 -- url     : https://prove2.me/theorems/be4babde-f4d0-5307-8df5-a8534900b165

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_00.Thm_Formalism_FourierDecayAlt_P_JCTx5_projL_embL
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.projL_embL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:48:07.025968+00:00
 -- url     : https://prove2.me/theorems/b7004c77-7eab-58de-8b78-2a747a1e37a1

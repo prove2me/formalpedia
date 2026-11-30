@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_26.Thm_WilliamsonShmoys_connected_planar_edge_count_upper__p2m_e8818a47_c6bb_451e_9488_1f3faaa47e8f_a1
 -- name    : WilliamsonShmoys.connected_planar_edge_count_upper__p2m_e8818a47_c6bb_451e_9488_1f3faaa47e8f_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-31T20:59:17.661655+00:00
 -- url     : https://prove2.me/theorems/b8269eb8-92ab-410e-b303-8b7e95b6e6b3

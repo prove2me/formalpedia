@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_dc.Thm_Auto_constantMainBumpOneLongOne
 -- name    : Auto.constantMainBumpOneLongOne
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T01:26:38.203806+00:00
 -- url     : https://prove2.me/theorems/77dcd47c-b617-546f-9d83-3d2727668482

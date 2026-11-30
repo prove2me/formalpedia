@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_8e.Thm_Auto_inductPositiveTerms_implies_increaseData
 -- name    : Auto.inductPositiveTerms_implies_increaseData
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-29T23:42:52.760041+00:00
 -- url     : https://prove2.me/theorems/0d8e3868-020a-5ba9-b209-f49fe98fb779

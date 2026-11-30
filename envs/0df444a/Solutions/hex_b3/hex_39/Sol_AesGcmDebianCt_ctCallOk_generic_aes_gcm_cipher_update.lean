@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AesGcmDebianCt.ctCallOk_generic_aes_gcm_cipher_update
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-11-30T01:43:51.346722+00:00
 -- url     : https://prove2.me/submissions/2c68d949-8b58-4751-a078-667b2e07f19b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_ff.hex_d5.Def_AesGcmDebianCt_Spec
 import Mathlib.Tactic.IntervalCases

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_58.Thm_Auto_ct_endpointEnergy_eq
 -- name    : Auto.ct_endpointEnergy_eq
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:27:19.291147+00:00
 -- url     : https://prove2.me/theorems/765862c6-9885-5574-9685-e53a12004eee

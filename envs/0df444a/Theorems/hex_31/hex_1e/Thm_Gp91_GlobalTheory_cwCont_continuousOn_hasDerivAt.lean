@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1e.Thm_Gp91_GlobalTheory_cwCont_continuousOn_hasDerivAt
 -- name    : Gp91.GlobalTheory.cwCont_continuousOn_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T01:46:57.567546+00:00
 -- url     : https://prove2.me/theorems/311e296d-7489-57e4-bca8-dd2173e2c781

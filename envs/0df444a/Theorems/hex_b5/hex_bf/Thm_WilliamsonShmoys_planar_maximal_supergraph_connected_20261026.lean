@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_bf.Thm_WilliamsonShmoys_planar_maximal_supergraph_connected_20261026
 -- name    : WilliamsonShmoys.planar_maximal_supergraph_connected_20261026
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-26T01:38:18.136436+00:00
 -- url     : https://prove2.me/theorems/b5bfa367-4008-4dce-a7a0-98f3e0567936

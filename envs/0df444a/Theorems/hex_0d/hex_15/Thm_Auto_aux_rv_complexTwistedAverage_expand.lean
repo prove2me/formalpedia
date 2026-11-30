@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_15.Thm_Auto_aux_rv_complexTwistedAverage_expand
 -- name    : Auto.aux_rv_complexTwistedAverage_expand
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:24:36.323469+00:00
 -- url     : https://prove2.me/theorems/0d15e3ba-f670-5dd4-a946-ac33f9568712

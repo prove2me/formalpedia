@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_73.Thm_Formalism_FourierDecayAlt_P_PBI_Sm_ms_Rm
 -- name    : Formalism.FourierDecayAlt.P.PBI.Sm.ms_Rm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:14:26.991179+00:00
 -- url     : https://prove2.me/theorems/93736508-f04e-5473-9c85-9876cd1ad66e

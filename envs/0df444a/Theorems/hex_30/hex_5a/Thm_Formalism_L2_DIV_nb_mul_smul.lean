@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5a.Thm_Formalism_L2_DIV_nb_mul_smul
 -- name    : Formalism.L2.DIV.nb_mul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:12:47.239665+00:00
 -- url     : https://prove2.me/theorems/305a2d6f-849c-5436-8d97-82f3e1383610

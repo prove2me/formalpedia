@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e1.Thm_GL2QFT_Circuits_dgate_arithmetic_uniform
 -- name    : GL2QFT.Circuits.dgate_arithmetic_uniform
--- status  : Open
+-- status  : Disproved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:45:15.228291+00:00
 -- url     : https://prove2.me/theorems/fae1134e-3131-48f1-b728-67c95e03cda9

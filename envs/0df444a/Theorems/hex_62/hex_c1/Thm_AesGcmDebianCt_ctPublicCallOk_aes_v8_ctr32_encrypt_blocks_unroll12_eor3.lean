@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c1.Thm_AesGcmDebianCt_ctPublicCallOk_aes_v8_ctr32_encrypt_blocks_unroll12_eor3
 -- name    : AesGcmDebianCt.ctPublicCallOk_aes_v8_ctr32_encrypt_blocks_unroll12_eor3
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-29T23:51:12.43424+00:00
 -- url     : https://prove2.me/theorems/62c105fb-b1da-58a6-b00d-06edeb74b0f4

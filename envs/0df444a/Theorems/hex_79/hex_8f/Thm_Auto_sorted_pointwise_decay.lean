@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8f.Thm_Auto_sorted_pointwise_decay
 -- name    : Auto.sorted_pointwise_decay
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:18:48.950353+00:00
 -- url     : https://prove2.me/theorems/798fa881-64da-590a-912e-1fd27eda5092

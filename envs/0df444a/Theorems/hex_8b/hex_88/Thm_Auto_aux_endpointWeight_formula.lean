@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_88.Thm_Auto_aux_endpointWeight_formula
 -- name    : Auto.aux_endpointWeight_formula
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:24:31.091785+00:00
 -- url     : https://prove2.me/theorems/8b88ebdb-5561-41b3-b86d-0bc5564a7f88

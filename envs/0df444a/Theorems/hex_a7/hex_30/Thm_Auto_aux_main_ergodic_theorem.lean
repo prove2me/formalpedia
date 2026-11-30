@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_30.Thm_Auto_aux_main_ergodic_theorem
 -- name    : Auto.aux_main_ergodic_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-30T00:28:06.449929+00:00
 -- url     : https://prove2.me/theorems/a7300305-7a3b-5ff4-8e64-d8e839482819

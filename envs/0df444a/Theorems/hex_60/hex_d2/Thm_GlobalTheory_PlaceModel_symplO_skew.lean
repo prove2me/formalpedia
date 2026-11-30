@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d2.Thm_GlobalTheory_PlaceModel_symplO_skew
 -- name    : GlobalTheory.PlaceModel.symplO_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:43:17.168078+00:00
 -- url     : https://prove2.me/theorems/60d28007-fc84-50da-8499-1116484b8525

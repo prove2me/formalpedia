@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_53.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_tau_atT
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.tau_atT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:19:49.432658+00:00
 -- url     : https://prove2.me/theorems/9853fcfd-f0d0-5c76-a508-2ca3f482cf0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f8.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_tauZ_apply
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.tauZ_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T12:41:52.446954+00:00
 -- url     : https://prove2.me/theorems/2ef8a1bd-8213-5490-a136-ae8977e8f03f

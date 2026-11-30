@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_85.Thm_NullConeLastCut_finite_dimensional_of_recovering_gram_comparison
 -- name    : NullConeLastCut.finite_dimensional_of_recovering_gram_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-29T21:56:23.412286+00:00
 -- url     : https://prove2.me/theorems/9a857b56-e58a-4a89-95e7-07b83cdc269c

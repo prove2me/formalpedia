@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5c.Thm_WilliamsonShmoys_connected_maximal_planar_supergraph__p2m_1255de6e_c2e2_4421_8273_0a953cf555dd_a1
 -- name    : WilliamsonShmoys.connected_maximal_planar_supergraph__p2m_1255de6e_c2e2_4421_8273_0a953cf555dd_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:08:53.664798+00:00
 -- url     : https://prove2.me/theorems/cc5cc3f2-db05-4ace-b001-4997052bea6e

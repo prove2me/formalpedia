@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c0.Thm_WilliamsonShmoys_complete_five_not_drawable__p2m_17bd3fa2_c9c6_4c63_b04a_aaecb94be96d_a2
 -- name    : WilliamsonShmoys.complete_five_not_drawable__p2m_17bd3fa2_c9c6_4c63_b04a_aaecb94be96d_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T05:58:12.065151+00:00
 -- url     : https://prove2.me/theorems/2bc0f91b-8c97-4ed0-8294-73ad2db6cdd7

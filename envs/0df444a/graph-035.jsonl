@@ -19478,10 +19478,10 @@
 {"parent": "PalomarZF207.provC_hbl_box_exists", "child": "palomar_zf207_history", "via": ["solution", "statement"]}
 {"parent": "PalomarZF207.provC_hbl_box_exists", "child": "palomar_zf207_internal_prov", "via": ["solution", "statement"]}
 {"parent": "PalomarZF207.provC_hbl_box_exists", "child": "palomar_zf207_zf", "via": ["solution", "statement"]}
-{"parent": "PalomarZF207.provC_sigma1_complete", "child": "palomar_zf207_chi_gate", "via": ["statement"]}
-{"parent": "PalomarZF207.provC_sigma1_complete", "child": "palomar_zf207_history", "via": ["statement"]}
-{"parent": "PalomarZF207.provC_sigma1_complete", "child": "palomar_zf207_internal_prov", "via": ["statement"]}
-{"parent": "PalomarZF207.provC_sigma1_complete", "child": "palomar_zf207_zf", "via": ["statement"]}
+{"parent": "PalomarZF207.provC_sigma1_complete", "child": "palomar_zf207_chi_gate", "via": ["solution", "statement"]}
+{"parent": "PalomarZF207.provC_sigma1_complete", "child": "palomar_zf207_history", "via": ["solution", "statement"]}
+{"parent": "PalomarZF207.provC_sigma1_complete", "child": "palomar_zf207_internal_prov", "via": ["solution", "statement"]}
+{"parent": "PalomarZF207.provC_sigma1_complete", "child": "palomar_zf207_zf", "via": ["solution", "statement"]}
 {"parent": "PalomarZF207.represents207_exists", "child": "palomar_zf207_history", "via": ["solution", "statement"]}
 {"parent": "PalomarZF207.represents207_exists", "child": "palomar_zf207_statement", "via": ["solution", "statement"]}
 {"parent": "PalomarZF207.represents207_exists", "child": "palomar_zf207_zf", "via": ["solution", "statement"]}
@@ -34994,10 +34994,10 @@
 {"parent": "PhaseEncodedQGE.Supplement.theorem_6_1", "child": "PhaseEncodedQGE_Circuit", "via": ["statement"]}
 {"parent": "PhaseEncodedQGE.Supplement.theorem_6_1", "child": "PhaseEncodedQGE_Supplement_GraphCounts", "via": ["statement"]}
 {"parent": "PhaseEncodedQGE.Supplement.theorem_6_1", "child": "PhaseEncodedQGE_Supplement_Purity", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.Supplement.theorem_A_11", "child": "PhaseEncodedQGE_Circuit", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.Supplement.theorem_A_11", "child": "PhaseEncodedQGE_Profile", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.Supplement.theorem_A_11", "child": "PhaseEncodedQGE_Supplement_ClassValue", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.Supplement.theorem_A_11", "child": "PhaseEncodedQGE_Supplement_GraphCounts", "via": ["statement"]}
+{"parent": "PhaseEncodedQGE.Supplement.theorem_A_11", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
+{"parent": "PhaseEncodedQGE.Supplement.theorem_A_11", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
+{"parent": "PhaseEncodedQGE.Supplement.theorem_A_11", "child": "PhaseEncodedQGE_Supplement_ClassValue", "via": ["solution", "statement"]}
+{"parent": "PhaseEncodedQGE.Supplement.theorem_A_11", "child": "PhaseEncodedQGE_Supplement_GraphCounts", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.Supplement.theorem_A_16", "child": "PhaseEncodedQGE_Profile", "via": ["statement"]}
 {"parent": "PhaseEncodedQGE.Supplement.theorem_A_16", "child": "PhaseEncodedQGE_Supplement_GraphCounts", "via": ["statement"]}
 {"parent": "PhaseEncodedQGE.Supplement.theorem_B_17", "child": "PhaseEncodedQGE_Circuit", "via": ["statement"]}
@@ -35016,7 +35016,7 @@
 {"parent": "PhaseEncodedQGE.lemma_A_20", "child": "DiazModulus.hermite_lindemann_holds", "via": ["solution"]}
 {"parent": "PhaseEncodedQGE.lemma_A_20", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.lemma_A_3", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
-{"parent": "PhaseEncodedQGE.lemma_A_7", "child": "PhaseEncodedQGE_Profile", "via": ["statement"]}
+{"parent": "PhaseEncodedQGE.lemma_A_7", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.lemma_B_19", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.lemma_B_3", "child": "PhaseEncodedQGE_Circuit", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.remark_A_9", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
@@ -35026,10 +35026,10 @@
 {"parent": "PhaseEncodedQGE.theorem_A", "child": "PhaseEncodedQGE_Circuit", "via": ["solution"]}
 {"parent": "PhaseEncodedQGE.theorem_A", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE.theorem_A", "child": "PhaseEncodedQGE_SortedReadout", "via": ["solution", "statement"]}
-{"parent": "PhaseEncodedQGE.theorem_A_21", "child": "PhaseEncodedQGE_Profile", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.theorem_A_21", "child": "PhaseEncodedQGE_SortedReadout", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.theorem_A_8", "child": "PhaseEncodedQGE_Profile", "via": ["statement"]}
-{"parent": "PhaseEncodedQGE.theorem_A_8", "child": "PhaseEncodedQGE_SortedReadout", "via": ["statement"]}
+{"parent": "PhaseEncodedQGE.theorem_A_21", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
+{"parent": "PhaseEncodedQGE.theorem_A_21", "child": "PhaseEncodedQGE_SortedReadout", "via": ["solution", "statement"]}
+{"parent": "PhaseEncodedQGE.theorem_A_8", "child": "PhaseEncodedQGE_Profile", "via": ["solution", "statement"]}
+{"parent": "PhaseEncodedQGE.theorem_A_8", "child": "PhaseEncodedQGE_SortedReadout", "via": ["solution", "statement"]}
 {"parent": "PhaseEncodedQGE_Circuit", "child": "PhaseEncodedQGE_GraphNbhd", "via": ["statement"]}
 {"parent": "PhaseEncodedQGE_Circuit", "child": "QAlgorithms_Defs_Gates", "via": ["statement"]}
 {"parent": "PhaseEncodedQGE_GraphNbhd", "child": "PhaseEncodedQGE_Outcome", "via": ["statement"]}
@@ -96664,7 +96664,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P26.table_analytical_optima", "child": "QAlgorithms_Papers_Independent_Extend50_P26", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary13", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary15", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary24", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary24", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary33", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary36", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.corollary8", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
@@ -96686,11 +96686,11 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.proposition22", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.proposition32", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.proposition7", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P27.remark11", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P27.remark11", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.remark25", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.remark29", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.remark40", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P27.theorem23", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P27.theorem23", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.theorem28", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.theorem30", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P27.theorem31", "child": "QAlgorithms_Papers_Independent_Extend50_P27", "via": ["statement"]}

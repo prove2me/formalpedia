@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f1.Thm_GroundTheory_BlockD_ThmBHecke_exists_eq_algebraMap_of_cA_eq
 -- name    : GroundTheory.BlockD.ThmBHecke.exists_eq_algebraMap_of_cA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T09:47:09.883229+00:00
 -- url     : https://prove2.me/theorems/51f15d76-c165-42bf-a94e-e9911e156c73
