@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_06.Thm_Kyprianou_Ch02_smallJumpTimeSliceIntegralBoundV1
 -- name    : Kyprianou.Ch02.smallJumpTimeSliceIntegralBoundV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T22:49:32.003457+00:00
 -- url     : https://prove2.me/theorems/4a06fea4-2184-4496-bd73-8a58bc089068

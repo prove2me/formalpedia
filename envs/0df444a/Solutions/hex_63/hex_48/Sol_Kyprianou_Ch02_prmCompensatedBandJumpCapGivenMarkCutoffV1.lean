@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch02.prmCompensatedBandJumpCapGivenMarkCutoffV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T22:56:38.942874+00:00
 -- url     : https://prove2.me/submissions/9f73c6ce-48e1-4983-b595-d98c11fea8fa
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ec.hex_a5.Thm_Kyprianou_Ch02_prmFiniteMarkWindowTimeSlicesAtMostOneV1
 import Theorems.hex_f0.hex_88.Thm_Kyprianou_Ch02_compensatedMarkedIntegralJumpCapFromSliceV1

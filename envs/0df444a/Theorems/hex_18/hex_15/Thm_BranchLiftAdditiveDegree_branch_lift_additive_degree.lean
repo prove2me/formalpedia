@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_15.Thm_BranchLiftAdditiveDegree_branch_lift_additive_degree
 -- name    : BranchLiftAdditiveDegree.branch_lift_additive_degree
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T12:27:02.751288+00:00
 -- url     : https://prove2.me/theorems/18152ddf-2d08-563f-bb82-32a9644a3117

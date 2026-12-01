@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_82.Thm_Kyprianou_Ch03_germ_zero_one_le_nullCompletion
 -- name    : Kyprianou.Ch03.germ_zero_one_le_nullCompletion
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T11:08:29.459003+00:00
 -- url     : https://prove2.me/theorems/1f823a50-572a-4f06-be84-841f0068b582

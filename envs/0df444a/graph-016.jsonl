@@ -27494,9 +27494,9 @@
 {"parent": "GraphAlignment.Possible.eq_10", "child": "GraphAlignment_Possible_PermutationSets", "via": ["solution", "statement"]}
 {"parent": "GraphAlignment.Possible.lemma_A_2", "child": "GraphAlignment_Possible_PoissonTail", "via": ["solution", "statement"]}
 {"parent": "GraphAlignment.Possible.lemma_B_2", "child": "GraphAlignment_Possible_Setting", "via": ["solution", "statement"]}
-{"parent": "GraphAlignment.Possible.proposition_4_2", "child": "GraphAlignment_Possible_Setting", "via": ["statement"]}
-{"parent": "GraphAlignment.Possible.proposition_4_4", "child": "GraphAlignment_Possible_Setting", "via": ["statement"]}
-{"parent": "GraphAlignment.Possible.theorem_2_3", "child": "GraphAlignment_Possible_Setting", "via": ["statement"]}
+{"parent": "GraphAlignment.Possible.proposition_4_2", "child": "GraphAlignment_Possible_Setting", "via": ["solution", "statement"]}
+{"parent": "GraphAlignment.Possible.proposition_4_4", "child": "GraphAlignment_Possible_Setting", "via": ["solution", "statement"]}
+{"parent": "GraphAlignment.Possible.theorem_2_3", "child": "GraphAlignment_Possible_Setting", "via": ["solution", "statement"]}
 {"parent": "GraphAlignment_Impossible_Setting", "child": "GraphAlignment_Impossible_InfoMeasures", "via": ["statement"]}
 {"parent": "GraphConvSubgrad.StatConc.lemma_4_3", "child": "GraphConvSubgrad_StatConc_Setting", "via": ["statement"]}
 {"parent": "GraphConvSubgrad.StatConc.theorem_3_1", "child": "GraphConvSubgrad_StatConc_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0d.Thm_ForestQuotaEndpoint_forest_quota_endpoint
 -- name    : ForestQuotaEndpoint.forest_quota_endpoint
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:37:00.889137+00:00
 -- url     : https://prove2.me/theorems/140d6ce2-7c36-5a34-96dc-266f47b9b9e4

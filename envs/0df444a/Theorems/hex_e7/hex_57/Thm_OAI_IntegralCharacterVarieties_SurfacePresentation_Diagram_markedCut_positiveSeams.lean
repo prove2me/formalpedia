@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_57.Thm_OAI_IntegralCharacterVarieties_SurfacePresentation_Diagram_markedCut_positiveSeams
 -- name    : OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.markedCut_positiveSeams
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T18:27:34.54919+00:00
 -- url     : https://prove2.me/theorems/e757a656-ccb3-5216-89f7-8ae325faa99c

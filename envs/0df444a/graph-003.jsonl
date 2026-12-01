@@ -20669,16 +20669,16 @@
 {"parent": "CPDETrial_zFilt", "child": "CPDETrial_zProc", "via": ["statement"]}
 {"parent": "CPDNetworks.Known.eq_7", "child": "CPDNetworks_Known_Setting", "via": ["solution", "statement"]}
 {"parent": "CPDNetworks.Known.eq_7", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
-{"parent": "CPDNetworks.Known.lemma_12", "child": "CPDNetworks_Known_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Known.lemma_12", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
-{"parent": "CPDNetworks.Known.lemma_3", "child": "CPDNetworks_Known_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Known.lemma_3", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
-{"parent": "CPDNetworks.Known.lemma_4", "child": "CPDNetworks_Known_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Known.lemma_4", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
-{"parent": "CPDNetworks.Known.proposition_11", "child": "CPDNetworks_Known_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Known.proposition_11", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
-{"parent": "CPDNetworks.Known.theorem_1", "child": "CPDNetworks_Known_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Known.theorem_1", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
+{"parent": "CPDNetworks.Known.lemma_12", "child": "CPDNetworks_Known_Setting", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Known.lemma_12", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Known.lemma_3", "child": "CPDNetworks_Known_Setting", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Known.lemma_3", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Known.lemma_4", "child": "CPDNetworks_Known_Setting", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Known.lemma_4", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Known.proposition_11", "child": "CPDNetworks_Known_Setting", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Known.proposition_11", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Known.theorem_1", "child": "CPDNetworks_Known_Setting", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Known.theorem_1", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
 {"parent": "CPDNetworks.Lower.display_p37", "child": "CPDNetworks_Lower_Priors", "via": ["statement"]}
 {"parent": "CPDNetworks.Lower.display_p37", "child": "CPDNetworks_Lower_Setting", "via": ["statement"]}
 {"parent": "CPDNetworks.Lower.display_p37", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
@@ -20698,20 +20698,20 @@
 {"parent": "CPDNetworks.Lower.theorem_2", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
 {"parent": "CPDNetworks.Unknown.decomposition_7", "child": "CPDNetworks_Unknown_Setting", "via": ["solution", "statement"]}
 {"parent": "CPDNetworks.Unknown.decomposition_7", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
-{"parent": "CPDNetworks.Unknown.dyadic_mu_bound", "child": "CPDNetworks_Unknown_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Unknown.dyadic_mu_bound", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
+{"parent": "CPDNetworks.Unknown.dyadic_mu_bound", "child": "CPDNetworks_Unknown_Setting", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Unknown.dyadic_mu_bound", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
 {"parent": "CPDNetworks.Unknown.grid_card", "child": "CPDNetworks_Unknown_Setting", "via": ["solution", "statement"]}
 {"parent": "CPDNetworks.Unknown.grid_card", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
-{"parent": "CPDNetworks.Unknown.lemma_12", "child": "CPDNetworks_Unknown_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Unknown.lemma_12", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
-{"parent": "CPDNetworks.Unknown.lemma_5", "child": "CPDNetworks_Unknown_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Unknown.lemma_5", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
-{"parent": "CPDNetworks.Unknown.lemma_6", "child": "CPDNetworks_Unknown_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Unknown.lemma_6", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
+{"parent": "CPDNetworks.Unknown.lemma_12", "child": "CPDNetworks_Unknown_Setting", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Unknown.lemma_12", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Unknown.lemma_5", "child": "CPDNetworks_Unknown_Setting", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Unknown.lemma_5", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Unknown.lemma_6", "child": "CPDNetworks_Unknown_Setting", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Unknown.lemma_6", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
 {"parent": "CPDNetworks.Unknown.proposition_11", "child": "CPDNetworks_Unknown_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Unknown.proposition_11", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
-{"parent": "CPDNetworks.Unknown.theorem_3", "child": "CPDNetworks_Unknown_Setting", "via": ["statement"]}
-{"parent": "CPDNetworks.Unknown.theorem_3", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
+{"parent": "CPDNetworks.Unknown.proposition_11", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Unknown.theorem_3", "child": "CPDNetworks_Unknown_Setting", "via": ["solution", "statement"]}
+{"parent": "CPDNetworks.Unknown.theorem_3", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["solution", "statement"]}
 {"parent": "CPDNetworks_Known_Setting", "child": "CPDNetworks_Lower_Setting", "via": ["statement"]}
 {"parent": "CPDNetworks_Known_Setting", "child": "HighDimProb_RandomMatrices_matrixOpNorm", "via": ["statement"]}
 {"parent": "CPDNetworks_Lower_Priors", "child": "CPDNetworks_Lower_Setting", "via": ["statement"]}

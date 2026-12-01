@@ -22053,11 +22053,11 @@
 {"parent": "RankAssort_SimpleLearn_Supplement_Threshold", "child": "RankAssort_SimpleLearn_Model", "via": ["statement"]}
 {"parent": "RankBasedSDI.LoadBalancing.eq_3_2", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["solution", "statement"]}
 {"parent": "RankBasedSDI.LoadBalancing.eq_3_2", "child": "RankBasedSDI_LoadBalancing_Rank", "via": ["solution", "statement"]}
-{"parent": "RankBasedSDI.LoadBalancing.eq_5_15", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["statement"]}
-{"parent": "RankBasedSDI.LoadBalancing.eq_5_15", "child": "RankBasedSDI_LoadBalancing_Rank", "via": ["statement"]}
-{"parent": "RankBasedSDI.LoadBalancing.eq_5_15", "child": "RankBasedSDI_LoadBalancing_RankBasedEquations", "via": ["statement"]}
-{"parent": "RankBasedSDI.LoadBalancing.eq_5_15", "child": "RankBasedSDI_LoadBalancing_Reflection", "via": ["statement"]}
-{"parent": "RankBasedSDI.LoadBalancing.eq_5_15", "child": "RankBasedSDI_LoadBalancing_StochasticBasis", "via": ["statement"]}
+{"parent": "RankBasedSDI.LoadBalancing.eq_5_15", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["solution", "statement"]}
+{"parent": "RankBasedSDI.LoadBalancing.eq_5_15", "child": "RankBasedSDI_LoadBalancing_Rank", "via": ["solution", "statement"]}
+{"parent": "RankBasedSDI.LoadBalancing.eq_5_15", "child": "RankBasedSDI_LoadBalancing_RankBasedEquations", "via": ["solution", "statement"]}
+{"parent": "RankBasedSDI.LoadBalancing.eq_5_15", "child": "RankBasedSDI_LoadBalancing_Reflection", "via": ["solution", "statement"]}
+{"parent": "RankBasedSDI.LoadBalancing.eq_5_15", "child": "RankBasedSDI_LoadBalancing_StochasticBasis", "via": ["solution", "statement"]}
 {"parent": "RankBasedSDI.LoadBalancing.lemma_4_2", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["solution", "statement"]}
 {"parent": "RankBasedSDI.LoadBalancing.lemma_4_2", "child": "RankBasedSDI_LoadBalancing_Reflection", "via": ["solution", "statement"]}
 {"parent": "RankBasedSDI.LoadBalancing.lemma_4_3", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["statement"]}
@@ -22097,11 +22097,11 @@
 {"parent": "RankBasedSDI.LoadBalancing.lemma_4_4_iii", "child": "RankBasedSDI_LoadBalancing_Reflection", "via": ["statement"]}
 {"parent": "RankBasedSDI.LoadBalancing.lemma_4_4_iii", "child": "RankBasedSDI_LoadBalancing_ScaledProcesses", "via": ["statement"]}
 {"parent": "RankBasedSDI.LoadBalancing.lemma_4_4_iii", "child": "RankBasedSDI_LoadBalancing_StochasticBasis", "via": ["statement"]}
-{"parent": "RankBasedSDI.LoadBalancing.proposition_3_1", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["statement"]}
-{"parent": "RankBasedSDI.LoadBalancing.proposition_3_1", "child": "RankBasedSDI_LoadBalancing_Rank", "via": ["statement"]}
-{"parent": "RankBasedSDI.LoadBalancing.proposition_3_1", "child": "RankBasedSDI_LoadBalancing_RankBasedEquations", "via": ["statement"]}
-{"parent": "RankBasedSDI.LoadBalancing.proposition_3_1", "child": "RankBasedSDI_LoadBalancing_Reflection", "via": ["statement"]}
-{"parent": "RankBasedSDI.LoadBalancing.proposition_3_1", "child": "RankBasedSDI_LoadBalancing_StochasticBasis", "via": ["statement"]}
+{"parent": "RankBasedSDI.LoadBalancing.proposition_3_1", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["solution", "statement"]}
+{"parent": "RankBasedSDI.LoadBalancing.proposition_3_1", "child": "RankBasedSDI_LoadBalancing_Rank", "via": ["solution", "statement"]}
+{"parent": "RankBasedSDI.LoadBalancing.proposition_3_1", "child": "RankBasedSDI_LoadBalancing_RankBasedEquations", "via": ["solution", "statement"]}
+{"parent": "RankBasedSDI.LoadBalancing.proposition_3_1", "child": "RankBasedSDI_LoadBalancing_Reflection", "via": ["solution", "statement"]}
+{"parent": "RankBasedSDI.LoadBalancing.proposition_3_1", "child": "RankBasedSDI_LoadBalancing_StochasticBasis", "via": ["solution", "statement"]}
 {"parent": "RankBasedSDI.LoadBalancing.proposition_4_1_i", "child": "BellWilliams2001_ThresholdPolicy_Paths", "via": ["statement"]}
 {"parent": "RankBasedSDI.LoadBalancing.proposition_4_1_i", "child": "RankBasedSDI_LoadBalancing_CTight", "via": ["statement"]}
 {"parent": "RankBasedSDI.LoadBalancing.proposition_4_1_i", "child": "RankBasedSDI_LoadBalancing_Model", "via": ["statement"]}

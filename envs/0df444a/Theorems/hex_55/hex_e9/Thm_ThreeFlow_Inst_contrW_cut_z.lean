@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_55.hex_e9.Thm_ThreeFlow_Inst_contrW_cut_z
+-- name    : ThreeFlow.Inst.contrW_cut_z
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-11-30T22:11:16.636656+00:00
+-- url     : https://prove2.me/theorems/55e9a7f1-b9b5-5a55-a086-ba29e2a64639
+-- title:
+--   Inst: contr W cut z
+-- statement:
+--   The Inst construction uses the contr W cut z property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/jtraverso/three-flows/blob/2e0bc7c111b2e6d05d81ce9bd1c2dc58a4184f4c/ThreeFlowLib/ThreeFlowContract.lean#L289-L298
+-- source:
+--   https://github.com/jtraverso/three-flows/blob/2e0bc7c111b2e6d05d81ce9bd1c2dc58a4184f4c/ThreeFlowLib/ThreeFlowContract.lean#L289-L298
+
+module
+public import Definitions.hex_f9.hex_c9.Def_ThreeFlowLib_ThreeFlowDelete
+public import Definitions.hex_92.hex_e2.Def_ThreeFlowLib_ThreeFlowContract
+set_option autoImplicit true
+@[expose] public section
+public section
+open Finset
+attribute [local instance low] Classical.propDecidable
+open ThreeFlow
+open SixFlow
+variable {V E : Type*} [Fintype V]
+open ThreeFlow.Inst
+variable {I : Inst V E} {A : Finset V} {a : V}
+
+theorem ThreeFlow.Inst.contrW_cut_z (ha : a ∈ A) (hAW : A ⊆ I.W) :
+    (I.contrW A a).M.cut {I.z} = I.M.cut {I.z} := by sorry

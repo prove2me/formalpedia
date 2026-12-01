@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3e.Thm_CycleSlack_exact_minimum_common_slack
 -- name    : CycleSlack.exact_minimum_common_slack
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:08:08.130831+00:00
 -- url     : https://prove2.me/theorems/653e1700-acec-5c6c-b93a-5c0b64f3671a

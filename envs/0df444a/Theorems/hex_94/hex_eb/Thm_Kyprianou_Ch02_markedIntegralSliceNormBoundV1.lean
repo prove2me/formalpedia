@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_eb.Thm_Kyprianou_Ch02_markedIntegralSliceNormBoundV1
 -- name    : Kyprianou.Ch02.markedIntegralSliceNormBoundV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T22:56:08.196592+00:00
 -- url     : https://prove2.me/theorems/94eb5e60-8331-45c2-8df2-dafac2741698

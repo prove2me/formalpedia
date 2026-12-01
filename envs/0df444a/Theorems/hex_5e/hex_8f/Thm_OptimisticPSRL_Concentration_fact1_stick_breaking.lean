@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8f.Thm_OptimisticPSRL_Concentration_fact1_stick_breaking
 -- name    : OptimisticPSRL.Concentration.fact1_stick_breaking
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T00:40:41.809693+00:00
 -- url     : https://prove2.me/theorems/5e8fae06-fa30-4a78-ab05-5f3d34f9a7d2

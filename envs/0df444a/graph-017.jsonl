@@ -11442,16 +11442,16 @@
 {"parent": "HILL.PRG.lemma_4_8", "child": "HILL_PRG_Model", "via": ["statement"]}
 {"parent": "HILL.PRG.lemma_6_4", "child": "HILL_PRG_Constructions", "via": ["solution", "statement"]}
 {"parent": "HILL.PRG.lemma_6_4", "child": "HILL_PRG_Model", "via": ["solution", "statement"]}
-{"parent": "HILL.PRG.owf_to_false_entropy_with_gap", "child": "HILL_PRG_Model", "via": ["statement"]}
+{"parent": "HILL.PRG.owf_to_false_entropy_with_gap", "child": "HILL_PRG_Model", "via": ["solution", "statement"]}
 {"parent": "HILL.PRG.prg_implies_owf", "child": "HILL.PRG.inversion_checker_polytime", "via": ["solution"]}
 {"parent": "HILL.PRG.prg_implies_owf", "child": "HILL.PRG.inverter_check_advantage_bound", "via": ["solution"]}
 {"parent": "HILL.PRG.prg_implies_owf", "child": "HILL_PRG_InversionCheck", "via": ["solution"]}
 {"parent": "HILL.PRG.prg_implies_owf", "child": "HILL_PRG_Model", "via": ["statement"]}
-{"parent": "HILL.PRG.pseudoentropy_to_uniform_prg_with_gap", "child": "HILL_PRG_Model", "via": ["statement"]}
+{"parent": "HILL.PRG.pseudoentropy_to_uniform_prg_with_gap", "child": "HILL_PRG_Model", "via": ["solution", "statement"]}
 {"parent": "HILL.PRG.theorem_4_14", "child": "HILL_PRG_Constructions", "via": ["statement"]}
 {"parent": "HILL.PRG.theorem_4_14", "child": "HILL_PRG_Model", "via": ["statement"]}
-{"parent": "HILL.PRG.theorem_6_2", "child": "HILL_PRG_Constructions", "via": ["statement"]}
-{"parent": "HILL.PRG.theorem_6_2", "child": "HILL_PRG_Model", "via": ["statement"]}
+{"parent": "HILL.PRG.theorem_6_2", "child": "HILL_PRG_Constructions", "via": ["solution", "statement"]}
+{"parent": "HILL.PRG.theorem_6_2", "child": "HILL_PRG_Model", "via": ["solution", "statement"]}
 {"parent": "HILL.PRG.theorem_6_3", "child": "HILL.PRG.false_entropy_to_pseudoentropy_with_gap", "via": ["solution"]}
 {"parent": "HILL.PRG.theorem_6_3", "child": "HILL.PRG.owf_to_false_entropy_with_gap", "via": ["solution"]}
 {"parent": "HILL.PRG.theorem_6_3", "child": "HILL.PRG.prg_implies_owf", "via": ["solution"]}
@@ -23180,7 +23180,7 @@
 {"parent": "HarmonicRanking.Main.Supplement.lemma_A_2", "child": "HarmonicRanking_Main_Supplement_GridGames", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking.Main.Supplement.lemma_B_1", "child": "HarmonicRanking_Main_Supplement_PriceLP", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking.Main.Supplement.lemma_B_1", "child": "LP.farkas", "via": ["solution"]}
-{"parent": "HarmonicRanking.Main.Supplement.lemma_B_4", "child": "HarmonicRanking_Main_Supplement_PriceLP", "via": ["statement"]}
+{"parent": "HarmonicRanking.Main.Supplement.lemma_B_4", "child": "HarmonicRanking_Main_Supplement_PriceLP", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking.Main.Supplement.lemma_B_5", "child": "HarmonicRanking.Main.Supplement.lemma_B_4", "via": ["solution"]}
 {"parent": "HarmonicRanking.Main.Supplement.lemma_B_5", "child": "HarmonicRanking_Main_Supplement_PriceLP", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking.Main.Supplement.theorem_2_1", "child": "HarmonicRanking_Main_Supplement_Proposals", "via": ["statement"]}
@@ -23193,8 +23193,8 @@
 {"parent": "HarmonicRanking.Main.Supplement.theorem_B_7", "child": "HarmonicRanking_Main_Supplement_PriceLP", "via": ["statement"]}
 {"parent": "HarmonicRanking.Main.continuous_bound", "child": "HarmonicRanking_Main_Game", "via": ["statement"]}
 {"parent": "HarmonicRanking.Main.continuous_bound", "child": "HarmonicRanking_Main_Scan", "via": ["statement"]}
-{"parent": "HarmonicRanking.Main.cutoff_gain", "child": "HarmonicRanking_Main_Cutoffs", "via": ["statement"]}
-{"parent": "HarmonicRanking.Main.cutoff_monotonicity", "child": "HarmonicRanking_Main_Cutoffs", "via": ["statement"]}
+{"parent": "HarmonicRanking.Main.cutoff_gain", "child": "HarmonicRanking_Main_Cutoffs", "via": ["solution", "statement"]}
+{"parent": "HarmonicRanking.Main.cutoff_monotonicity", "child": "HarmonicRanking_Main_Cutoffs", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking.Main.exact_certificate", "child": "HarmonicRanking_Main_ExplicitScore", "via": ["statement"]}
 {"parent": "HarmonicRanking.Main.finite_algorithmic_bound", "child": "HarmonicRanking_Main_Network", "via": ["statement"]}
 {"parent": "HarmonicRanking.Main.finite_algorithmic_bound", "child": "HarmonicRanking_Main_Scan", "via": ["statement"]}
@@ -23204,7 +23204,7 @@
 {"parent": "HarmonicRanking.Main.main_competitive_ratio", "child": "HarmonicRanking_Main_Scan", "via": ["statement"]}
 {"parent": "HarmonicRanking.Main.rounded_flow_transfer", "child": "AppliedComb.Flows.max_flow_min_cut", "via": ["solution"]}
 {"parent": "HarmonicRanking.Main.rounded_flow_transfer", "child": "HarmonicRanking_Main_ExplicitScore", "via": ["solution", "statement"]}
-{"parent": "HarmonicRanking.Main.section_cutoffs", "child": "HarmonicRanking_Main_Cutoffs", "via": ["statement"]}
+{"parent": "HarmonicRanking.Main.section_cutoffs", "child": "HarmonicRanking_Main_Cutoffs", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking.Main.vertex_insertion", "child": "HarmonicRanking_Main_Scan", "via": ["solution", "statement"]}
 {"parent": "HarmonicRanking_Main_ArcNetwork", "child": "CombOpt_MinCostFlow_Digraph", "via": ["statement"]}
 {"parent": "HarmonicRanking_Main_Cutoffs", "child": "HarmonicRanking_Main_Scan", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f1.Thm_SystemSqueeze_Accommodation_proposition_1_i
 -- name    : SystemSqueeze.Accommodation.proposition_1_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:21:15.150703+00:00
 -- url     : https://prove2.me/theorems/caf16da4-cafc-4979-b845-9c30ec9e3e1e

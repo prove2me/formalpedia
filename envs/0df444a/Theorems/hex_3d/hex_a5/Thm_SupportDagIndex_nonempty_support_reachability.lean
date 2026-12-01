@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a5.Thm_SupportDagIndex_nonempty_support_reachability
 -- name    : SupportDagIndex.nonempty_support_reachability
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:09:55.118715+00:00
 -- url     : https://prove2.me/theorems/3da51dc5-0e2c-5d73-8695-bf930d0fa08f

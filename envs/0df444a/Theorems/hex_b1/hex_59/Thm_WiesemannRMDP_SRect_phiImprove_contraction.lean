@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_59.Thm_WiesemannRMDP_SRect_phiImprove_contraction
 -- name    : WiesemannRMDP.SRect.phiImprove_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:39:35.53492+00:00
 -- url     : https://prove2.me/theorems/b1592f56-e76e-4084-b190-5a9dd1c9a55d

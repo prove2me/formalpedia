@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PalomaMax2SAT.UgcBarrier.ugc_barrier
 -- status  : ACCEPTED   (prove)
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-22T13:35:05.279475+00:00
 -- url     : https://prove2.me/submissions/24628d45-babd-436d-a1ec-2dfe35fe8bff
 

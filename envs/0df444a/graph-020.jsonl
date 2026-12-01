@@ -17564,8 +17564,8 @@
 {"parent": "LiuHelsenDesigns.OneD.lemma_10", "child": "LiuHelsenDesigns_OneD_permutations", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_11", "child": "LiuHelsenDesigns_OneD_localLaws", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_12", "child": "LiuHelsenDesigns_OneD_localLaws", "via": ["statement"]}
-{"parent": "LiuHelsenDesigns.OneD.lemma_13", "child": "LiuHelsenDesigns_OneD_elementary", "via": ["statement"]}
-{"parent": "LiuHelsenDesigns.OneD.lemma_14", "child": "LiuHelsenDesigns_OneD_elementary", "via": ["statement"]}
+{"parent": "LiuHelsenDesigns.OneD.lemma_13", "child": "LiuHelsenDesigns_OneD_elementary", "via": ["solution", "statement"]}
+{"parent": "LiuHelsenDesigns.OneD.lemma_14", "child": "LiuHelsenDesigns_OneD_elementary", "via": ["solution", "statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_15", "child": "LiuHelsenDesigns_OneD_permutations", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_16", "child": "LiuHelsenDesigns_OneD_groups", "via": ["statement"]}
 {"parent": "LiuHelsenDesigns.OneD.lemma_17", "child": "LiuHelsenDesigns_OneD_groups", "via": ["statement"]}

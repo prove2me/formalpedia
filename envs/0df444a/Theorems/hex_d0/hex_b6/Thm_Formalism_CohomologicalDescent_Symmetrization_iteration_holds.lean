@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b6.Thm_Formalism_CohomologicalDescent_Symmetrization_iteration_holds
 -- name    : Formalism.CohomologicalDescent.Symmetrization.iteration_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:37:34.605345+00:00
 -- url     : https://prove2.me/theorems/d0b6f633-4358-5d11-813f-ebc382404b99

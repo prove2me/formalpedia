@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f7.Thm_Kyprianou_Ch07_Bridges_independentProductSequencePairLaw
 -- name    : Kyprianou.Ch07.Bridges.independentProductSequencePairLaw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:45:20.552538+00:00
 -- url     : https://prove2.me/theorems/77f76eee-d3a6-561e-998f-ac921403d5dc

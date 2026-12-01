@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_e2.Def_PalomaMax2SAT_UgcClass_Defs
 -- name    : PalomaMax2SAT_UgcClass_Defs
 -- status  : Definition
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-23T04:37:39.52994+00:00
 -- url     : https://prove2.me/theorems/17e2f8ec-21e3-409d-b8bf-88b0411358a3
 -- title:

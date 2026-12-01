@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_22.Thm_FlowAllocationGames_UnitRanking_clearing_isFeasible_greatest
 -- name    : FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:33:58.082442+00:00
 -- url     : https://prove2.me/theorems/cf228b88-7ebe-4dfe-85f5-b1f972646650

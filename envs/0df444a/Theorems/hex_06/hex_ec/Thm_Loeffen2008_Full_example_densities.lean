@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ec.Thm_Loeffen2008_Full_example_densities
 -- name    : Loeffen2008.Full.example_densities
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T22:00:49.880325+00:00
 -- url     : https://prove2.me/theorems/06ec0a86-233d-5d44-99ca-226414e531c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_39.Thm_Kyprianou_Ch06_Bridges_canonicalIndexedExcursionDataValidV2
 -- name    : Kyprianou.Ch06.Bridges.canonicalIndexedExcursionDataValidV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T00:05:37.630133+00:00
 -- url     : https://prove2.me/theorems/9d396793-e455-50f0-ac8d-b094c928176a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_58.Thm_P2M_RH_CompanionTheory_D_gk_HC_exists_kfin_near_A_98756fabc54bdbed
 -- name    : P2M_RH_CompanionTheory_D_gk_HC_exists_kfin_near_A_98756fabc54bdbed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T16:32:07.98122+00:00
 -- url     : https://prove2.me/theorems/d258cd13-446e-5227-ac9c-55bf33fa0fed

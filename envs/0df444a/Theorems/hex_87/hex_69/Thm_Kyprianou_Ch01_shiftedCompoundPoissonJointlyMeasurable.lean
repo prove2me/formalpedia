@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_69.Thm_Kyprianou_Ch01_shiftedCompoundPoissonJointlyMeasurable
 -- name    : Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-23T23:45:06.023818+00:00
 -- url     : https://prove2.me/theorems/87695116-7354-4bdb-a945-a18959991f89

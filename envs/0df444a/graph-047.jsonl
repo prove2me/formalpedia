@@ -22645,7 +22645,7 @@
 {"parent": "SmallGainISS.OmegaPath.lemma_8_6", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["solution", "statement"]}
 {"parent": "SmallGainISS.OmegaPath.lemma_8_7", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["solution", "statement"]}
 {"parent": "SmallGainISS.OmegaPath.perron_step", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
-{"parent": "SmallGainISS.OmegaPath.proposition_8_10", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
+{"parent": "SmallGainISS.OmegaPath.proposition_8_10", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["solution", "statement"]}
 {"parent": "SmallGainISS.OmegaPath.proposition_8_4", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
 {"parent": "SmallGainISS.OmegaPath.proposition_8_4", "child": "SmallGainISS_OmegaPath_IsOmegaPath", "via": ["statement"]}
 {"parent": "SmallGainISS.OmegaPath.proposition_8_8", "child": "SmallGainISS_OmegaPath_GainOperator", "via": ["statement"]}
@@ -33634,14 +33634,14 @@
 {"parent": "SparseDisc.corollary_8_34", "child": "TaitTobin_Outerplanar_Setting", "via": ["statement"]}
 {"parent": "SparseDisc.kostochka_thomason_degeneracy", "child": "RobertsonSeymour1986_GM5_IsMinor", "via": ["statement"]}
 {"parent": "SparseDisc.kostochka_thomason_degeneracy", "child": "SparseDisc_HasDegenOrdering", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_DiscLE", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_IsLip", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_IsOdd", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_IsOneLipschitz", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_imbalance", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_relevant", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_relevantCoords", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_signVec", "via": ["statement"]}
+{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_DiscLE", "via": ["solution", "statement"]}
+{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_IsLip", "via": ["solution", "statement"]}
+{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_IsOdd", "via": ["solution", "statement"]}
+{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_IsOneLipschitz", "via": ["solution", "statement"]}
+{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_imbalance", "via": ["solution", "statement"]}
+{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_relevant", "via": ["solution", "statement"]}
+{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_relevantCoords", "via": ["solution", "statement"]}
+{"parent": "SparseDisc.lemma_2_1", "child": "SparseDisc_signVec", "via": ["solution", "statement"]}
 {"parent": "SparseDisc.lemma_8_15", "child": "SparseDisc_HasLoop", "via": ["statement"]}
 {"parent": "SparseDisc.lemma_8_15", "child": "SparseDisc_IsLip", "via": ["statement"]}
 {"parent": "SparseDisc.lemma_8_15", "child": "SparseDisc_IsOdd", "via": ["statement"]}
@@ -33652,9 +33652,9 @@
 {"parent": "SparseDisc.lemma_8_25", "child": "SparseDisc_IsNearThick", "via": ["statement"]}
 {"parent": "SparseDisc.lemma_8_26", "child": "SparseDisc_IsNearThick", "via": ["statement"]}
 {"parent": "SparseDisc.lemma_8_29", "child": "SparseDisc_IsLevelGood", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_8_5", "child": "SparseDisc_InstDiscLE", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_8_5", "child": "SparseDisc_IsCGood", "via": ["statement"]}
-{"parent": "SparseDisc.lemma_8_5", "child": "SparseDisc_IsInstance", "via": ["statement"]}
+{"parent": "SparseDisc.lemma_8_5", "child": "SparseDisc_InstDiscLE", "via": ["solution", "statement"]}
+{"parent": "SparseDisc.lemma_8_5", "child": "SparseDisc_IsCGood", "via": ["solution", "statement"]}
+{"parent": "SparseDisc.lemma_8_5", "child": "SparseDisc_IsInstance", "via": ["solution", "statement"]}
 {"parent": "SparseDisc.theorem_1_11", "child": "SparseDisc_IsThick", "via": ["statement"]}
 {"parent": "SparseDisc.theorem_1_9", "child": "ChvatalPolytopes_SeriesParallel_IsSeriesParallel", "via": ["statement"]}
 {"parent": "SparseDisc.theorem_1_9", "child": "RobertsonSeymour1986_GM5_IsMinor", "via": ["statement"]}
@@ -49424,10 +49424,10 @@
 {"parent": "StaticProphetSec.lemma_3", "child": "StaticProphetSec_UT", "via": ["statement"]}
 {"parent": "StaticProphetSec.lemma_3", "child": "StaticProphetSec_gamma", "via": ["statement"]}
 {"parent": "StaticProphetSec.lemma_3", "child": "StaticProphetSec_pbE", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_AR", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_UT", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_gamma", "via": ["statement"]}
-{"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_poisE", "via": ["statement"]}
+{"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_AR", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_UT", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_gamma", "via": ["solution", "statement"]}
+{"parent": "StaticProphetSec.lemma_7", "child": "StaticProphetSec_poisE", "via": ["solution", "statement"]}
 {"parent": "StaticProphetSec.poisson_limit", "child": "StaticProphetSec_pbE", "via": ["statement"]}
 {"parent": "StaticProphetSec.poisson_limit", "child": "StaticProphetSec_poisE", "via": ["statement"]}
 {"parent": "StaticProphetSec.theorem_2", "child": "StaticProphetSec_expUtil", "via": ["statement"]}
@@ -55707,33 +55707,33 @@
 {"parent": "StructEstMDP.FiniteTime.display_40", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
 {"parent": "StructEstMDP.FiniteTime.display_40", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
 {"parent": "StructEstMDP.FiniteTime.display_40", "child": "StructEstMDP_FiniteTime_Setting", "via": ["solution", "statement"]}
-{"parent": "StructEstMDP.FiniteTime.display_41", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.display_41", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.display_41", "child": "StructEstMDP_FiniteTime_Setting", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.display_after_44", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.display_after_44", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.display_after_44", "child": "StructEstMDP_FiniteTime_Setting", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.display_p24", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.display_p24", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.display_p24", "child": "StructEstMDP_FiniteTime_Setting", "via": ["statement"]}
+{"parent": "StructEstMDP.FiniteTime.display_41", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.display_41", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.display_41", "child": "StructEstMDP_FiniteTime_Setting", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.display_after_44", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.display_after_44", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.display_after_44", "child": "StructEstMDP_FiniteTime_Setting", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.display_p24", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.display_p24", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.display_p24", "child": "StructEstMDP_FiniteTime_Setting", "via": ["solution", "statement"]}
 {"parent": "StructEstMDP.FiniteTime.lemma_2", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
 {"parent": "StructEstMDP.FiniteTime.lemma_2", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
 {"parent": "StructEstMDP.FiniteTime.lemma_2", "child": "StructEstMDP_FiniteTime_Setting", "via": ["statement"]}
 {"parent": "StructEstMDP.FiniteTime.lemma_3", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
 {"parent": "StructEstMDP.FiniteTime.lemma_3", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
 {"parent": "StructEstMDP.FiniteTime.lemma_3", "child": "StructEstMDP_FiniteTime_Setting", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.lemma_5", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.lemma_5", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.lemma_5", "child": "StructEstMDP_FiniteTime_Setting", "via": ["statement"]}
+{"parent": "StructEstMDP.FiniteTime.lemma_5", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.lemma_5", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.lemma_5", "child": "StructEstMDP_FiniteTime_Setting", "via": ["solution", "statement"]}
 {"parent": "StructEstMDP.FiniteTime.lemma_6", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
 {"parent": "StructEstMDP.FiniteTime.lemma_6", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
 {"parent": "StructEstMDP.FiniteTime.lemma_6", "child": "StructEstMDP_FiniteTime_Setting", "via": ["solution", "statement"]}
-{"parent": "StructEstMDP.FiniteTime.lemma_7", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.lemma_7", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.lemma_7", "child": "StructEstMDP_FiniteTime_Setting", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.theorem_1_explicit", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.theorem_1_explicit", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "StructEstMDP.FiniteTime.theorem_1_explicit", "child": "StructEstMDP_FiniteTime_Setting", "via": ["statement"]}
+{"parent": "StructEstMDP.FiniteTime.lemma_7", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.lemma_7", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.lemma_7", "child": "StructEstMDP_FiniteTime_Setting", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.theorem_1_explicit", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.theorem_1_explicit", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "StructEstMDP.FiniteTime.theorem_1_explicit", "child": "StructEstMDP_FiniteTime_Setting", "via": ["solution", "statement"]}
 {"parent": "StructEstMDP_FiniteTime_Setting", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["statement"]}
 {"parent": "StructEstMDP_FiniteTime_Setting", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
 {"parent": "StructEstMDP_FiniteTime_Setting", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
@@ -55816,7 +55816,7 @@
 {"parent": "StudentTeacher976.Adaptivity.adaptivity_separation_of_total_search_selectors", "child": "StudentTeacher976_Adaptivity_Auxiliary", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.adaptivity_separation_of_total_search_selectors", "child": "StudentTeacher976_Adaptivity_Complexity", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.adaptivity_separation_of_total_search_selectors", "child": "StudentTeacher976_Adaptivity_DFA", "via": ["solution"]}
-{"parent": "StudentTeacher976.Adaptivity.adaptivity_separation_of_total_search_selectors", "child": "StudentTeacher976_Adaptivity_Game", "via": ["statement"]}
+{"parent": "StudentTeacher976.Adaptivity.adaptivity_separation_of_total_search_selectors", "child": "StudentTeacher976_Adaptivity_Game", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.adaptivity_separation_of_total_search_selectors", "child": "StudentTeacher976_Adaptivity_InputConversion", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.adaptivity_separation_of_total_search_selectors", "child": "StudentTeacher976_Adaptivity_OracleProtocol", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.adaptivity_separation_of_total_search_selectors", "child": "StudentTeacher976_Adaptivity_Selectors", "via": ["solution", "statement"]}
@@ -56061,7 +56061,7 @@
 {"parent": "StudentTeacher976.Adaptivity.refutation_translation_of_selectors", "child": "StudentTeacher976_Adaptivity_Auxiliary", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.refutation_translation_of_selectors", "child": "StudentTeacher976_Adaptivity_Complexity", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.refutation_translation_of_selectors", "child": "StudentTeacher976_Adaptivity_DFA", "via": ["solution"]}
-{"parent": "StudentTeacher976.Adaptivity.refutation_translation_of_selectors", "child": "StudentTeacher976_Adaptivity_Game", "via": ["statement"]}
+{"parent": "StudentTeacher976.Adaptivity.refutation_translation_of_selectors", "child": "StudentTeacher976_Adaptivity_Game", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.refutation_translation_of_selectors", "child": "StudentTeacher976_Adaptivity_OracleProtocol", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.refutation_translation_of_selectors", "child": "StudentTeacher976_Adaptivity_Selectors", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.refutation_translation_of_selectors", "child": "StudentTeacher976_Adaptivity_Teacher", "via": ["solution"]}
@@ -56120,7 +56120,7 @@
 {"parent": "StudentTeacher976.Adaptivity.uniform_refutation_translation_transfer", "child": "StudentTeacher976_Adaptivity_Auxiliary", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.uniform_refutation_translation_transfer", "child": "StudentTeacher976_Adaptivity_Complexity", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.uniform_refutation_translation_transfer", "child": "StudentTeacher976_Adaptivity_DFA", "via": ["solution"]}
-{"parent": "StudentTeacher976.Adaptivity.uniform_refutation_translation_transfer", "child": "StudentTeacher976_Adaptivity_Game", "via": ["statement"]}
+{"parent": "StudentTeacher976.Adaptivity.uniform_refutation_translation_transfer", "child": "StudentTeacher976_Adaptivity_Game", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.uniform_refutation_translation_transfer", "child": "StudentTeacher976_Adaptivity_OracleProtocol", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.uniform_refutation_translation_transfer", "child": "StudentTeacher976_Adaptivity_Teacher", "via": ["solution"]}
 {"parent": "StudentTeacher976.Adaptivity.uniform_refutation_translation_transfer", "child": "StudentTeacher976_Adaptivity_Witness", "via": ["solution"]}
@@ -70926,14 +70926,14 @@
 {"parent": "SysRiskPortfolio_CoER_BivariateNormal", "child": "SysRiskPortfolio_CoER_GaussianRisk", "via": ["statement"]}
 {"parent": "SysRiskPortfolio_CoER_Portfolio", "child": "SysRiskPortfolio_CoER_BivariateNormal", "via": ["statement"]}
 {"parent": "SysRiskPortfolio_CoER_Portfolio", "child": "SysRiskPortfolio_CoER_Optimizer", "via": ["statement"]}
-{"parent": "SystemSqueeze.Accommodation.accommodation_equilibrium", "child": "SystemSqueeze_Accommodation_Model", "via": ["statement"]}
-{"parent": "SystemSqueeze.Accommodation.accommodation_profit_split", "child": "SystemSqueeze_Accommodation_Model", "via": ["statement"]}
-{"parent": "SystemSqueeze.Accommodation.escalation_equilibrium", "child": "SystemSqueeze_Accommodation_Model", "via": ["statement"]}
-{"parent": "SystemSqueeze.Accommodation.incremental_profits_closed_form", "child": "SystemSqueeze_Accommodation_Model", "via": ["statement"]}
-{"parent": "SystemSqueeze.Accommodation.no_entry_equilibrium", "child": "SystemSqueeze_Accommodation_Model", "via": ["statement"]}
-{"parent": "SystemSqueeze.Accommodation.proposition_1_i", "child": "SystemSqueeze_Accommodation_Model", "via": ["statement"]}
+{"parent": "SystemSqueeze.Accommodation.accommodation_equilibrium", "child": "SystemSqueeze_Accommodation_Model", "via": ["solution", "statement"]}
+{"parent": "SystemSqueeze.Accommodation.accommodation_profit_split", "child": "SystemSqueeze_Accommodation_Model", "via": ["solution", "statement"]}
+{"parent": "SystemSqueeze.Accommodation.escalation_equilibrium", "child": "SystemSqueeze_Accommodation_Model", "via": ["solution", "statement"]}
+{"parent": "SystemSqueeze.Accommodation.incremental_profits_closed_form", "child": "SystemSqueeze_Accommodation_Model", "via": ["solution", "statement"]}
+{"parent": "SystemSqueeze.Accommodation.no_entry_equilibrium", "child": "SystemSqueeze_Accommodation_Model", "via": ["solution", "statement"]}
+{"parent": "SystemSqueeze.Accommodation.proposition_1_i", "child": "SystemSqueeze_Accommodation_Model", "via": ["solution", "statement"]}
 {"parent": "SystemSqueeze.Accommodation.proposition_3", "child": "SystemSqueeze_Accommodation_Model", "via": ["solution", "statement"]}
-{"parent": "SystemSqueeze.Accommodation.squeeze_minus_conversion", "child": "SystemSqueeze_Accommodation_Model", "via": ["statement"]}
+{"parent": "SystemSqueeze.Accommodation.squeeze_minus_conversion", "child": "SystemSqueeze_Accommodation_Model", "via": ["solution", "statement"]}
 {"parent": "SystemSqueeze.Accommodation.threshold_nine", "child": "SystemSqueeze_Accommodation_Model", "via": ["solution", "statement"]}
 {"parent": "SystemicDiv.SellOff.lemma_A_1", "child": "SystemicDiv_SellOff_Model", "via": ["solution", "statement"]}
 {"parent": "SystemicDiv.SellOff.lemma_A_2", "child": "SystemicDiv_SellOff_Model", "via": ["statement"]}

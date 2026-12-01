@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_30.Thm_Kyprianou_Ch01_reverseLampertiMarkedRestartNullMeasurable
 -- name    : Kyprianou.Ch01.reverseLampertiMarkedRestartNullMeasurable
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-23T18:39:19.869104+00:00
 -- url     : https://prove2.me/theorems/58307e50-25fd-4e88-bf66-68671ec49241

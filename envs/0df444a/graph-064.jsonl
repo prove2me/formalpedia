@@ -32068,8 +32068,8 @@
 {"parent": "AesGcmKdw256.TStartSeg.out_v9", "child": "Arm64_ISA_Semantics", "via": ["solution", "statement"]}
 {"parent": "AesGcmKdw256.TStartSeg.out_v9", "child": "AesGcmDebian_Spec", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.FiniteFlatGroupScheme.points_one_apply", "child": "GroundTheory_PAdicHodge_FiniteFlat", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch05.slowlyVaryingZeroLaplaceScale", "child": "Kyprianou_Ch05_MonotoneDensity", "via": ["statement"]}
-{"parent": "Kyprianou.Ch05.slowlyVaryingZeroLaplaceScale", "child": "Kyprianou_Ch05_RegularVariation", "via": ["statement"]}
+{"parent": "Kyprianou.Ch05.slowlyVaryingZeroLaplaceScale", "child": "Kyprianou_Ch05_MonotoneDensity", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch05.slowlyVaryingZeroLaplaceScale", "child": "Kyprianou_Ch05_RegularVariation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.log_norm_normaliser", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_LogNormNormaliserEqHalfDegreeLog", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.log_norm_normaliser", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.log_norm_normaliser", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["solution", "statement"]}
@@ -38663,7 +38663,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "child": "Formalism_LocalToGlobal_IndefiniteReal_IndefiniteWeightData", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["statement"]}
-{"parent": "OneRoundORAM.amortized", "child": "OneRoundORAM", "via": ["statement"]}
+{"parent": "OneRoundORAM.amortized", "child": "OneRoundORAM", "via": ["solution", "statement"]}
 {"parent": "Hlawka350.advB3Span14p11", "child": "HlawkaSchatten_DiagonalCutoff4_Localization", "via": ["statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.NormalFormRelations.model_aHyp", "child": "CompanionTheory_AutomorphicTheory_JacobiDiagonalBounds_TieRad", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.NormalFormRelations.model_aHyp", "child": "CompanionTheory_AutomorphicTheory_JacobiDiagonalBounds_StarLoweringConstant", "via": ["solution", "statement"]}
@@ -60688,7 +60688,7 @@
 {"parent": "PositivityTheory.HtPt.Sgp.exists_phiN", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_FormMemLin", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Sgp.exists_phiN", "child": "Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_IsDerAt0", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Sgp.exists_phiN", "child": "ReciprocityTheory_DualLattices_PrimeHopfOrderOfAddEquiv", "via": ["solution", "statement"]}
-{"parent": "OneRoundORAM.main", "child": "OneRoundORAM", "via": ["statement"]}
+{"parent": "OneRoundORAM.main", "child": "OneRoundORAM", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameDual.gram_integral_at", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MulVecMemGenLatSmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameDual.gram_integral_at", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsIsLatticeFrameIsMajorantFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FrameDual.gram_integral_at", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodRing", "via": ["solution", "statement"]}

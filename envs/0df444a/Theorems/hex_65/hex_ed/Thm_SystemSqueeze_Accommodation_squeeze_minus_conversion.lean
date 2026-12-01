@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ed.Thm_SystemSqueeze_Accommodation_squeeze_minus_conversion
 -- name    : SystemSqueeze.Accommodation.squeeze_minus_conversion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:21:15.042581+00:00
 -- url     : https://prove2.me/theorems/65ed5b4b-6125-4f0d-9747-e12a424ae4e2

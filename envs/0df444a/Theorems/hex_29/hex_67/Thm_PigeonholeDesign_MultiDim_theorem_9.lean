@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_67.Thm_PigeonholeDesign_MultiDim_theorem_9
 -- name    : PigeonholeDesign.MultiDim.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:36:23.477969+00:00
 -- url     : https://prove2.me/theorems/29679fbd-3a92-40c8-8c20-5ed53f949c2d

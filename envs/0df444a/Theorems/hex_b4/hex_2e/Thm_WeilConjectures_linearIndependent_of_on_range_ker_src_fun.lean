@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2e.Thm_WeilConjectures_linearIndependent_of_on_range_ker_src_fun
 -- name    : WeilConjectures.linearIndependent_of_on_range_ker_src_fun
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T04:56:59.898032+00:00
 -- url     : https://prove2.me/theorems/b42eca3d-1dfa-4cf8-8663-f26c108a1713

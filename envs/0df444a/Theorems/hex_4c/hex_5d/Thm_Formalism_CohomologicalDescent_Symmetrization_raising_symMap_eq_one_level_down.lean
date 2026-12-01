@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5d.Thm_Formalism_CohomologicalDescent_Symmetrization_raising_symMap_eq_one_level_down
 -- name    : Formalism.CohomologicalDescent.Symmetrization.raising_symMap_eq_one_level_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:33:12.406185+00:00
 -- url     : https://prove2.me/theorems/4c5d04cf-62f7-414d-870a-45642945670e

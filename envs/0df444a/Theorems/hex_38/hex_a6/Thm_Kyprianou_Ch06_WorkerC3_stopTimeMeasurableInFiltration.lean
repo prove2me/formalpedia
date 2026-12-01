@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a6.Thm_Kyprianou_Ch06_WorkerC3_stopTimeMeasurableInFiltration
 -- name    : Kyprianou.Ch06.WorkerC3.stopTimeMeasurableInFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T08:21:22.484736+00:00
 -- url     : https://prove2.me/theorems/38a62eb8-93af-50c9-9963-d51bd4675ab1

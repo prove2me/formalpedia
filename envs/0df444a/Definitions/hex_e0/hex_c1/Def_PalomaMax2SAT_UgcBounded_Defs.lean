@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_c1.Def_PalomaMax2SAT_UgcBounded_Defs
 -- name    : PalomaMax2SAT_UgcBounded_Defs
 -- status  : Definition
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-23T06:17:31.323866+00:00
 -- url     : https://prove2.me/theorems/e0c14b7d-9821-45dd-8b81-2f04072a9bca
 -- title:

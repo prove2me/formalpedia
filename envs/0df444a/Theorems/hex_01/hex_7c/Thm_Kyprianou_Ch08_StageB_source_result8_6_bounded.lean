@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7c.Thm_Kyprianou_Ch08_StageB_source_result8_6_bounded
 -- name    : Kyprianou.Ch08.StageB.source_result8_6_bounded
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-19T23:57:38.105789+00:00
 -- url     : https://prove2.me/theorems/017cd9b6-65a6-4319-b421-4515be57119d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a4.Thm_Kyprianou_Ch03_canonicalClippedLawEqOfFiniteMarginalsV1
 -- name    : Kyprianou.Ch03.canonicalClippedLawEqOfFiniteMarginalsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T23:04:23.006252+00:00
 -- url     : https://prove2.me/theorems/c0a40093-6d7f-44e1-a491-72e2977c39a2

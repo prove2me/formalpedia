@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5b.Thm_CPDNetworks_Unknown_proposition_11
 -- name    : CPDNetworks.Unknown.proposition_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T10:12:46.971808+00:00
 -- url     : https://prove2.me/theorems/895bbe88-2592-4587-ac83-deabe162408c

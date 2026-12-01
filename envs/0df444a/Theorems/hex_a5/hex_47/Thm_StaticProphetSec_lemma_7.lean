@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_47.Thm_StaticProphetSec_lemma_7
 -- name    : StaticProphetSec.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T04:10:21.511442+00:00
 -- url     : https://prove2.me/theorems/a547dfea-604b-4147-a0af-100e8295e30c

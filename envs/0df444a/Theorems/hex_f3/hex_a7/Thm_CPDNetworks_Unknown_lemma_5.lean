@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a7.Thm_CPDNetworks_Unknown_lemma_5
 -- name    : CPDNetworks.Unknown.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T10:13:10.624441+00:00
 -- url     : https://prove2.me/theorems/f3a795c3-decb-4c0b-8c60-f4bd81559bad

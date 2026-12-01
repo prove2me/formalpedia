@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ac.Thm_Formalism_CohomologicalDescent_Symmetrization_iota_symMap_holds
 -- name    : Formalism.CohomologicalDescent.Symmetrization.iota_symMap_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:32:26.663305+00:00
 -- url     : https://prove2.me/theorems/4bacd9fd-4c4b-5af3-9053-0454e46d190d

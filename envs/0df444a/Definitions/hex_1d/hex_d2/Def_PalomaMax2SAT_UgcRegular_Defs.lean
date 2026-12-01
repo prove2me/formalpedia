@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_d2.Def_PalomaMax2SAT_UgcRegular_Defs
 -- name    : PalomaMax2SAT_UgcRegular_Defs
 -- status  : Definition
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-23T08:46:12.633002+00:00
 -- url     : https://prove2.me/theorems/1dd29dd1-03aa-4762-97e4-77bb23f8db0a
 -- title:

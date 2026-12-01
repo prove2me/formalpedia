@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d8.Thm_ConstRegretMatch_Upper_appD_epoch_hstar
 -- name    : ConstRegretMatch.Upper.appD_epoch_hstar
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-15T02:33:50.763984+00:00
 -- url     : https://prove2.me/theorems/01d8a1d7-2a06-43fe-b2bc-c7d1200c1e6f

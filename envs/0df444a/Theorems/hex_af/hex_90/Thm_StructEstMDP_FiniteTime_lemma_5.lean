@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_90.Thm_StructEstMDP_FiniteTime_lemma_5
 -- name    : StructEstMDP.FiniteTime.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:12:13.459226+00:00
 -- url     : https://prove2.me/theorems/af90e578-4ac8-4424-8747-9e6c20887a57

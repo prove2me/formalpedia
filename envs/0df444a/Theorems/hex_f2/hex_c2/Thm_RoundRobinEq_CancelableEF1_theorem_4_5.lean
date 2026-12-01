@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c2.Thm_RoundRobinEq_CancelableEF1_theorem_4_5
 -- name    : RoundRobinEq.CancelableEF1.theorem_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:18:24.636282+00:00
 -- url     : https://prove2.me/theorems/f2c23489-3f17-4a11-904c-aee94d4294cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ec.Thm_LevyExtrema_SBA_stickRem_moment
 -- name    : LevyExtrema.SBA.stickRem_moment
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T19:39:49.791471+00:00
 -- url     : https://prove2.me/theorems/90eca6d8-aea5-4241-bda7-c4dc2b258105

@@ -60735,29 +60735,29 @@
 {"parent": "DeepQOperator.Supplement.theorem_9", "child": "DeepQOperator_ReplyProtocol", "via": ["statement"]}
 {"parent": "DeepQOperator.Supplement.theorem_9", "child": "DeepQOperator_Supplement_AdaptiveAlg", "via": ["statement"]}
 {"parent": "DeepQOperator.Supplement.theorem_9", "child": "DeepQOperator_Supplement_Promise", "via": ["statement"]}
-{"parent": "DeepQOperator.candidate_event", "child": "DeepQOperator_Family", "via": ["statement"]}
-{"parent": "DeepQOperator.cos_sq_density", "child": "DeepQOperator_ScoreMatrix", "via": ["statement"]}
+{"parent": "DeepQOperator.candidate_event", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.cos_sq_density", "child": "DeepQOperator_ScoreMatrix", "via": ["solution", "statement"]}
 {"parent": "DeepQOperator.eq_10", "child": "DeepQOperator_ExactDesign", "via": ["statement"]}
 {"parent": "DeepQOperator.eq_10", "child": "DeepQOperator_Family", "via": ["statement"]}
 {"parent": "DeepQOperator.eq_10", "child": "DeepQOperator_ScoreMatrix", "via": ["statement"]}
 {"parent": "DeepQOperator.eq_41_42", "child": "DeepQOperator_Quantizer", "via": ["solution", "statement"]}
-{"parent": "DeepQOperator.eq_43", "child": "DeepQOperator_Family", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_45", "child": "DeepQOperator_Family", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_45", "child": "DeepQOperator_Quantizer", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_45", "child": "DeepQOperator_ReplyProtocol", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_45", "child": "DeepQOperator_Sampling", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_47", "child": "DeepQOperator_Family", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_47", "child": "DeepQOperator_Quantizer", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_47", "child": "DeepQOperator_ReplyProtocol", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_47", "child": "DeepQOperator_Sampling", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_48", "child": "DeepQOperator_Family", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_48", "child": "DeepQOperator_Quantizer", "via": ["statement"]}
+{"parent": "DeepQOperator.eq_43", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_45", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_45", "child": "DeepQOperator_Quantizer", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_45", "child": "DeepQOperator_ReplyProtocol", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_45", "child": "DeepQOperator_Sampling", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_47", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_47", "child": "DeepQOperator_Quantizer", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_47", "child": "DeepQOperator_ReplyProtocol", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_47", "child": "DeepQOperator_Sampling", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_48", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_48", "child": "DeepQOperator_Quantizer", "via": ["solution", "statement"]}
 {"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_Family", "via": ["statement"]}
 {"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_Quantizer", "via": ["statement"]}
 {"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_ReplyProtocol", "via": ["statement"]}
 {"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_Sampling", "via": ["statement"]}
 {"parent": "DeepQOperator.eq_69", "child": "DeepQOperator_ScoreMatrix", "via": ["statement"]}
-{"parent": "DeepQOperator.floor_facts", "child": "DeepQOperator_Family", "via": ["statement"]}
+{"parent": "DeepQOperator.floor_facts", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
 {"parent": "DeepQOperator.prior_D4", "child": "DeepQOperator_ExactDesign", "via": ["statement"]}
 {"parent": "DeepQOperator.prior_D4", "child": "DeepQOperator_Family", "via": ["statement"]}
 {"parent": "DeepQOperator.prior_D4", "child": "DeepQOperator_ScoreMatrix", "via": ["statement"]}
@@ -60771,7 +60771,7 @@
 {"parent": "DeepQOperator.theorem_2", "child": "DeepQOperator_Sampling", "via": ["statement"]}
 {"parent": "DeepQOperator.theorem_6", "child": "DeepQOperator_ExactDesign", "via": ["statement"]}
 {"parent": "DeepQOperator.theorem_6", "child": "DeepQOperator_ScoreMatrix", "via": ["statement"]}
-{"parent": "DeepQOperator.walsh_orthogonal", "child": "DeepQOperator_Family", "via": ["statement"]}
+{"parent": "DeepQOperator.walsh_orthogonal", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
 {"parent": "DeepQOperator_ReplyProtocol", "child": "DeepQOperator_Family", "via": ["statement"]}
 {"parent": "DeepQOperator_ReplyProtocol", "child": "DeepQOperator_Quantizer", "via": ["statement"]}
 {"parent": "DeepQOperator_Sampling", "child": "DeepQOperator_Family", "via": ["statement"]}
@@ -75066,11 +75066,11 @@
 {"parent": "DetStreamClique_MaxClique_Supplement_InsDel", "child": "DetStreamClique_MaxClique_Graphs", "via": ["statement"]}
 {"parent": "DetStreamClique_MaxClique_Supplement_InsDel", "child": "DetStreamClique_MaxClique_Supplement_IndepSet", "via": ["statement"]}
 {"parent": "DetStreamClique_MaxClique_Supplement_InsDel", "child": "SpanForestStream_Unrestricted_Stream", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_10", "child": "DetSupportRank_DeterminantSupport_Supplement_OrderedSubmatrices", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_10", "child": "DetSupportRank_DeterminantSupport_Supplement_Pfaffian", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_10", "child": "DetSupportRank_DeterminantSupport_Supplement_SpecialMatrices", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_9", "child": "DetSupportRank_DeterminantSupport_Supplement_Pfaffian", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_9", "child": "DetSupportRank_DeterminantSupport_Supplement_SpecialMatrices", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_10", "child": "DetSupportRank_DeterminantSupport_Supplement_OrderedSubmatrices", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_10", "child": "DetSupportRank_DeterminantSupport_Supplement_Pfaffian", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_10", "child": "DetSupportRank_DeterminantSupport_Supplement_SpecialMatrices", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_9", "child": "DetSupportRank_DeterminantSupport_Supplement_Pfaffian", "via": ["solution", "statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.Supplement.claim_4_9", "child": "DetSupportRank_DeterminantSupport_Supplement_SpecialMatrices", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_11", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_11", "child": "DetSupportRank_DeterminantSupport_Supplement_ElementaryMultisymmetric", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.proposition_4_12", "child": "DetSupportRank_DeterminantSupport_Supplement_AnalyticRank", "via": ["statement"]}

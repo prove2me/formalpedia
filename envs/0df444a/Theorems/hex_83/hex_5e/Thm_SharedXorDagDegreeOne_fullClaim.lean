@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5e.Thm_SharedXorDagDegreeOne_fullClaim
 -- name    : SharedXorDagDegreeOne.fullClaim
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T12:08:18.552451+00:00
 -- url     : https://prove2.me/theorems/835e1547-90ac-5dd7-bad7-b23feb833818

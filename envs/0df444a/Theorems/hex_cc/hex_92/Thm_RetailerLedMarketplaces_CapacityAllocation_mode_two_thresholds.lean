@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_92.Thm_RetailerLedMarketplaces_CapacityAllocation_mode_two_thresholds
 -- name    : RetailerLedMarketplaces.CapacityAllocation.mode_two_thresholds
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:47:15.321636+00:00
 -- url     : https://prove2.me/theorems/cc92a9d6-44aa-4aac-8777-796a2f9d607e

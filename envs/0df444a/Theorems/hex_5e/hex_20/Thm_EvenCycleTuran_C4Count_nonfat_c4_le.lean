@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_20.Thm_EvenCycleTuran_C4Count_nonfat_c4_le
 -- name    : EvenCycleTuran.C4Count.nonfat_c4_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:24:31.624754+00:00
 -- url     : https://prove2.me/theorems/5e200031-a562-43e3-a686-76db43098641

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fa.Thm_OAI_Fifths_Single_unknown
 -- name    : OAI.Fifths.Single.unknown
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T17:40:47.345144+00:00
 -- url     : https://prove2.me/theorems/88fa3bb7-9f6a-590a-93c7-f6e48ed7ffa2

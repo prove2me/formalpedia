@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_89.Thm_Kyprianou_Ch06_WorkerC3_commonClockInversePositiveOccupationTail
 -- name    : Kyprianou.Ch06.WorkerC3.commonClockInversePositiveOccupationTail
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T08:16:38.963041+00:00
 -- url     : https://prove2.me/theorems/b8897152-b755-5436-9b81-5221359adf24

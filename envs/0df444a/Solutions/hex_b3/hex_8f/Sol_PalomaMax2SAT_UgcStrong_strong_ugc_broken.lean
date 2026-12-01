@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PalomaMax2SAT.UgcStrong.strong_ugc_broken
 -- status  : ACCEPTED   (prove)
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-24T08:10:30.906714+00:00
 -- url     : https://prove2.me/submissions/2e52c0de-294c-434c-8704-cabac423e1d5
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e2.Thm_RetailerLedMarketplaces_CapacityAllocation_pricing_continuation
 -- name    : RetailerLedMarketplaces.CapacityAllocation.pricing_continuation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:44:40.104833+00:00
 -- url     : https://prove2.me/theorems/86e251ac-109e-4a78-99d3-9c4f5047c4b3

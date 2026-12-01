@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a2.Thm_OAI_IntegralCharacterVarieties_SurfacePresentation_Diagram_cutFirst_localFrameFlag
 -- name    : OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.cutFirst_localFrameFlag
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T18:28:31.939035+00:00
 -- url     : https://prove2.me/theorems/a4a29a02-f372-5cd0-90af-9e2369a408ce

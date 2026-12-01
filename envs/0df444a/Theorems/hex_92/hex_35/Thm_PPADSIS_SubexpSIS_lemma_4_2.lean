@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_35.Thm_PPADSIS_SubexpSIS_lemma_4_2
 -- name    : PPADSIS.SubexpSIS.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T14:49:00.268622+00:00
 -- url     : https://prove2.me/theorems/92359d21-0f0f-491b-adbd-ebdbbbacde69

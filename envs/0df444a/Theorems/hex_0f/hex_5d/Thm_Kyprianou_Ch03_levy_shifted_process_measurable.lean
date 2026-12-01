@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5d.Thm_Kyprianou_Ch03_levy_shifted_process_measurable
 -- name    : Kyprianou.Ch03.levy_shifted_process_measurable
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T11:08:36.416173+00:00
 -- url     : https://prove2.me/theorems/0f5d258f-d9b0-458c-aaa7-79bb4cbb1136

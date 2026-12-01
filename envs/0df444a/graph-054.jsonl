@@ -3888,7 +3888,7 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwD_sum_det", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_PBwDecomp", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Mult1.S0.A.e0_eq_single_nhFst", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_OrbitIntegralAbsConvergent", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Mult1.S0.A.e0_eq_single_nhFst", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_MultiplicityOne_HermitianMeasures_E0EqSingleNhFst", "via": ["solution", "statement"]}
-{"parent": "OneRoundORAM.static_unbounded", "child": "OneRoundORAM", "via": ["statement"]}
+{"parent": "OneRoundORAM.static_unbounded", "child": "OneRoundORAM", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TensorHW.same_refl", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_DefsReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TensorHW.same_refl", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HighestWeightTensor", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TensorHW.same_refl", "child": "Formalism_SharpRestriction_Divisibility_SchurIrreducible", "via": ["solution", "statement"]}
@@ -28700,9 +28700,9 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_EffectiveHS_HolomorphicAlong_mul_839ff0f5ebd3", "child": "GroundTheory_HeightsAndTheta_Heights_EffectiveHilbertSamuel_StatementsShare", "via": ["solution", "statement"]}
 {"parent": "MTSPR_CORE5", "child": "MTSPR_CORE4", "via": ["statement"]}
 {"parent": "Development_EtaleCohomology_EtaleSheaves_ChernClassCocycleSecond", "child": "Development_EtaleCohomology_EtaleSheaves_ChernClassEvaluation", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActLattice_of", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActLattice_of", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActLattice_of", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActLattice_of", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActLattice_of", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActLattice_of", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.colEmb_inj", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_ColAddGenCastSuccRename", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.colEmb_inj", "child": "Formalism_LocalToGlobal_GlobalTheory_GL4_BranchingLinkFamilyNormalised", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.TraceIntegrality.colEmb_inj", "child": "Formalism_BranchSandwichDivisors_StatementW", "via": ["solution", "statement"]}
@@ -54424,9 +54424,9 @@
 {"parent": "PinwheelDensity.ExactRange.Cover.coverF_m4F9I3b_c170", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.coverF_m4F9I3b_c170", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_KernelLocallyFiniteContinuous", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_AestronglyMeasurableQuotMeasureIffLift", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_on_symmetric_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_on_symmetric_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_on_symmetric_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_on_symmetric_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_on_symmetric_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_on_symmetric_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "GroundTheory_ProfiniteCohomology_InflationRestriction_Higher", "child": "GroundTheory_ProfiniteCohomology_InflationRestriction_DegreeOne", "via": ["statement"]}
 {"parent": "GroundTheory_ProfiniteCohomology_InflationRestriction_Higher", "child": "GroundTheory_ProfiniteCohomology_CoinducedModules_CohomologyCoindCokernelIsoHom", "via": ["statement"]}
 {"parent": "GroundTheory_ProfiniteCohomology_InflationRestriction_Higher", "child": "GroundTheory.ProfCoh.cohomologyInfl_comp_cohomologyRes", "via": ["statement"]}
@@ -83509,7 +83509,7 @@
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_props_of_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_EqOneOfCoprimeTorsionTwoPrimes", "via": ["statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_props_of_model", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.ramified_lattice_props_of_model", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_RamifiedRankEqFinrank", "via": ["statement"]}
-{"parent": "OpenProblems.QEDE223.claim", "child": "QED_E223", "via": ["statement"]}
+{"parent": "OpenProblems.QEDE223.claim", "child": "QED_E223", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.Flat.flat_weight_extends", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SectionBoundaryClosedAndCodenseStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.Flat.flat_weight_extends", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_IsTwiceDifferentiableAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.PB.Flat.flat_weight_extends", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_BoundedPshCorrectionLocallySmoothStatement", "via": ["solution", "statement"]}
@@ -96963,12 +96963,12 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_LowerBoundFree_ProjLineAmple_proof_144eb0aa8e30", "child": "P2M_GroundTheory_Heights__Heights_Regular_BoundedGlue_proof_d6b5ddec5d81", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_LowerBoundFree_ProjLineAmple_proof_144eb0aa8e30", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_ProjLineLaplace", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_LowerBoundFree_ProjLineAmple_proof_144eb0aa8e30", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PProjLineAmple", "via": ["solution", "statement"]}
-{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "SampQueryLB_WarmSLC_Model", "via": ["statement"]}
-{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "SampQueryLB_WarmSLC_Experiments", "via": ["statement"]}
-{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "SampQueryLB_LSISampling_HiddenCap", "via": ["statement"]}
-{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "SampQueryLB_LSISampling_AngularLaw", "via": ["statement"]}
-{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "SampQueryLB_LSISampling_Inequalities", "via": ["statement"]}
-{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "LogConcaveQuery", "via": ["statement"]}
+{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "SampQueryLB_WarmSLC_Model", "via": ["solution", "statement"]}
+{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "SampQueryLB_WarmSLC_Experiments", "via": ["solution", "statement"]}
+{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "SampQueryLB_LSISampling_HiddenCap", "via": ["solution", "statement"]}
+{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "SampQueryLB_LSISampling_AngularLaw", "via": ["solution", "statement"]}
+{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "SampQueryLB_LSISampling_Inequalities", "via": ["solution", "statement"]}
+{"parent": "SampQueryLB.LSISampling.lemma_8_14", "child": "LogConcaveQuery", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.eq_sum_herm_smul_frame_of_inW", "child": "Formalism_SharpRestriction_LevelLetterCocycles_FiltrationSaturationKiller", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.eq_sum_herm_smul_frame_of_inW", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SecondComparisonInCoordinates", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.UnusedSlot80.eq_sum_herm_smul_frame_of_inW", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RingConditionOfDeltaInvariants", "via": ["solution", "statement"]}

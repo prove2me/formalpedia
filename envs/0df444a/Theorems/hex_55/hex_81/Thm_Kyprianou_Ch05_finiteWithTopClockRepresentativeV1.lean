@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_81.Thm_Kyprianou_Ch05_finiteWithTopClockRepresentativeV1
 -- name    : Kyprianou.Ch05.finiteWithTopClockRepresentativeV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-27T17:46:51.231016+00:00
 -- url     : https://prove2.me/theorems/55819d1c-4225-5930-a5f8-76c86061f2a5

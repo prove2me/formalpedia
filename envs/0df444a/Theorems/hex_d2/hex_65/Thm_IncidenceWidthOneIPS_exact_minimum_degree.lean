@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_65.Thm_IncidenceWidthOneIPS_exact_minimum_degree
 -- name    : IncidenceWidthOneIPS.exact_minimum_degree
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:08:11.468446+00:00
 -- url     : https://prove2.me/theorems/d265f4cc-a227-508b-bc0e-1ec2b4f39aa7

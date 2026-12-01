@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_58.Thm_OptimisticPSRL_Concentration_proposition5_2_projection_concentration
 -- name    : OptimisticPSRL.Concentration.proposition5_2_projection_concentration
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T00:40:32.874416+00:00
 -- url     : https://prove2.me/theorems/e858a6c6-253e-4e9f-8337-d951003a2e42

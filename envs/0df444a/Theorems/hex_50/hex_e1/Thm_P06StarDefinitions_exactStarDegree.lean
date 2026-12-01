@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e1.Thm_P06StarDefinitions_exactStarDegree
 -- name    : P06StarDefinitions.exactStarDegree
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:10:50.806639+00:00
 -- url     : https://prove2.me/theorems/50e1e7b7-80a1-5754-a0b5-8e285b397d32

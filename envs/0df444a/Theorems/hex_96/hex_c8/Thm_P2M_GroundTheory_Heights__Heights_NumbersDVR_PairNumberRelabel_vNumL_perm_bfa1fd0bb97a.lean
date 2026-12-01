@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c8.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T06:10:11.291988+00:00
 -- url     : https://prove2.me/theorems/96c83294-43ad-4cd6-b517-b06a325c9a35

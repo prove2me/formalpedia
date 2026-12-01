@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_99.Thm_AffineSelectorPropagation_propagation_iff_independent_selectors
 -- name    : AffineSelectorPropagation.propagation_iff_independent_selectors
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:27:45.795616+00:00
 -- url     : https://prove2.me/theorems/d1998a7f-651a-5e23-aefb-49d44f3d5fce

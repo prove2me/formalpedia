@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_da.Thm_OpenProblems_QEDM062_claim
 -- name    : OpenProblems.QEDM062.claim
--- status  : Open
+-- status  : Proved
 -- author  : @floration
 -- created : 2026-11-28T10:48:44.36362+00:00
 -- url     : https://prove2.me/theorems/45da3c39-be5e-542d-aa76-730d3194a45d

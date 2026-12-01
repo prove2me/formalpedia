@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f6.Thm_empty_support_reachability_reduction
 -- name    : empty_support_reachability_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:14:41.206773+00:00
 -- url     : https://prove2.me/theorems/daf6ddec-e6c7-519e-8401-841731946955

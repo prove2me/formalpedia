@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_4e.Thm_ClassNumberFormula_exists_oriented_basis
 -- name    : ClassNumberFormula.exists_oriented_basis
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:04.92007+00:00
 -- url     : https://prove2.me/theorems/a34e7f11-87ae-575b-9857-4c98908f4817

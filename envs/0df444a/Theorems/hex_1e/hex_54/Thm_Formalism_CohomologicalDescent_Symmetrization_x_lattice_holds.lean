@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_54.Thm_Formalism_CohomologicalDescent_Symmetrization_x_lattice_holds
 -- name    : Formalism.CohomologicalDescent.Symmetrization.x_lattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:32:14.261058+00:00
 -- url     : https://prove2.me/theorems/1e54b8d5-caa1-5e69-a0f7-3a394c3390d2

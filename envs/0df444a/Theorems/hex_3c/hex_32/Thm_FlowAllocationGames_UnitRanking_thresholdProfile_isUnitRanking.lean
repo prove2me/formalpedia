@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_32.Thm_FlowAllocationGames_UnitRanking_thresholdProfile_isUnitRanking
 -- name    : FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:39:24.105055+00:00
 -- url     : https://prove2.me/theorems/3c32a8c9-d3b0-4efc-9f41-309130d21ee6

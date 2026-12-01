@@ -13989,7 +13989,7 @@
 {"parent": "VRAccelCLT.eq_46", "child": "VRAccelCLT_specRad", "via": ["statement"]}
 {"parent": "VRAccelCLT.hessian_spectrum", "child": "VRAccelCLT_Assumption2i", "via": ["statement"]}
 {"parent": "VRAccelCLT.hessian_spectrum", "child": "VRAccelCLT_SmoothStronglyConvex", "via": ["statement"]}
-{"parent": "VRAccelCLT.lemma_10", "child": "VRAccelCLT_specRad", "via": ["statement"]}
+{"parent": "VRAccelCLT.lemma_10", "child": "VRAccelCLT_specRad", "via": ["solution", "statement"]}
 {"parent": "VRAccelCLT.lemma_2", "child": "VRAccelCLT_IsAlg2Run", "via": ["statement"]}
 {"parent": "VRAccelCLT.lemma_2", "child": "VRAccelCLT_IsVRNoise", "via": ["statement"]}
 {"parent": "VRAccelCLT.lemma_2", "child": "VRAccelCLT_SmoothStronglyConvex", "via": ["statement"]}
@@ -37231,9 +37231,9 @@
 {"parent": "VehShare.MultiNet.static_stationary_unique", "child": "VehShare_MultiNet_IsStationary", "via": ["statement"]}
 {"parent": "VehShare.MultiNet.static_stationary_unique", "child": "VehShare_MultiNet_staticPolicy", "via": ["statement"]}
 {"parent": "VehShare.MultiNet.stationary_flow_balance", "child": "VehShare_MultiNet_IsStationary", "via": ["statement"]}
-{"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_Bseq", "via": ["statement"]}
-{"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_IsFeasible2", "via": ["statement"]}
-{"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_LamOverMu", "via": ["statement"]}
+{"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_Bseq", "via": ["solution", "statement"]}
+{"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_IsFeasible2", "via": ["solution", "statement"]}
+{"parent": "VehShare.SeqBounds.Bseq_antitone_workload", "child": "VehShare_SeqBounds_LamOverMu", "via": ["solution", "statement"]}
 {"parent": "VehShare.SeqBounds.Bseq_strictMono", "child": "VehShare_SeqBounds_Bseq", "via": ["solution", "statement"]}
 {"parent": "VehShare.SeqBounds.arrival_theorem_identity", "child": "VehShare_SeqBounds_FlowStronglyConnected", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.arrival_theorem_identity", "child": "VehShare_SeqBounds_IsFeasible2", "via": ["statement"]}
@@ -37256,8 +37256,8 @@
 {"parent": "VehShare.SeqBounds.equal_availability", "child": "VehShare_SeqBounds_IsStationary", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.equal_availability", "child": "VehShare_SeqBounds_avail", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.equal_availability", "child": "VehShare_SeqBounds_staticPolicy", "via": ["statement"]}
-{"parent": "VehShare.SeqBounds.jensen_reward_le", "child": "VehShare_SeqBounds_Rs", "via": ["statement"]}
-{"parent": "VehShare.SeqBounds.jensen_reward_le", "child": "VehShare_SeqBounds_reward", "via": ["statement"]}
+{"parent": "VehShare.SeqBounds.jensen_reward_le", "child": "VehShare_SeqBounds_Rs", "via": ["solution", "statement"]}
+{"parent": "VehShare.SeqBounds.jensen_reward_le", "child": "VehShare_SeqBounds_reward", "via": ["solution", "statement"]}
 {"parent": "VehShare.SeqBounds.littles_law_transit", "child": "VehShare_SeqBounds_IsStationary", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.littles_law_transit", "child": "VehShare_SeqBounds_workload", "via": ["statement"]}
 {"parent": "VehShare.SeqBounds.proposition_1", "child": "VehShare_SeqBounds_IsOptimal2", "via": ["statement"]}
@@ -37480,21 +37480,21 @@
 {"parent": "VehicleSharePricing.MultiNet.component_recursion", "child": "VehicleSharePricing_MultiNet_Model", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.MultiNet.ratio_ge_reduced", "child": "VehicleSharePricing_MultiNet_Model", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.MultiNet.ratio_mixture", "child": "VehicleSharePricing_MultiNet_Model", "via": ["solution", "statement"]}
-{"parent": "VehicleSharePricing.Static.B_K_K_eq_availability", "child": "VehicleSharePricing_Static_Availability", "via": ["statement"]}
-{"parent": "VehicleSharePricing.Static.B_K_K_eq_availability", "child": "VehicleSharePricing_Static_BoundSeq", "via": ["statement"]}
-{"parent": "VehicleSharePricing.Static.B_K_K_eq_availability", "child": "VehicleSharePricing_Static_Model", "via": ["statement"]}
-{"parent": "VehicleSharePricing.Static.Bqs_strict_mono", "child": "VehicleSharePricing_Static_BoundSeq", "via": ["statement"]}
-{"parent": "VehicleSharePricing.Static.Bqs_strict_mono", "child": "VehicleSharePricing_Static_Model", "via": ["statement"]}
+{"parent": "VehicleSharePricing.Static.B_K_K_eq_availability", "child": "VehicleSharePricing_Static_Availability", "via": ["solution", "statement"]}
+{"parent": "VehicleSharePricing.Static.B_K_K_eq_availability", "child": "VehicleSharePricing_Static_BoundSeq", "via": ["solution", "statement"]}
+{"parent": "VehicleSharePricing.Static.B_K_K_eq_availability", "child": "VehicleSharePricing_Static_Model", "via": ["solution", "statement"]}
+{"parent": "VehicleSharePricing.Static.Bqs_strict_mono", "child": "VehicleSharePricing_Static_BoundSeq", "via": ["solution", "statement"]}
+{"parent": "VehicleSharePricing.Static.Bqs_strict_mono", "child": "VehicleSharePricing_Static_Model", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.Static.eq_5", "child": "VehicleSharePricing_Static_Availability", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.Static.eq_5", "child": "VehicleSharePricing_Static_Model", "via": ["solution", "statement"]}
-{"parent": "VehicleSharePricing.Static.eq_6", "child": "VehicleSharePricing_Static_Availability", "via": ["statement"]}
-{"parent": "VehicleSharePricing.Static.eq_6", "child": "VehicleSharePricing_Static_Model", "via": ["statement"]}
+{"parent": "VehicleSharePricing.Static.eq_6", "child": "VehicleSharePricing_Static_Availability", "via": ["solution", "statement"]}
+{"parent": "VehicleSharePricing.Static.eq_6", "child": "VehicleSharePricing_Static_Model", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.Static.equal_availability", "child": "VehicleSharePricing_Static_Availability", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.Static.equal_availability", "child": "VehicleSharePricing_Static_Model", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.Static.ratio_eq_availability", "child": "VehicleSharePricing_Static_Availability", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing.Static.ratio_eq_availability", "child": "VehicleSharePricing_Static_Model", "via": ["solution", "statement"]}
-{"parent": "VehicleSharePricing.Static.theorem_1_static", "child": "VehicleSharePricing_Static_Availability", "via": ["statement"]}
-{"parent": "VehicleSharePricing.Static.theorem_1_static", "child": "VehicleSharePricing_Static_Model", "via": ["statement"]}
+{"parent": "VehicleSharePricing.Static.theorem_1_static", "child": "VehicleSharePricing_Static_Availability", "via": ["solution", "statement"]}
+{"parent": "VehicleSharePricing.Static.theorem_1_static", "child": "VehicleSharePricing_Static_Model", "via": ["solution", "statement"]}
 {"parent": "VehicleSharePricing_DemandFree_Model", "child": "VehicleSharePricing_DemandFree_ProductFormNetwork", "via": ["statement"]}
 {"parent": "VehicleSharePricing_MultiNet_Model", "child": "VehicleSharePricing_MultiNet_ClosedNet", "via": ["statement"]}
 {"parent": "VehicleSharePricing_Static_Availability", "child": "VehicleSharePricing_Static_ClosedNetwork", "via": ["statement"]}

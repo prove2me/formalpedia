@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a0.Thm_PigeonholeDesign_MultiDim_component_2
 -- name    : PigeonholeDesign.MultiDim.component_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:38:40.281966+00:00
 -- url     : https://prove2.me/theorems/9ca02234-35ff-4d40-98a8-3e270a657ae5

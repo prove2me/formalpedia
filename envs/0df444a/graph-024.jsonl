@@ -67004,7 +67004,7 @@
 {"parent": "Moise.isPLHomeomorph_symm", "child": "Moise_EuclideanComplex", "via": ["statement"]}
 {"parent": "Moise.isPLMap_comp", "child": "Moise_EuclideanComplex", "via": ["statement"]}
 {"parent": "Moise.manifoldBoundary_chart_invariant", "child": "Moise_Ch0_Ch1_Extra", "via": ["statement"]}
-{"parent": "Moise.polygonal_jordan_curve", "child": "Moise_EuclideanComplex", "via": ["statement"]}
+{"parent": "Moise.polygonal_jordan_curve", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.polygonal_schoenflies_2d", "child": "Moise_EuclideanComplex", "via": ["statement"]}
 {"parent": "Moise.polygonal_schoenflies_2d_disk", "child": "Moise_EuclideanComplex", "via": ["statement"]}
 {"parent": "Moise.simplicialMap_continuous", "child": "Moise_EuclideanComplex", "via": ["statement"]}
@@ -68978,17 +68978,17 @@
 {"parent": "MonotoneLight.totallyDisconnected_light_fiber", "child": "MonotoneLight_Solution", "via": ["solution", "statement"]}
 {"parent": "MonotoneLight.unique_monotone_light_factorization", "child": "MonotoneLight.light_monotone", "via": ["solution"]}
 {"parent": "MonotoneLight.unique_monotone_light_factorization", "child": "MonotoneLight_Solution", "via": ["solution", "statement"]}
-{"parent": "MonotoneMVJump.Compare.eq_39", "child": "MonotoneMVJump_Compare_PDE", "via": ["statement"]}
-{"parent": "MonotoneMVJump.Compare.eq_44_45", "child": "MonotoneMVJump_Compare_PDE", "via": ["statement"]}
-{"parent": "MonotoneMVJump.Compare.lemma_4", "child": "MonotoneMVJump_Compare_PDE", "via": ["statement"]}
+{"parent": "MonotoneMVJump.Compare.eq_39", "child": "MonotoneMVJump_Compare_PDE", "via": ["solution", "statement"]}
+{"parent": "MonotoneMVJump.Compare.eq_44_45", "child": "MonotoneMVJump_Compare_PDE", "via": ["solution", "statement"]}
+{"parent": "MonotoneMVJump.Compare.lemma_4", "child": "MonotoneMVJump_Compare_PDE", "via": ["solution", "statement"]}
 {"parent": "MonotoneMVJump.Compare.mmvQ0_le_mmvQt", "child": "MonotoneMVJump_Compare_PDE", "via": ["solution", "statement"]}
-{"parent": "MonotoneMVJump.Compare.moments_RT", "child": "MonotoneMVJump_Compare_PDE", "via": ["statement"]}
+{"parent": "MonotoneMVJump.Compare.moments_RT", "child": "MonotoneMVJump_Compare_PDE", "via": ["solution", "statement"]}
 {"parent": "MonotoneMVJump.Compare.mvU_le_mmvQ0_eq_iff_domMono", "child": "MonotoneMVJump_Compare_PDE", "via": ["solution", "statement"]}
 {"parent": "MonotoneMVJump.Compare.theorem_3", "child": "MonotoneMVJump_Compare_PDE", "via": ["statement"]}
 {"parent": "MonotoneMVJump.Compare.theorem_4", "child": "MonotoneMVJump_Compare_PDE", "via": ["statement"]}
 {"parent": "MonotoneMVJump.Compare.theorem_6", "child": "MonotoneMVJump_Compare_PDE", "via": ["statement"]}
-{"parent": "MonotoneMVJump.Compare.theorem_7", "child": "MonotoneMVJump_Compare_PDE", "via": ["statement"]}
-{"parent": "MonotoneMVJump.Compare.theorem_8", "child": "MonotoneMVJump_Compare_PDE", "via": ["statement"]}
+{"parent": "MonotoneMVJump.Compare.theorem_7", "child": "MonotoneMVJump_Compare_PDE", "via": ["solution", "statement"]}
+{"parent": "MonotoneMVJump.Compare.theorem_8", "child": "MonotoneMVJump_Compare_PDE", "via": ["solution", "statement"]}
 {"parent": "MonotoneMVJump.Compare.theorem_9", "child": "MonotoneMVJump_Compare_PDE", "via": ["statement"]}
 {"parent": "MonotoneMVJump_Compare_Market", "child": "JacodTodorov10_LLN_Noise", "via": ["statement"]}
 {"parent": "MonotoneMVJump_Compare_Market", "child": "Peng1990_SMP_Stochastic", "via": ["statement"]}
@@ -70956,8 +70956,8 @@
 {"parent": "MultiAccessLogspace.Halting.lemma_3_4", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["solution", "statement"]}
 {"parent": "MultiAccessLogspace.Halting.lemma_3_4_failure_cover", "child": "MultiAccessLogspace_Halting_HyporulerEvents", "via": ["statement"]}
 {"parent": "MultiAccessLogspace.Halting.lemma_3_4_failure_cover", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["statement"]}
-{"parent": "MultiAccessLogspace.Halting.lemma_3_4_out_of_range", "child": "MultiAccessLogspace_Halting_HyporulerEvents", "via": ["statement"]}
-{"parent": "MultiAccessLogspace.Halting.lemma_3_4_out_of_range", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["statement"]}
+{"parent": "MultiAccessLogspace.Halting.lemma_3_4_out_of_range", "child": "MultiAccessLogspace_Halting_HyporulerEvents", "via": ["solution", "statement"]}
+{"parent": "MultiAccessLogspace.Halting.lemma_3_4_out_of_range", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["solution", "statement"]}
 {"parent": "MultiAccessLogspace.Halting.lemma_3_4_repetition_bound", "child": "MultiAccessLogspace_Halting_HyporulerEvents", "via": ["statement"]}
 {"parent": "MultiAccessLogspace.Halting.lemma_3_4_repetition_bound", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["statement"]}
 {"parent": "MultiAccessLogspace.Halting.lemma_3_5", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["solution", "statement"]}
@@ -72606,7 +72606,7 @@
 {"parent": "MultiStoreAssort.SMR.propositionA1_threshold", "child": "MultiStoreAssort_SMR_Model", "via": ["statement"]}
 {"parent": "MultiStoreAssort.SMR.propositionA2_monotone", "child": "MultiStoreAssort_SMR_Model", "via": ["statement"]}
 {"parent": "MultiStoreAssort.SMR.stilde_exists", "child": "MultiStoreAssort_SMR_Model", "via": ["solution", "statement"]}
-{"parent": "MultiStoreAssort.SMR.storeRevM_eq_revA1", "child": "MultiStoreAssort_SMR_Model", "via": ["statement"]}
+{"parent": "MultiStoreAssort.SMR.storeRevM_eq_revA1", "child": "MultiStoreAssort_SMR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiStoreAssort.SMR.storewise_bound", "child": "MultiStoreAssort_SMR_Model", "via": ["statement"]}
 {"parent": "MultiStoreAssort.SMR.theorem1_smr_optimal", "child": "MultiStoreAssort_SMR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiStoreAssort.SMR.theorem5a_sqr_ge_smr", "child": "MultiStoreAssort_SMR_Model", "via": ["statement"]}
@@ -99733,10 +99733,10 @@
 {"parent": "NechitaRDM.MP.theorem_5", "child": "NechitaRDM_MP_Basic", "via": ["statement"]}
 {"parent": "NechitaRDM_MP_Basic", "child": "SpikedWishart_SoftEdge_Model", "via": ["statement"]}
 {"parent": "NechitaRDM_MP_Basic", "child": "WildeQIT_partialTrace", "via": ["statement"]}
-{"parent": "NecklacePPAD.Main.lemma_4_2", "child": "NecklacePPAD_Main_Rigid", "via": ["statement"]}
+{"parent": "NecklacePPAD.Main.lemma_4_2", "child": "NecklacePPAD_Main_Rigid", "via": ["solution", "statement"]}
 {"parent": "NecklacePPAD.Main.lemma_4_3", "child": "NecklacePPAD_Main_Rigid", "via": ["statement"]}
-{"parent": "NecklacePPAD.Main.lemma_4_5", "child": "NecklacePPAD_Main_Reading", "via": ["statement"]}
-{"parent": "NecklacePPAD.Main.lemma_4_6", "child": "NecklacePPAD_Main_Construction", "via": ["statement"]}
+{"parent": "NecklacePPAD.Main.lemma_4_5", "child": "NecklacePPAD_Main_Reading", "via": ["solution", "statement"]}
+{"parent": "NecklacePPAD.Main.lemma_4_6", "child": "NecklacePPAD_Main_Construction", "via": ["solution", "statement"]}
 {"parent": "NecklacePPAD.Main.lemma_4_7", "child": "NecklacePPAD_Main_Construction", "via": ["statement"]}
 {"parent": "NecklacePPAD.Main.sec_4_2_construction", "child": "NecklacePPAD_Main_Construction", "via": ["statement"]}
 {"parent": "NecklacePPAD.Main.sec_4_2_construction", "child": "NecklacePPAD_Main_NSCounts", "via": ["statement"]}

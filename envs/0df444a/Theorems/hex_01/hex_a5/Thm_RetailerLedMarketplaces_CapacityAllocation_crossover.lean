@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a5.Thm_RetailerLedMarketplaces_CapacityAllocation_crossover
 -- name    : RetailerLedMarketplaces.CapacityAllocation.crossover
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:46:48.176444+00:00
 -- url     : https://prove2.me/theorems/01a5bb02-63b4-4541-a110-ac4943ac26e0

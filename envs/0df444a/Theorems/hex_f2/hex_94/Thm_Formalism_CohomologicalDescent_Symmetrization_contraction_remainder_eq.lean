@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_94.Thm_Formalism_CohomologicalDescent_Symmetrization_contraction_remainder_eq
 -- name    : Formalism.CohomologicalDescent.Symmetrization.contraction_remainder_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:31:41.462313+00:00
 -- url     : https://prove2.me/theorems/f2942faf-6b72-4130-9ad7-c13e63fdb703

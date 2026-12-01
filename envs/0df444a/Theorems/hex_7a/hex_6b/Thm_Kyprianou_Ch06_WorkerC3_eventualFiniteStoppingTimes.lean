@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_6b.Thm_Kyprianou_Ch06_WorkerC3_eventualFiniteStoppingTimes
 -- name    : Kyprianou.Ch06.WorkerC3.eventualFiniteStoppingTimes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T08:22:50.628946+00:00
 -- url     : https://prove2.me/theorems/7a6b76a0-05f2-5e6d-ae85-501603f97934

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e7.Thm_Formalism_CohomologicalDescent_Symmetrization_Iteration_of
 -- name    : Formalism.CohomologicalDescent.Symmetrization.Iteration_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:31:18.556493+00:00
 -- url     : https://prove2.me/theorems/5be75eea-f277-5ff8-b0fd-ffcfcc17782e

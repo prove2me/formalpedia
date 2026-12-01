@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b3.Thm_TeschlODE_Frobenius_analytic_existence_uniqueness
 -- name    : TeschlODE.Frobenius.analytic_existence_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T11:17:03.636587+00:00
 -- url     : https://prove2.me/theorems/9eb37f3a-a381-480a-9bbc-85786c205f03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9a.Thm_HarmonicRanking_Main_cutoff_gain
 -- name    : HarmonicRanking.Main.cutoff_gain
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:13.826607+00:00
 -- url     : https://prove2.me/theorems/209abddd-0fd4-4d3e-8398-5c0777e882f1

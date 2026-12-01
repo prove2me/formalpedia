@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f3.Thm_DeepQOperator_floor_facts
 -- name    : DeepQOperator.floor_facts
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-12T06:03:12.233897+00:00
 -- url     : https://prove2.me/theorems/def350f4-d1aa-421b-aaab-26c372c01ed1

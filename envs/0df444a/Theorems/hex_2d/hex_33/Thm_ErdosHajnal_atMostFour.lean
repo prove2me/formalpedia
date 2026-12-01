@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_33.Thm_ErdosHajnal_atMostFour
 -- name    : ErdosHajnal.atMostFour
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T20:46:34.067176+00:00
 -- url     : https://prove2.me/theorems/2d3359bd-2212-5a5e-a817-6ea693c9ec94

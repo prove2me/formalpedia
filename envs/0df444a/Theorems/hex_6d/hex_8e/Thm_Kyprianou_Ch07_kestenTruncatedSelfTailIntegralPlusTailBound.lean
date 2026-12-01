@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8e.Thm_Kyprianou_Ch07_kestenTruncatedSelfTailIntegralPlusTailBound
 -- name    : Kyprianou.Ch07.kestenTruncatedSelfTailIntegralPlusTailBound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T13:37:35.25965+00:00
 -- url     : https://prove2.me/theorems/6d8e66be-b72e-5851-9cd9-51b4ae6e7dfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9b.Thm_OneRoundORAM_partition_restricted
 -- name    : OneRoundORAM.partition_restricted
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T18:26:05.609467+00:00
 -- url     : https://prove2.me/theorems/9e9b39bd-e71f-58b7-a489-1bf84e1cc89a

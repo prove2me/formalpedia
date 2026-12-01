@@ -39627,9 +39627,9 @@
 {"parent": "R6Chk.nondeg_of_dual", "child": "IntMul_Kappa_R6_Defs9", "via": ["solution", "statement"]}
 {"parent": "R6Chk.pair_of_cert", "child": "IntMul_Kappa_R6_Defs9", "via": ["solution", "statement"]}
 {"parent": "RAREPricing.Existence.corollary_1", "child": "RAREPricing_Existence_Model", "via": ["statement"]}
-{"parent": "RAREPricing.Existence.lemma_1", "child": "RAREPricing_Existence_Model", "via": ["statement"]}
+{"parent": "RAREPricing.Existence.lemma_1", "child": "RAREPricing_Existence_Model", "via": ["solution", "statement"]}
 {"parent": "RAREPricing.Existence.lemma_11", "child": "RAREPricing_Existence_Model", "via": ["statement"]}
-{"parent": "RAREPricing.Existence.lemma_2", "child": "RAREPricing_Existence_Model", "via": ["statement"]}
+{"parent": "RAREPricing.Existence.lemma_2", "child": "RAREPricing_Existence_Model", "via": ["solution", "statement"]}
 {"parent": "RAREPricing.Existence.lemma_3", "child": "RAREPricing_Existence_Model", "via": ["statement"]}
 {"parent": "RAREPricing.Existence.lemma_4", "child": "RAREPricing_Existence_Model", "via": ["statement"]}
 {"parent": "RAREPricing.Existence.lemma_5", "child": "RAREPricing_Existence_Model", "via": ["statement"]}

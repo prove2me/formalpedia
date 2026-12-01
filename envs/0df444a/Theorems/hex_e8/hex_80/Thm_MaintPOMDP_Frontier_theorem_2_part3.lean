@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_80.Thm_MaintPOMDP_Frontier_theorem_2_part3
 -- name    : MaintPOMDP.Frontier.theorem_2_part3
--- status  : Open
+-- status  : Disproved
 -- author  : @tianyipeng
 -- created : 2026-10-24T02:04:41.48392+00:00
 -- url     : https://prove2.me/theorems/e8807df2-c85c-4463-9ba8-8425b17533fc

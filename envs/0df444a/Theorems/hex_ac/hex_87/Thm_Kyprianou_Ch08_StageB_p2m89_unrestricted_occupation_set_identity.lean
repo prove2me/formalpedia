@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_87.Thm_Kyprianou_Ch08_StageB_p2m89_unrestricted_occupation_set_identity
 -- name    : Kyprianou.Ch08.StageB.p2m89_unrestricted_occupation_set_identity
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-23T20:58:14.661802+00:00
 -- url     : https://prove2.me/theorems/ac87340c-1ef1-4c40-a648-ffcee2754928

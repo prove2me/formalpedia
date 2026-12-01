@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2e.Thm_FirstPriceLearning_GraphFeedback_theorem_4
 -- name    : FirstPriceLearning.GraphFeedback.theorem_4
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-14T06:28:35.627004+00:00
 -- url     : https://prove2.me/theorems/7e2e2915-0f58-409f-83fe-c0e1f68ce7fc

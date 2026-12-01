@@ -44720,9 +44720,9 @@
 {"parent": "CapacitatedInventory.Discounted.theorem_7", "child": "CapacitatedInventory_Discounted_Cycle", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChangeOfLattice_sec_mono_63435055d3d0", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PChangeOfLattice", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChangeOfLattice_sec_mono_63435055d3d0", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsNestedLattice", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_lattice_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_lattice_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_lattice_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_lattice_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_lattice_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.action_lattice_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "tendsto_weights_sum_of_forall_lt_eq_zero", "child": "BrownianMotion_StochasticIntegral_ConvexWeights_F000", "via": ["solution", "statement"]}
 {"parent": "tendsto_weights_sum_of_forall_lt_eq_zero", "child": "BrownianMotion_StochasticIntegral_ConvexWeights_F001", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GaugeEx.GramPair.conj_conj", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HformMulVecRight", "via": ["solution", "statement"]}
@@ -77175,7 +77175,7 @@
 {"parent": "GlobalTheory.LocLanglands.resCard_eq_normV", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocLanglands.resCard_eq_normV", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_Tjcosets", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity_ExactRange_Cert_m4F9I8_w3", "child": "PinwheelDensity_ExactRange_CoverCodec", "via": ["statement"]}
-{"parent": "OpenProblems.QEDE075.claim", "child": "QED_E075", "via": ["statement"]}
+{"parent": "OpenProblems.QEDE075.claim", "child": "QED_E075", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationPreimageValueRulesStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationPreimageValueRules", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationPreimageValueRulesStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsRatioCover", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.LemmaBAlt.colStep_smul", "child": "Formalism_SharpRestriction_GrowthBounds_FrobeniusPaths_ColumnKernelComponentsIntegral", "via": ["solution", "statement"]}

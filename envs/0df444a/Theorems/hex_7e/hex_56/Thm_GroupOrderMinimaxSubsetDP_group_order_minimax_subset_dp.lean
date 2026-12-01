@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_56.Thm_GroupOrderMinimaxSubsetDP_group_order_minimax_subset_dp
 -- name    : GroupOrderMinimaxSubsetDP.group_order_minimax_subset_dp
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T14:48:31.742291+00:00
 -- url     : https://prove2.me/theorems/7e5691ac-e2d7-5f5c-a0c3-e52c3fe0109f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fe.Thm_RetailerLedMarketplaces_CapacityAllocation_marketplace_operating_modes
 -- name    : RetailerLedMarketplaces.CapacityAllocation.marketplace_operating_modes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:48:07.401189+00:00
 -- url     : https://prove2.me/theorems/5afe9765-3fb0-4b27-95a1-1de7f69c3c6e

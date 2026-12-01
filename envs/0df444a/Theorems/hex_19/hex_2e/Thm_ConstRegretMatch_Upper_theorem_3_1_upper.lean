@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2e.Thm_ConstRegretMatch_Upper_theorem_3_1_upper
 -- name    : ConstRegretMatch.Upper.theorem_3_1_upper
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-15T02:33:49.972342+00:00
 -- url     : https://prove2.me/theorems/192e5b8c-c48b-4004-a321-3ccdfedfde21

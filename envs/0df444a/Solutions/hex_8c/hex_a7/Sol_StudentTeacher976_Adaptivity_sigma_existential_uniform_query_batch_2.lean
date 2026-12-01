@@ -1,0 +1,451 @@
+-- Prove2me | solution 2 for StudentTeacher976.Adaptivity.sigma_existential_uniform_query_batch
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-12-01T00:28:16.748171+00:00
+-- url     : https://prove2.me/submissions/217d717d-131a-40c5-828b-e1bba21e8b6c
+
+import Definitions.hex_e8.hex_8b.Def_StudentTeacher976_Adaptivity_Game
+import Definitions.hex_38.hex_2c.Def_Complexitylib_0ebd467_Computability_Machines_Turing_MultiTape_Complexity_PolyTime_BitString
+import Definitions.hex_66.hex_00.Def_Complexitylib_0ebd467_Computability_Machines_Turing_MultiTape_Encodings_Decoder
+import Definitions.hex_5b.hex_db.Def_Complexitylib_0ebd467_Computability_Machines_Turing_MultiTape_Complexity_PolyTime_List
+import Definitions.hex_f5.hex_e9.Def_QAdvFew_PoQOracle_tup
+import Theorems.hex_ab.hex_85.Thm_StudentTeacher976_Adaptivity_pure_function_native_realization
+import Definitions.hex_2e.hex_f1.Def_StudentTeacher976_Adaptivity_Complexity
+import Theorems.hex_df.hex_6b.Thm_StudentTeacher976_Adaptivity_sigma_monotone_uniform_query_aggregation
+
+set_option autoImplicit false
+
+section
+set_option autoImplicit false
+namespace StudentTeacher976.Adaptivity.TupleCodec
+open Turing.MultiTapeTM QAdvFew.PoQOracle
+
+ def converter : Transducer Bool (Option Bool) where
+   q₀ := none
+   step
+     | none, b => (some b, [])
+     | some true, b => (none, [true,b])
+     | some false, _ => (none, [false])
+   final _ := []
+   length_step_le q b := by cases q with
+     | none => simp
+     | some a => cases a <;> simp
+   length_final_le _ := by simp
+
+ theorem convert_nil : converter.run none [] = [] := rfl
+ theorem convert_pair (a b : Bool) (w : List Bool) :
+     converter.run none (a::b::w) = (if a then [true,b] else [false]) ++ converter.run none w := by
+   cases a <;> rfl
+
+ theorem convert_encoded (w v : List Bool) :
+     converter.run none (w.flatMap (fun b => [true,b]) ++ [false,false] ++ v) =
+       frame w ++ converter.run none v := by
+   induction w with
+   | nil => rfl
+   | cons b w ih =>
+     change true::b::converter.run none (w.flatMap (fun b => [true,b]) ++ [false,false] ++ v) =
+       true::b::(frame w ++ converter.run none v)
+     rw [ih]
+
+ theorem convert_tup (ws : List (List Bool)) : converter.run none (tup ws) = encList encBits ws := by
+   induction ws with
+   | nil => rfl
+   | cons w ws ih =>
+     simp only [tup, List.flatMap_cons] at *
+     rw [convert_encoded, ih, encList_cons]
+     rfl
+
+ def decodeTuple (w : List Bool) : List (List Bool) := frames (converter.run none w)
+
+ theorem decode_tup (ws : List (List Bool)) : decodeTuple (tup ws) = ws := by
+   rw [decodeTuple, convert_tup, frames_encList]
+   exact List.map_id ws
+
+ theorem converter_poly : ComputableInPolyTime (converter.run none) encBits encBits := by
+   have htm (w : List Bool) := converter.computesInTimeAndSpace_toTM w
+   apply ComputableInTimeAndSpace.computableInPolyTime (t := fun n => 2*n+3) (by fun_prop)
+   refine ⟨0, _, inferInstance, converter.toTM, fun w => ?_⟩
+   exact htm w
+
+ theorem decoder_poly : ComputableInPolyTime decodeTuple encBits (encList encBits) := by
+   exact computableInDegree_frames.computableInPolyTime.comp converter_poly
+
+ def encoder : Transducer Bool Bool where
+   q₀ := false
+   step
+     | false, true => (true, [true])
+     | false, false => (false, [false,false])
+     | true, b => (false, [b])
+   final _ := []
+   length_step_le q b := by cases q <;> cases b <;> simp
+   length_final_le _ := by simp
+
+ theorem encoder_frame (w v : List Bool) : encoder.run false (frame w ++ v) =
+     (w.flatMap (fun b => [true,b]) ++ [false,false]) ++ encoder.run false v := by
+   induction w with
+   | nil => rfl
+   | cons b w ih =>
+     change true::b::encoder.run false (frame w ++ v) =
+       true::b::((w.flatMap (fun b => [true,b]) ++ [false,false]) ++ encoder.run false v)
+     rw [ih]
+
+ theorem encoder_list (ws : List (List Bool)) : encoder.run false (encList encBits ws) = tup ws := by
+   induction ws with
+   | nil => rfl
+   | cons w ws ih =>
+     rw [encList_cons]
+     change encoder.run false (frame w ++ encList encBits ws) = _
+     rw [encoder_frame, ih]
+     rfl
+
+ theorem encoder_raw_poly : ComputableInPolyTime (encoder.run false) encBits encBits := by
+   apply ComputableInTimeAndSpace.computableInPolyTime (t := fun n => 2*n+3) (by fun_prop)
+   exact ⟨0, _, inferInstance, encoder.toTM, fun w => encoder.computesInTimeAndSpace_toTM w⟩
+
+ theorem encode_poly : ComputableTidilyInPolyTime tup (encList encBits) encBits := by
+   have hh := encoder_raw_poly.tidy.comp (ComputableTidilyInPolyTime.encode (encList encBits))
+   exact hh.of_enc_eq fun ws => (encoder_list ws).symm
+
+end StudentTeacher976.Adaptivity.TupleCodec
+end
+
+section
+set_option autoImplicit false
+namespace StudentTeacher976.Adaptivity.AdviceTeacherData
+open QAdvFew.PoQOracle Turing.MultiTapeTM
+ def field (s : Word) (j : ℕ) : Word := (TupleCodec.decodeTuple s).getD j []
+ theorem field_poly (j : ℕ) : ComputableTidilyInPolyTime (fun s => field s j) encBits encBits :=
+   (ComputableTidilyInPolyTime.listGetD (encA := encBits) (encL := encList encBits) []).comp
+     (TupleCodec.decoder_poly.tidy.prod (ComputableTidilyInPolyTime.const j))
+
+end StudentTeacher976.Adaptivity.AdviceTeacherData
+end
+
+section
+set_option autoImplicit false
+open QAdvFew.PoQOracle
+namespace StudentTeacher976.Adaptivity
+
+private def haltMachine (b : Bool) : OTM where
+  k := 0
+  g := 0
+  δ := fun _ a c => (if b then 1 else 2, a, 1, c, 1)
+
+private theorem haltMachine_result (b : Bool) (O : Oracle) (x : Word) :
+    (haltMachine b).result O x 1 = some b := by
+  cases b <;> rfl
+
+private theorem altLen_const (lengths : List ℕ) (start : Bool) (P : Prop) :
+    AvgPHETH.AltLen lengths start (fun _ => P) ↔ P := by
+  induction lengths generalizing start with
+  | nil => rfl
+  | cons n ns ih =>
+    cases start with
+    | false =>
+      simp only [AvgPHETH.AltLen, ih]
+      constructor
+      · intro h; exact h (List.replicate n false) (by simp)
+      · exact fun h _ _ => h
+    | true =>
+      simp only [AvgPHETH.AltLen, ih]
+      constructor
+      · rintro ⟨w, hw, h⟩; exact h
+      · intro h; exact ⟨List.replicate n false, by simp, h⟩
+
+ theorem empty_mem_sigma (i : ℕ) : (∅ : Language) ∈ Sigma i := by
+  refine ⟨haltMachine false, 1, List.replicate i 0, by simp, ?_, ?_⟩
+  · intro s
+    simpa using congrArg Option.isSome (haltMachine_result false (fun _ => false) s)
+  · intro x
+    simp only [Set.mem_empty_iff_false]
+    have hres : ∀ ys : List Word,
+        (haltMachine false).result (fun _ => false) (tup (x :: ys))
+          ((1 : Polynomial ℕ).eval (tup (x :: ys)).length) = some true ↔ False := by
+      intro ys
+      simp [haltMachine_result]
+    simp only [hres]
+    exact (altLen_const _ true False).symm
+
+ theorem univ_mem_sigma (i : ℕ) : (Set.univ : Language) ∈ Sigma i := by
+  refine ⟨haltMachine true, 1, List.replicate i 0, by simp, ?_, ?_⟩
+  · intro s
+    simpa using congrArg Option.isSome (haltMachine_result true (fun _ => false) s)
+  · intro x
+    simp only [Set.mem_univ]
+    have hres : ∀ ys : List Word,
+        (haltMachine true).result (fun _ => false) (tup (x :: ys))
+          ((1 : Polynomial ℕ).eval (tup (x :: ys)).length) = some true ↔ True := by
+      intro ys
+      simp [haltMachine_result]
+    simp only [hres]
+    exact (altLen_const _ true True).symm
+
+private theorem bitOf_symOf (g : ℕ) (b : Bool) : OTM.bitOf (OTM.symOf g b) = some b := by
+  cases b <;> rfl
+
+theorem init_readBits (M : OTM) (x : Word) :
+    OTM.readBits (M.init x).work (M.init x).whi = x := by
+  classical
+  have hmap : (List.range (x.length + 1)).map (fun j : ℕ => OTM.bitOf ((M.init x).work (j : ℤ))) =
+      x.map some ++ [none] := by
+    apply List.ext_getElem
+    · simp
+    · intro j hj1 hj2
+      simp only [List.getElem_map, List.getElem_range]
+      by_cases hj : j < x.length
+      · rw [List.getElem_append_left (by simpa using hj), List.getElem_map]
+        have hji : (j : ℤ) < x.length := by exact_mod_cast hj
+        simp only [OTM.init, Int.natCast_nonneg, hji, and_self, if_true, Int.toNat_natCast]
+        rw [List.getD_eq_getElem _ _ hj, bitOf_symOf]
+      · have heq : j = x.length := by simp only [List.length_map, List.length_range] at hj1; omega
+        subst j
+        simp [OTM.init, OTM.bitOf, Fin.ext_iff, Nat.mod_eq_of_lt (show 2 < M.g + 3 by omega)]
+  unfold OTM.readBits
+  change ((List.map (fun j : ℤ => OTM.bitOf ((M.init x).work j))
+      ((List.range ((x.length : ℤ) + 1).toNat).flatMap (fun j : ℕ => [(j : ℤ)]))).takeWhile
+      (·.isSome)).reduceOption = x
+  rw [← List.map_eq_flatMap, List.map_map]
+  change (((List.range ((x.length : ℤ) + 1).toNat).map (fun j : ℕ => OTM.bitOf ((M.init x).work (j : ℤ)))).takeWhile
+      (·.isSome)).reduceOption = x
+  have hnat : ((x.length : ℤ) + 1).toNat = x.length + 1 := by omega
+  rw [hnat, hmap]
+  clear hmap hnat
+  induction x with
+  | nil => rfl
+  | cons b x ih => simpa using congrArg (List.cons b) ih
+
+private theorem haltMachine_output (b : Bool) (O : Oracle) (x : Word) :
+    (haltMachine b).output O x 1 = x := by
+  change OTM.readBits (Function.update ((haltMachine b).init x).work 0
+      (((haltMachine b).init x).work 0)) (max (x.length : ℤ) 0) = x
+  rw [Function.update_eq_self, max_eq_left (by omega)]
+  exact init_readBits (haltMachine b) x
+
+ theorem inFP_id (i : ℕ) : InFP i (fun x => x) := by
+  refine ⟨fun _ => false, haltMachine true, 1, ?_, ?_⟩
+  · simpa using empty_mem_sigma i
+  · intro x
+    constructor
+    · simpa using congrArg Option.isSome (haltMachine_result true (fun _ => false) x)
+    · simpa using haltMachine_output true (fun _ => false) x
+
+end StudentTeacher976.Adaptivity
+end
+
+section
+set_option autoImplicit false
+namespace StudentTeacher976.Adaptivity
+open QAdvFew.PoQOracle Turing.MultiTapeTM
+
+theorem pure_word_machine (f : Word → Word)
+    (hf : ComputableTidilyInPolyTime f encBits encBits) (O : Oracle) :
+    ∃ (M : OTM) (p : Polynomial ℕ), ∀ x : Word,
+      M.result O x (p.eval x.length)=some ((f x).headD false) ∧
+      M.output O x (p.eval x.length)=f x := by
+  obtain ⟨M,hM⟩ := pure_function_native_realization f hf.computableInPolyTime
+  obtain ⟨p,hp⟩ := hM O
+  exact ⟨M,p,hp⟩
+
+theorem pure_inFP (i : ℕ) (f : Word → Word)
+    (hf : ComputableTidilyInPolyTime f encBits encBits) : InFP i f := by
+  obtain ⟨M,p,hM⟩ := pure_word_machine f hf (fun _ => false)
+  refine ⟨fun _ => false,M,p,by simpa using empty_mem_sigma i,?_⟩
+  intro x
+  exact ⟨by rw [(hM x).1]; rfl,(hM x).2⟩
+
+end StudentTeacher976.Adaptivity
+end
+
+section
+set_option autoImplicit false
+namespace StudentTeacher976.Adaptivity.MonotoneQueryData
+open QAdvFew.PoQOracle Turing.MultiTapeTM
+open AdviceTeacherData (field field_poly)
+
+def fit (n : ℕ) (w : Word) : Word := (w++List.replicate n false).take n
+theorem fit_length (n : ℕ) (w : Word) : (fit n w).length=n := by simp [fit]
+theorem fit_same (w v : Word) : fit w.length (w++v)=w := by
+  simp only [fit,List.append_assoc,List.take_left]
+theorem fit_poly : ComputableTidilyInPolyTime (fun a : ℕ × Word => fit a.1 a.2)
+    (encPair encUnary encBits) encBits := by
+  unfold fit
+  fun_prop
+
+def select (qs : List Word) (bs : Word) : List Word := ((qs.zip bs).filter fun a => a.2).map Prod.fst
+theorem select_poly : ComputableTidilyInPolyTime (fun a : List Word × Word => select a.1 a.2)
+    (encPair (encList encBits) encBits) (encList encBits) := by
+  have hq := ComputableTidilyInPolyTime.fst (encList encBits) encBits
+  have hb := ComputableTidilyInPolyTime.bitsToList.comp
+    (ComputableTidilyInPolyTime.snd (encList encBits) encBits)
+  have hz := (ComputableTidilyInPolyTime.zip encBits encBool).comp (hq.prod hb)
+  have ht := (ComputableTidilyInPolyTime.filter
+    (ComputableTidilyInPolyTime.snd encBits encBool)).comp hz
+  exact (ComputableTidilyInPolyTime.map (ComputableTidilyInPolyTime.fst encBits encBool)).comp ht
+
+theorem select_support (L : Language) (qs : List Word) (bs : Word) (hlen : bs.length=qs.length) :
+    (∀ w∈select qs bs,w∈L) ↔ List.Forall₂ (fun w b => b=true → w∈L) qs bs := by
+  induction qs generalizing bs with
+  | nil =>
+    have he : bs=[] := List.length_eq_zero_iff.mp (by simpa using hlen)
+    subst bs
+    simp [select]
+  | cons w qs ih =>
+    cases bs with
+    | nil => simp at hlen
+    | cons b bs =>
+      have ht : bs.length=qs.length := by simpa using hlen
+      have he : select (w::qs) (b::bs)=(if b then w::select qs bs else select qs bs) := by
+        cases b <;> simp [select]
+      rw [he,List.forall₂_cons]
+      cases b with
+      | false => simpa using ih bs ht
+      | true =>
+        constructor
+        · intro h
+          exact ⟨fun _ => h w (by simp), (ih bs ht).mp (fun a ha => h a (by simp [ha]))⟩
+        · rintro ⟨hw,hs⟩ a ha
+          rcases List.mem_cons.mp ha with rfl | ha
+          · exact hw rfl
+          · exact (ih bs ht).mpr hs a ha
+
+theorem truth_exists (L : Language) (qs : List Word) :
+    ∃ bs : Word,List.Forall₂ (fun w b => b=true ↔ w∈L) qs bs := by
+  classical
+  induction qs with
+  | nil => exact ⟨[],.nil⟩
+  | cons w qs ih =>
+    obtain ⟨bs,hbs⟩ := ih
+    exact ⟨decide (w∈L)::bs,.cons (by simp) hbs⟩
+
+theorem truth_support {L : Language} {qs : List Word} {bs : Word}
+    (ht : List.Forall₂ (fun w b => b=true ↔ w∈L) qs bs) :
+    List.Forall₂ (fun w b => b=true → w∈L) qs bs := by
+  induction ht with
+  | nil => exact .nil
+  | cons h hs ih => exact .cons h.mp ih
+
+theorem support_le_truth {L : Language} {qs : List Word} {bs ts : Word}
+    (hs : List.Forall₂ (fun w b => b=true → w∈L) qs bs)
+    (ht : List.Forall₂ (fun w b => b=true ↔ w∈L) qs ts) :
+    List.Forall₂ (fun b t : Bool => b=true → t=true) bs ts := by
+  induction hs generalizing ts with
+  | nil => cases ht; exact .nil
+  | cons h hs ih =>
+    cases ht with
+    | cons ht hts => exact .cons (fun hb => ht.mpr (h hb)) (ih hts)
+
+def queries (u : Word) : List Word := TupleCodec.decodeTuple (field u 1)
+def mask (u : Word) : Word := field (field u 0) 1
+def input (u : Word) : Word := field (field u 0) 0
+def bits (u : Word) : Word := fit (queries u).length (mask u)
+def selected (u : Word) : List Word := select (queries u) (bits u)
+def argument (u : Word) : Word := tup [input u,bits u]
+theorem queries_poly : ComputableTidilyInPolyTime queries encBits (encList encBits) :=
+  TupleCodec.decoder_poly.tidy.comp (field_poly 1)
+theorem mask_poly : ComputableTidilyInPolyTime mask encBits encBits := (field_poly 1).comp (field_poly 0)
+theorem input_poly : ComputableTidilyInPolyTime input encBits encBits := (field_poly 0).comp (field_poly 0)
+theorem bits_poly : ComputableTidilyInPolyTime bits encBits encBits :=
+  fit_poly.comp (((ComputableTidilyInPolyTime.length encBits).comp queries_poly).prod mask_poly)
+theorem selected_poly : ComputableTidilyInPolyTime selected encBits (encList encBits) :=
+  select_poly.comp (queries_poly.prod bits_poly)
+theorem argument_poly : ComputableTidilyInPolyTime argument encBits encBits := by
+  have hx := input_poly
+  have hb := bits_poly
+  unfold argument
+  apply TupleCodec.encode_poly.comp
+  fun_prop
+
+def context (Q : Word → List Word) (s : Word) : Word := tup [s,tup (Q (field s 0))]
+theorem selected_encoded (Q : Word → List Word) (x z : Word) :
+    selected (context Q (tup [x,z]))=select (Q x) (fit (Q x).length z) := by
+  simp [selected,bits,queries,mask,context,field,TupleCodec.decode_tup]
+theorem argument_encoded (Q : Word → List Word) (x z : Word) :
+    argument (context Q (tup [x,z]))=tup [x,fit (Q x).length z] := by
+  simp [argument,input,bits,queries,mask,context,field,TupleCodec.decode_tup]
+
+theorem count_bound (qs : List Word) : qs.length ≤ (tup qs).length := by
+  induction qs with
+  | nil => simp
+  | cons w qs ih =>
+    have he : (tup (w::qs)).length=2*w.length+2+(tup qs).length := by
+      change (w.flatMap (fun b => [true,b])++[false,false]++tup qs).length=_
+      have hh : (w.flatMap (fun b => [true,b])).length=2*w.length := by simp [Nat.mul_comm]
+      simp only [List.length_append,List.length_cons,List.length_nil]
+      rw [hh]
+    rw [he,List.length_cons]
+    omega
+end StudentTeacher976.Adaptivity.MonotoneQueryData
+end
+
+section
+set_option autoImplicit false
+namespace StudentTeacher976.Adaptivity.MonotoneQueryOrConnection
+open QAdvFew.PoQOracle Turing.MultiTapeTM
+open AdviceTeacherData (field field_poly)
+
+def disjoin (s : Word) : Word := [(field s 1).any id]
+theorem disjoin_poly : ComputableTidilyInPolyTime disjoin encBits encBits := by
+  have ha : ComputableTidilyInPolyTime (fun s : Word => (field s 1).any id) encBits encBool :=
+    ComputableTidilyInPolyTime.bitsAnyWithInput (field_poly 1)
+      (ComputableTidilyInPolyTime.snd encBits encBool)
+  unfold disjoin
+  exact ComputableTidilyInPolyTime.bitsCons ha (ComputableTidilyInPolyTime.const [])
+
+theorem any_mono {a b : Word} (h : List.Forall₂ (fun u v : Bool => u=true → v=true) a b) :
+    a.any id=true → b.any id=true := by
+  induction h with
+  | nil => simp
+  | cons hab ht ih =>
+    intro ha
+    simp only [List.any_cons,id_eq,Bool.or_eq_true] at ha ⊢
+    rcases ha with ha | ha
+    · exact Or.inl (hab ha)
+    · exact Or.inr (ih ha)
+
+theorem truth_any {L : Language} {qs : List Word} {bs : Word}
+    (h : List.Forall₂ (fun w b => b=true ↔ w∈L) qs bs) :
+    bs.any id=true ↔ ∃ w∈qs,w∈L := by
+  induction h with
+  | nil => simp
+  | @cons w b qs bs hw ht ih =>
+    simp only [List.any_cons,id_eq,Bool.or_eq_true,hw,ih,List.mem_cons]
+    constructor
+    · rintro (hw | ⟨v,hv,hvL⟩)
+      · exact ⟨w,Or.inl rfl,hw⟩
+      · exact ⟨v,Or.inr hv,hvL⟩
+    · rintro ⟨v,hv,hvL⟩
+      rcases hv with rfl | hv
+      · exact Or.inl hvL
+      · exact Or.inr ⟨v,hv,hvL⟩
+
+theorem closure (i : ℕ) (L : Language) (hL : L∈Sigma (i+1))
+    (Q : Word → List Word) (hQ : InFP i (fun x => tup (Q x))) :
+    {x : Word | ∃ w∈Q x,w∈L}∈Sigma (i+1) := by
+  have hm (x a b : Word) (ha : a.length=(Q x).length) (hb : b.length=(Q x).length)
+      (hab : List.Forall₂ (fun u v : Bool => u=true → v=true) a b) :
+      (disjoin (tup [x,a])).headD false=true → (disjoin (tup [x,b])).headD false=true := by
+    simpa only [disjoin,field,TupleCodec.decode_tup,List.getD_cons_zero,List.getD_cons_succ,List.headD_cons]
+      using any_mono hab
+  have h := sigma_monotone_uniform_query_aggregation i L hL Q hQ disjoin (pure_inFP i _ disjoin_poly) hm
+  have heq : {x : Word | ∃ bs : Word,List.Forall₂ (fun w b => b=true ↔ w∈L) (Q x) bs ∧
+      (disjoin (tup [x,bs])).headD false=true}={x : Word | ∃ w∈Q x,w∈L} := by
+    ext x
+    constructor
+    · rintro ⟨bs,hbs,haccept⟩
+      apply (truth_any hbs).mp
+      simpa only [disjoin,field,TupleCodec.decode_tup,List.getD_cons_zero,List.getD_cons_succ,List.headD_cons] using haccept
+    · intro hx
+      obtain ⟨bs,hbs⟩ := MonotoneQueryData.truth_exists L (Q x)
+      refine ⟨bs,hbs,?_⟩
+      simpa only [disjoin,field,TupleCodec.decode_tup,List.getD_cons_zero,List.getD_cons_succ,List.headD_cons]
+        using (truth_any hbs).mpr hx
+  rwa [heq] at h
+end StudentTeacher976.Adaptivity.MonotoneQueryOrConnection
+end
+
+section
+open QAdvFew.PoQOracle StudentTeacher976.Adaptivity
+theorem solution (i : ℕ) (L : Language) (hL : L∈StudentTeacher976.Adaptivity.Sigma (i+1))
+    (Q : Word → List Word) (hQ : InFP i (fun x => tup (Q x))) :
+    {x : Word | ∃ w∈Q x,w∈L}∈StudentTeacher976.Adaptivity.Sigma (i+1) := MonotoneQueryOrConnection.closure i L hL Q hQ
+end

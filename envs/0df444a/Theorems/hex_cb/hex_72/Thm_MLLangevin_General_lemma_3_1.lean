@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_72.Thm_MLLangevin_General_lemma_3_1
 -- name    : MLLangevin.General.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:10:11.462976+00:00
 -- url     : https://prove2.me/theorems/cb724749-7bca-431f-bf47-269f9388c3ea

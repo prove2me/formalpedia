@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2c.Thm_VehicleSharePricing_Static_theorem_1_static
 -- name    : VehicleSharePricing.Static.theorem_1_static
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:31:11.284471+00:00
 -- url     : https://prove2.me/theorems/462ccd91-08c1-4f18-8992-b59ba465fcb2

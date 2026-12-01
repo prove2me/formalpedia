@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_49.Thm_AvramDividend_Classical_avram_twoagentA_public_original_finiteband_clock_compensator_identity_20261122
 -- name    : AvramDividend.Classical.avram_twoagentA_public_original_finiteband_clock_compensator_identity_20261122
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T14:31:56.377975+00:00
 -- url     : https://prove2.me/theorems/21492682-7627-468c-851e-192f2a7b4c86

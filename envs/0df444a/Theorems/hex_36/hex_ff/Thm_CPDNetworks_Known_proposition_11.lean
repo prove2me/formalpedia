@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ff.Thm_CPDNetworks_Known_proposition_11
 -- name    : CPDNetworks.Known.proposition_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:31:46.723583+00:00
 -- url     : https://prove2.me/theorems/36fffc38-4579-49bd-ac36-14d8c63b26e0

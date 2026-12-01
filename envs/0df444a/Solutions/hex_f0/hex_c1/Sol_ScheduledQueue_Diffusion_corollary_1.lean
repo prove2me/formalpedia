@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ScheduledQueue.Diffusion.corollary_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-10-24T17:32:36.936369+00:00
 -- url     : https://prove2.me/submissions/427d60dc-c708-4534-b27b-42ca357b2eca
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_22.hex_55.Def_ScheduledQueue_Diffusion_Setting

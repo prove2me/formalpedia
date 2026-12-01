@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_52.Thm_NecklacePPAD_Main_lemma_4_3
 -- name    : NecklacePPAD.Main.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:07:08.051948+00:00
 -- url     : https://prove2.me/theorems/4b5245f2-a88a-4195-8477-a47736a67c12

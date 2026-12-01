@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_75.Thm_Kyprianou_Ch01_shiftedSequencesMeasurable
 -- name    : Kyprianou.Ch01.shiftedSequencesMeasurable
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-23T23:50:44.982374+00:00
 -- url     : https://prove2.me/theorems/ee75d6b8-b670-442c-a8ae-a2c89c28ffc9

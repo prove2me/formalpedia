@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5a.Thm_OneRoundORAM_main
 -- name    : OneRoundORAM.main
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T18:25:59.310184+00:00
 -- url     : https://prove2.me/theorems/e85adb99-f7f5-4c73-acc8-804cf9c9e02f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9a.Thm_ErdosHajnal_exponential_bound
 -- name    : ErdosHajnal.exponential_bound
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T20:29:49.393674+00:00
 -- url     : https://prove2.me/theorems/bf9ad759-ad9a-5461-a7d6-adc0d0f6f166

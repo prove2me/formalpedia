@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d1.Thm_MonotoneMVJump_Compare_theorem_4
 -- name    : MonotoneMVJump.Compare.theorem_4
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-14T06:31:12.781535+00:00
 -- url     : https://prove2.me/theorems/52d165bd-7d0a-4ece-98b0-05aec203cad3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_8f.Thm_PalomaMax2SAT_UgcStrong_strong_ugc_broken
 -- name    : PalomaMax2SAT.UgcStrong.strong_ugc_broken
 -- status  : Proved
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-24T08:10:23.015805+00:00
 -- url     : https://prove2.me/theorems/b38fd0c1-493b-4d8f-a94d-85541305e1eb
 -- title:

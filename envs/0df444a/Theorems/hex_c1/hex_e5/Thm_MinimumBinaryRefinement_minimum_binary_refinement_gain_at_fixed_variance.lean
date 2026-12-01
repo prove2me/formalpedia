@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e5.Thm_MinimumBinaryRefinement_minimum_binary_refinement_gain_at_fixed_variance
 -- name    : MinimumBinaryRefinement.minimum_binary_refinement_gain_at_fixed_variance
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:22:20.793788+00:00
 -- url     : https://prove2.me/theorems/c1e5e75b-4296-560b-9909-a28d311e5c75

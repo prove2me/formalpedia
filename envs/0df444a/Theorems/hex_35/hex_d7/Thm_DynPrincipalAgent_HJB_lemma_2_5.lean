@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d7.Thm_DynPrincipalAgent_HJB_lemma_2_5
 -- name    : DynPrincipalAgent.HJB.lemma_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T06:33:19.6755+00:00
 -- url     : https://prove2.me/theorems/35d7ec40-82bd-4bd8-a5b6-8a07fd0ace4b

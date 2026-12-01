@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5a.Thm_SparseBinaryExponentStreamedSwap_executable_streamed_swap
 -- name    : SparseBinaryExponentStreamedSwap.executable_streamed_swap
--- status  : Open
+-- status  : Disproved
 -- author  : @hao jia
 -- created : 2026-11-30T14:55:36.671816+00:00
 -- url     : https://prove2.me/theorems/855a212a-ad6c-59ce-955b-06c894e7124e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_88.Thm_Kyprianou_Ch02_compensatedMarkedIntegralJumpCapFromSliceV1
 -- name    : Kyprianou.Ch02.compensatedMarkedIntegralJumpCapFromSliceV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T22:51:58.379939+00:00
 -- url     : https://prove2.me/theorems/f0883c3a-1385-4c59-a760-14ec6ab86f4b

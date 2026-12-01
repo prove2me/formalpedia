@@ -62941,9 +62941,9 @@
 {"parent": "RootFieldNumerics.EffN.comb_a", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_ExistsUniqueStatement", "via": ["solution", "statement"]}
 {"parent": "RootFieldNumerics.EffN.comb_a", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_KleimanSt", "via": ["solution", "statement"]}
 {"parent": "NetworkEquilibriumCLS.LinearNash.Diss.lem_4_4_20_25", "child": "NetworkEquilibriumCLS_LinearNash_DissColors", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.word_specification_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.word_specification_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.word_specification_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.word_specification_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.word_specification_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.word_specification_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Pj.cover_uniformisation_level_two", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FibreUniformisationLevelTwo", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Pj.cover_uniformisation_level_two", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnifLeaves", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GaussCompletion.mem_maximalIdeal_iff", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LocRingPf", "via": ["solution", "statement"]}

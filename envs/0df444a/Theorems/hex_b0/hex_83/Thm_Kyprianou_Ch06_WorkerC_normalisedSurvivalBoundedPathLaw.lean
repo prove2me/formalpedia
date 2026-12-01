@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_83.Thm_Kyprianou_Ch06_WorkerC_normalisedSurvivalBoundedPathLaw
 -- name    : Kyprianou.Ch06.WorkerC.normalisedSurvivalBoundedPathLaw
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T18:54:34.86787+00:00
 -- url     : https://prove2.me/theorems/b083c101-f2a8-57f2-85f5-d19844eb202f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_48.Thm_StructEstMDP_FiniteTime_lemma_7
 -- name    : StructEstMDP.FiniteTime.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:12:09.825367+00:00
 -- url     : https://prove2.me/theorems/5d482bee-4efa-4354-8a45-e92696a62883

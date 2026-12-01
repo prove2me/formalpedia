@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_29.Def_PalomaMax2SAT_UgcStrong_Defs
 -- name    : PalomaMax2SAT_UgcStrong_Defs
 -- status  : Definition
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-24T07:41:41.444084+00:00
 -- url     : https://prove2.me/theorems/832965fe-89d7-4b4a-ad6f-7cb08ced2225
 -- title:

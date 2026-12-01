@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_19.Thm_LefebvreVariations_sidorenko_even_cycle
 -- name    : LefebvreVariations.sidorenko_even_cycle
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-24T23:13:30.35769+00:00
 -- url     : https://prove2.me/theorems/1a199821-a9df-42e8-981c-3ecd69630a62

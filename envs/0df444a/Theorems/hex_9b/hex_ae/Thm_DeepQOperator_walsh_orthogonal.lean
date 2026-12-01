@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ae.Thm_DeepQOperator_walsh_orthogonal
 -- name    : DeepQOperator.walsh_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-12T06:03:01.100554+00:00
 -- url     : https://prove2.me/theorems/9bae2d2b-beb9-4e9e-ac34-e52c224e15f4

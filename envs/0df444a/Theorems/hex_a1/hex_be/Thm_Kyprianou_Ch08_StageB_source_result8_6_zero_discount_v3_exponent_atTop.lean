@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_be.Thm_Kyprianou_Ch08_StageB_source_result8_6_zero_discount_v3_exponent_atTop
 -- name    : Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_exponent_atTop
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T19:21:09.504957+00:00
 -- url     : https://prove2.me/theorems/a1bec2d8-cf5c-49e9-a028-ec845798aee4

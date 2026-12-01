@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_91.Thm_GPhNGIDiffusion_EMError_lyapunov_A4_A7
 -- name    : GPhNGIDiffusion.EMError.lyapunov_A4_A7
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:32:32.760366+00:00
 -- url     : https://prove2.me/theorems/3a91e787-cc23-4ee2-a005-f7f463b29c94

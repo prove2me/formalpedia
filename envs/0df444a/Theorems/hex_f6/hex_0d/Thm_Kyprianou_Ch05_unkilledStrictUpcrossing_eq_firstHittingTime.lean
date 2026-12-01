@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0d.Thm_Kyprianou_Ch05_unkilledStrictUpcrossing_eq_firstHittingTime
 -- name    : Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-26T16:12:40.745801+00:00
 -- url     : https://prove2.me/theorems/f60d10e4-a80e-4117-9670-bfda049e9fb4

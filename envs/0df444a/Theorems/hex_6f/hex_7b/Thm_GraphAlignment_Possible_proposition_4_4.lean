@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7b.Thm_GraphAlignment_Possible_proposition_4_4
 -- name    : GraphAlignment.Possible.proposition_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T02:31:01.384653+00:00
 -- url     : https://prove2.me/theorems/6f7b0bb1-8894-4a89-9959-440c606597d8

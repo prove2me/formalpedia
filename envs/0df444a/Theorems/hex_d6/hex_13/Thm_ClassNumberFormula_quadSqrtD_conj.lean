@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_13.Thm_ClassNumberFormula_quadSqrtD_conj
 -- name    : ClassNumberFormula.quadSqrtD_conj
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:46.255158+00:00
 -- url     : https://prove2.me/theorems/d613c319-36cb-5eef-abae-f9bd47b26a5d

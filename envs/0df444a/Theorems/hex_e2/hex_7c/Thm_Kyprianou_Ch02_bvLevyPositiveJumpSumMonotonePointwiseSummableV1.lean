@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_7c.Thm_Kyprianou_Ch02_bvLevyPositiveJumpSumMonotonePointwiseSummableV1
 -- name    : Kyprianou.Ch02.bvLevyPositiveJumpSumMonotonePointwiseSummableV1
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T22:55:38.143998+00:00
 -- url     : https://prove2.me/theorems/e27c5c55-0cd5-477a-a718-20319f65a983

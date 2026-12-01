@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fc.Thm_ClassNumberFormula_BinaryQuadForm_formIdeal_ne_zero
 -- name    : ClassNumberFormula.BinaryQuadForm.formIdeal_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:45.774521+00:00
 -- url     : https://prove2.me/theorems/59fc3d62-c06d-585f-bcaf-845f97b6f638

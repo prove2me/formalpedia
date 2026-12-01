@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_34.Thm_Formalism_MainNotions_G_ColumnFamilies_glOperatorsEmbedded_isGLRep
 -- name    : Formalism.MainNotions.G.ColumnFamilies.glOperatorsEmbedded_isGLRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:29:28.42724+00:00
 -- url     : https://prove2.me/theorems/3734d6b6-c439-5097-a071-6c4b86a010d7

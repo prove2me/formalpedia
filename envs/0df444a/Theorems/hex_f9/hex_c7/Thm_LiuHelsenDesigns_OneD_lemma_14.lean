@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c7.Thm_LiuHelsenDesigns_OneD_lemma_14
 -- name    : LiuHelsenDesigns.OneD.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T11:06:26.774198+00:00
 -- url     : https://prove2.me/theorems/f9c7fe2c-643f-47ca-acca-8fb4cb11bd03

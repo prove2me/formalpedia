@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c3.Thm_Formalism_CohomologicalDescent_LC_commute_casimir_zero
 -- name    : Formalism.CohomologicalDescent.LC.commute_casimir_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:31:38.998106+00:00
 -- url     : https://prove2.me/theorems/14c33702-cc33-52b0-bbf5-0f78f6e6b958

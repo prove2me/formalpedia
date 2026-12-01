@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HarmonicRanking.Main.Supplement.lemma_B_5
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Xeroth
 -- created : 2026-11-24T20:24:00.763797+00:00
 -- url     : https://prove2.me/submissions/dc867d92-5640-425b-9330-ecaea0beccf9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_33.hex_58.Def_HarmonicRanking_Main_Supplement_PriceLP
 import Theorems.hex_03.hex_95.Thm_HarmonicRanking_Main_Supplement_lemma_B_4

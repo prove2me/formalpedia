@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7e.Thm_SampQueryLB_LSISampling_theorem_9
 -- name    : SampQueryLB.LSISampling.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T15:00:50.401374+00:00
 -- url     : https://prove2.me/theorems/9d7e4e23-2fe1-504c-ad48-703f30b434a8

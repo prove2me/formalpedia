@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6b.Thm_Kyprianou_Ch04_exercise45CompletedNaturalCongrV1
 -- name    : Kyprianou.Ch04.exercise45CompletedNaturalCongrV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-27T00:16:26.486259+00:00
 -- url     : https://prove2.me/theorems/726b12aa-53d2-5c17-b1df-6e6027826cf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_de.Thm_HarmonicRanking_Main_Supplement_lemma_B_5
 -- name    : HarmonicRanking.Main.Supplement.lemma_B_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T14:51:32.34069+00:00
 -- url     : https://prove2.me/theorems/49de61a4-16f9-432b-9c7a-d1d62dd520ae

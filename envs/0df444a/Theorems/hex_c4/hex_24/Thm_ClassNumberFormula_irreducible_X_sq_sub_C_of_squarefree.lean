@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_24.Thm_ClassNumberFormula_irreducible_X_sq_sub_C_of_squarefree
 -- name    : ClassNumberFormula.irreducible_X_sq_sub_C_of_squarefree
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:14.401062+00:00
 -- url     : https://prove2.me/theorems/c4248ece-3c20-5c00-a2e5-7c1594c355ff

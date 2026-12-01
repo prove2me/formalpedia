@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cb.Thm_ClassNumberFormula_adjoinRoot_conj
 -- name    : ClassNumberFormula.adjoinRoot_conj
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:45.811265+00:00
 -- url     : https://prove2.me/theorems/cecb5f49-24f4-552c-a2ba-c6d8e019e839

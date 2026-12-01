@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_11.Thm_OAI_IntegralCharacterVarieties_SurfacePresentation_Diagram_cutLastColumns_block
 -- name    : OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.cutLastColumns_block
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T18:27:47.714837+00:00
 -- url     : https://prove2.me/theorems/381196f8-6ea6-5e27-b292-a19b0ba6cb18

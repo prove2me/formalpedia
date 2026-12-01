@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_22.Thm_WiesemannRMDP_SRect_prop_3_1_b
 -- name    : WiesemannRMDP.SRect.prop_3_1_b
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:38:51.813676+00:00
 -- url     : https://prove2.me/theorems/af229f03-4363-41a2-b496-6fd47497dafc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c7.Thm_Kyprianou_Ch03_levy_coordinate_measurable
 -- name    : Kyprianou.Ch03.levy_coordinate_measurable
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-28T10:02:35.810889+00:00
 -- url     : https://prove2.me/theorems/bac71097-0343-4c83-bfd6-6fe3a2804b14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_20.Thm_WeilConjectures_span_top_of_on_range_ker_src_fun
 -- name    : WeilConjectures.span_top_of_on_range_ker_src_fun
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T04:57:01.196781+00:00
 -- url     : https://prove2.me/theorems/bb204375-5684-4bc0-9a25-8f50870f088d

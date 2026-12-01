@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f6.Thm_RoundRobinEq_CancelableEF1_closing_bound
 -- name    : RoundRobinEq.CancelableEF1.closing_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:19:17.193911+00:00
 -- url     : https://prove2.me/theorems/81f647b3-b1b4-4ea9-9881-da2b45f8c078

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_46.Thm_P06LocalCover_local_cover_iff
 -- name    : P06LocalCover.local_cover_iff
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T10:58:59.830892+00:00
 -- url     : https://prove2.me/theorems/9146e7f7-01a9-5810-b268-5668a0981956

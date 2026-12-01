@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_30.Thm_OAI_IntegralCharacterVarieties_SurfacePresentation_Diagram_markedCut_lastMirrorSeam
 -- name    : OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.markedCut_lastMirrorSeam
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T18:30:34.919791+00:00
 -- url     : https://prove2.me/theorems/0e30f8e5-a3cb-5bbd-a03b-e610c4b796d4

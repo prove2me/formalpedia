@@ -5282,9 +5282,9 @@
 {"parent": "P2M_GlobalTheory_T_tendsto_const_pow_mul_pow_pow_zero__0d227c66ebf6", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TendstoConstPowMulPowPowZero", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_T_tendsto_const_pow_mul_pow_pow_zero__0d227c66ebf6", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TendstoConstPowMulPowPowZeroStatement", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_T_tendsto_const_pow_mul_pow_pow_zero__0d227c66ebf6", "child": "GlobalTheory.tendsto_const_pow_mul_pow_pow_zero", "via": ["solution"]}
-{"parent": "P2M_GlobalTheory_T_tensHom__5f2b9a7a4ed6", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_IsSimpleFam", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_tensHom__5f2b9a7a4ed6", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SnTens2", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_tensHom__5f2b9a7a4ed6", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SnTens2Statement", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_T_tensHom__5f2b9a7a4ed6", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_IsSimpleFam", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_tensHom__5f2b9a7a4ed6", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SnTens2", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_tensHom__5f2b9a7a4ed6", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SnTens2Statement", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_T_topologicalKrullDim_eq_of_isIso_restrict__b00c8800f9d8", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TopologicalKrullDimEqOfIsIsoRestrict", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_T_topologicalKrullDim_eq_of_isIso_restrict__b00c8800f9d8", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TopologicalKrullDimEqOfIsIsoRestrictStatement", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_T_topologicalKrullDim_eq_of_isIso_restrict__b00c8800f9d8", "child": "GlobalTheory.OpenDim.topologicalKrullDim_eq_of_isIso_restrict", "via": ["solution"]}
@@ -66529,12 +66529,12 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_map_853974bcab15", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRenameMultiHomog", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_map_853974bcab15", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRenameMultiProjPrime", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_map_853974bcab15", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PPairNumberRelabel", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsPairNumberRelabel", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_IntNumRelabel", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRenameMultiHomog", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRenameMultiProjPrime", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PPairNumberRelabel", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsPairNumberRelabel", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_IntNumRelabel", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRenameMultiHomog", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_FieldsOfNumbers_PRenameMultiProjPrime", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_vNumL_perm_bfa1fd0bb97a", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PointIdealMultiProj_coneMap_component_2a817bc13b72", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PPointIdealMultiProj", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PointIdealMultiProj_coneMap_component_2a817bc13b72", "child": "GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_StatementsPointIdealMultiProj", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PointIdealMultiProj_coneMap_component_2a817bc13b72", "child": "P2M_GroundTheory_Heights__Heights_NumbersDVR_PointIdealMultiProj_coneMap_monomial_isWeightedHomogeneous_3f0ae37a1420", "via": ["solution"]}

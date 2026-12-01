@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_60.Thm_Kyprianou_Ch01_shiftedLatticeWalkJointlyMeasurable
 -- name    : Kyprianou.Ch01.shiftedLatticeWalkJointlyMeasurable
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-23T23:39:36.657997+00:00
 -- url     : https://prove2.me/theorems/826019d7-215e-4c56-b83b-75f7a47ca402

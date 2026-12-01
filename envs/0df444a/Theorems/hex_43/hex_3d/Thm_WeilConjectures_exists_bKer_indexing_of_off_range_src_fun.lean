@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_3d.Thm_WeilConjectures_exists_bKer_indexing_of_off_range_src_fun
 -- name    : WeilConjectures.exists_bKer_indexing_of_off_range_src_fun
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T05:09:37.533798+00:00
 -- url     : https://prove2.me/theorems/433d83a8-599b-403c-afd6-e565ab467453

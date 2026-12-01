@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_00.Thm_MultiStoreAssort_SMR_storeRevM_eq_revA1
 -- name    : MultiStoreAssort.SMR.storeRevM_eq_revA1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:10:06.480612+00:00
 -- url     : https://prove2.me/theorems/ca002c28-f2c0-4a24-8e5f-a8cc16b72d63

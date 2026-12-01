@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8d.Thm_Formalism_CohomologicalDescent_Symmetrization_ActLattice_of
 -- name    : Formalism.CohomologicalDescent.Symmetrization.ActLattice_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:31:13.949056+00:00
 -- url     : https://prove2.me/theorems/318dd9d0-4e43-55e9-a917-9dd64f49e13f

@@ -14,6 +14,8 @@
 --   Only the tested, support-novel steps are charged. Other steps are allowed and contribute zero; cost monotonicity into the feasible final family controls them. This result makes no claim that every step is novel or that every protocol is affordable.
 --
 --   **Formalization note.** Foundation Inputs revision 2026-10-04.1; independent source review brook-2026-11-12-cold_fidelity_review. Stated hypotheses and representation limits are retained.
+--
+--   **Application under Foundation Inputs 2026-11-28.1.** On the full original tested domain, the [proof from B06](https://prove2.me/theorems/d0a44d50-af23-5a8a-94f1-d4934407f6f8) supplies the marginal floor on the same protocols, maintained records, service data, capacity and per-record price. Every task in that domain meets the testedness condition. The supplied sequence must be an insertion chain with an admissible final family. On the full tested domain a step contributes one floor precisely when it requires fresh support. Other steps contribute zero.
 -- source:
 --   Paper 1 Technical Supplement v9.28 and FOUNDATION_INPUTS.json revision 2026-10-04.1; exact reviewed module Theorems.Thm_APFB05_padded_chain_bound; source SHA256 2e6292aaddf1f8bc0d487963c585c836204db175fce67ba91b7632c782fdb83b. See the source header for original v9.27 line references and the November 11 testedness ruling.
 

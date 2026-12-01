@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_90.Thm_ClassNumberFormula_BinaryQuadForm_properlyEquivalent_formsOfDisc_equivalence
 -- name    : ClassNumberFormula.BinaryQuadForm.properlyEquivalent_formsOfDisc_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:14.718995+00:00
 -- url     : https://prove2.me/theorems/78900aff-6af4-5b1e-b9ca-7ee8b3bbb032

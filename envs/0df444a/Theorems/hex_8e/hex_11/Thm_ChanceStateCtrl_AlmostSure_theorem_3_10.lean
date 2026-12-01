@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_11.Thm_ChanceStateCtrl_AlmostSure_theorem_3_10
 -- name    : ChanceStateCtrl.AlmostSure.theorem_3_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:10:01.951524+00:00
 -- url     : https://prove2.me/theorems/8e11b95a-7484-47ac-b8f0-46e7c12e24f8

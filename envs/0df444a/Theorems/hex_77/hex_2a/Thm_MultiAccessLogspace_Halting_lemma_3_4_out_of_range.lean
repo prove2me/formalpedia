@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2a.Thm_MultiAccessLogspace_Halting_lemma_3_4_out_of_range
 -- name    : MultiAccessLogspace.Halting.lemma_3_4_out_of_range
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:42:09.475086+00:00
 -- url     : https://prove2.me/theorems/772aaca9-682d-449e-859e-d1d4cb81f9b4

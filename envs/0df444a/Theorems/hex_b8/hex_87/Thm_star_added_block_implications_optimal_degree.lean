@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_87.Thm_star_added_block_implications_optimal_degree
 -- name    : star_added_block_implications_optimal_degree
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:14:43.932805+00:00
 -- url     : https://prove2.me/theorems/b8870ac1-c21b-5466-9efe-95996ddb99ce

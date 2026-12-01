@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_4d.Thm_AbsorptionCertifiedFactorFull_certified_absorption
 -- name    : AbsorptionCertifiedFactorFull.certified_absorption
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T12:51:24.671096+00:00
 -- url     : https://prove2.me/theorems/8c4d4f0d-57cd-5e8f-96c5-861c0b85534f

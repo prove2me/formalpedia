@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e8.Thm_ClassNumberFormula_BinaryQuadForm_norm_formIdeal
 -- name    : ClassNumberFormula.BinaryQuadForm.norm_formIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:45.444885+00:00
 -- url     : https://prove2.me/theorems/dde8ab75-af0a-5c58-83b7-22ee02b93e15

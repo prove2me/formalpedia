@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_06.Thm_Kakutani1941_FixedPoint_theorem_2
 -- name    : Kakutani1941.FixedPoint.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:03:10.678395+00:00
 -- url     : https://prove2.me/theorems/c406e3eb-6155-4939-9fd6-e0b729a2d830

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_58.Thm_PIRLB_index_bound
 -- name    : PIRLB.index_bound
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:54:26.360642+00:00
 -- url     : https://prove2.me/theorems/8958cd12-d1dd-5e12-b233-b8fbb7f7b853

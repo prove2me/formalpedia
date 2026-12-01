@@ -16512,9 +16512,9 @@
 {"parent": "CombOpt.Circulation.theorem_3_17", "child": "CombOpt_Circulation_MultiDigraph", "via": ["solution", "statement"]}
 {"parent": "CombOpt.Circulation.theorem_3_17", "child": "CombOpt_Circulation_delta", "via": ["solution", "statement"]}
 {"parent": "CombOpt.Circulation.theorem_3_5", "child": "CombOpt_Circulation_IsFeasibleFlow", "via": ["statement"]}
-{"parent": "CombOpt.Circulation.theorem_3_5", "child": "CombOpt_Circulation_IsMaximumFlow", "via": ["statement"]}
+{"parent": "CombOpt.Circulation.theorem_3_5", "child": "CombOpt_Circulation_IsMaximumFlow", "via": ["solution", "statement"]}
 {"parent": "CombOpt.Circulation.theorem_3_5", "child": "CombOpt_Circulation_MultiDigraph", "via": ["statement"]}
-{"parent": "CombOpt.Circulation.theorem_3_5", "child": "CombOpt_Circulation_delta", "via": ["statement"]}
+{"parent": "CombOpt.Circulation.theorem_3_5", "child": "CombOpt_Circulation_delta", "via": ["solution", "statement"]}
 {"parent": "CombOpt.Circulation.theorem_3_5", "child": "CombOpt_Circulation_excess", "via": ["statement"]}
 {"parent": "CombOpt.Circulation.theorem_3_6", "child": "CombOpt_Circulation_IsAugmentingPath", "via": ["statement"]}
 {"parent": "CombOpt.Circulation.theorem_3_6", "child": "CombOpt_Circulation_IsFeasibleFlow", "via": ["statement"]}
@@ -34637,11 +34637,11 @@
 {"parent": "ConstRegretMatch.Acyclic.theorem_5_1", "child": "ConstRegretMatch_Acyclic_Network", "via": ["solution", "statement"]}
 {"parent": "ConstRegretMatch.Acyclic.theorem_5_1", "child": "ConstRegretMatch_Acyclic_Residual", "via": ["solution", "statement"]}
 {"parent": "ConstRegretMatch.Acyclic.theorem_5_1", "child": "ConstRegretMatch_Acyclic_SPP", "via": ["solution", "statement"]}
-{"parent": "ConstRegretMatch.Upper.appD_epoch_hstar", "child": "ConstRegretMatch_Upper_Arrivals", "via": ["statement"]}
-{"parent": "ConstRegretMatch.Upper.appD_epoch_hstar", "child": "ConstRegretMatch_Upper_Network", "via": ["statement"]}
-{"parent": "ConstRegretMatch.Upper.appD_epoch_hstar", "child": "ConstRegretMatch_Upper_Policy", "via": ["statement"]}
-{"parent": "ConstRegretMatch.Upper.appD_epoch_hstar", "child": "ConstRegretMatch_Upper_Resolving", "via": ["statement"]}
-{"parent": "ConstRegretMatch.Upper.appD_epoch_hstar", "child": "ConstRegretMatch_Upper_SPP", "via": ["statement"]}
+{"parent": "ConstRegretMatch.Upper.appD_epoch_hstar", "child": "ConstRegretMatch_Upper_Arrivals", "via": ["solution", "statement"]}
+{"parent": "ConstRegretMatch.Upper.appD_epoch_hstar", "child": "ConstRegretMatch_Upper_Network", "via": ["solution", "statement"]}
+{"parent": "ConstRegretMatch.Upper.appD_epoch_hstar", "child": "ConstRegretMatch_Upper_Policy", "via": ["solution", "statement"]}
+{"parent": "ConstRegretMatch.Upper.appD_epoch_hstar", "child": "ConstRegretMatch_Upper_Resolving", "via": ["solution", "statement"]}
+{"parent": "ConstRegretMatch.Upper.appD_epoch_hstar", "child": "ConstRegretMatch_Upper_SPP", "via": ["solution", "statement"]}
 {"parent": "ConstRegretMatch.Upper.dual_theta", "child": "ConstRegretMatch_Upper_Network", "via": ["solution", "statement"]}
 {"parent": "ConstRegretMatch.Upper.dual_theta", "child": "ConstRegretMatch_Upper_SPP", "via": ["solution", "statement"]}
 {"parent": "ConstRegretMatch.Upper.eq_11_stationary", "child": "ConstRegretMatch_Upper_Arrivals", "via": ["statement"]}
@@ -36422,7 +36422,7 @@
 {"parent": "ConvexAnalysis.smooth_gauge_radius_at", "child": "BirkhoffGlobalSection_ConvexRegularizationModel", "via": ["solution", "statement"]}
 {"parent": "ConvexAnalysis.smooth_gauge_radius_at", "child": "ConvexAnalysis.gauge_radius_frontier", "via": ["statement"]}
 {"parent": "ConvexBodyChasing.competitive_ratio_linear_lower_bound", "child": "CBCCompactChasingModel", "via": ["solution", "statement"]}
-{"parent": "ConvexNotSOS.Octonion.display_2", "child": "ConvexNotSOS_Octonion_Forms", "via": ["statement"]}
+{"parent": "ConvexNotSOS.Octonion.display_2", "child": "ConvexNotSOS_Octonion_Forms", "via": ["solution", "statement"]}
 {"parent": "ConvexNotSOS.Octonion.lemma_2_2", "child": "ConvexNotSOS_Octonion_Forms", "via": ["statement"]}
 {"parent": "ConvexNotSOS.Octonion.lemma_4_1", "child": "ConvexNotSOS_Octonion_Symmetry", "via": ["statement"]}
 {"parent": "ConvexNotSOS.Octonion.proposition_1_1", "child": "ConvexNotSOS_Octonion_Forms", "via": ["statement"]}
@@ -37251,7 +37251,7 @@
 {"parent": "CopylessCRA.lemma_11", "child": "CopylessCRA_IsCopylessMap", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_11", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_13", "child": "CopylessCRA_CCRA", "via": ["statement"]}
-{"parent": "CopylessCRA.lemma_13", "child": "CopylessCRA_returnWords", "via": ["statement"]}
+{"parent": "CopylessCRA.lemma_13", "child": "CopylessCRA_returnWords", "via": ["solution", "statement"]}
 {"parent": "CopylessCRA.lemma_14", "child": "CopylessCRA_CCRA", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_14", "child": "CopylessCRA_returnWords", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_14", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
@@ -37260,8 +37260,8 @@
 {"parent": "CopylessCRA.lemma_15", "child": "CopylessCRA_IsRep", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_15", "child": "CopylessCRA_returnWords", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_15", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
-{"parent": "CopylessCRA.lemma_16", "child": "CopylessCRA_IsRep", "via": ["statement"]}
-{"parent": "CopylessCRA.lemma_16", "child": "CopylessCRA_IsSplitTorusQ", "via": ["statement"]}
+{"parent": "CopylessCRA.lemma_16", "child": "CopylessCRA_IsRep", "via": ["solution", "statement"]}
+{"parent": "CopylessCRA.lemma_16", "child": "CopylessCRA_IsSplitTorusQ", "via": ["solution", "statement"]}
 {"parent": "CopylessCRA.lemma_5", "child": "CopylessCRA_IsSplitTorusQ", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_5", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}
 {"parent": "CopylessCRA.lemma_6", "child": "CopylessCRA_zariskiClosure", "via": ["statement"]}

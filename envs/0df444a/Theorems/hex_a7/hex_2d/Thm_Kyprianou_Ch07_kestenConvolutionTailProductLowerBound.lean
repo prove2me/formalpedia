@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2d.Thm_Kyprianou_Ch07_kestenConvolutionTailProductLowerBound
 -- name    : Kyprianou.Ch07.kestenConvolutionTailProductLowerBound
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T13:37:32.773219+00:00
 -- url     : https://prove2.me/theorems/a72d45c9-dde7-5742-9ec1-0446aeea50e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_11.Thm_Formalism_CohomologicalDescent_Symmetrization_action_lattice_holds
 -- name    : Formalism.CohomologicalDescent.Symmetrization.action_lattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:31:16.953767+00:00
 -- url     : https://prove2.me/theorems/61112299-37c5-56c9-84e0-afe62a5c8917

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3a.Thm_Formalism_CohomologicalDescent_Symmetrization_one_step_invariance_holds
 -- name    : Formalism.CohomologicalDescent.Symmetrization.one_step_invariance_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:34:05.852068+00:00
 -- url     : https://prove2.me/theorems/8d3a5b1b-9ac3-5c29-bacf-f80997495ba6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_be.Thm_Formalism_CohomologicalDescent_Symmetrization_x_weight_holds
 -- name    : Formalism.CohomologicalDescent.Symmetrization.x_weight_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:32:01.071093+00:00
 -- url     : https://prove2.me/theorems/edbe81b0-d647-5c3b-86b7-038cb89e50ce

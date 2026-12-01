@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.markedCut_positiveSeams
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-11-30T18:27:50.825271+00:00
 -- url     : https://prove2.me/submissions/d3c1b5a7-065e-4ede-b640-3bcdd92fa324
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.MvPolynomial.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset

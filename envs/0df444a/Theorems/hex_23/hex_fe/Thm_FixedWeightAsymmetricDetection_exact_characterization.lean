@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fe.Thm_FixedWeightAsymmetricDetection_exact_characterization
 -- name    : FixedWeightAsymmetricDetection.exact_characterization
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:45:33.522257+00:00
 -- url     : https://prove2.me/theorems/23fee04b-5a8c-5abd-81ee-6a31fa707c0f

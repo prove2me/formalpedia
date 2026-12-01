@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch02.compensatedMarkedIntegralJumpCapFromSliceV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T22:57:30.786267+00:00
 -- url     : https://prove2.me/submissions/3e6c6eed-8a61-4e45-8e5e-506471c62ec0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_99.hex_df.Thm_Kyprianou_Ch02_markedIntegralLeftLimitFromFiniteWindowV1
 import Theorems.hex_5e.hex_3e.Thm_Kyprianou_Ch02_markedIntegralLeftJumpIdentityV1

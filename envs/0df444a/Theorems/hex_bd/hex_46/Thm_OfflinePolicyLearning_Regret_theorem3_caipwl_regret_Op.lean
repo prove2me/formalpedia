@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_46.Thm_OfflinePolicyLearning_Regret_theorem3_caipwl_regret_Op
 -- name    : OfflinePolicyLearning.Regret.theorem3_caipwl_regret_Op
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-15T02:33:59.110458+00:00
 -- url     : https://prove2.me/theorems/bd463b5e-905b-45ee-b281-9120d9128cf2

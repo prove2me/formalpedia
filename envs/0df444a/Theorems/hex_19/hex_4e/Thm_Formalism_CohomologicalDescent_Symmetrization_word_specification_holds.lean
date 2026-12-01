@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4e.Thm_Formalism_CohomologicalDescent_Symmetrization_word_specification_holds
 -- name    : Formalism.CohomologicalDescent.Symmetrization.word_specification_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T06:27:41.174362+00:00
 -- url     : https://prove2.me/theorems/194ecfaf-b50d-506b-8aba-5d7bd655b5b4

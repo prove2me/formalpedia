@@ -93230,3 +93230,13 @@
 {"parent": "HypersmoothCounterexamples.Comparisons.shiftBenchmarkComparisons", "child": "HypersmoothCounterexamples.Comparisons.hypersmooth_of_planar_observations", "via": ["solution"]}
 {"parent": "HypersmoothCounterexamples.Comparisons.shiftBenchmarkComparisons", "child": "HypersmoothCounterexamples.Comparisons.commonFutureBenchmarkBounds", "via": ["solution"]}
 {"parent": "HypersmoothCounterexamples.Comparisons.shiftBenchmarkComparisons", "child": "QuadrantResidual20261127", "via": ["solution"]}
+{"parent": "CityMD.shaPad_suffixFree", "child": "CityMD", "via": ["solution", "statement"]}
+{"parent": "CityMD.main", "child": "CityMD", "via": ["solution", "statement"]}
+{"parent": "CityMD", "child": "Cryptography_MerkleDamgard", "via": ["statement"]}
+{"parent": "CityMD.cr", "child": "CityMD", "via": ["solution", "statement"]}
+{"parent": "CityMD.tree_extract", "child": "CityMD", "via": ["solution", "statement"]}
+{"parent": "CityMD.cascade_prf", "child": "CityMD", "via": ["statement"]}
+{"parent": "CityMD.extract", "child": "CityMD", "via": ["solution", "statement"]}
+{"parent": "CityMD.main", "child": "CityMD.cr", "via": ["solution"]}
+{"parent": "CityMD.main", "child": "CityMD.shaPad_suffixFree", "via": ["solution"]}
+{"parent": "CityMD.cr", "child": "CityMD.extract", "via": ["solution"]}

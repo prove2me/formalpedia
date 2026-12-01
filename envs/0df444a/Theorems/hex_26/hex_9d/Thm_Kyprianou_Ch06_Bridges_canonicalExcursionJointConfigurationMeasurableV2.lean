@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9d.Thm_Kyprianou_Ch06_Bridges_canonicalExcursionJointConfigurationMeasurableV2
 -- name    : Kyprianou.Ch06.Bridges.canonicalExcursionJointConfigurationMeasurableV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T00:06:20.016304+00:00
 -- url     : https://prove2.me/theorems/269d2f36-a959-4f06-8190-5b2d84ef41bc

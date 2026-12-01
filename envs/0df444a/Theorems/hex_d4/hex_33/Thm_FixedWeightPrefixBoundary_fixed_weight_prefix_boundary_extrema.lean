@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_33.Thm_FixedWeightPrefixBoundary_fixed_weight_prefix_boundary_extrema
 -- name    : FixedWeightPrefixBoundary.fixed_weight_prefix_boundary_extrema
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:08:06.697916+00:00
 -- url     : https://prove2.me/theorems/d4339e28-2da1-5fd6-b8d5-2573dd87a3fe

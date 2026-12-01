@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_16.Thm_AvramDividend_Classical_original_negative_mark_integral_compensation
 -- name    : AvramDividend.Classical.original_negative_mark_integral_compensation
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-20T22:33:49.326403+00:00
 -- url     : https://prove2.me/theorems/86169797-1403-41a4-832c-a27292ff8d27

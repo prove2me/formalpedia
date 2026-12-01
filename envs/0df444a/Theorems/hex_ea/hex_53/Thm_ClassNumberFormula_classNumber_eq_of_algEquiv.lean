@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_53.Thm_ClassNumberFormula_classNumber_eq_of_algEquiv
 -- name    : ClassNumberFormula.classNumber_eq_of_algEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:10.483329+00:00
 -- url     : https://prove2.me/theorems/ea538a1b-d26d-5b4f-a87d-e64342af2eaa

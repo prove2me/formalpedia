@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_71.Thm_SampQueryLB_LSISampling_theorem_10
 -- name    : SampQueryLB.LSISampling.theorem_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T15:41:59.890012+00:00
 -- url     : https://prove2.me/theorems/a271378d-df4e-52ff-84eb-fefc10fed8f7

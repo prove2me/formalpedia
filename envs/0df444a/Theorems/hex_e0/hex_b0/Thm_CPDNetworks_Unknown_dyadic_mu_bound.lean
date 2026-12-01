@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b0.Thm_CPDNetworks_Unknown_dyadic_mu_bound
 -- name    : CPDNetworks.Unknown.dyadic_mu_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T10:12:58.148028+00:00
 -- url     : https://prove2.me/theorems/e0b038ff-e9d1-4e4f-a54e-77c876c38a12

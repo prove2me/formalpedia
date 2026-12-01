@@ -53999,8 +53999,8 @@
 {"parent": "KallMayerSLP.Bonferroni.binomial_moment_two_marginals", "child": "KallMayerSLP_Bonferroni_marginalCDF", "via": ["statement"]}
 {"parent": "KallMayerSLP.Bonferroni.bonferroni_inequalities", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.bonferroni_inequalities", "child": "KallMayerSLP_Bonferroni_occurrenceCount", "via": ["solution", "statement"]}
-{"parent": "KallMayerSLP.Bonferroni.eq_3_11_inclusion_exclusion", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["statement"]}
-{"parent": "KallMayerSLP.Bonferroni.eq_3_11_inclusion_exclusion", "child": "KallMayerSLP_Bonferroni_occurrenceCount", "via": ["statement"]}
+{"parent": "KallMayerSLP.Bonferroni.eq_3_11_inclusion_exclusion", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["solution", "statement"]}
+{"parent": "KallMayerSLP.Bonferroni.eq_3_11_inclusion_exclusion", "child": "KallMayerSLP_Bonferroni_occurrenceCount", "via": ["solution", "statement"]}
 {"parent": "KallMayerSLP.Bonferroni.eq_3_12_binomial_moment_distribution", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["statement"]}
 {"parent": "KallMayerSLP.Bonferroni.eq_3_12_binomial_moment_distribution", "child": "KallMayerSLP_Bonferroni_occurrenceCount", "via": ["statement"]}
 {"parent": "KallMayerSLP.Bonferroni.eq_3_13_unique_solution", "child": "KallMayerSLP_Bonferroni_binomialMoment", "via": ["statement"]}
@@ -62656,10 +62656,10 @@
 {"parent": "Kyprianou.Ch01.discountedPut_integrable_of_measurable", "child": "Kyprianou.Ch01.discountedPut_pointwiseBound", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.discountedPut_integrable_of_measurable", "child": "Kyprianou_Ch01_McKeanBrownianStopping", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.discountedPut_pointwiseBound", "child": "Kyprianou_Ch01_McKeanBrownianStopping", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch01.driverSequencesMeasurable", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.driverSequencesMeasurable", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.driverSequencesMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.driverSequencesMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["statement"]}
+{"parent": "Kyprianou.Ch01.driverSequencesMeasurable", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.driverSequencesMeasurable", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.driverSequencesMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.driverSequencesMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.evalIntegerWalkAtWithTopTime", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.exists_scaledBrownianGenuineLevy", "child": "AvramDividend.Classical.canonical_drifted_brownian_measurable", "via": ["solution"]}
 {"parent": "Kyprianou.Ch01.exists_scaledBrownianGenuineLevy", "child": "KLSModular_BrownianMotion_Gaussian_BrownianMotion", "via": ["solution", "statement"]}
@@ -64062,10 +64062,10 @@
 {"parent": "Kyprianou.Ch01.reverseLampertiJointPopulationMeasurableVersion", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.reverseLampertiJointPopulationMeasurableVersion", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.reverseLampertiJointPopulationMeasurableVersion", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch01.reverseLampertiMarkedRestartNullMeasurable", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.reverseLampertiMarkedRestartNullMeasurable", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.reverseLampertiMarkedRestartNullMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.reverseLampertiMarkedRestartNullMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["statement"]}
+{"parent": "Kyprianou.Ch01.reverseLampertiMarkedRestartNullMeasurable", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.reverseLampertiMarkedRestartNullMeasurable", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.reverseLampertiMarkedRestartNullMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.reverseLampertiMarkedRestartNullMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.reverseLampertiNegativeTimesShiftedSet", "child": "Kyprianou.Ch01.nonnegativeSInfTranslatedImage", "via": ["solution"]}
 {"parent": "Kyprianou.Ch01.reverseLampertiNegativeTimesShiftedSet", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.reverseLampertiNoArrivalOnePopulationIndicator", "child": "Kyprianou.Ch01.reverseLampertiBeforeInitialArrivalPopulationAE", "via": ["solution"]}
@@ -64478,25 +64478,25 @@
 {"parent": "Kyprianou.Ch01.sequenceIntegerWalkJointlyMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "child": "Kyprianou.Ch01.compoundPoissonOfMeasurableSequences", "via": ["solution"]}
 {"parent": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "child": "Kyprianou.Ch01.shiftedSequencesMeasurable", "via": ["solution"]}
-{"parent": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["statement"]}
+{"parent": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.shiftedDriverRealisesPopulation", "child": "Kyprianou.Ch01.branchingCountDeterminedBySequenceLaw", "via": ["solution"]}
 {"parent": "Kyprianou.Ch01.shiftedDriverRealisesPopulation", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["statement"]}
 {"parent": "Kyprianou.Ch01.shiftedDriverRealisesPopulation", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["statement"]}
 {"parent": "Kyprianou.Ch01.shiftedDriverRealisesPopulation", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["statement"]}
 {"parent": "Kyprianou.Ch01.shiftedDriverRealisesPopulation", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["statement"]}
 {"parent": "Kyprianou.Ch01.shiftedLatticeWalkJointlyMeasurable", "child": "Kyprianou.Ch01.shiftedCompoundPoissonJointlyMeasurable", "via": ["solution"]}
-{"parent": "Kyprianou.Ch01.shiftedLatticeWalkJointlyMeasurable", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.shiftedLatticeWalkJointlyMeasurable", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.shiftedLatticeWalkJointlyMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.shiftedLatticeWalkJointlyMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["statement"]}
+{"parent": "Kyprianou.Ch01.shiftedLatticeWalkJointlyMeasurable", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.shiftedLatticeWalkJointlyMeasurable", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.shiftedLatticeWalkJointlyMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.shiftedLatticeWalkJointlyMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.shiftedSequencesMeasurable", "child": "Kyprianou.Ch01.driverSequencesMeasurable", "via": ["solution"]}
-{"parent": "Kyprianou.Ch01.shiftedSequencesMeasurable", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.shiftedSequencesMeasurable", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.shiftedSequencesMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["statement"]}
-{"parent": "Kyprianou.Ch01.shiftedSequencesMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["statement"]}
+{"parent": "Kyprianou.Ch01.shiftedSequencesMeasurable", "child": "Kyprianou_Ch01_BranchingClocks", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.shiftedSequencesMeasurable", "child": "Kyprianou_Ch01_BranchingGenerator", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.shiftedSequencesMeasurable", "child": "Kyprianou_Ch01_LampertiInverse", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch01.shiftedSequencesMeasurable", "child": "LeanLevy_Processes_CompoundPoisson", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch01.sineCosineFiniteIntervalIntegrable", "child": "Kyprianou.Ch01.stableAlphaOneCosineIntegral", "via": ["solution"]}
 {"parent": "Kyprianou.Ch01.sineCosineLowerCutoffLimits", "child": "Kyprianou.Ch01.intervalIntegralLowerCutoffTendsto", "via": ["solution"]}
 {"parent": "Kyprianou.Ch01.sineCosineLowerCutoffLimits", "child": "Kyprianou.Ch01.sineCosineFiniteIntervalIntegrable", "via": ["solution"]}
@@ -69674,7 +69674,7 @@
 {"parent": "Kyprianou.Ch04.exercise45ClippedExitStoppingV1", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch04.exercise45ClippedGridPrefixEqV1", "child": "Kyprianou_Ch04_StochasticIntegralUCPV2", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch04.exercise45ClosedWindowPositiveTimeV2", "child": "Kyprianou_Ch04_Exercise4_5CertificationV3", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch04.exercise45CompletedNaturalCongrV1", "child": "Kyprianou_Ch03_CompletedNaturalFiltration", "via": ["statement"]}
+{"parent": "Kyprianou.Ch04.exercise45CompletedNaturalCongrV1", "child": "Kyprianou_Ch03_CompletedNaturalFiltration", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch04.exercise45CorrectionDCTV2", "child": "Kyprianou.Ch04.exercise45NonnegativeTimeExtensionV2", "via": ["solution"]}
 {"parent": "Kyprianou.Ch04.exercise45CorrectionDCTV2", "child": "Kyprianou_Ch04_Exercise4_5CertificationV3", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch04.exercise45CountableTailCoverV1", "child": "KLSModular_LevyStochCalc_Poisson_RandomMeasure", "via": ["solution", "statement"]}
@@ -72623,8 +72623,8 @@
 {"parent": "Kyprianou.Ch04.rightContinuousMartingaleL2MaximalV1", "child": "Kyprianou.Ch04.finiteExtendedSupToRealV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch04.rightContinuousMartingaleL2MaximalV1", "child": "Kyprianou.Ch04.monotoneLIntegralBudgetV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch04.rightContinuousMartingaleL2MaximalV1", "child": "Kyprianou.Ch04.rightContinuousDyadicSupV1", "via": ["solution"]}
-{"parent": "Kyprianou.Ch04.rightContinuousUniformAEProbabilityV1", "child": "Kyprianou.Ch04.outerAEEventTailV1", "via": ["statement"]}
-{"parent": "Kyprianou.Ch04.rightContinuousUniformAEProbabilityV1", "child": "Kyprianou.Ch04.rightContinuousCompactEnvelopeV1", "via": ["statement"]}
+{"parent": "Kyprianou.Ch04.rightContinuousUniformAEProbabilityV1", "child": "Kyprianou.Ch04.outerAEEventTailV1", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch04.rightContinuousUniformAEProbabilityV1", "child": "Kyprianou.Ch04.rightContinuousCompactEnvelopeV1", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch04.runningInfimumExpRewardProperties", "child": "AvramDividend.Classical.levy_path_bddBelow_finite_horizon", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch04.runningInfimumExpRewardProperties", "child": "AvramDividend.Classical.levy_running_infimum_joint_time_path_measurable", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch04.runningInfimumExpRewardProperties", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
@@ -75993,11 +75993,11 @@
 {"parent": "Kyprianou.Ch05.unkilledPotentialUnitSupportV1", "child": "Kyprianou.Ch05.unkilledPotentialMapV1", "via": ["solution"]}
 {"parent": "Kyprianou.Ch05.unkilledPotentialUnitSupportV1", "child": "Kyprianou_Ch05_KilledSubordinatorPotential", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch05.unkilledPotentialUnitSupportV1", "child": "Kyprianou_Ch05_RenewalMeasure", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime", "child": "Kyprianou_Ch05_ExponentialPassageMoments", "via": ["statement"]}
-{"parent": "Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["statement"]}
-{"parent": "Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime", "child": "Kyprianou_Ch05_KilledSubordinatorPotential", "via": ["statement"]}
-{"parent": "Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime", "child": "Kyprianou_Ch05_RegularVariation", "via": ["statement"]}
-{"parent": "Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime", "child": "Kyprianou_Ch05_WeakPassageObservables", "via": ["statement"]}
+{"parent": "Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime", "child": "Kyprianou_Ch05_ExponentialPassageMoments", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime", "child": "Kyprianou_Ch05_KilledSubordinatorPotential", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime", "child": "Kyprianou_Ch05_RegularVariation", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch05.unkilledStrictUpcrossing_eq_firstHittingTime", "child": "Kyprianou_Ch05_WeakPassageObservables", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch05.upperCreepingLowerMarkDiscountV1", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch05.upperCreepingLowerMarkDiscountV1", "child": "Kyprianou_Ch05_KilledSubordinatorPotential", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch05.upperTailToFiniteRectangleLimitV1", "child": "Kyprianou_Ch05_FirstPassageObservables", "via": ["solution", "statement"]}
@@ -76192,7 +76192,7 @@
 {"parent": "Kyprianou.Ch06.firstArrivalWithOutsideCountJointContinuous", "child": "Kyprianou.Ch06.firstArrivalSurvivalWithTwoDisjointCountEvents", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.firstArrivalWithOutsideCountJointContinuous", "child": "Kyprianou.Ch06.twoOutsideJointZeroCountContinuous", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.firstArrivalWithOutsideCountJointContinuous", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch06.firstArrivalZeroCountAe", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch06.firstArrivalZeroCountAe", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.firstMarkAvoidsNullIntensityPart", "child": "Kyprianou.Ch06.markedPoissonCountMonotoneInMarksAllTimesAe", "via": ["solution"]}
 {"parent": "Kyprianou.Ch06.firstMarkAvoidsNullIntensityPart", "child": "Kyprianou.Ch06.markedPoissonZeroIntensityAllCountsVanish", "via": ["solution"]}
 {"parent": "Kyprianou.Ch06.firstMarkAvoidsNullIntensityPart", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
@@ -76220,7 +76220,7 @@
 {"parent": "Kyprianou.Ch06.firstMarkOutsideCylinderIndependenceProperOverlap", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.firstMarkTemporalLawProperOverlap", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.firstMarkWitnessFollowsEarlierCompetingClock", "child": "Kyprianou.Ch06.firstMarkedWinnerRegionFromCompetingSurvival", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch06.firstMarkedArrivalAEMeasurable", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch06.firstMarkedArrivalAEMeasurable", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.firstMarkedPoissonArrivalLaw", "child": "Kyprianou.Ch06.markedPoissonArrivalSurvival", "via": ["solution"]}
 {"parent": "Kyprianou.Ch06.firstMarkedPoissonArrivalLaw", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.firstMarkedPoissonArrivalUnionMin", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
@@ -76426,8 +76426,8 @@
 {"parent": "Kyprianou.Ch06.twoCompetingFirstArrivalsIndependentOfFiniteOutsideCountVector", "child": "Kyprianou.Ch06.firstArrivalTwoDisjointJointSurvivalIsZeroCount", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.twoCompetingFirstArrivalsIndependentOfFiniteOutsideCountVector", "child": "Kyprianou.Ch06.twoFirstArrivalsWithFiniteOutsideCountVectorIdentity", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.twoCompetingFirstArrivalsIndependentOfFiniteOutsideCountVector", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch06.twoCumulativeZeroCountsIndependentOfArbitraryOutsideCountVector", "child": "Kyprianou.Ch06.twoZeroCountsIndependentOfArbitraryOutsideCountVector", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.twoCumulativeZeroCountsIndependentOfArbitraryOutsideCountVector", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch06.twoCumulativeZeroCountsIndependentOfArbitraryOutsideCountVector", "child": "Kyprianou.Ch06.twoZeroCountsIndependentOfArbitraryOutsideCountVector", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.twoCumulativeZeroCountsIndependentOfArbitraryOutsideCountVector", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.twoDisjointMarkedFirstArrivalsJointExponentialSurvival", "child": "Kyprianou.Ch06.disjointMarkedZeroCountsJointExponential", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.twoDisjointMarkedFirstArrivalsJointExponentialSurvival", "child": "Kyprianou.Ch06.firstArrivalTwoDisjointJointSurvivalIsZeroCount", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.twoDisjointMarkedFirstArrivalsJointExponentialSurvival", "child": "Kyprianou_Ch06_MarkedPoissonPointProcess", "via": ["solution", "statement"]}
@@ -77221,8 +77221,8 @@
 {"parent": "Kyprianou.Ch08.StageB.p2m810_bounded_stop_parameter_history", "child": "AvramDividend_Classical_TwoSidedExit", "via": ["statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_bounded_stop_parameter_history", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_capped_recTopCoe_integral_limit", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "Kyprianou.Ch08.StageB.p2m810_capped_stopped_clock_data", "child": "AvramDividend_Classical_TwoSidedExit", "via": ["statement"]}
-{"parent": "Kyprianou.Ch08.StageB.p2m810_capped_stopped_clock_data", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.p2m810_capped_stopped_clock_data", "child": "AvramDividend_Classical_TwoSidedExit", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch08.StageB.p2m810_capped_stopped_clock_data", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_capped_stopped_parameter_kernel", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_certain_record_ae", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_drift_finite_last_exit", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
@@ -77433,7 +77433,7 @@
 {"parent": "Kyprianou.Ch08.StageB.p2m810_strict_record_origin", "child": "Kyprianou.Ch08.StageB.p2m810_strict_height_discount_limit", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_strict_record_origin", "child": "Kyprianou.Ch08.StageB.source_result8_2_v2", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_strict_record_origin", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.p2m810_strict_record_prebound", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.p2m810_strict_record_prebound", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_strict_record_prebound_v2", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_sup_discounted_record_integral", "child": "Kyprianou.Ch08.StageB.p2m810_record_survival_pointwise", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m810_sup_discounted_record_integral", "child": "Kyprianou.Ch08.StageB.p2m810_scale_slope_nonnegative", "via": ["solution"]}
@@ -77826,7 +77826,7 @@
 {"parent": "Kyprianou.Ch08.StageB.p2m89_tilted_scale_limit", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m89_translated_killed_occupation", "child": "Kyprianou.Ch08.StageB.p2m88_halfline_occupation_qpos_set_identity", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m89_translated_killed_occupation", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.p2m89_unrestricted_occupation_set_identity", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.p2m89_unrestricted_occupation_set_identity", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m89_unrestricted_occupation_set_identity_v2", "child": "Kyprianou.Ch08.StageB.p2m89_density_exhaustion", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m89_unrestricted_occupation_set_identity_v2", "child": "Kyprianou.Ch08.StageB.p2m89_killing_barrier_exhaustion", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.p2m89_unrestricted_occupation_set_identity_v2", "child": "Kyprianou.Ch08.StageB.p2m89_tilted_scale_limit", "via": ["solution"]}
@@ -78361,7 +78361,7 @@
 {"parent": "Kyprianou.Ch08.StageB.source_result8_5_v2", "child": "Kyprianou.Ch08.StageB.source_zscale_convolution_series_entire", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result8_5_v2", "child": "Kyprianou_Ch08_ScaleConvolutionPower", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result8_5_v2", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.source_result8_6_bounded", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.source_result8_6_bounded", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result8_6_unbounded", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result8_6_v3", "child": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result8_6_v3", "child": "Kyprianou.Ch08.StageB.source_scale_origin_discount_invariant", "via": ["solution"]}
@@ -78383,7 +78383,7 @@
 {"parent": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_bv_slope", "child": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_bv_jump_slope", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_bv_slope", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_bv_small_jump_slope", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
-{"parent": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_exponent_atTop", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["statement"]}
+{"parent": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_exponent_atTop", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_positive_increment", "child": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_antitone_of_no_positive_increment", "via": ["solution"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_positive_increment", "child": "Kyprianou_Ch08_StageCFoundation_D", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch08.StageB.source_result8_6_zero_discount_v3_unbounded", "child": "AvramDividend.Classical.laplace_origin_zero_of_normalised_small", "via": ["solution"]}

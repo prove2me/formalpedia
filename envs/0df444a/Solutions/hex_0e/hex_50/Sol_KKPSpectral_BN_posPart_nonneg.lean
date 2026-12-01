@@ -1,0 +1,26 @@
+-- Prove2me | solution 1 for KKPSpectral.BN.posPart_nonneg
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-12-01T02:47:59.168618+00:00
+-- url     : https://prove2.me/submissions/1dd3f185-ac93-4539-8156-e9c72e87be20
+
+module
+public import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.LinearAlgebra.Matrix.Hadamard
+public import Mathlib.LinearAlgebra.Matrix.Symmetric
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Definitions.hex_fb.hex_ff.Def_KKPSpectral_BN_Basic_Inner
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open BN
+open Matrix
+open scoped Matrix
+variable {m n : Type*}
+namespace BN
+theorem _root_.solution (X : Matrix m n ℝ) (i : m) (j : n) :
+    0 ≤ posPart X i j :=
+  le_max_right _ _
+end BN

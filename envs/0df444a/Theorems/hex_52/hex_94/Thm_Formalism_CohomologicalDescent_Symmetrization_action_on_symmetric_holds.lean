@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_94.Thm_Formalism_CohomologicalDescent_Symmetrization_action_on_symmetric_holds
 -- name    : Formalism.CohomologicalDescent.Symmetrization.action_on_symmetric_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:34:07.977453+00:00
 -- url     : https://prove2.me/theorems/52948e40-1374-4618-975f-634004fe1653

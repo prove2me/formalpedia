@@ -8,6 +8,8 @@
 --   A stagewise admissible novel chain has length at most capacity over floor
 -- statement:
 --   Suppose each step below n inserts one tested support-novel distinction, every family up to n is ledger-admissible, and guarded B05 supplies positive epsilon. Then n epsilon is at most the final familyCost, and n is at most C/epsilon. This counts chain increments without assuming additive protocol bills.
+--
+--   **Application under Foundation Inputs 2026-11-28.1.** On the full original tested domain, the [proof from B06](https://prove2.me/theorems/d0a44d50-af23-5a8a-94f1-d4934407f6f8) supplies the marginal floor on the same protocols, maintained records, service data, capacity and per-record price. Every task in that domain meets the testedness condition. The statement requires a supplied insertion chain, fresh support at every insertion, and admissibility at each displayed stage.
 -- source:
 --   Sib v44 Theorems/Thm_APFB05_novel_chain_stagewise.lean:30
 

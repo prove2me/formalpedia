@@ -8,6 +8,8 @@
 --   Less than one floor of spare capacity excludes a new record
 -- statement:
 --   Use the shared source vocabulary: a protocol serves a finite family through maintained sufficient records that it uses to realize each task. Family cost is the real infimum of calibrated whole-protocol bills. Admissibility additionally requires a serving protocol to exist and the infimum to fit capacity. The guarded B05 hypothesis prices tested, support-novel additions only when both the starting and enlarged families are admissible. All resource, calibration, support and realization arguments are shared between this hypothesis and the conclusion. Assume B05, an admissible family S and a tested task d that is support-novel over S. If capacity minus the infimal cost of S is strictly smaller than the floor, then inserting d into S is not admissible. No particular cheapest protocol or attainment of the infimum is required. Novelty and testedness are hypotheses rather than conclusions. Source: Paper 1 Supplement v9.28, lines 1787–1790, 1816–1826 and 2624–2625.
+--
+--   **Application under Foundation Inputs 2026-11-28.1.** On the full original tested domain, the [proof from B06](https://prove2.me/theorems/d0a44d50-af23-5a8a-94f1-d4934407f6f8) supplies the marginal floor on the same protocols, maintained records, service data, capacity and per-record price. Every task in that domain meets the testedness condition. The starting family must be admissible, the inserted task must need fresh support, and spare capacity must be strictly less than one per-record price.
 -- source:
 --   Theorems/Thm_APFB05_capacity_forced_family.lean, declaration at line 106 (Sib v15; source-scoped review). Paper 1 Supplement v9.28, lines 1787–1790, 1816–1826 and 2624–2625.
 

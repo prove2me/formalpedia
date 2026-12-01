@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_09.Thm_DeepQOperator_eq_48
 -- name    : DeepQOperator.eq_48
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-12T06:03:25.546851+00:00
 -- url     : https://prove2.me/theorems/d30972de-a402-4a81-99a6-dd831b5a7478

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ef.Thm_VehShare_SeqBounds_Bseq_antitone_workload
 -- name    : VehShare.SeqBounds.Bseq_antitone_workload
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:53:44.769299+00:00
 -- url     : https://prove2.me/theorems/41ef9419-5d66-4702-a850-b568b6cb4b6b

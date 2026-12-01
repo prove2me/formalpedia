@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_70.Thm_ClassNumberFormula_BinaryQuadForm_gcd_eq_one_of_fundamental
 -- name    : ClassNumberFormula.BinaryQuadForm.gcd_eq_one_of_fundamental
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:14.863808+00:00
 -- url     : https://prove2.me/theorems/4c70fbe7-7de7-5dc1-b09f-46862bd4f236

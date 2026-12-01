@@ -94083,26 +94083,26 @@
 {"parent": "WiesemannRMDP.SRect.phiEval_contraction", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.phiEval_contraction", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.phiEval_contraction", "child": "WiesemannRMDP_SRect_Model", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.phiImprove_contraction", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.phiImprove_contraction", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.phiImprove_contraction", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.phiImprove_contraction", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.phiImprove_contraction", "child": "WiesemannRMDP_SRect_Model", "via": ["statement"]}
+{"parent": "WiesemannRMDP.SRect.phiImprove_contraction", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.phiImprove_contraction", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.phiImprove_contraction", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.phiImprove_contraction", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.phiImprove_contraction", "child": "WiesemannRMDP_SRect_Model", "via": ["solution", "statement"]}
 {"parent": "WiesemannRMDP.SRect.prop_3_1_a", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.prop_3_1_a", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.prop_3_1_a", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.prop_3_1_a", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.prop_3_1_a", "child": "WiesemannRMDP_SRect_Model", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.prop_3_1_b", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.prop_3_1_b", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.prop_3_1_b", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.prop_3_1_b", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.prop_3_1_b", "child": "WiesemannRMDP_SRect_Model", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.prop_3_1_c", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.prop_3_1_c", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.prop_3_1_c", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.prop_3_1_c", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "WiesemannRMDP.SRect.prop_3_1_c", "child": "WiesemannRMDP_SRect_Model", "via": ["statement"]}
+{"parent": "WiesemannRMDP.SRect.prop_3_1_b", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.prop_3_1_b", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.prop_3_1_b", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.prop_3_1_b", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.prop_3_1_b", "child": "WiesemannRMDP_SRect_Model", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.prop_3_1_c", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.prop_3_1_c", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.prop_3_1_c", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.prop_3_1_c", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "WiesemannRMDP.SRect.prop_3_1_c", "child": "WiesemannRMDP_SRect_Model", "via": ["solution", "statement"]}
 {"parent": "WiesemannRMDP.SRect.theorem_3_2", "child": "FoundationsML_ReinforcementLearning_InducedReward", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.theorem_3_2", "child": "FoundationsML_ReinforcementLearning_InducedTransition", "via": ["statement"]}
 {"parent": "WiesemannRMDP.SRect.theorem_3_2", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}

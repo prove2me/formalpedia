@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_af.Thm_RoundRobinEq_CancelableEF1_set_domination
 -- name    : RoundRobinEq.CancelableEF1.set_domination
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:19:16.507708+00:00
 -- url     : https://prove2.me/theorems/b8afb4b6-5e68-4f13-8ac0-871b21161daf

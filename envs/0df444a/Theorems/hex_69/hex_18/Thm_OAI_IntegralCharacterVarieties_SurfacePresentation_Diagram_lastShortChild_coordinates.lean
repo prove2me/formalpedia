@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_18.Thm_OAI_IntegralCharacterVarieties_SurfacePresentation_Diagram_lastShortChild_coordinates
 -- name    : OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.lastShortChild_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T18:32:05.128777+00:00
 -- url     : https://prove2.me/theorems/6918c384-2d56-5eef-b5fd-870147ac4674

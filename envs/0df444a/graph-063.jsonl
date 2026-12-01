@@ -55926,7 +55926,7 @@
 {"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism_LocalToGlobal_Columns_TiedValLatG", "via": ["statement"]}
 {"parent": "Formalism.L2.Col.mem_localization_iff_forall_localBasis_of_valuation", "child": "Formalism_LocalToGlobal_Columns_TiedValBwG", "via": ["statement"]}
-{"parent": "OpenProblems.QEDE011.claim", "child": "QED_E011", "via": ["statement"]}
+{"parent": "OpenProblems.QEDE011.claim", "child": "QED_E011", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IntegersOfCmFieldConjStructureStatement", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IntegersOfCmFieldConjStructure", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IntegersOfCmFieldConjStructureStatement", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_IsDiffOf", "via": ["statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.fourth_peeling_identity", "child": "Formalism.FourierDecayAlt.P.SignAntidiagonal.fourth_peeling_identity", "via": ["solution", "statement"]}
@@ -58183,7 +58183,7 @@
 {"parent": "GroundTheory_HeightsAndTheta_Heights_IntegralModels_PSpreadGlue", "child": "GroundTheory_HeightsAndTheta_Heights_IntegralModels_StatementsIsoGlueTwo", "via": ["statement"]}
 {"parent": "GroundTheory_HeightsAndTheta_Heights_IntegralModels_PSpreadGlue", "child": "GroundTheory_HeightsAndTheta_Heights_IntegralModels_StatementsSpreadGlue", "via": ["statement"]}
 {"parent": "GroundTheory_HeightsAndTheta_Heights_IntegralModels_PSpreadGlue", "child": "GroundTheory_HeightsAndTheta_Heights_IntegralModels_GlueCoherence", "via": ["statement"]}
-{"parent": "ErdosHajnal.exponential_bound", "child": "TenChallenges_ErdosHajnal", "via": ["statement"]}
+{"parent": "ErdosHajnal.exponential_bound", "child": "TenChallenges_ErdosHajnal", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.KH.det_natAbs_le_prod_l1_norms", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_TorsionBoundsChains_FaceDSingle", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.KH.det_natAbs_le_prod_l1_norms", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_TorsionBoundsChains_DetNatAbsLeProdL1Norms", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Kum.lenOfCard", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_KummerTheory_LenOfCard", "via": ["solution", "statement"]}
@@ -62991,9 +62991,9 @@
 {"parent": "GlobalTheory.ImaginarySqrtEmbedding.embedding_sqrt_sq_and_conj", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ConjEqNegOfSqEqNegNat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ImaginarySqrtEmbedding.embedding_sqrt_sq_and_conj", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_IsOrth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ImaginarySqrtEmbedding.embedding_sqrt_sq_and_conj", "child": "Development_AbelianVarietyTheory_Definitions_TorusSections_IsTorusOf", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.contraction_remainder_eq", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.contraction_remainder_eq", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.contraction_remainder_eq", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.contraction_remainder_eq", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.contraction_remainder_eq", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.contraction_remainder_eq", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeakApproximationIntegralStatement", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeakApproximationIntegralStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeakApproximationIntegral", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WeakApproximationIntegralStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianPlaneStrongApprox", "via": ["statement"]}
@@ -79213,9 +79213,9 @@
 {"parent": "FoundationsML.MultiClass.ecoc_margin_sloppy_cover_bound", "child": "FoundationsML_RademacherVC_HasVCDim", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockQuadraticActionMapLieBracketStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockQuadraticActionMapLieBracket", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockQuadraticActionMapLieBracketStatement", "child": "Formalism_LocalRingCardinality_DataTheta", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.contract_zero_tailRemainder", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.contract_zero_tailRemainder", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.contract_zero_tailRemainder", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.contract_zero_tailRemainder", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.contract_zero_tailRemainder", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.contract_zero_tailRemainder", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "SubsetSumPartialMatch_SubsetSum_C32Lib_E", "child": "SubsetSumPartialMatch_SubsetSum_C32Lib_D2", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_isProjFrame_y_1455b1987b09", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AMDefs", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_isProjFrame_y_1455b1987b09", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt", "via": ["solution", "statement"]}

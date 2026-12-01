@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_48.Thm_Kyprianou_Ch02_prmCompensatedBandJumpCapGivenMarkCutoffV1
 -- name    : Kyprianou.Ch02.prmCompensatedBandJumpCapGivenMarkCutoffV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-23T22:51:53.795824+00:00
 -- url     : https://prove2.me/theorems/63484a05-5a82-4011-9b8f-2b0eaa69335d

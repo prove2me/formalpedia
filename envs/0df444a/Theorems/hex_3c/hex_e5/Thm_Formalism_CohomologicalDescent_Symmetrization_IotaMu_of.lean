@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e5.Thm_Formalism_CohomologicalDescent_Symmetrization_IotaMu_of
 -- name    : Formalism.CohomologicalDescent.Symmetrization.IotaMu_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:31:15.644738+00:00
 -- url     : https://prove2.me/theorems/3ce581c7-4ead-5e81-a2b9-d4d0fece0561

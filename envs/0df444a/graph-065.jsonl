@@ -9287,7 +9287,7 @@
 {"parent": "GlobalTheory.AlmostEt.frac_mk_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsTowerUnionZetaDerivationModIntegralClosure", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AlmostEt.frac_mk_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsDerivationOnISupOfCompatible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AlmostEt.frac_mk_eq_zero", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_CosetTrace", "via": ["solution", "statement"]}
-{"parent": "OpenProblems.QEDE107.claim", "child": "QED_E107", "via": ["statement"]}
+{"parent": "OpenProblems.QEDE107.claim", "child": "QED_E107", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FJCompare.SignDecayOn.mono", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_EventuallyComparable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FJCompare.SignDecayOn.mono", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ConjugateConjugate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FJCompare.SignDecayOn.mono", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_SublatticeCoefficients", "via": ["solution", "statement"]}
@@ -49029,7 +49029,7 @@
 {"parent": "ReciprocityTheory_AnalyticForms_LeviForms_ConvExpandStatement", "child": "ReciprocityTheory_AnalyticForms_LeviForms_TailBound", "via": ["statement"]}
 {"parent": "ReciprocityTheory_AnalyticForms_LeviForms_ConvExpandStatement", "child": "ReciprocityTheory_AnalyticForms_LeviForms_MixedIntegralInclusionExclusion", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CommuteCapOfCommuteEop", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ExpoConjOfIsCsd", "via": ["statement"]}
-{"parent": "OpenProblems.QEDE013.claim", "child": "QED_E013", "via": ["statement"]}
+{"parent": "OpenProblems.QEDE013.claim", "child": "QED_E013", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.PairingIndexBounds.Ent.prod_blocks", "child": "Formalism_LocalToGlobal_PairingIndexBounds_RowActionCoefficients_AdmissibleInterpolation_InterpolationHolds", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.PairingIndexBounds.Ent.prod_blocks", "child": "Formalism_LocalToGlobal_PairingIndexBounds_RowActionCoefficients_AdmissibleInterpolation_Bridge", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.PairingIndexBounds.Ent.prod_blocks", "child": "Formalism_SharpRestriction_GrowthBounds_MultisetValuation_LowestInvariantLeDelta", "via": ["solution", "statement"]}
@@ -64772,9 +64772,9 @@
 {"parent": "GlobalTheory.OrientedHeis.om_pureTensorO", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrientedHeis.om_pureTensorO", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.OrientedHeis.om_pureTensorO", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_PureTensorLIntertwine", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.x_weight_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.x_weight_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.x_weight_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.x_weight_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.x_weight_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.x_weight_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "LevelTowerAlt.adapted_charts_regularization", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["statement"]}
 {"parent": "LevelTowerAlt.adapted_charts_regularization", "child": "Development_WeilBound_CoreStatements_PlurisubharmonicCones_ProdEqZeroIffCoordDiv", "via": ["statement"]}
 {"parent": "LevelTowerAlt.adapted_charts_regularization", "child": "GlobalTheory.CompanionTheory.Ar.PB.VertClose.symm", "via": ["statement"]}
@@ -78800,9 +78800,9 @@
 {"parent": "Hlawka320.b0r56p42", "child": "HlawkaSchatten_DiagonalCutoff4_Localization", "via": ["statement"]}
 {"parent": "Auto.abs_symForm_le", "child": "LeanSuperorthogonality_Auto_CDW", "via": ["solution", "statement"]}
 {"parent": "CB_148", "child": "CB_108", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActSpec_of", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActSpec_of", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActSpec_of", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActSpec_of", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActSpec_of", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.ActSpec_of", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "Octonion.smul_coords", "child": "CompositionAlgebras_Octonions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TensContr.contr_map", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TensorEigen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.TensContr.contr_map", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_CosetCount", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b9.Thm_OAI_Fifths_Single_capped
 -- name    : OAI.Fifths.Single.capped
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T17:41:19.381745+00:00
 -- url     : https://prove2.me/theorems/97b90ff9-582a-5546-aba7-f33dc14408c6

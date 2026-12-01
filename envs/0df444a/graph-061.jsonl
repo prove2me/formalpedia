@@ -87774,10 +87774,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSectionPowerTransportCartesianSquareStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSectionPowerTransportCartesianSquareStatement", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSectionPowerTransportCartesianSquareStatement", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HasFramesOfAmpFrames", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.Bridges.canonicalIndexedExcursionDataValidV2", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.Bridges.canonicalIndexedExcursionDataValidV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.Bridges.canonicalIndexedExcursionDataValidV2", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.Bridges.canonicalIndexedExcursionDataValidV2", "child": "Kyprianou_Ch02_AbstractPoissonRandomMeasureV8", "via": ["statement"]}
+{"parent": "Kyprianou.Ch06.Bridges.canonicalIndexedExcursionDataValidV2", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.Bridges.canonicalIndexedExcursionDataValidV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.Bridges.canonicalIndexedExcursionDataValidV2", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.Bridges.canonicalIndexedExcursionDataValidV2", "child": "Kyprianou_Ch02_AbstractPoissonRandomMeasureV8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Branching.embGL_apply", "child": "Development_AbelianVarietyTheory_PublishedTheorems_PublishedFoundations_FiniteIntertwining", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Branching.embGL_apply", "child": "Formalism_SharpRestriction_Divisibility_PrimeDegreeVariant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Branching.embGL_apply", "child": "Formalism_GradedWeylDivisibility_FinalD", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_f0.Thm_Kyprianou_Ch01_driverSequencesMeasurable
 -- name    : Kyprianou.Ch01.driverSequencesMeasurable
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T01:44:00.606971+00:00
 -- url     : https://prove2.me/theorems/e7f02e5c-b52c-4f3e-b1ea-98c94ec2f433

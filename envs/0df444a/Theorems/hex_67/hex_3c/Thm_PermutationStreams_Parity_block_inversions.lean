@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3c.Thm_PermutationStreams_Parity_block_inversions
 -- name    : PermutationStreams.Parity.block_inversions
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:59:19.53226+00:00
 -- url     : https://prove2.me/theorems/673c079d-f3a6-4c10-b1af-28fbfc1fdcc1

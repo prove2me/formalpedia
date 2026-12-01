@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_1c.Thm_DependencyQuotaInterval_two_color_interval_and_three_color_counterexample
 -- name    : DependencyQuotaInterval.two_color_interval_and_three_color_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:09:38.099997+00:00
 -- url     : https://prove2.me/theorems/351cd292-41b2-5a66-b797-8ce7b2a08faf

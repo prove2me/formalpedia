@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_00.Thm_SystemSqueeze_Accommodation_no_entry_equilibrium
 -- name    : SystemSqueeze.Accommodation.no_entry_equilibrium
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:21:15.499491+00:00
 -- url     : https://prove2.me/theorems/9600bff1-3751-481a-b883-e79937c2fbfc

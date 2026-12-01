@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b3.Thm_Kyprianou_Ch05_nonzeroUnkilledLaplaceExponentPositiveV1
 -- name    : Kyprianou.Ch05.nonzeroUnkilledLaplaceExponentPositiveV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-27T19:03:07.45693+00:00
 -- url     : https://prove2.me/theorems/5bb3a4af-86fe-44a9-b9b9-69825d4d8bbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_50.Thm_Kyprianou_Ch04_exercise49StoppedPathProductV7
 -- name    : Kyprianou.Ch04.exercise49StoppedPathProductV7
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-26T16:40:12.578599+00:00
 -- url     : https://prove2.me/theorems/3f5018cd-0a1d-51dc-bac6-d9618b5936ad

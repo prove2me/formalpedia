@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_06.Thm_PIRLB_guess_hint
 -- name    : PIRLB.guess_hint
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-30T14:53:40.164236+00:00
 -- url     : https://prove2.me/theorems/3e06f761-251d-5021-ad3d-06b555eab514

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2c.Thm_SampleCRS_AlmostGreedy_eq_4
 -- name    : SampleCRS.AlmostGreedy.eq_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:03:20.025885+00:00
 -- url     : https://prove2.me/theorems/922c1409-06df-46ae-b8f2-a87c4f84cfcc

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SampQueryLB.LSISampling.theorem_9
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Huanjian Zhou
 -- created : 2026-11-30T13:22:59.088836+00:00
 -- url     : https://prove2.me/submissions/8e171e3d-de4a-4b08-af06-7ae08d91323a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_83.hex_a6.Def_LogConcaveQuery

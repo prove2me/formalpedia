@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9e.Thm_ClassNumberFormula_BinaryQuadForm_beta_eq
 -- name    : ClassNumberFormula.BinaryQuadForm.beta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:45.434814+00:00
 -- url     : https://prove2.me/theorems/cc9e934e-6c13-5ece-baa2-8ad980757cf1

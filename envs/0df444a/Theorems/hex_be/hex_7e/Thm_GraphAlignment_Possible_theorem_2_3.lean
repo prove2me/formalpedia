@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7e.Thm_GraphAlignment_Possible_theorem_2_3
 -- name    : GraphAlignment.Possible.theorem_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T02:31:15.430593+00:00
 -- url     : https://prove2.me/theorems/be7e98e6-afed-4464-8f3c-693af773f812

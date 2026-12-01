@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b5.Thm_CPDNetworks_Known_theorem_1
 -- name    : CPDNetworks.Known.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:31:54.146223+00:00
 -- url     : https://prove2.me/theorems/1bb59b11-037b-4227-a9eb-d52d9ebddcf1

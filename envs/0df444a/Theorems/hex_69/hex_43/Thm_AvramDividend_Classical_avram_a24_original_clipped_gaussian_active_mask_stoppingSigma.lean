@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_43.Thm_AvramDividend_Classical_avram_a24_original_clipped_gaussian_active_mask_stoppingSigma
 -- name    : AvramDividend.Classical.avram_a24_original_clipped_gaussian_active_mask_stoppingSigma
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T18:14:40.192869+00:00
 -- url     : https://prove2.me/theorems/6943b08f-881b-4a2b-8b27-2ec660fe3fa0

@@ -7,7 +7,9 @@
 -- title:
 --   Declared input — B03 — Positive admissibility cost
 -- statement:
---   **Declared input B03.** Physical distinctions carry positive admissibility cost.
+--   **Current standing under Foundation Inputs 2026-11-28.1.** B03 became a derived statement in revision 2026-11-20.2. The definition preserves the positive singleton-cost predicate. The derivation uses B06 and B02 on the same physical distinctions, protocols and records. The [Foundation proof from B02 and B06](https://prove2.me/theorems/d3d47f32-39ca-50a9-b1c0-5c61f2e3d21a) establishes positive singleton cost on the entire original distinction domain. It uses B02’s original protocol and support and B06’s positive price per kept record. Consumers must match these data and discharge their other premises. The title records its historical role.
+--
+--   Physical distinctions carry positive admissibility cost.
 --
 --   Fix a context $\Gamma$ with its resolution, perturbations and duration. Its distinction domain consists of the tasks tested under that contract. On the shared protocol, support and calibrated whole-resource data, B03 asserts
 --
@@ -15,7 +17,7 @@
 --
 --   This is positivity of the singleton task infimum, stronger than positive bills for each individual protocol. It asserts no uniform floor across tasks and no attaining protocol.
 --
---   **Encoding.** This re-registration imports the shared FamilyCost definition. The real infimum of an empty serving class is zero; hence positive singleton cost forces feasibility. General physical cost claims retain their feasibility requirement. The definition records an adopted input predicate; it does not prove the predicate for arbitrary supplied data.
+--   **Encoding.** This re-registration imports the shared FamilyCost definition. The real infimum of an empty serving class is zero; hence positive singleton cost forces feasibility. General physical cost claims retain their feasibility requirement. This definition specifies the predicate on the supplied data.
 --
 --   **Formalization note.** Foundation Inputs revision 2026-10-04.1; independent source review brook-2026-11-12-cold_fidelity_review. Stated hypotheses and representation limits are retained.
 -- source:

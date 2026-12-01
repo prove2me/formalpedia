@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_56.Thm_Formalism_CohomologicalDescent_Symmetrization_ActSpec_of
 -- name    : Formalism.CohomologicalDescent.Symmetrization.ActSpec_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:31:18.98936+00:00
 -- url     : https://prove2.me/theorems/cf56d23d-4225-5d16-94ac-fecf293b43ea

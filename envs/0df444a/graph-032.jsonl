@@ -75095,10 +75095,10 @@
 {"parent": "OfflinePolicyLearning.Regret.eq48_oracle_value_unbiased", "child": "OfflinePolicyLearning_Regret_Setting", "via": ["solution", "statement"]}
 {"parent": "OfflinePolicyLearning.Regret.lemma1_triangle_inner_prod_dist", "child": "OfflinePolicyLearning_Regret_Hamming", "via": ["solution", "statement"]}
 {"parent": "OfflinePolicyLearning.Regret.lemma1_triangle_inner_prod_dist", "child": "OfflinePolicyLearning_Regret_Setting", "via": ["solution", "statement"]}
-{"parent": "OfflinePolicyLearning.Regret.lemma3_crossfit_uniform_op", "child": "OfflinePolicyLearning_Regret_Hamming", "via": ["statement"]}
-{"parent": "OfflinePolicyLearning.Regret.lemma3_crossfit_uniform_op", "child": "OfflinePolicyLearning_Regret_Setting", "via": ["statement"]}
-{"parent": "OfflinePolicyLearning.Regret.oracle_uniform_concentration_Op", "child": "OfflinePolicyLearning_Regret_Hamming", "via": ["statement"]}
-{"parent": "OfflinePolicyLearning.Regret.oracle_uniform_concentration_Op", "child": "OfflinePolicyLearning_Regret_Setting", "via": ["statement"]}
+{"parent": "OfflinePolicyLearning.Regret.lemma3_crossfit_uniform_op", "child": "OfflinePolicyLearning_Regret_Hamming", "via": ["solution", "statement"]}
+{"parent": "OfflinePolicyLearning.Regret.lemma3_crossfit_uniform_op", "child": "OfflinePolicyLearning_Regret_Setting", "via": ["solution", "statement"]}
+{"parent": "OfflinePolicyLearning.Regret.oracle_uniform_concentration_Op", "child": "OfflinePolicyLearning_Regret_Hamming", "via": ["solution", "statement"]}
+{"parent": "OfflinePolicyLearning.Regret.oracle_uniform_concentration_Op", "child": "OfflinePolicyLearning_Regret_Setting", "via": ["solution", "statement"]}
 {"parent": "OfflinePolicyLearning.Regret.theorem3_caipwl_regret_Op", "child": "OfflinePolicyLearning.Regret.eq18_regret_le_sup_diff", "via": ["solution"]}
 {"parent": "OfflinePolicyLearning.Regret.theorem3_caipwl_regret_Op", "child": "OfflinePolicyLearning.Regret.lemma3_crossfit_uniform_op", "via": ["solution"]}
 {"parent": "OfflinePolicyLearning.Regret.theorem3_caipwl_regret_Op", "child": "OfflinePolicyLearning.Regret.oracle_uniform_concentration_Op", "via": ["solution"]}
@@ -80174,11 +80174,11 @@
 {"parent": "OptimalXOR_Total_StandardEmbedding", "child": "CaiZhuInfo_Matrix_Protocol", "via": ["statement"]}
 {"parent": "OptimalXOR_Total_StandardEmbedding", "child": "OptimalXOR_Total_Compositions", "via": ["statement"]}
 {"parent": "OptimalXOR_Total_StandardEmbedding", "child": "OptimalXOR_Total_Problems", "via": ["statement"]}
-{"parent": "OptimisticPSRL.Concentration.fact1_stick_breaking", "child": "OptimisticPSRL_Concentration_Setting", "via": ["statement"]}
+{"parent": "OptimisticPSRL.Concentration.fact1_stick_breaking", "child": "OptimisticPSRL_Concentration_Setting", "via": ["solution", "statement"]}
 {"parent": "OptimisticPSRL.Concentration.proof_prop5_2_coordinates_uncorrelated", "child": "OptimisticPSRL_Concentration_Setting", "via": ["solution", "statement"]}
 {"parent": "OptimisticPSRL.Concentration.proof_prop5_2_martingale_sum_eq_projection", "child": "OptimisticPSRL_Concentration_Setting", "via": ["solution", "statement"]}
 {"parent": "OptimisticPSRL.Concentration.proof_prop5_2_predictable_variance", "child": "OptimisticPSRL_Concentration_Setting", "via": ["solution", "statement"]}
-{"parent": "OptimisticPSRL.Concentration.proposition5_2_projection_concentration", "child": "OptimisticPSRL_Concentration_Setting", "via": ["statement"]}
+{"parent": "OptimisticPSRL.Concentration.proposition5_2_projection_concentration", "child": "OptimisticPSRL_Concentration_Setting", "via": ["solution", "statement"]}
 {"parent": "OptimisticPSRL.Diameter.exists_policy_attaining_minTravel", "child": "FiniteMDPLearning", "via": ["statement"]}
 {"parent": "OptimisticPSRL.Diameter.exists_policy_attaining_minTravel", "child": "OptimisticPSRL_Diameter_Setting", "via": ["statement"]}
 {"parent": "OptimisticPSRL.Diameter.first_step_travelTime", "child": "FiniteMDPLearning", "via": ["solution", "statement"]}

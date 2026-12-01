@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_24.Thm_Kyprianou_Ch08_StageB_source_result8_2_v2_excursion_tail_limits
 -- name    : Kyprianou.Ch08.StageB.source_result8_2_v2_excursion_tail_limits
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T15:14:44.725281+00:00
 -- url     : https://prove2.me/theorems/b12465b4-d9ea-4fde-9079-a0d134fb3266

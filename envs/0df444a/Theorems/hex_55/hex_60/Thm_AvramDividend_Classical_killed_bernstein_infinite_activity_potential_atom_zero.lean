@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_60.Thm_AvramDividend_Classical_killed_bernstein_infinite_activity_potential_atom_zero
 -- name    : AvramDividend.Classical.killed_bernstein_infinite_activity_potential_atom_zero
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-21T15:40:45.906541+00:00
 -- url     : https://prove2.me/theorems/55603110-1863-43cd-94ac-4a1b5bce74b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_47.Thm_VRAccelCLT_lemma_10
 -- name    : VRAccelCLT.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:21:01.585978+00:00
 -- url     : https://prove2.me/theorems/17471432-ae9f-41c1-b131-7acab06ddd89

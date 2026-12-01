@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a1.Thm_Kyprianou_Ch08_StageB_p2m810_capped_recTopCoe_integral_limit
 -- name    : Kyprianou.Ch08.StageB.p2m810_capped_recTopCoe_integral_limit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T22:03:09.10356+00:00
 -- url     : https://prove2.me/theorems/33a129d0-7be3-4f4f-9281-373035cfc823

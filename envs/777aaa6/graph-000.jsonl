@@ -53965,3 +53965,4 @@
 {"parent": "TaoFivePrimes.rh_verified_slice_101_102", "child": "TaoFivePrimes.rh14to100_moments_enclosed", "via": ["solution"]}
 {"parent": "TaoFivePrimes.rh_verified_slice_101_102", "child": "TaoFivePrimes_RH14To100MomentModel", "via": ["solution"]}
 {"parent": "TaoFivePrimes.zeta_zero_free_rectangle_104_105", "child": "TaoFivePrimes.rh14to100_moments_enclosed", "via": ["solution"]}
+{"parent": "TaoFivePrimes.rh_verified_slice_105_106", "child": "TaoFivePrimes.rh14to100_moments_enclosed", "via": ["solution"]}

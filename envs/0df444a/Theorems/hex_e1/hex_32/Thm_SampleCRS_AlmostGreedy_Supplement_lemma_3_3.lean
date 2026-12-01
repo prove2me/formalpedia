@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_32.Thm_SampleCRS_AlmostGreedy_Supplement_lemma_3_3
 -- name    : SampleCRS.AlmostGreedy.Supplement.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:39:52.09449+00:00
 -- url     : https://prove2.me/theorems/e13217c8-66ac-4e35-9a8e-9d9870a14f7e

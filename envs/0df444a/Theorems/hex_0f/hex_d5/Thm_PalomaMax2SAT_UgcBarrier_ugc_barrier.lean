@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_d5.Thm_PalomaMax2SAT_UgcBarrier_ugc_barrier
 -- name    : PalomaMax2SAT.UgcBarrier.ugc_barrier
 -- status  : Proved
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-22T13:34:37.67674+00:00
 -- url     : https://prove2.me/theorems/0fd5566b-462b-4bbf-9091-d068db94488a
 -- title:

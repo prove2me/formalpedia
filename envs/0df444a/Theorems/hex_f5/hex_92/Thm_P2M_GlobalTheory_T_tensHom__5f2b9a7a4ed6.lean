@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_92.Thm_P2M_GlobalTheory_T_tensHom__5f2b9a7a4ed6
 -- name    : P2M_GlobalTheory_T_tensHom__5f2b9a7a4ed6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:56:13.645984+00:00
 -- url     : https://prove2.me/theorems/f592a2a3-0c07-42e5-8ddd-a71a9214427e

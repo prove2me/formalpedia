@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_81.Thm_FlowAllocationGames_UnitRanking_max_circulation_upper_bound
 -- name    : FlowAllocationGames.UnitRanking.max_circulation_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:36:41.396779+00:00
 -- url     : https://prove2.me/theorems/bf8136cc-5dd5-4337-94d2-28a5e2389070

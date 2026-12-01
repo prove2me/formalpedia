@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_6c.Thm_FlowAllocationGames_UnitRanking_no_increasing_cycle
 -- name    : FlowAllocationGames.UnitRanking.no_increasing_cycle
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:41:50.441591+00:00
 -- url     : https://prove2.me/theorems/c06c02da-3764-4bbb-a1bb-6b86707a3955

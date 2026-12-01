@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_9b.Thm_PalomaMax2SAT_UgcRegular_all_degd
 -- name    : PalomaMax2SAT.UgcRegular.all_degd
 -- status  : Proved
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-23T08:46:56.554375+00:00
 -- url     : https://prove2.me/theorems/0e9bbdb8-656d-40f9-ade9-3d9064d4bb23
 -- title:

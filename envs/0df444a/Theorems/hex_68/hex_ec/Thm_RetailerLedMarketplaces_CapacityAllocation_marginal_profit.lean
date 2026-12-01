@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ec.Thm_RetailerLedMarketplaces_CapacityAllocation_marginal_profit
 -- name    : RetailerLedMarketplaces.CapacityAllocation.marginal_profit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:46:27.454596+00:00
 -- url     : https://prove2.me/theorems/68ec4eee-44d4-4557-b0dc-a9b61cecc306

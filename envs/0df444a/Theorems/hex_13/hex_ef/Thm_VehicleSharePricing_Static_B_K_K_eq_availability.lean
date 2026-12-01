@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ef.Thm_VehicleSharePricing_Static_B_K_K_eq_availability
 -- name    : VehicleSharePricing.Static.B_K_K_eq_availability
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:31:24.982286+00:00
 -- url     : https://prove2.me/theorems/13ef4373-3bb4-4329-afd1-22f6427f2229

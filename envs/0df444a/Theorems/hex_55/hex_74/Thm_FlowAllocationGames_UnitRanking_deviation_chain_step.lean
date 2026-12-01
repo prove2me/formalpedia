@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_74.Thm_FlowAllocationGames_UnitRanking_deviation_chain_step
 -- name    : FlowAllocationGames.UnitRanking.deviation_chain_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:41:06.661004+00:00
 -- url     : https://prove2.me/theorems/5574aa0b-8fc8-4cd1-950c-c29d4aadef15

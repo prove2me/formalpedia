@@ -1,0 +1,821 @@
+-- Prove2me | solution 1 for APSCounting893.Main.characteristic_free_infinity_filter
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-11-30T20:15:57.878442+00:00
+-- url     : https://prove2.me/submissions/164e5d66-a689-4065-a815-86d2dda3bebd
+
+import Definitions.hex_0e.hex_67.Def_APSCounting893_Main_CoefficientLanguages
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 4096
+
+section Component_0
+
+set_option autoImplicit false
+open MvPolynomial
+namespace APSCounting893.Main
+
+lemma coefficientIn_zero {K : Type} [CommRing K] {n : ℕ} (v : Fin n) (k : ℕ) :
+    coefficientIn v k (0 : MvPolynomial (Fin n) K) = 0 := by
+  simp [coefficientIn]
+
+lemma coefficientIn_monomial {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (k : ℕ) (e : Fin n →₀ ℕ) (a : K) :
+    coefficientIn v k (monomial e a) =
+      if e v = k then monomial (e - Finsupp.single v k) a else 0 := by
+  classical
+  by_cases ha : a = 0
+  · simp [ha, coefficientIn_zero]
+  · simp [coefficientIn, support_monomial, ha]
+
+lemma coefficientIn_add {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (k : ℕ) (p q : MvPolynomial (Fin n) K) :
+    coefficientIn v k (p + q) = coefficientIn v k p + coefficientIn v k q := by
+  classical
+  change Finsupp.sum (AddMonoidAlgebra.coeff (p + q))
+    (fun e a => if e v = k then monomial (e - Finsupp.single v k) a else 0) =
+    Finsupp.sum (AddMonoidAlgebra.coeff p)
+      (fun e a => if e v = k then monomial (e - Finsupp.single v k) a else 0) +
+    Finsupp.sum (AddMonoidAlgebra.coeff q)
+      (fun e a => if e v = k then monomial (e - Finsupp.single v k) a else 0)
+  rw [AddMonoidAlgebra.coeff_add]
+  apply Finsupp.sum_add_index
+  · intro e; split_ifs <;> simp
+  · intro e a b; split_ifs <;> simp
+
+lemma coefficientIn_sum {K : Type} [CommRing K] {n : ℕ} {ι : Type}
+    (v : Fin n) (k : ℕ) (s : Finset ι) (p : ι → MvPolynomial (Fin n) K) :
+    coefficientIn v k (∑ i ∈ s, p i) = ∑ i ∈ s, coefficientIn v k (p i) := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp [coefficientIn_zero]
+  | @insert i s hi ih => simp [hi, coefficientIn_add, ih]
+
+lemma coefficientIn_coeff {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (k : ℕ) (p : MvPolynomial (Fin n) K) (e : Fin n →₀ ℕ) :
+    (coefficientIn v k p).coeff e =
+      if e v = 0 then p.coeff (e + Finsupp.single v k) else 0 := by
+  classical
+  induction p using MvPolynomial.induction_on' with
+  | add p q hp hq =>
+    rw [coefficientIn_add, coeff_add, hp, hq, coeff_add]
+    split_ifs <;> simp
+  | monomial d a =>
+    rw [coefficientIn_monomial]
+    by_cases hd : d v = k
+    · rw [if_pos hd]
+      by_cases he : e v = 0
+      · rw [if_pos he, coeff_monomial, coeff_monomial]
+        have hle : Finsupp.single v k ≤ d := Finsupp.single_le_iff.mpr hd.ge
+        have hi : d - Finsupp.single v k = e ↔ d = e + Finsupp.single v k := by
+          constructor
+          · intro h; rw [← h, tsub_add_cancel_of_le hle]
+          · intro h; simp [h]
+        simp only [hi]
+      · rw [if_neg he, coeff_monomial]
+        have hi : d - Finsupp.single v k ≠ e := by
+          intro h
+          have := congrArg (fun f : Fin n →₀ ℕ => f v) h
+          simp [Finsupp.tsub_apply, hd] at this
+          exact he this.symm
+        simp [hi]
+    · rw [if_neg hd, coeff_zero]
+      split_ifs with he
+      · rw [coeff_monomial]
+        have hi : d ≠ e + Finsupp.single v k := by
+          intro h; apply hd
+          simpa [he] using congrArg (fun f : Fin n →₀ ℕ => f v) h
+        simp [hi]
+      · rfl
+
+lemma coefficientIn_ne_zero_iff {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (k : ℕ) (p : MvPolynomial (Fin n) K) :
+    coefficientIn v k p ≠ 0 ↔ ∃ e ∈ p.support, e v = k := by
+  classical
+  constructor
+  · intro h
+    obtain ⟨e, he⟩ := exists_coeff_ne_zero h
+    rw [coefficientIn_coeff] at he
+    split_ifs at he with hv
+    · refine ⟨e + Finsupp.single v k, mem_support_iff.mpr he, ?_⟩
+      simp [hv]
+    · exact (he rfl).elim
+  · rintro ⟨e, he, hv⟩ h
+    have ha : (e - Finsupp.single v k) v = 0 := by simp [Finsupp.tsub_apply, hv]
+    have hb : e - Finsupp.single v k + Finsupp.single v k = e :=
+      tsub_add_cancel_of_le (Finsupp.single_le_iff.mpr hv.ge)
+    have := congrArg (coeff (e - Finsupp.single v k)) h
+    simpa [coefficientIn_coeff, ha, hb, mem_support_iff.mp he] using this
+
+lemma trailingCoefficient_ne_zero {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) (hp : p ≠ 0) :
+    trailingCoefficient v p ≠ 0 := by
+  classical
+  have hs : p.support.Nonempty := support_nonempty.mpr hp
+  rw [trailingCoefficient, dif_pos hs, coefficientIn_ne_zero_iff]
+  exact Finset.mem_image.mp (Finset.min'_mem _ (hs.image _))
+
+lemma coefficientIn_totalDegree_le {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (k : ℕ) (p : MvPolynomial (Fin n) K) :
+    (coefficientIn v k p).totalDegree ≤ p.totalDegree := by
+  classical
+  unfold totalDegree
+  apply Finset.sup_le
+  intro e he
+  have hc := mem_support_iff.mp he
+  rw [coefficientIn_coeff] at hc
+  split_ifs at hc with hv
+  · have hd := le_totalDegree (mem_support_iff.mpr hc)
+    have hadd : (e + Finsupp.single v k).sum (fun _ a => a) =
+        e.sum (fun _ a => a) + k := by
+      simp [Finsupp.sum_add_index']
+    rw [hadd] at hd
+    exact (Nat.le_add_right _ _).trans hd
+  · exact (hc rfl).elim
+
+lemma trailingCoefficient_totalDegree_le {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) :
+    (trailingCoefficient v p).totalDegree ≤ p.totalDegree := by
+  classical
+  unfold trailingCoefficient
+  split_ifs
+  · exact coefficientIn_totalDegree_le ..
+  · simp
+
+lemma trailingCoefficient_eq_of_min {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) (k : ℕ)
+    (hk : coefficientIn v k p ≠ 0)
+    (hmin : ∀ j < k, coefficientIn v j p = 0) :
+    trailingCoefficient v p = coefficientIn v k p := by
+  classical
+  obtain ⟨e, he, hv⟩ := (coefficientIn_ne_zero_iff v k p).mp hk
+  have hs : p.support.Nonempty := ⟨e, he⟩
+  rw [trailingCoefficient, dif_pos hs]
+  congr 1
+  apply le_antisymm
+  · apply Finset.min'_le
+    exact Finset.mem_image.mpr ⟨e, he, hv⟩
+  · by_contra h
+    have hlt := Nat.lt_of_not_ge h
+    obtain ⟨d, hd, heq⟩ := Finset.mem_image.mp (Finset.min'_mem _ (hs.image (fun e => e v)))
+    have hz := hmin _ hlt
+    exact ((coefficientIn_ne_zero_iff v _ p).mpr ⟨d, hd, heq⟩) hz
+
+lemma coefficientIn_map {K L : Type} [CommRing K] [CommRing L] {n : ℕ}
+    (f : K →+* L) (v : Fin n) (k : ℕ) (p : MvPolynomial (Fin n) K) :
+    coefficientIn v k (MvPolynomial.map f p) =
+      MvPolynomial.map f (coefficientIn v k p) := by
+  classical
+  ext e
+  simp only [coefficientIn_coeff, coeff_map]
+  split_ifs <;> simp
+
+lemma trailingCoefficient_map {K L : Type} [CommRing K] [CommRing L] {n : ℕ}
+    (f : K →+* L) (v : Fin n) (p : MvPolynomial (Fin n) K)
+    (hp : MvPolynomial.map f (trailingCoefficient v p) ≠ 0) :
+    trailingCoefficient v (MvPolynomial.map f p) =
+      MvPolynomial.map f (trailingCoefficient v p) := by
+  classical
+  have hs : p.support.Nonempty := by
+    by_contra h
+    simp [trailingCoefficient, h] at hp
+  let k := (p.support.image (fun e => e v)).min' (hs.image _)
+  have htc : trailingCoefficient v p = coefficientIn v k p := by
+    simp [trailingCoefficient, hs, k]
+  rw [htc] at hp ⊢
+  rw [← coefficientIn_map] at hp ⊢
+  apply trailingCoefficient_eq_of_min v _ k hp
+  intro j hj
+  rw [coefficientIn_map]
+  have hz : coefficientIn v j p = 0 := by
+    by_contra h
+    obtain ⟨e, he, hv⟩ := (coefficientIn_ne_zero_iff v j p).mp h
+    have hkj : k ≤ j := Finset.min'_le _ _ (Finset.mem_image.mpr ⟨e, he, hv⟩)
+    omega
+  simp [hz]
+
+lemma specializeParameters_monomial {K : Type} [Field K] [Algebra ℚ K]
+    {s k : ℕ} (theta : Fin s → K) (e : Fin (s + (k + 1)) →₀ ℕ) (a : ℚ) :
+    specializeParameters theta (monomial e a) =
+      monomial (Finsupp.equivFunOnFinite.symm (fun i : Fin (k + 1) => e (i.natAdd s)))
+        (algebraMap ℚ K a * ∏ i : Fin s, theta i ^ e (i.castAdd (k + 1))) := by
+  classical
+  simp only [specializeParameters, eval₂Hom_monomial, RingHom.coe_comp, Function.comp_apply,
+    Finsupp.prod_pow]
+  rw [Fin.prod_univ_add]
+  simp only [Fin.addCases_left, Fin.addCases_right]
+  rw [monomial_eq]
+  simp only [Finsupp.prod_pow, Finsupp.equivFunOnFinite_symm_apply_apply]
+  simp [map_mul, map_prod, map_pow, mul_assoc]
+
+lemma specializeParameters_coefficientIn {K : Type} [Field K] [Algebra ℚ K]
+    {s k : ℕ} (theta : Fin s → K) (v : Fin (k + 1)) (j : ℕ)
+    (p : MvPolynomial (Fin (s + (k + 1))) ℚ) :
+    specializeParameters theta (coefficientIn (v.natAdd s) j p) =
+      coefficientIn v j (specializeParameters theta p) := by
+  classical
+  induction p using MvPolynomial.induction_on' with
+  | add p q hp hq =>
+    simp only [coefficientIn_add, specializeParameters, map_add] at hp hq ⊢
+    rw [hp, hq]
+  | monomial e a =>
+    rw [coefficientIn_monomial, specializeParameters_monomial, coefficientIn_monomial]
+    simp only [Finsupp.equivFunOnFinite_symm_apply_apply]
+    split_ifs with he
+    · rw [specializeParameters_monomial]
+      have haux : Finsupp.equivFunOnFinite.symm
+          (fun i : Fin (k + 1) => (e - Finsupp.single (v.natAdd s) j) (i.natAdd s)) =
+          Finsupp.equivFunOnFinite.symm (fun i : Fin (k + 1) => e (i.natAdd s)) -
+            Finsupp.single v j := by
+        ext i
+        simp [Finsupp.tsub_apply, Finsupp.single_apply, eq_comm]
+      rw [haux]
+      congr 2
+      apply Finset.prod_congr rfl
+      intro i _
+      have hn : i.castAdd (k + 1) ≠ v.natAdd s := by
+        intro h
+        have hval := congrArg Fin.val h
+        simp at hval
+        omega
+      simp [Finsupp.tsub_apply, Finsupp.single_apply, hn, Ne.symm hn]
+    · simp [specializeParameters]
+
+lemma totalDegree_eval₂_linear {K L : Type} [CommRing K] [CommRing L] {n m : ℕ}
+    (f : K →+* L) (g : Fin n → MvPolynomial (Fin m) L)
+    (hg : ∀ i, (g i).totalDegree ≤ 1) (p : MvPolynomial (Fin n) K) :
+    (eval₂Hom (MvPolynomial.C.comp f) g p).totalDegree ≤ p.totalDegree := by
+  classical
+  conv_lhs => rw [p.as_sum]
+  rw [map_sum]
+  apply totalDegree_finsetSum_le
+  intro e he
+  rw [eval₂Hom_monomial]
+  apply (totalDegree_mul _ _).trans
+  simp only [RingHom.coe_comp, Function.comp_apply, totalDegree_C, zero_add]
+  rw [Finsupp.prod_pow]
+  apply (totalDegree_finsetProd _ _).trans
+  apply le_trans (Finset.sum_le_sum (fun i _ =>
+    (totalDegree_pow _ _).trans (Nat.mul_le_mul_left _ (hg i))))
+  simpa [Finsupp.sum_fintype] using (le_totalDegree he)
+
+lemma specializeParameters_trailingCoefficient {K : Type} [Field K] [Algebra ℚ K]
+    {s k : ℕ} (theta : Fin s → K) (v : Fin (k + 1))
+    (p : MvPolynomial (Fin (s + (k + 1))) ℚ)
+    (hp : specializeParameters theta (trailingCoefficient (v.natAdd s) p) ≠ 0) :
+    specializeParameters theta (trailingCoefficient (v.natAdd s) p) =
+      trailingCoefficient v (specializeParameters theta p) := by
+  classical
+  have hs : p.support.Nonempty := by
+    by_contra h
+    simp [trailingCoefficient, h, specializeParameters] at hp
+  let j := (p.support.image (fun e => e (v.natAdd s))).min' (hs.image _)
+  have htc : trailingCoefficient (v.natAdd s) p = coefficientIn (v.natAdd s) j p := by
+    simp [trailingCoefficient, hs, j]
+  rw [htc, specializeParameters_coefficientIn] at hp ⊢
+  symm
+  apply trailingCoefficient_eq_of_min v _ j hp
+  intro i hi
+  rw [← specializeParameters_coefficientIn]
+  have hz : coefficientIn (v.natAdd s) i p = 0 := by
+    by_contra h
+    obtain ⟨e, he, hv⟩ := (coefficientIn_ne_zero_iff (v.natAdd s) i p).mp h
+    have hji : j ≤ i := Finset.min'_le _ _ (Finset.mem_image.mpr ⟨e, he, hv⟩)
+    omega
+  simp [hz, specializeParameters]
+
+lemma specialization_nonzero_witness {s k : ℕ}
+    (p : MvPolynomial (Fin (s + (k + 1))) ℚ) (hp : p ≠ 0) :
+    ∃ A : MvPolynomial (Fin s) ℚ,
+      A ≠ 0 ∧ A.totalDegree ≤ p.totalDegree ∧
+      ∀ (K : Type) [Field K] [Algebra ℚ K] (theta : Fin s → K),
+        eval₂ (algebraMap ℚ K) theta A ≠ 0 → specializeParameters theta p ≠ 0 := by
+  classical
+  obtain ⟨x, hx⟩ : ∃ x : Fin (s + (k + 1)) → ℚ, eval x p ≠ 0 := by
+    by_contra h
+    push_neg at h
+    apply hp
+    apply MvPolynomial.funext
+    intro x
+    simpa using h x
+  let z : Fin (k + 1) → ℚ := fun i => x (i.natAdd s)
+  let freeze : MvPolynomial (Fin (s + (k + 1))) ℚ →+* MvPolynomial (Fin s) ℚ :=
+    eval₂Hom C (Fin.addCases X (fun i => C (z i)))
+  have commute (K : Type) [Field K] [Algebra ℚ K] (theta : Fin s → K) :
+      (eval₂Hom (algebraMap ℚ K) theta).comp freeze =
+        (eval₂Hom (RingHom.id K) (fun i => algebraMap ℚ K (z i))).comp
+          (eval₂Hom (C.comp (algebraMap ℚ K)) (Fin.addCases (fun i => C (theta i)) X)) := by
+    apply MvPolynomial.ringHom_ext
+    · intro a; simp [freeze]
+    · intro i
+      refine Fin.addCases ?_ ?_ i
+      · intro j; simp [freeze]
+      · intro j; simp [freeze]
+  refine ⟨freeze p, ?_, ?_, ?_⟩
+  · intro h
+    have hcomp : (eval₂Hom (RingHom.id ℚ) (fun i => x (i.castAdd (k + 1)))).comp freeze =
+        eval₂Hom (RingHom.id ℚ) x := by
+      apply MvPolynomial.ringHom_ext
+      · intro a; simp [freeze]
+      · intro i
+        refine Fin.addCases ?_ ?_ i
+        · intro j; simp [freeze]
+        · intro j; simp [freeze, z]
+    apply hx
+    change (eval₂Hom (RingHom.id ℚ) x) p = 0
+    rw [← hcomp, RingHom.comp_apply, h, map_zero]
+  · apply totalDegree_eval₂_linear (RingHom.id ℚ)
+    intro i
+    refine Fin.addCases ?_ ?_ i
+    · intro j; simp
+    · intro j; simp
+  · intro K _ _ theta hA hz
+    apply hA
+    change (eval₂Hom (algebraMap ℚ K) theta) (freeze p) = 0
+    rw [← RingHom.comp_apply, commute K theta, RingHom.comp_apply]
+    change (eval₂Hom (RingHom.id K) (fun i => algebraMap ℚ K (z i)))
+      (specializeParameters theta p) = 0
+    rw [hz, map_zero]
+
+lemma nestedTrailing_specialization_aux {s k : ℕ}
+    (order : List (Fin (k + 1)))
+    (p : MvPolynomial (Fin (s + (k + 1))) ℚ) (hp : p ≠ 0) :
+    ∃ A : Fin order.length → MvPolynomial (Fin s) ℚ,
+      (∀ i, A i ≠ 0 ∧ (A i).totalDegree ≤ p.totalDegree) ∧
+      ∀ (K : Type) [Field K] [Algebra ℚ K] (theta : Fin s → K),
+        (∀ i, eval₂ (algebraMap ℚ K) theta (A i) ≠ 0) →
+        specializeParameters theta (nestedTrailing (order.map (Fin.natAdd s)) p) =
+          nestedTrailing order (specializeParameters theta p) := by
+  classical
+  induction order generalizing p with
+  | nil =>
+    refine ⟨Fin.elim0, ?_, ?_⟩
+    · exact fun i => Fin.elim0 i
+    · intro K _ _ theta h
+      rfl
+  | cons v order ih =>
+    let q := trailingCoefficient (v.natAdd s) p
+    have hq : q ≠ 0 := trailingCoefficient_ne_zero _ _ hp
+    obtain ⟨a, ha, had, haw⟩ := specialization_nonzero_witness q hq
+    obtain ⟨B, hB, hBw⟩ := ih q hq
+    refine ⟨Fin.cons a B, ?_, ?_⟩
+    · intro i
+      refine Fin.cases ?_ (fun j => ?_) i
+      · simpa using And.intro ha (had.trans (trailingCoefficient_totalDegree_le _ _))
+      · simpa using And.intro (hB j).1
+          ((hB j).2.trans (trailingCoefficient_totalDegree_le _ _))
+    · intro K _ _ theta hA
+      have hqa : specializeParameters theta q ≠ 0 := haw K theta (by simpa using hA 0)
+      have htc := specializeParameters_trailingCoefficient theta v p hqa
+      have htail : ∀ i, eval₂ (algebraMap ℚ K) theta (B i) ≠ 0 := by
+        intro i; simpa using hA i.succ
+      have hrec := hBw K theta htail
+      change specializeParameters theta (nestedTrailing (order.map (Fin.natAdd s)) q) =
+        nestedTrailing order (trailingCoefficient v (specializeParameters theta p))
+      rw [← htc]
+      exact hrec
+
+end APSCounting893.Main
+end Component_0
+
+section Component_1
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option synthInstance.maxHeartbeats 400000
+set_option backward.isDefEq.respectTransparency.types false
+open MvPolynomial
+namespace APSCounting893.Main
+
+noncomputable def splitVariable {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) : Polynomial (MvPolynomial (Fin n) K) :=
+  ∑ e ∈ p.support, Polynomial.monomial (e v) (MvPolynomial.monomial (e.erase v) (p.coeff e))
+
+lemma splitVariable_zero {K : Type} [CommRing K] {n : ℕ} (v : Fin n) :
+    splitVariable v (0 : MvPolynomial (Fin n) K) = 0 := by simp [splitVariable]
+
+lemma splitVariable_monomial {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (e : Fin n →₀ ℕ) (a : K) :
+    splitVariable v (monomial e a) = Polynomial.monomial (e v) (monomial (e.erase v) a) := by
+  classical
+  by_cases ha : a = 0
+  · simp [ha, splitVariable_zero]
+  · simp [splitVariable, support_monomial, ha]
+
+lemma splitVariable_add {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p q : MvPolynomial (Fin n) K) :
+    splitVariable v (p + q) = splitVariable v p + splitVariable v q := by
+  classical
+  change Finsupp.sum (AddMonoidAlgebra.coeff (p + q))
+    (fun e a => Polynomial.monomial (e v) (monomial (e.erase v) a)) =
+      Finsupp.sum (AddMonoidAlgebra.coeff p) (fun e a => Polynomial.monomial (e v) (monomial (e.erase v) a)) +
+      Finsupp.sum (AddMonoidAlgebra.coeff q) (fun e a => Polynomial.monomial (e v) (monomial (e.erase v) a))
+  rw [AddMonoidAlgebra.coeff_add]
+  apply Finsupp.sum_add_index
+  · intro e; simp
+  · intro e a b; simp
+
+lemma splitVariable_mul {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p q : MvPolynomial (Fin n) K) :
+    splitVariable v (p * q) = splitVariable v p * splitVariable v q := by
+  classical
+  induction p using MvPolynomial.induction_on' with
+  | add p r hp hr => simp only [add_mul, splitVariable_add, hp, hr]
+  | monomial e a =>
+    induction q using MvPolynomial.induction_on' with
+    | add q r hq hr => simp only [mul_add, splitVariable_add, hq, hr]
+    | monomial f b =>
+      rw [monomial_mul, splitVariable_monomial, splitVariable_monomial, splitVariable_monomial,
+        Polynomial.monomial_mul_monomial, monomial_mul]
+      simp only [Finsupp.add_apply, Finsupp.erase_add]
+
+lemma splitVariable_coeff {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) (k : ℕ) :
+    (splitVariable v p).coeff k = coefficientIn v k p := by
+  classical
+  induction p using MvPolynomial.induction_on' with
+  | add p q hp hq => rw [splitVariable_add, Polynomial.coeff_add, hp, hq, coefficientIn_add]
+  | monomial e a =>
+    rw [splitVariable_monomial, Polynomial.coeff_monomial, coefficientIn_monomial]
+    have he : e.erase v = e - Finsupp.single v (e v) := by
+      ext i
+      by_cases hi : i = v
+      · subst i; simp
+      · simp [hi]
+    split_ifs with h
+    · rw [h] at he
+      rw [he]
+    · rfl
+
+lemma splitVariable_eval {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) :
+    Polynomial.eval (X v) (splitVariable v p) = p := by
+  classical
+  induction p using MvPolynomial.induction_on' with
+  | add p q hp hq => rw [splitVariable_add, Polynomial.eval_add, hp, hq]
+  | monomial e a =>
+    rw [splitVariable_monomial, Polynomial.eval_monomial]
+    rw [X_pow_eq_monomial, monomial_mul, mul_one]
+    rw [Finsupp.erase_add_single]
+
+lemma splitVariable_ne_zero {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) (hp : p ≠ 0) : splitVariable v p ≠ 0 := by
+  intro h
+  have hh := splitVariable_eval v p
+  rw [h, Polynomial.eval_zero] at hh
+  exact hp hh.symm
+
+end APSCounting893.Main
+end Component_1
+
+section Component_2
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option backward.isDefEq.respectTransparency.types false
+open MvPolynomial
+namespace APSCounting893.Main
+
+lemma trailingCoefficient_eq_split {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) :
+    trailingCoefficient v p = (splitVariable v p).trailingCoeff := by
+  classical
+  by_cases hp : p = 0
+  · subst p
+    simp [trailingCoefficient, splitVariable_zero]
+  · have hsplit := splitVariable_ne_zero v p hp
+    rw [Polynomial.trailingCoeff]
+    rw [splitVariable_coeff]
+    apply trailingCoefficient_eq_of_min
+    · rw [← splitVariable_coeff]
+      exact Polynomial.coeff_natTrailingDegree_ne_zero.mpr hsplit
+    · intro j hj
+      rw [← splitVariable_coeff]
+      exact Polynomial.coeff_eq_zero_of_lt_natTrailingDegree hj
+
+lemma trailingCoefficient_mul {K : Type} [CommRing K] [NoZeroDivisors K] {n : ℕ}
+    (v : Fin n) (p q : MvPolynomial (Fin n) K) :
+    trailingCoefficient v (p * q) = trailingCoefficient v p * trailingCoefficient v q := by
+  rw [trailingCoefficient_eq_split, splitVariable_mul, Polynomial.trailingCoeff_mul,
+    ← trailingCoefficient_eq_split, ← trailingCoefficient_eq_split]
+
+lemma splitVariable_C {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (a : K) : splitVariable v (C a) = Polynomial.C (C a) := by
+  change splitVariable v (monomial 0 a) = _
+  rw [splitVariable_monomial]
+  simp
+
+lemma trailingCoefficient_C {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (a : K) : trailingCoefficient v (C a) = C a := by
+  rw [trailingCoefficient_eq_split, splitVariable_C]
+  simp [Polynomial.trailingCoeff, Polynomial.natTrailingDegree_C]
+
+noncomputable def trailingCoefficientHom {K : Type} [CommRing K] [NoZeroDivisors K] {n : ℕ}
+    (v : Fin n) : MvPolynomial (Fin n) K →* MvPolynomial (Fin n) K where
+  toFun := trailingCoefficient v
+  map_one' := by simpa using trailingCoefficient_C v (1 : K)
+  map_mul' := trailingCoefficient_mul v
+
+lemma trailingCoefficient_pow {K : Type} [CommRing K] [NoZeroDivisors K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) (m : ℕ) :
+    trailingCoefficient v (p ^ m) = trailingCoefficient v p ^ m :=
+  (trailingCoefficientHom v).map_pow p m
+
+lemma trailingCoefficient_prod {K : Type} [CommRing K] [NoZeroDivisors K] {n : ℕ}
+    {ι : Type} (v : Fin n) (s : Finset ι) (p : ι → MvPolynomial (Fin n) K) :
+    trailingCoefficient v (∏ i ∈ s, p i) = ∏ i ∈ s, trailingCoefficient v (p i) :=
+  map_prod (trailingCoefficientHom v) p s
+
+end APSCounting893.Main
+end Component_2
+
+section Component_3
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option backward.isDefEq.respectTransparency.types false
+open MvPolynomial
+namespace APSCounting893.Main
+
+lemma coefficientIn_zero_mul {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p q : MvPolynomial (Fin n) K) :
+    coefficientIn v 0 (p * q) = coefficientIn v 0 p * coefficientIn v 0 q := by
+  rw [← splitVariable_coeff, splitVariable_mul, Polynomial.mul_coeff_zero,
+    splitVariable_coeff, splitVariable_coeff]
+
+lemma coefficientIn_zero_C {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (a : K) : coefficientIn v 0 (C a) = C a := by
+  rw [← splitVariable_coeff, splitVariable_C, Polynomial.coeff_C_zero]
+
+lemma coefficientIn_neg {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (k : ℕ) (p : MvPolynomial (Fin n) K) :
+    coefficientIn v k (-p) = -coefficientIn v k p := by
+  classical
+  ext e
+  simp only [coefficientIn_coeff, coeff_neg]
+  split_ifs <;> simp
+
+lemma coefficientIn_sub {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (k : ℕ) (p q : MvPolynomial (Fin n) K) :
+    coefficientIn v k (p - q) = coefficientIn v k p - coefficientIn v k q := by
+  rw [sub_eq_add_neg, coefficientIn_add, coefficientIn_neg, sub_eq_add_neg]
+
+lemma coefficientIn_zero_X {K : Type} [CommRing K] {n : ℕ}
+    (v j : Fin n) : coefficientIn v 0 (X j : MvPolynomial (Fin n) K) =
+      if j = v then 0 else X j := by
+  classical
+  change coefficientIn v 0 (monomial (Finsupp.single j 1) (1 : K)) = _
+  rw [coefficientIn_monomial]
+  by_cases hj : j = v
+  · subst j; simp
+  · simp [Finsupp.single_apply, hj, Ne.symm hj]
+    rfl
+
+lemma coefficientIn_zero_pow {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) (m : ℕ) :
+    coefficientIn v 0 (p ^ m) = coefficientIn v 0 p ^ m := by
+  induction m with
+  | zero => simpa using coefficientIn_zero_C v (1 : K)
+  | succ m ih => rw [pow_succ, coefficientIn_zero_mul, ih, pow_succ]
+
+lemma trailingCoefficient_eq_of_zero_coeff {K : Type} [CommRing K] {n : ℕ}
+    (v : Fin n) (p : MvPolynomial (Fin n) K) (hp : coefficientIn v 0 p ≠ 0) :
+    trailingCoefficient v p = coefficientIn v 0 p :=
+  trailingCoefficient_eq_of_min v p 0 hp (fun j hj => False.elim (Nat.not_lt_zero j hj))
+
+end APSCounting893.Main
+end Component_3
+
+section Component_4
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option synthInstance.maxHeartbeats 400000
+set_option backward.isDefEq.respectTransparency.types false
+open MvPolynomial
+namespace APSCounting893.Main
+
+lemma coefficientIn_HAtPoint_zero (F : RawMap) (lambda : Affine ℂ (F.n + 1))
+    (z : Fin (F.n + (F.n + 1) + 1) → PuiseuxAmbient) :
+    coefficientIn (0 : Fin 2) 0 (HAtPoint F lambda z) =
+      X 1 * C (z 0 ^ 2) - C (z 0 * ∑ j : Fin (F.n + 1),
+        HahnSeries.C (lambda j) * z (j.natAdd F.n).succ) := by
+  classical
+  simp [HAtPoint, coefficientIn_add, coefficientIn_sub, coefficientIn_sum,
+    coefficientIn_zero_mul, coefficientIn_zero_C, coefficientIn_zero_X, coefficientIn_zero_pow]
+
+lemma trailing_HAtPoint_affine (F : RawMap) (lambda : Affine ℂ (F.n + 1))
+    (z : Fin (F.n + (F.n + 1) + 1) → PuiseuxAmbient) (hz : z 0 ≠ 0) :
+    trailingCoefficient (0 : Fin 2) (HAtPoint F lambda z) =
+      X 1 * C (z 0 ^ 2) - C (z 0 * ∑ j : Fin (F.n + 1),
+        HahnSeries.C (lambda j) * z (j.natAdd F.n).succ) := by
+  have hnonzero : coefficientIn (0 : Fin 2) 0 (HAtPoint F lambda z) ≠ 0 := by
+    rw [coefficientIn_HAtPoint_zero]
+    intro h
+    have hc := congrArg (MvPolynomial.coeff (Finsupp.single (1 : Fin 2) 1)) h
+    rw [mul_comm (X 1) (C (z 0 ^ 2)), coeff_sub, coeff_C_mul] at hc
+    have hm : (0 : Fin 2 →₀ ℕ) ≠ Finsupp.single (1 : Fin 2) 1 :=
+      Ne.symm (Finsupp.single_ne_zero.mpr Nat.one_ne_zero)
+    simp only [coeff_X_same, mul_one, coeff_C, if_neg hm, sub_zero, coeff_zero] at hc
+    exact pow_ne_zero 2 hz hc
+  rw [trailingCoefficient_eq_of_zero_coeff _ _ hnonzero, coefficientIn_HAtPoint_zero]
+
+lemma trailing_HAtPoint_chart_one (F : RawMap) (lambda : Affine ℂ (F.n + 1))
+    (z : Fin (F.n + (F.n + 1) + 1) → PuiseuxAmbient) (hz : z 0 = 1) :
+    trailingCoefficient (0 : Fin 2) (HAtPoint F lambda z) =
+      X 1 - C (∑ j : Fin (F.n + 1), HahnSeries.C (lambda j) * z (j.natAdd F.n).succ) := by
+  rw [trailing_HAtPoint_affine F lambda z (by rw [hz]; exact one_ne_zero), hz]
+  simp
+
+lemma trailingCoefficient_self_X {K : Type} [CommRing K] [Nontrivial K] {n : ℕ}
+    (v : Fin n) : trailingCoefficient v (X v : MvPolynomial (Fin n) K) = 1 := by
+  classical
+  have hcoef : coefficientIn v 1 (X v : MvPolynomial (Fin n) K) = 1 := by
+    change coefficientIn v 1 (monomial (Finsupp.single v 1) 1) = _
+    rw [coefficientIn_monomial]
+    simp
+  have he := trailingCoefficient_eq_of_min v (X v : MvPolynomial (Fin n) K) 1
+    (by rw [hcoef]; exact one_ne_zero) (fun j hj => by
+      have hj0 : j = 0 := by omega
+      subst j
+      simp [coefficientIn_zero_X])
+  exact he.trans hcoef
+
+end APSCounting893.Main
+end Component_4
+
+section Component_5
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option backward.isDefEq.respectTransparency.types false
+open MvPolynomial
+namespace APSCounting893.Main
+
+lemma coefficientIn_zero_diagonal {K : Type} [CommRing K] {n N : ℕ}
+    (v : Fin n) (z : Fin N → K) :
+    coefficientIn v 0 (∑ j : Fin N, X v ^ (j.val + 1) * C (z j ^ 2)) = 0 := by
+  classical
+  simp [coefficientIn_sum, coefficientIn_zero_mul, coefficientIn_zero_pow,
+    coefficientIn_zero_X, coefficientIn_zero_C]
+
+lemma diagonal_form_cons {K : Type} [CommRing K] {n N : ℕ}
+    (v : Fin n) (z : Fin (N + 1) → K) :
+    (∑ j : Fin (N + 1), X v ^ (j.val + 1) * C (z j ^ 2)) =
+      X v * (C (z 0 ^ 2) + ∑ j : Fin N, X v ^ (j.val + 1) * C (z j.succ ^ 2)) := by
+  classical
+  rw [Fin.sum_univ_succ]
+  simp only [Fin.val_zero, zero_add, pow_one, Fin.val_succ]
+  rw [mul_add, Finset.mul_sum]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro j hj
+  rw [pow_succ]
+  ring
+
+lemma trailing_diagonal_constant {K : Type} [Field K] {n N : ℕ}
+    (v : Fin n) (z : Fin N → K) (hz : z ≠ 0) :
+    ∃ c : K, c ≠ 0 ∧
+      trailingCoefficient v (∑ j : Fin N, X v ^ (j.val + 1) * C (z j ^ 2)) = C c := by
+  classical
+  induction N with
+  | zero =>
+    exact False.elim (hz (funext (fun j => Fin.elim0 j)))
+  | succ N ih =>
+    rw [diagonal_form_cons, trailingCoefficient_mul, trailingCoefficient_self_X, one_mul]
+    by_cases hhead : z 0 = 0
+    · have htail : (fun j : Fin N => z j.succ) ≠ 0 := by
+        intro h
+        apply hz
+        funext j
+        exact Fin.cases hhead (fun k => congrFun h k) j
+      obtain ⟨c, hc, hct⟩ := ih (fun j => z j.succ) htail
+      refine ⟨c, hc, ?_⟩
+      simpa only [hhead, zero_pow (by decide : 2 ≠ 0), map_zero, zero_add] using hct
+    · have hc : z 0 ^ 2 ≠ 0 := pow_ne_zero 2 hhead
+      refine ⟨z 0 ^ 2, hc, ?_⟩
+      have hcoef : coefficientIn v 0
+          (C (z 0 ^ 2) + ∑ j : Fin N, X v ^ (j.val + 1) * C (z j.succ ^ 2)) = C (z 0 ^ 2) := by
+        rw [coefficientIn_add, coefficientIn_zero_C, coefficientIn_zero_diagonal, add_zero]
+      have hcoeff : coefficientIn v 0
+          (C (z 0 ^ 2) + ∑ j : Fin N, X v ^ (j.val + 1) * C (z j.succ ^ 2)) ≠ 0 := by
+        rw [hcoef]
+        intro hzC
+        have hh := congrArg (MvPolynomial.coeff (0 : Fin n →₀ ℕ)) hzC
+        apply hc
+        simpa only [coeff_C, if_pos rfl, ite_true, coeff_zero] using hh
+      rw [trailingCoefficient_eq_of_zero_coeff _ _ hcoeff, hcoef]
+
+lemma trailing_HAtPoint_infinity (F : RawMap) (lambda : Affine ℂ (F.n + 1))
+    (z : Fin (F.n + (F.n + 1) + 1) → PuiseuxAmbient) (hz : z ≠ 0) (h0 : z 0 = 0) :
+    ∃ c : PuiseuxAmbient, c ≠ 0 ∧ trailingCoefficient (0 : Fin 2) (HAtPoint F lambda z) = C c := by
+  have htail : (fun j : Fin (F.n + (F.n + 1)) => z j.succ) ≠ 0 := by
+    intro h
+    apply hz
+    funext j
+    exact Fin.cases h0 (fun k => congrFun h k) j
+  obtain ⟨c, hc, hct⟩ := trailing_diagonal_constant (0 : Fin 2) (fun j => z j.succ) htail
+  refine ⟨c, hc, ?_⟩
+  simpa only [HAtPoint, h0, zero_pow (by decide : 2 ≠ 0), map_zero, mul_zero, zero_mul,
+    sub_zero, sub_self, zero_add] using hct
+
+end APSCounting893.Main
+end Component_5
+
+section Component_6
+set_option autoImplicit false
+set_option maxHeartbeats 100000
+namespace APSCounting893.Main
+open MvPolynomial
+noncomputable def pointSeparatingPolynomial {K : Type} [CommRing K] {N : ℕ}
+    (z : Fin (N+1) → K) (a : K) : MvPolynomial (Fin 2) K :=
+  X 1*C (z 0^2)-C (z 0*a)+
+    ∑ j : Fin N,X 0^(j.val+1)*C (z j.succ^2)
+lemma point_separating_zero_coefficient {K : Type} [CommRing K] {N : ℕ}
+    (z : Fin (N+1) → K) (a : K) :
+    coefficientIn 0 0 (pointSeparatingPolynomial z a)=X 1*C (z 0^2)-C (z 0*a) := by
+  classical
+  simp [pointSeparatingPolynomial,coefficientIn_add,coefficientIn_sub,coefficientIn_sum,
+    coefficientIn_zero_mul,coefficientIn_zero_C,coefficientIn_zero_X,coefficientIn_zero_pow]
+lemma point_separating_trailing_affine {K : Type} [Field K] {N : ℕ}
+    (z : Fin (N+1) → K) (a : K) (h:z 0≠0) :
+    trailingCoefficient 0 (pointSeparatingPolynomial z a)=
+      C (z 0^2)*(X 1-C (a/z 0)) := by
+  have hNonzero : coefficientIn 0 0 (pointSeparatingPolynomial z a)≠0 := by
+    rw [point_separating_zero_coefficient]
+    intro hz
+    have he:=congrArg (MvPolynomial.coeff (Finsupp.single (1:Fin 2) 1)) hz
+    rw [mul_comm (X 1) (C (z 0^2)),coeff_sub,coeff_C_mul] at he
+    have hM : (0:Fin 2 →₀ ℕ)≠Finsupp.single (1:Fin 2) 1 :=
+      Ne.symm (Finsupp.single_ne_zero.mpr Nat.one_ne_zero)
+    simp only [coeff_X_same,mul_one,coeff_C,if_neg hM,sub_zero,coeff_zero] at he
+    exact pow_ne_zero 2 h he
+  rw [trailingCoefficient_eq_of_zero_coeff _ _ hNonzero,point_separating_zero_coefficient]
+  have hScale : z 0*a=z 0^2*(a/z 0) := by field_simp [h]
+  rw [hScale,map_mul]
+  ring
+lemma point_separating_trailing_infinity {K : Type} [Field K] {N : ℕ}
+    (z : Fin (N+1) → K) (a : K) (hz:z≠0) (h:z 0=0) :
+    ∃ c : K,c≠0 ∧ trailingCoefficient 0 (pointSeparatingPolynomial z a)=C c := by
+  have hTail : (fun j:Fin N=>z j.succ)≠0 := by
+    intro hZero
+    apply hz
+    funext j
+    exact Fin.cases h (fun k=>congrFun hZero k) j
+  obtain ⟨c,hc,hTrailing⟩ := trailing_diagonal_constant (0:Fin 2) (fun j:Fin N=>z j.succ) hTail
+  exact ⟨c,hc,by simpa [pointSeparatingPolynomial,h] using hTrailing⟩
+open Classical in
+lemma characteristic_free_infinity_filter_proof {K ι : Type} [Field K] (N : ℕ)
+    (S : Finset ι) (z : ι → Fin (N+1) → K) (a : ι → K) (mu : ι → ℕ)
+    (hZ : ∀ i∈S,z i≠0) :
+    ∃ c : K,c≠0 ∧
+      trailingCoefficient (0:Fin 2) (∏ i∈S,
+        (X 1*C (z i 0^2)-C (z i 0*a i)+
+          ∑ j:Fin N,X 0^(j.val+1)*C (z i j.succ^2))^mu i)=
+      C c*∏ i∈S.filter (fun i=>z i 0≠0),(X 1-C (a i/z i 0))^mu i := by
+  classical
+  let lin : ι → MvPolynomial (Fin 2) K := fun i=>X 1-C (a i/z i 0)
+  have hEach : ∀ i,∃ c : K,i∈S → c≠0 ∧
+      trailingCoefficient 0 (pointSeparatingPolynomial (z i) (a i))=
+        C c*(if z i 0≠0 then lin i else 1) := by
+    intro i
+    by_cases hi:i∈S
+    · by_cases h0:z i 0=0
+      · obtain ⟨c,hc,hTrailing⟩ := point_separating_trailing_infinity (z i) (a i) (hZ i hi) h0
+        exact ⟨c,fun _=>⟨hc,by simpa only [h0,ne_eq,not_true_eq_false,ite_false,mul_one] using hTrailing⟩⟩
+      · exact ⟨z i 0^2,fun _=>⟨pow_ne_zero 2 h0,by
+          rw [if_pos h0]
+          exact point_separating_trailing_affine (z i) (a i) h0⟩⟩
+    · exact ⟨1,fun h=>False.elim (hi h)⟩
+  choose scalar hScalar using hEach
+  refine ⟨∏ i∈S,scalar i^mu i,
+    Finset.prod_ne_zero_iff.mpr (fun i hi=>pow_ne_zero _ (hScalar i hi).1),?_⟩
+  change trailingCoefficient 0 (∏ i∈S,pointSeparatingPolynomial (z i) (a i)^mu i)=_
+  rw [trailingCoefficient_prod]
+  simp only [trailingCoefficient_pow]
+  calc
+    ∏ i∈S,trailingCoefficient 0 (pointSeparatingPolynomial (z i) (a i))^mu i=
+        ∏ i∈S,(C (scalar i)*(if z i 0≠0 then lin i else 1))^mu i := by
+      apply Finset.prod_congr rfl
+      intro i hi
+      rw [(hScalar i hi).2]
+    _=C (∏ i∈S,scalar i^mu i)*∏ i∈S.filter (fun i=>z i 0≠0),lin i^mu i := by
+      simp only [mul_pow,←map_pow,Finset.prod_mul_distrib]
+      rw [←map_prod]
+      congr 1
+      simp only [ite_pow,one_pow,Finset.prod_filter]
+end APSCounting893.Main
+end Component_6
+
+open APSCounting893.Main
+open MvPolynomial Classical
+theorem solution {K ι : Type} [Field K] (N : ℕ)
+    (S : Finset ι) (z : ι → Fin (N+1) → K) (a : ι → K) (mu : ι → ℕ)
+    (hZ : ∀ i∈S,z i≠0) :
+    ∃ c : K,c≠0 ∧
+      trailingCoefficient (0:Fin 2) (∏ i∈S,
+        (X 1*C (z i 0^2)-C (z i 0*a i)+
+          ∑ j:Fin N,X 0^(j.val+1)*C (z i j.succ^2))^mu i)=
+      C c*∏ i∈S.filter (fun i=>z i 0≠0),(X 1-C (a i/z i 0))^mu i := by
+  exact characteristic_free_infinity_filter_proof N S z a mu hZ
+

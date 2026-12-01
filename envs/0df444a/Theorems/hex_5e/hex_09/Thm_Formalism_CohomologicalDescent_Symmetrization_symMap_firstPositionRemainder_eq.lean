@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_09.Thm_Formalism_CohomologicalDescent_Symmetrization_symMap_firstPositionRemainder_eq
 -- name    : Formalism.CohomologicalDescent.Symmetrization.symMap_firstPositionRemainder_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:32:25.260375+00:00
 -- url     : https://prove2.me/theorems/5e092832-7b37-41dd-846d-3d6d1ced71ae

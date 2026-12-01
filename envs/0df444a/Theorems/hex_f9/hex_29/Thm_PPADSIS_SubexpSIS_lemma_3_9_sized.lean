@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_29.Thm_PPADSIS_SubexpSIS_lemma_3_9_sized
 -- name    : PPADSIS.SubexpSIS.lemma_3_9_sized
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T15:08:41.669277+00:00
 -- url     : https://prove2.me/theorems/f929a9dd-8811-5ee7-869e-c743a0cfedc7

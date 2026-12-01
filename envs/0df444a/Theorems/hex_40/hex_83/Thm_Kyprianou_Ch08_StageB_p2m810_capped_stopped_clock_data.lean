@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_83.Thm_Kyprianou_Ch08_StageB_p2m810_capped_stopped_clock_data
 -- name    : Kyprianou.Ch08.StageB.p2m810_capped_stopped_clock_data
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T22:08:28.345221+00:00
 -- url     : https://prove2.me/theorems/4083688f-cfb3-4397-a163-badd3d91177a

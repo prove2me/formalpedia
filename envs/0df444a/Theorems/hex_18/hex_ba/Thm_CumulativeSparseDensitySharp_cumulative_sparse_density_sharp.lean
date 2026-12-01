@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ba.Thm_CumulativeSparseDensitySharp_cumulative_sparse_density_sharp
 -- name    : CumulativeSparseDensitySharp.cumulative_sparse_density_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:35:47.854698+00:00
 -- url     : https://prove2.me/theorems/18ba7ed8-a961-53ce-9d34-6ceedf0f0a8b

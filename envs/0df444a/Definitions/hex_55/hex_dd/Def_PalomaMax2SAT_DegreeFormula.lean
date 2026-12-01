@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_dd.Def_PalomaMax2SAT_DegreeFormula
 -- name    : PalomaMax2SAT_DegreeFormula
 -- status  : Definition
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-22T13:34:09.658314+00:00
 -- url     : https://prove2.me/theorems/55dd59cf-c650-4c7a-9e44-ffaecf7c85cc
 -- title:

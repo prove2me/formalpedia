@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_95.Thm_HarmonicRanking_Main_Supplement_lemma_B_4
 -- name    : HarmonicRanking.Main.Supplement.lemma_B_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T14:50:56.46831+00:00
 -- url     : https://prove2.me/theorems/03954cef-ff84-4de7-816c-ab2e1a7fc6d1

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_0b.Thm_PalomaMax2SAT_UgcBroken_ugc_broken
 -- name    : PalomaMax2SAT.UgcBroken.ugc_broken
 -- status  : Proved
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-23T01:32:21.912808+00:00
 -- url     : https://prove2.me/theorems/ac0b6f98-aa74-4047-a83b-446fa3307e21
 -- title:

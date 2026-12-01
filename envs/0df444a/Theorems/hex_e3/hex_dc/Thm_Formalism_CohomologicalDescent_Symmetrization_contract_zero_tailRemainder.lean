@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_dc.Thm_Formalism_CohomologicalDescent_Symmetrization_contract_zero_tailRemainder
 -- name    : Formalism.CohomologicalDescent.Symmetrization.contract_zero_tailRemainder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:31:50.394714+00:00
 -- url     : https://prove2.me/theorems/e3dc34e3-43b6-4726-afac-165b2662b517

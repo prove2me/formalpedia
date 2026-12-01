@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_bc.Thm_SystemSqueeze_Accommodation_incremental_profits_closed_form
 -- name    : SystemSqueeze.Accommodation.incremental_profits_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:21:22.388044+00:00
 -- url     : https://prove2.me/theorems/a3bce677-8f51-4431-8679-eac928314dab

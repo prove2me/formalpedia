@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_64.Thm_OfflinePolicyLearning_Regret_lemma3_crossfit_uniform_op
 -- name    : OfflinePolicyLearning.Regret.lemma3_crossfit_uniform_op
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-15T02:33:51.802217+00:00
 -- url     : https://prove2.me/theorems/376455c1-fcbe-4153-9745-f7728fa225ee

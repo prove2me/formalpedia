@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cb.Thm_StructEstMDP_FiniteTime_display_41
 -- name    : StructEstMDP.FiniteTime.display_41
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:12:17.079234+00:00
 -- url     : https://prove2.me/theorems/28cb9a25-ee02-4fa9-862c-60c1dab1d0b8

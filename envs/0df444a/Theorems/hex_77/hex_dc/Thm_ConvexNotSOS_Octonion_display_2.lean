@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_dc.Thm_ConvexNotSOS_Octonion_display_2
 -- name    : ConvexNotSOS.Octonion.display_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:14:49.723746+00:00
 -- url     : https://prove2.me/theorems/77dce8e5-5687-4408-85c6-62105098d312

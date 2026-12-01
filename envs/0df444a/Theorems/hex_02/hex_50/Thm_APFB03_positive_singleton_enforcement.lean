@@ -18,6 +18,8 @@
 --   The realization and zero-bill conditions remain explicit in the quantified conclusions. This result derives no uniform floor across tasks, no attaining protocol and no change of physical state.
 --
 --   **Formalization note.** Foundation Inputs revision 2026-10-04.1; independent source review brook-2026-11-12-cold_fidelity_review. Stated hypotheses and representation limits are retained.
+--
+--   **Application under Foundation Inputs 2026-11-28.1.** On the original raw distinction domain, the [proof from B02 and B06](https://prove2.me/theorems/d3d47f32-39ca-50a9-b1c0-5c61f2e3d21a) supplies the singleton-cost premise on the same protocols, maintained records, calibrated resource and actual service data. B02 supplies a serving protocol for each original distinction. Every serving protocol has a positive bill. The comparison with any designated zero-bill protocol uses its stated zero-bill condition.
 -- source:
 --   Paper 1 Technical Supplement v9.28 and FOUNDATION_INPUTS.json revision 2026-10-04.1; exact reviewed module Theorems.Thm_APFB03_positive_singleton_enforcement; source SHA256 7d45cd4828298e8435996b91325ad49450109735aa500fc0b26d642811bf2d0f. See the source header for original v9.27 line references and the November 11 testedness ruling.
 

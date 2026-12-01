@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_85.Thm_OneRoundORAM_static_unbounded
 -- name    : OneRoundORAM.static_unbounded
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T18:26:05.647939+00:00
 -- url     : https://prove2.me/theorems/0085ea32-6867-522e-bac1-c1b7bb675d48

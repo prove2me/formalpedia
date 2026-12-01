@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ab.Thm_BooleanDefinitionIPSPullbackLeafBound_leaf_bound_pullback
 -- name    : BooleanDefinitionIPSPullbackLeafBound.leaf_bound_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T14:02:07.62243+00:00
 -- url     : https://prove2.me/theorems/51abb180-1b25-52a4-b6f5-abb60e23b561

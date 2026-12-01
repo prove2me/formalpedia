@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_58.Thm_SmallGainISS_OmegaPath_proposition_8_10
 -- name    : SmallGainISS.OmegaPath.proposition_8_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:15:18.191035+00:00
 -- url     : https://prove2.me/theorems/74584446-0b3d-4d4d-a6cb-a97e798247aa

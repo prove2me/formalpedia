@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_cc.Thm_ClassNumberFormula_norm_pos_of_disc_neg
 -- name    : ClassNumberFormula.norm_pos_of_disc_neg
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:05.293883+00:00
 -- url     : https://prove2.me/theorems/6cccfcbd-0f79-561a-b003-2fb626c603bc

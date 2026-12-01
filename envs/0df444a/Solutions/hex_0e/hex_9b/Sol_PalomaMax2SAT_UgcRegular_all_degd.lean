@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PalomaMax2SAT.UgcRegular.all_degd
 -- status  : ACCEPTED   (prove)
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-23T08:47:05.316698+00:00
 -- url     : https://prove2.me/submissions/fa918f0c-d33b-4472-8d80-0c25707b6983
 

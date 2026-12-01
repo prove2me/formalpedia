@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_2f.Thm_BooleanPullbackOverlapCount_fullClaim
 -- name    : BooleanPullbackOverlapCount.fullClaim
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:57:00.505492+00:00
 -- url     : https://prove2.me/theorems/c12fb6a1-b35c-510f-9f32-b84c45dcfa39

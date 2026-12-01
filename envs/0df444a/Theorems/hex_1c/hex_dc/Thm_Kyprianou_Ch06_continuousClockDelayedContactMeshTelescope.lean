@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_dc.Thm_Kyprianou_Ch06_continuousClockDelayedContactMeshTelescope
 -- name    : Kyprianou.Ch06.continuousClockDelayedContactMeshTelescope
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T20:57:32.530333+00:00
 -- url     : https://prove2.me/theorems/1cdc89a1-df58-4693-ac31-fc3e0b1404d7

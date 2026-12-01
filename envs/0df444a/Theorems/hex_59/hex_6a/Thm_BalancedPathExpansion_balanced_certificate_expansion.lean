@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6a.Thm_BalancedPathExpansion_balanced_certificate_expansion
 -- name    : BalancedPathExpansion.balanced_certificate_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:24:29.064129+00:00
 -- url     : https://prove2.me/theorems/596a22c8-fd90-56c8-bdb0-9ae133978ecd

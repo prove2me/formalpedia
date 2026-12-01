@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_eb.Thm_Moise_polygonal_jordan_curve
 -- name    : Moise.polygonal_jordan_curve
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T19:24:52.234806+00:00
 -- url     : https://prove2.me/theorems/09eb0bab-13ff-4ded-b081-940f82db5638

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_97.Thm_SampQueryLB_LSISampling_lemma_8_13
 -- name    : SampQueryLB.LSISampling.lemma_8_13
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-29T15:42:06.546305+00:00
 -- url     : https://prove2.me/theorems/59972e08-cc9d-5bf1-ae46-a1eaa94fd100

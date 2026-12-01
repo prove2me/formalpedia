@@ -82382,7 +82382,7 @@
 {"parent": "LawlerCompress.TardyJobs.lemma_2_1", "child": "LawlerCompress.TardyJobs.lemma_2_1_without_EDD", "via": ["solution"]}
 {"parent": "LawlerCompress.TardyJobs.lemma_2_1", "child": "LawlerCompress_TardyJobs_Canonical", "via": ["statement"]}
 {"parent": "LawlerCompress.TardyJobs.lemma_2_1_without_EDD", "child": "LawlerCompress_TardyJobs_Canonical", "via": ["solution", "statement"]}
-{"parent": "LawlerCompress.TardyJobs.lemma_2_3", "child": "LawlerCompress_TardyJobs_Canonical", "via": ["statement"]}
+{"parent": "LawlerCompress.TardyJobs.lemma_2_3", "child": "LawlerCompress_TardyJobs_Canonical", "via": ["solution", "statement"]}
 {"parent": "LawlerCompress.TardyJobs.lemma_3_1", "child": "LawlerCompress_TardyJobs_Canonical", "via": ["solution", "statement"]}
 {"parent": "LawlerCompress.TardyJobs.lemma_3_2", "child": "LawlerCompress_TardyJobs_Interface", "via": ["statement"]}
 {"parent": "LawlerCompress.TardyJobs.lemma_3_3", "child": "LawlerCompress_TardyJobs_DynamicProgram", "via": ["solution", "statement"]}
@@ -97673,7 +97673,7 @@
 {"parent": "LefebvreVariations.sidon_exact_small_values", "child": "Erdos30Basic", "via": ["statement"]}
 {"parent": "LefebvreVariations.sidon_sqrt_le_hundred", "child": "Erdos30Basic", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.sidorenko_complete_bipartite", "child": "TenChallenges_Sidorenko", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.sidorenko_even_cycle", "child": "TenChallenges_Sidorenko", "via": ["statement"]}
+{"parent": "LefebvreVariations.sidorenko_even_cycle", "child": "TenChallenges_Sidorenko", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.sidorenko_k2t", "child": "TenChallenges_Sidorenko", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.sidorenko_star", "child": "TenChallenges_Sidorenko", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.sphere_packing_constant_dim5_lower", "child": "SpherePackingBeyond_D4", "via": ["statement"]}
@@ -99162,7 +99162,7 @@
 {"parent": "LevyExtrema.SBA.stickBreaking_identDistrib", "child": "LevyExtrema_SBA_stickSummand", "via": ["statement"]}
 {"parent": "LevyExtrema.SBA.stickBreaking_identDistrib", "child": "LevyExtrema_SBA_supTime", "via": ["statement"]}
 {"parent": "LevyExtrema.SBA.stickBreaking_identDistrib", "child": "SingCtrlLevy_Barrier_Levy", "via": ["statement"]}
-{"parent": "LevyExtrema.SBA.stickRem_moment", "child": "LevyExtrema_SBA_StickBreaking", "via": ["statement"]}
+{"parent": "LevyExtrema.SBA.stickRem_moment", "child": "LevyExtrema_SBA_StickBreaking", "via": ["solution", "statement"]}
 {"parent": "LevyExtrema.SBA.theorem_1", "child": "LevyExtrema_SBA_IsCPPWithDrift", "via": ["statement"]}
 {"parent": "LevyExtrema.SBA.theorem_1", "child": "LevyExtrema_SBA_IsSBCoupling", "via": ["statement"]}
 {"parent": "LevyExtrema.SBA.theorem_1", "child": "LevyExtrema_SBA_SBAErrors", "via": ["statement"]}

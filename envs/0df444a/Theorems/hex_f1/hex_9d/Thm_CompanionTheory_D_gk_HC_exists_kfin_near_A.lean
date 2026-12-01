@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_9d.Thm_CompanionTheory_D_gk_HC_exists_kfin_near_A
 -- name    : CompanionTheory.D.gk.HC.exists_kfin_near_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T16:32:07.869579+00:00
 -- url     : https://prove2.me/theorems/f19dccc7-96ed-546d-8844-e469b99a0515

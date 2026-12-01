@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ea.Thm_Kyprianou_Ch04_rightContinuousUniformAEProbabilityV1
 -- name    : Kyprianou.Ch04.rightContinuousUniformAEProbabilityV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-26T23:12:25.002084+00:00
 -- url     : https://prove2.me/theorems/79ea7ef1-f6dd-50a1-a480-cf03abdc4111

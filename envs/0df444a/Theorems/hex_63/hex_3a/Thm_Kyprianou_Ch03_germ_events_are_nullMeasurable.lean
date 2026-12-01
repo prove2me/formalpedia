@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3a.Thm_Kyprianou_Ch03_germ_events_are_nullMeasurable
 -- name    : Kyprianou.Ch03.germ_events_are_nullMeasurable
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-28T10:02:41.035744+00:00
 -- url     : https://prove2.me/theorems/633a20ae-9107-465f-b461-f0c1433aad08

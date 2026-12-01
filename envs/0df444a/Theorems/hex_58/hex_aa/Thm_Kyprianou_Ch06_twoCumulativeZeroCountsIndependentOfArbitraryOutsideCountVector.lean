@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_aa.Thm_Kyprianou_Ch06_twoCumulativeZeroCountsIndependentOfArbitraryOutsideCountVector
 -- name    : Kyprianou.Ch06.twoCumulativeZeroCountsIndependentOfArbitraryOutsideCountVector
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-17T12:37:29.497197+00:00
 -- url     : https://prove2.me/theorems/58aa817f-1245-4c02-8ecd-a7a1e4057ce1

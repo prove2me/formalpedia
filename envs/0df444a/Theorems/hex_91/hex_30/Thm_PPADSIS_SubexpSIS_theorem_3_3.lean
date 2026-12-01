@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_30.Thm_PPADSIS_SubexpSIS_theorem_3_3
 -- name    : PPADSIS.SubexpSIS.theorem_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T14:50:58.993829+00:00
 -- url     : https://prove2.me/theorems/9130ef2a-25b2-4e62-a33c-46f0d2f5dd53

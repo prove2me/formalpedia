@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a1.Thm_AvramDividend_Classical_negative_levy_real_tail_tonelli_of_integrable
 -- name    : AvramDividend.Classical.negative_levy_real_tail_tonelli_of_integrable
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-20T21:17:02.945147+00:00
 -- url     : https://prove2.me/theorems/59a18d19-52d0-4ac1-84ab-4039c29a8cae

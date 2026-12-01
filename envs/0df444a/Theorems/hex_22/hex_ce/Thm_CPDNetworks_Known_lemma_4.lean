@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ce.Thm_CPDNetworks_Known_lemma_4
 -- name    : CPDNetworks.Known.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:31:28.180207+00:00
 -- url     : https://prove2.me/theorems/22ce41de-3124-4d83-94b2-c9910bf6c308

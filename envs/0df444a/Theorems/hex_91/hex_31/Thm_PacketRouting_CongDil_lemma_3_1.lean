@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_31.Thm_PacketRouting_CongDil_lemma_3_1
 -- name    : PacketRouting.CongDil.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T12:03:00.148984+00:00
 -- url     : https://prove2.me/theorems/9131ebcf-5fd3-4150-9e8e-b632c8519371

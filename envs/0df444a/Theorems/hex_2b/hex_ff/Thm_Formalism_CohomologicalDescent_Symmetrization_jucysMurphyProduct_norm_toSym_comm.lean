@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ff.Thm_Formalism_CohomologicalDescent_Symmetrization_jucysMurphyProduct_norm_toSym_comm
 -- name    : Formalism.CohomologicalDescent.Symmetrization.jucysMurphyProduct_norm_toSym_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:37:18.211542+00:00
 -- url     : https://prove2.me/theorems/2bff3c4b-bd37-5818-8144-7ff3d2e2c32f

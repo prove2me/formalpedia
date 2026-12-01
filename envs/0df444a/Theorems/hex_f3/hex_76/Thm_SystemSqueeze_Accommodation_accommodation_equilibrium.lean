@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_76.Thm_SystemSqueeze_Accommodation_accommodation_equilibrium
 -- name    : SystemSqueeze.Accommodation.accommodation_equilibrium
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:21:28.30239+00:00
 -- url     : https://prove2.me/theorems/f3766007-e87e-47a2-b6c0-1b65c8108b6f

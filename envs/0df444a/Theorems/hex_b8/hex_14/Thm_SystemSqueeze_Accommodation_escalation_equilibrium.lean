@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_14.Thm_SystemSqueeze_Accommodation_escalation_equilibrium
 -- name    : SystemSqueeze.Accommodation.escalation_equilibrium
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:21:19.430001+00:00
 -- url     : https://prove2.me/theorems/b814494e-a3e0-4129-820a-a625ccdaf4fa

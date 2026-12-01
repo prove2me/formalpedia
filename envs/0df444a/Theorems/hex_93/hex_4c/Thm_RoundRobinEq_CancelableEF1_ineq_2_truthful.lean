@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4c.Thm_RoundRobinEq_CancelableEF1_ineq_2_truthful
 -- name    : RoundRobinEq.CancelableEF1.ineq_2_truthful
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:19:13.453543+00:00
 -- url     : https://prove2.me/theorems/934c23da-fd9a-4028-8550-52a9e1aed604

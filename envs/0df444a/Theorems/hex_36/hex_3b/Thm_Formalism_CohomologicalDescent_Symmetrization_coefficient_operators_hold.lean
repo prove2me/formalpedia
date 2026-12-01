@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3b.Thm_Formalism_CohomologicalDescent_Symmetrization_coefficient_operators_hold
 -- name    : Formalism.CohomologicalDescent.Symmetrization.coefficient_operators_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:57:35.738886+00:00
 -- url     : https://prove2.me/theorems/363ba613-6439-4d01-b470-1622b2e7a109

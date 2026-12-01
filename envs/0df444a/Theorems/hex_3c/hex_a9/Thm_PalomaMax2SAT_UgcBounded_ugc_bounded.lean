@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_a9.Thm_PalomaMax2SAT_UgcBounded_ugc_bounded
 -- name    : PalomaMax2SAT.UgcBounded.ugc_bounded
 -- status  : Proved
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-23T06:18:04.908182+00:00
 -- url     : https://prove2.me/theorems/3ca93908-150c-4b65-9e9e-94d9884fe07a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b8.Thm_FlowAllocationGames_UnitRanking_clearing_thresholdProfile_eq
 -- name    : FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:40:20.170765+00:00
 -- url     : https://prove2.me/theorems/2fb80316-3f40-404a-90ca-355d48df12b7

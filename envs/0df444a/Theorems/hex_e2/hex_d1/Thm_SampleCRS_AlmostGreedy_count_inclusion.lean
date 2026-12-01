@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d1.Thm_SampleCRS_AlmostGreedy_count_inclusion
 -- name    : SampleCRS.AlmostGreedy.count_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:03:16.882202+00:00
 -- url     : https://prove2.me/theorems/e2d16c93-35e4-4807-9ae6-818a034baa2e

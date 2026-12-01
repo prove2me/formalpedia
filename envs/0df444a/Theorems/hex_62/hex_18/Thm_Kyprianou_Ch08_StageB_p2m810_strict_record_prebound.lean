@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_18.Thm_Kyprianou_Ch08_StageB_p2m810_strict_record_prebound
 -- name    : Kyprianou.Ch08.StageB.p2m810_strict_record_prebound
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-24T07:44:04.569507+00:00
 -- url     : https://prove2.me/theorems/62186392-412d-4b82-bea2-d7e31612ca89

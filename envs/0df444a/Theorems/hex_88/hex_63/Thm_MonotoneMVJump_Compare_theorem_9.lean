@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_63.Thm_MonotoneMVJump_Compare_theorem_9
 -- name    : MonotoneMVJump.Compare.theorem_9
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-14T06:31:13.065512+00:00
 -- url     : https://prove2.me/theorems/8863249c-0fbf-4c0d-ab9a-0bb5265f51fa

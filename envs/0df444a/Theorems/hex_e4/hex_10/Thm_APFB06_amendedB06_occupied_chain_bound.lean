@@ -13,7 +13,7 @@
 --
 --   There are an occupied alignment, an available joint protocol and an input as supplied by B06. For every supplied chain ending at that alignment's carried family, with each step inserting a tested, support-novel distinction,
 --
---   $$n,arepsilon_Gamma leq operatorname{bill}_Gamma(p),qquad n leq rac{C_Gamma}{arepsilon_Gamma}.$$
+--   $n\,\varepsilon_\Gamma \leq \operatorname{bill}_\Gamma(p),\qquad n \leq \frac{C_\Gamma}{\varepsilon_\Gamma}.$
 --
 --   ### Scope
 --
@@ -22,6 +22,8 @@
 --   The proof applies the existing B05 chain theorem to the family made ledger-admissible by the occupied-family bridge.
 --
 --   **Foundation Inputs:** revision 2026-10-04.1; B05 and B06 with the named `hJ` condition. No input or definition is changed.
+--
+--   **Application under Foundation Inputs 2026-11-28.1.** On the full original tested domain, the [proof from B06](https://prove2.me/theorems/d0a44d50-af23-5a8a-94f1-d4934407f6f8) supplies the marginal floor on the same protocols, maintained records, service data, capacity and per-record price. Every task in that domain meets the testedness condition. The same B06 interface supplies the occupied alignment. For a general joint class, its members must serve their family from their own maintained, sufficient and actually used support. For the [extensional joint class](https://prove2.me/theorems/da89bb2a-d57b-4b9e-b53d-a04938ad62c3) on those same data, that condition follows from membership. The chain bound applies to a supplied sequence of successive novel insertions ending at the occupant’s entire family.
 -- source:
 --   Paper 1 Technical Supplement v9.28: 1872–1884 (occupancy), 2800–2810 (family-cost monotonicity), 2868–2907 (chain floor); FOUNDATION_INPUTS.json revision 2026-10-04.1. Named hJ compatibility hypothesis as recorded in BATCH_4_MANIFEST.json. Source Theorems.Thm_APFB06_occupied_chain_bound; SHA256 93750f5a6b267a3105a08d709e63bb3bd15858ba22f57f8f7edb8b62e966f9e1.
 

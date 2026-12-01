@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b6.Thm_WeilConjectures_linearIndependent_of_bKer_indexed_src_fun
 -- name    : WeilConjectures.linearIndependent_of_bKer_indexed_src_fun
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T05:09:40.18372+00:00
 -- url     : https://prove2.me/theorems/4db67a26-8183-47c6-8f31-0e3aa3e4971b

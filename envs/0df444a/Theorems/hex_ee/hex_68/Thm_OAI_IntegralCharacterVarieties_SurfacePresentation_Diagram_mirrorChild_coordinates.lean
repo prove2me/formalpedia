@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_68.Thm_OAI_IntegralCharacterVarieties_SurfacePresentation_Diagram_mirrorChild_coordinates
 -- name    : OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.mirrorChild_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T18:31:56.859386+00:00
 -- url     : https://prove2.me/theorems/ee68d92e-ea4a-5e9d-a22d-3ca9e9f7d255

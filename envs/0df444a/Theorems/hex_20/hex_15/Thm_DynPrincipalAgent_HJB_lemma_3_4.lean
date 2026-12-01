@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_15.Thm_DynPrincipalAgent_HJB_lemma_3_4
 -- name    : DynPrincipalAgent.HJB.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T06:33:26.573689+00:00
 -- url     : https://prove2.me/theorems/2015e18d-af92-4184-b1ae-be616a78688e

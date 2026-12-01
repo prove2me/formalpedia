@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ac.Thm_OneRoundORAM_amortized
 -- name    : OneRoundORAM.amortized
--- status  : Open
+-- status  : Proved
 -- author  : @axhoover
 -- created : 2026-11-29T18:25:54.238028+00:00
 -- url     : https://prove2.me/theorems/d7aca044-dbef-5335-9ba6-2abbb474988b

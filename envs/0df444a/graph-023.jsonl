@@ -2475,7 +2475,7 @@
 {"parent": "MaintPOMDP.Frontier.theorem_2_part2_PIR", "child": "MaintPOMDP.Frontier.solves_of_bellman_fixed_point", "via": ["solution"]}
 {"parent": "MaintPOMDP.Frontier.theorem_2_part2_PIR", "child": "MaintPOMDP_Frontier_Setting", "via": ["solution", "statement"]}
 {"parent": "MaintPOMDP.Frontier.theorem_2_part2_RP", "child": "MaintPOMDP_Frontier_Setting", "via": ["solution", "statement"]}
-{"parent": "MaintPOMDP.Frontier.theorem_2_part3", "child": "MaintPOMDP_Frontier_Setting", "via": ["statement"]}
+{"parent": "MaintPOMDP.Frontier.theorem_2_part3", "child": "MaintPOMDP_Frontier_Setting", "via": ["solution", "statement"]}
 {"parent": "MajorityAttack.NegCost.lemma_1", "child": "MajorityAttack_NegCost_Model", "via": ["solution", "statement"]}
 {"parent": "MajorityAttack.NegCost.lemma_2", "child": "MajorityAttack_NegCost_Fees", "via": ["solution", "statement"]}
 {"parent": "MajorityAttack.NegCost.min_attack_power_lt", "child": "MajorityAttack_NegCost_Model", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e7.Thm_Kyprianou_Ch06_firstMarkedArrivalAEMeasurable
 -- name    : Kyprianou.Ch06.firstMarkedArrivalAEMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-27T12:05:06.491157+00:00
 -- url     : https://prove2.me/theorems/3ae7e7d0-8227-4707-9497-a584c39a62f7

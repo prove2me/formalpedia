@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c7.Thm_OAI_IntegralCharacterVarieties_SurfacePresentation_Diagram_markedCut_negativeSeams
 -- name    : OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.markedCut_negativeSeams
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T18:27:34.69252+00:00
 -- url     : https://prove2.me/theorems/dfc7dd4f-f729-5f9b-8d2f-634c567c3337

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_11.Thm_CountingLinExt33_lemma_6
 -- name    : CountingLinExt33.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:23:27.785156+00:00
 -- url     : https://prove2.me/theorems/ef1180e8-25b1-5ed8-bd1f-74141b2b38d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_30.Thm_DetSupportRank_DeterminantSupport_Supplement_claim_4_10
 -- name    : DetSupportRank.DeterminantSupport.Supplement.claim_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:11:20.444214+00:00
 -- url     : https://prove2.me/theorems/3f30dd63-43a7-4077-b25b-d868eb86dee1

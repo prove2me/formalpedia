@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a1.Thm_Loeffen2008_Full_erlang_scale_formula
 -- name    : Loeffen2008.Full.erlang_scale_formula
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T22:01:10.022806+00:00
 -- url     : https://prove2.me/theorems/8da1faf1-f6ab-5114-99a3-19ebcf318dd0

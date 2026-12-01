@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f7.Thm_CompatibleIntervalTwoResourceFrontierMerge_frontier_merge_correctness
 -- name    : CompatibleIntervalTwoResourceFrontierMerge.frontier_merge_correctness
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T12:30:47.152901+00:00
 -- url     : https://prove2.me/theorems/d2f7ec9b-83a8-564f-8eb7-417f425e0838

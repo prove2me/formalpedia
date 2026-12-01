@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_cd.Thm_TaoFivePrimes_rh_verified_slice_105_106
 -- name    : TaoFivePrimes.rh_verified_slice_105_106
--- status  : Open
+-- status  : Proved
 -- author  : @Ethan Cheung Wang
 -- created : 2026-10-22T11:42:07.287698+00:00
 -- url     : https://prove2.me/theorems/3fcdd5c7-5c37-4dc4-9a22-1cba5a49e8a0

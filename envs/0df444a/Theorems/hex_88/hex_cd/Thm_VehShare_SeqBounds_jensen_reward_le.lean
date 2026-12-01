@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_cd.Thm_VehShare_SeqBounds_jensen_reward_le
 -- name    : VehShare.SeqBounds.jensen_reward_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:44:34.790663+00:00
 -- url     : https://prove2.me/theorems/88cd44e2-3be4-4f65-ae8e-961e9518d1a8

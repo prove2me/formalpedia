@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_98.Thm_Kyprianou_Ch06_WorkerC_inverseClockAtomicRemainder
 -- name    : Kyprianou.Ch06.WorkerC.inverseClockAtomicRemainder
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T13:13:51.907338+00:00
 -- url     : https://prove2.me/theorems/53980cb3-f3ed-5e3a-bed3-16728a651a3f

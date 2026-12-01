@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4f.Thm_Formalism_CohomologicalDescent_Symmetrization_lowering_operators_commute
 -- name    : Formalism.CohomologicalDescent.Symmetrization.lowering_operators_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:32:16.182396+00:00
 -- url     : https://prove2.me/theorems/874fa7d3-2337-5353-88fc-f24932b34cc1

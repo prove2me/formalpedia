@@ -91853,15 +91853,9 @@
 {"parent": "PNormReg_Supplement_Oracles", "child": "PNormReg_Supplement_Layouts", "via": ["statement"]}
 {"parent": "PNormReg_Supplement_Oracles", "child": "PNormReg_Supplement_OracleMachine", "via": ["statement"]}
 {"parent": "PNormReg_Supplement_RectOmega", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
-{"parent": "PPADSIS.SubexpSIS.corollary_7_9", "child": "PPADSIS_SubexpSIS_Assumption", "via": ["statement"]}
-{"parent": "PPADSIS.SubexpSIS.corollary_7_9", "child": "PPADSIS_SubexpSIS_EOML", "via": ["statement"]}
-{"parent": "PPADSIS.SubexpSIS.lemma_4_2", "child": "PPADSIS_SubexpSIS_UUSNARG", "via": ["statement"]}
-{"parent": "PPADSIS.SubexpSIS.lemma_7_8", "child": "PPADSIS_SubexpSIS_Assumption", "via": ["statement"]}
-{"parent": "PPADSIS.SubexpSIS.lemma_7_8", "child": "PPADSIS_SubexpSIS_SISPuzzle", "via": ["statement"]}
-{"parent": "PPADSIS.SubexpSIS.searchRTC_polyTime", "child": "PPADSIS_SubexpSIS_SearchRTC", "via": ["statement"]}
-{"parent": "PPADSIS.SubexpSIS.searchRTC_polyTime", "child": "PPSLattice_PolyTimeOn", "via": ["statement"]}
+{"parent": "PPADSIS.SubexpSIS.lemma_4_2", "child": "PPADSIS_SubexpSIS_UUSNARG", "via": ["solution", "statement"]}
 {"parent": "PPADSIS.SubexpSIS.searchRTC_spec", "child": "PPADSIS_SubexpSIS_SearchRTC", "via": ["solution", "statement"]}
-{"parent": "PPADSIS.SubexpSIS.theorem_3_3", "child": "PPADSIS_SubexpSIS_KarpReduction", "via": ["statement"]}
+{"parent": "PPADSIS.SubexpSIS.theorem_3_3", "child": "PPADSIS_SubexpSIS_KarpReduction", "via": ["solution", "statement"]}
 {"parent": "PPADSIS_SubexpSIS_Adversary", "child": "PPADSIS_SubexpSIS_Algorithms", "via": ["statement"]}
 {"parent": "PPADSIS_SubexpSIS_Adversary", "child": "PPADSIS_SubexpSIS_Circuit", "via": ["statement"]}
 {"parent": "PPADSIS_SubexpSIS_Algorithms", "child": "PPADSIS_SubexpSIS_Encoding", "via": ["statement"]}
@@ -93098,7 +93092,7 @@
 {"parent": "PacketFlowConv_IsHypothetical", "child": "PacketFlowConv_Instance", "via": ["statement"]}
 {"parent": "PacketRouting.CongDil.final_simulation", "child": "PacketRouting_CongDil_Network", "via": ["statement"]}
 {"parent": "PacketRouting.CongDil.final_simulation", "child": "PacketRouting_CongDil_Timetable", "via": ["statement"]}
-{"parent": "PacketRouting.CongDil.lemma_3_1", "child": "PacketRouting_CongDil_Dependence", "via": ["statement"]}
+{"parent": "PacketRouting.CongDil.lemma_3_1", "child": "PacketRouting_CongDil_Dependence", "via": ["solution", "statement"]}
 {"parent": "PacketRouting.CongDil.lemma_3_2", "child": "PacketRouting_CongDil_Network", "via": ["statement"]}
 {"parent": "PacketRouting.CongDil.lemma_3_2", "child": "PacketRouting_CongDil_Timetable", "via": ["statement"]}
 {"parent": "PacketRouting.CongDil.lemma_3_5", "child": "PacketRouting_CongDil_Timetable", "via": ["solution", "statement"]}

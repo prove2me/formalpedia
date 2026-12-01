@@ -82511,22 +82511,22 @@
 {"parent": "FlowAllocGames_StrongEq_Threshold", "child": "FlowAllocGames_StrongEq_Model", "via": ["statement"]}
 {"parent": "FlowAllocGames_StrongPoA_Cycles", "child": "FlowAllocGames_StrongPoA_Model", "via": ["statement"]}
 {"parent": "FlowAllocGames_StrongPoA_Model", "child": "FlowAllocGames_StrongEq_Model", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest", "child": "FlowAllocationGames_UnitRanking_IsFeasible", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest", "child": "FlowAllocationGames_UnitRanking_IsMonotoneProfile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest", "child": "FlowAllocationGames_UnitRanking_Profile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest", "child": "FlowAllocationGames_UnitRanking_clearing", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq", "child": "FlowAllocationGames_UnitRanking_Circ", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq", "child": "FlowAllocationGames_UnitRanking_IsMaxCirculation", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq", "child": "FlowAllocationGames_UnitRanking_clearing", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq", "child": "FlowAllocationGames_UnitRanking_thresholdProfile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_IsUnitRankingProfile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_Profile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_clearing", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_deviate", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_utility", "via": ["statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest", "child": "FlowAllocationGames_UnitRanking_IsFeasible", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest", "child": "FlowAllocationGames_UnitRanking_IsMonotoneProfile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest", "child": "FlowAllocationGames_UnitRanking_Profile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.clearing_isFeasible_greatest", "child": "FlowAllocationGames_UnitRanking_clearing", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq", "child": "FlowAllocationGames_UnitRanking_Circ", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq", "child": "FlowAllocationGames_UnitRanking_IsMaxCirculation", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq", "child": "FlowAllocationGames_UnitRanking_clearing", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.clearing_thresholdProfile_eq", "child": "FlowAllocationGames_UnitRanking_thresholdProfile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_IsUnitRankingProfile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_Profile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_clearing", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_deviate", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.deviation_chain_step", "child": "FlowAllocationGames_UnitRanking_utility", "via": ["solution", "statement"]}
 {"parent": "FlowAllocationGames.UnitRanking.eq_8_flow_eq_sum_utility", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["solution", "statement"]}
 {"parent": "FlowAllocationGames.UnitRanking.eq_8_flow_eq_sum_utility", "child": "FlowAllocationGames_UnitRanking_Profile", "via": ["solution", "statement"]}
 {"parent": "FlowAllocationGames.UnitRanking.eq_8_flow_eq_sum_utility", "child": "FlowAllocationGames_UnitRanking_totalFlow", "via": ["solution", "statement"]}
@@ -82535,35 +82535,35 @@
 {"parent": "FlowAllocationGames.UnitRanking.maxCirc_spec", "child": "FlowAllocationGames_UnitRanking_IsMaxCirculation", "via": ["statement"]}
 {"parent": "FlowAllocationGames.UnitRanking.maxCirc_spec", "child": "FlowAllocationGames_UnitRanking_inputSize", "via": ["statement"]}
 {"parent": "FlowAllocationGames.UnitRanking.maxCirc_spec", "child": "FlowAllocationGames_UnitRanking_maxCirc", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_Circ", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_IsMaxCirculation", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_IsUnitRankingProfile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_Profile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_circValue", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_totalFlow", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.no_increasing_cycle", "child": "FlowAllocationGames_UnitRanking_Circ", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.no_increasing_cycle", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.no_increasing_cycle", "child": "FlowAllocationGames_UnitRanking_IsMaxCirculation", "via": ["statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_Circ", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_IsMaxCirculation", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_IsUnitRankingProfile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_Profile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_circValue", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.max_circulation_upper_bound", "child": "FlowAllocationGames_UnitRanking_totalFlow", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.no_increasing_cycle", "child": "FlowAllocationGames_UnitRanking_Circ", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.no_increasing_cycle", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.no_increasing_cycle", "child": "FlowAllocationGames_UnitRanking_IsMaxCirculation", "via": ["solution", "statement"]}
 {"parent": "FlowAllocationGames.UnitRanking.proposition_5_circulation", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["solution", "statement"]}
 {"parent": "FlowAllocationGames.UnitRanking.proposition_5_circulation", "child": "FlowAllocationGames_UnitRanking_cplus", "via": ["solution", "statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_IsStrongEquilibrium", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_IsUnitRankingProfile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_IsValidThreshold", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_Profile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_computeSE", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_inputSize", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_reprSize", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_thresholdProfile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_totalFlow", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_IsUnitRankingProfile", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_IsValidThreshold", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_ThresholdRanking", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_inputSize", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_reprSize", "via": ["statement"]}
-{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_thresholdProfile", "via": ["statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_IsStrongEquilibrium", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_IsUnitRankingProfile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_IsValidThreshold", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_Profile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_computeSE", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_inputSize", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_reprSize", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_thresholdProfile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium", "child": "FlowAllocationGames_UnitRanking_totalFlow", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_IsUnitRankingProfile", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_IsValidThreshold", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_ThresholdRanking", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_inputSize", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_reprSize", "via": ["solution", "statement"]}
+{"parent": "FlowAllocationGames.UnitRanking.thresholdProfile_isUnitRanking", "child": "FlowAllocationGames_UnitRanking_thresholdProfile", "via": ["solution", "statement"]}
 {"parent": "FlowAllocationGames_UnitRanking_IsCirculation", "child": "FlowAllocationGames_UnitRanking_Circ", "via": ["statement"]}
 {"parent": "FlowAllocationGames_UnitRanking_IsCirculation", "child": "FlowAllocationGames_UnitRanking_Game", "via": ["statement"]}
 {"parent": "FlowAllocationGames_UnitRanking_IsCirculation", "child": "FlowAllocationGames_UnitRanking_inFlow", "via": ["statement"]}

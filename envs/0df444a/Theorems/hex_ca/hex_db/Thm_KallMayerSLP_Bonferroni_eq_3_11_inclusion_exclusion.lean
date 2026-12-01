@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_db.Thm_KallMayerSLP_Bonferroni_eq_3_11_inclusion_exclusion
 -- name    : KallMayerSLP.Bonferroni.eq_3_11_inclusion_exclusion
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:14:14.285783+00:00
 -- url     : https://prove2.me/theorems/cadb9c8f-7332-4fd0-8c50-ad866ec19c67

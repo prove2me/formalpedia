@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c2.Thm_MLLangevin_ConvexA1_theorem_2_2
 -- name    : MLLangevin.ConvexA1.theorem_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T06:27:34.374126+00:00
 -- url     : https://prove2.me/theorems/73c2c1c4-57a8-4329-9e61-1563ab1b3a69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fb.Thm_ClassNumberFormula_BinaryQuadForm_ofIdealBasis_a_ne_zero
 -- name    : ClassNumberFormula.BinaryQuadForm.ofIdealBasis_a_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:05.147258+00:00
 -- url     : https://prove2.me/theorems/06fb8eb9-f02e-5342-b622-97b1a8ec513d

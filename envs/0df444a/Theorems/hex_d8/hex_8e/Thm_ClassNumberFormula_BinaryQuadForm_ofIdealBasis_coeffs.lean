@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8e.Thm_ClassNumberFormula_BinaryQuadForm_ofIdealBasis_coeffs
 -- name    : ClassNumberFormula.BinaryQuadForm.ofIdealBasis_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:06.396056+00:00
 -- url     : https://prove2.me/theorems/d88e824e-d3a3-5e51-8c33-6205c9f3c767

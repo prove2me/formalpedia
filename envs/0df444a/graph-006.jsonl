@@ -56722,16 +56722,16 @@
 {"parent": "DynPrincipalAgent.HJB.eq_6_7", "child": "DynPrincipalAgent_HJB_Quitting", "via": ["statement"]}
 {"parent": "DynPrincipalAgent.HJB.eq_6_7", "child": "DynPrincipalAgent_HJB_Viscosity", "via": ["statement"]}
 {"parent": "DynPrincipalAgent.HJB.eq_6_7", "child": "Peng1990_SMP_Stochastic", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.lemma_2_5", "child": "DynPrincipalAgent_HJB_Controls", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.lemma_2_5", "child": "DynPrincipalAgent_HJB_Model", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.lemma_2_5", "child": "DynPrincipalAgent_HJB_Quitting", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.lemma_2_5", "child": "DynPrincipalAgent_HJB_Viscosity", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.lemma_2_5", "child": "Peng1990_SMP_Stochastic", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.lemma_3_4", "child": "DynPrincipalAgent_HJB_Controls", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.lemma_3_4", "child": "DynPrincipalAgent_HJB_Model", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.lemma_3_4", "child": "DynPrincipalAgent_HJB_Quitting", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.lemma_3_4", "child": "DynPrincipalAgent_HJB_Viscosity", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.lemma_3_4", "child": "Peng1990_SMP_Stochastic", "via": ["statement"]}
+{"parent": "DynPrincipalAgent.HJB.lemma_2_5", "child": "DynPrincipalAgent_HJB_Controls", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.lemma_2_5", "child": "DynPrincipalAgent_HJB_Model", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.lemma_2_5", "child": "DynPrincipalAgent_HJB_Quitting", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.lemma_2_5", "child": "DynPrincipalAgent_HJB_Viscosity", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.lemma_2_5", "child": "Peng1990_SMP_Stochastic", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.lemma_3_4", "child": "DynPrincipalAgent_HJB_Controls", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.lemma_3_4", "child": "DynPrincipalAgent_HJB_Model", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.lemma_3_4", "child": "DynPrincipalAgent_HJB_Quitting", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.lemma_3_4", "child": "DynPrincipalAgent_HJB_Viscosity", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.lemma_3_4", "child": "Peng1990_SMP_Stochastic", "via": ["solution", "statement"]}
 {"parent": "DynPrincipalAgent.HJB.lemma_3_6", "child": "DynPrincipalAgent_HJB_Controls", "via": ["statement"]}
 {"parent": "DynPrincipalAgent.HJB.lemma_3_6", "child": "DynPrincipalAgent_HJB_Model", "via": ["statement"]}
 {"parent": "DynPrincipalAgent.HJB.lemma_3_6", "child": "DynPrincipalAgent_HJB_Quitting", "via": ["statement"]}
@@ -56750,11 +56750,11 @@
 {"parent": "DynPrincipalAgent.HJB.proposition_5_4", "child": "DynPrincipalAgent_HJB_SelfEnforcing", "via": ["statement"]}
 {"parent": "DynPrincipalAgent.HJB.proposition_5_4", "child": "DynPrincipalAgent_HJB_Viscosity", "via": ["statement"]}
 {"parent": "DynPrincipalAgent.HJB.proposition_5_4", "child": "Peng1990_SMP_Stochastic", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.proposition_6_1", "child": "DynPrincipalAgent_HJB_Controls", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.proposition_6_1", "child": "DynPrincipalAgent_HJB_Model", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.proposition_6_1", "child": "DynPrincipalAgent_HJB_Quitting", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.proposition_6_1", "child": "DynPrincipalAgent_HJB_Viscosity", "via": ["statement"]}
-{"parent": "DynPrincipalAgent.HJB.proposition_6_1", "child": "Peng1990_SMP_Stochastic", "via": ["statement"]}
+{"parent": "DynPrincipalAgent.HJB.proposition_6_1", "child": "DynPrincipalAgent_HJB_Controls", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.proposition_6_1", "child": "DynPrincipalAgent_HJB_Model", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.proposition_6_1", "child": "DynPrincipalAgent_HJB_Quitting", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.proposition_6_1", "child": "DynPrincipalAgent_HJB_Viscosity", "via": ["solution", "statement"]}
+{"parent": "DynPrincipalAgent.HJB.proposition_6_1", "child": "Peng1990_SMP_Stochastic", "via": ["solution", "statement"]}
 {"parent": "DynPrincipalAgent.HJB.proposition_6_1_ii", "child": "DynPrincipalAgent_HJB_Controls", "via": ["statement"]}
 {"parent": "DynPrincipalAgent.HJB.proposition_6_1_ii", "child": "DynPrincipalAgent_HJB_Model", "via": ["statement"]}
 {"parent": "DynPrincipalAgent.HJB.proposition_6_1_ii", "child": "DynPrincipalAgent_HJB_Quitting", "via": ["statement"]}
@@ -96481,7 +96481,7 @@
 {"parent": "EvenCycleTuran.C4Count.fat_c4_le", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.C4Count.kkk_free", "child": "EvenCycleTuran_C4Count_Setting", "via": ["solution", "statement"]}
 {"parent": "EvenCycleTuran.C4Count.lower_bound_bipartite", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}
-{"parent": "EvenCycleTuran.C4Count.nonfat_c4_le", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}
+{"parent": "EvenCycleTuran.C4Count.nonfat_c4_le", "child": "EvenCycleTuran_C4Count_Setting", "via": ["solution", "statement"]}
 {"parent": "EvenCycleTuran.C4Count.theorem_1", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.C4Count.theorem_11", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.C4Count.upper_bound", "child": "EvenCycleTuran_C4Count_Setting", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_43.Thm_CPDNetworks_Known_lemma_12
 -- name    : CPDNetworks.Known.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:31:26.905096+00:00
 -- url     : https://prove2.me/theorems/b74336d8-b27f-414a-b3ed-9e18ac864828

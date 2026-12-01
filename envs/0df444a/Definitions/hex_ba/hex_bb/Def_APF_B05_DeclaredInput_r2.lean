@@ -7,7 +7,9 @@
 -- title:
 --   Declared input — B05 — Uniform support-novel family marginal floor
 -- statement:
---   **Declared input B05.** Genuinely new, support-novel distinctions have a uniform positive marginal cost floor in the stated regime.
+--   **Current standing under Foundation Inputs 2026-11-28.1.** B05 became a derived statement in revision 2026-11-20.2. The definition preserves the marginal-floor predicate. The derivation uses B06’s positive price per kept record on the original tested domain. The [Foundation proof from B06](https://prove2.me/theorems/d0a44d50-af23-5a8a-94f1-d4934407f6f8) establishes this predicate on the entire original tested domain, with the same records, protocol class, service relations, price and capacity. A consumer applying it must match those data and account for its remaining premises. The title records its historical role.
+--
+--   Genuinely new, support-novel distinctions have a uniform positive marginal cost floor in the stated regime.
 --
 --   Let $\kappa_\Gamma$ be shared family cost, $C_\Gamma$ capacity and $\varepsilon_\Gamma$ the proposed floor. For every context the predicate requires $\varepsilon_\Gamma>0$. When $d$ is tested, both $S$ and $S\cup\{d\}$ are feasible and cost at most capacity, and $d$ is support-novel over $S$, it requires
 --
@@ -15,7 +17,7 @@
 --
 --   The canonical ledger takes every member of its original distinction-task domain as tested. The explicit guard also permits narrower interface instances; such an instance does not establish the whole-domain commitment. An everywhere-false guard can make the guarded condition vacuous. This is a positive lower-bound predicate, not a proof that the proposed floor equals an infimum or a numerical value derived from B03.
 --
---   **Encoding.** This re-registration uses the shared FamilyCost vocabulary and the author's November 11 testedness ruling. FOUNDATION_INPUTS revision 2026-10-04.1 is unchanged. It is a declared input, not a proved physical law.
+--   **Encoding.** This re-registration uses the shared FamilyCost vocabulary and the author's November 11 testedness ruling. The predicate was originally registered under Foundation Inputs revision 2026-10-04.1.
 --
 --   **Formalization note.** Foundation Inputs revision 2026-10-04.1; independent source review brook-2026-11-12-cold_fidelity_review. Stated hypotheses and representation limits are retained.
 -- source:

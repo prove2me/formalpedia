@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e9.Thm_LiuHelsenDesigns_OneD_lemma_13
 -- name    : LiuHelsenDesigns.OneD.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T11:06:25.864025+00:00
 -- url     : https://prove2.me/theorems/81e95dd2-be1e-486d-9ac4-033af98af997

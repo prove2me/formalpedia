@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d4.Thm_RetailerLedMarketplaces_CapacityAllocation_seller_entry
 -- name    : RetailerLedMarketplaces.CapacityAllocation.seller_entry
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T14:45:27.840172+00:00
 -- url     : https://prove2.me/theorems/29d4b26f-f30a-4ec5-a2d3-a268934fba69

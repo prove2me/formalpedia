@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_97.Thm_P2M_Formalism_FourierDecayAlt_P_PBM_herm_bvec_eI__f8843b1b11ed
 -- name    : P2M_Formalism_FourierDecayAlt_P_PBM_herm_bvec_eI__f8843b1b11ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:22:17.012614+00:00
 -- url     : https://prove2.me/theorems/7397a016-747e-4af3-ba96-95a2de2df81c

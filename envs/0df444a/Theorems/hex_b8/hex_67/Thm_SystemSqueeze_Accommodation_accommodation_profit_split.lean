@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_67.Thm_SystemSqueeze_Accommodation_accommodation_profit_split
 -- name    : SystemSqueeze.Accommodation.accommodation_profit_split
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:21:22.88092+00:00
 -- url     : https://prove2.me/theorems/b867f1aa-14b6-4dec-8fbe-a70755570e14

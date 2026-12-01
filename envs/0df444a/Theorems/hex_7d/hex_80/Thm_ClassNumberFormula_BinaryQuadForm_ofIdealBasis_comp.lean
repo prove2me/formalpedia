@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_80.Thm_ClassNumberFormula_BinaryQuadForm_ofIdealBasis_comp
 -- name    : ClassNumberFormula.BinaryQuadForm.ofIdealBasis_comp
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:52:05.95704+00:00
 -- url     : https://prove2.me/theorems/7d80a8a2-4fa4-53f1-83d1-3917af3208e8

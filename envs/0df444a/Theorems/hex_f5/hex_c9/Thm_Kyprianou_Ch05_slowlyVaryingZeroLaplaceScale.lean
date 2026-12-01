@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c9.Thm_Kyprianou_Ch05_slowlyVaryingZeroLaplaceScale
 -- name    : Kyprianou.Ch05.slowlyVaryingZeroLaplaceScale
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T15:32:39.275775+00:00
 -- url     : https://prove2.me/theorems/f5c9acb1-8805-52a5-8d75-509938614638

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6d.Thm_OAI_IntegralCharacterVarieties_SurfacePresentation_Diagram_producedMarkedValues_allSeams
 -- name    : OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.producedMarkedValues_allSeams
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T16:15:56.601758+00:00
 -- url     : https://prove2.me/theorems/ff6d3047-6864-537d-b3d2-f0f1e81f1aaf

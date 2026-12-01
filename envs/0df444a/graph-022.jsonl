@@ -99924,10 +99924,10 @@
 {"parent": "MLLangevin.ConvexA1.lemma_5_2_i", "child": "MLLangevin_ConvexA1_Setting", "via": ["statement"]}
 {"parent": "MLLangevin.ConvexA1.proposition_2_1", "child": "MLLangevin_ConvexA1_Setting", "via": ["statement"]}
 {"parent": "MLLangevin.ConvexA1.proposition_5_1_i", "child": "MLLangevin_ConvexA1_Setting", "via": ["statement"]}
-{"parent": "MLLangevin.ConvexA1.proposition_5_1_iii_a1", "child": "MLLangevin_ConvexA1_Setting", "via": ["statement"]}
+{"parent": "MLLangevin.ConvexA1.proposition_5_1_iii_a1", "child": "MLLangevin_ConvexA1_Setting", "via": ["solution", "statement"]}
 {"parent": "MLLangevin.ConvexA1.proposition_5_2_a1", "child": "MLLangevin_ConvexA1_Setting", "via": ["statement"]}
 {"parent": "MLLangevin.ConvexA1.remark_4_1", "child": "MLLangevin_ConvexA1_Setting", "via": ["statement"]}
-{"parent": "MLLangevin.ConvexA1.theorem_2_2", "child": "MLLangevin_ConvexA1_Setting", "via": ["statement"]}
+{"parent": "MLLangevin.ConvexA1.theorem_2_2", "child": "MLLangevin_ConvexA1_Setting", "via": ["solution", "statement"]}
 {"parent": "MLLangevin.ConvexA1.theorem_2_2_furthermore", "child": "MLLangevin_ConvexA1_Setting", "via": ["statement"]}
 {"parent": "MLLangevin.ConvexA2.lemma_5_1_i", "child": "MLLangevin_ConvexA2_DriftNorms", "via": ["statement"]}
 {"parent": "MLLangevin.ConvexA2.lemma_5_1_i", "child": "MLLangevin_ConvexA2_Multilevel", "via": ["statement"]}
@@ -99939,17 +99939,17 @@
 {"parent": "MLLangevin.ConvexA2.proposition_2_2", "child": "MLLangevin_ConvexA2_Multilevel", "via": ["statement"]}
 {"parent": "MLLangevin.ConvexA2.proposition_5_1_ii", "child": "MLLangevin_ConvexA2_DriftNorms", "via": ["statement"]}
 {"parent": "MLLangevin.ConvexA2.proposition_5_1_ii", "child": "MLLangevin_ConvexA2_Multilevel", "via": ["statement"]}
-{"parent": "MLLangevin.ConvexA2.proposition_5_1_iii_a2", "child": "MLLangevin_ConvexA2_DriftNorms", "via": ["statement"]}
-{"parent": "MLLangevin.ConvexA2.proposition_5_1_iii_a2", "child": "MLLangevin_ConvexA2_Multilevel", "via": ["statement"]}
+{"parent": "MLLangevin.ConvexA2.proposition_5_1_iii_a2", "child": "MLLangevin_ConvexA2_DriftNorms", "via": ["solution", "statement"]}
+{"parent": "MLLangevin.ConvexA2.proposition_5_1_iii_a2", "child": "MLLangevin_ConvexA2_Multilevel", "via": ["solution", "statement"]}
 {"parent": "MLLangevin.ConvexA2.proposition_5_2_a2", "child": "MLLangevin_ConvexA2_DriftNorms", "via": ["statement"]}
 {"parent": "MLLangevin.ConvexA2.proposition_5_2_a2", "child": "MLLangevin_ConvexA2_Multilevel", "via": ["statement"]}
 {"parent": "MLLangevin.ConvexA2.remark_4_1", "child": "MLLangevin_ConvexA2_DriftNorms", "via": ["statement"]}
 {"parent": "MLLangevin.ConvexA2.remark_4_1", "child": "MLLangevin_ConvexA2_Multilevel", "via": ["statement"]}
-{"parent": "MLLangevin.ConvexA2.theorem_2_3", "child": "MLLangevin_ConvexA2_DriftNorms", "via": ["statement"]}
-{"parent": "MLLangevin.ConvexA2.theorem_2_3", "child": "MLLangevin_ConvexA2_Multilevel", "via": ["statement"]}
+{"parent": "MLLangevin.ConvexA2.theorem_2_3", "child": "MLLangevin_ConvexA2_DriftNorms", "via": ["solution", "statement"]}
+{"parent": "MLLangevin.ConvexA2.theorem_2_3", "child": "MLLangevin_ConvexA2_Multilevel", "via": ["solution", "statement"]}
 {"parent": "MLLangevin.General.display_28", "child": "MLLangevin_General_Setting", "via": ["solution", "statement"]}
 {"parent": "MLLangevin.General.display_32", "child": "MLLangevin_General_Setting", "via": ["statement"]}
-{"parent": "MLLangevin.General.lemma_3_1", "child": "MLLangevin_General_Setting", "via": ["statement"]}
+{"parent": "MLLangevin.General.lemma_3_1", "child": "MLLangevin_General_Setting", "via": ["solution", "statement"]}
 {"parent": "MLLangevin.General.lemma_3_2", "child": "MLLangevin_General_Setting", "via": ["statement"]}
 {"parent": "MLLangevin.General.proposition_3_1", "child": "MLLangevin_General_Setting", "via": ["statement"]}
 {"parent": "MLLangevin.General.proposition_3_2", "child": "MLLangevin_General_Setting", "via": ["statement"]}

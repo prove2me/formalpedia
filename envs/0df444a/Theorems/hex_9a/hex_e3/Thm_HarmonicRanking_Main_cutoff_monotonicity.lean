@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e3.Thm_HarmonicRanking_Main_cutoff_monotonicity
 -- name    : HarmonicRanking.Main.cutoff_monotonicity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:09.32077+00:00
 -- url     : https://prove2.me/theorems/9ae354d1-e9d6-4ffe-9194-e339be094cd2

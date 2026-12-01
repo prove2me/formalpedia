@@ -20959,7 +20959,7 @@
 {"parent": "AehligSchwichtenberg2002.proposition_3_6", "child": "AehligSchwichtenberg2002_Syntax", "via": ["solution", "statement"]}
 {"parent": "AehligSchwichtenberg2002.theorem_4_8", "child": "AehligSchwichtenberg2002_Bounds", "via": ["statement"]}
 {"parent": "AehligSchwichtenberg2002V2.corollary_4_4", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["solution", "statement"]}
-{"parent": "AehligSchwichtenberg2002V2.corollary_4_9", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["statement"]}
+{"parent": "AehligSchwichtenberg2002V2.corollary_4_9", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["solution", "statement"]}
 {"parent": "AehligSchwichtenberg2002V2.lemma_3_4", "child": "AehligSchwichtenberg2002V2_Syntax", "via": ["solution", "statement"]}
 {"parent": "AehligSchwichtenberg2002V2.lemma_3_5", "child": "AehligSchwichtenberg2002V2_Syntax", "via": ["solution", "statement"]}
 {"parent": "AehligSchwichtenberg2002V2.lemma_4_3", "child": "AehligSchwichtenberg2002V2_Bounds", "via": ["solution", "statement"]}
@@ -64685,7 +64685,7 @@
 {"parent": "AlmostLinSubsetSum.Main.lemma_6_2", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["solution", "statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_6_4", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_6_4", "child": "AlmostLinSubsetSum_Main_Geometry", "via": ["solution", "statement"]}
-{"parent": "AlmostLinSubsetSum.Main.lemma_7_1", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
+{"parent": "AlmostLinSubsetSum.Main.lemma_7_1", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["solution", "statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_9_2", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_9_2", "child": "AlmostLinSubsetSum_Main_GAP", "via": ["statement"]}
 {"parent": "AlmostLinSubsetSum.Main.lemma_9_C", "child": "AlmostLinSubsetSum_Main_Basic", "via": ["solution", "statement"]}

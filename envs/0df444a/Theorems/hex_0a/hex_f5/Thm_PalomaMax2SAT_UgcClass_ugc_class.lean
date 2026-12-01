@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_f5.Thm_PalomaMax2SAT_UgcClass_ugc_class
 -- name    : PalomaMax2SAT.UgcClass.ugc_class
 -- status  : Proved
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-23T04:39:19.402879+00:00
 -- url     : https://prove2.me/theorems/0af5de5e-cc87-4f6b-89b1-c3728ad25ff4
 -- title:

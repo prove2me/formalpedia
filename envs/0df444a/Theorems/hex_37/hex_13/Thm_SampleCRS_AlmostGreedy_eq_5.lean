@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_13.Thm_SampleCRS_AlmostGreedy_eq_5
 -- name    : SampleCRS.AlmostGreedy.eq_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:03:32.793243+00:00
 -- url     : https://prove2.me/theorems/3713c3b8-36a5-4822-916c-4c6a76744118

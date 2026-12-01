@@ -71806,9 +71806,9 @@
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w7", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w7", "child": "PinwheelDensity_ExactRange_Cert_m5D9p7_w7", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity_ExactRange_Cert_m5D9p7_w53", "child": "PinwheelDensity_ExactRange_CoverCodec", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.example_densities", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.example_densities", "child": "AvramDividend_Classical_ScaleFunction", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.example_densities", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
+{"parent": "Loeffen2008.Full.example_densities", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.example_densities", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.example_densities", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "HKOT23Verified_HKOT23LocalMomentFeatures", "child": "HKOT23_TPEContraction", "via": ["statement"]}
 {"parent": "Scott1980.Neighborhood.ComputableBisection.negIdxFromBisection_congr", "child": "Scott1980_Neighborhood_Exercise812d", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.ComputableBisection.negIdxFromBisection_congr", "child": "Scott1980_Neighborhood_Exercise812e", "via": ["solution", "statement"]}
@@ -72024,7 +72024,7 @@
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.prime_pow_component_ne_zero", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_H2Bound", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.prime_pow_component_ne_zero", "child": "Formalism_SharpRestriction_LevelLetterCocycles_LemmasUnramifiedOfRingCondition", "via": ["solution", "statement"]}
 {"parent": "KRS2010.examples", "child": "KRS2010_Model", "via": ["statement"]}
-{"parent": "StudentTeacher976.Adaptivity.total_search_refutation_encoding", "child": "StudentTeacher976_Adaptivity_Game", "via": ["statement"]}
+{"parent": "StudentTeacher976.Adaptivity.total_search_refutation_encoding", "child": "StudentTeacher976_Adaptivity_Game", "via": ["solution", "statement"]}
 {"parent": "StudentTeacher976.Adaptivity.total_search_refutation_encoding", "child": "StudentTeacher976_Adaptivity_AdviceSelectors", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.h2Bound_of_hypotheses", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_ExistsXPowMul", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.Pv.LocalLengthBound.h2Bound_of_hypotheses", "child": "Formalism_SharpRestriction_LevelLetterCocycles_QuotientImageDivisibility_RkMultVNonneg", "via": ["solution", "statement"]}
@@ -87269,9 +87269,9 @@
 {"parent": "GlobalTheory.EtC.KummerSeq.kap_roots", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafSectionsExtAndGlue", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.KummerSeq.kap_roots", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSectionsLocallyGeneratedStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.KummerSeq.kap_roots", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KummerSequenceEtaleTateTwist", "via": ["solution", "statement"]}
-{"parent": "Loeffen2008.Full.erlang_scale_formula", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.erlang_scale_formula", "child": "AvramDividend_Classical_ScaleFunction", "via": ["statement"]}
-{"parent": "Loeffen2008.Full.erlang_scale_formula", "child": "AvramDividend_Classical_DividendStrategy", "via": ["statement"]}
+{"parent": "Loeffen2008.Full.erlang_scale_formula", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.erlang_scale_formula", "child": "AvramDividend_Classical_ScaleFunction", "via": ["solution", "statement"]}
+{"parent": "Loeffen2008.Full.erlang_scale_formula", "child": "AvramDividend_Classical_DividendStrategy", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c346", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c346", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.ProfCoh.exists_transgression_eq", "child": "GroundTheory_ProfiniteCohomology_InflationRestriction_Transgression", "via": ["solution", "statement"]}

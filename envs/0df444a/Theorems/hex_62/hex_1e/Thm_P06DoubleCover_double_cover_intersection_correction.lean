@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1e.Thm_P06DoubleCover_double_cover_intersection_correction
 -- name    : P06DoubleCover.double_cover_intersection_correction
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:22:15.277343+00:00
 -- url     : https://prove2.me/theorems/621ebac4-a570-5c27-b965-e397d9a72263

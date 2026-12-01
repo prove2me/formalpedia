@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for Kyprianou.Ch02.sourceFaithfulSmallJumpBandsCompactJumpCapV1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-23T22:53:24.212992+00:00
 -- url     : https://prove2.me/submissions/e9f9995d-768f-444c-8c42-0f28536c76bd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_59.hex_72.Thm_Kyprianou_Ch02_prmNearOneWindowStrictMarkCapV1
 import Theorems.hex_63.hex_48.Thm_Kyprianou_Ch02_prmCompensatedBandJumpCapGivenMarkCutoffV1

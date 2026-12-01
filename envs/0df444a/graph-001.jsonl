@@ -77770,24 +77770,24 @@
 {"parent": "BOLDSelect.Balance.bold_consistency", "child": "BOLDSelect_Balance_Assumptions", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.bold_consistency", "child": "BOLDSelect_Balance_RateFunction", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.bold_consistency", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["solution", "statement"]}
-{"parent": "BOLDSelect.Balance.bold_consistency_pathwise", "child": "BOLDSelect_Balance_Algorithm", "via": ["statement"]}
-{"parent": "BOLDSelect.Balance.bold_consistency_pathwise", "child": "BOLDSelect_Balance_Assumptions", "via": ["statement"]}
-{"parent": "BOLDSelect.Balance.bold_consistency_pathwise", "child": "BOLDSelect_Balance_RateFunction", "via": ["statement"]}
-{"parent": "BOLDSelect.Balance.bold_consistency_pathwise", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["statement"]}
-{"parent": "BOLDSelect.Balance.bold_individual_balance", "child": "BOLDSelect_Balance_Algorithm", "via": ["statement"]}
-{"parent": "BOLDSelect.Balance.bold_individual_balance", "child": "BOLDSelect_Balance_Assumptions", "via": ["statement"]}
-{"parent": "BOLDSelect.Balance.bold_individual_balance", "child": "BOLDSelect_Balance_RateFunction", "via": ["statement"]}
-{"parent": "BOLDSelect.Balance.bold_individual_balance", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["statement"]}
+{"parent": "BOLDSelect.Balance.bold_consistency_pathwise", "child": "BOLDSelect_Balance_Algorithm", "via": ["solution", "statement"]}
+{"parent": "BOLDSelect.Balance.bold_consistency_pathwise", "child": "BOLDSelect_Balance_Assumptions", "via": ["solution", "statement"]}
+{"parent": "BOLDSelect.Balance.bold_consistency_pathwise", "child": "BOLDSelect_Balance_RateFunction", "via": ["solution", "statement"]}
+{"parent": "BOLDSelect.Balance.bold_consistency_pathwise", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["solution", "statement"]}
+{"parent": "BOLDSelect.Balance.bold_individual_balance", "child": "BOLDSelect_Balance_Algorithm", "via": ["solution", "statement"]}
+{"parent": "BOLDSelect.Balance.bold_individual_balance", "child": "BOLDSelect_Balance_Assumptions", "via": ["solution", "statement"]}
+{"parent": "BOLDSelect.Balance.bold_individual_balance", "child": "BOLDSelect_Balance_RateFunction", "via": ["solution", "statement"]}
+{"parent": "BOLDSelect.Balance.bold_individual_balance", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.bold_learns_optimality_conditions", "child": "BOLDSelect.Balance.bold_individual_balance", "via": ["solution"]}
 {"parent": "BOLDSelect.Balance.bold_learns_optimality_conditions", "child": "BOLDSelect.Balance.bold_total_balance", "via": ["solution"]}
 {"parent": "BOLDSelect.Balance.bold_learns_optimality_conditions", "child": "BOLDSelect_Balance_Algorithm", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.bold_learns_optimality_conditions", "child": "BOLDSelect_Balance_Assumptions", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.bold_learns_optimality_conditions", "child": "BOLDSelect_Balance_RateFunction", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.bold_learns_optimality_conditions", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["solution", "statement"]}
-{"parent": "BOLDSelect.Balance.bold_sample_sizes_same_order", "child": "BOLDSelect_Balance_Algorithm", "via": ["statement"]}
-{"parent": "BOLDSelect.Balance.bold_sample_sizes_same_order", "child": "BOLDSelect_Balance_Assumptions", "via": ["statement"]}
-{"parent": "BOLDSelect.Balance.bold_sample_sizes_same_order", "child": "BOLDSelect_Balance_RateFunction", "via": ["statement"]}
-{"parent": "BOLDSelect.Balance.bold_sample_sizes_same_order", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["statement"]}
+{"parent": "BOLDSelect.Balance.bold_sample_sizes_same_order", "child": "BOLDSelect_Balance_Algorithm", "via": ["solution", "statement"]}
+{"parent": "BOLDSelect.Balance.bold_sample_sizes_same_order", "child": "BOLDSelect_Balance_Assumptions", "via": ["solution", "statement"]}
+{"parent": "BOLDSelect.Balance.bold_sample_sizes_same_order", "child": "BOLDSelect_Balance_RateFunction", "via": ["solution", "statement"]}
+{"parent": "BOLDSelect.Balance.bold_sample_sizes_same_order", "child": "BellWilliams2001_ThresholdPolicy_LargeDeviation", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.bold_total_balance", "child": "BOLDSelect_Balance_Algorithm", "via": ["statement"]}
 {"parent": "BOLDSelect.Balance.bold_total_balance", "child": "BOLDSelect_Balance_Assumptions", "via": ["statement"]}
 {"parent": "BOLDSelect.Balance.bold_total_balance", "child": "BOLDSelect_Balance_RateFunction", "via": ["statement"]}
@@ -99636,21 +99636,21 @@
 {"parent": "BenchmarkTracking.Verification.eq_4_7", "child": "BenchmarkTracking_Verification_Model", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.eq_4_7", "child": "BenchmarkTracking_Verification_Representation", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.eq_4_7", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_2", "child": "BenchmarkTracking_Verification_Analysis", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_2", "child": "BenchmarkTracking_Verification_Model", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_2", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_2", "child": "BenchmarkTracking_Verification_Representation", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_2", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_3", "child": "BenchmarkTracking_Verification_Analysis", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_3", "child": "BenchmarkTracking_Verification_Model", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_3", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_3", "child": "BenchmarkTracking_Verification_Representation", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_3", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_4", "child": "BenchmarkTracking_Verification_Analysis", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_4", "child": "BenchmarkTracking_Verification_Model", "via": ["statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_2", "child": "BenchmarkTracking_Verification_Analysis", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_2", "child": "BenchmarkTracking_Verification_Model", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_2", "child": "BenchmarkTracking_Verification_PDE", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_2", "child": "BenchmarkTracking_Verification_Representation", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_2", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_3", "child": "BenchmarkTracking_Verification_Analysis", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_3", "child": "BenchmarkTracking_Verification_Model", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_3", "child": "BenchmarkTracking_Verification_PDE", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_3", "child": "BenchmarkTracking_Verification_Representation", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_3", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_4", "child": "BenchmarkTracking_Verification_Analysis", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_4", "child": "BenchmarkTracking_Verification_Model", "via": ["solution", "statement"]}
 {"parent": "BenchmarkTracking.Verification.lemma_3_4", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_4", "child": "BenchmarkTracking_Verification_Representation", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.lemma_3_4", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_4", "child": "BenchmarkTracking_Verification_Representation", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.lemma_3_4", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution", "statement"]}
 {"parent": "BenchmarkTracking.Verification.prop_3_5_existence", "child": "BenchmarkTracking_Verification_Analysis", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.prop_3_5_existence", "child": "BenchmarkTracking_Verification_Model", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.prop_3_5_existence", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}
@@ -99666,17 +99666,17 @@
 {"parent": "BenchmarkTracking.Verification.remark_3_6", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.remark_3_6", "child": "BenchmarkTracking_Verification_Representation", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.remark_3_6", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_3_1", "child": "BenchmarkTracking_Verification_Analysis", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_3_1", "child": "BenchmarkTracking_Verification_Model", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_3_1", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_3_1", "child": "BenchmarkTracking_Verification_Representation", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_3_1", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "BenchmarkTracking_Verification_Analysis", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "BenchmarkTracking_Verification_Control", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "BenchmarkTracking_Verification_Model", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "BenchmarkTracking_Verification_Representation", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_3_1", "child": "BenchmarkTracking_Verification_Analysis", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_3_1", "child": "BenchmarkTracking_Verification_Model", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_3_1", "child": "BenchmarkTracking_Verification_PDE", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_3_1", "child": "BenchmarkTracking_Verification_Representation", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_3_1", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "BenchmarkTracking_Verification_Analysis", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "BenchmarkTracking_Verification_Control", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "BenchmarkTracking_Verification_Model", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "BenchmarkTracking_Verification_PDE", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "BenchmarkTracking_Verification_Representation", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.theorem_4_1", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution", "statement"]}
 {"parent": "BenchmarkTracking.Verification.theorem_4_1_i", "child": "BenchmarkTracking_Verification_Analysis", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.theorem_4_1_i", "child": "BenchmarkTracking_Verification_Model", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.theorem_4_1_i", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_95.Thm_AffineDependencyParity_affine_dependency_parity_extremum
 -- name    : AffineDependencyParity.affine_dependency_parity_extremum
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:32:42.24653+00:00
 -- url     : https://prove2.me/theorems/0e95c027-3e95-5897-a5e9-1c7346dff549

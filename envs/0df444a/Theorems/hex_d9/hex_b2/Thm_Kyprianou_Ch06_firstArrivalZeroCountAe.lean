@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b2.Thm_Kyprianou_Ch06_firstArrivalZeroCountAe
 -- name    : Kyprianou.Ch06.firstArrivalZeroCountAe
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-27T12:17:50.41102+00:00
 -- url     : https://prove2.me/theorems/d9b2ae5d-4981-58fa-b25f-b055fb27f10d

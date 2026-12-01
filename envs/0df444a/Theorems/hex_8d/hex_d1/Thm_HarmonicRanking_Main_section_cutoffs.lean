@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d1.Thm_HarmonicRanking_Main_section_cutoffs
 -- name    : HarmonicRanking.Main.section_cutoffs
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:34:28.585591+00:00
 -- url     : https://prove2.me/theorems/8dd14261-8210-4da3-920b-1d9224c11a32

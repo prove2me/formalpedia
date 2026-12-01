@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5b.Thm_MaintPOMDP_Frontier_theorem_2
 -- name    : MaintPOMDP.Frontier.theorem_2
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-14T23:02:27.405771+00:00
 -- url     : https://prove2.me/theorems/245b9fac-d577-4a18-ae7c-30aa732a023b

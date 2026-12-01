@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_73.Thm_ClassNumberFormula_BinaryQuadForm_properlyEquivalent_equivalence
 -- name    : ClassNumberFormula.BinaryQuadForm.properlyEquivalent_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:10.574053+00:00
 -- url     : https://prove2.me/theorems/0373c0f3-2965-5284-b753-fe57bb6fec9f

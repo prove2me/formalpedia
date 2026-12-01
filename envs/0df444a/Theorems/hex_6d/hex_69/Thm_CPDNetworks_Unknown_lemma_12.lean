@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_69.Thm_CPDNetworks_Unknown_lemma_12
 -- name    : CPDNetworks.Unknown.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T10:12:54.465229+00:00
 -- url     : https://prove2.me/theorems/6d690a5f-6f9f-4f14-92aa-61dea91860f4

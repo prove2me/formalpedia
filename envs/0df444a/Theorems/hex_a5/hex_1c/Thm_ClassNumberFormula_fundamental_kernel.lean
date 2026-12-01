@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1c.Thm_ClassNumberFormula_fundamental_kernel
 -- name    : ClassNumberFormula.fundamental_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:13.014743+00:00
 -- url     : https://prove2.me/theorems/a51c9c03-6728-586f-9673-dee404182d2c

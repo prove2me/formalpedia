@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PalomaMax2SAT.UgcBounded.ugc_bounded
 -- status  : ACCEPTED   (prove)
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-23T06:18:13.967674+00:00
 -- url     : https://prove2.me/submissions/c0aa58b8-c8cf-4f21-9f87-27fac41a1542
 

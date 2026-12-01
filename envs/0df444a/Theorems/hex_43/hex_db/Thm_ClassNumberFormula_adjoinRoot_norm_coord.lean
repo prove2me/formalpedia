@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_db.Thm_ClassNumberFormula_adjoinRoot_norm_coord
 -- name    : ClassNumberFormula.adjoinRoot_norm_coord
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-30T14:51:45.636647+00:00
 -- url     : https://prove2.me/theorems/43db18f3-c698-57f3-bcb5-d89eb3a7a91b

@@ -32889,8 +32889,8 @@
 {"parent": "collatz_coalescence_residual_twentyseven_mod_thirtytwo_after_preimage_sieve", "child": "collatz_smaller_merger_of_odd_run_divisibility", "via": ["solution"]}
 {"parent": "collatz_coalescence_residual_twentyseven_mod_thirtytwo_after_preimage_sieve", "child": "syracuseStep", "via": ["solution"]}
 {"parent": "collatz_coalescence_residual_twentyseven_mod_thirtytwo_after_preimage_sieve", "child": "syracuse_descent_twentyseven_mod_thirtytwo", "via": ["solution"]}
-{"parent": "collatz_coalescence_residual_twentyseven_mod_thirtytwo_without_odd_run_mergers", "child": "collatzMinPreimage", "via": ["statement"]}
-{"parent": "collatz_coalescence_residual_twentyseven_mod_thirtytwo_without_odd_run_mergers", "child": "collatzStepMap", "via": ["statement"]}
+{"parent": "collatz_coalescence_residual_twentyseven_mod_thirtytwo_without_odd_run_mergers", "child": "collatzMinPreimage", "via": ["solution", "statement"]}
+{"parent": "collatz_coalescence_residual_twentyseven_mod_thirtytwo_without_odd_run_mergers", "child": "collatzStepMap", "via": ["solution", "statement"]}
 {"parent": "collatz_convergence_iff_affine_coalescence_cover", "child": "collatzStepMap", "via": ["solution", "statement"]}
 {"parent": "collatz_convergence_iff_affine_coalescence_cover", "child": "syracuseOffsetMod", "via": ["statement"]}
 {"parent": "collatz_convergence_iff_affine_coalescence_cover", "child": "syracuseStep", "via": ["statement"]}
@@ -33008,8 +33008,8 @@
 {"parent": "collatz_residual_fifteen_mod_sixteen_after_ternary_exit_certificate", "child": "collatzStepMap", "via": ["statement"]}
 {"parent": "collatz_residual_fifteen_mod_sixteen_after_ternary_exit_certificate", "child": "collatz_coalescence_at_arbitrary_odd_run_exit", "via": ["solution"]}
 {"parent": "collatz_residual_fifteen_mod_sixteen_after_ternary_exit_certificate", "child": "collatz_residual_fifteen_mod_sixteen_after_arbitrary_run_exit_certificate", "via": ["solution"]}
-{"parent": "collatz_residual_fifteen_mod_sixteen_after_variable_dyadic_relay", "child": "collatzMinPreimage", "via": ["statement"]}
-{"parent": "collatz_residual_fifteen_mod_sixteen_after_variable_dyadic_relay", "child": "collatzStepMap", "via": ["statement"]}
+{"parent": "collatz_residual_fifteen_mod_sixteen_after_variable_dyadic_relay", "child": "collatzMinPreimage", "via": ["solution", "statement"]}
+{"parent": "collatz_residual_fifteen_mod_sixteen_after_variable_dyadic_relay", "child": "collatzStepMap", "via": ["solution", "statement"]}
 {"parent": "collatz_residual_fifteen_mod_sixteen_after_variable_dyadic_relay", "child": "collatz_residual_fifteen_mod_sixteen_after_variable_halving_relay", "via": ["solution"]}
 {"parent": "collatz_residual_fifteen_mod_sixteen_after_variable_dyadic_relay", "child": "collatz_smaller_merger_from_variable_halving_relay", "via": ["solution"]}
 {"parent": "collatz_residual_fifteen_mod_sixteen_after_variable_halving_relay", "child": "collatzMinPreimage", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4d.Thm_SparseDisc_lemma_2_1
 -- name    : SparseDisc.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:54:12.669251+00:00
 -- url     : https://prove2.me/theorems/ac4dfcbe-1ab0-4844-a0f7-b2b394343bfe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_83.Thm_OfflinePolicyLearning_Regret_oracle_uniform_concentration_Op
 -- name    : OfflinePolicyLearning.Regret.oracle_uniform_concentration_Op
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T02:33:57.473734+00:00
 -- url     : https://prove2.me/theorems/e683f016-3970-41ab-9dc5-a2a855f74839

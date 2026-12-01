@@ -38207,10 +38207,10 @@
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_Model", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "EthierKurtz_SDEState", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "GPhNGIDiffusion_EMError_Model", "via": ["statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "EthierKurtz_SDEState", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "GPhNGIDiffusion_EMError_Model", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.proposition_2_1", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.proposition_2_1", "child": "EthierKurtz_SDEState", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.proposition_2_1", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["statement"]}

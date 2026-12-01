@@ -13365,9 +13365,9 @@
 {"parent": "Development_EtaleCohomology_EtaleTrace_LTransferCut", "child": "P2M_GroundTheory_GroupCoh_cup__apply_a78771e4f336", "via": ["statement"]}
 {"parent": "Development_EtaleCohomology_EtaleTrace_LTransferCut", "child": "GroundTheory.ProfCoh.isDiscreteRep_apply", "via": ["statement"]}
 {"parent": "Development_EtaleCohomology_EtaleTrace_LTransferCut", "child": "P2M_GroundTheory_ProfCoh_cup_cohomology__693c574bced6", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.one_step_invariance_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.one_step_invariance_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.one_step_invariance_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.one_step_invariance_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.one_step_invariance_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.one_step_invariance_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PieceCov.latAt_one", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HeightFlagPieceTriangularFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PieceCov.latAt_one", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_ExistsNeZeroForallNormLeOfCovolumeLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PieceCov.latAt_one", "child": "Formalism_HarderNarasimhan_ShiftInvariance", "via": ["solution", "statement"]}
@@ -16809,7 +16809,7 @@
 {"parent": "Lax689794Proofs.Chars.length_le_of_nodup", "child": "Lax228581_Treewidth", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.AuxBlock8.Pf.G5.sum_low", "child": "Formalism_SharpRestriction_GrowthBounds_LogarithmicSums_LatticeChainSuccOfPartial", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.AuxBlock8.Pf.G5.sum_low", "child": "Formalism_SharpRestriction_GrowthBounds_LogarithmicSums_SecondConstantNonneg", "via": ["solution", "statement"]}
-{"parent": "OneRoundORAM.partition_restricted", "child": "OneRoundORAM", "via": ["statement"]}
+{"parent": "OneRoundORAM.partition_restricted", "child": "OneRoundORAM", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPhiPG.LocC.avgVanish_cell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsPolyBallOfCompact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.BZPhiPG.LocC.avgVanish_cell", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AverageVanishesClosedCell", "via": ["solution", "statement"]}
 {"parent": "ScalablePassiveQRAM.Device.root_energy_per_query", "child": "ScalablePassiveQRAM_Device_Energy", "via": ["statement"]}
@@ -34066,7 +34066,7 @@
 {"parent": "Formalism.MainNotions.G.Joints.htW_root_gt", "child": "Formalism_SharpRestriction_GrowthBounds_Lemma5aAt", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_JointHarm_harmSub_mixedOp__c82647463b76", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PderivEqZeroOfColOp", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_JointHarm_harmSub_mixedOp__c82647463b76", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LineKroneckerRightMatrixConjTranspose", "via": ["solution", "statement"]}
-{"parent": "GrossWilsonK3.prop_2_8", "child": "GrossWilsonK3_CanonicalCoords", "via": ["statement"]}
+{"parent": "GrossWilsonK3.prop_2_8", "child": "GrossWilsonK3_CanonicalCoords", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCoeffPullbackBaseChangeStableSectionBasisStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WchartCompLe", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCoeffPullbackBaseChangeStableSectionBasisStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCoeffPullbackBaseChangeStableSectionBasis", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenFibreHomog_sum_block_eq_weight_43f4b711d1fc", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsGenFibreHomog", "via": ["solution", "statement"]}
@@ -45414,7 +45414,7 @@
 {"parent": "GlobalTheory.SatakeExists.exists_eigenform_jacBU", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ExistsReadingLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SatakeExists.exists_eigenform_jacBU", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HasFiniteLengthOfIsIrreducible", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity_ExactRange_Cert_m5D9p5b_w53", "child": "PinwheelDensity_ExactRange_CoverCodec", "via": ["statement"]}
-{"parent": "Kyprianou.Ch03.levy_coordinate_measurable", "child": "LeanLevy_Processes_LevyProcess", "via": ["statement"]}
+{"parent": "Kyprianou.Ch03.levy_coordinate_measurable", "child": "LeanLevy_Processes_LevyProcess", "via": ["solution", "statement"]}
 {"parent": "MixedCloning.Optimal.ssyt_branching", "child": "MixedCloning_Optimal_Schur", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpSides.oneSide_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeOneSideOfGoodLocalData", "via": ["statement"]}
 {"parent": "GlobalTheory.AmpSides.oneSide_of", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_HaarLieNilpotentEqLebesgueStatement", "via": ["statement"]}
@@ -82098,9 +82098,9 @@
 {"parent": "PositivityTheory.HtPt.Ca.ev_zero", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_GermComp1ZeroPointLeft", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ca.ev_zero", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_GermCompOneAssocOfConstantCoeffZero", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ca.ev_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ChartChgPfTP", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.iteration_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.iteration_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.iteration_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.iteration_holds", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.iteration_holds", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.iteration_holds", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RealCount.Tope.Ident.conj_weylChar", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CPoly", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RealCount.Tope.Ident.conj_weylChar", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RealCount.Tope.Ident.conj_weylChar", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsCliff", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_60.Thm_OAI_IntegralCharacterVarieties_SurfacePresentation_Diagram_marked_frameValues
 -- name    : OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.marked_frameValues
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T18:21:16.565746+00:00
 -- url     : https://prove2.me/theorems/4360c52c-0903-5a62-8e4c-fb07a54345b8

@@ -38626,9 +38626,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.TopPi.inv_mem_UWset", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_BesselVectors_IsClosedUWset", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.TopPi.inv_mem_UWset", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_SIntShiftEqSmul", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.TopPi.inv_mem_UWset", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_SpectralGap_ContinuousBlkWConj", "via": ["solution", "statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.lowering_operators_commute", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.lowering_operators_commute", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["statement"]}
-{"parent": "Formalism.CohomologicalDescent.Symmetrization.lowering_operators_commute", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.lowering_operators_commute", "child": "Formalism_PieriBlockIdeals_IntegralQuotient", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.lowering_operators_commute", "child": "Formalism_PieriBlockIdeals_PieriColumnMinors_Symmetrization", "via": ["solution", "statement"]}
+{"parent": "Formalism.CohomologicalDescent.Symmetrization.lowering_operators_commute", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_InnerProductFormulaField", "via": ["solution", "statement"]}
 {"parent": "OpenProblems.QEDM004.claim", "child": "QED_M004", "via": ["statement"]}
 {"parent": "GlobalTheory.LKMid.Pair.gram_psi_inv_congr", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsRootSelectionUnitaryRankOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LKMid.Pair.gram_psi_inv_congr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SimilitudePairGramInvCongruent", "via": ["solution", "statement"]}
@@ -67140,7 +67140,7 @@
 {"parent": "GlobalTheory.Points.valR_neg", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_MemRangeCompIffOfIsClosedImmersion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Points.valR_neg", "child": "ReciprocityTheory_AnalyticForms_RegularLocalRings_LiftChartIdeal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Points.valR_neg", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HasArcDataIff", "via": ["solution", "statement"]}
-{"parent": "OneRoundORAM.static_bounded", "child": "OneRoundORAM", "via": ["statement"]}
+{"parent": "OneRoundORAM.static_bounded", "child": "OneRoundORAM", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_TorusConditionWithW0OfPins", "child": "Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_TorusConditionWithW0OfPins", "child": "Reformulated.AutPerF.BdRPlus.mapEquiv_apply", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_TorusConditionWithW0OfPins", "child": "Formalism.GradedWeylDivisibility.rowDivL_apply", "via": ["statement"]}
@@ -96253,10 +96253,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsUnitaryQuotient", "child": "Formalism.GaloisCohomology.scalRep_apply", "via": ["statement"]}
 {"parent": "Hlawka330.b3r31", "child": "HlawkaSchatten_DiagonalCutoff4_Localization", "via": ["statement"]}
 {"parent": "GRHLean.Filling.col_eq_zero_of_norm_lt_one", "child": "GRHLeanT155", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.Bridges.canonicalExcursionFiniteClockTerminalInfiniteV2", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.Bridges.canonicalExcursionFiniteClockTerminalInfiniteV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.Bridges.canonicalExcursionFiniteClockTerminalInfiniteV2", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["statement"]}
-{"parent": "Kyprianou.Ch06.Bridges.canonicalExcursionFiniteClockTerminalInfiniteV2", "child": "Kyprianou_Ch02_AbstractPoissonRandomMeasureV8", "via": ["statement"]}
+{"parent": "Kyprianou.Ch06.Bridges.canonicalExcursionFiniteClockTerminalInfiniteV2", "child": "Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.Bridges.canonicalExcursionFiniteClockTerminalInfiniteV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.Bridges.canonicalExcursionFiniteClockTerminalInfiniteV2", "child": "Kyprianou_Ch06_AdmissibleLocalTime", "via": ["solution", "statement"]}
+{"parent": "Kyprianou.Ch06.Bridges.canonicalExcursionFiniteClockTerminalInfiniteV2", "child": "Kyprianou_Ch02_AbstractPoissonRandomMeasureV8", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_MetricChange_lerp_isSemipositive_56d1af79d6e7", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsBergmanDensIntegrable", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_MetricChange_lerp_isSemipositive_56d1af79d6e7", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsGramChiDerivative", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_MetricChange_lerp_isSemipositive_56d1af79d6e7", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsBergmanIntegrable", "via": ["solution", "statement"]}

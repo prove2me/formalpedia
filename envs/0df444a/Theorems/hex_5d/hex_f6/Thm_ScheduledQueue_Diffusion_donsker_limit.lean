@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f6.Thm_ScheduledQueue_Diffusion_donsker_limit
 -- name    : ScheduledQueue.Diffusion.donsker_limit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T05:14:01.981996+00:00
 -- url     : https://prove2.me/theorems/5df66b41-feb8-4bfe-901d-ab65fe2f39fd

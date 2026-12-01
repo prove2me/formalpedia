@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fa.Thm_AvramDividend_Classical_avram_a07_finitecap_payoff_approx_lipschitz_zero_charge
 -- name    : AvramDividend.Classical.avram_a07_finitecap_payoff_approx_lipschitz_zero_charge
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T08:27:01.208259+00:00
 -- url     : https://prove2.me/theorems/d6fa9c6b-3e94-43be-830c-c74c97b5abf1

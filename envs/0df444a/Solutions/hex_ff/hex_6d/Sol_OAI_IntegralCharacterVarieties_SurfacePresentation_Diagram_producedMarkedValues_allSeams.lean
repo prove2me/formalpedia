@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.producedMarkedValues_allSeams
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-11-30T18:25:58.78629+00:00
 -- url     : https://prove2.me/submissions/653feeb9-ede6-4e51-87f6-f6b73c942edd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.MvPolynomial.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset

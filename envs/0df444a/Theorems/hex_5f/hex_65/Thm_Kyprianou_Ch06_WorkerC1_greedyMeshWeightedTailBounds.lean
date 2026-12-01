@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_65.Thm_Kyprianou_Ch06_WorkerC1_greedyMeshWeightedTailBounds
 -- name    : Kyprianou.Ch06.WorkerC1.greedyMeshWeightedTailBounds
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T08:14:59.23319+00:00
 -- url     : https://prove2.me/theorems/5f65d15b-b5fd-5a51-890a-e947bfc2f1e2

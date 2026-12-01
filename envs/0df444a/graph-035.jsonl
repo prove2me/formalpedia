@@ -32593,7 +32593,7 @@
 {"parent": "PermutationStreams.Parity.Supplement.lemma_5_4", "child": "PermutationStreams_Parity_Supplement_Statistics", "via": ["statement"]}
 {"parent": "PermutationStreams.Parity.Supplement.lemma_6_3", "child": "PermutationStreams_Parity_Supplement_Patterns", "via": ["statement"]}
 {"parent": "PermutationStreams.Parity.Supplement.theorem_1_2", "child": "PermutationStreams_Parity_Supplement_Patterns", "via": ["statement"]}
-{"parent": "PermutationStreams.Parity.block_inversions", "child": "PermutationStreams_Parity_SignProblem", "via": ["statement"]}
+{"parent": "PermutationStreams.Parity.block_inversions", "child": "PermutationStreams_Parity_SignProblem", "via": ["solution", "statement"]}
 {"parent": "PermutationStreams.Parity.communication_lower_bound", "child": "PermutationStreams.Parity.sign_correlation", "via": ["solution"]}
 {"parent": "PermutationStreams.Parity.communication_lower_bound", "child": "PermutationStreams_Parity_Protocols", "via": ["solution", "statement"]}
 {"parent": "PermutationStreams.Parity.communication_lower_bound", "child": "PermutationStreams_Parity_SignProblem", "via": ["statement"]}
@@ -39326,8 +39326,8 @@
 {"parent": "PigeonholeDesign.MultiDim.assign_balanced", "child": "PigeonholeDesign_Upper_Setting", "via": ["solution"]}
 {"parent": "PigeonholeDesign.MultiDim.component_1", "child": "PigeonholeDesign_MultiDim_Setting", "via": ["solution", "statement"]}
 {"parent": "PigeonholeDesign.MultiDim.component_1", "child": "PigeonholeDesign_MultiDim_Stopping", "via": ["solution", "statement"]}
-{"parent": "PigeonholeDesign.MultiDim.component_2", "child": "PigeonholeDesign_MultiDim_Setting", "via": ["statement"]}
-{"parent": "PigeonholeDesign.MultiDim.component_2", "child": "PigeonholeDesign_MultiDim_Stopping", "via": ["statement"]}
+{"parent": "PigeonholeDesign.MultiDim.component_2", "child": "PigeonholeDesign_MultiDim_Setting", "via": ["solution", "statement"]}
+{"parent": "PigeonholeDesign.MultiDim.component_2", "child": "PigeonholeDesign_MultiDim_Stopping", "via": ["solution", "statement"]}
 {"parent": "PigeonholeDesign.MultiDim.lemma_5_p_eq_two", "child": "PigeonholeDesign_MultiDim_Setting", "via": ["statement"]}
 {"parent": "PigeonholeDesign.MultiDim.lemma_5_p_ge_three", "child": "PigeonholeDesign_MultiDim_Setting", "via": ["statement"]}
 {"parent": "PigeonholeDesign.MultiDim.theorem_9", "child": "PigeonholeDesign.MultiDim.assign_balanced", "via": ["solution"]}

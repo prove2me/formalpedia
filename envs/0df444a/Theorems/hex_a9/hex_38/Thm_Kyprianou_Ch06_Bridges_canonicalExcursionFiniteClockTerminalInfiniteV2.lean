@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_38.Thm_Kyprianou_Ch06_Bridges_canonicalExcursionFiniteClockTerminalInfiniteV2
 -- name    : Kyprianou.Ch06.Bridges.canonicalExcursionFiniteClockTerminalInfiniteV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T00:05:38.412002+00:00
 -- url     : https://prove2.me/theorems/a938c90e-cc43-5ba9-9d03-d77b333f9541

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e6.Thm_VehicleSharePricing_Static_Bqs_strict_mono
 -- name    : VehicleSharePricing.Static.Bqs_strict_mono
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:30:24.361914+00:00
 -- url     : https://prove2.me/theorems/9ae61715-664d-48f4-abc5-7a8a5dd9b5a7

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PalomaMax2SAT.UgcClass.ugc_class
 -- status  : ACCEPTED   (prove)
--- author  : @vegafrank
+-- author  : @Frank Vega
 -- created : 2026-11-23T04:39:26.717473+00:00
 -- url     : https://prove2.me/submissions/1a921d0f-8abd-4854-837f-3301386e20a8
 
