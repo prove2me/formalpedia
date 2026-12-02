@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b5.Thm_Kyprianou_Ch01_stableBelowOneOriginalTripletGammaLedger
 -- name    : Kyprianou.Ch01.stableBelowOneOriginalTripletGammaLedger
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T20:37:56.665541+00:00
 -- url     : https://prove2.me/theorems/ddb5a31f-0c7a-41ad-961f-5bf5db3954f5

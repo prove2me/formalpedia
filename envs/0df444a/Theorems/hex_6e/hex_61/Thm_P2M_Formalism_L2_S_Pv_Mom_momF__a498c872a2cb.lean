@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_61.Thm_P2M_Formalism_L2_S_Pv_Mom_momF__a498c872a2cb
 -- name    : P2M_Formalism_L2_S_Pv_Mom_momF__a498c872a2cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T23:59:01.080132+00:00
 -- url     : https://prove2.me/theorems/6e618262-3178-5559-914e-3cdc5cef0767

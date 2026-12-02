@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e1.Thm_LateralTheory_EtaleFoundations_mu_root_list_product_one_sum_etale_locally_zero
 -- name    : LateralTheory.EtaleFoundations.mu_root_list_product_one_sum_etale_locally_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T20:55:48.038899+00:00
 -- url     : https://prove2.me/theorems/28e137e1-fcc7-5aa7-a0b1-c59c408876bb

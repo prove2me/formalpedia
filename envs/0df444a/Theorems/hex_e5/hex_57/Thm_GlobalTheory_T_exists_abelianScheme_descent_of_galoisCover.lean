@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_57.Thm_GlobalTheory_T_exists_abelianScheme_descent_of_galoisCover
 -- name    : GlobalTheory.T.exists_abelianScheme_descent_of_galoisCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:22:41.734282+00:00
 -- url     : https://prove2.me/theorems/e557dd2b-0450-5033-8caf-1154425e5553

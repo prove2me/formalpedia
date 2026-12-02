@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_15.Thm_GlobalTheory_OTY_peak_sections_finite
 -- name    : GlobalTheory.OTY.peak_sections_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:04:24.87708+00:00
 -- url     : https://prove2.me/theorems/4e155aac-f5ba-5d5f-919f-fe3db9ba043f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_77.Thm_UpperTheory_Cb_exists_unit_kummer_eq_of_picard_torsionFree
 -- name    : UpperTheory.Cb.exists_unit_kummer_eq_of_picard_torsionFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T00:14:56.791143+00:00
 -- url     : https://prove2.me/theorems/16775b4f-23b7-5435-ac5e-afe1ef29871c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_08.Thm_Formalism_L2_SG_LitS_gg_needs_irreducible
 -- name    : Formalism.L2.SG.LitS.gg_needs_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:49:10.778157+00:00
 -- url     : https://prove2.me/theorems/3008c62e-79cd-5a03-bbd5-df4f32088afd

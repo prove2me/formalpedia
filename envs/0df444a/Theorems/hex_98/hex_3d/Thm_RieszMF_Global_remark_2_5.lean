@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3d.Thm_RieszMF_Global_remark_2_5
 -- name    : RieszMF.Global.remark_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:12:52.827981+00:00
 -- url     : https://prove2.me/theorems/983d6f09-482c-4dfe-878b-6e8b626f7a51

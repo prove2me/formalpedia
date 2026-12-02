@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_00.Thm_Formalism_FourierDecayAlt_P5_TwistedTransfer_block_twist
 -- name    : Formalism.FourierDecayAlt.P5.TwistedTransfer.block_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:41:05.347823+00:00
 -- url     : https://prove2.me/theorems/04002ff3-e05e-58e4-baa7-2c343b742192

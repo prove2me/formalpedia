@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_77.Thm_GlobalTheory_NearCount_span_inner
 -- name    : GlobalTheory.NearCount.span_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:02:16.576082+00:00
 -- url     : https://prove2.me/theorems/66775f41-c36f-5d46-95c9-5775a33acfae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_af.Thm_DetTerminalEmbedding1373_Real_empirical_average_certificate
 -- name    : DetTerminalEmbedding1373.Real.empirical_average_certificate
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:26:31.05774+00:00
 -- url     : https://prove2.me/theorems/77af3cb2-4a40-4ca1-8c79-2f938e0952b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_1d.Thm_Formalism_MainNotions_LiftingTheory_lifting_all_parts_of_admitted
 -- name    : Formalism.MainNotions.LiftingTheory.lifting_all_parts_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:14:24.904248+00:00
 -- url     : https://prove2.me/theorems/8d1d66f2-4a89-5c62-a4d1-e04d234c6551

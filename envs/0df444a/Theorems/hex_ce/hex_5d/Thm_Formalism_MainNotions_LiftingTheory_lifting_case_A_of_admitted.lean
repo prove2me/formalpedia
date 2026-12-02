@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5d.Thm_Formalism_MainNotions_LiftingTheory_lifting_case_A_of_admitted
 -- name    : Formalism.MainNotions.LiftingTheory.lifting_case_A_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:18:46.372655+00:00
 -- url     : https://prove2.me/theorems/ce5d4421-5b9d-5187-b401-c93c6c91c315

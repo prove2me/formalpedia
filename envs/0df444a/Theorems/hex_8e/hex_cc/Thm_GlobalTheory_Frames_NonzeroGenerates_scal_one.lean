@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_cc.Thm_GlobalTheory_Frames_NonzeroGenerates_scal_one
 -- name    : GlobalTheory.Frames.NonzeroGenerates.scal_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:50:12.521729+00:00
 -- url     : https://prove2.me/theorems/8ecc5695-26ad-4d95-8b2b-56a8035ebd5b

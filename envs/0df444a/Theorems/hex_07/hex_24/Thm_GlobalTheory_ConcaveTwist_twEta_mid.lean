@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_24.Thm_GlobalTheory_ConcaveTwist_twEta_mid
 -- name    : GlobalTheory.ConcaveTwist.twEta_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:31:59.51321+00:00
 -- url     : https://prove2.me/theorems/0724118b-b205-53db-927a-eabdd37a9371

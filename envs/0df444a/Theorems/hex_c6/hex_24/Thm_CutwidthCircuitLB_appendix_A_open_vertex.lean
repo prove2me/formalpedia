@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_24.Thm_CutwidthCircuitLB_appendix_A_open_vertex
 -- name    : CutwidthCircuitLB.appendix_A_open_vertex
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:25:38.952411+00:00
 -- url     : https://prove2.me/theorems/c624eebc-0311-43ec-add3-1c34ef29ee9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_bc.Thm_GlobalTheory_T_exists_local_generator_stable_baseChange
 -- name    : GlobalTheory.T.exists_local_generator_stable_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T10:23:25.902947+00:00
 -- url     : https://prove2.me/theorems/d6bcc348-6dae-5dd1-bcb5-cfb281d8b9bd

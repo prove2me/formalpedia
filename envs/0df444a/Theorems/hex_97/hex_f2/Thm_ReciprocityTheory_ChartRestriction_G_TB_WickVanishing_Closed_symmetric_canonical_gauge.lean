@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f2.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_Closed_symmetric_canonical_gauge
 -- name    : ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Closed.symmetric_canonical_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T14:47:39.678803+00:00
 -- url     : https://prove2.me/theorems/97f2f3fc-0533-457c-bd43-a2dce5052fe8

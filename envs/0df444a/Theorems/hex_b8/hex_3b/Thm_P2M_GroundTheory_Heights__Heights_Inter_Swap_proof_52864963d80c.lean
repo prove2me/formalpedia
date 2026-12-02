@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3b.Thm_P2M_GroundTheory_Heights__Heights_Inter_Swap_proof_52864963d80c
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_Swap_proof_52864963d80c
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T01:22:10.336539+00:00
 -- url     : https://prove2.me/theorems/b83b9167-287f-4e12-a5ab-da45c4f3510b

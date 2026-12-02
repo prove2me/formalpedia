@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ad.Thm_Formalism_L2_AlgTh_local_norm_intertwiner
 -- name    : Formalism.L2.AlgTh.local_norm_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:42:17.242032+00:00
 -- url     : https://prove2.me/theorems/25ad7c0a-f771-595a-b756-976952416831

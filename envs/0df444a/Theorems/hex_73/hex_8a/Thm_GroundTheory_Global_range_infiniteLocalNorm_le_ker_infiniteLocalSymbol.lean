@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_8a.Thm_GroundTheory_Global_range_infiniteLocalNorm_le_ker_infiniteLocalSymbol
 -- name    : GroundTheory.Global.range_infiniteLocalNorm_le_ker_infiniteLocalSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:34:06.091721+00:00
 -- url     : https://prove2.me/theorems/738aa48c-fdb9-53fb-b749-0938b2cb07e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_59.Thm_Formalism_FourierDecayAlt_P_PBK_GermD_germLoc_tail
 -- name    : Formalism.FourierDecayAlt.P.PBK.GermD.germLoc_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:42:35.406192+00:00
 -- url     : https://prove2.me/theorems/c4592cd9-325c-55e6-a036-f853e7f9f78b

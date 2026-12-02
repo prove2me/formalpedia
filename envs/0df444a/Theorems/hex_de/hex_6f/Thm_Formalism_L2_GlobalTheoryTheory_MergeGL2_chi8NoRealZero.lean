@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6f.Thm_Formalism_L2_GlobalTheoryTheory_MergeGL2_chi8NoRealZero
 -- name    : Formalism.L2.GlobalTheoryTheory.MergeGL2.chi8NoRealZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:34:59.147783+00:00
 -- url     : https://prove2.me/theorems/de6f83ca-6f6e-40c3-beff-67b7638f53d5

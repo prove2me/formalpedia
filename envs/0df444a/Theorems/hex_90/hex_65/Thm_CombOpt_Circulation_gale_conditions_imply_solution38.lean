@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_65.Thm_CombOpt_Circulation_gale_conditions_imply_solution38
 -- name    : CombOpt.Circulation.gale_conditions_imply_solution38
--- status  : Open
+-- status  : Proved
 -- author  : @0xbf
 -- created : 2026-11-12T14:07:41.484686+00:00
 -- url     : https://prove2.me/theorems/9065ecc0-6a9b-48cf-bd06-64a80f337f77

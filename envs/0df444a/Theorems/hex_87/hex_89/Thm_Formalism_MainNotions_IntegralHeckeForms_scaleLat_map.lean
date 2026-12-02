@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_89.Thm_Formalism_MainNotions_IntegralHeckeForms_scaleLat_map
 -- name    : Formalism.MainNotions.IntegralHeckeForms.scaleLat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T19:26:55.534781+00:00
 -- url     : https://prove2.me/theorems/87894764-98e9-530c-a650-f608a318dca5

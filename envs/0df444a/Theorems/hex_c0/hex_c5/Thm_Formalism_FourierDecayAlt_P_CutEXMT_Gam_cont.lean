@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c5.Thm_Formalism_FourierDecayAlt_P_CutEXMT_Gam_cont
 -- name    : Formalism.FourierDecayAlt.P.CutEXMT.Gam_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:40:38.446809+00:00
 -- url     : https://prove2.me/theorems/c0c5006a-2dd6-5543-b0fa-e68d5b03b023

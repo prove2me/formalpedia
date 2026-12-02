@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c9.Thm_IntegerSumAmplification_Main_theorem_1_1
 -- name    : IntegerSumAmplification.Main.theorem_1_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:05:21.02787+00:00
 -- url     : https://prove2.me/theorems/3fc90c65-8ffe-417c-97ce-a1a542c05a4e

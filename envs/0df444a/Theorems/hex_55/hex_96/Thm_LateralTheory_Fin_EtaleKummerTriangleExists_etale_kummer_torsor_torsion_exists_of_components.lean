@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_96.Thm_LateralTheory_Fin_EtaleKummerTriangleExists_etale_kummer_torsor_torsion_exists_of_components
 -- name    : LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T21:55:01.018421+00:00
 -- url     : https://prove2.me/theorems/55966fde-0b7b-5c99-9c17-c58a16b4dd19

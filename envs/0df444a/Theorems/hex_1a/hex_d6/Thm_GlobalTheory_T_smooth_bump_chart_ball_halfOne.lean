@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d6.Thm_GlobalTheory_T_smooth_bump_chart_ball_halfOne
 -- name    : GlobalTheory.T.smooth_bump_chart_ball_halfOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:51:27.106213+00:00
 -- url     : https://prove2.me/theorems/1ad6e2fc-1507-56ee-b955-f4a52c9fa275

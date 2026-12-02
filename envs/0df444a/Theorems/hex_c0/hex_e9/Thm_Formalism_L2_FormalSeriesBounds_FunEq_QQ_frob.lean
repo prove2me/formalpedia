@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e9.Thm_Formalism_L2_FormalSeriesBounds_FunEq_QQ_frob
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.QQ_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:37:40.742437+00:00
 -- url     : https://prove2.me/theorems/c0e92175-e1da-4f31-bdc4-d059e5595e74

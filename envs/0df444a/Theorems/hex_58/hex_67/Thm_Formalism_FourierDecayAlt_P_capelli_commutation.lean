@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_67.Thm_Formalism_FourierDecayAlt_P_capelli_commutation
 -- name    : Formalism.FourierDecayAlt.P.capelli_commutation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T05:02:12.106703+00:00
 -- url     : https://prove2.me/theorems/5867b0c3-5f35-4e52-a666-0d9a6709392a

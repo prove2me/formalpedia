@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_03.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_multi_diamond_of_is_diamond
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.multi_diamond_of_is_diamond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:55:01.049262+00:00
 -- url     : https://prove2.me/theorems/9303c5e6-2563-47ef-9a86-534057f58dd0

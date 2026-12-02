@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a8.Thm_GroundTheory_Global_ideleSymbol_ideleNorm
 -- name    : GroundTheory.Global.ideleSymbol_ideleNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:41:09.291408+00:00
 -- url     : https://prove2.me/theorems/1da8bda6-1e1f-5cee-ac4d-0c492b72d01f

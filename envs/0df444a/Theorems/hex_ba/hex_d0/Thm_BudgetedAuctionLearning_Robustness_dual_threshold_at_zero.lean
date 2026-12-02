@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d0.Thm_BudgetedAuctionLearning_Robustness_dual_threshold_at_zero
 -- name    : BudgetedAuctionLearning.Robustness.dual_threshold_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:29:01.77358+00:00
 -- url     : https://prove2.me/theorems/bad00696-4a7c-492a-a9cf-7ff6ad03d78d

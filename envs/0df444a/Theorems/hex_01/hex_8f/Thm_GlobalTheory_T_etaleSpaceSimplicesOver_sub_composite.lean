@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8f.Thm_GlobalTheory_T_etaleSpaceSimplicesOver_sub_composite
 -- name    : GlobalTheory.T.etaleSpaceSimplicesOver_sub_composite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T19:22:16.500351+00:00
 -- url     : https://prove2.me/theorems/018f0235-aa2c-55c7-b707-79cfbba998c1

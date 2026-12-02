@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ca.Thm_GMRDiversity_lemma_1_span
 -- name    : GMRDiversity.lemma_1_span
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-12T06:41:23.752826+00:00
 -- url     : https://prove2.me/theorems/68ca20fb-2b5d-46b0-a807-ec163f97cb75

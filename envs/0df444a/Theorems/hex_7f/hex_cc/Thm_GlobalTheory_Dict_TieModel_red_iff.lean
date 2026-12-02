@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_cc.Thm_GlobalTheory_Dict_TieModel_red_iff
 -- name    : GlobalTheory.Dict.TieModel.red_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:53:13.528197+00:00
 -- url     : https://prove2.me/theorems/7fcc2a8e-c06b-574a-bc01-b753659fecad

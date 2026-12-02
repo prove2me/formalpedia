@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e6.Thm_BookProof_ChapterAbelianGelfandModel_exists_probabilityMeasure_of_state_of_positive_explicit
 -- name    : BookProof.ChapterAbelianGelfandModel.exists_probabilityMeasure_of_state_of_positive_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:48.857136+00:00
 -- url     : https://prove2.me/theorems/1fe6ec5d-02a6-49d7-bf1b-aec0e5a1da1b

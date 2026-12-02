@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8c.Thm_GlobalTheory_T_breuilKisin_integrality_computation
 -- name    : GlobalTheory.T.breuilKisin_integrality_computation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T22:04:42.260513+00:00
 -- url     : https://prove2.me/theorems/418c2135-e75b-46a6-9924-44154d1e2c07

@@ -1,0 +1,27 @@
+-- Prove2me | solution 1 for PositivityTheory.RgBcC.LfSt.kChain_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-02T18:11:26.055811+00:00
+-- url     : https://prove2.me/submissions/20074c4f-686f-498c-b864-9be705a07897
+
+import Definitions.hex_d6.hex_d9.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GLMatrixDerivatives_LOfOfKChain
+import Definitions.hex_15.hex_f2.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GLMatrixDerivatives_KchainTop
+import Definitions.hex_e3.hex_cb.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GLMatrixDerivatives_ChainOfHolds
+import Definitions.hex_19.hex_f2.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GLMatrixDerivatives_KChainHolds
+import Theorems.hex_03.hex_f2.Thm_GlobalTheory_T_height_bound_facts
+import Theorems.hex_76.hex_b5.Thm_PositivityTheory_RgBcC_LfSt_GelfandReading_frameDer_of
+import Theorems.hex_8e.hex_9a.Thm_PositivityTheory_RgBcC_LfSt_Kchain_kChain
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgBcC PositivityTheory.RgBcC.LfSt
+namespace PositivityTheory.RgBcC.LfSt
+theorem _root_.solution : KChain := Kchain.kChain GlobalTheory.T.height_bound_facts (GelfandReading.frameDer_of GlobalTheory.T.height_bound_facts)
+end PositivityTheory.RgBcC.LfSt

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ee.Thm_SuccinctArgOWF_Kilian_parallel_block_commitment
 -- name    : SuccinctArgOWF.Kilian.parallel_block_commitment
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-11-11T07:12:13.026662+00:00
 -- url     : https://prove2.me/theorems/e1eedd07-965c-45d5-b777-fe3916865def

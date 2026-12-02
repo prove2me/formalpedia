@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d7.Thm_WassInvCov_Shrinkage_eq_17
 -- name    : WassInvCov.Shrinkage.eq_17
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:30:34.756269+00:00
 -- url     : https://prove2.me/theorems/95d71d41-4d45-4795-b6b3-4edc3d499ab3

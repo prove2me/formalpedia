@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_20.Thm_FrobeniusSuppliedSyzygy_small_syzygies_have_pairwise_decomposition
 -- name    : FrobeniusSuppliedSyzygy.small_syzygies_have_pairwise_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:30:24.512776+00:00
 -- url     : https://prove2.me/theorems/08202235-1b41-5371-85fd-72d1cd638dea

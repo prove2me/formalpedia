@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2c.Thm_GlobalTheory_T_cup_vanishes_on_two_member_cover
 -- name    : GlobalTheory.T.cup_vanishes_on_two_member_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T01:26:39.479384+00:00
 -- url     : https://prove2.me/theorems/862ce3fe-2038-53f6-98d2-1ff33d5c3efe

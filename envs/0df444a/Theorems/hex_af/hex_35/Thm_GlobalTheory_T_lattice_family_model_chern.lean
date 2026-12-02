@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_35.Thm_GlobalTheory_T_lattice_family_model_chern
 -- name    : GlobalTheory.T.lattice_family_model_chern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:59:39.450427+00:00
 -- url     : https://prove2.me/theorems/af35a9a4-f91c-5567-9a83-a2ceba365637

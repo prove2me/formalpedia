@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a3.Thm_LateralTheory_EtaleFoundations_etaleAlexanderWhitneyCup_leibniz_of_pairing
 -- name    : LateralTheory.EtaleFoundations.etaleAlexanderWhitneyCup_leibniz_of_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T19:47:36.095081+00:00
 -- url     : https://prove2.me/theorems/2ba36a83-cb3b-578e-9d80-d3ce0ed24b3e

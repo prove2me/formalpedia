@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c1.Thm_Arxivphysics_0610143_tm_transmission_reciprocity
 -- name    : Arxivphysics_0610143.tm_transmission_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T19:39:34.366836+00:00
 -- url     : https://prove2.me/theorems/a0c1b3e0-b901-5333-aee0-e10c01afea0c

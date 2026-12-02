@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_39.Thm_GlobalTheory_CompanionTheory_Ar_Flat_ConstRatio_const_ratio
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.ConstRatio.const_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T11:12:37.784211+00:00
 -- url     : https://prove2.me/theorems/09396c1d-04b8-561c-8554-baa56a7d27da

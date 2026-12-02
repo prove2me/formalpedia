@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_48.Thm_UpperTheory_V_AlgebraTools_Conn_hyper
 -- name    : UpperTheory.V.AlgebraTools.Conn.hyper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:00:08.417143+00:00
 -- url     : https://prove2.me/theorems/6f488a54-8c3b-4e92-9edd-55e7080a908f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f3.Thm_Formalism_IndefR_Mult_good_parameter_first_base_space
 -- name    : Formalism.IndefR.Mult.good_parameter_first_base_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:57:39.725076+00:00
 -- url     : https://prove2.me/theorems/90f35b4e-7c3b-55ce-9a45-3740959324ce

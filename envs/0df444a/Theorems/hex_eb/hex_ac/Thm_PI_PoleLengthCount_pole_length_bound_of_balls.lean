@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ac.Thm_PI_PoleLengthCount_pole_length_bound_of_balls
 -- name    : PI.PoleLengthCount.pole_length_bound_of_balls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:11:19.971926+00:00
 -- url     : https://prove2.me/theorems/ebacd63f-45a6-57fc-b26c-0c4c94d1d442

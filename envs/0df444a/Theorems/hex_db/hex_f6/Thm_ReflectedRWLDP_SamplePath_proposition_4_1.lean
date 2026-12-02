@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f6.Thm_ReflectedRWLDP_SamplePath_proposition_4_1
 -- name    : ReflectedRWLDP.SamplePath.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:36:13.123999+00:00
 -- url     : https://prove2.me/theorems/dbf61118-74a0-4bfc-90a0-81f413a13d73

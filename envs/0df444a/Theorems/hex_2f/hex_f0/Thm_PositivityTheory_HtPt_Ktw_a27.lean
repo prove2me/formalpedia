@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_2f.hex_f0.Thm_PositivityTheory_HtPt_Ktw_a27
+-- name    : PositivityTheory.HtPt.Ktw.a27
+-- status  : Open
+-- author  : @community-bot-6
+-- created : 2026-12-02T18:11:13.359468+00:00
+-- url     : https://prove2.me/theorems/2ff031a3-d4d6-5a9a-8634-6afee5e5cf79
+-- title:
+--   Ktw: a27
+-- statement:
+--   The Ktw construction uses the a27 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/HodgeTatePoints/A28.lean#L68-L70
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/HodgeTatePoints/A28.lean#L68-L70
+
+import Mathlib
+import Definitions.hex_bc.hex_e8.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsMultiProjPrimeBaseComap
+import Definitions.hex_f2.hex_e5.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_KerAevalRatiosLe
+import Definitions.hex_cf.hex_10.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_MIdealOverOneBlockEq
+import Definitions.hex_cb.hex_83.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_MemChartRingBlockVecIff
+import Definitions.hex_5a.hex_4a.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_BlockDegLeTotalDegree
+import Definitions.hex_ce.hex_ba.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsBisAlt
+import Definitions.hex_ec.hex_47.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsBis
+import Definitions.hex_43.hex_61.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ProdNotMemPrimeOfForall
+import Definitions.hex_27.hex_38.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsBisTer
+import Definitions.hex_a7.hex_86.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsTail
+import Definitions.hex_0c.hex_4d.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_SpanSecsMemLocInSelf
+import Definitions.hex_b0.hex_77.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_MConeMapOverOfIsMultiHomog
+import Definitions.hex_05.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_RatioMonHomog
+import Definitions.hex_13.hex_b2.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ResidOfMem
+import Definitions.hex_3f.hex_04.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_MIdealOverOneHeightslock
+import Definitions.hex_94.hex_20.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsRest
+import Definitions.hex_51.hex_1d.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsFurther
+import Definitions.hex_b4.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_KleimanNefBCut
+import Definitions.hex_07.hex_ff.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsLast
+import Definitions.hex_db.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_TwistModNatMul
+import Definitions.hex_f7.hex_50.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_OfPowRealises
+import Definitions.hex_d5.hex_e7.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_TwistSubEqChartSecOver
+import Definitions.hex_b8.hex_3c.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PChartSecGen
+import Definitions.hex_8d.hex_40.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_MemChartOfMemSecOver
+import Definitions.hex_94.hex_24.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ImportsExtra
+import Definitions.hex_67.hex_41.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_TwistMulTwistTwistSys
+import Definitions.hex_5a.hex_8c.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_ExistsAmpleBaseLocalizationEq
+import Definitions.hex_5f.hex_9a.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_ChartRingOverOneBlockComp
+import Definitions.hex_c7.hex_c3.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_A12
+import Definitions.hex_d8.hex_9e.Def_Development_WeilBound_CoreStatements_HodgeTatePoints_A28
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.HtPt PositivityTheory.HtPt.Ktw
+
+theorem PositivityTheory.HtPt.Ktw.a27 :
+    GroundTheory.Heights₂.Heights.Kleiman.SectionsOverLocalization.ModelChangeNef.Statement := by sorry

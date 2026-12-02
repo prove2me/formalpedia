@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0f.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_height_decomposition_local_terms
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.height_decomposition_local_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T06:00:27.327216+00:00
 -- url     : https://prove2.me/theorems/0d0fcdc6-6207-5cb2-88cc-d880106f5e4d

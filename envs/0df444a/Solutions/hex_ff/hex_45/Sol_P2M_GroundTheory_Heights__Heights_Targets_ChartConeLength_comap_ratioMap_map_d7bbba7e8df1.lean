@@ -1,0 +1,47 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_Targets_ChartConeLength_comap_ratioMap_map_d7bbba7e8df1
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-02T18:11:03.26336+00:00
+-- url     : https://prove2.me/submissions/5f1a784f-29d1-4afb-a223-9075b724d5f1
+
+import Mathlib
+import Definitions.hex_fa.hex_36.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StChartConeLength
+import Definitions.hex_31.hex_cc.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StConeRingLaurent
+import Definitions.hex_f1.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StChartDehomIdeal
+import Definitions.hex_f3.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLocalMultComap
+import Definitions.hex_45.hex_e7.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PFundCycleBaseChange
+import Definitions.hex_82.hex_a8.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPrimeComplexRadical
+import Definitions.hex_ae.hex_5d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterDivSupp
+import Definitions.hex_26.hex_41.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PChartConeLength
+import Theorems.hex_eb.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_Targets_evalOne_comp_ratioMap_fd9f5e3b1f68
+import Theorems.hex_a0.hex_b4.Thm_P2M_GroundTheory_Heights__Heights_Targets_evalOne_ratioMap_8be7c5deb8d9
+import Theorems.hex_7e.hex_b2.Thm_P2M_GroundTheory_Heights__Heights_localMult_map_of_flat_9840763cb348
+import Theorems.hex_73.hex_61.Thm_P2M_GroundTheory_Heights__Heights_mem_segreChartComponents_1a9d50ef3666
+import Theorems.hex_55.hex_99.Thm_ReciprocityTheory_ChartRestriction_G_Geo_divSuppArith
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.Targets
+open MvPolynomial
+open ReciprocityTheory.ChartRestriction.G.Geo (MRing IsMultiHomog IsMultiHomogIdeal divSuppArith)
+open GroundTheory.Heights₂.Heights (localMult localMult_map_of_flat segreChartIdeal segreChartComponents
+  mem_segreChartComponents)
+open GroundTheory.Heights₂.Heights.Targets.ChartConeLength
+variable {K : Type} [Fintype K] {ι : K → Type} [∀ k, Fintype (ι k)]
+omit [∀ k, Fintype (ι k)]
+namespace GroundTheory.Heights₂.Heights.Targets.ChartConeLength
+theorem _root_.solution (i : (k : K) → ι k) (Y : Ideal (DehomRing i)) :
+    (Y.map (ratioMap i)).comap (ratioMap i) = Y := by
+  refine le_antisymm (fun g hg => ?_) Ideal.le_comap_map
+  have h := Ideal.mem_map_of_mem (evalOne i) (Ideal.mem_comap.1 hg)
+  rwa [Ideal.map_map, evalOne_comp_ratioMap, Ideal.map_id, evalOne_ratioMap] at h
+end GroundTheory.Heights₂.Heights.Targets.ChartConeLength

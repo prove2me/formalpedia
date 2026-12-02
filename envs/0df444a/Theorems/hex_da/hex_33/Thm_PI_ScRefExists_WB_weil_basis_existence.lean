@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_33.Thm_PI_ScRefExists_WB_weil_basis_existence
 -- name    : PI.ScRefExists.WB.weil_basis_existence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T06:06:40.459823+00:00
 -- url     : https://prove2.me/theorems/da33e59d-d769-5b0d-b6f5-2058ecee7518

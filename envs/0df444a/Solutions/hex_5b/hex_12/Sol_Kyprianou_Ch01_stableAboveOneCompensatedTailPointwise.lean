@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch01.stableAboveOneCompensatedTailPointwise
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-19T22:30:18.773908+00:00
 -- url     : https://prove2.me/submissions/e698a69d-d9a8-4731-964a-273296746c8f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_87.hex_70.Def_Kyprianou_Ch01_LevyTripletExponent

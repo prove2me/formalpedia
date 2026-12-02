@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_35.Thm_PI_VolStabSW_rpAbs_holds
 -- name    : PI.VolStabSW.rpAbs_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:02:59.807105+00:00
 -- url     : https://prove2.me/theorems/5a35f245-bff8-4666-8196-2a2561fd86a8

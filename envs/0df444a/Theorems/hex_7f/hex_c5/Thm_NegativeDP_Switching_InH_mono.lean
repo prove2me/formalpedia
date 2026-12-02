@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c5.Thm_NegativeDP_Switching_InH_mono
 -- name    : NegativeDP.Switching.InH_mono
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:55:28.669991+00:00
 -- url     : https://prove2.me/theorems/7fc531dd-31a9-4f24-b06f-1f90145a1cb5

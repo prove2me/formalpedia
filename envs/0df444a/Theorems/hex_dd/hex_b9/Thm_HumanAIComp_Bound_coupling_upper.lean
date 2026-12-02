@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b9.Thm_HumanAIComp_Bound_coupling_upper
 -- name    : HumanAIComp.Bound.coupling_upper
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-24T04:37:46.269986+00:00
 -- url     : https://prove2.me/theorems/ddb91cf1-afe4-4619-bb0f-5b452905397c

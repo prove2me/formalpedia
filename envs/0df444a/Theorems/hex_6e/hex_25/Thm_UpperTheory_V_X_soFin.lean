@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_25.Thm_UpperTheory_V_X_soFin
 -- name    : UpperTheory.V.X.soFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:39:05.868648+00:00
 -- url     : https://prove2.me/theorems/6e25b6f5-b78a-5763-97fa-572c648b8598

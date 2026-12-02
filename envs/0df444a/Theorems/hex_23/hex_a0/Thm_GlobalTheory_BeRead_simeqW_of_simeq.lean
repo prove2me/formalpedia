@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a0.Thm_GlobalTheory_BeRead_simeqW_of_simeq
 -- name    : GlobalTheory.BeRead.simeqW_of_simeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:40:43.908166+00:00
 -- url     : https://prove2.me/theorems/23a0fcb5-9f14-5634-a82a-207e82a5d22e

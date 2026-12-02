@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_83.Thm_Formalism_L2_Fam_ThC_uh_mul
 -- name    : Formalism.L2.Fam.ThC.uh_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:13:30.817575+00:00
 -- url     : https://prove2.me/theorems/eb833012-1057-5c6f-b39c-0184493cf2f9

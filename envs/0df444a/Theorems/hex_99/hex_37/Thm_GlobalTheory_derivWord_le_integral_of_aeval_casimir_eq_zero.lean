@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_37.Thm_GlobalTheory_derivWord_le_integral_of_aeval_casimir_eq_zero
 -- name    : GlobalTheory.derivWord_le_integral_of_aeval_casimir_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:49:57.023467+00:00
 -- url     : https://prove2.me/theorems/99370619-cfda-5562-b3ba-d9f3d3e258a2

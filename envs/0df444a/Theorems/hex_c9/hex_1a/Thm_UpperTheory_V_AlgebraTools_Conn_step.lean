@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1a.Thm_UpperTheory_V_AlgebraTools_Conn_step
 -- name    : UpperTheory.V.AlgebraTools.Conn.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T00:16:07.692156+00:00
 -- url     : https://prove2.me/theorems/c91ab2d5-9e43-58d8-be88-b62e9264b8d0

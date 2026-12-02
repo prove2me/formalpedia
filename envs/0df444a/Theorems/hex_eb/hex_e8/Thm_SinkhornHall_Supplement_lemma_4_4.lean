@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e8.Thm_SinkhornHall_Supplement_lemma_4_4
 -- name    : SinkhornHall.Supplement.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T02:11:11.245861+00:00
 -- url     : https://prove2.me/theorems/ebe81844-4aa1-42a2-b77b-63b50f1575d1

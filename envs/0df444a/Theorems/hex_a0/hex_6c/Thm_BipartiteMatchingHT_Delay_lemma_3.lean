@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6c.Thm_BipartiteMatchingHT_Delay_lemma_3
 -- name    : BipartiteMatchingHT.Delay.lemma_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T19:14:28.15627+00:00
 -- url     : https://prove2.me/theorems/a06c8cae-e712-4fed-b644-428e85a47e03

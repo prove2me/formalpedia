@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f2.Thm_NestedSeatAlloc_IntPolicy_theorem2_integer_extension_step
 -- name    : NestedSeatAlloc.IntPolicy.theorem2_integer_extension_step
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-06T06:31:11.710113+00:00
 -- url     : https://prove2.me/theorems/67f2fe78-70a6-482c-916e-a39cac96e5d5

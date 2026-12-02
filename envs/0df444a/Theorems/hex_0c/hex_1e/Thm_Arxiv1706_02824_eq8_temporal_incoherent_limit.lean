@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1e.Thm_Arxiv1706_02824_eq8_temporal_incoherent_limit
 -- name    : Arxiv1706_02824.eq8_temporal_incoherent_limit
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T00:57:42.499007+00:00
 -- url     : https://prove2.me/theorems/0c1eae91-8df2-4bac-b0d7-c5994f1df16e

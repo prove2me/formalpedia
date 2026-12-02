@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2c.Thm_GlobalTheory_T_exists_local_holomorphic_extension_near_zeros
 -- name    : GlobalTheory.T.exists_local_holomorphic_extension_near_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:30:24.871351+00:00
 -- url     : https://prove2.me/theorems/0f2c2098-fcd7-5b5f-bb83-815bda4c4d5f

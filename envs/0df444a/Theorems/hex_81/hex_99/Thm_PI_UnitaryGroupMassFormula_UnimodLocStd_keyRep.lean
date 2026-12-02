@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_99.Thm_PI_UnitaryGroupMassFormula_UnimodLocStd_keyRep
 -- name    : PI.UnitaryGroupMassFormula.UnimodLocStd.keyRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T13:48:54.816965+00:00
 -- url     : https://prove2.me/theorems/8199c19b-2942-51ca-96a0-d167579ec287

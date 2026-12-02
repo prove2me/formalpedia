@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_81.Thm_ComputableDistributionsWaveMission_retarded_wave
 -- name    : ComputableDistributionsWaveMission.retarded_wave
--- status  : Open
+-- status  : Disproved
 -- author  : @liuyao
 -- created : 2026-11-16T02:08:32.482819+00:00
 -- url     : https://prove2.me/theorems/0d81870b-734a-4b61-be0a-45394afa2ea1

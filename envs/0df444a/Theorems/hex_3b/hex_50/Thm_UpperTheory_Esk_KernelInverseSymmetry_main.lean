@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_50.Thm_UpperTheory_Esk_KernelInverseSymmetry_main
 -- name    : UpperTheory.Esk.KernelInverseSymmetry.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T03:46:51.001076+00:00
 -- url     : https://prove2.me/theorems/3b50a249-4de4-4e23-819b-28ba36feeda8

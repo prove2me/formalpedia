@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_49.Thm_Formalism_IndefR_Mult_good_parameter_second_base_space
 -- name    : Formalism.IndefR.Mult.good_parameter_second_base_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:18:58.199052+00:00
 -- url     : https://prove2.me/theorems/e1498e24-6490-5e80-b4a9-ab5876503bb2

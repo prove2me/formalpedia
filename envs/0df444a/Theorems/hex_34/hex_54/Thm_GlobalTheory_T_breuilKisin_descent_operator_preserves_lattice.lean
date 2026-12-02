@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_54.Thm_GlobalTheory_T_breuilKisin_descent_operator_preserves_lattice
 -- name    : GlobalTheory.T.breuilKisin_descent_operator_preserves_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:09:18.686817+00:00
 -- url     : https://prove2.me/theorems/34544c73-4a04-460a-ba67-fd3cf58a72e7

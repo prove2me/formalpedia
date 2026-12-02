@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ec.Thm_BBDisclosure_Total_equation_17
 -- name    : BBDisclosure.Total.equation_17
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:24:05.085051+00:00
 -- url     : https://prove2.me/theorems/99ec34a4-2df1-47f8-8d12-3c337ae5b09b

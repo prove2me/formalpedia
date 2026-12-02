@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_74.Thm_SoftmaxAttnFD_lemma_7_4_factorization
 -- name    : SoftmaxAttnFD.lemma_7_4_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:01:37.489638+00:00
 -- url     : https://prove2.me/theorems/7a744121-e025-467b-935f-8e2a77c746b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_bc.Thm_ReciprocityTheory_ChartRestriction_G_I2_Col_norm_uc_le
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.Col.norm_uc_le
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T16:35:49.465846+00:00
 -- url     : https://prove2.me/theorems/f2bcb028-79fb-44c6-9d08-32b69afe4ce9

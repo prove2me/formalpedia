@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_91.Thm_Formalism_IndefR_Fin_second_character_fact_holds
 -- name    : Formalism.IndefR.Fin.second_character_fact_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:33:46.592008+00:00
 -- url     : https://prove2.me/theorems/d291f3dd-1dd6-55f3-9206-844bf5d516e6

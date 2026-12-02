@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_46.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_decompX
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.decompX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:43:48.927832+00:00
 -- url     : https://prove2.me/theorems/d6462d2a-f916-5179-9ead-efea1bb878d0

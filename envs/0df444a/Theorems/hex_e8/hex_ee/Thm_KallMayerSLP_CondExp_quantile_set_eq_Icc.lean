@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ee.Thm_KallMayerSLP_CondExp_quantile_set_eq_Icc
 -- name    : KallMayerSLP.CondExp.quantile_set_eq_Icc
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:11:18.871606+00:00
 -- url     : https://prove2.me/theorems/e8ee2bab-9ff9-4da1-92cd-dac8d498aa8a

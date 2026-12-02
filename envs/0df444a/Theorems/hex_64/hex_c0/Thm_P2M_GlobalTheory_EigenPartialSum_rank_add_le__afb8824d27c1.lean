@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c0.Thm_P2M_GlobalTheory_EigenPartialSum_rank_add_le__afb8824d27c1
 -- name    : P2M_GlobalTheory_EigenPartialSum_rank_add_le__afb8824d27c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:53:45.872947+00:00
 -- url     : https://prove2.me/theorems/64c09560-ec68-42f2-aea0-d0661844bb62

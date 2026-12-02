@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d4.Thm_GlobalTheory_T_cm_theta_torsion_translate_integral_series
 -- name    : GlobalTheory.T.cm_theta_torsion_translate_integral_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:05:56.52691+00:00
 -- url     : https://prove2.me/theorems/78d40237-0da9-5285-a3cb-722cc00f42af

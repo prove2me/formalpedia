@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_86.Thm_Formalism_IndefR_NX_embV_comm_away
 -- name    : Formalism.IndefR.NX.embV_comm_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:10:56.795062+00:00
 -- url     : https://prove2.me/theorems/1f86c194-5560-5a1f-9788-908e46ec984b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b9.Thm_P2M_GroundTheory_Heights__Heights_FourB_DegreeRatio_full_fbca934bd00a
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_DegreeRatio_full_fbca934bd00a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T06:43:39.571998+00:00
 -- url     : https://prove2.me/theorems/6bb92f5d-e7b9-4f8d-943a-560fb1b23e6c

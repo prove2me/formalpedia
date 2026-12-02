@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_80.Thm_GlobalTheory_T_lintegral_atlasMeasure_etale_pullback_lebesgue
 -- name    : GlobalTheory.T.lintegral_atlasMeasure_etale_pullback_lebesgue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:43:11.18016+00:00
 -- url     : https://prove2.me/theorems/b68043c9-3971-5069-be88-6f8ba24b05cd

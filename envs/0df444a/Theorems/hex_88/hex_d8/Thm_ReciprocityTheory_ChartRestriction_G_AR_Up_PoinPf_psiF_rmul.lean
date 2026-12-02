@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d8.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_psiF_rmul
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.psiF_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:04:43.683451+00:00
 -- url     : https://prove2.me/theorems/88d8e254-3ba6-5467-81a9-24eb4c51a6ee

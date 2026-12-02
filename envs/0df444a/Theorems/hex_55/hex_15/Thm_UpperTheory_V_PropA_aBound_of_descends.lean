@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_15.Thm_UpperTheory_V_PropA_aBound_of_descends
 -- name    : UpperTheory.V.PropA.aBound_of_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:39:34.162115+00:00
 -- url     : https://prove2.me/theorems/5515ea7c-0e58-5aec-8baf-58999f44a763

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_7a.Thm_PI_VolSemiDirect_W_SR_stable_rank_one_finite_adeles
 -- name    : PI.VolSemiDirect.W.SR.stable_rank_one_finite_adeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T08:36:27.454808+00:00
 -- url     : https://prove2.me/theorems/327a222e-60db-4941-9690-7d1b5aa1509b

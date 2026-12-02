@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b2.Thm_UnknownLoads_Refined_lemma_13
 -- name    : UnknownLoads.Refined.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:37:26.415024+00:00
 -- url     : https://prove2.me/theorems/cab20a54-6664-48b5-b441-136f0bef2a2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8a.Thm_Formalism_FourierDecayAlt_P_PBH_ph_tr
 -- name    : Formalism.FourierDecayAlt.P.PBH.ph_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:16:34.270016+00:00
 -- url     : https://prove2.me/theorems/9d8a5621-a099-4d6e-bc59-f8c1c91551e0

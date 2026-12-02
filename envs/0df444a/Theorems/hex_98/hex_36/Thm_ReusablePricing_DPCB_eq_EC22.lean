@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_36.Thm_ReusablePricing_DPCB_eq_EC22
 -- name    : ReusablePricing.DPCB.eq_EC22
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:09:54.266993+00:00
 -- url     : https://prove2.me/theorems/9836d0c9-1866-46dc-a121-d7e597cf4a7a

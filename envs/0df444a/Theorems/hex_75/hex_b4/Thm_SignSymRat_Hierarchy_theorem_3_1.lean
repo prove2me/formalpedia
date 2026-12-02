@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b4.Thm_SignSymRat_Hierarchy_theorem_3_1
 -- name    : SignSymRat.Hierarchy.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:06:49.920261+00:00
 -- url     : https://prove2.me/theorems/75b48b95-aca2-4767-9793-c3ed73e72b50

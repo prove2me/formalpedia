@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_12.Thm_GlobalTheory_T_breuilKisinDescent_finite_free_invertPrime
 -- name    : GlobalTheory.T.breuilKisinDescent_finite_free_invertPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:30:04.304393+00:00
 -- url     : https://prove2.me/theorems/5a12c1a2-7c0e-56aa-98c5-ff4444754209

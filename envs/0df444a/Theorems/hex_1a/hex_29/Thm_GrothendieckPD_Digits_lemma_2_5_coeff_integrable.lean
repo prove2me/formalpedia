@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_29.Thm_GrothendieckPD_Digits_lemma_2_5_coeff_integrable
 -- name    : GrothendieckPD.Digits.lemma_2_5_coeff_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:52:42.831614+00:00
 -- url     : https://prove2.me/theorems/1a292433-ab0a-42c1-98a5-14c62d12897d

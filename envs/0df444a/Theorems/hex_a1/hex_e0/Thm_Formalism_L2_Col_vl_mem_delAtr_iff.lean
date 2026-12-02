@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e0.Thm_Formalism_L2_Col_vl_mem_delAtr_iff
 -- name    : Formalism.L2.Col.vl_mem_delAtr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T10:18:51.404669+00:00
 -- url     : https://prove2.me/theorems/a1e07042-1d38-4ad6-a32c-bdef4dbd5402

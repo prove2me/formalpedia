@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_37.Thm_GlobalTheory_T_lengthModulo_span_le_of_forall_finset
 -- name    : GlobalTheory.T.lengthModulo_span_le_of_forall_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:43:04.184507+00:00
 -- url     : https://prove2.me/theorems/49379b8b-3f80-53d9-b600-a73602f1f01a

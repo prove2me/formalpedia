@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_51.Thm_Formalism_FourierDecayAlt_P_PBI_chart_spec
 -- name    : Formalism.FourierDecayAlt.P.PBI.chart_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:10:59.141422+00:00
 -- url     : https://prove2.me/theorems/bf512a6a-ba59-5fcc-adfe-3b65a52fff29

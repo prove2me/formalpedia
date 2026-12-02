@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1e.Thm_PPN_gr_beta_delta_parameters
 -- name    : PPN.gr_beta_delta_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T14:01:40.101782+00:00
 -- url     : https://prove2.me/theorems/bb1e93c2-30d2-584b-8d76-6809a142c6b3

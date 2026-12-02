@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_06.Thm_ReciprocityTheory_ChartRestriction_G_I2_polyDeriv_determinantPoly_tensor
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.polyDeriv_determinantPoly_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:30:52.462847+00:00
 -- url     : https://prove2.me/theorems/9106c08c-9e01-5373-9ede-5257f476a30e

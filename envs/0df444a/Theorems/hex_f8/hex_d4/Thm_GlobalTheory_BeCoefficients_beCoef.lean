@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_d4.Thm_GlobalTheory_BeCoefficients_beCoef
 -- name    : GlobalTheory.BeCoefficients.beCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:29:55.295309+00:00
 -- url     : https://prove2.me/theorems/f8d48f81-4d8f-534d-83af-97d98833eb48

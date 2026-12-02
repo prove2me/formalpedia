@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b8.Thm_GlobalTheory_OTY_nonempty_cover
 -- name    : GlobalTheory.OTY.nonempty_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:03:52.16108+00:00
 -- url     : https://prove2.me/theorems/4bb8d466-adf1-5b4a-b1c1-89443e8be111

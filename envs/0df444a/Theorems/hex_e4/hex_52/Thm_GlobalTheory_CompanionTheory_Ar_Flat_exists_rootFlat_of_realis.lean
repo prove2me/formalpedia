@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_52.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_rootFlat_of_realis
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_rootFlat_of_realis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:54:25.686779+00:00
 -- url     : https://prove2.me/theorems/e452c585-c45f-5cc1-bf50-29a539161d3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_11.Thm_Formalism_FourierDecayAlt_P_normal_form_of_S
 -- name    : Formalism.FourierDecayAlt.P.normal_form_of_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:02:21.918143+00:00
 -- url     : https://prove2.me/theorems/b0118afa-571a-5d51-8d4d-afa41ad5bf22

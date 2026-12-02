@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DetDLP.w3_fp_separator_btn
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Bingsheng
 -- created : 2026-11-23T23:50:38.830782+00:00
 -- url     : https://prove2.me/submissions/80144c45-fe9c-497e-886f-ee711fe4bc18
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_f2.hex_5d.Thm_DetDLP_w3_compile_wire_separator
 import Theorems.hex_39.hex_ce.Thm_DetDLP_w3_fp_native_wire_programs

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_da.Thm_GlobalTheory_CompanionTheory_TwUnfold_kernel_decomp
 -- name    : GlobalTheory.CompanionTheory.TwUnfold.kernel_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:26:56.777066+00:00
 -- url     : https://prove2.me/theorems/f6dac0b7-2d63-5f18-b94b-862807608d56

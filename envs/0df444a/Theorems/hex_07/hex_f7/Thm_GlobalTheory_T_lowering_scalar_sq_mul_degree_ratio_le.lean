@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f7.Thm_GlobalTheory_T_lowering_scalar_sq_mul_degree_ratio_le
 -- name    : GlobalTheory.T.lowering_scalar_sq_mul_degree_ratio_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:42:14.611894+00:00
 -- url     : https://prove2.me/theorems/07f72201-f027-5d9d-86cc-50374a755eb0

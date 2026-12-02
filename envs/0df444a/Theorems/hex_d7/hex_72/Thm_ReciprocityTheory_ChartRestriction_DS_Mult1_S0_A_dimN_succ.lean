@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_72.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_dimN_succ
 -- name    : ReciprocityTheory.ChartRestriction.DS.Mult1.S0.A.dimN_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:50:20.353051+00:00
 -- url     : https://prove2.me/theorems/d7727ed0-9122-5be3-98cf-178d8e3a8a08

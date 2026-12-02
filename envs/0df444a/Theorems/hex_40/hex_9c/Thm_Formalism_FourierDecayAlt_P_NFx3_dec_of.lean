@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9c.Thm_Formalism_FourierDecayAlt_P_NFx3_dec_of
 -- name    : Formalism.FourierDecayAlt.P.NFx3.dec_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:47:13.980558+00:00
 -- url     : https://prove2.me/theorems/409ca3ba-ce8e-5f6a-9209-da5384e83cec

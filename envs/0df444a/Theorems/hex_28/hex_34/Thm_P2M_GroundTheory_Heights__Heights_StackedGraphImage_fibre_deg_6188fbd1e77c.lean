@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_34.Thm_P2M_GroundTheory_Heights__Heights_StackedGraphImage_fibre_deg_6188fbd1e77c
 -- name    : P2M_GroundTheory_Heights__Heights_StackedGraphImage_fibre_deg_6188fbd1e77c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:59:59.448832+00:00
 -- url     : https://prove2.me/theorems/2834115b-d4e3-557e-a3de-06443272d9c2

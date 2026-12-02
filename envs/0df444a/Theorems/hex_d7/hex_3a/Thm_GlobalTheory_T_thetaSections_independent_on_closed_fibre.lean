@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3a.Thm_GlobalTheory_T_thetaSections_independent_on_closed_fibre
 -- name    : GlobalTheory.T.thetaSections_independent_on_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T16:01:23.815724+00:00
 -- url     : https://prove2.me/theorems/d73a3424-bd9e-53e2-adf7-11e2d4c6be8f

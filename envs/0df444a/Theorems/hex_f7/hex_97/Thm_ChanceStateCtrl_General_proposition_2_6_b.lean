@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_97.Thm_ChanceStateCtrl_General_proposition_2_6_b
 -- name    : ChanceStateCtrl.General.proposition_2_6_b
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:48.511892+00:00
 -- url     : https://prove2.me/theorems/f79748dd-6b82-43eb-833f-b53315f3d49b

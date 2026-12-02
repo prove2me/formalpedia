@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BookProof.FockWeightedSchur.dGamma_stone_flow_w
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:57:28.883525+00:00
 -- url     : https://prove2.me/submissions/79a14a66-566e-4dbc-9a54-9caf9a21e122
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- Generated from ChapterFockWeightedSchurEsa.lean — solution of BookProof.FockWeightedSchur.dGamma_stone_flow_w
 import Mathlib

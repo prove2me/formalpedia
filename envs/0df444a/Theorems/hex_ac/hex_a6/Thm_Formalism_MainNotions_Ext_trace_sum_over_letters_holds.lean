@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a6.Thm_Formalism_MainNotions_Ext_trace_sum_over_letters_holds
 -- name    : Formalism.MainNotions.Ext.trace_sum_over_letters_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:20:35.096651+00:00
 -- url     : https://prove2.me/theorems/aca66395-d748-5a8f-91ce-51d3580ef101

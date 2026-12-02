@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_36.Thm_GlobalTheory_T_ChartExistence
 -- name    : GlobalTheory.T.ChartExistence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:30:30.975645+00:00
 -- url     : https://prove2.me/theorems/2936c4af-a071-5ccf-8747-4349a9c4095a

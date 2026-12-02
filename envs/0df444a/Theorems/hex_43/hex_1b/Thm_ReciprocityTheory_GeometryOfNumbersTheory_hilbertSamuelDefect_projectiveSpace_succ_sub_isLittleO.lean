@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1b.Thm_ReciprocityTheory_GeometryOfNumbersTheory_hilbertSamuelDefect_projectiveSpace_succ_sub_isLittleO
 -- name    : ReciprocityTheory.GeometryOfNumbersTheory.hilbertSamuelDefect_projectiveSpace_succ_sub_isLittleO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:53:58.512388+00:00
 -- url     : https://prove2.me/theorems/431b3639-9303-472f-aa29-5e7e868e4c85

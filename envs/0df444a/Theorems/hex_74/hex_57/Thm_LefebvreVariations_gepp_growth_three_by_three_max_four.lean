@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_57.Thm_LefebvreVariations_gepp_growth_three_by_three_max_four
 -- name    : LefebvreVariations.gepp_growth_three_by_three_max_four
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:28:35.355307+00:00
 -- url     : https://prove2.me/theorems/745764ea-202a-45a6-b9c3-64b04e9870d3

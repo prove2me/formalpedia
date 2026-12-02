@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c6.Thm_SpecActionsProb_Latency_saving_per_hit
 -- name    : SpecActionsProb.Latency.saving_per_hit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:17:17.9398+00:00
 -- url     : https://prove2.me/theorems/31c6055d-31f4-4836-b76d-ad9ddaf424f2

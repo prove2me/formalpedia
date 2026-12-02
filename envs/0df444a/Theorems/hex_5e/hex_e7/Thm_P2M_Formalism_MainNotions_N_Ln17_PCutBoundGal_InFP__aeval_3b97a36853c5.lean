@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e7.Thm_P2M_Formalism_MainNotions_N_Ln17_PCutBoundGal_InFP__aeval_3b97a36853c5
 -- name    : P2M_Formalism_MainNotions_N_Ln17_PCutBoundGal_InFP__aeval_3b97a36853c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:04:36.477138+00:00
 -- url     : https://prove2.me/theorems/5ee7a47d-5427-5555-b775-6657aa1db2eb

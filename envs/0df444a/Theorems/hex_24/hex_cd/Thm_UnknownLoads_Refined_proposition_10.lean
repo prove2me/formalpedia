@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cd.Thm_UnknownLoads_Refined_proposition_10
 -- name    : UnknownLoads.Refined.proposition_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:37:10.913327+00:00
 -- url     : https://prove2.me/theorems/24cd4f72-f933-4738-912f-7d497296baa9

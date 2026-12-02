@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_65.Thm_Formalism_FourierDecayAlt_P_PBM_phiC_mp
 -- name    : Formalism.FourierDecayAlt.P.PBM.phiC_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:17:14.88013+00:00
 -- url     : https://prove2.me/theorems/f1656521-ee24-5d6a-a2a3-d0972ddf7e3e

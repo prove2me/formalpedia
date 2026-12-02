@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_be.Thm_GlobalTheory_T_lintegral_nsq_canonical_add_chart_part
 -- name    : GlobalTheory.T.lintegral_nsq_canonical_add_chart_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:03:58.15706+00:00
 -- url     : https://prove2.me/theorems/5abedf9c-2149-5661-850f-8222d4199b7c

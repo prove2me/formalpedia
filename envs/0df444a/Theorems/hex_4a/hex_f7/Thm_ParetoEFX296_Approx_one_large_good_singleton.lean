@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f7.Thm_ParetoEFX296_Approx_one_large_good_singleton
 -- name    : ParetoEFX296.Approx.one_large_good_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:24:39.062317+00:00
 -- url     : https://prove2.me/theorems/4af7d907-aa33-4a74-9fe4-9befdd2904b2

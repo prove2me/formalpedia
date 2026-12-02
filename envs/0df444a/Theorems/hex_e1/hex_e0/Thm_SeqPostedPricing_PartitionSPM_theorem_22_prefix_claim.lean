@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e0.Thm_SeqPostedPricing_PartitionSPM_theorem_22_prefix_claim
 -- name    : SeqPostedPricing.PartitionSPM.theorem_22_prefix_claim
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:15:59.92821+00:00
 -- url     : https://prove2.me/theorems/e1e05b35-bd3a-42fd-b556-101d845d9722

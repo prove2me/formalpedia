@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_db.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_Closed_lemma_H_columns
 -- name    : ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Closed.lemma_H_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T14:33:26.906021+00:00
 -- url     : https://prove2.me/theorems/44dbe399-d429-500a-90b4-1b57d090e086

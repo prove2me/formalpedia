@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cf.Thm_KissingNumber_kissing_number_three
 -- name    : KissingNumber.kissing_number_three
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-21T21:57:30.086618+00:00
 -- url     : https://prove2.me/theorems/43cffd59-068a-42bc-abde-c6d26664d3f0

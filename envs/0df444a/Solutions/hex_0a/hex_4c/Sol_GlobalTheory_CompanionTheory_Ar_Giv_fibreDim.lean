@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.Giv.fibreDim
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-02T18:13:39.09715+00:00
+-- url     : https://prove2.me/submissions/5e700920-0812-46e6-be4b-28811c541450
+
+import Mathlib
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed
+import Definitions.hex_23.hex_f7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt
+import Definitions.hex_f8.hex_01.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement
+import Definitions.hex_2f.hex_6d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_ExistsUniqueStatement
+import Definitions.hex_80.hex_67.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_FibreDim
+import Definitions.hex_f3.hex_f4.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FibreDim
+import Theorems.hex_dd.hex_36.Thm_P2M_GroundTheory_Heights__Heights_ConeTrdeg_proof_69ca55d428ae
+import Theorems.hex_82.hex_08.Thm_P2M_GroundTheory_Heights__Heights_CoordConeArithVar_proof_c88814975c4f
+import Theorems.hex_70.hex_9b.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_PFContracted_proof_c7e248874611
+import Theorems.hex_45.hex_e1.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_FibreDim_proof_6e087b4fa6ad
+import Theorems.hex_61.hex_40.Thm_P2M_GroundTheory_Heights__Heights_IntDomainDim_proof_5fd7126bc8a9
+import Theorems.hex_9f.hex_43.Thm_P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionFibreMultiHomogeneous_proof_7a2ef7a4ee08
+import Theorems.hex_e7.hex_43.Thm_P2M_GroundTheory_Heights__Heights_Inter_EvalKerKrullDim_proof_01f434838968
+import Theorems.hex_e9.hex_87.Thm_P2M_GroundTheory_Heights__Heights_Inter_GenericPointExists_proof_ea6d93ea06df
+import Theorems.hex_9e.hex_f1.Thm_P2M_GroundTheory_Heights__Heights_Inter_ProjectivePointVertical_proof_a79ac426f0e0
+import Theorems.hex_f3.hex_96.Thm_P2M_GroundTheory_Heights__Heights_Inter_PushforwardProjectivePoint_proof_8635eeb8fcd1
+import Theorems.hex_db.hex_2c.Thm_P2M_GroundTheory_Heights__Heights_Targets_FibreMultiHomog_proof_211e61af11a8
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Giv
+namespace GlobalTheory.CompanionTheory.Ar.Giv
+theorem _root_.solution : ReciprocityTheory.ChartRestriction.G.AI.I4.FibreDimStatement :=
+  GroundTheory.Heights₂.Heights.ForSecondHalf.FibreDim.proof
+end GlobalTheory.CompanionTheory.Ar.Giv

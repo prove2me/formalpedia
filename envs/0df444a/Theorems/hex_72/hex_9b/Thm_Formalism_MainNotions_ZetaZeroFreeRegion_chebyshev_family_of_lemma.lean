@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9b.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_chebyshev_family_of_lemma
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.chebyshev_family_of_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:10:20.645013+00:00
 -- url     : https://prove2.me/theorems/729bc2a8-5079-55d5-8880-1adc4c42618f

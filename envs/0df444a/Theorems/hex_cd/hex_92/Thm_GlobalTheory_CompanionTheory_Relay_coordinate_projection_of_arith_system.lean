@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_92.Thm_GlobalTheory_CompanionTheory_Relay_coordinate_projection_of_arith_system
 -- name    : GlobalTheory.CompanionTheory.Relay.coordinate_projection_of_arith_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T10:01:18.888902+00:00
 -- url     : https://prove2.me/theorems/cd921f48-4a14-5d09-a433-4c0f771c9f70

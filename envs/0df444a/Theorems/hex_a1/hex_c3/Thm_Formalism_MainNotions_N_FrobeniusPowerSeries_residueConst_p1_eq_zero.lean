@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c3.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_residueConst_p1_eq_zero
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.residueConst_p1_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:55:30.423098+00:00
 -- url     : https://prove2.me/theorems/a1c3f6b6-1037-4e23-8aec-35f8d6cedba3

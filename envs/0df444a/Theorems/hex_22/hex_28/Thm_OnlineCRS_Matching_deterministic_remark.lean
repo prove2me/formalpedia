@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_28.Thm_OnlineCRS_Matching_deterministic_remark
 -- name    : OnlineCRS.Matching.deterministic_remark
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:22:10.903845+00:00
 -- url     : https://prove2.me/theorems/222885bd-2bc1-4a8b-bc56-cad0afb3f33e

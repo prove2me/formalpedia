@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_83.Thm_ReciprocityTheory_ChartRestriction_G_Geo_poincareLelong_of_resolution
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.poincareLelong_of_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:04:18.099684+00:00
 -- url     : https://prove2.me/theorems/cd83d209-972b-52a9-8e08-3ef2ee8452c6

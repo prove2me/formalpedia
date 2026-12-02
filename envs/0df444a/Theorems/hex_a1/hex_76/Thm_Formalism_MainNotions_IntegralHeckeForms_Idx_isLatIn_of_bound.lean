@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_76.Thm_Formalism_MainNotions_IntegralHeckeForms_Idx_isLatIn_of_bound
 -- name    : Formalism.MainNotions.IntegralHeckeForms.Idx.isLatIn_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:03:20.226515+00:00
 -- url     : https://prove2.me/theorems/a176e202-2c37-52cb-aec9-92c87d6af654

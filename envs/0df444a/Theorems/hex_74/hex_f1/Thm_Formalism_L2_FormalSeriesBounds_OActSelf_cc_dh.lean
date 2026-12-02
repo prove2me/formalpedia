@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f1.Thm_Formalism_L2_FormalSeriesBounds_OActSelf_cc_dh
 -- name    : Formalism.L2.FormalSeriesBounds.OActSelf.cc_dh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:15:57.891723+00:00
 -- url     : https://prove2.me/theorems/74f12d5d-004b-48c8-a6ec-a6e6d934756b

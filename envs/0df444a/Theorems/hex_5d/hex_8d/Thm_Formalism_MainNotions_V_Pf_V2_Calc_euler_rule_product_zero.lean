@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8d.Thm_Formalism_MainNotions_V_Pf_V2_Calc_euler_rule_product_zero
 -- name    : Formalism.MainNotions.V.Pf.V2.Calc.euler_rule_product_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:15:29.547819+00:00
 -- url     : https://prove2.me/theorems/5d8d1ffc-464c-59d8-b1ee-c9b101404dee

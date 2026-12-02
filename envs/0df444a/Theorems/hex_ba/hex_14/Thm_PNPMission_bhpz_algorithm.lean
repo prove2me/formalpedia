@@ -5,7 +5,7 @@
 -- created : 2026-11-30T21:22:59.125153+00:00
 -- url     : https://prove2.me/theorems/ba147f24-1d45-50e9-b18a-4972e264bbc2
 -- title:
---   Brakensiek–Huang–Potechin–Zwick: ratio $\rho\ge0.908$ for MAX NAE-3SAT
+--   Brakensiek–Huang–Potechin–Zwick: ratio ρ ≥ 0.908 for MAX NAE-3SAT
 -- statement:
 --   There are a rational $\rho\ge 0.908$ and a function $A$ on bit strings, computable in polynomial time, such that for every MAX NAE-3SAT instance $\Phi$ on distinct variables (given by its encoding), the assignment read from $A(\Phi)$ satisfies at least $\rho\,\mathrm{OPT}(\Phi)$ clauses. This is the cited result of Brakensiek, Huang, Potechin and Zwick (2025), used in the paper without proof; the paper's value is $\rho\approx0.9089$.
 -- source:

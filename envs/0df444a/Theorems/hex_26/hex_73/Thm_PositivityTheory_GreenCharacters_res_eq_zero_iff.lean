@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_73.Thm_PositivityTheory_GreenCharacters_res_eq_zero_iff
 -- name    : PositivityTheory.GreenCharacters.res_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:05:11.038407+00:00
 -- url     : https://prove2.me/theorems/2673710c-e46b-5baa-95ab-2a5759f647b9

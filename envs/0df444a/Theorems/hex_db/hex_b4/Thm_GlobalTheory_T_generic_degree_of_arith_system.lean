@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b4.Thm_GlobalTheory_T_generic_degree_of_arith_system
 -- name    : GlobalTheory.T.generic_degree_of_arith_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:34:19.332131+00:00
 -- url     : https://prove2.me/theorems/dbb47410-59b5-52a2-b63e-4b056a22159f

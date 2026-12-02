@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0b.Thm_GlobalTheory_SimMb_M_mem
 -- name    : GlobalTheory.SimMb.M_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:35:55.987723+00:00
 -- url     : https://prove2.me/theorems/0f0b52b2-d306-46a0-b1dc-ff30e381a5f2

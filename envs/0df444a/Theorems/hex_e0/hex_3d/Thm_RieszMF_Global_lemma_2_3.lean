@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3d.Thm_RieszMF_Global_lemma_2_3
 -- name    : RieszMF.Global.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:11:36.961249+00:00
 -- url     : https://prove2.me/theorems/e03d44ef-ebaa-4284-b84b-d7cb1cb910b9

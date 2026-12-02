@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2f.Thm_GlobalTheory_RealSymplForm_omAt_J_neg
 -- name    : GlobalTheory.RealSymplForm.omAt_J_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:32:39.087852+00:00
 -- url     : https://prove2.me/theorems/fc2f8145-f271-55da-bde0-7cd8816f209e

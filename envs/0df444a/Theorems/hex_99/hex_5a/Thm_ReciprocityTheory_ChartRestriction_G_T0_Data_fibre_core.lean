@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5a.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_fibre_core
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.fibre_core
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T16:59:13.651167+00:00
 -- url     : https://prove2.me/theorems/995af2a4-5a91-4d5c-90a1-ae57de5427da

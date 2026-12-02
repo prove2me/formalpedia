@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_51.Thm_APSCounting893_Main_uniform_compact_division_free_aps_in_ch
 -- name    : APSCounting893.Main.uniform_compact_division_free_aps_in_ch
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T13:10:21.731949+00:00
 -- url     : https://prove2.me/theorems/d3511e70-80d8-5bed-ba31-ce7a5b49e7a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_da.Thm_QAlgorithms_Papers_Independent_Intakethird100_P81_hermitian_trace_norm_contraction
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P81.hermitian_trace_norm_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:57:15.511523+00:00
 -- url     : https://prove2.me/theorems/9fdafe45-d9a4-40e2-997d-0d6f2f05d213

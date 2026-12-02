@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_28.Thm_BudgetedAuctionLearning_Robustness_dual_separate_convexity
 -- name    : BudgetedAuctionLearning.Robustness.dual_separate_convexity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:29:32.132951+00:00
 -- url     : https://prove2.me/theorems/b1286a01-1013-43f6-bfa0-1c9b64918537

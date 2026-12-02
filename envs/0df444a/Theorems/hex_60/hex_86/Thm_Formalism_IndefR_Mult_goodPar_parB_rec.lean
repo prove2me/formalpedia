@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_86.Thm_Formalism_IndefR_Mult_goodPar_parB_rec
 -- name    : Formalism.IndefR.Mult.goodPar_parB_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:28:39.707231+00:00
 -- url     : https://prove2.me/theorems/6086ced2-6e1c-5c0a-b05a-c5ff5c096e42

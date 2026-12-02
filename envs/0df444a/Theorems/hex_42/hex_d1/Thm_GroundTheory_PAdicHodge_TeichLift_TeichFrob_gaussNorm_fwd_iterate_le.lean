@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d1.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_gaussNorm_fwd_iterate_le
 -- name    : GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwd_iterate_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T13:20:25.602572+00:00
 -- url     : https://prove2.me/theorems/42d176d4-4cdd-56e1-84b1-60e5c45d1c5f

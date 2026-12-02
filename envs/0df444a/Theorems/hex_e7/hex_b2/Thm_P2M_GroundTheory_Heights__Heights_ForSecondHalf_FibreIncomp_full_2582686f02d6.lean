@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b2.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_FibreIncomp_full_2582686f02d6
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_FibreIncomp_full_2582686f02d6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T13:23:20.463954+00:00
 -- url     : https://prove2.me/theorems/e7b26281-3248-5f15-a013-755ff79bed2b

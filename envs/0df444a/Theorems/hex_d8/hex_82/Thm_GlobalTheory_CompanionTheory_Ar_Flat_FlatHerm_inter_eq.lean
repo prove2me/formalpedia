@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_82.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FlatHerm_inter_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FlatHerm.inter_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:01:43.266124+00:00
 -- url     : https://prove2.me/theorems/d8828df8-46a6-449c-9197-37b028454006

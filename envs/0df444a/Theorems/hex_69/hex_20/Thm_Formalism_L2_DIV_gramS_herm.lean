@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_20.Thm_Formalism_L2_DIV_gramS_herm
 -- name    : Formalism.L2.DIV.gramS_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:42:47.573096+00:00
 -- url     : https://prove2.me/theorems/6920cf43-3154-57a1-af0f-4804c52b2efb

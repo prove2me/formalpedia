@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e7.Thm_BookProof_FockWeightedSchur_normSq_dGamma_le_of_sector
 -- name    : BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:25:23.28667+00:00
 -- url     : https://prove2.me/theorems/21e721b7-94b3-452d-ad70-1184003a4f2a

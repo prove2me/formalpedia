@@ -7,17 +7,7 @@
 -- title:
 --   token cost is not calibrated
 -- statement:
---   Result: token cost is not calibrated. All parameters and hypotheses are retained in the declaration below.
---
---   ```lean
---   theorem token_cost_is_not_calibrated (d : ℝ → ℝ) (e : ℝ) (he : 0 < e)
---       (htoken : ∀ t, 0 < t → d t = 0 ∨ e ≤ d t) :
---       ¬ ∃ a b : ℝ, 0 < a ∧ 0 < b ∧ ∀ t, 0 < t → a * t ≤ d t ∧ d t ≤ b * t
---   ```
---
---   Module context and limits: For a supplied real function on every positive displacement, positive linear lower and upper bounds give positive values below any floor. A token-valued function under a linear upper bound vanishes at sufficiently small displacements. This does not prove a physical calibration, arbitrary physical divisibility, or the paper's geometric substrate construction.
---
---   Public reference result; this record does not establish Foundation admission, physical K1–K4 closure, a forced transfer or Born-rule derivation.
+--   Fix one starting context and take the calibrated B06 bills of complete words selected for every positive real parameter t. Each bill is zero or at least the context’s positive price per record. No positive constants a and b can then bound all these bills both below by a·t and above by b·t. The parameter labels the proposed family. A geometric or physical displacement interpretation requires its own identification.
 -- source:
 --   ['Theorems.Thm_APFPaper9_a_calibrated_path_cost_is_unfloored:94; pullbacks v46; source SHA-256 5a3985430927d737acaea6f297269a19d789ce56d2c76a5e415f4cefa58c6710']
 

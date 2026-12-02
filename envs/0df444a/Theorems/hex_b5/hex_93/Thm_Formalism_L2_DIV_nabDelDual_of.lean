@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_93.Thm_Formalism_L2_DIV_nabDelDual_of
 -- name    : Formalism.L2.DIV.nabDelDual_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:12:35.16219+00:00
 -- url     : https://prove2.me/theorems/b5933a0f-11b4-56e2-bf5c-ce3a8466c633

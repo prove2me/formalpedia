@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_51.Thm_Formalism_L2_FormalSeriesBounds_IndAr_ge_l_pow_d
 -- name    : Formalism.L2.FormalSeriesBounds.IndAr.ge_l_pow_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:15:25.077347+00:00
 -- url     : https://prove2.me/theorems/58515675-c0d0-46ff-88a8-064fe03b8564

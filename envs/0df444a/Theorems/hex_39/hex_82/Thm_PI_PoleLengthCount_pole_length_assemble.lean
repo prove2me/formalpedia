@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_82.Thm_PI_PoleLengthCount_pole_length_assemble
 -- name    : PI.PoleLengthCount.pole_length_assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:02:17.92948+00:00
 -- url     : https://prove2.me/theorems/39822b74-878d-5381-b0be-662016f200cc

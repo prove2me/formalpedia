@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ff.Thm_P2M_GroundTheory_Heights__Heights_Inter_regularityLocalResidue_holds_proof_05d5e0e5668e
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_regularityLocalResidue_holds_proof_05d5e0e5668e
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:57:12.274429+00:00
 -- url     : https://prove2.me/theorems/d9ff3338-3d08-4fed-9316-5eefb5fbaccc

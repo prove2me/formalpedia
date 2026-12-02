@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b1.Thm_ChoiceCDLP_MNL_relaxation_same_optimal_value
 -- name    : ChoiceCDLP.MNL.relaxation_same_optimal_value
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T07:58:46.821674+00:00
 -- url     : https://prove2.me/theorems/f5b1da8d-ef8d-4b86-8960-c08bd8dad864

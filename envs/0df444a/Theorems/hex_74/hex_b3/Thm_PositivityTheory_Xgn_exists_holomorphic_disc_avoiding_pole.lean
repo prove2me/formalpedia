@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b3.Thm_PositivityTheory_Xgn_exists_holomorphic_disc_avoiding_pole
 -- name    : PositivityTheory.Xgn.exists_holomorphic_disc_avoiding_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:47:24.972785+00:00
 -- url     : https://prove2.me/theorems/74b39ae3-f204-58d9-8d07-c52017c77376

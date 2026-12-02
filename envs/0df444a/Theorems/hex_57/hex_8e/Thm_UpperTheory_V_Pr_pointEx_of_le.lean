@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8e.Thm_UpperTheory_V_Pr_pointEx_of_le
 -- name    : UpperTheory.V.Pr.pointEx_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:02:30.547227+00:00
 -- url     : https://prove2.me/theorems/578e243c-24f1-54a7-a72a-12136f578c5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_68.Thm_Formalism_MainNotions_Ext_delta_ne_holds
 -- name    : Formalism.MainNotions.Ext.delta_ne_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:33:34.491839+00:00
 -- url     : https://prove2.me/theorems/b068d9e7-3076-46f7-a9e2-7dd291cc0e12

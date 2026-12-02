@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_8e.Thm_PI_VolStabSW_volAA_holds
 -- name    : PI.VolStabSW.volAA_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T23:08:13.325005+00:00
 -- url     : https://prove2.me/theorems/0e8ea62d-a856-466c-a081-eabc7aabc144

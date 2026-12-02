@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_72.Thm_P2M_Formalism_BasicNotions_Examples__NZ_standardBaseSide_latticeDefined_db34b7820e04
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_standardBaseSide_latticeDefined_db34b7820e04
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:42:34.228934+00:00
 -- url     : https://prove2.me/theorems/e972973e-85bd-5760-aac1-504b884dbbcf

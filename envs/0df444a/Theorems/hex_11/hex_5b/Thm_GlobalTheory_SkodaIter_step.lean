@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5b.Thm_GlobalTheory_SkodaIter_step
 -- name    : GlobalTheory.SkodaIter.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:10:55.046065+00:00
 -- url     : https://prove2.me/theorems/115bf84f-3b69-5b8a-a05f-c812cea539c4

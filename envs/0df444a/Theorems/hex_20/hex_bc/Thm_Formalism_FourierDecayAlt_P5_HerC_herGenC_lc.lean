@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bc.Thm_Formalism_FourierDecayAlt_P5_HerC_herGenC_lc
 -- name    : Formalism.FourierDecayAlt.P5.HerC.herGenC_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:03:45.872053+00:00
 -- url     : https://prove2.me/theorems/20bc7b04-c9a3-5294-96c5-2051500663fa

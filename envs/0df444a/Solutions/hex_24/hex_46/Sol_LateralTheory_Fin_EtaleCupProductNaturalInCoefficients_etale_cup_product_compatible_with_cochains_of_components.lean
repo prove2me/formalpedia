@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for LateralTheory.Fin.EtaleCupProductNaturalInCoefficients.etale_cup_product_compatible_with_cochains_of_components
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-02T14:10:06.207079+00:00
+-- url     : https://prove2.me/submissions/0d4831a7-0cc7-46ee-a3ca-c24a5f537c1e
+
+import Definitions.hex_7f.hex_48.Def_Development_EtaleCohomology_TateTwists_EtaleAlexanderWhitneyCupCochainExistsHolds
+import Definitions.hex_bd.hex_fe.Def_Development_EtaleCohomology_TateTwists_EtaleCupAlexanderWhitneyUniquenessHolds
+import Definitions.hex_7b.hex_b8.Def_Development_EtaleCohomology_TateTwists_EtaleCupAlexanderWhitneyLeibnizSuccHolds
+import Definitions.hex_7c.hex_50.Def_Development_EtaleCohomology_TateTwists_EtaleCupAlexanderWhitneyLeibnizOfSucc
+import Definitions.hex_98.hex_63.Def_Development_EtaleCohomology_TateTwists_EtaleAlexanderWhitneyCupCochainExistsForPairing
+import Definitions.hex_a0.hex_5b.Def_Development_EtaleCohomology_TateTwists_EtaleCupCompatibleWithCoefficientMapsOfSpec
+import Definitions.hex_16.hex_9e.Def_Development_EtaleCohomology_TateTwists_EtaleAlexanderWhitneyCupExistsOfComponents
+import Theorems.hex_31.hex_30.Thm_LateralTheory_Fin_EtaleCupProductNaturalInCoefficients_etale_cup_product_compatibility_specification_of_components
+import Theorems.hex_4c.hex_60.Thm_LateralTheory_EtaleFoundations_etale_cup_compatible_with_coefficient_maps_of_spec
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.Fin LateralTheory.Fin.EtaleCupProductNaturalInCoefficients
+namespace LateralTheory.Fin.EtaleCupProductNaturalInCoefficients
+theorem _root_.solution : LateralTheory.EtaleFoundations.EtaleCupProductNaturalInCoefficients := by
+  apply LateralTheory.EtaleFoundations.etale_cup_compatible_with_coefficient_maps_of_spec <;> first | exact etale_cup_product_compatibility_specification_of_components
+end LateralTheory.Fin.EtaleCupProductNaturalInCoefficients

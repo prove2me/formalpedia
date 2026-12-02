@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4b.Thm_GlobalTheory_ModelSquareFunctions_surjective_appTop_square
 -- name    : GlobalTheory.ModelSquareFunctions.surjective_appTop_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T04:21:59.435139+00:00
 -- url     : https://prove2.me/theorems/e74bdded-6080-53f2-949f-7e9b636c915f

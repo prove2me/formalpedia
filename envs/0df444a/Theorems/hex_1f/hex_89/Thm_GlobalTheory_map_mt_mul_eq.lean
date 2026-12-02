@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_89.Thm_GlobalTheory_map_mt_mul_eq
 -- name    : GlobalTheory.map_mt_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:37:12.12919+00:00
 -- url     : https://prove2.me/theorems/1f892411-b1c0-5a29-b640-38a405795524

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e3.Thm_P2M_GroundTheory_Heights__Heights_Inter_contract_intersection_number_28dd973e576a
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_contract_intersection_number_28dd973e576a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T03:32:52.740502+00:00
 -- url     : https://prove2.me/theorems/2fe3612d-b534-56e7-8c9b-2bf64b8e659a

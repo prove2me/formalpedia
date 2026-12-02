@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8c.Thm_QAlgorithms_Papers_Independent_Intake100_P05_basisHiding
 -- name    : QAlgorithms.Papers.Independent.Intake100.P05.basisHiding
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T12:43:40.827987+00:00
 -- url     : https://prove2.me/theorems/588c51a2-4701-4ba3-93e4-00b66b0b16e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8b.Thm_NestedLogitAssort_PartialCapture_lemma9_identity
 -- name    : NestedLogitAssort.PartialCapture.lemma9_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:47:29.323995+00:00
 -- url     : https://prove2.me/theorems/208bfba5-6efe-43a3-9678-2b460195cbcf

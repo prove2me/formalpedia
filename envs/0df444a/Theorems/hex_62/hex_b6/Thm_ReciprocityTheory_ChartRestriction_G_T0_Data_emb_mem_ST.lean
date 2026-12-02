@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b6.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_emb_mem_ST
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.emb_mem_ST
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:39:31.617899+00:00
 -- url     : https://prove2.me/theorems/62b65182-85df-5c24-8c20-3d80eb2a3d92

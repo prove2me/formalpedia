@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_78.Thm_BSSN_auxiliary_traceless
 -- name    : BSSN.auxiliary_traceless
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T13:39:54.181161+00:00
 -- url     : https://prove2.me/theorems/a278a9c8-3283-5a67-a762-2ecd19ec8dea

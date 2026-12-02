@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_38.Thm_Formalism_MainNotions_G_family_bounds_of_local_systems
 -- name    : Formalism.MainNotions.G.family_bounds_of_local_systems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:25:20.43913+00:00
 -- url     : https://prove2.me/theorems/f3383904-5fac-57f2-9a7f-5bd2b46b5ca9

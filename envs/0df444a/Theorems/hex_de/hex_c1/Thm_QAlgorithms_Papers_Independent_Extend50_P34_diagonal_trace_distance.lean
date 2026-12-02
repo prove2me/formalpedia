@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c1.Thm_QAlgorithms_Papers_Independent_Extend50_P34_diagonal_trace_distance
 -- name    : QAlgorithms.Papers.Independent.Extend50.P34.diagonal_trace_distance
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T16:44:18.550764+00:00
 -- url     : https://prove2.me/theorems/dec1420b-3760-4aac-92ab-c590bf949feb

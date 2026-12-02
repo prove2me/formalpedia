@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a9.Thm_PositivityTheory_HtPt_Aig_coordFibreDeg
 -- name    : PositivityTheory.HtPt.Aig.coordFibreDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:07:10.5307+00:00
 -- url     : https://prove2.me/theorems/80a903e0-1393-5d1d-ab1d-d6d16f727dcd

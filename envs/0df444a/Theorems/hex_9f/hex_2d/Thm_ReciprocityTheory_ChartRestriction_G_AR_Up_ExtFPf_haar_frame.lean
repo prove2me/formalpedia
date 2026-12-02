@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_2d.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_ExtFPf_haar_frame
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.haar_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:50:27.848051+00:00
 -- url     : https://prove2.me/theorems/9f2db6e2-6a98-467b-b10f-2b07d09863ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6a.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_UpDivB_iter_div
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.UpDivB.iter_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:03:01.470697+00:00
 -- url     : https://prove2.me/theorems/c46a50e4-1e0c-511a-a762-3ad66b77d9af

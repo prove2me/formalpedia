@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for Formalism.L2.PairingIndexBounds.Rec.halvesRec_of_clos
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-02T13:16:29.049153+00:00
+-- url     : https://prove2.me/submissions/53962d4f-0242-4d16-9871-5a6368af10ff
+
+import Definitions.hex_5b.hex_fd.Def_Formalism_LocalToGlobal_PairingIndexBounds_HalvesRecursion_BoundedHalfModels_EqOffBound
+import Definitions.hex_38.hex_3c.Def_Formalism_LocalToGlobal_GlobalTheory_GL3_PLinkThIndep
+import Definitions.hex_56.hex_57.Def_Formalism_LocalToGlobal_PairingIndexBounds_HalvesRecursion_BoundedHalfModels_AdicBoxOpenness_CentralCharacterLocalHolds
+import Definitions.hex_fc.hex_59.Def_Formalism_LocalToGlobal_PairingIndexBounds_HalvesRecursion_BoundedHalfModels_AdicBoxOpenness_SqPowMulInvDivPowEqProdPow
+import Definitions.hex_38.hex_70.Def_Formalism_LocalToGlobal_PairingIndexBounds_HalvesRecursion_BoundedHalfModels_Assemble
+import Theorems.hex_74.hex_7f.Thm_Formalism_L2_PairingIndexBounds_Rec_halvesRec_of_facts
+import Theorems.hex_2e.hex_6f.Thm_Formalism_L2_PairingIndexBounds_Rec_admissible_unipotent_holds
+import Theorems.hex_b5.hex_72.Thm_Formalism_L2_PairingIndexBounds_Rec_central_character_local_holds
+import Theorems.hex_ed.hex_d8.Thm_Formalism_L2_PairingIndexBounds_Rec_equality_off_boundary_holds
+import Theorems.hex_cf.hex_69.Thm_Formalism_L2_PairingIndexBounds_Rec_genHalves_of
+import Theorems.hex_23.hex_f3.Thm_Formalism_L2_PairingIndexBounds_Rec_good_duality_holds
+import Theorems.hex_8c.hex_c6.Thm_Formalism_L2_PairingIndexBounds_Rec_lattice_equality_map_holds
+import Theorems.hex_7b.hex_18.Thm_Formalism_L2_PairingIndexBounds_Rec_multiplicity_equality_holds
+import Theorems.hex_26.hex_54.Thm_Formalism_L2_PairingIndexBounds_Rec_pairing_bound_holds
+import Theorems.hex_56.hex_f8.Thm_Formalism_L2_PairingIndexBounds_Rec_phi_injective_holds
+import Theorems.hex_ab.hex_36.Thm_Formalism_L2_PairingIndexBounds_Rec_uniformizer_element_holds
+import Theorems.hex_a1.hex_f1.Thm_Formalism_L2_PairingIndexBounds_Rec_unipotent_pairing_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped BigOperators
+open Formalism Formalism.L2 Formalism.L2.PairingIndexBounds Formalism.L2.PairingIndexBounds.Rec
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions.TaylorLogMetric Formalism.MainNotions.GL3Theta Formalism.L2.PairingIndexBounds.Mv Formalism.L2.Th1.H Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity
+namespace Formalism.L2.PairingIndexBounds.Rec
+theorem _root_.solution (hC : ClosChar) (hAp : ApproxLow) (hA : HfIntRec) (hB : SelfDualRec) : HalvesRec :=
+  halvesRec_of_facts (genHalves_of hC hAp) lattice_equality_map_holds multiplicity_equality_holds phi_injective_holds uniformizer_element_holds central_character_local_holds
+    equality_off_boundary_holds pairing_bound_holds admissible_unipotent_holds unipotent_pairing_holds good_duality_holds hA hB
+end Formalism.L2.PairingIndexBounds.Rec

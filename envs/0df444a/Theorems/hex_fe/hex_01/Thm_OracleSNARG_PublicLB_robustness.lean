@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_01.Thm_OracleSNARG_PublicLB_robustness
 -- name    : OracleSNARG.PublicLB.robustness
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:48:52.390781+00:00
 -- url     : https://prove2.me/theorems/fe0123be-92fe-4c25-b35e-a3fa10154275

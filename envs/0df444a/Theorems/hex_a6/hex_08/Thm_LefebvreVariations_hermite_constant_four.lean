@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_08.Thm_LefebvreVariations_hermite_constant_four
 -- name    : LefebvreVariations.hermite_constant_four
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:24:11.213807+00:00
 -- url     : https://prove2.me/theorems/a6083879-3017-4a30-987d-88641ae40491

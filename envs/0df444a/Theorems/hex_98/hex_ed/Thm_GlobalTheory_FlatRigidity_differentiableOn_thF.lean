@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ed.Thm_GlobalTheory_FlatRigidity_differentiableOn_thF
 -- name    : GlobalTheory.FlatRigidity.differentiableOn_thF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:00:05.801733+00:00
 -- url     : https://prove2.me/theorems/98edbb2d-fe09-529a-addc-6541b49c2eda

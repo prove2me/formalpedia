@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_88.Thm_GlobalTheory_T_leviAt_weight_add_nsmul_large_on_compact
 -- name    : GlobalTheory.T.leviAt_weight_add_nsmul_large_on_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:42:49.506995+00:00
 -- url     : https://prove2.me/theorems/16887742-1e5e-575e-9a00-2d10d4db9b93

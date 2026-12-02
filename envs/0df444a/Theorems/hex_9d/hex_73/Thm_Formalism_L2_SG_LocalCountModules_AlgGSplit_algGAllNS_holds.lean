@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_73.Thm_Formalism_L2_SG_LocalCountModules_AlgGSplit_algGAllNS_holds
 -- name    : Formalism.L2.SG.LocalCountModules.AlgGSplit.algGAllNS_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:27:23.844177+00:00
 -- url     : https://prove2.me/theorems/9d73839f-53b5-563a-a7f1-18e019d8cf06

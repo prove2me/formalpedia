@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_7e.Thm_NonadaptiveSFT_lemma_6
 -- name    : NonadaptiveSFT.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T12:21:56.317497+00:00
 -- url     : https://prove2.me/theorems/827ee4a3-4ce8-40dd-9571-683496bc9911

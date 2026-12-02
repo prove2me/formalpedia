@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_61.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ModulePieceHilbert_proof_8f4b0acfc920
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ModulePieceHilbert_proof_8f4b0acfc920
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:21:54.729927+00:00
 -- url     : https://prove2.me/theorems/0e61bd98-c012-52c7-b6b4-d57afb0f829f

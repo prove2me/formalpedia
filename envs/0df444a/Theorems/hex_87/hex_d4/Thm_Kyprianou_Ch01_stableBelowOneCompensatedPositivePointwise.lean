@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d4.Thm_Kyprianou_Ch01_stableBelowOneCompensatedPositivePointwise
 -- name    : Kyprianou.Ch01.stableBelowOneCompensatedPositivePointwise
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T20:35:42.565172+00:00
 -- url     : https://prove2.me/theorems/87d4ecff-5865-41e0-a751-68c36d4d2247

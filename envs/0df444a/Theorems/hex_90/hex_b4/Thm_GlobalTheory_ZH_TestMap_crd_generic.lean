@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b4.Thm_GlobalTheory_ZH_TestMap_crd_generic
 -- name    : GlobalTheory.ZH.TestMap.crd_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:28:11.684191+00:00
 -- url     : https://prove2.me/theorems/90b4f912-5638-5828-8cc9-a9c45e36967f

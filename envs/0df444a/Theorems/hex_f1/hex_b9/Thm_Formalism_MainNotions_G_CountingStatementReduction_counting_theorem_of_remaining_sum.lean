@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b9.Thm_Formalism_MainNotions_G_CountingStatementReduction_counting_theorem_of_remaining_sum
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.counting_theorem_of_remaining_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:31:48.695858+00:00
 -- url     : https://prove2.me/theorems/f1b9dd32-9d10-5a66-9765-beae5e46b613

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6a.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_good_ball
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.good_ball
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T16:45:10.70457+00:00
 -- url     : https://prove2.me/theorems/9c6a77ec-5586-4ba8-bb90-e6752d84ee66

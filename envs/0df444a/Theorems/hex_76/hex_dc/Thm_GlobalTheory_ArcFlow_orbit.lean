@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_dc.Thm_GlobalTheory_ArcFlow_orbit
 -- name    : GlobalTheory.ArcFlow.orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:23:39.602272+00:00
 -- url     : https://prove2.me/theorems/76dcfe2d-ebc3-589a-83a3-4e3e0c1700ab

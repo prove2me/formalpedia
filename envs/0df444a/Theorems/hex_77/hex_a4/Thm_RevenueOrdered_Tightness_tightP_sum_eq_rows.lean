@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a4.Thm_RevenueOrdered_Tightness_tightP_sum_eq_rows
 -- name    : RevenueOrdered.Tightness.tightP_sum_eq_rows
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:17:04.183616+00:00
 -- url     : https://prove2.me/theorems/77a45a4b-9b6e-4d4b-9a32-27f0b6b4c755

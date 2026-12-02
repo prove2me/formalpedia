@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_65.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwD_decomp
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwD_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:11:15.767623+00:00
 -- url     : https://prove2.me/theorems/9f658516-e1a7-4625-aedb-6c41c5b8e9b1

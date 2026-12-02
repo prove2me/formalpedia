@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_33.Thm_Formalism_MainNotions_IntegralHeckeForms_eThPsi_le
 -- name    : Formalism.MainNotions.IntegralHeckeForms.eThPsi_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:36:47.706637+00:00
 -- url     : https://prove2.me/theorems/5833ebc0-c0cd-4694-b70f-da7cc787de28

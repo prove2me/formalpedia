@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_70.Thm_GlobalTheory_AlphaPair_IsAlpha_eq_one_of_tangent
 -- name    : GlobalTheory.AlphaPair.IsAlpha.eq_one_of_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:14:41.768121+00:00
 -- url     : https://prove2.me/theorems/e370ec63-a854-5be1-85d1-8119ac96c0c8

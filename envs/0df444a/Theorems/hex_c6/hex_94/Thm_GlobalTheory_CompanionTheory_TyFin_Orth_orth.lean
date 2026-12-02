@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_94.Thm_GlobalTheory_CompanionTheory_TyFin_Orth_orth
 -- name    : GlobalTheory.CompanionTheory.TyFin.Orth.orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T12:19:08.326313+00:00
 -- url     : https://prove2.me/theorems/c69461ef-5112-4c6d-af82-92894b92c5d6

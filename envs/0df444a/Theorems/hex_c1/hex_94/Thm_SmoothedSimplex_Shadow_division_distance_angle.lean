@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_94.Thm_SmoothedSimplex_Shadow_division_distance_angle
 -- name    : SmoothedSimplex.Shadow.division_distance_angle
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T12:47:45.571981+00:00
 -- url     : https://prove2.me/theorems/c19468ca-b1ba-4667-b1fb-e410c8cb9e2f

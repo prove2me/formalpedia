@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f4.Thm_P2M_GroundTheory_Heights__Heights_Inter_LocRingInj_le_of_locRing_eq_a9dd9a864b28
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_LocRingInj_le_of_locRing_eq_a9dd9a864b28
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T03:44:10.176194+00:00
 -- url     : https://prove2.me/theorems/95f48798-b47b-4974-853b-7eb7eff433a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4a.Thm_ReciprocityTheory_AnForm_R_blkNorm_ne_zero_iff
 -- name    : ReciprocityTheory.AnForm.R.blkNorm_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:42:43.287544+00:00
 -- url     : https://prove2.me/theorems/a94a7363-6d95-437b-b7e9-42b458403028

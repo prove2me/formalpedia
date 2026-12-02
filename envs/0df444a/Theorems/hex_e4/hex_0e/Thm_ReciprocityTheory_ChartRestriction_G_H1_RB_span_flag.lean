@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0e.Thm_ReciprocityTheory_ChartRestriction_G_H1_RB_span_flag
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.RB.span_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:26:11.037409+00:00
 -- url     : https://prove2.me/theorems/e40e9b41-e6cc-4048-b93d-7b858e63d951

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_Giv_graphStatement
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.graphStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:50:06.269207+00:00
 -- url     : https://prove2.me/theorems/b0c7e074-b7c6-53db-88a3-406f6aca378d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d0.Thm_LefebvreVariations_efx_four_agents_six_goods
 -- name    : LefebvreVariations.efx_four_agents_six_goods
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:21:51.624708+00:00
 -- url     : https://prove2.me/theorems/4ad0f75a-9b27-4cc1-b165-6d63c13358b2

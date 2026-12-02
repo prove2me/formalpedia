@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e6.Thm_ReciprocityTheory_PGsh_Up_av_full
 -- name    : ReciprocityTheory.PGsh.Up.av_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T17:14:30.721078+00:00
 -- url     : https://prove2.me/theorems/42e6d55f-1cef-51ca-97e5-3a6ebad32ef2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6a.Thm_PosteriorSamplingRL_Regret_eq8_regret_width_bound
 -- name    : PosteriorSamplingRL.Regret.eq8_regret_width_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T21:07:11.520487+00:00
 -- url     : https://prove2.me/theorems/f06a544b-3829-4086-af16-71926b160136

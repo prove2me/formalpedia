@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a8.Thm_Formalism_MainNotions_V_Pf_V2_Calc_rulePos
 -- name    : Formalism.MainNotions.V.Pf.V2.Calc.rulePos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:26:19.601262+00:00
 -- url     : https://prove2.me/theorems/09a822db-4b80-586a-96dd-5582ccb27557

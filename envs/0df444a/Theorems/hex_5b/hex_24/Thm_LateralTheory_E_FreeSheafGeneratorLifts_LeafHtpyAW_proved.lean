@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_24.Thm_LateralTheory_E_FreeSheafGeneratorLifts_LeafHtpyAW_proved
 -- name    : LateralTheory.E.FreeSheafGeneratorLifts.LeafHtpyAW_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T20:31:16.543398+00:00
 -- url     : https://prove2.me/theorems/5b24b19a-6365-5779-aee1-725ea2a95c8e

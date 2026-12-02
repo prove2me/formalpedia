@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_de.Thm_Formalism_MainNotions_S_Pv_QuotUniq_quotLeftNorm
 -- name    : Formalism.MainNotions.S.Pv.QuotUniq.quotLeftNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:16:46.386928+00:00
 -- url     : https://prove2.me/theorems/1bdeadb9-72f9-479a-acc7-a107e9b39bdf

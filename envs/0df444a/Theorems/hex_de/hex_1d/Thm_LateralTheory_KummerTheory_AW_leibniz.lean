@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1d.Thm_LateralTheory_KummerTheory_AW_leibniz
 -- name    : LateralTheory.KummerTheory.AW.leibniz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T19:38:47.393938+00:00
 -- url     : https://prove2.me/theorems/de1db03d-d9ad-5331-bc2c-a0bd4b78f5be

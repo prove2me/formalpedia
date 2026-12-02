@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d2.Thm_OptLocalHamSim_eq_102_103
 -- name    : OptLocalHamSim.eq_102_103
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:34:02.025064+00:00
 -- url     : https://prove2.me/theorems/bbd21c65-7154-466c-8dda-db653da5d061

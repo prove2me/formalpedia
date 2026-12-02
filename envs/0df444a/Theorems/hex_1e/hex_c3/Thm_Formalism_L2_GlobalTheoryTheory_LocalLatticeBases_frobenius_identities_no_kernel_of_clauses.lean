@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c3.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_frobenius_identities_no_kernel_of_clauses
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.frobenius_identities_no_kernel_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:49:12.066303+00:00
 -- url     : https://prove2.me/theorems/1ec35d8c-0932-5d71-a185-26671d882f3f

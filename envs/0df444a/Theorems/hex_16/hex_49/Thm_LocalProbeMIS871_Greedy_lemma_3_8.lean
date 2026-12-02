@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_49.Thm_LocalProbeMIS871_Greedy_lemma_3_8
 -- name    : LocalProbeMIS871.Greedy.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T01:53:25.563199+00:00
 -- url     : https://prove2.me/theorems/1649ebae-b69a-4873-afdc-d190567fb885

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_dd.Thm_QEC_Distillation_bk05TCompleteSemanticSchedule_preparedInput_eq_run_preparedInput
 -- name    : QEC.Distillation.bk05TCompleteSemanticSchedule_preparedInput_eq_run_preparedInput
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-21T21:36:16.98953+00:00
 -- url     : https://prove2.me/theorems/bcddb7f5-0cc7-475a-add8-539045f9d03f

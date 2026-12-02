@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_55.Thm_SkipListConc_lemma_2_6
 -- name    : SkipListConc.lemma_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:52:53.417259+00:00
 -- url     : https://prove2.me/theorems/f955c5da-99d7-42f0-acf6-9c09c2ec2c5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2b.Thm_QueueBandit_LateLower_corollary_20
 -- name    : QueueBandit.LateLower.corollary_20
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:40:16.027018+00:00
 -- url     : https://prove2.me/theorems/022bd12b-29fc-4529-9015-2a84712afd95

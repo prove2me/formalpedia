@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d9.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_free_total
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.free_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:30:23.261132+00:00
 -- url     : https://prove2.me/theorems/80d9e254-8b56-50ae-aa54-8b8a313dc92e

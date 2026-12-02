@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b7.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwA_val_locInt
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwA_val_locInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T10:34:06.329542+00:00
 -- url     : https://prove2.me/theorems/1ab70a6a-16ee-4810-9839-fbbd29368dad

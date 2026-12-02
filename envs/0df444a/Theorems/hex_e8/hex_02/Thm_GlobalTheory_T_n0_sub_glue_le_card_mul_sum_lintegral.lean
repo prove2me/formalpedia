@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_02.Thm_GlobalTheory_T_n0_sub_glue_le_card_mul_sum_lintegral
 -- name    : GlobalTheory.T.n0_sub_glue_le_card_mul_sum_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:44:11.311382+00:00
 -- url     : https://prove2.me/theorems/e8022600-db34-5af7-9610-2f05fbbfdf6c

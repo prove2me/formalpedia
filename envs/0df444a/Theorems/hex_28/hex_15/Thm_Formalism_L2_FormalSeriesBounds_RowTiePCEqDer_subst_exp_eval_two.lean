@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_15.Thm_Formalism_L2_FormalSeriesBounds_RowTiePCEqDer_subst_exp_eval_two
 -- name    : Formalism.L2.FormalSeriesBounds.RowTiePCEqDer.subst_exp_eval_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:14:55.809352+00:00
 -- url     : https://prove2.me/theorems/281542ab-a989-5f6c-9778-4daac4498a9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ac.Thm_Formalism_FourierDecayAlt_P_PTieB_qqi_rel_n
 -- name    : Formalism.FourierDecayAlt.P.PTieB.qqi_rel_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:58:16.138357+00:00
 -- url     : https://prove2.me/theorems/10ac874e-6620-5737-9315-5d0eff256209

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_75.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_Br_proposition_eleven_two_along_family
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.Br.proposition_eleven_two_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:56:40.893638+00:00
 -- url     : https://prove2.me/theorems/4c754e8f-9246-545c-b8aa-29abbfde63b6

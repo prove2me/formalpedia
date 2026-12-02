@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e8.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_poly_coeff_eq_zero
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.poly_coeff_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T05:39:44.909132+00:00
 -- url     : https://prove2.me/theorems/bfe8144b-87e3-53a3-bd6f-be80d56f0015

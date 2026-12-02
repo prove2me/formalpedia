@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d7.Thm_GlobalTheory_bijective_prod_quotient_of_mem_annihilator_ker
 -- name    : GlobalTheory.bijective_prod_quotient_of_mem_annihilator_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T12:13:42.729305+00:00
 -- url     : https://prove2.me/theorems/37d70218-721a-478d-8e1d-861c44eca846

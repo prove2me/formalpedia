@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ec.Thm_GlobalTheory_IsomModN_hermLoc_nsmul_left
 -- name    : GlobalTheory.IsomModN.hermLoc_nsmul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:10:16.142243+00:00
 -- url     : https://prove2.me/theorems/dfecbe13-40af-5183-8619-e768046143a7

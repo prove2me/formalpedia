@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2c.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_fixed_class_mem_level
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.fixed_class_mem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:49:09.48583+00:00
 -- url     : https://prove2.me/theorems/e22cd316-d266-5daa-9abd-679621a719e2

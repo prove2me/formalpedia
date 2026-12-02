@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3f.Thm_GlobalTheory_ZeroFreeHalf_main
 -- name    : GlobalTheory.ZeroFreeHalf.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T21:55:27.978945+00:00
 -- url     : https://prove2.me/theorems/103f9e22-f993-4648-baa2-061ddf580f4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ef.Thm_UpperTheory_V_AlgebraTools_lemma_L
 -- name    : UpperTheory.V.AlgebraTools.lemma_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T02:28:27.844377+00:00
 -- url     : https://prove2.me/theorems/ceefab97-1876-49c5-99c0-fad702916f6f

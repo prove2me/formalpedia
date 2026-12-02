@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_43.Thm_GlobalTheory_FlagCurve_erase_sdiff_erase
 -- name    : GlobalTheory.FlagCurve.erase_sdiff_erase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:25:05.5958+00:00
 -- url     : https://prove2.me/theorems/e043bbc1-c86c-5477-b0bb-4909a8e0958a

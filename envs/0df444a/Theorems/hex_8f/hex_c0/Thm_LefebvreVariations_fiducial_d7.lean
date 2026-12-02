@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c0.Thm_LefebvreVariations_fiducial_d7
 -- name    : LefebvreVariations.fiducial_d7
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:15:41.816288+00:00
 -- url     : https://prove2.me/theorems/8fc0ea33-1803-45f4-bb32-da68d082c6c8

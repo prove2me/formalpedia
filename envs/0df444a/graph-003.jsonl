@@ -21564,10 +21564,10 @@
 {"parent": "CSSNearGV.Amplification.spectral_enumerator", "child": "CSSNearGV_Amplification_Estimates", "via": ["statement"]}
 {"parent": "CSSNearGV.Amplification.spectral_facts", "child": "CSSNearGV_Amplification_Estimates", "via": ["statement"]}
 {"parent": "CSSNearGV.Amplification.strict_improvement", "child": "CSSNearGV_Amplification_Estimates", "via": ["statement"]}
-{"parent": "CSSNearGV.Amplification.threshold_convergence", "child": "CSSNearGV_Amplification_Estimates", "via": ["statement"]}
+{"parent": "CSSNearGV.Amplification.threshold_convergence", "child": "CSSNearGV_Amplification_Estimates", "via": ["solution", "statement"]}
 {"parent": "CSSNearGV.Amplification.threshold_monotone", "child": "CSSNearGV_Amplification_Estimates", "via": ["statement"]}
 {"parent": "CSSNearGV.Amplification.threshold_positive", "child": "CSSNearGV_Amplification_Estimates", "via": ["statement"]}
-{"parent": "CSSNearGV.Amplification.threshold_upper", "child": "CSSNearGV_Amplification_Estimates", "via": ["statement"]}
+{"parent": "CSSNearGV.Amplification.threshold_upper", "child": "CSSNearGV_Amplification_Estimates", "via": ["solution", "statement"]}
 {"parent": "CSSNearGV.Amplification.transition_domination", "child": "CSSNearGV_Amplification_Estimates", "via": ["statement"]}
 {"parent": "CSSNearGV_Amplification_Encoder", "child": "CSSNearGV_Amplification_Ensemble", "via": ["statement"]}
 {"parent": "CSSNearGV_Amplification_Encoder", "child": "DepthOneQExp_cnotGate", "via": ["statement"]}
@@ -24360,9 +24360,9 @@
 {"parent": "CatalyticMatching_General_Tutte", "child": "CatalyticMatching_General_Encoding", "via": ["statement"]}
 {"parent": "CatalyticMatching_General_WeightedPfaffian", "child": "CatalyticMatching_General_Pfaffian", "via": ["statement"]}
 {"parent": "CatalyticMatching_General_WeightedPfaffian", "child": "CatalyticMatching_General_Tutte", "via": ["statement"]}
-{"parent": "CatalyticRD.crd2_integral_laplacian_neumann", "child": "CatalyticRD_Setup", "via": ["statement"]}
-{"parent": "CatalyticRD.crd2_omega_limit_equilibria", "child": "CatalyticRD_Setup", "via": ["statement"]}
-{"parent": "CatalyticRD.crd2_solution_pos", "child": "CatalyticRD_Setup", "via": ["statement"]}
+{"parent": "CatalyticRD.crd2_integral_laplacian_neumann", "child": "CatalyticRD_Setup", "via": ["solution", "statement"]}
+{"parent": "CatalyticRD.crd2_omega_limit_equilibria", "child": "CatalyticRD_Setup", "via": ["solution", "statement"]}
+{"parent": "CatalyticRD.crd2_solution_pos", "child": "CatalyticRD_Setup", "via": ["solution", "statement"]}
 {"parent": "CatalyticRD.positive_equilibrium_global_attractor", "child": "CatalyticRD.crd2_integral_laplacian_neumann", "via": ["solution"]}
 {"parent": "CatalyticRD.positive_equilibrium_global_attractor", "child": "CatalyticRD.crd2_omega_limit_equilibria", "via": ["solution"]}
 {"parent": "CatalyticRD.positive_equilibrium_global_attractor", "child": "CatalyticRD.crd2_solution_pos", "via": ["solution"]}
@@ -24448,7 +24448,7 @@
 {"parent": "CatalyticTreeEval.Main.corollary_B_6", "child": "CatalyticTreeEval_Main_Polynomials", "via": ["statement"]}
 {"parent": "CatalyticTreeEval.Main.detector_coefficients_explicit", "child": "CatalyticTreeEval_DetectorCoefficients", "via": ["solution", "statement"]}
 {"parent": "CatalyticTreeEval.Main.fixed_prime_coding_completion", "child": "CatalyticTreeEval_Main_Framework", "via": ["statement"]}
-{"parent": "CatalyticTreeEval.Main.innerProgram_algebra", "child": "CatalyticTreeEval_Main_RegisterProgram", "via": ["statement"]}
+{"parent": "CatalyticTreeEval.Main.innerProgram_algebra", "child": "CatalyticTreeEval_Main_RegisterProgram", "via": ["solution", "statement"]}
 {"parent": "CatalyticTreeEval.Main.lemma_3_19", "child": "CatalyticTreeEval.Main.canonical_decoder_access", "via": ["solution"]}
 {"parent": "CatalyticTreeEval.Main.lemma_3_19", "child": "CatalyticTreeEval.Main.canonical_decoder_properties", "via": ["solution"]}
 {"parent": "CatalyticTreeEval.Main.lemma_3_19", "child": "CatalyticTreeEval_Main_Decoder", "via": ["solution", "statement"]}
@@ -50012,8 +50012,8 @@
 {"parent": "ChanceStateCtrl.General.proposition_2_6_a", "child": "ChanceStateCtrl.General.lemma_2_5", "via": ["solution"]}
 {"parent": "ChanceStateCtrl.General.proposition_2_6_a", "child": "ChanceStateCtrl.General.theorem_2_2_lipschitz", "via": ["solution"]}
 {"parent": "ChanceStateCtrl.General.proposition_2_6_a", "child": "ChanceStateCtrl_General_Setting", "via": ["solution", "statement"]}
-{"parent": "ChanceStateCtrl.General.proposition_2_6_b", "child": "ChanceStateCtrl_General_Radial", "via": ["statement"]}
-{"parent": "ChanceStateCtrl.General.proposition_2_6_b", "child": "ChanceStateCtrl_General_Setting", "via": ["statement"]}
+{"parent": "ChanceStateCtrl.General.proposition_2_6_b", "child": "ChanceStateCtrl_General_Radial", "via": ["solution", "statement"]}
+{"parent": "ChanceStateCtrl.General.proposition_2_6_b", "child": "ChanceStateCtrl_General_Setting", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.General.theorem_2_2_e_lipschitz_bounded", "child": "ChanceStateCtrl_General_Radial", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.General.theorem_2_2_e_lipschitz_bounded", "child": "ChanceStateCtrl_General_Setting", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.General.theorem_2_2_e_lipschitz_moderate", "child": "ChanceStateCtrl_General_Radial", "via": ["solution", "statement"]}
@@ -50023,10 +50023,10 @@
 {"parent": "ChanceStateCtrl.General.theorem_2_2_lipschitz", "child": "ChanceStateCtrl.General.theorem_2_2_e_lipschitz_moderate", "via": ["solution"]}
 {"parent": "ChanceStateCtrl.General.theorem_2_2_lipschitz", "child": "ChanceStateCtrl_General_Radial", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.General.theorem_2_2_lipschitz", "child": "ChanceStateCtrl_General_Setting", "via": ["solution", "statement"]}
-{"parent": "ChanceStateCtrl.General.theorem_2_2_subdiff", "child": "ChanceStateCtrl_General_Radial", "via": ["statement"]}
-{"parent": "ChanceStateCtrl.General.theorem_2_2_subdiff", "child": "ChanceStateCtrl_General_Setting", "via": ["statement"]}
-{"parent": "ChanceStateCtrl.General.theorem_2_4", "child": "ChanceStateCtrl_General_Radial", "via": ["statement"]}
-{"parent": "ChanceStateCtrl.General.theorem_2_4", "child": "ChanceStateCtrl_General_Setting", "via": ["statement"]}
+{"parent": "ChanceStateCtrl.General.theorem_2_2_subdiff", "child": "ChanceStateCtrl_General_Radial", "via": ["solution", "statement"]}
+{"parent": "ChanceStateCtrl.General.theorem_2_2_subdiff", "child": "ChanceStateCtrl_General_Setting", "via": ["solution", "statement"]}
+{"parent": "ChanceStateCtrl.General.theorem_2_4", "child": "ChanceStateCtrl_General_Radial", "via": ["solution", "statement"]}
+{"parent": "ChanceStateCtrl.General.theorem_2_4", "child": "ChanceStateCtrl_General_Setting", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.PDE.clarke_singleton_strict", "child": "ChanceStateCtrl_PDE_Setting", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.PDE.corollary_2_11", "child": "ChanceStateCtrl.General.theorem_2_2_lipschitz", "via": ["solution"]}
 {"parent": "ChanceStateCtrl.PDE.corollary_2_11", "child": "ChanceStateCtrl.General.theorem_2_2_subdiff", "via": ["solution"]}
@@ -50054,8 +50054,8 @@
 {"parent": "ChanceStateCtrl.PDE.lemma_2_10", "child": "ChanceStateCtrl_PDE_Setting", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.PDE.lemma_2_13", "child": "ChanceStateCtrl_PDE_Model", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.PDE.lemma_2_13", "child": "ChanceStateCtrl_PDE_Setting", "via": ["solution", "statement"]}
-{"parent": "ChanceStateCtrl.PDE.lemma_2_14", "child": "ChanceStateCtrl_PDE_Model", "via": ["statement"]}
-{"parent": "ChanceStateCtrl.PDE.lemma_2_14", "child": "ChanceStateCtrl_PDE_Setting", "via": ["statement"]}
+{"parent": "ChanceStateCtrl.PDE.lemma_2_14", "child": "ChanceStateCtrl_PDE_Model", "via": ["solution", "statement"]}
+{"parent": "ChanceStateCtrl.PDE.lemma_2_14", "child": "ChanceStateCtrl_PDE_Setting", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.PDE.lemma_2_9", "child": "ChanceStateCtrl_PDE_Model", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.PDE.lemma_2_9", "child": "ChanceStateCtrl_PDE_Setting", "via": ["solution", "statement"]}
 {"parent": "ChanceStateCtrl.PDE.theorem_2_15", "child": "ChanceStateCtrl.PDE.corollary_2_11", "via": ["solution"]}
@@ -54495,8 +54495,8 @@
 {"parent": "ChoiceCDLP.Asymptotic.asymptotic_optimality", "child": "ChoiceCDLP_Asymptotic_ChoiceNetwork", "via": ["statement"]}
 {"parent": "ChoiceCDLP.Asymptotic.asymptotic_optimality", "child": "ChoiceCDLP_Asymptotic_cdlpValue", "via": ["statement"]}
 {"parent": "ChoiceCDLP.Asymptotic.asymptotic_optimality", "child": "ChoiceCDLP_Asymptotic_dpValue", "via": ["statement"]}
-{"parent": "ChoiceCDLP.Asymptotic.cdlpValue_scaled", "child": "ChoiceCDLP_Asymptotic_ChoiceNetwork", "via": ["statement"]}
-{"parent": "ChoiceCDLP.Asymptotic.cdlpValue_scaled", "child": "ChoiceCDLP_Asymptotic_cdlpValue", "via": ["statement"]}
+{"parent": "ChoiceCDLP.Asymptotic.cdlpValue_scaled", "child": "ChoiceCDLP_Asymptotic_ChoiceNetwork", "via": ["solution", "statement"]}
+{"parent": "ChoiceCDLP.Asymptotic.cdlpValue_scaled", "child": "ChoiceCDLP_Asymptotic_cdlpValue", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Asymptotic.cdlp_le_dp_scaled_eventually", "child": "ChoiceCDLP_Asymptotic_ChoiceNetwork", "via": ["statement"]}
 {"parent": "ChoiceCDLP.Asymptotic.cdlp_le_dp_scaled_eventually", "child": "ChoiceCDLP_Asymptotic_cdlpValue", "via": ["statement"]}
 {"parent": "ChoiceCDLP.Asymptotic.cdlp_le_dp_scaled_eventually", "child": "ChoiceCDLP_Asymptotic_dpValue", "via": ["statement"]}
@@ -54510,14 +54510,14 @@
 {"parent": "ChoiceCDLP.Efficient.cdlp_positive_time_efficient", "child": "ChoiceCDLP_Efficient_cdlpOptimal", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.efficient_iff_exists_isMax", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["statement"]}
 {"parent": "ChoiceCDLP.Efficient.efficient_iff_exists_isMax", "child": "ChoiceCDLP_Efficient_IsEfficient", "via": ["statement"]}
-{"parent": "ChoiceCDLP.Efficient.frontier_monotoneOn_concaveOn", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["statement"]}
-{"parent": "ChoiceCDLP.Efficient.frontier_monotoneOn_concaveOn", "child": "ChoiceCDLP_Efficient_frontier", "via": ["statement"]}
+{"parent": "ChoiceCDLP.Efficient.frontier_monotoneOn_concaveOn", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["solution", "statement"]}
+{"parent": "ChoiceCDLP.Efficient.frontier_monotoneOn_concaveOn", "child": "ChoiceCDLP_Efficient_frontier", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.revenue_mono_of_efficient", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.revenue_mono_of_efficient", "child": "ChoiceCDLP_Efficient_IsEfficient", "via": ["solution", "statement"]}
-{"parent": "ChoiceCDLP.MNL.relaxation_same_optimal_value", "child": "ChoiceCDLP_MNL_mnlObjective", "via": ["statement"]}
-{"parent": "ChoiceCDLP.MNL.relaxation_same_optimal_value", "child": "ChoiceCDLP_MNL_relaxedObjective", "via": ["statement"]}
+{"parent": "ChoiceCDLP.MNL.relaxation_same_optimal_value", "child": "ChoiceCDLP_MNL_mnlObjective", "via": ["solution", "statement"]}
+{"parent": "ChoiceCDLP.MNL.relaxation_same_optimal_value", "child": "ChoiceCDLP_MNL_relaxedObjective", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.MNL.relaxedObjective_quasiconvexOn", "child": "ChoiceCDLP_MNL_relaxedObjective", "via": ["solution", "statement"]}
-{"parent": "ChoiceCDLP.MNL.sorted_prefix_optimal", "child": "ChoiceCDLP_MNL_relaxedObjective", "via": ["statement"]}
+{"parent": "ChoiceCDLP.MNL.sorted_prefix_optimal", "child": "ChoiceCDLP_MNL_relaxedObjective", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.MNL.top_ranked_optimal", "child": "ChoiceCDLP_MNL_mnlObjective", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP_Asymptotic_cdlpValue", "child": "ChoiceCDLP_Asymptotic_ChoiceNetwork", "via": ["statement"]}
 {"parent": "ChoiceCDLP_Asymptotic_dpValue", "child": "ChoiceCDLP_Asymptotic_ChoiceNetwork", "via": ["statement"]}

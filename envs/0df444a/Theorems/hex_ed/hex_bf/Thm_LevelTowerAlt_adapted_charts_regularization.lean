@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bf.Thm_LevelTowerAlt_adapted_charts_regularization
 -- name    : LevelTowerAlt.adapted_charts_regularization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:58:48.048051+00:00
 -- url     : https://prove2.me/theorems/edbf2040-72ea-5296-b3f5-d59195d36fca

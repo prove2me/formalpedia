@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_20.Thm_GlobalTheory_EtaProduct_exists_norm_val_eq
 -- name    : GlobalTheory.EtaProduct.exists_norm_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:04:02.330934+00:00
 -- url     : https://prove2.me/theorems/022033ec-b3a0-50fc-a406-03055a6b30a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e4.Thm_GlobalTheory_RepUniq_exists_iso_of_projRep
 -- name    : GlobalTheory.RepUniq.exists_iso_of_projRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T04:00:49.410557+00:00
 -- url     : https://prove2.me/theorems/0ce4fd61-dfa8-5010-878b-ce6c481abde5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9d.Thm_GlobalTheory_Twist_nonempty_twistTwistIso
 -- name    : GlobalTheory.Twist.nonempty_twistTwistIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:36:37.292728+00:00
 -- url     : https://prove2.me/theorems/0b9ddbd7-3790-4e94-8817-8ee0c34f28ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_19.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_hintIS_lin
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.hintIS_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T04:52:24.059496+00:00
 -- url     : https://prove2.me/theorems/2b198330-e047-4bf2-926a-3f95fc636be9

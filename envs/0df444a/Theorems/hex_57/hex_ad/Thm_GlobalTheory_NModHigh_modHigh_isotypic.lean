@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ad.Thm_GlobalTheory_NModHigh_modHigh_isotypic
 -- name    : GlobalTheory.NModHigh.modHigh_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T17:48:38.000441+00:00
 -- url     : https://prove2.me/theorems/57adb071-229f-5868-9a5b-df3e8a2208eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_16.Thm_Formalism_MainNotions_G_LatticeSystems_theta_kernel_expansion
 -- name    : Formalism.MainNotions.G.LatticeSystems.theta_kernel_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T06:20:25.891583+00:00
 -- url     : https://prove2.me/theorems/291651af-bf4d-519c-bf78-ae8f711bede8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_37.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_base_change_GL_comp_injective
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.base_change_GL_comp_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:22:38.61805+00:00
 -- url     : https://prove2.me/theorems/fc3759a2-f064-50fa-9948-0a1eb893c0d8

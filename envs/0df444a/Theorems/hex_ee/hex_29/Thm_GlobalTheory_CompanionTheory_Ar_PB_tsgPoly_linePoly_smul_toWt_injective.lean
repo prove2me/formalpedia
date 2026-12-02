@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_29.Thm_GlobalTheory_CompanionTheory_Ar_PB_tsgPoly_linePoly_smul_toWt_injective
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.tsgPoly_linePoly_smul_toWt_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:43:41.735135+00:00
 -- url     : https://prove2.me/theorems/ee29351d-a5cd-514e-9dbf-b637d95e52c9

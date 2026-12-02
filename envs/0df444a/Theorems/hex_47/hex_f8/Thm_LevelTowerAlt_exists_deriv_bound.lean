@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f8.Thm_LevelTowerAlt_exists_deriv_bound
 -- name    : LevelTowerAlt.exists_deriv_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:43:20.307051+00:00
 -- url     : https://prove2.me/theorems/47f8fff2-7e75-594f-9020-c28507fc0afd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_2b.Thm_WilliamsonShmoys_drawable_add_edge_of_nonreachable
 -- name    : WilliamsonShmoys.drawable_add_edge_of_nonreachable
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T15:42:29.684794+00:00
 -- url     : https://prove2.me/theorems/1c2becfd-4860-49ee-a6e1-c2849bb57d3a

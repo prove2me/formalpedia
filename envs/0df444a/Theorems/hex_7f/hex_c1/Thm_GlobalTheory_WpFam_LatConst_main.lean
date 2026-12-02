@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c1.Thm_GlobalTheory_WpFam_LatConst_main
 -- name    : GlobalTheory.WpFam.LatConst.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T21:11:31.058019+00:00
 -- url     : https://prove2.me/theorems/7fc15197-a233-50c2-9493-d8d2f40e03be

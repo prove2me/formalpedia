@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_8e.Thm_VWAPContract_Optimal_lemma_3_jensen
 -- name    : VWAPContract.Optimal.lemma_3_jensen
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:48:46.924341+00:00
 -- url     : https://prove2.me/theorems/a28e202c-c36e-4379-a667-4234df822fda

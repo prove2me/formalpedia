@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_be.Thm_Formalism_ExponentWindows_G_PT_fil_top
 -- name    : Formalism.ExponentWindows.G.PT.fil_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:40:27.904618+00:00
 -- url     : https://prove2.me/theorems/b7be5481-d4bd-5c9f-a007-1c8876c821cd

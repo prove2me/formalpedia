@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8e.Thm_GlobalTheory_T_admissible_shape_and_epsilon_at_every_localisation
 -- name    : GlobalTheory.T.admissible_shape_and_epsilon_at_every_localisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:17:21.43469+00:00
 -- url     : https://prove2.me/theorems/118eeee2-fc7f-5ffb-9782-e853ab217f68

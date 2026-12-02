@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fe.Thm_GlobalTheory_CompanionTheory_Relay_vertical_factor_smooth_hermitian_metric
 -- name    : GlobalTheory.CompanionTheory.Relay.vertical_factor_smooth_hermitian_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:53:35.014933+00:00
 -- url     : https://prove2.me/theorems/51feb560-0530-59c4-b9d4-2d1b5f09c529

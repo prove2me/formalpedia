@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f8.Thm_GIGnBounds_Tail_sup_bound_r_gt_2_5
 -- name    : GIGnBounds.Tail.sup_bound_r_gt_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:18.706242+00:00
 -- url     : https://prove2.me/theorems/aef84a96-03e8-4f4b-87a7-cdc2377874fb

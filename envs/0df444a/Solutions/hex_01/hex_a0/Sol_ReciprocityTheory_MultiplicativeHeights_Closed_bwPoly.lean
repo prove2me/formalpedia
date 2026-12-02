@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for ReciprocityTheory.MultiplicativeHeights.Closed.bwPoly
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-02T09:36:40.752311+00:00
+-- url     : https://prove2.me/submissions/6ba99a33-7a43-47f4-bec8-8e5c0b1aa3bc
+
+import Definitions.hex_72.hex_65.Def_ReciprocityTheory_SemistableReduction_LemmaH
+import Definitions.hex_eb.hex_ab.Def_ReciprocityTheory_SemistableReduction_BalancedSchwarz
+import Definitions.hex_14.hex_35.Def_ReciprocityTheory_SemistableReduction_TorsionNonvanish
+import Definitions.hex_7e.hex_48.Def_ReciprocityTheory_SemistableReduction_ApproxGraph
+import Definitions.hex_cc.hex_04.Def_ReciprocityTheory_SemistableReduction_ApproxBasis
+import Definitions.hex_49.hex_64.Def_ReciprocityTheory_SemistableReduction_Unipotent
+import Definitions.hex_d9.hex_3c.Def_ReciprocityTheory_SemistableReduction_DegAddHolds
+import Definitions.hex_01.hex_21.Def_ReciprocityTheory_SemistableReduction_OnePolyGrowth
+import Definitions.hex_12.hex_63.Def_ReciprocityTheory_SemistableReduction_BWPoly
+import Definitions.hex_1b.hex_c1.Def_ReciprocityTheory_L2DbarEstimates_NormFibrations_MvBlowup
+import Definitions.hex_e8.hex_76.Def_ReciprocityTheory_SemistableReduction_LatAll
+import Theorems.hex_d6.hex_dd.Thm_ReciprocityTheory_L2DbarEstimates_C_ext
+import Theorems.hex_ff.hex_1c.Thm_ReciprocityTheory_L2DbarEstimates_ext
+import Theorems.hex_df.hex_d5.Thm_ReciprocityTheory_MultiplicativeHeights_bwPoly_holds
+import Theorems.hex_53.hex_01.Thm_ReciprocityTheory_MultiplicativeHeights_lemmaH_holds
+import Theorems.hex_75.hex_1c.Thm_ReciprocityTheory_MultiplicativeHeights_onePolyGrowth_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.MultiplicativeHeights ReciprocityTheory.MultiplicativeHeights.Closed
+open ReciprocityTheory.MultiplicativeHeights
+namespace ReciprocityTheory.MultiplicativeHeights.Closed
+theorem _root_.solution : BWPolyStatement := by
+  exact ReciprocityTheory.MultiplicativeHeights.bwPoly_holds ReciprocityTheory.MultiplicativeHeights.lemmaH_holds ReciprocityTheory.L2DbarEstimates.ext
+    ReciprocityTheory.MultiplicativeHeights.onePolyGrowth_holds
+end ReciprocityTheory.MultiplicativeHeights.Closed

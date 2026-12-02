@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_05.Thm_P2M_Formalism_L2_S_Pv_Mom_momF__of_tie_4eddf2822832
 -- name    : P2M_Formalism_L2_S_Pv_Mom_momF__of_tie_4eddf2822832
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:20:13.577104+00:00
 -- url     : https://prove2.me/theorems/1b0580e6-8709-5291-83cb-46ff24d52cdd

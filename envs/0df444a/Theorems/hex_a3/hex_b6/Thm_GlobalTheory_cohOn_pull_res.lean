@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b6.Thm_GlobalTheory_cohOn_pull_res
 -- name    : GlobalTheory.cohOn.pull_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T08:35:03.262028+00:00
 -- url     : https://prove2.me/theorems/a3b6e9cb-8794-595c-b01e-c6a3c0d9f898

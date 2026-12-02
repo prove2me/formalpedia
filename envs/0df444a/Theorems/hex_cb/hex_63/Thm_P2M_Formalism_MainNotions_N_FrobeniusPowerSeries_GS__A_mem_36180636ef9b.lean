@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_63.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_GS__A_mem_36180636ef9b
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_GS__A_mem_36180636ef9b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T22:40:23.903808+00:00
 -- url     : https://prove2.me/theorems/cb635d81-6079-5e7c-876b-d97289edee49

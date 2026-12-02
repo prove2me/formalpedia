@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_74.Thm_Formalism_L2_DIV_nabDelLoc
 -- name    : Formalism.L2.DIV.nabDelLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T09:18:26.438812+00:00
 -- url     : https://prove2.me/theorems/bd749326-5490-4cb3-b6fe-3439b10a2159

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f5.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_twist_total
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.twist_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:30:27.758278+00:00
 -- url     : https://prove2.me/theorems/06f5b2ae-a2e4-5f7f-9c21-55b73eedf67e

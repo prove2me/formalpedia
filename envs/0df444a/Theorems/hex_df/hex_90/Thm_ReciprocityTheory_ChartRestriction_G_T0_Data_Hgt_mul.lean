@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_90.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_Hgt_mul
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.Hgt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:37:04.156862+00:00
 -- url     : https://prove2.me/theorems/df90f329-1319-4638-a637-e984b0ebb7c8

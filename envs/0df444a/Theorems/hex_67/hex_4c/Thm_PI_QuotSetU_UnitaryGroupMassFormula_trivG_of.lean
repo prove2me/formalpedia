@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_4c.Thm_PI_QuotSetU_UnitaryGroupMassFormula_trivG_of
 -- name    : PI.QuotSetU.UnitaryGroupMassFormula.trivG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T02:29:46.338732+00:00
 -- url     : https://prove2.me/theorems/674c2438-1dc8-5b12-a728-6753c9bf1224

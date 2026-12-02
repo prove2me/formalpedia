@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b2.Thm_GPhNGIDiffusion_OccupationCLT_lemma_3_2
 -- name    : GPhNGIDiffusion.OccupationCLT.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:32:18.835967+00:00
 -- url     : https://prove2.me/theorems/57b23805-edf1-4878-a30c-81151ae742f6

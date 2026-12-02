@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_18.Thm_quantum_w_big_cell
 -- name    : quantum_w_big_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T11:16:25.321064+00:00
 -- url     : https://prove2.me/theorems/05180244-9ae0-5df6-8568-d3652cfc0cf5

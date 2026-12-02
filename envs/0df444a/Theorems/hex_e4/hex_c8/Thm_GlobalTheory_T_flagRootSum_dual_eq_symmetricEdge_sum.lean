@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c8.Thm_GlobalTheory_T_flagRootSum_dual_eq_symmetricEdge_sum
 -- name    : GlobalTheory.T.flagRootSum_dual_eq_symmetricEdge_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:06:45.285949+00:00
 -- url     : https://prove2.me/theorems/e4c8687c-241b-5c56-957e-5100a9909044

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2a.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_lminor_gM_ne
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.lminor_gM_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:08:14.542408+00:00
 -- url     : https://prove2.me/theorems/b52ab242-f288-5fd3-b340-3ce3b60f08be

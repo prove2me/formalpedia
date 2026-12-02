@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_30.Thm_LateralTheory_Fin_EtaleCupProductNaturalInCoefficients_etale_cup_product_compatibility_specification_of_components
 -- name    : LateralTheory.Fin.EtaleCupProductNaturalInCoefficients.etale_cup_product_compatibility_specification_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T21:02:09.1658+00:00
 -- url     : https://prove2.me/theorems/31305923-2ecb-504f-83c7-f89868b0ef63

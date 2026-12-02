@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ef.Thm_Formalism_L2_GlobalTheoryTheory_is_theta_zero_iff
 -- name    : Formalism.L2.GlobalTheoryTheory.is_theta_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:50:53.544005+00:00
 -- url     : https://prove2.me/theorems/5cefd308-1042-55ae-996a-58d934f5a86c

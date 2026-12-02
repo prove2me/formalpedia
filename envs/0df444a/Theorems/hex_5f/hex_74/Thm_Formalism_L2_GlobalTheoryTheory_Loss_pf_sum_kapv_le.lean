@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_74.Thm_Formalism_L2_GlobalTheoryTheory_Loss_pf_sum_kapv_le
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.pf_sum_kapv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:37:38.374692+00:00
 -- url     : https://prove2.me/theorems/5f74bd55-b5d3-4ccf-a4a8-b163b32e90c1

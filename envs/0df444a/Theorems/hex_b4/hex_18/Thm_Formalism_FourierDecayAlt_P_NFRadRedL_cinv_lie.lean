@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_18.Thm_Formalism_FourierDecayAlt_P_NFRadRedL_cinv_lie
 -- name    : Formalism.FourierDecayAlt.P.NFRadRedL.cinv_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:47:13.799328+00:00
 -- url     : https://prove2.me/theorems/b41882bd-a71c-52bf-82df-f641dfe8b203

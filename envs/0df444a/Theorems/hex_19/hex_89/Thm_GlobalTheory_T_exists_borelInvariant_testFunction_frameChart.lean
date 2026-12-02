@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_89.Thm_GlobalTheory_T_exists_borelInvariant_testFunction_frameChart
 -- name    : GlobalTheory.T.exists_borelInvariant_testFunction_frameChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:23:27.704471+00:00
 -- url     : https://prove2.me/theorems/1989c4a5-8f41-5d93-b51e-ce07db721214

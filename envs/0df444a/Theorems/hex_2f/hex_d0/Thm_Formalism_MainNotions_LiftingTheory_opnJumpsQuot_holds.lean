@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d0.Thm_Formalism_MainNotions_LiftingTheory_opnJumpsQuot_holds
 -- name    : Formalism.MainNotions.LiftingTheory.opnJumpsQuot_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:19:00.783245+00:00
 -- url     : https://prove2.me/theorems/2fd0663c-1fdd-586c-be41-f7bdfdabadd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_04.Thm_PI_LevelKSplit_W_MVA_modulus_all_extensions
 -- name    : PI.LevelKSplit.W.MVA.modulus_all_extensions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:30:04.734296+00:00
 -- url     : https://prove2.me/theorems/7404b035-2b6f-4669-a464-dabcc448e8e5

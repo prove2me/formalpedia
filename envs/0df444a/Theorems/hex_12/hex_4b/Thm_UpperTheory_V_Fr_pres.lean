@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4b.Thm_UpperTheory_V_Fr_pres
 -- name    : UpperTheory.V.Fr.pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:09:29.237396+00:00
 -- url     : https://prove2.me/theorems/124b638a-3023-582e-9836-a496905ef1ca

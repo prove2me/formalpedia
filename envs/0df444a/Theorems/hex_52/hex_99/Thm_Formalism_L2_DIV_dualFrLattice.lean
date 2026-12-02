@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_99.Thm_Formalism_L2_DIV_dualFrLattice
 -- name    : Formalism.L2.DIV.dualFrLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T09:28:16.598576+00:00
 -- url     : https://prove2.me/theorems/5299cc28-36b2-5222-92bf-2f907ae3755b

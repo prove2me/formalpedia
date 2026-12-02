@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_56.Thm_DetDLP_s8g_fp_moment_wirekit_compiler
 -- name    : DetDLP.s8g_fp_moment_wirekit_compiler
--- status  : Open
+-- status  : Proved
 -- author  : @Bingsheng
 -- created : 2026-11-24T19:59:19.352955+00:00
 -- url     : https://prove2.me/theorems/125602e0-9998-4675-8859-ab43c1522b0a

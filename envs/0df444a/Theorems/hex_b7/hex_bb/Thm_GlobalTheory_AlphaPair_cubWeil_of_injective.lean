@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bb.Thm_GlobalTheory_AlphaPair_cubWeil_of_injective
 -- name    : GlobalTheory.AlphaPair.cubWeil_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:57:35.393134+00:00
 -- url     : https://prove2.me/theorems/b7bb5d7c-7071-41c1-a763-dcce8cde104c

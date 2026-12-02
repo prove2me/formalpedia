@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_22.Thm_Formalism_L2_Col_mti_rhoK_map
 -- name    : Formalism.L2.Col.mti_rhoK_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:06:55.53123+00:00
 -- url     : https://prove2.me/theorems/5022289d-3e16-55f2-b66f-32a62867a2f9

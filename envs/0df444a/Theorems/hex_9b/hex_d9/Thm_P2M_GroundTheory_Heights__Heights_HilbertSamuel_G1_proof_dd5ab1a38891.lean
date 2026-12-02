@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d9.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G1_proof_dd5ab1a38891
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_G1_proof_dd5ab1a38891
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T04:22:14.834404+00:00
 -- url     : https://prove2.me/theorems/9bd93d97-b455-5e95-80eb-0fcb54a129ed

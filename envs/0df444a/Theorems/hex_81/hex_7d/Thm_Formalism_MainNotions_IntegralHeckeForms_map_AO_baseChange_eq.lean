@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7d.Thm_Formalism_MainNotions_IntegralHeckeForms_map_AO_baseChange_eq
 -- name    : Formalism.MainNotions.IntegralHeckeForms.map_AO_baseChange_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T03:32:07.264065+00:00
 -- url     : https://prove2.me/theorems/817d5178-d4ff-412b-bb0e-dcaf865c8f7e

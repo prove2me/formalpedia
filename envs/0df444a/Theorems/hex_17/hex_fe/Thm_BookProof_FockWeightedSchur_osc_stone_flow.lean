@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_fe.Thm_BookProof_FockWeightedSchur_osc_stone_flow
 -- name    : BookProof.FockWeightedSchur.osc_stone_flow
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:34:08.640986+00:00
 -- url     : https://prove2.me/theorems/17fe1683-e8ea-4ba1-bbff-ebb7a6ad9eca

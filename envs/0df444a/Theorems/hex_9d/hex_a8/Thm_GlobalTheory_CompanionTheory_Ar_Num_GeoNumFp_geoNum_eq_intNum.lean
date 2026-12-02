@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_Num_GeoNumFp_geoNum_eq_intNum
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.GeoNumFp.geoNum_eq_intNum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:09:02.083257+00:00
 -- url     : https://prove2.me/theorems/9da87a12-61c1-54b4-8cca-d7523ab99387

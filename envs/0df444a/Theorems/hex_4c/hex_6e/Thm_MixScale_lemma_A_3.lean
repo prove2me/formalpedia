@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_6e.Thm_MixScale_lemma_A_3
 -- name    : MixScale.lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:10:46.28449+00:00
 -- url     : https://prove2.me/theorems/4c6e8528-02aa-4ae8-aab2-ce878851392f

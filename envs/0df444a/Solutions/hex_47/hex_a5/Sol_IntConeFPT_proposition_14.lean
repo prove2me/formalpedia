@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IntConeFPT.proposition_14
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ohnesorgefelix
 -- created : 2026-11-25T11:53:32.440384+00:00
 -- url     : https://prove2.me/submissions/f4b12307-11a9-4ebe-9265-92d8824e9bf1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_16.hex_1f.Thm_IntConeFPT_counted_grid
 import Theorems.hex_00.hex_48.Thm_IntConeFPT_counted_threshold_search

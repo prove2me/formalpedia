@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7d.Thm_GlobalTheory_T_charpoly_factorization_semisimple
 -- name    : GlobalTheory.T.charpoly_factorization_semisimple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:21:25.550133+00:00
 -- url     : https://prove2.me/theorems/207dd712-d0ea-537f-b093-d04ef8b18179

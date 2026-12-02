@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_08.Thm_ConsiderThenChoose_lemma_2
 -- name    : ConsiderThenChoose.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:36:20.373906+00:00
 -- url     : https://prove2.me/theorems/c1081fb9-9349-4e29-8e3a-202cfa03616f

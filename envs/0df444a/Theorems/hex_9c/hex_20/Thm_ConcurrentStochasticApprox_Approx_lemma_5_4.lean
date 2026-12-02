@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_20.Thm_ConcurrentStochasticApprox_Approx_lemma_5_4
 -- name    : ConcurrentStochasticApprox.Approx.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:44:54.772203+00:00
 -- url     : https://prove2.me/theorems/9c204c2d-8aff-4fc2-a3be-d70449e531a4

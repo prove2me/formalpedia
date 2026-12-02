@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9e.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_norm_at_sg
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.norm_at_sg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T14:09:35.287881+00:00
 -- url     : https://prove2.me/theorems/979ef787-7e14-47fd-9d5a-5ff2a7b502b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_94.Thm_GlobalTheory_CompanionTheory_Ar_proIso_of_unimodular_alternating
 -- name    : GlobalTheory.CompanionTheory.Ar.proIso_of_unimodular_alternating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:19:29.382988+00:00
 -- url     : https://prove2.me/theorems/5f94ac4b-dd56-58bc-9d01-09a1acf9a31a

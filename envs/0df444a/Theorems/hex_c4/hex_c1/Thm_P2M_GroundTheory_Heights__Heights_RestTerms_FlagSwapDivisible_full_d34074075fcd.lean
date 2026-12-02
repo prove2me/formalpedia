@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c1.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagSwapDivisible_full_d34074075fcd
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagSwapDivisible_full_d34074075fcd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:07:59.369906+00:00
 -- url     : https://prove2.me/theorems/c4c18895-c3ea-59e9-9907-882fbc78f691

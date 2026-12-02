@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_bb.Thm_PowerOfDUniversality_Fluid_proposition_3_6
 -- name    : PowerOfDUniversality.Fluid.proposition_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:39:34.550642+00:00
 -- url     : https://prove2.me/theorems/e8bb8cc3-eea6-49ba-b5c6-ba333a346291

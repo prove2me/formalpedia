@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_08.Thm_Formalism_L2_FormalSeriesBounds_VS_main_cg
 -- name    : Formalism.L2.FormalSeriesBounds.VS.main_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:14:43.709202+00:00
 -- url     : https://prove2.me/theorems/690851d5-1715-5b53-8478-be272fe3dfa8

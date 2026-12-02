@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5d.Thm_PatternRangeCounting1593_RangeCounting_Supplement_lemma_2_1
 -- name    : PatternRangeCounting1593.RangeCounting.Supplement.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T12:04:45.945519+00:00
 -- url     : https://prove2.me/theorems/205da3ba-0510-4046-b1cb-ed6f94304d96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_32.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_FibreTranscendenceDegree_trdeg_of_isArithVar_582e8661df64
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_FibreTranscendenceDegree_trdeg_of_isArithVar_582e8661df64
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T03:41:18.467851+00:00
 -- url     : https://prove2.me/theorems/60325415-9d8e-4691-b986-5bc3cfba4d0a

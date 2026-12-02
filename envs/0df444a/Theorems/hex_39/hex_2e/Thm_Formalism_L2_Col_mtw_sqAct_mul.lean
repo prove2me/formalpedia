@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2e.Thm_Formalism_L2_Col_mtw_sqAct_mul
 -- name    : Formalism.L2.Col.mtw_sqAct_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:11:28.934327+00:00
 -- url     : https://prove2.me/theorems/392efa79-1baf-5d1b-b845-1cc370def443

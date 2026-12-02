@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_4b.Thm_Formalism_L2_G_Model_lPOneEvery
 -- name    : Formalism.L2.G.Model.lPOneEvery
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:51:42.123347+00:00
 -- url     : https://prove2.me/theorems/394b2520-85c7-5b5d-9dc7-e990443b19f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c2.Thm_Formalism_FourierDecayAlt_P_NFx3_rep_of
 -- name    : Formalism.FourierDecayAlt.P.NFx3.rep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:47:17.736479+00:00
 -- url     : https://prove2.me/theorems/25c2a13c-47d3-5679-8747-091bd39f535e

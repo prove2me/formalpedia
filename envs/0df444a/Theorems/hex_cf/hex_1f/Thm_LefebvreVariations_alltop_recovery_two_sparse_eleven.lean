@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1f.Thm_LefebvreVariations_alltop_recovery_two_sparse_eleven
 -- name    : LefebvreVariations.alltop_recovery_two_sparse_eleven
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:23:14.426585+00:00
 -- url     : https://prove2.me/theorems/cf1fabdc-44dd-54d9-ac7c-f7ab80910974

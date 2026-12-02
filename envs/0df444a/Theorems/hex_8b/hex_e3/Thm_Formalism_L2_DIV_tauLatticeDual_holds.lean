@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e3.Thm_Formalism_L2_DIV_tauLatticeDual_holds
 -- name    : Formalism.L2.DIV.tauLatticeDual_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:13:00.550566+00:00
 -- url     : https://prove2.me/theorems/8be353f9-0c08-5993-b312-f11696831cca

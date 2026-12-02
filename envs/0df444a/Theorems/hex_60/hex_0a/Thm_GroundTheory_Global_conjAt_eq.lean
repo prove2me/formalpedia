@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_0a.Thm_GroundTheory_Global_conjAt_eq
 -- name    : GroundTheory.Global.conjAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:25:06.715133+00:00
 -- url     : https://prove2.me/theorems/600a2fda-be4b-5c21-b4c8-5095caee95e4

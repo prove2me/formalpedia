@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fd.Thm_GlobalTheory_T_thetaKernel_orthonormalFrame_inDomain_periodLinear
 -- name    : GlobalTheory.T.thetaKernel_orthonormalFrame_inDomain_periodLinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:07:26.876107+00:00
 -- url     : https://prove2.me/theorems/51fd2bec-5d69-58ef-a1b1-92d0f392d5c7

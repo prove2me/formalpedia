@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ca.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_lowestKType_shift_inv
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.lowestKType_shift_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:41:00.34679+00:00
 -- url     : https://prove2.me/theorems/41cab867-68d9-5a7d-8022-08aa696d54e3

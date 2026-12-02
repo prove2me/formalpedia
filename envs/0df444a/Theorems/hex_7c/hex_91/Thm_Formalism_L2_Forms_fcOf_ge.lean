@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_91.Thm_Formalism_L2_Forms_fcOf_ge
 -- name    : Formalism.L2.Forms.fcOf_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:58:08.57141+00:00
 -- url     : https://prove2.me/theorems/7c911a5b-c743-431a-9e4f-7af3a36b22d7

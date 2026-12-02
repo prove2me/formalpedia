@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_7d.Thm_BookProof_FockWeightedSchur_dGamma_stone_flow_w
 -- name    : BookProof.FockWeightedSchur.dGamma_stone_flow_w
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:28:39.129311+00:00
 -- url     : https://prove2.me/theorems/a87df608-d96f-47b6-a0a1-23605461519a

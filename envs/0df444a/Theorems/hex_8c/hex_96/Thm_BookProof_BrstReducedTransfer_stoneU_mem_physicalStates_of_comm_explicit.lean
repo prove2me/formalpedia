@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_96.Thm_BookProof_BrstReducedTransfer_stoneU_mem_physicalStates_of_comm_explicit
 -- name    : BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_of_comm_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:49.398058+00:00
 -- url     : https://prove2.me/theorems/8c96ad79-2407-4bd9-a962-b3b24f9ee136

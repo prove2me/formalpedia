@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_43.Thm_Formalism_L2_GlobalTheoryTheory_Loss_slope_loss
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.slope_loss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:34:10.541509+00:00
 -- url     : https://prove2.me/theorems/0943f879-157d-4368-ad40-1bf81e9a2318

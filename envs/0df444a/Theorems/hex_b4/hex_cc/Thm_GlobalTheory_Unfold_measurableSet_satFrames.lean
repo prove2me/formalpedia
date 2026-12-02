@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_cc.Thm_GlobalTheory_Unfold_measurableSet_satFrames
 -- name    : GlobalTheory.Unfold.measurableSet_satFrames
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T13:12:33.99262+00:00
 -- url     : https://prove2.me/theorems/b4cc8dcf-421a-4dee-accd-0b5e62cd25dd

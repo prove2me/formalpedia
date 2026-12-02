@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d7.Thm_GlobalTheory_T_curvature_lower_bound_on_cover_balls
 -- name    : GlobalTheory.T.curvature_lower_bound_on_cover_balls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:37:52.879486+00:00
 -- url     : https://prove2.me/theorems/14d774ff-9f6f-5f7c-8d78-e8ab683aa4c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6a.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_Nab_invariantDerivations_commute_formal_connection
 -- name    : ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.invariantDerivations_commute_formal_connection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:42:25.253919+00:00
 -- url     : https://prove2.me/theorems/266aa569-4aa2-4dd2-a67a-e3a9c72fb731

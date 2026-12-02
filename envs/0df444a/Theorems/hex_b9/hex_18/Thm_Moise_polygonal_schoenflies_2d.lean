@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_18.Thm_Moise_polygonal_schoenflies_2d
 -- name    : Moise.polygonal_schoenflies_2d
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T19:55:00.622688+00:00
 -- url     : https://prove2.me/theorems/b918e96a-dbc4-477a-9feb-e8375514070e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e1.Thm_SymCircMM_lemma_4_7_utility_count
 -- name    : SymCircMM.lemma_4_7_utility_count
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:31:43.659555+00:00
 -- url     : https://prove2.me/theorems/fce166a5-28d2-4108-8253-66a635b72dcb

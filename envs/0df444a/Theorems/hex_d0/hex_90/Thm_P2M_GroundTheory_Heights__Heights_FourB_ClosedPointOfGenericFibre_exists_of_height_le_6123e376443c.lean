@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_90.Thm_P2M_GroundTheory_Heights__Heights_FourB_ClosedPointOfGenericFibre_exists_of_height_le_6123e376443c
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_ClosedPointOfGenericFibre_exists_of_height_le_6123e376443c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T03:18:35.552858+00:00
 -- url     : https://prove2.me/theorems/d0907ae4-acd3-4b1c-b1d7-25932b8881f1

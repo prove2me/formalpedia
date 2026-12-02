@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7b.Thm_CustAssort_Value_thm31_mmnl_upper
 -- name    : CustAssort.Value.thm31_mmnl_upper
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T01:44:53.947018+00:00
 -- url     : https://prove2.me/theorems/5a7bc6a5-3593-4233-8cf4-b861a56f2200

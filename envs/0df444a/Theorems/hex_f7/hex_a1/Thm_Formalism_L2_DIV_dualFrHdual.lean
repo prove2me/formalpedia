@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a1.Thm_Formalism_L2_DIV_dualFrHdual
 -- name    : Formalism.L2.DIV.dualFrHdual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:42:49.822887+00:00
 -- url     : https://prove2.me/theorems/f7a1f88b-c1e9-504f-8498-6676507791ba

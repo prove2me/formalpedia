@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_78.Thm_GlobalTheory_T_realisation_potential_degree_compatibility
 -- name    : GlobalTheory.T.realisation_potential_degree_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:28:37.732017+00:00
 -- url     : https://prove2.me/theorems/0678ca0f-5479-585c-b77d-fbff368d55c2

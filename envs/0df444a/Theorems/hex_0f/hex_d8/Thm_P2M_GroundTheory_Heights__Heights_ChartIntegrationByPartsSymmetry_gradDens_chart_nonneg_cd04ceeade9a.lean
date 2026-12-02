@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_ChartIntegrationByPartsSymmetry_gradDens_chart_nonneg_cd04ceeade9a
 -- name    : P2M_GroundTheory_Heights__Heights_ChartIntegrationByPartsSymmetry_gradDens_chart_nonneg_cd04ceeade9a
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T04:44:54.206319+00:00
 -- url     : https://prove2.me/theorems/0fd87880-b3b8-42d7-a46c-80805d7155dd

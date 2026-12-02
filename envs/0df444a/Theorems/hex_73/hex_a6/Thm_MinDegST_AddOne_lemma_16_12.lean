@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a6.Thm_MinDegST_AddOne_lemma_16_12
 -- name    : MinDegST.AddOne.lemma_16_12
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:53:05.88901+00:00
 -- url     : https://prove2.me/theorems/73a63c71-f22c-4f38-b424-3fcd27219c62

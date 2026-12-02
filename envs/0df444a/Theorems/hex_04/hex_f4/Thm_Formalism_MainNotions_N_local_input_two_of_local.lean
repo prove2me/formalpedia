@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f4.Thm_Formalism_MainNotions_N_local_input_two_of_local
 -- name    : Formalism.MainNotions.N.local_input_two_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:28:42.624273+00:00
 -- url     : https://prove2.me/theorems/04f441f0-8e70-4982-9a29-28bad7cc3938

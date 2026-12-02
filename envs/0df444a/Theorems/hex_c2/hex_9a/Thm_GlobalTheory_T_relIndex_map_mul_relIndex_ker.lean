@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9a.Thm_GlobalTheory_T_relIndex_map_mul_relIndex_ker
 -- name    : GlobalTheory.T.relIndex_map_mul_relIndex_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:33:43.824819+00:00
 -- url     : https://prove2.me/theorems/c29a4aa0-5dc9-544c-9c75-742a2875721e

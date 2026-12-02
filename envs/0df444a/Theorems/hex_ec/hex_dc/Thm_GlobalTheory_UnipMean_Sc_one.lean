@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_dc.Thm_GlobalTheory_UnipMean_Sc_one
 -- name    : GlobalTheory.UnipMean.Sc.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:46:39.206148+00:00
 -- url     : https://prove2.me/theorems/ecdc1af4-897d-5d71-aaf5-1f5149039d41

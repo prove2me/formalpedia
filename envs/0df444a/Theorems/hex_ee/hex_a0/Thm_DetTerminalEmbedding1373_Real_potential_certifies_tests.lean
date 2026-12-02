@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a0.Thm_DetTerminalEmbedding1373_Real_potential_certifies_tests
 -- name    : DetTerminalEmbedding1373.Real.potential_certifies_tests
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:26:18.083203+00:00
 -- url     : https://prove2.me/theorems/eea00396-a21d-49ea-957c-2840e38cc42c

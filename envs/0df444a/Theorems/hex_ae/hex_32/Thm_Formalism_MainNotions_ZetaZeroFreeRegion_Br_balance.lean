@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_32.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_Br_balance
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.Br.balance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:56:29.265141+00:00
 -- url     : https://prove2.me/theorems/ae329f95-5f58-56c3-a8e3-f03d2c04662d

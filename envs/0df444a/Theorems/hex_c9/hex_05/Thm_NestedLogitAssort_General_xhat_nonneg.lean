@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_05.Thm_NestedLogitAssort_General_xhat_nonneg
 -- name    : NestedLogitAssort.General.xhat_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:50:24.196914+00:00
 -- url     : https://prove2.me/theorems/c905a594-1d3f-4579-8747-4d8045cefba4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d0.Thm_GlobalTheory_T_indexBoundChosenFamily_of_intrinsicHypotheses
 -- name    : GlobalTheory.T.indexBoundChosenFamily_of_intrinsicHypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T16:00:45.882542+00:00
 -- url     : https://prove2.me/theorems/49d08797-b419-5251-8b52-17013b1e6fb2

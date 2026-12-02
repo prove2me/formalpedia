@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fa.Thm_Kyprianou_Ch06_WorkerC_regularMaximumClockExistence
 -- name    : Kyprianou.Ch06.WorkerC.regularMaximumClockExistence
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T23:47:13.797282+00:00
 -- url     : https://prove2.me/theorems/abfa9182-c84a-51df-89de-e547396aed8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e4.Thm_Formalism_IndefR_NX_opAt_comm_GL
 -- name    : Formalism.IndefR.NX.opAt_comm_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:10:20.59721+00:00
 -- url     : https://prove2.me/theorems/18e482f4-6523-5ea0-ade2-30342e28ab3f

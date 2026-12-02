@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_df.Thm_LefebvreVariations_hadwiger_covering_plane
 -- name    : LefebvreVariations.hadwiger_covering_plane
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:51:56.559861+00:00
 -- url     : https://prove2.me/theorems/54df198c-8f7d-53fc-a1cb-bb9854e4a2b5

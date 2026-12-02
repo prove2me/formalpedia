@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_53.Thm_KallMayerSLP_CondExp_nu_le_cvar
 -- name    : KallMayerSLP.CondExp.nu_le_cvar
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:11:52.517201+00:00
 -- url     : https://prove2.me/theorems/a853a270-c2e5-4e30-a012-c33caa3c0160

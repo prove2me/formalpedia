@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a8.Thm_LateralTheory_KummerTheory_GhostPf_homot
 -- name    : LateralTheory.KummerTheory.GhostPf.homot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T19:21:49.496646+00:00
 -- url     : https://prove2.me/theorems/a3a8ab83-a691-53dc-bbaa-eee2e909622b

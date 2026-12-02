@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4a.Thm_ReciprocityTheory_AnForm_R_WData_continuous_blk
 -- name    : ReciprocityTheory.AnForm.R.WData.continuous_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:05:10.439816+00:00
 -- url     : https://prove2.me/theorems/644a3d55-40b4-426f-b6df-10ea9263c049

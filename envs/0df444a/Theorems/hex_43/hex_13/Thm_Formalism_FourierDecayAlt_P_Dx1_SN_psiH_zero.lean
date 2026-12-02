@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_13.Thm_Formalism_FourierDecayAlt_P_Dx1_SN_psiH_zero
 -- name    : Formalism.FourierDecayAlt.P.Dx1.SN.psiH_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:46:44.243435+00:00
 -- url     : https://prove2.me/theorems/431386eb-05ff-5657-98ec-f0437b3af797

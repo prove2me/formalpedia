@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_19.Thm_UpperTheory_V_Fr_krull_dim_lt_of_not_le_triangular
 -- name    : UpperTheory.V.Fr.krull_dim_lt_of_not_le_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:19:07.455373+00:00
 -- url     : https://prove2.me/theorems/bb1923fe-51e4-52c6-89b7-6c853e76293d

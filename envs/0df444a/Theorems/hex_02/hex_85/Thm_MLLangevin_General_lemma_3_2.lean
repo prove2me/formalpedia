@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_85.Thm_MLLangevin_General_lemma_3_2
 -- name    : MLLangevin.General.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:10:12.858169+00:00
 -- url     : https://prove2.me/theorems/02850cd6-9751-4380-aeed-28605efd2841

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a0.Thm_Formalism_MainNotions_N_Ln03_Pf_lvBasis_cmp_sum
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvBasis_cmp_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:58:13.369444+00:00
 -- url     : https://prove2.me/theorems/f0a0e237-80c0-5ba0-8b49-f3657a9f9eb4

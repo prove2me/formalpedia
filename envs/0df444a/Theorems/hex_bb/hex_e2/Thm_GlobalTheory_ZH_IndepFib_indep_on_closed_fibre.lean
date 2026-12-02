@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e2.Thm_GlobalTheory_ZH_IndepFib_indep_on_closed_fibre
 -- name    : GlobalTheory.ZH.IndepFib.indep_on_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:59:07.227484+00:00
 -- url     : https://prove2.me/theorems/bbe2c6e9-a22a-58e6-b727-affb1d1e4a04

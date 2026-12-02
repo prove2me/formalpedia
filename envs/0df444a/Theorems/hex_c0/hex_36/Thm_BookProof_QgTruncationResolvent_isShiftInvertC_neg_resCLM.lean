@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_36.Thm_BookProof_QgTruncationResolvent_isShiftInvertC_neg_resCLM
 -- name    : BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-02T09:33:50.598128+00:00
 -- url     : https://prove2.me/theorems/c036d68d-916d-4186-b940-457386a093e2

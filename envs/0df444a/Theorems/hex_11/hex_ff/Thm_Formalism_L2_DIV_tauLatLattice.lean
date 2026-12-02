@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ff.Thm_Formalism_L2_DIV_tauLatLattice
 -- name    : Formalism.L2.DIV.tauLatLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T09:19:38.290052+00:00
 -- url     : https://prove2.me/theorems/11ff579b-1a21-4be7-aa35-0abe4c15c44c

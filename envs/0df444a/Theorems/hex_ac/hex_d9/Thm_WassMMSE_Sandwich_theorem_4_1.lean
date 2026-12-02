@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d9.Thm_WassMMSE_Sandwich_theorem_4_1
 -- name    : WassMMSE.Sandwich.theorem_4_1
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:19:33.51157+00:00
 -- url     : https://prove2.me/theorems/acd94360-e7ac-4fef-8f3f-b05de36da7de

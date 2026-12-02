@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_79.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_ball_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.ball_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:10:47.115832+00:00
 -- url     : https://prove2.me/theorems/8079d22a-278f-5479-a50f-b08855a08409

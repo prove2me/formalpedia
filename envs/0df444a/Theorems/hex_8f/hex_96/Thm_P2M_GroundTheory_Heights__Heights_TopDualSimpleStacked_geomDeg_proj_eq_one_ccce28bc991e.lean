@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_96.Thm_P2M_GroundTheory_Heights__Heights_TopDualSimpleStacked_geomDeg_proj_eq_one_ccce28bc991e
 -- name    : P2M_GroundTheory_Heights__Heights_TopDualSimpleStacked_geomDeg_proj_eq_one_ccce28bc991e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:49:17.578066+00:00
 -- url     : https://prove2.me/theorems/8f96685d-2b31-5d7f-831a-9c05100ef58a

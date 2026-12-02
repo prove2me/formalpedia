@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_27.Thm_GlobalTheory_HeightsClauseCompare_van_letE_iff
 -- name    : GlobalTheory.HeightsClauseCompare.van_letE_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T18:30:33.597605+00:00
 -- url     : https://prove2.me/theorems/bd2730c2-cb36-5160-b5fb-1f713a347ec6

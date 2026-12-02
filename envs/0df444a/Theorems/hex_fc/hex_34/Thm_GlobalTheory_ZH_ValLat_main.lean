@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_34.Thm_GlobalTheory_ZH_ValLat_main
 -- name    : GlobalTheory.ZH.ValLat.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:33:14.783848+00:00
 -- url     : https://prove2.me/theorems/fc340f95-80c3-41c6-b359-fdd5088a303d

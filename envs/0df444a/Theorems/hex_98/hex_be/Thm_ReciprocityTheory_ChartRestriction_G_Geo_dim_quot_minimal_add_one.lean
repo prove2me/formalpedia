@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_be.Thm_ReciprocityTheory_ChartRestriction_G_Geo_dim_quot_minimal_add_one
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.dim_quot_minimal_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T23:58:58.243924+00:00
 -- url     : https://prove2.me/theorems/98be4781-e6bc-4bc1-8318-b45b7a3fb757

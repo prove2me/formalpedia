@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fb.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_HermExtend_local_ext_26db762c40e7
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_HermExtend_local_ext_26db762c40e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:26:21.967138+00:00
 -- url     : https://prove2.me/theorems/a1fbea4c-39b5-5356-8629-865835fb8fa2

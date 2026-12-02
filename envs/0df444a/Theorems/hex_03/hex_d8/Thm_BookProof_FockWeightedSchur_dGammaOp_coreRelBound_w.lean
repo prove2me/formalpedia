@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d8.Thm_BookProof_FockWeightedSchur_dGammaOp_coreRelBound_w
 -- name    : BookProof.FockWeightedSchur.dGammaOp_coreRelBound_w
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T10:19:28.966671+00:00
 -- url     : https://prove2.me/theorems/03d8b18a-8160-4a33-8dbc-ab71380069c5

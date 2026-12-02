@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_91.Thm_GlobalTheory_HCA_solG_smFn
 -- name    : GlobalTheory.HCA.solG_smFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:29:42.562704+00:00
 -- url     : https://prove2.me/theorems/a1919a1f-0367-5b2a-84f3-9bc447f2d5c8

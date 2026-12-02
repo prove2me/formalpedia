@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1a.Thm_Formalism_L2_FormalSeriesBounds_UpFBr_upChar_of_upF_RR
 -- name    : Formalism.L2.FormalSeriesBounds.UpFBr.upChar_of_upF_RR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T00:37:22.776705+00:00
 -- url     : https://prove2.me/theorems/291a6739-acbf-5e21-8a2a-b45f42a0d3af

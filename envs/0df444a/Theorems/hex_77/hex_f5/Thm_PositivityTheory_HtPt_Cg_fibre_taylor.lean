@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f5.Thm_PositivityTheory_HtPt_Cg_fibre_taylor
 -- name    : PositivityTheory.HtPt.Cg.fibre_taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:54:22.70013+00:00
 -- url     : https://prove2.me/theorems/77f50bb5-d2b2-5eb7-9c0a-be59901d7def

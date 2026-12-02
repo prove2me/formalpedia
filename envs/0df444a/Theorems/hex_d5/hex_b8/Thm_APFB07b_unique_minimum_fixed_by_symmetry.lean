@@ -7,9 +7,7 @@
 -- title:
 --   An admissibility- and cost-preserving map fixes a unique minimum
 -- statement:
---   If sigma preserves admissibility and each configuration's cost, it fixes any admissible minimum that is unique among all minima.
---
---   Publication scope: Expose hadm, hcost, hmove/hflip, fixed adm, continuity, finite Configuration and PreconnectedSpace exactly where used. B07a/B07b wrappers consume their declared forms; A2 source fidelity is not newly certified. Infinite is not continuum; the contradiction does not construct a side-less occupant.
+--   Fix a configuration space, an admissibility predicate and a real-valued cost. Suppose G is admissible and attains the least cost, and every admissible minimizer equals G. Any map that sends admissible configurations to admissible configurations and preserves the cost of every configuration fixes G.
 -- source:
 --   ['C:/Users/brook/My Drive/__APF Library/Artifacts_2026-11-15_session/astra/sib_v66_publication/source/Theorems/Thm_APFB07b_unique_minimum_symmetry_and_variation.lean:56 (source SHA256 adf52b438bdaaa3d1639c93dd12ea342c0c189ab1e3ef403254b80debf4d395e; APFB07b.unique_minimum_fixed_by_symmetry)', 'C:/Users/brook/My Drive/__APF Library/Artifacts_2026-11-15_session/astra/sib_v66_publication/reviews/rv2_v66_v22_review.json (SHA256 365ce42aeeada41fa76b7443fe2b5af6017c7fdeb2bb28169266b6dbba622948; modules[Theorems.Thm_APFB07b_unique_minimum_symmetry_and_variation].declarations[APFB07b.unique_minimum_fixed_by_symmetry])']
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c7.Thm_GlobalTheory_Dict_TieModel_coeff_cong_factor
 -- name    : GlobalTheory.Dict.TieModel.coeff_cong_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:53:12.508364+00:00
 -- url     : https://prove2.me/theorems/fcc737c3-6ec2-582b-a287-b780a8198419

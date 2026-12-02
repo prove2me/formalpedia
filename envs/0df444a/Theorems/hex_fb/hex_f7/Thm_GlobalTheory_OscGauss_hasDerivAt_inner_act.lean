@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f7.Thm_GlobalTheory_OscGauss_hasDerivAt_inner_act
 -- name    : GlobalTheory.OscGauss.hasDerivAt_inner_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:44:08.560871+00:00
 -- url     : https://prove2.me/theorems/fbf779c2-8ee2-5c52-8e45-4fc54be007fe

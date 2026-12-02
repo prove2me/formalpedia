@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_44.Thm_Formalism_MainNotions_IntegralHeckeForms_AO_cut
 -- name    : Formalism.MainNotions.IntegralHeckeForms.AO_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:36:36.066713+00:00
 -- url     : https://prove2.me/theorems/b5445d0c-2118-4dd7-8975-4217412f2de8

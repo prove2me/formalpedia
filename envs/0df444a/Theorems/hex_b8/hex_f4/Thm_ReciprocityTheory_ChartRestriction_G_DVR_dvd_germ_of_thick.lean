@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f4.Thm_ReciprocityTheory_ChartRestriction_G_DVR_dvd_germ_of_thick
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.dvd_germ_of_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:20:40.415472+00:00
 -- url     : https://prove2.me/theorems/b8f4ad96-c20c-4330-bd7f-81da4b15e8d5

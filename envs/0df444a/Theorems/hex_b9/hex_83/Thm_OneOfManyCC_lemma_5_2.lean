@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_83.Thm_OneOfManyCC_lemma_5_2
 -- name    : OneOfManyCC.lemma_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:54:40.128961+00:00
 -- url     : https://prove2.me/theorems/b983c6ba-b15a-4410-84fd-17bccb19c276

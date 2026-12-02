@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_00.Thm_ReciprocityTheory_ChartRestriction_G_I2_gSup
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.gSup
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T19:54:30.04638+00:00
 -- url     : https://prove2.me/theorems/93001c40-2dc5-452a-bf64-aa3e763ae766

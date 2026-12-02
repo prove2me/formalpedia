@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f9.Thm_GroundTheory_Global_isConj_iff_of_mk_eq
 -- name    : GroundTheory.Global.isConj_iff_of_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:34:01.082604+00:00
 -- url     : https://prove2.me/theorems/cef97477-7a75-57e2-a069-61437d136ed7

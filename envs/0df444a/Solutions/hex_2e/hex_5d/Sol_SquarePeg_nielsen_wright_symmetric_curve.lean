@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SquarePeg.nielsen_wright_symmetric_curve
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Secousses
 -- created : 2026-11-24T22:43:26.655161+00:00
 -- url     : https://prove2.me/submissions/6bf2d4ce-88b4-4827-bc0c-ed86d73d7ae1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_0e.hex_19.Def_SchoenfliesCurveCore

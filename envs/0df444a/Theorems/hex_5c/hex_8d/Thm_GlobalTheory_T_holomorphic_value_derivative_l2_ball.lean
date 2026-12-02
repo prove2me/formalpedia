@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8d.Thm_GlobalTheory_T_holomorphic_value_derivative_l2_ball
 -- name    : GlobalTheory.T.holomorphic_value_derivative_l2_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:47:07.408123+00:00
 -- url     : https://prove2.me/theorems/5c8daa78-2d73-46f4-876b-05b27de98cc3

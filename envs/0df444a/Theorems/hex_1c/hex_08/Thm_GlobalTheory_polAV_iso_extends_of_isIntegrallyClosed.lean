@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_08.Thm_GlobalTheory_polAV_iso_extends_of_isIntegrallyClosed
 -- name    : GlobalTheory.polAV_iso_extends_of_isIntegrallyClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T19:34:23.855619+00:00
 -- url     : https://prove2.me/theorems/1c0836e8-646d-5564-9fc4-b0310122cdc8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c0.Thm_JailletLu_m_symm
 -- name    : JailletLu.m_symm
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:28:20.958305+00:00
 -- url     : https://prove2.me/theorems/b7c0130b-3be2-48f2-9ca8-14d0206a1e72

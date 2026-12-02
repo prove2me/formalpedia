@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a1.Thm_ReciprocityTheory_L2DbarEstimates_Y_bsD_skoda
 -- name    : ReciprocityTheory.L2DbarEstimates.Y.bsD_skoda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T16:49:14.866461+00:00
 -- url     : https://prove2.me/theorems/e1a17a8b-887c-4265-ab1c-dc02c58e76d3

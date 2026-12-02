@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_08.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_isCoherent_freeP
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.isCoherent_freeP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:30:15.843938+00:00
 -- url     : https://prove2.me/theorems/0a08bf55-ce77-5c46-aba2-b3e672caecd0

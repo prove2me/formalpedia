@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_85.Thm_P2M_GlobalTheory_TorsionBoundCompare_sc___82a7a8c69503
 -- name    : P2M_GlobalTheory_TorsionBoundCompare_sc___82a7a8c69503
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:01:13.817813+00:00
 -- url     : https://prove2.me/theorems/c485d6b4-f59a-5afc-b9c4-6d8f452a2c91

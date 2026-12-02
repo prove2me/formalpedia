@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for UnitaryProducts.norm_sq_proj
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-12-01T15:11:35.603012+00:00
+-- url     : https://prove2.me/submissions/8ae8cab8-bbc5-423a-b672-1f1be7fdad60
+
+module
+public import Definitions.hex_13.hex_5e.Def_UnitaryProducts_Approximation_Sparse
+public import Definitions.hex_43.hex_71.Def_UnitaryProducts_Spectral_SinTheta
+public import Theorems.hex_0d.hex_d5.Thm_UnitaryProducts_norm_sq_basis_sum
+public import Theorems.hex_90.hex_a8.Thm_UnitaryProducts_proj_apply
+
+set_option autoImplicit true
+@[expose] public section
+public section
+open UnitaryProducts
+open scoped Matrix.Norms.L2Operator InnerProductSpace
+open NormedSpace Set Finset Matrix
+variable {d : ℕ}
+local notation "𝕄" => Matrix (Fin d) (Fin d) ℂ
+local notation "𝒯" => Matrix.toEuclideanCLM (n := Fin d) (𝕜 := ℂ)
+variable (b : OrthonormalBasis (Fin d) ℂ (EuclideanSpace ℂ (Fin d))) (ev : Fin d → ℝ)
+open Classical
+namespace UnitaryProducts
+theorem _root_.solution (S : Set ℝ) (x : (EuclideanSpace ℂ (Fin d))) :
+    ‖proj b ev S x‖ ^ 2 = ∑ i ∈ idx ev S, ‖⟪b i, x⟫_ℂ‖ ^ 2 := by
+  rw [proj_apply, norm_sq_basis_sum]
+end UnitaryProducts

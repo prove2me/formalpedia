@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_12.Thm_Formalism_L2_GlobalTheoryTheory_Loss_mean_SigO
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.mean_SigO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:07:56.275931+00:00
 -- url     : https://prove2.me/theorems/0f12befd-0b99-5913-92ad-e22436d27b2f

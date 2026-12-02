@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a0.Thm_MatMulTimeLP_lemma_5_6
 -- name    : MatMulTimeLP.lemma_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T05:50:07.155879+00:00
 -- url     : https://prove2.me/theorems/fca09074-5b2d-4c0f-8814-cd9a1422c25e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_70.Thm_NestedLogitAssort_General_factor_two_nest
 -- name    : NestedLogitAssort.General.factor_two_nest
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:55:07.042364+00:00
 -- url     : https://prove2.me/theorems/68702d80-e60d-4589-beae-3fc380a3fb1b

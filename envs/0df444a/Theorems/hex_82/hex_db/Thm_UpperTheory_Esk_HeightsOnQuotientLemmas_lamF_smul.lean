@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_db.Thm_UpperTheory_Esk_HeightsOnQuotientLemmas_lamF_smul
 -- name    : UpperTheory.Esk.HeightsOnQuotientLemmas.lamF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:10:39.74753+00:00
 -- url     : https://prove2.me/theorems/82db39bb-9664-4c45-b25d-199b737d85d4

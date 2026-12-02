@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6f.Thm_GlobalTheory_LoopC_CovTerm_cov_lead
 -- name    : GlobalTheory.LoopC.CovTerm.cov_lead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:35:54.902697+00:00
 -- url     : https://prove2.me/theorems/ea6f3d97-6d65-5707-a856-0e4316a27bfb

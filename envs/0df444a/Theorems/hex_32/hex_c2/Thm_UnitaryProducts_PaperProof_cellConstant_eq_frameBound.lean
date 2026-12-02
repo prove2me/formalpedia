@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_32.hex_c2.Thm_UnitaryProducts_PaperProof_cellConstant_eq_frameBound
+-- name    : UnitaryProducts.PaperProof.cellConstant_eq_frameBound
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-12-01T22:17:57.336369+00:00
+-- url     : https://prove2.me/theorems/32c2d97a-ac28-5ca4-98dc-804c51b8aa2b
+-- title:
+--   Paper Proof: cell Constant eq frame Bound
+-- statement:
+--   The new printed value of `c₀` agrees with the frame-series majorant used
+--   by all comparison estimates.
+--
+--   Source: https://github.com/mjarret/products-of-unitaries-lean/blob/e466af3c130b08e9f6376fe0bc7f4d04f47ad0a6/UnitaryProducts/PaperProof/ClosedCellCorrector.lean#L105-L113
+-- source:
+--   https://github.com/mjarret/products-of-unitaries-lean/blob/e466af3c130b08e9f6376fe0bc7f4d04f47ad0a6/UnitaryProducts/PaperProof/ClosedCellCorrector.lean#L105-L113
+
+module
+public import Definitions.hex_9b.hex_4a.Def_UnitaryProducts_PaperProof_FactAdjoint
+public import Definitions.hex_e3.hex_20.Def_UnitaryProducts_Prose_Introduction
+public import Definitions.hex_be.hex_45.Def_UnitaryProducts_PaperProof_ExponentialDefinitions
+public import Definitions.hex_03.hex_29.Def_UnitaryProducts_Corrector_SineBounds
+public import Definitions.hex_91.hex_d2.Def_UnitaryProducts_Corrector_PartialFractionMultiplier
+public import Definitions.hex_ae.hex_f5.Def_UnitaryProducts_PaperProof_ClosedCellCorrector
+set_option autoImplicit true
+@[expose] public section
+public section
+open scoped BigOperators Matrix.Norms.L2Operator Topology
+open Complex Set Real MeasureTheory Matrix Filter
+open UnitaryProducts UnitaryProducts.Corrector UnitaryProducts.Dressed
+open UnitaryProducts.Paper UnitaryProducts.Paper.UnitStepsProse
+noncomputable section
+open UnitaryProducts UnitaryProducts.PaperProof
+variable {d : ℕ}
+local notation "𝕄" => Matrix (Fin d) (Fin d) ℂ
+
+theorem UnitaryProducts.PaperProof.cellConstant_eq_frameBound {w : ℝ} (hw0 : 0 ≤ w) (hw : w < 2 * π) :
+    cellConstant w = frameBound w - frameBound (w / 2) / 2 := by sorry

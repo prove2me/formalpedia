@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a5.Thm_GlobalTheory_JetSmall_main
 -- name    : GlobalTheory.JetSmall.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:12:53.066519+00:00
 -- url     : https://prove2.me/theorems/48a56c7d-cab3-5c67-abb4-dd34d02d283d

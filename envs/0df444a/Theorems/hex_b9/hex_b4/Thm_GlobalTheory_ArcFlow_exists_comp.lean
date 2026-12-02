@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b4.Thm_GlobalTheory_ArcFlow_exists_comp
 -- name    : GlobalTheory.ArcFlow.exists_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:23:32.533583+00:00
 -- url     : https://prove2.me/theorems/b9b42ede-6bba-58c7-ad8f-6a16d5e202df

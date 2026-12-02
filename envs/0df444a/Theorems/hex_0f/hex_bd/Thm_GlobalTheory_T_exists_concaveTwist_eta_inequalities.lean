@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bd.Thm_GlobalTheory_T_exists_concaveTwist_eta_inequalities
 -- name    : GlobalTheory.T.exists_concaveTwist_eta_inequalities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:29:21.969071+00:00
 -- url     : https://prove2.me/theorems/0fbd4046-96bd-48b3-a931-1158b0869521

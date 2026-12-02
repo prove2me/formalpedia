@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_36.Thm_ComplexityUnpred_Catalytic_corollary_4_7
 -- name    : ComplexityUnpred.Catalytic.corollary_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T17:03:39.394568+00:00
 -- url     : https://prove2.me/theorems/ca360c6e-4742-4a81-a8a9-ccabfcc0f2e1

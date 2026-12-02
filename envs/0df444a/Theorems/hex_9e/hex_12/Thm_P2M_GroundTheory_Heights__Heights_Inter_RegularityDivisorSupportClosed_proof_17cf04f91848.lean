@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_12.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityDivisorSupportClosed_proof_17cf04f91848
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityDivisorSupportClosed_proof_17cf04f91848
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:56:00.908545+00:00
 -- url     : https://prove2.me/theorems/9e12f94d-2c06-4fc4-b368-cb4ce8b05206

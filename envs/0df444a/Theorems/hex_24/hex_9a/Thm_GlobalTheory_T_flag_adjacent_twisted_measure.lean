@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9a.Thm_GlobalTheory_T_flag_adjacent_twisted_measure
 -- name    : GlobalTheory.T.flag_adjacent_twisted_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:27:10.99022+00:00
 -- url     : https://prove2.me/theorems/249a3c4a-6ea6-50af-bd61-926cfa869e91

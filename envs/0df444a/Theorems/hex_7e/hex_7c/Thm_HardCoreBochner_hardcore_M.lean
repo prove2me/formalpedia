@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7c.Thm_HardCoreBochner_hardcore_M
 -- name    : HardCoreBochner.hardcore_M
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:32:05.90457+00:00
 -- url     : https://prove2.me/theorems/7e7c884c-60c1-42ab-bf00-470d3bbe9262

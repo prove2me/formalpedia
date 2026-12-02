@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9a.Thm_Formalism_L2_FormalSeriesBounds_SelfLinear_adj_seq
 -- name    : Formalism.L2.FormalSeriesBounds.SelfLinear.adj_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T05:09:08.033228+00:00
 -- url     : https://prove2.me/theorems/209a366e-3545-5eae-9e2e-3ea9cd6fa3e6

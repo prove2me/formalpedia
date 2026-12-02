@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1e.Thm_Formalism_L2_Fam_DivCQ_delAt_unr
 -- name    : Formalism.L2.Fam.DivCQ.delAt_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:13:04.18792+00:00
 -- url     : https://prove2.me/theorems/901eaee9-d835-561c-8a9f-df5ab4bf078b

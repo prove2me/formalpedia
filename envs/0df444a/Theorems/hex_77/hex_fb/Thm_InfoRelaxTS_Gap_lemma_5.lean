@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_fb.Thm_InfoRelaxTS_Gap_lemma_5
 -- name    : InfoRelaxTS.Gap.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:31:21.611835+00:00
 -- url     : https://prove2.me/theorems/77fb6d1d-2893-4931-bcf6-4d5d5ec85d2b

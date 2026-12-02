@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_19.Thm_GlobalTheory_CompanionTheory_Ar_Giv_MuLimit_vert_sum_re
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.MuLimit.vert_sum_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T16:43:33.750577+00:00
 -- url     : https://prove2.me/theorems/b119e90b-c4c6-46eb-8fc8-1b7906582d2a

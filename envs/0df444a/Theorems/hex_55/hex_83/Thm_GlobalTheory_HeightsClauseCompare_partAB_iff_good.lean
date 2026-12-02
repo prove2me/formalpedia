@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_83.Thm_GlobalTheory_HeightsClauseCompare_partAB_iff_good
 -- name    : GlobalTheory.HeightsClauseCompare.partAB_iff_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T17:42:15.15379+00:00
 -- url     : https://prove2.me/theorems/5583486b-1898-5a61-b464-bb2be2b3ffe7

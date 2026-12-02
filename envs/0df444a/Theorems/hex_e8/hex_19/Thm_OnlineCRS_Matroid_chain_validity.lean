@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_19.Thm_OnlineCRS_Matroid_chain_validity
 -- name    : OnlineCRS.Matroid.chain_validity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:23:56.865179+00:00
 -- url     : https://prove2.me/theorems/e819de71-5672-48cb-9681-69f5c5332118

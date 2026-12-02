@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_89.Thm_GlobalTheory_T_flat_line_idempotent_sections
 -- name    : GlobalTheory.T.flat_line_idempotent_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:37:17.093032+00:00
 -- url     : https://prove2.me/theorems/fa8984cd-1254-56e5-b1cd-f0670ab359f7

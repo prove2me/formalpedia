@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_43.Thm_GlobalTheory_UU_IntGen_main
 -- name    : GlobalTheory.UU.IntGen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T16:36:32.559086+00:00
 -- url     : https://prove2.me/theorems/93434791-98a9-5245-8982-3cd6890dd28b

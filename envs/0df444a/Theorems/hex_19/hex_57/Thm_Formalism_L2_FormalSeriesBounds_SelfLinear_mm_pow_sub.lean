@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_57.Thm_Formalism_L2_FormalSeriesBounds_SelfLinear_mm_pow_sub
 -- name    : Formalism.L2.FormalSeriesBounds.SelfLinear.mm_pow_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:11:37.166228+00:00
 -- url     : https://prove2.me/theorems/1957aff1-0cf9-5683-9da8-34cc68b6487f

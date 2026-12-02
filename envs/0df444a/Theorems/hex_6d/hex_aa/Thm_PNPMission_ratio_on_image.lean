@@ -5,7 +5,7 @@
 -- created : 2026-11-30T21:28:11.841135+00:00
 -- url     : https://prove2.me/theorems/6daaa32b-9d0f-5761-b096-bab09e0c5cd2
 -- title:
---   Approximation ratio $0.977$ on $\mathcal F$
+--   Approximation ratio 0.977 on the gadget family F
 -- statement:
 --   Let $\Phi$ be a MAX NAE-3SAT instance with $m$ clauses, with optimum $o$, and let $O$ be the optimum of $\Xi(\Phi)$. If an assignment $\sigma$ of $\Phi$ satisfies at least $\rho\,o$ clauses for some rational $\rho\ge0.908$, then $\sigma$ extends to an assignment $\tau$ of $\Xi(\Phi)$ that satisfies at least $0.977\,O$ clauses. (The polynomial running time is not part of this statement.)
 -- source:

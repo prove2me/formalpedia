@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2c.Thm_GlobalTheory_T_block_form_curve_class_degree_sum
 -- name    : GlobalTheory.T.block_form_curve_class_degree_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:34:00.908727+00:00
 -- url     : https://prove2.me/theorems/c22c8be1-34cf-5793-9639-8bc1a9674e86

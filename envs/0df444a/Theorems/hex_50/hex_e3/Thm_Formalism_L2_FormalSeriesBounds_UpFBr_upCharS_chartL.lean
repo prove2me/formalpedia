@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e3.Thm_Formalism_L2_FormalSeriesBounds_UpFBr_upCharS_chartL
 -- name    : Formalism.L2.FormalSeriesBounds.UpFBr.upCharS_chartL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:58:37.179738+00:00
 -- url     : https://prove2.me/theorems/50e3a3ac-c8df-46e8-8b29-3179b4cc1426

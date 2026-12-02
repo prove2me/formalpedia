@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_81.Thm_Formalism_L2_DIV_baseChangeDualFrame_holds
 -- name    : Formalism.L2.DIV.baseChangeDualFrame_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:42:04.824055+00:00
 -- url     : https://prove2.me/theorems/73818f6f-d9ab-5ffb-941f-5fb8d0c88d04

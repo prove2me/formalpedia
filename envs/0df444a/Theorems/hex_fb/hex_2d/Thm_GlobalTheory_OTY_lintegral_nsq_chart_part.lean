@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_2d.Thm_GlobalTheory_OTY_lintegral_nsq_chart_part
 -- name    : GlobalTheory.OTY.lintegral_nsq_chart_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:54:34.153075+00:00
 -- url     : https://prove2.me/theorems/fb2db64a-d2b0-5100-a62f-94f4568ccae1

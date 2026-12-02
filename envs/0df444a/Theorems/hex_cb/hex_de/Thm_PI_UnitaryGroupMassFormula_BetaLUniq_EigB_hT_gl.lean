@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_de.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_EigB_hT_gl
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.EigB.hT_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:00:09.568204+00:00
 -- url     : https://prove2.me/theorems/cbdea7a9-4d1c-5ae3-b163-89484b3bd47b

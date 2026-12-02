@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8b.Thm_P2M_GroundTheory_Heights__Heights_FourB_ClosedPointOfGenericFibre_two_le_height_of_not_isAlgebraic_9373e460ec68
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_ClosedPointOfGenericFibre_two_le_height_of_not_isAlgebraic_9373e460ec68
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T03:18:05.622638+00:00
 -- url     : https://prove2.me/theorems/f68bf9c1-77de-5a9a-a3e9-98d0a3180688

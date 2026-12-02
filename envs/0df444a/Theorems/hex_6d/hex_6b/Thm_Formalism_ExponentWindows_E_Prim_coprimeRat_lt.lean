@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6b.Thm_Formalism_ExponentWindows_E_Prim_coprimeRat_lt
 -- name    : Formalism.ExponentWindows.E.Prim.coprimeRat_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:34:14.216062+00:00
 -- url     : https://prove2.me/theorems/6d6bc673-53db-5b09-a86f-3ca714f18c81

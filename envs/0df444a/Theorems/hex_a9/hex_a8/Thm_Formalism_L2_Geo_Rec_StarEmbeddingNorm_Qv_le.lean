@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a8.Thm_Formalism_L2_Geo_Rec_StarEmbeddingNorm_Qv_le
 -- name    : Formalism.L2.Geo.Rec.StarEmbeddingNorm.Qv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:35:46.882891+00:00
 -- url     : https://prove2.me/theorems/a9a8ab85-2f05-5791-9a60-a67a433d6ca1

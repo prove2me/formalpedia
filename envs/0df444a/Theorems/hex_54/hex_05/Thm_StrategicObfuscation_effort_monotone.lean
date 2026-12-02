@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_05.Thm_StrategicObfuscation_effort_monotone
 -- name    : StrategicObfuscation.effort_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:51:59.021458+00:00
 -- url     : https://prove2.me/theorems/54055d09-5dcb-4ba6-9546-f27ac4086866

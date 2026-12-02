@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_10.Thm_OnlineCRS_Combine_lemma_2_11_combination_selectable
 -- name    : OnlineCRS.Combine.lemma_2_11_combination_selectable
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:28:39.327816+00:00
 -- url     : https://prove2.me/theorems/dd104976-a89a-4b53-b9c0-bfcdb60d39ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c1.Thm_UpperTheory_V_Odd_atPrime
 -- name    : UpperTheory.V.Odd.atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:39:26.431474+00:00
 -- url     : https://prove2.me/theorems/f5c1caf2-ca92-5ade-9b56-34c53ac34a7c

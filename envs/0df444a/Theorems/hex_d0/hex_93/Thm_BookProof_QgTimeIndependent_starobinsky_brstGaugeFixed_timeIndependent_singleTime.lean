@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_93.Thm_BookProof_QgTimeIndependent_starobinsky_brstGaugeFixed_timeIndependent_singleTime
 -- name    : BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-07T23:28:36.922593+00:00
 -- url     : https://prove2.me/theorems/d0931fe0-a45e-4b65-ad29-c9714f35df0c

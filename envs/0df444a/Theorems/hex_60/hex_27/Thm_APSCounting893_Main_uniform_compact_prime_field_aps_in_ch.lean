@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_27.Thm_APSCounting893_Main_uniform_compact_prime_field_aps_in_ch
 -- name    : APSCounting893.Main.uniform_compact_prime_field_aps_in_ch
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T18:18:39.729969+00:00
 -- url     : https://prove2.me/theorems/6027ca31-e6d2-5ced-9d7c-4b10cdc9ff7e

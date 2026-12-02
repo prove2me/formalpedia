@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3f.Thm_Formalism_MainNotions_flipTwoThree_injectivity_family_of_theorem
 -- name    : Formalism.MainNotions.flipTwoThree.injectivity_family_of_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T13:03:57.963352+00:00
 -- url     : https://prove2.me/theorems/e73ff6cf-3906-5faf-a48e-33c8ef9ea2a8

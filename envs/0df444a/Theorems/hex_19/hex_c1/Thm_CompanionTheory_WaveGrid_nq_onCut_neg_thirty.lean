@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c1.Thm_CompanionTheory_WaveGrid_nq_onCut_neg_thirty
 -- name    : CompanionTheory.WaveGrid.nq_onCut_neg_thirty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T11:18:49.263447+00:00
 -- url     : https://prove2.me/theorems/19c1511b-d5e7-5485-a0dd-8876e045b1c2

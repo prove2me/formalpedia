@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b9.Thm_GlobalTheory_T_finiteAdelicDoubleCosets_of_rational_SL_subgroup
 -- name    : GlobalTheory.T.finiteAdelicDoubleCosets_of_rational_SL_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:33:25.749613+00:00
 -- url     : https://prove2.me/theorems/a8b9513b-ebb0-507a-b815-493548c8ebcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_40.Thm_BayesOptStop_Scheme_claim_4
 -- name    : BayesOptStop.Scheme.claim_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T21:19:54.744684+00:00
 -- url     : https://prove2.me/theorems/e5400978-7f28-42b4-85e0-40a02e2ef451

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_91.Thm_PositivityTheory_GreenCharacters_greenCuspidal
 -- name    : PositivityTheory.GreenCharacters.greenCuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:04:32.143384+00:00
 -- url     : https://prove2.me/theorems/1f91c875-6e52-52d9-8f4b-8dc6ede5cf45

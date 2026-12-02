@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6b.Thm_GlobalTheory_CompanionTheory_Ar_Giv_VbLimit_log_nbarQ
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.VbLimit.log_nbarQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T16:33:14.208515+00:00
 -- url     : https://prove2.me/theorems/956b6060-0511-530d-9106-61e6df5318d6

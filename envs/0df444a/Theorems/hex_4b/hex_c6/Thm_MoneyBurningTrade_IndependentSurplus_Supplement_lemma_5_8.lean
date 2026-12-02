@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c6.Thm_MoneyBurningTrade_IndependentSurplus_Supplement_lemma_5_8
 -- name    : MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:43:46.717514+00:00
 -- url     : https://prove2.me/theorems/4bc6a71b-a6de-41e6-bd33-aeac151a4c50

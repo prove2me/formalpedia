@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5c.Thm_ConsiderThenChoose_products_eq_iUnion
 -- name    : ConsiderThenChoose.products_eq_iUnion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:35:55.421397+00:00
 -- url     : https://prove2.me/theorems/625c0610-6189-4e38-b122-f9e0de1587ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_17.Thm_GlobalTheory_FinalJoin_inputs4_of_inputsR
 -- name    : GlobalTheory.FinalJoin.inputs4_of_inputsR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:47:19.237146+00:00
 -- url     : https://prove2.me/theorems/7c174bed-f925-54bb-9605-d08c44e44ec9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b2.Thm_Formalism_L2_G_Model_Bm_eq
 -- name    : Formalism.L2.G.Model.Bm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:10:26.607115+00:00
 -- url     : https://prove2.me/theorems/9db2cb89-ba66-4c10-bc00-687f6184a8f8

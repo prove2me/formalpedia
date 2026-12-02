@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_14.Thm_LateralTheory_EtaleFoundations_PrimPf_R_prod_prim
 -- name    : LateralTheory.EtaleFoundations.PrimPf.R_prod_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T19:25:59.613944+00:00
 -- url     : https://prove2.me/theorems/93140d6d-c7f4-57ab-a0bc-42c1c26e22e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ac.Thm_Formalism_FourierDecayAlt_P_qr_frameChange_proof
 -- name    : Formalism.FourierDecayAlt.P.qr_frameChange_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:41:27.066178+00:00
 -- url     : https://prove2.me/theorems/4bac7e4b-11fc-5e36-a630-efebc7721643

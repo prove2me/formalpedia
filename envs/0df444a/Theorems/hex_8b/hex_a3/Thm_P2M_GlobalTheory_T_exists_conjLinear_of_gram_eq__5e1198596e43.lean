@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a3.Thm_P2M_GlobalTheory_T_exists_conjLinear_of_gram_eq__5e1198596e43
 -- name    : P2M_GlobalTheory_T_exists_conjLinear_of_gram_eq__5e1198596e43
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:14:06.8032+00:00
 -- url     : https://prove2.me/theorems/8ba35169-3433-56d0-a32a-04b2c10cf403

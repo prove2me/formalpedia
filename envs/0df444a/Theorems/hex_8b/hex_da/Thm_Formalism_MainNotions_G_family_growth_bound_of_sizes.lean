@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_da.Thm_Formalism_MainNotions_G_family_growth_bound_of_sizes
 -- name    : Formalism.MainNotions.G.family_growth_bound_of_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:25:08.163042+00:00
 -- url     : https://prove2.me/theorems/8bda015f-4d62-59c8-9e4a-a8d9f312b9da

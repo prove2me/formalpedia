@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_46.Thm_Formalism_L2_Th1_F_hkRowIntegral
 -- name    : Formalism.L2.Th1.F.hkRowIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:07:31.858503+00:00
 -- url     : https://prove2.me/theorems/f8466848-c865-538c-86c5-72f8998b59f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_07.Thm_GlobalTheory_T_stable_hopf_order_subgroup_length
 -- name    : GlobalTheory.T.stable_hopf_order_subgroup_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T12:41:03.437468+00:00
 -- url     : https://prove2.me/theorems/1207f318-b731-442c-91da-3eab54627d95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_65.Thm_NestedSeatAlloc_IntPolicy_revenue_random_integrable_under_seat_model
 -- name    : NestedSeatAlloc.IntPolicy.revenue_random_integrable_under_seat_model
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-07T18:03:40.247204+00:00
 -- url     : https://prove2.me/theorems/5b65a6fd-a920-4de6-9f01-0f6ae9c28ab2

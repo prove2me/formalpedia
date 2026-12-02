@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e9.Thm_ReciprocityTheory_L2DbarEstimates_hormander
 -- name    : ReciprocityTheory.L2DbarEstimates.hormander
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:11:54.82359+00:00
 -- url     : https://prove2.me/theorems/91e9bd1a-dd45-57f6-8705-1919c7843977

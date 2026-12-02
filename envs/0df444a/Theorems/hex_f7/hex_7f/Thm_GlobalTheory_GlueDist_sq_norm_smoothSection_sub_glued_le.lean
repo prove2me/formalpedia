@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7f.Thm_GlobalTheory_GlueDist_sq_norm_smoothSection_sub_glued_le
 -- name    : GlobalTheory.GlueDist.sq_norm_smoothSection_sub_glued_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T23:49:41.463631+00:00
 -- url     : https://prove2.me/theorems/f77f84a6-324b-5734-8499-26e0eefd90c9

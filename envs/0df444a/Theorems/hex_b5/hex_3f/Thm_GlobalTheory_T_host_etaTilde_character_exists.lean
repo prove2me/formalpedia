@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3f.Thm_GlobalTheory_T_host_etaTilde_character_exists
 -- name    : GlobalTheory.T.host_etaTilde_character_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:39:43.553394+00:00
 -- url     : https://prove2.me/theorems/b53f7584-67fe-5b59-9432-11e1cc831268

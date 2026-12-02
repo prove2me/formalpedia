@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_13.Thm_Formalism_MainNotions_V_Pf_V2_Calc_E1_ann_le_quot
 -- name    : Formalism.MainNotions.V.Pf.V2.Calc.E1.ann_le_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:06:58.544537+00:00
 -- url     : https://prove2.me/theorems/04136435-2895-5d17-aa61-0e69d0bec5e7

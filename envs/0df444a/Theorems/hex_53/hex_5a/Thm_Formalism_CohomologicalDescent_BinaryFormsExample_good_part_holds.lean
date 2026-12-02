@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5a.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_good_part_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.good_part_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:28:40.694299+00:00
 -- url     : https://prove2.me/theorems/535a43d2-fbf6-55c0-8b6e-d3a0d5f66975

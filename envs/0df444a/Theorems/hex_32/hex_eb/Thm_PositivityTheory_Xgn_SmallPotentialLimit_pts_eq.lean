@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_eb.Thm_PositivityTheory_Xgn_SmallPotentialLimit_pts_eq
 -- name    : PositivityTheory.Xgn.SmallPotentialLimit.pts_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:41:01.346728+00:00
 -- url     : https://prove2.me/theorems/32eb5a2e-72de-5aa8-ab8e-2ac65c84adde

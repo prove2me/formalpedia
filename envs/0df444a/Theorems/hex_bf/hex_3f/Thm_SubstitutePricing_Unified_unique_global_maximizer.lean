@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3f.Thm_SubstitutePricing_Unified_unique_global_maximizer
 -- name    : SubstitutePricing.Unified.unique_global_maximizer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:18:45.404987+00:00
 -- url     : https://prove2.me/theorems/bf3fff13-1175-4c2a-a70e-e228dbdc84fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b1.Thm_BookProof_QuadFockEsa_gradedBand_of_isBand2
 -- name    : BookProof.QuadFockEsa.gradedBand_of_isBand2
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:07:29.073757+00:00
 -- url     : https://prove2.me/theorems/36b1f1cf-0d0a-45ed-b418-8c55a66f42c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f2.Thm_Formalism_IndefR_NX_xiRed_isXiRes
 -- name    : Formalism.IndefR.NX.xiRed_isXiRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:28:45.889859+00:00
 -- url     : https://prove2.me/theorems/95f231ee-36ce-5ec4-b513-78d2fe8933b9

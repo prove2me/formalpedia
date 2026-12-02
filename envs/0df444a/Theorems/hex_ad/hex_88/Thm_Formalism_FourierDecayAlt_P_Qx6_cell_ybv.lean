@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_88.Thm_Formalism_FourierDecayAlt_P_Qx6_cell_ybv
 -- name    : Formalism.FourierDecayAlt.P.Qx6.cell_ybv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:58:44.796309+00:00
 -- url     : https://prove2.me/theorems/ad88a337-7752-5a5f-814b-a41cc22fa259

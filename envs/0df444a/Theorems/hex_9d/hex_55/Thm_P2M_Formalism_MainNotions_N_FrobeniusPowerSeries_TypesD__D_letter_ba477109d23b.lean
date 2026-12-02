@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_55.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_TypesD__D_letter_ba477109d23b
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_TypesD__D_letter_ba477109d23b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:09:00.223179+00:00
 -- url     : https://prove2.me/theorems/9d55b938-aacb-5bc7-b38f-5340e5e55102

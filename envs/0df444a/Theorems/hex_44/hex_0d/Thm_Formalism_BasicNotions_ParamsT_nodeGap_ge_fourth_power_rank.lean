@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0d.Thm_Formalism_BasicNotions_ParamsT_nodeGap_ge_fourth_power_rank
 -- name    : Formalism.BasicNotions.ParamsT.nodeGap_ge_fourth_power_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:34:57.771273+00:00
 -- url     : https://prove2.me/theorems/440d5320-ea26-59c0-8140-707191d2c217

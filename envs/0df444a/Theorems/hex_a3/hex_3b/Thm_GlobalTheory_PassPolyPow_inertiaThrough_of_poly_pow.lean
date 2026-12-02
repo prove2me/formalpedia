@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3b.Thm_GlobalTheory_PassPolyPow_inertiaThrough_of_poly_pow
 -- name    : GlobalTheory.PassPolyPow.inertiaThrough_of_poly_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:21:09.403037+00:00
 -- url     : https://prove2.me/theorems/a33be286-ef52-5675-9cf4-21d9348f26a1

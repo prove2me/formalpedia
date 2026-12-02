@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_86.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_om_poly
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.om_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T16:25:30.954505+00:00
 -- url     : https://prove2.me/theorems/d286f0a0-88f9-4493-b648-7051511f57cd

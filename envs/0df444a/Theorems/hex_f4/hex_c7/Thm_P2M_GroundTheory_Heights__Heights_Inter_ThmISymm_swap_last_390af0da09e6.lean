@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_Inter_ThmISymm_swap_last_390af0da09e6
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ThmISymm_swap_last_390af0da09e6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T03:27:16.436817+00:00
 -- url     : https://prove2.me/theorems/f4c74857-8f06-4ea4-b9ca-6f19508f18a3

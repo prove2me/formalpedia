@@ -1,0 +1,695 @@
+-- Prove2me | solution 1 for Hlawka310.collision_cases_Split55S2Tgce
+-- status  : ACCEPTED   (prove)
+-- author  : @DavidDenisov
+-- created : 2026-12-02T18:08:42.903431+00:00
+-- url     : https://prove2.me/submissions/5b020059-085e-42a2-a4cd-5c2da2605e3d
+
+import Definitions.hex_f6.hex_24.Def_Hlawka310RealMissionGeometry
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Data.Rat.BigOperators
+import Mathlib.Data.Real.Basic
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Tactic.Linarith
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.Tactic
+import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Analysis.InnerProductSpace.NormPow
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.Analysis.Convex.Deriv
+import Mathlib.Analysis.Convex.SpecificFunctions.Pow
+import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+import Mathlib.Analysis.SpecialFunctions.Integrability.Basic
+import Mathlib.Tactic.LinearCombination
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Probability.Distributions.Poisson.Basic
+import Mathlib.MeasureTheory.Integral.Pi
+import Definitions.hex_f1.hex_24.Def_HlawkaSchatten_DiagonalConstruction_Basic
+import Definitions.hex_a5.hex_4e.Def_HlawkaSchatten_DiagonalConstruction_Coordinates
+import Definitions.hex_db.hex_77.Def_HlawkaSchatten_DiagonalConstruction_Normalization
+import Definitions.hex_ce.hex_15.Def_HlawkaSchatten_DiagonalCutoff4_Localization
+import Definitions.hex_45.hex_33.Def_HlawkaSchatten_DiagonalCutoff6_Localization
+import Definitions.hex_f1.hex_3a.Def_HlawkaSchatten_GapComparison
+import Mathlib.Analysis.MeanInequalities
+import Mathlib.Analysis.Normed.Lp.PiLp
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Tactic.Abel
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.NormNum
+import Mathlib.Topology.Order.Compact
+import Theorems.hex_d2.hex_15.Thm_HlawkaSchatten_DiagonalConstruction_antitoneOn_scalarEnvelope
+import Theorems.hex_5c.hex_ab.Thm_HlawkaSchatten_DiagonalConstruction_exists_normalized_failure
+import Theorems.hex_6c.hex_a4.Thm_HlawkaSchatten_DiagonalConstruction_normalized_pair_sum_le
+import Theorems.hex_6f.hex_78.Thm_HlawkaSchatten_DiagonalCutoff21_complex_least_of_real_three
+import Theorems.hex_0e.hex_e0.Thm_HlawkaSchatten_DiagonalCutoff4_cutoff4
+import Theorems.hex_42.hex_3b.Thm_HlawkaSchatten_DiagonalCutoff4_distinct_chart_positive
+import Theorems.hex_86.hex_23.Thm_HlawkaSchatten_DiagonalCutoff4_nonnegative_of_split_curvature_margins
+import Theorems.hex_04.hex_dc.Thm_HlawkaSchatten_DiagonalCutoff4_ordered_main_injective
+import Theorems.hex_52.hex_67.Thm_HlawkaSchatten_DiagonalCutoff4_ordered_majorant
+import Theorems.hex_cc.hex_9e.Thm_HlawkaSchatten_DiagonalCutoff4_positive_chart_ratio
+import Theorems.hex_40.hex_f0.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_box
+import Theorems.hex_58.hex_a9.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_s0
+import Theorems.hex_86.hex_d1.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_s1
+import Theorems.hex_0c.hex_64.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_s2
+import Theorems.hex_f9.hex_4b.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_s3
+import Theorems.hex_6f.hex_c6.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_s4
+import Theorems.hex_5c.hex_50.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_s5
+import Theorems.hex_da.hex_bb.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_s6
+import Theorems.hex_01.hex_24.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_s7
+import Theorems.hex_4b.hex_41.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_s8
+import Theorems.hex_ed.hex_fc.Thm_HlawkaSchatten_DiagonalCutoff4_rectangle_w1000_s9
+import Theorems.hex_bc.hex_c2.Thm_HlawkaSchatten_DiagonalCutoff6_signed_majorant
+import Mathlib.Analysis.MeanInequalitiesPow
+import Mathlib.Tactic.Module
+import Theorems.hex_49.hex_60.Thm_Hlawka310_clippedReplaySoundness
+import Theorems.hex_f1.hex_94.Thm_Hlawka310_frame_310_bounds
+
+set_option Elab.async false
+
+
+private theorem HlawkaSchatten.MiddlePrimal.ClippedChartTree.sound : ∀ {n ns nc nb : Nat} {M : HlawkaSchatten.MiddlePrimal.ClippedChartReplay n ns nc nb} {p : Real} {a b q : Rat}
+  {grid : HlawkaSchatten.Threshold.PowerGrid n} {X : HlawkaSchatten.DiagonalCutoff4.Matrix3},
+  @HlawkaSchatten.MiddlePrimal.ClippedReplayFacts n ns nc nb M p a b q grid X →
+    ∀ {R : HlawkaSchatten.MiddlePrimal.RatioRanges},
+      R.Contains X
+          (@HlawkaSchatten.MiddlePrimal.ChartReplay.orders n ns
+            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+            (@HlawkaSchatten.MiddlePrimal.ClippedChartReplay.core n ns nc nb M))
+          (@HlawkaSchatten.MiddlePrimal.ChartReplay.signs n ns
+            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+            (@HlawkaSchatten.MiddlePrimal.ClippedChartReplay.core n ns nc nb M)) →
+        ∀ (tree : HlawkaSchatten.MiddlePrimal.ClippedChartTree ns nc nb),
+          @Eq.{1} Bool (@HlawkaSchatten.MiddlePrimal.ClippedChartTree.check n ns nc nb M R tree) Bool.true → False :=
+  Hlawka310ClippedReplay.Facts.clippedTreeSound Hlawka310.clippedReplaySoundness
+
+private theorem HlawkaSchatten.MiddlePrimal.RatioRanges.start_contains : ∀ {θ : HlawkaSchatten.MiddlePrimal.ChartParameters} {p : Real} {X : HlawkaSchatten.DiagonalCutoff4.Matrix3}
+  {o :
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))}
+  {s :
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Bool},
+  HlawkaSchatten.MiddlePrimal.ChartFacts θ p X o s →
+    (HlawkaSchatten.MiddlePrimal.tailRatioRanges
+          (@OfNat.ofNat.{0} Rat (nat_lit 1) (@Rat.instOfNat (nat_lit 1)))).Contains
+      X o s :=
+  Hlawka310ClippedReplay.Facts.startContains Hlawka310.clippedReplaySoundness
+
+private theorem HlawkaSchatten.MiddlePrimal.chartFacts_of_triangle_powers : ∀ {θ : HlawkaSchatten.MiddlePrimal.ChartParameters} {a p : Real} {X : HlawkaSchatten.DiagonalCutoff4.Matrix3}
+  {o :
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))}
+  {s :
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Bool},
+  @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) a →
+    @LE.le.{0} Real Real.instLE a p →
+      @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@Rat.cast.{0} Real Real.instRatCast θ.k) →
+        @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+            (@Rat.cast.{0} Real Real.instRatCast θ.d) →
+          @LT.lt.{0} Real Real.instLT (@Rat.cast.{0} Real Real.instRatCast θ.A)
+              (@OfNat.ofNat.{0} Real (nat_lit 3)
+                (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast
+                  (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                    (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))) →
+            @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                  (@Rat.cast.{0} Real Real.instRatCast θ.firstTail)) →
+              @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+                  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                      (@Rat.cast.{0} Real Real.instRatCast θ.firstTail))
+                    (@Rat.cast.{0} Real Real.instRatCast θ.secondTail)) →
+                @LE.le.{0} Real Real.instLE
+                    (@OfNat.ofNat.{0} Real (nat_lit 2)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+                    (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+                      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                        (@Rat.cast.{0} Real Real.instRatCast θ.firstTail))
+                      a) →
+                  @LE.le.{0} Real Real.instLE
+                      (@OfNat.ofNat.{0} Real (nat_lit 3)
+                        (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast
+                          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))
+                      (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+                        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                            (@Rat.cast.{0} Real Real.instRatCast θ.firstTail))
+                          (@Rat.cast.{0} Real Real.instRatCast θ.secondTail))
+                        a) →
+                    HlawkaSchatten.DiagonalCutoff4.OrderedChart p (@Rat.cast.{0} Real Real.instRatCast θ.k)
+                        (@Rat.cast.{0} Real Real.instRatCast θ.A) (@Rat.cast.{0} Real Real.instRatCast θ.d) X o s →
+                      HlawkaSchatten.MiddlePrimal.ChartFacts θ p X o s :=
+  Hlawka310ClippedReplay.Facts.chartTrianglePowers Hlawka310.clippedReplaySoundness
+
+@[simp] private theorem HlawkaSchatten.MiddlePrimal.dot_zero : ∀ (z : Fin (@OfNat.ofNat.{0} Nat (nat_lit 16) (instOfNatNat (nat_lit 16))) → Real),
+  @Eq.{1} Real
+    (HlawkaSchatten.MiddlePrimal.dotForm
+      (@OfNat.ofNat.{0} HlawkaSchatten.MiddlePrimal.FrameForm (nat_lit 0)
+        (@Zero.toOfNat0.{0} HlawkaSchatten.MiddlePrimal.FrameForm
+          (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))) (fun a => Rat)
+            fun i => @MulZeroClass.toZero.{0} Rat (@instMulZeroClassOfSemiring.{0} Rat Rat.semiring))))
+      z)
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) :=
+  Hlawka310ClippedReplay.Facts.dotZero Hlawka310.clippedReplaySoundness
+
+private theorem HlawkaSchatten.MiddlePrimal.ordered_chart_small_row_bank : ∀ {p K : Real} {θ : HlawkaSchatten.MiddlePrimal.ChartParameters} {X : HlawkaSchatten.DiagonalCutoff4.Matrix3}
+  {o :
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))}
+  {s :
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Bool},
+  HlawkaSchatten.MiddlePrimal.ChartFacts θ p X o s →
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@Rat.cast.{0} Real Real.instRatCast θ.k) →
+      @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@Rat.cast.{0} Real Real.instRatCast θ.d) →
+        @LE.le.{0} Real Real.instLE (@Rat.cast.{0} Real Real.instRatCast θ.A)
+            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+              (@OfNat.ofNat.{0} Real (nat_lit 3)
+                (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast
+                  (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                    (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))
+              (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                (@OfNat.ofNat.{0} Real (nat_lit 401523)
+                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 401523) Real.instNatCast
+                    (@Nat.instAtLeastTwoHAddOfNat
+                      (@OfNat.ofNat.{0} Nat (nat_lit 401522) (instOfNatNat (nat_lit 401522)))
+                      (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 401521) (instOfNatNat (nat_lit 401521)))))))
+                (@OfNat.ofNat.{0} Real (nat_lit 500000)
+                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 500000) Real.instNatCast
+                    (@Nat.instAtLeastTwoHAddOfNat
+                      (@OfNat.ofNat.{0} Nat (nat_lit 499999) (instOfNatNat (nat_lit 499999)))
+                      (@Nat.instNeZeroSucc
+                        (@OfNat.ofNat.{0} Nat (nat_lit 499998) (instOfNatNat (nat_lit 499998))))))))) →
+          @LT.lt.{0} Real Real.instLT (HlawkaSchatten.DiagonalConstruction.tripleDeficit p K X)
+              (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) →
+            HlawkaSchatten.MiddlePrimal.SmallRowCutAt p K →
+              And
+                (∀ (i : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))),
+                  @LT.lt.{0} Real Real.instLT
+                    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+                    (HlawkaSchatten.DiagonalCutoff4.signedPair X s i
+                      (o i
+                        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                          (nat_lit 0)
+                          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                            (nat_lit 0))))))
+                (∀ (i : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))),
+                  @LE.le.{0} Real Real.instLE
+                    (@HlawkaSchatten.LinearCertificate.Row.eval
+                      (@OfNat.ofNat.{0} Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))
+                      (HlawkaSchatten.MiddlePrimal.smallRow310Rule i) (HlawkaSchatten.MiddlePrimal.chartPoint p X))
+                    (@Rat.cast.{0} Real Real.instRatCast
+                      (@HlawkaSchatten.LinearCertificate.Row.bound
+                        (@OfNat.ofNat.{0} Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))
+                        (HlawkaSchatten.MiddlePrimal.smallRow310Rule i)))) :=
+  Hlawka310ClippedReplay.Facts.orderedSmallRows Hlawka310.clippedReplaySoundness
+
+private theorem HlawkaSchatten.Threshold.rational_rpow_lower : ∀ {x y p : Rat} (a b : HlawkaSchatten.Threshold.LogWitness),
+  a.Valid x →
+    b.Valid y →
+      @LE.le.{0} Rat Rat.instLE (@OfNat.ofNat.{0} Rat (nat_lit 0) (@Rat.instOfNat (nat_lit 0))) p →
+        @LE.le.{0} Rat Rat.instLE (@Int.cast.{0} Rat Rat.instIntCast (@Prod.snd.{0, 0} Int Int b.bounds))
+            (@HMul.hMul.{0, 0, 0} Rat Rat Rat (@instHMul.{0} Rat Rat.instMul) p
+              (@Int.cast.{0} Rat Rat.instIntCast (@Prod.fst.{0, 0} Int Int a.bounds))) →
+          @LE.le.{0} Real Real.instLE (@Rat.cast.{0} Real Real.instRatCast y)
+            (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+              (@Rat.cast.{0} Real Real.instRatCast x) (@Rat.cast.{0} Real Real.instRatCast p)) :=
+  Hlawka310ClippedReplay.Facts.rationalPowerLower Hlawka310.clippedReplaySoundness
+
+
+
+
+namespace HlawkaSchatten.MiddlePrimal
+
+private theorem asRow_eval (c : FrameForm) (d : ℚ) (z : Fin 16 → ℝ) :
+    (asRow c d).eval z=dotForm c z := rfl
+
+private theorem asRow_bound (c : FrameForm) (d : ℚ) : (asRow c d).bound=d := rfl
+
+end HlawkaSchatten.MiddlePrimal
+section
+
+open HlawkaSchatten.Threshold
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option Elab.async false
+set_option maxRecDepth 12000
+set_option maxHeartbeats 20000000
+
+private def gridExponents310SharedP16D5N128 : Array (ℕ × ℕ) := #[
+  (9999999999999, 10000000000002), (10113837847004, 10113837847007), (10228077524619, 10228077524622), (10342717343856, 10342717343859),
+  (10457755635690, 10457755635693), (10573190750668, 10573190750671), (10689021058540, 10689021058543), (10805244947890, 10805244947893),
+  (10921860825779, 10921860825782), (11038867117403, 11038867117406), (11156262265751, 11156262265754), (11274044731280, 11274044731283),
+  (11392212991589, 11392212991592), (11510765541116, 11510765541119), (11629700890822, 11629700890825), (11749017567906, 11749017567909),
+  (11868714115506, 11868714115509), (11988789092422, 11988789092425), (12109241072839, 12109241072842), (12230068646059, 12230068646062),
+  (12351270416238, 12351270416241), (12472845002130, 12472845002133), (12594791036839, 12594791036842), (12717107167574, 12717107167577),
+  (12839792055409, 12839792055412), (12962844375053, 12962844375056), (13086262814623, 13086262814626), (13210046075420, 13210046075423),
+  (13334192871714, 13334192871717), (13458701930529, 13458701930532), (13583571991441, 13583571991444), (13708801806371, 13708801806374),
+  (13834390139391, 13834390139394), (13960335766524, 13960335766527), (14086637475563, 14086637475566), (14213294065880, 14213294065883),
+  (14340304348246, 14340304348249), (14467667144656, 14467667144659), (14595381288154, 14595381288157), (14723445622661, 14723445622664),
+  (14851859002814, 14851859002817), (14980620293800, 14980620293803), (15109728371198, 15109728371201), (15239182120822, 15239182120825),
+  (15368980438570, 15368980438573), (15499122230274, 15499122230277), (15629606411553, 15629606411556), (15760431907670, 15760431907673),
+  (15891597653394, 15891597653397), (16023102592856, 16023102592859), (16154945679421, 16154945679424), (16287125875552, 16287125875555),
+  (16419642152683, 16419642152686), (16552493491088, 16552493491091), (16685678879760, 16685678879763), (16819197316290, 16819197316293),
+  (16953047806741, 16953047806744), (17087229365537, 17087229365540), (17221741015346, 17221741015349), (17356581786967, 17356581786970),
+  (17491750719216, 17491750719219), (17627246858822, 17627246858825), (17763069260320, 17763069260323), (17899216985942, 17899216985945),
+  (18035689105518, 18035689105521), (18172484696374, 18172484696377), (18309602843233, 18309602843236), (18447042638119, 18447042638122),
+  (18584803180260, 18584803180263), (18722883575995, 18722883575998), (18861282938680, 18861282938683), (19000000388603, 19000000388606),
+  (19139035052890, 19139035052893), (19278386065419, 19278386065422), (19418052566736, 19418052566739), (19558033703970, 19558033703973),
+  (19698328630751, 19698328630754), (19838936507127, 19838936507130), (19979856499485, 19979856499488), (20121087780474, 20121087780477),
+  (20262629528926, 20262629528929), (20404480929783, 20404480929786), (20546641174017, 20546641174020), (20689109458565, 20689109458568),
+  (20831884986248, 20831884986251), (20974966965707, 20974966965710), (21118354611330, 21118354611333), (21262047143187, 21262047143190),
+  (21406043786957, 21406043786960), (21550343773866, 21550343773869), (21694946340623, 21694946340626), (21839850729352, 21839850729355),
+  (21985056187530, 21985056187533), (22130561967928, 22130561967931), (22276367328547, 22276367328550), (22422471532558, 22422471532561),
+  (22568873848244, 22568873848247), (22715573548943, 22715573548946), (22862569912987, 22862569912990), (23009862223650, 23009862223653),
+  (23157449769089, 23157449769092), (23305331842291, 23305331842294), (23453507741022, 23453507741025), (23601976767768, 23601976767771),
+  (23750738229687, 23750738229690), (23899791438557, 23899791438560), (24049135710727, 24049135710730), (24198770367063, 24198770367066),
+  (24348694732903, 24348694732906), (24498908138008, 24498908138011), (24649409916512, 24649409916515), (24800199406879, 24800199406882),
+  (24951275951852, 24951275951855), (25102638898415, 25102638898418), (25254287597738, 25254287597741), (25406221405143, 25406221405146),
+  (25558439680053, 25558439680056), (25710941785954, 25710941785957), (25863727090351, 25863727090354), (26016794964724, 26016794964727),
+  (26170144784491, 26170144784494), (26323775928966, 26323775928969), (26477687781319, 26477687781322), (26631879728534, 26631879728537),
+  (26786351161377, 26786351161380), (26941101474350, 26941101474353), (27096130065660, 27096130065663), (27251436337178, 27251436337181),
+  (27407019694401, 27407019694404)
+]
+
+private def supportGrid310SharedP16D5N128 : PowerGrid 128 := ⟨fun i => gridExponents310SharedP16D5N128[i.val]!⟩
+
+private theorem supportGridValid310SharedP16D5N128 : supportGrid310SharedP16D5N128.Valid (16/11:ℚ) (16/11:ℚ) := by
+  refine ⟨?_, by decide +kernel⟩
+  intro i
+  fin_cases i <;> decide +kernel
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+section
+
+
+open HlawkaSchatten HlawkaSchatten.DiagonalConstruction HlawkaSchatten.DiagonalCutoff4 HlawkaSchatten.DiagonalCutoff6
+  HlawkaSchatten.MiddlePrimal HlawkaSchatten.Threshold HlawkaSchatten.LinearCertificate
+
+namespace HlawkaSchatten.MiddlePrimal
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxRecDepth 14000
+set_option maxHeartbeats 16000000
+
+private def supportWords : Array ℕ := #[24977748431268756081988007036652638697315313833168254146753002457132470143074958989457750134848849971993342526058382769631000716239678520054785556487062610838713219634934717454105048715249004999917535884284187281392518070717089691189038808197321640375390604229813927301733207056835665138270190452559068210874102383393199657540418597171180083492621215955553930157757516001761180578327460149213140851364981981388116,
+  646963408127680049462370226739978559096068840591983517326228710069437901096713129183379827151168521574657439070372876736294443388602355794826294645326635504148531023677661417238782005007542076775553387156220706116400118946698007267372486253517200787297443467940109895588365545044024240487386830113096596283416770879457195807427485429314329989454544577952094445824114958534405616509679851493975270462880630677907977,
+  55694520750783703512717736101879899917932162082069343298277757316563569808299186753852557801780008481644250879595513923504153129785511498884021574088256052625323213875823353969762222642700041990021737990154797451739770484126482190656892901818852683645047420752199140939736645101889066768480329134257237800338685958912894477325315867487991142807671150921812055939295095069626962318110692536998803646269018036505956,
+  589508229472115751292543968853238210700538029098128365324538941032698828010884060484380288996866964782524256479091894327559232990547598073930765868667051968050676513410645782215353082197545146697595868495931931090308082986577985451674530419833728299494862773246810470852223693922565249812005260186206144810731446378984679073125630635142572774079067892569626049136406574803790224635751564942992716381418103460786711,
+  161459593481758976321606544672891299514393399323864625142111063866661653237792315102857052763642080600665366516785124147193615723069295234516369465605585917824055829556609326828953522098605577380579115743184623024614935161273688763198611309591090043986724939864278315759915958699685567469397004382457036625694558911292729905987358986806433395892489464319140774808693512501030318692942565038273008942745149776210281,
+  635620211631104672209435379740716149462341695499213910041558472323789224392412239242855078980547313050711519074211704869268507486711612918581180890017625327640531733570347028159366249578280229449063001154505530356313718784545954072130464773976782451382001468631503499344875959716094300701520232897056650190596311986410011246726236590849431493627270828996154742266212367395354166732799332875956337478076688208062638,
+  323218336141939352110364502188622743706416565341340894154845543648406789995667693503691013518680291607892869567992314343726942785390147621548651349076306155220637472666811885135204187320327573300443440513535627274740151639567377909160103799029718256408064430091490516739684907426686368199321972401841454050216021078731463778519978742444989725456181337283548789475454299240284409194655584168030143591612715648956896,
+  176324508608934752000792093986002648024743040554733020748792087558387279908476061532574555510185537888238611787861434878498257982079779177729448802929021641410258031963422062812731312891882658886264502417899257325544993828977270374674487238769740427872187062673067485003921911737425761991731083728067999484094310695107352759925944288809456864213366584656269835186545587742300474451210856177275364229604208558993048,
+  112024912010793427297748921303760558892355356780085962239188268322985882516582773676328666029506076109797960303768339104946429482545819693241860890090722892635474215537462078242330150354442856977733764235691114053012861877393195217561573072201294332918029808898692388748548381066132680481569864030883482454134522829831548752005693760102452827420281489336983639110984387620631882580586928317564759421774377588757863,
+  641287786023313497841054300464682159518297201097027370299082309328550468054005003742880853209531730088147327765719408358510955506830177940399565081545478947068371941761200794211672453975072928437475054627442015142453313515869420699168449688482446630921170837879967439010466092188777614143460409983023540023180021075019271805155801577092875333455871966727456403048712452587161796260287259307534640624598318457906126,
+  571188677429629994080236112706054467730662759301284974688677274347859554318850716827093161483690964221376971419164057351204763220228539477260111608303497244529233850833864820660674624625246562267220243035694351100124090925925884435424774458642571022474966426735130137095484912195318543485271285698620311087687884150305247019866701915595827866510760544305832734555549998133133894623598046034429533456186969698485231,
+  582958417242852936741585751504808319133117717793555061085816716184196342803070296975624065236447947030922242424092679819175824269092316815362040131597283144559931739848812491579501114478603355099576191494871554496476900213992116842871013160119764142571576073426636428380965965805732809752454491852874249960533715008175704652578328283981041844109577044454210557846213215045582098070841146415927456776505092735442622,
+  503717491999986573425586710297878318752258096387648]
+
+private def model : ClippedChartReplay 128 194 27 4 where
+  core := ⟨⟨(74512619/65100000:ℚ),(256391473/108500000:ℚ),(877/1250:ℚ),(246134953621/1000000000000:ℚ),(42795567639/250000000000:ℚ)⟩,![![0,1,2],![0,1,2],![2,0,1]],![![true,true,true],![true,true,false],![true,false,false]],
+    (fun j => decodeChartSupport supportGrid310SharedP16D5N128 (by decide) (16/11:ℚ) supportWords[j.val/16]! (j.val%16)),
+    Fin.elim0,asRow 0⟩
+  caps := ![⟨⟨(0:ℚ),(1/4:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(4011702347/250000000000:ℚ),(19887659933/1250000000000:ℚ)⟩⟩,⟨⟨(0:ℚ),(1/2:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(344697336871/5000000000000:ℚ),(37314200201/2500000000000:ℚ)⟩⟩,⟨⟨(0:ℚ),(1/2:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(344697336871/5000000000000:ℚ),(40203697613/625000000000:ℚ)⟩⟩,⟨⟨(1/4:ℚ),(1/2:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(973553671007/1000000000000:ℚ),(304580313401/2500000000000:ℚ),(40203697613/625000000000:ℚ)⟩⟩,⟨⟨(0:ℚ),(1/2:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(4746728884449/5000000000000:ℚ),(37764899217/312500000000:ℚ),(284315380703/2500000000000:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(1:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(4114022568767/5000000000000:ℚ),(1058326099669/2500000000000:ℚ),(40203697613/625000000000:ℚ)⟩⟩,⟨⟨(1/4:ℚ),(1/2:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(4746728884449/5000000000000:ℚ),(546659254573/2500000000000:ℚ),(19887659933/1250000000000:ℚ)⟩⟩,⟨⟨(0:ℚ),(1/2:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(37764899217/312500000000:ℚ),(-277783563/3125000000:ℚ)⟩⟩,⟨⟨(0:ℚ),(1:ℚ),(1/2:ℚ),(1:ℚ)⟩,⟨(3579740796891/5000000000000:ℚ),(2013702761249/5000000000000:ℚ),(298628512549/1000000000000:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(1:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(4126287366729/5000000000000:ℚ),(65762106293/156250000000:ℚ),(25049402239/2500000000000:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(3/4:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(4387695962519/5000000000000:ℚ),(393689468341/1250000000000:ℚ),(31861738671/2500000000000:ℚ)⟩⟩,⟨⟨(3/4:ℚ),(1:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(3583033165853/5000000000000:ℚ),(661910400563/1250000000000:ℚ),(31861738671/2500000000000:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(1:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(3996654377497/5000000000000:ℚ),(65762106293/156250000000:ℚ),(284315380703/2500000000000:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(1:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(66122901403/80000000000:ℚ),(2013702761249/5000000000000:ℚ),(6050960643/78125000000:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(3/4:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(4261469141503/5000000000000:ℚ),(393689468341/1250000000000:ℚ),(284315380703/2500000000000:ℚ)⟩⟩,⟨⟨(3/4:ℚ),(1:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(6973969940997/10000000000000:ℚ),(658504232347/1250000000000:ℚ),(61098784669/625000000000:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(1:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(4114022568767/5000000000000:ℚ),(1058326099669/2500000000000:ℚ),(37314200201/2500000000000:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(1:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(527121500857/625000000000:ℚ),(2013702761249/5000000000000:ℚ),(43736028563/1000000000000:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(3/4:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(8895152651119/10000000000000:ℚ),(149491738931/500000000000:ℚ),(276256877347/5000000000000:ℚ)⟩⟩,⟨⟨(3/4:ℚ),(1:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(3596657838717/5000000000000:ℚ),(658504232347/1250000000000:ℚ),(25049402239/2500000000000:ℚ)⟩⟩,⟨⟨(3/4:ℚ),(1:ℚ),(0:ℚ),(1/2:ℚ)⟩,⟨(3583033165853/5000000000000:ℚ),(661910400563/1250000000000:ℚ),(276256877347/5000000000000:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(3/4:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(4341309625557/5000000000000:ℚ),(149491738931/500000000000:ℚ),(61098784669/625000000000:ℚ)⟩⟩,⟨⟨(3/4:ℚ),(1:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(7227791931497/10000000000000:ℚ),(633122033297/1250000000000:ℚ),(6050960643/78125000000:ℚ)⟩⟩,⟨⟨(1/4:ℚ),(1/2:ℚ),(0:ℚ),(1/4:ℚ)⟩,⟨(48702294747/50000000000:ℚ),(37764899217/312500000000:ℚ),(37314200201/2500000000000:ℚ)⟩⟩,⟨⟨(1/4:ℚ),(1/2:ℚ),(1/4:ℚ),(1/2:ℚ)⟩,⟨(4746728884449/5000000000000:ℚ),(37764899217/312500000000:ℚ),(284315380703/2500000000000:ℚ)⟩⟩,⟨⟨(0:ℚ),(1/2:ℚ),(1/2:ℚ),(1:ℚ)⟩,⟨(666645432361/625000000000:ℚ),(0:ℚ),(0:ℚ)⟩⟩,⟨⟨(1/2:ℚ),(1:ℚ),(1/2:ℚ),(1:ℚ)⟩,⟨(3579740796891/5000000000000:ℚ),(2013702761249/5000000000000:ℚ),(298628512549/1000000000000:ℚ)⟩⟩]
+  capPower := ![![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩],![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩],![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(126914436931/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(126914436931/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(126914436931/10000000000000:ℚ)⟩],![⟨(1010143301691/2500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(1010143301691/2500000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(1010143301691/2500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩],![⟨(1010143301691/2500000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(1010143301691/2500000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(1010143301691/2500000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(126914436931/10000000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(1/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩],![⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(126914436931/10000000000000:ℚ),(126914436931/10000000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩,⟨(0:ℚ),(0:ℚ)⟩],![⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(140820384783/1250000000000:ℚ),(140820384783/1250000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩,⟨(10000000000001/10000000000000:ℚ),(10000000000001/10000000000000:ℚ)⟩]]
+  bank := ![asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(-1:ℚ),(0:ℚ),(0:ℚ),(19/500:ℚ),(0:ℚ),(0:ℚ),(0:ℚ)]) (0:ℚ),asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(-1:ℚ),(0:ℚ),(0:ℚ),(19/500:ℚ),(0:ℚ),(0:ℚ)]) (0:ℚ),asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(-1:ℚ),(0:ℚ),(0:ℚ),(19/500:ℚ),(0:ℚ)]) (0:ℚ),asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ)]) (0:ℚ)]
+
+private def tree : ClippedChartTree 194 27 4 :=
+  .split 0 false
+  (.split 2 true
+  (.split 2 false
+  (.split 1 true
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 843160996767078555373875861975959348653746557072497827324811615021556535907701262033985491222798697668203127411721575883843311939117430999304058886787406971030489201520930654742039104149096400972976633119363080310614973240755412920453985825276160 (-26021344413285575954487/6781250000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 474389532094560870167839687758794711223971863283368466345046450554625799389418113200364868568958896794084969241147202298653976259409014035945940106717970344545883506341719548425099996081430895735980902604444729908257275579072716583067974371721475 (-418877604987369918596501/108500000000000000000000:ℚ) true)))
+  (.leaf (decodeClippedLeaf 16 743467591121886585973483789252235983584809045769332329797379237167946378657297586804680411925636780608363242006338281828509629267579176561195723898626353314641681074876931470523459982051706670849621151714966481546594700378493481226890889726296193 (-10437273963955146990233/2712500000000000000000:ℚ) true)))
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 528886067989507924638012572215189262680019171961101027989303637507916860110429145663015764145662564545919653513161786709651480754130524169873267208541148464606951760218218842621341721703771809795694452573798947307197320763828474397009438333812992 (-208332443892315681448871/54250000000000000000000:ℚ) true))
+  (.split 1 true
+  (.leaf (decodeClippedLeaf 16 650460641136989272944044175089197232532647792001163906215464292404276597715944283237162812683002408919894006512309791548950820054528331588230135171240459244370024827360181036468157164996839774680776833850079152139626054002755504604653148755308806 (-417673962319083495541653/108500000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 513172423133661143466439409103932759219185448774752201532396373280474837616339847074321486851163010489634148087318797304901210744493202572234703945095497199840588470551356237427655902788238975045701775292690055147453937509829604604708639457681537 (-4166900538837835887357/1085000000000000000000:ℚ) true)))))
+  (.leaf (decodeClippedLeaf 16 578927901398525087256900711239583469891716220510393566647689446414323498087754338333359220604117397893300732241904370650536920226770395062617812746294651501122962702786224109208069590020262691427903009683104251509353451947010431076992537336680706 (-419562871201122964836719/108500000000000000000000:ℚ) true)))
+  (.split 2 true
+  (.split 2 false
+  (.split 0 true
+  (.split 1 false
+  (.leaf (decodeClippedLeaf 16 3170389041820384544268109452459640852248374980894743237293080471041397309114097636020470163022940151198654338397670781305083117195781997081638552864704871327008716653567162764180529029481624329658666965095506938647580377431306682403932524823580803 (-415323094243532909126211/108500000000000000000000:ℚ) true))
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 1236431163216899020829886709183200222933794761131056681653170371054487021864939988359475465709224611008546079367439736422397546702347801378648824775002054835775580730426393589465596710986880874178109869720068808715769069664541544227740355714695434 (-10468664527060011187019/2712500000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 3331378508749932459604148847467377958879972479126420500584727221122981445884167013256901873914955341034982962420680334051506211486369746521773009781164764343229186724048474114497526347355606832041553543175446068922918624163532037174569713724113163 (-104521958828865938456071/27125000000000000000000:ℚ) true))))
+  (.split 1 false
+  (.leaf (decodeClippedLeaf 16 2927124325290893986189151562407838806627364734094427271038307713541834914799870092046131838930957823132186192657273862441520703535780977874324923780530795009320408315163515059632024164536648833673283831156679344651052274743253343217335077565739276 (-415808652567722525211679/108500000000000000000000:ℚ) true))
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 1691557530210368825459689686228998077907082721372142089027803638567490797387635333488168639916464069379859944245496085947161842884643542906169032845860563054016559676433306003451875098700200789205985015192913038263317266458856885388956279379882114 (-1922216778590919583193/500000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 2788486303209672661445566156113070390615378206061252003764741131502132913380027768460289773971118623619343243458013090657735059410569436609263955190632728459180211016397280238919252006206481005321718700160886042353849843888425767527756292858134799 (-417677036114401839656263/108500000000000000000000:ℚ) true)))))
+  (.split 1 false
+  (.split 0 true
+  (.leaf (decodeClippedLeaf 16 2222562880005970977568373902402696396035502245903151780028108797767275244738043407765428320918258384655948043985476913012652085748628585056703375342943568963362865342645686597847517750609762046071869566032816486018913175474471901321816004557619472 (-2094628398039159160789/542500000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 1410478972676782202574957227197184811927674885504048961956460065882546372985548969800979398173864602888357119163555094822664672019705829789154043896421610089613317800997459859137982256710079202017118555196220578842590902630701776418421810084061452 (-419549579811431327119013/108500000000000000000000:ℚ) true)))
+  (.split 0 true
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 954783610467350506357956505706193348497647057459885941587252298703961885027415443821012563356209821527308498350059782628780346596592521537494746342340445156750702597890795785143770481521848968742347269298332134209318613677241834476358015882969354 (-209387992871578493355637/54250000000000000000000:ℚ) true))
+  (.split 2 false
+  (.leaf (decodeClippedLeaf 16 2171430122970030479487683026482922352494265248925294891057969835416529260385840526939972382791087793293208758620445928534046395745906909562318953762206966241494594384126752116771911917309708456492726260420059524290035574066080107331079521865908491 (-418793876218080254887053/108500000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 1771804765733185382488065615934566376345991209606405966373599502071780563772776919346203426482956152528190887804026846500880121411726733096231147058993930824375460456337542874246806076856431976734662238836640724089540618188519311362192567990665345 (-209245258156694109630239/54250000000000000000000:ℚ) true))))
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 852574826612010797820526287161076826102466846611387547368611956875663628838919374003500717870968992985427416150066465477959048786410007617571427953305453395599382649689743029131257577544565544242261997681147093781348204747065901154372209181278485 (-104754186742752409648267/27125000000000000000000:ℚ) true))
+  (.split 2 true
+  (.split 1 true
+  (.leaf (decodeClippedLeaf 16 1807343381234444417439097374467434090014184743072226588562722356525236812765906491521636188208039183565167087784235637936453747780436205705238831338547410438231750027121022134267112536035260027549361990261811640483513117121998224452558511956930831 (-104509825319449985544777/27125000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 1552425502028623808131649097834398473261916767264205997542524013693716914030097762489211169649509804140169239890279699570516044784907663122527194455090182304592534770652659909383376688986207763708761713372651114026167422283021977358419867780747535 (-2695802116688366687777/700000000000000000000:ℚ) true)))
+  (.split 1 true
+  (.leaf (decodeClippedLeaf 16 1752082341856609097184007094125965097244973157756620606084762274580992093080068933591928947305811162983165012419205762521659196969640620305716903157838273127098595688064453540021354462230091075122658410861589729369535236137462271534132500813177103 (-6538683819484734839829/1695312500000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 1601028581089090941416676356933154645166464352136326978970268118067444564895044990454451378081696795909632239969513045174315738057953500195131070597103821814653995664291198827046688205776361175144694850653679823149691231071723517415996315709194370 (-208686993449116049563191/54250000000000000000000:ℚ) true))))))))
+  (.split 2 false
+  (.split 0 true
+  (.split 1 false
+  (.leaf (decodeClippedLeaf 16 3067490639409869472522627622884807539373690004969869725030287060185310241571924999812438430957173391694582180097555945636791532712758469780471832447079151648300069316471436931384980798365226394128690847685423039856138406688999051739739988812595465 (-1295313289783156584037/339062500000000000000:ℚ) true))
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 2297147121943144611215341613741199289652169987871187149784546216315613620015884993382491780319361608532799255678847637555348039430935328928006519784323413567638420411003048623977147957370099145635864661677400112982439627593677370013955901700260106 (-25976398618464338902021/6781250000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 3251958497720764202841989892856818149331489560884139475313519349685998216796025604513160684516293504733277419524403243815234819602677438736720601823068932612803636607815157772794514414767736894841548851490502313945065034145000019296248515214524683 (-41507623885424125696991/10850000000000000000000:ℚ) true))))
+  (.split 1 true
+  (.leaf (decodeClippedLeaf 16 3287820069124184159397091172074404338656574883558407249086265173949083114942191702317712878404120562629933068913006383834080803210058656347663234696771796215495959952666603950739246598217544128189754135566301568362725344436031582754535385401213196 (-419368198771641828475253/108500000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 2898482103716841515259856241460466324904513752074327833661442794608728557929726048716167927054991336866255955248001268602427527053882471041640156226732935694833607397222364000847163450595394878464432102740734688839658261113105186904828209650106498 (-41310948674244711002881/10850000000000000000000:ℚ) true))))
+  (.split 0 true
+  (.split 1 false
+  (.leaf (decodeClippedLeaf 16 1859392182800033255105005540186398286069637933192516623502822257885324044523415602097619492811465133069817951562096810745136974332655805755952638882670985640665426134894355257360162369543802204675588756177022357938574836719711600487350072147632393 (-52279049711067001623979/13562500000000000000000:ℚ) true))
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 1203505549824593392298143264878329295114707933135534124373889848226876226819403557479550179451367240513134620776505041076228543871739283625839170633873447813750840098710708127315474778665784018584352392407999005774279977172760437638232286941233418 (-208096636747244176967799/54250000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 1955814953412829676724080270098701132288839675210384544469798406339594118338909840966068292756059088912492520569250343530716784162404891793481769423084582569891401060315985229677733183364584862637248191176358052341075443270393320049663708131311891 (-209473048464749482170847/54250000000000000000000:ℚ) true))))
+  (.split 1 true
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 1669854575812570367075073963234019969000651933700631008844416084139538656831263146962798251814123995939613208570144618492631756860330674802884811069824024577436110939165300342107043763393514722453790267895723424099289573429123166485846580783235342 (-26151215709218464560539/6781250000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 2277238827164252384218951875180449752597710333085634862625599046955059047685707058057212250445325119833032640294616482312591404298618958202465077135098666780360568209546387096521366723784369537021309075325918559993479016900248794637371806912430351 (-41862015536736584436319/10850000000000000000000:ℚ) true)))
+  (.leaf (decodeClippedLeaf 16 1396560352096880509748397457118953685318782013779942280005990414634692625524221584075285611032806997085201246715457969047368041511555412946976177671524714575867189485812319413980674491004409590748478836959596613734983071278738995656786571266310274 (-208573153887119888642847/54250000000000000000000:ℚ) true))))))
+
+private theorem cap_checked : ∀ j,ClippedCapPowers.Valid (model.capPower j) (model.caps j) (63/20:ℚ) := by
+  decide +kernel
+
+private def supportIndex {n : ℕ} (start : ℕ) (bound : start+n≤194) (j : Fin n) :
+    Fin 194 := ⟨start+j.val,(Nat.add_lt_add_left j.isLt start).trans_le bound⟩
+
+private theorem supportThrough64 : ∀ j : Fin 64,((model.core.support (supportIndex 0 (by decide) j)).witness).Valid supportGrid310SharedP16D5N128 (16/11:ℚ) := by
+  decide +kernel
+
+private theorem supportThrough128 : ∀ j : Fin 64,((model.core.support (supportIndex 64 (by decide) j)).witness).Valid supportGrid310SharedP16D5N128 (16/11:ℚ) := by
+  decide +kernel
+
+private theorem supportThrough192 : ∀ j : Fin 64,((model.core.support (supportIndex 128 (by decide) j)).witness).Valid supportGrid310SharedP16D5N128 (16/11:ℚ) := by
+  decide +kernel
+
+private theorem supportThrough194 : ∀ j : Fin 2,((model.core.support (supportIndex 192 (by decide) j)).witness).Valid supportGrid310SharedP16D5N128 (16/11:ℚ) := by
+  decide +kernel
+
+private theorem support_checked : ∀ j,((model.core.support j).witness).Valid supportGrid310SharedP16D5N128 (16/11:ℚ) := by
+  intro j
+  have hj := j.isLt
+  by_cases h64 : j.val<64
+  · let offset : Fin 64 := ⟨j.val-0,by omega⟩
+    have atIndex : supportIndex 0 (by decide) offset=j := by
+      apply Fin.ext
+      change 0+(j.val-0)=j.val
+      omega
+    have valid := supportThrough64 offset
+    rwa [atIndex] at valid
+  by_cases h128 : j.val<128
+  · let offset : Fin 64 := ⟨j.val-64,by omega⟩
+    have atIndex : supportIndex 64 (by decide) offset=j := by
+      apply Fin.ext
+      change 64+(j.val-64)=j.val
+      omega
+    have valid := supportThrough128 offset
+    rwa [atIndex] at valid
+  by_cases h192 : j.val<192
+  · let offset : Fin 64 := ⟨j.val-128,by omega⟩
+    have atIndex : supportIndex 128 (by decide) offset=j := by
+      apply Fin.ext
+      change 128+(j.val-128)=j.val
+      omega
+    have valid := supportThrough192 offset
+    rwa [atIndex] at valid
+  by_cases h194 : j.val<194
+  · let offset : Fin 2 := ⟨j.val-192,by omega⟩
+    have atIndex : supportIndex 192 (by decide) offset=j := by
+      apply Fin.ext
+      change 192+(j.val-192)=j.val
+      omega
+    have valid := supportThrough194 offset
+    rwa [atIndex] at valid
+  omega
+
+private def packedTree0 : ClippedChartTree 194 27 4 :=
+  .split 1 true
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 843160996767078555373875861975959348653746557072497827324811615021556535907701262033985491222798697668203127411721575883843311939117430999304058886787406971030489201520930654742039104149096400972976633119363080310614973240755412920453985825276160 (-26021344413285575954487/6781250000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 474389532094560870167839687758794711223971863283368466345046450554625799389418113200364868568958896794084969241147202298653976259409014035945940106717970344545883506341719548425099996081430895735980902604444729908257275579072716583067974371721475 (-418877604987369918596501/108500000000000000000000:ℚ) true)))
+  (.leaf (decodeClippedLeaf 16 743467591121886585973483789252235983584809045769332329797379237167946378657297586804680411925636780608363242006338281828509629267579176561195723898626353314641681074876931470523459982051706670849621151714966481546594700378493481226890889726296193 (-10437273963955146990233/2712500000000000000000:ℚ) true))
+
+private theorem packedTree0OK : packedTree0.check model (((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false false).bisect 2 true false).bisect 2 false false)=true := by
+  decide +kernel
+
+private def packedTree1 : ClippedChartTree 194 27 4 :=
+  .split 0 false
+  (.leaf (decodeClippedLeaf 16 528886067989507924638012572215189262680019171961101027989303637507916860110429145663015764145662564545919653513161786709651480754130524169873267208541148464606951760218218842621341721703771809795694452573798947307197320763828474397009438333812992 (-208332443892315681448871/54250000000000000000000:ℚ) true))
+  (.split 1 true
+  (.leaf (decodeClippedLeaf 16 650460641136989272944044175089197232532647792001163906215464292404276597715944283237162812683002408919894006512309791548950820054528331588230135171240459244370024827360181036468157164996839774680776833850079152139626054002755504604653148755308806 (-417673962319083495541653/108500000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 513172423133661143466439409103932759219185448774752201532396373280474837616339847074321486851163010489634148087318797304901210744493202572234703945095497199840588470551356237427655902788238975045701775292690055147453937509829604604708639457681537 (-4166900538837835887357/1085000000000000000000:ℚ) true)))
+
+private theorem packedTree1OK : packedTree1.check model (((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false false).bisect 2 true false).bisect 2 false true)=true := by
+  decide +kernel
+
+private def packedTree2 : ClippedChartTree 194 27 4 :=
+  .split 2 false packedTree0 packedTree1
+
+private theorem packedTree2OK : packedTree2.check model ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false false).bisect 2 true false)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree0OK,packedTree1OK⟩
+
+private def packedTree3 : ClippedChartTree 194 27 4 :=
+  .leaf (decodeClippedLeaf 16 578927901398525087256900711239583469891716220510393566647689446414323498087754338333359220604117397893300732241904370650536920226770395062617812746294651501122962702786224109208069590020262691427903009683104251509353451947010431076992537336680706 (-419562871201122964836719/108500000000000000000000:ℚ) true)
+
+private theorem packedTree3OK : packedTree3.check model ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false false).bisect 2 true true)=true := by
+  decide +kernel
+
+private def packedTree4 : ClippedChartTree 194 27 4 :=
+  .split 2 true packedTree2 packedTree3
+
+private theorem packedTree4OK : packedTree4.check model (((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false false)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree2OK,packedTree3OK⟩
+
+private def packedTree5 : ClippedChartTree 194 27 4 :=
+  .split 1 false
+  (.leaf (decodeClippedLeaf 16 3170389041820384544268109452459640852248374980894743237293080471041397309114097636020470163022940151198654338397670781305083117195781997081638552864704871327008716653567162764180529029481624329658666965095506938647580377431306682403932524823580803 (-415323094243532909126211/108500000000000000000000:ℚ) true))
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 1236431163216899020829886709183200222933794761131056681653170371054487021864939988359475465709224611008546079367439736422397546702347801378648824775002054835775580730426393589465596710986880874178109869720068808715769069664541544227740355714695434 (-10468664527060011187019/2712500000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 3331378508749932459604148847467377958879972479126420500584727221122981445884167013256901873914955341034982962420680334051506211486369746521773009781164764343229186724048474114497526347355606832041553543175446068922918624163532037174569713724113163 (-104521958828865938456071/27125000000000000000000:ℚ) true)))
+
+private theorem packedTree5OK : packedTree5.check model ((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false).bisect 2 false false).bisect 0 true false)=true := by
+  decide +kernel
+
+private def packedTree6 : ClippedChartTree 194 27 4 :=
+  .split 1 false
+  (.leaf (decodeClippedLeaf 16 2927124325290893986189151562407838806627364734094427271038307713541834914799870092046131838930957823132186192657273862441520703535780977874324923780530795009320408315163515059632024164536648833673283831156679344651052274743253343217335077565739276 (-415808652567722525211679/108500000000000000000000:ℚ) true))
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 1691557530210368825459689686228998077907082721372142089027803638567490797387635333488168639916464069379859944245496085947161842884643542906169032845860563054016559676433306003451875098700200789205985015192913038263317266458856885388956279379882114 (-1922216778590919583193/500000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 2788486303209672661445566156113070390615378206061252003764741131502132913380027768460289773971118623619343243458013090657735059410569436609263955190632728459180211016397280238919252006206481005321718700160886042353849843888425767527756292858134799 (-417677036114401839656263/108500000000000000000000:ℚ) true)))
+
+private theorem packedTree6OK : packedTree6.check model ((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false).bisect 2 false false).bisect 0 true true)=true := by
+  decide +kernel
+
+private def packedTree7 : ClippedChartTree 194 27 4 :=
+  .split 0 true packedTree5 packedTree6
+
+private theorem packedTree7OK : packedTree7.check model (((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false).bisect 2 false false)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree5OK,packedTree6OK⟩
+
+private def packedTree8 : ClippedChartTree 194 27 4 :=
+  .split 0 true
+  (.leaf (decodeClippedLeaf 16 2222562880005970977568373902402696396035502245903151780028108797767275244738043407765428320918258384655948043985476913012652085748628585056703375342943568963362865342645686597847517750609762046071869566032816486018913175474471901321816004557619472 (-2094628398039159160789/542500000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 1410478972676782202574957227197184811927674885504048961956460065882546372985548969800979398173864602888357119163555094822664672019705829789154043896421610089613317800997459859137982256710079202017118555196220578842590902630701776418421810084061452 (-419549579811431327119013/108500000000000000000000:ℚ) true))
+
+private theorem packedTree8OK : packedTree8.check model ((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false).bisect 2 false true).bisect 1 false false)=true := by
+  decide +kernel
+
+private def packedTree9 : ClippedChartTree 194 27 4 :=
+  .split 0 false
+  (.leaf (decodeClippedLeaf 16 954783610467350506357956505706193348497647057459885941587252298703961885027415443821012563356209821527308498350059782628780346596592521537494746342340445156750702597890795785143770481521848968742347269298332134209318613677241834476358015882969354 (-209387992871578493355637/54250000000000000000000:ℚ) true))
+  (.split 2 false
+  (.leaf (decodeClippedLeaf 16 2171430122970030479487683026482922352494265248925294891057969835416529260385840526939972382791087793293208758620445928534046395745906909562318953762206966241494594384126752116771911917309708456492726260420059524290035574066080107331079521865908491 (-418793876218080254887053/108500000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 1771804765733185382488065615934566376345991209606405966373599502071780563772776919346203426482956152528190887804026846500880121411726733096231147058993930824375460456337542874246806076856431976734662238836640724089540618188519311362192567990665345 (-209245258156694109630239/54250000000000000000000:ℚ) true)))
+
+private theorem packedTree9OK : packedTree9.check model (((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false).bisect 2 false true).bisect 1 false true).bisect 0 true false)=true := by
+  decide +kernel
+
+private def packedTree10 : ClippedChartTree 194 27 4 :=
+  .leaf (decodeClippedLeaf 16 852574826612010797820526287161076826102466846611387547368611956875663628838919374003500717870968992985427416150066465477959048786410007617571427953305453395599382649689743029131257577544565544242261997681147093781348204747065901154372209181278485 (-104754186742752409648267/27125000000000000000000:ℚ) true)
+
+private theorem packedTree10OK : packedTree10.check model ((((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false).bisect 2 false true).bisect 1 false true).bisect 0 true true).bisect 0 false false)=true := by
+  decide +kernel
+
+private def packedTree11 : ClippedChartTree 194 27 4 :=
+  .split 2 true
+  (.split 1 true
+  (.leaf (decodeClippedLeaf 16 1807343381234444417439097374467434090014184743072226588562722356525236812765906491521636188208039183565167087784235637936453747780436205705238831338547410438231750027121022134267112536035260027549361990261811640483513117121998224452558511956930831 (-104509825319449985544777/27125000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 1552425502028623808131649097834398473261916767264205997542524013693716914030097762489211169649509804140169239890279699570516044784907663122527194455090182304592534770652659909383376688986207763708761713372651114026167422283021977358419867780747535 (-2695802116688366687777/700000000000000000000:ℚ) true)))
+  (.split 1 true
+  (.leaf (decodeClippedLeaf 16 1752082341856609097184007094125965097244973157756620606084762274580992093080068933591928947305811162983165012419205762521659196969640620305716903157838273127098595688064453540021354462230091075122658410861589729369535236137462271534132500813177103 (-6538683819484734839829/1695312500000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 1601028581089090941416676356933154645166464352136326978970268118067444564895044990454451378081696795909632239969513045174315738057953500195131070597103821814653995664291198827046688205776361175144694850653679823149691231071723517415996315709194370 (-208686993449116049563191/54250000000000000000000:ℚ) true)))
+
+private theorem packedTree11OK : packedTree11.check model ((((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false).bisect 2 false true).bisect 1 false true).bisect 0 true true).bisect 0 false true)=true := by
+  decide +kernel
+
+private def packedTree12 : ClippedChartTree 194 27 4 :=
+  .split 0 false packedTree10 packedTree11
+
+private theorem packedTree12OK : packedTree12.check model (((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false).bisect 2 false true).bisect 1 false true).bisect 0 true true)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree10OK,packedTree11OK⟩
+
+private def packedTree13 : ClippedChartTree 194 27 4 :=
+  .split 0 true packedTree9 packedTree12
+
+private theorem packedTree13OK : packedTree13.check model ((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false).bisect 2 false true).bisect 1 false true)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree9OK,packedTree12OK⟩
+
+private def packedTree14 : ClippedChartTree 194 27 4 :=
+  .split 1 false packedTree8 packedTree13
+
+private theorem packedTree14OK : packedTree14.check model (((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false).bisect 2 false true)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree8OK,packedTree13OK⟩
+
+private def packedTree15 : ClippedChartTree 194 27 4 :=
+  .split 2 false packedTree7 packedTree14
+
+private theorem packedTree15OK : packedTree15.check model ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true false)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree7OK,packedTree14OK⟩
+
+private def packedTree16 : ClippedChartTree 194 27 4 :=
+  .split 1 false
+  (.leaf (decodeClippedLeaf 16 3067490639409869472522627622884807539373690004969869725030287060185310241571924999812438430957173391694582180097555945636791532712758469780471832447079151648300069316471436931384980798365226394128690847685423039856138406688999051739739988812595465 (-1295313289783156584037/339062500000000000000:ℚ) true))
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 2297147121943144611215341613741199289652169987871187149784546216315613620015884993382491780319361608532799255678847637555348039430935328928006519784323413567638420411003048623977147957370099145635864661677400112982439627593677370013955901700260106 (-25976398618464338902021/6781250000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 3251958497720764202841989892856818149331489560884139475313519349685998216796025604513160684516293504733277419524403243815234819602677438736720601823068932612803636607815157772794514414767736894841548851490502313945065034145000019296248515214524683 (-41507623885424125696991/10850000000000000000000:ℚ) true)))
+
+private theorem packedTree16OK : packedTree16.check model ((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true true).bisect 2 false false).bisect 0 true false)=true := by
+  decide +kernel
+
+private def packedTree17 : ClippedChartTree 194 27 4 :=
+  .split 1 true
+  (.leaf (decodeClippedLeaf 16 3287820069124184159397091172074404338656574883558407249086265173949083114942191702317712878404120562629933068913006383834080803210058656347663234696771796215495959952666603950739246598217544128189754135566301568362725344436031582754535385401213196 (-419368198771641828475253/108500000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 2898482103716841515259856241460466324904513752074327833661442794608728557929726048716167927054991336866255955248001268602427527053882471041640156226732935694833607397222364000847163450595394878464432102740734688839658261113105186904828209650106498 (-41310948674244711002881/10850000000000000000000:ℚ) true))
+
+private theorem packedTree17OK : packedTree17.check model ((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true true).bisect 2 false false).bisect 0 true true)=true := by
+  decide +kernel
+
+private def packedTree18 : ClippedChartTree 194 27 4 :=
+  .split 0 true packedTree16 packedTree17
+
+private theorem packedTree18OK : packedTree18.check model (((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true true).bisect 2 false false)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree16OK,packedTree17OK⟩
+
+private def packedTree19 : ClippedChartTree 194 27 4 :=
+  .split 1 false
+  (.leaf (decodeClippedLeaf 16 1859392182800033255105005540186398286069637933192516623502822257885324044523415602097619492811465133069817951562096810745136974332655805755952638882670985640665426134894355257360162369543802204675588756177022357938574836719711600487350072147632393 (-52279049711067001623979/13562500000000000000000:ℚ) true))
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 1203505549824593392298143264878329295114707933135534124373889848226876226819403557479550179451367240513134620776505041076228543871739283625839170633873447813750840098710708127315474778665784018584352392407999005774279977172760437638232286941233418 (-208096636747244176967799/54250000000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 1955814953412829676724080270098701132288839675210384544469798406339594118338909840966068292756059088912492520569250343530716784162404891793481769423084582569891401060315985229677733183364584862637248191176358052341075443270393320049663708131311891 (-209473048464749482170847/54250000000000000000000:ℚ) true)))
+
+private theorem packedTree19OK : packedTree19.check model ((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true true).bisect 2 false true).bisect 0 true false)=true := by
+  decide +kernel
+
+private def packedTree20 : ClippedChartTree 194 27 4 :=
+  .split 1 true
+  (.split 0 false
+  (.leaf (decodeClippedLeaf 16 1669854575812570367075073963234019969000651933700631008844416084139538656831263146962798251814123995939613208570144618492631756860330674802884811069824024577436110939165300342107043763393514722453790267895723424099289573429123166485846580783235342 (-26151215709218464560539/6781250000000000000000:ℚ) true))
+  (.leaf (decodeClippedLeaf 16 2277238827164252384218951875180449752597710333085634862625599046955059047685707058057212250445325119833032640294616482312591404298618958202465077135098666780360568209546387096521366723784369537021309075325918559993479016900248794637371806912430351 (-41862015536736584436319/10850000000000000000000:ℚ) true)))
+  (.leaf (decodeClippedLeaf 16 1396560352096880509748397457118953685318782013779942280005990414634692625524221584075285611032806997085201246715457969047368041511555412946976177671524714575867189485812319413980674491004409590748478836959596613734983071278738995656786571266310274 (-208573153887119888642847/54250000000000000000000:ℚ) true))
+
+private theorem packedTree20OK : packedTree20.check model ((((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true true).bisect 2 false true).bisect 0 true true)=true := by
+  decide +kernel
+
+private def packedTree21 : ClippedChartTree 194 27 4 :=
+  .split 0 true packedTree19 packedTree20
+
+private theorem packedTree21OK : packedTree21.check model (((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true true).bisect 2 false true)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree19OK,packedTree20OK⟩
+
+private def packedTree22 : ClippedChartTree 194 27 4 :=
+  .split 2 false packedTree18 packedTree21
+
+private theorem packedTree22OK : packedTree22.check model ((((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true).bisect 2 true true)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree18OK,packedTree21OK⟩
+
+private def packedTree23 : ClippedChartTree 194 27 4 :=
+  .split 2 true packedTree15 packedTree22
+
+private theorem packedTree23OK : packedTree23.check model (((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).bisect 0 false true)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree15OK,packedTree22OK⟩
+
+private def packedTree24 : ClippedChartTree 194 27 4 :=
+  .split 0 false packedTree4 packedTree23
+
+private theorem packedTree24OK : packedTree24.check model ((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false)=true := by
+  exact Bool.and_eq_true_iff.mpr ⟨packedTree4OK,packedTree23OK⟩
+
+private theorem tree_checked : tree.check model ((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false)=true := by
+  rw [show tree=packedTree24 from rfl]
+  exact packedTree24OK
+
+private theorem numeric310Collision55S2CompactSplitPartTgceGrouped4Support16 (p : ℝ) (hL : (63/20 : ℝ)≤p) (hU : p≤(16/5 : ℝ)) (X : Matrix3)
+    (chart : ChartFacts model.core.parameters p X model.core.orders model.core.signs)
+    (mainPos : ∀ i,0<signedPair X model.core.signs i (model.core.orders i 0))
+    (bank : ∀ j,(model.bank j).eval (chartPoint p X)≤(model.bank j).bound)
+    (ranges : ((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).Contains X model.core.orders model.core.signs) : False := by
+  have pPositive : 1<p := (show (1:ℝ)<(63/20 : ℝ) by norm_num).trans_le hL
+  have hCore : ChartReplayFacts model.core p (63/20:ℚ) (16/5:ℚ) (16/11:ℚ) supportGrid310SharedP16D5N128 X := by
+    refine ⟨chart,pPositive,by norm_num,by norm_num,(by simpa using hL),(by simpa using hU),by norm_num,by norm_num,
+      by norm_num,by decide,supportGridValid310SharedP16D5N128,support_checked,(fun j => Fin.elim0 j),mainPos,?_⟩
+    simp only [model,asRow,Row.eval]
+    simp
+  exact tree.sound ⟨hCore,cap_checked,bank⟩ ranges tree_checked
+
+
+end HlawkaSchatten.MiddlePrimal
+end
+
+
+open HlawkaSchatten.DiagonalCutoff4 HlawkaSchatten.DiagonalConstruction HlawkaSchatten.MiddlePrimal HlawkaSchatten.LinearCertificate
+
+theorem solution :
+  (∀ (p : ℝ) (hL : (63/20 : ℝ)≤p) (hU : p≤(16/5 : ℝ)) (X : Matrix3)
+    (chart : ChartFacts (⟨(74512619/65100000:ℚ),(256391473/108500000:ℚ),(877/1250:ℚ),(246134953621/1000000000000:ℚ),(42795567639/250000000000:ℚ)⟩ : ChartParameters) p X (![![0,1,2],![0,1,2],![2,0,1]] : Fin 3 → Fin 3 → Fin 3) (![![true,true,true],![true,true,false],![true,false,false]] : Fin 3 → Fin 3 → Bool))
+    (mainPos : ∀ i,0<signedPair X (![![true,true,true],![true,true,false],![true,false,false]] : Fin 3 → Fin 3 → Bool) i ((![![0,1,2],![0,1,2],![2,0,1]] : Fin 3 → Fin 3 → Fin 3) i 0))
+    (bank : ∀ j,((![asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(-1:ℚ),(0:ℚ),(0:ℚ),(19/500:ℚ),(0:ℚ),(0:ℚ),(0:ℚ)]) (0:ℚ),asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(-1:ℚ),(0:ℚ),(0:ℚ),(19/500:ℚ),(0:ℚ),(0:ℚ)]) (0:ℚ),asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(-1:ℚ),(0:ℚ),(0:ℚ),(19/500:ℚ),(0:ℚ)]) (0:ℚ),asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ)]) (0:ℚ)] : Fin 4 → HlawkaSchatten.LinearCertificate.Row 16) j).eval (chartPoint p X)≤((![asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(-1:ℚ),(0:ℚ),(0:ℚ),(19/500:ℚ),(0:ℚ),(0:ℚ),(0:ℚ)]) (0:ℚ),asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(-1:ℚ),(0:ℚ),(0:ℚ),(19/500:ℚ),(0:ℚ),(0:ℚ)]) (0:ℚ),asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(-1:ℚ),(0:ℚ),(0:ℚ),(19/500:ℚ),(0:ℚ)]) (0:ℚ),asRow (![(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ),(0:ℚ)]) (0:ℚ)] : Fin 4 → HlawkaSchatten.LinearCertificate.Row 16) j).bound)
+    (ranges : ((((tailRatioRanges (1:ℚ)).bisect 1 true false).bisect 0 true false).bisect 1 false false).Contains X (![![0,1,2],![0,1,2],![2,0,1]] : Fin 3 → Fin 3 → Fin 3) (![![true,true,true],![true,true,false],![true,false,false]] : Fin 3 → Fin 3 → Bool)),
+False) :=
+  @HlawkaSchatten.MiddlePrimal.numeric310Collision55S2CompactSplitPartTgceGrouped4Support16
+
+#print axioms solution

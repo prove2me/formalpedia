@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_fc.Thm_Kyprianou_Ch04_idleOccupationIntegrandMeasurableV1
 -- name    : Kyprianou.Ch04.idleOccupationIntegrandMeasurableV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-25T00:24:18.998117+00:00
 -- url     : https://prove2.me/theorems/1bfc32f1-61df-4625-b0ac-67bf6bc99ac5

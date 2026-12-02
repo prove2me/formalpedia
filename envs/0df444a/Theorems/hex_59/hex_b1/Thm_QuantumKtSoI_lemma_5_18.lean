@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b1.Thm_QuantumKtSoI_lemma_5_18
 -- name    : QuantumKtSoI.lemma_5_18
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-11T08:41:36.161846+00:00
 -- url     : https://prove2.me/theorems/59b18ecc-c276-4e41-80fa-da9fa9504341

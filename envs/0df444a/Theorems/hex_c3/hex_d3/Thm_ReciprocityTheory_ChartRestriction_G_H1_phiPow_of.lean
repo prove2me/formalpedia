@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d3.Thm_ReciprocityTheory_ChartRestriction_G_H1_phiPow_of
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.phiPow_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:26:59.54606+00:00
 -- url     : https://prove2.me/theorems/c3d33a99-d72c-4819-b8de-ea6c8094543e

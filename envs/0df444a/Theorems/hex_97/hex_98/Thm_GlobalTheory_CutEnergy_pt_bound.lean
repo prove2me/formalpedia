@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_98.Thm_GlobalTheory_CutEnergy_pt_bound
 -- name    : GlobalTheory.CutEnergy.pt_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:40:19.252917+00:00
 -- url     : https://prove2.me/theorems/97983220-1447-5121-9773-2a44ede7ba22

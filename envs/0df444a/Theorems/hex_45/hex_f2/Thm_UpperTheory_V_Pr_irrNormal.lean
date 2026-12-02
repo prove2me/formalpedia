@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f2.Thm_UpperTheory_V_Pr_irrNormal
 -- name    : UpperTheory.V.Pr.irrNormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:18:29.964148+00:00
 -- url     : https://prove2.me/theorems/45f2ae83-6bac-513f-b46b-c46870dfa4b8

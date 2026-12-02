@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1d.Thm_Formalism_L2_DIV_localized_baseChange_eq_of_localized_eq
 -- name    : Formalism.L2.DIV.localized_baseChange_eq_of_localized_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:12:20.329745+00:00
 -- url     : https://prove2.me/theorems/6d1db898-ba46-5ff2-aba7-f661ca740e81

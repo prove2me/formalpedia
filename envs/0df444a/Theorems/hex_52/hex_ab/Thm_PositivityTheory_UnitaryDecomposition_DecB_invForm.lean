@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ab.Thm_PositivityTheory_UnitaryDecomposition_DecB_invForm
 -- name    : PositivityTheory.UnitaryDecomposition.DecB.invForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T17:38:06.224395+00:00
 -- url     : https://prove2.me/theorems/52abe0c4-c58e-526e-a79c-cf366dad1165

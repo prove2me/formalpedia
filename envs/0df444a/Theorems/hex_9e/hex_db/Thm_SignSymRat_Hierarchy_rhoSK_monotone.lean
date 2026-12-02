@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_db.Thm_SignSymRat_Hierarchy_rhoSK_monotone
 -- name    : SignSymRat.Hierarchy.rhoSK_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:08:39.450977+00:00
 -- url     : https://prove2.me/theorems/9edb6889-2ec9-4e35-bb1c-531ceab182a9

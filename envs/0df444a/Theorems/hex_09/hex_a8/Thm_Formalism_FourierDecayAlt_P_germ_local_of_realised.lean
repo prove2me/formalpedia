@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a8.Thm_Formalism_FourierDecayAlt_P_germ_local_of_realised
 -- name    : Formalism.FourierDecayAlt.P.germ_local_of_realised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:36:49.286749+00:00
 -- url     : https://prove2.me/theorems/09a87e50-5a77-4a4b-a0ca-eaa6271266b0

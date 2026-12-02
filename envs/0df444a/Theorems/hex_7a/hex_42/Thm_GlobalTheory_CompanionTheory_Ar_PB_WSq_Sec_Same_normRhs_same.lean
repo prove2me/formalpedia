@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_42.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_Sec_Same_normRhs_same
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.Sec.Same.normRhs_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:47:03.826015+00:00
 -- url     : https://prove2.me/theorems/7a42ada4-6d78-5808-aff5-5854d9439bb5

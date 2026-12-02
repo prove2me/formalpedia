@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0d.Thm_Formalism_FourierDecayAlt_P_NFx3_interp
 -- name    : Formalism.FourierDecayAlt.P.NFx3.interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:47:21.199429+00:00
 -- url     : https://prove2.me/theorems/240dc604-1a26-5715-8ea7-ea016f4cb5e9

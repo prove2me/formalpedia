@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GrothendieckPD.Digits.lemma_2_5_scheme_l1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:53:47.548297+00:00
 -- url     : https://prove2.me/submissions/7407caa0-ae27-4adb-a529-e10421df5421
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_84.hex_2f.Def_GrothendieckPD_Digits_FiniteGames

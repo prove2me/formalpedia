@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_dd.Thm_P2M_ReciprocityTheory_ChartRestriction_G_Geo_stokes_of__6b011daac60c
 -- name    : P2M_ReciprocityTheory_ChartRestriction_G_Geo_stokes_of__6b011daac60c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:16:38.660553+00:00
 -- url     : https://prove2.me/theorems/29dd0f00-853b-4556-8855-3b43fb2841e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2d.Thm_HunterPDE_HeatFourier_schrodinger_Hs_conservation
 -- name    : HunterPDE.HeatFourier.schrodinger_Hs_conservation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T00:05:17.540987+00:00
 -- url     : https://prove2.me/theorems/192d132d-09a0-4510-909c-4248d7a3adfd

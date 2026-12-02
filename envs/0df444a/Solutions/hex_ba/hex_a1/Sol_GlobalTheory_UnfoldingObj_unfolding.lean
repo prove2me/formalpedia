@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for GlobalTheory.UnfoldingObj.unfolding
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-02T14:22:19.485418+00:00
+-- url     : https://prove2.me/submissions/e1d5afdc-5c1c-4a8c-b906-615eca33790a
+
+import Mathlib
+import Definitions.hex_34.hex_21.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_LatticeTensorUnfolding
+import Definitions.hex_7a.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_FundamentalDomainNeZero
+import Definitions.hex_79.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_UnitaryUnfoldingVolumeVectorStabilizerStatement
+import Definitions.hex_78.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_QuotientMeasureIntegrationFormulasUnimodularStatement
+import Definitions.hex_05.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_AdelicUnitaryGroupHaarPropertiesProofStatement
+import Definitions.hex_74.hex_26.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_StabSelfDualLatticeTransitiveOnLengthStatement
+import Definitions.hex_29.hex_7b.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_Unfolding
+import Theorems.hex_b5.hex_64.Thm_GlobalTheory_T_adelicUnitaryGroupHaarProperties_proof
+import Theorems.hex_db.hex_76.Thm_GlobalTheory_T_quotientMeasure_integration_formulas_unimodular
+import Theorems.hex_a2.hex_70.Thm_GlobalTheory_T_stabSelfDualLattice_transitive_on_length
+import Theorems.hex_10.hex_cc.Thm_GlobalTheory_T_unitaryUnfolding_volume_vectorStabilizer
+import Theorems.hex_9b.hex_cf.Thm_GlobalTheory_UnfoldingCompare_unfolding_iff
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.UnfoldingObj
+namespace GlobalTheory.UnfoldingObj
+theorem _root_.solution : ∀ D : Formalism.BasicNotions.D7, GlobalTheory.IndefiniteRowSideFullHecke.LatticeTensorUnfolding.Unfolding D := fun D =>
+  (GlobalTheory.UnfoldingCompare.unfolding_iff D).1 (GlobalTheory.T.unitaryUnfolding_volume_vectorStabilizer GlobalTheory.T.quotientMeasure_integration_formulas_unimodular GlobalTheory.T.adelicUnitaryGroupHaarProperties_proof GlobalTheory.T.stabSelfDualLattice_transitive_on_length D)
+end GlobalTheory.UnfoldingObj

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_86.Thm_Formalism_L2_G_Model_products_sections_integral
 -- name    : Formalism.L2.G.Model.products_sections_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T07:47:29.390783+00:00
 -- url     : https://prove2.me/theorems/0d86c394-af4a-4cae-9c56-51f4f45dfbad

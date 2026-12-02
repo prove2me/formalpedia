@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_dc.Thm_GlobalTheory_Up_divUp_holds
 -- name    : GlobalTheory.Up.divUp_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:18:43.857188+00:00
 -- url     : https://prove2.me/theorems/52dc5385-ea26-5a98-9806-8cf5c5e23f82

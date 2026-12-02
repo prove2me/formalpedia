@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_60.Thm_GlobalTheory_SatakeInv_dual_mem_subElem
 -- name    : GlobalTheory.SatakeInv.dual_mem_subElem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:44:46.032467+00:00
 -- url     : https://prove2.me/theorems/bb6055e9-4941-57ee-8c77-f86cd30a53c2

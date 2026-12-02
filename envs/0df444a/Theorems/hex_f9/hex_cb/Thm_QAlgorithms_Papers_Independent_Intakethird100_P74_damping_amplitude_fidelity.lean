@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cb.Thm_QAlgorithms_Papers_Independent_Intakethird100_P74_damping_amplitude_fidelity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P74.damping_amplitude_fidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T10:13:18.305863+00:00
 -- url     : https://prove2.me/theorems/f9cbf325-51f7-401e-8263-a0de375a5d12

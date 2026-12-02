@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c4.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_ExtFPf_lint_transfer
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.lint_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:06:45.786981+00:00
 -- url     : https://prove2.me/theorems/a4c4d1a1-d2fd-5f52-930e-738c40a99555

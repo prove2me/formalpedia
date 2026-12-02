@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cf.Thm_GlobalTheory_BallStein_isCompact_exh
 -- name    : GlobalTheory.BallStein.isCompact_exh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:27:16.175314+00:00
 -- url     : https://prove2.me/theorems/c5cfe438-06d8-5eae-9838-85fbf0a2b9db

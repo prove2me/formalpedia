@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fc.Thm_Formalism_L2_PairingIndexBounds_Ent_FrameShapeLemmas_c9
 -- name    : Formalism.L2.PairingIndexBounds.Ent.FrameShapeLemmas.c9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:08:12.642936+00:00
 -- url     : https://prove2.me/theorems/4ffca1c5-8470-5083-bb44-c5f53844d4f7

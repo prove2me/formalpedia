@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e4.Thm_QueueBandit_LateLower_theorem_3
 -- name    : QueueBandit.LateLower.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:39:53.417584+00:00
 -- url     : https://prove2.me/theorems/a9e4abc6-d73f-41aa-ab8e-13a7895391ce

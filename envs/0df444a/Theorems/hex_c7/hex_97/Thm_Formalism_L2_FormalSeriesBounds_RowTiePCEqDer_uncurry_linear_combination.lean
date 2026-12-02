@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_97.Thm_Formalism_L2_FormalSeriesBounds_RowTiePCEqDer_uncurry_linear_combination
 -- name    : Formalism.L2.FormalSeriesBounds.RowTiePCEqDer.uncurry_linear_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:15:34.439039+00:00
 -- url     : https://prove2.me/theorems/c7979120-61c7-490e-b69d-1dece3bf5138

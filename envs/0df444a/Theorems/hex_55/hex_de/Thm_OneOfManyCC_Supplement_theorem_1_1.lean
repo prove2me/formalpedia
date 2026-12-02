@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_de.Thm_OneOfManyCC_Supplement_theorem_1_1
 -- name    : OneOfManyCC.Supplement.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T02:21:35.852246+00:00
 -- url     : https://prove2.me/theorems/55de30ac-7f01-4e10-a9b4-43d4eae0300c

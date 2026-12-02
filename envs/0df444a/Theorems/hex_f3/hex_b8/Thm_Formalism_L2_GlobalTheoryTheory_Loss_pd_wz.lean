@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b8.Thm_Formalism_L2_GlobalTheoryTheory_Loss_pd_wz
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.pd_wz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:35:48.131114+00:00
 -- url     : https://prove2.me/theorems/f3b82acc-6208-45b6-963e-449424ac31b8

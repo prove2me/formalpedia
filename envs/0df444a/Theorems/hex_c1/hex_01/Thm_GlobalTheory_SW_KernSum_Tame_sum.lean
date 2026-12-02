@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_01.Thm_GlobalTheory_SW_KernSum_Tame_sum
 -- name    : GlobalTheory.SW.KernSum.Tame.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:44:38.963619+00:00
 -- url     : https://prove2.me/theorems/c1013eda-a513-5a36-91ce-0ab5d14fd452

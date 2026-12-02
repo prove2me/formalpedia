@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_26.Thm_Formalism_BasicNotions_FvalP_inert
 -- name    : Formalism.BasicNotions.FvalP_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:35:13.373058+00:00
 -- url     : https://prove2.me/theorems/e926c782-6770-5dba-a5e4-c44868e9d4fe

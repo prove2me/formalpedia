@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6f.Thm_Formalism_MainNotions_N_Ln03_Pf_lvFil_exh_sub
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvFil_exh_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:43:52.423212+00:00
 -- url     : https://prove2.me/theorems/a86ffc74-3376-4e72-9965-2a3ea5eafd3e

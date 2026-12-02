@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_7d.Thm_BookProof_BrstReducedTransfer_stoneU_sub_mem_exactStates_of_comm_explicit
 -- name    : BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_of_comm_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:43.736661+00:00
 -- url     : https://prove2.me/theorems/2b7d8cee-bc38-4e24-9411-bcb1d9b30431

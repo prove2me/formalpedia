@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_52.Thm_GMCPBandit_Regret_proposition_4
 -- name    : GMCPBandit.Regret.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:33:38.487396+00:00
 -- url     : https://prove2.me/theorems/f552913d-43a2-44f4-a0a6-eb026381f7d6

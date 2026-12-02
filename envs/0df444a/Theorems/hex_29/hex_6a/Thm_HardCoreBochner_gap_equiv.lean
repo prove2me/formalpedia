@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6a.Thm_HardCoreBochner_gap_equiv
 -- name    : HardCoreBochner.gap_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:32:25.706213+00:00
 -- url     : https://prove2.me/theorems/296a7fa7-223b-410b-966b-165d74dec114

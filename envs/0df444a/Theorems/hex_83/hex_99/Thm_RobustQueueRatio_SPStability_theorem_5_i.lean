@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_99.Thm_RobustQueueRatio_SPStability_theorem_5_i
 -- name    : RobustQueueRatio.SPStability.theorem_5_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:24:00.799821+00:00
 -- url     : https://prove2.me/theorems/83997720-ce82-41ae-8c88-81cd888c1f4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_60.Thm_BSSN_gtrace_conformal_rescale
 -- name    : BSSN.gtrace_conformal_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T13:33:34.976082+00:00
 -- url     : https://prove2.me/theorems/8960c69a-49ba-463e-8d2f-46549c0be3d1

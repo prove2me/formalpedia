@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_3a.Thm_GlobalTheory_frame_orthogonal_eq_zero
 -- name    : GlobalTheory.frame_orthogonal_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:46:42.770525+00:00
 -- url     : https://prove2.me/theorems/c13a2d09-4572-4a5b-89c4-63ee6d3c0403

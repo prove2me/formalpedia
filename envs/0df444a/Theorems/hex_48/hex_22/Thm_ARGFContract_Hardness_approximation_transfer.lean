@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_22.Thm_ARGFContract_Hardness_approximation_transfer
 -- name    : ARGFContract.Hardness.approximation_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:46:45.105243+00:00
 -- url     : https://prove2.me/theorems/482281d6-d2d0-463d-8ef1-00c61fc2147e

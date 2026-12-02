@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e5.Thm_BookProof_FriedrichsExtension_weyl_friedrichs_extension_of_complete_explicit
 -- name    : BookProof.FriedrichsExtension.weyl_friedrichs_extension_of_complete_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:50.677497+00:00
 -- url     : https://prove2.me/theorems/95e5ffe8-30cd-4cd5-8b6e-e593d93ad714

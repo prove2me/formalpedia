@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_68.Thm_GlobalTheory_SW_KernSym_det_mul_det_cj
 -- name    : GlobalTheory.SW.KernSym.det_mul_det_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:39:00.757912+00:00
 -- url     : https://prove2.me/theorems/d3684b86-8be2-5b9d-85ca-457efbf35dcd

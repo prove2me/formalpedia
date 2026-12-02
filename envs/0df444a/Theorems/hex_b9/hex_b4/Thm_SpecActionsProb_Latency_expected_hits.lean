@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b4.Thm_SpecActionsProb_Latency_expected_hits
 -- name    : SpecActionsProb.Latency.expected_hits
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:17:33.374408+00:00
 -- url     : https://prove2.me/theorems/b9b40c8c-01d4-4764-9cb5-26ebc5d87bfd

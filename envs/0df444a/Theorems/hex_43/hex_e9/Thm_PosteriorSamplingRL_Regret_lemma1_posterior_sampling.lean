@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e9.Thm_PosteriorSamplingRL_Regret_lemma1_posterior_sampling
 -- name    : PosteriorSamplingRL.Regret.lemma1_posterior_sampling
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T21:02:48.389988+00:00
 -- url     : https://prove2.me/theorems/43e98ac6-6f6a-42d1-8ad9-e848b35c3d3e

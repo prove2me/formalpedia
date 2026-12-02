@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_66.Thm_GlobalTheory_OTY_CoverCurv_curv_cover
 -- name    : GlobalTheory.OTY.CoverCurv.curv_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:03:29.464454+00:00
 -- url     : https://prove2.me/theorems/8a66c459-191a-5762-9816-15f68247323f

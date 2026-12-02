@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_34.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OntoA_levi_eq
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OntoA.levi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T15:24:11.257093+00:00
 -- url     : https://prove2.me/theorems/0e34663d-442e-4f70-a0d8-b0fe94e3fa9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_00.Thm_GlobalTheory_Unif_PolyStep_mem_ker_factor
 -- name    : GlobalTheory.Unif.PolyStep.mem_ker_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T11:31:18.402573+00:00
 -- url     : https://prove2.me/theorems/f900f01e-a7f5-40ae-b254-6508c7f9ec62

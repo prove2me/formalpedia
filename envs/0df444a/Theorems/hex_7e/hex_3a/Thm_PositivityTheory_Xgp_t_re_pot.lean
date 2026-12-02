@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3a.Thm_PositivityTheory_Xgp_t_re_pot
 -- name    : PositivityTheory.Xgp.t_re_pot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:53:33.522835+00:00
 -- url     : https://prove2.me/theorems/7e3ac7de-735d-521f-a628-23c1e6843bb6

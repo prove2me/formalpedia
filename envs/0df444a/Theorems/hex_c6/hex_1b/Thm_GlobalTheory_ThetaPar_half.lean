@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1b.Thm_GlobalTheory_ThetaPar_half
 -- name    : GlobalTheory.ThetaPar.half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:02:54.103695+00:00
 -- url     : https://prove2.me/theorems/c61b0126-7252-507a-bb51-5fb7be60b76a

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for PeriodicMAB.Upper.lemma_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-10-25T01:32:16.263647+00:00
 -- url     : https://prove2.me/submissions/9fee05d0-d0d5-45ae-b329-1b18836560eb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_16.hex_be.Def_PeriodicMAB_Upper_Model

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ec.Thm_BookProof_ChapterSolidHarmonic_solidHarmonic_spherical_frames_explicit
 -- name    : BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:44.683988+00:00
 -- url     : https://prove2.me/theorems/7cec10b6-01ba-4158-8501-e507184b4843

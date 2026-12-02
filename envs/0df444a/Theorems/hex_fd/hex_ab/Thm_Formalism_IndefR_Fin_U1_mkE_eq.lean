@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ab.Thm_Formalism_IndefR_Fin_U1_mkE_eq
 -- name    : Formalism.IndefR.Fin.U1.mkE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T13:06:09.020254+00:00
 -- url     : https://prove2.me/theorems/fdabb5a1-c93e-5fc8-9082-ccd707ec2f9d

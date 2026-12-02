@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ec.Thm_GlobalTheory_ZH_TestMap_dense_toG
 -- name    : GlobalTheory.ZH.TestMap.dense_toG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:28:16.516679+00:00
 -- url     : https://prove2.me/theorems/83ec3601-03ba-5c8b-a073-34dc7eb13c6c

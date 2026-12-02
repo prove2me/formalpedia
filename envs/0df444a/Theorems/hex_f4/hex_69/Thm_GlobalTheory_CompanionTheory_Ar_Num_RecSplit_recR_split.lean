@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_69.Thm_GlobalTheory_CompanionTheory_Ar_Num_RecSplit_recR_split
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.RecSplit.recR_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:31:00.68734+00:00
 -- url     : https://prove2.me/theorems/f469a0bd-c9c0-5b7b-9911-d1483b2c788b

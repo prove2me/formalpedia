@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a5.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_shape_coefficient_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.shape_coefficient_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:32:22.766783+00:00
 -- url     : https://prove2.me/theorems/63a5d9cf-40d0-5254-b698-73282ce33408

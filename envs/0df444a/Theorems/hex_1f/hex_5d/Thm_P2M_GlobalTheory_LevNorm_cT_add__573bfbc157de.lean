@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5d.Thm_P2M_GlobalTheory_LevNorm_cT_add__573bfbc157de
 -- name    : P2M_GlobalTheory_LevNorm_cT_add__573bfbc157de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:51:40.104054+00:00
 -- url     : https://prove2.me/theorems/1f5d548f-9d78-4c6a-bb6a-467bc8679338

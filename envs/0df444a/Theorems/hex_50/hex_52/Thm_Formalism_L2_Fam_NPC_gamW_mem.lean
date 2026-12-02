@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_52.Thm_Formalism_L2_Fam_NPC_gamW_mem
 -- name    : Formalism.L2.Fam.NPC.gamW_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:35:54.110046+00:00
 -- url     : https://prove2.me/theorems/50527f22-d40b-4d7c-bf3f-1fd11d74fe16

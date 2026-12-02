@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_44.Thm_Formalism_ExponentWindows_G_PT_fl_iff
 -- name    : Formalism.ExponentWindows.G.PT.fl_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:40:27.478062+00:00
 -- url     : https://prove2.me/theorems/6544c70e-db73-5e4e-83e0-d7be69a14cd5

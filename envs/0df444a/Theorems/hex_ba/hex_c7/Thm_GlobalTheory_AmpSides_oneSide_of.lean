@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c7.Thm_GlobalTheory_AmpSides_oneSide_of
 -- name    : GlobalTheory.AmpSides.oneSide_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:13:58.537834+00:00
 -- url     : https://prove2.me/theorems/bac72875-8866-565d-b3fb-635cbf5984bd

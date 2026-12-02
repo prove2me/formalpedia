@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_06.Thm_Formalism_FourierDecayAlt_P_branching_proof
 -- name    : Formalism.FourierDecayAlt.P.branching_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T05:08:29.499077+00:00
 -- url     : https://prove2.me/theorems/9106d292-85da-450e-8fc5-9e0e4a81a545

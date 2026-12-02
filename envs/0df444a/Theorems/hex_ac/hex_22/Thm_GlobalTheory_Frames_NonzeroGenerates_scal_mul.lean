@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_22.Thm_GlobalTheory_Frames_NonzeroGenerates_scal_mul
 -- name    : GlobalTheory.Frames.NonzeroGenerates.scal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:37:55.640806+00:00
 -- url     : https://prove2.me/theorems/ac2256c3-1a1f-483d-831d-c000afeff5fd

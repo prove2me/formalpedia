@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_de.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_restriction_dimension_of_division
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.restriction_dimension_of_division
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:07:21.287443+00:00
 -- url     : https://prove2.me/theorems/d9defb4a-c6bd-50a9-8ef3-cad1f4652895

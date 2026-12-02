@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_2b.Thm_P2M_LevelTowerAlt_Comparison__exists_ext_efbadea7184f
 -- name    : P2M_LevelTowerAlt_Comparison__exists_ext_efbadea7184f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:36:16.122589+00:00
 -- url     : https://prove2.me/theorems/bf2b01bc-e908-5975-ab66-ab4ea5fe42d3

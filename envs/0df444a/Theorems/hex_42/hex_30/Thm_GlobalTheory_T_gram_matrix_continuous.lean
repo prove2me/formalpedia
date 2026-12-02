@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_30.Thm_GlobalTheory_T_gram_matrix_continuous
 -- name    : GlobalTheory.T.gram_matrix_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:21:04.016132+00:00
 -- url     : https://prove2.me/theorems/4230b48e-9e66-5ff8-99fb-b3191f2473bf

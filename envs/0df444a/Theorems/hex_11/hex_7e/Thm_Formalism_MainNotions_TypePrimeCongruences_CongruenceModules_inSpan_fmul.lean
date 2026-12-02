@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7e.Thm_Formalism_MainNotions_TypePrimeCongruences_CongruenceModules_inSpan_fmul
 -- name    : Formalism.MainNotions.TypePrimeCongruences.CongruenceModules.inSpan_fmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:49:28.291075+00:00
 -- url     : https://prove2.me/theorems/117ef7f0-16d0-513f-8f66-69e941872953

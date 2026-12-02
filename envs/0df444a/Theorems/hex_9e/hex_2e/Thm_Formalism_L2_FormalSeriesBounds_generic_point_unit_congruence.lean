@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_2e.Thm_Formalism_L2_FormalSeriesBounds_generic_point_unit_congruence
 -- name    : Formalism.L2.FormalSeriesBounds.generic_point_unit_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:43:35.761969+00:00
 -- url     : https://prove2.me/theorems/9e2e8977-c62e-5326-bf40-23bc311c5cde

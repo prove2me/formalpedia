@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_35.Thm_ReusablePricing_DPCB_lemma_EC3
 -- name    : ReusablePricing.DPCB.lemma_EC3
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:09:54.95237+00:00
 -- url     : https://prove2.me/theorems/2135b1e3-fff1-4313-9f3b-c84f2cd48a1d

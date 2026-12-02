@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bc.Thm_ShortestPlanarDisjoint_Main_lemma_5_2
 -- name    : ShortestPlanarDisjoint.Main.lemma_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:36:56.605706+00:00
 -- url     : https://prove2.me/theorems/f9bc7d40-542b-406b-b25c-bb8e226675f7

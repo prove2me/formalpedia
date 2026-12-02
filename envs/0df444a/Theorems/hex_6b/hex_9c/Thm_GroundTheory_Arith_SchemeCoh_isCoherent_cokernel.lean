@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_9c.Thm_GroundTheory_Arith_SchemeCoh_isCoherent_cokernel
 -- name    : GroundTheory.Arith.SchemeCoh.isCoherent_cokernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:18:43.778499+00:00
 -- url     : https://prove2.me/theorems/6b9c89e4-f104-5379-9448-bf3caebd48c6

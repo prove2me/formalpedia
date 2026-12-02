@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a8.Thm_LefebvreVariations_bk_balanced_kneser_chromatic_r3_le_fourteen
 -- name    : LefebvreVariations.bk_balanced_kneser_chromatic_r3_le_fourteen
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T08:02:52.214662+00:00
 -- url     : https://prove2.me/theorems/9da8265b-451a-4254-b43d-69ce0a25ab23

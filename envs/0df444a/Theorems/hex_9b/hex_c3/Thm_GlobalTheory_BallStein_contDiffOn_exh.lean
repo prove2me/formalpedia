@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c3.Thm_GlobalTheory_BallStein_contDiffOn_exh
 -- name    : GlobalTheory.BallStein.contDiffOn_exh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:28:27.171217+00:00
 -- url     : https://prove2.me/theorems/9bc30fc2-81ff-5f60-83bc-f11b0d67ea4b

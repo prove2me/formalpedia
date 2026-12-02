@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b5.Thm_GlobalTheory_T_smooth_function_as_degree_zero_metric
 -- name    : GlobalTheory.T.smooth_function_as_degree_zero_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:47:40.982153+00:00
 -- url     : https://prove2.me/theorems/cdb56d84-1a5a-438b-9b2b-0fddc202ef29

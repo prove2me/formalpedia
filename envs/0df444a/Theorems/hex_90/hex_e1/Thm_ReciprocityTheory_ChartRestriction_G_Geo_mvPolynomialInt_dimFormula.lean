@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e1.Thm_ReciprocityTheory_ChartRestriction_G_Geo_mvPolynomialInt_dimFormula
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.mvPolynomialInt_dimFormula
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:29:46.915727+00:00
 -- url     : https://prove2.me/theorems/90e1b934-8dc3-4fdf-b9d3-649dfe272a8b

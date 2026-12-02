@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5a.Thm_Kyprianou_Ch08_StageB_p2m81_finite_measure_eq_of_positive_laplace_eq_public
 -- name    : Kyprianou.Ch08.StageB.p2m81_finite_measure_eq_of_positive_laplace_eq_public
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-21T18:48:29.942548+00:00
 -- url     : https://prove2.me/theorems/b25a765a-cb88-474e-b980-dc754335ac39

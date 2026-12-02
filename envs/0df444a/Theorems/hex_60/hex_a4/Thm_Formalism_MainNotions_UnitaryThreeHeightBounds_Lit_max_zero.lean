@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a4.Thm_Formalism_MainNotions_UnitaryThreeHeightBounds_Lit_max_zero
 -- name    : Formalism.MainNotions.UnitaryThreeHeightBounds.Lit.max_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:53:09.012209+00:00
 -- url     : https://prove2.me/theorems/60a47346-9a97-5c48-90f6-8b24266442c3

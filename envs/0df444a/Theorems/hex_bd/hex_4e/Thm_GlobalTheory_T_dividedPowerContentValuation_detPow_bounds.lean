@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4e.Thm_GlobalTheory_T_dividedPowerContentValuation_detPow_bounds
 -- name    : GlobalTheory.T.dividedPowerContentValuation_detPow_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:59:53.644435+00:00
 -- url     : https://prove2.me/theorems/bd4e5a28-f1fc-51cb-8452-08cf1007e471

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_5e.Thm_Formalism_L2_GlobalTheoryTheory_MergeGL2_analyticEndClosed
 -- name    : Formalism.L2.GlobalTheoryTheory.MergeGL2.analyticEndClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:50:33.693706+00:00
 -- url     : https://prove2.me/theorems/b05e8512-9cab-5f68-9fe6-f1ba20551a55

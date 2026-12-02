@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_bc.Thm_Formalism_L2_GlobalTheoryTheory_MergeGL2_chain6At
 -- name    : Formalism.L2.GlobalTheoryTheory.MergeGL2.chain6At
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:50:14.721373+00:00
 -- url     : https://prove2.me/theorems/f2bc4cf4-25f4-5d9e-aa6a-5a69d6934d12

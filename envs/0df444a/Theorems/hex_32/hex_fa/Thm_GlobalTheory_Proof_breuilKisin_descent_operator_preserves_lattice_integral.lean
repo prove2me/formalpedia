@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fa.Thm_GlobalTheory_Proof_breuilKisin_descent_operator_preserves_lattice_integral
 -- name    : GlobalTheory.Proof.breuilKisin_descent_operator_preserves_lattice.integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:20:10.211823+00:00
 -- url     : https://prove2.me/theorems/32fa29b6-ff60-4ef9-b90c-259e48a7c51e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a1.Thm_Formalism_MainNotions_CrystallineLiftingBounds_local_theory_of_admitted
 -- name    : Formalism.MainNotions.CrystallineLiftingBounds.local_theory_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:15:31.151148+00:00
 -- url     : https://prove2.me/theorems/4ea1814f-c597-5303-8418-1daa44396243

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7d.Thm_MassDataIdxSteps_locOpen_holds
 -- name    : MassDataIdxSteps.locOpen_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T17:32:04.056015+00:00
 -- url     : https://prove2.me/theorems/6f7d0cf8-1a22-5a52-b028-a78d06e1bc06

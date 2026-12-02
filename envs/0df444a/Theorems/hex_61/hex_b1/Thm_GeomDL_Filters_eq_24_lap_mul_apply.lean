@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b1.Thm_GeomDL_Filters_eq_24_lap_mul_apply
 -- name    : GeomDL.Filters.eq_24_lap_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T18:14:17.637293+00:00
 -- url     : https://prove2.me/theorems/61b15194-82d2-43c2-a4fc-e00d7a9f3e40

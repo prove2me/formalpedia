@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_2a.Thm_UpperTheory_KStar_nuBudget_le
 -- name    : UpperTheory.KStar.nuBudget_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:10:26.078229+00:00
 -- url     : https://prove2.me/theorems/362a6496-8f88-5e93-88ad-e5a82b02df37

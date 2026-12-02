@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_df.Thm_Formalism_MainNotions_UnusedSlot80_InvCutPfL_reduction_zero_of_principal_unit
 -- name    : Formalism.MainNotions.UnusedSlot80.InvCutPfL.reduction_zero_of_principal_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T12:25:30.695134+00:00
 -- url     : https://prove2.me/theorems/19dfb9ab-c653-58d0-bdf7-14eef68383db

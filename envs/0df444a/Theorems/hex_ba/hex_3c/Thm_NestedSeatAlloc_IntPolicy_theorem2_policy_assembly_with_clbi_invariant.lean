@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3c.Thm_NestedSeatAlloc_IntPolicy_theorem2_policy_assembly_with_clbi_invariant
 -- name    : NestedSeatAlloc.IntPolicy.theorem2_policy_assembly_with_clbi_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-06T12:25:40.146788+00:00
 -- url     : https://prove2.me/theorems/ba3c7efd-bf7c-435a-96ed-a2616ea69b02

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for StructEstMDP.FiniteTime.display_p24
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-01T06:26:33.60573+00:00
 -- url     : https://prove2.me/submissions/c06a8fb4-6568-456a-bf9b-e59c4640be65
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_33.hex_de.Def_FoundationsML_ReinforcementLearning_IsTransitionKernel

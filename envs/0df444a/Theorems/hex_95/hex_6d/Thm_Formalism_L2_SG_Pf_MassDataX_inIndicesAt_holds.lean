@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6d.Thm_Formalism_L2_SG_Pf_MassDataX_inIndicesAt_holds
 -- name    : Formalism.L2.SG.Pf.MassDataX.inIndicesAt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T17:54:12.846603+00:00
 -- url     : https://prove2.me/theorems/956d0852-e382-51b4-99d2-5665ce37c6ee

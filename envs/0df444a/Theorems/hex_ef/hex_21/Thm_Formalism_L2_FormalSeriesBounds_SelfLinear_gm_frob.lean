@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_21.Thm_Formalism_L2_FormalSeriesBounds_SelfLinear_gm_frob
 -- name    : Formalism.L2.FormalSeriesBounds.SelfLinear.gm_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:09:24.433994+00:00
 -- url     : https://prove2.me/theorems/ef21bd5f-b5dc-545a-9841-71976743184a

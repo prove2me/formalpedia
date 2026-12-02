@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0a.Thm_Formalism_L2_DIV_nb_indep
 -- name    : Formalism.L2.DIV.nb_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T07:22:10.284055+00:00
 -- url     : https://prove2.me/theorems/4e0a7430-6ac1-4857-ad47-436c45534db1

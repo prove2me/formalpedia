@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fb.Thm_UpperTheory_Esk_linear_trace_identity_holds
 -- name    : UpperTheory.Esk.linear_trace_identity_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:32:20.032567+00:00
 -- url     : https://prove2.me/theorems/fffb916b-cbef-4ac9-82be-8f1fd3486eaa

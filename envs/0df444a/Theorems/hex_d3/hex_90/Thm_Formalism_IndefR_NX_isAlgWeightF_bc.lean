@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_90.Thm_Formalism_IndefR_NX_isAlgWeightF_bc
 -- name    : Formalism.IndefR.NX.isAlgWeightF_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:28:45.499566+00:00
 -- url     : https://prove2.me/theorems/d390a132-a431-57cf-b8d3-eaa93721f8d5

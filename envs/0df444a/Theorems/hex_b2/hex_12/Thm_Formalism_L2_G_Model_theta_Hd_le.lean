@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_12.Thm_Formalism_L2_G_Model_theta_Hd_le
 -- name    : Formalism.L2.G.Model.theta_Hd_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:16:26.091088+00:00
 -- url     : https://prove2.me/theorems/b212d8df-afa9-5b74-bbe8-c9e7216279bb

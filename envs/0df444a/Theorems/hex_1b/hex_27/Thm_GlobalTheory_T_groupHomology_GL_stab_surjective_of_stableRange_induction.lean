@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_27.Thm_GlobalTheory_T_groupHomology_GL_stab_surjective_of_stableRange_induction
 -- name    : GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T21:56:06.695201+00:00
 -- url     : https://prove2.me/theorems/1b27e61c-d611-58ee-af4a-26f11385dfd5

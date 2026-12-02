@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b5.Thm_Formalism_L2_FormalSeriesBounds_ZeroPointGroupLaw_E_D_cobd
 -- name    : Formalism.L2.FormalSeriesBounds.ZeroPointGroupLaw.E_D_cobd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:17:00.799195+00:00
 -- url     : https://prove2.me/theorems/3fb5efcd-2efc-42af-a401-52ada46de1a1

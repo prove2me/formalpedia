@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4a.Thm_GlobalTheory_CompanionTheory_Ar_Crv_ConjEq_conj_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Crv.ConjEq.conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:58:37.128121+00:00
 -- url     : https://prove2.me/theorems/a84a706a-c087-5afb-8c09-8cec5df2a5f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2d.Thm_GlobalTheory_CompanionTheory_Ar_Giv_genDeg_of_system
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.genDeg_of_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:50:07.677808+00:00
 -- url     : https://prove2.me/theorems/ca2d3e24-fecd-57f1-9dd6-4ac9a628f4d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_26.Thm_Formalism_ExponentWindows_G_third_partner_estimate
 -- name    : Formalism.ExponentWindows.G.third_partner_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:42:22.227674+00:00
 -- url     : https://prove2.me/theorems/b92629f0-b110-41eb-8ac2-4f79d35f7975

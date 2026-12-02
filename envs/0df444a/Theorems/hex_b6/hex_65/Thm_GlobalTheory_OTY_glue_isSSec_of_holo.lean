@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_65.Thm_GlobalTheory_OTY_glue_isSSec_of_holo
 -- name    : GlobalTheory.OTY.glue_isSSec_of_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:03:39.280825+00:00
 -- url     : https://prove2.me/theorems/b6656c61-814b-5aa0-a5b2-45cbc6fd30ea

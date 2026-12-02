@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_10.Thm_Formalism_MainNotions_V_Pf_V2_Calc_E2_swap_eq
 -- name    : Formalism.MainNotions.V.Pf.V2.Calc.E2.swap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:08:23.726163+00:00
 -- url     : https://prove2.me/theorems/381015d7-0612-4454-9d97-c6bb825c87e7

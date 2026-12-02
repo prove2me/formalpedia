@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_28.Thm_Formalism_FourierDecayAlt_P_Topx2_opOrder_diffOp
 -- name    : Formalism.FourierDecayAlt.P.Topx2.opOrder_diffOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:39:07.697477+00:00
 -- url     : https://prove2.me/theorems/a7280e6c-d346-507c-b9f9-7f733fc6ed46

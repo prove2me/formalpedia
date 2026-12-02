@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9b.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_StokesStep_proof_669ec6121b17
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_StokesStep_proof_669ec6121b17
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:06:05.757822+00:00
 -- url     : https://prove2.me/theorems/a59bb486-b37c-5117-946b-9c80b9f583f6

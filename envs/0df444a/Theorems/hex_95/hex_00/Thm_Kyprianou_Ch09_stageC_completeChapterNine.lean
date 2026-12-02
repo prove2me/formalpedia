@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_00.Thm_Kyprianou_Ch09_stageC_completeChapterNine
 -- name    : Kyprianou.Ch09.stageC_completeChapterNine
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-17T18:51:32.883626+00:00
 -- url     : https://prove2.me/theorems/95009433-e00c-454e-9d32-64bb62b03171

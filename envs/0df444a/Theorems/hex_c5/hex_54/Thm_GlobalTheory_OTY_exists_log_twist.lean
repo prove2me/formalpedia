@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_54.Thm_GlobalTheory_OTY_exists_log_twist
 -- name    : GlobalTheory.OTY.exists_log_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:03:35.630844+00:00
 -- url     : https://prove2.me/theorems/c5542a9d-40da-5654-8436-8ed537199f36

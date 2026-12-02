@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_22.Thm_GlobalTheory_Models_exists_quotient_model
 -- name    : GlobalTheory.Models.exists_quotient_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:52:49.467592+00:00
 -- url     : https://prove2.me/theorems/1b2254a8-3e60-5c02-9721-0882435ebe80

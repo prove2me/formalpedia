@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_30.Thm_GlobalTheory_CompanionTheory_TorusCh_DegLam_idem_mul_basisMat
 -- name    : GlobalTheory.CompanionTheory.TorusCh.DegLam.idem_mul_basisMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:25:49.031808+00:00
 -- url     : https://prove2.me/theorems/e530cdb4-1c73-53b9-b49a-2f9fc59817e3

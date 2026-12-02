@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ac.Thm_UpperTheory_N_LocNum_cLL_le
 -- name    : UpperTheory.N.LocNum.cLL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:34:24.122821+00:00
 -- url     : https://prove2.me/theorems/69ac7d9d-719a-420f-abd0-f3892eb37933

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_29.Thm_UpperTheory_V_Odd_psiReal
 -- name    : UpperTheory.V.Odd.psiReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T02:29:15.067901+00:00
 -- url     : https://prove2.me/theorems/d6293bd2-a49c-5fed-b384-c4245b25ea95

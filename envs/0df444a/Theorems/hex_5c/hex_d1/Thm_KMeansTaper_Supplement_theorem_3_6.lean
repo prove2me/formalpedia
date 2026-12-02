@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d1.Thm_KMeansTaper_Supplement_theorem_3_6
 -- name    : KMeansTaper.Supplement.theorem_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-17T04:46:07.88471+00:00
 -- url     : https://prove2.me/theorems/5cd1ae9e-af08-4b66-ace4-9a785e4c4043

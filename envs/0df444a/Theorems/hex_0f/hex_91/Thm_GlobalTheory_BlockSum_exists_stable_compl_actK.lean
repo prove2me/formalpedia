@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_91.Thm_GlobalTheory_BlockSum_exists_stable_compl_actK
 -- name    : GlobalTheory.BlockSum.exists_stable_compl_actK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:33:48.583212+00:00
 -- url     : https://prove2.me/theorems/0f91fdfc-0da5-5b23-aeae-c1e047854c95

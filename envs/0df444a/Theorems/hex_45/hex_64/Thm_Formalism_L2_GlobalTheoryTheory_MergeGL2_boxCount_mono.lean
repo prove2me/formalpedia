@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_64.Thm_Formalism_L2_GlobalTheoryTheory_MergeGL2_boxCount_mono
 -- name    : Formalism.L2.GlobalTheoryTheory.MergeGL2.boxCount_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:50:05.12036+00:00
 -- url     : https://prove2.me/theorems/4564455b-f6fd-5c1d-ae9d-927496be3e91

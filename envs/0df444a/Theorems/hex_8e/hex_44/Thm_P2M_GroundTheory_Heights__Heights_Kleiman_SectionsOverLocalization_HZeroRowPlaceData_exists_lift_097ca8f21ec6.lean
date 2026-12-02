@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_44.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_HZeroRowPlaceData_exists_lift_097ca8f21ec6
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_HZeroRowPlaceData_exists_lift_097ca8f21ec6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:31:52.60825+00:00
 -- url     : https://prove2.me/theorems/8e44f0dd-3d0c-567e-bf6c-4458486b29b0

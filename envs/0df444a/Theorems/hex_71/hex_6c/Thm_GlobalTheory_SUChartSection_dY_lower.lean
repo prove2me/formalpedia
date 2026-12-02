@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6c.Thm_GlobalTheory_SUChartSection_dY_lower
 -- name    : GlobalTheory.SUChartSection.dY_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T11:02:07.594637+00:00
 -- url     : https://prove2.me/theorems/716cf674-1fde-426e-8914-5e2bb97933d9

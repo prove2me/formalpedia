@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_3c.Thm_GlobalTheory_ThetaBound_diagonal_pointwiseNormSq_le_l2
 -- name    : GlobalTheory.ThetaBound.diagonal_pointwiseNormSq_le_l2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T15:45:02.231152+00:00
 -- url     : https://prove2.me/theorems/d23c9078-5bce-4596-aa09-24a1d1370ec3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_0e.Thm_GlobalTheory_NormalisedTranslate_wPh_mem
 -- name    : GlobalTheory.NormalisedTranslate.wPh_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:50:56.282251+00:00
 -- url     : https://prove2.me/theorems/270e1698-ea54-4a65-a54d-5ffc6968310e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_30.Thm_UnitOfRootAlt_Bridge_CrisLoc_unitOfRootSeries_dvd_tail
 -- name    : UnitOfRootAlt.Bridge.CrisLoc.unitOfRootSeries.dvd_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:04:50.040038+00:00
 -- url     : https://prove2.me/theorems/12302910-7246-5cc8-82dd-478a945635f0

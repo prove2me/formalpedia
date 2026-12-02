@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b8.Thm_Formalism_MainNotions_G_CountingStatementReduction_keptSum_eq_classes
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.keptSum_eq_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:31:48.694185+00:00
 -- url     : https://prove2.me/theorems/5db806e6-9cbe-58f5-8920-5e8d201eb4c9

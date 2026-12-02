@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_7e.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_subMeanLoc_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.subMeanLoc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:03:24.57618+00:00
 -- url     : https://prove2.me/theorems/5d7e96bb-622c-5f48-9712-9885b47260a2

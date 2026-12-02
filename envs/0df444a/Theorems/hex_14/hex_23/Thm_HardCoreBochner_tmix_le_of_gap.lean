@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_23.Thm_HardCoreBochner_tmix_le_of_gap
 -- name    : HardCoreBochner.tmix_le_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:32:24.931298+00:00
 -- url     : https://prove2.me/theorems/1423e7ef-6a67-4298-bf31-107fe80812ea

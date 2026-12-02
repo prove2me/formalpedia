@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2b.Thm_operator_word_cost
 -- name    : operator_word_cost
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T16:48:06.800654+00:00
 -- url     : https://prove2.me/theorems/f82bf399-3f70-4feb-ba90-d8492e898245

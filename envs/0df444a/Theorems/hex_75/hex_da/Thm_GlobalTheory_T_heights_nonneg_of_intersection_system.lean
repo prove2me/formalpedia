@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_da.Thm_GlobalTheory_T_heights_nonneg_of_intersection_system
 -- name    : GlobalTheory.T.heights_nonneg_of_intersection_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:20:55.208368+00:00
 -- url     : https://prove2.me/theorems/75da6521-eb47-5c83-9eb7-45af2f78bf2f

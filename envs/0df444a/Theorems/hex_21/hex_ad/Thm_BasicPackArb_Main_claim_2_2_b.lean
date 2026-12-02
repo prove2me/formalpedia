@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ad.Thm_BasicPackArb_Main_claim_2_2_b
 -- name    : BasicPackArb.Main.claim_2_2_b
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T10:29:44.090046+00:00
 -- url     : https://prove2.me/theorems/21ade4b1-4fac-4af5-8440-bd0463332fb2

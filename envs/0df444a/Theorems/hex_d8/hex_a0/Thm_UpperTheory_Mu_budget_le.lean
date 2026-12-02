@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a0.Thm_UpperTheory_Mu_budget_le
 -- name    : UpperTheory.Mu.budget_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:06:59.103792+00:00
 -- url     : https://prove2.me/theorems/d8a0e8e8-f3b8-4946-b036-7d85bf77e972

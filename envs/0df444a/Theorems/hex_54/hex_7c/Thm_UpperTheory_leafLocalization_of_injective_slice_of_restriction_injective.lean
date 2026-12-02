@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_54.hex_7c.Thm_UpperTheory_leafLocalization_of_injective_slice_of_restriction_injective
+-- name    : UpperTheory.leafLocalization_of_injective_slice_of_restriction_injective
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-02T10:42:09.709159+00:00
+-- url     : https://prove2.me/theorems/547c8bf4-a9bb-5750-b996-c2ea49d561f6
+-- title:
+--   Upper Theory: leaf Localization of injective slice of restriction injective
+-- statement:
+--   The Upper Theory construction uses the leaf Localization of injective slice of restriction injective property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/CommutativeAlgebra/LeafLocalizationOfInjectiveSliceOfRestrictionInj.lean#L94-L139
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/CommutativeAlgebra/LeafLocalizationOfInjectiveSliceOfRestrictionInj.lean#L94-L139
+
+import Mathlib
+import Definitions.hex_b2.hex_f8.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_EtaleCohomology_CompLeft
+import Definitions.hex_ef.hex_35.Def_Development_EtaleCohomology_KummerTheory_InjSlice
+import Definitions.hex_73.hex_7b.Def_Development_EtaleCohomology_WeilConjectures_AcycPf
+import Definitions.hex_25.hex_f7.Def_Development_EtaleCohomology_EtaleSheaves_LeafConsPf
+import Definitions.hex_7c.hex_6b.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_HomAcyclicFreePullbackYonedaOfInjectiveRestricti
+import Definitions.hex_ac.hex_45.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_NonemptyIsoRelativeEtaleFamilyBaseChange
+import Definitions.hex_6e.hex_94.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_HomAcyclicOfIsoOfIsZeroOfBiproduct
+import Definitions.hex_3e.hex_f8.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_HomAcyclicMappingConeChainsOfHomAcyclicFree
+import Definitions.hex_9e.hex_23.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_TotalHomPresheafIsSheafInjectiveOfHomAcyclic
+import Definitions.hex_9b.hex_de.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_TotalHomComplexIsKInjectiveOfBoundedInjective
+import Definitions.hex_e8.hex_95.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_ExistsCohomologyClassToDerivedHomBijectiveOfKInj
+import Definitions.hex_66.hex_11.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChosenInjectiveResolutionEtaleSheafPropertiesStatement
+import Definitions.hex_c6.hex_15.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_LeafLocalizationOfInjectiveSliceOfRestrictionInj
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits AlgebraicGeometry Opposite GlobalTheory.EtC CochainComplex CochainComplex.HomComplex
+open LateralTheory.E.EtaleTopologySheaves LateralTheory.E.LeafGhostCut UpperTheory.Et.Loc
+noncomputable section
+
+theorem UpperTheory.leafLocalization_of_injective_slice_of_restriction_injective :
+    LateralTheory.KummerTheory.InjSlice → LateralTheory.EWeil.AcycPf.RestrInj → LateralTheory.E.LeafConsPf.LeafLoc := by sorry

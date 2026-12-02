@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c1.Thm_GlobalTheory_CompanionTheory_DegPairingProof_cK_nonneg
 -- name    : GlobalTheory.CompanionTheory.DegPairingProof.cK_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:49:48.057914+00:00
 -- url     : https://prove2.me/theorems/4fc14281-dc7f-55f3-9ca7-7ae16398bbe2

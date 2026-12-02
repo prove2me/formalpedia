@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_97.Thm_AffineSystemMixedBudget_mixed_budget
 -- name    : AffineSystemMixedBudget.mixed_budget
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T12:42:51.717331+00:00
 -- url     : https://prove2.me/theorems/8997c791-23e5-5431-a446-8312cea3ead8

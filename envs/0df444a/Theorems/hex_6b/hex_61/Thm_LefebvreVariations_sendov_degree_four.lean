@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_61.Thm_LefebvreVariations_sendov_degree_four
 -- name    : LefebvreVariations.sendov_degree_four
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:18:37.404657+00:00
 -- url     : https://prove2.me/theorems/6b61b000-d75f-4085-b19d-ef1551b90e83

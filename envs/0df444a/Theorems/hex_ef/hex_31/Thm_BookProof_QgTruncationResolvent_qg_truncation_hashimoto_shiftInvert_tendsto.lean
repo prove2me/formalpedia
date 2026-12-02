@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_31.Thm_BookProof_QgTruncationResolvent_qg_truncation_hashimoto_shiftInvert_tendsto
 -- name    : BookProof.QgTruncationResolvent.qg_truncation_hashimoto_shiftInvert_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-02T09:33:47.56455+00:00
 -- url     : https://prove2.me/theorems/ef319309-3d9b-470c-b3ce-ce1a07c44949

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_76.Thm_SetMultCost_proposition_2_6
 -- name    : SetMultCost.proposition_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T15:53:49.341702+00:00
 -- url     : https://prove2.me/theorems/9d76b350-e8c7-4ea8-acba-17aaf9758c87

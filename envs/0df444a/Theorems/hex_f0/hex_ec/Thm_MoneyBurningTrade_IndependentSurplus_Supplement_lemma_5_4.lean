@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ec.Thm_MoneyBurningTrade_IndependentSurplus_Supplement_lemma_5_4
 -- name    : MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:41:14.755579+00:00
 -- url     : https://prove2.me/theorems/f0eceded-f837-472c-b1d3-bad584856b25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_41.Thm_GlobalTheory_TensLatMove_actO_outer
 -- name    : GlobalTheory.TensLatMove.actO_outer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:55:23.551024+00:00
 -- url     : https://prove2.me/theorems/7e41e701-c3b7-5f23-8609-65411e92ff63

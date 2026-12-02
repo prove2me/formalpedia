@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cb.Thm_Formalism_L2_FormalSeriesBounds_RowTiePE0_endomorphism_limit_integral
 -- name    : Formalism.L2.FormalSeriesBounds.RowTiePE0.endomorphism_limit_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:14:35.21548+00:00
 -- url     : https://prove2.me/theorems/49cb860a-fd28-5c41-b6f0-0bdd42cf992b

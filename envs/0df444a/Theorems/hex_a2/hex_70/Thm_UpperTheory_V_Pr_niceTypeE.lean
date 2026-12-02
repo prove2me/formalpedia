@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_70.Thm_UpperTheory_V_Pr_niceTypeE
 -- name    : UpperTheory.V.Pr.niceTypeE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:27:35.40175+00:00
 -- url     : https://prove2.me/theorems/a27057c9-50cc-540c-882c-4b66a6f9701b

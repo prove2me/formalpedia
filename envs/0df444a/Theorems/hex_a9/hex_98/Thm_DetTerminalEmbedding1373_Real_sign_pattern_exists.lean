@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_98.Thm_DetTerminalEmbedding1373_Real_sign_pattern_exists
 -- name    : DetTerminalEmbedding1373.Real.sign_pattern_exists
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:26:32.180948+00:00
 -- url     : https://prove2.me/theorems/a9980143-a4ea-46e2-933e-b0fa15d50867

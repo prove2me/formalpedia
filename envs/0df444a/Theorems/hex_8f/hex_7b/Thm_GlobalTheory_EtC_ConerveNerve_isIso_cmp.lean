@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_8f.hex_7b.Thm_GlobalTheory_EtC_ConerveNerve_isIso_cmp
+-- name    : GlobalTheory.EtC.ConerveNerve.isIso_cmp
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-02T10:25:01.302615+00:00
+-- url     : https://prove2.me/theorems/8f7bc585-0035-52ff-b742-b09c62941748
+-- title:
+--   Conerve Nerve: is Iso cmp
+-- statement:
+--   The Conerve Nerve construction uses the is Iso cmp property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CechConerveMapEqCechNerveOfPreservesWidePushouts.lean#L30-L53
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CechConerveMapEqCechNerveOfPreservesWidePushouts.lean#L30-L53
+
+import Mathlib
+import Definitions.hex_70.hex_46.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IndEtOfForallFinset
+import Definitions.hex_e0.hex_e8.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition
+import Definitions.hex_90.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechConerveMapEqCechNerveOfPreservesWidePushouts
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits AlgebraicGeometry Opposite CochainComplex CochainComplex.HomComplex TensorProduct GlobalTheory.EtC
+noncomputable section
+open GlobalTheory GlobalTheory.EtC GlobalTheory.EtC.ConerveNerve
+variable {T : Type 1} [Category.{0} T] (Ψ : T ⥤ PShᵒᵖ) {U V : T} (g : U ⟶ V) (J : Type) [HasWidePushout U (fun _ : J => V) (fun _ => g)]
+
+theorem GlobalTheory.EtC.ConerveNerve.isIso_cmp [PreservesColimitsOfShape (WidePushoutShape J) Ψ] : IsIso (cmp Ψ g J) := by sorry

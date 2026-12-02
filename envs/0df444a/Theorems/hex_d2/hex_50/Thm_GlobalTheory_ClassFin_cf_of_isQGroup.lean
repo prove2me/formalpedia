@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_50.Thm_GlobalTheory_ClassFin_cf_of_isQGroup
 -- name    : GlobalTheory.ClassFin.cf_of_isQGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T21:48:10.343771+00:00
 -- url     : https://prove2.me/theorems/d250423e-de86-5fd9-8936-4fc000435684

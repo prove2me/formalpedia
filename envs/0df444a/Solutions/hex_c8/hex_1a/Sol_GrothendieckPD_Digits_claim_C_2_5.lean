@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GrothendieckPD.Digits.claim_C_2_5
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:27:42.498853+00:00
 -- url     : https://prove2.me/submissions/fc76453b-85e1-4e68-b91c-530a1d7085bb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_48.hex_36.Def_GrothendieckPD_Digits_ArcsineTail

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7d.Thm_Formalism_MainNotions_V_Pf_V2_Calc_E2_fst_mem_koszul_ann
 -- name    : Formalism.MainNotions.V.Pf.V2.Calc.E2.fst_mem_koszul_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:07:57.210429+00:00
 -- url     : https://prove2.me/theorems/ad7dea67-39ee-5276-bc7d-1209d1a75fcf

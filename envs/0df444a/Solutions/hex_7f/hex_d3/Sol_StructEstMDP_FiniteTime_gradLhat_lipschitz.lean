@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for StructEstMDP.FiniteTime.gradLhat_lipschitz
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-01T06:32:17.72589+00:00
 -- url     : https://prove2.me/submissions/843a7b4c-fc72-40e1-90cf-9cf213f1db40
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_33.hex_de.Def_FoundationsML_ReinforcementLearning_IsTransitionKernel

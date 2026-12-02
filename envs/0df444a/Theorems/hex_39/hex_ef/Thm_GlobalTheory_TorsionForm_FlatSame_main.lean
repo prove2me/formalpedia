@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ef.Thm_GlobalTheory_TorsionForm_FlatSame_main
 -- name    : GlobalTheory.TorsionForm.FlatSame.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:19:47.053738+00:00
 -- url     : https://prove2.me/theorems/39ef44e3-e6d9-5afa-b72f-62642537561a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ed.Thm_DeepSets_Supplement_lemma_4_powerSum_injOn
 -- name    : DeepSets.Supplement.lemma_4_powerSum_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T04:26:14.924628+00:00
 -- url     : https://prove2.me/theorems/9aedbc98-bcf5-498a-a5aa-e395ccbaa29a

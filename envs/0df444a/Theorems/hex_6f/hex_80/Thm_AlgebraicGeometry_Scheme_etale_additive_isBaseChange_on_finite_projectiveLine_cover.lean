@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_80.Thm_AlgebraicGeometry_Scheme_etale_additive_isBaseChange_on_finite_projectiveLine_cover
 -- name    : AlgebraicGeometry.Scheme.etale_additive_isBaseChange_on_finite_projectiveLine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @tomasz
 -- created : 2026-11-27T04:31:02.710025+00:00
 -- url     : https://prove2.me/theorems/6f803156-59b4-546b-8b2a-ae0417a39d9e

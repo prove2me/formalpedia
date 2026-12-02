@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_59.Thm_P2M_GlobalTheory_OTY_nz_coeff_ne_iff__9474fc55560c
 -- name    : P2M_GlobalTheory_OTY_nz_coeff_ne_iff__9474fc55560c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:48:19.438906+00:00
 -- url     : https://prove2.me/theorems/985962a5-311e-5fc9-b583-675ec5892f79

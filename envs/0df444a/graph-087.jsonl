@@ -68539,18 +68539,18 @@
 {"parent": "LateralTheory.Fin.LeafCl.etale_boundary_image_of_thom_isomorphism", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafPLocPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.StepPf.ix_eq", "child": "Development_EtaleCohomology_TateTwists_StepPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.StepPf.ix_eq", "child": "Development_EtaleCohomology_TateTwists_TensorVanishing", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PositiveDegreeClassesDieOnEtaleCoverStatement", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_ExistsUniqueSectionOfEtaleFaithfullyFlatDescent", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChosenInjectiveResolutionEtaleSheafSectionsExactStatement", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCochainEvalOnSimplexBasicPropertiesStatement", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_MultiplicativeGroupOneCocycleEtaleLocallyCobound", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_PicUnit", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_ExistsInjectiveH1GmToPic", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_PicMain", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchClsCocycleSecStatement", "via": ["statement"]}
-{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_UnitSectionsMultiplicativeGroupBijectiveAffine", "via": ["statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PositiveDegreeClassesDieOnEtaleCoverStatement", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_ExistsUniqueSectionOfEtaleFaithfullyFlatDescent", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChosenInjectiveResolutionEtaleSheafSectionsExactStatement", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCochainEvalOnSimplexBasicPropertiesStatement", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_MultiplicativeGroupOneCocycleEtaleLocallyCobound", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_PicUnit", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_ExistsInjectiveH1GmToPic", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_PicMain", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchClsCocycleSecStatement", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.exists_injective_h1_gm_to_pic", "child": "Development_AutomorphicArithmetic_CommutativeAlgebra_UnitSectionsMultiplicativeGroupBijectiveAffine", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtendScalarsTateTwistResolutionHomExtAugmentatiStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtendScalarsTateTwistResolutionHomExtAugmentati", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtendScalarsTateTwistResolutionHomExtAugmentatiStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtendScalarsUliftHomAdditive", "via": ["statement"]}
 {"parent": "PinwheelDensity_ExactRange_Cert_m5D9p7_w71", "child": "PinwheelDensity_ExactRange_CoverCodec", "via": ["statement"]}
@@ -70154,18 +70154,18 @@
 {"parent": "GlobalTheory.HTOrderTrace.trace_form_padic_eq_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_NotCompactOfMEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "P2M_GroundTheory_Heights__Heights_DenseBoundedHeight_main_ceffa8c3cb8a", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "GlobalTheory.IrreducibleGeneralizations.main", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CmTypeLatticeComparison", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CmTypeLatticeComparison", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "P2M_GroundTheory_Heights__Heights_HeightPullback_main_476a90b751d6", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "GlobalTheory.CompanionTheory.Ar.LieMove.main", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "P2M_GroundTheory_Heights__Heights_HeightLocalAgreement_main_14aba6ee240a", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "GlobalTheory.CompanionTheory.Ar.LiePull.main", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_StalkClosedPointToGermTop", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_StalkClosedPointToGermTop", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "P2M_GroundTheory_Heights__Heights_SlopeMaxExtension_main_237ef5e070df", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "P2M_GroundTheory_Heights__Heights_FlagDegreeBound_main_c285503dc839", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsPullWedge", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelConstantsExtension", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsPullWedge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelConstantsExtension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "P2M_GroundTheory_Heights__Heights_HeightMetricChange_main_30d437697d28", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericCoordsDescendSubfield", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericCoordsDescendSubfield", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "P2M_GroundTheory_Heights__Heights_HeightComparison_main_8fc8dea37d05", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main", "child": "P2M_GroundTheory_Heights__Heights_HeightLowerBound_main_c866561b889f", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TensorLiftKernelModPrimeStatement", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_AcrisKummerUnits_GaloisTwistIdentitySection", "via": ["statement"]}
@@ -70453,13 +70453,13 @@
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w165", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w165", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w165", "child": "PinwheelDensity_ExactRange_Cert_m5D9p7_w165", "via": ["solution", "statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistIntoTorsorSheafOfMuQuotientAndPreshe", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuRootListProductOneSumEtaleLocallyZero", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuTwistQuotientEmbedsInUnitTorsorPresheaf", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleTwistExtendsThroughMonoToResolutionZero", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistQuotientOfRootListsLocally", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleInjectiveResolutionDegreeZeroInjective", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf", "via": ["statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistIntoTorsorSheafOfMuQuotientAndPreshe", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuRootListProductOneSumEtaleLocallyZero", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuTwistQuotientEmbedsInUnitTorsorPresheaf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleTwistExtendsThroughMonoToResolutionZero", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistQuotientOfRootListsLocally", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleInjectiveResolutionDegreeZeroInjective", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c121", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c121", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.greedyDelayedEpochsTwoFiltrations", "child": "AvramDividend.Classical.nnreal_stopping_time_add_const", "via": ["solution", "statement"]}
@@ -72114,13 +72114,13 @@
 {"parent": "Auto.constantWhitneyGapReduction", "child": "LeanNct_Auto_Reduction_OnDiagonalOffDiagonal", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c345", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c345", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistIntoTorsorSheafOfMuQuotientAndPreshe", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuRootListProductOneSumEtaleLocallyZero", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuTwistQuotientEmbedsInUnitTorsorPresheaf", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleTwistExtendsThroughMonoToResolutionZero", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistQuotientOfRootListsLocally", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleInjectiveResolutionDegreeZeroInjective", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf", "via": ["statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistIntoTorsorSheafOfMuQuotientAndPreshe", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuRootListProductOneSumEtaleLocallyZero", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuTwistQuotientEmbedsInUnitTorsorPresheaf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleTwistExtendsThroughMonoToResolutionZero", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistQuotientOfRootListsLocally", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleInjectiveResolutionDegreeZeroInjective", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.labelEmb_inr", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CmTypeLatticeComparison", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.labelEmb_inr", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericCoordsDescendSubfield", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.labelEmb_inr", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_StalkClosedPointToGermTop", "via": ["solution", "statement"]}
@@ -73168,11 +73168,11 @@
 {"parent": "GlobalTheory.T.etale_mayerVietoris_free_sequence_exact", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleMayerVietorisFreeSequenceExact", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.etale_mayerVietoris_free_sequence_exact", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleMayerVietorisFreeSequenceExactStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.etale_mayerVietoris_free_sequence_exact", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HomStab.kStability_main", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_HomologicalStabilityTheorem", "via": ["statement"]}
-{"parent": "GlobalTheory.HomStab.kStability_main", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_GroupHomologyGLStabSurjectiveOfStableRangeInduct", "via": ["statement"]}
-{"parent": "GlobalTheory.HomStab.kStability_main", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_MemSplitSeqIff", "via": ["statement"]}
-{"parent": "GlobalTheory.HomStab.kStability_main", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_KAcyclicHomology", "via": ["statement"]}
-{"parent": "GlobalTheory.HomStab.kStability_main", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_GroupHomologyGLStabInjectiveOfStableRangeInducti", "via": ["statement"]}
+{"parent": "GlobalTheory.HomStab.kStability_main", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_HomologicalStabilityTheorem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HomStab.kStability_main", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_GroupHomologyGLStabSurjectiveOfStableRangeInduct", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HomStab.kStability_main", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_MemSplitSeqIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HomStab.kStability_main", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_KAcyclicHomology", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HomStab.kStability_main", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_GroupHomologyGLStabInjectiveOfStableRangeInducti", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w35", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w35", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w35", "child": "PinwheelDensity_ExactRange_Cert_m5D9p7_w35", "via": ["solution", "statement"]}
@@ -73541,13 +73541,13 @@
 {"parent": "LateralTheory.Fin.LeafThom.etale_thom_chart_factorization_of_thom_isomorphism", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafImgPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafThom.etale_thom_chart_factorization_of_thom_isomorphism", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafWGmPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.Fin.LeafThom.etale_thom_chart_factorization_of_thom_isomorphism", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafPLocPf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSeqFirstPageIsoAndDifferential", "via": ["statement"]}
-{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_GroupHomologyGLStabSurjectiveOfStableRangeInduct", "via": ["statement"]}
-{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_QuillenStabilisationSurjectiveBottom", "via": ["statement"]}
-{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSequenceRepComplexExact", "via": ["statement"]}
-{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_MemSplitSeqIff", "via": ["statement"]}
-{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_KAcyclicHomology", "via": ["statement"]}
-{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSeqExactAtOfTwoMulAddStableRangeLe", "via": ["statement"]}
+{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSeqFirstPageIsoAndDifferential", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_GroupHomologyGLStabSurjectiveOfStableRangeInduct", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_QuillenStabilisationSurjectiveBottom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSequenceRepComplexExact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_MemSplitSeqIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_KAcyclicHomology", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.groupHomology_GL_stab_surjective_of_stableRange_induction", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSeqExactAtOfTwoMulAddStableRangeLe", "via": ["solution", "statement"]}
 {"parent": "Development_EtaleCohomology_CohomologicalPurity_FixLeafCl", "child": "Development_EtaleCohomology_CohomologicalPurity_FinLeafExc", "via": ["statement"]}
 {"parent": "Development_EtaleCohomology_CohomologicalPurity_FixLeafCl", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafDictPfDbl", "via": ["statement"]}
 {"parent": "Development_EtaleCohomology_CohomologicalPurity_FixLeafCl", "child": "Development_EtaleCohomology_CohomologicalPurity_LeafGenKerPf", "via": ["statement"]}
@@ -80731,7 +80731,7 @@
 {"parent": "GlobalTheory.NormSum.CoordConj.applyAt0_comb", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ApplyAtOriginMinorProductLinearStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.NormSum.CoordConj.applyAt0_comb", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_UnitaryDoubleCosetClassesFiniteCardLeStatement", "via": ["statement"]}
 {"parent": "GlobalTheory.NormSum.CoordConj.applyAt0_comb", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaPairCoordinatesConjugateBound", "via": ["statement"]}
-{"parent": "StudentTeacher976.Adaptivity.winning_games_have_next_level_selectors", "child": "StudentTeacher976_Adaptivity_Game", "via": ["statement"]}
+{"parent": "StudentTeacher976.Adaptivity.winning_games_have_next_level_selectors", "child": "StudentTeacher976_Adaptivity_Game", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.LeafPtVPf.fgt_bij", "child": "Development_EtaleCohomology_EtaleSheaves_SecondDegreeKilling_LeafKill2Of", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.LeafPtVPf.fgt_bij", "child": "Development_EtaleCohomology_EtaleSheaves_LeafPtVPf", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k1788", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -81027,22 +81027,22 @@
 {"parent": "Hlawka320.advB0Span18p8Region1", "child": "Hlawka350ReplayProjections", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.clippedContactRewardConditionalMean", "child": "Kyprianou.Ch06.earlierStoppedClockEvaluationObservableVersion", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.clippedContactRewardConditionalMean", "child": "AvramDividend.Classical.nnreal_stopping_time_add_const", "via": ["solution", "statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleLocallyExistsPrimitiveRootOfUnityOfInvertib", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleSheafSectionsGlueOfForgetIsSheaf", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleChainCochainEvalBasicPropertiesHold", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_KumUniqPf", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_KumNatPf", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_KumExistsPf", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleChainCochainExistsOfEvalData", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_HoldsOf", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_KumMulCocPf", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_ExactLocPf", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_KumPowCocPf", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleLocallyExistsPrimitiveRootOfUnityOfInvertibleOrder", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_Delta", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleLocallyKummerRootsOfUnitsOfInvertibleOrder", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleSheafInjectiveResolutionInitialShortComplex", "via": ["statement"]}
-{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf", "via": ["statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleLocallyExistsPrimitiveRootOfUnityOfInvertib", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleSheafSectionsGlueOfForgetIsSheaf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleChainCochainEvalBasicPropertiesHold", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_KumUniqPf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_KumNatPf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_KumExistsPf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleChainCochainExistsOfEvalData", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_HoldsOf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_KumMulCocPf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_ExactLocPf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_KumPowCocPf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleLocallyExistsPrimitiveRootOfUnityOfInvertibleOrder", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_Delta", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleLocallyKummerRootsOfUnitsOfInvertibleOrder", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleSheafInjectiveResolutionInitialShortComplex", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of", "child": "Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.cupflip_ev_ext_pf", "child": "Development_EtaleCohomology_TateTwists_EtaleFreeModuleCohomologyHomOfComponents", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.cupflip_ev_ext_pf", "child": "Development_EtaleCohomology_TateTwists_CcAwFlipPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.cupflip_ev_ext_pf", "child": "Development_EtaleCohomology_TateTwists_EtaleCochainComplexBasicPropertiesOfComponents", "via": ["solution", "statement"]}
@@ -85568,14 +85568,14 @@
 {"parent": "SoberonConvexBody.SphereGeometry.integral_character_framePolynomial_high123", "child": "SoberonConvexBody_Walsh4", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.SphereGeometry.integral_character_framePolynomial_high123", "child": "SoberonConvexBody_TensorParity", "via": ["solution", "statement"]}
 {"parent": "SoberonConvexBody.SphereGeometry.integral_character_framePolynomial_high123", "child": "SoberonConvexBody_SphereParity", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CupEqClassOfIsAWStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeEtaleModuleSheafMapMonoEpiIsoStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCochainEvalOnSimplexBasicPropertiesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CupProductEqZeroOfVanishingOnCover", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChainsBasic", "via": ["statement"]}
-{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSpaceSimplicesOverSubCompositeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CupEqClassOfIsAWStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeEtaleModuleSheafMapMonoEpiIsoStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleCochainEvalOnSimplexBasicPropertiesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CupProductEqZeroOfVanishingOnCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChainsBasic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtC.cup_supp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSpaceSimplicesOverSubCompositeStatement", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.yFold_zero", "child": "Scott1980_Neighborhood_Theorem88b", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.yFold_zero", "child": "Scott1980_Neighborhood_Theorem88d", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.yFold_zero", "child": "Scott1980_Neighborhood_RecursiveCross", "via": ["solution", "statement"]}
@@ -85583,13 +85583,13 @@
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c131", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.LeafGlueProperPf.glued_affine_curve_is_integral_scheme", "child": "Development_EtaleCohomology_EtaleSheaves_LeafGlueProperPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.LeafGlueProperPf.glued_affine_curve_is_integral_scheme", "child": "Development_EtaleCohomology_EtaleSheaves_LeafNormalModelPf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSeqFirstPageIsoAndDifferential", "via": ["statement"]}
-{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_GroupHomologyGLStabSurjectiveOfStableRangeInduct", "via": ["statement"]}
-{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_QuillenStabilisationSurjectiveBottom", "via": ["statement"]}
-{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSequenceRepComplexExact", "via": ["statement"]}
-{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_MemSplitSeqIff", "via": ["statement"]}
-{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_KAcyclicHomology", "via": ["statement"]}
-{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSeqExactAtOfTwoMulAddStableRangeLe", "via": ["statement"]}
+{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSeqFirstPageIsoAndDifferential", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_GroupHomologyGLStabSurjectiveOfStableRangeInduct", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_QuillenStabilisationSurjectiveBottom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSequenceRepComplexExact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_MemSplitSeqIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PublishedTheorems_KAcyclicHomology", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HomStab.grpHMap_stab_surjective_step", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_SplitSeqExactAtOfTwoMulAddStableRangeLe", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.isDual_dualVec", "child": "GroundTheory_AutomorphicForms_FourierWhittaker_Series", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.isDual_dualVec", "child": "GroundTheory_GlobalFields_TateThesis_AdeleScaling", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.FourierWhittaker.isDual_dualVec", "child": "GroundTheory_AutomorphicForms_FourierWhittaker_AlgebraMapIntegerMemIntegralFiniteAdeles", "via": ["solution", "statement"]}
@@ -87179,13 +87179,13 @@
 {"parent": "GlobalTheory.T.exists_mayerVietoris_connecting_exact", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_mayerVietoris_connecting_exact", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SecClass", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_mayerVietoris_connecting_exact", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMayerVietorisConnectingExact", "via": ["solution", "statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistIntoTorsorSheafOfMuQuotientAndPreshe", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuRootListProductOneSumEtaleLocallyZero", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuTwistQuotientEmbedsInUnitTorsorPresheaf", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleTwistExtendsThroughMonoToResolutionZero", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistQuotientOfRootListsLocally", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleInjectiveResolutionDegreeZeroInjective", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf", "via": ["statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistIntoTorsorSheafOfMuQuotientAndPreshe", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuRootListProductOneSumEtaleLocallyZero", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuTwistQuotientEmbedsInUnitTorsorPresheaf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleTwistExtendsThroughMonoToResolutionZero", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistQuotientOfRootListsLocally", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleInjectiveResolutionDegreeZeroInjective", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.sumComb_eq", "child": "Scott1980_Neighborhood_Definition83", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.sumComb_eq", "child": "Scott1980_Neighborhood_Theorem69", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.sumComb_eq", "child": "Scott1980_Neighborhood_Definition89", "via": ["solution", "statement"]}
@@ -89528,8 +89528,8 @@
 {"parent": "GlobalTheory.T.finite_definitePair_classes_fixed_minpoly_degree_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteDefinitePairClassesFixedMinpolyDegreeOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.finite_definitePair_classes_fixed_minpoly_degree_one", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_TraceDefinitePairsEqAutomorphicTrace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.finite_definitePair_classes_fixed_minpoly_degree_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteDefinitePairClassesFixedMinpolyDegreeOneStatement", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.v8.KStability.kStability", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_KStability", "via": ["statement"]}
-{"parent": "PositivityTheory.v8.KStability.kStability", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_HomologicalStabilityTheorem", "via": ["statement"]}
+{"parent": "PositivityTheory.v8.KStability.kStability", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_KStability", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.v8.KStability.kStability", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_LiteratureResults_KTheoryStability_HomologicalStability_LinkExactnessStability_HomologicalStabilityTheorem", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity_ExactRange_Cert_m5D9p7_w144", "child": "PinwheelDensity_ExactRange_CoverCodec", "via": ["statement"]}
 {"parent": "GroundTheory.Automorphic.AutomorphicForm.mat_lieStar", "child": "GroundTheory_AutomorphicForms_HarishChandraRegularity_CartanBasis", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.AutomorphicForm.mat_lieStar", "child": "GroundTheory.Automorphic.AutomorphicForm.isExpLieAlgebra", "via": ["solution", "statement"]}
@@ -90066,13 +90066,13 @@
 {"parent": "GlobalTheory.T.freeEtaleSheaf_biprodDesc_isIso_of_res_bijective", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeEtaleSheafBiprodDescIsIsoOfResBijectiveStatement", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.Exercise824.toElementMap_fixElement_fst", "child": "Scott1980_Neighborhood_Exercise824", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.Exercise824.toElementMap_fixElement_fst", "child": "Scott1980_Neighborhood_Exercise823", "via": ["solution", "statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistIntoTorsorSheafOfMuQuotientAndPreshe", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuRootListProductOneSumEtaleLocallyZero", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuTwistQuotientEmbedsInUnitTorsorPresheaf", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleTwistExtendsThroughMonoToResolutionZero", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistQuotientOfRootListsLocally", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleInjectiveResolutionDegreeZeroInjective", "via": ["statement"]}
-{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf", "via": ["statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistIntoTorsorSheafOfMuQuotientAndPreshe", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuRootListProductOneSumEtaleLocallyZero", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_MuTwistQuotientEmbedsInUnitTorsorPresheaf", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleTwistExtendsThroughMonoToResolutionZero", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_ExistsEtaleMonoMuTwistQuotientOfRootListsLocally", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleInjectiveResolutionDegreeZeroInjective", "via": ["solution", "statement"]}
+{"parent": "LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_list_torsion_exists_of_components", "child": "Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.finitary_prodComb", "child": "Scott1980_Neighborhood_Theorem86", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.finitary_prodComb", "child": "Scott1980_Neighborhood_Proposition810b", "via": ["solution", "statement"]}
 {"parent": "Scott1980.Neighborhood.finitary_prodComb", "child": "Scott1980_Neighborhood_Proposition810", "via": ["solution", "statement"]}
@@ -92181,13 +92181,13 @@
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w27", "child": "PinwheelDensity_ExactRange_Cert_m5D9p7_w27", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w27", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m5D9p7_w27", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["statement"]}
-{"parent": "SheetDecomposition.coordLat", "child": "Development_WeilBound_CoreStatements_VolumeEquality_DegPushLat", "via": ["statement"]}
-{"parent": "SheetDecomposition.coordLat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ConstantsCompatibleGeneric", "via": ["statement"]}
-{"parent": "SheetDecomposition.coordLat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelDominantHodgeStatement", "via": ["statement"]}
-{"parent": "SheetDecomposition.coordLat", "child": "Development_WeilBound_CoreStatements_VolumeEquality_DegPushDefs", "via": ["statement"]}
-{"parent": "SheetDecomposition.coordLat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CmTypeLatticeComparison", "via": ["statement"]}
-{"parent": "SheetDecomposition.coordLat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCptInteriorGenericStatement", "via": ["statement"]}
-{"parent": "SheetDecomposition.coordLat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsConstantsGenericPointStatement", "via": ["statement"]}
+{"parent": "SheetDecomposition.coordLat", "child": "Development_WeilBound_CoreStatements_VolumeEquality_DegPushLat", "via": ["solution", "statement"]}
+{"parent": "SheetDecomposition.coordLat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ConstantsCompatibleGeneric", "via": ["solution", "statement"]}
+{"parent": "SheetDecomposition.coordLat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LieModelDominantHodgeStatement", "via": ["solution", "statement"]}
+{"parent": "SheetDecomposition.coordLat", "child": "Development_WeilBound_CoreStatements_VolumeEquality_DegPushDefs", "via": ["solution", "statement"]}
+{"parent": "SheetDecomposition.coordLat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CmTypeLatticeComparison", "via": ["solution", "statement"]}
+{"parent": "SheetDecomposition.coordLat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCptInteriorGenericStatement", "via": ["solution", "statement"]}
+{"parent": "SheetDecomposition.coordLat", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsConstantsGenericPointStatement", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.H2CurveOrder.ofHom_nsmul", "child": "Development_EtaleCohomology_EtaleSheaves_KummerSequence_LeafUnitRootPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.H2CurveOrder.ofHom_nsmul", "child": "Development_EtaleCohomology_EtaleSheaves_LeafKumDeltaPf", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.H2CurveOrder.ofHom_nsmul", "child": "Development_EtaleCohomology_EtaleSheaves_KummerSequence_LeafKumMuSurjPowPf", "via": ["solution", "statement"]}

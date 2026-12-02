@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2f.Thm_Formalism_L2_Geo_Def_TensorFockForm_fact_emb
 -- name    : Formalism.L2.Geo.Def.TensorFockForm.fact_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:18:56.617048+00:00
 -- url     : https://prove2.me/theorems/832f239e-f56d-5249-bac7-9cc88a2cf040

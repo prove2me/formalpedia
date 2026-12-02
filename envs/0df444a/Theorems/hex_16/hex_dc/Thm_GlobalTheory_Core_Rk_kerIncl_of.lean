@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_dc.Thm_GlobalTheory_Core_Rk_kerIncl_of
 -- name    : GlobalTheory.Core.Rk.kerIncl_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:55:21.669914+00:00
 -- url     : https://prove2.me/theorems/16dcb910-0f8f-437a-b03e-66df60d0d034

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_cd.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_disc_pointwise
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.disc_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T00:12:25.38537+00:00
 -- url     : https://prove2.me/theorems/95cd1ca0-4254-5f8e-a1b2-37ac62290984

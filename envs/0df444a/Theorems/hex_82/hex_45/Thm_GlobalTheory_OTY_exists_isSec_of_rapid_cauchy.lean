@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_45.Thm_GlobalTheory_OTY_exists_isSec_of_rapid_cauchy
 -- name    : GlobalTheory.OTY.exists_isSec_of_rapid_cauchy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:03:30.628468+00:00
 -- url     : https://prove2.me/theorems/8245f39b-8a24-5c77-b654-c2f7c91e2477

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8a.Thm_GlobalTheory_T_exists_cmTripleMap_descend_groupQuotient
 -- name    : GlobalTheory.T.exists_cmTripleMap_descend_groupQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:55:54.451461+00:00
 -- url     : https://prove2.me/theorems/5f8a223b-dbbe-4ff3-a2d4-80330cf0f786

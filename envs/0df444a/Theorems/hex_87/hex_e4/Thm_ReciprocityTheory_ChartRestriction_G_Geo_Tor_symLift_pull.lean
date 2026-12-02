@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e4.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_symLift_pull
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.symLift_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T08:44:07.431134+00:00
 -- url     : https://prove2.me/theorems/87e43212-af9b-482e-a451-44e419ccf51f

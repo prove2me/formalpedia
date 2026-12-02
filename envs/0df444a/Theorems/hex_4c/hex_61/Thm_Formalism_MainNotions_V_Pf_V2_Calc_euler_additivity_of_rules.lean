@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_61.Thm_Formalism_MainNotions_V_Pf_V2_Calc_euler_additivity_of_rules
 -- name    : Formalism.MainNotions.V.Pf.V2.Calc.euler_additivity_of_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:06:26.255291+00:00
 -- url     : https://prove2.me/theorems/4c6154b8-c508-53ea-8e49-824ae7204aa5

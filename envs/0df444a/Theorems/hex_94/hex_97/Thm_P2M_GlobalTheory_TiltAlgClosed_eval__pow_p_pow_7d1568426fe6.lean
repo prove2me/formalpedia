@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_97.Thm_P2M_GlobalTheory_TiltAlgClosed_eval__pow_p_pow_7d1568426fe6
 -- name    : P2M_GlobalTheory_TiltAlgClosed_eval__pow_p_pow_7d1568426fe6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:21:22.921803+00:00
 -- url     : https://prove2.me/theorems/9497b97b-c7d2-488e-ba8d-a0ca2f1aad3e

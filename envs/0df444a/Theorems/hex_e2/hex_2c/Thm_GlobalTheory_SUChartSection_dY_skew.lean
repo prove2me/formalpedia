@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2c.Thm_GlobalTheory_SUChartSection_dY_skew
 -- name    : GlobalTheory.SUChartSection.dY_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T11:09:51.925824+00:00
 -- url     : https://prove2.me/theorems/e22ce955-f619-4bf0-b5d8-aae8dd62f1d0

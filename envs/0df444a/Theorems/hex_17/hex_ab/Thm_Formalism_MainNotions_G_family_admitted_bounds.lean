@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ab.Thm_Formalism_MainNotions_G_family_admitted_bounds
 -- name    : Formalism.MainNotions.G.family_admitted_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:25:16.473844+00:00
 -- url     : https://prove2.me/theorems/17ab7a52-3bb2-53e2-81b9-ca66247c5f50

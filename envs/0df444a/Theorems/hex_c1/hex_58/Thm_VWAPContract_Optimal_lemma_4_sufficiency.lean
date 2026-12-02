@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_58.Thm_VWAPContract_Optimal_lemma_4_sufficiency
 -- name    : VWAPContract.Optimal.lemma_4_sufficiency
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:48:56.084781+00:00
 -- url     : https://prove2.me/theorems/c158505d-c3d9-4c64-86b2-623d838e1ff4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_53.Thm_P2M_GroundTheory_Heights__Heights_ObjectsChow_ChowDegreeGeoNum_proof_dbf4365c68b8
 -- name    : P2M_GroundTheory_Heights__Heights_ObjectsChow_ChowDegreeGeoNum_proof_dbf4365c68b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:57:02.197677+00:00
 -- url     : https://prove2.me/theorems/03533f78-e6b2-5ef6-9cef-fc4c8868a51b

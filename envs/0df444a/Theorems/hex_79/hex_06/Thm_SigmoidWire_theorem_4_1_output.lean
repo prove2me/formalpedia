@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_06.Thm_SigmoidWire_theorem_4_1_output
 -- name    : SigmoidWire.theorem_4_1_output
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:04:19.41557+00:00
 -- url     : https://prove2.me/theorems/79061a00-f40b-46fc-bbff-796d06941985

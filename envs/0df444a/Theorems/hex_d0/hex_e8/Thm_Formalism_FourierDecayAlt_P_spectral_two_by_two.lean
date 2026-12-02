@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e8.Thm_Formalism_FourierDecayAlt_P_spectral_two_by_two
 -- name    : Formalism.FourierDecayAlt.P.spectral_two_by_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T05:43:45.197674+00:00
 -- url     : https://prove2.me/theorems/d0e8c759-0e1b-4aaa-a236-e6a47d43bed7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e3.Thm_JailletLu_cross_sum_le
 -- name    : JailletLu.cross_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:32:18.317806+00:00
 -- url     : https://prove2.me/theorems/1ee352fc-94aa-47ea-9e98-886cf2b5837a

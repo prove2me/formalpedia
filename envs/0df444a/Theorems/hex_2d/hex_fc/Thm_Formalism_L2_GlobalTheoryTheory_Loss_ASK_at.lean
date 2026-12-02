@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_fc.Thm_Formalism_L2_GlobalTheoryTheory_Loss_ASK_at
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.ASK_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T15:07:26.599096+00:00
 -- url     : https://prove2.me/theorems/2dfc8632-bfd1-57fc-ab84-b35eef09ccd2

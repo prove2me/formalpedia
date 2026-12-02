@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6e.Thm_GlobalTheory_CharSplit_admissibleCocycle_negCharPower_mem_coboundaries
 -- name    : GlobalTheory.CharSplit.admissibleCocycle_negCharPower_mem_coboundaries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:57:18.22514+00:00
 -- url     : https://prove2.me/theorems/626e04c4-a65b-4477-948d-bbed8fccbb91

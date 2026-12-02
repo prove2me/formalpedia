@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a9.Thm_SetMultCost_lemma_7_3
 -- name    : SetMultCost.lemma_7_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T15:56:14.049202+00:00
 -- url     : https://prove2.me/theorems/2ba92758-22f1-4e19-97ff-7bcc2e1eeb27

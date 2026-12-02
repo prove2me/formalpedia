@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1a.Thm_PI_VolStabW_Assembly_volStabFromSW_of_open_ic
 -- name    : PI.VolStabW.Assembly.volStabFromSW_of_open_ic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T15:28:07.025806+00:00
 -- url     : https://prove2.me/theorems/641ad5a4-30a3-4f50-a05d-0fa14fe3c10c

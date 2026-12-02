@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e6.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_kaY_rmul
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.kaY_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T06:12:55.450538+00:00
 -- url     : https://prove2.me/theorems/35e64aa3-66ae-4b1c-9edb-6bbd1aa8b4d0

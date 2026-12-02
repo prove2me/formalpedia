@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f8.Thm_NegativeDP_Switching_InH_ge
 -- name    : NegativeDP.Switching.InH_ge
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:55:18.501997+00:00
 -- url     : https://prove2.me/theorems/62f8ef33-ecc4-40d2-abb7-10f33ed9395e

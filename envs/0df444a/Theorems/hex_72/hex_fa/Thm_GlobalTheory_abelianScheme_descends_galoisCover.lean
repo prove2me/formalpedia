@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fa.Thm_GlobalTheory_abelianScheme_descends_galoisCover
 -- name    : GlobalTheory.abelianScheme_descends_galoisCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:31:49.626214+00:00
 -- url     : https://prove2.me/theorems/72fae4cb-838c-5940-879a-f42a4f432f15

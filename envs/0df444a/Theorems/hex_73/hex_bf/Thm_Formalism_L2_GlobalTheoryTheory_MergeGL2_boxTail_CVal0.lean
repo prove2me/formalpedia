@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_bf.Thm_Formalism_L2_GlobalTheoryTheory_MergeGL2_boxTail_CVal0
 -- name    : Formalism.L2.GlobalTheoryTheory.MergeGL2.boxTail_CVal0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T07:17:10.92111+00:00
 -- url     : https://prove2.me/theorems/73bf34a1-3efb-46cc-b140-49ae0d66432a

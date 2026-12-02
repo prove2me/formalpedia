@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_76.Thm_Formalism_IndefR_NX_xiRed_cond
 -- name    : Formalism.IndefR.NX.xiRed_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:42:12.279777+00:00
 -- url     : https://prove2.me/theorems/78761dae-8018-525e-b52d-b4c6250f5642

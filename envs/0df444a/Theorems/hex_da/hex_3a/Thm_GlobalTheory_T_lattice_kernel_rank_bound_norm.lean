@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3a.Thm_GlobalTheory_T_lattice_kernel_rank_bound_norm
 -- name    : GlobalTheory.T.lattice_kernel_rank_bound_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:30:01.252925+00:00
 -- url     : https://prove2.me/theorems/da3a8079-c43a-404f-b98c-88f15b3026c2

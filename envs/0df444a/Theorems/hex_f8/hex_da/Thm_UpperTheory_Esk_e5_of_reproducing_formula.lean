@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_da.Thm_UpperTheory_Esk_e5_of_reproducing_formula
 -- name    : UpperTheory.Esk.e5_of_reproducing_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:24:58.877052+00:00
 -- url     : https://prove2.me/theorems/f8da1ea9-de92-4681-b6ce-ab41570b467d

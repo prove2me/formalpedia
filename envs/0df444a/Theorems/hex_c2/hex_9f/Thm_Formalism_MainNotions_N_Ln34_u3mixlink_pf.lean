@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9f.Thm_Formalism_MainNotions_N_Ln34_u3mixlink_pf
 -- name    : Formalism.MainNotions.N.Ln34.u3mixlink_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:47:19.886384+00:00
 -- url     : https://prove2.me/theorems/c29f638d-8ca3-58f2-b265-58a6568e4a64

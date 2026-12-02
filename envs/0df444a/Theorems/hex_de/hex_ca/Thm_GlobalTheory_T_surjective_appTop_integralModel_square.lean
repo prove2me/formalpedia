@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ca.Thm_GlobalTheory_T_surjective_appTop_integralModel_square
 -- name    : GlobalTheory.T.surjective_appTop_integralModel_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:28:01.403643+00:00
 -- url     : https://prove2.me/theorems/deca3a06-5d40-409a-b500-7895353e4b50

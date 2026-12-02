@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_FamGood1_main
 -- name    : GlobalTheory.CompanionTheory.Ar.FamGood1.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:29:57.136322+00:00
 -- url     : https://prove2.me/theorems/035310d5-1763-593d-b9f0-2d22134fa464

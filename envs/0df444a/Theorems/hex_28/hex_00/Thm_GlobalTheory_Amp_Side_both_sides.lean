@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_00.Thm_GlobalTheory_Amp_Side_both_sides
 -- name    : GlobalTheory.Amp.Side.both_sides
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:13:47.788992+00:00
 -- url     : https://prove2.me/theorems/2800f2f5-8355-578d-bde7-d16684e4397a

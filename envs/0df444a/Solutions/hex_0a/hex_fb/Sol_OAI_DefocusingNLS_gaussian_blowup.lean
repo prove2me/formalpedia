@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.DefocusingNLS.gaussian_blowup
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-11-30T22:38:37.940191+00:00
 -- url     : https://prove2.me/submissions/4fef928f-31b7-468d-bed2-cdeefc044831
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.Module.ZLattice.Summable
 import Mathlib.Analysis.Complex.Basic

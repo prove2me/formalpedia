@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d3.Thm_Formalism_L2_DIV_roundLattice_holds
 -- name    : Formalism.L2.DIV.roundLattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:13:02.732394+00:00
 -- url     : https://prove2.me/theorems/fed3ffc3-c922-56ae-b7c3-3c661aafa81e

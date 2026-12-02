@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_70.Thm_PI_PoleLengthCount_steps_of
 -- name    : PI.PoleLengthCount.steps_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:11:19.285668+00:00
 -- url     : https://prove2.me/theorems/8b703544-a498-5091-800f-edbbd7aecd8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_5d.Thm_DetDLP_s8g_fp_moment_wired_addresses
 -- name    : DetDLP.s8g_fp_moment_wired_addresses
--- status  : Open
+-- status  : Proved
 -- author  : @Bingsheng
 -- created : 2026-11-24T20:03:16.746801+00:00
 -- url     : https://prove2.me/theorems/025d7f64-798e-4e83-ae9b-43f8a36e57a4

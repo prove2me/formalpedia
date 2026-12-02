@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e0.Thm_Formalism_L2_SG_LocalCountModules_localCountZeroLocal_holds
 -- name    : Formalism.L2.SG.LocalCountModules.localCountZeroLocal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:32:33.928824+00:00
 -- url     : https://prove2.me/theorems/4fe0a321-349e-54c6-a477-47d8b6c53f2e

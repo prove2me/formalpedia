@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_76.Thm_GlobalTheory_T_piece_degree_of_intersection_and_resolution
 -- name    : GlobalTheory.T.piece_degree_of_intersection_and_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:44:44.927633+00:00
 -- url     : https://prove2.me/theorems/7576fcff-b897-544d-b6da-1d2ffa8e1829

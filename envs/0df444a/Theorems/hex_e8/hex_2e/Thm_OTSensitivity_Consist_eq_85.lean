@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2e.Thm_OTSensitivity_Consist_eq_85
 -- name    : OTSensitivity.Consist.eq_85
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:35:20.168611+00:00
 -- url     : https://prove2.me/theorems/e82e328f-a7fb-43b2-bd88-6ce404321d65

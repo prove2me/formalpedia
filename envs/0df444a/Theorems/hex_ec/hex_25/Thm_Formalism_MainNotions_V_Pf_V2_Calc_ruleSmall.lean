@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_25.Thm_Formalism_MainNotions_V_Pf_V2_Calc_ruleSmall
 -- name    : Formalism.MainNotions.V.Pf.V2.Calc.ruleSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:27:04.788797+00:00
 -- url     : https://prove2.me/theorems/ec258a2e-bde2-559c-bed4-8783b6452e7e

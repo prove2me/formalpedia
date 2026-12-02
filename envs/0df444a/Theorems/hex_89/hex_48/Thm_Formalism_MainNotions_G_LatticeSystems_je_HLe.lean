@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_48.Thm_Formalism_MainNotions_G_LatticeSystems_je_HLe
 -- name    : Formalism.MainNotions.G.LatticeSystems.je_HLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:48:14.342137+00:00
 -- url     : https://prove2.me/theorems/8948ea66-3677-59c0-895a-5186ed90305b

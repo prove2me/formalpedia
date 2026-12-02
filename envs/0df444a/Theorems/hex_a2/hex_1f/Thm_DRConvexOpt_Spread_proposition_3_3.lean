@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1f.Thm_DRConvexOpt_Spread_proposition_3_3
 -- name    : DRConvexOpt.Spread.proposition_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:40:11.500982+00:00
 -- url     : https://prove2.me/theorems/a21f7434-78e5-43f2-a679-ab985d51e736

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_df.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_UpDivD_weightedDensity_bound
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.UpDivD.weightedDensity_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:03:21.199149+00:00
 -- url     : https://prove2.me/theorems/d4df82a2-69e1-5b6a-9127-7bdbc4999789

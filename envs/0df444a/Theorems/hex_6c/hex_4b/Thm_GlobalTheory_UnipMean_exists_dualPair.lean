@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4b.Thm_GlobalTheory_UnipMean_exists_dualPair
 -- name    : GlobalTheory.UnipMean.exists_dualPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:48:06.279493+00:00
 -- url     : https://prove2.me/theorems/6c4b906e-d6d1-5985-86ce-8e3a3b2b88bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_09.Thm_Formalism_L2_SG_LocalCountModules_thetaMbe0_true
 -- name    : Formalism.L2.SG.LocalCountModules.thetaMbe0_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:27:59.274589+00:00
 -- url     : https://prove2.me/theorems/e9096287-ae72-51c4-8830-e71f08e82d06

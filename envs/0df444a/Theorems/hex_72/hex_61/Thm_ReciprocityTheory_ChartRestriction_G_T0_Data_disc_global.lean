@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_61.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_disc_global
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.disc_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:00:56.153425+00:00
 -- url     : https://prove2.me/theorems/72614e07-acad-541c-9a9d-2289c9207933

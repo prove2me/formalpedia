@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c7.Thm_GlobalTheory_LoopC_CovTerm_covolume_term
 -- name    : GlobalTheory.LoopC.CovTerm.covolume_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:35:56.989139+00:00
 -- url     : https://prove2.me/theorems/0ac73668-c974-561a-898e-8ff626536664

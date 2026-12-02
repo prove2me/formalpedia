@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_11.Thm_GlobalTheory_CompanionTheory_Ar_GR_idealD_pow_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.idealD_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T09:56:31.884262+00:00
 -- url     : https://prove2.me/theorems/6e116cfd-b7f4-4e48-99f5-85b48ffe624c

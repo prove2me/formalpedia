@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_91.Thm_Formalism_FourierDecayAlt_P5_Rad_isOpen_retDom
 -- name    : Formalism.FourierDecayAlt.P5.Rad.isOpen_retDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:40:54.289957+00:00
 -- url     : https://prove2.me/theorems/0791dcb3-fb76-54e8-a8f6-d04e88cc836e

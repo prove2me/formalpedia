@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_58.Thm_GroundTheory_BlockD_FourierDecayAlt_GaugeExists_coeff_qdetPoly_top
 -- name    : GroundTheory.BlockD.FourierDecayAlt.GaugeExists.coeff_qdetPoly_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T07:42:21.998669+00:00
 -- url     : https://prove2.me/theorems/0958161b-033f-5f46-a144-94d965668b55

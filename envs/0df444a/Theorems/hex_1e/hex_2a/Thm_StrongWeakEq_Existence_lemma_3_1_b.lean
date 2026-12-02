@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_2a.Thm_StrongWeakEq_Existence_lemma_3_1_b
 -- name    : StrongWeakEq.Existence.lemma_3_1_b
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:40:23.267974+00:00
 -- url     : https://prove2.me/theorems/1e2ab6aa-669b-4e44-9e89-d82577df3fbe

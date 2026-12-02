@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_41.Thm_UpperTheory_Esk_elliptic_terms_contribution_holds
 -- name    : UpperTheory.Esk.elliptic_terms_contribution_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:30:52.182502+00:00
 -- url     : https://prove2.me/theorems/ab419c2b-ff67-59cc-9ad3-fa901ed3149e

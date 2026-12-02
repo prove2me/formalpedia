@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_06.Thm_P2M_GroundTheory_Heights__Heights_Inter_DiagR_proof_441a1a0d7a6f
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DiagR_proof_441a1a0d7a6f
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:08:03.187604+00:00
 -- url     : https://prove2.me/theorems/ae069f96-711f-4444-a888-1e1e89ccef3a

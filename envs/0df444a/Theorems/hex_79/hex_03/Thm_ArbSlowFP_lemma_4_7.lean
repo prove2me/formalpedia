@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_03.Thm_ArbSlowFP_lemma_4_7
 -- name    : ArbSlowFP.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T20:46:59.530949+00:00
 -- url     : https://prove2.me/theorems/7903d047-1a0e-4b11-a696-c977f9445a9a

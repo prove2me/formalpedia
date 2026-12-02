@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BookProof.QuadFockEsa.hermCol_apply
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:09:26.47019+00:00
 -- url     : https://prove2.me/submissions/c9d05098-ebc4-4161-97ca-2b5de349c198
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- Generated from ChapterQuadraticFockEsa.lean — solution of BookProof.QuadFockEsa.hermCol_apply
 import Mathlib

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fa.Thm_NegativeDP_Stationary_theorem51a
 -- name    : NegativeDP.Stationary.theorem51a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:54:36.3165+00:00
 -- url     : https://prove2.me/theorems/b9fa92a3-e871-4e1d-8d73-3fd6755859a9

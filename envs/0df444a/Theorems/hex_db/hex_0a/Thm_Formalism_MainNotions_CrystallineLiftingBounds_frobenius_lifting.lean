@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0a.Thm_Formalism_MainNotions_CrystallineLiftingBounds_frobenius_lifting
 -- name    : Formalism.MainNotions.CrystallineLiftingBounds.frobenius_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:15:23.68012+00:00
 -- url     : https://prove2.me/theorems/db0a08de-2f77-57c0-8098-6be4d6a1a298

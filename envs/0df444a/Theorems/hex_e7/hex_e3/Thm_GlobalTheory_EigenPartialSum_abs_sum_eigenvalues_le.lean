@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e3.Thm_GlobalTheory_EigenPartialSum_abs_sum_eigenvalues_le
 -- name    : GlobalTheory.EigenPartialSum.abs_sum_eigenvalues_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:52:46.981045+00:00
 -- url     : https://prove2.me/theorems/e7e3fa8e-fbca-4c47-b581-6ad4ee4dd762

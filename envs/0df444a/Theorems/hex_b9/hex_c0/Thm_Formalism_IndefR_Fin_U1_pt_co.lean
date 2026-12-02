@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c0.Thm_Formalism_IndefR_Fin_U1_pt_co
 -- name    : Formalism.IndefR.Fin.U1.pt_co
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:02:58.755595+00:00
 -- url     : https://prove2.me/theorems/b9c0bbd9-2c1d-4970-8931-e836cef3f1ba

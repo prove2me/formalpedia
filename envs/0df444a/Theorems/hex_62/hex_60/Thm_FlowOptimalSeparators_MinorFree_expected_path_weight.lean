@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_60.Thm_FlowOptimalSeparators_MinorFree_expected_path_weight
 -- name    : FlowOptimalSeparators.MinorFree.expected_path_weight
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T00:07:01.961002+00:00
 -- url     : https://prove2.me/theorems/6260ff16-3882-443c-9341-a15bdc9ad88a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_19.Thm_ChanceStateCtrl_General_theorem_2_2_subdiff
 -- name    : ChanceStateCtrl.General.theorem_2_2_subdiff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:33.998953+00:00
 -- url     : https://prove2.me/theorems/ff194423-c54a-419e-88b8-6042e7d2b09c

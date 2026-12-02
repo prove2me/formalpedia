@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7d.Thm_GlobalTheory_ClassMin_exists_shifted_lt
 -- name    : GlobalTheory.ClassMin.exists_shifted_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T11:11:21.762842+00:00
 -- url     : https://prove2.me/theorems/577d9b18-db22-492c-9ac3-c6611c45e163

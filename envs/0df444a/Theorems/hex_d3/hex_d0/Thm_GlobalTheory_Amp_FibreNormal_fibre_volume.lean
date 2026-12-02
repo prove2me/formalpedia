@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d0.Thm_GlobalTheory_Amp_FibreNormal_fibre_volume
 -- name    : GlobalTheory.Amp.FibreNormal.fibre_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:38:36.849574+00:00
 -- url     : https://prove2.me/theorems/d3d07161-9f7b-447c-b2f4-85142a105d75

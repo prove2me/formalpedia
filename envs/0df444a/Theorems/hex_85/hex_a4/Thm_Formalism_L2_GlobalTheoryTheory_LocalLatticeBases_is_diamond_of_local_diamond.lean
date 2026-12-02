@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a4.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_is_diamond_of_local_diamond
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.is_diamond_of_local_diamond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T08:44:26.951178+00:00
 -- url     : https://prove2.me/theorems/85a4d365-6b67-4e37-9ed3-2eb5c20883a9

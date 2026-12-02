@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b6.Thm_Formalism_L2_FormalSeriesBounds_gmPack_holds
 -- name    : Formalism.L2.FormalSeriesBounds.gmPack_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:33:49.765186+00:00
 -- url     : https://prove2.me/theorems/93b610bc-2316-5466-b9e9-b1f3c93bf8c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fe.Thm_GMRDiversity_lemma_1
 -- name    : GMRDiversity.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-12T06:42:46.727179+00:00
 -- url     : https://prove2.me/theorems/45fe4752-5b39-49b7-bb4d-f0918219d473

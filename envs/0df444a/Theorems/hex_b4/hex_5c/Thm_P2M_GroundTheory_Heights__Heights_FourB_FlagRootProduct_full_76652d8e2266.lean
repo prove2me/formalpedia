@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_5c.Thm_P2M_GroundTheory_Heights__Heights_FourB_FlagRootProduct_full_76652d8e2266
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_FlagRootProduct_full_76652d8e2266
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T06:48:36.593854+00:00
 -- url     : https://prove2.me/theorems/b45c4079-f17c-4f66-983b-2af47b86775e

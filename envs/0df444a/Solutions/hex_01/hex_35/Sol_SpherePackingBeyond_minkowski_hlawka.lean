@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SpherePackingBeyond.minkowski_hlawka
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Secousses
 -- created : 2026-11-26T22:07:40.030839+00:00
 -- url     : https://prove2.me/submissions/a9964e4d-d19b-41b8-8e1b-a0affe31f5c4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_e7.hex_0f.Def_TenChallenges_SpherePacking

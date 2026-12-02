@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8f.Thm_UpperTheory_V_X_So_lineNeg
 -- name    : UpperTheory.V.X.So.lineNeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:41:15.833795+00:00
 -- url     : https://prove2.me/theorems/7b8f68d5-f97c-5768-94a5-8acbfb7052d9

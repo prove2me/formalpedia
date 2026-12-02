@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_dd.Thm_Formalism_MainNotions_G_CountingStatementReduction_counting_statement_uniform_of_digit_class
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.counting_statement_uniform_of_digit_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:31:51.866367+00:00
 -- url     : https://prove2.me/theorems/a9ddefd5-7afa-5a24-84b9-d93a1c8e8d04

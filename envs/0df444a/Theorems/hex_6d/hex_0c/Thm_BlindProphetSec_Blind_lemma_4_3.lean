@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0c.Thm_BlindProphetSec_Blind_lemma_4_3
 -- name    : BlindProphetSec.Blind.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:38:45.457199+00:00
 -- url     : https://prove2.me/theorems/6d0ca66d-ca71-4cec-bfee-aa2447b21c59

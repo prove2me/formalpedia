@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a1.Thm_LateralTheory_KummerTheory_AW_wd_cobdry
 -- name    : LateralTheory.KummerTheory.AW.wd_cobdry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T19:40:57.577371+00:00
 -- url     : https://prove2.me/theorems/10a1191a-4eb7-5a95-89f0-bd618f5ceb35

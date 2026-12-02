@@ -553,9 +553,9 @@
 {"parent": "MPBSelect.theorem_3_kkt", "child": "MPBSelect_Problem_ZeroRatio", "via": ["statement"]}
 {"parent": "MPBSelect.theorem_3_kkt", "child": "MPBSelect_Problem_dGdOwn", "via": ["statement"]}
 {"parent": "MPBSelect.theorem_3_kkt", "child": "MPBSelect_feasibleSet", "via": ["statement"]}
-{"parent": "MPBSelect.theorem_3_partial_derivatives", "child": "MPBSelect_Problem", "via": ["statement"]}
-{"parent": "MPBSelect.theorem_3_partial_derivatives", "child": "MPBSelect_Problem_G", "via": ["statement"]}
-{"parent": "MPBSelect.theorem_3_partial_derivatives", "child": "MPBSelect_Problem_dGdOwn", "via": ["statement"]}
+{"parent": "MPBSelect.theorem_3_partial_derivatives", "child": "MPBSelect_Problem", "via": ["solution", "statement"]}
+{"parent": "MPBSelect.theorem_3_partial_derivatives", "child": "MPBSelect_Problem_G", "via": ["solution", "statement"]}
+{"parent": "MPBSelect.theorem_3_partial_derivatives", "child": "MPBSelect_Problem_dGdOwn", "via": ["solution", "statement"]}
 {"parent": "MPBSelect.theorem_3_positivity", "child": "MPBSelect_Problem", "via": ["statement"]}
 {"parent": "MPBSelect.theorem_3_positivity", "child": "MPBSelect_Problem_Bx", "via": ["statement"]}
 {"parent": "MPBSelect.theorem_3_positivity", "child": "MPBSelect_Problem_IsOptimal", "via": ["statement"]}
@@ -19921,12 +19921,12 @@
 {"parent": "MatMulTimeLP.Supplement.theorem_5_13", "child": "MatMulTimeLP_Supplement_LabeledRowQueryStructure", "via": ["statement"]}
 {"parent": "MatMulTimeLP.lemma_4_2", "child": "MatMulTimeLP_FixPoint", "via": ["statement"]}
 {"parent": "MatMulTimeLP.lemma_5_17", "child": "MatMulTimeLP_Chain", "via": ["statement"]}
-{"parent": "MatMulTimeLP.lemma_5_6", "child": "MatMulTimeLP_FixPoint", "via": ["statement"]}
-{"parent": "MatMulTimeLP.lemma_5_7", "child": "MatMulTimeLP_Chain", "via": ["statement"]}
+{"parent": "MatMulTimeLP.lemma_5_6", "child": "MatMulTimeLP_FixPoint", "via": ["solution", "statement"]}
+{"parent": "MatMulTimeLP.lemma_5_7", "child": "MatMulTimeLP_Chain", "via": ["solution", "statement"]}
 {"parent": "MatMulTimeLP.lemma_5_8", "child": "MatMulTimeLP_Chain", "via": ["statement"]}
-{"parent": "MatMulTimeLP.lemma_5_9", "child": "MatMulTimeLP_Chain", "via": ["statement"]}
+{"parent": "MatMulTimeLP.lemma_5_9", "child": "MatMulTimeLP_Chain", "via": ["solution", "statement"]}
 {"parent": "MatMulTimeLP.lemma_A_2", "child": "MatMulTimeLP_Sampler", "via": ["statement"]}
-{"parent": "MatMulTimeLP.lemma_A_3", "child": "MatMulTimeLP_Sampler", "via": ["statement"]}
+{"parent": "MatMulTimeLP.lemma_A_3", "child": "MatMulTimeLP_Sampler", "via": ["solution", "statement"]}
 {"parent": "MatMulTimeLP.lemma_A_4", "child": "MatMulTimeLP_Sampler", "via": ["statement"]}
 {"parent": "MatMulTimeLP.lemma_B_1", "child": "MatMulTimeLP_LP", "via": ["statement"]}
 {"parent": "MatMulTimeLP.proof_lemma_4_2_projections", "child": "MatMulTimeLP_LP", "via": ["statement"]}
@@ -26960,7 +26960,7 @@
 {"parent": "MatrixSenseRank.Testing.Supplement.theorem_2", "child": "MatrixSenseRank_Testing_Supplement_Computation", "via": ["statement"]}
 {"parent": "MatrixSenseRank.Testing.Supplement.theorem_4", "child": "MatrixSenseRank_Testing_Supplement_Experiments", "via": ["statement"]}
 {"parent": "MatrixSenseRank.Testing.equation_4", "child": "MatrixSenseRank_Testing_Geometry", "via": ["statement"]}
-{"parent": "MatrixSenseRank.Testing.fact_19", "child": "MatrixSenseRank_Testing_Moments", "via": ["statement"]}
+{"parent": "MatrixSenseRank.Testing.fact_19", "child": "MatrixSenseRank_Testing_Moments", "via": ["solution", "statement"]}
 {"parent": "MatrixSenseRank.Testing.fact_20", "child": "MatrixSenseRank_Testing_Moments", "via": ["statement"]}
 {"parent": "MatrixSenseRank.Testing.theorem_14", "child": "MatrixSenseRank_Testing_Experiment", "via": ["statement"]}
 {"parent": "MatrixSenseRank.Testing.theorem_3", "child": "MatrixSenseRank_Testing_Experiment", "via": ["statement"]}
@@ -27416,7 +27416,7 @@
 {"parent": "MatroidProphetKW.Single.eq_11", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}
 {"parent": "MatroidProphetKW.Single.eq_12", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}
 {"parent": "MatroidProphetKW.Single.identity_9_10", "child": "MatroidProphetKW_Single_Setting", "via": ["solution", "statement"]}
-{"parent": "MatroidProphetKW.Single.lemma_1_2", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}
+{"parent": "MatroidProphetKW.Single.lemma_1_2", "child": "MatroidProphetKW_Single_Setting", "via": ["solution", "statement"]}
 {"parent": "MatroidProphetKW.Single.lemma_2", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}
 {"parent": "MatroidProphetKW.Single.lemma_3", "child": "MatroidProphetKW_Single_Setting", "via": ["statement"]}
 {"parent": "MatroidProphetKW.Single.main_theorem", "child": "MatroidProphetKW_Single_Algorithm", "via": ["solution", "statement"]}
@@ -28304,20 +28304,20 @@
 {"parent": "MaxEntTSP_Main_Model", "child": "MetricTSP_model", "via": ["statement"]}
 {"parent": "MaxEntTSP_Main_OJoin", "child": "MaxEntTSP_Main_Cuts", "via": ["statement"]}
 {"parent": "MaxIsoVertexCuts.Shredders.lemma_1_6", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
-{"parent": "MaxIsoVertexCuts.Shredders.lemma_1_7", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
-{"parent": "MaxIsoVertexCuts.Shredders.lemma_1_8", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
+{"parent": "MaxIsoVertexCuts.Shredders.lemma_1_7", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["solution", "statement"]}
+{"parent": "MaxIsoVertexCuts.Shredders.lemma_1_8", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["solution", "statement"]}
 {"parent": "MaxIsoVertexCuts.Shredders.lemma_1_9", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
-{"parent": "MaxIsoVertexCuts.Shredders.lemma_3_4", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
-{"parent": "MaxIsoVertexCuts.Shredders.lemma_3_5", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
-{"parent": "MaxIsoVertexCuts.Shredders.lemma_3_9", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
+{"parent": "MaxIsoVertexCuts.Shredders.lemma_3_4", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["solution", "statement"]}
+{"parent": "MaxIsoVertexCuts.Shredders.lemma_3_5", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["solution", "statement"]}
+{"parent": "MaxIsoVertexCuts.Shredders.lemma_3_9", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["solution", "statement"]}
 {"parent": "MaxIsoVertexCuts.Shredders.lemma_4_2", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["solution", "statement"]}
 {"parent": "MaxIsoVertexCuts.Shredders.lemma_5_13", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
 {"parent": "MaxIsoVertexCuts.Shredders.lemma_5_16", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
 {"parent": "MaxIsoVertexCuts.Shredders.lemma_5_18", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
 {"parent": "MaxIsoVertexCuts.Shredders.lemma_5_8", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
 {"parent": "MaxIsoVertexCuts.Shredders.lemma_5_9", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
-{"parent": "MaxIsoVertexCuts.Shredders.proposition_3_3", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
-{"parent": "MaxIsoVertexCuts.Shredders.proposition_5_7", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
+{"parent": "MaxIsoVertexCuts.Shredders.proposition_3_3", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["solution", "statement"]}
+{"parent": "MaxIsoVertexCuts.Shredders.proposition_5_7", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["solution", "statement"]}
 {"parent": "MaxIsoVertexCuts.Shredders.theorem_1_2", "child": "MaxIsoVertexCuts_Shredders_CollectionTargets", "via": ["statement"]}
 {"parent": "MaxIsoVertexCuts_Shredders_Certificates", "child": "MaxIsoVertexCuts_Shredders_Outsiders", "via": ["statement"]}
 {"parent": "MaxIsoVertexCuts_Shredders_CollectionTargets", "child": "MaxIsoVertexCuts_Shredders_WeightedInputs", "via": ["statement"]}
@@ -55749,8 +55749,8 @@
 {"parent": "MinDegST.AddOne.lemma_16_1", "child": "MinDegST_AddOne_Graph", "via": ["statement"]}
 {"parent": "MinDegST.AddOne.lemma_16_1", "child": "MinDegST_AddOne_Machine", "via": ["statement"]}
 {"parent": "MinDegST.AddOne.lemma_16_1", "child": "MinDegST_AddOne_Molecules", "via": ["statement"]}
-{"parent": "MinDegST.AddOne.lemma_16_12", "child": "MinDegST_AddOne_Graph", "via": ["statement"]}
-{"parent": "MinDegST.AddOne.lemma_16_12", "child": "MinDegST_AddOne_Molecules", "via": ["statement"]}
+{"parent": "MinDegST.AddOne.lemma_16_12", "child": "MinDegST_AddOne_Graph", "via": ["solution", "statement"]}
+{"parent": "MinDegST.AddOne.lemma_16_12", "child": "MinDegST_AddOne_Molecules", "via": ["solution", "statement"]}
 {"parent": "MinDegST.AddOne.lemma_16_12_k_ge_two", "child": "MinDegST_AddOne_Graph", "via": ["statement"]}
 {"parent": "MinDegST.AddOne.lemma_16_12_k_ge_two", "child": "MinDegST_AddOne_Molecules", "via": ["statement"]}
 {"parent": "MinDegST.AddOne.lemma_16_5", "child": "MinDegST_AddOne_Graph", "via": ["statement"]}
@@ -55782,7 +55782,7 @@
 {"parent": "MinDilationTree.Sublinear.Supplement.theorem_18", "child": "MinDilationTree_Sublinear_Supplement_SpineCut", "via": ["statement"]}
 {"parent": "MinDilationTree.Sublinear.Supplement.theorem_29", "child": "MinDilationTree_Sublinear_Supplement_Encoding", "via": ["statement"]}
 {"parent": "MinDilationTree.Sublinear.Supplement.theorem_5", "child": "MinDilationTree_Sublinear_Supplement_Support", "via": ["statement"]}
-{"parent": "MinDilationTree.Sublinear.mst_upper_bound", "child": "MinDilationTree_Sublinear_GeometricGraph", "via": ["statement"]}
+{"parent": "MinDilationTree.Sublinear.mst_upper_bound", "child": "MinDilationTree_Sublinear_GeometricGraph", "via": ["solution", "statement"]}
 {"parent": "MinDilationTree.Sublinear.theorem_1", "child": "MinDilationTree_Sublinear_RAMEncoding", "via": ["statement"]}
 {"parent": "MinDilationTree_Sublinear_GeometricGraph", "child": "DoublingMST_IsMSTOf", "via": ["statement"]}
 {"parent": "MinDilationTree_Sublinear_RAMEncoding", "child": "FewInnerTSP_Admissible", "via": ["statement"]}
@@ -57529,10 +57529,10 @@
 {"parent": "MixFlex.RiskNeutral.sd_optimal_investment", "child": "MixFlex_RiskNeutral_Model", "via": ["solution", "statement"]}
 {"parent": "MixFlex.RiskNeutral.sf_objective_eq", "child": "MixFlex_RiskNeutral_Model", "via": ["solution", "statement"]}
 {"parent": "MixFlex.RiskNeutral.sf_optimal_investment", "child": "MixFlex_RiskNeutral_Model", "via": ["solution", "statement"]}
-{"parent": "MixScale.lemma_A_3", "child": "MixScale_Model", "via": ["statement"]}
-{"parent": "MixScale.lemma_A_3", "child": "MixScale_Scalar", "via": ["statement"]}
-{"parent": "MixScale.lemma_A_4", "child": "MixScale_Scalar", "via": ["statement"]}
-{"parent": "MixScale.lemma_B_1", "child": "MixScale_Scalar", "via": ["statement"]}
+{"parent": "MixScale.lemma_A_3", "child": "MixScale_Model", "via": ["solution", "statement"]}
+{"parent": "MixScale.lemma_A_3", "child": "MixScale_Scalar", "via": ["solution", "statement"]}
+{"parent": "MixScale.lemma_A_4", "child": "MixScale_Scalar", "via": ["solution", "statement"]}
+{"parent": "MixScale.lemma_B_1", "child": "MixScale_Scalar", "via": ["solution", "statement"]}
 {"parent": "MixScale.lemma_C_1", "child": "MixScale_Profile", "via": ["statement"]}
 {"parent": "MixScale.lemma_C_1", "child": "MixScale_Scalar", "via": ["statement"]}
 {"parent": "MixScale.lemma_D_1", "child": "MixScale_Directions", "via": ["statement"]}
@@ -57543,8 +57543,8 @@
 {"parent": "MixScale.lemma_F_6", "child": "MixScale_Estimator", "via": ["statement"]}
 {"parent": "MixScale.lemma_F_6", "child": "MixScale_HardModels", "via": ["statement"]}
 {"parent": "MixScale.lemma_F_6", "child": "MixScale_Regular", "via": ["statement"]}
-{"parent": "MixScale.lemma_H_1", "child": "MixScale_Model", "via": ["statement"]}
-{"parent": "MixScale.lemma_H_1", "child": "MixScale_Scalar", "via": ["statement"]}
+{"parent": "MixScale.lemma_H_1", "child": "MixScale_Model", "via": ["solution", "statement"]}
+{"parent": "MixScale.lemma_H_1", "child": "MixScale_Scalar", "via": ["solution", "statement"]}
 {"parent": "MixScale.lemma_H_4", "child": "MixScale_Estimator", "via": ["statement"]}
 {"parent": "MixScale.lemma_H_6", "child": "MixScale_Estimator", "via": ["statement"]}
 {"parent": "MixScale.lemma_H_6", "child": "MixScale_HardModels", "via": ["statement"]}

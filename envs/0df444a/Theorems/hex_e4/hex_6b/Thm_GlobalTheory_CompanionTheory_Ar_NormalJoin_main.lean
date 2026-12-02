@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6b.Thm_GlobalTheory_CompanionTheory_Ar_NormalJoin_main
 -- name    : GlobalTheory.CompanionTheory.Ar.NormalJoin.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:40:38.671637+00:00
 -- url     : https://prove2.me/theorems/e46b0f28-ebbc-4755-9801-6978b2a6bbc5

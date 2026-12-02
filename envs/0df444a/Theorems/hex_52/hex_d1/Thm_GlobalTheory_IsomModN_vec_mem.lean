@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d1.Thm_GlobalTheory_IsomModN_vec_mem
 -- name    : GlobalTheory.IsomModN.vec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:39:19.537057+00:00
 -- url     : https://prove2.me/theorems/52d14092-6a13-5c27-a25b-7e883ecaec6d

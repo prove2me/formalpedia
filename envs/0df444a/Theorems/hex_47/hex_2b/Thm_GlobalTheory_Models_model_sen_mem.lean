@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_2b.Thm_GlobalTheory_Models_model_sen_mem
 -- name    : GlobalTheory.Models.model_sen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T12:23:37.816348+00:00
 -- url     : https://prove2.me/theorems/472ba433-c889-5f7f-a7f3-5cdcb44c3331

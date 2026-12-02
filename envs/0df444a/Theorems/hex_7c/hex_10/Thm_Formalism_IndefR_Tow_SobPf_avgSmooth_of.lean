@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_10.Thm_Formalism_IndefR_Tow_SobPf_avgSmooth_of
 -- name    : Formalism.IndefR.Tow.SobPf.avgSmooth_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:54:09.85314+00:00
 -- url     : https://prove2.me/theorems/7c10fb8e-0881-59d3-94c6-bbec19c653e7

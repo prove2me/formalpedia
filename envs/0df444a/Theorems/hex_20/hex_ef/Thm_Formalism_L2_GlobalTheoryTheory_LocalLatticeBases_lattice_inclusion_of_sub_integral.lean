@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ef.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_lattice_inclusion_of_sub_integral
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.lattice_inclusion_of_sub_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:27:48.582286+00:00
 -- url     : https://prove2.me/theorems/20ef29a6-019f-58db-8f64-d92fd6d6c66f

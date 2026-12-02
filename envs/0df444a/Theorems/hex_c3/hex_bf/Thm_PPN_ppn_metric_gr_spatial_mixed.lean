@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bf.Thm_PPN_ppn_metric_gr_spatial_mixed
 -- name    : PPN.ppn_metric_gr_spatial_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T14:02:53.464201+00:00
 -- url     : https://prove2.me/theorems/c3bfac0c-4dd1-4ef7-b1de-459fce05508f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_dd.Thm_PI_HostPsiFactsWork_host_sqd_ne_zero
 -- name    : PI.HostPsiFactsWork.host_sqd_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:33:26.028819+00:00
 -- url     : https://prove2.me/theorems/a5dd4240-ba35-413f-bdfb-16aa8fb2e950

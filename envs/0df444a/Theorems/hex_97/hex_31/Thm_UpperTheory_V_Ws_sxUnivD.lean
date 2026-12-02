@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_31.Thm_UpperTheory_V_Ws_sxUnivD
 -- name    : UpperTheory.V.Ws.sxUnivD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:01:50.375131+00:00
 -- url     : https://prove2.me/theorems/97312a51-7c87-551a-816d-81018b7679d1

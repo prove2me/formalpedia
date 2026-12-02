@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_52.Thm_PositivityTheory_Xgp_lemma_v_geoNum_nonneg
 -- name    : PositivityTheory.Xgp.lemma_v.geoNum_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:09:49.256055+00:00
 -- url     : https://prove2.me/theorems/fb52ddfd-7e54-5771-90c9-2d3bd7ba6147

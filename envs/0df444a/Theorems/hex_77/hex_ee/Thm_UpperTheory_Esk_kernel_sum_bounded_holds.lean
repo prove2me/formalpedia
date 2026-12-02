@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ee.Thm_UpperTheory_Esk_kernel_sum_bounded_holds
 -- name    : UpperTheory.Esk.kernel_sum_bounded_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T21:30:52.195466+00:00
 -- url     : https://prove2.me/theorems/77ee151a-076f-5240-b884-09229f64c761

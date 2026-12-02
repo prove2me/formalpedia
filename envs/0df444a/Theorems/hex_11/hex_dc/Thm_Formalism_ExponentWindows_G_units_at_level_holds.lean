@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_dc.Thm_Formalism_ExponentWindows_G_units_at_level_holds
 -- name    : Formalism.ExponentWindows.G.units_at_level_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:42:16.130051+00:00
 -- url     : https://prove2.me/theorems/11dc2f3d-e69d-438a-8963-c8a938b7d615

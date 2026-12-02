@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_75.Thm_GlobalTheory_T_peak_sections_finite_weighted_atlas
 -- name    : GlobalTheory.T.peak_sections_finite_weighted_atlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:52:49.805523+00:00
 -- url     : https://prove2.me/theorems/c7758154-f331-4bf0-8137-66d237e6b031

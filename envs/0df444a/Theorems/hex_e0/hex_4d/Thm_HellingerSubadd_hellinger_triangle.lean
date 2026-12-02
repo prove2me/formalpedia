@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4d.Thm_HellingerSubadd_hellinger_triangle
 -- name    : HellingerSubadd.hellinger_triangle
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:49:05.403252+00:00
 -- url     : https://prove2.me/theorems/e04d2823-f852-4231-bea1-801aed2fc0d2

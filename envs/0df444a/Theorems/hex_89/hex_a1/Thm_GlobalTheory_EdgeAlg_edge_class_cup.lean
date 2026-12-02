@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a1.Thm_GlobalTheory_EdgeAlg_edge_class_cup
 -- name    : GlobalTheory.EdgeAlg.edge_class_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T18:25:59.918662+00:00
 -- url     : https://prove2.me/theorems/89a18092-1acd-575c-94be-3ad46c0c8c5a

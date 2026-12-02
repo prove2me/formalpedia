@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a7.Thm_PositivityTheory_GreenCharacters_green
 -- name    : PositivityTheory.GreenCharacters.green
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:25:07.918865+00:00
 -- url     : https://prove2.me/theorems/5ea7d055-ee0b-5f17-8bb3-7c43126322bf

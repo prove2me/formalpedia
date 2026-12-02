@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e7.Thm_Formalism_L2_DIV_latticeBasisExists_holds
 -- name    : Formalism.L2.DIV.latticeBasisExists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T05:58:21.070001+00:00
 -- url     : https://prove2.me/theorems/8ae7945a-33e7-4814-9bfb-2174f44ef30e

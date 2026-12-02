@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b7.Thm_GlobalTheory_KS_KerZero_derivation_eq_zero_of_ks_zero
 -- name    : GlobalTheory.KS.KerZero.derivation_eq_zero_of_ks_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T11:58:34.526571+00:00
 -- url     : https://prove2.me/theorems/f4b79c0e-1b06-5a90-bb46-cf94c9edbd08

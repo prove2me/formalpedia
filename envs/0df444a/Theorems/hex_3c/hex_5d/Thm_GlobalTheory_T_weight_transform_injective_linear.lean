@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5d.Thm_GlobalTheory_T_weight_transform_injective_linear
 -- name    : GlobalTheory.T.weight_transform_injective_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:28:33.630214+00:00
 -- url     : https://prove2.me/theorems/3c5d0bf9-e09f-5720-8bd7-17a959af68e6

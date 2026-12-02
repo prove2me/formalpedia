@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_41.Thm_P2M_GroundTheory_Heights__Heights_ChartEnergyCocycleAlt_integrable_pairing_57c51adfe194
 -- name    : P2M_GroundTheory_Heights__Heights_ChartEnergyCocycleAlt_integrable_pairing_57c51adfe194
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T04:33:03.83681+00:00
 -- url     : https://prove2.me/theorems/3b417074-07f0-4588-9c7b-4800ff1a703c

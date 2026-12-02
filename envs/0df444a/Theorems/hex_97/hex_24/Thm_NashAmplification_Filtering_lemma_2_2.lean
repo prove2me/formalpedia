@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_24.Thm_NashAmplification_Filtering_lemma_2_2
 -- name    : NashAmplification.Filtering.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T08:19:02.9622+00:00
 -- url     : https://prove2.me/theorems/9724b06b-0b08-4508-b11b-0bf861c09df8

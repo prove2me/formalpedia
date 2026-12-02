@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_53.Thm_GlobalTheory_HeightsClauseCompare_van_of_one
 -- name    : GlobalTheory.HeightsClauseCompare.van_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T17:36:34.973323+00:00
 -- url     : https://prove2.me/theorems/6853391c-9564-4144-9ecb-4836de7e8d5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9b.Thm_OffloadGNEP_Mono_eq_23
 -- name    : OffloadGNEP.Mono.eq_23
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:46:39.40027+00:00
 -- url     : https://prove2.me/theorems/909b008c-241d-4f63-80a8-87ee688d10a9

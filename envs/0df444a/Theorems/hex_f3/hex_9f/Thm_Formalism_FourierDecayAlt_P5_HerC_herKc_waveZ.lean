@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9f.Thm_Formalism_FourierDecayAlt_P5_HerC_herKc_waveZ
 -- name    : Formalism.FourierDecayAlt.P5.HerC.herKc_waveZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:05:29.654267+00:00
 -- url     : https://prove2.me/theorems/f39f4174-f1c8-5e8d-b6a5-02185d8e39a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9a.Thm_BookProof_QuadFockEsa_inner_hermiteMvLp_hcomb
 -- name    : BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:06:32.172919+00:00
 -- url     : https://prove2.me/theorems/5f9a2d5b-4344-482b-a4d8-9b16e0dff741

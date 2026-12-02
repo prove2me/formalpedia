@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_94.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_IW_eF_levi
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.IW.eF_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:00:29.788694+00:00
 -- url     : https://prove2.me/theorems/5b94ed1f-0e90-540a-9b88-b40e4d6579ea

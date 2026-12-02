@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c8.Thm_WorldLine_proper_time_lorentz_invariant
 -- name    : WorldLine.proper_time_lorentz_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T02:11:34.895128+00:00
 -- url     : https://prove2.me/theorems/8ac809c8-8001-42d6-a34d-fd2bdcc34429

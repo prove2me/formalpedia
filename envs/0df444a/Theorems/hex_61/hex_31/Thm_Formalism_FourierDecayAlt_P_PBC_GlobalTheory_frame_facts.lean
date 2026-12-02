@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_31.Thm_Formalism_FourierDecayAlt_P_PBC_GlobalTheory_frame_facts
 -- name    : Formalism.FourierDecayAlt.P.PBC.GlobalTheory.frame_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:56:01.290616+00:00
 -- url     : https://prove2.me/theorems/6131c045-4752-4177-9f4f-53991f206472

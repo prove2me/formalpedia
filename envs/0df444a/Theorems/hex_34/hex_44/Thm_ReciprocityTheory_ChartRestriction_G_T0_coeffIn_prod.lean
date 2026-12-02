@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_44.Thm_ReciprocityTheory_ChartRestriction_G_T0_coeffIn_prod
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.coeffIn_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T05:17:54.512068+00:00
 -- url     : https://prove2.me/theorems/34444313-a491-593d-a59a-fce502b621c4

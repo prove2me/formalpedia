@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_20.Thm_JailletLu_ineq5
 -- name    : JailletLu.ineq5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:30:20.666653+00:00
 -- url     : https://prove2.me/theorems/97209c93-6a22-44c4-ae4c-6367fea0a739

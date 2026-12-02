@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_4f.Thm_GlobalTheory_OneBasis_Calc_main
 -- name    : GlobalTheory.OneBasis.Calc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:26:17.405925+00:00
 -- url     : https://prove2.me/theorems/914f6898-a007-5023-bb1c-7d12aff19820

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_90.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_globalFnsDvr_of_globalFns
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.globalFnsDvr_of_globalFns
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T16:49:56.190948+00:00
 -- url     : https://prove2.me/theorems/1b900e4e-6aef-4ac3-b905-15f79a0fc146

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6d.Thm_GPhNGIDiffusion_EMError_dieker_gao_cqlf
 -- name    : GPhNGIDiffusion.EMError.dieker_gao_cqlf
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T06:29:29.515903+00:00
 -- url     : https://prove2.me/theorems/626de636-63db-58e8-9c24-069077ef769e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_19.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_hilbert_mPiece
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.hilbert_mPiece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T14:13:55.182261+00:00
 -- url     : https://prove2.me/theorems/3619cc8c-58f8-437a-b2ea-594617595d73

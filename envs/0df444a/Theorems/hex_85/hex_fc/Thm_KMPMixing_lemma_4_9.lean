@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fc.Thm_KMPMixing_lemma_4_9
 -- name    : KMPMixing.lemma_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:10:32.787202+00:00
 -- url     : https://prove2.me/theorems/85fc8850-05ed-4d1d-bb26-801013792340

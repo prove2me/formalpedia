@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a9.Thm_Formalism_L2_Col_vl_isBasisAt_tauLat
 -- name    : Formalism.L2.Col.vl_isBasisAt_tauLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T10:25:55.046051+00:00
 -- url     : https://prove2.me/theorems/33a91184-7d16-4bd3-8d0b-664a9b3432f1

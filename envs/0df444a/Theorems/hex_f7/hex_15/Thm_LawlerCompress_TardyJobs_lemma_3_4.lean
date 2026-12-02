@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_15.Thm_LawlerCompress_TardyJobs_lemma_3_4
 -- name    : LawlerCompress.TardyJobs.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T16:28:09.922216+00:00
 -- url     : https://prove2.me/theorems/f715d673-12ff-415a-abd9-2f9b3ffea00c

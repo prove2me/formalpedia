@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c2.Thm_PI_VolSemiDirect_W_Cj_unipotent_modulus_holds
 -- name    : PI.VolSemiDirect.W.Cj.unipotent_modulus_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:09:11.662931+00:00
 -- url     : https://prove2.me/theorems/1cc27d7b-c9db-4101-97e8-4a82011d03b7

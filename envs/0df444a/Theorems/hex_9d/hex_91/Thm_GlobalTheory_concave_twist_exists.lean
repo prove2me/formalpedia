@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_91.Thm_GlobalTheory_concave_twist_exists
 -- name    : GlobalTheory.concave_twist_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:33:35.973999+00:00
 -- url     : https://prove2.me/theorems/9d915745-5ccd-5721-a5a3-4f6f7d03e35f

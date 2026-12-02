@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_13.Thm_OnlineCRS_Submod_lemma_3_5
 -- name    : OnlineCRS.Submod.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:22:35.239415+00:00
 -- url     : https://prove2.me/theorems/c113ff80-33c1-4e68-a0dd-ad60559b1f55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6e.Thm_PositivityTheory_GreenCharacters_isCuspidal_of_isCusp
 -- name    : PositivityTheory.GreenCharacters.isCuspidal_of_isCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:04:25.814573+00:00
 -- url     : https://prove2.me/theorems/096e6932-2b94-5a88-aafc-7c08b3cbf4d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_af.Thm_ITPIRPreproc_MatchVec_activation_codes_at_pow_two
 -- name    : ITPIRPreproc.MatchVec.activation_codes_at_pow_two
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:59:22.09411+00:00
 -- url     : https://prove2.me/theorems/cbaf1a03-fe6b-41d4-86b4-deb9e837ae2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_27.Thm_Formalism_MainNotions_DeltaInvariantLattices_chebyshev_bounds_one_fifth
 -- name    : Formalism.MainNotions.DeltaInvariantLattices.chebyshev_bounds_one_fifth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:51:12.501171+00:00
 -- url     : https://prove2.me/theorems/3327dfff-5c0d-59b4-8735-ef0fab6207e5

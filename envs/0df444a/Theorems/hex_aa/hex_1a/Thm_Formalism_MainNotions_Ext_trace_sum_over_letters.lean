@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1a.Thm_Formalism_MainNotions_Ext_trace_sum_over_letters
 -- name    : Formalism.MainNotions.Ext.trace_sum_over_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:20:13.722465+00:00
 -- url     : https://prove2.me/theorems/aa1afded-5efe-51fc-a694-d89790312ecb

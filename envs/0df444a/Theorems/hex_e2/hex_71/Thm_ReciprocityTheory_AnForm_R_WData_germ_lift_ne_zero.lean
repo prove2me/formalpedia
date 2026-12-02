@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_71.Thm_ReciprocityTheory_AnForm_R_WData_germ_lift_ne_zero
 -- name    : ReciprocityTheory.AnForm.R.WData.germ_lift_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:27:21.343992+00:00
 -- url     : https://prove2.me/theorems/e271a8d7-2aa3-59b1-8506-07a0531ffe93

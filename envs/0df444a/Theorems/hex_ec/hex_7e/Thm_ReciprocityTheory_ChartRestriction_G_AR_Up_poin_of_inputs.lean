@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7e.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_poin_of_inputs
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.poin_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:05:20.200259+00:00
 -- url     : https://prove2.me/theorems/ec7e0b59-9c92-53d1-b4ef-5e333749dde9

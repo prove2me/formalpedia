@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3e.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ScaledFSTopPos_semipos_225a85a5e38e
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ScaledFSTopPos_semipos_225a85a5e38e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:50:10.374844+00:00
 -- url     : https://prove2.me/theorems/e53e9061-ea61-5d1b-98d1-1bed60219600

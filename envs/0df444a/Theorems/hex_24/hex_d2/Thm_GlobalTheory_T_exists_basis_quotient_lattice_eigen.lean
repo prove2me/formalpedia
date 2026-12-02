@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d2.Thm_GlobalTheory_T_exists_basis_quotient_lattice_eigen
 -- name    : GlobalTheory.T.exists_basis_quotient_lattice_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:22:01.900487+00:00
 -- url     : https://prove2.me/theorems/24d23141-3c52-421c-82e2-d617eda6d6ba

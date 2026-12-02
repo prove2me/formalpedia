@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_af.Thm_GlobalTheory_MinorShiftJet_jetAt0_rowForm
 -- name    : GlobalTheory.MinorShiftJet.jetAt0_rowForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T22:24:55.848139+00:00
 -- url     : https://prove2.me/theorems/3daf4d83-8b3b-4cc1-b15d-6e0da2786975

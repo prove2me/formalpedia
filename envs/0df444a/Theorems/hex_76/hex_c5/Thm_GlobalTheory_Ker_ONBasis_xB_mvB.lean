@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c5.Thm_GlobalTheory_Ker_ONBasis_xB_mvB
 -- name    : GlobalTheory.Ker.ONBasis.xB_mvB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:15:23.035059+00:00
 -- url     : https://prove2.me/theorems/76c56e17-f9ac-4713-87f1-b63d99c882a9

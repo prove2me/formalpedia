@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_07.Thm_SFLOracleLowerBound_Hardness_split_penalty
 -- name    : SFLOracleLowerBound.Hardness.split_penalty
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T02:29:01.479223+00:00
 -- url     : https://prove2.me/theorems/0107a63d-e646-4649-8e6c-f67b94123671

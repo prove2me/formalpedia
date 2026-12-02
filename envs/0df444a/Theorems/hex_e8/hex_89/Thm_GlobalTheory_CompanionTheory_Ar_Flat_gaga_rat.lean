@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_89.Thm_GlobalTheory_CompanionTheory_Ar_Flat_gaga_rat
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.gaga_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T20:52:45.45508+00:00
 -- url     : https://prove2.me/theorems/e8895c62-3d9e-52cf-8152-61c9724c25ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f0.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_KU_muF_lact
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.KU.muF_lact
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T06:07:25.950131+00:00
 -- url     : https://prove2.me/theorems/37f0877b-d604-4421-bd32-a0dcd095f1d9

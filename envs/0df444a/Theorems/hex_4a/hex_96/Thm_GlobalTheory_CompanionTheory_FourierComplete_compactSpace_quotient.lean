@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_96.Thm_GlobalTheory_CompanionTheory_FourierComplete_compactSpace_quotient
 -- name    : GlobalTheory.CompanionTheory.FourierComplete.compactSpace_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:24:23.926277+00:00
 -- url     : https://prove2.me/theorems/4a96683b-7afd-5282-b965-f295c85f4b6b

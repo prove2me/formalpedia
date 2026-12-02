@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_2a.Thm_GlobalTheory_T_jacobianDet_isFrameOn_canonicalWeight
 -- name    : GlobalTheory.T.jacobianDet_isFrameOn_canonicalWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:08:47.464736+00:00
 -- url     : https://prove2.me/theorems/2b2aeca6-4b53-5c11-935e-1b91f01b47a2

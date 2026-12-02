@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_58.Thm_GrothendieckPD_Digits_lemma_2_1
 -- name    : GrothendieckPD.Digits.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:06:23.90252+00:00
 -- url     : https://prove2.me/theorems/4b58dfe8-f826-40c2-a589-b41838a98ff8

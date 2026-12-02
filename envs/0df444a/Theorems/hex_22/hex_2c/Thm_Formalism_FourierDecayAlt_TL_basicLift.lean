@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2c.Thm_Formalism_FourierDecayAlt_TL_basicLift
 -- name    : Formalism.FourierDecayAlt.TL.basicLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:05:15.296334+00:00
 -- url     : https://prove2.me/theorems/222c7e6e-2856-5307-9127-8aa8c8208a6f

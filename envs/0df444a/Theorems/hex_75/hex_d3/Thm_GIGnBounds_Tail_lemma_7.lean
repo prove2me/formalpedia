@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d3.Thm_GIGnBounds_Tail_lemma_7
 -- name    : GIGnBounds.Tail.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:11.207264+00:00
 -- url     : https://prove2.me/theorems/75d3f42b-2d51-43ca-b16b-747c888b5674

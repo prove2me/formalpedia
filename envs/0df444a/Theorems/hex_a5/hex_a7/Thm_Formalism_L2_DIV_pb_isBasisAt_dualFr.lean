@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a7.Thm_Formalism_L2_DIV_pb_isBasisAt_dualFr
 -- name    : Formalism.L2.DIV.pb_isBasisAt_dualFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T07:53:00.124023+00:00
 -- url     : https://prove2.me/theorems/a5a72c61-de88-4d6d-980a-c040b514e4e2

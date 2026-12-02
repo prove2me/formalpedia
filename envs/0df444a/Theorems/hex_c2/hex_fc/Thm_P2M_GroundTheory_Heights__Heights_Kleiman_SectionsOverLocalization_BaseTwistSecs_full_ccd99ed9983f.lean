@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fc.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_BaseTwistSecs_full_ccd99ed9983f
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_BaseTwistSecs_full_ccd99ed9983f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:51:23.879952+00:00
 -- url     : https://prove2.me/theorems/c2fcd60d-ac07-5fdd-b910-53c9da0393e1

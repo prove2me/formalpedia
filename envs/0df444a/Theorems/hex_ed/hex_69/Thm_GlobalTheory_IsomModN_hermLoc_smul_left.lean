@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_69.Thm_GlobalTheory_IsomModN_hermLoc_smul_left
 -- name    : GlobalTheory.IsomModN.hermLoc_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:39:41.452502+00:00
 -- url     : https://prove2.me/theorems/ed69cf4e-9191-511a-9942-6a1c632aca40

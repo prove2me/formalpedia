@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ec.Thm_NetworkSumSecure_Solvability_Supplement_lemma_7
 -- name    : NetworkSumSecure.Solvability.Supplement.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:08:37.574338+00:00
 -- url     : https://prove2.me/theorems/3fecda7f-a8f8-4531-ae5b-23568955784a

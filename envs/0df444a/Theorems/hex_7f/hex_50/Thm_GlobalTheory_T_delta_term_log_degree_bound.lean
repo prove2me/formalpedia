@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_50.Thm_GlobalTheory_T_delta_term_log_degree_bound
 -- name    : GlobalTheory.T.delta_term_log_degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:22:39.494488+00:00
 -- url     : https://prove2.me/theorems/7f50a842-134b-5072-85ef-aad6a10df2f3

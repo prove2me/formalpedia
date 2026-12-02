@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_26.Thm_PI_UnitaryGroupMassFormula_UnimodLocStd_keyRep_of_ram
 -- name    : PI.UnitaryGroupMassFormula.UnimodLocStd.keyRep_of_ram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T22:49:25.944098+00:00
 -- url     : https://prove2.me/theorems/7226bd75-50e3-4138-b334-c4c76d72573f

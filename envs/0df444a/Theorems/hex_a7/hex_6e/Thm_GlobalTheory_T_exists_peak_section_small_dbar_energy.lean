@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6e.Thm_GlobalTheory_T_exists_peak_section_small_dbar_energy
 -- name    : GlobalTheory.T.exists_peak_section_small_dbar_energy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:31:21.802982+00:00
 -- url     : https://prove2.me/theorems/a76e8994-34e4-52d7-be9f-3813a3845607

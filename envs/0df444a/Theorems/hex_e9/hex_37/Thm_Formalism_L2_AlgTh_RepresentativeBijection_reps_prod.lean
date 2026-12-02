@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_37.Thm_Formalism_L2_AlgTh_RepresentativeBijection_reps_prod
 -- name    : Formalism.L2.AlgTh.RepresentativeBijection.reps_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:42:01.572177+00:00
 -- url     : https://prove2.me/theorems/e937a317-befd-555c-9925-c5186216de21

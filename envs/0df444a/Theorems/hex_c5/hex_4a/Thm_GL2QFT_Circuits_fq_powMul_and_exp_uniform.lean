@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4a.Thm_GL2QFT_Circuits_fq_powMul_and_exp_uniform
 -- name    : GL2QFT.Circuits.fq_powMul_and_exp_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-29T18:20:53.121438+00:00
 -- url     : https://prove2.me/theorems/c54a48ba-e7b4-5b40-81c3-f6f3d13aa8cb

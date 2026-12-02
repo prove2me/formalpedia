@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8c.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_GlobalFunctionsDvrGeneric_bij_of_generic
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.GlobalFunctionsDvrGeneric.bij_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:24:06.004629+00:00
 -- url     : https://prove2.me/theorems/928c9161-63cd-4c95-bdcc-2ca721dde23d

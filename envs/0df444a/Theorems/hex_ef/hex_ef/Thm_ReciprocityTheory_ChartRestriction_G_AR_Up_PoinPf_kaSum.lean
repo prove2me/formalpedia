@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ef.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_kaSum
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.kaSum
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T06:13:02.381648+00:00
 -- url     : https://prove2.me/theorems/efefe87d-bf85-4c2e-be39-0854a6259fa4

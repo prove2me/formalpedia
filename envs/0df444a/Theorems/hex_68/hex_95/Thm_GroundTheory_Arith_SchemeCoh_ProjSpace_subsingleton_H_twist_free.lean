@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_95.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_subsingleton_H_twist_free
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_H_twist_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:30:24.341949+00:00
 -- url     : https://prove2.me/theorems/68956021-c4a3-5e27-b4f8-b0645bdeec84

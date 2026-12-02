@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BookProof.QgTruncationResolvent.qg_truncation_hashimoto_shiftInvert_tendsto
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @leonardopedro
 -- created : 2026-11-02T09:41:20.872497+00:00
 -- url     : https://prove2.me/submissions/a7cc931a-7c9d-4f0c-9110-bda6267e55e5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- Generated from ChapterQgTruncationResolvent.lean — solution of BookProof.QgTruncationResolvent.qg_truncation_hashimoto_shiftInvert_tendsto
 import Mathlib

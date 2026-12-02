@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_02.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_indexEq_of_open
 -- name    : PI.UnitaryGroupMassFormula.AdIndexEq.indexEq_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:03:47.076867+00:00
 -- url     : https://prove2.me/theorems/c802efa1-4567-5f55-bf35-058d5ce352e6

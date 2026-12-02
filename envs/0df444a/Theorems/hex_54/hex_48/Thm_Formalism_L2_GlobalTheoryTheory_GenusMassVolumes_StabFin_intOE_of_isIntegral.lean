@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_48.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_intOE_of_isIntegral
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.StabFin.intOE_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:20:41.236192+00:00
 -- url     : https://prove2.me/theorems/5448634b-f522-5e45-8934-75375f757e21

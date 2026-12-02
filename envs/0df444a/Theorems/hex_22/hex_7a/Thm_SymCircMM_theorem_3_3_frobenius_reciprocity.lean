@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7a.Thm_SymCircMM_theorem_3_3_frobenius_reciprocity
 -- name    : SymCircMM.theorem_3_3_frobenius_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:30:55.006534+00:00
 -- url     : https://prove2.me/theorems/227ab0de-5095-434e-bb70-709763fcf397

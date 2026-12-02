@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_3c.Thm_BookProof_ModeQuadratic_polySym_mqPoly
 -- name    : BookProof.ModeQuadratic.polySym_mqPoly
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T12:35:51.131777+00:00
 -- url     : https://prove2.me/theorems/733ca1aa-a447-41ba-a4a1-5b210b7de544

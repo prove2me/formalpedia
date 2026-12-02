@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e2.Thm_VWAPContract_Optimal_lemma_3_volume_shares
 -- name    : VWAPContract.Optimal.lemma_3_volume_shares
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:48:52.626748+00:00
 -- url     : https://prove2.me/theorems/2ce229d5-197e-4eed-ac98-c381c2bd8fa0

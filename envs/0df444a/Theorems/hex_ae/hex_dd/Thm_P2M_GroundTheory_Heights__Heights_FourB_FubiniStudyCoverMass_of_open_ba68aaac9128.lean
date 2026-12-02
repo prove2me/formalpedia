@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_dd.Thm_P2M_GroundTheory_Heights__Heights_FourB_FubiniStudyCoverMass_of_open_ba68aaac9128
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_FubiniStudyCoverMass_of_open_ba68aaac9128
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:17:04.11297+00:00
 -- url     : https://prove2.me/theorems/aedde8f1-44d9-54b2-bcbf-4082e9461d56

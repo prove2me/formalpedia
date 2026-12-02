@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_82.Thm_Formalism_MainNotions_UnusedSlot80_SplitP_inFP_sum
 -- name    : Formalism.MainNotions.UnusedSlot80.SplitP.inFP_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:32:54.04633+00:00
 -- url     : https://prove2.me/theorems/5082852c-8fe4-5862-96a5-501ad94d3ef8

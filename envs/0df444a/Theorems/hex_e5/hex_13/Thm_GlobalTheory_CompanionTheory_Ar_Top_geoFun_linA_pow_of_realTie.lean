@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_13.Thm_GlobalTheory_CompanionTheory_Ar_Top_geoFun_linA_pow_of_realTie
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.geoFun_linA_pow_of_realTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:42:02.784977+00:00
 -- url     : https://prove2.me/theorems/e5139ed2-f455-5af9-beda-c267d6ae9ecb

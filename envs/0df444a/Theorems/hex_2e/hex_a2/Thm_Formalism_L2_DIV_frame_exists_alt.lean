@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a2.Thm_Formalism_L2_DIV_frame_exists_alt
 -- name    : Formalism.L2.DIV.frame_exists_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:42:38.803903+00:00
 -- url     : https://prove2.me/theorems/2ea29a06-fff1-5b91-a36e-6b9411131d85

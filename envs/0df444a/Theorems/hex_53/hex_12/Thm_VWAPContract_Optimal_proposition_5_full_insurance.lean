@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_12.Thm_VWAPContract_Optimal_proposition_5_full_insurance
 -- name    : VWAPContract.Optimal.proposition_5_full_insurance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:49:04.270092+00:00
 -- url     : https://prove2.me/theorems/531268ea-7c94-4e61-b19a-5c15471ead22

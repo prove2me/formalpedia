@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4c.Thm_ReciprocityTheory_ChartRestriction_G_DVR_nuExt_of
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.nuExt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:01:25.394564+00:00
 -- url     : https://prove2.me/theorems/704cd640-21ce-59a6-9823-de49b4e4a61f

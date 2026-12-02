@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_60.Thm_ParetoEFX296_Approx_both_large_goods_singletons
 -- name    : ParetoEFX296.Approx.both_large_goods_singletons
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:24:41.00517+00:00
 -- url     : https://prove2.me/theorems/0860cb47-eeeb-4ae5-bb3d-0499cfc4c075

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ba.Thm_Formalism_MainNotions_GlobalTheoryTheory_ConductorDivisibility_jnt_induces_ps
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.ConductorDivisibility.jnt_induces_ps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T12:43:26.436503+00:00
 -- url     : https://prove2.me/theorems/b0babb6c-a31f-5704-b748-6775e54670a5

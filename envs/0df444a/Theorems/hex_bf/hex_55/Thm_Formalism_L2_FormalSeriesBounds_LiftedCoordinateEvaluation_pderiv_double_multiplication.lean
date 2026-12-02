@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_55.Thm_Formalism_L2_FormalSeriesBounds_LiftedCoordinateEvaluation_pderiv_double_multiplication
 -- name    : Formalism.L2.FormalSeriesBounds.LiftedCoordinateEvaluation.pderiv_double_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:18:45.385705+00:00
 -- url     : https://prove2.me/theorems/bf557eb3-336e-4b17-9fcd-c8d9bb937004

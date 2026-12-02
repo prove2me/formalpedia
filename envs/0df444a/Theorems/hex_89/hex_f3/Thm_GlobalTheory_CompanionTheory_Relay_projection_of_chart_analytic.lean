@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f3.Thm_GlobalTheory_CompanionTheory_Relay_projection_of_chart_analytic
 -- name    : GlobalTheory.CompanionTheory.Relay.projection_of_chart_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:43:36.721678+00:00
 -- url     : https://prove2.me/theorems/89f30473-6950-5c8c-b73d-53978c6f4712

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c4.Thm_GlobalTheory_T_SpanGenerators
 -- name    : GlobalTheory.T.SpanGenerators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:27:59.172888+00:00
 -- url     : https://prove2.me/theorems/6fc471f4-6532-4f3b-b7f0-09b170e3b0e0

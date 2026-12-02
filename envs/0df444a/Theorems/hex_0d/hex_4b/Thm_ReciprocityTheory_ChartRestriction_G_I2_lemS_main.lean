@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4b.Thm_ReciprocityTheory_ChartRestriction_G_I2_lemS_main
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.lemS_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:30:21.319833+00:00
 -- url     : https://prove2.me/theorems/0d4b5e66-80e0-5c16-9598-4d5f594ce54d

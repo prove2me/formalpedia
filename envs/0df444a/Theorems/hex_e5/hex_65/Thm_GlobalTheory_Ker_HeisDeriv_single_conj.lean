@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_65.Thm_GlobalTheory_Ker_HeisDeriv_single_conj
 -- name    : GlobalTheory.Ker.HeisDeriv.single_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:16:07.739445+00:00
 -- url     : https://prove2.me/theorems/e56505a6-6637-5f13-aa2b-96ba8775037b

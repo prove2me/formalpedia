@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_57.Thm_Formalism_MainNotions_LiftingTheory_lext_coord_act
 -- name    : Formalism.MainNotions.LiftingTheory.lext_coord_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:16:16.975194+00:00
 -- url     : https://prove2.me/theorems/18570bc7-e563-51ed-a21c-235852c0aeb4

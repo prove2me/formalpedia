@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9a.Thm_Formalism_IndefR_principalLevelFrame_rowRepR_occ
 -- name    : Formalism.IndefR.principalLevelFrame.rowRepR_occ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:29:05.262079+00:00
 -- url     : https://prove2.me/theorems/559a73eb-8937-5b0b-841a-807ba1518f6e

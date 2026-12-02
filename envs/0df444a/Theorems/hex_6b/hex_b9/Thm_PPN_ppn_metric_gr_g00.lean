@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b9.Thm_PPN_ppn_metric_gr_g00
 -- name    : PPN.ppn_metric_gr_g00
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T14:03:12.702181+00:00
 -- url     : https://prove2.me/theorems/6bb98c76-4e1d-5282-981a-fe3101c9d677

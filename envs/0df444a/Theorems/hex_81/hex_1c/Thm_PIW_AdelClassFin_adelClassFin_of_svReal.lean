@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1c.Thm_PIW_AdelClassFin_adelClassFin_of_svReal
 -- name    : PIW.AdelClassFin.adelClassFin_of_svReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T05:49:06.106065+00:00
 -- url     : https://prove2.me/theorems/811c4594-4105-48d5-9ba2-fe33a736a11e

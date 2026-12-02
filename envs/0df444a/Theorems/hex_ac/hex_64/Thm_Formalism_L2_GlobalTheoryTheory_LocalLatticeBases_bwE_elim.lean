@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_64.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwE_elim
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwE_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:49:19.73591+00:00
 -- url     : https://prove2.me/theorems/ac64fe5b-a24d-5460-b5a8-6f98fb5b6568

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_dd.Thm_WorldLine_geodesic_is_straight
 -- name    : WorldLine.geodesic_is_straight
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T02:12:04.875805+00:00
 -- url     : https://prove2.me/theorems/94ddb136-6b66-4dc0-9dfc-905e02fb54b2

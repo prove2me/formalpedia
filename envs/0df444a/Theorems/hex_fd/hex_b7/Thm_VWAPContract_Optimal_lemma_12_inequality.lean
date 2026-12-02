@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b7.Thm_VWAPContract_Optimal_lemma_12_inequality
 -- name    : VWAPContract.Optimal.lemma_12_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:48:52.989728+00:00
 -- url     : https://prove2.me/theorems/fdb7c61e-72af-4b56-8277-727d4c0e0388

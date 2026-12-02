@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_15.Thm_BudgetedAuctionLearning_Robustness_bellman_potential_bound
 -- name    : BudgetedAuctionLearning.Robustness.bellman_potential_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:29:28.254925+00:00
 -- url     : https://prove2.me/theorems/7a159072-765f-47cb-9fae-19a6b4d9167b

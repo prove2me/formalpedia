@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_32.Thm_DetDLP_w3_fp_separator_to_polywire
 -- name    : DetDLP.w3_fp_separator_to_polywire
--- status  : Open
+-- status  : Proved
 -- author  : @Bingsheng
 -- created : 2026-11-24T21:53:44.270804+00:00
 -- url     : https://prove2.me/theorems/01322542-3b7c-4900-85db-e6cf53c0ca75

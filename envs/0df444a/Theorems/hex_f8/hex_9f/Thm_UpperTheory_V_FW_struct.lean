@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_9f.Thm_UpperTheory_V_FW_struct
 -- name    : UpperTheory.V.FW.struct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T00:20:32.099564+00:00
 -- url     : https://prove2.me/theorems/f89f4b8c-adf6-4179-920b-7e0c74cbd423

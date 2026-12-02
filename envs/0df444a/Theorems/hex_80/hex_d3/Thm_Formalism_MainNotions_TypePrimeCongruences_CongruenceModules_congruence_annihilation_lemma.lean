@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d3.Thm_Formalism_MainNotions_TypePrimeCongruences_CongruenceModules_congruence_annihilation_lemma
 -- name    : Formalism.MainNotions.TypePrimeCongruences.CongruenceModules.congruence_annihilation_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:51:34.545009+00:00
 -- url     : https://prove2.me/theorems/80d39bf5-4a51-520e-8a34-73a410103e67

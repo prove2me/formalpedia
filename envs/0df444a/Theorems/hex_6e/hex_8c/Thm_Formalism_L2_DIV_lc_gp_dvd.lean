@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8c.Thm_Formalism_L2_DIV_lc_gp_dvd
 -- name    : Formalism.L2.DIV.lc_gp_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:12:15.487747+00:00
 -- url     : https://prove2.me/theorems/6e8c8caa-91ab-50b3-a1b9-35bda200ee31

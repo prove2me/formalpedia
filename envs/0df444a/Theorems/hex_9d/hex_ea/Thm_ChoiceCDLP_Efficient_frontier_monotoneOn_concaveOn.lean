@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ea.Thm_ChoiceCDLP_Efficient_frontier_monotoneOn_concaveOn
 -- name    : ChoiceCDLP.Efficient.frontier_monotoneOn_concaveOn
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T07:28:21.00012+00:00
 -- url     : https://prove2.me/theorems/9deac511-e808-40c0-bbff-cdeaf243fb1e

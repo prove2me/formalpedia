@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_71.Thm_GuanQinQDP_Restricted_maximum_rule
 -- name    : GuanQinQDP.Restricted.maximum_rule
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:43:10.973242+00:00
 -- url     : https://prove2.me/theorems/7f712da4-7bc4-4a0b-8a52-ae0ad0b394ca

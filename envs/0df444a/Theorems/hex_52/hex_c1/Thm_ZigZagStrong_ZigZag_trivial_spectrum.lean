@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c1.Thm_ZigZagStrong_ZigZag_trivial_spectrum
 -- name    : ZigZagStrong.ZigZag.trivial_spectrum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:04:52.588204+00:00
 -- url     : https://prove2.me/theorems/52c1cf8b-74cb-48ff-826f-4e05afd199a8

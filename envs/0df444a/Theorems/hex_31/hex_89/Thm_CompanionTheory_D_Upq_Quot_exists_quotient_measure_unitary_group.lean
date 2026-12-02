@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_89.Thm_CompanionTheory_D_Upq_Quot_exists_quotient_measure_unitary_group
 -- name    : CompanionTheory.D.Upq.Quot.exists_quotient_measure_unitary_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T11:15:47.786501+00:00
 -- url     : https://prove2.me/theorems/31893b68-a6a5-563f-b115-1cf197310916

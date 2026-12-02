@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_16.Thm_StrongWeakEq_Discrete_theorem_5_1
 -- name    : StrongWeakEq.Discrete.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:38:57.983464+00:00
 -- url     : https://prove2.me/theorems/9e1645dd-c72f-42fe-a471-11fa46f895b1

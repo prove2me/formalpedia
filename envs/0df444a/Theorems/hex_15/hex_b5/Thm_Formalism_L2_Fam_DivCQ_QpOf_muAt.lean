@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b5.Thm_Formalism_L2_Fam_DivCQ_QpOf_muAt
 -- name    : Formalism.L2.Fam.DivCQ.QpOf_muAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:30:28.173461+00:00
 -- url     : https://prove2.me/theorems/15b5eaa3-256f-5880-b04a-c138d58cde53

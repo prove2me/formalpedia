@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b8.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_Nab_connection_second_identity
 -- name    : ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.connection_second_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T17:06:54.167469+00:00
 -- url     : https://prove2.me/theorems/58b81867-fe5b-404b-9aa6-4fe93bf8f66c

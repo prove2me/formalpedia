@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_42.Thm_Formalism_L2_FormalSeriesBounds_ZeroPointGroupLaw_mms_dA
 -- name    : Formalism.L2.FormalSeriesBounds.ZeroPointGroupLaw.mms_dA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:14:54.854268+00:00
 -- url     : https://prove2.me/theorems/c5427f2f-6e9c-5002-85af-d17659bb8e50

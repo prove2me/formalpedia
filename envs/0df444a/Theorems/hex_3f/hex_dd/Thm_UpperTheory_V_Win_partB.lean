@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_dd.Thm_UpperTheory_V_Win_partB
 -- name    : UpperTheory.V.Win.partB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:19:58.432184+00:00
 -- url     : https://prove2.me/theorems/3fddac03-367f-584f-8d74-49b34fa235a4

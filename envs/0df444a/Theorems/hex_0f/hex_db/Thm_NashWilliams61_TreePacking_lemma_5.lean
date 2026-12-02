@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_db.Thm_NashWilliams61_TreePacking_lemma_5
 -- name    : NashWilliams61.TreePacking.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:27:53.747241+00:00
 -- url     : https://prove2.me/theorems/0fdbb0f7-518e-4191-8494-1428c1c86aca

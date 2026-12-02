@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for NestedSeatAlloc.IntPolicy.theorem1_subdiff_condition_optimal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-10-06T06:20:45.774388+00:00
 -- url     : https://prove2.me/submissions/1fc4f436-6f8f-4341-b5d7-e998225a6998
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_3a.hex_ee.Def_NestedSeatAlloc_IntPolicy_Model

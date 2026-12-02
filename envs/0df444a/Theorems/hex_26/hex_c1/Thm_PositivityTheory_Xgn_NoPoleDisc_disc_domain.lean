@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c1.Thm_PositivityTheory_Xgn_NoPoleDisc_disc_domain
 -- name    : PositivityTheory.Xgn.NoPoleDisc.disc_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:43:07.875371+00:00
 -- url     : https://prove2.me/theorems/26c1d2d8-5ba4-5ef3-ae29-202b65bdf6a9

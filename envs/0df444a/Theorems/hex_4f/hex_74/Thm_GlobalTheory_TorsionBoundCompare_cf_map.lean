@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_74.Thm_GlobalTheory_TorsionBoundCompare_cf_map
 -- name    : GlobalTheory.TorsionBoundCompare.cf_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T17:43:00.032017+00:00
 -- url     : https://prove2.me/theorems/4f747a2c-abb4-5853-b05e-25bf5ae0fe81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ac.Thm_PI_LevelKSplit_W_Top6_levelSplitting_of_heisenberg_levi
 -- name    : PI.LevelKSplit.W.Top6.levelSplitting_of_heisenberg_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T13:02:03.486087+00:00
 -- url     : https://prove2.me/theorems/68acdf29-5fe8-49e7-9202-03309890abb1

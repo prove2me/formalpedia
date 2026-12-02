@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6b.Thm_GlobalTheory_AdelicModulus_Row_map_vecMul_unitary
 -- name    : GlobalTheory.AdelicModulus.Row.map_vecMul_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T13:09:42.620053+00:00
 -- url     : https://prove2.me/theorems/8e6b021e-c30a-5ac4-aff8-615a917589cd

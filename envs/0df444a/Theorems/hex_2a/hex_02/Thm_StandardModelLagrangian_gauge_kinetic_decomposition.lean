@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_02.Thm_StandardModelLagrangian_gauge_kinetic_decomposition
 -- name    : StandardModelLagrangian.gauge_kinetic_decomposition
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-11-28T12:55:32.331347+00:00
 -- url     : https://prove2.me/theorems/2a0299bc-64dd-57b5-ac22-e9314b0a3fd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d4.Thm_Formalism_IndefR_Tow_SobPf_foldCont_holds
 -- name    : Formalism.IndefR.Tow.SobPf.foldCont_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:03:41.437181+00:00
 -- url     : https://prove2.me/theorems/87d47345-0157-5a10-82d2-6bebdd8a0828

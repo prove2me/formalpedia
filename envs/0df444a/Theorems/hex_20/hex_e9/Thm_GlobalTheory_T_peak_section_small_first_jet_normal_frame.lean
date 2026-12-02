@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e9.Thm_GlobalTheory_T_peak_section_small_first_jet_normal_frame
 -- name    : GlobalTheory.T.peak_section_small_first_jet_normal_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:46:52.111381+00:00
 -- url     : https://prove2.me/theorems/20e9690b-8011-5672-b95d-119898c0de50

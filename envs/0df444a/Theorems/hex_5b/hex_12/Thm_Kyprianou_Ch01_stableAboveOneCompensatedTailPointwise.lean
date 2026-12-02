@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_12.Thm_Kyprianou_Ch01_stableAboveOneCompensatedTailPointwise
 -- name    : Kyprianou.Ch01.stableAboveOneCompensatedTailPointwise
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T22:25:37.338763+00:00
 -- url     : https://prove2.me/theorems/5b12d4ef-be69-4287-b2b9-cbe677cb9497

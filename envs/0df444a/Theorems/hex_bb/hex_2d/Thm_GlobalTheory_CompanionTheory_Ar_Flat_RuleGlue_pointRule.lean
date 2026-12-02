@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2d.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RuleGlue_pointRule
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RuleGlue.pointRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:24:04.571934+00:00
 -- url     : https://prove2.me/theorems/bb2d0a8a-9993-54c5-aa84-937484b8bf15

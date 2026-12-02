@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c6.Thm_GlobalTheory_T_period_map_rigidity
 -- name    : GlobalTheory.T.period_map_rigidity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:09:50.69224+00:00
 -- url     : https://prove2.me/theorems/d2c60e02-6dce-59a3-b516-097e3b8959cb

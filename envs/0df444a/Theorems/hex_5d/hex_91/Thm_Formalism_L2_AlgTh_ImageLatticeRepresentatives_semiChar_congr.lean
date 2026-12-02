@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_91.Thm_Formalism_L2_AlgTh_ImageLatticeRepresentatives_semiChar_congr
 -- name    : Formalism.L2.AlgTh.ImageLatticeRepresentatives.semiChar_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:11:04.198743+00:00
 -- url     : https://prove2.me/theorems/5d915951-727e-5990-bea7-da2ac0d43fc9

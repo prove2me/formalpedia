@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_cd.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_residue_matrix_column
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.residue_matrix_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:41:14.722707+00:00
 -- url     : https://prove2.me/theorems/69cdac06-4ecc-5277-b876-25db6aa4f29d

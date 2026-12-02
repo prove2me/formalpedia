@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_44.Thm_Arxiv1803_10134_optical_theorem_fixes_prefactor
 -- name    : Arxiv1803_10134.optical_theorem_fixes_prefactor
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:08:46.843056+00:00
 -- url     : https://prove2.me/theorems/b944b010-08cf-46d3-9a7c-26f7dcdf2c3c

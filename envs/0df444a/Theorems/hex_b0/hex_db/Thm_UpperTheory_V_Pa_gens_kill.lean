@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_db.Thm_UpperTheory_V_Pa_gens_kill
 -- name    : UpperTheory.V.Pa.gens_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:18:24.352135+00:00
 -- url     : https://prove2.me/theorems/b0db0942-ba4f-583b-9102-9ab83642a970

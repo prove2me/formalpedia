@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4c.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_g2_g3_eq_periodPair
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.g2_g3_eq_periodPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T07:21:21.390392+00:00
 -- url     : https://prove2.me/theorems/964cb987-fad4-466f-9969-c95db5c06521

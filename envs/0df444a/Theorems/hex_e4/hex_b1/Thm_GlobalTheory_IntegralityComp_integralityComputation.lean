@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b1.Thm_GlobalTheory_IntegralityComp_integralityComputation
 -- name    : GlobalTheory.IntegralityComp.integralityComputation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T21:25:28.72689+00:00
 -- url     : https://prove2.me/theorems/e4b1ea7b-439b-4be4-97c0-daa80c30f66a

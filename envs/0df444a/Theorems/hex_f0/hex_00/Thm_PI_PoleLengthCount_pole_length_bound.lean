@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_00.Thm_PI_PoleLengthCount_pole_length_bound
 -- name    : PI.PoleLengthCount.pole_length_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:29:02.853833+00:00
 -- url     : https://prove2.me/theorems/f000980c-af83-5545-9343-f86e86fe7ced

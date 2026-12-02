@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_87.Thm_Formalism_IndefR_Fin_U1_pt_inj
 -- name    : Formalism.IndefR.Fin.U1.pt_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:55:34.56313+00:00
 -- url     : https://prove2.me/theorems/5887e38f-0cd2-580d-bd36-76b5b47dbf8b

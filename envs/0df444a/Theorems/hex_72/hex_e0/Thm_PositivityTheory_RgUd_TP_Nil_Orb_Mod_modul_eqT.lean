@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e0.Thm_PositivityTheory_RgUd_TP_Nil_Orb_Mod_modul_eqT
 -- name    : PositivityTheory.RgUd.TP.Nil.Orb.Mod.modul_eqT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:56:26.210964+00:00
 -- url     : https://prove2.me/theorems/72e04979-b4fc-5226-a414-3d2c950c45a0

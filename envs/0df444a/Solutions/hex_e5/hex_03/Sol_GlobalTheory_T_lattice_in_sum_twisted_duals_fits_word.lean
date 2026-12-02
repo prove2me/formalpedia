@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for GlobalTheory.T.lattice_in_sum_twisted_duals_fits_word
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-02T18:19:16.784243+00:00
+-- url     : https://prove2.me/submissions/81e3736c-58fd-4b03-8632-0919426c8627
+
+import Mathlib
+import Definitions.hex_d0.hex_89.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LatticeInSumTwistedDualsFitsWord
+import Definitions.hex_39.hex_3e.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NotDvdCondN
+import Definitions.hex_4d.hex_6a.Def_Formalism_LocalRingCardinality_RankBoundMonotoneInDimension
+import Definitions.hex_50.hex_24.Def_Formalism_FrobeniusOrbits_HostCorollaries
+import Definitions.hex_b8.hex_f5.Def_Formalism_SharpRestriction_ParConsts
+import Definitions.hex_3e.hex_19.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LatticeInSumTwistedDualsFitsWordStatement
+import Theorems.hex_ab.hex_9b.Thm_GlobalTheory_HTW_Rec_fits_of_isSubOfSums
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain GlobalTheory.HTW GlobalTheory.HTW.Rec Formalism.WeaklyAdmissibleFiltrations Formalism.MainNotions.N Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.FrobeniusOrbits
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : ∀ {D : D7} (L : SizeData₂ D) (C : ℝ) (j : Fin D.R.m) (ε : ℤˣ) {l : ℕ} [Fact l.Prime] (P : LocPrime l) (K LL : FinExt l) (W : Wach P K LL) (c : D.host.E →+* ↥K.1) (κ : D.host.E →+* ↥LL.1) {ι : Type} {k r : ℕ} (Ms : ι → (↥(GK K) →* Matrix (Fin k) (Fin k) ↥LL.1)) (M' : ↥(GK K) →* Matrix (Fin r) (Fin r) ↥LL.1) (g : ZMod (Module.finrank ℚ_[l] ↥(K0 K)) → D.R.GG), Roomy L C → Formalism.MainNotions.LocalSituation.fontCore (P.PD K) → JumpIn P D j ε c κ Ms M' → (∀ τ a, Over W τ a → Reads D.host c κ τ (g a)) → ∀ T : Lat K LL, IsSubOfSums T.ρ (fun x s => Ms x s) → Fits W T (recWord L j ε g) := by
+  first | exact @GlobalTheory.HTW.Rec.fits_of_isSubOfSums | exact GlobalTheory.HTW.Rec.fits_of_isSubOfSums | (intros; apply GlobalTheory.HTW.Rec.fits_of_isSubOfSums <;> assumption)
+end _root_.GlobalTheory.T

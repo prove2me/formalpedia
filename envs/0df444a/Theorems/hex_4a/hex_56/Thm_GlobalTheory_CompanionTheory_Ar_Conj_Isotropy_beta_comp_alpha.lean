@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_56.Thm_GlobalTheory_CompanionTheory_Ar_Conj_Isotropy_beta_comp_alpha
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.Isotropy.beta_comp_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:50:01.728314+00:00
 -- url     : https://prove2.me/theorems/4a56f919-9cde-54b8-a327-7fdcb1d349d2

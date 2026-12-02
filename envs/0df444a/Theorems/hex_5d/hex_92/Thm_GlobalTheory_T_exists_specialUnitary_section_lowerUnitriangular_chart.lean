@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_92.Thm_GlobalTheory_T_exists_specialUnitary_section_lowerUnitriangular_chart
 -- name    : GlobalTheory.T.exists_specialUnitary_section_lowerUnitriangular_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:23:56.647565+00:00
 -- url     : https://prove2.me/theorems/5d92bdc6-e64f-51f3-95d0-5b4488839d91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_90.Thm_KallMayerSLP_Bonferroni_eq_3_14_lp_relaxation
 -- name    : KallMayerSLP.Bonferroni.eq_3_14_lp_relaxation
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:15:58.502987+00:00
 -- url     : https://prove2.me/theorems/1990f65e-09ae-4d49-a38a-1787f6b3a478

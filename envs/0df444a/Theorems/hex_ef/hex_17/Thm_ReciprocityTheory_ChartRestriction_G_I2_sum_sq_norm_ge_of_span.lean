@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_17.Thm_ReciprocityTheory_ChartRestriction_G_I2_sum_sq_norm_ge_of_span
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.sum_sq_norm_ge_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T00:51:16.02736+00:00
 -- url     : https://prove2.me/theorems/ef173212-0cb5-45c9-8178-8f469a9ee0e9

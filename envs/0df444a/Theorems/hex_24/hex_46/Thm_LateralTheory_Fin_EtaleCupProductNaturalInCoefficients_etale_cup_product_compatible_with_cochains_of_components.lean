@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_46.Thm_LateralTheory_Fin_EtaleCupProductNaturalInCoefficients_etale_cup_product_compatible_with_cochains_of_components
 -- name    : LateralTheory.Fin.EtaleCupProductNaturalInCoefficients.etale_cup_product_compatible_with_cochains_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T21:02:12.31053+00:00
 -- url     : https://prove2.me/theorems/2446be1c-4585-5b12-99ce-26f45ba45672

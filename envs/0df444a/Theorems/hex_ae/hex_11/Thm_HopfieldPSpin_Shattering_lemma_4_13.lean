@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_11.Thm_HopfieldPSpin_Shattering_lemma_4_13
 -- name    : HopfieldPSpin.Shattering.lemma_4_13
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:08:32.209042+00:00
 -- url     : https://prove2.me/theorems/ae11b034-b138-4497-a838-4ad315ccc147

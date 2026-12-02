@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_38.Thm_GlobalTheory_T_fibreSectionGenerates_of_nowhereZero_noetherian_baseChange
 -- name    : GlobalTheory.T.fibreSectionGenerates_of_nowhereZero_noetherian_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T11:28:00.991455+00:00
 -- url     : https://prove2.me/theorems/0a38bbd0-be06-40a1-a770-541788002861

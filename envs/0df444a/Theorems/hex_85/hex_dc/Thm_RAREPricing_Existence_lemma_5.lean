@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_dc.Thm_RAREPricing_Existence_lemma_5
 -- name    : RAREPricing.Existence.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:25:58.640607+00:00
 -- url     : https://prove2.me/theorems/85dce19d-2137-403f-834b-7b4ac749b784

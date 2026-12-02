@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9a.Thm_GlobalTheory_CompanionTheory_Ar_Num_RecSplit_support_term_subset
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.RecSplit.support_term_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:31:42.566258+00:00
 -- url     : https://prove2.me/theorems/389a87cb-4690-543b-bd85-0ea65b0ae02a

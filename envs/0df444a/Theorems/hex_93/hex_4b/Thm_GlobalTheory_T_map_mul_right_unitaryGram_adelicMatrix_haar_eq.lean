@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4b.Thm_GlobalTheory_T_map_mul_right_unitaryGram_adelicMatrix_haar_eq
 -- name    : GlobalTheory.T.map_mul_right_unitaryGram_adelicMatrix_haar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:42:38.446684+00:00
 -- url     : https://prove2.me/theorems/934bcd68-8ff6-578c-9b1b-3924e7d09ca9

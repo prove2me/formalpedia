@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RobustQueueRatio.SPStability.theorem_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-10-24T23:08:41.515787+00:00
 -- url     : https://prove2.me/submissions/6fd9aa74-4e67-4877-96e7-40a09455ef57
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_43.hex_f7.Def_RobustQueueRatio_SPStability_Network

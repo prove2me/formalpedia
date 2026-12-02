@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7d.Thm_UnknownLoads_Refined_proposition_8
 -- name    : UnknownLoads.Refined.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:37:05.499989+00:00
 -- url     : https://prove2.me/theorems/5c7d78ee-a11d-4a08-a887-3b61b2758bbf

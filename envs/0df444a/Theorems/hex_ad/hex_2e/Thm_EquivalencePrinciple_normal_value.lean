@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_2e.Thm_EquivalencePrinciple_normal_value
 -- name    : EquivalencePrinciple.normal_value
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T00:56:23.291798+00:00
 -- url     : https://prove2.me/theorems/ad2e96bf-d279-5df5-81b6-0247bb07b0f0

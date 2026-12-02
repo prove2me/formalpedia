@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.DefocusingNLS.gaussian_not_almost_sure_global
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-11-30T22:35:36.192591+00:00
 -- url     : https://prove2.me/submissions/805c9092-2759-46c0-b608-7376b39b9f57
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_0a.hex_fb.Thm_OAI_DefocusingNLS_gaussian_blowup
 

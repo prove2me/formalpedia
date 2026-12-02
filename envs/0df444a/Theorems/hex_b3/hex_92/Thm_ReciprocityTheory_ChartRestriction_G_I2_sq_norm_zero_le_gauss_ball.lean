@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_92.Thm_ReciprocityTheory_ChartRestriction_G_I2_sq_norm_zero_le_gauss_ball
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.sq_norm_zero_le_gauss_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:30:16.77405+00:00
 -- url     : https://prove2.me/theorems/b3925f69-6236-48e9-999e-c7ec7fd58a61

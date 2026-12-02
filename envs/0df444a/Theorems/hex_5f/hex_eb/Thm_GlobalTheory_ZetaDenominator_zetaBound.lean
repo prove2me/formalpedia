@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_eb.Thm_GlobalTheory_ZetaDenominator_zetaBound
 -- name    : GlobalTheory.ZetaDenominator.zetaBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:32:06.1003+00:00
 -- url     : https://prove2.me/theorems/5feb800a-93ee-5c44-ad4b-fcbb31cdc4f7

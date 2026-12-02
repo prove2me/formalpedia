@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_46.Thm_EquivalencePrinciple_spacetime_universality
 -- name    : EquivalencePrinciple.spacetime_universality
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T00:57:10.274252+00:00
 -- url     : https://prove2.me/theorems/71463164-0c1b-50d7-9585-faecdcf31188

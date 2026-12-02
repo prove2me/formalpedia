@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5e.Thm_ParetoEFX296_Approx_adjacent_case_dominated
 -- name    : ParetoEFX296.Approx.adjacent_case_dominated
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:24:41.855908+00:00
 -- url     : https://prove2.me/theorems/825e3eaf-7aca-4420-b467-226fcdeda14d

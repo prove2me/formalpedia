@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d5.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_hermitian_form_rank_zero_apply
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.hermitian_form_rank_zero_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:10:47.13088+00:00
 -- url     : https://prove2.me/theorems/71d5bf09-9a4c-4cf2-9a78-d27c0585c635

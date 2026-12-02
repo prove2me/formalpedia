@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_bf.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_self_dual_lattice
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.self_dual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:00:20.096555+00:00
 -- url     : https://prove2.me/theorems/68bfd777-92b8-594d-97ff-7a15e148da19

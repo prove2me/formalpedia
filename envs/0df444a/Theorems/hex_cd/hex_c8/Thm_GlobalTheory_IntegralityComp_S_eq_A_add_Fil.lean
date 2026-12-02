@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c8.Thm_GlobalTheory_IntegralityComp_S_eq_A_add_Fil
 -- name    : GlobalTheory.IntegralityComp.S_eq_A_add_Fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T00:11:05.481899+00:00
 -- url     : https://prove2.me/theorems/cdc8715f-2f9f-584b-83dc-124b5b7f542b

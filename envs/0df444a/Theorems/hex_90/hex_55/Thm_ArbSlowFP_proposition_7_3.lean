@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_55.Thm_ArbSlowFP_proposition_7_3
 -- name    : ArbSlowFP.proposition_7_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T20:52:41.456828+00:00
 -- url     : https://prove2.me/theorems/9055f287-0bfd-4ca3-a737-22bcde193137

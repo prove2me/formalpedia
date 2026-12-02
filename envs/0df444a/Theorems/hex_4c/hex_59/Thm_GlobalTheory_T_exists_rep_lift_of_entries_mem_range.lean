@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_59.Thm_GlobalTheory_T_exists_rep_lift_of_entries_mem_range
 -- name    : GlobalTheory.T.exists_rep_lift_of_entries_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:38:34.957077+00:00
 -- url     : https://prove2.me/theorems/4c59d065-9218-596a-a49e-1647be9f4a1d

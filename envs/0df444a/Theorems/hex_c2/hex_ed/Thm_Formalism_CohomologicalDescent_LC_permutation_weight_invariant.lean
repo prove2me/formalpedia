@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ed.Thm_Formalism_CohomologicalDescent_LC_permutation_weight_invariant
 -- name    : Formalism.CohomologicalDescent.LC.permutation_weight_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:30:48.816393+00:00
 -- url     : https://prove2.me/theorems/c2ed4a0f-ca07-52b8-a763-11684ae7d472

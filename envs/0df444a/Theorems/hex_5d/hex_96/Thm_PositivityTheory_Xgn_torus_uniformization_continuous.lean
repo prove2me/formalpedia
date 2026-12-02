@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_96.Thm_PositivityTheory_Xgn_torus_uniformization_continuous
 -- name    : PositivityTheory.Xgn.torus_uniformization_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:09:02.413663+00:00
 -- url     : https://prove2.me/theorems/5d9620da-caa6-577b-acca-6da26900d930

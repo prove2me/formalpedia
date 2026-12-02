@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ec.Thm_Timetabling85_ClassTeacher_one_day_slice
 -- name    : Timetabling85.ClassTeacher.one_day_slice
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:54:54.171283+00:00
 -- url     : https://prove2.me/theorems/19ecfd6d-7ef6-43d6-93e1-72559f42aa2c

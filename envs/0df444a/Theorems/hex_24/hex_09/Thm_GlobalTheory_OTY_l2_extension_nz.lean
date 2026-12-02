@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_09.Thm_GlobalTheory_OTY_l2_extension_nz
 -- name    : GlobalTheory.OTY.l2_extension_nz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:03:46.61486+00:00
 -- url     : https://prove2.me/theorems/2409cd96-42f8-5233-a9dd-6ad1d7347aae

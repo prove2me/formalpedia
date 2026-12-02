@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3c.Thm_GlobalTheory_ConjLattice_conj_lattice
 -- name    : GlobalTheory.ConjLattice.conj_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:32:51.126931+00:00
 -- url     : https://prove2.me/theorems/af3c4b4c-f075-5ff1-9546-fc7809574e20

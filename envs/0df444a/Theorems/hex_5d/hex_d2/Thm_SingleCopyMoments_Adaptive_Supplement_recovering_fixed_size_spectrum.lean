@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d2.Thm_SingleCopyMoments_Adaptive_Supplement_recovering_fixed_size_spectrum
 -- name    : SingleCopyMoments.Adaptive.Supplement.recovering_fixed_size_spectrum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:42:41.940039+00:00
 -- url     : https://prove2.me/theorems/5dd2a85b-f547-4e83-864d-57d144e903fd

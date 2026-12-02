@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f0.Thm_GroundTheory_Global_algebraMap_infiniteLocalSymbol_apply
 -- name    : GroundTheory.Global.algebraMap_infiniteLocalSymbol_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:32:09.612578+00:00
 -- url     : https://prove2.me/theorems/3af09c9e-a1bd-5271-a07d-70807c9cb845

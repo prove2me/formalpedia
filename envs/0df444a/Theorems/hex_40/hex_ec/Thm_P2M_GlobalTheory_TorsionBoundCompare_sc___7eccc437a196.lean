@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ec.Thm_P2M_GlobalTheory_TorsionBoundCompare_sc___7eccc437a196
 -- name    : P2M_GlobalTheory_TorsionBoundCompare_sc___7eccc437a196
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T17:28:25.152072+00:00
 -- url     : https://prove2.me/theorems/40ec0c95-0d00-4f68-b805-672b05a662cb

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for IntConeFPT.theorem_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ohnesorgefelix
 -- created : 2026-11-24T15:04:41.479945+00:00
 -- url     : https://prove2.me/submissions/b50b06e1-7b69-46e0-851d-8cecce118d33
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_10.hex_1d.Def_OnlineCRS_Combine_Sym

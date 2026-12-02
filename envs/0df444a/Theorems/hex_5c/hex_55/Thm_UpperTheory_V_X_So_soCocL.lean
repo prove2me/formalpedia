@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_55.Thm_UpperTheory_V_X_So_soCocL
 -- name    : UpperTheory.V.X.So.soCocL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:26:18.186918+00:00
 -- url     : https://prove2.me/theorems/5c55eaa6-caca-5ed7-b1d9-f371f3d820d6

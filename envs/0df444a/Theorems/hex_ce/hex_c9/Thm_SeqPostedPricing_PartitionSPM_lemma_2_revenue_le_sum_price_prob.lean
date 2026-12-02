@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c9.Thm_SeqPostedPricing_PartitionSPM_lemma_2_revenue_le_sum_price_prob
 -- name    : SeqPostedPricing.PartitionSPM.lemma_2_revenue_le_sum_price_prob
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:12:46.99295+00:00
 -- url     : https://prove2.me/theorems/cec94cf5-cdb8-46b7-991e-4a7435100134

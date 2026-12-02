@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_da.Thm_UpperTheory_Esk_CuspRegionVolume_volume_cusp_region_lt_top
 -- name    : UpperTheory.Esk.CuspRegionVolume.volume_cusp_region_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:43:48.306563+00:00
 -- url     : https://prove2.me/theorems/c8daedce-38e0-4f87-97a7-337bc0f8af41

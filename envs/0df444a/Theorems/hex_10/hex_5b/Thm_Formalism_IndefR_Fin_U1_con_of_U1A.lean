@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5b.Thm_Formalism_IndefR_Fin_U1_con_of_U1A
 -- name    : Formalism.IndefR.Fin.U1.con_of_U1A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:55:34.906138+00:00
 -- url     : https://prove2.me/theorems/105b86cd-04f5-578c-b6ca-3029dc92c0d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7c.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_dilation_local_of_kernel_and_local_w
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.dilation_local_of_kernel_and_local_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:26:33.872524+00:00
 -- url     : https://prove2.me/theorems/687c1c50-7eb6-5682-aea4-29f70bbf6948

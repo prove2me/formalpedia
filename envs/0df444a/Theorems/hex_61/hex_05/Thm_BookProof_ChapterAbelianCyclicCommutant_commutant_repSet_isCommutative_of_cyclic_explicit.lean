@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_05.Thm_BookProof_ChapterAbelianCyclicCommutant_commutant_repSet_isCommutative_of_cyclic_explicit
 -- name    : BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:46.645875+00:00
 -- url     : https://prove2.me/theorems/610583c2-2d8e-4545-9859-7a7ad572dc43

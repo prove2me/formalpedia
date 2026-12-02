@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0d.Thm_SmallClassesNeighbourhood_Linear_profile_defect_distinct
 -- name    : SmallClassesNeighbourhood.Linear.profile_defect_distinct
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T16:36:36.361891+00:00
 -- url     : https://prove2.me/theorems/3b0da2fc-1bfc-46f8-a6b5-ea745ff76537

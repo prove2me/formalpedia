@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_95.Thm_Formalism_L2_DIV_basisAtEx
 -- name    : Formalism.L2.DIV.basisAtEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T09:26:04.978221+00:00
 -- url     : https://prove2.me/theorems/ff9534ed-86ac-5a6b-a9eb-d5a3a0acc4ec

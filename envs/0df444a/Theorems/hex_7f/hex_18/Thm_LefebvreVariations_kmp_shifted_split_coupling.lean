@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_18.Thm_LefebvreVariations_kmp_shifted_split_coupling
 -- name    : LefebvreVariations.kmp_shifted_split_coupling
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:50:19.090747+00:00
 -- url     : https://prove2.me/theorems/7f180b58-90ae-4769-a07a-2496b79d2319

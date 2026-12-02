@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a9.Thm_SingleSampleCombPI_XOS_Supplement_proposition_2_1
 -- name    : SingleSampleCombPI.XOS.Supplement.proposition_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:42:14.724625+00:00
 -- url     : https://prove2.me/theorems/d3a924c2-1eab-46f7-b466-469ddc368c21

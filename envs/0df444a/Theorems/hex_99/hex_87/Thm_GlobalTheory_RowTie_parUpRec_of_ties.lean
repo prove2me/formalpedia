@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_87.Thm_GlobalTheory_RowTie_parUpRec_of_ties
 -- name    : GlobalTheory.RowTie.parUpRec_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:32:42.947938+00:00
 -- url     : https://prove2.me/theorems/998772a9-577f-51e3-adc7-934d453d27b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_85.Thm_P2M_GroundTheory_LocalField_extendScalars_restrictScalars__981e08748a96
 -- name    : P2M_GroundTheory_LocalField_extendScalars_restrictScalars__981e08748a96
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:24:05.250195+00:00
 -- url     : https://prove2.me/theorems/7385741f-79eb-5418-82f1-a61451f61bc0

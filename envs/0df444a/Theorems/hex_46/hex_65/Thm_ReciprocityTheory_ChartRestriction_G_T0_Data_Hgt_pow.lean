@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_65.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_Hgt_pow
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.Hgt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T05:40:00.880751+00:00
 -- url     : https://prove2.me/theorems/46655f51-ac86-5843-86b7-2e5b731f2e41

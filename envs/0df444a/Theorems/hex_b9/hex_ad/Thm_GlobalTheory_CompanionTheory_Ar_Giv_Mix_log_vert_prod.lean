@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ad.Thm_GlobalTheory_CompanionTheory_Ar_Giv_Mix_log_vert_prod
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.Mix.log_vert_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:50:00.626146+00:00
 -- url     : https://prove2.me/theorems/b9ad135b-087b-5ed0-a6bd-2310548dabc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5b.Thm_Formalism_FourierDecayAlt_P_NFx3_sum_mkPair
 -- name    : Formalism.FourierDecayAlt.P.NFx3.sum_mkPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:47:24.00393+00:00
 -- url     : https://prove2.me/theorems/6f5b6c80-369a-5b59-9952-0816ac6e089f

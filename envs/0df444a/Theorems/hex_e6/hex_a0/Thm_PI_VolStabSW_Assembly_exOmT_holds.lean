@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a0.Thm_PI_VolStabSW_Assembly_exOmT_holds
 -- name    : PI.VolStabSW.Assembly.exOmT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:38:29.621441+00:00
 -- url     : https://prove2.me/theorems/e6a09f19-2d27-444c-a033-77bbc255c766

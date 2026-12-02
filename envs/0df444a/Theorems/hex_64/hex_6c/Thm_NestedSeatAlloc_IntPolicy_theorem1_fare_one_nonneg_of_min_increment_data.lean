@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_6c.Thm_NestedSeatAlloc_IntPolicy_theorem1_fare_one_nonneg_of_min_increment_data
 -- name    : NestedSeatAlloc.IntPolicy.theorem1_fare_one_nonneg_of_min_increment_data
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-07T21:08:58.157512+00:00
 -- url     : https://prove2.me/theorems/646cb24e-a170-4d36-b058-d0b3bcff3283

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_26.Thm_BookProof_FockWeightedSchur_osc_essentiallySelfAdjointOn_core
 -- name    : BookProof.FockWeightedSchur.osc_essentiallySelfAdjointOn_core
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:33:30.497026+00:00
 -- url     : https://prove2.me/theorems/7726452c-4b4d-40d1-ab82-3703b4e6c4ed

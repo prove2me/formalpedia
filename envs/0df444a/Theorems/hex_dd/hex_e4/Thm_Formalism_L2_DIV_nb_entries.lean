@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e4.Thm_Formalism_L2_DIV_nb_entries
 -- name    : Formalism.L2.DIV.nb_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:43:01.749977+00:00
 -- url     : https://prove2.me/theorems/dde46218-4c10-51c8-955f-1721b276e6eb

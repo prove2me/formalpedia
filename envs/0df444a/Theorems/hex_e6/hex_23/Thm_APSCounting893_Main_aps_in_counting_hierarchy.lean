@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_23.Thm_APSCounting893_Main_aps_in_counting_hierarchy
 -- name    : APSCounting893.Main.aps_in_counting_hierarchy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T07:01:24.001402+00:00
 -- url     : https://prove2.me/theorems/e6238232-d82c-4a9e-a19e-e200315682dd

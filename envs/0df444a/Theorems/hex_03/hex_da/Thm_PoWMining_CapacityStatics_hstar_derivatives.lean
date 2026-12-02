@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_da.Thm_PoWMining_CapacityStatics_hstar_derivatives
 -- name    : PoWMining.CapacityStatics.hstar_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:01:27.004014+00:00
 -- url     : https://prove2.me/theorems/03da6f2c-8325-4ee8-bbe4-1ce939eef891

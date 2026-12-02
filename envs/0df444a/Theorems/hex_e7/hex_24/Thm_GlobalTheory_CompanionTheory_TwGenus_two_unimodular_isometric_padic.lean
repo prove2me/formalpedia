@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_24.Thm_GlobalTheory_CompanionTheory_TwGenus_two_unimodular_isometric_padic
 -- name    : GlobalTheory.CompanionTheory.TwGenus.two_unimodular_isometric_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T10:34:58.493129+00:00
 -- url     : https://prove2.me/theorems/e724c9bd-29be-4e2a-a94f-dcb8f9a399bf

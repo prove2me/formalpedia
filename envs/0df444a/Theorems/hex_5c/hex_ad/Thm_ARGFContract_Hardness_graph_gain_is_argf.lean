@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ad.Thm_ARGFContract_Hardness_graph_gain_is_argf
 -- name    : ARGFContract.Hardness.graph_gain_is_argf
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:47:01.637342+00:00
 -- url     : https://prove2.me/theorems/5cada563-b0dd-40aa-ac88-b086128ce569

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d5.Thm_GlobalTheory_ZH_TestMap_iSup_comb_eq_top
 -- name    : GlobalTheory.ZH.TestMap.iSup_comb_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:28:03.315025+00:00
 -- url     : https://prove2.me/theorems/18d5737b-9c96-5a3b-ba16-98245fc6f4ab

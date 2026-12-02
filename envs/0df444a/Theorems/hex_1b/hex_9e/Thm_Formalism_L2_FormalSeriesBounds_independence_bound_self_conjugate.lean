@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9e.Thm_Formalism_L2_FormalSeriesBounds_independence_bound_self_conjugate
 -- name    : Formalism.L2.FormalSeriesBounds.independence_bound_self_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:31:01.987443+00:00
 -- url     : https://prove2.me/theorems/1b9efb80-dd1b-5c74-9bc4-4f535735a056

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6e.Thm_GlobalTheory_T_line_lattice_family_model
 -- name    : GlobalTheory.T.line_lattice_family_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:42:41.314323+00:00
 -- url     : https://prove2.me/theorems/0b6e655e-c06b-4aaa-bcf2-23e597ca426d

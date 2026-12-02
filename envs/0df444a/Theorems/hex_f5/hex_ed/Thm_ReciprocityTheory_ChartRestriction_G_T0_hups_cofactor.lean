@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ed.Thm_ReciprocityTheory_ChartRestriction_G_T0_hups_cofactor
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.hups_cofactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T06:07:08.745871+00:00
 -- url     : https://prove2.me/theorems/f5ed8f38-0b29-523e-ad62-c2061fee67b5

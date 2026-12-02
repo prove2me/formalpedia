@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e8.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PoleDisc_exists_disc
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PoleDisc.exists_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:26:37.248401+00:00
 -- url     : https://prove2.me/theorems/a3e858e5-85db-5b09-b332-85edbdfad077

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2d.Thm_Formalism_L2_AlgTh_RepresentativeBijection_relIdx_prod
 -- name    : Formalism.L2.AlgTh.RepresentativeBijection.relIdx_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:41:57.987217+00:00
 -- url     : https://prove2.me/theorems/3c2d8e6a-08bd-5b35-8c90-39b5e31460f7

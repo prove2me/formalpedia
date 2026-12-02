@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_61.Thm_StructEstMDP_FiniteTime_theorem_1_explicit
 -- name    : StructEstMDP.FiniteTime.theorem_1_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:12:27.677815+00:00
 -- url     : https://prove2.me/theorems/b961936a-be5d-47dc-b371-f0f53bcfdfdb

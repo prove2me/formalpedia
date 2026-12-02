@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c3.Thm_LateralTheory_KummerTheory_AW_wd_aw
 -- name    : LateralTheory.KummerTheory.AW.wd_aw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T19:40:55.880385+00:00
 -- url     : https://prove2.me/theorems/e8c3dffd-0f71-5757-986f-96557ac33092

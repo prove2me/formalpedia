@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_df.Thm_QuantumKtSoI_lemma_4_6
 -- name    : QuantumKtSoI.lemma_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-11T08:41:22.706088+00:00
 -- url     : https://prove2.me/theorems/cddfe4e8-06f3-4f77-87b6-2ee17fc541d6

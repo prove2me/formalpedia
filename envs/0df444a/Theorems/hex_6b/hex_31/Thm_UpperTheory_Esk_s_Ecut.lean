@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_31.Thm_UpperTheory_Esk_s_Ecut
 -- name    : UpperTheory.Esk.s_Ecut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:30:51.267638+00:00
 -- url     : https://prove2.me/theorems/6b314653-96f8-5459-bb80-9a1250872e91

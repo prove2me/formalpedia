@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a0.Thm_GlobalTheory_LKLoc_sig_iterate_r
 -- name    : GlobalTheory.LKLoc.sig_iterate_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T15:50:03.367151+00:00
 -- url     : https://prove2.me/theorems/29a0f722-0827-5864-988b-dc94f581c952

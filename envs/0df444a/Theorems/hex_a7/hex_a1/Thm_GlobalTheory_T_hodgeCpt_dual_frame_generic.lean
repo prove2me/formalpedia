@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a1.Thm_GlobalTheory_T_hodgeCpt_dual_frame_generic
 -- name    : GlobalTheory.T.hodgeCpt_dual_frame_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:53:11.840219+00:00
 -- url     : https://prove2.me/theorems/a7a1be58-ec34-4d7e-bb45-afcbab46a010

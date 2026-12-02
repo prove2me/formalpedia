@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7b.Thm_GlobalTheory_Mem_Top_EvG_imp
 -- name    : GlobalTheory.Mem.Top.EvG.imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:08:09.960326+00:00
 -- url     : https://prove2.me/theorems/1b7b504f-5ad0-560b-9bd8-c60830c3db64

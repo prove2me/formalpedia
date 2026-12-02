@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_55.Thm_GlobalTheory_RealSymplForm_tr_J_left
 -- name    : GlobalTheory.RealSymplForm.tr_J_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:57:37.613404+00:00
 -- url     : https://prove2.me/theorems/c9556537-6066-5a06-8f02-f455405cb958

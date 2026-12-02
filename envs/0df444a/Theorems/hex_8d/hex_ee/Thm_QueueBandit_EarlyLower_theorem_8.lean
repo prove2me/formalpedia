@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ee.Thm_QueueBandit_EarlyLower_theorem_8
 -- name    : QueueBandit.EarlyLower.theorem_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T23:33:25.22484+00:00
 -- url     : https://prove2.me/theorems/8deebf23-f8e4-46c5-b6bf-8fb7c5d8ff2a

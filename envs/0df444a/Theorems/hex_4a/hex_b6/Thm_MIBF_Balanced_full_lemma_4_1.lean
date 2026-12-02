@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b6.Thm_MIBF_Balanced_full_lemma_4_1
 -- name    : MIBF.Balanced.full_lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:59:07.783942+00:00
 -- url     : https://prove2.me/theorems/4ab69ad4-7437-4d26-9c74-027eca8ae5d9

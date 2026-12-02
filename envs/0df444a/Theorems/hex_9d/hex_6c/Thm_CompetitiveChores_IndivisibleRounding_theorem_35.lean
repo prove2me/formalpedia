@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6c.Thm_CompetitiveChores_IndivisibleRounding_theorem_35
 -- name    : CompetitiveChores.IndivisibleRounding.theorem_35
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T11:00:37.354988+00:00
 -- url     : https://prove2.me/theorems/9d6c7406-b2c7-469e-9a96-554d33bb608d

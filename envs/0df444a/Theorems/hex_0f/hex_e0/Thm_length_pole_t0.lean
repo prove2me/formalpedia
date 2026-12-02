@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e0.Thm_length_pole_t0
 -- name    : length_pole_t0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:37:30.051827+00:00
 -- url     : https://prove2.me/theorems/0fe07224-0462-57dc-aabf-67d2f1807e30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_21.Thm_GlobalTheory_L2LimitHolomorphic_exists_holo_ae_eq
 -- name    : GlobalTheory.L2LimitHolomorphic.exists_holo_ae_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:20:03.312967+00:00
 -- url     : https://prove2.me/theorems/2121d196-ddf6-5177-a2ff-f28834aa2832

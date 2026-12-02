@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7b.Thm_GlobalTheory_T_vertical_divisor_geometric_number
 -- name    : GlobalTheory.T.vertical_divisor_geometric_number
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:18:45.016158+00:00
 -- url     : https://prove2.me/theorems/897bfb8c-2c44-5346-bbaa-3534bdd09797

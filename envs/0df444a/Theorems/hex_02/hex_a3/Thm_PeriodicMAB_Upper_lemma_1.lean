@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a3.Thm_PeriodicMAB_Upper_lemma_1
 -- name    : PeriodicMAB.Upper.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:20:43.029293+00:00
 -- url     : https://prove2.me/theorems/02a3bdec-74a9-4a6e-97c2-16cf1d6791d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_03.Thm_GlobalTheory_DetInv_exists_detElt_lieRank
 -- name    : GlobalTheory.DetInv.exists_detElt_lieRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:28:47.612131+00:00
 -- url     : https://prove2.me/theorems/4d033f43-0b96-5a31-b1a9-4d686bdffe88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bd.Thm_UpperTheory_V_Pa_locLemma
 -- name    : UpperTheory.V.Pa.locLemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:15:22.737207+00:00
 -- url     : https://prove2.me/theorems/cdbd8923-be5b-58f1-8bf1-bd26f9f23a58

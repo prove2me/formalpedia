@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_be.Thm_GroundTheory_Arith_SchemeCoh_surjective_app_of_epi
 -- name    : GroundTheory.Arith.SchemeCoh.surjective_app_of_epi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:25:12.571612+00:00
 -- url     : https://prove2.me/theorems/72be7479-ea10-5d71-92e7-52d95e71fc0f

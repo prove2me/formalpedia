@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c1.Thm_PositivityTheory_Stage1_PM_realMetaplecticRepresentation
 -- name    : PositivityTheory.Stage1.PM.realMetaplecticRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:56:40.06108+00:00
 -- url     : https://prove2.me/theorems/93c1ad51-4285-5ea0-9608-96ff74c1376c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_36.Thm_UpperTheory_V_Pr_niceOf
 -- name    : UpperTheory.V.Pr.niceOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:44:09.703827+00:00
 -- url     : https://prove2.me/theorems/fe3649ff-ad4f-52ca-8d48-f2b6fa149566

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_41.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_vtOver_pull
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.vtOver_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T02:25:01.766738+00:00
 -- url     : https://prove2.me/theorems/1e419ec3-0c00-486f-b7f7-38e41760d06f

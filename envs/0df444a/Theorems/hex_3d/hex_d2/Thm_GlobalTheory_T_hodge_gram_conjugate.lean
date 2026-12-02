@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d2.Thm_GlobalTheory_T_hodge_gram_conjugate
 -- name    : GlobalTheory.T.hodge_gram_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T11:28:46.487885+00:00
 -- url     : https://prove2.me/theorems/3dd27e9b-429b-43df-9175-40e4c3952abb

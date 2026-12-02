@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0b.Thm_Formalism_L2_SG_Closed_volume_normalized_all
 -- name    : Formalism.L2.SG.Closed.volume_normalized_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T13:29:17.697965+00:00
 -- url     : https://prove2.me/theorems/6d0b117b-5c41-5ffb-a510-39b7682dbaca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1d.Thm_QSampVerif_lemma_3_19
 -- name    : QSampVerif.lemma_3_19
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-11T08:27:31.531204+00:00
 -- url     : https://prove2.me/theorems/881d2782-ba77-44c4-bb9e-72b86decc662

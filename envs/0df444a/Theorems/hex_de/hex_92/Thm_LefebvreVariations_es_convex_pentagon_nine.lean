@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_92.Thm_LefebvreVariations_es_convex_pentagon_nine
 -- name    : LefebvreVariations.es_convex_pentagon_nine
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:50:34.041205+00:00
 -- url     : https://prove2.me/theorems/de92e565-b8b3-437b-8ef1-cc5cf5dc187d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_08.Thm_GMRDiversity_lemma_2_truncation
 -- name    : GMRDiversity.lemma_2_truncation
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-12T06:44:22.026201+00:00
 -- url     : https://prove2.me/theorems/16080d7b-8e64-4cfc-b0dc-0ef9552df795

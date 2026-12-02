@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_01.Thm_GlobalTheory_CompanionTheory_Ar_Giv_mass_eq_of_degrees
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.mass_eq_of_degrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:08:11.594857+00:00
 -- url     : https://prove2.me/theorems/bd0168eb-81bc-526c-b14e-4c5b0cbfcced

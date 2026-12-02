@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ec.Thm_Formalism_InvariantFactorPaths_G7_Top_betaNonVacuous
 -- name    : Formalism.InvariantFactorPaths.G7.Top.betaNonVacuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:43:32.160803+00:00
 -- url     : https://prove2.me/theorems/11ec4aa4-9105-559f-9241-68cb8727d0b5

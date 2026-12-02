@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e6.Thm_LateralTheory_EtaleFoundations_etale_cup_alexanderWhitney_leibniz_succ_holds
 -- name    : LateralTheory.EtaleFoundations.etale_cup_alexanderWhitney_leibniz_succ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T20:59:37.436141+00:00
 -- url     : https://prove2.me/theorems/ede616ed-96ce-5417-aff9-cfdacdd4e239

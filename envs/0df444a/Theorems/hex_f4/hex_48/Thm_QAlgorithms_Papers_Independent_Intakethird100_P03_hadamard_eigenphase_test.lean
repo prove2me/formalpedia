@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_48.Thm_QAlgorithms_Papers_Independent_Intakethird100_P03_hadamard_eigenphase_test
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P03.hadamard_eigenphase_test
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T03:59:27.536456+00:00
 -- url     : https://prove2.me/theorems/f4483350-fd1d-40d0-a5e0-6537530a53d9

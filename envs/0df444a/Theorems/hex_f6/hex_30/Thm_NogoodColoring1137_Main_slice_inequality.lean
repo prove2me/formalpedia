@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_30.Thm_NogoodColoring1137_Main_slice_inequality
 -- name    : NogoodColoring1137.Main.slice_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T17:01:26.294127+00:00
 -- url     : https://prove2.me/theorems/f6308333-b7f2-408f-8d9a-02b782d2b22e

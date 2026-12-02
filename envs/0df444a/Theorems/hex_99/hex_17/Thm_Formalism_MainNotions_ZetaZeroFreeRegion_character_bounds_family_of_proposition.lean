@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_17.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_character_bounds_family_of_proposition
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.character_bounds_family_of_proposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:10:23.91428+00:00
 -- url     : https://prove2.me/theorems/99178df5-e0b6-5048-abe1-8338459214e8

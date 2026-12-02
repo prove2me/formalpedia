@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_15.Thm_NestedSeatAlloc_IntPolicy_theorem1_global_optimality
 -- name    : NestedSeatAlloc.IntPolicy.theorem1_global_optimality
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-05T23:34:42.320802+00:00
 -- url     : https://prove2.me/theorems/fb159ab4-d38f-4b76-9d2b-f2b8da5b632e

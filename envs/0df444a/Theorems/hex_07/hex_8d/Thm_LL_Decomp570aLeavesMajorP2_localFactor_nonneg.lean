@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8d.Thm_LL_Decomp570aLeavesMajorP2_localFactor_nonneg
 -- name    : LL_Decomp570aLeavesMajorP2.localFactor_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-11-30T11:43:20.572051+00:00
 -- url     : https://prove2.me/theorems/078df31e-1b9d-59a3-b8b0-a520f4555884

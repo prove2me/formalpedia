@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e5.Thm_UpperTheory_V_Fr_fib_dim
 -- name    : UpperTheory.V.Fr.fib_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:03:20.366555+00:00
 -- url     : https://prove2.me/theorems/d1e5e97d-58fb-5c3d-8af9-2c7bdb7f87b8

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for APSCounting893.Main.aps_in_counting_hierarchy
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-11-30T10:18:04.358391+00:00
 -- url     : https://prove2.me/submissions/b3a9dc1e-ba66-43e5-bb32-a253ef109a01
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_d4.hex_0b.Def_APSCounting893_Main_CountingHierarchy
 import Theorems.hex_02.hex_a0.Thm_APSCounting893_Main_native_polynomial_oracle_preimage

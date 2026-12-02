@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_27.Thm_ReciprocityTheory_PGsh_Up_lengthDegree_of_frobenius
 -- name    : ReciprocityTheory.PGsh.Up.lengthDegree_of_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T17:11:26.060602+00:00
 -- url     : https://prove2.me/theorems/25277d10-0f63-44bf-8d4f-1bf5a5d42e7a

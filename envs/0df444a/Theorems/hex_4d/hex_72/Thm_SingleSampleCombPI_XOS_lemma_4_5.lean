@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_72.Thm_SingleSampleCombPI_XOS_lemma_4_5
 -- name    : SingleSampleCombPI.XOS.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T09:10:42.736226+00:00
 -- url     : https://prove2.me/theorems/4d720809-4861-4a45-b6df-c8b9e6ac3e84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_fb.Thm_GlobalTheory_OneBasis_Calc_existsUnique_thru
 -- name    : GlobalTheory.OneBasis.Calc.existsUnique_thru
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:37:15.543839+00:00
 -- url     : https://prove2.me/theorems/3bfb3496-4f49-4fa1-bfef-8eaeb1be4908

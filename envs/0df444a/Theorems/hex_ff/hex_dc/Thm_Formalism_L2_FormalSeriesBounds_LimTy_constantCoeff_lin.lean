@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_dc.Thm_Formalism_L2_FormalSeriesBounds_LimTy_constantCoeff_lin
 -- name    : Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:13:55.309055+00:00
 -- url     : https://prove2.me/theorems/ffdcdbc3-0e2e-5d3d-bc71-dca0e00514a8

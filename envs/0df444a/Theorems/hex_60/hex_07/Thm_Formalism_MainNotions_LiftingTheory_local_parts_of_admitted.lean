@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_07.Thm_Formalism_MainNotions_LiftingTheory_local_parts_of_admitted
 -- name    : Formalism.MainNotions.LiftingTheory.local_parts_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:15:55.469793+00:00
 -- url     : https://prove2.me/theorems/60078ba8-0021-51e5-b102-6d4d71f101a5

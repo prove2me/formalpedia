@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_19.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_sg_part
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.sg_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T05:55:15.354346+00:00
 -- url     : https://prove2.me/theorems/bc19e0fc-79d4-5de2-947c-2d7d6f5abdf5

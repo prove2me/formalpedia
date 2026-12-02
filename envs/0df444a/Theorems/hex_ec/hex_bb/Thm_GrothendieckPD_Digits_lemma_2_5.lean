@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_bb.Thm_GrothendieckPD_Digits_lemma_2_5
 -- name    : GrothendieckPD.Digits.lemma_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:05:47.051268+00:00
 -- url     : https://prove2.me/theorems/ecbbfe28-dca5-4451-acf3-34c3a8570ae4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_35.Thm_LateralTheory_KummerTheory_AW_cup_mk
 -- name    : LateralTheory.KummerTheory.AW.cup_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T19:41:00.268513+00:00
 -- url     : https://prove2.me/theorems/b835b941-110b-51d1-92c7-047ca03f0792

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_56.Thm_PI_VolStabSW_RPA_kap_integral
 -- name    : PI.VolStabSW.RPA.kap_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T23:10:12.943276+00:00
 -- url     : https://prove2.me/theorems/5f5604fe-5c11-4910-9518-3d795c2862b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b8.Thm_DeepSets_Supplement_theorem_7_continuous_sum_decomposition
 -- name    : DeepSets.Supplement.theorem_7_continuous_sum_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T04:27:00.33823+00:00
 -- url     : https://prove2.me/theorems/d3b8c4df-d099-5a13-aef9-dcd891a80140

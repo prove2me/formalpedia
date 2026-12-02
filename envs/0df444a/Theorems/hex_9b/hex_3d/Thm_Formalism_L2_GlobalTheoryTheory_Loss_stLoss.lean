@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3d.Thm_Formalism_L2_GlobalTheoryTheory_Loss_stLoss
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.stLoss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:37:20.844974+00:00
 -- url     : https://prove2.me/theorems/9b3d84f3-346a-4af0-90c6-750e3196390e

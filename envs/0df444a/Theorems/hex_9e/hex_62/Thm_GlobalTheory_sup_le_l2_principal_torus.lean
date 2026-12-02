@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_62.Thm_GlobalTheory_sup_le_l2_principal_torus
 -- name    : GlobalTheory.sup_le_l2_principal_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T23:23:26.641296+00:00
 -- url     : https://prove2.me/theorems/9e62cdb7-d818-479a-b1ff-5d538201aa60

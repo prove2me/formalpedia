@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_98.Thm_QGraphColl_lemma_3_3
 -- name    : QGraphColl.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:11:14.971964+00:00
 -- url     : https://prove2.me/theorems/dd98930b-62ef-4e36-a07f-d26f03cc02bd

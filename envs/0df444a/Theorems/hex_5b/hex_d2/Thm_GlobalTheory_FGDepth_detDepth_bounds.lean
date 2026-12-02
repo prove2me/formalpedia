@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d2.Thm_GlobalTheory_FGDepth_detDepth_bounds
 -- name    : GlobalTheory.FGDepth.detDepth_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T21:28:58.791148+00:00
 -- url     : https://prove2.me/theorems/5bd2ebee-1eec-482d-a9fc-526847960465

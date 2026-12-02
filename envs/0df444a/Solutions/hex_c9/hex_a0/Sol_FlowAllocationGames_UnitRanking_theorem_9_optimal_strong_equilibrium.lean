@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-01T06:21:27.896207+00:00
 -- url     : https://prove2.me/submissions/09a7b2b5-7f9b-446a-b7ce-298f9fe55273
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_bb.hex_f1.Thm_FlowAllocationGames_UnitRanking_maxCirc_spec
 import Theorems.hex_bf.hex_81.Thm_FlowAllocationGames_UnitRanking_max_circulation_upper_bound

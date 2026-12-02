@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_08.Thm_CubicProductLB_eq_360
 -- name    : CubicProductLB.eq_360
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:22:49.225131+00:00
 -- url     : https://prove2.me/theorems/8e08598b-3ab6-468a-8a36-956c8da7c801

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1d.Thm_Formalism_L2_GlobalTheoryTheory_Loss_stCore
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.stCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:28:05.540748+00:00
 -- url     : https://prove2.me/theorems/411d9fff-e92a-5c56-9f41-205ea4b9daee

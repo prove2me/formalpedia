@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f7.Thm_Formalism_L2_FormalSeriesBounds_FunEq_triple_multiplication_frobenius
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.triple_multiplication_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:43:31.165157+00:00
 -- url     : https://prove2.me/theorems/f7f7210c-a3de-5fba-9428-1bec067fd7c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_9a.Thm_Formalism_L2_FormalSeriesBounds_chart_hypothesis_of_characters
 -- name    : Formalism.L2.FormalSeriesBounds.chart_hypothesis_of_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:06:15.11555+00:00
 -- url     : https://prove2.me/theorems/b29a54e6-5362-5a87-a7b1-7a95ec9ee3de

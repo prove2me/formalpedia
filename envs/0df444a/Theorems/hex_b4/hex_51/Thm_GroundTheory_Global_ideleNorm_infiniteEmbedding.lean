@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_51.Thm_GroundTheory_Global_ideleNorm_infiniteEmbedding
 -- name    : GroundTheory.Global.ideleNorm_infiniteEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:54:05.229687+00:00
 -- url     : https://prove2.me/theorems/b451afba-de89-5a0d-b813-599089d97bfb

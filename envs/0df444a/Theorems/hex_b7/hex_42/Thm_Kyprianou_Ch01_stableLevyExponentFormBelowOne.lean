@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_42.Thm_Kyprianou_Ch01_stableLevyExponentFormBelowOne
 -- name    : Kyprianou.Ch01.stableLevyExponentFormBelowOne
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T15:44:13.083326+00:00
 -- url     : https://prove2.me/theorems/b7428540-e7e9-4cf4-9a22-24bbe2ef2309

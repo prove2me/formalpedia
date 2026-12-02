@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7b.Thm_Formalism_ExponentWindows_E_partner_lattice_exists
 -- name    : Formalism.ExponentWindows.E.partner_lattice_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:40:21.327526+00:00
 -- url     : https://prove2.me/theorems/407b4773-604f-5540-a128-03f2cdcf8fcf

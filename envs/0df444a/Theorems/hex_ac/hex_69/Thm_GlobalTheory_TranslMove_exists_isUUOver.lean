@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_69.Thm_GlobalTheory_TranslMove_exists_isUUOver
 -- name    : GlobalTheory.TranslMove.exists_isUUOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T11:55:02.292866+00:00
 -- url     : https://prove2.me/theorems/ac692de0-763f-55cf-9b66-e50b2cea0a68

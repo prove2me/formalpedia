@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_89.Thm_LostSalesConstantOrder_LargeLeadTime_theorem_11
 -- name    : LostSalesConstantOrder.LargeLeadTime.theorem_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T18:03:12.564144+00:00
 -- url     : https://prove2.me/theorems/c1892f3c-41c4-4963-bc8a-91b02a12f5e3

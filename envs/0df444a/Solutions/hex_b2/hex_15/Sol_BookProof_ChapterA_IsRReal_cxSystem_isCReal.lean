@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BookProof.ChapterA.IsRReal.cxSystem_isCReal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @leonardopedro
 -- created : 2026-11-06T15:11:51.200447+00:00
 -- url     : https://prove2.me/submissions/e3585944-9633-4b10-a7a2-32091c9e7fe8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- Generated from ChapterA1c.lean — solution of BookProof.ChapterA.IsRReal.cxSystem_isCReal
 import Mathlib

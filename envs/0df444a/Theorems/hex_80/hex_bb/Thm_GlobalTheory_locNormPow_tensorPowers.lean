@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_bb.Thm_GlobalTheory_locNormPow_tensorPowers
 -- name    : GlobalTheory.locNormPow_tensorPowers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:36:47.619694+00:00
 -- url     : https://prove2.me/theorems/80bb5537-e865-5fc8-adb0-faa7bc11513b

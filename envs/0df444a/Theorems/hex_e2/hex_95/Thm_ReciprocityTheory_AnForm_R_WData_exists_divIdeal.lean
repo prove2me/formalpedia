@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_95.Thm_ReciprocityTheory_AnForm_R_WData_exists_divIdeal
 -- name    : ReciprocityTheory.AnForm.R.WData.exists_divIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:19:28.771514+00:00
 -- url     : https://prove2.me/theorems/e295c94a-597f-528b-b26e-be4790c9d8fd

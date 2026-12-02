@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a7.Thm_ExpandedEFDAGShortSimplification_expansion_and_short_frege_derivation
 -- name    : ExpandedEFDAGShortSimplification.expansion_and_short_frege_derivation
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T14:06:56.391149+00:00
 -- url     : https://prove2.me/theorems/dda7d165-253e-50c4-947c-1480acb528fe

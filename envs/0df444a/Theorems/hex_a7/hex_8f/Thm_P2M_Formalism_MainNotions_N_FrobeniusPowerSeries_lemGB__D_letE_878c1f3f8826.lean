@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_8f.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_lemGB__D_letE_878c1f3f8826
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_lemGB__D_letE_878c1f3f8826
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T22:39:16.935894+00:00
 -- url     : https://prove2.me/theorems/a78facfe-95d5-56f6-a150-8e72ceb2e70c

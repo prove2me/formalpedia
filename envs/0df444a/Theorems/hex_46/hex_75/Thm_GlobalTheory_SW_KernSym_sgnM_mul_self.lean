@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_75.Thm_GlobalTheory_SW_KernSym_sgnM_mul_self
 -- name    : GlobalTheory.SW.KernSym.sgnM_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:40:40.675468+00:00
 -- url     : https://prove2.me/theorems/46758f1d-4b99-4b1a-a9ce-a0a41eea5020

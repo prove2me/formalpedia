@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_37.Thm_APSCounting893_Main_Supplement_pointwise_iff_global
 -- name    : APSCounting893.Main.Supplement.pointwise_iff_global
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:11:11.016187+00:00
 -- url     : https://prove2.me/theorems/1d3759c0-725c-4f83-813c-e03e888684b0

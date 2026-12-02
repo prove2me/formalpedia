@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5d.Thm_UpperTheory_V_X_So_locKill
 -- name    : UpperTheory.V.X.So.locKill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:19:36.579243+00:00
 -- url     : https://prove2.me/theorems/8e5d2aa3-8f2e-545a-be44-b04c933783c7

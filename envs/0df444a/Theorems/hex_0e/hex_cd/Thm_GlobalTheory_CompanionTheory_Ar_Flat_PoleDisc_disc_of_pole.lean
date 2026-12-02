@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_cd.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PoleDisc_disc_of_pole
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PoleDisc.disc_of_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:26:15.515592+00:00
 -- url     : https://prove2.me/theorems/0ecd9459-295c-5951-8083-1478ec466609

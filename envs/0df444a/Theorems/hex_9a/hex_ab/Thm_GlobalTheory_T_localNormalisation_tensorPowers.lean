@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ab.Thm_GlobalTheory_T_localNormalisation_tensorPowers
 -- name    : GlobalTheory.T.localNormalisation_tensorPowers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:42:40.853978+00:00
 -- url     : https://prove2.me/theorems/9aab74ea-36bc-58fb-93f4-e30b6ef264c6

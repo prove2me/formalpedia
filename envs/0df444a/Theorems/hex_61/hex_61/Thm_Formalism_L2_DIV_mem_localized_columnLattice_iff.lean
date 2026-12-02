@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_61.Thm_Formalism_L2_DIV_mem_localized_columnLattice_iff
 -- name    : Formalism.L2.DIV.mem_localized_columnLattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:15:23.521681+00:00
 -- url     : https://prove2.me/theorems/616124ab-5615-50a2-a2d4-f772b2e145d6

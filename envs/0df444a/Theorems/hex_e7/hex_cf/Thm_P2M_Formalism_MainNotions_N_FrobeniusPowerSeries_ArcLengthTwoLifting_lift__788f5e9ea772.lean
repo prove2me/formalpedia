@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cf.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_ArcLengthTwoLifting_lift__788f5e9ea772
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_ArcLengthTwoLifting_lift__788f5e9ea772
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:03:59.955658+00:00
 -- url     : https://prove2.me/theorems/e7cf8b7a-304e-57b7-bc54-4013b45eb546

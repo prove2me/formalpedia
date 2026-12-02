@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7a.Thm_GlobalTheory_RunNuTest_weights
 -- name    : GlobalTheory.RunNuTest.weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T21:33:25.187345+00:00
 -- url     : https://prove2.me/theorems/4c7afe12-f46c-5aad-b734-f43080faf316

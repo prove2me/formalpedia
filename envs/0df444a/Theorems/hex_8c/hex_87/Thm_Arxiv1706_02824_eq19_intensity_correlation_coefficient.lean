@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_87.Thm_Arxiv1706_02824_eq19_intensity_correlation_coefficient
 -- name    : Arxiv1706_02824.eq19_intensity_correlation_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T01:15:26.352479+00:00
 -- url     : https://prove2.me/theorems/8c874e9c-21f2-4c37-86f8-4fc4fc9c456a

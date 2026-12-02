@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GIGnBounds.Tail.lemma_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-10-25T00:10:52.912415+00:00
 -- url     : https://prove2.me/submissions/cf99aef1-f374-4b45-8310-34806c425bdc
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d9.hex_7d.Def_GIGnBounds_Tail_Setting

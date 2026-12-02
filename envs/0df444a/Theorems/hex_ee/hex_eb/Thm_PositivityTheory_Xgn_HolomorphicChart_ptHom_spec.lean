@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_eb.Thm_PositivityTheory_Xgn_HolomorphicChart_ptHom_spec
 -- name    : PositivityTheory.Xgn.HolomorphicChart.ptHom_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:20:23.576036+00:00
 -- url     : https://prove2.me/theorems/eeeb0236-d620-47bd-83cf-94634ed95acb

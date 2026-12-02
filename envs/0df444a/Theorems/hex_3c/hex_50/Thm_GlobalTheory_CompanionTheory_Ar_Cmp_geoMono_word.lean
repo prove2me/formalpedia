@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_50.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_geoMono_word
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.geoMono_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:48:00.999325+00:00
 -- url     : https://prove2.me/theorems/3c5023bb-1e4a-5779-9f6f-ef2cb4f4c673

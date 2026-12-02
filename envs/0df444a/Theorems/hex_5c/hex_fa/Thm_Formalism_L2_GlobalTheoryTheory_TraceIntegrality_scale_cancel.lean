@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fa.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_scale_cancel
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.scale_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:37:38.821272+00:00
 -- url     : https://prove2.me/theorems/5cfa3d8a-be6c-56a0-9c84-2db602b2cc36

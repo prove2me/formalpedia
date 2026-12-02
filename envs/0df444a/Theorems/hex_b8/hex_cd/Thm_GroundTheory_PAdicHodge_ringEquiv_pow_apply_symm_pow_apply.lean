@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cd.Thm_GroundTheory_PAdicHodge_ringEquiv_pow_apply_symm_pow_apply
 -- name    : GroundTheory.PAdicHodge.ringEquiv_pow_apply_symm_pow_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T23:48:15.671876+00:00
 -- url     : https://prove2.me/theorems/b8cd7617-8bae-4d5c-a5a6-5fa6651d4be6

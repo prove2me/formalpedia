@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_13.Thm_ReciprocityTheory_ChartRestriction_G_Geo_stokes_of_resolution
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.stokes_of_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:04:18.028552+00:00
 -- url     : https://prove2.me/theorems/9d131cff-02e9-5ddc-bc73-5bf83cc1f945

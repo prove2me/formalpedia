@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e1.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjFrameFibrePt_eval__inl_mul_eq_zero_41ef77c05822
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjFrameFibrePt_eval__inl_mul_eq_zero_41ef77c05822
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:23:39.3353+00:00
 -- url     : https://prove2.me/theorems/f0e11d2f-4836-527a-a595-8d7eb399901c

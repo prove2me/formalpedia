@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ArithmeticKakeya.lemm_sums_differences_barrier
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Secousses
 -- created : 2026-11-24T22:50:19.679603+00:00
 -- url     : https://prove2.me/submissions/1f0aa840-e287-4056-98b3-a39a2ba3a542
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_b0.hex_b3.Def_ArithmeticKakeya_grid

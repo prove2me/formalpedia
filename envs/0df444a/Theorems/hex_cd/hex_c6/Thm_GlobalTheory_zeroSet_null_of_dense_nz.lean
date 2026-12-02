@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c6.Thm_GlobalTheory_zeroSet_null_of_dense_nz
 -- name    : GlobalTheory.zeroSet_null_of_dense_nz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:43:02.339613+00:00
 -- url     : https://prove2.me/theorems/cdc65d74-a85c-5509-9054-e2a4b6ab3759

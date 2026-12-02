@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b6.Thm_GlobalTheory_T_eisensteinWeierstrass_values_lattice_tau
 -- name    : GlobalTheory.T.eisensteinWeierstrass_values_lattice_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T12:44:20.225698+00:00
 -- url     : https://prove2.me/theorems/9cb6d656-5ce6-5b86-9b78-17a68c2ed30e

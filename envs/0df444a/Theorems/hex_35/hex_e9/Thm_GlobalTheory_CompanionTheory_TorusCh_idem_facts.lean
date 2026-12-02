@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e9.Thm_GlobalTheory_CompanionTheory_TorusCh_idem_facts
 -- name    : GlobalTheory.CompanionTheory.TorusCh.idem_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:20:08.92598+00:00
 -- url     : https://prove2.me/theorems/35e9c1fa-b5ec-5019-8d65-eab249b52f27

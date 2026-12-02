@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b5.Thm_Formalism_MainNotions_TwistedPlaces_point_bound
 -- name    : Formalism.MainNotions.TwistedPlaces.point_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:49:16.89527+00:00
 -- url     : https://prove2.me/theorems/47b5717e-66a4-5265-9257-21ebe753748c

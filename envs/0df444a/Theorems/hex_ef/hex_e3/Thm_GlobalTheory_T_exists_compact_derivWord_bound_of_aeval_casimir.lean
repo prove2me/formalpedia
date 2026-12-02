@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e3.Thm_GlobalTheory_T_exists_compact_derivWord_bound_of_aeval_casimir
 -- name    : GlobalTheory.T.exists_compact_derivWord_bound_of_aeval_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:47:40.997866+00:00
 -- url     : https://prove2.me/theorems/efe3102b-9436-461a-8e7b-8eed3a39a1b9

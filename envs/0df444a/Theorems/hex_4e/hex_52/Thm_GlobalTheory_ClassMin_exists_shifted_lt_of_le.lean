@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_52.Thm_GlobalTheory_ClassMin_exists_shifted_lt_of_le
 -- name    : GlobalTheory.ClassMin.exists_shifted_lt_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T11:11:39.480328+00:00
 -- url     : https://prove2.me/theorems/4e52c90a-ed9e-467b-85c8-27a61356dae7

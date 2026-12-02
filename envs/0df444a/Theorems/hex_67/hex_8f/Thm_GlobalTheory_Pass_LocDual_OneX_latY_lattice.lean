@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8f.Thm_GlobalTheory_Pass_LocDual_OneX_latY_lattice
 -- name    : GlobalTheory.Pass.LocDual.OneX.latY_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:15:09.327256+00:00
 -- url     : https://prove2.me/theorems/678fef29-6845-5390-8d75-3f3ce642850c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c8.Thm_UpperTheory_KStar_S0_factorization_conductor_le_localLevel
 -- name    : UpperTheory.KStar.S0.factorization_conductor_le_localLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T00:27:09.205952+00:00
 -- url     : https://prove2.me/theorems/f0c8f604-44d8-494e-971a-0cc859037bac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_51.Thm_LateralTheory_Fin_EtaleCupProductNaturalInCoefficients_etale_alexander_whitney_cup_leibniz_rule_succ_of_components
 -- name    : LateralTheory.Fin.EtaleCupProductNaturalInCoefficients.etale_alexander_whitney_cup_leibniz_rule_succ_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:02:37.743711+00:00
 -- url     : https://prove2.me/theorems/c1512acc-2962-5a6b-b84e-0642f198a4c8

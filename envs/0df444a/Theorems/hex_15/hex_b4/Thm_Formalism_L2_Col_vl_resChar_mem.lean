@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b4.Thm_Formalism_L2_Col_vl_resChar_mem
 -- name    : Formalism.L2.Col.vl_resChar_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T10:26:37.684785+00:00
 -- url     : https://prove2.me/theorems/15b46e36-7440-5bcc-b9f8-1f1b6befb78f

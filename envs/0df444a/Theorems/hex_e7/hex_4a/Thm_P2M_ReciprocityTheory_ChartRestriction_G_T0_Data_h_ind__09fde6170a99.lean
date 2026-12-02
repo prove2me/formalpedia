@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4a.Thm_P2M_ReciprocityTheory_ChartRestriction_G_T0_Data_h_ind__09fde6170a99
 -- name    : P2M_ReciprocityTheory_ChartRestriction_G_T0_Data_h_ind__09fde6170a99
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T05:38:26.884795+00:00
 -- url     : https://prove2.me/theorems/e74a7d5a-9994-5c01-bc7c-6fe444ec15d7

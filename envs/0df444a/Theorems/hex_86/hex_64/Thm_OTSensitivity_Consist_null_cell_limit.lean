@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_64.Thm_OTSensitivity_Consist_null_cell_limit
 -- name    : OTSensitivity.Consist.null_cell_limit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:35:25.29684+00:00
 -- url     : https://prove2.me/theorems/86643a7c-6044-4e24-b741-df393ad7d6ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2c.Thm_GlobalTheory_T_exists_isSec_extension_of_dense_nz_of_l2
 -- name    : GlobalTheory.T.exists_isSec_extension_of_dense_nz_of_l2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:29:54.048139+00:00
 -- url     : https://prove2.me/theorems/2a2c7950-8302-5f81-a983-b60576cf816c

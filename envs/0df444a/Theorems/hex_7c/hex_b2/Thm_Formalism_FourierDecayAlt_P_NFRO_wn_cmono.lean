@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b2.Thm_Formalism_FourierDecayAlt_P_NFRO_wn_cmono
 -- name    : Formalism.FourierDecayAlt.P.NFRO.wn_cmono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:47:04.208986+00:00
 -- url     : https://prove2.me/theorems/7cb21ffa-8301-5415-af53-4c25c85cfdb0

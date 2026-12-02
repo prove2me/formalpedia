@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c4.Thm_QEC_Distillation_hActualRawTree_leaf_raw_positive
 -- name    : QEC.Distillation.hActualRawTree_leaf_raw_positive
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:31:46.109195+00:00
 -- url     : https://prove2.me/theorems/1bc4c399-0ada-4bb5-a3fa-60ede87f60e0

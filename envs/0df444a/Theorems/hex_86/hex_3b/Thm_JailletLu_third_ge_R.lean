@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_3b.Thm_JailletLu_third_ge_R
 -- name    : JailletLu.third_ge_R
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:32:51.908253+00:00
 -- url     : https://prove2.me/theorems/863b577b-af8a-4d3a-a50c-bcb21e0d9e75

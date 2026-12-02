@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_cb.Thm_NonadaptiveSFT_proposition_8
 -- name    : NonadaptiveSFT.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T12:23:34.648368+00:00
 -- url     : https://prove2.me/theorems/33cb963a-0e4d-4d73-93b6-004ed39daed5

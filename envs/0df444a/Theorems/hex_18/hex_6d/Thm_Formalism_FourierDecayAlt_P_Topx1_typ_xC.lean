@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6d.Thm_Formalism_FourierDecayAlt_P_Topx1_typ_xC
 -- name    : Formalism.FourierDecayAlt.P.Topx1.typ_xC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:02:35.171604+00:00
 -- url     : https://prove2.me/theorems/186d5f78-7676-5d9c-b029-1580f86c4df5

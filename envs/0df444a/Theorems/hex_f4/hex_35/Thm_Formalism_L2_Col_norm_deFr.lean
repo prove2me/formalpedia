@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_35.Thm_Formalism_L2_Col_norm_deFr
 -- name    : Formalism.L2.Col.norm_deFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:42:23.294756+00:00
 -- url     : https://prove2.me/theorems/f435d1fb-6c47-4e9d-9892-60e4cd94c99c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e9.Thm_GlobalTheory_ValRing_res_algClosed
 -- name    : GlobalTheory.ValRing.res_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:22:42.782122+00:00
 -- url     : https://prove2.me/theorems/61e9f8b7-7ffe-5780-a92a-2274ac25ab66

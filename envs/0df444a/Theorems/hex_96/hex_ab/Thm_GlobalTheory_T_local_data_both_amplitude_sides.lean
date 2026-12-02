@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ab.Thm_GlobalTheory_T_local_data_both_amplitude_sides
 -- name    : GlobalTheory.T.local_data_both_amplitude_sides
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:24:14.089716+00:00
 -- url     : https://prove2.me/theorems/96abfd59-b717-5b24-b883-e3175ad8c33c

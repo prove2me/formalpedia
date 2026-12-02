@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c4.Thm_P2M_GroundTheory_Heights__Heights_ChartIntegrationByPartsSymmetry_integrable_pot_mul_maDensity_fa3584876d5e
 -- name    : P2M_GroundTheory_Heights__Heights_ChartIntegrationByPartsSymmetry_integrable_pot_mul_maDensity_fa3584876d5e
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T04:36:41.70751+00:00
 -- url     : https://prove2.me/theorems/96c4837a-2f81-4ba0-9dbe-9818bf7729bf

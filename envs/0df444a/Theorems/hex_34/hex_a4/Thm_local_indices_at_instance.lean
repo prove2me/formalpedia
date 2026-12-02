@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a4.Thm_local_indices_at_instance
 -- name    : local_indices_at_instance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T17:37:21.677646+00:00
 -- url     : https://prove2.me/theorems/34a4aac1-cd75-5235-90b4-0ed9b53b1036

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a4.Thm_P2M_GlobalTheory_RedFun___rE_557070dc85aa
 -- name    : P2M_GlobalTheory_RedFun___rE_557070dc85aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:10:00.745288+00:00
 -- url     : https://prove2.me/theorems/b0a41a11-8140-5c3b-af29-3506b00ca2d6

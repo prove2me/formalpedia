@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f1.Thm_BasicPackArb_Main_eq_4
 -- name    : BasicPackArb.Main.eq_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T10:29:58.664598+00:00
 -- url     : https://prove2.me/theorems/f6f199fb-eff3-4f34-8841-bc7c7e8dc52e

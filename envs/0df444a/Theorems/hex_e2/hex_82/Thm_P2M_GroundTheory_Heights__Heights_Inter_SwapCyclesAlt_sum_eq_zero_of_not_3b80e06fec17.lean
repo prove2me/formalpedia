@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_82.Thm_P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_sum_eq_zero_of_not_3b80e06fec17
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_sum_eq_zero_of_not_3b80e06fec17
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:29:38.609403+00:00
 -- url     : https://prove2.me/theorems/e28264f0-aa3d-59f6-b086-fb1f8e3f0a67

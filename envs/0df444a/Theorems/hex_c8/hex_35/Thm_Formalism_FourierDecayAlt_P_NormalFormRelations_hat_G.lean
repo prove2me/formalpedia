@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_35.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_hat_G
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.hat_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:53:33.939156+00:00
 -- url     : https://prove2.me/theorems/c835167d-9adf-458d-90c8-cc81a4b8eaee

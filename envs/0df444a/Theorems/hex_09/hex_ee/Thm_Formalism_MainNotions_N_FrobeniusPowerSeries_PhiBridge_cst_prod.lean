@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ee.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_PhiBridge_cst_prod
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.PhiBridge.cst_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T00:43:35.149495+00:00
 -- url     : https://prove2.me/theorems/09ee14c0-e0c8-5fa7-b42e-6879c9b7aff8

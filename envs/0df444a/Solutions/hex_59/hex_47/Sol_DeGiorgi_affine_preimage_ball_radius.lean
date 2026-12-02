@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for DeGiorgi.affine_preimage_ball_radius
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-12-01T23:36:28.595148+00:00
+-- url     : https://prove2.me/submissions/7af2d415-9a5f-4afe-8fe7-6f3a07c11fab
+
+import Definitions.hex_bd.hex_92.Def_DeGiorgi_MoserIteration_Sequences
+import Mathlib.Topology.MetricSpace.Thickening
+import Definitions.hex_0d.hex_f1.Def_DeGiorgi_MoserIteration_CutoffPrep_Basics
+import Theorems.hex_fc.hex_34.Thm_DeGiorgi_EllipticCoeff_ellipticityRatio_def
+import Theorems.hex_5b.hex_e7.Thm_DeGiorgi_NormalizedEllipticCoeff_lam_eq_one
+import Theorems.hex_17.hex_78.Thm_DeGiorgi_matMulE_apply
+import Theorems.hex_25.hex_09.Thm_DeGiorgi_matMulE_ofLp
+import Theorems.hex_75.hex_16.Thm_P2M_DeGiorgi_NormalizedEllipticCoeff_ellipticityRatio_eq___d3dc786ae827
+attribute [local simp] DeGiorgi.EllipticCoeff.ellipticityRatio_def
+attribute [local simp] DeGiorgi.NormalizedEllipticCoeff.lam_eq_one
+attribute [local simp] DeGiorgi.matMulE_apply
+attribute [local simp] DeGiorgi.matMulE_ofLp
+attribute [local simp] P2M_DeGiorgi_NormalizedEllipticCoeff_ellipticityRatio_eq___d3dc786ae827
+
+
+
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Filter
+open DeGiorgi
+variable {d : ℕ} [NeZero d]
+local notation "E" => AmbientSpace d
+omit [NeZero d]
+namespace DeGiorgi
+theorem _root_.solution
+    {x₀ : E} {R ρ : ℝ} (hR : 0 < R) :
+    (fun z : E => x₀ + R • z) ⁻¹' Metric.ball x₀ (R * ρ) =
+      Metric.ball (0 : E) ρ := by
+  ext z
+  simp only [Set.mem_preimage, Metric.mem_ball, dist_eq_norm]
+  have hsub : x₀ + R • z - x₀ = R • z := by
+    abel
+  rw [hsub, norm_smul, Real.norm_of_nonneg hR.le]
+  constructor
+  · intro hz
+    have : ‖z‖ < ρ := by
+      nlinarith
+    simpa [sub_zero] using this
+  · intro hz
+    have hz' : ‖z‖ < ρ := by
+      simpa [sub_zero] using hz
+    have : R * ‖z‖ < R * ρ := by
+      exact mul_lt_mul_of_pos_left hz' hR
+    simpa [sub_zero] using this
+end DeGiorgi

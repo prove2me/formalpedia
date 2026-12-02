@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1d.Thm_GlobalTheory_T_exists_unitaryGroup_character_of_heckeChar
 -- name    : GlobalTheory.T.exists_unitaryGroup_character_of_heckeChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:33:55.002274+00:00
 -- url     : https://prove2.me/theorems/df1d6d75-bd79-5ae6-8bee-04f8fd28c033

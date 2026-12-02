@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d4.Thm_Formalism_FourierDecayAlt_P_elementary_lie_elements
 -- name    : Formalism.FourierDecayAlt.P.elementary_lie_elements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:07:35.060233+00:00
 -- url     : https://prove2.me/theorems/76d4492a-feed-423f-a423-c60d58f9c6c1

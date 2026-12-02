@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_73.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_PfSupSec_supSec
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.PfSupSec.supSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T14:15:31.046132+00:00
 -- url     : https://prove2.me/theorems/717353b8-76db-404a-b305-3f910f0b3558

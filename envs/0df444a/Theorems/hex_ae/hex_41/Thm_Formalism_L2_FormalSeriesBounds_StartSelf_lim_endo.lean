@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_41.Thm_Formalism_L2_FormalSeriesBounds_StartSelf_lim_endo
 -- name    : Formalism.L2.FormalSeriesBounds.StartSelf.lim_endo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:58:29.956455+00:00
 -- url     : https://prove2.me/theorems/ae4140b7-7873-424b-ab83-50f49428876f

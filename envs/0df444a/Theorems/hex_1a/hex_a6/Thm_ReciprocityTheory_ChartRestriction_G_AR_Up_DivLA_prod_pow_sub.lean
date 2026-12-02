@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a6.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_DivLA_prod_pow_sub
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.DivLA.prod_pow_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T09:58:47.649627+00:00
 -- url     : https://prove2.me/theorems/1aa6478d-e6ff-43a1-898f-72f1120541be

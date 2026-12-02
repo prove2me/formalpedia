@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f8.Thm_UnknownLoads_Coxian_lemma_15
 -- name    : UnknownLoads.Coxian.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:36:05.588534+00:00
 -- url     : https://prove2.me/theorems/8ff816d8-cc4f-45f0-a4a5-39ef8efe753b

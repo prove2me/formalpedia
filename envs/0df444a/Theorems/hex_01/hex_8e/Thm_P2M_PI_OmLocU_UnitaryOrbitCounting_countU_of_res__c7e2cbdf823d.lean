@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8e.Thm_P2M_PI_OmLocU_UnitaryOrbitCounting_countU_of_res__c7e2cbdf823d
 -- name    : P2M_PI_OmLocU_UnitaryOrbitCounting_countU_of_res__c7e2cbdf823d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:18:50.187617+00:00
 -- url     : https://prove2.me/theorems/018ea6ea-ccdf-50d1-a532-d5fb8cdea5bc

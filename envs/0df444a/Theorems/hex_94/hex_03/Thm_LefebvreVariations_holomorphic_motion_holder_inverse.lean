@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_03.Thm_LefebvreVariations_holomorphic_motion_holder_inverse
 -- name    : LefebvreVariations.holomorphic_motion_holder_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:51:24.655071+00:00
 -- url     : https://prove2.me/theorems/9403ead7-49f8-4f40-a22e-ccead309015a

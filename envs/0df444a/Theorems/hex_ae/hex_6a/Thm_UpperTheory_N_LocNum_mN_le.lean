@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6a.Thm_UpperTheory_N_LocNum_mN_le
 -- name    : UpperTheory.N.LocNum.mN_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:34:53.69393+00:00
 -- url     : https://prove2.me/theorems/ae6a40da-005a-5020-bc1e-becb1884f676

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8a.Thm_GlobalTheory_RatSubst_actO_mem_ratL
 -- name    : GlobalTheory.RatSubst.actO_mem_ratL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:31:08.46461+00:00
 -- url     : https://prove2.me/theorems/b88a943f-5f92-54aa-97be-51a24ad16c26

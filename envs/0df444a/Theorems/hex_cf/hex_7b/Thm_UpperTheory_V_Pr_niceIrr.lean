@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7b.Thm_UpperTheory_V_Pr_niceIrr
 -- name    : UpperTheory.V.Pr.niceIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:13:01.407134+00:00
 -- url     : https://prove2.me/theorems/cf7bea8b-e5ba-5b6d-9df7-abf02a82538a

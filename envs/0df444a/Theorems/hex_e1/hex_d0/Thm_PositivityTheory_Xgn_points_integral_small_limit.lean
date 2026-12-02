@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d0.Thm_PositivityTheory_Xgn_points_integral_small_limit
 -- name    : PositivityTheory.Xgn.points_integral_small_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T02:25:25.548047+00:00
 -- url     : https://prove2.me/theorems/e1d0c3bb-dfb1-432a-ab16-2cd5b6b03de9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5f.Thm_GlobalTheory_SheafPull_pull_res
 -- name    : GlobalTheory.SheafPull.pull_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:59:01.140155+00:00
 -- url     : https://prove2.me/theorems/a05f1003-1509-502b-8c77-770caec2c4c9

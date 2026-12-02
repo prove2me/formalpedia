@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f8.Thm_ReciprocityTheory_ChartRestriction_G_Geo_resDivPush_of
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.resDivPush_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:37:21.655419+00:00
 -- url     : https://prove2.me/theorems/28f808ca-2448-41ce-9fa9-226d56e5ede6

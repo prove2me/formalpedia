@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1b.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FlatHerm_inter_eq_neg_integral
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FlatHerm.inter_eq_neg_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:50:15.388358+00:00
 -- url     : https://prove2.me/theorems/c91b30cd-368a-57d2-853f-7de96230b44f

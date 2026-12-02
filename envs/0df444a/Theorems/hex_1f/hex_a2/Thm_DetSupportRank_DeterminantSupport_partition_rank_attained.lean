@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a2.Thm_DetSupportRank_DeterminantSupport_partition_rank_attained
 -- name    : DetSupportRank.DeterminantSupport.partition_rank_attained
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:15:54.495028+00:00
 -- url     : https://prove2.me/theorems/1fa21aff-9597-4a87-9bef-8f3211d9a91f

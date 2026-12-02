@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_af.Thm_Formalism_MainNotions_SumRepresentations_multiplicity_statement_iff_reduced
 -- name    : Formalism.MainNotions.SumRepresentations.multiplicity_statement_iff_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:12:22.292716+00:00
 -- url     : https://prove2.me/theorems/93af82fa-10d9-53fc-82d9-524b0766e61d

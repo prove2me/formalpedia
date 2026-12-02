@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_eb.Thm_P2M_Formalism_L2_G_Pend_kron_inv__11dc547e459c
 -- name    : P2M_Formalism_L2_G_Pend_kron_inv__11dc547e459c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:57:42.396123+00:00
 -- url     : https://prove2.me/theorems/41eb1b24-e816-5f1b-812c-2451c3954c0d

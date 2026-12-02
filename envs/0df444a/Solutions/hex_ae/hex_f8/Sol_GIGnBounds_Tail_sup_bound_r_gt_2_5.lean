@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GIGnBounds.Tail.sup_bound_r_gt_2_5
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-10-25T00:08:46.381769+00:00
 -- url     : https://prove2.me/submissions/5be4f73f-c02f-48af-8805-ea391f39fa5c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d9.hex_7d.Def_GIGnBounds_Tail_Setting

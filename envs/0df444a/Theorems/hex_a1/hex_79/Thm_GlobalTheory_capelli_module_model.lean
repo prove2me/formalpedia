@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_79.Thm_GlobalTheory_capelli_module_model
 -- name    : GlobalTheory.capelli_module_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:42:07.874776+00:00
 -- url     : https://prove2.me/theorems/a1793012-5723-4738-9e7b-df2cb05d23eb

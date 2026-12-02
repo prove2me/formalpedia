@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_85.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_de_fibre
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.de_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:36:29.483437+00:00
 -- url     : https://prove2.me/theorems/9a8568b5-410e-5e79-80e9-a6fc001285df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a3.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_br_embT_injective
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.br_embT_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:46:54.546073+00:00
 -- url     : https://prove2.me/theorems/08a3cc33-effd-5bfa-8b02-e609b68835e1

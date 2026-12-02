@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_61.Thm_StrongWeakEq_TwoState_example_4_3
 -- name    : StrongWeakEq.TwoState.example_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T23:34:47.995777+00:00
 -- url     : https://prove2.me/theorems/a061f7f4-3c37-4970-b756-87ed53ba9438

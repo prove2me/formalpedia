@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_33.Thm_ConstrSOSP_lemma_5_4
 -- name    : ConstrSOSP.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T21:07:30.607422+00:00
 -- url     : https://prove2.me/theorems/b933cfa2-4393-42d3-8310-b15753494af5

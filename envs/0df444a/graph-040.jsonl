@@ -72091,14 +72091,14 @@
 {"parent": "QEC.Distillation.AdaptiveIdealClifford.ZeroPreparationAdapter.run_toOperator", "child": "QEC_Distillation_Universality_AdaptiveIdealClifford", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.AdaptiveIdealClifford.ZeroPreparationAdapter.run_toOperator", "child": "QEC_Distillation_Universality_OneQubitClifford", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.AdaptiveIdealClifford.ZeroPreparationAdapter.run_toOperator", "child": "QEC_Semantics_Entropy_Purification", "via": ["solution", "statement"]}
-{"parent": "QEC.Distillation.BK05T.bk05TFidelityDistillation", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["statement"]}
-{"parent": "QEC.Distillation.BK05T.bk05TFidelityDistillation", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
+{"parent": "QEC.Distillation.BK05T.bk05TFidelityDistillation", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.BK05T.bk05TFidelityDistillation", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.bk05TFidelityError_lt_threshold_iff", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["statement"]}
 {"parent": "QEC.Distillation.BK05T.bk05TFidelityError_lt_threshold_iff", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.bk05TIteration_eventually_lt", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["statement"]}
-{"parent": "QEC.Distillation.BK05T.bk05TIteration_eventually_lt", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
-{"parent": "QEC.Distillation.BK05T.bk05TIteration_eventually_lt_of_tFidelity", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["statement"]}
-{"parent": "QEC.Distillation.BK05T.bk05TIteration_eventually_lt_of_tFidelity", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
+{"parent": "QEC.Distillation.BK05T.bk05TIteration_eventually_lt", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.BK05T.bk05TIteration_eventually_lt_of_tFidelity", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.BK05T.bk05TIteration_eventually_lt_of_tFidelity", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.bk05TIteration_succ", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.bk05TIteration_succ", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.bk05TOdds_nonneg", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["solution", "statement"]}
@@ -72250,8 +72250,8 @@
 {"parent": "QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput", "child": "QEC_Distillation_FiveQubitT_Input", "via": ["statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput", "child": "QEC_Semantics_Entropy_Purification", "via": ["statement"]}
-{"parent": "QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput_tInputError_of_tFidelity", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["statement"]}
-{"parent": "QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput_tInputError_of_tFidelity", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
+{"parent": "QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput_tInputError_of_tFidelity", "child": "QEC_Distillation_FiveQubitT_Postselection", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput_tInputError_of_tFidelity", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitPostselectionInstrument_complete", "child": "QEC_Distillation_FiveQubitT_Postselection_Part1_QECert", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitPostselectionInstrument_complete_QECertThin", "child": "QECert_BK05T_InstrumentThin", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.BK05T.fiveQubitSourceDecision_eq_discard_iff", "child": "QEC.Coding.ChainComplexData.pureZLogicalQuotientEquivMiddleHomology_mk", "via": ["solution"]}

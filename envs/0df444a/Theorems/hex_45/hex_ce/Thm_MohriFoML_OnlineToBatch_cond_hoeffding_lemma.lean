@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ce.Thm_MohriFoML_OnlineToBatch_cond_hoeffding_lemma
 -- name    : MohriFoML.OnlineToBatch.cond_hoeffding_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:07:42.857568+00:00
 -- url     : https://prove2.me/theorems/45cefbef-8750-4b53-a3d9-3c62c2052c30

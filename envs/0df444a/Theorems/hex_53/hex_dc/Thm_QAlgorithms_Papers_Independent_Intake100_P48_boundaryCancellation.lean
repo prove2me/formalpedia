@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_dc.Thm_QAlgorithms_Papers_Independent_Intake100_P48_boundaryCancellation
 -- name    : QAlgorithms.Papers.Independent.Intake100.P48.boundaryCancellation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:23:28.189683+00:00
 -- url     : https://prove2.me/theorems/53dc0e8b-49a0-41eb-abd5-41ad35bd271a

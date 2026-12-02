@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_84.Thm_PI_UnitaryGroupMassFormula_UnimodLocStd_rep_unit_vec
 -- name    : PI.UnitaryGroupMassFormula.UnimodLocStd.rep_unit_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T06:03:24.166595+00:00
 -- url     : https://prove2.me/theorems/8c84bd09-1653-4257-a68b-3cd7c99640ef

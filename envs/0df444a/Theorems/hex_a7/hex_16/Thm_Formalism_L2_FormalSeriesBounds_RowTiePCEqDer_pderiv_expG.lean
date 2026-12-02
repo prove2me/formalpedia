@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_16.Thm_Formalism_L2_FormalSeriesBounds_RowTiePCEqDer_pderiv_expG
 -- name    : Formalism.L2.FormalSeriesBounds.RowTiePCEqDer.pderiv_expG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:10:02.576585+00:00
 -- url     : https://prove2.me/theorems/a716aea4-41e6-55da-890d-228de45d84b0

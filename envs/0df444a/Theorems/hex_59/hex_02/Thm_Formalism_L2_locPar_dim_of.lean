@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_02.Thm_Formalism_L2_locPar_dim_of
 -- name    : Formalism.L2.locPar_dim_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:45:23.597049+00:00
 -- url     : https://prove2.me/theorems/5902ffb8-6daa-4a82-8973-e83cbeb3be61

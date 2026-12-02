@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_25.Thm_ReciprocityTheory_ChartRestriction_G_I2_gaussianInner_jet
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.gaussianInner_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:33:45.999189+00:00
 -- url     : https://prove2.me/theorems/54258700-b301-57b3-abb0-5802b1eaad95

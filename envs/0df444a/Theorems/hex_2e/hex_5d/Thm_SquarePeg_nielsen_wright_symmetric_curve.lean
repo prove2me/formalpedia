@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5d.Thm_SquarePeg_nielsen_wright_symmetric_curve
 -- name    : SquarePeg.nielsen_wright_symmetric_curve
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-21T23:21:51.363857+00:00
 -- url     : https://prove2.me/theorems/2e5d3db8-455d-4fa9-bcea-ca7120add836

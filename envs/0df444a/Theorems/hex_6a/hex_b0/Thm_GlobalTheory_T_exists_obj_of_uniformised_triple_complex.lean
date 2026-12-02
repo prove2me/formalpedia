@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b0.Thm_GlobalTheory_T_exists_obj_of_uniformised_triple_complex
 -- name    : GlobalTheory.T.exists_obj_of_uniformised_triple_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T11:34:42.604838+00:00
 -- url     : https://prove2.me/theorems/6ab0ec7a-0b0d-5d6c-953c-734d877a8b1d

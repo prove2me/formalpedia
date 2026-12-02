@@ -1,0 +1,29 @@
+-- Prove2me | Theorems.hex_51.hex_32.Thm_DeGiorgi_MemW01p_smul
+-- name    : DeGiorgi.MemW01p.smul
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-12-01T15:39:42.179296+00:00
+-- url     : https://prove2.me/theorems/51324f17-71a9-5b0b-9060-e72daab26663
+-- title:
+--   Mem W01p: smul
+-- statement:
+--   `H₀¹(Ω)` is closed under scalar multiplication.
+--
+--   Source: https://github.com/scottnarmstrong/DeGiorgi/blob/4c1b3077d3782b24065184df4ba59501b2e56fc7/DeGiorgi/SobolevSpace/Witnesses.lean#L443-L513
+-- source:
+--   https://github.com/scottnarmstrong/DeGiorgi/blob/4c1b3077d3782b24065184df4ba59501b2e56fc7/DeGiorgi/SobolevSpace/Witnesses.lean#L443-L513
+
+import Definitions.hex_0e.hex_8c.Def_DeGiorgi_SobolevSpace_WeakDerivatives
+import Definitions.hex_e0.hex_bd.Def_DeGiorgi_SobolevSpace_Witnesses
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Metric Filter Topology Set Function Matrix
+open scoped ENNReal NNReal Convolution Pointwise
+open DeGiorgi
+variable {d : ℕ} [NeZero d]
+local notation "E" => EuclideanSpace ℝ (Fin d)
+
+theorem DeGiorgi.MemW01p.smul
+    {Ω : Set E} {u : E → ℝ} (c : ℝ)
+    (hu : MemW01p 2 u Ω) :
+    MemW01p 2 (fun x => c * u x) Ω := by sorry

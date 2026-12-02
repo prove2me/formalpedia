@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9a.Thm_Formalism_FourierDecayAlt_P_capelli_two_by_two
 -- name    : Formalism.FourierDecayAlt.P.capelli_two_by_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T02:31:56.994729+00:00
 -- url     : https://prove2.me/theorems/099a5133-c1ba-532f-9a7c-1d991452c9c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7d.Thm_GlobalTheory_SatakeInv_relIndex_tinv_inv
 -- name    : GlobalTheory.SatakeInv.relIndex_tinv_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:44:57.940196+00:00
 -- url     : https://prove2.me/theorems/637d75dd-19ea-5197-a778-b8e512878d6c

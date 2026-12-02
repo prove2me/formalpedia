@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9d.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_stmtF_proved
 -- name    : Formalism.MainNotions.FormalGroupSystem.Pf.stmtF_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:34:07.665792+00:00
 -- url     : https://prove2.me/theorems/ed9dd540-062f-5e71-afba-deb4b270e2e6

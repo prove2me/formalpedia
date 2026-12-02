@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_5f.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_FL_YY_upper
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.FL.YY_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:26:10.612867+00:00
 -- url     : https://prove2.me/theorems/c75fd16f-b1c3-5109-9401-166ba7bc2231

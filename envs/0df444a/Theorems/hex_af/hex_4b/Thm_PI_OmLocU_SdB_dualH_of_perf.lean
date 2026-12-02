@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4b.Thm_PI_OmLocU_SdB_dualH_of_perf
 -- name    : PI.OmLocU.SdB.dualH_of_perf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:48:16.492123+00:00
 -- url     : https://prove2.me/theorems/af4bd63d-8ef5-542f-8afb-65984dc5aa9b

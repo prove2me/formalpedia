@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_87.Thm_VWAPContract_Optimal_lemma_3_first_best
 -- name    : VWAPContract.Optimal.lemma_3_first_best
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:48:48.41459+00:00
 -- url     : https://prove2.me/theorems/9a87f5d8-92c4-4e37-a888-c30bfd6272c0

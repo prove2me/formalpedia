@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_93.Thm_GPhNGIDiffusion_EMError_proposition_2_1_unique_moments
 -- name    : GPhNGIDiffusion.EMError.proposition_2_1_unique_moments
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-11-03T17:55:02.98521+00:00
 -- url     : https://prove2.me/theorems/2e93f4c8-c204-40fa-9995-d68900a1cdf0

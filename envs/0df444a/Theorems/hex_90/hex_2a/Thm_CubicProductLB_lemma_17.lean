@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_2a.Thm_CubicProductLB_lemma_17
 -- name    : CubicProductLB.lemma_17
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:20:34.772081+00:00
 -- url     : https://prove2.me/theorems/902a7d58-a326-4b14-aaa8-c14614d735f7

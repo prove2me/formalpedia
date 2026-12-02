@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_0c.Thm_GlobalTheory_mul_unitary_map_haar
 -- name    : GlobalTheory.mul_unitary_map_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:45:43.033048+00:00
 -- url     : https://prove2.me/theorems/3f0ce739-217e-520e-a824-6afdc71de28e

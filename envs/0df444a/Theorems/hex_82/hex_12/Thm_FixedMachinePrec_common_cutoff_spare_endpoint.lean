@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_12.Thm_FixedMachinePrec_common_cutoff_spare_endpoint
 -- name    : FixedMachinePrec.common_cutoff_spare_endpoint
--- status  : Open
+-- status  : Proved
 -- author  : @kj
 -- created : 2026-11-27T11:20:24.799233+00:00
 -- url     : https://prove2.me/theorems/82120a14-4d75-4faf-9f25-743a7690ff50

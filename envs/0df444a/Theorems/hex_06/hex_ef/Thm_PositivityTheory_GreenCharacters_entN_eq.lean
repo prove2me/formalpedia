@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ef.Thm_PositivityTheory_GreenCharacters_entN_eq
 -- name    : PositivityTheory.GreenCharacters.entN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:05:10.172832+00:00
 -- url     : https://prove2.me/theorems/06ef9c69-8e7b-58fb-a18e-38f0694f7a40

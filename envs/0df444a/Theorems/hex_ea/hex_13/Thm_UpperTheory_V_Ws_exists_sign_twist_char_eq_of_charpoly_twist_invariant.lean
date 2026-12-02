@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_13.Thm_UpperTheory_V_Ws_exists_sign_twist_char_eq_of_charpoly_twist_invariant
 -- name    : UpperTheory.V.Ws.exists_sign_twist_char_eq_of_charpoly_twist_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:26:48.177264+00:00
 -- url     : https://prove2.me/theorems/ea13c7fc-bf39-5350-96d4-2d6a44f5c832

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ba.Thm_GlobalTheory_CompanionTheory_Ar_Giv_projHoloLocal
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.projHoloLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:51:03.511806+00:00
 -- url     : https://prove2.me/theorems/d3bacccf-f00e-4096-bc29-4c1220bd33dc

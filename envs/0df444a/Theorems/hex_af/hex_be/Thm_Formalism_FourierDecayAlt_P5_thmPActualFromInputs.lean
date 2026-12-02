@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_be.Thm_Formalism_FourierDecayAlt_P5_thmPActualFromInputs
 -- name    : Formalism.FourierDecayAlt.P5.thmPActualFromInputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:05:09.384948+00:00
 -- url     : https://prove2.me/theorems/afbe2f8d-9877-5f05-9457-f84077063447

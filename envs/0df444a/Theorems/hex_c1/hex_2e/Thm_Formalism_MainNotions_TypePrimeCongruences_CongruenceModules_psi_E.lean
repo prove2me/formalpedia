@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_2e.Thm_Formalism_MainNotions_TypePrimeCongruences_CongruenceModules_psi_E
 -- name    : Formalism.MainNotions.TypePrimeCongruences.CongruenceModules.psi_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T13:01:35.139819+00:00
 -- url     : https://prove2.me/theorems/c12e380a-01c8-5167-a0e2-a88b1f05fdcc

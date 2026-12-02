@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_43.Thm_PI_ScRefExists_WB_hG_sum_right
 -- name    : PI.ScRefExists.WB.hG_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T08:23:36.470156+00:00
 -- url     : https://prove2.me/theorems/c5433899-3d7f-4921-9f3d-5e71927c47e9

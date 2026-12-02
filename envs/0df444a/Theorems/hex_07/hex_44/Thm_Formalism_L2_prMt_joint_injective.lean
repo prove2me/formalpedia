@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_44.Thm_Formalism_L2_prMt_joint_injective
 -- name    : Formalism.L2.prMt_joint_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:31:08.964109+00:00
 -- url     : https://prove2.me/theorems/074477b2-7723-4a51-8cb5-82c23070dfaf

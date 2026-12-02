@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2d.Thm_GlobalTheory_DepthNonneg_hurInt_subst_expOf
 -- name    : GlobalTheory.DepthNonneg.hurInt_subst_expOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T20:15:10.430268+00:00
 -- url     : https://prove2.me/theorems/422dc0bd-ac2f-40d0-9a36-9ae6ae59c728

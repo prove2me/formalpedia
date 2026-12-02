@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_89.Thm_GlobalTheory_RunCounterexample_clauses_at_shifted_gap
 -- name    : GlobalTheory.RunCounterexample.clauses_at_shifted_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:53:26.655132+00:00
 -- url     : https://prove2.me/theorems/e88980b1-b0ff-5399-81d0-7aa4d6bc2213

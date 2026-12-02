@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d1.Thm_ReciprocityTheory_L2DbarEstimates_Y_smooth_leviNonneg_frameWeight
 -- name    : ReciprocityTheory.L2DbarEstimates.Y.smooth_leviNonneg_frameWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T16:27:33.331799+00:00
 -- url     : https://prove2.me/theorems/a2d10e3a-1db7-4ed5-be8a-459c082b1752

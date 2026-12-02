@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a0.Thm_CatalyticTreeEval_Main_innerProgram_algebra
 -- name    : CatalyticTreeEval.Main.innerProgram_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @sragavan
 -- created : 2026-11-14T01:45:37.986099+00:00
 -- url     : https://prove2.me/theorems/d5a0df93-ccf1-4259-abf3-690eea65b234

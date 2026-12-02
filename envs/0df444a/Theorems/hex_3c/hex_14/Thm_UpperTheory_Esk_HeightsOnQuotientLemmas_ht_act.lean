@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_14.Thm_UpperTheory_Esk_HeightsOnQuotientLemmas_ht_act
 -- name    : UpperTheory.Esk.HeightsOnQuotientLemmas.ht_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:08:23.248874+00:00
 -- url     : https://prove2.me/theorems/3c1498fc-fdfe-4af5-913f-c0eb57a9adc4

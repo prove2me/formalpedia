@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3d.Thm_QAlgorithms_Papers_Independent_Intakethird100_P03_measurement_variation
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P03.measurement_variation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T03:54:52.592196+00:00
 -- url     : https://prove2.me/theorems/713dc184-056d-4777-bf6c-3d80f219a8e6

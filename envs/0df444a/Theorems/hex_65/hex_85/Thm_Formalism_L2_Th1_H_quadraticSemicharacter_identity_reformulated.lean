@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_85.Thm_Formalism_L2_Th1_H_quadraticSemicharacter_identity_reformulated
 -- name    : Formalism.L2.Th1.H.quadraticSemicharacter_identity_reformulated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:45:27.073135+00:00
 -- url     : https://prove2.me/theorems/65855797-d0f3-5c1c-bb4e-a5c511e7ad8d

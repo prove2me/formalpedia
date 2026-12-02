@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b8.Thm_GlobalTheory_CMVal_TrivAbove_prod_single_coord
 -- name    : GlobalTheory.CMVal.TrivAbove.prod_single_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:36:18.933367+00:00
 -- url     : https://prove2.me/theorems/b2b8fa6c-9aca-5526-b472-25640a3780f8

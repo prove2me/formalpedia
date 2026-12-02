@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_55.Thm_UpperTheory_V_PropA_shaLeV
 -- name    : UpperTheory.V.PropA.shaLeV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:28:10.137033+00:00
 -- url     : https://prove2.me/theorems/f9550e21-3baf-59d1-821d-1d767998b50e

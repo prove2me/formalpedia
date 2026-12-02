@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ea.Thm_P2M_Formalism_MainNotions_S_Pv_Mom_momNorm__closed_819ef615b152
 -- name    : P2M_Formalism_MainNotions_S_Pv_Mom_momNorm__closed_819ef615b152
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:04:56.683361+00:00
 -- url     : https://prove2.me/theorems/a1eaa537-0a18-57d0-9994-b9f2490d3958

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_03.Thm_GroundTheory_Global_continuous_ideleSymbol
 -- name    : GroundTheory.Global.continuous_ideleSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:41:08.079367+00:00
 -- url     : https://prove2.me/theorems/a8034de1-0f7e-57f6-b377-58cd84d59789

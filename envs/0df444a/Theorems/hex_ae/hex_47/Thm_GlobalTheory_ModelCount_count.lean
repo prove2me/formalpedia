@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_47.Thm_GlobalTheory_ModelCount_count
 -- name    : GlobalTheory.ModelCount.count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T13:38:20.857786+00:00
 -- url     : https://prove2.me/theorems/ae47d99d-6fd3-5b6b-8c30-a135067dbaaa

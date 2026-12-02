@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_55.Thm_Formalism_MainNotions_TypePrimeCongruences_CongruenceModules_supplier_of_choice_and_lemmas
 -- name    : Formalism.MainNotions.TypePrimeCongruences.CongruenceModules.supplier_of_choice_and_lemmas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:49:34.355425+00:00
 -- url     : https://prove2.me/theorems/8955e9d3-3110-5eb2-ad7a-0560e0a819f4

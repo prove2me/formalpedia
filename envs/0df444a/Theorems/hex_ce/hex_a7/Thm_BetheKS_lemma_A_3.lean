@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a7.Thm_BetheKS_lemma_A_3
 -- name    : BetheKS.lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:35:39.797056+00:00
 -- url     : https://prove2.me/theorems/cea7514d-48a5-43ed-b809-517c2275bd16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_17.Thm_SunMinCut_Cactus_lemma_G_1
 -- name    : SunMinCut.Cactus.lemma_G_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T19:25:07.498254+00:00
 -- url     : https://prove2.me/theorems/181710c8-757d-47aa-bcf7-de8f916d9e77

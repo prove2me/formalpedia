@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a2.Thm_Formalism_FourierDecayAlt_P5_Rad_smoothLev_of_ck
 -- name    : Formalism.FourierDecayAlt.P5.Rad.smoothLev_of_ck
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T06:54:42.220434+00:00
 -- url     : https://prove2.me/theorems/84a29345-09e4-4776-9af9-42a674bbf3e8

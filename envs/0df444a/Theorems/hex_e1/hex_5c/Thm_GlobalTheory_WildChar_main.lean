@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5c.Thm_GlobalTheory_WildChar_main
 -- name    : GlobalTheory.WildChar.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:32:31.241692+00:00
 -- url     : https://prove2.me/theorems/e15c611a-c796-406c-8ffc-bf86b0b7d6a1

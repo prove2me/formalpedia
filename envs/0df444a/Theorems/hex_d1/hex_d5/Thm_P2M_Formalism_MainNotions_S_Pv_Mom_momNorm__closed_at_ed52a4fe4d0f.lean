@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d5.Thm_P2M_Formalism_MainNotions_S_Pv_Mom_momNorm__closed_at_ed52a4fe4d0f
 -- name    : P2M_Formalism_MainNotions_S_Pv_Mom_momNorm__closed_at_ed52a4fe4d0f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:04:54.531124+00:00
 -- url     : https://prove2.me/theorems/d1d532e2-5d48-5161-a73a-f17c709c8c1e

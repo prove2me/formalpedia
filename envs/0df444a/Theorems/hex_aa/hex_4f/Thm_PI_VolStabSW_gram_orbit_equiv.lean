@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4f.Thm_PI_VolStabSW_gram_orbit_equiv
 -- name    : PI.VolStabSW.gram_orbit_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:24:31.477202+00:00
 -- url     : https://prove2.me/theorems/aa4f03ff-2a9d-540a-83cd-22ef52312d74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_30.Thm_Formalism_MainNotions_N_local_input_twelve_of_local
 -- name    : Formalism.MainNotions.N.local_input_twelve_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:19:10.291911+00:00
 -- url     : https://prove2.me/theorems/e830e02c-c4e8-4e9c-981a-92c0277f4eb4

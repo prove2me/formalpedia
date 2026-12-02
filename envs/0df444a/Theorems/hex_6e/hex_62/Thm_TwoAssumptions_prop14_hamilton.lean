@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_62.Thm_TwoAssumptions_prop14_hamilton
 -- name    : TwoAssumptions.prop14_hamilton
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-22T23:26:56.351415+00:00
 -- url     : https://prove2.me/theorems/6e62a824-e612-4e10-b8a8-42d04577b73e

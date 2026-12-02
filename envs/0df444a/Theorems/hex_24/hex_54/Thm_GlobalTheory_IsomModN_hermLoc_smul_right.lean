@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_54.Thm_GlobalTheory_IsomModN_hermLoc_smul_right
 -- name    : GlobalTheory.IsomModN.hermLoc_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:40:05.76517+00:00
 -- url     : https://prove2.me/theorems/2454f1db-44f2-576f-b915-8438e06e52c8

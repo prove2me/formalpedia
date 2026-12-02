@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_84.Thm_PI_VolStabSW_idxH_holds
 -- name    : PI.VolStabSW.idxH_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:47:29.766738+00:00
 -- url     : https://prove2.me/theorems/25844db0-a681-5ce7-a8cd-dda6f6f4dbfa

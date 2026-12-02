@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_Giv_MuLimit_log_muReg
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.MuLimit.log_muReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T16:34:30.361434+00:00
 -- url     : https://prove2.me/theorems/dbbdaec3-5068-5847-b433-b0fe5aa240f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_09.Thm_PI_UnitaryCorollaryDerivatives_unitary_corollary_both_forms
 -- name    : PI.UnitaryCorollaryDerivatives.unitary_corollary_both_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T05:39:35.761925+00:00
 -- url     : https://prove2.me/theorems/fd097042-62e0-43d6-bd12-44b29dc668fc

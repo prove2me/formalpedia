@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_73.Thm_ConstrSOSP_frame_sosp_groupX
 -- name    : ConstrSOSP.frame_sosp_groupX
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T21:08:47.059401+00:00
 -- url     : https://prove2.me/theorems/c47331e6-415c-4c32-9e5c-12768e3b6b16

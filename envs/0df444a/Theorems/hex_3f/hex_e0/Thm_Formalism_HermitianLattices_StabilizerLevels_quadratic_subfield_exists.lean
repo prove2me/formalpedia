@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e0.Thm_Formalism_HermitianLattices_StabilizerLevels_quadratic_subfield_exists
 -- name    : Formalism.HermitianLattices.StabilizerLevels.quadratic_subfield_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T11:49:55.766421+00:00
 -- url     : https://prove2.me/theorems/3fe0b301-9031-526f-bdf3-aec2f7d66e10

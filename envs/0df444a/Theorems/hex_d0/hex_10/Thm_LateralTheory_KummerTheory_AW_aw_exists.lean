@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_10.Thm_LateralTheory_KummerTheory_AW_aw_exists
 -- name    : LateralTheory.KummerTheory.AW.aw_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T19:38:48.640304+00:00
 -- url     : https://prove2.me/theorems/d010f76c-41c0-5dea-a538-49784c7d5f40

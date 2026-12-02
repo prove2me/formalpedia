@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b3.Thm_GlobalTheory_NormMove_exists_famIn_ptIn
 -- name    : GlobalTheory.NormMove.exists_famIn_ptIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:49:56.189204+00:00
 -- url     : https://prove2.me/theorems/a6b3b508-4e2b-5aed-ad64-98aae2d84f80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d9.Thm_GlobalTheory_l2_value_deriv_ball
 -- name    : GlobalTheory.l2_value_deriv_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:38:15.612976+00:00
 -- url     : https://prove2.me/theorems/aad97ce0-a325-58e6-b34a-ffca23c2fd20

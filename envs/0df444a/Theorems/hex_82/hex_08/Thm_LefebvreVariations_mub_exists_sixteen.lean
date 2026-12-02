@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_08.Thm_LefebvreVariations_mub_exists_sixteen
 -- name    : LefebvreVariations.mub_exists_sixteen
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:16:51.634274+00:00
 -- url     : https://prove2.me/theorems/8208ff42-312a-4350-95f8-edc58d26f4e2

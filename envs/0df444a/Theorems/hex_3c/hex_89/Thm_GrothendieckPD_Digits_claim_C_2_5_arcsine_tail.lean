@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_89.Thm_GrothendieckPD_Digits_claim_C_2_5_arcsine_tail
 -- name    : GrothendieckPD.Digits.claim_C_2_5_arcsine_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:23:55.546591+00:00
 -- url     : https://prove2.me/theorems/3c8924e7-a3bf-4d55-9c0f-8d7b30933c85

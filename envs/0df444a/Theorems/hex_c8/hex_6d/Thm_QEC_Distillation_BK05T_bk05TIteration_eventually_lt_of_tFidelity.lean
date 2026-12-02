@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6d.Thm_QEC_Distillation_BK05T_bk05TIteration_eventually_lt_of_tFidelity
 -- name    : QEC.Distillation.BK05T.bk05TIteration_eventually_lt_of_tFidelity
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T07:42:34.165376+00:00
 -- url     : https://prove2.me/theorems/c86d1552-fb24-4f88-b253-2636e9fec535

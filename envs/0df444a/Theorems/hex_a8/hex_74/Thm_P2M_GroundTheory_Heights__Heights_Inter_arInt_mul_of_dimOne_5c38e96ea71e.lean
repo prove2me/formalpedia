@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_74.Thm_P2M_GroundTheory_Heights__Heights_Inter_arInt_mul_of_dimOne_5c38e96ea71e
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_arInt_mul_of_dimOne_5c38e96ea71e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T03:24:19.758254+00:00
 -- url     : https://prove2.me/theorems/a874e78a-f38c-4527-9f80-c6e8598c3741

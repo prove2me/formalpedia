@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_53.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_per_factor
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.per_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:14:38.867934+00:00
 -- url     : https://prove2.me/theorems/44533a8c-b48f-54ea-8d91-0c7fe0dcd8de

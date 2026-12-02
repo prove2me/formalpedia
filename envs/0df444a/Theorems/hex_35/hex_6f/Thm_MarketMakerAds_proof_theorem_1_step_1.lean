@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6f.Thm_MarketMakerAds_proof_theorem_1_step_1
 -- name    : MarketMakerAds.proof_theorem_1_step_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T02:30:59.208559+00:00
 -- url     : https://prove2.me/theorems/356f286f-1442-49a5-bcb6-1edab041c9bf

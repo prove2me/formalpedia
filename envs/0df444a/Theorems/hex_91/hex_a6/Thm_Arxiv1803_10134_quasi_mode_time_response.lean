@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a6.Thm_Arxiv1803_10134_quasi_mode_time_response
 -- name    : Arxiv1803_10134.quasi_mode_time_response
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:11:18.202073+00:00
 -- url     : https://prove2.me/theorems/91a6d700-427e-4803-bd73-847ed0d7a327

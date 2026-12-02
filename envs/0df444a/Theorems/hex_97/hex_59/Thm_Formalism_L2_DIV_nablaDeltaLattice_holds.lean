@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_59.Thm_Formalism_L2_DIV_nablaDeltaLattice_holds
 -- name    : Formalism.L2.DIV.nablaDeltaLattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T07:34:24.171413+00:00
 -- url     : https://prove2.me/theorems/975933d2-ecca-5270-93de-aa3f863bdbce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0b.Thm_BookProof_QuadFockEsa_dGamma_hermCol_essentiallySelfAdjointOn_core
 -- name    : BookProof.QuadFockEsa.dGamma_hermCol_essentiallySelfAdjointOn_core
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:07:34.403482+00:00
 -- url     : https://prove2.me/theorems/830b8987-0e69-4b75-8543-9ef7b03b931c

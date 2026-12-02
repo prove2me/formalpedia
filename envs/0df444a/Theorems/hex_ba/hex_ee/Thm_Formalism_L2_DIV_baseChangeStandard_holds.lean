@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ee.Thm_Formalism_L2_DIV_baseChangeStandard_holds
 -- name    : Formalism.L2.DIV.baseChangeStandard_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:42:05.911128+00:00
 -- url     : https://prove2.me/theorems/baee4b57-2353-570d-993d-801cd1e03fda

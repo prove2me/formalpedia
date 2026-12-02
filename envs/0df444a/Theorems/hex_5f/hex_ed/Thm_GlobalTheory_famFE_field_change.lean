@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ed.Thm_GlobalTheory_famFE_field_change
 -- name    : GlobalTheory.famFE_field_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T16:51:24.076082+00:00
 -- url     : https://prove2.me/theorems/5fed44de-fd3b-5acf-9872-bda3c8c04b36

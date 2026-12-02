@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_19.Thm_UpperTheory_Esk_s_Mult
 -- name    : UpperTheory.Esk.s_Mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:30:54.583473+00:00
 -- url     : https://prove2.me/theorems/e5190f0e-871f-5571-8f1d-1535ae07e246

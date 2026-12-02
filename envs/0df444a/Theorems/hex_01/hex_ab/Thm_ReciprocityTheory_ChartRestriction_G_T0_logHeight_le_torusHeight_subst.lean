@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ab.Thm_ReciprocityTheory_ChartRestriction_G_T0_logHeight_le_torusHeight_subst
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.logHeight_le_torusHeight_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:43:06.189677+00:00
 -- url     : https://prove2.me/theorems/01abc4eb-7219-4010-9506-9a8570aba431

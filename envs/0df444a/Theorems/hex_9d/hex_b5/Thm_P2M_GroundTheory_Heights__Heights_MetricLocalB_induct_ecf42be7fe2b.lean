@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b5.Thm_P2M_GroundTheory_Heights__Heights_MetricLocalB_induct_ecf42be7fe2b
 -- name    : P2M_GroundTheory_Heights__Heights_MetricLocalB_induct_ecf42be7fe2b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:42:29.408656+00:00
 -- url     : https://prove2.me/theorems/9db584dd-c301-5370-ba45-f35bad054c92

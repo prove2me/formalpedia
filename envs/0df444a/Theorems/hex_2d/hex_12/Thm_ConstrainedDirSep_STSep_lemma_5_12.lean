@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_12.Thm_ConstrainedDirSep_STSep_lemma_5_12
 -- name    : ConstrainedDirSep.STSep.lemma_5_12
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T14:05:51.005229+00:00
 -- url     : https://prove2.me/theorems/2d124e63-27f9-4e8d-ac6a-7d34d74bb546

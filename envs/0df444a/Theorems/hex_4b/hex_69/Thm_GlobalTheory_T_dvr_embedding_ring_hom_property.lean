@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_69.Thm_GlobalTheory_T_dvr_embedding_ring_hom_property
 -- name    : GlobalTheory.T.dvr_embedding_ring_hom_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T12:03:54.77344+00:00
 -- url     : https://prove2.me/theorems/4b6942be-2b24-4f4f-92b0-0a6cbf4d4760

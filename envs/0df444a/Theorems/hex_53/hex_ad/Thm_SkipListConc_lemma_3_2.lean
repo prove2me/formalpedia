@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ad.Thm_SkipListConc_lemma_3_2
 -- name    : SkipListConc.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:53:02.549656+00:00
 -- url     : https://prove2.me/theorems/53ad64ab-9d0d-44f7-aa05-a2bfa34266dc

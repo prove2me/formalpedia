@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2c.Thm_Formalism_FourierDecayAlt_P_NFx3_spectral
 -- name    : Formalism.FourierDecayAlt.P.NFx3.spectral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:47:16.270526+00:00
 -- url     : https://prove2.me/theorems/be2c7a4d-981b-5ad4-b738-c7c703454938

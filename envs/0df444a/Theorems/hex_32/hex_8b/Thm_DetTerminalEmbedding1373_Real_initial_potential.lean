@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_8b.Thm_DetTerminalEmbedding1373_Real_initial_potential
 -- name    : DetTerminalEmbedding1373.Real.initial_potential
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:26:25.985903+00:00
 -- url     : https://prove2.me/theorems/328b451f-4c48-4835-81c3-3f7548e080a0

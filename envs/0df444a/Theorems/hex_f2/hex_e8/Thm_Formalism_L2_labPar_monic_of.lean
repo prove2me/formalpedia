@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e8.Thm_Formalism_L2_labPar_monic_of
 -- name    : Formalism.L2.labPar_monic_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:43:48.765205+00:00
 -- url     : https://prove2.me/theorems/f2e826e0-9ef4-4cb6-88ad-c1a0e9b0b32f

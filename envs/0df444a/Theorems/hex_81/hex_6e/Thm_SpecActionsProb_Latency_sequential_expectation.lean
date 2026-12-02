@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_6e.Thm_SpecActionsProb_Latency_sequential_expectation
 -- name    : SpecActionsProb.Latency.sequential_expectation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:17:19.409389+00:00
 -- url     : https://prove2.me/theorems/816ef690-b170-43cb-bfda-e11d4f85ce19

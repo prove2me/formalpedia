@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_cd.Thm_HawkesParking_Spine_proposition_1
 -- name    : HawkesParking.Spine.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T00:25:27.224561+00:00
 -- url     : https://prove2.me/theorems/c8cd4569-5bd9-4b52-8eb1-2cdb840db1d3

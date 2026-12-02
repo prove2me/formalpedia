@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_da.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartLatQCech_eq_zero_of_val_75d155bdabb7
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartLatQCech_eq_zero_of_val_75d155bdabb7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:32:40.602567+00:00
 -- url     : https://prove2.me/theorems/b7da44c6-a3c4-5c0c-9c1a-843f90e1bdf8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ab.Thm_PositivityTheory_Xgn_NoPoleDisc_disc_smooth
 -- name    : PositivityTheory.Xgn.NoPoleDisc.disc_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T03:48:11.614676+00:00
 -- url     : https://prove2.me/theorems/0cab162f-7c1d-484d-bf9e-e883375585f5

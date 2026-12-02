@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_98.Thm_Formalism_L2_SG_LocalCountModules_AlgGSplit_stepSplit_holds
 -- name    : Formalism.L2.SG.LocalCountModules.AlgGSplit.stepSplit_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:19:34.286112+00:00
 -- url     : https://prove2.me/theorems/8298b06a-32b2-54da-a7d0-861d22bac0e1

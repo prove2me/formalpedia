@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0f.Thm_PI_QuotSetU_UnitaryGroupMassFormula_unitary_group_modular_function_trivial
 -- name    : PI.QuotSetU.UnitaryGroupMassFormula.unitary_group_modular_function_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:19:41.573408+00:00
 -- url     : https://prove2.me/theorems/b40fd9fe-3202-482c-a100-c56ed5483a93

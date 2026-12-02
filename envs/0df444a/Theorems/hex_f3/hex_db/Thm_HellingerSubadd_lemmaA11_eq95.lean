@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_db.Thm_HellingerSubadd_lemmaA11_eq95
 -- name    : HellingerSubadd.lemmaA11_eq95
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:53:36.514503+00:00
 -- url     : https://prove2.me/theorems/f3db5457-394a-4c3e-ba39-7d0f2aee0028

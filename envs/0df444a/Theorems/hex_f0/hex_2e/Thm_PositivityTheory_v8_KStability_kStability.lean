@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2e.Thm_PositivityTheory_v8_KStability_kStability
 -- name    : PositivityTheory.v8.KStability.kStability
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T22:39:46.061411+00:00
 -- url     : https://prove2.me/theorems/f02e8799-9c74-5107-903b-e4e9c9f341c4

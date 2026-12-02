@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_48.Thm_NestedSeatAlloc_IntPolicy_expRevenue_one_eq_integral_mul_min
 -- name    : NestedSeatAlloc.IntPolicy.expRevenue_one_eq_integral_mul_min
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-06T16:10:37.210628+00:00
 -- url     : https://prove2.me/theorems/c0488dad-bba8-435e-8414-085d2329e564

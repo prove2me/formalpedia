@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7a.Thm_RevenueOrdered_PurchaseRatio_revenue_eq_profile_sum
 -- name    : RevenueOrdered.PurchaseRatio.revenue_eq_profile_sum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:05:09.300229+00:00
 -- url     : https://prove2.me/theorems/877a7ecb-2e13-49c6-8de6-a7297fb196e7

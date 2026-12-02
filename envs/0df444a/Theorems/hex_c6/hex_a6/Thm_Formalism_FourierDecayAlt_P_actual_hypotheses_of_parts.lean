@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a6.Thm_Formalism_FourierDecayAlt_P_actual_hypotheses_of_parts
 -- name    : Formalism.FourierDecayAlt.P.actual_hypotheses_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T05:40:40.767+00:00
 -- url     : https://prove2.me/theorems/c6a68be0-7a96-5f02-91ad-a19506d70ccb

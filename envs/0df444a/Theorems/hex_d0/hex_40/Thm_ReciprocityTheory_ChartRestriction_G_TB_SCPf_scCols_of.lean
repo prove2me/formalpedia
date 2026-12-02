@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_40.Thm_ReciprocityTheory_ChartRestriction_G_TB_SCPf_scCols_of
 -- name    : ReciprocityTheory.ChartRestriction.G.TB.SCPf.scCols_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:41:32.940366+00:00
 -- url     : https://prove2.me/theorems/d0404d4c-6785-519e-8ef2-88b1882857c1

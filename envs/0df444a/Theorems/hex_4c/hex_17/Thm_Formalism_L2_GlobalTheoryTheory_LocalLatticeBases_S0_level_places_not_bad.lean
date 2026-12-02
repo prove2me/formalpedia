@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_17.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_level_places_not_bad
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.level_places_not_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T15:53:03.106147+00:00
 -- url     : https://prove2.me/theorems/4c17acad-aff6-5818-a54d-6dc2a0159392

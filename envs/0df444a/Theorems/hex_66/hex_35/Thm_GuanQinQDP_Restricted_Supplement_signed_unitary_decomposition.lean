@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_35.Thm_GuanQinQDP_Restricted_Supplement_signed_unitary_decomposition
 -- name    : GuanQinQDP.Restricted.Supplement.signed_unitary_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T12:37:36.536568+00:00
 -- url     : https://prove2.me/theorems/6635be94-fab9-4322-b66a-54281bab81dc

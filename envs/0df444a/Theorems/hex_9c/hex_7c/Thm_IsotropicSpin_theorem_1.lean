@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_7c.Thm_IsotropicSpin_theorem_1
 -- name    : IsotropicSpin.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T04:26:30.738203+00:00
 -- url     : https://prove2.me/theorems/9c7c7741-f0f8-419d-bdcd-eb5b2b082455

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_03.Thm_GlobalTheory_Mem_EtaT_etaT_exists
 -- name    : GlobalTheory.Mem.EtaT.etaT_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T13:47:48.675058+00:00
 -- url     : https://prove2.me/theorems/700349a4-7046-51a0-803e-5e1aca45b0dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_70.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_fockF_rename
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.fockF_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:05:08.331796+00:00
 -- url     : https://prove2.me/theorems/917016ae-86e7-56da-93cd-6f1fce2cc34a

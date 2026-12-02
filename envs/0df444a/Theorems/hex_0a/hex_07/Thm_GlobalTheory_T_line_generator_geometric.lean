@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_07.Thm_GlobalTheory_T_line_generator_geometric
 -- name    : GlobalTheory.T.line_generator_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:57:22.354048+00:00
 -- url     : https://prove2.me/theorems/0a07d64f-2ac4-5718-8f81-4768020106ce

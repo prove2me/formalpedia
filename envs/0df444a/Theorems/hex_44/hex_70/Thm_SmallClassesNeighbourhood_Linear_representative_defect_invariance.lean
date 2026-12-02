@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_70.Thm_SmallClassesNeighbourhood_Linear_representative_defect_invariance
 -- name    : SmallClassesNeighbourhood.Linear.representative_defect_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T16:36:43.424166+00:00
 -- url     : https://prove2.me/theorems/4470c205-e849-4883-9f67-ab33ee856cd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_19.Thm_GlobalTheory_T_pi_unipotentModel_measurable_full_measure
 -- name    : GlobalTheory.T.pi_unipotentModel_measurable_full_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:39:23.44122+00:00
 -- url     : https://prove2.me/theorems/8919441f-f6a8-5149-854b-72351cda2a7c

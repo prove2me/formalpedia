@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e1.Thm_GlobalTheory_T_card_innerLattices_with_definite_trace_le_norm
 -- name    : GlobalTheory.T.card_innerLattices_with_definite_trace_le_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:49:29.092799+00:00
 -- url     : https://prove2.me/theorems/d1e12e95-0614-420c-82a5-a030d4f3c434

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d5.Thm_GlobalTheory_CompanionTheory_Heights_join_vertical_divisor_statement
 -- name    : GlobalTheory.CompanionTheory.Heights.join_vertical_divisor_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:33:26.628849+00:00
 -- url     : https://prove2.me/theorems/88d58725-9f8e-5a20-a63f-d9da136cc765

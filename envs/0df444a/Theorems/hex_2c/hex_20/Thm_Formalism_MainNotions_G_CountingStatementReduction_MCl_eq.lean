@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_20.Thm_Formalism_MainNotions_G_CountingStatementReduction_MCl_eq
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.MCl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:39:52.407034+00:00
 -- url     : https://prove2.me/theorems/2c204e67-0af3-4e37-a2da-d198f9abb753

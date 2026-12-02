@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_73.Thm_Arxiv1706_02824_sinc_squared_delta_limit
 -- name    : Arxiv1706_02824.sinc_squared_delta_limit
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T00:45:01.400895+00:00
 -- url     : https://prove2.me/theorems/a6731f36-393c-450d-9892-4b5da1e2fccc

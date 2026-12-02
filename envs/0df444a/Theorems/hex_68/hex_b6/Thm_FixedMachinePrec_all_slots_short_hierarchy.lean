@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b6.Thm_FixedMachinePrec_all_slots_short_hierarchy
 -- name    : FixedMachinePrec.all_slots_short_hierarchy
--- status  : Open
+-- status  : Proved
 -- author  : @kj
 -- created : 2026-11-27T11:24:53.021061+00:00
 -- url     : https://prove2.me/theorems/68b6d08e-0f30-4d70-b2cc-c5cbde774d7b

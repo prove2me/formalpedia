@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_aa.Thm_level_transfer_of_levHom
 -- name    : level_transfer_of_levHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T11:15:58.370833+00:00
 -- url     : https://prove2.me/theorems/7aaa0b84-59df-45e1-929c-13daf67f2902

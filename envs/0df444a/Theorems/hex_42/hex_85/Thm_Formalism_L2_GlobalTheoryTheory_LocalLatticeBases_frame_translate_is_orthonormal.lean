@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_85.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_frame_translate_is_orthonormal
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.frame_translate_is_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T08:18:57.270588+00:00
 -- url     : https://prove2.me/theorems/42855dcb-9969-4e25-9816-60ef46696ea8

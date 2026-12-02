@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_d3.Thm_UpperTheory_rel_add_tensorProduct_of_rel
 -- name    : UpperTheory.rel_add_tensorProduct_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:18:43.505612+00:00
 -- url     : https://prove2.me/theorems/d9d33603-40a4-49b2-8103-fdec158ada33

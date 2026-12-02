@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d7.Thm_CountingLinExt33_theorem_2
 -- name    : CountingLinExt33.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:22:23.179156+00:00
 -- url     : https://prove2.me/theorems/03d724c2-9d82-4190-bcfd-2e32b550fd9c

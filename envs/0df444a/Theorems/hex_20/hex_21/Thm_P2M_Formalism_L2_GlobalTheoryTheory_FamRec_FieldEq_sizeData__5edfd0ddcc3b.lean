@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_21.Thm_P2M_Formalism_L2_GlobalTheoryTheory_FamRec_FieldEq_sizeData__5edfd0ddcc3b
 -- name    : P2M_Formalism_L2_GlobalTheoryTheory_FamRec_FieldEq_sizeData__5edfd0ddcc3b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:57:25.137249+00:00
 -- url     : https://prove2.me/theorems/202132e5-f8e2-5b7c-a7c4-94f8b2750e64

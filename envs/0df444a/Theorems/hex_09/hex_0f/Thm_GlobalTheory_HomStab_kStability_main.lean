@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0f.Thm_GlobalTheory_HomStab_kStability_main
 -- name    : GlobalTheory.HomStab.kStability_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T22:38:00.23815+00:00
 -- url     : https://prove2.me/theorems/090fdc98-dc71-5c3a-b469-b7e854477ad4

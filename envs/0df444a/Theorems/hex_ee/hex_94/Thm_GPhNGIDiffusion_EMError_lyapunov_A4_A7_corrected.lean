@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_94.Thm_GPhNGIDiffusion_EMError_lyapunov_A4_A7_corrected
 -- name    : GPhNGIDiffusion.EMError.lyapunov_A4_A7_corrected
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T06:23:04.993163+00:00
 -- url     : https://prove2.me/theorems/ee9472be-cce5-5825-91d0-ef33912794b8

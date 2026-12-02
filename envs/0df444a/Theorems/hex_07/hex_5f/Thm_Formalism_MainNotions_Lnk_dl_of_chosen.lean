@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5f.Thm_Formalism_MainNotions_Lnk_dl_of_chosen
 -- name    : Formalism.MainNotions.Lnk.dl_of_chosen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T14:33:08.708695+00:00
 -- url     : https://prove2.me/theorems/075f99be-55d3-5853-9c4c-9efc8bfc9349

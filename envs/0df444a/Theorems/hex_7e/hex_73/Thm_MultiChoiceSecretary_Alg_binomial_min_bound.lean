@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_73.Thm_MultiChoiceSecretary_Alg_binomial_min_bound
 -- name    : MultiChoiceSecretary.Alg.binomial_min_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T06:37:25.509992+00:00
 -- url     : https://prove2.me/theorems/7e73c0d4-f30c-4a73-ab17-3ae9bd3cb8d1

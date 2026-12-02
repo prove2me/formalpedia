@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ef.Thm_GlobalTheory_GoodDepth_ConjPkg_phiCBd
 -- name    : GlobalTheory.GoodDepth.ConjPkg.phiCBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:13:25.09959+00:00
 -- url     : https://prove2.me/theorems/09ef7e98-6f75-40c5-94bc-3ffe0ec041a2

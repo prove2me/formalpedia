@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_85.Thm_P2M_Formalism_CohomologicalDescent_LC_exchange__4c6f8901b21e
 -- name    : P2M_Formalism_CohomologicalDescent_LC_exchange__4c6f8901b21e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T14:57:07.695617+00:00
 -- url     : https://prove2.me/theorems/3385820c-a13d-5bb8-8951-8a3212206e76

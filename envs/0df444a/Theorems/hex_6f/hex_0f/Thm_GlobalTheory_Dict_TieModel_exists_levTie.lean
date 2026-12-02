@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0f.Thm_GlobalTheory_Dict_TieModel_exists_levTie
 -- name    : GlobalTheory.Dict.TieModel.exists_levTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:27:53.550773+00:00
 -- url     : https://prove2.me/theorems/6f0fbd7e-279e-5560-b37b-7dcad03578be

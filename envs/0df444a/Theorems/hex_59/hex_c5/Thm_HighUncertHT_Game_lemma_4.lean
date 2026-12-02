@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c5.Thm_HighUncertHT_Game_lemma_4
 -- name    : HighUncertHT.Game.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:37:14.333698+00:00
 -- url     : https://prove2.me/theorems/59c541dc-a3bd-485a-9440-b9cdf2b9468c

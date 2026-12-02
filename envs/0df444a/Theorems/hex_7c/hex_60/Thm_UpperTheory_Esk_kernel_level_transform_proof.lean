@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_60.Thm_UpperTheory_Esk_kernel_level_transform_proof
 -- name    : UpperTheory.Esk.kernel_level_transform_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:24:56.929224+00:00
 -- url     : https://prove2.me/theorems/7c60628a-c8a6-4589-934a-e4102cc2b7e8

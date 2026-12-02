@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_7c.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_diamond_mul_of_local_diamonds
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.diamond_mul_of_local_diamonds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:34:55.726616+00:00
 -- url     : https://prove2.me/theorems/b07ce173-41d1-549a-b1ad-4433788d98ff

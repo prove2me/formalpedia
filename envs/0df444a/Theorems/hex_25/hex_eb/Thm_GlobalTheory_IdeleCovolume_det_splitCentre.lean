@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_eb.Thm_GlobalTheory_IdeleCovolume_det_splitCentre
 -- name    : GlobalTheory.IdeleCovolume.det_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:43:39.034784+00:00
 -- url     : https://prove2.me/theorems/25ebf944-363c-4dac-980b-af3bae1e3400

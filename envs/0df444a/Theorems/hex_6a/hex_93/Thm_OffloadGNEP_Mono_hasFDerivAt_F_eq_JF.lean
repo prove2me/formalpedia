@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_93.Thm_OffloadGNEP_Mono_hasFDerivAt_F_eq_JF
 -- name    : OffloadGNEP.Mono.hasFDerivAt_F_eq_JF
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:46:33.605072+00:00
 -- url     : https://prove2.me/theorems/6a93a116-87f9-49e7-85d6-a414f52d5356

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f8.Thm_ReciprocityTheory_L2DbarEstimates_Y_b_step
 -- name    : ReciprocityTheory.L2DbarEstimates.Y.b_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T17:03:11.345396+00:00
 -- url     : https://prove2.me/theorems/b3f8e37f-ee81-59d1-842c-382f1d983f0f

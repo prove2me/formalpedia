@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a2.Thm_GlobalTheory_TopVanish_vanish_of_real
 -- name    : GlobalTheory.TopVanish.vanish_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:04:15.957842+00:00
 -- url     : https://prove2.me/theorems/80a2efc9-6639-5c6e-9807-5276ade5cbf2

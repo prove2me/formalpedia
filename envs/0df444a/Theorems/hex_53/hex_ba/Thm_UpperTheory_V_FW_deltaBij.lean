@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ba.Thm_UpperTheory_V_FW_deltaBij
 -- name    : UpperTheory.V.FW.deltaBij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:27:11.617842+00:00
 -- url     : https://prove2.me/theorems/53bab0ac-a6af-43d3-a3da-2a4e62797420

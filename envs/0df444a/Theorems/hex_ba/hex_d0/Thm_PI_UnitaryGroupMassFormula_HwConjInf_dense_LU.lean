@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d0.Thm_PI_UnitaryGroupMassFormula_HwConjInf_dense_LU
 -- name    : PI.UnitaryGroupMassFormula.HwConjInf.dense_LU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:55:01.758003+00:00
 -- url     : https://prove2.me/theorems/bad0cc02-213c-49c1-92d2-edf5a3580d60

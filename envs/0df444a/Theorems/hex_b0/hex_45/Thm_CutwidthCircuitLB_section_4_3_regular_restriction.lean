@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_45.Thm_CutwidthCircuitLB_section_4_3_regular_restriction
 -- name    : CutwidthCircuitLB.section_4_3_regular_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:27:51.15967+00:00
 -- url     : https://prove2.me/theorems/b0456659-f727-4d90-a41c-c31ca1cc71bc

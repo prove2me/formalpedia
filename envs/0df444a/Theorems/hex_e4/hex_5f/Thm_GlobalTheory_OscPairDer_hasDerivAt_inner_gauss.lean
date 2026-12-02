@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5f.Thm_GlobalTheory_OscPairDer_hasDerivAt_inner_gauss
 -- name    : GlobalTheory.OscPairDer.hasDerivAt_inner_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T01:07:41.975713+00:00
 -- url     : https://prove2.me/theorems/e45f94bf-18df-54b4-a5bd-84615f513658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_14.Thm_OnlineCRS_Matroid_lemma_2_4
 -- name    : OnlineCRS.Matroid.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:24:43.354417+00:00
 -- url     : https://prove2.me/theorems/5b14b532-9cbf-426b-8b1c-50a1c286a3e2

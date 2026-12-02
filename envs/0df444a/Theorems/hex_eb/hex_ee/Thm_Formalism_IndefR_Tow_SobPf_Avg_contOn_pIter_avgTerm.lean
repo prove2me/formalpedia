@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ee.Thm_Formalism_IndefR_Tow_SobPf_Avg_contOn_pIter_avgTerm
 -- name    : Formalism.IndefR.Tow.SobPf.Avg.contOn_pIter_avgTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T20:44:31.70013+00:00
 -- url     : https://prove2.me/theorems/ebeed075-23e5-5e4d-985e-3cdf671e6118

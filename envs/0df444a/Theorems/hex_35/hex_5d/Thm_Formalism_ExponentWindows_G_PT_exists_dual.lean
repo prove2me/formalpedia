@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5d.Thm_Formalism_ExponentWindows_G_PT_exists_dual
 -- name    : Formalism.ExponentWindows.G.PT.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:40:27.458054+00:00
 -- url     : https://prove2.me/theorems/355d7578-35f5-5f0d-9edf-06a17041231c

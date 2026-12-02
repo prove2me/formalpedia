@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_95.Thm_GlobalTheory_frameWeight_levi
 -- name    : GlobalTheory.frameWeight_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:34:50.768275+00:00
 -- url     : https://prove2.me/theorems/cf95db3a-cbe0-576e-85d4-143174ddf85e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a9.Thm_LefebvreVariations_borsuk_plane
 -- name    : LefebvreVariations.borsuk_plane
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:52:16.564079+00:00
 -- url     : https://prove2.me/theorems/c5a954bf-ef8c-551a-bd33-47892a1558c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e7.Thm_OnlineCRS_Combine_chi_inter_product_bound
 -- name    : OnlineCRS.Combine.chi_inter_product_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:27:35.262993+00:00
 -- url     : https://prove2.me/theorems/c7e73eb1-f4da-4a89-b10c-6c830b162dec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_de.Thm_Kyprianou_Ch06_WorkerC_irregularNegativeOccupationProportionality
 -- name    : Kyprianou.Ch06.WorkerC.irregularNegativeOccupationProportionality
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T17:08:50.814385+00:00
 -- url     : https://prove2.me/theorems/74de01b7-67df-5565-b6a6-47d7cc215ce5

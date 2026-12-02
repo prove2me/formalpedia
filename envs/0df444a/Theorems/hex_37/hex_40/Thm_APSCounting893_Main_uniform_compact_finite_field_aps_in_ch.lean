@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_40.Thm_APSCounting893_Main_uniform_compact_finite_field_aps_in_ch
 -- name    : APSCounting893.Main.uniform_compact_finite_field_aps_in_ch
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T17:09:42.22347+00:00
 -- url     : https://prove2.me/theorems/3740cd35-22a9-5b46-a1e0-db0a59655630

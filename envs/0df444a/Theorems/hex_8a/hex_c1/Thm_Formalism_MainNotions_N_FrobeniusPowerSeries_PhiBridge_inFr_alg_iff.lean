@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c1.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_PhiBridge_inFr_alg_iff
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.PhiBridge.inFr_alg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T00:43:41.008555+00:00
 -- url     : https://prove2.me/theorems/8ac1d398-0606-5b75-ac4b-58e8fb76a09d

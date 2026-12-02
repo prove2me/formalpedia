@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4c.Thm_GlobalTheory_CompanionTheory_Ar_Giv_fibreDim
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.fibreDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:07:56.189577+00:00
 -- url     : https://prove2.me/theorems/0a4cabcd-7121-420d-8080-1196dd28b6b5

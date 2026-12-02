@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_6d.Thm_GlobalTheory_CompanionTheory_Ar_Flat_CptStalk_main
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.CptStalk.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T21:57:11.710686+00:00
 -- url     : https://prove2.me/theorems/446dde80-2936-5eb6-b3c8-ed17544a6255

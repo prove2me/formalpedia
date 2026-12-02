@@ -1,0 +1,40 @@
+-- Prove2me | Definitions.hex_2b.hex_f9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxHolds
+-- name    : Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneStrongApproxHolds
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-02T18:27:57.890469+00:00
+-- url     : https://prove2.me/theorems/2bf9976c-824a-59e5-81a2-37dd693d883c
+-- title:
+--   Plane Strong Approx Holds
+-- statement:
+--   Definitions and structural lemmas for Plane Strong Approx Holds, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/PlaneStrongApproxHolds.lean
+
+import Mathlib
+import Definitions.hex_30.hex_fe.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_PlaneSupports_PlaneSupp
+import Definitions.hex_4d.hex_d6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianPlaneStrongApprox
+import Definitions.hex_7d.hex_11.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlanePropOfAllStrongApproxStatement
+import Definitions.hex_4f.hex_f9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CmExtensionImaginaryGeneratorStatement
+import Definitions.hex_6e.hex_2c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PlaneApproxOfQuaternionApproxStatement
+import Definitions.hex_5b.hex_35.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionIsotropicSplitAllPlacesStatement
+import Definitions.hex_0b.hex_f8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SupportProductOverPlacesStatement
+import Definitions.hex_2a.hex_94.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StrongApproxClosureMulStatement
+import Definitions.hex_2e.hex_fa.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SupportClosureRegularTraceStatement
+import Definitions.hex_0f.hex_2e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QuaternionNormOneConjClosureStatement
+import Definitions.hex_0c.hex_05.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ClosureConjugationInvariantStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes IsDedekindDomain NumberField GlobalTheory.Published GlobalTheory.CompanionTheory.PlaneSA Topology
+open scoped TensorProduct Quaternion
+namespace GlobalTheory.CompanionTheory.PlaneSA
+end GlobalTheory.CompanionTheory.PlaneSA
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c7.Thm_BookProof_FockWeightedSchur_dGamma_essentiallySelfAdjointOn_core_w
 -- name    : BookProof.FockWeightedSchur.dGamma_essentiallySelfAdjointOn_core_w
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:28:03.842894+00:00
 -- url     : https://prove2.me/theorems/11c73b3e-9a3d-4a72-84cd-896864792cbf

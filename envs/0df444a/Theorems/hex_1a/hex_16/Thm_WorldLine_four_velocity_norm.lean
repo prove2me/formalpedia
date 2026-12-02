@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_16.Thm_WorldLine_four_velocity_norm
 -- name    : WorldLine.four_velocity_norm
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T02:10:47.291576+00:00
 -- url     : https://prove2.me/theorems/1a167f94-581a-495a-a162-e154a728d26b

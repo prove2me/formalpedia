@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_81.Thm_GlobalTheory_T_nonempty_hostHeckeCharacterFrame
 -- name    : GlobalTheory.T.nonempty_hostHeckeCharacterFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:44:49.971985+00:00
 -- url     : https://prove2.me/theorems/7e81d33c-2ce2-53ec-8dca-e0c0c181e646

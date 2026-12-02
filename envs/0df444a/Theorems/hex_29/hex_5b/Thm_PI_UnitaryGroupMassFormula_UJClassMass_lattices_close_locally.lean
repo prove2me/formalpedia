@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5b.Thm_PI_UnitaryGroupMassFormula_UJClassMass_lattices_close_locally
 -- name    : PI.UnitaryGroupMassFormula.UJClassMass.lattices_close_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T08:50:54.048621+00:00
 -- url     : https://prove2.me/theorems/295b93d8-067f-4ef1-b55b-f25de18687ad

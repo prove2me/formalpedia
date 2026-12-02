@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_90.Thm_Arxiv1706_02824_vcz2_theorem_far_field
 -- name    : Arxiv1706_02824.vcz2_theorem_far_field
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T01:04:34.162011+00:00
 -- url     : https://prove2.me/theorems/a8909861-ca15-4752-99eb-9b3f4760f9aa

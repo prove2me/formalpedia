@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_34.Thm_RefWPHP_eq_3_28
 -- name    : RefWPHP.eq_3_28
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:06:56.376793+00:00
 -- url     : https://prove2.me/theorems/fa346409-d11b-4236-a205-52c31bf9290e

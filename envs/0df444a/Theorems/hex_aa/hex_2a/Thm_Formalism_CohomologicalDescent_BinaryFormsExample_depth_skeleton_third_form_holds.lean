@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2a.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_depth_skeleton_third_form_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.depth_skeleton_third_form_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:29:44.776406+00:00
 -- url     : https://prove2.me/theorems/aa2ac447-4a5e-51df-bfbc-51c8592c7284

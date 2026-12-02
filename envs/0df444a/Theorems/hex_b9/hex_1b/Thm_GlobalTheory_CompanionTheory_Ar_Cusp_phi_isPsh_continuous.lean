@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1b.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_phi_isPsh_continuous
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.phi_isPsh_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T12:55:28.335832+00:00
 -- url     : https://prove2.me/theorems/b91bdb87-b507-523f-b546-b2d56dd278dd

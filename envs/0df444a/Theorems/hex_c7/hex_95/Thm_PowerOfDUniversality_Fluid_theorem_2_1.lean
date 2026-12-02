@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_95.Thm_PowerOfDUniversality_Fluid_theorem_2_1
 -- name    : PowerOfDUniversality.Fluid.theorem_2_1
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:40:27.077114+00:00
 -- url     : https://prove2.me/theorems/c795c2aa-8102-4512-8a4e-b99be416a824

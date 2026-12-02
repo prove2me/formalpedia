@@ -5,7 +5,7 @@
 -- created : 2026-11-30T21:28:45.228156+00:00
 -- url     : https://prove2.me/theorems/32205016-de4c-5b3e-8cb5-703d26d7e548
 -- title:
---   $\mathrm{P}=\mathrm{NP}$ under the MAX-XOROR Gap-Hardness Hypothesis on $\mathcal F$
+--   P = NP under the MAX-XOROR Gap-Hardness Hypothesis on the gadget family F
 -- statement:
 --   Assume the MAX-XOROR Gap-Hardness Hypothesis on $\mathcal F$: there are rationals $0\le n<y\le1$ with $n<0.977\,y$ and a polynomial-time reduction from satisfiability of CNF formulas to instances $\Xi(\Phi)$ of $\mathcal F$ mapping satisfiable formulas to instances with $\mathrm{OPT}\ge y|\Xi|$ and unsatisfiable ones to instances with $\mathrm{OPT}\le n|\Xi|$. Then $\mathrm{P}=\mathrm{NP}$.
 --

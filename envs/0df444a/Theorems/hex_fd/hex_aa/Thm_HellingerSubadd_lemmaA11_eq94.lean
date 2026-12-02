@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_aa.Thm_HellingerSubadd_lemmaA11_eq94
 -- name    : HellingerSubadd.lemmaA11_eq94
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:53:03.400902+00:00
 -- url     : https://prove2.me/theorems/fdaa304c-8ac4-456e-8809-6c510d723d30

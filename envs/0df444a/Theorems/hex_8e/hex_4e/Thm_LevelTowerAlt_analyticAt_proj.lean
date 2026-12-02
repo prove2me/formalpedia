@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4e.Thm_LevelTowerAlt_analyticAt_proj
 -- name    : LevelTowerAlt.analyticAt_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:33:02.653803+00:00
 -- url     : https://prove2.me/theorems/8e4edb48-fb47-5f12-89cc-342a0205ee38

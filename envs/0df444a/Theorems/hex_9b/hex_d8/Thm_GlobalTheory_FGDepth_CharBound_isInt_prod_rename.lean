@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d8.Thm_GlobalTheory_FGDepth_CharBound_isInt_prod_rename
 -- name    : GlobalTheory.FGDepth.CharBound.isInt_prod_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T20:58:54.035367+00:00
 -- url     : https://prove2.me/theorems/9bd858d9-d2fc-4367-bf4c-a42030ffb281

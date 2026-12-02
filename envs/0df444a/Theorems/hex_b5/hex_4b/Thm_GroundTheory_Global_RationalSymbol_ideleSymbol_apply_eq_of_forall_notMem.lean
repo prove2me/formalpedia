@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4b.Thm_GroundTheory_Global_RationalSymbol_ideleSymbol_apply_eq_of_forall_notMem
 -- name    : GroundTheory.Global.RationalSymbol.ideleSymbol_apply_eq_of_forall_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:37:38.932073+00:00
 -- url     : https://prove2.me/theorems/b54b2037-4dcc-5ba9-adc1-68fa06471ca4

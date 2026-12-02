@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1d.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_disc_hadamard
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.disc_hadamard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:20:23.845899+00:00
 -- url     : https://prove2.me/theorems/d31d3092-8dd5-4213-8f73-07d8a4bc870d

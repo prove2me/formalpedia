@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3d.Thm_GlobalTheory_Frames_exists_local_generator
 -- name    : GlobalTheory.Frames.exists_local_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T09:59:57.109153+00:00
 -- url     : https://prove2.me/theorems/253d5009-25db-44b8-a36d-cbbd6d667145

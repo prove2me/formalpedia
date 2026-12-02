@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_cd.Thm_GlobalTheory_T_classFiniteness_completelyReducible
 -- name    : GlobalTheory.T.classFiniteness_completelyReducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:25:23.003688+00:00
 -- url     : https://prove2.me/theorems/a9cd5a4b-ebe0-5aea-bffa-8200e4db88fc

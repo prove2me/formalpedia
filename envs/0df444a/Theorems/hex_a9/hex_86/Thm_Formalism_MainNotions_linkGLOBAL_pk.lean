@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_86.Thm_Formalism_MainNotions_linkGLOBAL_pk
 -- name    : Formalism.MainNotions.linkGLOBAL_pk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T14:56:31.627079+00:00
 -- url     : https://prove2.me/theorems/a986cabf-6cf6-5cd6-ac0e-68601c2dda29

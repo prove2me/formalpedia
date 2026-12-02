@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8f.Thm_Formalism_L2_G_Pend_ltIso_of
 -- name    : Formalism.L2.G.Pend.ltIso_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:32:24.489761+00:00
 -- url     : https://prove2.me/theorems/ec8ff316-5b99-40f8-8b58-7a51c1478af0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_4b.Thm_UpperTheory_V_HV_countVs
 -- name    : UpperTheory.V.HV.countVs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:40:35.427937+00:00
 -- url     : https://prove2.me/theorems/254bc4c0-9495-5250-bb5d-85695428926b

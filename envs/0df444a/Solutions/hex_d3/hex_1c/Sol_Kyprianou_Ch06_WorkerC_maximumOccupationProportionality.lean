@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.WorkerC.maximumOccupationProportionality
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-29T17:11:06.870275+00:00
 -- url     : https://prove2.me/submissions/8c8b3d59-c8bb-4718-90b1-a776df7ba8c8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_74.hex_de.Thm_Kyprianou_Ch06_WorkerC_irregularNegativeOccupationProportionality
 import Theorems.hex_52.hex_6a.Thm_Kyprianou_Ch06_WorkerC_negativeRegularOccupationZero

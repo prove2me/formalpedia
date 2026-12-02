@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_3d.Thm_SunMinCut_Cactus_capforest_36
 -- name    : SunMinCut.Cactus.capforest_36
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T19:24:24.71249+00:00
 -- url     : https://prove2.me/theorems/cd3d62ce-18dc-4634-b6ae-fc64d3592e63

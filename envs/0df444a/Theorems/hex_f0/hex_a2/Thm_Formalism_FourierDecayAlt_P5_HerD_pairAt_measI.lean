@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a2.Thm_Formalism_FourierDecayAlt_P5_HerD_pairAt_measI
 -- name    : Formalism.FourierDecayAlt.P5.HerD.pairAt_measI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T16:19:15.640836+00:00
 -- url     : https://prove2.me/theorems/f0a22087-2ae1-5fd9-959c-e5698ee8a203

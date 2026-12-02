@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_eb.Thm_GlobalTheory_OneBasis_Calc_exists_prod
 -- name    : GlobalTheory.OneBasis.Calc.exists_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:35:50.983995+00:00
 -- url     : https://prove2.me/theorems/4aebd2d6-f7de-4998-89da-242fd56acacc

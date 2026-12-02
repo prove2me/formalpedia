@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_30.Thm_PositivityTheory_HtPt_Ra_afQuot_equiv
 -- name    : PositivityTheory.HtPt.Ra.afQuot_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:27:16.51992+00:00
 -- url     : https://prove2.me/theorems/213098d4-51e7-4033-8852-747eda6a13e8

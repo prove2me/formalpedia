@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b1.Thm_Formalism_FourierDecayAlt_P_NFx3_comm_ops_of
 -- name    : Formalism.FourierDecayAlt.P.NFx3.comm_ops_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:47:24.503327+00:00
 -- url     : https://prove2.me/theorems/3cb1fbe8-73d3-5dff-9518-5de4265b0087

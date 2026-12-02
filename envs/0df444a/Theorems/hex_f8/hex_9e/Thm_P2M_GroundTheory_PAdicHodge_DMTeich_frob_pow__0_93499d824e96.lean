@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_9e.Thm_P2M_GroundTheory_PAdicHodge_DMTeich_frob_pow__0_93499d824e96
 -- name    : P2M_GroundTheory_PAdicHodge_DMTeich_frob_pow__0_93499d824e96
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:37:38.940494+00:00
 -- url     : https://prove2.me/theorems/f89ed8c8-5453-5cf4-912e-a8d56b2350a5

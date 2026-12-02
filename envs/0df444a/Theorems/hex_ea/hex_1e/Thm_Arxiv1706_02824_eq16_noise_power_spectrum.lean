@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1e.Thm_Arxiv1706_02824_eq16_noise_power_spectrum
 -- name    : Arxiv1706_02824.eq16_noise_power_spectrum
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T01:08:55.9672+00:00
 -- url     : https://prove2.me/theorems/ea1ef7d7-0d02-4e9a-ade8-34c214c833fc

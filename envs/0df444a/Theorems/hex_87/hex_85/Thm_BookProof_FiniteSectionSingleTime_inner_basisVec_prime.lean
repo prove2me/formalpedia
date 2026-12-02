@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_85.Thm_BookProof_FiniteSectionSingleTime_inner_basisVec_prime
 -- name    : BookProof.FiniteSectionSingleTime.inner_basisVec_prime
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T20:43:00.543334+00:00
 -- url     : https://prove2.me/theorems/87855495-cf1f-4663-9c89-5c950e1427ac

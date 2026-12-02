@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_97.Thm_DRConvexOpt_Spread_upper_cond_mean
 -- name    : DRConvexOpt.Spread.upper_cond_mean
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:39:55.022681+00:00
 -- url     : https://prove2.me/theorems/7297144a-9ad2-4ec7-9679-facdf82e8130

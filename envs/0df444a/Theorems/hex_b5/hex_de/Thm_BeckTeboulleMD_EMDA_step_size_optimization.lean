@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_de.Thm_BeckTeboulleMD_EMDA_step_size_optimization
 -- name    : BeckTeboulleMD.EMDA.step_size_optimization
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:00:28.935991+00:00
 -- url     : https://prove2.me/theorems/b5de331b-d064-4bcd-881d-70c198c008ee

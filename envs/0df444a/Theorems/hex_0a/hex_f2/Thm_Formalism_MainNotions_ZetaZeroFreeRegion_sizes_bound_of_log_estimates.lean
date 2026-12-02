@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f2.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_sizes_bound_of_log_estimates
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.sizes_bound_of_log_estimates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:54:42.094159+00:00
 -- url     : https://prove2.me/theorems/0af2d960-086d-5c13-95ea-12e3871371dc

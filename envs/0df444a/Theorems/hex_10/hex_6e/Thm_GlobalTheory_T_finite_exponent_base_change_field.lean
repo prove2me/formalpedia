@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6e.Thm_GlobalTheory_T_finite_exponent_base_change_field
 -- name    : GlobalTheory.T.finite_exponent_base_change_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:50:29.942888+00:00
 -- url     : https://prove2.me/theorems/106eeadb-0391-4d15-ad6b-f30cfcb08e68

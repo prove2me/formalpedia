@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1a.Thm_GrothendieckPD_Digits_claim_C_2_5
 -- name    : GrothendieckPD.Digits.claim_C_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:30:30.906465+00:00
 -- url     : https://prove2.me/theorems/c81af3bf-2d3b-44ba-97e6-be8b2c89a9bc

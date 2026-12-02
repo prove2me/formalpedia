@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_15.Thm_Formalism_L2_PairingIndexBounds_Ent_FrameUnitLemmas_len_eq
 -- name    : Formalism.L2.PairingIndexBounds.Ent.FrameUnitLemmas.len_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:16:58.414208+00:00
 -- url     : https://prove2.me/theorems/0315aafb-5ba2-5ff7-b0e6-2b22d7f0664b

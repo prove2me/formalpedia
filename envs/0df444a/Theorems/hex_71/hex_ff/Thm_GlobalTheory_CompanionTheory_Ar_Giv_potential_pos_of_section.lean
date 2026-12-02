@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ff.Thm_GlobalTheory_CompanionTheory_Ar_Giv_potential_pos_of_section
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.potential_pos_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:57:21.230071+00:00
 -- url     : https://prove2.me/theorems/71ff827e-567f-5905-9678-6275bb797609

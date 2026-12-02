@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ab.Thm_GlobalTheory_T_twist_iso_nonempty
 -- name    : GlobalTheory.T.twist_iso_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:18:50.689444+00:00
 -- url     : https://prove2.me/theorems/dbab748b-10b5-5ba9-bede-de2db1be0f3f

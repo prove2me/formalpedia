@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fd.Thm_DisjointPathsDAG_theorem_4_7_reduction
 -- name    : DisjointPathsDAG.theorem_4_7_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T22:30:33.806394+00:00
 -- url     : https://prove2.me/theorems/f9fd1f8d-0acb-4260-adee-ec45ca82743d

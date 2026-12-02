@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b0.Thm_Formalism_L2_GlobalTheoryTheory_MergeGL2_boxCount_of_density
 -- name    : Formalism.L2.GlobalTheoryTheory.MergeGL2.boxCount_of_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:50:13.648613+00:00
 -- url     : https://prove2.me/theorems/86b09fce-5373-59a5-ab8c-c398800def38

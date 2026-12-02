@@ -15311,10 +15311,10 @@
 {"parent": "Formalism.L2.Th1.D.fixedIsLimit", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_ThetaIntegerIsSSubstitution", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.D.fixedIsLimit", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_TraceDualExists", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.D.fixedIsLimit", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_TransportFirstLevel", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.D.fixedLinear", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_NonVac", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.D.fixedLinear", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_SecondLevelOfNormHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.D.fixedLinear", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KurComplete", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.D.fixedLinear", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_SecondLevelOfNorm", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.D.fixedLinear", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_NonVac", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.D.fixedLinear", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KummerThetaLogarithms_SecondLevelOfNormHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.D.fixedLinear", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KurComplete", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.D.fixedLinear", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_SecondLevelOfNorm", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.D.fixed_is_limit", "child": "Formalism.L2.Th1.D.TraceNormBounds.norm_eval_le", "via": ["solution"]}
 {"parent": "Formalism.L2.Th1.D.fixed_is_limit", "child": "Formalism.L2.Th1.D.TraceNormBounds.norm_le_inv_of_lt_one", "via": ["solution"]}
 {"parent": "Formalism.L2.Th1.D.fixed_is_limit", "child": "Formalism.L2.Th1.D.TraceNormBounds.poly_id", "via": ["solution"]}
@@ -17235,14 +17235,14 @@
 {"parent": "Formalism.L2.Th1.E.XTShape_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_StatementT", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.XTShape_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_TwoTorsionU", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.XTShape_holds", "child": "UpperTheory.Reformulated.B.SeriesSubgroup.XTShape_holds", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_Bridge", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_TaylorSigma", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_IsogenyFormulaInstance", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_FinalB", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_LogarithmicSubstitution_BaseChangeCompatible", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_AnaSys", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_StatementA", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_BridgeTwoMore", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_Bridge", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_TaylorSigma", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_IsogenyFormulaInstance", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_FinalB", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_FrobeniusFibreCurves_LogarithmicSubstitution_BaseChangeCompatible", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_AnaSys", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_StatementA", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.E.analytic_translate_system", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_BridgeTwoMore", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.cm_integrality_of_halves", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.cm_integrality_of_halves", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_CmIntegralityOfTorsionPoints", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.cm_integrality_of_halves", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_StatementC", "via": ["solution", "statement"]}
@@ -19573,15 +19573,15 @@
 {"parent": "Formalism.L2.Th1.F.even_theta_line", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_EvenThetaSecond", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.F.even_theta_line", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_EllipticOnePole", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.F.even_theta_line", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_ThetaZeroTranslateProduct", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_AreaCov", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_EisensteinS2LimitFormulaOfHkLimit", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_GoodModelLatticeGen", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelCellContinuous", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelIntegralValue", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelLineZero", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_TaylorEvenTheta", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_EisensteinRecursion", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_GoodModelLattice", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_AreaCov", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_EisensteinS2LimitFormulaOfHkLimit", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_GoodModelLatticeGen", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelCellContinuous", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelIntegralValue", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelLineZero", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_TaylorEvenTheta", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_EisensteinRecursion", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.goodModelLattice", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_GoodModelLattice", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.F.goodModelLattice_of", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_GoodModelLatticeGen", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.F.goodModelLattice_of", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_SigmaScale", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.F.goodModelLattice_of", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_Taylor", "via": ["solution", "statement"]}
@@ -19760,15 +19760,15 @@
 {"parent": "Formalism.L2.Th1.F.hkLimit_of", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_EisensteinS2LimitFormulaOfHkLimit", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.F.hkLimit_of", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_HkRowIntegral", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.F.hkLimit_of", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_QuasiPeriodConstUnique", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_AreaCov", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_EisensteinS2LimitFormulaOfHkLimit", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_GoodModelLatticeGen", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelCellContinuous", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelIntegralValue", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelLineZero", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_TaylorEvenTheta", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_EisensteinRecursion", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_GoodModelLattice", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_AreaCov", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_EisensteinS2LimitFormulaOfHkLimit", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_GoodModelLatticeGen", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelCellContinuous", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelIntegralValue", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_HeckeKernelLineZero", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_TaylorEvenTheta", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_EisensteinRecursion", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.F.hkRowIntegral", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_GoodModelLattice", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.F.hkRowZero", "child": "Formalism.L2.Th1.F.hecke_kernel_line_zero", "via": ["solution"]}
 {"parent": "Formalism.L2.Th1.F.hkRowZero", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_AreaCov", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.F.hkRowZero", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_AnalyticIdentityTheorems_EisensteinS2LimitFormulaOfHkLimit", "via": ["solution", "statement"]}
@@ -21947,13 +21947,13 @@
 {"parent": "Formalism.L2.Th1.G.subst_mulBy_mulBy", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_InverseEndoIntegralHolds", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.G.subst_mulBy_mulBy", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_StatementR", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.G.subst_mulBy_mulBy", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_FirstLevelFromUniversalLaw", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_GaussJetBounds_FinalB", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_Hurwitz", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_HurwitzB", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_ThetaZeroJetsCurveHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_StatementT", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_CurveSecondLogDerivative", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_BridgeTwoMore", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_GaussJetBounds_FinalB", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_Hurwitz", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_HurwitzB", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_ThetaZeroJetsCurveHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_StatementT", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_CurveSecondLogDerivative", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_even_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_BridgeTwoMore", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.G.theta_zero_jets_curve_holds", "child": "Formalism_GaussJetBounds_FinalB", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.G.theta_zero_jets_curve_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_Hurwitz", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.G.theta_zero_jets_curve_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_HurwitzB", "via": ["solution", "statement"]}
@@ -21968,13 +21968,13 @@
 {"parent": "Formalism.L2.Th1.G.theta_zero_jets_two_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_StatementT", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.G.theta_zero_jets_two_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_CurveSecondLogDerivative", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.G.theta_zero_jets_two_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_BridgeTwoMore", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_GaussJetBounds_FinalB", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_Hurwitz", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_HurwitzB", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_ThetaZeroJetsCurveHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_StatementT", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_CurveSecondLogDerivative", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_BridgeTwoMore", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_GaussJetBounds_FinalB", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_Hurwitz", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_HurwitzB", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_ThetaZeroJetsCurveHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_StatementT", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_CurveSecondLogDerivative", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.G.theta_zero_square_holds", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_BridgeTwoMore", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.G.toZHom_apply", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_Hurwitz", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.G.toZHom_apply", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_HurwitzB", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.G.toZHom_apply", "child": "Formalism_LocalToGlobal_TorsionIntegrality_RamifiedCurveKernels_PairedSquareJets_Several", "via": ["solution", "statement"]}
@@ -22341,12 +22341,12 @@
 {"parent": "Formalism.L2.Th1.H.CmStdChar_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_MatrixFormFourfoldBlock", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.H.CmStdChar_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_Th0CharMulOpUTh0HalfPeriodEq", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.H.CmStdChar_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_ProductThetaMem", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_RatFourSquares", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_RelIndexEqAbsDetReal", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_RelIndexNeZeroOfNsmulMem", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_ScalePairMulMulEq", "via": ["statement"]}
-{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CommensurableK", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_RatFourSquares", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_RelIndexEqAbsDetReal", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_RelIndexNeZeroOfNsmulMem", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_ScalePairMulMulEq", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.Th1.H.CommensurableK_proof", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CommensurableK", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.H.FormalGroupLawNegation.cc_lin", "child": "Formalism.LT.LTL.cc_lin", "via": ["statement"]}
 {"parent": "Formalism.L2.Th1.H.FormalGroupLawNegation.cc_lin", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_CayleyGaussianIntegrals_SubstSingleVar", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.H.FormalGroupLawNegation.cc_lin", "child": "Formalism_LocalToGlobal_TorsionIntegrality_QuadraticSemicharacters_QuadraticSemicharactersFactVersion", "via": ["solution", "statement"]}
@@ -26497,19 +26497,19 @@
 {"parent": "Formalism.LFunctionChainParameters.LChain2.exists_place", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_ProjectiveLines", "via": ["solution", "statement"]}
 {"parent": "Formalism.LFunctionChainParameters.LChain2.exists_place", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_SlopeInequalityOfLattices", "via": ["solution", "statement"]}
 {"parent": "Formalism.LFunctionChainParameters.LChain2.exists_place", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_StronglyIrreducible", "via": ["solution", "statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_HtGram", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_PolygonSlopeSum", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_SizeMu", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_SlopeIneqMean", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_Chain2aCoreNoAnalytic", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_AdmissibleSchurLemma", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_ChainLatticeSizesModelEventually", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_GaloisMapComplexConjugation", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_OneLeThresholdMulPowers", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_PChain", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_ProjectiveLines", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_SlopeInequalityOfLattices", "via": ["statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_StronglyIrreducible", "via": ["statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_HtGram", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_PolygonSlopeSum", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_SizeMu", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_SlopeIneqMean", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_Chain2aCoreNoAnalytic", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_AdmissibleSchurLemma", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_ChainLatticeSizesModelEventually", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_GaloisMapComplexConjugation", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_OneLeThresholdMulPowers", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_PChain", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_ProjectiveLines", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_SlopeInequalityOfLattices", "via": ["solution", "statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LChain2.family_model", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_StronglyIrreducible", "via": ["solution", "statement"]}
 {"parent": "Formalism.LFunctionChainParameters.LChain2.gD_spec", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_HtGram", "via": ["solution", "statement"]}
 {"parent": "Formalism.LFunctionChainParameters.LChain2.gD_spec", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_PolygonSlopeSum", "via": ["solution", "statement"]}
 {"parent": "Formalism.LFunctionChainParameters.LChain2.gD_spec", "child": "Formalism_HarderNarasimhan_HarderNarasimhanProofs_SizeMu", "via": ["solution", "statement"]}
@@ -34340,12 +34340,12 @@
 {"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.mul", "child": "Formalism_PadicSubsetSums_StableGradedCounts_TWUnitBallLattice", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.mul", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsIdealDenominator", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.mul", "child": "Formalism_SharpRestriction_LevelLetterCocycles_GaloisEquivariantKeyFunction", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_PadicSubsetSums_CentralIdempotents_CentralIdempotentIntegral", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_PadicSubsetSums_StableGradedCounts_TWBoundedSeriesIntegral", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_PadicSubsetSums_StableGradedCounts_TWReuse", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_PadicSubsetSums_StableGradedCounts_TWUnitBallLattice", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsIdealDenominator", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_SharpRestriction_LevelLetterCocycles_GaloisEquivariantKeyFunction", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_PadicSubsetSums_CentralIdempotents_CentralIdempotentIntegral", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_PadicSubsetSums_StableGradedCounts_TWBoundedSeriesIntegral", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_PadicSubsetSums_StableGradedCounts_TWReuse", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_PadicSubsetSums_StableGradedCounts_TWUnitBallLattice", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsIdealDenominator", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.per", "child": "Formalism_SharpRestriction_LevelLetterCocycles_GaloisEquivariantKeyFunction", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.prod", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.prod", "child": "Formalism_PadicSubsetSums_CentralIdempotents_CentralIdempotentIntegral", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ExistsIdealDenominator.PerI.prod", "child": "Formalism_PadicSubsetSums_StableGradedCounts_TWBoundedSeriesIntegral", "via": ["solution", "statement"]}
@@ -40039,12 +40039,12 @@
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.harmLink_holds", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.CIndEncPf.colSum_zero", "via": ["solution"]}
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.harmLink_holds", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_CIndEnc", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.harmLink_holds", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_CIndEncPf", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_GermCut", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_GermDPf", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_IntChartCut", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_IntChartPf", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_IntChartSt", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_GlobFnsDvrPf", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_GermCut", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_GermDPf", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_IntChartCut", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_IntChartPf", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_IntChartSt", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.intChart_of_cut", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_GlobFnsDvrPf", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.isAbelianScheme_of_proper", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_GermFunPf", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.isAbelianScheme_of_proper", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_PrimUniqPf", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.isAbelianScheme_of_proper", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_PrimUniqSt", "via": ["solution", "statement"]}
@@ -44151,11 +44151,11 @@
 {"parent": "Formalism.MainNotions.SumRepresentations.kill_descend", "child": "Formalism_PadicSubsetSums_StableGradedCounts_ContinuousCoeffCharpolyRev", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.SumRepresentations.kill_descend", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.SumRepresentations.kill_descend", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SumRepresentations", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.list_prod_fin", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.list_prod_fin", "child": "Formalism_PadicSubsetSums_StableGradedCounts_CardLtAddCardGtAddCardEq", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.list_prod_fin", "child": "Formalism_PadicSubsetSums_StableGradedCounts_ContinuousCoeffCharpolyRev", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.list_prod_fin", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.list_prod_fin", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SumRepresentations", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.list_prod_fin", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.list_prod_fin", "child": "Formalism_PadicSubsetSums_StableGradedCounts_CardLtAddCardGtAddCardEq", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.list_prod_fin", "child": "Formalism_PadicSubsetSums_StableGradedCounts_ContinuousCoeffCharpolyRev", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.list_prod_fin", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.list_prod_fin", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SumRepresentations", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.SumRepresentations.list_sum_fin", "child": "Formalism.FrobeniusOrbits.galEquiv_apply", "via": ["solution"]}
 {"parent": "Formalism.MainNotions.SumRepresentations.list_sum_fin", "child": "Formalism.GaloisCohomology.scalRep_apply", "via": ["solution"]}
 {"parent": "Formalism.MainNotions.SumRepresentations.list_sum_fin", "child": "Formalism.GaloisIrreducibility.BorderedIndexCases.bord_succ_succ", "via": ["solution"]}
@@ -82920,7 +82920,7 @@
 {"parent": "FourBlockIP.FPT.lemma_4", "child": "FourBlockIP_FPT_ValueFunctions", "via": ["solution", "statement"]}
 {"parent": "FourBlockIP.FPT.lemma_5", "child": "FourBlockIP_FPT_Polyhedra", "via": ["solution", "statement"]}
 {"parent": "FourBlockIP.FPT.lemma_6", "child": "FourBlockIP_FPT_Framework", "via": ["statement"]}
-{"parent": "FourBlockIP.FPT.lemma_7", "child": "FourBlockIP_FPT_Framework", "via": ["statement"]}
+{"parent": "FourBlockIP.FPT.lemma_7", "child": "FourBlockIP_FPT_Framework", "via": ["solution", "statement"]}
 {"parent": "FourBlockIP.FPT.theorem_2", "child": "FourBlockIP_FPT_Framework", "via": ["statement"]}
 {"parent": "FourBlockIP350.Main.Supplement.lex_value_witness_oracle", "child": "FourBlockIP350_Main_Supplement_OracleTuring", "via": ["statement"]}
 {"parent": "FourBlockIP350.Main.Supplement.lex_value_witness_oracle", "child": "FourBlockIP350_Main_Supplement_SeparableIP", "via": ["statement"]}

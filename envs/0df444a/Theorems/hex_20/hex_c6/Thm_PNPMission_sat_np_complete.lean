@@ -5,7 +5,7 @@
 -- created : 2026-11-30T21:23:10.873325+00:00
 -- url     : https://prove2.me/theorems/20c6f51b-ccb0-52c4-a8c0-97a6f71c6872
 -- title:
---   Cook–Levin: satisfiability of CNF formulas is $\mathrm{NP}$-complete
+--   Cook–Levin: satisfiability of CNF formulas is NP-complete
 -- statement:
 --   The language of satisfiable CNF formulas is in $\mathrm{NP}$, and every language in $\mathrm{NP}$ many-one reduces to it by a polynomial-time computable function. This is the standard Cook–Levin theorem, which the deduction of $\mathrm{P}=\mathrm{NP}$ from a polynomial-time decision procedure for satisfiability uses.
 -- source:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9f.Thm_GlobalTheory_SnMass_NEntry_haarLie_entries
 -- name    : GlobalTheory.SnMass.NEntry.haarLie_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:12:49.64815+00:00
 -- url     : https://prove2.me/theorems/c29f5948-b46f-5ffe-a596-e847b9c14f4e

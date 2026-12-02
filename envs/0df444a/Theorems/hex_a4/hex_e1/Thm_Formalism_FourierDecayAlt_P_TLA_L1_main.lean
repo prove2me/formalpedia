@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e1.Thm_Formalism_FourierDecayAlt_P_TLA_L1_main
 -- name    : Formalism.FourierDecayAlt.P.TLA.L1.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T12:55:22.15149+00:00
 -- url     : https://prove2.me/theorems/a4e1df29-7412-59a9-8511-3729c2e9f071

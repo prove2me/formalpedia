@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_65.Thm_GlobalTheory_CompanionTheory_TorusCh_isotropicIdempotent_signs
 -- name    : GlobalTheory.CompanionTheory.TorusCh.isotropicIdempotent_signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:02:43.773843+00:00
 -- url     : https://prove2.me/theorems/2f65fc46-75b7-5cae-884e-21851924853c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1c.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PairUnfoldPf_pairUnfold_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PairUnfoldPf.pairUnfold_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T14:25:19.681095+00:00
 -- url     : https://prove2.me/theorems/6a1c9781-b74e-443b-91d3-d0ba692d1331

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_68.Thm_Formalism_FourierDecayAlt_P_CutBP_LimitNormalForms_hatProdJB
 -- name    : Formalism.FourierDecayAlt.P.CutBP.LimitNormalForms.hatProdJB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:25:46.348794+00:00
 -- url     : https://prove2.me/theorems/cd685b0a-0b73-5383-92e0-e55c332ec197

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_30.Thm_WilliamsonShmoys_planar_drawing_adds_edge_between_unreachable_vertices
 -- name    : WilliamsonShmoys.planar_drawing_adds_edge_between_unreachable_vertices
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T23:50:22.874988+00:00
 -- url     : https://prove2.me/theorems/1a309e2f-1341-456a-bab1-4766684fdf01

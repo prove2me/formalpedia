@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_dc.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_local_diamonds_of_split
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.local_diamonds_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:49:44.394234+00:00
 -- url     : https://prove2.me/theorems/83dc7b2f-7e59-52c8-8f65-99e47e0da426

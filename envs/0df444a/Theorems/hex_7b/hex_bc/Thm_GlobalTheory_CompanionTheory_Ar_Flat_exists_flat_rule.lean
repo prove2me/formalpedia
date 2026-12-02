@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bc.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_flat_rule
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_flat_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:24:04.59354+00:00
 -- url     : https://prove2.me/theorems/7bbcb3ff-a680-50a6-93f4-a1afddb0007f

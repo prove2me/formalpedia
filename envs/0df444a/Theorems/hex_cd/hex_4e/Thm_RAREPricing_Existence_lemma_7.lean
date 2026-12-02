@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4e.Thm_RAREPricing_Existence_lemma_7
 -- name    : RAREPricing.Existence.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:25:55.569954+00:00
 -- url     : https://prove2.me/theorems/cd4ea81b-fce8-4e80-8128-79674d6c7d84

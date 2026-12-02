@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AlmostLinSubsetSum.Main.lemma_9_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Helton
 -- created : 2026-12-01T05:20:33.357542+00:00
 -- url     : https://prove2.me/submissions/5aa0ffca-c700-4983-b430-fcbf1b8f5f92
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_e2.hex_2d.Thm_AlmostLinSubsetSum_Main_theorem_9_A
 

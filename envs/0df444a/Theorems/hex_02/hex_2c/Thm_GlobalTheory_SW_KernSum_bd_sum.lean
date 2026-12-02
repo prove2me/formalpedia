@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2c.Thm_GlobalTheory_SW_KernSum_bd_sum
 -- name    : GlobalTheory.SW.KernSum.bd_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:44:57.852144+00:00
 -- url     : https://prove2.me/theorems/022c8b3d-3ec7-5e58-8020-ab77ce2a3de7

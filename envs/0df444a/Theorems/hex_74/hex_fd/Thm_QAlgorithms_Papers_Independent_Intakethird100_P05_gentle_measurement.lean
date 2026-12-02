@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fd.Thm_QAlgorithms_Papers_Independent_Intakethird100_P05_gentle_measurement
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P05.gentle_measurement
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:01:02.959192+00:00
 -- url     : https://prove2.me/theorems/74fda146-75b2-44b5-a47c-d60250fe6fde

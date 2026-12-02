@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bc.Thm_BayesOptStop_Scheme_claim_1
 -- name    : BayesOptStop.Scheme.claim_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T21:19:53.252083+00:00
 -- url     : https://prove2.me/theorems/5ebc0a65-f800-4b13-a34b-916a150d7d34

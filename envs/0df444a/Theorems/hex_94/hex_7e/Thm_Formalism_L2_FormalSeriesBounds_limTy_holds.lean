@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_7e.Thm_Formalism_L2_FormalSeriesBounds_limTy_holds
 -- name    : Formalism.L2.FormalSeriesBounds.limTy_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:52:18.919105+00:00
 -- url     : https://prove2.me/theorems/947e5a9a-de42-5b8a-b4eb-890bbd7b7fd6

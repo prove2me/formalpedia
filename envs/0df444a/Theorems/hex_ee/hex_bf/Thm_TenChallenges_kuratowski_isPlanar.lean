@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bf.Thm_TenChallenges_kuratowski_isPlanar
 -- name    : TenChallenges.kuratowski_isPlanar
--- status  : Open
+-- status  : Proved
 -- author  : @Davide
 -- created : 2026-11-18T12:40:10.776452+00:00
 -- url     : https://prove2.me/theorems/eebf2191-651a-4011-bceb-422efeb43da1

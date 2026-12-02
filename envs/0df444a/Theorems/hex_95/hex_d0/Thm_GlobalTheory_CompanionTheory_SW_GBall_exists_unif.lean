@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d0.Thm_GlobalTheory_CompanionTheory_SW_GBall_exists_unif
 -- name    : GlobalTheory.CompanionTheory.SW.GBall.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:37:23.954574+00:00
 -- url     : https://prove2.me/theorems/95d05bf2-cc85-4816-9457-4a811139a78a

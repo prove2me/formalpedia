@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_8c.Thm_LefebvreVariations_gw_extinction_iff_mean_le_one
 -- name    : LefebvreVariations.gw_extinction_iff_mean_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:48:49.546798+00:00
 -- url     : https://prove2.me/theorems/328c8b04-a500-46ee-9a06-22b776e17f9b

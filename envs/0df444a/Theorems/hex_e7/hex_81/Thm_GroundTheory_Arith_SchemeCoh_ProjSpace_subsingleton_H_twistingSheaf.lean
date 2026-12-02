@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_81.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_subsingleton_H_twistingSheaf
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_H_twistingSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:19:05.455084+00:00
 -- url     : https://prove2.me/theorems/e78100ab-1a31-5212-96fd-5dddea4a58ae

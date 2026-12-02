@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f1.Thm_GPhNGIDiffusion_EMError_lemma_A_2
 -- name    : GPhNGIDiffusion.EMError.lemma_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:32:56.749134+00:00
 -- url     : https://prove2.me/theorems/18f1b04b-0376-40ad-8ebc-882fd0cfcb30

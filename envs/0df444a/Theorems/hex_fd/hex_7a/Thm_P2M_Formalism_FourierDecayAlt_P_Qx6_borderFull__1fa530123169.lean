@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_7a.Thm_P2M_Formalism_FourierDecayAlt_P_Qx6_borderFull__1fa530123169
 -- name    : P2M_Formalism_FourierDecayAlt_P_Qx6_borderFull__1fa530123169
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:57:23.9635+00:00
 -- url     : https://prove2.me/theorems/fd7aad9e-43f8-52a9-beb9-910df35cd1d9

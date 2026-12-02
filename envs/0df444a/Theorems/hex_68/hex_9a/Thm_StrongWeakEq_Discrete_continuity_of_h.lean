@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_9a.Thm_StrongWeakEq_Discrete_continuity_of_h
 -- name    : StrongWeakEq.Discrete.continuity_of_h
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:38:48.490414+00:00
 -- url     : https://prove2.me/theorems/689ad3c8-3501-4922-b13a-0814671ebbf9

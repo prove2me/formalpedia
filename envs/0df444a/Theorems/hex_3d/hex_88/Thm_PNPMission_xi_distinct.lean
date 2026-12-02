@@ -5,7 +5,7 @@
 -- created : 2026-11-30T21:27:17.417351+00:00
 -- url     : https://prove2.me/theorems/3d880a71-8fb5-5a06-aad7-b51cfd36623b
 -- title:
---   Distinct-variable compatibility of $\Xi(\Phi)$
+--   Distinct-variable compatibility of Ξ(Φ)
 -- statement:
 --   Let $\Phi$ be a list of $m$ three-literal clauses on a variable type $V$ and let the fresh literals of $\Xi(\Phi)$ carry arbitrary signs. If every clause of $\Phi$ is on three distinct variables, then every clause of every block of $\Xi(\Phi)$ is on three distinct variables, whatever the signs of the source literals and the fresh literals.
 -- source:

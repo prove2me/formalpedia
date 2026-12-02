@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_60.Thm_P2M_Formalism_FourierDecayAlt_P_Qx6_borderE__0b56facfa6e2
 -- name    : P2M_Formalism_FourierDecayAlt_P_Qx6_borderE__0b56facfa6e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:57:41.015202+00:00
 -- url     : https://prove2.me/theorems/5860edd8-ff68-5b31-a6d2-457250d35c4b

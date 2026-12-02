@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b7.Thm_GlobalTheory_T_covolume_integralUnipotentStabilizer_of_term
 -- name    : GlobalTheory.T.covolume_integralUnipotentStabilizer_of_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:25:27.144826+00:00
 -- url     : https://prove2.me/theorems/b5b7b458-31e6-5304-b429-a5412d8f535b

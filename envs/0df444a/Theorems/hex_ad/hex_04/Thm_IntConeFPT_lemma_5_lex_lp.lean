@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_04.Thm_IntConeFPT_lemma_5_lex_lp
 -- name    : IntConeFPT.lemma_5_lex_lp
--- status  : Open
+-- status  : Proved
 -- author  : @ohnesorgefelix
 -- created : 2026-11-26T13:24:45.564451+00:00
 -- url     : https://prove2.me/theorems/ad0485ed-1a0a-4290-ab00-63518a5375fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d3.Thm_ReciprocityTheory_ChartRestriction_G_I2_jOf
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.jOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T14:20:09.796324+00:00
 -- url     : https://prove2.me/theorems/fad3f814-dea1-47ff-80a6-be1a14ac719e

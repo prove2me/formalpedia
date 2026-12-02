@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_71.Thm_GlobalTheory_Amp_AbsRange_abs_range
 -- name    : GlobalTheory.Amp.AbsRange.abs_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:17:38.116712+00:00
 -- url     : https://prove2.me/theorems/1771b0bf-d322-513c-8651-9fc2d6fe6b0e

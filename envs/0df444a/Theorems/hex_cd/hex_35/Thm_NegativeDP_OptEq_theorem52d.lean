@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_35.Thm_NegativeDP_OptEq_theorem52d
 -- name    : NegativeDP.OptEq.theorem52d
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:54:37.203974+00:00
 -- url     : https://prove2.me/theorems/cd35c4eb-597c-42f0-a4be-17e91e48e82a

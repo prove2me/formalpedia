@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9e.Thm_HypercubeCanonicalCoefficientsROABPObstruction_candidateTheorem
 -- name    : HypercubeCanonicalCoefficientsROABPObstruction.candidateTheorem
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T14:38:57.96761+00:00
 -- url     : https://prove2.me/theorems/9f9ea61c-15f3-57c6-a310-b6a2c4ac0d5f

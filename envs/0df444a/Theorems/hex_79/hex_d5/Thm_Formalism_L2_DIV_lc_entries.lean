@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d5.Thm_Formalism_L2_DIV_lc_entries
 -- name    : Formalism.L2.DIV.lc_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:50:35.23747+00:00
 -- url     : https://prove2.me/theorems/79d550b5-e028-4d88-a8d8-ae0cf1dbba0c

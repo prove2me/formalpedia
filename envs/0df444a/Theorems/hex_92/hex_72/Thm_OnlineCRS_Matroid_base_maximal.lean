@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_72.Thm_OnlineCRS_Matroid_base_maximal
 -- name    : OnlineCRS.Matroid.base_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:23:08.143743+00:00
 -- url     : https://prove2.me/theorems/9272380c-b1bd-4b4f-96d1-24332899e890

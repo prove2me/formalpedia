@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_44.Thm_ChanceStateCtrl_PDE_corollary_2_11
 -- name    : ChanceStateCtrl.PDE.corollary_2_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:32.473703+00:00
 -- url     : https://prove2.me/theorems/9144e64e-2ee0-4d6f-8e06-956d54a1fbe6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_00.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_group_acts_freely_classes
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.group_acts_freely_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:25:31.149167+00:00
 -- url     : https://prove2.me/theorems/4800eb90-c9c2-5577-bde7-3fe73bb028b8

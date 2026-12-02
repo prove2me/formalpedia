@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_78.Thm_Formalism_FourierDecayAlt_P_PBI_chart_psiC
 -- name    : Formalism.FourierDecayAlt.P.PBI.chart_psiC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:36:56.432046+00:00
 -- url     : https://prove2.me/theorems/1878c874-89ec-52c7-a18f-0a0cebb9ac09

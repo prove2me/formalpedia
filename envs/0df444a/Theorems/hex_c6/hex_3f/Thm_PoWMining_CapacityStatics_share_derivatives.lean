@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3f.Thm_PoWMining_CapacityStatics_share_derivatives
 -- name    : PoWMining.CapacityStatics.share_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:00:31.605463+00:00
 -- url     : https://prove2.me/theorems/c63f5836-df43-4c6e-9a15-86dddadb9807

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f0.Thm_VWAPContract_Optimal_lemma_3_expected_cost
 -- name    : VWAPContract.Optimal.lemma_3_expected_cost
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:48:50.205207+00:00
 -- url     : https://prove2.me/theorems/7af05e0b-40d0-454f-80fc-ecb2d64cc1b7

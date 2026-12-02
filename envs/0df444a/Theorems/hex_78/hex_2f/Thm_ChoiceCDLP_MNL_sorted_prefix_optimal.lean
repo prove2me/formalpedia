@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2f.Thm_ChoiceCDLP_MNL_sorted_prefix_optimal
 -- name    : ChoiceCDLP.MNL.sorted_prefix_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T07:59:07.969984+00:00
 -- url     : https://prove2.me/theorems/782f82d9-82e9-45cd-a7b2-7f2c8f15c149

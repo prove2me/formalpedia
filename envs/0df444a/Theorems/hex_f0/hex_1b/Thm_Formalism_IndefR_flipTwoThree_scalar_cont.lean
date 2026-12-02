@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1b.Thm_Formalism_IndefR_flipTwoThree_scalar_cont
 -- name    : Formalism.IndefR.flipTwoThree.scalar_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:11:02.460779+00:00
 -- url     : https://prove2.me/theorems/f01b8b63-3988-5eaa-b50f-4b0201eb153f

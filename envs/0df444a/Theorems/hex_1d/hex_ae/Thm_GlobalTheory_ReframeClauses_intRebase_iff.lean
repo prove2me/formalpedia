@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ae.Thm_GlobalTheory_ReframeClauses_intRebase_iff
 -- name    : GlobalTheory.ReframeClauses.intRebase_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:13:48.27591+00:00
 -- url     : https://prove2.me/theorems/1daefbe5-910e-52e8-bf3d-f6e6aa042927

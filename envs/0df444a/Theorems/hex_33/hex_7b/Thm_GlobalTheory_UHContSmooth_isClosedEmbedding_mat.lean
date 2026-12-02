@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7b.Thm_GlobalTheory_UHContSmooth_isClosedEmbedding_mat
 -- name    : GlobalTheory.UHContSmooth.isClosedEmbedding_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:12:44.655156+00:00
 -- url     : https://prove2.me/theorems/337b02b0-8fd7-5d88-a3d7-6821020d9d37

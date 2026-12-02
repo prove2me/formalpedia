@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ff.Thm_BookProof_SirkSingleTime_starobinsky_qgContinuum_singleTime_shiftInvert_convergence
 -- name    : BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T00:25:30.456275+00:00
 -- url     : https://prove2.me/theorems/2fffa7b4-c59b-4706-be6a-874ccac95f69

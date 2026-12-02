@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_44.Thm_HighUncertHT_Game_eq_47
 -- name    : HighUncertHT.Game.eq_47
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:37:04.010975+00:00
 -- url     : https://prove2.me/theorems/2844d5ca-f0da-4b4c-a204-2f2e3f7aa6ad

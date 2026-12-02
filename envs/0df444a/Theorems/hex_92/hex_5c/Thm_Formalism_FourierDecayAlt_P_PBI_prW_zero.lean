@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5c.Thm_Formalism_FourierDecayAlt_P_PBI_prW_zero
 -- name    : Formalism.FourierDecayAlt.P.PBI.prW_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:57:15.813401+00:00
 -- url     : https://prove2.me/theorems/925c5384-b864-5b7f-a191-e1dcd46305cc

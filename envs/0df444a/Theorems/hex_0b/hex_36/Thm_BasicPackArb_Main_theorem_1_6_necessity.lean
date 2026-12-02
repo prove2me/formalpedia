@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_36.Thm_BasicPackArb_Main_theorem_1_6_necessity
 -- name    : BasicPackArb.Main.theorem_1_6_necessity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T10:28:59.71599+00:00
 -- url     : https://prove2.me/theorems/0b36e455-ff20-48bf-abd0-a341ab09f646

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_de.Thm_StrongWeakEq_Existence_best_response
 -- name    : StrongWeakEq.Existence.best_response
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:40:23.446802+00:00
 -- url     : https://prove2.me/theorems/e9dec309-24cc-46eb-81f1-9046dc56bcb4

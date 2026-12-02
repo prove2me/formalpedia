@@ -99950,11 +99950,11 @@
 {"parent": "MLLangevin.General.display_28", "child": "MLLangevin_General_Setting", "via": ["solution", "statement"]}
 {"parent": "MLLangevin.General.display_32", "child": "MLLangevin_General_Setting", "via": ["statement"]}
 {"parent": "MLLangevin.General.lemma_3_1", "child": "MLLangevin_General_Setting", "via": ["solution", "statement"]}
-{"parent": "MLLangevin.General.lemma_3_2", "child": "MLLangevin_General_Setting", "via": ["statement"]}
-{"parent": "MLLangevin.General.proposition_3_1", "child": "MLLangevin_General_Setting", "via": ["statement"]}
-{"parent": "MLLangevin.General.proposition_3_2", "child": "MLLangevin_General_Setting", "via": ["statement"]}
-{"parent": "MLLangevin.General.proposition_3_3", "child": "MLLangevin_General_Setting", "via": ["statement"]}
-{"parent": "MLLangevin.General.theorem_2_1_ii", "child": "MLLangevin_General_Setting", "via": ["statement"]}
+{"parent": "MLLangevin.General.lemma_3_2", "child": "MLLangevin_General_Setting", "via": ["solution", "statement"]}
+{"parent": "MLLangevin.General.proposition_3_1", "child": "MLLangevin_General_Setting", "via": ["solution", "statement"]}
+{"parent": "MLLangevin.General.proposition_3_2", "child": "MLLangevin_General_Setting", "via": ["solution", "statement"]}
+{"parent": "MLLangevin.General.proposition_3_3", "child": "MLLangevin_General_Setting", "via": ["solution", "statement"]}
+{"parent": "MLLangevin.General.theorem_2_1_ii", "child": "MLLangevin_General_Setting", "via": ["solution", "statement"]}
 {"parent": "MLLangevin_ConvexA1_Setting", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
 {"parent": "MLLangevin_ConvexA1_Setting", "child": "MLLangevin_General_Setting", "via": ["statement"]}
 {"parent": "MLLangevin_ConvexA2_DriftNorms", "child": "EthierKurtz_SDEState", "via": ["statement"]}

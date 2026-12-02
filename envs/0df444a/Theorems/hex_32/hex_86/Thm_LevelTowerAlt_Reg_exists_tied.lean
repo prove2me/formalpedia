@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_86.Thm_LevelTowerAlt_Reg_exists_tied
 -- name    : LevelTowerAlt.Reg.exists_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T17:12:31.280244+00:00
 -- url     : https://prove2.me/theorems/32865969-cc4e-5af6-8531-996a5ccbef98

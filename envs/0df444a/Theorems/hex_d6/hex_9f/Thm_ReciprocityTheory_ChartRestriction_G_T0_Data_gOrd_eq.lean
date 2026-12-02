@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9f.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_gOrd_eq
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.gOrd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T17:00:37.030598+00:00
 -- url     : https://prove2.me/theorems/d69f0a25-f170-403d-9d86-e5d3cb63f5db

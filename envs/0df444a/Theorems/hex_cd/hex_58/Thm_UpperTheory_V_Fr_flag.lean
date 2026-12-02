@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_58.Thm_UpperTheory_V_Fr_flag
 -- name    : UpperTheory.V.Fr.flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:27:57.836788+00:00
 -- url     : https://prove2.me/theorems/cd589d99-1ff7-5056-b733-164991cc9739

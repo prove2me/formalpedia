@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_03.Thm_GlobalTheory_T_exists_prime_pow_kills_finiteLength_integralPowerSeries
 -- name    : GlobalTheory.T.exists_prime_pow_kills_finiteLength_integralPowerSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:10:45.723266+00:00
 -- url     : https://prove2.me/theorems/0c0378c3-e73b-4051-9aef-fda449b6f9e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_6f.Thm_ReciprocityTheory_PGsh_Up_lengthDegree_abelianVariety
 -- name    : ReciprocityTheory.PGsh.Up.lengthDegree_abelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T17:14:52.901825+00:00
 -- url     : https://prove2.me/theorems/4e6f4564-48d8-5af8-b467-381cd8eff171

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c7.Thm_SymCircMM_lemma_4_3_isotypic_pairing
 -- name    : SymCircMM.lemma_4_3_isotypic_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:30:39.577184+00:00
 -- url     : https://prove2.me/theorems/a4c77e1b-6878-4a49-a5a4-eeb8d0f12bb6

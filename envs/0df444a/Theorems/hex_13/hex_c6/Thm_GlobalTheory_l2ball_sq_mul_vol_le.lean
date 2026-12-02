@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c6.Thm_GlobalTheory_l2ball_sq_mul_vol_le
 -- name    : GlobalTheory.l2ball_sq_mul_vol_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:38:15.429255+00:00
 -- url     : https://prove2.me/theorems/13c6b04c-43f8-51b4-8e3b-1f5b343bffa2

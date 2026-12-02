@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1b.Thm_Formalism_FourierDecayAlt_P_TLA_M2_pow_conj_mem
 -- name    : Formalism.FourierDecayAlt.P.TLA.M2.pow_conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:00:59.716857+00:00
 -- url     : https://prove2.me/theorems/4f1bdf70-3536-570b-9276-6768e23255b9

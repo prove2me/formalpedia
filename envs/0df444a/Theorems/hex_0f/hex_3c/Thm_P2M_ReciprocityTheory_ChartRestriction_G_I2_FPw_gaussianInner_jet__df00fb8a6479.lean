@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3c.Thm_P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_jet__df00fb8a6479
 -- name    : P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_jet__df00fb8a6479
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:17:22.749993+00:00
 -- url     : https://prove2.me/theorems/0f3ca85d-38f1-44b6-adc0-9138a3f00eec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ed.Thm_UpperTheory_V_AlgebraTools_Det_chiApi
 -- name    : UpperTheory.V.AlgebraTools.Det.chiApi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T02:26:12.69799+00:00
 -- url     : https://prove2.me/theorems/60edb954-bab5-43b9-80d6-c90f9e52fa6a

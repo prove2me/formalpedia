@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c4.Thm_SignSymRat_Hierarchy_lemma_4_2
 -- name    : SignSymRat.Hierarchy.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:07:35.341977+00:00
 -- url     : https://prove2.me/theorems/2ac451d5-45d4-4124-a7b8-3d58d6da5b0b

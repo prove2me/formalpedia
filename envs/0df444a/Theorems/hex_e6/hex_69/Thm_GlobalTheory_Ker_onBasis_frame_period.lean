@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_69.Thm_GlobalTheory_Ker_onBasis_frame_period
 -- name    : GlobalTheory.Ker.onBasis_frame_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:19:24.998314+00:00
 -- url     : https://prove2.me/theorems/e6699606-5d70-4d1c-9fa9-28a9b085cc19

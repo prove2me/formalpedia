@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_3e.Thm_NestedLogitAssort_PartialCapture_xhat_nonneg
 -- name    : NestedLogitAssort.PartialCapture.xhat_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:48:59.023694+00:00
 -- url     : https://prove2.me/theorems/353e7ecb-6ee4-49d0-8c46-acc06f45b611

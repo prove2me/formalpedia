@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_04.Thm_SmallClassesNeighbourhood_Linear_distinguishing_subset
 -- name    : SmallClassesNeighbourhood.Linear.distinguishing_subset
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T16:35:05.089763+00:00
 -- url     : https://prove2.me/theorems/bc04eef3-a192-4d68-8dcd-59aa46cd7e75

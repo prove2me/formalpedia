@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_cd.Thm_GlobalTheory_Twist_preservesLimits_twistFunctor
 -- name    : GlobalTheory.Twist.preservesLimits_twistFunctor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T03:47:43.932038+00:00
 -- url     : https://prove2.me/theorems/e1cdfa97-a7a9-59dc-962d-f1e95ddeb933

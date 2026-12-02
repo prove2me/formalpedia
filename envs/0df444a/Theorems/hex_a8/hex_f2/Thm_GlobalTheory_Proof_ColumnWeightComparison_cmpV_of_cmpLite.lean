@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f2.Thm_GlobalTheory_Proof_ColumnWeightComparison_cmpV_of_cmpLite
 -- name    : GlobalTheory.Proof.ColumnWeightComparison.cmpV_of_cmpLite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T07:57:45.701651+00:00
 -- url     : https://prove2.me/theorems/a8f2123d-bc3c-5462-b9c1-d232600c33a2

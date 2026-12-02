@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for UnknownLoads.Coxian.theorem_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-03T20:45:43.891127+00:00
 -- url     : https://prove2.me/submissions/d7a2ff48-b320-4453-b8d0-1df8bec296a8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_bf.hex_6e.Def_UnknownLoads_Coxian_NicePaths

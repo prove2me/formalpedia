@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fe.Thm_EquivalencePrinciple_free_fall_existence
 -- name    : EquivalencePrinciple.free_fall_existence
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T00:57:38.01781+00:00
 -- url     : https://prove2.me/theorems/0efec692-e7bf-4904-b0a4-6faba2da15a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_49.Thm_UnivAccel_eq_16
 -- name    : UnivAccel.eq_16
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:18:08.879239+00:00
 -- url     : https://prove2.me/theorems/27496986-961c-4ee7-b94c-6786e0fe1cb6

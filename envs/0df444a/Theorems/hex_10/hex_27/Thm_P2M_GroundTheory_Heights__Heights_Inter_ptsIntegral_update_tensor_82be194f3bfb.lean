@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_27.Thm_P2M_GroundTheory_Heights__Heights_Inter_ptsIntegral_update_tensor_82be194f3bfb
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ptsIntegral_update_tensor_82be194f3bfb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T03:37:54.259642+00:00
 -- url     : https://prove2.me/theorems/1027da13-d667-556c-bbe1-51d4239300bf

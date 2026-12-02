@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_46.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityIndependence_proof_efef31d39b61
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityIndependence_proof_efef31d39b61
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:21:30.649857+00:00
 -- url     : https://prove2.me/theorems/2f4683be-4599-4855-bd6e-7684dfb6347f

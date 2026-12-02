@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_46.Thm_Formalism_InvariantFactorPaths_G7_Top_chainModel
 -- name    : Formalism.InvariantFactorPaths.G7.Top.chainModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:43:37.966818+00:00
 -- url     : https://prove2.me/theorems/3c46a354-6d2e-4cb4-9e38-4193c8cf26d1

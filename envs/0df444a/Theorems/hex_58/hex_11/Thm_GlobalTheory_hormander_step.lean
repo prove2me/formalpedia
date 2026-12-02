@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_11.Thm_GlobalTheory_hormander_step
 -- name    : GlobalTheory.hormander_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:35:29.006753+00:00
 -- url     : https://prove2.me/theorems/581155d6-396a-5844-86cb-5cfcb4c3293d

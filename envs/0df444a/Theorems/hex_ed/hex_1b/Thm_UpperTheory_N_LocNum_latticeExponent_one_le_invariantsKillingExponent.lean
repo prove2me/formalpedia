@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1b.Thm_UpperTheory_N_LocNum_latticeExponent_one_le_invariantsKillingExponent
 -- name    : UpperTheory.N.LocNum.latticeExponent_one_le_invariantsKillingExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:34:40.400981+00:00
 -- url     : https://prove2.me/theorems/ed1bf4d5-edb3-55b0-9f8b-ea58305a8a1b

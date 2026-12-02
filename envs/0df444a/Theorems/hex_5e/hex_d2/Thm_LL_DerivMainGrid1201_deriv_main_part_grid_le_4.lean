@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d2.Thm_LL_DerivMainGrid1201_deriv_main_part_grid_le_4
 -- name    : LL_DerivMainGrid1201.deriv_main_part_grid_le_4
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T05:55:20.498182+00:00
 -- url     : https://prove2.me/theorems/5ed24681-1c64-5ae1-bbe0-30357d641f0c

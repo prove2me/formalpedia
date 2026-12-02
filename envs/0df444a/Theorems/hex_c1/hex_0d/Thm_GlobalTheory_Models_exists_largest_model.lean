@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0d.Thm_GlobalTheory_Models_exists_largest_model
 -- name    : GlobalTheory.Models.exists_largest_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T12:24:41.760647+00:00
 -- url     : https://prove2.me/theorems/c10d86b1-a8ab-4087-985a-018f9f38c471

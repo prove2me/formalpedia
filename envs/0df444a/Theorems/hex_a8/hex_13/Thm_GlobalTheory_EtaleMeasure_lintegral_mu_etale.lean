@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_13.Thm_GlobalTheory_EtaleMeasure_lintegral_mu_etale
 -- name    : GlobalTheory.EtaleMeasure.lintegral_mu_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:04:39.148383+00:00
 -- url     : https://prove2.me/theorems/a8138d9b-88f6-554d-a685-a89bd8e24c1a

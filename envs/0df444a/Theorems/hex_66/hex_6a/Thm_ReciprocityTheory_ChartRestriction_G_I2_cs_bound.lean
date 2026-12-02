@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_6a.Thm_ReciprocityTheory_ChartRestriction_G_I2_cs_bound
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.cs_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:29:11.332179+00:00
 -- url     : https://prove2.me/theorems/666a2711-aab5-490b-94af-3b957b3add7b

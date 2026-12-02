@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_09.Thm_P2M_GlobalTheory_KosField_gs_sub__a81f7d318d81
 -- name    : P2M_GlobalTheory_KosField_gs_sub__a81f7d318d81
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:56:16.413427+00:00
 -- url     : https://prove2.me/theorems/51097c40-2b49-5b77-9d1e-2e44aca87264

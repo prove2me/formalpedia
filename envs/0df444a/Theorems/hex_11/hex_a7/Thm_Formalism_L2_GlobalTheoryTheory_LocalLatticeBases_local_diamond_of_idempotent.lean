@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a7.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_local_diamond_of_idempotent
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.local_diamond_of_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:34:22.50022+00:00
 -- url     : https://prove2.me/theorems/11a77585-774e-56bc-b269-39d666f90cd0

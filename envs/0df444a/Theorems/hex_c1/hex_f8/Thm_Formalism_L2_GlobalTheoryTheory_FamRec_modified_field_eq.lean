@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f8.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_modified_field_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.modified_field_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T12:42:50.248359+00:00
 -- url     : https://prove2.me/theorems/c1f8ec14-a6e8-521a-a230-a4879ee6016b

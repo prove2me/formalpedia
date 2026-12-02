@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_64.Thm_GlobalTheory_T_exists_jordanHolder_through_line_alt
 -- name    : GlobalTheory.T.exists_jordanHolder_through_line_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T13:49:43.351279+00:00
 -- url     : https://prove2.me/theorems/27642276-0be6-494b-80cf-6e28fb244dea

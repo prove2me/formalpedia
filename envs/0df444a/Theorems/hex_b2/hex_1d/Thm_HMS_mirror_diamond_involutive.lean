@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1d.Thm_HMS_mirror_diamond_involutive
 -- name    : HMS.mirror_diamond_involutive
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T14:43:37.396811+00:00
 -- url     : https://prove2.me/theorems/b21d5d76-24b2-4018-bef5-540aae1086d3

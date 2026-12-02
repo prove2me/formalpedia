@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BookProof.ModeQuadratic.mqOp_symmetric
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @leonardopedro
 -- created : 2026-11-08T14:00:55.004929+00:00
 -- url     : https://prove2.me/submissions/ad3121c4-09f3-40d5-ba0d-e2514e406bb8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- Generated from ChapterModeQuadraticEsa.lean — solution of BookProof.ModeQuadratic.mqOp_symmetric
 import Mathlib

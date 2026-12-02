@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ab.Thm_Formalism_MainNotions_RamifiedCoefficientChains_first_hypothesis_of_lifting
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.first_hypothesis_of_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:29:06.976831+00:00
 -- url     : https://prove2.me/theorems/c3abdee1-c457-4ef9-9022-00dfbb209a12

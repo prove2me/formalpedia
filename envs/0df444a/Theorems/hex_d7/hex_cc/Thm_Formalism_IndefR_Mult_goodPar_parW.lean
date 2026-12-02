@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cc.Thm_Formalism_IndefR_Mult_goodPar_parW
 -- name    : Formalism.IndefR.Mult.goodPar_parW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:09:46.44233+00:00
 -- url     : https://prove2.me/theorems/d7cc8db9-d712-50ce-9bff-8a639b5909a0

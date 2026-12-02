@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a6.Thm_GlobalTheory_BlockSum_hasRelCompl_single
 -- name    : GlobalTheory.BlockSum.hasRelCompl_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:33:48.94084+00:00
 -- url     : https://prove2.me/theorems/23a6e8e9-d8c9-5069-be91-3f041c43db31

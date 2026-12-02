@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a0.Thm_IncApproxVC_Oblivious_lemma_3_2
 -- name    : IncApproxVC.Oblivious.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:42:38.092204+00:00
 -- url     : https://prove2.me/theorems/0ea0cec8-3dab-4331-8adb-a946e5f8b327

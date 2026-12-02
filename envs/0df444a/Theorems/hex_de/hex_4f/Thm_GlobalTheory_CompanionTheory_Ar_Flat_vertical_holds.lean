@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4f.Thm_GlobalTheory_CompanionTheory_Ar_Flat_vertical_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.vertical_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T10:06:21.499871+00:00
 -- url     : https://prove2.me/theorems/de4fad85-5bf6-432c-95a7-a3fde9fa9ac9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d6.Thm_SeqPostedPricing_PartitionSPM_spm_revenue_formula
 -- name    : SeqPostedPricing.PartitionSPM.spm_revenue_formula
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:14:05.591341+00:00
 -- url     : https://prove2.me/theorems/c8d6b618-fe05-422a-b027-5e9b58fadc0c

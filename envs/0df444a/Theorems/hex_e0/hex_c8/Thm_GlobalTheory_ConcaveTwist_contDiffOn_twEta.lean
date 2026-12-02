@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c8.Thm_GlobalTheory_ConcaveTwist_contDiffOn_twEta
 -- name    : GlobalTheory.ConcaveTwist.contDiffOn_twEta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:31:58.591688+00:00
 -- url     : https://prove2.me/theorems/e0c85dd1-b961-55e2-a4c4-13ae97742c5c

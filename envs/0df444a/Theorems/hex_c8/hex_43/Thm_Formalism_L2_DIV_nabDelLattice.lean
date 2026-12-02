@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_43.Thm_Formalism_L2_DIV_nabDelLattice
 -- name    : Formalism.L2.DIV.nabDelLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T09:25:57.609062+00:00
 -- url     : https://prove2.me/theorems/c8432e44-eeda-5e39-a3ab-d1e3b94f526b

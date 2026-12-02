@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1a.Thm_GlobalTheory_EtC_cup_supp
 -- name    : GlobalTheory.EtC.cup_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T23:27:08.383779+00:00
 -- url     : https://prove2.me/theorems/6d1a1a51-e9b2-584f-86ae-5a933fb61fde

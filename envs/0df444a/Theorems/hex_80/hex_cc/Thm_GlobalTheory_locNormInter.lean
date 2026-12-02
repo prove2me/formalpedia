@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_cc.Thm_GlobalTheory_locNormInter
 -- name    : GlobalTheory.locNormInter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:36:46.68395+00:00
 -- url     : https://prove2.me/theorems/80ccfbe3-725a-5478-b7cc-aa5901693722

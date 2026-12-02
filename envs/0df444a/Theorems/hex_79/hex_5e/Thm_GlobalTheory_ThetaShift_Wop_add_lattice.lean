@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5e.Thm_GlobalTheory_ThetaShift_Wop_add_lattice
 -- name    : GlobalTheory.ThetaShift.Wop_add_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:03:19.527335+00:00
 -- url     : https://prove2.me/theorems/795e3ae5-ad71-5834-a978-7dc4842512b4

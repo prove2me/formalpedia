@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_42.Thm_EvasivePatterns_queryComplexity_monotone
 -- name    : EvasivePatterns.queryComplexity_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T22:28:03.998475+00:00
 -- url     : https://prove2.me/theorems/3342b23b-5a1a-40e6-afa9-f64cf8c9f739

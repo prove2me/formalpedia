@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a2.Thm_WilliamsonShmoys_maximal_planar_extension__p2m_ac4b6b7c_6a36_45ce_9f61_962873444f22_a2
 -- name    : WilliamsonShmoys.maximal_planar_extension__p2m_ac4b6b7c_6a36_45ce_9f61_962873444f22_a2
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-11-01T03:08:30.951446+00:00
 -- url     : https://prove2.me/theorems/53a2239e-e121-406c-9908-d09d64792fdf

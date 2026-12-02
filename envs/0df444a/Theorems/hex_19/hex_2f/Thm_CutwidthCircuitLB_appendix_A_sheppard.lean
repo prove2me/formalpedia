@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2f.Thm_CutwidthCircuitLB_appendix_A_sheppard
 -- name    : CutwidthCircuitLB.appendix_A_sheppard
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:25:41.569222+00:00
 -- url     : https://prove2.me/theorems/192f6edb-d547-4f86-9f75-0633b4b7ff6c

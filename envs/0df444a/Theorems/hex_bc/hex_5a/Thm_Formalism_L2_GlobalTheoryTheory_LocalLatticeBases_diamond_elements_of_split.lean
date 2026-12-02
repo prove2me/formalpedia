@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5a.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_diamond_elements_of_split
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.diamond_elements_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:49:06.004254+00:00
 -- url     : https://prove2.me/theorems/bc5aecd7-3f04-5faf-ba9f-fb14297115d9

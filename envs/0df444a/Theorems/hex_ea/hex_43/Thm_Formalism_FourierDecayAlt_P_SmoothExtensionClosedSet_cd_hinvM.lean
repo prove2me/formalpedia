@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_43.Thm_Formalism_FourierDecayAlt_P_SmoothExtensionClosedSet_cd_hinvM
 -- name    : Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet.cd_hinvM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:47:24.270537+00:00
 -- url     : https://prove2.me/theorems/ea4376c4-b24e-4e12-85f2-57ff4105f94f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fa.Thm_OracleSNARG_PublicLB_equation_4
 -- name    : OracleSNARG.PublicLB.equation_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:48:37.003717+00:00
 -- url     : https://prove2.me/theorems/38fa9a99-23a6-4d4f-858e-859cfb172ecd

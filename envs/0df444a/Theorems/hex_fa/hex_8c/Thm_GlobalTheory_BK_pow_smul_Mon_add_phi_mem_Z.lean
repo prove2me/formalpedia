@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8c.Thm_GlobalTheory_BK_pow_smul_Mon_add_phi_mem_Z
 -- name    : GlobalTheory.BK.pow_smul_Mon_add_phi_mem_Z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:26:10.59567+00:00
 -- url     : https://prove2.me/theorems/fa8c14d5-6ae4-5e71-a35f-50ddab9e0cfc

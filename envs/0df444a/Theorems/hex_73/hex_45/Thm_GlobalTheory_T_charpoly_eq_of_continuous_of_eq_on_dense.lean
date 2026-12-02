@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_45.Thm_GlobalTheory_T_charpoly_eq_of_continuous_of_eq_on_dense
 -- name    : GlobalTheory.T.charpoly_eq_of_continuous_of_eq_on_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:23:12.896459+00:00
 -- url     : https://prove2.me/theorems/73454954-13a9-518d-8cf3-364b2b71cf31

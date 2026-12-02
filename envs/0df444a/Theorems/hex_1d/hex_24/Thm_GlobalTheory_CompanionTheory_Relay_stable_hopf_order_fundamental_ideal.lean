@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_24.Thm_GlobalTheory_CompanionTheory_Relay_stable_hopf_order_fundamental_ideal
 -- name    : GlobalTheory.CompanionTheory.Relay.stable_hopf_order_fundamental_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:26:42.096205+00:00
 -- url     : https://prove2.me/theorems/1d2425c8-93f6-59a2-82a8-276bd07c41d0

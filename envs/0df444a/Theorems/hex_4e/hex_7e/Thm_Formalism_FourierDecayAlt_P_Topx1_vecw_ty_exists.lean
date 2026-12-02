@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7e.Thm_Formalism_FourierDecayAlt_P_Topx1_vecw_ty_exists
 -- name    : Formalism.FourierDecayAlt.P.Topx1.vecw_ty_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:02:11.724348+00:00
 -- url     : https://prove2.me/theorems/4e7e884b-33c7-5d85-b06c-5e4557bef386

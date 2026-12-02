@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2b.Thm_P06Chain_exact_degree
 -- name    : P06Chain.exact_degree
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-27T12:11:34.843065+00:00
 -- url     : https://prove2.me/theorems/3b2b2f4b-88ea-44fb-88f2-4d3c0ae019f0

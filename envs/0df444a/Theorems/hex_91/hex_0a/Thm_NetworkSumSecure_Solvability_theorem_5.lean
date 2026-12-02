@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_0a.Thm_NetworkSumSecure_Solvability_theorem_5
 -- name    : NetworkSumSecure.Solvability.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T05:04:06.182202+00:00
 -- url     : https://prove2.me/theorems/910a7c6b-0724-4d5a-a9fc-13cd2bc12e9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_15.Thm_RefWPHP_eq_3_23
 -- name    : RefWPHP.eq_3_23
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:06:48.305213+00:00
 -- url     : https://prove2.me/theorems/cd153c04-9ebf-4bef-952b-72e99c89adbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f2.Thm_PoWMining_Equilibrium_active_initial_segment
 -- name    : PoWMining.Equilibrium.active_initial_segment
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:43:07.791008+00:00
 -- url     : https://prove2.me/theorems/11f285f3-a06b-4766-be4b-496f3d8507c4

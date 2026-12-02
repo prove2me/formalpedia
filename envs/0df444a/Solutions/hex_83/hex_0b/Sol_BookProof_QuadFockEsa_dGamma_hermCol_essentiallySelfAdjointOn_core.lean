@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BookProof.QuadFockEsa.dGamma_hermCol_essentiallySelfAdjointOn_core
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:30:55.63584+00:00
 -- url     : https://prove2.me/submissions/c0375356-fb08-4c2d-8723-aa0b1a6260f1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- Generated from ChapterQuadraticFockEsa.lean — solution of BookProof.QuadFockEsa.dGamma_hermCol_essentiallySelfAdjointOn_core
 import Mathlib

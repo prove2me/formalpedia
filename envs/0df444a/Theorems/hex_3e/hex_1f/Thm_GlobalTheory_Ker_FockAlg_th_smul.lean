@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1f.Thm_GlobalTheory_Ker_FockAlg_th_smul
 -- name    : GlobalTheory.Ker.FockAlg.th_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:40:20.600159+00:00
 -- url     : https://prove2.me/theorems/3e1ff49a-c400-5a86-9f33-f577495a6455

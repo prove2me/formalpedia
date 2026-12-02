@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f4.Thm_Formalism_FourierDecayAlt_P_PBM_blkU_uMap
 -- name    : Formalism.FourierDecayAlt.P.PBM.blkU_uMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:04:02.024472+00:00
 -- url     : https://prove2.me/theorems/2cf4f67b-7402-53ab-8ae4-ea8f9a9085b0

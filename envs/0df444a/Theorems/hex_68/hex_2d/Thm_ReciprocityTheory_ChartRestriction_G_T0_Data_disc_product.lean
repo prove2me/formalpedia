@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2d.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_disc_product
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.disc_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:35:08.342153+00:00
 -- url     : https://prove2.me/theorems/682dd846-ec96-52ed-91b9-4a9b44875b07

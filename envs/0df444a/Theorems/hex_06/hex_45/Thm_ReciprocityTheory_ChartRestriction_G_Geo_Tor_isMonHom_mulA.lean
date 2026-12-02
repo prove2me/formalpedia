@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_45.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_isMonHom_mulA
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.isMonHom_mulA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:54:55.192651+00:00
 -- url     : https://prove2.me/theorems/064535a3-5cf6-4c18-90eb-e2edae1b16a0

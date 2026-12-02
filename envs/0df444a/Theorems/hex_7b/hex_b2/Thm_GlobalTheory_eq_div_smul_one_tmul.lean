@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b2.Thm_GlobalTheory_eq_div_smul_one_tmul
 -- name    : GlobalTheory.eq_div_smul_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:44:37.18779+00:00
 -- url     : https://prove2.me/theorems/7bb2cdbb-1440-4361-ba74-581fe8fcdadf

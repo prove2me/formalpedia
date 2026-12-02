@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_76.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartLatQCech_eq_of_val_eq_4b57803337b0
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartLatQCech_eq_of_val_eq_4b57803337b0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:31:42.705495+00:00
 -- url     : https://prove2.me/theorems/977600a8-2ef6-5dff-b928-c8cd51431187

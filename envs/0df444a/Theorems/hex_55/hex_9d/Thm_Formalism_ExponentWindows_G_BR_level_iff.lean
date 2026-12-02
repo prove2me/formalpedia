@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9d.Thm_Formalism_ExponentWindows_G_BR_level_iff
 -- name    : Formalism.ExponentWindows.G.BR.level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:34:26.72806+00:00
 -- url     : https://prove2.me/theorems/559d591d-20d3-5ff9-982c-3bfb3825f4bb

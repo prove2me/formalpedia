@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_21.Thm_Formalism_L2_DIV_baseChangePairing_holds
 -- name    : Formalism.L2.DIV.baseChangePairing_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:35:06.93081+00:00
 -- url     : https://prove2.me/theorems/0b214e48-f41c-496f-b8ed-2e42bb1d91c2

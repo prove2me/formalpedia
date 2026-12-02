@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7f.Thm_GlobalTheory_twoBlocks_eq_coarse_of_add
 -- name    : GlobalTheory.twoBlocks_eq_coarse_of_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:18:46.584587+00:00
 -- url     : https://prove2.me/theorems/f87f7afb-e7eb-4c86-9a29-dfb402f775c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_13.Thm_GlobalTheory_T_finrank_tangent_PEL_family_le_symmetricDomain
 -- name    : GlobalTheory.T.finrank_tangent_PEL_family_le_symmetricDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:34:27.419345+00:00
 -- url     : https://prove2.me/theorems/5413594d-1bd7-5d3b-bf1f-65b8e535aa78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_45.Thm_OnlineCRS_Knapsack_small_selectability
 -- name    : OnlineCRS.Knapsack.small_selectability
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:20:48.049039+00:00
 -- url     : https://prove2.me/theorems/3f455477-0e00-4613-ac64-f05120b4d1be

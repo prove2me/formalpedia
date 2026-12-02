@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e5.Thm_GlobalTheory_T_AdaptedBasisExistsAlt
 -- name    : GlobalTheory.T.AdaptedBasisExistsAlt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:27:37.526291+00:00
 -- url     : https://prove2.me/theorems/48e5cdc5-c849-5d3f-bee5-6f7b7217c102

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d2.Thm_BipartiteMatchingHT_Delay_lemma_4
 -- name    : BipartiteMatchingHT.Delay.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T19:14:50.96781+00:00
 -- url     : https://prove2.me/theorems/40d2da44-2592-49c7-88dc-b477de33a9ad

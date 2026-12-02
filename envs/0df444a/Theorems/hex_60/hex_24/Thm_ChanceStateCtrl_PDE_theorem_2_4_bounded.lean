@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_24.Thm_ChanceStateCtrl_PDE_theorem_2_4_bounded
 -- name    : ChanceStateCtrl.PDE.theorem_2_4_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-11-03T12:27:52.612822+00:00
 -- url     : https://prove2.me/theorems/60240947-ec58-4958-a5cd-177aa648da5b

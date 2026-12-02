@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3b.Thm_GlobalTheory_CompanionTheory_Ar_FibreTaylor_fibre_taylor_expansion
 -- name    : GlobalTheory.CompanionTheory.Ar.FibreTaylor.fibre_taylor_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:20:15.227266+00:00
 -- url     : https://prove2.me/theorems/d33bb874-d57d-52b8-a973-01db4054de60

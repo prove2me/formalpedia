@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_04.Thm_MatroidProphetKW_Single_lemma_1_2
 -- name    : MatroidProphetKW.Single.lemma_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T12:22:45.480149+00:00
 -- url     : https://prove2.me/theorems/770467d3-1bc6-494a-b08c-cb424b98ff3d

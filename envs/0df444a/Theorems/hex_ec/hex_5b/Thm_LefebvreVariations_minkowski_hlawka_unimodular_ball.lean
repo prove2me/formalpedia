@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5b.Thm_LefebvreVariations_minkowski_hlawka_unimodular_ball
 -- name    : LefebvreVariations.minkowski_hlawka_unimodular_ball
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:23:55.281244+00:00
 -- url     : https://prove2.me/theorems/ec5bfefc-8d35-47ec-a1a9-dc4ea0fd5ade

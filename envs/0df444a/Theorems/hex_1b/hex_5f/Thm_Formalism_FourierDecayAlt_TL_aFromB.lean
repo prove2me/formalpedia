@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5f.Thm_Formalism_FourierDecayAlt_TL_aFromB
 -- name    : Formalism.FourierDecayAlt.TL.aFromB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:30:14.916156+00:00
 -- url     : https://prove2.me/theorems/1b5f15ac-854d-5d17-916a-2ffc8820291b

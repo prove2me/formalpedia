@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4f.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_bregWeight_ge_and_MUc_smooth
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.bregWeight_ge_and_MUc_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:19:12.831142+00:00
 -- url     : https://prove2.me/theorems/e24f9fa7-4bd1-5dec-b6ca-86a65f77963e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_fa.Thm_UpperTheory_V_X_So_soCoc
 -- name    : UpperTheory.V.X.So.soCoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:12:53.178751+00:00
 -- url     : https://prove2.me/theorems/defaf184-a756-5c9d-a140-1bce09bdb31a

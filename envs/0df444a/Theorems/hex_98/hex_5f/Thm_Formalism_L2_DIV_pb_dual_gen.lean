@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5f.Thm_Formalism_L2_DIV_pb_dual_gen
 -- name    : Formalism.L2.DIV.pb_dual_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:12:46.442311+00:00
 -- url     : https://prove2.me/theorems/985f90e9-cd39-5cd6-a7e4-2de85d4a2ebd

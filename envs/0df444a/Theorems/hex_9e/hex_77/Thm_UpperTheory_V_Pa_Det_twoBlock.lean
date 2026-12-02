@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_77.Thm_UpperTheory_V_Pa_Det_twoBlock
 -- name    : UpperTheory.V.Pa.Det.twoBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:27:33.008345+00:00
 -- url     : https://prove2.me/theorems/9e77cec3-d926-5557-bb63-9ba3dc08f94e

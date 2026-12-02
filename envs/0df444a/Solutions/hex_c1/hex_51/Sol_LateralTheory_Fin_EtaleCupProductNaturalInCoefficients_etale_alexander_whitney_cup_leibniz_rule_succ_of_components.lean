@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for LateralTheory.Fin.EtaleCupProductNaturalInCoefficients.etale_alexander_whitney_cup_leibniz_rule_succ_of_components
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-02T13:59:03.423515+00:00
+-- url     : https://prove2.me/submissions/4e8fd575-787b-4639-a844-31445833a2cc
+
+import Definitions.hex_7f.hex_48.Def_Development_EtaleCohomology_TateTwists_EtaleAlexanderWhitneyCupCochainExistsHolds
+import Definitions.hex_bd.hex_fe.Def_Development_EtaleCohomology_TateTwists_EtaleCupAlexanderWhitneyUniquenessHolds
+import Definitions.hex_7b.hex_b8.Def_Development_EtaleCohomology_TateTwists_EtaleCupAlexanderWhitneyLeibnizSuccHolds
+import Definitions.hex_7c.hex_50.Def_Development_EtaleCohomology_TateTwists_EtaleCupAlexanderWhitneyLeibnizOfSucc
+import Definitions.hex_98.hex_63.Def_Development_EtaleCohomology_TateTwists_EtaleAlexanderWhitneyCupCochainExistsForPairing
+import Definitions.hex_a0.hex_5b.Def_Development_EtaleCohomology_TateTwists_EtaleCupCompatibleWithCoefficientMapsOfSpec
+import Definitions.hex_16.hex_9e.Def_Development_EtaleCohomology_TateTwists_EtaleAlexanderWhitneyCupExistsOfComponents
+import Theorems.hex_ed.hex_e6.Thm_LateralTheory_EtaleFoundations_etale_cup_alexanderWhitney_leibniz_succ_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.Fin LateralTheory.Fin.EtaleCupProductNaturalInCoefficients
+namespace LateralTheory.Fin.EtaleCupProductNaturalInCoefficients
+theorem _root_.solution : LateralTheory.EtaleFoundations.EtaleAlexanderWhitneyLeibnizPositiveSimplexDegree := by
+  apply LateralTheory.EtaleFoundations.etale_cup_alexanderWhitney_leibniz_succ_holds
+end LateralTheory.Fin.EtaleCupProductNaturalInCoefficients

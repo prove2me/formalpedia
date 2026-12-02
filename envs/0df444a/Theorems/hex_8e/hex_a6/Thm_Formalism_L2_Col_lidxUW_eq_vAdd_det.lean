@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a6.Thm_Formalism_L2_Col_lidxUW_eq_vAdd_det
 -- name    : Formalism.L2.Col.lidxUW_eq_vAdd_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:29:47.541734+00:00
 -- url     : https://prove2.me/theorems/8ea65f73-7d6e-54ca-95aa-5346ff77129d

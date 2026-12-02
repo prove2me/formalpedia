@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_85.Thm_GlobalTheory_Ker_FockAlg_aPlus_smul
 -- name    : GlobalTheory.Ker.FockAlg.aPlus_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:40:50.072576+00:00
 -- url     : https://prove2.me/theorems/8d8589c1-9d38-52a1-903c-08074cba9972

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_48.Thm_MixScale_lemma_B_1
 -- name    : MixScale.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:08:56.51496+00:00
 -- url     : https://prove2.me/theorems/7848f608-dafe-4d00-bc2b-978044ff11cd

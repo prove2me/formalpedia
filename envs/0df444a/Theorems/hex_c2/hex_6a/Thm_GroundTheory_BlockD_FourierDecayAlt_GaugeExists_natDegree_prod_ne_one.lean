@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6a.Thm_GroundTheory_BlockD_FourierDecayAlt_GaugeExists_natDegree_prod_ne_one
 -- name    : GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T05:11:20.878717+00:00
 -- url     : https://prove2.me/theorems/c26af6a1-7a2c-5678-a17d-b1ba4231156a

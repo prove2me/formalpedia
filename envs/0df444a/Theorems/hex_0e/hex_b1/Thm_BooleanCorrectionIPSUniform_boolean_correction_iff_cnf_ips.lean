@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b1.Thm_BooleanCorrectionIPSUniform_boolean_correction_iff_cnf_ips
 -- name    : BooleanCorrectionIPSUniform.boolean_correction_iff_cnf_ips
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:40:58.386243+00:00
 -- url     : https://prove2.me/theorems/0eb16c2d-bebf-5dd5-b33d-75de969fd49c

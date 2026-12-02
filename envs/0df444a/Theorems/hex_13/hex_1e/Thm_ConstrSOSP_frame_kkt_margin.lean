@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1e.Thm_ConstrSOSP_frame_kkt_margin
 -- name    : ConstrSOSP.frame_kkt_margin
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T21:08:42.1321+00:00
 -- url     : https://prove2.me/theorems/131ef6a6-6384-43da-868e-b922c16e2492

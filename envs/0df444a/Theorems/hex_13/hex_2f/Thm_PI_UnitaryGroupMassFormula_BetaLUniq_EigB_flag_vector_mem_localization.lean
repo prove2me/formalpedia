@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2f.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_EigB_flag_vector_mem_localization
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.EigB.flag_vector_mem_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T03:46:20.31592+00:00
 -- url     : https://prove2.me/theorems/132fdcdf-d7e7-40b4-9c06-c14dd5316cef

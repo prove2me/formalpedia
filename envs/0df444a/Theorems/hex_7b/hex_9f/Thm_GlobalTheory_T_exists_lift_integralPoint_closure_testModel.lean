@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9f.Thm_GlobalTheory_T_exists_lift_integralPoint_closure_testModel
 -- name    : GlobalTheory.T.exists_lift_integralPoint_closure_testModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:30:39.750967+00:00
 -- url     : https://prove2.me/theorems/7b9ff025-97c0-5861-868a-7210c82cc794

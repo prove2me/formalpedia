@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_19.Thm_GlobalTheory_CompanionTheory_Ar_PB_FMX_GenFl_gen_of_mat
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FMX.GenFl.gen_of_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:50:33.30214+00:00
 -- url     : https://prove2.me/theorems/d2198dbe-ed36-54ba-822a-1f8cd765eeb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9b.Thm_Formalism_MainNotions_ExistsIdealDenominator_Per_of_dvd
 -- name    : Formalism.MainNotions.ExistsIdealDenominator.Per.of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:37:03.642926+00:00
 -- url     : https://prove2.me/theorems/c49ba18f-c695-409c-ba95-7acce044478a

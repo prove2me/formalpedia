@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_17.Thm_GlobalTheory_OneBasis_Calc_basis_thru
 -- name    : GlobalTheory.OneBasis.Calc.basis_thru
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:06:35.73714+00:00
 -- url     : https://prove2.me/theorems/aa175b94-c54f-577c-b171-4d53605249d6

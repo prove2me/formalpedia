@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_44.Thm_ReciprocityTheory_ChartRestriction_G_Geo_ptsIntegral_eq_at
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.ptsIntegral_eq_at
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:29:26.908585+00:00
 -- url     : https://prove2.me/theorems/2144ffa2-3beb-4bea-bfe8-796f7316bab2

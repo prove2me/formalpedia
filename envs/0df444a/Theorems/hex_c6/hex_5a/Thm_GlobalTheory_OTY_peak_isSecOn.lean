@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5a.Thm_GlobalTheory_OTY_peak_isSecOn
 -- name    : GlobalTheory.OTY.peak_isSecOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:03:36.41815+00:00
 -- url     : https://prove2.me/theorems/c65a4412-187c-5002-8860-3068ed223f92

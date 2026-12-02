@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ba.Thm_P2M_GroundTheory_Heights__Heights_Targets_ContractMixedField_intNum_eq_zero_51f6673158ff
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_ContractMixedField_intNum_eq_zero_51f6673158ff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T04:44:01.369971+00:00
 -- url     : https://prove2.me/theorems/eeba0e03-d5d4-56a6-8695-5412dbd0b8dd

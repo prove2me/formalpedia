@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3f.Thm_UnknownLoads_Refined_lemma_6
 -- name    : UnknownLoads.Refined.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:34:34.201962+00:00
 -- url     : https://prove2.me/theorems/e23fc8ec-d552-4a4b-aa1f-053f5f861b1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_34.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_GlobalFunctionsDvrOpen_appTop_fst_injective
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.GlobalFunctionsDvrOpen.appTop_fst_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:23:15.295529+00:00
 -- url     : https://prove2.me/theorems/4f34901b-e84c-5ec4-b7df-8493ba133dd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6b.Thm_Formalism_L2_PairingIndexBounds_Ent_xUnit_of
 -- name    : Formalism.L2.PairingIndexBounds.Ent.xUnit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:37:14.22806+00:00
 -- url     : https://prove2.me/theorems/d86b73c2-9c0b-5c5d-866a-8c7707ff0f72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9d.Thm_SetMultCost_corollary_2_7
 -- name    : SetMultCost.corollary_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T15:55:29.616204+00:00
 -- url     : https://prove2.me/theorems/ae9d7175-e418-4f89-92d9-bcd13e193756

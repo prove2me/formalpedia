@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_30.Thm_P2M_GroundTheory_Heights__Heights_ChartEnergyCocycleAlt_pairing_add_8b8fd48c02c1
 -- name    : P2M_GroundTheory_Heights__Heights_ChartEnergyCocycleAlt_pairing_add_8b8fd48c02c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T00:19:09.878866+00:00
 -- url     : https://prove2.me/theorems/4f306bfd-63e0-4af6-ab25-80e175b52640

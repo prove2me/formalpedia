@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_18.Thm_GlobalTheory_Ker_FockOrigin_fvec_zero_eq_polyDeriv
 -- name    : GlobalTheory.Ker.FockOrigin.fvec_zero_eq_polyDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:06:10.865565+00:00
 -- url     : https://prove2.me/theorems/44188e14-1146-55dc-bbd2-9e379e276bdf

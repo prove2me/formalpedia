@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4a.Thm_PI_UnitaryGroupMassFormula_LCG_latCountAll_of_open2
 -- name    : PI.UnitaryGroupMassFormula.LCG.latCountAll_of_open2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:47:26.29216+00:00
 -- url     : https://prove2.me/theorems/7b4a0993-257d-550f-a7e2-c4c0b908d62b

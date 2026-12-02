@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1a.Thm_DRConvexOpt_Spread_spreadSet_subset_marginal
 -- name    : DRConvexOpt.Spread.spreadSet_subset_marginal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:40:17.327506+00:00
 -- url     : https://prove2.me/theorems/961a2ab1-22f4-43f7-b849-c48ce1c5ac40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_bd.Thm_Formalism_IndefR_NX_psiUOf_isStdGeneric
 -- name    : Formalism.IndefR.NX.psiUOf_isStdGeneric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:49:52.613051+00:00
 -- url     : https://prove2.me/theorems/b3bdc956-27f1-5245-9f85-4613b42d7a1f

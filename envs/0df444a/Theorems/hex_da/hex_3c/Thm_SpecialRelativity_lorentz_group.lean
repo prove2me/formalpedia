@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3c.Thm_SpecialRelativity_lorentz_group
 -- name    : SpecialRelativity.lorentz_group
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T01:48:56.351799+00:00
 -- url     : https://prove2.me/theorems/da3c1a51-a002-4930-8fae-efa36d2edd1b

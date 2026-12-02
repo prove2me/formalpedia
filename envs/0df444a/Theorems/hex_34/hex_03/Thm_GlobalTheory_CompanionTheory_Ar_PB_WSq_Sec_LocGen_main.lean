@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_03.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_Sec_LocGen_main
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.Sec.LocGen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:14:24.731011+00:00
 -- url     : https://prove2.me/theorems/34035477-9040-5d15-a143-0b65fa948e90

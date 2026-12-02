@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c0.Thm_GlobalTheory_HCA_exists_alpha_convolution
 -- name    : GlobalTheory.HCA.exists_alpha_convolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:29:51.437438+00:00
 -- url     : https://prove2.me/theorems/9ec07ed1-7463-5536-9a33-107974330319

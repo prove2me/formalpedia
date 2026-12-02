@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_40.Thm_P2M_PI_OmLocU_countU_of_bas__3c328f805454
 -- name    : P2M_PI_OmLocU_countU_of_bas__3c328f805454
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:40:05.318326+00:00
 -- url     : https://prove2.me/theorems/be40de25-1844-509a-9295-646b3ad907c0

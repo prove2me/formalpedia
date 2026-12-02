@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a7.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OntoA_horm_open
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OntoA.horm_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:01:54.608027+00:00
 -- url     : https://prove2.me/theorems/96a7614f-a4ab-5b3f-a765-832ace5ed6cc

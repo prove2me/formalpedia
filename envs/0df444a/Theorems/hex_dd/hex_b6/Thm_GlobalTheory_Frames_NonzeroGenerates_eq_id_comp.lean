@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b6.Thm_GlobalTheory_Frames_NonzeroGenerates_eq_id_comp
 -- name    : GlobalTheory.Frames.NonzeroGenerates.eq_id_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T10:43:49.232956+00:00
 -- url     : https://prove2.me/theorems/ddb65cc0-ba2c-4d34-ac37-0b90ded4b93b

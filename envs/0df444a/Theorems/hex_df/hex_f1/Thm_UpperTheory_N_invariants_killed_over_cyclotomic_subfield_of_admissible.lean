@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f1.Thm_UpperTheory_N_invariants_killed_over_cyclotomic_subfield_of_admissible
 -- name    : UpperTheory.N.invariants_killed_over_cyclotomic_subfield_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:19:44.012132+00:00
 -- url     : https://prove2.me/theorems/dff1f0bf-218b-59bb-be38-0d7458ac5dc3

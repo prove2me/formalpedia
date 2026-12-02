@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_78.Thm_GlobalTheory_RepUniq_exists_hom
 -- name    : GlobalTheory.RepUniq.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T04:00:52.0603+00:00
 -- url     : https://prove2.me/theorems/b378e27f-9d8a-599d-bdd1-f481c01aa4e6

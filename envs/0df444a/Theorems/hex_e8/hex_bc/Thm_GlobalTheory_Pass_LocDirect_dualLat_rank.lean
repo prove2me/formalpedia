@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_bc.Thm_GlobalTheory_Pass_LocDirect_dualLat_rank
 -- name    : GlobalTheory.Pass.LocDirect.dualLat_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:07:41.967919+00:00
 -- url     : https://prove2.me/theorems/e8bcda83-af0c-5c72-95b9-c766febb3b13

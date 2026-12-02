@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BookProof.QuadFockEsa.gradedBand_of_isBand2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:09:48.624423+00:00
 -- url     : https://prove2.me/submissions/f1ef5861-98b8-403c-a7f5-809561a85a1f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- Generated from ChapterQuadraticFockEsa.lean — solution of BookProof.QuadFockEsa.gradedBand_of_isBand2
 import Mathlib

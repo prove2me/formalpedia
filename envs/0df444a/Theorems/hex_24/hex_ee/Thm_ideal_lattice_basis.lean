@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ee.Thm_ideal_lattice_basis
 -- name    : ideal_lattice_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T11:14:57.55288+00:00
 -- url     : https://prove2.me/theorems/24eef118-bece-405c-8790-dd4f7995ecb0

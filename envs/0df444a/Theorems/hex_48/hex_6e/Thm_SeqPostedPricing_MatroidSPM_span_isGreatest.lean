@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6e.Thm_SeqPostedPricing_MatroidSPM_span_isGreatest
 -- name    : SeqPostedPricing.MatroidSPM.span_isGreatest
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:42:17.218283+00:00
 -- url     : https://prove2.me/theorems/486e67b0-d536-4c0b-8fa0-72cee6a2109e

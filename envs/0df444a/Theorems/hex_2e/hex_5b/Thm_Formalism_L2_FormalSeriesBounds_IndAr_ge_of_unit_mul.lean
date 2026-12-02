@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5b.Thm_Formalism_L2_FormalSeriesBounds_IndAr_ge_of_unit_mul
 -- name    : Formalism.L2.FormalSeriesBounds.IndAr.ge_of_unit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:13:55.643178+00:00
 -- url     : https://prove2.me/theorems/2e5bde06-55cc-5e9c-8cc9-47d9fc32641d

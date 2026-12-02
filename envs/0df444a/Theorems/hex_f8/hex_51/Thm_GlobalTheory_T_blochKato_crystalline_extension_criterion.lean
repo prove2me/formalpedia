@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_51.Thm_GlobalTheory_T_blochKato_crystalline_extension_criterion
 -- name    : GlobalTheory.T.blochKato_crystalline_extension_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:43:06.321181+00:00
 -- url     : https://prove2.me/theorems/f8519d69-a39f-51ae-9deb-67aabb5e3c4e

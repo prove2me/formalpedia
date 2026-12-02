@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9f.Thm_GlobalTheory_SkodaIter_iterated_division
 -- name    : GlobalTheory.SkodaIter.iterated_division
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:58:42.053844+00:00
 -- url     : https://prove2.me/theorems/e89fe6dc-ab39-5010-bcbb-c44042bc54c1

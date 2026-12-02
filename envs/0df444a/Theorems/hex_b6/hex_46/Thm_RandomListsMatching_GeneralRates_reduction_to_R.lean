@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_46.Thm_RandomListsMatching_GeneralRates_reduction_to_R
 -- name    : RandomListsMatching.GeneralRates.reduction_to_R
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:08:33.28018+00:00
 -- url     : https://prove2.me/theorems/b646ef8b-97ce-469b-b586-383806cb3caa

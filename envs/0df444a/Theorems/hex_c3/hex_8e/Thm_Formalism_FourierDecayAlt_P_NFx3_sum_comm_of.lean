@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_8e.Thm_Formalism_FourierDecayAlt_P_NFx3_sum_comm_of
 -- name    : Formalism.FourierDecayAlt.P.NFx3.sum_comm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:47:23.98647+00:00
 -- url     : https://prove2.me/theorems/c38e6476-f170-5cad-a720-471b30f9939a

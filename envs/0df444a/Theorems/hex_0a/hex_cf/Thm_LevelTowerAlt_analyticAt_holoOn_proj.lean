@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_cf.Thm_LevelTowerAlt_analyticAt_holoOn_proj
 -- name    : LevelTowerAlt.analyticAt_holoOn_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:33:01.34075+00:00
 -- url     : https://prove2.me/theorems/0acf5e3b-6439-5454-aafc-7c8862493aa4

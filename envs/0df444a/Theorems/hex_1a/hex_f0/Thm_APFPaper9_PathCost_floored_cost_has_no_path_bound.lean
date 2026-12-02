@@ -7,16 +7,7 @@
 -- title:
 --   floored cost has no path bound
 -- statement:
---   Result: floored cost has no path bound. All parameters and hypotheses are retained in the declaration below.
---
---   ```lean
---   theorem floored_cost_has_no_path_bound (d : ℝ → ℝ) (e : ℝ) (he : 0 < e)
---       (hfloor : ∀ t, 0 < t → e ≤ d t) : ¬ ∃ b : ℝ, ∀ t, 0 < t → d t ≤ b * t
---   ```
---
---   Module context and limits: For a supplied real function on every positive displacement, positive linear lower and upper bounds give positive values below any floor. A token-valued function under a linear upper bound vanishes at sufficiently small displacements. This does not prove a physical calibration, arbitrary physical divisibility, or the paper's geometric substrate construction.
---
---   Public reference result; this record does not establish Foundation admission, physical K1–K4 closure, a forced transfer or Born-rule derivation.
+--   Suppose complete words selected for all positive real parameter values in one starting context each keep at least one record. Every such word costs at least the B06 price per record. No real b can bound the calibrated bill of each selected word by b·t for every t>0. The result concerns the proposed family and its actual record bills.
 -- source:
 --   ['Theorems.Thm_APFPaper9_a_calibrated_path_cost_is_unfloored:68; pullbacks v46; source SHA-256 5a3985430927d737acaea6f297269a19d789ce56d2c76a5e415f4cefa58c6710']
 

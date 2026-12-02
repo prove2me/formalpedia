@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1e.Thm_OnlineCRS_Matching_degree_bound
 -- name    : OnlineCRS.Matching.degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:22:31.254434+00:00
 -- url     : https://prove2.me/theorems/371e9bca-4a8a-476a-be09-6bffae58caaf

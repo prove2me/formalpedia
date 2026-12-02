@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e5.Thm_Formalism_MainNotions_LiftingTheory_frobenius_lifting
 -- name    : Formalism.MainNotions.LiftingTheory.frobenius_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:14:18.342358+00:00
 -- url     : https://prove2.me/theorems/c5e56da9-dd2d-515c-9a59-c03f77972ea8

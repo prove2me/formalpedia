@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2f.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IO_La_index_finite
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IO.La_index_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T07:31:50.78508+00:00
 -- url     : https://prove2.me/theorems/212f041b-3a95-49f2-b6ea-c87177edae45

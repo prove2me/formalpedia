@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3f.Thm_PosteriorSamplingRL_Regret_eq7_confidence_split
 -- name    : PosteriorSamplingRL.Regret.eq7_confidence_split
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T21:06:18.220519+00:00
 -- url     : https://prove2.me/theorems/d93f10fc-af46-43bf-8515-ac5798f1f880

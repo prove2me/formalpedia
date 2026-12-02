@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2b.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_GeneratedCechTie_proof_be7d2dfa1c87
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_GeneratedCechTie_proof_be7d2dfa1c87
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:19:45.533585+00:00
 -- url     : https://prove2.me/theorems/df2bc825-468c-49f6-a733-9e813b5f05bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1e.Thm_GlobalTheory_T_exists_holo_section_ae_eq_of_ball_cover
 -- name    : GlobalTheory.T.exists_holo_section_ae_eq_of_ball_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:29:41.604337+00:00
 -- url     : https://prove2.me/theorems/d21eeeb0-5810-5070-92b6-0c1f253d6298

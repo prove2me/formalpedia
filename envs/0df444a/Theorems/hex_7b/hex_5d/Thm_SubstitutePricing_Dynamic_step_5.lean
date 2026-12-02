@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5d.Thm_SubstitutePricing_Dynamic_step_5
 -- name    : SubstitutePricing.Dynamic.step_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:17:19.052956+00:00
 -- url     : https://prove2.me/theorems/7b5d3a47-3448-4d0d-905c-df6f1827d89a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_66.Thm_GlobalTheory_T_inv_upperUnitriangular_superdiag_neg
 -- name    : GlobalTheory.T.inv_upperUnitriangular_superdiag_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:45:48.381779+00:00
 -- url     : https://prove2.me/theorems/87661086-88b6-5135-a460-95f578a05874

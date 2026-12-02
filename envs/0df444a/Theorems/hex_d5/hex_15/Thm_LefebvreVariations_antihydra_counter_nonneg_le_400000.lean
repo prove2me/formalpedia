@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_15.Thm_LefebvreVariations_antihydra_counter_nonneg_le_400000
 -- name    : LefebvreVariations.antihydra_counter_nonneg_le_400000
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:37:35.548903+00:00
 -- url     : https://prove2.me/theorems/d515d0eb-86a8-434b-8f20-6850d2537475

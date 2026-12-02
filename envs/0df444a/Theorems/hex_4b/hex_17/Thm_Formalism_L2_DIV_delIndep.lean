@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_17.Thm_Formalism_L2_DIV_delIndep
 -- name    : Formalism.L2.DIV.delIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:37:45.83457+00:00
 -- url     : https://prove2.me/theorems/4b17b996-700d-4ae1-8c14-df817b30bda2

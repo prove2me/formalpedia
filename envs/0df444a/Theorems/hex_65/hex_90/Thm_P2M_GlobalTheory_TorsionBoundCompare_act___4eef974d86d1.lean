@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_90.Thm_P2M_GlobalTheory_TorsionBoundCompare_act___4eef974d86d1
 -- name    : P2M_GlobalTheory_TorsionBoundCompare_act___4eef974d86d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:23:28.713674+00:00
 -- url     : https://prove2.me/theorems/659033ef-ca00-4cbc-a3b4-f63c1e84be4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ce.Thm_GlobalTheory_ZM_PELRep_exists_point
 -- name    : GlobalTheory.ZM.PELRep.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:19:09.412291+00:00
 -- url     : https://prove2.me/theorems/1dcee346-883f-4339-8443-f28f8e1c2f1c

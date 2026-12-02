@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e2.Thm_PI_OmLocU_NormOneUnitFixedPoints_sc_mul_ne_one
 -- name    : PI.OmLocU.NormOneUnitFixedPoints.sc_mul_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T13:58:04.858186+00:00
 -- url     : https://prove2.me/theorems/b7e22af2-bbae-517e-ae0b-f61088fb5c49

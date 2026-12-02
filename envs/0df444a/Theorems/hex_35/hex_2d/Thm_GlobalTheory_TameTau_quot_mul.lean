@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2d.Thm_GlobalTheory_TameTau_quot_mul
 -- name    : GlobalTheory.TameTau.quot_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:47:17.155074+00:00
 -- url     : https://prove2.me/theorems/352df871-b7ec-5257-840e-a1cef62bb69b

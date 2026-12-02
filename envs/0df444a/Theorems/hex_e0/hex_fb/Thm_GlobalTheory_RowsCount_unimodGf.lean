@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fb.Thm_GlobalTheory_RowsCount_unimodGf
 -- name    : GlobalTheory.RowsCount.unimodGf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T19:57:17.39888+00:00
 -- url     : https://prove2.me/theorems/e0fb0a46-9cd1-5e63-a1d1-04c52169058e

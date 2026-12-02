@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_51.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_nabla_criterion_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.nabla_criterion_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:28:47.545217+00:00
 -- url     : https://prove2.me/theorems/cd514f22-d155-506a-bc62-94b0bdf054b6

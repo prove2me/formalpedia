@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_da.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_fourth_hypothesis_of_lifting
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.fourth_hypothesis_of_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:07:36.312221+00:00
 -- url     : https://prove2.me/theorems/b7da19d0-e83a-5f76-84e7-045f2ddd843a

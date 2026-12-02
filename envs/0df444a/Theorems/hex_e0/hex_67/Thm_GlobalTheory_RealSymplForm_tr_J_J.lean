@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_67.Thm_GlobalTheory_RealSymplForm_tr_J_J
 -- name    : GlobalTheory.RealSymplForm.tr_J_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:06:18.89228+00:00
 -- url     : https://prove2.me/theorems/e0677848-d210-4dbb-8ea8-2c34b6a1ff14

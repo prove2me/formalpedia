@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6f.Thm_StrongWeakEq_Existence_payoff_continuous
 -- name    : StrongWeakEq.Existence.payoff_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:38:53.601986+00:00
 -- url     : https://prove2.me/theorems/066fbf20-fae8-4860-9945-8440d2a8f00f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b3.Thm_UpperTheory_exists_principal_units_retraction_localField
 -- name    : UpperTheory.exists_principal_units_retraction_localField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:54:27.875629+00:00
 -- url     : https://prove2.me/theorems/57b3c838-428b-4c14-8c24-ebc30fcd0909

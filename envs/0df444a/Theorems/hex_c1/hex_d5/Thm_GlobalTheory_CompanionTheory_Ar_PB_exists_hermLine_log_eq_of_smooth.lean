@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d5.Thm_GlobalTheory_CompanionTheory_Ar_PB_exists_hermLine_log_eq_of_smooth
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.exists_hermLine_log_eq_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:35:51.837751+00:00
 -- url     : https://prove2.me/theorems/c1d50366-a678-5b1e-b121-8d80bf7e7326

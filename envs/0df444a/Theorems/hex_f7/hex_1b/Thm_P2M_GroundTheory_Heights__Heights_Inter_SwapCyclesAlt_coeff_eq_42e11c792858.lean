@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1b.Thm_P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_coeff_eq_42e11c792858
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_coeff_eq_42e11c792858
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T01:34:00.557151+00:00
 -- url     : https://prove2.me/theorems/f71b2f19-0977-4e3b-895a-6b4f494f3229

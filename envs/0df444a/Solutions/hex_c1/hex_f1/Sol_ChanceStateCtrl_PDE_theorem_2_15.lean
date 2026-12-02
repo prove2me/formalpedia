@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChanceStateCtrl.PDE.theorem_2_15
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-03T12:30:14.808232+00:00
 -- url     : https://prove2.me/submissions/b79f9986-1739-49ca-8de5-7cc9bf036b4d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_01.hex_bd.Def_ChanceStateCtrl_PDE_Setting

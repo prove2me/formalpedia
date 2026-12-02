@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_eb.Thm_P2M_GroundTheory_Heights__Heights_ObjectsChow_VertPartEq_proof_3992d270fa29
 -- name    : P2M_GroundTheory_Heights__Heights_ObjectsChow_VertPartEq_proof_3992d270fa29
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:48:38.108023+00:00
 -- url     : https://prove2.me/theorems/02eb02b9-1760-50b9-92e6-b1c36764bbb3

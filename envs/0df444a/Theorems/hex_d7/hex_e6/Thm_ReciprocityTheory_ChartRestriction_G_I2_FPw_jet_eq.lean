@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e6.Thm_ReciprocityTheory_ChartRestriction_G_I2_FPw_jet_eq
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.FPw.jet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:28:02.855408+00:00
 -- url     : https://prove2.me/theorems/d7e6114a-2f3b-5440-9416-d9153f1599a8

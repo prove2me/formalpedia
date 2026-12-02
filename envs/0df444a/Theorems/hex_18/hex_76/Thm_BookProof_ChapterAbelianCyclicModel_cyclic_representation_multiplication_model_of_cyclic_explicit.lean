@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_76.Thm_BookProof_ChapterAbelianCyclicModel_cyclic_representation_multiplication_model_of_cyclic_explicit
 -- name    : BookProof.ChapterAbelianCyclicModel.cyclic_representation_multiplication_model_of_cyclic_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:44.927981+00:00
 -- url     : https://prove2.me/theorems/1876efed-389f-41b2-9887-c4c40445f06d

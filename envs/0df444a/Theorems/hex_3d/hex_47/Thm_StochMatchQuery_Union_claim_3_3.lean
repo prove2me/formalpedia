@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_47.Thm_StochMatchQuery_Union_claim_3_3
 -- name    : StochMatchQuery.Union.claim_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:11:44.808805+00:00
 -- url     : https://prove2.me/theorems/3d47167a-16e0-4fc3-836e-abd4d4d8ad4a

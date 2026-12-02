@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_81.Thm_UpperTheory_Esk_pf_Mult
 -- name    : UpperTheory.Esk.pf_Mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T02:25:00.950353+00:00
 -- url     : https://prove2.me/theorems/4f81e4f1-51e4-4310-8c01-635ed29deddd

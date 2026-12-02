@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6c.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_vcFlag_eq_bot
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.vcFlag_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T05:39:51.494242+00:00
 -- url     : https://prove2.me/theorems/216cc52b-6921-583d-a9a7-3b6b34837bb1

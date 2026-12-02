@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f9.Thm_Formalism_BasicNotions_SharpLatticeBound_iff_def
 -- name    : Formalism.BasicNotions.SharpLatticeBound.iff_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:11:30.458639+00:00
 -- url     : https://prove2.me/theorems/7ff9da87-fa0b-5a2b-bf9b-3c7e6d96f575

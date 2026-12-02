@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d8.Thm_KallMayerSLP_Bonferroni_eq_3_16_hunter_bound
 -- name    : KallMayerSLP.Bonferroni.eq_3_16_hunter_bound
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:13:21.153412+00:00
 -- url     : https://prove2.me/theorems/fdd8401b-0a95-4479-817e-639d83d42457

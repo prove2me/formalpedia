@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_6c.Thm_GlobalTheory_T_twistedPhiGammaModel_sen_weight_count
 -- name    : GlobalTheory.T.twistedPhiGammaModel_sen_weight_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:59:06.575744+00:00
 -- url     : https://prove2.me/theorems/256c4745-1c7e-45c3-94e2-88a0622cdef5

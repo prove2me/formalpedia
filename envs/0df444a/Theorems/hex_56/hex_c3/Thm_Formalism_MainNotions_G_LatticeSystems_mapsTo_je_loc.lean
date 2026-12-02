@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c3.Thm_Formalism_MainNotions_G_LatticeSystems_mapsTo_je_loc
 -- name    : Formalism.MainNotions.G.LatticeSystems.mapsTo_je_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:51:46.229672+00:00
 -- url     : https://prove2.me/theorems/56c34212-3d06-4f9f-99a6-b86c90a2c18c

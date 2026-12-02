@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8c.Thm_MLLangevin_General_theorem_2_1_ii
 -- name    : MLLangevin.General.theorem_2_1_ii
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:10:20.621768+00:00
 -- url     : https://prove2.me/theorems/5e8c1662-2664-4478-b157-42f5051044e4

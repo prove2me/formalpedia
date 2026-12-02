@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_db.Thm_SparseSDP_TwoSided_lemma_7_8
 -- name    : SparseSDP.TwoSided.lemma_7_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:54:11.649459+00:00
 -- url     : https://prove2.me/theorems/0edb1632-e584-4758-beeb-ef15661309df

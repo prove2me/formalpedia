@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7f.Thm_P2M_GlobalTheory_AbLaw_surjective_eval_Hom_of_isPushout_0cd96e70c806
 -- name    : P2M_GlobalTheory_AbLaw_surjective_eval_Hom_of_isPushout_0cd96e70c806
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T13:28:03.546001+00:00
 -- url     : https://prove2.me/theorems/4e7f22e7-1bb1-54c3-8347-6bea1327ded2

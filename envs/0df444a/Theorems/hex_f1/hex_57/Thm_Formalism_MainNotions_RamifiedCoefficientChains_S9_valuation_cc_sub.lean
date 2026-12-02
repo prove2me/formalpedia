@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_57.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_valuation_cc_sub
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.valuation_cc_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:36:45.18456+00:00
 -- url     : https://prove2.me/theorems/f1571674-dead-5a54-89b9-93f984b16a79

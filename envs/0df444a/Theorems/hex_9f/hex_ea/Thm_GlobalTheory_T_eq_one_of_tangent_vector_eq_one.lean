@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ea.Thm_GlobalTheory_T_eq_one_of_tangent_vector_eq_one
 -- name    : GlobalTheory.T.eq_one_of_tangent_vector_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:23:25.686207+00:00
 -- url     : https://prove2.me/theorems/9fea3f2e-6077-5802-b1fc-e75b293428dc

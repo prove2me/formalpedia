@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_bd.Thm_Arxiv1808_03267_far_field_camera_intensity
 -- name    : Arxiv1808_03267.far_field_camera_intensity
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T05:12:26.484689+00:00
 -- url     : https://prove2.me/theorems/3fbd6ae7-37b8-5e07-a3cf-42c891618fd9

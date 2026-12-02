@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0f.Thm_MultiStoreAssort_SMR_propositionA1_threshold
 -- name    : MultiStoreAssort.SMR.propositionA1_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:10:06.877821+00:00
 -- url     : https://prove2.me/theorems/620fe08c-888d-43bd-8093-4ac2ac785926

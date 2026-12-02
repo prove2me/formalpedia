@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6d.Thm_Formalism_L2_FormalSeriesBounds_OActSelf_linAct_smul
 -- name    : Formalism.L2.FormalSeriesBounds.OActSelf.linAct_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:16:54.574202+00:00
 -- url     : https://prove2.me/theorems/936d4fc6-cec2-4635-92b7-188f7c4ab078

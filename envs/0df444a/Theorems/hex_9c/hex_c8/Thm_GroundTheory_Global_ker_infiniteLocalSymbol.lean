@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c8.Thm_GroundTheory_Global_ker_infiniteLocalSymbol
 -- name    : GroundTheory.Global.ker_infiniteLocalSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:29:50.509797+00:00
 -- url     : https://prove2.me/theorems/9cc81cac-493a-5e64-90ab-046ac1361288

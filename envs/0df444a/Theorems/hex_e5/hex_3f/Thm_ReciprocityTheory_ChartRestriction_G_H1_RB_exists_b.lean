@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3f.Thm_ReciprocityTheory_ChartRestriction_G_H1_RB_exists_b
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.RB.exists_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:26:06.01584+00:00
 -- url     : https://prove2.me/theorems/e53f9d58-9cc1-525b-91e5-7e2e45c183dd

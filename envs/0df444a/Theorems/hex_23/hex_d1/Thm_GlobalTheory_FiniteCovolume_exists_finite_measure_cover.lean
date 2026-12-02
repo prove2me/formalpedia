@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d1.Thm_GlobalTheory_FiniteCovolume_exists_finite_measure_cover
 -- name    : GlobalTheory.FiniteCovolume.exists_finite_measure_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T15:24:42.16393+00:00
 -- url     : https://prove2.me/theorems/23d1e79d-a866-53a8-b592-95c3594e599d

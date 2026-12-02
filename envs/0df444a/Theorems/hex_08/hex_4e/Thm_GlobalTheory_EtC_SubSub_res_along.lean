@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4e.Thm_GlobalTheory_EtC_SubSub_res_along
 -- name    : GlobalTheory.EtC.SubSub.res_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T19:15:25.915836+00:00
 -- url     : https://prove2.me/theorems/084e2c58-4977-5b61-958f-8e66ebbdaee1

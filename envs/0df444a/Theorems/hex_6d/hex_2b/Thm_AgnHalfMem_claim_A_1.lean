@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2b.Thm_AgnHalfMem_claim_A_1
 -- name    : AgnHalfMem.claim_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T09:12:52.375619+00:00
 -- url     : https://prove2.me/theorems/6d2b1030-dfec-4b06-9b47-5fde9fd1f247

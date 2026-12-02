@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_39.Thm_Formalism_L2_Col_hxPr_smul
 -- name    : Formalism.L2.Col.hxPr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:16:16.530402+00:00
 -- url     : https://prove2.me/theorems/c439e539-f7f7-5317-a22c-e56693e80521

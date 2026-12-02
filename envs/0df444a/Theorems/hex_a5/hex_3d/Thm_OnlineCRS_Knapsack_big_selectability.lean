@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3d.Thm_OnlineCRS_Knapsack_big_selectability
 -- name    : OnlineCRS.Knapsack.big_selectability
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:21:01.189333+00:00
 -- url     : https://prove2.me/theorems/a53dcb63-eea5-4300-86c6-24f43244daa4

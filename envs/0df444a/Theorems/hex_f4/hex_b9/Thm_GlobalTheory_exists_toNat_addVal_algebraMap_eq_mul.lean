@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b9.Thm_GlobalTheory_exists_toNat_addVal_algebraMap_eq_mul
 -- name    : GlobalTheory.exists_toNat_addVal_algebraMap_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:41:54.846956+00:00
 -- url     : https://prove2.me/theorems/f4b9ade1-b4e7-44b0-872e-9766d62a385e

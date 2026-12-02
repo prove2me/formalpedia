@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a3.Thm_Formalism_FourierDecayAlt_P_Topx1_parameters_u_for_u_prime_lower
 -- name    : Formalism.FourierDecayAlt.P.Topx1.parameters_u_for_u_prime_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:01:43.67423+00:00
 -- url     : https://prove2.me/theorems/37a384f2-ff0f-551a-b491-a5cd5749edc2

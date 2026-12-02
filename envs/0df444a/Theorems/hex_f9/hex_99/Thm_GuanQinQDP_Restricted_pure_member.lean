@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_99.Thm_GuanQinQDP_Restricted_pure_member
 -- name    : GuanQinQDP.Restricted.pure_member
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:42:39.462216+00:00
 -- url     : https://prove2.me/theorems/f999d4bf-2d63-4736-a68d-8381d34627bf

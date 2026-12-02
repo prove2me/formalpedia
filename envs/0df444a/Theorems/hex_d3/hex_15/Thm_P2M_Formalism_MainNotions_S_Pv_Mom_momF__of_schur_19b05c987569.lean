@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_15.Thm_P2M_Formalism_MainNotions_S_Pv_Mom_momF__of_schur_19b05c987569
 -- name    : P2M_Formalism_MainNotions_S_Pv_Mom_momF__of_schur_19b05c987569
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:04:47.801509+00:00
 -- url     : https://prove2.me/theorems/d31582e6-f4f3-557c-b811-663c0414c908

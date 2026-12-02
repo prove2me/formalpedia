@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_87.Thm_NestedLogitAssort_General_lemma9_identity
 -- name    : NestedLogitAssort.General.lemma9_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:54:15.463947+00:00
 -- url     : https://prove2.me/theorems/2087e45f-0056-484f-8f1a-870dc5b2f538

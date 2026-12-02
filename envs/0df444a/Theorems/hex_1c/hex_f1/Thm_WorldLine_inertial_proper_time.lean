@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f1.Thm_WorldLine_inertial_proper_time
 -- name    : WorldLine.inertial_proper_time
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T02:11:06.84026+00:00
 -- url     : https://prove2.me/theorems/1cf14866-a14e-4f62-9b3a-ace546594ad2

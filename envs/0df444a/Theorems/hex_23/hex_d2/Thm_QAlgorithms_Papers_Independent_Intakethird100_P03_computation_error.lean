@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d2.Thm_QAlgorithms_Papers_Independent_Intakethird100_P03_computation_error
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P03.computation_error
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T03:55:32.525729+00:00
 -- url     : https://prove2.me/theorems/23d2d1d3-8e96-46b9-9dc5-79784aa18ae1

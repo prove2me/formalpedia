@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_18.Thm_Formalism_L2_G_Pend_len_edge
 -- name    : Formalism.L2.G.Pend.len_edge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:17:49.801828+00:00
 -- url     : https://prove2.me/theorems/7f1862d1-91e9-538b-a5bf-e116a5c0e46c

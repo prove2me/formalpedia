@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b6.Thm_PositivityTheory_Rg_Cz_J_ec_injective
 -- name    : PositivityTheory.Rg.Cz.J.ec_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:38:51.396759+00:00
 -- url     : https://prove2.me/theorems/09b6f917-b741-5039-8f99-a23354c57595

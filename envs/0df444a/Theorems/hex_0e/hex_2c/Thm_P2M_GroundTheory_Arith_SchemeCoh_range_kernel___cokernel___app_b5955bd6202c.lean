@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2c.Thm_P2M_GroundTheory_Arith_SchemeCoh_range_kernel___cokernel___app_b5955bd6202c
 -- name    : P2M_GroundTheory_Arith_SchemeCoh_range_kernel___cokernel___app_b5955bd6202c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:25:25.638645+00:00
 -- url     : https://prove2.me/theorems/0e2cf0cd-28b5-542c-9d1f-47f6073850de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c6.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_ramification_two_and_conjugation_at_q_and_d
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.ramification_two_and_conjugation_at_q_and_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:27:06.271118+00:00
 -- url     : https://prove2.me/theorems/43c6fd79-71ab-5f40-916b-50e672159715

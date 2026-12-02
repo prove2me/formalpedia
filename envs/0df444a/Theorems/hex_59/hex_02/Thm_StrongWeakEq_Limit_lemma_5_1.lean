@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_02.Thm_StrongWeakEq_Limit_lemma_5_1
 -- name    : StrongWeakEq.Limit.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T23:33:21.843112+00:00
 -- url     : https://prove2.me/theorems/5902afd1-c22d-4525-bb0a-537f489c62e4

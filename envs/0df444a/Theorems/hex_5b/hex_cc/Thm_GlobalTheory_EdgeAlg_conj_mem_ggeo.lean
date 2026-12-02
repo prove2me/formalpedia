@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cc.Thm_GlobalTheory_EdgeAlg_conj_mem_ggeo
 -- name    : GlobalTheory.EdgeAlg.conj_mem_ggeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T18:25:55.125849+00:00
 -- url     : https://prove2.me/theorems/5bcc4336-0fc2-5ec7-9c6a-ce4ef385a99a

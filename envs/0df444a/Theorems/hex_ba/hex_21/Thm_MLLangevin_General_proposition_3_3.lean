@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_21.Thm_MLLangevin_General_proposition_3_3
 -- name    : MLLangevin.General.proposition_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:10:17.570292+00:00
 -- url     : https://prove2.me/theorems/ba21f6af-517e-4820-9a07-9674ef78a321

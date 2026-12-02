@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d1.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_GS__A_comm_520d9220abd7
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_GS__A_comm_520d9220abd7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:06:16.585812+00:00
 -- url     : https://prove2.me/theorems/31d108d9-be61-454c-b3eb-f7f2c02ab9eb

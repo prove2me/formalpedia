@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_27.Thm_P2M_PI_OmLocU_SdB_fix_int__e0bdc8485105
 -- name    : P2M_PI_OmLocU_SdB_fix_int__e0bdc8485105
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:40:08.950132+00:00
 -- url     : https://prove2.me/theorems/2c2762fb-6e74-5d05-86f3-62451be238b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_22.Thm_BookProof_QuantumGravityDensitized_qgSymbol_eq_metric_form
 -- name    : BookProof.QuantumGravityDensitized.qgSymbol_eq_metric_form
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T00:26:42.383484+00:00
 -- url     : https://prove2.me/theorems/e422cdda-336d-4b14-b0e1-7d39a607983e

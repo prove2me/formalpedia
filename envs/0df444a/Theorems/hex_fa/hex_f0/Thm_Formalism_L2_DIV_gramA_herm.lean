@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f0.Thm_Formalism_L2_DIV_gramA_herm
 -- name    : Formalism.L2.DIV.gramA_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:12:23.427032+00:00
 -- url     : https://prove2.me/theorems/faf01674-be6c-5505-954c-c1efe82a3809

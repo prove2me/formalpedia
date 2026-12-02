@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a3.Thm_UpperTheory_V_B5_detR_coefMap
 -- name    : UpperTheory.V.B5.detR_coefMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:35:38.710101+00:00
 -- url     : https://prove2.me/theorems/80a3ee65-6c3d-4990-898d-81bebb140c90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_83.Thm_Formalism_L2_DIV_tauLatDual
 -- name    : Formalism.L2.DIV.tauLatDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T10:45:21.461309+00:00
 -- url     : https://prove2.me/theorems/30835bd0-4eb4-445f-940c-f90e3ac0a360

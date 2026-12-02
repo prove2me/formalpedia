@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ab.Thm_GlobalTheory_T_iso_of_thickenings
 -- name    : GlobalTheory.T.iso_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:34:57.043875+00:00
 -- url     : https://prove2.me/theorems/91ab81af-8897-401c-991a-76abfa3dbf7f

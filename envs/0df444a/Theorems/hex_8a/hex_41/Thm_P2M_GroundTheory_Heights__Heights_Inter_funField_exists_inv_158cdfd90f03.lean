@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_41.Thm_P2M_GroundTheory_Heights__Heights_Inter_funField_exists_inv_158cdfd90f03
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_funField_exists_inv_158cdfd90f03
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T03:34:31.668979+00:00
 -- url     : https://prove2.me/theorems/8a41f615-dd87-533f-a177-4ae32d72ed3f

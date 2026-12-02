@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_32.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_Sec_Indep_normRhs_indep
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.Sec.Indep.normRhs_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:08:33.209541+00:00
 -- url     : https://prove2.me/theorems/9932eedf-1005-4ead-b289-2687fae07922

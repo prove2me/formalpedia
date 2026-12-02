@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_7f.Thm_Formalism_L2_PairingIndexBounds_Rec_halvesRec_of_facts
 -- name    : Formalism.L2.PairingIndexBounds.Rec.halvesRec_of_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:29:22.841129+00:00
 -- url     : https://prove2.me/theorems/747fc365-e7cf-5619-ae1b-e37fcb6954b9

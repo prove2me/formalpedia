@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_62.Thm_Formalism_FourierDecayAlt_P_NFRadRedL_cinv_mul_add_one
 -- name    : Formalism.FourierDecayAlt.P.NFRadRedL.cinv_mul_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:47:18.737039+00:00
 -- url     : https://prove2.me/theorems/3562fa47-0d95-56ce-9d8c-64863dd2fd2c

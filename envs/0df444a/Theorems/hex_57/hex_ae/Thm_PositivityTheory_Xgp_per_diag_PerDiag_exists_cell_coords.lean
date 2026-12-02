@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ae.Thm_PositivityTheory_Xgp_per_diag_PerDiag_exists_cell_coords
 -- name    : PositivityTheory.Xgp.per_diag.PerDiag.exists_cell_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:55:37.394082+00:00
 -- url     : https://prove2.me/theorems/57ae24a7-89e0-438e-80a2-bebdf806e918

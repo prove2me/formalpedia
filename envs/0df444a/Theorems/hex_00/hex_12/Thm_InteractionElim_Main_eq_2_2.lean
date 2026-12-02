@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_12.Thm_InteractionElim_Main_eq_2_2
 -- name    : InteractionElim.Main.eq_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T03:21:44.447992+00:00
 -- url     : https://prove2.me/theorems/0012f330-a137-44dd-9e10-12ca30eda0c2

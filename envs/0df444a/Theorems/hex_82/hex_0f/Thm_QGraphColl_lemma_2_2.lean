@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_0f.Thm_QGraphColl_lemma_2_2
 -- name    : QGraphColl.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:11:16.929663+00:00
 -- url     : https://prove2.me/theorems/820f0a88-f44a-4b9e-9572-fb5f15a0f5f8

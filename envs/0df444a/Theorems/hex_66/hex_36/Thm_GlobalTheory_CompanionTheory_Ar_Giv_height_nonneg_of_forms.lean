@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_36.Thm_GlobalTheory_CompanionTheory_Ar_Giv_height_nonneg_of_forms
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.height_nonneg_of_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:21:04.184314+00:00
 -- url     : https://prove2.me/theorems/6636c487-347f-585b-b6bc-2bb15e04c1ad

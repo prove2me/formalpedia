@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_27.Thm_QEC_Distillation_BK05T_bk05TFidelityDistillation
 -- name    : QEC.Distillation.BK05T.bk05TFidelityDistillation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T07:43:08.031855+00:00
 -- url     : https://prove2.me/theorems/6a2771ef-8dfa-4d56-985c-f9de4dfb2d2d

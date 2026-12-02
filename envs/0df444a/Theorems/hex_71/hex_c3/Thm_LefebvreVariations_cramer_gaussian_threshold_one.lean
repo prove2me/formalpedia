@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c3.Thm_LefebvreVariations_cramer_gaussian_threshold_one
 -- name    : LefebvreVariations.cramer_gaussian_threshold_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:26:33.867894+00:00
 -- url     : https://prove2.me/theorems/71c3e412-90bf-4264-84bd-711a7163a849

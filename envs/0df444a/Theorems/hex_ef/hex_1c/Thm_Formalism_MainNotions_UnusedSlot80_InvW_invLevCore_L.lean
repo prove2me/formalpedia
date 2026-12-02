@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_1c.Thm_Formalism_MainNotions_UnusedSlot80_InvW_invLevCore_L
 -- name    : Formalism.MainNotions.UnusedSlot80.InvW.invLevCore_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:25:35.724826+00:00
 -- url     : https://prove2.me/theorems/ef1c4930-47df-5669-adcb-10a5156dd121

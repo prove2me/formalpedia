@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a6.Thm_ComplexityUnpred_Catalytic_lemma_4_16
 -- name    : ComplexityUnpred.Catalytic.lemma_4_16
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T17:04:12.924576+00:00
 -- url     : https://prove2.me/theorems/8ba6a9e7-d18f-4174-9272-9ed10de507f8

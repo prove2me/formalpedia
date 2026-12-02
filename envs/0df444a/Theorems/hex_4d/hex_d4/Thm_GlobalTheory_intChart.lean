@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d4.Thm_GlobalTheory_intChart
 -- name    : GlobalTheory.intChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:34:49.904712+00:00
 -- url     : https://prove2.me/theorems/4dd4521a-876d-547a-9f58-71db6235cf9b

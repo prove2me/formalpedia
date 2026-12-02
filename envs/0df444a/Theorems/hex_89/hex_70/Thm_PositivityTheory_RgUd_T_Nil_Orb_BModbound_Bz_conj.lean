@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_70.Thm_PositivityTheory_RgUd_T_Nil_Orb_BModbound_Bz_conj
 -- name    : PositivityTheory.RgUd.T.Nil.Orb.BModbound.Bz_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:03:38.72011+00:00
 -- url     : https://prove2.me/theorems/89704aeb-8d67-5a43-b60d-6b8c2c6efb8a

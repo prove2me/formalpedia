@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_57.Thm_GlobalTheory_AdelicModulus_map_mul_right_unitary
 -- name    : GlobalTheory.AdelicModulus.map_mul_right_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:04:24.277361+00:00
 -- url     : https://prove2.me/theorems/51575eea-8091-5e3c-97ac-dadeeece02bf

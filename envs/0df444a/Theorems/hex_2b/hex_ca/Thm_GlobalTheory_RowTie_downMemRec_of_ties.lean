@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ca.Thm_GlobalTheory_RowTie_downMemRec_of_ties
 -- name    : GlobalTheory.RowTie.downMemRec_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:32:41.304416+00:00
 -- url     : https://prove2.me/theorems/2bca0be1-7d80-5dba-add3-62a3eb8b1974

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_56.Thm_Formalism_L2_Th1_E_analytic_translate_system
 -- name    : Formalism.L2.Th1.E.analytic_translate_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:49:39.781331+00:00
 -- url     : https://prove2.me/theorems/7256329e-0edb-52be-b53b-c8bcda779213

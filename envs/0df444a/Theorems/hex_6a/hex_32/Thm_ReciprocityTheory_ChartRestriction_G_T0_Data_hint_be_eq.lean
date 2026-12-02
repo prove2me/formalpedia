@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_32.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_hint_be_eq
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.hint_be_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T04:46:02.404505+00:00
 -- url     : https://prove2.me/theorems/6a323031-aec4-5569-b47f-a65c9d51e5cd

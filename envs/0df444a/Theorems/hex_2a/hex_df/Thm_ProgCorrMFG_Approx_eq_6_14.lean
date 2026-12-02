@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_df.Thm_ProgCorrMFG_Approx_eq_6_14
 -- name    : ProgCorrMFG.Approx.eq_6_14
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-11-03T13:34:32.608933+00:00
 -- url     : https://prove2.me/theorems/2adf26eb-50b7-48e0-8f29-dcc126ed776e

@@ -7,7 +7,7 @@
 -- title:
 --   Repeated draw bounded
 -- statement:
---   For nonnegative record weights, positive increment b, disjoint added record sets of bill b at each stage, and total stage-n bill at most C, n is at most C/b. This concerns the supplied weighted-set billing model.
+--   Suppose complete words in one starting context retain their previous records and add disjoint fresh records with the same positive charge b at every step. If word n’s calibrated B06 bill is at most the context capacity C, then n is at most C/b. The underlying finite-sum result allows any nonnegative weights and any starting record set.
 -- source:
 --   Sib v44 Theorems/Thm_APFPaper5_K1_bill_is_a_sum.lean:63
 

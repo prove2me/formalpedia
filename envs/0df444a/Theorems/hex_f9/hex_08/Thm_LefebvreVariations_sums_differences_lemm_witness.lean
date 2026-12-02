@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_08.Thm_LefebvreVariations_sums_differences_lemm_witness
 -- name    : LefebvreVariations.sums_differences_lemm_witness
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-24T22:49:01.34421+00:00
 -- url     : https://prove2.me/theorems/f908473a-a1ea-4203-985e-31880288356e

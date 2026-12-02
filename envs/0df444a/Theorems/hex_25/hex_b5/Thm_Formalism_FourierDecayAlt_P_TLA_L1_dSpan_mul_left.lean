@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b5.Thm_Formalism_FourierDecayAlt_P_TLA_L1_dSpan_mul_left
 -- name    : Formalism.FourierDecayAlt.P.TLA.L1.dSpan_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:01:01.264366+00:00
 -- url     : https://prove2.me/theorems/25b5f4b2-736f-52c7-bc59-9790423aca47

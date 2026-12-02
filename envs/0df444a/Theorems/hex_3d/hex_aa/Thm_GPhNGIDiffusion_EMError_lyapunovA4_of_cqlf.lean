@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_aa.Thm_GPhNGIDiffusion_EMError_lyapunovA4_of_cqlf
 -- name    : GPhNGIDiffusion.EMError.lyapunovA4_of_cqlf
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T06:29:09.812889+00:00
 -- url     : https://prove2.me/theorems/3daa2d0a-c85b-563a-b560-ed4031d4445d

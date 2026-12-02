@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_cd.Thm_Formalism_FourierDecayAlt_P_lie_stabilizer
 -- name    : Formalism.FourierDecayAlt.P.lie_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:07:09.011589+00:00
 -- url     : https://prove2.me/theorems/8fcd8bd3-9ed6-4b44-9ceb-c5b26b0f3e07

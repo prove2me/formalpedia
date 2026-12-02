@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ab.Thm_Formalism_FourierDecayAlt_P_Dx1_SN_Rn_zero
 -- name    : Formalism.FourierDecayAlt.P.Dx1.SN.Rn_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:49:15.418059+00:00
 -- url     : https://prove2.me/theorems/a8ab912b-bb8e-4cca-acc4-8b7f8efb81b1

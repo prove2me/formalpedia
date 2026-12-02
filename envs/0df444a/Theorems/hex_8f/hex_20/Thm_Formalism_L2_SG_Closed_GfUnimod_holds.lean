@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_20.Thm_Formalism_L2_SG_Closed_GfUnimod_holds
 -- name    : Formalism.L2.SG.Closed.GfUnimod_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T15:10:59.703491+00:00
 -- url     : https://prove2.me/theorems/8f20b7bb-2b6e-5e79-a725-beeb2a562208

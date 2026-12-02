@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_50.Thm_BookProof_FriedrichsExtension_friedrichs_hypothesis_holds_of_complete_explicit
 -- name    : BookProof.FriedrichsExtension.friedrichs_hypothesis_holds_of_complete_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:51.01821+00:00
 -- url     : https://prove2.me/theorems/3f50b02d-74c8-46bc-ae16-32c9d60d0960

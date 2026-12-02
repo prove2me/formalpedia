@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b1.Thm_GlobalTheory_CMVal_LatBound_integral_of_int
 -- name    : GlobalTheory.CMVal.LatBound.integral_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:39:35.060131+00:00
 -- url     : https://prove2.me/theorems/fdb1631c-0dd0-530b-84a2-81665a4805a1

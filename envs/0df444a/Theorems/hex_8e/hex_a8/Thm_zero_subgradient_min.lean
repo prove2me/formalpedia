@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a8.Thm_zero_subgradient_min
 -- name    : zero_subgradient_min
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-20T12:15:15.343666+00:00
 -- url     : https://prove2.me/theorems/8ea80a93-bd92-47a3-9d06-5392ec67d79e

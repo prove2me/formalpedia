@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_24.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_free_rank_model_of_diamonds
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.free_rank_model_of_diamonds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:25:31.148262+00:00
 -- url     : https://prove2.me/theorems/55240156-eca1-50ab-9b0e-a068037e0cbc

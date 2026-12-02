@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_45.Thm_GlobalTheory_OTY_LeviLarge_curv_large
 -- name    : GlobalTheory.OTY.LeviLarge.curv_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:03:35.91713+00:00
 -- url     : https://prove2.me/theorems/7145680a-966b-5d3f-93f9-ff9a76022839

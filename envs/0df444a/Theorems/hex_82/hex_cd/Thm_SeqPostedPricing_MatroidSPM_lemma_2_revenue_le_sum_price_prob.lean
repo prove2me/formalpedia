@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_cd.Thm_SeqPostedPricing_MatroidSPM_lemma_2_revenue_le_sum_price_prob
 -- name    : SeqPostedPricing.MatroidSPM.lemma_2_revenue_le_sum_price_prob
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:39:53.362131+00:00
 -- url     : https://prove2.me/theorems/82cd2ea8-c719-4bd6-8718-9bbe32749da4

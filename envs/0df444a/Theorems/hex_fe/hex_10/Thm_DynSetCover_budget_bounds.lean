@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_10.Thm_DynSetCover_budget_bounds
 -- name    : DynSetCover.budget_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:46:10.242725+00:00
 -- url     : https://prove2.me/theorems/fe1052b5-a5ba-44b5-9d7f-abf938dca5cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4c.Thm_BookProof_YangMillsNonAbelianEsa_realCoeff_weylPotPoly
 -- name    : BookProof.YangMillsNonAbelianEsa.realCoeff_weylPotPoly
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:05:09.379393+00:00
 -- url     : https://prove2.me/theorems/e04cdbf7-4629-4672-8dfb-78701658c401

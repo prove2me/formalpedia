@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4f.Thm_Formalism_FourierDecayAlt_P_CutEXMT_cd_inv
 -- name    : Formalism.FourierDecayAlt.P.CutEXMT.cd_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:52:10.139576+00:00
 -- url     : https://prove2.me/theorems/ac4fffba-8736-492d-81d6-fc7413e85997

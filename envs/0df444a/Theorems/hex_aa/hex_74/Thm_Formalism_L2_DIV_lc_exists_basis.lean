@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_74.Thm_Formalism_L2_DIV_lc_exists_basis
 -- name    : Formalism.L2.DIV.lc_exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:25:43.928237+00:00
 -- url     : https://prove2.me/theorems/aa74184e-3d9a-5695-81cb-96b3386d883b

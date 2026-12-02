@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_88.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_admissible_family_iff_components
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.admissible_family_iff_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:10:10.550363+00:00
 -- url     : https://prove2.me/theorems/0688be07-d627-591b-8aca-c359abd2ceb2

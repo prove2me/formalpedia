@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8c.Thm_GlobalTheory_T_isOpen_atlasSectionNonvanishingSet_and_mem_iff
 -- name    : GlobalTheory.T.isOpen_atlasSectionNonvanishingSet_and_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:49:50.876274+00:00
 -- url     : https://prove2.me/theorems/f98cb386-8ed4-4658-9174-92559a4c83e0

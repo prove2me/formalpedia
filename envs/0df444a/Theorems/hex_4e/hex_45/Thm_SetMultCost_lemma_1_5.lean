@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_45.Thm_SetMultCost_lemma_1_5
 -- name    : SetMultCost.lemma_1_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T15:53:58.02468+00:00
 -- url     : https://prove2.me/theorems/4e452f59-023d-46e5-99fa-a27f93e3fbab

@@ -1,0 +1,58 @@
+-- Prove2me | Definitions.hex_52.hex_d4.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagComparisonTheorem
+-- name    : Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FlagComparisonTheorem
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-02T18:29:11.434595+00:00
+-- url     : https://prove2.me/theorems/52d4e951-bd11-5211-889d-ccda57ecdd7e
+-- title:
+--   Flag Comparison Theorem
+-- statement:
+--   Definitions and structural lemmas for Flag Comparison Theorem, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/AlgebraProofs/FlagComparisonTheorem.lean
+
+import Mathlib
+import Definitions.hex_0f.hex_4a.Def_ReciprocityTheory_DualLattices_CotangentSurjective
+import Definitions.hex_90.hex_25.Def_ReciprocityTheory_DualLattices_ProdDvdOfIso
+import Definitions.hex_47.hex_76.Def_ReciprocityTheory_DualLattices_InvolutionPermApplyZero
+import Definitions.hex_0f.hex_b9.Def_ReciprocityTheory_DualLattices_PowMemCarrier
+import Definitions.hex_af.hex_86.Def_Development_AbelianVarietyTheory_Counterexamples_UpperHalfSurvey_HasColenNotUniqueWithoutGuard
+import Definitions.hex_fe.hex_60.Def_Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsTight
+import Definitions.hex_76.hex_c6.Def_Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_StepOrderRes
+import Definitions.hex_fb.hex_b5.Def_Development_AutomorphicSpectrum_Statements_AlgebraStatements_PolarisedFlagStatement
+import Definitions.hex_45.hex_10.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupGenerationStatement
+import Definitions.hex_77.hex_f9.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderFundamentalLengthsStatement
+import Definitions.hex_84.hex_83.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderBasisIdealsStatement
+import Definitions.hex_91.hex_6b.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderBasisLengthsStatement
+import Definitions.hex_be.hex_a3.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_TeichmullerCharacterOrderGeneratesStatement
+import Definitions.hex_53.hex_91.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderBasisColengthStatement
+import Definitions.hex_18.hex_ac.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ProductInequalitiesForceEqualityStatement
+import Definitions.hex_83.hex_6c.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderFundamentalIdealStatement
+import Definitions.hex_28.hex_88.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FundamentalIdealFrobeniusValuationStatement
+import Definitions.hex_a2.hex_45.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_NonFundamentalEigenLeSquareAugmentationStatement
+import Definitions.hex_1e.hex_f0.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FundamentalIdealFrobeniusProductStatement
+import Definitions.hex_a3.hex_a5.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_CharacterIdealPrincipalEigenStatement
+import Definitions.hex_b6.hex_79.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderSubgroupTranslationStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open ReciprocityTheory.PGsh.L2 ReciprocityTheory.PGsh.Up GlobalTheory.CompanionTheory.Ar.GR
+open scoped Matrix
+namespace GlobalTheory.CompanionTheory.Ar.GR.FlagClose
+section Val
+variable {C : Type} [Field C] {v : Valuation C NNReal} {R : Type} [CommRing R] [Algebra R C]
+end Val
+section Char
+variable {R : Type} [CommRing R] {F : Type} [Field F] [Fintype F]
+end Char
+end GlobalTheory.CompanionTheory.Ar.GR.FlagClose
+namespace GlobalTheory.CompanionTheory.Ar.GR
+end GlobalTheory.CompanionTheory.Ar.GR
+
+

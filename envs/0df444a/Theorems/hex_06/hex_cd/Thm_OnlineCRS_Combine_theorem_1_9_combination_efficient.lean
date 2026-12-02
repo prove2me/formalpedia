@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_cd.Thm_OnlineCRS_Combine_theorem_1_9_combination_efficient
 -- name    : OnlineCRS.Combine.theorem_1_9_combination_efficient
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:30:01.120823+00:00
 -- url     : https://prove2.me/theorems/06cd1a8b-c6bc-4813-aae4-6b3650240d53

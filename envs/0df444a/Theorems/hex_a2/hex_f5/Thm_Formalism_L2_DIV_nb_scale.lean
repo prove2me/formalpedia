@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f5.Thm_Formalism_L2_DIV_nb_scale
 -- name    : Formalism.L2.DIV.nb_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:12:33.296082+00:00
 -- url     : https://prove2.me/theorems/a2f55344-d590-5c1b-8792-05e594370297

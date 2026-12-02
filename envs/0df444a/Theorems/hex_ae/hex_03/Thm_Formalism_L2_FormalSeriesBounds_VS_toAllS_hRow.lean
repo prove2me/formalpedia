@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_03.Thm_Formalism_L2_FormalSeriesBounds_VS_toAllS_hRow
 -- name    : Formalism.L2.FormalSeriesBounds.VS.toAllS_hRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:14:43.867615+00:00
 -- url     : https://prove2.me/theorems/ae03693e-36ef-5fdc-90c5-a6c3747c7cbb

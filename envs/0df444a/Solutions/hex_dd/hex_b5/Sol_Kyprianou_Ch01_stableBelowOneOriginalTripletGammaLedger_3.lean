@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for Kyprianou.Ch01.stableBelowOneOriginalTripletGammaLedger
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-19T23:41:03.62316+00:00
 -- url     : https://prove2.me/submissions/a5147eb8-4e6a-4ca6-84d2-524a861d31f1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_87.hex_70.Def_Kyprianou_Ch01_LevyTripletExponent

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_29.Thm_GlobalTheory_T_exists_flagCellChart_over_framedAffineOpen
 -- name    : GlobalTheory.T.exists_flagCellChart_over_framedAffineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:54:04.539576+00:00
 -- url     : https://prove2.me/theorems/b22997dc-fee3-5045-bd62-777cef8b3a5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_43.Thm_PositivityTheory_Rg_Sw_WR_T_wr_of
 -- name    : PositivityTheory.Rg.Sw.WR.T.wr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T09:02:23.553468+00:00
 -- url     : https://prove2.me/theorems/0f43eb2f-9582-468e-b317-8284768976d1

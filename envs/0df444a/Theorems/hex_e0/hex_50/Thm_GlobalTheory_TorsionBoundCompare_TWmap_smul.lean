@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_50.Thm_GlobalTheory_TorsionBoundCompare_TWmap_smul
 -- name    : GlobalTheory.TorsionBoundCompare.TWmap_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:31:32.454179+00:00
 -- url     : https://prove2.me/theorems/e050118b-46dc-4f23-a85e-645245f09379

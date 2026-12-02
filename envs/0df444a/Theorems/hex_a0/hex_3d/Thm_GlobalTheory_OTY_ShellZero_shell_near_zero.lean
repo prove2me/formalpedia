@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_3d.Thm_GlobalTheory_OTY_ShellZero_shell_near_zero
 -- name    : GlobalTheory.OTY.ShellZero.shell_near_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:04:15.35813+00:00
 -- url     : https://prove2.me/theorems/a03d27b7-eb15-5bb1-baf1-442827e30f29

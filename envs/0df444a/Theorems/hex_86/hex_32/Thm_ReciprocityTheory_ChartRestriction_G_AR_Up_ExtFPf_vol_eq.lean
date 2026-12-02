@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_32.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_ExtFPf_vol_eq
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.vol_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:50:07.081607+00:00
 -- url     : https://prove2.me/theorems/86322dda-699a-59a2-9cab-68557ba5325b

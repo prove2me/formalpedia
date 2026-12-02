@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_eb.Thm_GlobalTheory_FlatCubicalProof_flatCubical
 -- name    : GlobalTheory.FlatCubicalProof.flatCubical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:17:04.293718+00:00
 -- url     : https://prove2.me/theorems/4deb0d56-5551-5411-8427-771303922c6a

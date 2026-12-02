@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b7.Thm_OnlineCRS_Matching_selectability_event
 -- name    : OnlineCRS.Matching.selectability_event
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:22:12.646242+00:00
 -- url     : https://prove2.me/theorems/6eb757cf-b673-4307-a93c-c18c298c8f3d

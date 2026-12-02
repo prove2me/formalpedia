@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f4.Thm_PI_QuotSetU_UnitaryGroupMassFormula_hpk_mem
 -- name    : PI.QuotSetU.UnitaryGroupMassFormula.hpk_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:19:07.499189+00:00
 -- url     : https://prove2.me/theorems/40f4cac1-91b5-43e6-92a9-b9aed04188b6

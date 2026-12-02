@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a2.Thm_QAlgorithms_Papers_Independent_Intakethird100_P03_pure_trace_distance
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P03.pure_trace_distance
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T03:54:12.000371+00:00
 -- url     : https://prove2.me/theorems/e6a2d9a5-8741-4e32-8619-8dbbc36df479

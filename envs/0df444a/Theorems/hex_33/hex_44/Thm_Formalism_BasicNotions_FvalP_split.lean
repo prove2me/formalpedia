@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_44.Thm_Formalism_BasicNotions_FvalP_split
 -- name    : Formalism.BasicNotions.FvalP_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:35:18.154043+00:00
 -- url     : https://prove2.me/theorems/33448226-c318-5e8c-9ed4-67eb053ee362

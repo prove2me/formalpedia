@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bf.Thm_LevelTowerAlt_levi_chartFun_gen
 -- name    : LevelTowerAlt.levi_chartFun_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:43:20.38815+00:00
 -- url     : https://prove2.me/theorems/4ebf9ca5-2c57-5c1c-940d-c0d55ea0e72d

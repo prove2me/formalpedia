@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9c.Thm_GlobalTheory_T_laplacePolynomialKernel_derivativeWords_family
 -- name    : GlobalTheory.T.laplacePolynomialKernel_derivativeWords_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:47:57.379282+00:00
 -- url     : https://prove2.me/theorems/479c0ece-a2d7-4dc3-ba26-db663827be46

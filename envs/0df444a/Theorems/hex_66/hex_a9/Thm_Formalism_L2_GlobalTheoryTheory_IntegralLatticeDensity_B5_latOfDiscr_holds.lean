@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a9.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_latOfDiscr_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.latOfDiscr_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T07:27:43.283402+00:00
 -- url     : https://prove2.me/theorems/66a94321-f6f9-57fb-b82c-8494697e4b0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_57.Thm_Formalism_MainNotions_UnitaryThreeHeightBounds_lemma_M_prime_hypothesis
 -- name    : Formalism.MainNotions.UnitaryThreeHeightBounds.lemma_M_prime_hypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:52:40.274995+00:00
 -- url     : https://prove2.me/theorems/65571791-8d4a-5084-a2fd-c0d31d6873ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f1.Thm_RankBasedSDI_LoadBalancing_lemma_4_3
 -- name    : RankBasedSDI.LoadBalancing.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:31:13.516239+00:00
 -- url     : https://prove2.me/theorems/43f1acc8-39e2-4fff-9937-a7c24697fe55

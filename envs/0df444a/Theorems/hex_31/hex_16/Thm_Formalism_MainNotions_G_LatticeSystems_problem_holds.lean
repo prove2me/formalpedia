@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_16.Thm_Formalism_MainNotions_G_LatticeSystems_problem_holds
 -- name    : Formalism.MainNotions.G.LatticeSystems.problem_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T12:36:18.305351+00:00
 -- url     : https://prove2.me/theorems/31166840-182a-54f6-8ca9-9965ce060c23

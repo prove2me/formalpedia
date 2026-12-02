@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6c.Thm_GlobalTheory_ChF_abelian_coker_bound
 -- name    : GlobalTheory.ChF.abelian_coker_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T05:00:29.474918+00:00
 -- url     : https://prove2.me/theorems/ac6c449c-b1ad-4245-a1b4-4da2cc221934

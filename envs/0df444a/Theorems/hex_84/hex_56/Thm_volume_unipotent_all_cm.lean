@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_56.Thm_volume_unipotent_all_cm
 -- name    : volume_unipotent_all_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:20:25.517679+00:00
 -- url     : https://prove2.me/theorems/8456c83a-4684-5acc-9613-d35fb03d41be

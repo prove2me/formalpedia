@@ -1,0 +1,30 @@
+-- Prove2me | Theorems.hex_6e.hex_48.Thm_SandwichedRenyiRelativeEntropy_AlphaOneSupport_weighted_log_joint_continuity
+-- name    : SandwichedRenyiRelativeEntropy.AlphaOneSupport.weighted_log_joint_continuity
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-12-02T02:50:46.953686+00:00
+-- url     : https://prove2.me/theorems/6e48a127-fbf2-54cd-ad4b-3815789cd171
+-- title:
+--   Alpha One Support: weighted log joint continuity
+-- statement:
+--   Weighted trace-log joint continuity for singular rho and PD sigma.
+--
+--   Source: https://github.com/Hayata-Yamasaki-Group/lean-quantum/blob/a1256b75b8df99c8b2112a771f5a470d5e06648e/Quantum/QuantumEntropy/UmegakiDPI/AlphaOneSupportContinuity.lean#L45-L68
+-- source:
+--   https://github.com/Hayata-Yamasaki-Group/lean-quantum/blob/a1256b75b8df99c8b2112a771f5a470d5e06648e/Quantum/QuantumEntropy/UmegakiDPI/AlphaOneSupportContinuity.lean#L45-L68
+
+import Definitions.hex_c6.hex_78.Def_Quantum_QuantumEntropy_UmegakiDPI_AlphaOneSupportResiduals
+import Definitions.hex_c0.hex_de.Def_Quantum_QuantumEntropy_UmegakiDPI_AlphaOneSupportContinuity
+set_option autoImplicit true
+open QuantumState QuantumChannel GeneralizedPerspectiveFunction
+open scoped ComplexOrder NNReal Topology UniformConvergence
+open SandwichedRenyiRelativeEntropy SandwichedRenyiRelativeEntropy.AlphaOneSupport
+universe u
+variable {H : Type u} [Qudit H] [Nontrivial H]
+
+theorem SandwichedRenyiRelativeEntropy.AlphaOneSupport.weighted_log_joint_continuity {ρ σ : B H} (hρ : 0 ≤ ρ) (hσ : σ ∈ pdSet) :
+    ContinuousAt (fun p : ℝ × ℝ =>
+      (Tr ((CFC.rpow (CFC.rpow σ ((1 - p.1) / (2 * p.1)) * ρ *
+        CFC.rpow σ ((1 - p.1) / (2 * p.1))) p.2 *
+        CFC.log (CFC.rpow σ ((1 - p.1) / (2 * p.1)) * ρ *
+          CFC.rpow σ ((1 - p.1) / (2 * p.1))) : B H) : L H)).re) (1, 1) := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_39.Thm_UpperTheory_Esk_cusp_region_volume_finite_holds
 -- name    : UpperTheory.Esk.cusp_region_volume_finite_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T21:30:47.049056+00:00
 -- url     : https://prove2.me/theorems/8239a6a7-567e-5b46-a5c0-20783b61972a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_29.Thm_PeriodicMAB_Upper_lemma_7
 -- name    : PeriodicMAB.Upper.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:00.571504+00:00
 -- url     : https://prove2.me/theorems/f5291ee7-7fc0-46c7-a51e-2049dcfdf617

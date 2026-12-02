@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_8d.Thm_Formalism_MainNotions_UnusedSlot80_InvCutPfL_invCutPf_ker_eq
 -- name    : Formalism.MainNotions.UnusedSlot80.InvCutPfL.invCutPf_ker_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T12:25:33.20495+00:00
 -- url     : https://prove2.me/theorems/bc8d4395-a2cc-5f6b-ba4f-911f1358a772

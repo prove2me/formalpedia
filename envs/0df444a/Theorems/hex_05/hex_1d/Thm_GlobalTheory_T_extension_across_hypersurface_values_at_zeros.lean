@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1d.Thm_GlobalTheory_T_extension_across_hypersurface_values_at_zeros
 -- name    : GlobalTheory.T.extension_across_hypersurface_values_at_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:36:46.246029+00:00
 -- url     : https://prove2.me/theorems/051d63be-4bff-5ba3-bd31-ab72b1729d83

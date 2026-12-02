@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1d.Thm_GlobalTheory_FinalJoin_inputsR_of_inputsNet
 -- name    : GlobalTheory.FinalJoin.inputsR_of_inputsNet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:25:27.33131+00:00
 -- url     : https://prove2.me/theorems/731d0f85-67c9-57eb-8af3-900744258318

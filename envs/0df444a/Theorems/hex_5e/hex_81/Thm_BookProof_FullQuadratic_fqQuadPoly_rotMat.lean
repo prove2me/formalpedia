@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_81.Thm_BookProof_FullQuadratic_fqQuadPoly_rotMat
 -- name    : BookProof.FullQuadratic.fqQuadPoly_rotMat
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T12:32:23.520529+00:00
 -- url     : https://prove2.me/theorems/5e819870-5da7-4865-bde6-a8777fcdb6e7

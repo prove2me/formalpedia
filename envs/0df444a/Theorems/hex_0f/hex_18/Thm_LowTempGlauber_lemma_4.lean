@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_18.Thm_LowTempGlauber_lemma_4
 -- name    : LowTempGlauber.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T12:26:48.858448+00:00
 -- url     : https://prove2.me/theorems/0f184801-7bc7-4be4-9895-e5743b4fed91

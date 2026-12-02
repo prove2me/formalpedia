@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_42.Thm_Formalism_ExponentWindows_G_filtration_regular_holds
 -- name    : Formalism.ExponentWindows.G.filtration_regular_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:41:54.602774+00:00
 -- url     : https://prove2.me/theorems/a1428132-8218-5db6-b252-1ed410bd560f

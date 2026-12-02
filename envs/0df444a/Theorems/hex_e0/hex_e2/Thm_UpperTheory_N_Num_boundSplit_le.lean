@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e2.Thm_UpperTheory_N_Num_boundSplit_le
 -- name    : UpperTheory.N.Num.boundSplit_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T02:27:35.105936+00:00
 -- url     : https://prove2.me/theorems/e0e218cf-5078-4502-beab-77469b662791

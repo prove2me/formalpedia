@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_26.Thm_Formalism_L2_PT_ties_of_pendTied
 -- name    : Formalism.L2.PT.ties_of_pendTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:37:12.491026+00:00
 -- url     : https://prove2.me/theorems/5226f726-e308-5441-8855-a8512a8ce8c0

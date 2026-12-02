@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3e.Thm_GlobalTheory_T_breuilKisin_lpow_eisensteinPow_twisted_decomp
 -- name    : GlobalTheory.T.breuilKisin_lpow_eisensteinPow_twisted_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:18:30.954451+00:00
 -- url     : https://prove2.me/theorems/5b3eb66e-4205-5d80-b6d5-4e910b9ce9d0

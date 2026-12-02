@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TenChallenges.wagner_isPlanar
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Davide
 -- created : 2026-11-18T12:40:54.336721+00:00
 -- url     : https://prove2.me/submissions/fe3a14a7-49d8-4534-a7ff-ffb8408c9df9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_10.hex_37.Def_TenChallenges_Minor
 import Definitions.hex_59.hex_f4.Def_RobertsonSeymour1986_GM5_IsPlanar

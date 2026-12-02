@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a2.Thm_GIGnBounds_Tail_corollary_5
 -- name    : GIGnBounds.Tail.corollary_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:23.470992+00:00
 -- url     : https://prove2.me/theorems/cda2b81a-c4b2-4855-8756-d559d3c52381

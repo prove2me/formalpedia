@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2d.Thm_AlmostLinSubsetSum_Main_theorem_9_A
 -- name    : AlmostLinSubsetSum.Main.theorem_9_A
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T02:29:35.286875+00:00
 -- url     : https://prove2.me/theorems/e22d7de8-ab3a-4cb6-9073-d4a88bbe10be

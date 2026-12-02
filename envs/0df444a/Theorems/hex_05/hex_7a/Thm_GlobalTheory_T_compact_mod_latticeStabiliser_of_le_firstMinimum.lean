@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7a.Thm_GlobalTheory_T_compact_mod_latticeStabiliser_of_le_firstMinimum
 -- name    : GlobalTheory.T.compact_mod_latticeStabiliser_of_le_firstMinimum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T15:09:56.217784+00:00
 -- url     : https://prove2.me/theorems/057ae41a-0bb4-5879-bc1d-f951912414a0

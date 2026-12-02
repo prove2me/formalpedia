@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0f.Thm_P2M_GroundTheory_Heights__Heights_Inter_HorizNotMem_proof_150eb7ad4a84
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_HorizNotMem_proof_150eb7ad4a84
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:21:23.638567+00:00
 -- url     : https://prove2.me/theorems/f20f98d1-b37e-4fde-8599-d2da9d9192d8

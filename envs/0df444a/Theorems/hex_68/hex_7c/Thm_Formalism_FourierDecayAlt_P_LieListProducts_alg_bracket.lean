@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7c.Thm_Formalism_FourierDecayAlt_P_LieListProducts_alg_bracket
 -- name    : Formalism.FourierDecayAlt.P.LieListProducts.alg_bracket
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:52:53.042603+00:00
 -- url     : https://prove2.me/theorems/687c6bf4-ae99-481d-aeb3-56992cb8c407

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9a.Thm_GlobalTheory_T_TwistAut_holds
 -- name    : GlobalTheory.T.TwistAut_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:19:05.087156+00:00
 -- url     : https://prove2.me/theorems/e79ab4a4-91aa-5fe1-945d-31bfcbc9ef07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_06.Thm_BookProof_QuadFockEsa_hermCol_eq_coef
 -- name    : BookProof.QuadFockEsa.hermCol_eq_coef
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:07:51.629183+00:00
 -- url     : https://prove2.me/theorems/00068b52-375b-4e5a-ae26-aabc71438435

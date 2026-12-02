@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_53.Thm_Formalism_InvariantFactorPaths_INST_Top_sandwichModelLocal
 -- name    : Formalism.InvariantFactorPaths.INST.Top.sandwichModelLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T11:54:15.063606+00:00
 -- url     : https://prove2.me/theorems/b8534a96-75bd-4b5d-8ea2-a2ba8c21822c

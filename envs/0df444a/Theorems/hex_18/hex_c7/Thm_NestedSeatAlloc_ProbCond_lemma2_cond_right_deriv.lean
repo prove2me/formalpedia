@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c7.Thm_NestedSeatAlloc_ProbCond_lemma2_cond_right_deriv
 -- name    : NestedSeatAlloc.ProbCond.lemma2_cond_right_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T15:59:20.190869+00:00
 -- url     : https://prove2.me/theorems/18c74c2f-833d-408d-9a95-85c2905340c9

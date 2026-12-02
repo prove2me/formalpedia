@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d0.Thm_OffloadGNEP_Mono_eq_21
 -- name    : OffloadGNEP.Mono.eq_21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:46:35.845654+00:00
 -- url     : https://prove2.me/theorems/67d0f137-ecaa-4957-8113-ba845ceab5ac

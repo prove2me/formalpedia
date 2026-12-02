@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_46.Thm_Formalism_L2_PairingIndexBounds_Ent_frame_shape_identity_holds
 -- name    : Formalism.L2.PairingIndexBounds.Ent.frame_shape_identity_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:37:18.663138+00:00
 -- url     : https://prove2.me/theorems/3f46293a-d0f9-520b-a509-3ecc5307d9f2

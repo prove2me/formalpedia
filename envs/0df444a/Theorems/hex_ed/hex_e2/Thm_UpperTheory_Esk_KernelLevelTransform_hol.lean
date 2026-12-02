@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e2.Thm_UpperTheory_Esk_KernelLevelTransform_hol
 -- name    : UpperTheory.Esk.KernelLevelTransform.hol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:06:16.123853+00:00
 -- url     : https://prove2.me/theorems/ede2c224-fa23-4fa9-837a-9f6654ad47a6

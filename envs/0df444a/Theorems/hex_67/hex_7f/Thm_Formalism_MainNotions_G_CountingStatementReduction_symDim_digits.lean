@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7f.Thm_Formalism_MainNotions_G_CountingStatementReduction_symDim_digits
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.symDim_digits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:35:14.261904+00:00
 -- url     : https://prove2.me/theorems/677fb704-af85-5d6f-8399-ccf895e32ab8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ca.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_nuReg
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.nuReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:08:06.247113+00:00
 -- url     : https://prove2.me/theorems/63ca5842-4c39-535a-9c57-52888e829f57

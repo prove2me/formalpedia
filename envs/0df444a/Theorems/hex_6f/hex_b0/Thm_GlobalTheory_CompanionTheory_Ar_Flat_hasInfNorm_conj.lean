@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b0.Thm_GlobalTheory_CompanionTheory_Ar_Flat_hasInfNorm_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.hasInfNorm_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T10:56:26.326792+00:00
 -- url     : https://prove2.me/theorems/6fb02502-198d-49f6-af40-158e80150893

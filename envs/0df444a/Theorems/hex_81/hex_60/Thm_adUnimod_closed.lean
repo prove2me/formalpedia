@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_60.Thm_adUnimod_closed
 -- name    : adUnimod_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:38:19.099278+00:00
 -- url     : https://prove2.me/theorems/81603bf1-b37f-523c-a8a7-c01c26ffd028

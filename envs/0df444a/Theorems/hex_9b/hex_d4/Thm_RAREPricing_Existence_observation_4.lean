@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d4.Thm_RAREPricing_Existence_observation_4
 -- name    : RAREPricing.Existence.observation_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:25:44.359867+00:00
 -- url     : https://prove2.me/theorems/9bd424e9-4ed9-4e25-bef3-6fbc500cdded

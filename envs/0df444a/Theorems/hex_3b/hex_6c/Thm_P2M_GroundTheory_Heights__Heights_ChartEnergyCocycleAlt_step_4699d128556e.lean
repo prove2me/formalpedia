@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6c.Thm_P2M_GroundTheory_Heights__Heights_ChartEnergyCocycleAlt_step_4699d128556e
 -- name    : P2M_GroundTheory_Heights__Heights_ChartEnergyCocycleAlt_step_4699d128556e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T00:23:31.098828+00:00
 -- url     : https://prove2.me/theorems/3b6c0656-8e93-4533-945d-333a2fb2eccd

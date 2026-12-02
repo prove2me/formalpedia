@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_74.Thm_GlobalTheory_SnMass_VolN_covolume_N
 -- name    : GlobalTheory.SnMass.VolN.covolume_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:51:13.891794+00:00
 -- url     : https://prove2.me/theorems/0874fb8b-e95e-5c32-9b3e-7a7ecbffb953

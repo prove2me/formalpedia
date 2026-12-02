@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3d.Thm_Formalism_IndefR_Tow_SobPf_foldLin_holds
 -- name    : Formalism.IndefR.Tow.SobPf.foldLin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:28:53.602426+00:00
 -- url     : https://prove2.me/theorems/143d3e22-6274-55f2-a387-d0330c406bef

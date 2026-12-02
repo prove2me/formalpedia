@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3f.Thm_Formalism_L2_PT_hasLabelO_of_repIso
 -- name    : Formalism.L2.PT.hasLabelO_of_repIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:37:32.662898+00:00
 -- url     : https://prove2.me/theorems/543ff90f-2576-4d42-b7ec-4da451873ea7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a9.Thm_GlobalTheory_CompanionTheory_Relay_generic_degree_of_projection_and_fibre_dim
 -- name    : GlobalTheory.CompanionTheory.Relay.generic_degree_of_projection_and_fibre_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T14:33:24.487403+00:00
 -- url     : https://prove2.me/theorems/39a91c39-1926-5a52-8770-c70086678455

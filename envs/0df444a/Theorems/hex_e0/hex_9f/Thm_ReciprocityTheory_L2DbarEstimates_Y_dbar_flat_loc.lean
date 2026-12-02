@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_9f.Thm_ReciprocityTheory_L2DbarEstimates_Y_dbar_flat_loc
 -- name    : ReciprocityTheory.L2DbarEstimates.Y.dbar_flat_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T16:10:05.331404+00:00
 -- url     : https://prove2.me/theorems/e09f1395-7d39-4d58-ac7a-5c8fda492c87

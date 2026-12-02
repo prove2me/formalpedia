@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0c.Thm_IPSToQuadraticTwoOccurrenceFactorCore_k2_p06_equivalence
 -- name    : IPSToQuadraticTwoOccurrenceFactorCore.k2_p06_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:53:38.192331+00:00
 -- url     : https://prove2.me/theorems/9d0c653a-d351-5bea-8c3f-345d94b85c0e

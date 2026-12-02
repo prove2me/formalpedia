@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ca.Thm_SeqPostedPricing_MatroidSPM_spm_two_approx_sum_price_prob
 -- name    : SeqPostedPricing.MatroidSPM.spm_two_approx_sum_price_prob
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:45:17.397+00:00
 -- url     : https://prove2.me/theorems/6bca3d01-2d67-4c6b-af5e-b327718ac9f6

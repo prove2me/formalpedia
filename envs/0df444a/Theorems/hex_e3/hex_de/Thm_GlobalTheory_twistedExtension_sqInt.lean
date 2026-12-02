@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_de.Thm_GlobalTheory_twistedExtension_sqInt
 -- name    : GlobalTheory.twistedExtension_sqInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:40:11.045311+00:00
 -- url     : https://prove2.me/theorems/e3de5467-df5b-5c0b-a88a-3741312acfe5

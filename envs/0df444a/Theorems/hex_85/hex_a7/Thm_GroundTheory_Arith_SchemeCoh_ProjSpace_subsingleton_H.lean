@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a7.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_subsingleton_H
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:49:26.373955+00:00
 -- url     : https://prove2.me/theorems/85a7d6a0-d9ba-4eb3-be7b-7823e4b7ba73

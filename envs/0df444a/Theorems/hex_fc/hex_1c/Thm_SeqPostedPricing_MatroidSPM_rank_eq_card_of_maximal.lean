@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1c.Thm_SeqPostedPricing_MatroidSPM_rank_eq_card_of_maximal
 -- name    : SeqPostedPricing.MatroidSPM.rank_eq_card_of_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:41:37.423888+00:00
 -- url     : https://prove2.me/theorems/fc1cddca-5aa7-4c89-9e08-9171c6cf3c31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fc.Thm_GlobalTheory_T_valuation_eq_polarForm_of_weightZero_max
 -- name    : GlobalTheory.T.valuation_eq_polarForm_of_weightZero_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:53:10.558387+00:00
 -- url     : https://prove2.me/theorems/4bfc6948-1a7a-5967-99f3-62d2f79c2fce

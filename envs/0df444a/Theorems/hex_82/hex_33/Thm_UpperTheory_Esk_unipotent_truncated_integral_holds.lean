@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_33.Thm_UpperTheory_Esk_unipotent_truncated_integral_holds
 -- name    : UpperTheory.Esk.unipotent_truncated_integral_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:32:12.318692+00:00
 -- url     : https://prove2.me/theorems/8233ecd7-36fb-4db1-8aba-2787c6ddcfb7

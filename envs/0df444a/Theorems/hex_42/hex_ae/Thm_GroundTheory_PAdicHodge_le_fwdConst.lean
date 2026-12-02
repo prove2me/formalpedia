@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ae.Thm_GroundTheory_PAdicHodge_le_fwdConst
 -- name    : GroundTheory.PAdicHodge.le_fwdConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T13:47:37.941969+00:00
 -- url     : https://prove2.me/theorems/42ae936d-f676-4009-b704-1952f14c128a

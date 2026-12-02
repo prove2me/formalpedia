@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_27.Thm_UpperTheory_N_Num_sum_locDeg_le
 -- name    : UpperTheory.N.Num.sum_locDeg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:19:00.401059+00:00
 -- url     : https://prove2.me/theorems/aa2760f8-1784-4a79-983f-e3addb5f1d77

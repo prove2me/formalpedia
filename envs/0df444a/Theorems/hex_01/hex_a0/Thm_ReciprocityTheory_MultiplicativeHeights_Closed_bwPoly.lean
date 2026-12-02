@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a0.Thm_ReciprocityTheory_MultiplicativeHeights_Closed_bwPoly
 -- name    : ReciprocityTheory.MultiplicativeHeights.Closed.bwPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T11:08:54.59812+00:00
 -- url     : https://prove2.me/theorems/01a0843c-deac-4bbd-8405-1ee2c6742938

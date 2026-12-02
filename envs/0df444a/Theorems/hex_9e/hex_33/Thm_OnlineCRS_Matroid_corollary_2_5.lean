@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_33.Thm_OnlineCRS_Matroid_corollary_2_5
 -- name    : OnlineCRS.Matroid.corollary_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:23:54.496435+00:00
 -- url     : https://prove2.me/theorems/9e33ab83-06b5-404b-a418-22999f09d16c

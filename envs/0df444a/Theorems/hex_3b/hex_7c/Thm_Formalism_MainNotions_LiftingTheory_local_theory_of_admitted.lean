@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7c.Thm_Formalism_MainNotions_LiftingTheory_local_theory_of_admitted
 -- name    : Formalism.MainNotions.LiftingTheory.local_theory_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:14:23.891295+00:00
 -- url     : https://prove2.me/theorems/3b7c8612-c5dc-5833-9bf5-a1da32490e58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_Univ_QuotLat_exists_univ_quot
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.Univ.QuotLat.exists_univ_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:05:11.423601+00:00
 -- url     : https://prove2.me/theorems/a3f36343-11ae-50eb-97d6-10b10be2fde6

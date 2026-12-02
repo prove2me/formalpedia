@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_54.Thm_QAlgorithms_Papers_Independent_Intakethird100_P74_bsc_private_information
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P74.bsc_private_information
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T10:11:04.572204+00:00
 -- url     : https://prove2.me/theorems/10543173-9fa2-475c-bc5f-3e93e13a94f2

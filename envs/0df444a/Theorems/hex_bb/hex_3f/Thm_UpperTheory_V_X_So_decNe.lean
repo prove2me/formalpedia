@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3f.Thm_UpperTheory_V_X_So_decNe
 -- name    : UpperTheory.V.X.So.decNe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:44:10.73457+00:00
 -- url     : https://prove2.me/theorems/bb3f39e3-8a1b-55dd-95b8-26b0aed16a9d

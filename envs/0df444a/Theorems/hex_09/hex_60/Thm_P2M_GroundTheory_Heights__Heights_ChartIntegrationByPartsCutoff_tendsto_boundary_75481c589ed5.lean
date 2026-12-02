@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_60.Thm_P2M_GroundTheory_Heights__Heights_ChartIntegrationByPartsCutoff_tendsto_boundary_75481c589ed5
 -- name    : P2M_GroundTheory_Heights__Heights_ChartIntegrationByPartsCutoff_tendsto_boundary_75481c589ed5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T00:27:48.356168+00:00
 -- url     : https://prove2.me/theorems/0960121d-7690-495f-8480-0bb98a4eb1c3

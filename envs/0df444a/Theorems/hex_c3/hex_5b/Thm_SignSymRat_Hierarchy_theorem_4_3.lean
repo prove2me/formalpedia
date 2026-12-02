@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5b.Thm_SignSymRat_Hierarchy_theorem_4_3
 -- name    : SignSymRat.Hierarchy.theorem_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:07:41.001583+00:00
 -- url     : https://prove2.me/theorems/c35bb952-d8a3-4ce1-9a70-f34b341aebe8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_82.Thm_GlobalTheory_T_exists_holomorphicSection_of_rapid_cauchy_dbar
 -- name    : GlobalTheory.T.exists_holomorphicSection_of_rapid_cauchy_dbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:30:04.456349+00:00
 -- url     : https://prove2.me/theorems/428298ea-3f9b-50d4-9127-7d4b31daf131

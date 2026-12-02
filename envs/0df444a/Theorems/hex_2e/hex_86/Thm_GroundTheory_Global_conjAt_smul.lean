@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_86.Thm_GroundTheory_Global_conjAt_smul
 -- name    : GroundTheory.Global.conjAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:25:02.401019+00:00
 -- url     : https://prove2.me/theorems/2e8671a8-a4c7-51dc-ab77-d05e4fe60965

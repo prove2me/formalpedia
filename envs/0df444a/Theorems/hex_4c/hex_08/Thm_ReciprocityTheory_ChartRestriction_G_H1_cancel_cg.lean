@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_08.Thm_ReciprocityTheory_ChartRestriction_G_H1_cancel_cg
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.cancel_cg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:26:19.289282+00:00
 -- url     : https://prove2.me/theorems/4c086c27-9a5e-5f2f-889c-35727a911129

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_0d.Thm_CompetitiveChores_RichFamily_lemma_18
 -- name    : CompetitiveChores.RichFamily.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T09:00:39.054319+00:00
 -- url     : https://prove2.me/theorems/820d3e7b-ea95-415a-8a07-a9d9c481bfa0

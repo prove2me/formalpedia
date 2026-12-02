@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_77.Thm_GlobalTheory_IntegralityComp_E_pow_smul_EN_mem
 -- name    : GlobalTheory.IntegralityComp.E_pow_smul_EN_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T21:25:28.672492+00:00
 -- url     : https://prove2.me/theorems/96772363-929e-4226-aaab-1b14083d0ac2

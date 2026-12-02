@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_fb.Thm_ReciprocityTheory_ChartRestriction_G_DVR_exists_ne_zero
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T02:26:05.304054+00:00
 -- url     : https://prove2.me/theorems/43fbb7aa-2184-43f7-8b85-17a6eccc408a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_04.Thm_PI_UnitaryGroupMassFormula_UsCost_offK
 -- name    : PI.UnitaryGroupMassFormula.UsCost.offK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T08:36:10.46717+00:00
 -- url     : https://prove2.me/theorems/d8048df2-df9b-566b-9dd3-94e29a054b20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_3f.Thm_P2M_GroundTheory_Heights__Heights_Targets_CurveOrbit_exists_sameOrbit_b15cef2fffa3
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_CurveOrbit_exists_sameOrbit_b15cef2fffa3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T02:22:43.668777+00:00
 -- url     : https://prove2.me/theorems/6b3f5c9c-fea6-4a42-8090-6857c3e9bdde

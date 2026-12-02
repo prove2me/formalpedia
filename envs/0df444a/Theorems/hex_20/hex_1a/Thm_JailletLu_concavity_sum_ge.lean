@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_1a.Thm_JailletLu_concavity_sum_ge
 -- name    : JailletLu.concavity_sum_ge
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:31:52.884858+00:00
 -- url     : https://prove2.me/theorems/201af027-f8a7-4d57-b600-83673b4ddf8d

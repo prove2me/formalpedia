@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_67.Thm_UpperTheory_V_Bern_b_prodint
 -- name    : UpperTheory.V.Bern.b_prodint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:31:50.470064+00:00
 -- url     : https://prove2.me/theorems/d7679f03-748e-43df-845d-4cbbf896c87d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e6.Thm_GuanQinQDP_Restricted_Supplement_measure_prepare_sandwich
 -- name    : GuanQinQDP.Restricted.Supplement.measure_prepare_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T12:36:31.81816+00:00
 -- url     : https://prove2.me/theorems/aae6c99b-a6db-41ca-a05a-336afbd997a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e1.Thm_Formalism_L2_FormalSeriesBounds_valuation_eq_self_of_unit_germ
 -- name    : Formalism.L2.FormalSeriesBounds.valuation_eq_self_of_unit_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T11:46:21.375416+00:00
 -- url     : https://prove2.me/theorems/f9e12822-2528-49c8-a11f-b2c1dd8dc5c3

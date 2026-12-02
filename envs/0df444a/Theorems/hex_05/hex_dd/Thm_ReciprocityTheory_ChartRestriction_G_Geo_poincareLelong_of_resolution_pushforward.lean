@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_dd.Thm_ReciprocityTheory_ChartRestriction_G_Geo_poincareLelong_of_resolution_pushforward
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.poincareLelong_of_resolution_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:04:19.897338+00:00
 -- url     : https://prove2.me/theorems/05ddd54c-9e1e-5293-9e73-517cc8fa5843

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ab.Thm_ReciprocityTheory_ChartRestriction_G_Geo_poincareLelong_of_resolution_atlas
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.poincareLelong_of_resolution_atlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:24:54.01981+00:00
 -- url     : https://prove2.me/theorems/1aabcb04-c3ab-50dc-a1d9-fd8d9f3fee2d

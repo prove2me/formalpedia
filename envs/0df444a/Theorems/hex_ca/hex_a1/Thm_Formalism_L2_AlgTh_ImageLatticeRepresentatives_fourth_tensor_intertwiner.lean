@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a1.Thm_Formalism_L2_AlgTh_ImageLatticeRepresentatives_fourth_tensor_intertwiner
 -- name    : Formalism.L2.AlgTh.ImageLatticeRepresentatives.fourth_tensor_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:11:06.075434+00:00
 -- url     : https://prove2.me/theorems/caa15dcc-2eda-5564-b1f8-ca6a22b29fa4

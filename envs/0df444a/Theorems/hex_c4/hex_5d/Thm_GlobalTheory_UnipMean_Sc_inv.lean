@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5d.Thm_GlobalTheory_UnipMean_Sc_inv
 -- name    : GlobalTheory.UnipMean.Sc.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:46:39.256261+00:00
 -- url     : https://prove2.me/theorems/c45d4a97-b854-54c2-a223-5df81edd8db5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ff.Thm_quotient_measure_unitary_group
 -- name    : quotient_measure_unitary_group
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T00:45:44.186195+00:00
 -- url     : https://prove2.me/theorems/9effbe67-7a90-4ee5-9cde-416fa31426ff

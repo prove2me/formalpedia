@@ -1,0 +1,29 @@
+-- Prove2me | Definitions.hex_e1.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BiInvariantConjugacyClassesFinite
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_BiInvariantConjugacyClassesFinite
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-02T18:29:35.721288+00:00
+-- url     : https://prove2.me/theorems/e1e3cb06-efb1-535e-9d2e-3395cad8af58
+-- title:
+--   Bi Invariant Conjugacy Classes Finite
+-- statement:
+--   Definitions and structural lemmas for Bi Invariant Conjugacy Classes Finite, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BiInvariantConjugacyClassesFinite.lean
+
+import Mathlib
+import Definitions.hex_09.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HaarConjugateSubgroupIndexRatio
+import Mathlib
+import Definitions.hex_69.hex_1a.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_TraceDefinitePairsEqAutomorphicTrace
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix NumberField GlobalTheory.LKTrip GlobalTheory.LKRes GlobalTheory.LKMid GlobalTheory.LKCount
+open scoped TensorProduct Classical
+
+

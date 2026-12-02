@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_11.Thm_Formalism_IndefR_flipTwoThree_weil_datum_unique_of_determinants
 -- name    : Formalism.IndefR.flipTwoThree.weil_datum_unique_of_determinants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:55:24.327274+00:00
 -- url     : https://prove2.me/theorems/0a11bbed-209c-54e3-9cfb-33db913b6bdb

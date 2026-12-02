@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0a.Thm_BookProof_GradedBandSchur_dGamma_essentiallySelfAdjointOn_core_gradedBand
 -- name    : BookProof.GradedBandSchur.dGamma_essentiallySelfAdjointOn_core_gradedBand
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T16:41:25.443858+00:00
 -- url     : https://prove2.me/theorems/170a52f4-6e6e-4b75-a299-97aebdf8ec94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_02.Thm_P2M_Formalism_MainNotions_TypePrimeCongruences_CongruenceModules_eel_inR__fffd1ccc443d
 -- name    : P2M_Formalism_MainNotions_TypePrimeCongruences_CongruenceModules_eel_inR__fffd1ccc443d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:20:18.145658+00:00
 -- url     : https://prove2.me/theorems/670265a7-39a8-5284-8ed4-ed03cf8d3fcc

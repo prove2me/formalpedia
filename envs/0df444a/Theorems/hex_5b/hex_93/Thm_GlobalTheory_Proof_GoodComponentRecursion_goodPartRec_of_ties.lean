@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_93.Thm_GlobalTheory_Proof_GoodComponentRecursion_goodPartRec_of_ties
 -- name    : GlobalTheory.Proof.GoodComponentRecursion.goodPartRec_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:32:28.200426+00:00
 -- url     : https://prove2.me/theorems/5b9374d6-b625-5eb6-82a4-bde8b9812917

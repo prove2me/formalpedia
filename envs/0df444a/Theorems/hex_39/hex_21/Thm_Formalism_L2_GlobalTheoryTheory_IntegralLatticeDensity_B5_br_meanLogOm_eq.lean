@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_21.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_br_meanLogOm_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.br_meanLogOm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:34:56.981145+00:00
 -- url     : https://prove2.me/theorems/39214987-022d-5000-9597-7986e3c90e1d

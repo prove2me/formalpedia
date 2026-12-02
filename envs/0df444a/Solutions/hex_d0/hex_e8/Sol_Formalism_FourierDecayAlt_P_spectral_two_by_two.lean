@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.spectral_two_by_two
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-01T15:32:15.874663+00:00
+-- url     : https://prove2.me/submissions/3e18e841-38a9-4508-bfef-443c8e8783ff
+
+import Definitions.hex_aa.hex_50.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_IrreducibleCapelliModules
+import Definitions.hex_e8.hex_da.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_GroupGeneratedByExp
+import Definitions.hex_db.hex_88.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LieBracketMultiplication
+import Definitions.hex_83.hex_61.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LieListProducts
+import Definitions.hex_6e.hex_5b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormRankFour
+import Definitions.hex_b3.hex_92.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ExistsFrameTwo
+import Definitions.hex_33.hex_81.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameCompletion
+import Definitions.hex_ea.hex_c0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameExtension
+import Definitions.hex_ea.hex_69.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ProductIntervalFrames
+import Definitions.hex_4c.hex_9e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RadialDecompositionSpectralOfBranching
+import Definitions.hex_33.hex_3a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DifferentialOperatorBracket
+import Theorems.hex_c2.hex_40.Thm_Formalism_FourierDecayAlt_P_operator_preserves_fusion_forms
+import Theorems.hex_91.hex_06.Thm_Formalism_FourierDecayAlt_P_branching_proof
+import Theorems.hex_62.hex_15.Thm_Formalism_FourierDecayAlt_P_right_type_action
+import Theorems.hex_09.hex_9a.Thm_Formalism_FourierDecayAlt_P_capelli_two_by_two
+import Theorems.hex_f8.hex_a0.Thm_Formalism_FourierDecayAlt_P_contractions_covariant
+import Theorems.hex_a3.hex_d5.Thm_Formalism_FourierDecayAlt_Q_Adapted_chat2Adapted_of
+import Theorems.hex_2e.hex_5f.Thm_Formalism_FourierDecayAlt_P_q_radial_decomposition_of_pieces
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.Q
+theorem solution : RadialDecompositionSpectral := by
+  first
+  | exact (Formalism.FourierDecayAlt.P.q_radial_decomposition_of_pieces (Formalism.FourierDecayAlt.Q.Adapted.chat2Adapted_of Formalism.FourierDecayAlt.P.contractions_covariant) Formalism.FourierDecayAlt.P.contractions_covariant Formalism.FourierDecayAlt.P.capelli_two_by_two Formalism.FourierDecayAlt.P.right_type_action Formalism.FourierDecayAlt.P.branching_proof Formalism.FourierDecayAlt.P.operator_preserves_fusion_forms)
+  | (intros; exact (Formalism.FourierDecayAlt.P.q_radial_decomposition_of_pieces (Formalism.FourierDecayAlt.Q.Adapted.chat2Adapted_of Formalism.FourierDecayAlt.P.contractions_covariant) Formalism.FourierDecayAlt.P.contractions_covariant Formalism.FourierDecayAlt.P.capelli_two_by_two Formalism.FourierDecayAlt.P.right_type_action Formalism.FourierDecayAlt.P.branching_proof Formalism.FourierDecayAlt.P.operator_preserves_fusion_forms))
+  | (apply Formalism.FourierDecayAlt.P.q_radial_decomposition_of_pieces <;> first | assumption | infer_instance)

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_40.Thm_QAlgorithms_Papers_Independent_Intakethird100_P74_bsc_amplitude_fidelity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P74.bsc_amplitude_fidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T10:11:52.473206+00:00
 -- url     : https://prove2.me/theorems/4b406b37-14cf-4601-88a7-a6775321d3cf

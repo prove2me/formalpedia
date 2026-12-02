@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3a.Thm_GlobalTheory_T_exists_simple_pieces_sen_sum
 -- name    : GlobalTheory.T.exists_simple_pieces_sen_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T13:44:53.059858+00:00
 -- url     : https://prove2.me/theorems/4a3aa733-64f0-4333-b090-cfcc31de125c

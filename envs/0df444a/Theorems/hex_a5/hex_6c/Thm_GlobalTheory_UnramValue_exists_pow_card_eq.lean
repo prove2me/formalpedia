@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_6c.Thm_GlobalTheory_UnramValue_exists_pow_card_eq
 -- name    : GlobalTheory.UnramValue.exists_pow_card_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:44:28.354061+00:00
 -- url     : https://prove2.me/theorems/a56cfb00-71cf-4742-b0bf-605d6b157d05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_da.Thm_GlobalTheory_LKLoc_frobR_iterate_self
 -- name    : GlobalTheory.LKLoc.frobR_iterate_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:40:09.795958+00:00
 -- url     : https://prove2.me/theorems/24da3d39-4c48-5893-9b16-6650b1aef539

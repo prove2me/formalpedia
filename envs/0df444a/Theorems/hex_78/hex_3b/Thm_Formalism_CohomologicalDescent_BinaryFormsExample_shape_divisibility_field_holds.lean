@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_3b.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_shape_divisibility_field_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.shape_divisibility_field_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:33:20.867629+00:00
 -- url     : https://prove2.me/theorems/783b6c7e-8fc7-4c75-acb5-511eec3cf4b6

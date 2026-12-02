@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ac.Thm_ReciprocityTheory_ChartRestriction_G_I2_lemS_local
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.lemS_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:29:02.220613+00:00
 -- url     : https://prove2.me/theorems/2fac33dd-a570-5ea7-a8ba-1e4cd4c4f214

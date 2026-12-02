@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_77.Thm_UpperTheory_V_Odd_prodVal
 -- name    : UpperTheory.V.Odd.prodVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T02:28:59.649707+00:00
 -- url     : https://prove2.me/theorems/4177eaa1-75cb-5e7c-b3b3-4c10ff7f1da3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4b.Thm_Formalism_L2_FormalSeriesBounds_OActSg_sg_act
 -- name    : Formalism.L2.FormalSeriesBounds.OActSg.sg_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:45:42.43205+00:00
 -- url     : https://prove2.me/theorems/3c4b8dd9-698d-55f4-8794-39c5613a2537

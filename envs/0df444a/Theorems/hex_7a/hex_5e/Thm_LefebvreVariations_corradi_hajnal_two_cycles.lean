@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5e.Thm_LefebvreVariations_corradi_hajnal_two_cycles
 -- name    : LefebvreVariations.corradi_hajnal_two_cycles
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:17:32.60868+00:00
 -- url     : https://prove2.me/theorems/7a5e50f7-de17-5a38-af98-c4fdbf8482d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a2.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_Br_prim_one_iff
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.Br.prim_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T14:02:29.708836+00:00
 -- url     : https://prove2.me/theorems/37a20d1f-c7ff-518c-af2d-419338df5b1a

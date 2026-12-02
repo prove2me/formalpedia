@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_87.Thm_GlobalTheory_T_breuilKisin_zeta_fine_bound_second_basis
 -- name    : GlobalTheory.T.breuilKisin_zeta_fine_bound_second_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T15:05:09.621493+00:00
 -- url     : https://prove2.me/theorems/1287ce04-6948-52a9-8ac4-3e13deb676e0

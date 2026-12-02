@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_73.Thm_UpperTheory_V_ZK_sFinal
 -- name    : UpperTheory.V.ZK.sFinal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:43:34.078811+00:00
 -- url     : https://prove2.me/theorems/2473c433-5d04-5afa-98c4-ecf61d9a080a

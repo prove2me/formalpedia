@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b4.Thm_GuanQinQDP_Restricted_reachability_from_pure
 -- name    : GuanQinQDP.Restricted.reachability_from_pure
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:42:35.868649+00:00
 -- url     : https://prove2.me/theorems/11b40272-9a0a-41da-b476-ae80c462db3d

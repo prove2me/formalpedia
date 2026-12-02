@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_bd.Thm_GlobalTheory_T_quotient_retract_pi_quotient_of_summand
 -- name    : GlobalTheory.T.quotient_retract_pi_quotient_of_summand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:33:36.305214+00:00
 -- url     : https://prove2.me/theorems/73bd7e75-1864-47e4-b53f-c57f7cd14078

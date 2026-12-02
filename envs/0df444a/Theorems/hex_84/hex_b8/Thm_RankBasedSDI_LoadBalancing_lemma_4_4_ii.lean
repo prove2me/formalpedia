@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b8.Thm_RankBasedSDI_LoadBalancing_lemma_4_4_ii
 -- name    : RankBasedSDI.LoadBalancing.lemma_4_4_ii
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:31:10.098538+00:00
 -- url     : https://prove2.me/theorems/84b8d5df-1bf0-4e5f-9d2f-526354b4c0ff

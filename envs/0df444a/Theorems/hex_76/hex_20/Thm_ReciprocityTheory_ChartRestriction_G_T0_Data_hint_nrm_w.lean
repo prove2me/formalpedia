@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_20.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_hint_nrm_w
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.hint_nrm_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T04:46:49.974997+00:00
 -- url     : https://prove2.me/theorems/7620e6f9-08d1-4de7-a560-0f8a8b878608

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_16.Thm_Formalism_MainNotions_IntegralHeckeForms_Idx_sIdx_smul_diff
 -- name    : Formalism.MainNotions.IntegralHeckeForms.Idx.sIdx_smul_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:18:56.76445+00:00
 -- url     : https://prove2.me/theorems/8716cd22-f1b6-4646-8e7d-3d32b0bba1e2

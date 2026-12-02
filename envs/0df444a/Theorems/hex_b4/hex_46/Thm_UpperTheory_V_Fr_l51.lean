@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_46.Thm_UpperTheory_V_Fr_l51
 -- name    : UpperTheory.V.Fr.l51
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:08:58.867593+00:00
 -- url     : https://prove2.me/theorems/b446ea32-2d24-5b10-8cf5-e925d250ae66

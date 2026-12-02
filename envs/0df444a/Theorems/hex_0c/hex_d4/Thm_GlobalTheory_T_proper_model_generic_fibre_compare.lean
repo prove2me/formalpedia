@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d4.Thm_GlobalTheory_T_proper_model_generic_fibre_compare
 -- name    : GlobalTheory.T.proper_model_generic_fibre_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:01:14.359708+00:00
 -- url     : https://prove2.me/theorems/0cd4a0c8-66ce-4385-a2c3-73d574e1305f

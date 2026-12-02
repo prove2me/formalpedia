@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_51.Thm_GlobalTheory_TateLimit_archimedeanSignatureMatching_of_poitouTate
 -- name    : GlobalTheory.TateLimit.archimedeanSignatureMatching_of_poitouTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:56:11.051765+00:00
 -- url     : https://prove2.me/theorems/e9513a8b-7ebc-5ad7-afaa-d97e67baebf9

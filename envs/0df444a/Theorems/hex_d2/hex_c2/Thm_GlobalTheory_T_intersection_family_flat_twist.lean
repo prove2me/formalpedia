@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c2.Thm_GlobalTheory_T_intersection_family_flat_twist
 -- name    : GlobalTheory.T.intersection_family_flat_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T15:46:12.084032+00:00
 -- url     : https://prove2.me/theorems/d2c2213e-939d-5b93-b255-7eaefdc12258

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cb.Thm_CatalyticRD_positive_equilibrium_global_attractor
 -- name    : CatalyticRD.positive_equilibrium_global_attractor
--- status  : Open
+-- status  : Proved
 -- author  : @shivm
 -- created : 2026-10-04T14:30:21.519185+00:00
 -- url     : https://prove2.me/theorems/e8cbb555-b256-4546-a7ae-31ec188264e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_78.Thm_GlobalTheory_exists_conjLinear_of_gram_eq
 -- name    : GlobalTheory.exists_conjLinear_of_gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:53:26.458691+00:00
 -- url     : https://prove2.me/theorems/57780006-2d7c-4228-bf14-0b2fe5ed9d57

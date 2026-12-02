@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_db.Thm_APSCounting893_Main_uniform_extension_field_compact_aps_in_ch
 -- name    : APSCounting893.Main.uniform_extension_field_compact_aps_in_ch
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T15:13:51.299026+00:00
 -- url     : https://prove2.me/theorems/c8db86a0-b5f7-53cc-b324-d25b4f68759f

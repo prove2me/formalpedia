@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_02.Thm_CoverModular_Supplement_lemma_4
 -- name    : CoverModular.Supplement.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T01:18:05.480443+00:00
 -- url     : https://prove2.me/theorems/ff02b054-20fe-4e21-a0e9-db8ba17ced3f

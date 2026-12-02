@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_2c.Thm_CodeSW_theorem_15
 -- name    : CodeSW.theorem_15
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:25:22.094672+00:00
 -- url     : https://prove2.me/theorems/532cbe51-4467-4194-8fbe-7a683a3fac5c

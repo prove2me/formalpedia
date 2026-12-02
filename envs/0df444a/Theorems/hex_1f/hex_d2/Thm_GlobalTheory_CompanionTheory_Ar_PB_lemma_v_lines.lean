@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_d2.Thm_GlobalTheory_CompanionTheory_Ar_PB_lemma_v_lines
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.lemma_v_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:44:07.555026+00:00
 -- url     : https://prove2.me/theorems/1fd207ec-371b-5039-baa5-b038a623ede2

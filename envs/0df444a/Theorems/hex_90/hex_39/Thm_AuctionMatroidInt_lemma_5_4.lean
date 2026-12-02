@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_39.Thm_AuctionMatroidInt_lemma_5_4
 -- name    : AuctionMatroidInt.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:30:40.96492+00:00
 -- url     : https://prove2.me/theorems/9039e123-d2f9-48ad-a97a-be33bd60418d

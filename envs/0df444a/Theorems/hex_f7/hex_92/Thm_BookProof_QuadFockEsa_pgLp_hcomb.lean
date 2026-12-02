@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_92.Thm_BookProof_QuadFockEsa_pgLp_hcomb
 -- name    : BookProof.QuadFockEsa.pgLp_hcomb
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:29:56.380767+00:00
 -- url     : https://prove2.me/theorems/f79282bf-aca4-4c7d-bbab-1517a92256db

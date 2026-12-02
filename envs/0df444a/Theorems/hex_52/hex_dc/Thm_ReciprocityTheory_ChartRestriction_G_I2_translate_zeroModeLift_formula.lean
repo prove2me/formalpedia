@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_dc.Thm_ReciprocityTheory_ChartRestriction_G_I2_translate_zeroModeLift_formula
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.translate_zeroModeLift_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:31:21.469603+00:00
 -- url     : https://prove2.me/theorems/52dcfafa-64d4-44ad-86e4-77a7da93450e

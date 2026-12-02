@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_24.Thm_Formalism_MainNotions_G_CountingStatementReduction_counting_statement_of_digit_class_form
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.counting_statement_of_digit_class_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:31:40.950604+00:00
 -- url     : https://prove2.me/theorems/b324aace-21e5-59a1-8818-afd5cabbd96f

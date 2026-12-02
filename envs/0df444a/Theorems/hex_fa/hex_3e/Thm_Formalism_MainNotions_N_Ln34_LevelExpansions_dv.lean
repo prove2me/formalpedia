@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3e.Thm_Formalism_MainNotions_N_Ln34_LevelExpansions_dv
 -- name    : Formalism.MainNotions.N.Ln34.LevelExpansions.dv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:22:26.857048+00:00
 -- url     : https://prove2.me/theorems/fa3eb42c-b1b5-589c-902f-e34c5cccde7d

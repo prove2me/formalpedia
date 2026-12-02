@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3d.Thm_Arxiv1706_02824_eq27_coherent_state_far_field
 -- name    : Arxiv1706_02824.eq27_coherent_state_far_field
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T01:36:26.947002+00:00
 -- url     : https://prove2.me/theorems/1d3d8e74-c15c-4bc9-8f6f-ca0d3a3c64d3

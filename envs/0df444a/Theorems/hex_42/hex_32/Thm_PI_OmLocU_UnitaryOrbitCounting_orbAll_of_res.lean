@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_32.Thm_PI_OmLocU_UnitaryOrbitCounting_orbAll_of_res
 -- name    : PI.OmLocU.UnitaryOrbitCounting.orbAll_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:28:06.993718+00:00
 -- url     : https://prove2.me/theorems/423285e3-9ce8-5af0-b888-c9c7a8130c40

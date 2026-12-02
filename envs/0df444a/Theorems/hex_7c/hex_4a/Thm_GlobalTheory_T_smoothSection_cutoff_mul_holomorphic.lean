@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4a.Thm_GlobalTheory_T_smoothSection_cutoff_mul_holomorphic
 -- name    : GlobalTheory.T.smoothSection_cutoff_mul_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:51:26.268399+00:00
 -- url     : https://prove2.me/theorems/7c4a6560-6e89-58f9-a81d-386b2024b2b8

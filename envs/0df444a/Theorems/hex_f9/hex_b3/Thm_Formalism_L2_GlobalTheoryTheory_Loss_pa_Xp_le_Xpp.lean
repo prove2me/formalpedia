@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b3.Thm_Formalism_L2_GlobalTheoryTheory_Loss_pa_Xp_le_Xpp
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.pa_Xp_le_Xpp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:21:27.833915+00:00
 -- url     : https://prove2.me/theorems/f9b354e9-d96a-5b9a-8d2a-8f2082a4270b

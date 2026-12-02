@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b1.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_HZeroRowPlaceData_exists_of_mem_chartRing_7080d8a097b7
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_HZeroRowPlaceData_exists_of_mem_chartRing_7080d8a097b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:31:57.230554+00:00
 -- url     : https://prove2.me/theorems/cfb167d6-bdb0-542a-8cfa-6481fdc75e79

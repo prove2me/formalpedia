@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_27.Thm_UpperTheory_Esk_s_TF
 -- name    : UpperTheory.Esk.s_TF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T21:30:47.310411+00:00
 -- url     : https://prove2.me/theorems/f1275732-9311-5fd7-a3be-ca2e79086ee6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b6.Thm_GlobalTheory_Dict_Stab_det_red
 -- name    : GlobalTheory.Dict.Stab.det_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:53:06.203985+00:00
 -- url     : https://prove2.me/theorems/2eb60986-bb00-5143-8758-1c1525203f87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bd.Thm_CompanionTheory_WaveGrid_qw_re_pos
 -- name    : CompanionTheory.WaveGrid.qw_re_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T11:25:47.600986+00:00
 -- url     : https://prove2.me/theorems/d8bdb3ea-edb1-4706-b998-20acf56a9045

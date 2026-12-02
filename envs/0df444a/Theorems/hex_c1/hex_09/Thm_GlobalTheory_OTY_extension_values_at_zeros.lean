@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_09.Thm_GlobalTheory_OTY_extension_values_at_zeros
 -- name    : GlobalTheory.OTY.extension_values_at_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:04:15.403344+00:00
 -- url     : https://prove2.me/theorems/c109bb4f-6d87-5236-abcf-dd4bfd837db1

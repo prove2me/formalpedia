@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_cf.Thm_GlobalTheory_CompanionTheory_Ar_Giv_Mix_reg_rel
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.Mix.reg_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:49:59.470114+00:00
 -- url     : https://prove2.me/theorems/9dcf5472-7a0c-5d4f-9863-5ff7dcf3b0ec

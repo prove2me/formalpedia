@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f4.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_SemilocalIntegral_semilocal_le_ea2960a12d5b
 -- name    : P2M_GroundTheory_Heights__Heights_FieldNumbers_SemilocalIntegral_semilocal_le_ea2960a12d5b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:53:59.688802+00:00
 -- url     : https://prove2.me/theorems/bff42588-7e87-438e-be9c-9547b3a9ba4b

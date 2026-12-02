@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_59.Thm_OptimalSGD_LowerBound_eq_9
 -- name    : OptimalSGD.LowerBound.eq_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T12:24:14.118808+00:00
 -- url     : https://prove2.me/theorems/0559e2e8-f802-472c-ab9e-b6bb12243586

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cc.Thm_QueueBandit_LateLower_lemma_21
 -- name    : QueueBandit.LateLower.lemma_21
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:39:42.329019+00:00
 -- url     : https://prove2.me/theorems/c2cc6bb9-6dce-43cc-ac00-8c650e34d2e2

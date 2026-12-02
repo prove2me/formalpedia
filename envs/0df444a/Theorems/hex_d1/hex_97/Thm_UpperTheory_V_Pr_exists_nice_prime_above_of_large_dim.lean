@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_97.Thm_UpperTheory_V_Pr_exists_nice_prime_above_of_large_dim
 -- name    : UpperTheory.V.Pr.exists_nice_prime_above_of_large_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:33:34.519162+00:00
 -- url     : https://prove2.me/theorems/d197efd7-33d6-485d-b11e-bad9c6d11a6d

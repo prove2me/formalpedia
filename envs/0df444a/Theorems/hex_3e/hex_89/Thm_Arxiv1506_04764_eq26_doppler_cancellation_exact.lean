@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_89.Thm_Arxiv1506_04764_eq26_doppler_cancellation_exact
 -- name    : Arxiv1506_04764.eq26_doppler_cancellation_exact
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T15:08:30.66667+00:00
 -- url     : https://prove2.me/theorems/3e899968-a826-4740-aa8d-9a66be11cfa9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_35.Thm_SpherePackingBeyond_minkowski_hlawka
 -- name    : SpherePackingBeyond.minkowski_hlawka
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-21T22:42:54.841315+00:00
 -- url     : https://prove2.me/theorems/013595dd-77ed-4845-8ed7-80a761bf3049

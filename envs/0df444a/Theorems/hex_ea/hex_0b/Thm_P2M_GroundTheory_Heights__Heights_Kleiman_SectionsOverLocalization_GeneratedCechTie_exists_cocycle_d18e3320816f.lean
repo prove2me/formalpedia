@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_0b.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_GeneratedCechTie_exists_cocycle_d18e3320816f
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_SectionsOverLocalization_GeneratedCechTie_exists_cocycle_d18e3320816f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:16:34.706631+00:00
 -- url     : https://prove2.me/theorems/ea0b25c4-5ad4-57bd-94cc-4aaf9aadcde8

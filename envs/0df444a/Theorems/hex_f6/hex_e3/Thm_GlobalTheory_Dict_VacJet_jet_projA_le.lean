@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e3.Thm_GlobalTheory_Dict_VacJet_jet_projA_le
 -- name    : GlobalTheory.Dict.VacJet.jet_projA_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:43:14.43165+00:00
 -- url     : https://prove2.me/theorems/f6e31e27-7699-5272-804a-e9f554dbe0a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7f.Thm_GlobalTheory_Jet_FormGap_locAn_conj
 -- name    : GlobalTheory.Jet.FormGap.locAn_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:42:42.043112+00:00
 -- url     : https://prove2.me/theorems/577fc892-ff79-5294-ab52-b303e2a63328

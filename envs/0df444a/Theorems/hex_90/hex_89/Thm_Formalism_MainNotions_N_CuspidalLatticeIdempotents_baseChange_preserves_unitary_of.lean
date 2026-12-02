@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_89.Thm_Formalism_MainNotions_N_CuspidalLatticeIdempotents_baseChange_preserves_unitary_of
 -- name    : Formalism.MainNotions.N.CuspidalLatticeIdempotents.baseChange_preserves_unitary_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:00:52.69147+00:00
 -- url     : https://prove2.me/theorems/9089da07-b587-5a20-8bf3-416d2de27beb

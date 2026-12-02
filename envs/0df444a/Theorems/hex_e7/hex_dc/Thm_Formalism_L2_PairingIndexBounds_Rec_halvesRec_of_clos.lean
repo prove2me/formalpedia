@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_dc.Thm_Formalism_L2_PairingIndexBounds_Rec_halvesRec_of_clos
 -- name    : Formalism.L2.PairingIndexBounds.Rec.halvesRec_of_clos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:44:13.641298+00:00
 -- url     : https://prove2.me/theorems/e7dcbb98-64c4-42d9-b729-67a8489468f3

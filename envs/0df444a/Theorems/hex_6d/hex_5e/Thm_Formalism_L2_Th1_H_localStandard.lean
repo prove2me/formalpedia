@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5e.Thm_Formalism_L2_Th1_H_localStandard
 -- name    : Formalism.L2.Th1.H.localStandard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T13:05:54.495223+00:00
 -- url     : https://prove2.me/theorems/6d5ef89d-0f47-53a5-b8aa-c2d18ba62933

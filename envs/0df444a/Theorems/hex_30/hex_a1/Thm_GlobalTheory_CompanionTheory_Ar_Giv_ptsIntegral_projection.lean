@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a1.Thm_GlobalTheory_CompanionTheory_Ar_Giv_ptsIntegral_projection
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.ptsIntegral_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:39:17.742919+00:00
 -- url     : https://prove2.me/theorems/30a138e3-76e3-5e04-b14d-5a64afa2d451

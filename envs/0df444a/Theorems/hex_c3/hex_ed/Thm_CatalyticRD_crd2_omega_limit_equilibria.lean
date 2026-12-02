@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ed.Thm_CatalyticRD_crd2_omega_limit_equilibria
 -- name    : CatalyticRD.crd2_omega_limit_equilibria
--- status  : Open
+-- status  : Proved
 -- author  : @shivm
 -- created : 2026-10-04T18:17:47.001461+00:00
 -- url     : https://prove2.me/theorems/c3edd1f1-6994-4262-a0d3-ac3bef5db526

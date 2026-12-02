@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_57.Thm_GlobalTheory_norm_thAn_le
 -- name    : GlobalTheory.norm_thAn_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T15:42:18.812701+00:00
 -- url     : https://prove2.me/theorems/7a57d79d-25fa-4519-8ee3-0305ec3ff3e2

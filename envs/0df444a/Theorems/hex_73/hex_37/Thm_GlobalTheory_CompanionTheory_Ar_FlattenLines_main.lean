@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_37.Thm_GlobalTheory_CompanionTheory_Ar_FlattenLines_main
 -- name    : GlobalTheory.CompanionTheory.Ar.FlattenLines.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:33:39.062197+00:00
 -- url     : https://prove2.me/theorems/7337df2b-9a15-5fa8-bd28-cb5d6730effb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_00.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_MetricLocal_step_07424fff2796
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_MetricLocal_step_07424fff2796
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:42:10.246214+00:00
 -- url     : https://prove2.me/theorems/e0003907-5a25-5313-a616-a02996683af5

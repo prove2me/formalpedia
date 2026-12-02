@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e6.Thm_Arxiv1506_04764_eq28_moving_observer_vczt
 -- name    : Arxiv1506_04764.eq28_moving_observer_vczt
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T15:23:56.284485+00:00
 -- url     : https://prove2.me/theorems/02e6acae-e9e7-454f-9f93-829d1bc9dcdb

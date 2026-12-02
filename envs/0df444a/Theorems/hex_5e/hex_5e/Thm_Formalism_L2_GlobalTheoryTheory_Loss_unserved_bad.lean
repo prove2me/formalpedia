@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5e.Thm_Formalism_L2_GlobalTheoryTheory_Loss_unserved_bad
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.unserved_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T15:12:30.58461+00:00
 -- url     : https://prove2.me/theorems/5e5e646e-c902-5393-8c17-0b3d51935d78

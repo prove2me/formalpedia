@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_90.Thm_RobustQueueRatio_SPStability_theorem_3
 -- name    : RobustQueueRatio.SPStability.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:24:01.910964+00:00
 -- url     : https://prove2.me/theorems/8490a8de-2cd8-498a-a0ad-3b423a54801d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_79.Thm_MultiStoreAssort_SMR_theorem5a_sqr_ge_smr
 -- name    : MultiStoreAssort.SMR.theorem5a_sqr_ge_smr
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:10:13.841808+00:00
 -- url     : https://prove2.me/theorems/e879636e-2947-40eb-b865-2e72389b2235

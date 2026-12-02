@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_99.Thm_ReciprocityTheory_ChartRestriction_G_Geo_divSuppArith
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.divSuppArith
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T23:54:42.360328+00:00
 -- url     : https://prove2.me/theorems/5599dd06-d6a3-42d3-803d-c816d18b45bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e9.Thm_GlobalTheory_CompanionTheory_Ar_Flat_isHodgeGram_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.isHodgeGram_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:25:39.919584+00:00
 -- url     : https://prove2.me/theorems/84e93a25-b8e6-5177-b95d-ef5a0f6e2dad

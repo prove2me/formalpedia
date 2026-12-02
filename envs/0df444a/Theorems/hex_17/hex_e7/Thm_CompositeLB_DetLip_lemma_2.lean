@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e7.Thm_CompositeLB_DetLip_lemma_2
 -- name    : CompositeLB.DetLip.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T05:34:26.380054+00:00
 -- url     : https://prove2.me/theorems/17e7c79a-a245-434b-bec5-696100467140

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1c.Thm_LefebvreVariations_ramanujan_gamma_upper_bound
 -- name    : LefebvreVariations.ramanujan_gamma_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:48:29.890877+00:00
 -- url     : https://prove2.me/theorems/831c6710-af3f-4f99-8192-47379e19fac8

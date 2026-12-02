@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_89.Thm_P2M_GroundTheory_Heights__Heights_Targets_ContractMixed_of_found_a36f937bb4e2
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_ContractMixed_of_found_a36f937bb4e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T08:03:37.543942+00:00
 -- url     : https://prove2.me/theorems/32897bed-82be-4171-849e-1d2221e60afd

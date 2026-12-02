@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_84.Thm_DisjointPathsDAG_lemma_4_2
 -- name    : DisjointPathsDAG.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T22:32:21.983387+00:00
 -- url     : https://prove2.me/theorems/0c8466f1-4c81-49ac-bbe6-89f7c19971b9

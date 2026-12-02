@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_64.Thm_PI_OmLocU_SdB_pair_int
 -- name    : PI.OmLocU.SdB.pair_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:48:37.654653+00:00
 -- url     : https://prove2.me/theorems/07645020-7cfd-5f18-ae45-dde3c1f274cd

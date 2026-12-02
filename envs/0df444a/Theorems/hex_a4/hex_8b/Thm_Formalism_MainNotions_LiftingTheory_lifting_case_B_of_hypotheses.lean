@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_8b.Thm_Formalism_MainNotions_LiftingTheory_lifting_case_B_of_hypotheses
 -- name    : Formalism.MainNotions.LiftingTheory.lifting_case_B_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:14:24.910831+00:00
 -- url     : https://prove2.me/theorems/a48b7b46-cfe2-5535-a3b5-5c902fe7cbb2

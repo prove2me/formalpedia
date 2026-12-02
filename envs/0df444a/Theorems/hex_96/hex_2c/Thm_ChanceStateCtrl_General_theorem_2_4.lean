@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_2c.Thm_ChanceStateCtrl_General_theorem_2_4
 -- name    : ChanceStateCtrl.General.theorem_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:40.919743+00:00
 -- url     : https://prove2.me/theorems/962ce616-2789-4c07-8131-abdacf90ea2b

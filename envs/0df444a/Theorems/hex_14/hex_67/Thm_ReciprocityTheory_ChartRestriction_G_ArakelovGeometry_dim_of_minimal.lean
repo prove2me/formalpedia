@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_67.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_dim_of_minimal
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.dim_of_minimal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:05:59.779648+00:00
 -- url     : https://prove2.me/theorems/146794cc-9ff7-4cd5-9d7d-33269fa373eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_da.Thm_Kyprianou_Ch01_stableAlphaBelowOnePositiveCompensatedKernelValue
 -- name    : Kyprianou.Ch01.stableAlphaBelowOnePositiveCompensatedKernelValue
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T19:55:02.299144+00:00
 -- url     : https://prove2.me/theorems/b5da23f5-cde7-4d89-8a5f-6a1cabddc473

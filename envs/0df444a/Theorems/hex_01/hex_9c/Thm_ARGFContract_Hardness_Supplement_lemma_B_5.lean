@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9c.Thm_ARGFContract_Hardness_Supplement_lemma_B_5
 -- name    : ARGFContract.Hardness.Supplement.lemma_B_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:05:54.247808+00:00
 -- url     : https://prove2.me/theorems/019c7f9f-9168-41a7-9fb5-15be09704e0d

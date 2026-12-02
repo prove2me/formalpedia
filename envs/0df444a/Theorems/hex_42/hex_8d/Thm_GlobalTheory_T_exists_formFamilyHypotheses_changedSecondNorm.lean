@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8d.Thm_GlobalTheory_T_exists_formFamilyHypotheses_changedSecondNorm
 -- name    : GlobalTheory.T.exists_formFamilyHypotheses_changedSecondNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T16:05:09.976163+00:00
 -- url     : https://prove2.me/theorems/428df614-650b-521f-820f-304a393b1f67

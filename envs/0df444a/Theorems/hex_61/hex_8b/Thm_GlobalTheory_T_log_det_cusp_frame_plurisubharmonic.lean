@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8b.Thm_GlobalTheory_T_log_det_cusp_frame_plurisubharmonic
 -- name    : GlobalTheory.T.log_det_cusp_frame_plurisubharmonic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T13:23:41.792848+00:00
 -- url     : https://prove2.me/theorems/618b67db-8924-527c-9943-69e9b17f635b

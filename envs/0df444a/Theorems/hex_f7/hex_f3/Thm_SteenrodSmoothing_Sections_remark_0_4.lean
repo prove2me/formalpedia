@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f3.Thm_SteenrodSmoothing_Sections_remark_0_4
 -- name    : SteenrodSmoothing.Sections.remark_0_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:34:21.4439+00:00
 -- url     : https://prove2.me/theorems/f7f39589-da65-41e8-b535-4fd57f9e8611

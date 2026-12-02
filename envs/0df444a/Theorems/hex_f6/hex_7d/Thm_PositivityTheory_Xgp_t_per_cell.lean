@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_7d.Thm_PositivityTheory_Xgp_t_per_cell
 -- name    : PositivityTheory.Xgp.t_per_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:57:29.123801+00:00
 -- url     : https://prove2.me/theorems/f67d2fe8-b4d7-4fa5-a390-4f282ee65f06

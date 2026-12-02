@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_2c.Thm_Formalism_MainNotions_GlobalTheoryTheory_ConductorDivisibility_jnt_reads_one
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.ConductorDivisibility.jnt_reads_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T12:43:23.098718+00:00
 -- url     : https://prove2.me/theorems/852c8d37-0313-5404-8f74-71e440b3484b

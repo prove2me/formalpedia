@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_54.Thm_Formalism_MainNotions_Ext_area_lamOf
 -- name    : Formalism.MainNotions.Ext.area_lamOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:54:02.260142+00:00
 -- url     : https://prove2.me/theorems/895446d7-1a1a-5bc2-b66e-b22c62cbf97d

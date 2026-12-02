@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_05.Thm_GlobalTheory_T_integral_charts_complete_dvr
 -- name    : GlobalTheory.T.integral_charts_complete_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:15:08.048893+00:00
 -- url     : https://prove2.me/theorems/51058305-63f4-41bf-805a-5e5c76245cb2

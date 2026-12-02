@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c8.Thm_P2M_GroundTheory_Heights__Heights_ObjectsChow_DivSuppHorizontalArithVar_proof_16edd21d2752
 -- name    : P2M_GroundTheory_Heights__Heights_ObjectsChow_DivSuppHorizontalArithVar_proof_16edd21d2752
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T01:31:43.179905+00:00
 -- url     : https://prove2.me/theorems/43c8d313-6edf-4caf-a206-7efb4a4945a6

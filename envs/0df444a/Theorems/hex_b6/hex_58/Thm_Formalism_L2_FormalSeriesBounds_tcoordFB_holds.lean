@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_58.Thm_Formalism_L2_FormalSeriesBounds_tcoordFB_holds
 -- name    : Formalism.L2.FormalSeriesBounds.tcoordFB_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T11:46:38.646969+00:00
 -- url     : https://prove2.me/theorems/b658895b-fdc3-4c24-9aea-68ce14bd0849

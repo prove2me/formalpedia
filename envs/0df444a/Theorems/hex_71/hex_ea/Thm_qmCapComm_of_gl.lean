@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ea.Thm_qmCapComm_of_gl
 -- name    : qmCapComm_of_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T11:16:18.30831+00:00
 -- url     : https://prove2.me/theorems/71ea6544-3b83-4667-a61e-7ae2d740b080

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_45.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_main_step
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.main_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:10:52.006258+00:00
 -- url     : https://prove2.me/theorems/2e45a77d-66e2-4794-a9dd-dfc63daab9e3

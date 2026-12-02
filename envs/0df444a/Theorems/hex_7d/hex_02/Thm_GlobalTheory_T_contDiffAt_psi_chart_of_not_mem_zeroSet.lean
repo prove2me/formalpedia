@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_02.Thm_GlobalTheory_T_contDiffAt_psi_chart_of_not_mem_zeroSet
 -- name    : GlobalTheory.T.contDiffAt_psi_chart_of_not_mem_zeroSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:20:18.737798+00:00
 -- url     : https://prove2.me/theorems/7d02e67f-3d59-51d8-a74b-790432bff09f

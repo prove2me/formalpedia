@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_86.Thm_NestedSeatAlloc_ProbCond_theorem1_subdiff_condition_optimal
 -- name    : NestedSeatAlloc.ProbCond.theorem1_subdiff_condition_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T15:59:18.018839+00:00
 -- url     : https://prove2.me/theorems/d4863b8b-0b91-4965-9939-7b275de34868

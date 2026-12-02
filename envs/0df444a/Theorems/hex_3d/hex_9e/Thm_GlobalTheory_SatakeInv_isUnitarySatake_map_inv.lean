@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9e.Thm_GlobalTheory_SatakeInv_isUnitarySatake_map_inv
 -- name    : GlobalTheory.SatakeInv.isUnitarySatake_map_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:44:56.663137+00:00
 -- url     : https://prove2.me/theorems/3d9e5be0-0109-5e5e-b80c-a008d13bba71

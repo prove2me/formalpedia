@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f7.Thm_GlobalTheory_Amp_RadConj_lintegral_swap
 -- name    : GlobalTheory.Amp.RadConj.lintegral_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:18:41.76255+00:00
 -- url     : https://prove2.me/theorems/49f764c2-66e9-561c-9a74-942e7ce9c122

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_df.Thm_ReciprocityTheory_ChartRestriction_G_T0_coeff_evW_mem
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.coeff_evW_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T05:29:21.258774+00:00
 -- url     : https://prove2.me/theorems/83dfa4fe-85b2-5e48-a649-1111522ca500

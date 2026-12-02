@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_84.Thm_LevelTowerAlt_chart_local_gen
 -- name    : LevelTowerAlt.chart_local_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:33:12.957381+00:00
 -- url     : https://prove2.me/theorems/9684f44a-c885-5b88-b839-e9b6666e5419

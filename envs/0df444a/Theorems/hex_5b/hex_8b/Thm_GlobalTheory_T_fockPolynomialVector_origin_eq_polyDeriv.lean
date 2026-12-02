@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8b.Thm_GlobalTheory_T_fockPolynomialVector_origin_eq_polyDeriv
 -- name    : GlobalTheory.T.fockPolynomialVector_origin_eq_polyDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T07:15:50.735141+00:00
 -- url     : https://prove2.me/theorems/5b8b5128-fb5e-57b4-bdbc-9ff932b767c4

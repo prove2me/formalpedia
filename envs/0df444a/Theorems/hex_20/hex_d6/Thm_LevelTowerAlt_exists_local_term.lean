@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d6.Thm_LevelTowerAlt_exists_local_term
 -- name    : LevelTowerAlt.exists_local_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:58:23.584898+00:00
 -- url     : https://prove2.me/theorems/20d61596-6bde-50e9-bf2b-ec6faadbd154

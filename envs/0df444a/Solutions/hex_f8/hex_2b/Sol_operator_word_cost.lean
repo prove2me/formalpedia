@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for operator_word_cost
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-02T09:40:23.293594+00:00
+-- url     : https://prove2.me/submissions/b6db2a2b-bbc7-4e76-af67-2579042dfd70
+
+import Mathlib
+import Definitions.hex_54.hex_af.Def_Formalism_HermitianCurvature_StatementU
+import Definitions.hex_15.hex_c6.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCost_UnitarySumCostOfParts
+import Definitions.hex_97.hex_b6.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCost_ContinuousBlockDiagEmbedRingHom
+import Definitions.hex_9b.hex_d2.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCost_Letters
+import Definitions.hex_ad.hex_0a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCost_EntryLeLsz
+import Definitions.hex_c2.hex_82.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCost_RightRegularActionListDLREqAppend
+import Definitions.hex_45.hex_c3.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCost_ContinuousBlockMatrixThree
+import Definitions.hex_ad.hex_d3.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCost_Smooth
+import Definitions.hex_a9.hex_a8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCost_ZDeriv
+import Definitions.hex_e5.hex_d6.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnipotentCost_ZCostOf
+import Definitions.hex_26.hex_8d.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UsCost
+import Theorems.hex_ee.hex_f9.Thm_PI_UnitaryGroupMassFormula_UsCost_commLR
+import Theorems.hex_9f.hex_4b.Thm_PI_UnitaryGroupMassFormula_UsCost_dirSize
+import Theorems.hex_1e.hex_20.Thm_PI_UnitaryGroupMassFormula_UsCost_letterSize
+import Theorems.hex_d8.hex_04.Thm_PI_UnitaryGroupMassFormula_UsCost_offK
+import Theorems.hex_87.hex_06.Thm_PI_UnitaryGroupMassFormula_UsCost_starScale
+import Theorems.hex_95.hex_34.Thm_PI_UnitaryGroupMassFormula_UsCost_unitarySum_cost_of_parts
+import Theorems.hex_bf.hex_b0.Thm_PI_UnitaryGroupMassFormula_UsCost_wordsId
+import Theorems.hex_fb.hex_25.Thm_PI_UnitaryGroupMassFormula_UsCost_zCost_of
+import Theorems.hex_70.hex_cc.Thm_PI_UnitaryGroupMassFormula_UsCost_zDeriv
+import Theorems.hex_73.hex_2e.Thm_PI_UnitaryGroupMassFormula_UsCost_zSmooth
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem _root_.solution : Formalism.FourierDecayAlt.U.DerivativeCostFromComponents :=
+  PI.UnitaryGroupMassFormula.UsCost.unitarySum_cost_of_parts PI.UnitaryGroupMassFormula.UsCost.wordsId PI.UnitaryGroupMassFormula.UsCost.letterSize PI.UnitaryGroupMassFormula.UsCost.starScale
+    PI.UnitaryGroupMassFormula.UsCost.commLR PI.UnitaryGroupMassFormula.UsCost.offK PI.UnitaryGroupMassFormula.UsCost.zSmooth
+    (PI.UnitaryGroupMassFormula.UsCost.zCost_of PI.UnitaryGroupMassFormula.UsCost.zSmooth PI.UnitaryGroupMassFormula.UsCost.zDeriv PI.UnitaryGroupMassFormula.UsCost.dirSize)

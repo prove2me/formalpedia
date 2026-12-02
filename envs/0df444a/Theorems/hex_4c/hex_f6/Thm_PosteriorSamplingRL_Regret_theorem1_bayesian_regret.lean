@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f6.Thm_PosteriorSamplingRL_Regret_theorem1_bayesian_regret
 -- name    : PosteriorSamplingRL.Regret.theorem1_bayesian_regret
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T21:03:07.002983+00:00
 -- url     : https://prove2.me/theorems/4cf6db51-004a-4858-827e-6c82713aa1f9

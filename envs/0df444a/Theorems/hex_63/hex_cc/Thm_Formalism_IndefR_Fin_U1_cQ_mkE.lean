@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_cc.Thm_Formalism_IndefR_Fin_U1_cQ_mkE
 -- name    : Formalism.IndefR.Fin.U1.cQ_mkE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:09:29.967156+00:00
 -- url     : https://prove2.me/theorems/63cce389-6695-54fb-a973-e283046ee069

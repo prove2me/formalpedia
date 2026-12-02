@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_bb.Thm_GlobalTheory_T_points_integral_independent_of_metric
 -- name    : GlobalTheory.T.points_integral_independent_of_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:23:11.390705+00:00
 -- url     : https://prove2.me/theorems/51bb5d6f-e11a-53a0-b0ab-d93a57ab5ffe

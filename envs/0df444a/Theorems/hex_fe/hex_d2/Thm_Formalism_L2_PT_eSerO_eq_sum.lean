@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d2.Thm_Formalism_L2_PT_eSerO_eq_sum
 -- name    : Formalism.L2.PT.eSerO_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:23:30.68953+00:00
 -- url     : https://prove2.me/theorems/fed2ce7b-9f0d-5ac0-81f5-6284d58fc627

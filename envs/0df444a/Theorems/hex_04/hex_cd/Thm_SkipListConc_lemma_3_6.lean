@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_cd.Thm_SkipListConc_lemma_3_6
 -- name    : SkipListConc.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:53:42.778974+00:00
 -- url     : https://prove2.me/theorems/04cd9315-d68b-4210-91e1-447e379732c0

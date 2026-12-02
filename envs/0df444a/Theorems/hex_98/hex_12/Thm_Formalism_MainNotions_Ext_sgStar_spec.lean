@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_12.Thm_Formalism_MainNotions_Ext_sgStar_spec
 -- name    : Formalism.MainNotions.Ext.sgStar_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:20:48.419016+00:00
 -- url     : https://prove2.me/theorems/9812d950-ee04-5cf7-91b0-d1429ec68c80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_71.Thm_P2M_Formalism_MainNotions_S_Pv_Mom_momF__of_schur_at_7ce34575fb80
 -- name    : P2M_Formalism_MainNotions_S_Pv_Mom_momF__of_schur_at_7ce34575fb80
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:45:22.078162+00:00
 -- url     : https://prove2.me/theorems/b07142ad-f9ae-5169-bc74-e5451c162211

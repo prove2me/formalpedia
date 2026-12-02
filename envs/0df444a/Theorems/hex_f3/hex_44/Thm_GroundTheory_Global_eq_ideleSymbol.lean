@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_44.Thm_GroundTheory_Global_eq_ideleSymbol
 -- name    : GroundTheory.Global.eq_ideleSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:41:16.477586+00:00
 -- url     : https://prove2.me/theorems/f34496db-1d45-5963-a01f-d890fa89fd1a

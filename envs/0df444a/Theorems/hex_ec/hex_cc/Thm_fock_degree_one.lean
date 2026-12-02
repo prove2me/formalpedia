@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cc.Thm_fock_degree_one
 -- name    : fock_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:14:43.041905+00:00
 -- url     : https://prove2.me/theorems/eccc867c-72de-4af1-97a2-cf1ef8164447

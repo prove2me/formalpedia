@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_81.Thm_FasterExactColoring_ThreeColor_Supplement_maximal_star_consequences
 -- name    : FasterExactColoring.ThreeColor.Supplement.maximal_star_consequences
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:51:56.326863+00:00
 -- url     : https://prove2.me/theorems/8b814153-83d8-483b-9b39-534a27016538

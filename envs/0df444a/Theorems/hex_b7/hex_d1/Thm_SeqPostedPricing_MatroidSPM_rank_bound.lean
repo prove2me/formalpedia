@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d1.Thm_SeqPostedPricing_MatroidSPM_rank_bound
 -- name    : SeqPostedPricing.MatroidSPM.rank_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:40:34.056824+00:00
 -- url     : https://prove2.me/theorems/b7d18410-f756-4c2a-acce-5c48a5f64853

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c9.Thm_PI_OmLocU_SdB_mem_of_theta
 -- name    : PI.OmLocU.SdB.mem_of_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:29:36.385978+00:00
 -- url     : https://prove2.me/theorems/a3c9e8bd-2e20-4711-a757-0163345ee317

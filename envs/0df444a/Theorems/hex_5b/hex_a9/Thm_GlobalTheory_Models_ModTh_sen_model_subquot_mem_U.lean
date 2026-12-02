@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a9.Thm_GlobalTheory_Models_ModTh_sen_model_subquot_mem_U
 -- name    : GlobalTheory.Models.ModTh.sen_model_subquot_mem_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T13:01:36.1548+00:00
 -- url     : https://prove2.me/theorems/5ba9671e-dd6f-4712-94b0-ef4ce628d2cf

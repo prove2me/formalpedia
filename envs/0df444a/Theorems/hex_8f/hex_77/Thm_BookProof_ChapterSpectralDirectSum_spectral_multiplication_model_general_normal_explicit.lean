@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_77.Thm_BookProof_ChapterSpectralDirectSum_spectral_multiplication_model_general_normal_explicit
 -- name    : BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:50.976478+00:00
 -- url     : https://prove2.me/theorems/8f775b38-363a-4b9e-a8fa-1ac14c7632b4

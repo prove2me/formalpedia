@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_62.Thm_GlobalTheory_CompanionTheory_Ar_Top_FlDeg_Base_ptsIntegral_first
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.FlDeg.Base.ptsIntegral_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:11:51.024216+00:00
 -- url     : https://prove2.me/theorems/e762b38c-2f4e-5ff4-a3ee-9ca1a7354fd2

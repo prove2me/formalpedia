@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a1.Thm_GlobalTheory_T_thetaTranslateLogNorm_parallelogram_law
 -- name    : GlobalTheory.T.thetaTranslateLogNorm_parallelogram_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:53:41.912905+00:00
 -- url     : https://prove2.me/theorems/13a1a996-998a-5f0e-b033-bb8bb256e158

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_42.Thm_GlobalTheory_T_unitaryChartSectionFrameEntries_hasStrictFDerivAt
 -- name    : GlobalTheory.T.unitaryChartSectionFrameEntries_hasStrictFDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T10:59:15.023834+00:00
 -- url     : https://prove2.me/theorems/bc42befd-54ab-4363-ae4e-459262bdca17

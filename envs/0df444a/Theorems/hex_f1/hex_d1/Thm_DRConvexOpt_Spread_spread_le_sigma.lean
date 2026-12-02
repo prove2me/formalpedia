@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d1.Thm_DRConvexOpt_Spread_spread_le_sigma
 -- name    : DRConvexOpt.Spread.spread_le_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:39:42.304119+00:00
 -- url     : https://prove2.me/theorems/f1d1191a-6a04-4d0d-a988-593f1e97da62

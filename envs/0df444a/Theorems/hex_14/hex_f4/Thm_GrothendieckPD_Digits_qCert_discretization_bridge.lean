@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f4.Thm_GrothendieckPD_Digits_qCert_discretization_bridge
 -- name    : GrothendieckPD.Digits.qCert_discretization_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:15:27.053509+00:00
 -- url     : https://prove2.me/theorems/14f49dd5-8087-4362-8240-0ac43e44742b

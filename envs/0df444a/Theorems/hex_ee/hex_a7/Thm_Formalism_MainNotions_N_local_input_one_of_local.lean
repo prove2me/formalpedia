@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a7.Thm_Formalism_MainNotions_N_local_input_one_of_local
 -- name    : Formalism.MainNotions.N.local_input_one_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T00:55:01.447978+00:00
 -- url     : https://prove2.me/theorems/eea733e9-dd3f-4c86-864a-c3095d773f5e

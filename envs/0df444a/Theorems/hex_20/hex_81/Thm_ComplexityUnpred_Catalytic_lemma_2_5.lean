@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_81.Thm_ComplexityUnpred_Catalytic_lemma_2_5
 -- name    : ComplexityUnpred.Catalytic.lemma_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T17:02:31.829272+00:00
 -- url     : https://prove2.me/theorems/2081b3b2-2b73-4d05-92b8-b90fff1b926f

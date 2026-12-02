@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7f.Thm_UpperTheory_V_FW_memZ
 -- name    : UpperTheory.V.FW.memZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:27:02.286432+00:00
 -- url     : https://prove2.me/theorems/067f4cde-1b93-4f19-83e4-e76a74e51b26

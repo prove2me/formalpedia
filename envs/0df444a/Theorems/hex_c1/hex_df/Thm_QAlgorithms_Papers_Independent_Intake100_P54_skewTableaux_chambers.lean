@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_df.Thm_QAlgorithms_Papers_Independent_Intake100_P54_skewTableaux_chambers
 -- name    : QAlgorithms.Papers.Independent.Intake100.P54.skewTableaux_chambers
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:47:39.50843+00:00
 -- url     : https://prove2.me/theorems/c1dfeea3-a815-4048-9e99-985d4a76f32e

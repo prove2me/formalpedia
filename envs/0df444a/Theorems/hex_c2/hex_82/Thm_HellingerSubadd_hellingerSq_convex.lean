@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_82.Thm_HellingerSubadd_hellingerSq_convex
 -- name    : HellingerSubadd.hellingerSq_convex
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:51:06.543377+00:00
 -- url     : https://prove2.me/theorems/c2827f33-940f-4aed-b586-8e185c7e0712

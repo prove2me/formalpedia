@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_24.Thm_Formalism_IndefR_NX_hkGA_twist_KpC
 -- name    : Formalism.IndefR.NX.hkGA_twist_KpC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:29:30.319997+00:00
 -- url     : https://prove2.me/theorems/a52476b1-482a-59b3-8827-7f6786a65fe2

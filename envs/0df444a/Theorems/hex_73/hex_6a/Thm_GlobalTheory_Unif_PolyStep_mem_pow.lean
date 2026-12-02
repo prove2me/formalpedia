@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_6a.Thm_GlobalTheory_Unif_PolyStep_mem_pow
 -- name    : GlobalTheory.Unif.PolyStep.mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T11:31:22.63571+00:00
 -- url     : https://prove2.me/theorems/736a0450-3992-4c59-a289-66bbdaf50db2

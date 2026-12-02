@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_40.Thm_UpperTheory_V_Alg_M_la_holds
 -- name    : UpperTheory.V.Alg.M.la_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:39:03.98917+00:00
 -- url     : https://prove2.me/theorems/13408b86-b856-549f-8fe5-e9168d0a0fc1

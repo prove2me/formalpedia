@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_80.Thm_NegativeDP_Switching_step_eq
 -- name    : NegativeDP.Switching.step_eq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:55:17.436262+00:00
 -- url     : https://prove2.me/theorems/d080e545-4e42-4abe-9339-f176b089fdf1

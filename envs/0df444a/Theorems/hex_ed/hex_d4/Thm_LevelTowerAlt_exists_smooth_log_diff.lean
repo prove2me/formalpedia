@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d4.Thm_LevelTowerAlt_exists_smooth_log_diff
 -- name    : LevelTowerAlt.exists_smooth_log_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:44:58.4329+00:00
 -- url     : https://prove2.me/theorems/edd400b1-e1b0-5662-ad76-38f3902fcad6

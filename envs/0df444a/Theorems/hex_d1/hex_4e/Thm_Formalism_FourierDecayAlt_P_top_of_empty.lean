@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4e.Thm_Formalism_FourierDecayAlt_P_top_of_empty
 -- name    : Formalism.FourierDecayAlt.P.top_of_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T09:38:47.506045+00:00
 -- url     : https://prove2.me/theorems/d14edf78-6b4e-426d-ac3b-ae49df1038c1

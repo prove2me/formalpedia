@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8e.Thm_IncApproxVC_Oblivious_lemma_6_4
 -- name    : IncApproxVC.Oblivious.lemma_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:43:39.795227+00:00
 -- url     : https://prove2.me/theorems/808e9984-35cc-4717-963e-e6e282824ab0

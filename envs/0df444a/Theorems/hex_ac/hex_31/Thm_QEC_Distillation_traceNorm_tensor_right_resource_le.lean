@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_31.Thm_QEC_Distillation_traceNorm_tensor_right_resource_le
 -- name    : QEC.Distillation.traceNorm_tensor_right_resource_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:31:36.933525+00:00
 -- url     : https://prove2.me/theorems/ac317c64-b398-47c4-944b-964def8fd988

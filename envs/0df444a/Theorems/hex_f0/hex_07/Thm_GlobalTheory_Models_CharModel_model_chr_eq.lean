@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_07.Thm_GlobalTheory_Models_CharModel_model_chr_eq
 -- name    : GlobalTheory.Models.CharModel.model_chr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T17:53:39.0882+00:00
 -- url     : https://prove2.me/theorems/f007d678-030e-5dbe-8fab-d4b24e11e316

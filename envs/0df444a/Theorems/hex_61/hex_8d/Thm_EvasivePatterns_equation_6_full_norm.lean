@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8d.Thm_EvasivePatterns_equation_6_full_norm
 -- name    : EvasivePatterns.equation_6_full_norm
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T22:28:22.446331+00:00
 -- url     : https://prove2.me/theorems/618da34c-bc34-4884-8806-12882e937c55

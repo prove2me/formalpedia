@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_05.Thm_BenchmarkTracking_Verification_theorem_4_1
 -- name    : BenchmarkTracking.Verification.theorem_4_1
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-14T06:26:19.262386+00:00
 -- url     : https://prove2.me/theorems/8e05c50f-e333-4b1b-b528-bd5f82984861

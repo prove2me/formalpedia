@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ae.Thm_Formalism_MainNotions_LiftingTheory_lext_HExt
 -- name    : Formalism.MainNotions.LiftingTheory.lext_HExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:16:17.588217+00:00
 -- url     : https://prove2.me/theorems/7fae7175-dda1-5a6e-8a9c-beb96523fa8b

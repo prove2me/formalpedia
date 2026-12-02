@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_20.Thm_Formalism_FourierDecayAlt_P_TLC_xf_Pi_cd
 -- name    : Formalism.FourierDecayAlt.P.TLC.xf_Pi_cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:01:58.606064+00:00
 -- url     : https://prove2.me/theorems/1f20845a-260a-541b-978e-5d6ecd9e5579

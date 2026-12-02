@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_35.Thm_UpperTheory_V_Bern_b_primmem
 -- name    : UpperTheory.V.Bern.b_primmem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T12:31:11.507529+00:00
 -- url     : https://prove2.me/theorems/7b351d13-67c5-43fa-82d1-e396af1cd94c

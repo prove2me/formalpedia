@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_98.Thm_GlobalTheory_ZH_TestMap_ptA_fst
 -- name    : GlobalTheory.ZH.TestMap.ptA_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:28:07.625249+00:00
 -- url     : https://prove2.me/theorems/5898be84-8b9b-5f66-829e-2cd2a81c31a1

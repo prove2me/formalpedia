@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_41.Thm_GlobalTheory_TateLimit_exists_kill
 -- name    : GlobalTheory.TateLimit.exists_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:33:58.054287+00:00
 -- url     : https://prove2.me/theorems/d0419de2-553c-5793-920e-fdf0fb8bc07b

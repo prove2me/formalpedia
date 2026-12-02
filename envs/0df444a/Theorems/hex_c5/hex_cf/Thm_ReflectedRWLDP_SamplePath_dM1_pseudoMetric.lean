@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cf.Thm_ReflectedRWLDP_SamplePath_dM1_pseudoMetric
 -- name    : ReflectedRWLDP.SamplePath.dM1_pseudoMetric
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-11-03T20:54:33.384323+00:00
 -- url     : https://prove2.me/theorems/c5cf716d-c3fb-4c6f-9f41-b9ad52a18b81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f2.Thm_WilliamsonShmoys_planar_drawing_add_edge_of_not_connected
 -- name    : WilliamsonShmoys.planar_drawing_add_edge_of_not_connected
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-27T15:49:02.299356+00:00
 -- url     : https://prove2.me/theorems/2cf22aed-fdac-4e1e-858d-81916aaceae8

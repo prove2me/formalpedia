@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_24.Thm_GlobalTheory_CompanionTheory_Ar_Giv_graphIdeal_isArithVar
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.graphIdeal_isArithVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:58:23.323202+00:00
 -- url     : https://prove2.me/theorems/df24a89f-69af-5e0c-ae71-8c351c8f0844

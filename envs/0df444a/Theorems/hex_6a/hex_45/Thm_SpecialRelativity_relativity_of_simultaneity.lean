@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_45.Thm_SpecialRelativity_relativity_of_simultaneity
 -- name    : SpecialRelativity.relativity_of_simultaneity
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T01:49:45.744251+00:00
 -- url     : https://prove2.me/theorems/6a452f08-6376-4105-8912-521c70ef40f7

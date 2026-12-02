@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f9.Thm_GrothendieckPD_Digits_lemma_2_5_parseval
 -- name    : GrothendieckPD.Digits.lemma_2_5_parseval
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:34:18.990134+00:00
 -- url     : https://prove2.me/theorems/c5f9a8e4-810d-4a2d-a308-98c456b2b960

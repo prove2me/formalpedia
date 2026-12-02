@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_22.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_mem_idealSmul_of_loc
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.mem_idealSmul_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:14:17.092224+00:00
 -- url     : https://prove2.me/theorems/0f226c67-ea82-5958-a45a-f023dfc02f28

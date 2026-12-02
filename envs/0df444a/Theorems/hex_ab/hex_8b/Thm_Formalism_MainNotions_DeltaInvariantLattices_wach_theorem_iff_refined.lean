@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8b.Thm_Formalism_MainNotions_DeltaInvariantLattices_wach_theorem_iff_refined
 -- name    : Formalism.MainNotions.DeltaInvariantLattices.wach_theorem_iff_refined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:43:37.618365+00:00
 -- url     : https://prove2.me/theorems/ab8bce93-5dc6-4532-b34c-c514cbad3b86

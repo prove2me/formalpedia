@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f6.Thm_Formalism_MainNotions_S_Pv_Mom_quotRightInv_closed
 -- name    : Formalism.MainNotions.S.Pv.Mom.quotRightInv_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:14:46.583952+00:00
 -- url     : https://prove2.me/theorems/73f6108c-4f72-5495-9bb9-a0e3fbe9defd

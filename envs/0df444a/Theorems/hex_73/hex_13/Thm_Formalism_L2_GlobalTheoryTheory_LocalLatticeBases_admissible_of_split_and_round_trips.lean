@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_13.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_admissible_of_split_and_round_trips
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.admissible_of_split_and_round_trips
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:27:44.045049+00:00
 -- url     : https://prove2.me/theorems/731347d4-73ae-5e4f-8eca-593988fed5af

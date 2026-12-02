@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0f.Thm_Formalism_FourierDecayAlt_P_QrCap_blockW_fix
 -- name    : Formalism.FourierDecayAlt.P.QrCap.blockW_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:57:50.545227+00:00
 -- url     : https://prove2.me/theorems/490fda8f-13d9-58bd-8664-22c6c6cd6ade

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1e.Thm_P2M_Formalism_BasicNotions_Examples__NZ_stdSide_iota_172cc907bcaa
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_stdSide_iota_172cc907bcaa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:21:45.168949+00:00
 -- url     : https://prove2.me/theorems/c21e7fee-2459-5f81-ac13-2d7eeba40d74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c5.Thm_GlobalTheory_Pass_LocDual_lenMod_span_le_of_finset
 -- name    : GlobalTheory.Pass.LocDual.lenMod_span_le_of_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:52:22.72216+00:00
 -- url     : https://prove2.me/theorems/30c5d386-0eb0-5885-90d3-3c8562da1930

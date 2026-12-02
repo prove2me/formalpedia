@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_9a.Thm_GlobalTheory_SW_Lev_red_unique
 -- name    : GlobalTheory.SW.Lev.red_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:22:27.508843+00:00
 -- url     : https://prove2.me/theorems/8a9ac6c3-ee8b-5784-8228-9c49d4e60573

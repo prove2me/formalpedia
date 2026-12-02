@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_54.Thm_Formalism_L2_Col_evFr_injective_std
 -- name    : Formalism.L2.Col.evFr_injective_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:46:47.54797+00:00
 -- url     : https://prove2.me/theorems/0c540a65-e14f-436a-b9de-eaa2ab78a57e

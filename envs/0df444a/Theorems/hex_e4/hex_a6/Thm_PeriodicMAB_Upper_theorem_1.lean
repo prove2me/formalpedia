@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a6.Thm_PeriodicMAB_Upper_theorem_1
 -- name    : PeriodicMAB.Upper.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:51.677979+00:00
 -- url     : https://prove2.me/theorems/e4a626e4-5db3-4e3b-aa9d-b88a49653f97

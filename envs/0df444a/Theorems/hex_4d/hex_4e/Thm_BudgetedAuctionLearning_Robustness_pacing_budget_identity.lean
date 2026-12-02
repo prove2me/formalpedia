@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_4e.Thm_BudgetedAuctionLearning_Robustness_pacing_budget_identity
 -- name    : BudgetedAuctionLearning.Robustness.pacing_budget_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:29:20.446894+00:00
 -- url     : https://prove2.me/theorems/4d4ea713-ffea-4999-9bc7-763d4d655952

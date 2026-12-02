@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_cf.Thm_AuctionMatroidInt_lemma_5_15
 -- name    : AuctionMatroidInt.lemma_5_15
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:27:06.287142+00:00
 -- url     : https://prove2.me/theorems/f1cf5361-3fb8-4730-84f6-175747e9bc83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a1.Thm_NestedSeatAlloc_IntPolicy_theorem1_one_step_expected_revenue_residual_identity
 -- name    : NestedSeatAlloc.IntPolicy.theorem1_one_step_expected_revenue_residual_identity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-08T04:38:23.117277+00:00
 -- url     : https://prove2.me/theorems/14a1ae51-a2cc-4539-8dfd-6fe7fdbccdd9

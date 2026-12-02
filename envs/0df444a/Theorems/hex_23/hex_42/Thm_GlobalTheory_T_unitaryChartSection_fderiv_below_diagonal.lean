@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_42.Thm_GlobalTheory_T_unitaryChartSection_fderiv_below_diagonal
 -- name    : GlobalTheory.T.unitaryChartSection_fderiv_below_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T11:42:18.032308+00:00
 -- url     : https://prove2.me/theorems/2342deac-08d1-4d4b-8e5d-408db9db6460

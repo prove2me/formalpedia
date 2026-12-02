@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a0.Thm_BookProof_QuadFockEsa_symm_equiv_hermBasisN
 -- name    : BookProof.QuadFockEsa.symm_equiv_hermBasisN
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:06:46.091709+00:00
 -- url     : https://prove2.me/theorems/94a06951-64bb-4f5a-b060-aede4d700763

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2c.Thm_P2M_GroundTheory_Heights__Heights_Inter_DeSlotAdd_proof_3942270653a0
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DeSlotAdd_proof_3942270653a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T13:27:48.81044+00:00
 -- url     : https://prove2.me/theorems/462c799a-cb37-5b27-951f-c6a1a98a005d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4b.Thm_LefebvreVariations_zero_set_crossing_continuum
 -- name    : LefebvreVariations.zero_set_crossing_continuum
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-24T22:40:48.318957+00:00
 -- url     : https://prove2.me/theorems/ad4b9417-d21a-410b-8639-59cc182becc4

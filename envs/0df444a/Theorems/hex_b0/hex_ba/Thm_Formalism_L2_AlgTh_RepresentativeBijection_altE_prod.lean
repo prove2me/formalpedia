@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ba.Thm_Formalism_L2_AlgTh_RepresentativeBijection_altE_prod
 -- name    : Formalism.L2.AlgTh.RepresentativeBijection.altE_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:11:07.532103+00:00
 -- url     : https://prove2.me/theorems/b0ba2e66-02fe-5430-85b6-88a101370ed1

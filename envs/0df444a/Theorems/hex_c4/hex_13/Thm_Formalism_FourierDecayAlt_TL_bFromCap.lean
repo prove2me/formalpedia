@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_13.Thm_Formalism_FourierDecayAlt_TL_bFromCap
 -- name    : Formalism.FourierDecayAlt.TL.bFromCap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T12:28:56.501058+00:00
 -- url     : https://prove2.me/theorems/c4136654-dfed-5281-a5d8-e2b07d14be6d

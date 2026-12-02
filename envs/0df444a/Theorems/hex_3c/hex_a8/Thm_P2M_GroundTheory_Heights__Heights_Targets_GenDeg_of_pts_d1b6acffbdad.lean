@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a8.Thm_P2M_GroundTheory_Heights__Heights_Targets_GenDeg_of_pts_d1b6acffbdad
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_GenDeg_of_pts_d1b6acffbdad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T13:51:56.05341+00:00
 -- url     : https://prove2.me/theorems/3ca8c88d-15c4-5c85-a72f-531fa159a083

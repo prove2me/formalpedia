@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cd.Thm_Arxiv1706_02824_eq21_fourth_order_coherence_factor
 -- name    : Arxiv1706_02824.eq21_fourth_order_coherence_factor
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T01:17:44.41696+00:00
 -- url     : https://prove2.me/theorems/42cdc3eb-0dfc-47a8-b922-f6f9ad8ecfa3

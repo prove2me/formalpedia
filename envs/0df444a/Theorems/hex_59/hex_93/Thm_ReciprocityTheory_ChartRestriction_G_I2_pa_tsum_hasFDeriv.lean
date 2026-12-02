@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_93.Thm_ReciprocityTheory_ChartRestriction_G_I2_pa_tsum_hasFDeriv
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.pa_tsum_hasFDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:08:52.507954+00:00
 -- url     : https://prove2.me/theorems/5993d4f8-acc8-45a9-9a66-5cb780050fdb

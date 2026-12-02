@@ -45094,12 +45094,12 @@
 {"parent": "Formalism.FourierDecayAlt.P.GermRealisation.ae_ne_zero", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfRealised", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.GermRealisation.betaL_ne_zero", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfFibres", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.GermRealisation.betaL_ne_zero", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_PsiNegBetaL", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLocOfFibres", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfFibres", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLocOfFibres", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfRealised", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLoc_of_fibres", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfFibres", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLoc_of_fibres", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfRealised", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLoc_of_realised", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocTail", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLoc_of_realised", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfRealised", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLocOfFibres", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfFibres", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLocOfFibres", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfRealised", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLoc_of_fibres", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfFibres", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLoc_of_fibres", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfRealised", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLoc_of_realised", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocTail", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.GermRealisation.germLoc_of_realised", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfRealised", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.GermRealisation.integral_inner_self_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocTail", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.GermRealisation.integral_inner_self_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfRealised", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.GermRealisation.psi_betaL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocalOfFibres", "via": ["solution", "statement"]}
@@ -46275,19 +46275,19 @@
 {"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minor", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OppositeWeylSubgroupClosed", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minor", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RankOneEmbeddings", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minor", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BetaSesquilinearity", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CompactGroupHaarExists", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationContinuousOnInvertible", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationInvarianceEverySetting", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HeisenbergLevelMinors", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HeisenbergLeviConjugationMeasure", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_JDomBoundOfNnMaj", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_JfJqSmoothOfNnMaj", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LastLevelSliceOfScalar", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_NormBallVolumes", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OppositeWeylSubgroupClosed", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RankOneEmbeddings", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BetaSesquilinearity", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CompactGroupHaarExists", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationContinuousOnInvertible", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationInvarianceEverySetting", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HeisenbergLevelMinors", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HeisenbergLeviConjugationMeasure", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_JDomBoundOfNnMaj", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_JfJqSmoothOfNnMaj", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LastLevelSliceOfScalar", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_NormBallVolumes", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OppositeWeylSubgroupClosed", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RankOneEmbeddings", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_parts", "child": "Formalism.FourierDecayAlt.P.B2x3.compactW", "via": ["solution"]}
 {"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_parts", "child": "Formalism.FourierDecayAlt.P.B2x3.haarW", "via": ["solution"]}
 {"parent": "Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_parts", "child": "Formalism.FourierDecayAlt.P.B2x6.base_vector_first_eq_one", "via": ["solution"]}
@@ -64535,8 +64535,8 @@
 {"parent": "Formalism.FourierDecayAlt.P.PBK.GermBlockL2.tendsto_rem", "child": "Formalism.FourierDecayAlt.P.PBK.tendsto_integral_inner_germ", "via": ["solution"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBK.GermBlockL2.tendsto_rem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermFibreKernels", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBK.GermBlockL2.tendsto_rem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermRealisation", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.PBK.GermD.germLoc_tail", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocTail", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.PBK.GermD.germLoc_tail", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TendstoRatioPow", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.PBK.GermD.germLoc_tail", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_GermLocTail", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.PBK.GermD.germLoc_tail", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TendstoRatioPow", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBK.GermD.memLp_abar", "child": "Formalism.FourierDecayAlt.P.PBK.memLp_abar", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBK.GermD.memLp_abar", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_MemLpBzOfSup", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.PBK.GermD.memLp_abar", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TendstoIntegralInnerGermMoving", "via": ["solution", "statement"]}
@@ -98803,14 +98803,14 @@
 {"parent": "Formalism.FourierDecayAlt.P.capelli_stabilizer", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HighestWeightPolynomials", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.capelli_stabilizer", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_QuantumMinorCommutation", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.capelli_stabilizer", "child": "Lemmata_GeneralBFactSecondTerForm_Imports", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_FrameMinor", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_AnisotropicColumnSums", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CapelliCoordinates", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CapelliTwoByTwo", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameEntries", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LemmaDDeterminantIdentity", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OperatorRepresentations", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RestrictionIrrelevantDoubleLevelOperator", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_FrameMinor", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_AnisotropicColumnSums", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CapelliCoordinates", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CapelliTwoByTwo", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameEntries", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LemmaDDeterminantIdentity", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OperatorRepresentations", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.capelli_two_by_two", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_RestrictionIrrelevantDoubleLevelOperator", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.capelli_under_integral_of_parts", "child": "Formalism.FourierDecayAlt.P.B5.ae_inSS", "via": ["solution"]}
 {"parent": "Formalism.FourierDecayAlt.P.capelli_under_integral_of_parts", "child": "Formalism.FourierDecayAlt.P.B5.ckOn_mono", "via": ["solution"]}
 {"parent": "Formalism.FourierDecayAlt.P.capelli_under_integral_of_parts", "child": "Formalism.FourierDecayAlt.P.B5.ckOn_rho", "via": ["solution"]}
@@ -99584,19 +99584,19 @@
 {"parent": "Formalism.FourierDecayAlt.P.derivative_bound_use_of_parts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BetaSesquilinearity", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.derivative_bound_use_of_parts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SeminormCompletion", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.derivative_bound_use_of_parts", "child": "Formalism_HermitianCurvature_StatementU", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_Block3MulBlocks", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateSizesOfHypotheses", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CorollaryU1Truncated", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DirectionsInParabolic", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixMul", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixTranspose", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_StatementU", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UsCost", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_of_parts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CorollaryU1Plain", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_of_parts", "child": "Formalism_HermitianCurvature_StatementU", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_of_parts", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_CutoffPlainAndSmoothed", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_of_parts", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UsCompose", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_of_parts", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UsCost", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_Block3MulBlocks", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateSizesOfHypotheses", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CorollaryU1Truncated", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DirectionsInParabolic", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixMul", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SymmetricScalarBlockMatrixTranspose", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_HermitianCurvature_StatementU", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_bound", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UsCost", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_of_parts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CorollaryU1Plain", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_of_parts", "child": "Formalism_HermitianCurvature_StatementU", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_of_parts", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_CutoffPlainAndSmoothed", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_of_parts", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UsCompose", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.derivative_cost_of_parts", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_UsCost", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.derived_coefficient_integrable", "child": "Formalism.FourierDecayAlt.P.LEx2.epCoefInt", "via": ["solution"]}
 {"parent": "Formalism.FourierDecayAlt.P.derived_coefficient_integrable", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_Cauchy", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.derived_coefficient_integrable", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DegreeOfProdLinearLe", "via": ["solution", "statement"]}

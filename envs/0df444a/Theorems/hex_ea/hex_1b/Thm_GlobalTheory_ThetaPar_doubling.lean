@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1b.Thm_GlobalTheory_ThetaPar_doubling
 -- name    : GlobalTheory.ThetaPar.doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:02:51.873445+00:00
 -- url     : https://prove2.me/theorems/ea1b5507-2f9f-58fb-a41b-dff5ee1c711e

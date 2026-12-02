@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5c.Thm_Formalism_MainNotions_N_Ln34_lifting_theorem_of_uniform_link
 -- name    : Formalism.MainNotions.N.Ln34.lifting_theorem_of_uniform_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:49:26.862985+00:00
 -- url     : https://prove2.me/theorems/2e5cc34a-5760-507a-8a32-72bbab740853

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d4.Thm_Hirsch_polynomial_hirsch_conjecture
 -- name    : Hirsch.polynomial_hirsch_conjecture
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-08-22T02:25:36.75778+00:00
 -- url     : https://prove2.me/theorems/ead410a4-c137-4987-81a0-0be6ccad0675

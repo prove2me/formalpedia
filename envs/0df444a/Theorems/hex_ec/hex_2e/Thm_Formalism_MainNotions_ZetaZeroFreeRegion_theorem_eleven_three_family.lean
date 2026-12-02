@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2e.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_theorem_eleven_three_family
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.theorem_eleven_three_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:54:38.467551+00:00
 -- url     : https://prove2.me/theorems/ec2e02a6-f8ce-5abe-bb15-1379fe05e01f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_60.Thm_KallMayerSLP_SimpleRecourse_eq_2_57_2_58
 -- name    : KallMayerSLP.SimpleRecourse.eq_2_57_2_58
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:14:05.22616+00:00
 -- url     : https://prove2.me/theorems/9b601361-988a-4b66-9286-a449bac4bb70

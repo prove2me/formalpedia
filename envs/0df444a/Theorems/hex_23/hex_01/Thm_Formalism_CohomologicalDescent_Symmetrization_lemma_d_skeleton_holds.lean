@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_01.Thm_Formalism_CohomologicalDescent_Symmetrization_lemma_d_skeleton_holds
 -- name    : Formalism.CohomologicalDescent.Symmetrization.lemma_d_skeleton_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:37:49.299424+00:00
 -- url     : https://prove2.me/theorems/23010b19-c9fe-4f8f-8699-9145a2b2e91d

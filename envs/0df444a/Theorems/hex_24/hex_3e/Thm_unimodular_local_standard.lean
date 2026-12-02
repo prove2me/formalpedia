@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3e.Thm_unimodular_local_standard
 -- name    : unimodular_local_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T11:17:49.644656+00:00
 -- url     : https://prove2.me/theorems/243e27a8-faeb-48ac-97e1-0fb23b290fec

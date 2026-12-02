@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_17.Thm_GlobalTheory_SW_Lev_coeff_cong
 -- name    : GlobalTheory.SW.Lev.coeff_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:24:40.89032+00:00
 -- url     : https://prove2.me/theorems/40174b6d-d579-44c4-8a24-83fb1a7c3903

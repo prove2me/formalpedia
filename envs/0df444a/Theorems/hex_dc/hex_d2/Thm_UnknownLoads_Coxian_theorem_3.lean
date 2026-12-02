@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d2.Thm_UnknownLoads_Coxian_theorem_3
 -- name    : UnknownLoads.Coxian.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:35:54.007104+00:00
 -- url     : https://prove2.me/theorems/dcd2f5c2-e928-42d6-9d60-828d7f28be26

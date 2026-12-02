@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2b.Thm_Formalism_L2_GlobalTheoryTheory_MergeGL2_hostAn
 -- name    : Formalism.L2.GlobalTheoryTheory.MergeGL2.hostAn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:36:05.151502+00:00
 -- url     : https://prove2.me/theorems/8a2b3acf-7dce-4a03-bd44-e5d5227fbcd5

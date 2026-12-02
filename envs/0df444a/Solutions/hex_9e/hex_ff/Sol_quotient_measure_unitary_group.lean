@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for quotient_measure_unitary_group
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-02T10:08:52.81457+00:00
+-- url     : https://prove2.me/submissions/2872dd49-69b2-48aa-9363-a8607732b5e1
+
+import Mathlib
+import Definitions.hex_9f.hex_ed.Def_Formalism_PeriodIntegrals_QuotSetU
+import Definitions.hex_1c.hex_91.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryQuotientCompactness_QuotSetUOf
+import Definitions.hex_f2.hex_7a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryQuotientCompactness_GPolar
+import Definitions.hex_d2.hex_a6.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryQuotientCompactness_UnitaryWeylCompact
+import Definitions.hex_90.hex_39.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryQuotientCompactness_IsCompactInterUnitBox
+import Definitions.hex_c5.hex_1d.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryQuotientCompactness_ExistsModularFunction
+import Definitions.hex_54.hex_76.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_QuotSetU
+import Theorems.hex_5e.hex_7e.Thm_PI_QuotSetU_UnitaryGroupMassFormula_SW_nilpotent_subgroup
+import Theorems.hex_da.hex_9a.Thm_PI_QuotSetU_UnitaryGroupMassFormula_SW_sGroup_of
+import Theorems.hex_16.hex_ae.Thm_PI_QuotSetU_UnitaryGroupMassFormula_SW_trivS_of
+import Theorems.hex_96.hex_47.Thm_PI_QuotSetU_UnitaryGroupMassFormula_SW_unipotent_radical_contracting
+import Theorems.hex_a2.hex_60.Thm_PI_QuotSetU_UnitaryGroupMassFormula_exists_modular_function
+import Theorems.hex_c2.hex_27.Thm_PI_QuotSetU_UnitaryGroupMassFormula_quotSetU_of
+import Theorems.hex_16.hex_4f.Thm_PI_QuotSetU_UnitaryGroupMassFormula_siegel_set_subset
+import Theorems.hex_b4.hex_0f.Thm_PI_QuotSetU_UnitaryGroupMassFormula_unitary_group_modular_function_trivial
+import Theorems.hex_94.hex_8b.Thm_PI_QuotSetU_UnitaryGroupMassFormula_unitary_hermitian_group
+import Theorems.hex_e0.hex_8d.Thm_PI_QuotSetU_UnitaryGroupMassFormula_unitary_weyl_compact
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+open PI.QuotSetU.UnitaryGroupMassFormula
+theorem _root_.solution : PI.QuotSetU :=
+  quotSetU_of unitary_hermitian_group siegel_set_subset (SW.sGroup_of unitary_weyl_compact) exists_modular_function unitary_group_modular_function_trivial
+    (SW.trivS_of (SW.sGroup_of unitary_weyl_compact) unitary_weyl_compact SW.nilpotent_subgroup SW.unipotent_radical_contracting)

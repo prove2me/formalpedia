@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_50.Thm_UnknownLoads_Coxian_proposition_18
 -- name    : UnknownLoads.Coxian.proposition_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:36:55.819695+00:00
 -- url     : https://prove2.me/theorems/195032f6-0d38-488c-a0ef-7f8699bb617b

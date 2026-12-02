@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6c.Thm_GMCPBandit_Regret_theorem_1
 -- name    : GMCPBandit.Regret.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:33:46.940585+00:00
 -- url     : https://prove2.me/theorems/386cd09c-2751-41ba-b131-2dc37bb0d227

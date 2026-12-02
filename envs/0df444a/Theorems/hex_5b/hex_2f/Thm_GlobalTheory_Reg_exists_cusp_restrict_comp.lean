@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2f.Thm_GlobalTheory_Reg_exists_cusp_restrict_comp
 -- name    : GlobalTheory.Reg.exists_cusp_restrict_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:52:25.509862+00:00
 -- url     : https://prove2.me/theorems/5b2f4512-279c-4d59-86b5-dc0699b549e9

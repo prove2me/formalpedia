@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_13.Thm_Formalism_MainNotions_G_ColumnFamilies_glOperatorsEmbedded_union_split
 -- name    : Formalism.MainNotions.G.ColumnFamilies.glOperatorsEmbedded_union_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:30:13.702201+00:00
 -- url     : https://prove2.me/theorems/8313686f-2112-5569-9de0-d1e673c1fbec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_6d.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_theorem_zero_of_reduced_inputs
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.theorem_zero_of_reduced_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:09:51.211129+00:00
 -- url     : https://prove2.me/theorems/9f6db96b-f6da-5f15-939a-184ee6c2cce5

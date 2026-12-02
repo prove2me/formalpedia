@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_41.Thm_GlobalTheory_SUChartSection_exists_section
 -- name    : GlobalTheory.SUChartSection.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T11:19:50.78614+00:00
 -- url     : https://prove2.me/theorems/ea41ac43-9f3f-4f5c-93ac-05e81272ed4e

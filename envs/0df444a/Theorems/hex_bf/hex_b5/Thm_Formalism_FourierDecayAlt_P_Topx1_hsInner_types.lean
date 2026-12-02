@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b5.Thm_Formalism_FourierDecayAlt_P_Topx1_hsInner_types
 -- name    : Formalism.FourierDecayAlt.P.Topx1.hsInner_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:01:44.214449+00:00
 -- url     : https://prove2.me/theorems/bfb55f34-cc0d-542a-a58b-5a1542a7a1be

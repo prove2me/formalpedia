@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_61.Thm_OneOfManyCC_lemma_3_7
 -- name    : OneOfManyCC.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:52:44.435439+00:00
 -- url     : https://prove2.me/theorems/9d61dba3-acaa-4beb-8cdf-1ec1abc87268

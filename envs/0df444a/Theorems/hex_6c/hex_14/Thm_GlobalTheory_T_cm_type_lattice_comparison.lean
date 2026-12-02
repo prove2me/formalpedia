@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_14.Thm_GlobalTheory_T_cm_type_lattice_comparison
 -- name    : GlobalTheory.T.cm_type_lattice_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T23:34:33.376016+00:00
 -- url     : https://prove2.me/theorems/6c1418bc-c7ee-41ce-b607-a65d0b7df2dd

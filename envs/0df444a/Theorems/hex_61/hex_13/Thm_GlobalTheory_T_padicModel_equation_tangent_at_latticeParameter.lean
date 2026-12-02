@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_13.Thm_GlobalTheory_T_padicModel_equation_tangent_at_latticeParameter
 -- name    : GlobalTheory.T.padicModel_equation_tangent_at_latticeParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T14:25:34.289215+00:00
 -- url     : https://prove2.me/theorems/611339e3-37c0-5671-87d7-210be6df804f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_89.Thm_ToneAtTop_Diversion_lemma_1_increasing
 -- name    : ToneAtTop.Diversion.lemma_1_increasing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:53:09.752254+00:00
 -- url     : https://prove2.me/theorems/47895a78-8ffe-4cce-b477-500009d89bb2

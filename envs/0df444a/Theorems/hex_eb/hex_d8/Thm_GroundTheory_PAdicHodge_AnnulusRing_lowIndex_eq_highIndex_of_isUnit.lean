@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d8.Thm_GroundTheory_PAdicHodge_AnnulusRing_lowIndex_eq_highIndex_of_isUnit
 -- name    : GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T13:41:31.021338+00:00
 -- url     : https://prove2.me/theorems/ebd82611-f4ed-52d5-8a47-d2534a0fb5b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_36.Thm_GlobalTheory_EtaleMeasure_mu_piece
 -- name    : GlobalTheory.EtaleMeasure.mu_piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:04:40.159779+00:00
 -- url     : https://prove2.me/theorems/5b367adc-1e6e-5a19-8abc-549d9b6bbf61

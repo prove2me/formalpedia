@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_bf.Thm_GlobalTheory_CompanionTheory_TorusCh_Signs_additive
 -- name    : GlobalTheory.CompanionTheory.TorusCh.Signs.additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:26:39.012942+00:00
 -- url     : https://prove2.me/theorems/2ebf06cf-8076-57a1-83d6-e49f62457bb7

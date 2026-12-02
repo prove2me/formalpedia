@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_10.Thm_GuanQinQDP_Restricted_Supplement_transport_contraction
 -- name    : GuanQinQDP.Restricted.Supplement.transport_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T12:38:21.068833+00:00
 -- url     : https://prove2.me/theorems/1a104843-1336-4132-8e44-a8915acc9ebf

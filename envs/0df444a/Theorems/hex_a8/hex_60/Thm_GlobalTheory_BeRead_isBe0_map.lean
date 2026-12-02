@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_60.Thm_GlobalTheory_BeRead_isBe0_map
 -- name    : GlobalTheory.BeRead.isBe0_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:16:39.292211+00:00
 -- url     : https://prove2.me/theorems/a860c54c-732d-591f-9cec-b32eaaf7eba4

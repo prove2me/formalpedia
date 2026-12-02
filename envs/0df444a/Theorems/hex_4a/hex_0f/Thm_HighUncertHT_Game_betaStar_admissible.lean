@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_0f.Thm_HighUncertHT_Game_betaStar_admissible
 -- name    : HighUncertHT.Game.betaStar_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:36:19.56098+00:00
 -- url     : https://prove2.me/theorems/4a0fec65-b82d-4af2-b13e-796cbe97fc87

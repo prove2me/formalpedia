@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_29.Thm_NestedLogitAssort_DeltaGrid_xhat_nonneg
 -- name    : NestedLogitAssort.DeltaGrid.xhat_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:09:35.480109+00:00
 -- url     : https://prove2.me/theorems/5529f929-1583-4e21-932f-a0c59aaf9a69

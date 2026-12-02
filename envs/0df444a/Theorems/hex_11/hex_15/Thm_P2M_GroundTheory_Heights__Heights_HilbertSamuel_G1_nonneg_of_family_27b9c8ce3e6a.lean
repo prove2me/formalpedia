@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_15.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G1_nonneg_of_family_27b9c8ce3e6a
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_G1_nonneg_of_family_27b9c8ce3e6a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T04:22:14.140128+00:00
 -- url     : https://prove2.me/theorems/111546c3-f66b-523b-ab8e-15bdb63a8006

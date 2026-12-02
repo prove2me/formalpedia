@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_66.Thm_PositivityTheory_KReal_jHarm_polChi_homog
 -- name    : PositivityTheory.KReal.jHarm_polChi_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:51:38.877126+00:00
 -- url     : https://prove2.me/theorems/9866e773-e74b-44eb-abc9-4f0021bce51e

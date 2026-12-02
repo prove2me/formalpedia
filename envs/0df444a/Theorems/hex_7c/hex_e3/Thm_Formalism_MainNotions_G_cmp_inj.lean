@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e3.Thm_Formalism_MainNotions_G_cmp_inj
 -- name    : Formalism.MainNotions.G.cmp_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:43:27.075193+00:00
 -- url     : https://prove2.me/theorems/7ce3db56-fb7d-49d8-8dc5-9e6de738ee63

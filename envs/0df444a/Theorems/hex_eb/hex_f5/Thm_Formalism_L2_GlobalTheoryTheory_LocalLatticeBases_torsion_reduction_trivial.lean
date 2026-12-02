@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f5.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_torsion_reduction_trivial
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.torsion_reduction_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:32:23.857233+00:00
 -- url     : https://prove2.me/theorems/ebf55957-64b2-4c2b-8678-efd4dde56a19

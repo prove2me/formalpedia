@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_72.Thm_GlobalTheory_ThetaPar_logc_per
 -- name    : GlobalTheory.ThetaPar.logc_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:32:20.58003+00:00
 -- url     : https://prove2.me/theorems/9172ff44-0dec-5f58-be89-637f2a4ed02b

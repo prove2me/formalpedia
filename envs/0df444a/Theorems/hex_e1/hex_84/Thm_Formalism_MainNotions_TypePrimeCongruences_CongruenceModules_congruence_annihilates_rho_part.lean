@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_84.Thm_Formalism_MainNotions_TypePrimeCongruences_CongruenceModules_congruence_annihilates_rho_part
 -- name    : Formalism.MainNotions.TypePrimeCongruences.CongruenceModules.congruence_annihilates_rho_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:51:33.806249+00:00
 -- url     : https://prove2.me/theorems/e184bc3a-e423-53e5-bf77-0a02138522cf

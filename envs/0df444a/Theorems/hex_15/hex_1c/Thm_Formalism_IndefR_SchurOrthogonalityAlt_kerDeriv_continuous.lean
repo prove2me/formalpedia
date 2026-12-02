@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1c.Thm_Formalism_IndefR_SchurOrthogonalityAlt_kerDeriv_continuous
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.kerDeriv_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:39:47.147054+00:00
 -- url     : https://prove2.me/theorems/151c2835-af44-50fc-b7bb-92e01ed152b4

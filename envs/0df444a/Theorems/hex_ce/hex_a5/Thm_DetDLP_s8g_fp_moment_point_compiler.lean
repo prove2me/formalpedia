@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a5.Thm_DetDLP_s8g_fp_moment_point_compiler
 -- name    : DetDLP.s8g_fp_moment_point_compiler
--- status  : Open
+-- status  : Proved
 -- author  : @Bingsheng
 -- created : 2026-11-24T19:58:57.0618+00:00
 -- url     : https://prove2.me/theorems/cea5a202-5f71-439c-a856-3161c80bf574

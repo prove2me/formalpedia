@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ca.Thm_UpperTheory_V_AlgebraTools_regCosetFour
 -- name    : UpperTheory.V.AlgebraTools.regCosetFour
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T02:28:22.710768+00:00
 -- url     : https://prove2.me/theorems/bccaa588-85ce-506d-842a-0c309e87369e

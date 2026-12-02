@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f4.Thm_SelfStructIS_LogEff_lemma_A_7
 -- name    : SelfStructIS.LogEff.lemma_A_7
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:30:33.109639+00:00
 -- url     : https://prove2.me/theorems/c2f4e073-03a9-47e8-9e94-7714e4bb4017

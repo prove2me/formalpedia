@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_2c.Thm_GlobalTheory_T_measurable_nsq_and_psi_of_isSecOn
 -- name    : GlobalTheory.T.measurable_nsq_and_psi_of_isSecOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:00:04.941058+00:00
 -- url     : https://prove2.me/theorems/692c810a-c5ee-57bf-963a-eab0816e346c

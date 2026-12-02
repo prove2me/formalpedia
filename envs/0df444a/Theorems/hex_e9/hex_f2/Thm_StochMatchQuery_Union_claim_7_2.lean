@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f2.Thm_StochMatchQuery_Union_claim_7_2
 -- name    : StochMatchQuery.Union.claim_7_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:11:32.552349+00:00
 -- url     : https://prove2.me/theorems/e9f2d9db-2ca6-4d50-8ad9-f9b196c13a39

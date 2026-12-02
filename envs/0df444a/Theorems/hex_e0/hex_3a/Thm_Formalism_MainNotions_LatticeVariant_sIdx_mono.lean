@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3a.Thm_Formalism_MainNotions_LatticeVariant_sIdx_mono
 -- name    : Formalism.MainNotions.LatticeVariant.sIdx_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:36:53.080574+00:00
 -- url     : https://prove2.me/theorems/e03a39d0-a73f-5f7f-9cdd-cb44db577ad0

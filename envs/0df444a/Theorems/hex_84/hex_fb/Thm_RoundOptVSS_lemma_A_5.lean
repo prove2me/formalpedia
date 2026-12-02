@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_fb.Thm_RoundOptVSS_lemma_A_5
 -- name    : RoundOptVSS.lemma_A_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T05:05:51.66516+00:00
 -- url     : https://prove2.me/theorems/84fb4481-735d-43e0-b6db-d9da5eddfa90

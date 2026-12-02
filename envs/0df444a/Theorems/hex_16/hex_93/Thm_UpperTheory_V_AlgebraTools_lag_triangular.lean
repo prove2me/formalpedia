@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_93.Thm_UpperTheory_V_AlgebraTools_lag_triangular
 -- name    : UpperTheory.V.AlgebraTools.lag_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:41:18.400921+00:00
 -- url     : https://prove2.me/theorems/1693550a-8f74-43df-9973-263609516db9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_da.Thm_UpperTheory_Prune_bkExt_holds
 -- name    : UpperTheory.Prune.bkExt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:12:07.890565+00:00
 -- url     : https://prove2.me/theorems/17da65c4-0357-5dd2-b61b-2181862f50ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_26.Thm_GlobalTheory_T_exists_secNorm_inputsR_of_inputsNet
 -- name    : GlobalTheory.T.exists_secNorm_inputsR_of_inputsNet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:21:59.858048+00:00
 -- url     : https://prove2.me/theorems/0426f71e-2fb1-59d5-b063-fee2453d6f57

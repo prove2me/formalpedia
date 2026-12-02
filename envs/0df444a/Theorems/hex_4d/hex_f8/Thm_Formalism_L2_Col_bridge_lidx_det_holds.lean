@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f8.Thm_Formalism_L2_Col_bridge_lidx_det_holds
 -- name    : Formalism.L2.Col.bridge_lidx_det_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T05:38:21.328063+00:00
 -- url     : https://prove2.me/theorems/4df820d7-7b00-45cc-ad8a-9b5e3b2394c5

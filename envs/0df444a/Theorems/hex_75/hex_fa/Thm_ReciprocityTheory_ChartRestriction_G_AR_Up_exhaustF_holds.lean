@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fa.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_exhaustF_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.exhaustF_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T14:25:07.36453+00:00
 -- url     : https://prove2.me/theorems/75fa0e0b-3099-49ee-9680-bafdfb1d247a

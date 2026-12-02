@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a1.Thm_GlobalTheory_T_lintegral_flagUnipotent_eq_stabilizer_times_section
 -- name    : GlobalTheory.T.lintegral_flagUnipotent_eq_stabilizer_times_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:42:57.558201+00:00
 -- url     : https://prove2.me/theorems/38a121be-6951-5cf5-b74b-e2e70695f29e

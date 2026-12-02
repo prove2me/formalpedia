@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ef.Thm_GlobalTheory_T_dense_nonvanishingSet_of_ne_zero_on_components
 -- name    : GlobalTheory.T.dense_nonvanishingSet_of_ne_zero_on_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:21:50.864177+00:00
 -- url     : https://prove2.me/theorems/c8ef6aff-1bdf-5a41-8b8c-360c384c7286

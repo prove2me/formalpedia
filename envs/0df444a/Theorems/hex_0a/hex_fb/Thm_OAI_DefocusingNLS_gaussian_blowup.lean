@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fb.Thm_OAI_DefocusingNLS_gaussian_blowup
 -- name    : OAI.DefocusingNLS.gaussian_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T22:25:07.29788+00:00
 -- url     : https://prove2.me/theorems/0afb26c8-07ef-5e3a-beb5-7f5c2142e00b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c7.Thm_LevelTowerAlt_vertical_factor_smooth_line
 -- name    : LevelTowerAlt.vertical_factor_smooth_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:49:10.471385+00:00
 -- url     : https://prove2.me/theorems/abc7f0af-8b7b-4159-8f24-98419899ff8c

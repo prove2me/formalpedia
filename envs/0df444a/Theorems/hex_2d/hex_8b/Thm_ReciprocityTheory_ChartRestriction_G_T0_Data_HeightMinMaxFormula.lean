@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8b.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_HeightMinMaxFormula
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.HeightMinMaxFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T06:08:48.309283+00:00
 -- url     : https://prove2.me/theorems/2d8b90ad-9fa8-4384-a70d-b7eddc03e809

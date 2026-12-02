@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7d.Thm_Formalism_L2_FormalSeriesBounds_VS_AA_eq
 -- name    : Formalism.L2.FormalSeriesBounds.VS.AA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:14:41.772118+00:00
 -- url     : https://prove2.me/theorems/227df71a-8a91-507c-8349-d37c18240452

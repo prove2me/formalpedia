@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b9.Thm_GlobalTheory_LettersCheck_lminor_sgn
 -- name    : GlobalTheory.LettersCheck.lminor_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:28:15.456328+00:00
 -- url     : https://prove2.me/theorems/04b91b5b-2a0b-5296-b762-29a3183a58dd

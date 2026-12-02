@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0a.Thm_LawlerCompress_TardyJobs_theorem_1_1
 -- name    : LawlerCompress.TardyJobs.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T16:27:49.00821+00:00
 -- url     : https://prove2.me/theorems/440a1b3f-0462-45c7-9747-eb83d4f0d559

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5a.Thm_ExpanderBIS_HardCore_lemma_18
 -- name    : ExpanderBIS.HardCore.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T04:35:43.782985+00:00
 -- url     : https://prove2.me/theorems/f75a1120-c9f8-4606-95ee-47aa65a74075

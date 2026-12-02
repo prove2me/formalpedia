@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_cd.Thm_Sennott1989_AvgCost_theorem_ii
 -- name    : Sennott1989.AvgCost.theorem_ii
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:42:34.231834+00:00
 -- url     : https://prove2.me/theorems/97cd7ae2-890c-4861-a87b-697e842f9e47

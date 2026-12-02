@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1b.Thm_MaxIsoVertexCuts_Shredders_lemma_1_8
 -- name    : MaxIsoVertexCuts.Shredders.lemma_1_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:01:11.570979+00:00
 -- url     : https://prove2.me/theorems/da1b7ebe-e0fe-4b73-b126-770b7982885b

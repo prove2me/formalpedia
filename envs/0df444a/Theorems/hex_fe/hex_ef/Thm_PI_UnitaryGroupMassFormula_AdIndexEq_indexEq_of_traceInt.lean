@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ef.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_indexEq_of_traceInt
 -- name    : PI.UnitaryGroupMassFormula.AdIndexEq.indexEq_of_traceInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:11:03.613355+00:00
 -- url     : https://prove2.me/theorems/feef6feb-5340-517f-9d17-fe904aca6290

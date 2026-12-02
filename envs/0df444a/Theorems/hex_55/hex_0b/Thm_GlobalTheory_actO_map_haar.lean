@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0b.Thm_GlobalTheory_actO_map_haar
 -- name    : GlobalTheory.actO_map_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T18:04:28.206214+00:00
 -- url     : https://prove2.me/theorems/550b936a-098e-5dae-84e7-2eb83a13b11c

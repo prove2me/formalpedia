@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c1.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_aeval_eq_zero_of_mem_be64c4e24d3f
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_aeval_eq_zero_of_mem_be64c4e24d3f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:27:58.809467+00:00
 -- url     : https://prove2.me/theorems/9ac128a2-e88d-5a57-bd98-ce783d676987

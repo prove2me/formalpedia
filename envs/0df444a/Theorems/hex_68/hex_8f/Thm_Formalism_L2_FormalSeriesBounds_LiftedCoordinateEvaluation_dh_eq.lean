@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_8f.Thm_Formalism_L2_FormalSeriesBounds_LiftedCoordinateEvaluation_dh_eq
 -- name    : Formalism.L2.FormalSeriesBounds.LiftedCoordinateEvaluation.dh_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:17:20.324037+00:00
 -- url     : https://prove2.me/theorems/688f3712-732a-492c-aa70-685e06747822

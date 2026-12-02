@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_75.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IO_semiChar_of_HfInt
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IO.semiChar_of_HfInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T07:30:55.3267+00:00
 -- url     : https://prove2.me/theorems/2d75d09b-2faf-4e8a-893b-cce6a7b262e2

@@ -2513,9 +2513,9 @@
 {"parent": "GlobalTheory.PlaceBridge.mem_GK_iff", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_GoodChi", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceBridge.mem_GK_iff", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceBridge.mem_GK_iff", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteDimensionalAdjoinRange", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Global.RationalSymbol.padicRingEquiv_finiteProj", "child": "GroundTheory_GlobalFields_NormResidueSymbol_RationalCyclotomic", "via": ["statement"]}
-{"parent": "GroundTheory.Global.RationalSymbol.padicRingEquiv_finiteProj", "child": "GroundTheory_GlobalFields_NormResidueSymbol_Rational", "via": ["statement"]}
-{"parent": "GroundTheory.Global.RationalSymbol.padicRingEquiv_finiteProj", "child": "GroundTheory_GlobalFields_NormResidueSymbol_RationalDiagonal", "via": ["statement"]}
+{"parent": "GroundTheory.Global.RationalSymbol.padicRingEquiv_finiteProj", "child": "GroundTheory_GlobalFields_NormResidueSymbol_RationalCyclotomic", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Global.RationalSymbol.padicRingEquiv_finiteProj", "child": "GroundTheory_GlobalFields_NormResidueSymbol_Rational", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Global.RationalSymbol.padicRingEquiv_finiteProj", "child": "GroundTheory_GlobalFields_NormResidueSymbol_RationalDiagonal", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLatticeBaseChangeStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLatticeBaseChangeStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__MatrixLemma_65ec0581b03e3cb3", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLatticeBaseChangeStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLatticeBaseChange", "via": ["statement"]}
@@ -3644,19 +3644,19 @@
 {"parent": "AesGcmKdw256.Casc2Seg.out_v31", "child": "KdwB000", "via": ["solution", "statement"]}
 {"parent": "AesGcmKdw256.Casc2Seg.out_v31", "child": "Arm64_ISA_Semantics", "via": ["solution", "statement"]}
 {"parent": "AesGcmKdw256.Casc2Seg.out_v31", "child": "AesGcmDebian_Spec", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_PairingNondegenerateHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_FkMapInitMinor", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_NablaIndependenceHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_LatticeBasisExistsHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_StdDual", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_PairBDual", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_NablaRoundFreeHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_FkPderivBlockEmbNe", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_NabDual", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_BaseCh", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_WeTransposeWordTransposeWord", "via": ["statement"]}
-{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_TauLatticeLatticeHolds", "via": ["statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_PairingNondegenerateHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_FkMapInitMinor", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_NablaIndependenceHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_LatticeBasisExistsHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_StdDual", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_PairBDual", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_NablaRoundFreeHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_FkPderivBlockEmbNe", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_NabDual", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_BaseCh", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_WeTransposeWordTransposeWord", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.DIV.basisAtEx", "child": "Formalism_LocalToGlobal_Columns_CoefficientsModP_TauLatticeLatticeHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WaveSpd.IntDeriv.hasDerivAt_dt", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DerivIntegralCompactSupport", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WaveSpd.IntDeriv.hasDerivAt_dt", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Rr", "via": ["solution", "statement"]}
 {"parent": "MassDataIdxSteps.firstLattice_mem_local", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeIndices_FirstRaisingMemEquivariant", "via": ["solution", "statement"]}
@@ -5029,11 +5029,11 @@
 {"parent": "P2M_GlobalTheory_T_exists_continuousOn_polar_log__86cb88877f41", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsContinuousOnPolarLogStatement", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_T_exists_continuousOn_polar_log__86cb88877f41", "child": "Formalism_SharpRestriction_Divisibility_SchurIrreducible", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_T_exists_continuousOn_polar_log__86cb88877f41", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsContinuousOnPolarLog", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePPTAvg", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePLimTy", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieCartFB", "via": ["statement"]}
-{"parent": "Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin", "child": "Formalism_LocalToGlobal_CharacterGerms_CoeffSubstEqSum", "via": ["statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePPTAvg", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTiePLimTy", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin", "child": "Formalism_LocalToGlobal_CharacterGerms_RowTieCartFB", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.FormalSeriesBounds.LimTy.constantCoeff_lin", "child": "Formalism_LocalToGlobal_CharacterGerms_CoeffSubstEqSum", "via": ["solution", "statement"]}
 {"parent": "Formalism_SharpRestriction_CuspSpanNormBounds_UnimodularSchurMeasures_DedekindResidueLeOfAdmitted", "child": "Formalism_FlagUnipotentLattices_CoveringRadius2", "via": ["statement"]}
 {"parent": "Formalism_SharpRestriction_CuspSpanNormBounds_UnimodularSchurMeasures_DedekindResidueLeOfAdmitted", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PlaceDegreeData", "via": ["statement"]}
 {"parent": "Formalism_SharpRestriction_CuspSpanNormBounds_UnimodularSchurMeasures_DedekindResidueLeOfAdmitted", "child": "Formalism_FlagUnipotentLattices_HalfDifferenceL1Bound", "via": ["statement"]}
@@ -5509,12 +5509,12 @@
 {"parent": "GlobalTheory.Ex.TwNest.qEq_of_twRel", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationSeriesTermsNestStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.TwNest.qEq_of_twRel", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaConstantTermRepresentativeDependenceStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.TwNest.qEq_of_twRel", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TwistTxNest", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PotentiallyCrystallineModuleEqCrystallineRestricStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpanLStable", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ComplementedSup", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_NDLocE", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitOfClosure", "via": ["statement"]}
-{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsStableComplActK", "via": ["statement"]}
+{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PotentiallyCrystallineModuleEqCrystallineRestricStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpanLStable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ComplementedSup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_NDLocE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SplitOfClosure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BlockSum.hasRelCompl_finset", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsStableComplActK", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LocalQuadraticParts.valuation_bound_of_unrounded", "child": "Formalism_SharpRestriction_Divisibility_PlaceRankTwoOne", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LocalQuadraticParts.valuation_bound_of_unrounded", "child": "Formalism_SharpRestriction_Divisibility_LocalQuadraticParts", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LocalQuadraticParts.valuation_bound_of_unrounded", "child": "Formalism_LocalRingCardinality_DataNChoice", "via": ["solution", "statement"]}
@@ -5561,53 +5561,53 @@
 {"parent": "Formalism.MainNotions.ShortIntervalPrimes.proposition_eleven_one_family", "child": "Formalism_GL3MeanSquares_HookFormulaTorsion_PsiZeroIntegral", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ShortIntervalPrimes.proposition_eleven_one_family", "child": "Formalism_SharpRestriction_GlobalSchurBounds_FirstClaimLemmaTwoFourOfLemmaTwoThree", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ShortIntervalPrimes.proposition_eleven_one_family", "child": "Formalism_GL3MeanSquares_HookFormulaTorsion_ShortIntervalImpliesProgressionsStatement", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_KernelTermsInvariantBoundedProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ActionsPreserveMeasuresProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_KernelSeriesConvergesProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DualNumberUnitMulDecomposition", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DiagonalTruncatedIntegral", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfPack", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_CuspRegionVolumeFiniteProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfFell", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HolomorphicOnHalfPlaneFinsetSum", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ExtendMatrixByIdentityAlongIndicesMul", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormulaProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HeightsOnQuotientProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_EllipticTermsContributionProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_CayleyTransformProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfFcen", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfFhyp", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_FiniteSystemProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_UnipotentTermsContributionProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_E6OfLinearTraceIdentity", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_RSubPowApply", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_SplitTsum", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_UnipotentIntegrandVanishesProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_FinalTF", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfKapInt", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfLinTr", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfFsum", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DiagonalTermsContributionProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HyperbolicKappaPropertiesProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_InverseSeriesSummable", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_UpperHalfPlaneCoordinatesProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_E5OfReproducingFormula", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfMult", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_KernelInverseSymmetry", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_KernelTraceBoundProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_KernelSumBoundedProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfKapSum", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfEcut", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HalfPlaneMeasureInvariantProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ActionIntegralSwapProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ContinuousCompTorusMap", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DiagonalIntegrandVanishesProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_AutomorphyFactorScalarMatrix", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HyperbolicBallVolumeProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ImaginaryPartBoundProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_CountingMeasureInvarianceProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_AutomorphyFactorKernelAlgebraProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_OrbitCoverProof", "via": ["statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_KernelTermsInvariantBoundedProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ActionsPreserveMeasuresProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_KernelSeriesConvergesProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DualNumberUnitMulDecomposition", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DiagonalTruncatedIntegral", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfPack", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_CuspRegionVolumeFiniteProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfFell", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HolomorphicOnHalfPlaneFinsetSum", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ExtendMatrixByIdentityAlongIndicesMul", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormulaProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HeightsOnQuotientProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_EllipticTermsContributionProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_CayleyTransformProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfFcen", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfFhyp", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_FiniteSystemProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_UnipotentTermsContributionProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_E6OfLinearTraceIdentity", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_RSubPowApply", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_SplitTsum", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_UnipotentIntegrandVanishesProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_FinalTF", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfKapInt", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfLinTr", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfFsum", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DiagonalTermsContributionProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HyperbolicKappaPropertiesProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_InverseSeriesSummable", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_UpperHalfPlaneCoordinatesProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_E5OfReproducingFormula", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfMult", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_KernelInverseSymmetry", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_KernelTraceBoundProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_KernelSumBoundedProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfKapSum", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_PfEcut", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HalfPlaneMeasureInvariantProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ActionIntegralSwapProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ContinuousCompTorusMap", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_DiagonalIntegrandVanishesProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_AutomorphyFactorScalarMatrix", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HyperbolicBallVolumeProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_ImaginaryPartBoundProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_CountingMeasureInvarianceProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_AutomorphyFactorKernelAlgebraProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.linear_trace_identity_holds", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_OrbitCoverProof", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.K.hsOfKer", "child": "GroundTheory_AutomorphicForms_TraceClass", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.ConvolutionTheory.K.hsOfKer", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_HsOfKer", "via": ["solution", "statement"]}
 {"parent": "GRHLean.Filling.xRows_conjTranspose_mul_eq", "child": "GRHLeanT189", "via": ["solution", "statement"]}

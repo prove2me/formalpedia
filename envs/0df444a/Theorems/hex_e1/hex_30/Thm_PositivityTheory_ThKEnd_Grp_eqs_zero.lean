@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_30.Thm_PositivityTheory_ThKEnd_Grp_eqs_zero
 -- name    : PositivityTheory.ThKEnd.Grp.eqs_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:37:34.195046+00:00
 -- url     : https://prove2.me/theorems/e130623b-718f-596a-ad62-c5b1017fee38

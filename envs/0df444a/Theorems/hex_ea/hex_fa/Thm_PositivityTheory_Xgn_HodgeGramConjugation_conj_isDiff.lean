@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_fa.Thm_PositivityTheory_Xgn_HodgeGramConjugation_conj_isDiff
 -- name    : PositivityTheory.Xgn.HodgeGramConjugation.conj_isDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:56:38.675012+00:00
 -- url     : https://prove2.me/theorems/eafa80ef-ec4f-5a41-9621-69b7fb8467b4

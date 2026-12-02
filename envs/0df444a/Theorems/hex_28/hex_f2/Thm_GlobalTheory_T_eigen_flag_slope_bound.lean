@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f2.Thm_GlobalTheory_T_eigen_flag_slope_bound
 -- name    : GlobalTheory.T.eigen_flag_slope_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:35:47.488441+00:00
 -- url     : https://prove2.me/theorems/28f20392-0e50-4b03-a058-979bb32446a9

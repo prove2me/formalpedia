@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_01.Thm_Formalism_L2_SG_EvalTOnto_rows_eq_hom
 -- name    : Formalism.L2.SG.EvalTOnto.rows_eq_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T15:30:14.685208+00:00
 -- url     : https://prove2.me/theorems/920119c0-1e87-5847-b26c-f7d47643f570

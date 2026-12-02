@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9c.Thm_GlobalTheory_T_exists_finset_image_mem_subring
 -- name    : GlobalTheory.T.exists_finset_image_mem_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:29:23.210335+00:00
 -- url     : https://prove2.me/theorems/7f9c6a06-4e8e-5f94-97d5-7498009abb1d

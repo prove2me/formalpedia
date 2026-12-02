@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_86.Thm_GlobalTheory_PassPolyPow_main
 -- name    : GlobalTheory.PassPolyPow.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:16:02.752059+00:00
 -- url     : https://prove2.me/theorems/87869681-642e-5dc6-90ca-feb3b9e7e059

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a0.Thm_FlowAllocationGames_UnitRanking_theorem_9_optimal_strong_equilibrium
 -- name    : FlowAllocationGames.UnitRanking.theorem_9_optimal_strong_equilibrium
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:42:58.361998+00:00
 -- url     : https://prove2.me/theorems/c9a0b697-6666-4873-9aa6-bfe1ac458f22

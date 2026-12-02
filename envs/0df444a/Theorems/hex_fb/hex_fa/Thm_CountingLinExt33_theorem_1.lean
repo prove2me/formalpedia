@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fa.Thm_CountingLinExt33_theorem_1
 -- name    : CountingLinExt33.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:27:15.369334+00:00
 -- url     : https://prove2.me/theorems/fbfa955f-55aa-561c-9109-e56aad609db6

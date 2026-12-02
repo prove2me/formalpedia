@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.WorkerC.regularMaximumClockExistence
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-29T23:22:56.855131+00:00
 -- url     : https://prove2.me/submissions/30b99704-8756-48b5-910a-e61b17deab1e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_73.hex_00.Thm_Kyprianou_Ch06_WorkerC1_regularDelayedMeshLocallyUniformLimit
 import Theorems.hex_76.hex_0e.Thm_Kyprianou_Ch06_WorkerC1_greedyMeshLimitClockProperties

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_67.Thm_PositivityTheory_Xgp_t_tsg_smul
 -- name    : PositivityTheory.Xgp.t_tsg_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:10:50.659499+00:00
 -- url     : https://prove2.me/theorems/a167a684-3e05-5b26-8dc1-eaa6addae7c0

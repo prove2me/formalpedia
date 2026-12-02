@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c2.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_TransM_unitary_of_Qm
 -- name    : ReciprocityTheory.ChartRestriction.DS.Mult1.TransM.unitary_of_Qm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:00:34.079242+00:00
 -- url     : https://prove2.me/theorems/9ac26b89-6ca2-46f7-87bc-1e9bb6fffb6b

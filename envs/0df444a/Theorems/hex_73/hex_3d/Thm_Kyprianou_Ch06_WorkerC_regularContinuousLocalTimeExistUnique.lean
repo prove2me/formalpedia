@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_3d.Thm_Kyprianou_Ch06_WorkerC_regularContinuousLocalTimeExistUnique
 -- name    : Kyprianou.Ch06.WorkerC.regularContinuousLocalTimeExistUnique
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T22:38:13.674744+00:00
 -- url     : https://prove2.me/theorems/733d130a-b018-523e-9528-2bdaa2a9d668

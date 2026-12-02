@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_16.Thm_Formalism_ExponentWindows_E_Prim_constant_model_setting
 -- name    : Formalism.ExponentWindows.E.Prim.constant_model_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:34:16.650135+00:00
 -- url     : https://prove2.me/theorems/f916aa8f-7523-5e2b-b48c-6e58126b72b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_10.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_lemGB_of
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.lemGB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:36:43.82442+00:00
 -- url     : https://prove2.me/theorems/d1108ae0-33aa-5e44-bede-ccf7a7851337

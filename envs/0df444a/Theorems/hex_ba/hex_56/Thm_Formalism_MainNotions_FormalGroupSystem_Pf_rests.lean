@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_56.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_rests
 -- name    : Formalism.MainNotions.FormalGroupSystem.Pf.rests
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:34:19.476162+00:00
 -- url     : https://prove2.me/theorems/ba565475-fa64-5562-8402-28541d6c2bb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_12.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_UpDivD_wSk_eq
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.UpDivD.wSk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:03:19.016317+00:00
 -- url     : https://prove2.me/theorems/fa126690-e291-56a5-a248-3756db71052a

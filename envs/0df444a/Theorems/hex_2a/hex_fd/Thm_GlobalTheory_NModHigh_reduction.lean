@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_fd.Thm_GlobalTheory_NModHigh_reduction
 -- name    : GlobalTheory.NModHigh.reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T17:40:18.665932+00:00
 -- url     : https://prove2.me/theorems/2afddbd0-b722-466f-a522-b40f35f986ba

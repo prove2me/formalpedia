@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ef.Thm_Formalism_IndefR_Tow_SobPf_Chart_oneProd_mem
 -- name    : Formalism.IndefR.Tow.SobPf.Chart.oneProd_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:51:05.985713+00:00
 -- url     : https://prove2.me/theorems/56efcb47-74a3-5d5f-9125-ee33dff2626e

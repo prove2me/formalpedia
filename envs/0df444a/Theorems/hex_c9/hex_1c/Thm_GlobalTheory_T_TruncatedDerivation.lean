@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1c.Thm_GlobalTheory_T_TruncatedDerivation
 -- name    : GlobalTheory.T.TruncatedDerivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:27:27.048788+00:00
 -- url     : https://prove2.me/theorems/c91c389d-aaa4-5134-bc2a-46f59b06703b

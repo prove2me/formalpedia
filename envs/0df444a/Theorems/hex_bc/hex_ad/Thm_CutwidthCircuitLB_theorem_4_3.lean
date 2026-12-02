@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ad.Thm_CutwidthCircuitLB_theorem_4_3
 -- name    : CutwidthCircuitLB.theorem_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:28:58.723539+00:00
 -- url     : https://prove2.me/theorems/bcad91c9-798c-4286-b52b-2264cd5879b3

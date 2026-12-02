@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_fb.Thm_GlobalTheory_OTY_exists_linComb_ne_zero_on_finset
 -- name    : GlobalTheory.OTY.exists_linComb_ne_zero_on_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:03:54.044135+00:00
 -- url     : https://prove2.me/theorems/54fba523-64b4-586a-ad8e-c35ee9c63925

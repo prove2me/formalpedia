@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1b.Thm_Formalism_L2_SG_Closed_RowsBij_holds
 -- name    : Formalism.L2.SG.Closed.RowsBij_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T15:10:59.831624+00:00
 -- url     : https://prove2.me/theorems/e81bcb51-0269-5407-bae8-c5d567aa3f6d

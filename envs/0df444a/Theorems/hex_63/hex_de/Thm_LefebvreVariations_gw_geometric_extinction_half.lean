@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_de.Thm_LefebvreVariations_gw_geometric_extinction_half
 -- name    : LefebvreVariations.gw_geometric_extinction_half
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:25:57.274807+00:00
 -- url     : https://prove2.me/theorems/63deb3da-5942-5212-8e6e-e37e2d1c0890

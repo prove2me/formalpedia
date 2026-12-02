@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_56.Thm_Formalism_L2_GlobalTheoryTheory_Loss_pf_sum_Sig_le
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.pf_sum_Sig_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:37:38.154999+00:00
 -- url     : https://prove2.me/theorems/7d56d6c4-de8f-458c-965c-c85aa1a19604

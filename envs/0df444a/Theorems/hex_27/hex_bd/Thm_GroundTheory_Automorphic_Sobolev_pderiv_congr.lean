@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bd.Thm_GroundTheory_Automorphic_Sobolev_pderiv_congr
 -- name    : GroundTheory.Automorphic.Sobolev.pderiv_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:34:48.471629+00:00
 -- url     : https://prove2.me/theorems/27bd8c22-2078-4a9a-8796-8930a4c3f30f

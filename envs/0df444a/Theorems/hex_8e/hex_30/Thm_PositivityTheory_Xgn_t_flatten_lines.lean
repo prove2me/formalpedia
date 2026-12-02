@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_30.Thm_PositivityTheory_Xgn_t_flatten_lines
 -- name    : PositivityTheory.Xgn.t_flatten_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:28:19.115993+00:00
 -- url     : https://prove2.me/theorems/8e306577-4684-54de-9758-525b5b451680

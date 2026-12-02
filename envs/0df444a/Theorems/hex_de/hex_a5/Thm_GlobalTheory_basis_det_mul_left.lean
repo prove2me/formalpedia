@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a5.Thm_GlobalTheory_basis_det_mul_left
 -- name    : GlobalTheory.basis_det_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T00:18:05.027947+00:00
 -- url     : https://prove2.me/theorems/dea54d57-ff74-495a-94e5-7bfae648ed25

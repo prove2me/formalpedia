@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0c.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_proposition_eleven_one_family
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.proposition_eleven_one_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:54:34.800518+00:00
 -- url     : https://prove2.me/theorems/f50cc992-e981-5c3b-93d5-4e63dcc65c5d

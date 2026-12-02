@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8a.Thm_UpperTheory_V_Pa_alSel
 -- name    : UpperTheory.V.Pa.alSel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:53:28.581409+00:00
 -- url     : https://prove2.me/theorems/158a4e5c-1dfb-54bf-92cd-5ad5cda1d5bb

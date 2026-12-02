@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a6.Thm_GroundTheory_Global_restrictNormal_restrictScalars_conjAt
 -- name    : GroundTheory.Global.restrictNormal_restrictScalars_conjAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:54:05.22854+00:00
 -- url     : https://prove2.me/theorems/aea665b4-3f79-522e-85d1-61fddf4e743e

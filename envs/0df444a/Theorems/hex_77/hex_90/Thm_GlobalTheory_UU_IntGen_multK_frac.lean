@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_90.Thm_GlobalTheory_UU_IntGen_multK_frac
 -- name    : GlobalTheory.UU.IntGen.multK_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T16:37:20.698214+00:00
 -- url     : https://prove2.me/theorems/7790fba6-285a-505d-9050-70490b182829

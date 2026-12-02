@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c7.Thm_Formalism_L2_SG_LocalCountModules_localCountZeroGlobal_holds
 -- name    : Formalism.L2.SG.LocalCountModules.localCountZeroGlobal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:37:02.610448+00:00
 -- url     : https://prove2.me/theorems/dcc7ec86-bf2e-5c21-94be-a3efcceea1d8

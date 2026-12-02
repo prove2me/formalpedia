@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c4.Thm_GlobalTheory_T_dualWeylLattice_exists_natPow_smul_mem
 -- name    : GlobalTheory.T.dualWeylLattice_exists_natPow_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:23:52.353619+00:00
 -- url     : https://prove2.me/theorems/5ec4297f-418f-54e9-95c1-b3167d51fef6

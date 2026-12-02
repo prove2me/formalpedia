@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_0c.Thm_GlobalTheory_CompanionTheory_Relay_dvr_point_analytic_disc
 -- name    : GlobalTheory.CompanionTheory.Relay.dvr_point_analytic_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:23:43.195975+00:00
 -- url     : https://prove2.me/theorems/de0c9243-2ef6-4adc-ad64-ebc0704b1f0a

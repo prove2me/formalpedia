@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e6.Thm_Kyprianou_Ch04_totalIdleTimeTrafficRegimes
 -- name    : Kyprianou.Ch04.totalIdleTimeTrafficRegimes
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-14T22:22:00.068691+00:00
 -- url     : https://prove2.me/theorems/46e695e0-d53a-4ddf-8cf2-fa54ac9d62ca

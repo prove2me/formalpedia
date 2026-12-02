@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_81.Thm_Formalism_L2_DIV_nb_at_closed
 -- name    : Formalism.L2.DIV.nb_at_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:26:38.659026+00:00
 -- url     : https://prove2.me/theorems/8b8107cc-cd58-5f3a-9422-fcf7b08fbf89

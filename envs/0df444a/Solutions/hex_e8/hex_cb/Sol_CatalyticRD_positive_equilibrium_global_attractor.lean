@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for CatalyticRD.positive_equilibrium_global_attractor
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @shivm
 -- created : 2026-10-04T18:28:39.312992+00:00
 -- url     : https://prove2.me/submissions/c17de694-89d8-438c-9e64-b93445c1aede
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_da.hex_97.Def_CatalyticRD_Setup

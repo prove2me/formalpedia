@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_21.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Descend_finiteRing_sq_sub_mul_sq_eq_of_card
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Descend.finiteRing_sq_sub_mul_sq_eq_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T11:04:47.739862+00:00
 -- url     : https://prove2.me/theorems/4d210351-0775-511d-91cf-38c156339cb5

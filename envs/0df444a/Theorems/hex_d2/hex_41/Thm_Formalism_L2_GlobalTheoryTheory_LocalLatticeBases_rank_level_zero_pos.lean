@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_41.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_rank_level_zero_pos
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.rank_level_zero_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:25:56.4288+00:00
 -- url     : https://prove2.me/theorems/d2411327-0a03-5840-83da-25d4968b9291

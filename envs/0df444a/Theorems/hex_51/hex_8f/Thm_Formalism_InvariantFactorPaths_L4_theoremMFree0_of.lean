@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8f.Thm_Formalism_InvariantFactorPaths_L4_theoremMFree0_of
 -- name    : Formalism.InvariantFactorPaths.L4.theoremMFree0_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:04:05.477924+00:00
 -- url     : https://prove2.me/theorems/518fbdc6-fa21-584a-bd2c-51feba97d752

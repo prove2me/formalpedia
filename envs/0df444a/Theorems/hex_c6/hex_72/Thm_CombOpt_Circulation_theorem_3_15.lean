@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_72.Thm_CombOpt_Circulation_theorem_3_15
 -- name    : CombOpt.Circulation.theorem_3_15
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:03:30.924866+00:00
 -- url     : https://prove2.me/theorems/c672509b-ca02-477e-ba2d-a6e75f0c04a6

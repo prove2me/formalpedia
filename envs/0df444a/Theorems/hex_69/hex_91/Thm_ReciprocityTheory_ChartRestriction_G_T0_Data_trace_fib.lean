@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_91.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_trace_fib
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.trace_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:36:09.33219+00:00
 -- url     : https://prove2.me/theorems/69917d05-4106-50bc-8aef-bbe3a0b5f298

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ca.Thm_MarkovScattering_Halohedron_fractionalTokenAllocation
 -- name    : MarkovScattering.Halohedron.fractionalTokenAllocation
--- status  : Open
+-- status  : Proved
 -- author  : @jleeg
 -- created : 2026-11-30T04:33:39.261084+00:00
 -- url     : https://prove2.me/theorems/63ca0611-7e5f-5701-982c-e23389d4818a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f6.Thm_Formalism_L2_GlobalTheoryTheory_Loss_T_not_inert
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.T_not_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T15:19:52.375764+00:00
 -- url     : https://prove2.me/theorems/bdf69b5b-b678-524c-938c-fee7faa2281d

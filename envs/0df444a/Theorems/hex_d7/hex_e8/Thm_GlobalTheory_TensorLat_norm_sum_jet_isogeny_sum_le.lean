@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e8.Thm_GlobalTheory_TensorLat_norm_sum_jet_isogeny_sum_le
 -- name    : GlobalTheory.TensorLat.norm_sum_jet_isogeny_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T17:47:43.976022+00:00
 -- url     : https://prove2.me/theorems/d7e81b35-5d57-4a6c-a8cb-7e7f02a04a1e

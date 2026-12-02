@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f7.Thm_P2M_GroundTheory_Heights__Heights_Vertical_GenericFormsKer_full_f082507b04ee
 -- name    : P2M_GroundTheory_Heights__Heights_Vertical_GenericFormsKer_full_f082507b04ee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T12:40:23.320921+00:00
 -- url     : https://prove2.me/theorems/cdf7f7fd-b6fc-5624-bc43-76d5281d5365

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e3.Thm_FTConnOracle_Main_observation_2_1
 -- name    : FTConnOracle.Main.observation_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:28:35.493875+00:00
 -- url     : https://prove2.me/theorems/6ee3aea9-850e-4323-af71-1231036873f3

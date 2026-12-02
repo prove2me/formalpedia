@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e9.Thm_Formalism_MainNotions_GlobalTheoryTheory_ConductorDivisibility_jnt_isCharED_of_reads
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.ConductorDivisibility.jnt_isCharED_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T20:17:21.013305+00:00
 -- url     : https://prove2.me/theorems/4de98c98-da1e-4d58-97e6-c7e1feecad7c

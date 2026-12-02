@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_96.Thm_Formalism_MainNotions_LiftingTheory_lext_HExt_D
 -- name    : Formalism.MainNotions.LiftingTheory.lext_HExt_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:14:23.008789+00:00
 -- url     : https://prove2.me/theorems/8f9649ab-b839-53f9-a60a-da7cd662a110

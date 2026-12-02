@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a1.Thm_PositivityTheory_HtPt_Cg_taylor
 -- name    : PositivityTheory.HtPt.Cg.taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:46:30.445133+00:00
 -- url     : https://prove2.me/theorems/90a16569-1a8b-542c-8756-f640a39844ef

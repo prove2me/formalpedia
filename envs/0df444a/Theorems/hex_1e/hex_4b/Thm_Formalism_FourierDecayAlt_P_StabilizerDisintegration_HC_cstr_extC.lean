@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4b.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_cstr_extC
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.cstr_extC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:59:12.415544+00:00
 -- url     : https://prove2.me/theorems/1e4bce40-e74d-5a7c-ace7-befb60cf6055

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f3.Thm_Formalism_L2_FormalSeriesBounds_gmPack_of_lie
 -- name    : Formalism.L2.FormalSeriesBounds.gmPack_of_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:33:50.876128+00:00
 -- url     : https://prove2.me/theorems/7af3c2e2-1923-5dca-ad27-fea217b143bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e0.Thm_Full_frobenius_zero_output_exact_degree_filtration
 -- name    : Full.frobenius_zero_output_exact_degree_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T12:15:30.185449+00:00
 -- url     : https://prove2.me/theorems/dce06995-7d5e-545f-b55c-ce49342e2be4

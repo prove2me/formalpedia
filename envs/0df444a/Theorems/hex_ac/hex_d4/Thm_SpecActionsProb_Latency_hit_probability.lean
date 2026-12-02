@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d4.Thm_SpecActionsProb_Latency_hit_probability
 -- name    : SpecActionsProb.Latency.hit_probability
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:17:23.895982+00:00
 -- url     : https://prove2.me/theorems/acd45fd7-2ab3-47dd-95ef-fd06d68a20fa

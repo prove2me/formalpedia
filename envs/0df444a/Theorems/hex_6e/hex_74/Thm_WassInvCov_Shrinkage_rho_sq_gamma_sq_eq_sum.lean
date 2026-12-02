@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_74.Thm_WassInvCov_Shrinkage_rho_sq_gamma_sq_eq_sum
 -- name    : WassInvCov.Shrinkage.rho_sq_gamma_sq_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:30:39.677689+00:00
 -- url     : https://prove2.me/theorems/6e744b71-8e16-4300-900e-0feb09a4365a

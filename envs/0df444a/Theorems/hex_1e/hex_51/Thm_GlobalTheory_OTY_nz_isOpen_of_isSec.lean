@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_51.Thm_GlobalTheory_OTY_nz_isOpen_of_isSec
 -- name    : GlobalTheory.OTY.nz_isOpen_of_isSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:03:29.084444+00:00
 -- url     : https://prove2.me/theorems/1e51cc4b-e794-5466-a630-b013fb3b6fba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_11.Thm_GlobalTheory_HomStab_grpHMap_stab_surjective_step
 -- name    : GlobalTheory.HomStab.grpHMap_stab_surjective_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T21:56:22.421006+00:00
 -- url     : https://prove2.me/theorems/8b11f59e-077c-5a3f-bea4-6687b5c4c30e

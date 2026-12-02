@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_40.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_prim_eq_one_iff
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.prim_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:11:20.012868+00:00
 -- url     : https://prove2.me/theorems/c9402ec5-ed43-57be-b434-3b5ebc3ab31a

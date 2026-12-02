@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9d.Thm_GlobalTheory_UnitaryGen_vec_mem
 -- name    : GlobalTheory.UnitaryGen.vec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:53:52.429809+00:00
 -- url     : https://prove2.me/theorems/8b9d89b7-1dc1-5155-94c7-584ab6153a99

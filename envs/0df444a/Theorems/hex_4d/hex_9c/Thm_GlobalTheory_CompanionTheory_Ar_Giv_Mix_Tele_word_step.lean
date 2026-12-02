@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9c.Thm_GlobalTheory_CompanionTheory_Ar_Giv_Mix_Tele_word_step
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.Mix.Tele.word_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:02:59.877616+00:00
 -- url     : https://prove2.me/theorems/4d9ce20f-31ce-41e1-b0ab-7604b8577862

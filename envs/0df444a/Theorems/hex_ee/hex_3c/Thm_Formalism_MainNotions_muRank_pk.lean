@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_3c.Thm_Formalism_MainNotions_muRank_pk
 -- name    : Formalism.MainNotions.muRank_pk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T15:09:35.769091+00:00
 -- url     : https://prove2.me/theorems/ee3c8b58-0a63-4238-80b3-a5b0bbf7094f

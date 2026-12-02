@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_15.Thm_Formalism_L2_Geo_Rec_StarEmbeddingNorm_pairB_pos
 -- name    : Formalism.L2.Geo.Rec.StarEmbeddingNorm.pairB_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:35:33.694785+00:00
 -- url     : https://prove2.me/theorems/4015ea8a-5267-5082-b963-07c4679d8afe

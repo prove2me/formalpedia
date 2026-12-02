@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_82.Thm_LefebvreVariations_cramer_rademacher_threshold_half
 -- name    : LefebvreVariations.cramer_rademacher_threshold_half
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:26:14.482709+00:00
 -- url     : https://prove2.me/theorems/8182d8dc-d39f-573b-9cbd-c772224b65bb

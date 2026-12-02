@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_78.Thm_GlobalTheory_SatakeInv_bijOn_dual
 -- name    : GlobalTheory.SatakeInv.bijOn_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:44:45.711988+00:00
 -- url     : https://prove2.me/theorems/c278928b-7644-57c6-92f3-877e8907f079

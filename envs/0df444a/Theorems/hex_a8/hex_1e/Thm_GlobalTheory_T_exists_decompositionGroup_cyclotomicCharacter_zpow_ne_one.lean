@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1e.Thm_GlobalTheory_T_exists_decompositionGroup_cyclotomicCharacter_zpow_ne_one
 -- name    : GlobalTheory.T.exists_decompositionGroup_cyclotomicCharacter_zpow_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T23:03:44.010119+00:00
 -- url     : https://prove2.me/theorems/a81e6d55-28c0-5c3b-812e-3c6ee4e6fb28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_61.Thm_Formalism_IndefR_Tow_SobPf_expS_mem_UH
 -- name    : Formalism.IndefR.Tow.SobPf.expS_mem_UH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:05:22.592175+00:00
 -- url     : https://prove2.me/theorems/a06138c9-f85d-5f41-a11d-f7c3cb9c2778

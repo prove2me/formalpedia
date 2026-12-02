@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3d.Thm_GroundTheory_LocalField_unitsModCoset_subset
 -- name    : GroundTheory.LocalField.unitsModCoset_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T07:55:52.013065+00:00
 -- url     : https://prove2.me/theorems/523dba27-88c0-52aa-9c76-0a47b3597f9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b4.Thm_Formalism_IndefR_NX_hkN_comm_same
 -- name    : Formalism.IndefR.NX.hkN_comm_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:28:42.402098+00:00
 -- url     : https://prove2.me/theorems/18b4a759-c600-5642-9312-1c3f45ea9331

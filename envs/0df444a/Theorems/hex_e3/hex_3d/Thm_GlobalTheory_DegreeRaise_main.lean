@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3d.Thm_GlobalTheory_DegreeRaise_main
 -- name    : GlobalTheory.DegreeRaise.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T18:41:06.595047+00:00
 -- url     : https://prove2.me/theorems/e33d0e89-eca2-5ade-bfba-32006d4dbcd0

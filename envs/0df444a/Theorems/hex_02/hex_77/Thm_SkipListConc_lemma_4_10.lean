@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_77.Thm_SkipListConc_lemma_4_10
 -- name    : SkipListConc.lemma_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:54:36.1113+00:00
 -- url     : https://prove2.me/theorems/027712f1-f5ba-4459-96c0-f8978c26f955

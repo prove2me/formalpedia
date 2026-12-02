@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_38.Thm_BookProof_FriedrichsExtension_friedrichs_extension_semibounded_of_complete_explicit
 -- name    : BookProof.FriedrichsExtension.friedrichs_extension_semibounded_of_complete_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:46.305067+00:00
 -- url     : https://prove2.me/theorems/5038444f-21b9-4112-91bf-bd9b2874a8c1

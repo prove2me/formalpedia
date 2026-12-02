@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5a.Thm_HighUncertHT_Game_lemma_3
 -- name    : HighUncertHT.Game.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:37:17.857654+00:00
 -- url     : https://prove2.me/theorems/fb5a3ace-5e7b-4acc-858d-5f63bff32a2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_07.Thm_NodeStableProj_Main_app_C_size_estimate
 -- name    : NodeStableProj.Main.app_C_size_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:57:58.974762+00:00
 -- url     : https://prove2.me/theorems/c2070147-dbe5-4181-9283-6b7590ed5118

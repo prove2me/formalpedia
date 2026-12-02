@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5a.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_loc_stab
 -- name    : PI.UnitaryGroupMassFormula.AdIndexEq.loc_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:39:40.006922+00:00
 -- url     : https://prove2.me/theorems/1e5afee3-9c8b-4766-b1b6-bd162fe85aee

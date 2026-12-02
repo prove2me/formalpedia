@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_46.Thm_Formalism_L2_Th1_F_goodModelLattice
 -- name    : Formalism.L2.Th1.F.goodModelLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T11:49:34.00523+00:00
 -- url     : https://prove2.me/theorems/26465d2c-2834-52b2-a193-a34b4d224a1b

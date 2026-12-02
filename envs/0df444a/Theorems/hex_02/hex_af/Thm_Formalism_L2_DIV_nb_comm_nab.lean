@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_af.Thm_Formalism_L2_DIV_nb_comm_nab
 -- name    : Formalism.L2.DIV.nb_comm_nab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T07:26:18.15291+00:00
 -- url     : https://prove2.me/theorems/02afda16-64bf-462a-bf18-4d97900734a6

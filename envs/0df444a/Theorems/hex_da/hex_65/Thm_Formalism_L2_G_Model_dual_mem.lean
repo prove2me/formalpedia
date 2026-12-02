@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_65.Thm_Formalism_L2_G_Model_dual_mem
 -- name    : Formalism.L2.G.Model.dual_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:16:15.321863+00:00
 -- url     : https://prove2.me/theorems/da655436-9703-5d44-b00e-b787a3fe4118

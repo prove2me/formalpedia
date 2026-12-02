@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_df.Thm_GlobalTheory_T_embedded_resolution_ample_metric
 -- name    : GlobalTheory.T.embedded_resolution_ample_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:31:35.352934+00:00
 -- url     : https://prove2.me/theorems/30df5102-a23d-5816-aa00-59f12bf49ab0

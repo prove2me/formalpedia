@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_01.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_disc_lattice
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.disc_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T14:31:31.570676+00:00
 -- url     : https://prove2.me/theorems/1201ea4f-bacd-5393-a07b-b1c0595b8fbd

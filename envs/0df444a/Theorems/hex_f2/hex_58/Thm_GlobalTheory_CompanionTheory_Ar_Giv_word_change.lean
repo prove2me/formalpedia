@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_58.Thm_GlobalTheory_CompanionTheory_Ar_Giv_word_change
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.word_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:08:11.857839+00:00
 -- url     : https://prove2.me/theorems/f258a2a9-8054-5dde-9c46-0b2626e506db

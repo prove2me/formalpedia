@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_94.Thm_GroundTheory_PAdicHodge_PhiModule_isPhiModule_quot
 -- name    : GroundTheory.PAdicHodge.PhiModule.isPhiModule_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T13:19:26.282589+00:00
 -- url     : https://prove2.me/theorems/ad949fad-a6bf-4388-884e-96f72fe073b5

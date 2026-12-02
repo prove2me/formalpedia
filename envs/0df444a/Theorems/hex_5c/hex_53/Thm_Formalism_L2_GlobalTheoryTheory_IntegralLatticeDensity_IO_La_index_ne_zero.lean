@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_53.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IO_La_index_ne_zero
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IO.La_index_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:48:42.56993+00:00
 -- url     : https://prove2.me/theorems/5c53b7bd-fabe-592c-a9e6-3181a587cd49

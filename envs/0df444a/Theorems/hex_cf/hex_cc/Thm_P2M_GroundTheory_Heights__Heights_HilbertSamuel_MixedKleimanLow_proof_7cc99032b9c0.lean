@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_cc.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_MixedKleimanLow_proof_7cc99032b9c0
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_MixedKleimanLow_proof_7cc99032b9c0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:10:49.655572+00:00
 -- url     : https://prove2.me/theorems/cfccf53f-e1f1-5ac2-a212-9387edb547d7

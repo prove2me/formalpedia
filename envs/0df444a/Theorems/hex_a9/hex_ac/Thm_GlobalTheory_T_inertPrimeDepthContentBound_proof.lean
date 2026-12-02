@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ac.Thm_GlobalTheory_T_inertPrimeDepthContentBound_proof
 -- name    : GlobalTheory.T.inertPrimeDepthContentBound_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:40:28.346771+00:00
 -- url     : https://prove2.me/theorems/a9ac5a95-3a72-5f12-ac97-8306ee3aca0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_06.Thm_GlobalTheory_T_dual_eigen_sub_degree_transpose
 -- name    : GlobalTheory.T.dual_eigen_sub_degree_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:11:05.029201+00:00
 -- url     : https://prove2.me/theorems/41065691-4976-5829-90c7-9116813bea0f

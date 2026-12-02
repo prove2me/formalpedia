@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2a.Thm_GlobalTheory_CompanionTheory_Ar_Top_Model_linRoot_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.Model.linRoot_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:35:46.182194+00:00
 -- url     : https://prove2.me/theorems/002adc50-f58f-40dc-b9b8-c3d9b5ce94de

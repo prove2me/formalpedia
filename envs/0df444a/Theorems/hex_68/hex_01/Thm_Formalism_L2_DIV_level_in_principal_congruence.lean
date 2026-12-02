@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_01.Thm_Formalism_L2_DIV_level_in_principal_congruence
 -- name    : Formalism.L2.DIV.level_in_principal_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:30:06.626001+00:00
 -- url     : https://prove2.me/theorems/680114c3-bda2-5ff8-8352-28e35b50db67

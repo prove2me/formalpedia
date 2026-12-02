@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_52.Thm_GlobalTheory_T_intersection_family_place_weight
 -- name    : GlobalTheory.T.intersection_family_place_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:38:44.44105+00:00
 -- url     : https://prove2.me/theorems/9a52c9ea-b830-5721-86b7-911f0080c833

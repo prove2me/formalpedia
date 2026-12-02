@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_34.Thm_VWAPContract_Optimal_lemma_12_equality
 -- name    : VWAPContract.Optimal.lemma_12_equality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:48:48.766561+00:00
 -- url     : https://prove2.me/theorems/14340fff-7fc3-4a45-a146-53768cacb830

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_44.Thm_ConstrSOSP_corollary_5_6
 -- name    : ConstrSOSP.corollary_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T21:08:23.428247+00:00
 -- url     : https://prove2.me/theorems/cd44fe96-bacb-4726-8f9b-101ad4e108bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_dc.Thm_Formalism_L2_G_embL_val
 -- name    : Formalism.L2.G.embL_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:18:07.540825+00:00
 -- url     : https://prove2.me/theorems/80dc7996-f55e-5695-a281-521c7727b9f1

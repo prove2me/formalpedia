@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_21.Thm_OnlineCRS_Matroid_S_monotone
 -- name    : OnlineCRS.Matroid.S_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:24:11.722575+00:00
 -- url     : https://prove2.me/theorems/75211434-8aac-45f0-94ec-5dbba566019e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_04.Thm_RankBasedSDI_LoadBalancing_proposition_4_1_i
 -- name    : RankBasedSDI.LoadBalancing.proposition_4_1_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:31:20.392839+00:00
 -- url     : https://prove2.me/theorems/f60459b1-451e-4fb1-ad6d-9180abc04cc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ad.Thm_LateralTheory_Fix_EtaleKummerClassExplicitCocycle_holds_of
 -- name    : LateralTheory.Fix.EtaleKummerClassExplicitCocycle.holds_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:57:19.403138+00:00
 -- url     : https://prove2.me/theorems/94added3-5531-5d95-b189-cad93aae9dfd

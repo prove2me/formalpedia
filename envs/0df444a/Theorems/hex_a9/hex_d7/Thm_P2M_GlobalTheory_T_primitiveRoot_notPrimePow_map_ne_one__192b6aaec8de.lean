@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d7.Thm_P2M_GlobalTheory_T_primitiveRoot_notPrimePow_map_ne_one__192b6aaec8de
 -- name    : P2M_GlobalTheory_T_primitiveRoot_notPrimePow_map_ne_one__192b6aaec8de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:26:20.133059+00:00
 -- url     : https://prove2.me/theorems/a9d70ff1-dbea-4333-9e48-d3762f6a1394

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ac.Thm_Formalism_MainNotions_G_service_statement_of_stability
 -- name    : Formalism.MainNotions.G.service_statement_of_stability
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:24:52.699227+00:00
 -- url     : https://prove2.me/theorems/19aca549-d9d7-5901-b053-dd2d602a7841

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_62.Thm_GlobalTheory_TorsionForm_FlatSame_isFactor_transl
 -- name    : GlobalTheory.TorsionForm.FlatSame.isFactor_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:10:01.414045+00:00
 -- url     : https://prove2.me/theorems/fa62513d-8a47-542b-bc91-12c8192b1b46

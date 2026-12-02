@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_33.Thm_Formalism_L2_GlobalTheoryTheory_Loss_side_at
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.side_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:07:12.228998+00:00
 -- url     : https://prove2.me/theorems/b83304b7-fbfa-5d1a-ad24-438fad1cf98d

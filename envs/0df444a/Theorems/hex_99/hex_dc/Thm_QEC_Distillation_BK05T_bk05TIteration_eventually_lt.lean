@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_dc.Thm_QEC_Distillation_BK05T_bk05TIteration_eventually_lt
 -- name    : QEC.Distillation.BK05T.bk05TIteration_eventually_lt
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T07:42:42.057428+00:00
 -- url     : https://prove2.me/theorems/99dc222f-03af-42fe-8ef9-e75e1613d220

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b5.Thm_GlobalTheory_T_local_section_of_potential_on_model
 -- name    : GlobalTheory.T.local_section_of_potential_on_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T16:12:37.571481+00:00
 -- url     : https://prove2.me/theorems/45b52671-9bf3-42f7-9ea4-80f1c84f4ab5

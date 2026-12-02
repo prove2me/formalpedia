@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_34.Thm_GlobalTheory_T_formalGroupDeterminantPowDepth_bounds
 -- name    : GlobalTheory.T.formalGroupDeterminantPowDepth_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:21:01.065302+00:00
 -- url     : https://prove2.me/theorems/04347145-53c8-4434-96f0-76d43cd5b8b0

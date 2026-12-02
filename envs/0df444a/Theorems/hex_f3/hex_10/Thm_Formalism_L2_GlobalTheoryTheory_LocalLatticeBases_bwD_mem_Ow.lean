@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_10.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwD_mem_Ow
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwD_mem_Ow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:01:03.673678+00:00
 -- url     : https://prove2.me/theorems/f310715a-4da8-597f-b3b7-e06d4af9bd87

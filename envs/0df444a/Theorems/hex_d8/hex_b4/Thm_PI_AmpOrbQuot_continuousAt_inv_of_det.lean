@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b4.Thm_PI_AmpOrbQuot_continuousAt_inv_of_det
 -- name    : PI.AmpOrbQuot.continuousAt_inv_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T13:41:13.135239+00:00
 -- url     : https://prove2.me/theorems/d8b48497-c2fc-5362-8272-dbbf8ea31d9d

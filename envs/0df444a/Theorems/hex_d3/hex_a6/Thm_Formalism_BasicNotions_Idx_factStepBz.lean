@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a6.Thm_Formalism_BasicNotions_Idx_factStepBz
 -- name    : Formalism.BasicNotions.Idx.factStepBz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:23:50.210835+00:00
 -- url     : https://prove2.me/theorems/d3a617e2-40ac-5e10-a018-b821b473c9d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0c.Thm_NestedSeatAlloc_ProbCond_corollary1_concave
 -- name    : NestedSeatAlloc.ProbCond.corollary1_concave
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T15:59:09.529054+00:00
 -- url     : https://prove2.me/theorems/880ca7d0-ab5a-4b91-8465-83a5edaa0608

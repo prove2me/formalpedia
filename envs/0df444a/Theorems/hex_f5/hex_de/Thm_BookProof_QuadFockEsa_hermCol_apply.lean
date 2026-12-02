@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_de.Thm_BookProof_QuadFockEsa_hermCol_apply
 -- name    : BookProof.QuadFockEsa.hermCol_apply
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:07:47.12459+00:00
 -- url     : https://prove2.me/theorems/f5de026c-91b1-453b-9d2c-1a0d42d12e53

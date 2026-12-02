@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_8b.Thm_Formalism_IndefR_NX_hkGA_comm
 -- name    : Formalism.IndefR.NX.hkGA_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:09:56.050734+00:00
 -- url     : https://prove2.me/theorems/828b5b61-48bd-5252-b039-a6d3cd2ca919

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_89.Thm_LefebvreVariations_rate_monotonic_three_tasks
 -- name    : LefebvreVariations.rate_monotonic_three_tasks
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:36:24.678468+00:00
 -- url     : https://prove2.me/theorems/a9895642-88f4-4de3-9a5e-53f0b267b4f0

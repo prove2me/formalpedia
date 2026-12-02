@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_88.Thm_ThreshRankBIS_lemma_4
 -- name    : ThreshRankBIS.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:02:31.07419+00:00
 -- url     : https://prove2.me/theorems/9588304f-9185-4347-8a05-79f586edf5b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ba.Thm_P06Chain_degree_upper_bound
 -- name    : P06Chain.degree_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-27T12:02:31.717367+00:00
 -- url     : https://prove2.me/theorems/9fba8e8e-1105-5810-b390-0ac30c18eadf

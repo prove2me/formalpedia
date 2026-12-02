@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ba.Thm_DirectedPathIPSSourceDegree_exact_degree_and_size
 -- name    : DirectedPathIPSSourceDegree.exact_degree_and_size
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:24:08.306299+00:00
 -- url     : https://prove2.me/theorems/3bba6b31-6e09-5926-be59-74570c59cabf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_67.Thm_UpperTheory_V_B5_higherStickelberger_det_exists_int_bounded
 -- name    : UpperTheory.V.B5.higherStickelberger_det_exists_int_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:18:31.29663+00:00
 -- url     : https://prove2.me/theorems/6a67274d-6857-4dbf-b885-82b958a955d1

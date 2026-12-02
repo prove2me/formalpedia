@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_09.Thm_GlobalTheory_T_nonempty_testModel_to_closure
 -- name    : GlobalTheory.T.nonempty_testModel_to_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:44:21.704233+00:00
 -- url     : https://prove2.me/theorems/100976e0-3427-5496-b2e0-9e4d980e2f86

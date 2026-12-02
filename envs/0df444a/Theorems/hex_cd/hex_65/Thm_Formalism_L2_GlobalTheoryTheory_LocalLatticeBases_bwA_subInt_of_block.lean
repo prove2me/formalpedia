@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_65.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwA_subInt_of_block
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwA_subInt_of_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:22:30.256953+00:00
 -- url     : https://prove2.me/theorems/cd65c1c5-6356-5436-bf2c-53c88a92c74a

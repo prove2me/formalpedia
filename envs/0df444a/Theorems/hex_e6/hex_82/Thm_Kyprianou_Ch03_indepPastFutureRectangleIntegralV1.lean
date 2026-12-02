@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_82.Thm_Kyprianou_Ch03_indepPastFutureRectangleIntegralV1
 -- name    : Kyprianou.Ch03.indepPastFutureRectangleIntegralV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T12:27:37.729066+00:00
 -- url     : https://prove2.me/theorems/e6829f49-8cc6-44ea-9ac3-5c9f5d06cc39

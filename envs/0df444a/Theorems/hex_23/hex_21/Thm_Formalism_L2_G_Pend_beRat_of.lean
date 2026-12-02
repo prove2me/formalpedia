@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_21.Thm_Formalism_L2_G_Pend_beRat_of
 -- name    : Formalism.L2.G.Pend.beRat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:08:36.660864+00:00
 -- url     : https://prove2.me/theorems/2321a725-a252-594b-a779-df557da757cf

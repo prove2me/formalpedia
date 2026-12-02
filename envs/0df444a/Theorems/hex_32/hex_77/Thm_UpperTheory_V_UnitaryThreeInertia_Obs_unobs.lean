@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_77.Thm_UpperTheory_V_UnitaryThreeInertia_Obs_unobs
 -- name    : UpperTheory.V.UnitaryThreeInertia.Obs.unobs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T13:29:27.063686+00:00
 -- url     : https://prove2.me/theorems/32771353-351c-40a0-b0f7-50388311d7bb

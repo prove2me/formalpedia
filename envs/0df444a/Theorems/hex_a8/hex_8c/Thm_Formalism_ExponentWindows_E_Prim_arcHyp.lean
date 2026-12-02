@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8c.Thm_Formalism_ExponentWindows_E_Prim_arcHyp
 -- name    : Formalism.ExponentWindows.E.Prim.arcHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:42:01.335914+00:00
 -- url     : https://prove2.me/theorems/a88c8db9-ee59-4acb-ace6-173ed64b82d8

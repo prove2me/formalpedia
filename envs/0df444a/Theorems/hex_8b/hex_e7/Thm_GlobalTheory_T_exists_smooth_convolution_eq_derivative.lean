@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e7.Thm_GlobalTheory_T_exists_smooth_convolution_eq_derivative
 -- name    : GlobalTheory.T.exists_smooth_convolution_eq_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:39:41.758674+00:00
 -- url     : https://prove2.me/theorems/8be7e3ed-7d92-5dce-851c-df8c1292371a

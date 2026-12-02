@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c5.Thm_GlobalTheory_UnApprox_tendsto_abv
 -- name    : GlobalTheory.UnApprox.tendsto_abv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:37:35.942053+00:00
 -- url     : https://prove2.me/theorems/24c50c45-6150-5dbf-8b3e-b6cf026f4632

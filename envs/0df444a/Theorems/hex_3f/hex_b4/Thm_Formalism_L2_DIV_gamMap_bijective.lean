@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b4.Thm_Formalism_L2_DIV_gamMap_bijective
 -- name    : Formalism.L2.DIV.gamMap_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:12:15.503849+00:00
 -- url     : https://prove2.me/theorems/3fb430c6-bb52-5187-b5cd-22879bd91638

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_3b.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IO_self_int
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IO.self_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T08:00:49.218784+00:00
 -- url     : https://prove2.me/theorems/7b3b6063-fbd2-4c5b-9600-49aab0034c55

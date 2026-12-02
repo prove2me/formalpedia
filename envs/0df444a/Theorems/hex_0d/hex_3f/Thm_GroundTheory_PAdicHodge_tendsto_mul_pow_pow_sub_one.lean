@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3f.Thm_GroundTheory_PAdicHodge_tendsto_mul_pow_pow_sub_one
 -- name    : GroundTheory.PAdicHodge.tendsto_mul_pow_pow_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:47:00.68698+00:00
 -- url     : https://prove2.me/theorems/0d3f6ce8-df5b-4496-9625-ad9330db0b0b

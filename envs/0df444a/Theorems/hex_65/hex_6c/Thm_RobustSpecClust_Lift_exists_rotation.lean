@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6c.Thm_RobustSpecClust_Lift_exists_rotation
 -- name    : RobustSpecClust.Lift.exists_rotation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T09:43:25.679516+00:00
 -- url     : https://prove2.me/theorems/656c4db1-7d3e-42ed-b27c-58a083d72203

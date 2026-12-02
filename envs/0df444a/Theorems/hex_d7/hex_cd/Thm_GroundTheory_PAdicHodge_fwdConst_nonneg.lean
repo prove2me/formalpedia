@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cd.Thm_GroundTheory_PAdicHodge_fwdConst_nonneg
 -- name    : GroundTheory.PAdicHodge.fwdConst_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T13:47:30.752822+00:00
 -- url     : https://prove2.me/theorems/d7cdec1b-8123-59e9-97e6-42f5e8699f43

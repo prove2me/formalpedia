@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_14.Thm_Formalism_L2_GlobalTheoryTheory_Loss_pe_windows_at
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.pe_windows_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:37:38.777141+00:00
 -- url     : https://prove2.me/theorems/3d1428e5-02cf-4a74-834f-6ee031980b83

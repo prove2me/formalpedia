@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_87.Thm_LefebvreVariations_cfsg_few_prime_factors
 -- name    : LefebvreVariations.cfsg_few_prime_factors
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T01:00:32.801875+00:00
 -- url     : https://prove2.me/theorems/2487df6e-d179-446d-953d-82dd6cc2a77b

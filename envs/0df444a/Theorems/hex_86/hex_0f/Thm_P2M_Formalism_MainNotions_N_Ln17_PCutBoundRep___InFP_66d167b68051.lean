@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_0f.Thm_P2M_Formalism_MainNotions_N_Ln17_PCutBoundRep___InFP_66d167b68051
 -- name    : P2M_Formalism_MainNotions_N_Ln17_PCutBoundRep___InFP_66d167b68051
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:04:35.833615+00:00
 -- url     : https://prove2.me/theorems/860f57bc-24a9-58ee-832e-1a6ce377e307

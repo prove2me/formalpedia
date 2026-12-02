@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_59.Thm_Formalism_MainNotions_GlobalTheoryTheory_ConductorDivisibility_character_bounds_of_proposition_five
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.ConductorDivisibility.character_bounds_of_proposition_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:01:01.650417+00:00
 -- url     : https://prove2.me/theorems/3159fed5-2265-5879-bf14-6aa9206550e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_12.Thm_Formalism_MainNotions_G_Joints_KP_reduction_comm_inclusion
 -- name    : Formalism.MainNotions.G.Joints.KP.reduction_comm_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:40:57.210052+00:00
 -- url     : https://prove2.me/theorems/951252cd-e8f1-5e1a-b3c0-54bd700c3a36

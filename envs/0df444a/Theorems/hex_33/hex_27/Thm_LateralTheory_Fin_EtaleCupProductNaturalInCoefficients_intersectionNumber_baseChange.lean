@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_27.Thm_LateralTheory_Fin_EtaleCupProductNaturalInCoefficients_intersectionNumber_baseChange
 -- name    : LateralTheory.Fin.EtaleCupProductNaturalInCoefficients.intersectionNumber_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T21:02:10.409361+00:00
 -- url     : https://prove2.me/theorems/33276e73-c47d-5639-8f64-988977deb0c6

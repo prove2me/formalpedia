@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_28.Thm_GlobalTheory_T_hom_to_characterLine_eq_zero
 -- name    : GlobalTheory.T.hom_to_characterLine_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T13:54:01.489108+00:00
 -- url     : https://prove2.me/theorems/ed281c21-28df-4040-8321-a50a6c0dd771

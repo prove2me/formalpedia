@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_11.Thm_ConstrSOSP_sosp2_frame_exclusion
 -- name    : ConstrSOSP.sosp2_frame_exclusion
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T21:09:29.195064+00:00
 -- url     : https://prove2.me/theorems/3411b6c3-a0b2-4157-bed6-c77338b353cb

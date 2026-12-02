@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_20.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_nfw_contAt
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.nfw_contAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:05:41.891524+00:00
 -- url     : https://prove2.me/theorems/2d20f421-95f1-5a77-a8cc-be97c8ef117c

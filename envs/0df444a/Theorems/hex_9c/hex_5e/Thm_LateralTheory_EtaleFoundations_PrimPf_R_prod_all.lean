@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_5e.Thm_LateralTheory_EtaleFoundations_PrimPf_R_prod_all
 -- name    : LateralTheory.EtaleFoundations.PrimPf.R_prod_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T19:25:53.473276+00:00
 -- url     : https://prove2.me/theorems/9c5e8b22-5751-5f8e-ba9c-77df2f27bd82

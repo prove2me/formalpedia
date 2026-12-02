@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_18.Thm_GlobalTheory_TopSteps_CharAllCoef_main
 -- name    : GlobalTheory.TopSteps.CharAllCoef.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:03:08.79429+00:00
 -- url     : https://prove2.me/theorems/7f18cf9d-69a9-5dc0-98af-c2bb2db46c09

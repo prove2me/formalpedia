@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2b.Thm_RobustMarkovAssort_Duality_proposition_3
 -- name    : RobustMarkovAssort.Duality.proposition_3
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T23:18:22.767794+00:00
 -- url     : https://prove2.me/theorems/0c2bff49-7908-4129-bae7-d97627c567ee

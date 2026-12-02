@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_35.Thm_FasterExactColoring_ThreeColor_Supplement_triangle_two_list_cover
 -- name    : FasterExactColoring.ThreeColor.Supplement.triangle_two_list_cover
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:52:55.121293+00:00
 -- url     : https://prove2.me/theorems/08354817-66e1-4400-82e4-a517085d5b8f

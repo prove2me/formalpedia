@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_17.Thm_DoublyEffIP_fact_1
 -- name    : DoublyEffIP.fact_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T17:19:53.130788+00:00
 -- url     : https://prove2.me/theorems/ed17cf7f-f2de-40e0-a07a-aef55262b4ff

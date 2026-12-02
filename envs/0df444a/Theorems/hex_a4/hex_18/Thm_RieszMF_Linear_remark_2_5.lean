@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_18.Thm_RieszMF_Linear_remark_2_5
 -- name    : RieszMF.Linear.remark_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:15:50.862868+00:00
 -- url     : https://prove2.me/theorems/a4188c78-d527-48d1-8bff-57116ac286ac

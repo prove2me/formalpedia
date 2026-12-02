@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_62.Thm_GlobalTheory_T_n1_cutoff_mul_section_le_lintegral
 -- name    : GlobalTheory.T.n1_cutoff_mul_section_le_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:49:50.446138+00:00
 -- url     : https://prove2.me/theorems/4a62396a-2b64-4960-b35b-f7ec822ce9bd

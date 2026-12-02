@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_60.Thm_GlobalTheory_LoopV_Cov_covolume_congruence_stabiliser
 -- name    : GlobalTheory.LoopV.Cov.covolume_congruence_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:40:18.402127+00:00
 -- url     : https://prove2.me/theorems/1a60f919-2fac-530d-a8a8-b2867816d753

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_53.Thm_Formalism_MainNotions_G_loc8All_of
 -- name    : Formalism.MainNotions.G.loc8All_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:24:18.793233+00:00
 -- url     : https://prove2.me/theorems/fc530f30-6959-555c-996b-5390864c245c

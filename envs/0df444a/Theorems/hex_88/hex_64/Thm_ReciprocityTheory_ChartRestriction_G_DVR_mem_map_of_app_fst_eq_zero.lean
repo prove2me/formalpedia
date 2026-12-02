@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_64.Thm_ReciprocityTheory_ChartRestriction_G_DVR_mem_map_of_app_fst_eq_zero
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.mem_map_of_app_fst_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:12:29.254797+00:00
 -- url     : https://prove2.me/theorems/8864b47f-f13f-5bb3-95b2-0438a3254e30

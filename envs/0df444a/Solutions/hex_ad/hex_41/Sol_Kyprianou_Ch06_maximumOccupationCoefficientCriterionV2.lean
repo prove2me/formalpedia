@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.maximumOccupationCoefficientCriterionV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-28T23:25:18.377323+00:00
 -- url     : https://prove2.me/submissions/e8499096-39c8-4919-b22c-2f1594c24db1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d3.hex_1c.Thm_Kyprianou_Ch06_WorkerC_maximumOccupationProportionality
 import Theorems.hex_f8.hex_5d.Thm_Kyprianou_Ch06_WorkerC_maximumOccupationPositiveCriterion

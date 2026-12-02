@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0d.Thm_Formalism_FourierDecayAlt_P_PBM_blkU_uMap_muP_Rn
 -- name    : Formalism.FourierDecayAlt.P.PBM.blkU_uMap_muP_Rn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:04:00.986165+00:00
 -- url     : https://prove2.me/theorems/320d851d-0093-5702-ab8f-407c94592b90

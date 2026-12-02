@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_51.Thm_PositivityTheory_Xgn_t_s_joinvertdiv
 -- name    : PositivityTheory.Xgn.t_s_joinvertdiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:17:35.658223+00:00
 -- url     : https://prove2.me/theorems/91517d38-6a90-5d43-b6e8-7db853408433

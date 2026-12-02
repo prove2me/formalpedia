@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ed.Thm_UnknownLoads_Refined_corollary_11
 -- name    : UnknownLoads.Refined.corollary_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:37:12.009517+00:00
 -- url     : https://prove2.me/theorems/13edd22d-572e-4820-be2e-6f328f1720ec

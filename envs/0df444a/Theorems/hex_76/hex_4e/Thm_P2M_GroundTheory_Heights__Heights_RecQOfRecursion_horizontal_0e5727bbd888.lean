@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4e.Thm_P2M_GroundTheory_Heights__Heights_RecQOfRecursion_horizontal_0e5727bbd888
 -- name    : P2M_GroundTheory_Heights__Heights_RecQOfRecursion_horizontal_0e5727bbd888
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T09:06:40.470256+00:00
 -- url     : https://prove2.me/theorems/764e282d-1378-41a1-bc82-410a5e9e2aef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b6.Thm_Formalism_MainNotions_V_Pf_V2_Calc_euler_rule_two_of_graded_finite_iso
 -- name    : Formalism.MainNotions.V.Pf.V2.Calc.euler_rule_two_of_graded_finite_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:07:57.103618+00:00
 -- url     : https://prove2.me/theorems/94b66bb6-098e-565b-8eab-c368f92b8c65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_11.Thm_Formalism_L2_G_Pend_wq_mem_ratSub
 -- name    : Formalism.L2.G.Pend.wq_mem_ratSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:17:52.54414+00:00
 -- url     : https://prove2.me/theorems/44115aac-48a3-59f8-baf8-b1089062c971

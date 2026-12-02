@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5d.Thm_MaxWeightInstab_lemma_1
 -- name    : MaxWeightInstab.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:11:54.095022+00:00
 -- url     : https://prove2.me/theorems/2c5d8c16-9aae-42b8-83d8-3413dae43e71

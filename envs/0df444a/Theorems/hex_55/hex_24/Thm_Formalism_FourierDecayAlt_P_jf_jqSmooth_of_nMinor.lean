@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_24.Thm_Formalism_FourierDecayAlt_P_jf_jqSmooth_of_nMinor
 -- name    : Formalism.FourierDecayAlt.P.jf_jqSmooth_of_nMinor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T11:41:40.725899+00:00
 -- url     : https://prove2.me/theorems/5524a24f-bdab-4b00-8321-3ba4a05db490

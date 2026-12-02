@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_bd.Thm_CutwidthCircuitLB_appendix_A_cubic_cutwidth
 -- name    : CutwidthCircuitLB.appendix_A_cubic_cutwidth
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T07:26:49.471245+00:00
 -- url     : https://prove2.me/theorems/4abd618c-413a-4e5c-af04-f3a379df0574

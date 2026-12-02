@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e4.Thm_Kyprianou_Ch06_WorkerC1_normalisedContactMeshDiscountedPotentialEstimates
 -- name    : Kyprianou.Ch06.WorkerC1.normalisedContactMeshDiscountedPotentialEstimates
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T23:37:56.418367+00:00
 -- url     : https://prove2.me/theorems/93e42cef-32aa-5f53-ad5c-1b83699e3798

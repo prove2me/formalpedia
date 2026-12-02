@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QueueBandit.EarlyLower.theorem_8
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-04T00:57:01.2748+00:00
 -- url     : https://prove2.me/submissions/9101952e-9ca9-4b6d-b62f-35b1d2871267
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_7f.hex_3b.Def_QueueBandit_EarlyLower_Model

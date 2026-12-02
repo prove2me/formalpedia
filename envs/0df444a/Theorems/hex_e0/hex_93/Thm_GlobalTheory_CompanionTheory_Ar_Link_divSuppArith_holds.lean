@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_93.Thm_GlobalTheory_CompanionTheory_Ar_Link_divSuppArith_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.Link.divSuppArith_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:01:24.469242+00:00
 -- url     : https://prove2.me/theorems/e09394ce-26df-4044-bc44-4894cc92ca7c

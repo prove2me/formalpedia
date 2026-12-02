@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d4.Thm_GlobalTheory_GaloisDescent_exists_grpObj
 -- name    : GlobalTheory.GaloisDescent.exists_grpObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:40:13.096656+00:00
 -- url     : https://prove2.me/theorems/43d4f683-626c-5ad9-8e53-2420c3a60f71

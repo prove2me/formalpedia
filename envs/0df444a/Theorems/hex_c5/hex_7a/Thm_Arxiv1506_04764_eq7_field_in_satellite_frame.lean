@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_7a.Thm_Arxiv1506_04764_eq7_field_in_satellite_frame
 -- name    : Arxiv1506_04764.eq7_field_in_satellite_frame
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T14:08:25.264696+00:00
 -- url     : https://prove2.me/theorems/c57afefb-0915-4cf0-9d52-a3ae419f3716

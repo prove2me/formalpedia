@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_11.Thm_WinterExtrinsic_lemma_4
 -- name    : WinterExtrinsic.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T03:18:12.744268+00:00
 -- url     : https://prove2.me/theorems/bb11ad32-58a7-401f-bba5-ef8b01da26ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f3.Thm_Formalism_L2_GlobalTheoryTheory_Loss_PsAt_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.PsAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:26:14.662047+00:00
 -- url     : https://prove2.me/theorems/6bf3e4d4-fccd-5d25-9ca7-89952371021a

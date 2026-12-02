@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f0.Thm_P2M_ReciprocityTheory_ChartRestriction_G_Geo_stokes_of___71a0598ad90a
 -- name    : P2M_ReciprocityTheory_ChartRestriction_G_Geo_stokes_of___71a0598ad90a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:17:19.720138+00:00
 -- url     : https://prove2.me/theorems/8cf083b4-fa9d-4242-b0e8-405506864156

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_43.Thm_WilliamsonShmoys_planar_add_edge_at_unreachable_pair__p2m_f7639c38_a73f_4cc2_ae8d_a0f2b8768f46_a1
 -- name    : WilliamsonShmoys.planar_add_edge_at_unreachable_pair__p2m_f7639c38_a73f_4cc2_ae8d_a0f2b8768f46_a1
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-10-30T00:31:15.817024+00:00
 -- url     : https://prove2.me/theorems/5043418e-4ebe-43f6-bf7b-89868a1bb747

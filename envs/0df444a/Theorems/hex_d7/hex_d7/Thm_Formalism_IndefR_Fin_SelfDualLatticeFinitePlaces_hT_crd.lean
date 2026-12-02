@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d7.Thm_Formalism_IndefR_Fin_SelfDualLatticeFinitePlaces_hT_crd
 -- name    : Formalism.IndefR.Fin.SelfDualLatticeFinitePlaces.hT_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:09:22.627079+00:00
 -- url     : https://prove2.me/theorems/d7d776a1-aa24-59de-8a6b-d86136d1f06b

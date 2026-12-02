@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d9.Thm_P06Chain_degree_lower_bound
 -- name    : P06Chain.degree_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-27T12:06:51.739795+00:00
 -- url     : https://prove2.me/theorems/a7d910d0-7cc9-5bb2-bd75-a9ca5243a910

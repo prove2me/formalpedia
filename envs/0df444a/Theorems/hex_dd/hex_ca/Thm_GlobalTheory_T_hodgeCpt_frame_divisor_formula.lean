@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ca.Thm_GlobalTheory_T_hodgeCpt_frame_divisor_formula
 -- name    : GlobalTheory.T.hodgeCpt_frame_divisor_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:10:53.021859+00:00
 -- url     : https://prove2.me/theorems/ddca39a7-da01-5c0c-826d-ede0d17dce25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8b.Thm_OAI_DefocusingNLS_gaussian_not_almost_sure_global
 -- name    : OAI.DefocusingNLS.gaussian_not_almost_sure_global
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T22:25:30.263743+00:00
 -- url     : https://prove2.me/theorems/268b9500-50ab-5ac8-8019-8c154d22e70c

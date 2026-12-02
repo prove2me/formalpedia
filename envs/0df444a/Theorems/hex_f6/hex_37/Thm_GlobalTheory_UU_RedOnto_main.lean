@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_37.Thm_GlobalTheory_UU_RedOnto_main
 -- name    : GlobalTheory.UU.RedOnto.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T07:22:17.349662+00:00
 -- url     : https://prove2.me/theorems/f6375efd-3f61-5767-89cb-5b7c1f2546fe

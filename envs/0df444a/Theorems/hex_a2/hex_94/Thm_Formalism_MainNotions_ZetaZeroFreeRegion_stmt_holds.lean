@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_94.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_stmt_holds
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.stmt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:21:24.709234+00:00
 -- url     : https://prove2.me/theorems/a294bece-96b7-4d68-9a49-8ee1904f4784

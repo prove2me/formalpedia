@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_57.Thm_SYZ_dictionary_rank_preserved
 -- name    : SYZ.dictionary_rank_preserved
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T16:41:03.784437+00:00
 -- url     : https://prove2.me/theorems/d7572cdd-9006-4d9c-9e99-488dbdaaafab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a4.Thm_PosteriorSamplingRL_Regret_eq6_bellman_error
 -- name    : PosteriorSamplingRL.Regret.eq6_bellman_error
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T21:04:53.766991+00:00
 -- url     : https://prove2.me/theorems/1ea47781-efc5-43a2-914d-ca5b207e849c

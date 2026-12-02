@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a4.Thm_ReciprocityTheory_L2DbarEstimates_Y_hy
 -- name    : ReciprocityTheory.L2DbarEstimates.Y.hy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T16:26:16.456032+00:00
 -- url     : https://prove2.me/theorems/10a41854-d1aa-5f1c-8df8-2238b0f91370

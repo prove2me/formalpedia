@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_24.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_log_gaussAbs_sub_of_fraction
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.log_gaussAbs_sub_of_fraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T14:49:45.841958+00:00
 -- url     : https://prove2.me/theorems/2424a6fd-8845-4842-9a2b-bd0e6e082b9a

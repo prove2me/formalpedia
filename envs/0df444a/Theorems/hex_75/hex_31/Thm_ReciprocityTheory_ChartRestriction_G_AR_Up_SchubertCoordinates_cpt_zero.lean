@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_31.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_SchubertCoordinates_cpt_zero
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.SchubertCoordinates.cpt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T23:47:35.692189+00:00
 -- url     : https://prove2.me/theorems/7531f411-336f-4f31-a2eb-dce8a715d331

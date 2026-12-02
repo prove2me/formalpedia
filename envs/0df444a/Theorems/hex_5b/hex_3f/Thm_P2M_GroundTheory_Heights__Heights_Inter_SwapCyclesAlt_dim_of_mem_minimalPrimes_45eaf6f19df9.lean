@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3f.Thm_P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_dim_of_mem_minimalPrimes_45eaf6f19df9
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_dim_of_mem_minimalPrimes_45eaf6f19df9
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T01:34:35.561081+00:00
 -- url     : https://prove2.me/theorems/5b3fbae6-0e4f-44d1-b25f-8466a3bb046e

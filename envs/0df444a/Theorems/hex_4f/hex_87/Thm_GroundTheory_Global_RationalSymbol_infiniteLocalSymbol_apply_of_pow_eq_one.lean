@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_87.Thm_GroundTheory_Global_RationalSymbol_infiniteLocalSymbol_apply_of_pow_eq_one
 -- name    : GroundTheory.Global.RationalSymbol.infiniteLocalSymbol_apply_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:37:41.251597+00:00
 -- url     : https://prove2.me/theorems/4f872b1d-a2e2-5817-8007-2a75f0096933

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_FourB_ClosedPointOfGenericFibre_proof_50929924303d
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_ClosedPointOfGenericFibre_proof_50929924303d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T13:17:43.739416+00:00
 -- url     : https://prove2.me/theorems/9bc76c97-6e15-4a17-9b43-59f7a4729713

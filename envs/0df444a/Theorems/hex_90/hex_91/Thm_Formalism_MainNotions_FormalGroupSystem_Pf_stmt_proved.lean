@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_91.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_stmt_proved
 -- name    : Formalism.MainNotions.FormalGroupSystem.Pf.stmt_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:34:22.551447+00:00
 -- url     : https://prove2.me/theorems/9091102c-d474-57ca-aa60-7029e3a7c277

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3e.Thm_NestedSeatAlloc_IntPolicy_expRevenue_conditional_integral_bridge
 -- name    : NestedSeatAlloc.IntPolicy.expRevenue_conditional_integral_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-07T18:23:28.204673+00:00
 -- url     : https://prove2.me/theorems/103e58a3-6bcb-47d6-960e-41db0578fa86

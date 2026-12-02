@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_47.Thm_Formalism_MainNotions_V_Pf_V2_Calc_Pos_e1
 -- name    : Formalism.MainNotions.V.Pf.V2.Calc.Pos.e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:26:10.444377+00:00
 -- url     : https://prove2.me/theorems/0a474a78-f877-5673-814b-61cdcc2025b0

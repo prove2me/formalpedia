@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_38.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_TwoBlockCycleExpand_geoNum_comp_perm_83131e7ade7d
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_TwoBlockCycleExpand_geoNum_comp_perm_83131e7ade7d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:25:24.293083+00:00
 -- url     : https://prove2.me/theorems/5a38dee8-ed44-58d0-8ee7-18674002237f

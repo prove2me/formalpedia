@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3d.Thm_UpperTheory_V_Fr_sharp2
 -- name    : UpperTheory.V.Fr.sharp2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:34:25.247905+00:00
 -- url     : https://prove2.me/theorems/4e3d20ed-c64a-57d2-b587-d164f82c6eab

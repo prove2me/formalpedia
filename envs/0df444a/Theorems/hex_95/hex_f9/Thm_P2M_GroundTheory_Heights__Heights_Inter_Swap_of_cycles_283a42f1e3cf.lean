@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f9.Thm_P2M_GroundTheory_Heights__Heights_Inter_Swap_of_cycles_283a42f1e3cf
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_Swap_of_cycles_283a42f1e3cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T03:24:18.823165+00:00
 -- url     : https://prove2.me/theorems/95f9feef-72c9-4f42-b0bf-f655e309ca0c

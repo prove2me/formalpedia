@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_71.Thm_GlobalTheory_T_exists_iso_of_projectiveCoordinateRepresentation
 -- name    : GlobalTheory.T.exists_iso_of_projectiveCoordinateRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:32:48.153308+00:00
 -- url     : https://prove2.me/theorems/db7182f3-b678-4926-8539-0c0577826776

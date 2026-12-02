@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3d.Thm_PI_adelic_index_eq
 -- name    : PI.adelic_index_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:33:15.923534+00:00
 -- url     : https://prove2.me/theorems/323d999a-b4ca-520c-bf76-fd4b0354d44b

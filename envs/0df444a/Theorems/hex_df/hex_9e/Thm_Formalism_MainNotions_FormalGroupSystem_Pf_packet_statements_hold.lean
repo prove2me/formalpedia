@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_9e.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_packet_statements_hold
 -- name    : Formalism.MainNotions.FormalGroupSystem.Pf.packet_statements_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T22:34:07.661435+00:00
 -- url     : https://prove2.me/theorems/df9e040d-027f-5d95-921b-257ce1993dab

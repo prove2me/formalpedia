@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a8.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_mem_forms_level_zero_iff
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.mem_forms_level_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:26:18.382065+00:00
 -- url     : https://prove2.me/theorems/89a81401-8774-543b-b17d-9ceeaea9c501

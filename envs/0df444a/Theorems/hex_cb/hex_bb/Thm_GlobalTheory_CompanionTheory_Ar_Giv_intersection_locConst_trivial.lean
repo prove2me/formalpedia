@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_bb.Thm_GlobalTheory_CompanionTheory_Ar_Giv_intersection_locConst_trivial
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.intersection_locConst_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:58:11.222855+00:00
 -- url     : https://prove2.me/theorems/cbbb7d9c-9c92-51f6-b389-312bdf3ed1b7

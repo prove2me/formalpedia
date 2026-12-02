@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P13_diagonalS_inTetrahedron
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P13.diagonalS_inTetrahedron
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:00:56.21409+00:00
 -- url     : https://prove2.me/theorems/8f7ad310-4908-4c39-82b2-d0e43b87139f

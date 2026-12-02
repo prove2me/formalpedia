@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5f.Thm_PI_OmLocU_SdB_idxPiH_std
 -- name    : PI.OmLocU.SdB.idxPiH_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:49:03.165908+00:00
 -- url     : https://prove2.me/theorems/e75f811c-073f-5a5c-9121-a57c74092013

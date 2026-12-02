@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_56.Thm_BookProof_ModeQuadratic_mqOp_symmetric
 -- name    : BookProof.ModeQuadratic.mqOp_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T12:35:43.343471+00:00
 -- url     : https://prove2.me/theorems/78562bef-405a-475f-aaca-9d299942ae46

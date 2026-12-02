@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3f.Thm_Formalism_FourierDecayAlt_P_theorem_u
 -- name    : Formalism.FourierDecayAlt.P.theorem_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T18:46:15.413826+00:00
 -- url     : https://prove2.me/theorems/133fc51e-2d1c-46ae-86d8-ad94d29566df

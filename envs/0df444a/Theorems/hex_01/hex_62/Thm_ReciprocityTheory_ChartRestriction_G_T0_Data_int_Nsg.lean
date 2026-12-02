@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_62.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_int_Nsg
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.int_Nsg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T05:21:41.023796+00:00
 -- url     : https://prove2.me/theorems/0162c0bf-c9e5-5531-a245-cdcbbf3ee64d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_30.Thm_Formalism_MainNotions_N_Ln34_LevelExpansions_root
 -- name    : Formalism.MainNotions.N.Ln34.LevelExpansions.root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:22:27.186133+00:00
 -- url     : https://prove2.me/theorems/8d30318d-0506-5fb2-afb0-de7a89749485

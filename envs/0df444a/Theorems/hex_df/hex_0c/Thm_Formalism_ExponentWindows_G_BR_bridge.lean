@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0c.Thm_Formalism_ExponentWindows_G_BR_bridge
 -- name    : Formalism.ExponentWindows.G.BR.bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T06:15:42.361374+00:00
 -- url     : https://prove2.me/theorems/df0c710a-77cb-459a-b9f3-436e3cb00e01

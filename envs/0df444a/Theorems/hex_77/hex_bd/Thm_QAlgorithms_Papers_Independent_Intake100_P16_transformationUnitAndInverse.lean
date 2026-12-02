@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bd.Thm_QAlgorithms_Papers_Independent_Intake100_P16_transformationUnitAndInverse
 -- name    : QAlgorithms.Papers.Independent.Intake100.P16.transformationUnitAndInverse
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:19:20.245373+00:00
 -- url     : https://prove2.me/theorems/77bdbb6c-5791-422e-8e83-be9e8ee28969

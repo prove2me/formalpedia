@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d0.Thm_OpaquePricing_Dominance_Supplement_lemma_7
 -- name    : OpaquePricing.Dominance.Supplement.lemma_7
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-11-23T23:39:15.556249+00:00
 -- url     : https://prove2.me/theorems/18d02c5e-43a0-485f-8ad6-717e80746959

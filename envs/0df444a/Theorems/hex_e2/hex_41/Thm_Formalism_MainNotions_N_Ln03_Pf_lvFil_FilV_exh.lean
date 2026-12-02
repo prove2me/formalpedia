@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_41.Thm_Formalism_MainNotions_N_Ln03_Pf_lvFil_FilV_exh
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvFil_FilV_exh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:36:06.026133+00:00
 -- url     : https://prove2.me/theorems/e24179b7-002e-430a-bc40-a282f729843c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9a.Thm_Formalism_MainNotions_ExistsIdealDenominator_PerI_per
 -- name    : Formalism.MainNotions.ExistsIdealDenominator.PerI.per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T14:00:53.701853+00:00
 -- url     : https://prove2.me/theorems/799a3e7a-a90d-491b-9773-2f513b5cf1f1

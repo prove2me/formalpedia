@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b9.Thm_GlobalTheory_OTY_etale_leviNonneg
 -- name    : GlobalTheory.OTY.etale_leviNonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:04:11.94493+00:00
 -- url     : https://prove2.me/theorems/4cb987a3-1e08-535c-9e74-0a3912f8d055

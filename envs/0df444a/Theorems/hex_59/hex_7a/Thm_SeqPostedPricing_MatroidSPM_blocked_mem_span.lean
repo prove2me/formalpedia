@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7a.Thm_SeqPostedPricing_MatroidSPM_blocked_mem_span
 -- name    : SeqPostedPricing.MatroidSPM.blocked_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:43:54.257237+00:00
 -- url     : https://prove2.me/theorems/597a5946-4a1b-42aa-a9e7-b57d64898fa3

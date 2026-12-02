@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cd.Thm_Formalism_RepresentationBoundsCohomology_FIN_theorem_n_five_real_lift_third
 -- name    : Formalism.RepresentationBoundsCohomology.FIN.theorem_n_five_real_lift_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:14:50.177238+00:00
 -- url     : https://prove2.me/theorems/0dcd8854-c3c8-5a63-b0a2-ca20de2b3131

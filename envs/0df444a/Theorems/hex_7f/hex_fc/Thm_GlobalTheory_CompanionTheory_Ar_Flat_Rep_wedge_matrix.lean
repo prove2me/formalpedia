@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fc.Thm_GlobalTheory_CompanionTheory_Ar_Flat_Rep_wedge_matrix
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.Rep.wedge_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:41:25.636325+00:00
 -- url     : https://prove2.me/theorems/7ffc392a-92fb-5451-af92-fedc1e73942f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_34.Thm_Formalism_L2_FormalSeriesBounds_coeffIdentity_selfConj_holds
 -- name    : Formalism.L2.FormalSeriesBounds.coeffIdentity_selfConj_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:21:26.320812+00:00
 -- url     : https://prove2.me/theorems/3c34ef34-2c6a-5f19-9a44-629d8a318915

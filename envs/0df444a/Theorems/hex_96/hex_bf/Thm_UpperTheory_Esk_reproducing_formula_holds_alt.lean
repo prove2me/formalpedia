@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_bf.Thm_UpperTheory_Esk_reproducing_formula_holds_alt
 -- name    : UpperTheory.Esk.reproducing_formula_holds_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:30:53.413769+00:00
 -- url     : https://prove2.me/theorems/96bf6bbc-fdc8-5fa9-afd4-34703efa81f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e9.Thm_UpperTheory_Esk_KernelTermsInvariantLemmas_kt_mul_H
 -- name    : UpperTheory.Esk.KernelTermsInvariantLemmas.kt_mul_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:05:47.972453+00:00
 -- url     : https://prove2.me/theorems/49e96569-a602-4d4a-9a02-6074da754083

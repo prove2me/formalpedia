@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b5.Thm_Formalism_L2_G_Pend_omega_mem_ratSub
 -- name    : Formalism.L2.G.Pend.omega_mem_ratSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:05:43.412872+00:00
 -- url     : https://prove2.me/theorems/6db59fce-1976-556c-9aa8-a896ba7b7f81

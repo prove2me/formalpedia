@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_3e.Thm_DoubleMoralHazard_Baseline_gamma_mem_GammaIC
 -- name    : DoubleMoralHazard.Baseline.gamma_mem_GammaIC
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-11-03T21:43:26.507442+00:00
 -- url     : https://prove2.me/theorems/4f3e48ea-d9a9-4a9f-b87c-bd53ceabaea6

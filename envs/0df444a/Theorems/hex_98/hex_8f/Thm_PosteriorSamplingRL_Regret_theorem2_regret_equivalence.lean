@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8f.Thm_PosteriorSamplingRL_Regret_theorem2_regret_equivalence
 -- name    : PosteriorSamplingRL.Regret.theorem2_regret_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T21:02:57.42799+00:00
 -- url     : https://prove2.me/theorems/988fee40-3540-4d6b-811d-61419b5f9bb8

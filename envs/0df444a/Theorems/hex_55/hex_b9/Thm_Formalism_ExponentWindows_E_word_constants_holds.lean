@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b9.Thm_Formalism_ExponentWindows_E_word_constants_holds
 -- name    : Formalism.ExponentWindows.E.word_constants_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:42:08.627145+00:00
 -- url     : https://prove2.me/theorems/55b91b76-d444-55f4-9e09-1b078fcc3a4b

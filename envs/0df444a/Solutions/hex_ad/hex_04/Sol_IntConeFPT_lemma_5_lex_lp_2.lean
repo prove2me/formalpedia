@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for IntConeFPT.lemma_5_lex_lp
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ohnesorgefelix
 -- created : 2026-11-28T10:00:41.029108+00:00
 -- url     : https://prove2.me/submissions/52abf9df-1fc2-47db-808c-1782b15dc1f2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_10.hex_1d.Def_OnlineCRS_Combine_Sym

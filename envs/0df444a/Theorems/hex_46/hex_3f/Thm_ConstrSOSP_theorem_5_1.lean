@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_3f.Thm_ConstrSOSP_theorem_5_1
 -- name    : ConstrSOSP.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T21:08:42.095635+00:00
 -- url     : https://prove2.me/theorems/463fccb7-3cb1-4558-ae8e-df023ee03096

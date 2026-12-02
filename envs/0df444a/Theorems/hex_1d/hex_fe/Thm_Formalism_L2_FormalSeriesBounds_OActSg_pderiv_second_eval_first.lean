@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fe.Thm_Formalism_L2_FormalSeriesBounds_OActSg_pderiv_second_eval_first
 -- name    : Formalism.L2.FormalSeriesBounds.OActSg.pderiv_second_eval_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:14:35.336269+00:00
 -- url     : https://prove2.me/theorems/1dfe6af7-0b1d-5efe-8550-5150028ef39f

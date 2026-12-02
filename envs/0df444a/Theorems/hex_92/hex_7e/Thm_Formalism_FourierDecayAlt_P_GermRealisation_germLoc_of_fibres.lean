@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7e.Thm_Formalism_FourierDecayAlt_P_GermRealisation_germLoc_of_fibres
 -- name    : Formalism.FourierDecayAlt.P.GermRealisation.germLoc_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T08:39:41.182639+00:00
 -- url     : https://prove2.me/theorems/927ec100-43aa-43df-b4c0-aa0c545c6d80

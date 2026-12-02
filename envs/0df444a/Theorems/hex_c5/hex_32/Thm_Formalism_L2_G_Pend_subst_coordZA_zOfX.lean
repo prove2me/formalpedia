@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_32.Thm_Formalism_L2_G_Pend_subst_coordZA_zOfX
 -- name    : Formalism.L2.G.Pend.subst_coordZA_zOfX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:17:36.218411+00:00
 -- url     : https://prove2.me/theorems/c532976d-f08a-5122-bf53-a345099a5344

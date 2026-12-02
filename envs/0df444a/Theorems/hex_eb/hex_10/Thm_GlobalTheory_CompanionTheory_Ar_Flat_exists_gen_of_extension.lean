@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_10.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_gen_of_extension
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_gen_of_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T10:55:18.567144+00:00
 -- url     : https://prove2.me/theorems/eb100d1b-066f-45d7-8f10-06bd627583d2

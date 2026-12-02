@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a7.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_second_chain_of_modified
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.second_chain_of_modified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:34:26.021131+00:00
 -- url     : https://prove2.me/theorems/c6a73408-2f6b-58df-b36a-b267b56bdb86

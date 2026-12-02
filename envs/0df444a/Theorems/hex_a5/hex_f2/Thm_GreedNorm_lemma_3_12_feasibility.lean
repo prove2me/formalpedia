@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f2.Thm_GreedNorm_lemma_3_12_feasibility
 -- name    : GreedNorm.lemma_3_12_feasibility
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T21:46:12.193122+00:00
 -- url     : https://prove2.me/theorems/a5f25805-0c4c-43b9-8d79-e0eab34892ee

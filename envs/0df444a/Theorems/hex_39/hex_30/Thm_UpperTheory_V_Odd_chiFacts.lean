@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_30.Thm_UpperTheory_V_Odd_chiFacts
 -- name    : UpperTheory.V.Odd.chiFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:32:58.522387+00:00
 -- url     : https://prove2.me/theorems/3930ef70-a446-5b9c-9860-15eb98f7d374

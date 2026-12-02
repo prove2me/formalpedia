@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c2.Thm_UpperTheory_Esk_HeightsOnQuotientLemmas_htY_smul
 -- name    : UpperTheory.Esk.HeightsOnQuotientLemmas.htY_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T11:28:09.871612+00:00
 -- url     : https://prove2.me/theorems/b9c279be-c67c-5151-a1f9-01411528c5e8

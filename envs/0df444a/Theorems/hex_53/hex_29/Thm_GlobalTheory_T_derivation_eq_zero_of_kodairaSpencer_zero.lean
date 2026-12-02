@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_29.Thm_GlobalTheory_T_derivation_eq_zero_of_kodairaSpencer_zero
 -- name    : GlobalTheory.T.derivation_eq_zero_of_kodairaSpencer_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:21:24.876979+00:00
 -- url     : https://prove2.me/theorems/5329d33c-414c-5286-b90b-1f13ff40a438

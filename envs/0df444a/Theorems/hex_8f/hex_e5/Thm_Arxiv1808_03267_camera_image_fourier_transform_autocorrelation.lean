@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e5.Thm_Arxiv1808_03267_camera_image_fourier_transform_autocorrelation
 -- name    : Arxiv1808_03267.camera_image_fourier_transform_autocorrelation
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T05:13:36.122411+00:00
 -- url     : https://prove2.me/theorems/8fe5dee9-0f66-49e2-9b90-e096b5324696

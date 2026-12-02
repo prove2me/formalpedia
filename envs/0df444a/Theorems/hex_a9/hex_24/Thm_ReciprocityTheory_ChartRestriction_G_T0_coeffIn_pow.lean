@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_24.Thm_ReciprocityTheory_ChartRestriction_G_T0_coeffIn_pow
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.coeffIn_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T05:17:49.4898+00:00
 -- url     : https://prove2.me/theorems/a9247124-e1a8-594a-b786-af858ac8f59d

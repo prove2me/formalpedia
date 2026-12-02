@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_64.Thm_GlobalTheory_T_measure_unipotent_tuples_free_entry_blocks
 -- name    : GlobalTheory.T.measure_unipotent_tuples_free_entry_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:52:20.890281+00:00
 -- url     : https://prove2.me/theorems/4b645f35-5e04-4689-9f5c-cc1a4a612268

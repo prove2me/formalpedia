@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_2f.Thm_Formalism_L2_Fam_DivCQ_xiRamFin
 -- name    : Formalism.L2.Fam.DivCQ.xiRamFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:30:02.753593+00:00
 -- url     : https://prove2.me/theorems/302f28da-6199-5e6f-839b-ebcdce126820

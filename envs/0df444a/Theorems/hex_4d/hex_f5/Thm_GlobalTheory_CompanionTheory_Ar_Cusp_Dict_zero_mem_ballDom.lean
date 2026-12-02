@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_4d.hex_f5.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_Dict_zero_mem_ballDom
+-- name    : GlobalTheory.CompanionTheory.Ar.Cusp.Dict.zero_mem_ballDom
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-02T17:37:58.109368+00:00
+-- url     : https://prove2.me/theorems/4df5e3f0-0b3f-5f62-bc82-f861f4ad1af1
+-- title:
+--   Dict: zero mem ball Dom
+-- statement:
+--   The Dict construction uses the zero mem ball Dom property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/MetricProofs/ExistsGroupDictionary.lean#L44-L51
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/MetricProofs/ExistsGroupDictionary.lean#L44-L51
+
+import Mathlib
+import Definitions.hex_ff.hex_5a.Def_Development_AutomorphicSpectrum_Definitions_MetricPeriods_GroupDict
+import Definitions.hex_88.hex_9c.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsSheetCover
+import Definitions.hex_98.hex_00.Def_GroundTheory_HeightsAndTheta_Heights_FiniteCovolume_StatementsProved
+import Definitions.hex_eb.hex_2d.Def_GroundTheory_HeightsAndTheta_Heights_CountingLowerBound_Assembly
+import Definitions.hex_ef.hex_6e.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_IntEmbInjective
+import Definitions.hex_b1.hex_84.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsLatticeEmbeddingStatement
+import Definitions.hex_1a.hex_34.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_LatticeStabilizerEquivAutomorphismsStatement
+import Definitions.hex_75.hex_d5.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_AdaptedFrameInversePropertiesStatement
+import Definitions.hex_66.hex_0c.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ArchimedeanUnitaryRepresentationStatement
+import Definitions.hex_e8.hex_a7.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ArchimedeanUnitarySurjectiveStatement
+import Definitions.hex_5d.hex_8f.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ArchimedeanActionOnLatticeVectorsStatement
+import Definitions.hex_94.hex_a9.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsMajorantOfPositiveFrameStatement
+import Definitions.hex_93.hex_a2.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsAdaptedFrameBisStatement
+import Definitions.hex_6a.hex_84.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_AdaptedFrameDeterminesLatticeStatement
+import Definitions.hex_9c.hex_49.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_AdaptedFrameOfEquivalentStatement
+import Definitions.hex_c1.hex_3f.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_AdaptedFrameChangeUnitaryStatement
+import Definitions.hex_41.hex_76.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_NormSqEqAdaptedFrameSumStatement
+import Definitions.hex_56.hex_f6.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsTranslatedRiemannLatticeStatement
+import Definitions.hex_65.hex_f9.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_HolomorphicAdaptedFrameOnBallStatement
+import Definitions.hex_46.hex_b9.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BallMobiusHolomorphicPotentialChangeStatement
+import Definitions.hex_cc.hex_2b.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BallMobiusMulStatement
+import Definitions.hex_fd.hex_7e.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BallMobiusZeroEqIffUnitaryStatement
+import Definitions.hex_28.hex_21.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BallMobiusTransitiveStatement
+import Definitions.hex_58.hex_33.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BallMobiusZeroContinuousStatement
+import Definitions.hex_47.hex_c0.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BallAutomorphismInverseExistsStatement
+import Definitions.hex_72.hex_7a.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsGroupDictionary
+import Theorems.hex_61.hex_b5.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_BallConvex_zero_mem_ballDom
+import Theorems.hex_ca.hex_86.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_Dict_LatEmbEx_zero_mem_ballDom
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField Matrix MeasureTheory Filter Topology GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Cusp ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor GroundTheory.Heights₂.Heights.FiniteCovolume GroundTheory.Automorphic GlobalTheory.CompanionTheory.Ar.Cusp.Dict
+open scoped ENNReal InnerProductSpace
+open scoped ComplexOrder
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Cusp GlobalTheory.CompanionTheory.Ar.Cusp.Dict
+
+theorem GlobalTheory.CompanionTheory.Ar.Cusp.Dict.zero_mem_ballDom {Ψ : Type} [Fintype Ψ] {j j' n : ℕ} (q : Ψ × Fin j × Fin j' ≃ Fin n) :
+    (0 : Fin n → ℂ) ∈ ballDom q := by sorry

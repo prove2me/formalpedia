@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_44.Thm_UpperTheory_V_UnitaryThreeInertia_Obs_act_val
 -- name    : UpperTheory.V.UnitaryThreeInertia.Obs.act_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T13:28:43.597057+00:00
 -- url     : https://prove2.me/theorems/e0443cc3-0638-56a7-a2ab-a24d109dcc28

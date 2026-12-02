@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ff.Thm_ReciprocityTheory_ChartRestriction_G_Geo_DimF_height_eq_of_isMaximal_int_charZero
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.DimF.height_eq_of_isMaximal_int_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:23:25.487217+00:00
 -- url     : https://prove2.me/theorems/27ff5c21-6203-4b82-a4b6-f6f4f8ad071c

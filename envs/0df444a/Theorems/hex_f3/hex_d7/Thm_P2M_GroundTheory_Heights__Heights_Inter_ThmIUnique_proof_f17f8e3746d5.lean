@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d7.Thm_P2M_GroundTheory_Heights__Heights_Inter_ThmIUnique_proof_f17f8e3746d5
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ThmIUnique_proof_f17f8e3746d5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T13:27:55.445844+00:00
 -- url     : https://prove2.me/theorems/f3d79cff-6423-4767-b443-486480aa1d22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2e.Thm_Formalism_L2_Geo_Def_TensorFockForm_fock_mono
 -- name    : Formalism.L2.Geo.Def.TensorFockForm.fock_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:18:52.305923+00:00
 -- url     : https://prove2.me/theorems/a62e9512-df8e-5169-95d9-66f58babb754

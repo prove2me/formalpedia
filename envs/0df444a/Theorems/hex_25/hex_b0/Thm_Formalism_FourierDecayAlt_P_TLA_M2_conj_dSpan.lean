@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b0.Thm_Formalism_FourierDecayAlt_P_TLA_M2_conj_dSpan
 -- name    : Formalism.FourierDecayAlt.P.TLA.M2.conj_dSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:06:16.73372+00:00
 -- url     : https://prove2.me/theorems/25b0a999-28a3-454c-bda9-d4dff1a0d692

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2f.Thm_Formalism_MainNotions_UnusedSlot80_Relay2_inMultiple_add
 -- name    : Formalism.MainNotions.UnusedSlot80.Relay2.inMultiple_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:09:55.980509+00:00
 -- url     : https://prove2.me/theorems/8d2fe41c-4926-54a6-abb8-f7403ed3e737

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_91.Thm_UpperTheory_V_Pr_finPtOf
 -- name    : UpperTheory.V.Pr.finPtOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:54:27.754414+00:00
 -- url     : https://prove2.me/theorems/1e91af51-16c1-5d17-b44a-897f78115827

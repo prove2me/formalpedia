@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c3.Thm_DoubleMoralHazard_Baseline_proposition_1
 -- name    : DoubleMoralHazard.Baseline.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T20:54:22.735982+00:00
 -- url     : https://prove2.me/theorems/93c321fe-7aaa-410d-b5fe-96f993fb8871

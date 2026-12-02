@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4d.Thm_Formalism_FourierDecayAlt_P5_HerA_stepDens_of
 -- name    : Formalism.FourierDecayAlt.P5.HerA.stepDens_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:00:08.912215+00:00
 -- url     : https://prove2.me/theorems/fc4d1b88-0ee6-578b-8faa-7c5d6cb3c557

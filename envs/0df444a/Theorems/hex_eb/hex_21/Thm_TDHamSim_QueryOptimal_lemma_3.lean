@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_21.Thm_TDHamSim_QueryOptimal_lemma_3
 -- name    : TDHamSim.QueryOptimal.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:18:14.703333+00:00
 -- url     : https://prove2.me/theorems/eb215a50-23fa-4672-a3b9-4b461de11252

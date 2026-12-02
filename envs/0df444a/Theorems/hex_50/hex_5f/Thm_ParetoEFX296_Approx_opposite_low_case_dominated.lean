@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_5f.Thm_ParetoEFX296_Approx_opposite_low_case_dominated
 -- name    : ParetoEFX296.Approx.opposite_low_case_dominated
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:24:54.182808+00:00
 -- url     : https://prove2.me/theorems/505fe053-9850-4a3a-a6ff-dffc2dae4fea

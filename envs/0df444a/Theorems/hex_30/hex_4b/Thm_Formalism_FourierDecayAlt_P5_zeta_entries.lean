@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4b.Thm_Formalism_FourierDecayAlt_P5_zeta_entries
 -- name    : Formalism.FourierDecayAlt.P5.zeta_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:43:07.912065+00:00
 -- url     : https://prove2.me/theorems/304b9413-9bdd-4a31-ae56-2f69c5e54571

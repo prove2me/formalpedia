@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c1.Thm_Formalism_HC_zeroFreeOn_of_tiedAll
 -- name    : Formalism.HC.zeroFreeOn_of_tiedAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:12:15.084307+00:00
 -- url     : https://prove2.me/theorems/06c1e013-9f18-5968-8f1e-0def004caba8

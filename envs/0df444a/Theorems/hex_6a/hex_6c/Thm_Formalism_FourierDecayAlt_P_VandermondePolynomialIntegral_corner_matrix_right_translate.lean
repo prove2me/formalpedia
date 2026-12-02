@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_6c.Thm_Formalism_FourierDecayAlt_P_VandermondePolynomialIntegral_corner_matrix_right_translate
 -- name    : Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.corner_matrix_right_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:40:27.304326+00:00
 -- url     : https://prove2.me/theorems/6a6caf04-d1d9-4c26-bb4e-9237307e241d

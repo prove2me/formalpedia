@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_31.Thm_LefebvreVariations_kirszbraun_plane_to_plane
 -- name    : LefebvreVariations.kirszbraun_plane_to_plane
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:24:01.623442+00:00
 -- url     : https://prove2.me/theorems/c231989f-82c8-4026-a453-8bf1c04ab48f

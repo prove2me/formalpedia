@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a1.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_upDiv_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.upDiv_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T15:57:12.065982+00:00
 -- url     : https://prove2.me/theorems/58a19612-fbbe-539e-8919-bea117fe65ab

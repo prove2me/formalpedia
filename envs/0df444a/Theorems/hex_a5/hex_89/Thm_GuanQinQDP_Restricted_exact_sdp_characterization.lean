@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_89.Thm_GuanQinQDP_Restricted_exact_sdp_characterization
 -- name    : GuanQinQDP.Restricted.exact_sdp_characterization
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:42:41.80637+00:00
 -- url     : https://prove2.me/theorems/a589b2fe-bce5-41d9-b7cd-679b67bb6505

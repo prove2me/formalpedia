@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_62.Thm_GlobalTheory_discr_mul_left_of_basis
 -- name    : GlobalTheory.discr_mul_left_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T12:54:48.433311+00:00
 -- url     : https://prove2.me/theorems/76623a5e-657d-54d4-99dd-84ccaa3436cc

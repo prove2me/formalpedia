@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6e.Thm_Formalism_L2_G_Pend_cB_eq
 -- name    : Formalism.L2.G.Pend.cB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:37:10.535513+00:00
 -- url     : https://prove2.me/theorems/2a6ed4b0-0380-41a1-a12b-5795d6137dc8

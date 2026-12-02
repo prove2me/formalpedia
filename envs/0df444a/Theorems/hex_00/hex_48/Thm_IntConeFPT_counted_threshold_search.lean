@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_48.Thm_IntConeFPT_counted_threshold_search
 -- name    : IntConeFPT.counted_threshold_search
--- status  : Open
+-- status  : Proved
 -- author  : @ohnesorgefelix
 -- created : 2026-11-25T11:53:07.001715+00:00
 -- url     : https://prove2.me/theorems/0048034b-a129-5828-9be1-23bbe413b801

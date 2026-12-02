@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d4.Thm_Formalism_MainNotions_G_CountingStatementReduction_shareB_eq
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.shareB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:51:11.822988+00:00
 -- url     : https://prove2.me/theorems/9fd421b5-e00a-5dfc-bc02-1d4d064aa12b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_49.Thm_Formalism_L2_Geo_Rec_StarEmbeddingNorm_tau_frame
 -- name    : Formalism.L2.Geo.Rec.StarEmbeddingNorm.tau_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:49:38.549706+00:00
 -- url     : https://prove2.me/theorems/6749f482-5ef5-55c0-992c-4d556b8c21c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c2.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_TypesD__Dpow_letter_2d036c224ee2
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_TypesD__Dpow_letter_2d036c224ee2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T00:32:08.042068+00:00
 -- url     : https://prove2.me/theorems/cdc251a2-5491-5308-a0b2-902832f96b91

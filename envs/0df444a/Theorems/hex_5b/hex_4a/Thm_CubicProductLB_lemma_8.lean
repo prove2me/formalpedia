@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4a.Thm_CubicProductLB_lemma_8
 -- name    : CubicProductLB.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:20:56.206858+00:00
 -- url     : https://prove2.me/theorems/5b4a1035-98b0-411e-a8b0-d4ea2157e0b6

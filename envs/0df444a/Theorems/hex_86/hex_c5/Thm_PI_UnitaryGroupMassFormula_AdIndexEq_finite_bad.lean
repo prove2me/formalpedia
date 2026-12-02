@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c5.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_finite_bad
 -- name    : PI.UnitaryGroupMassFormula.AdIndexEq.finite_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:41:13.89206+00:00
 -- url     : https://prove2.me/theorems/86c59a33-71dd-4837-9ef4-f38349ccb6f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_53.Thm_TriangleFreeSegments_Probes_lemma_2_base
 -- name    : TriangleFreeSegments.Probes.lemma_2_base
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T06:27:16.071037+00:00
 -- url     : https://prove2.me/theorems/c953d1aa-b490-4b9e-b180-35fc68828dec

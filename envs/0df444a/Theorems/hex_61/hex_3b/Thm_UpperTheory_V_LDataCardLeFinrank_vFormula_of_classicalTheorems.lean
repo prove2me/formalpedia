@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3b.Thm_UpperTheory_V_LDataCardLeFinrank_vFormula_of_classicalTheorems
 -- name    : UpperTheory.V.LDataCardLeFinrank.vFormula_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:19:37.204305+00:00
 -- url     : https://prove2.me/theorems/613b68b4-9162-56ad-8b78-11de51bc571d

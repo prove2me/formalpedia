@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_32.Thm_PositivityTheory_ThKEnd_Two_Semi_p_mul
 -- name    : PositivityTheory.ThKEnd.Two.Semi.p_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:38:05.583156+00:00
 -- url     : https://prove2.me/theorems/9532c521-4de8-4daa-b98a-7d787ac345a1

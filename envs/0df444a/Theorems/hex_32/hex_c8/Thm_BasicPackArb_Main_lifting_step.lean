@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c8.Thm_BasicPackArb_Main_lifting_step
 -- name    : BasicPackArb.Main.lifting_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T10:30:18.267984+00:00
 -- url     : https://prove2.me/theorems/32c8f20e-0bcb-4594-bd80-19213c20808d

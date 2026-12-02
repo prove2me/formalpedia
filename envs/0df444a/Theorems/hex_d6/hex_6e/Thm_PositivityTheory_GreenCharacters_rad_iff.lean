@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_6e.Thm_PositivityTheory_GreenCharacters_rad_iff
 -- name    : PositivityTheory.GreenCharacters.rad_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:17:46.916374+00:00
 -- url     : https://prove2.me/theorems/d66eb1a6-628a-49bd-aec2-a0fb3b9d3677

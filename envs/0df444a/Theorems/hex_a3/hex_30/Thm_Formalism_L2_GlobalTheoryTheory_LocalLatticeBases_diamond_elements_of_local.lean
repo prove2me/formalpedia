@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_30.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_diamond_elements_of_local
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.diamond_elements_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T08:19:45.746282+00:00
 -- url     : https://prove2.me/theorems/a330e89d-544e-4220-8915-c0d24aaf7e2c

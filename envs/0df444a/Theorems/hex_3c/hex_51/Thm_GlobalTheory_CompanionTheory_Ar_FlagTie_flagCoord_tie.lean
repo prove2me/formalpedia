@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_51.Thm_GlobalTheory_CompanionTheory_Ar_FlagTie_flagCoord_tie
 -- name    : GlobalTheory.CompanionTheory.Ar.FlagTie.flagCoord_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T10:11:01.571628+00:00
 -- url     : https://prove2.me/theorems/3c5134c3-c105-48f5-9dc4-16ab8204bb1b

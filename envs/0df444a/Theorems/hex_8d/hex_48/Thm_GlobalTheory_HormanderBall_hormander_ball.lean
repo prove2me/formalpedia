@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_48.Thm_GlobalTheory_HormanderBall_hormander_ball
 -- name    : GlobalTheory.HormanderBall.hormander_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:03:24.182366+00:00
 -- url     : https://prove2.me/theorems/8d48fb8b-9901-52ab-87ca-956f27de0787

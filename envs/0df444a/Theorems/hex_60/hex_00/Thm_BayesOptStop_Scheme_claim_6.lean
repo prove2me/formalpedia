@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_00.Thm_BayesOptStop_Scheme_claim_6
 -- name    : BayesOptStop.Scheme.claim_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T21:19:59.941642+00:00
 -- url     : https://prove2.me/theorems/6000f90b-736a-4ae7-8c2b-ec18372a6eb8

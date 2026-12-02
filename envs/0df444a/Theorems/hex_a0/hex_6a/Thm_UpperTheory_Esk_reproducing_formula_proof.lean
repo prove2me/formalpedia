@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6a.Thm_UpperTheory_Esk_reproducing_formula_proof
 -- name    : UpperTheory.Esk.reproducing_formula_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T02:25:38.774259+00:00
 -- url     : https://prove2.me/theorems/a06aac98-b403-5b8c-9eb3-40c5f2236fa2

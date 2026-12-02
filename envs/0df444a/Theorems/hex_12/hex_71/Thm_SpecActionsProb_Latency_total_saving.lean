@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_71.Thm_SpecActionsProb_Latency_total_saving
 -- name    : SpecActionsProb.Latency.total_saving
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:17:18.584645+00:00
 -- url     : https://prove2.me/theorems/12713f2c-8c97-4d0d-b7a2-7d531c9aec07

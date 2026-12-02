@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_cb.Thm_P2M_GroundTheory_Heights__Heights_Vertical_DerivSpanTrdeg_full_591c58d6b949
 -- name    : P2M_GroundTheory_Heights__Heights_Vertical_DerivSpanTrdeg_full_591c58d6b949
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T12:40:23.597043+00:00
 -- url     : https://prove2.me/theorems/53cbe874-549a-5f9d-8cbe-d145e27e1102

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_06.Thm_Rank2Sha_curve389a1_rank_ge_two
 -- name    : Rank2Sha.curve389a1_rank_ge_two
--- status  : Open
+-- status  : Proved
 -- author  : @barindersbanwait
 -- created : 2026-11-25T11:40:15.486429+00:00
 -- url     : https://prove2.me/theorems/b006dace-315c-4a8b-a4da-103cc2d2e0db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f9.Thm_GlobalTheory_TateDualX_isDual1_basis
 -- name    : GlobalTheory.TateDualX.isDual1_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:56:27.372816+00:00
 -- url     : https://prove2.me/theorems/32f9e830-9226-5e22-9286-ec89d52fc240

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_65.Thm_GateSimultaneousDivisionDegree_main_claim
 -- name    : GateSimultaneousDivisionDegree.main_claim
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T12:31:11.003133+00:00
 -- url     : https://prove2.me/theorems/b6653b69-6122-573b-b5bb-b0c4142b81e0

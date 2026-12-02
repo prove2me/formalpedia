@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_18.Thm_Formalism_FourierDecayAlt_P_Dx1_gram_of_sesq
 -- name    : Formalism.FourierDecayAlt.P.Dx1.gram_of_sesq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:43:10.573098+00:00
 -- url     : https://prove2.me/theorems/9218d1c1-1850-5c88-b7dd-a3eac7c1568c

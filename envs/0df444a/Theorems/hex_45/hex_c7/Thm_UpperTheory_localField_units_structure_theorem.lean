@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c7.Thm_UpperTheory_localField_units_structure_theorem
 -- name    : UpperTheory.localField_units_structure_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T02:33:11.21395+00:00
 -- url     : https://prove2.me/theorems/45c72b67-5bf2-4f43-95c6-4ffed6fd7aef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a4.Thm_LegalAssign_lemma_A_4
 -- name    : LegalAssign.lemma_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T20:21:18.961995+00:00
 -- url     : https://prove2.me/theorems/00a4ed1d-cbef-4ab7-8653-4dd2c09903ad

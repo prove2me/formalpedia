@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_00.Thm_Kyprianou_Ch06_WorkerC1_regularDelayedMeshLocallyUniformLimit
 -- name    : Kyprianou.Ch06.WorkerC1.regularDelayedMeshLocallyUniformLimit
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-29T23:16:57.892157+00:00
 -- url     : https://prove2.me/theorems/73000205-9f53-549a-a2c9-0773db4ebc45

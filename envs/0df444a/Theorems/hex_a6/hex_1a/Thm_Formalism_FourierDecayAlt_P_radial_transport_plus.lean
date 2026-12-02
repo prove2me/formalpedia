@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1a.Thm_Formalism_FourierDecayAlt_P_radial_transport_plus
 -- name    : Formalism.FourierDecayAlt.P.radial_transport_plus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T20:31:21.348135+00:00
 -- url     : https://prove2.me/theorems/a61a90e6-f1d6-55fd-92b0-9aa6da234d23

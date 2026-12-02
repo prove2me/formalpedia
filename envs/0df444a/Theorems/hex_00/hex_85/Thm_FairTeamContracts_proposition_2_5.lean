@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_85.Thm_FairTeamContracts_proposition_2_5
 -- name    : FairTeamContracts.proposition_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T22:31:14.24807+00:00
 -- url     : https://prove2.me/theorems/0085edab-696e-4b06-9ad4-3d3d8ca38736

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_af.Thm_HardCoreBochner_log_inv_muMin_le
 -- name    : HardCoreBochner.log_inv_muMin_le
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:31:32.414533+00:00
 -- url     : https://prove2.me/theorems/90af01be-3035-4168-8816-bdd102e4e926

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_42.Thm_GlobalTheory_RatSubst_rational_substitution
 -- name    : GlobalTheory.RatSubst.rational_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:31:21.011509+00:00
 -- url     : https://prove2.me/theorems/3342172b-009b-5363-b929-0000934c659f

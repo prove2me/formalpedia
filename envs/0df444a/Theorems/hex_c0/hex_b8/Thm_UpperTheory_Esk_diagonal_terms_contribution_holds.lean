@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b8.Thm_UpperTheory_Esk_diagonal_terms_contribution_holds
 -- name    : UpperTheory.Esk.diagonal_terms_contribution_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:30:51.961743+00:00
 -- url     : https://prove2.me/theorems/c0b81861-2563-55d2-80db-a80ca6f2ac91

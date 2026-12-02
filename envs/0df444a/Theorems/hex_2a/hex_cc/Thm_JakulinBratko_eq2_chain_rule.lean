@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_cc.Thm_JakulinBratko_eq2_chain_rule
 -- name    : JakulinBratko.eq2_chain_rule
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T16:02:34.982727+00:00
 -- url     : https://prove2.me/theorems/2acca6b0-1f90-4846-be35-4a3629d2a3a5

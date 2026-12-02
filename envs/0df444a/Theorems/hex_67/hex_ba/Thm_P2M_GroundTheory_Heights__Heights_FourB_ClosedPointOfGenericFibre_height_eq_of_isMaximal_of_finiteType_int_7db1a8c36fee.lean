@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ba.Thm_P2M_GroundTheory_Heights__Heights_FourB_ClosedPointOfGenericFibre_height_eq_of_isMaximal_of_finiteType_int_7db1a8c36fee
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_ClosedPointOfGenericFibre_height_eq_of_isMaximal_of_finiteType_int_7db1a8c36fee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T03:18:22.722866+00:00
 -- url     : https://prove2.me/theorems/67ba7697-29ee-4a9c-bf04-565ce05da35f

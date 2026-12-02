@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_84.Thm_GlobalTheory_CompanionTheory_Ar_Giv_projChartHolo
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.projChartHolo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:47:05.750498+00:00
 -- url     : https://prove2.me/theorems/038424bf-c655-5e20-8fdb-0b339462f771

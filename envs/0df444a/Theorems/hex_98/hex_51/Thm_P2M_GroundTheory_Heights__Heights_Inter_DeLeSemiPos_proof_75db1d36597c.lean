@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_51.Thm_P2M_GroundTheory_Heights__Heights_Inter_DeLeSemiPos_proof_75db1d36597c
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_DeLeSemiPos_proof_75db1d36597c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T06:31:59.396154+00:00
 -- url     : https://prove2.me/theorems/98512ba3-bb98-575d-9d9a-e447a05cd096

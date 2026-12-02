@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c9.Thm_GlobalTheory_NabScale_nabAtr_smul_pow_mem
 -- name    : GlobalTheory.NabScale.nabAtr_smul_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:58:42.133684+00:00
 -- url     : https://prove2.me/theorems/b6c94369-37a4-55b2-824c-969716598159

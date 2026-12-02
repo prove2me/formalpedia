@@ -1,0 +1,51 @@
+-- Prove2me | Definitions.hex_b6.hex_9c.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_HolomorphicAdaptedFrameOnBall
+-- name    : Development_AutomorphicSpectrum_Proofs_MetricProofs_HolomorphicAdaptedFrameOnBall
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-02T17:34:10.214783+00:00
+-- url     : https://prove2.me/theorems/b69ccba3-1e54-5bdd-b4dd-6af19dfa310d
+-- title:
+--   Holomorphic Adapted Frame On Ball
+-- statement:
+--   Definitions and structural lemmas for Holomorphic Adapted Frame On Ball, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/MetricProofs/HolomorphicAdaptedFrameOnBall.lean
+
+import Mathlib
+import Definitions.hex_ff.hex_5a.Def_Development_AutomorphicSpectrum_Definitions_MetricPeriods_GroupDict
+import Definitions.hex_88.hex_9c.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsSheetCover
+import Definitions.hex_98.hex_00.Def_GroundTheory_HeightsAndTheta_Heights_FiniteCovolume_StatementsProved
+import Definitions.hex_eb.hex_2d.Def_GroundTheory_HeightsAndTheta_Heights_CountingLowerBound_Assembly
+import Definitions.hex_ef.hex_6e.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_IntEmbInjective
+import Definitions.hex_e0.hex_11.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_PPartRealSmul
+import Definitions.hex_93.hex_a2.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsAdaptedFrameBisStatement
+import Definitions.hex_8e.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_Regularisation_PosSemidefOfIntQuadNonneg
+import Definitions.hex_a6.hex_9b.Def_ReciprocityTheory_AnalyticForms_AnalyticCharts_Osgood
+import Definitions.hex_07.hex_14.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_HolomorphicEigenProjectionOnBallStatement
+import Definitions.hex_8f.hex_24.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_PeriodExtensionImaginaryFormStatement
+import Definitions.hex_4f.hex_10.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_EigenProjectionInEigenspaceStatement
+import Definitions.hex_96.hex_4f.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_AdaptedFrameHermitianProductStatement
+import Definitions.hex_ec.hex_d8.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_SignatureUnitaryBlocksInvertibleStatement
+import Definitions.hex_17.hex_c9.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_AdaptedFrameBallCoordinateStatement
+import Definitions.hex_af.hex_53.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_LinearIndependentOfGramDetUnitStatement
+import Definitions.hex_09.hex_f3.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_HolomorphicCoefficientsInFrameStatement
+import Definitions.hex_2c.hex_a8.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BallDomainOpenConvexZeroStatement
+import Definitions.hex_00.hex_66.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_BallPotentialFormulaStatement
+import Definitions.hex_18.hex_9f.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_LogDetChangeStatement
+import Definitions.hex_0b.hex_80.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsSideAlt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Matrix MeasureTheory Filter Topology GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Cusp ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor GroundTheory.Heights₂.Heights.FiniteCovolume GroundTheory.Automorphic GlobalTheory.CompanionTheory.Ar.Cusp.Dict
+open scoped ENNReal InnerProductSpace
+open scoped ComplexOrder
+noncomputable section
+namespace GlobalTheory.CompanionTheory.Ar.Cusp.Dict.Chart
+end GlobalTheory.CompanionTheory.Ar.Cusp.Dict.Chart
+
+

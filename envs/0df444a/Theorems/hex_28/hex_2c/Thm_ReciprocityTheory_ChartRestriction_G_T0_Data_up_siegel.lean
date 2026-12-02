@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2c.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_up_siegel
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.up_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T06:09:32.12457+00:00
 -- url     : https://prove2.me/theorems/282ca941-f39c-5a84-84a6-48756d6f0111

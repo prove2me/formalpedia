@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_84.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_local_clause_of_gamma_lemmas
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.local_clause_of_gamma_lemmas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:30:09.070132+00:00
 -- url     : https://prove2.me/theorems/c684f726-0e07-534a-9ba3-3a9928c345c1

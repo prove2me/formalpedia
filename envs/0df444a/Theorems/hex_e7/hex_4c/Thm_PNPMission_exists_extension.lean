@@ -5,7 +5,7 @@
 -- created : 2026-11-30T21:27:49.925333+00:00
 -- url     : https://prove2.me/theorems/e74c8a74-609b-52f8-a30c-10c77c1a2402
 -- title:
---   Composition lemma (2): every assignment of $\Phi$ extends to $\Xi(\Phi)$ with value $3m+\mathrm{val}(\Phi,\sigma)$
+--   Composition lemma (2): every assignment of Φ extends to Ξ(Φ) with value 3m + val(Φ, σ)
 -- statement:
 --   For a MAX NAE-3SAT instance $\Phi$ with $m$ clauses, arbitrary signs of the fresh literals and every assignment $\sigma$ of the variables of $\Phi$, there is an assignment $\tau$ of $\Xi(\Phi)$ whose restriction to the variables of $\Phi$ is $\sigma$ and which satisfies exactly $3m+\mathrm{val}(\Phi,\sigma)$ clauses. (The polynomial running time of the extension is not part of this statement.)
 -- source:

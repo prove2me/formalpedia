@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b5.Thm_GlobalTheory_SnMass_VolN_actM_measurePreserving
 -- name    : GlobalTheory.SnMass.VolN.actM_measurePreserving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:31:04.56131+00:00
 -- url     : https://prove2.me/theorems/8fb5fa18-1bdb-5c46-bb0b-b608af4b02c3

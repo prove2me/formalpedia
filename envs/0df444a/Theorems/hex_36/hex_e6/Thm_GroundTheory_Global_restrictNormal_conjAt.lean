@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e6.Thm_GroundTheory_Global_restrictNormal_conjAt
 -- name    : GroundTheory.Global.restrictNormal_conjAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:47:54.149147+00:00
 -- url     : https://prove2.me/theorems/36e6bfa9-c392-5c16-bdf1-36ca509b6835

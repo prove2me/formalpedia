@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_8e.Thm_GlobalTheory_T_rational_substitution_theta_heisenberg_unitary
 -- name    : GlobalTheory.T.rational_substitution_theta_heisenberg_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T15:49:15.869135+00:00
 -- url     : https://prove2.me/theorems/108e64a1-e9c3-5225-bfb6-fc8051b2d5c0

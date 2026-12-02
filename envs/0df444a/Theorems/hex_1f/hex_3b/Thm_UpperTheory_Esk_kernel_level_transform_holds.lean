@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3b.Thm_UpperTheory_Esk_kernel_level_transform_holds
 -- name    : UpperTheory.Esk.kernel_level_transform_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:30:54.800079+00:00
 -- url     : https://prove2.me/theorems/1f3b8383-87f8-5189-86a3-d9d42f04d121

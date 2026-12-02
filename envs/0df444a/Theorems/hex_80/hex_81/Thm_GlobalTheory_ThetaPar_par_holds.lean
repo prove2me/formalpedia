@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_81.Thm_GlobalTheory_ThetaPar_par_holds
 -- name    : GlobalTheory.ThetaPar.par_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:01:35.865207+00:00
 -- url     : https://prove2.me/theorems/8081d580-9167-5a66-a498-eee74c92e5d9

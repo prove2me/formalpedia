@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_86.Thm_Formalism_L2_Geo_Rec_StarEmbeddingNorm_frames
 -- name    : Formalism.L2.Geo.Rec.StarEmbeddingNorm.frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:35:31.952849+00:00
 -- url     : https://prove2.me/theorems/5a863a66-507a-5989-b563-7db720c5258a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1f.Thm_QuantumKtSoI_lemma_3_3
 -- name    : QuantumKtSoI.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-11T08:41:12.222624+00:00
 -- url     : https://prove2.me/theorems/2f1f15a3-4175-4244-9ca9-629cc18c32cc

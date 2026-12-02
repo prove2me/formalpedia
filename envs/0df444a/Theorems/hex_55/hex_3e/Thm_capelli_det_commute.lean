@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3e.Thm_capelli_det_commute
 -- name    : capelli_det_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T11:15:12.923013+00:00
 -- url     : https://prove2.me/theorems/553edc27-40f7-40ed-b627-33b3b3bfdf78

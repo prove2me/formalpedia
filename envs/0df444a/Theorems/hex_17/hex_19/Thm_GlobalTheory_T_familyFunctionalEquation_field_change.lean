@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_19.Thm_GlobalTheory_T_familyFunctionalEquation_field_change
 -- name    : GlobalTheory.T.familyFunctionalEquation_field_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T17:29:18.976276+00:00
 -- url     : https://prove2.me/theorems/1719c5a9-74a0-562e-91e4-f2d04ac89f9e

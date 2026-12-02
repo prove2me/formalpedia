@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3a.Thm_GlobalTheory_Ker_FockAlg_eDir_cplx
 -- name    : GlobalTheory.Ker.FockAlg.eDir_cplx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:40:45.019882+00:00
 -- url     : https://prove2.me/theorems/093a3e0c-5351-5dcb-a0bf-5ff196f14de1

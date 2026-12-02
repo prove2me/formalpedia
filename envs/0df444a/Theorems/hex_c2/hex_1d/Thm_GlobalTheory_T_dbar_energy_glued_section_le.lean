@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1d.Thm_GlobalTheory_T_dbar_energy_glued_section_le
 -- name    : GlobalTheory.T.dbar_energy_glued_section_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:21:10.300582+00:00
 -- url     : https://prove2.me/theorems/c21da00b-c5a1-5de9-8f68-b5f0e7c62d55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b2.Thm_Formalism_MainNotions_LiftingTheory_lifting_case_B_of_admitted
 -- name    : Formalism.MainNotions.LiftingTheory.lifting_case_B_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:12:38.778323+00:00
 -- url     : https://prove2.me/theorems/24b242e8-c5ee-5ba4-bcf7-f79d20ab5d20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_4b.Thm_QAlgorithms_Papers_Independent_Intakethird100_P03_operator_errors_add
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P03.operator_errors_add
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T03:53:40.5832+00:00
 -- url     : https://prove2.me/theorems/d64bff05-e2d3-429e-83ed-71c213dae0d0

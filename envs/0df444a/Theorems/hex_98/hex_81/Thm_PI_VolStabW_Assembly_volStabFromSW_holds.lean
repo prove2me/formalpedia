@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_81.Thm_PI_VolStabW_Assembly_volStabFromSW_holds
 -- name    : PI.VolStabW.Assembly.volStabFromSW_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T15:23:52.054604+00:00
 -- url     : https://prove2.me/theorems/98818784-a7f0-57d0-b1f1-fa78199e22d5

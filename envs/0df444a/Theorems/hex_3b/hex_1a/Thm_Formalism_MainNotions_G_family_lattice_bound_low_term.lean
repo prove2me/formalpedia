@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1a.Thm_Formalism_MainNotions_G_family_lattice_bound_low_term
 -- name    : Formalism.MainNotions.G.family_lattice_bound_low_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:25:16.668713+00:00
 -- url     : https://prove2.me/theorems/3b1a1a15-edf1-54ff-a2a8-f74b90d912fb

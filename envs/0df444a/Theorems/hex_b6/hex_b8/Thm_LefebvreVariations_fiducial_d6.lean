@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b8.Thm_LefebvreVariations_fiducial_d6
 -- name    : LefebvreVariations.fiducial_d6
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:12:26.735944+00:00
 -- url     : https://prove2.me/theorems/b6b81a50-775c-43d1-bc86-639c2528b564

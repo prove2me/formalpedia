@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_42.Thm_Formalism_L2_Forms_UpTie_explicit
 -- name    : Formalism.L2.Forms.UpTie.explicit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:39:35.408539+00:00
 -- url     : https://prove2.me/theorems/2a422745-43a3-5954-bcf0-3e4a10eb356f

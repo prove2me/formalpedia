@@ -7,7 +7,7 @@
 -- title:
 --   Turn one over
 -- statement:
---   Negating coordinate r0 of a real array b changes its overlap with a by minus twice a(r0)b(r0). This finite-array identity does not assert that such a change is admitted or that the overlap is a physical count.
+--   Choose a finite family of distinct listed B02 distinctions in one context and score the agreement of two potential-state assignments by giving each agreement +1 and each disagreement −1. B02 permits an assignment that reverses one chosen side of the second assignment while preserving its other listed sides. Its signed agreement with the first changes by −2 if the chosen sides agreed and by +2 if they differed. The theorem proves the corresponding single-coordinate identity for arbitrary finite real arrays.
 -- source:
 --   Sib v44 Theorems/Thm_APFPaper5_K1_oriented_count.lean:75
 

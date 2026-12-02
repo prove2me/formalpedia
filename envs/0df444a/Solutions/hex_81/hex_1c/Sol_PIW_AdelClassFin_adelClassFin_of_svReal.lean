@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for PIW.AdelClassFin.adelClassFin_of_svReal
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-02T10:13:36.197626+00:00
+-- url     : https://prove2.me/submissions/c28f8926-4c2a-4464-854a-a8c674575b19
+
+import Definitions.hex_1e.hex_c0.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_Partial
+import Definitions.hex_eb.hex_01.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_ExistsBoundedMultiplier
+import Definitions.hex_74.hex_0f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_SuccessiveVectorCodifferent
+import Definitions.hex_7c.hex_5f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_SuccessiveVectorBasis
+import Definitions.hex_a7.hex_4a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_SuccessiveVectorGramDet
+import Definitions.hex_84.hex_11.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_SuccessiveVectorMajorantE
+import Definitions.hex_9b.hex_9f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_BlkMulVecCat
+import Definitions.hex_c4.hex_c2.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_AdelClassFinOfSvReal
+import Theorems.hex_f9.hex_ec.Thm_PIW_AdelClassFin_adelClassFin_of_open
+import Theorems.hex_98.hex_0d.Thm_PIW_AdelClassFin_existsBoundedMultiplier
+import Theorems.hex_0a.hex_da.Thm_PIW_AdelClassFin_spOne
+import Theorems.hex_f9.hex_3e.Thm_PIW_AdelClassFin_successive_vector_basis
+import Theorems.hex_95.hex_05.Thm_PIW_AdelClassFin_successive_vector_codifferent
+import Theorems.hex_98.hex_02.Thm_PIW_AdelClassFin_successive_vector_gram_det
+import Theorems.hex_5e.hex_af.Thm_PIW_AdelClassFin_successive_vector_majorant_e
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PIW PIW.AdelClassFin
+namespace PIW.AdelClassFin
+theorem _root_.solution (h : SvReal) : PI.AdelClassFin.AdelClassFin :=
+  adelClassFin_of_open spOne existsBoundedMultiplier successive_vector_majorant_e successive_vector_codifferent successive_vector_basis successive_vector_gram_det h
+end PIW.AdelClassFin

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_20.Thm_GlobalTheory_CompanionTheory_Ar_Num_GenInt_ptsIntegral_one_eq_vertAt
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.GenInt.ptsIntegral_one_eq_vertAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:42:59.73147+00:00
 -- url     : https://prove2.me/theorems/1c203703-ed69-55e8-b68a-e816e4ba778b

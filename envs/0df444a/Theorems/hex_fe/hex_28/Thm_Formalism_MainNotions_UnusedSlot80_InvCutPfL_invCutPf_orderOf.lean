@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_28.Thm_Formalism_MainNotions_UnusedSlot80_InvCutPfL_invCutPf_orderOf
 -- name    : Formalism.MainNotions.UnusedSlot80.InvCutPfL.invCutPf_orderOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T12:25:38.19613+00:00
 -- url     : https://prove2.me/theorems/fe28bd53-4c04-50fc-89fd-37704d2b6b6d

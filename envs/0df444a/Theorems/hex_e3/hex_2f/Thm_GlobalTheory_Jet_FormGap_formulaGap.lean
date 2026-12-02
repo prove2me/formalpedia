@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2f.Thm_GlobalTheory_Jet_FormGap_formulaGap
 -- name    : GlobalTheory.Jet.FormGap.formulaGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:42:44.49456+00:00
 -- url     : https://prove2.me/theorems/e32f01f2-4cc4-5b5e-9b2e-7b5adac08f2c

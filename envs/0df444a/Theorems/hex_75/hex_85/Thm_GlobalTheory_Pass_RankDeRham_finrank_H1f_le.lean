@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_85.Thm_GlobalTheory_Pass_RankDeRham_finrank_H1f_le
 -- name    : GlobalTheory.Pass.RankDeRham.finrank_H1f_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T21:03:43.053+00:00
 -- url     : https://prove2.me/theorems/7585aa3d-642f-5193-a1bd-2f6683c86707

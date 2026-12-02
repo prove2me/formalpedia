@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b3.Thm_GlobalTheory_T_points_integral_unique_embedding
 -- name    : GlobalTheory.T.points_integral_unique_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:19:18.651206+00:00
 -- url     : https://prove2.me/theorems/37b32f5f-77b4-50b9-bea4-dd6348b683ac

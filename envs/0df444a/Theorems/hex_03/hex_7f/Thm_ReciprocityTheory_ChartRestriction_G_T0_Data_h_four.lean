@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7f.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_h_four
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.h_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T05:45:37.575106+00:00
 -- url     : https://prove2.me/theorems/037ffbe3-1dcd-59fa-b3de-bfad0621c694

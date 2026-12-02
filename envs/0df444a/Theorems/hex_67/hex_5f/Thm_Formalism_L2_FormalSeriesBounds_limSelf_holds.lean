@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_5f.Thm_Formalism_L2_FormalSeriesBounds_limSelf_holds
 -- name    : Formalism.L2.FormalSeriesBounds.limSelf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:52:49.67382+00:00
 -- url     : https://prove2.me/theorems/675f6543-dd53-56ff-99da-a5b5e81ea9f4

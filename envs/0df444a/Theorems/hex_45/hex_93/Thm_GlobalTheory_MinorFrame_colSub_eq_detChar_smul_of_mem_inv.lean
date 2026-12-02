@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_93.Thm_GlobalTheory_MinorFrame_colSub_eq_detChar_smul_of_mem_inv
 -- name    : GlobalTheory.MinorFrame.colSub_eq_detChar_smul_of_mem_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:13:19.674184+00:00
 -- url     : https://prove2.me/theorems/459380c5-c8bf-5358-8128-0dcc61b9deac

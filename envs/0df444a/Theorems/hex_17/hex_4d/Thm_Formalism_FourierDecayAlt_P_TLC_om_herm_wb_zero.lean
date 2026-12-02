@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_4d.Thm_Formalism_FourierDecayAlt_P_TLC_om_herm_wb_zero
 -- name    : Formalism.FourierDecayAlt.P.TLC.om_herm_wb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:01:34.468281+00:00
 -- url     : https://prove2.me/theorems/174d90ba-81bf-5429-aa85-433c0f6474d3

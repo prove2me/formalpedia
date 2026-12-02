@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9b.Thm_PositivityTheory_Rg_Sw_HSt_CKC_one_det_slit
 -- name    : PositivityTheory.Rg.Sw.HSt.CKC.one_det_slit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:17:23.693758+00:00
 -- url     : https://prove2.me/theorems/909bdc99-094c-521a-89d0-d2d53ef65a86

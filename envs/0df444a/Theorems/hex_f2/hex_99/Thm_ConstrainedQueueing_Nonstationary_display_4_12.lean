@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_99.Thm_ConstrainedQueueing_Nonstationary_display_4_12
 -- name    : ConstrainedQueueing.Nonstationary.display_4_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T19:22:50.963461+00:00
 -- url     : https://prove2.me/theorems/f29982a1-f940-41b5-a0c4-eebbfc2656f2

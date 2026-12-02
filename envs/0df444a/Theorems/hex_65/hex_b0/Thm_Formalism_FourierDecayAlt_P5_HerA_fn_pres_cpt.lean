@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b0.Thm_Formalism_FourierDecayAlt_P5_HerA_fn_pres_cpt
 -- name    : Formalism.FourierDecayAlt.P5.HerA.fn_pres_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:03:04.137626+00:00
 -- url     : https://prove2.me/theorems/65b0703e-3fa8-5a52-9fb2-19722bf861d0

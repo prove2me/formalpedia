@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IntConeFPT.counted_threshold_search
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ohnesorgefelix
 -- created : 2026-11-25T15:02:07.41256+00:00
 -- url     : https://prove2.me/submissions/e1b8b854-2185-45b2-8644-d731086cf0c2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_84.hex_3c.Def_IntConeFPT_Homogenized
 import Definitions.hex_7d.hex_b2.Def_IntConeFPT_Machine

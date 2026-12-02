@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bd.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_path_space_eigen_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.path_space_eigen_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:32:21.139721+00:00
 -- url     : https://prove2.me/theorems/8dbd73a6-55e1-5852-a5c9-9a1d3597e278

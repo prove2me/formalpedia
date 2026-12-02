@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_35.Thm_Formalism_FourierDecayAlt_P5_HerA_sum_pairLev_star_mul
 -- name    : Formalism.FourierDecayAlt.P5.HerA.sum_pairLev_star_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:03:17.373046+00:00
 -- url     : https://prove2.me/theorems/6d355690-3377-51df-8b6b-38de91bd9a3b

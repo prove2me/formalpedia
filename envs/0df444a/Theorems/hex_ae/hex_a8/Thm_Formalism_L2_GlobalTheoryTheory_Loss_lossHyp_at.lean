@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a8.Thm_Formalism_L2_GlobalTheoryTheory_Loss_lossHyp_at
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.lossHyp_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:07:55.863731+00:00
 -- url     : https://prove2.me/theorems/aea8ad18-c838-5f2e-bd21-f5a69066d598

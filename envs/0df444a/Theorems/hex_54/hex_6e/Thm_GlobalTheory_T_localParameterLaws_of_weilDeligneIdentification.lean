@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_6e.Thm_GlobalTheory_T_localParameterLaws_of_weilDeligneIdentification
 -- name    : GlobalTheory.T.localParameterLaws_of_weilDeligneIdentification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T07:15:39.96705+00:00
 -- url     : https://prove2.me/theorems/546ea919-c07a-41fd-bf91-f090128565a3

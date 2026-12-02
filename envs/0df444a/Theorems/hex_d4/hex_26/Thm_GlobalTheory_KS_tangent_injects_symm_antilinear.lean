@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_26.Thm_GlobalTheory_KS_tangent_injects_symm_antilinear
 -- name    : GlobalTheory.KS.tangent_injects_symm_antilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T00:27:25.899138+00:00
 -- url     : https://prove2.me/theorems/d426b485-5d23-409e-b79c-f5c5763d3115

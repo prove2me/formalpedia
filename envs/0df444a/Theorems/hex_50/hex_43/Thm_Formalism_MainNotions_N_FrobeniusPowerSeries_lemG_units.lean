@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_43.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_lemG_units
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.lemG_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T22:10:46.497207+00:00
 -- url     : https://prove2.me/theorems/50438f38-9571-5359-aa23-2fbb819e23a9

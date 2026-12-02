@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7c.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityAdditive_proof_017e746c1ac6
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityAdditive_proof_017e746c1ac6
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:20:17.428061+00:00
 -- url     : https://prove2.me/theorems/bc7ceb94-7a54-4ed0-b298-3a8ea9c635c9

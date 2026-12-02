@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a5.Thm_BollobasChromatic_Main_lemma_1
 -- name    : BollobasChromatic.Main.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T03:53:47.248986+00:00
 -- url     : https://prove2.me/theorems/5fa5f823-b54d-449d-9b25-aab7eb820df6

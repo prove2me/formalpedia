@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_86.Thm_PI_OmLocU_SdB_idxPiW_std
 -- name    : PI.OmLocU.SdB.idxPiW_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:49:08.312137+00:00
 -- url     : https://prove2.me/theorems/6486f016-6030-5494-8a33-ed014a315ddf

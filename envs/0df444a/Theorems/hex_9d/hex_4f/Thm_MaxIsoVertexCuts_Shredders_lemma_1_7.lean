@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4f.Thm_MaxIsoVertexCuts_Shredders_lemma_1_7
 -- name    : MaxIsoVertexCuts.Shredders.lemma_1_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:00:58.105329+00:00
 -- url     : https://prove2.me/theorems/9d4f93fc-8c31-440b-a2d2-f4a17530f55b

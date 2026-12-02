@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_dd.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_transportEstimate_of_admissible
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.transportEstimate_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:11:42.198229+00:00
 -- url     : https://prove2.me/theorems/11dda9e4-9eca-56cb-9c4f-c8a9defff51d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_7e.Thm_RevenueOrdered_Tightness_tightRevenue_sorted
 -- name    : RevenueOrdered.Tightness.tightRevenue_sorted
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:18:11.622689+00:00
 -- url     : https://prove2.me/theorems/d37ee4c1-30d0-46a5-a1d7-0b0dcf22a637

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_99.Thm_Formalism_ExponentWindows_E_partner_fourth_first_form
 -- name    : Formalism.ExponentWindows.E.partner_fourth_first_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:40:21.447059+00:00
 -- url     : https://prove2.me/theorems/0899246b-6886-5b09-b3c9-60c69c2af48d

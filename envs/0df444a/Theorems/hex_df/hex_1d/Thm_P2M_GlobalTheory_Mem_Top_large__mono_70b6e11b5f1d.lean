@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1d.Thm_P2M_GlobalTheory_Mem_Top_large__mono_70b6e11b5f1d
 -- name    : P2M_GlobalTheory_Mem_Top_large__mono_70b6e11b5f1d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:21:28.959947+00:00
 -- url     : https://prove2.me/theorems/df1dbf69-9e38-5b0a-9f98-485ba8fd9bb0

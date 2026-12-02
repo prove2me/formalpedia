@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_66.Thm_SuperBAE_Restriction_eq_4_3_trivial
 -- name    : SuperBAE.Restriction.eq_4_3_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:25:22.553777+00:00
 -- url     : https://prove2.me/theorems/71666cc9-798a-480f-a1ae-f0bd9b3af801

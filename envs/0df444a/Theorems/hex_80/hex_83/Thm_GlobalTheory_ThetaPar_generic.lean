@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_83.Thm_GlobalTheory_ThetaPar_generic
 -- name    : GlobalTheory.ThetaPar.generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:32:13.693034+00:00
 -- url     : https://prove2.me/theorems/8083904d-47df-57bc-9e8d-d11de47ab334

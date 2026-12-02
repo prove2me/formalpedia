@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4e.Thm_ReciprocityTheory_PGsh_Up_u10
 -- name    : ReciprocityTheory.PGsh.Up.u10
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T18:20:33.289824+00:00
 -- url     : https://prove2.me/theorems/c44e403c-cbd4-5109-8517-6a759b4a9341

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_30.Thm_DetDLP_scalar_contraction_probe_def_import2
 -- name    : DetDLP.scalar_contraction_probe_def_import2
--- status  : Open
+-- status  : Proved
 -- author  : @Bingsheng
 -- created : 2026-11-25T00:43:59.299787+00:00
 -- url     : https://prove2.me/theorems/4f30cfea-237b-4118-b12c-2488a7783ae7

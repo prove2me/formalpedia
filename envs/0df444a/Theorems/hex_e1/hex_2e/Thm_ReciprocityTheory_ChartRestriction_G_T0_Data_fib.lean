@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_2e.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_fib
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:36:07.086807+00:00
 -- url     : https://prove2.me/theorems/e12eeaed-b042-51ca-a4fd-30206d799211

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_6c.Thm_P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_mem_minimalPrimes_of_mem_divSupp_divSupp_10d481033fab
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_mem_minimalPrimes_of_mem_divSupp_divSupp_10d481033fab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:17:46.413306+00:00
 -- url     : https://prove2.me/theorems/316ce70d-9fc0-5761-9cfb-73699161bde6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8a.Thm_Formalism_L2_GlobalTheoryTheory_Loss_pa_not_cand_above
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.pa_not_cand_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:25:41.83084+00:00
 -- url     : https://prove2.me/theorems/da8af436-479e-57fb-8f67-34f36ada982f

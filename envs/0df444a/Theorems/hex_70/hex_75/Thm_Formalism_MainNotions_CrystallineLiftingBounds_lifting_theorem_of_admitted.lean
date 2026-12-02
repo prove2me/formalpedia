@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_75.Thm_Formalism_MainNotions_CrystallineLiftingBounds_lifting_theorem_of_admitted
 -- name    : Formalism.MainNotions.CrystallineLiftingBounds.lifting_theorem_of_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:15:24.309785+00:00
 -- url     : https://prove2.me/theorems/707582dc-a4da-5eed-b6a2-219db3b9e9c5

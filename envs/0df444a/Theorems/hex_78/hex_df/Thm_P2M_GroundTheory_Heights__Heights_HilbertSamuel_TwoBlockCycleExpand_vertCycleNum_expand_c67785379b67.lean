@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_df.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_TwoBlockCycleExpand_vertCycleNum_expand_c67785379b67
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_TwoBlockCycleExpand_vertCycleNum_expand_c67785379b67
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:25:29.551831+00:00
 -- url     : https://prove2.me/theorems/78df1778-0531-5209-a621-eb363c9d9edd

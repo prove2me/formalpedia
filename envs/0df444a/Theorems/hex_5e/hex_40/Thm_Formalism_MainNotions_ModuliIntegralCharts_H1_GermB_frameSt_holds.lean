@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_40.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_GermB_frameSt_holds
 -- name    : Formalism.MainNotions.ModuliIntegralCharts.H1.GermB.frameSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:27:39.509049+00:00
 -- url     : https://prove2.me/theorems/5e40a256-900f-450e-8f86-1eb02925d109

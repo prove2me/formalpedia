@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_07.Thm_GlobalTheory_T_completedTensorLattice_lattice_vacuum_transport
 -- name    : GlobalTheory.T.completedTensorLattice_lattice_vacuum_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:49:58.186549+00:00
 -- url     : https://prove2.me/theorems/be07bf9b-fb60-5558-b212-fb31cf6d8300

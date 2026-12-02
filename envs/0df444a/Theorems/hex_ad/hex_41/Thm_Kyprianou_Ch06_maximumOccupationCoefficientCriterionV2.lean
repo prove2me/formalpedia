@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_41.Thm_Kyprianou_Ch06_maximumOccupationCoefficientCriterionV2
 -- name    : Kyprianou.Ch06.maximumOccupationCoefficientCriterionV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T10:11:22.257395+00:00
 -- url     : https://prove2.me/theorems/ad4162f0-24b1-599a-8e11-661d5a78a8aa

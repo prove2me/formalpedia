@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1a.Thm_NestedLogitAssort_PartialCapture_K_le_Khat
 -- name    : NestedLogitAssort.PartialCapture.K_le_Khat
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:49:45.873525+00:00
 -- url     : https://prove2.me/theorems/1b1a5bea-de34-4982-a7ec-1ddae15c1417

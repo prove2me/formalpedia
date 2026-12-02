@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c4.Thm_GlobalTheory_T_breuilRing_eq_integral_add_eisensteinFiltration
 -- name    : GlobalTheory.T.breuilRing_eq_integral_add_eisensteinFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T17:34:54.69971+00:00
 -- url     : https://prove2.me/theorems/1bc4e0de-d852-52aa-923d-d1d16bee4b86

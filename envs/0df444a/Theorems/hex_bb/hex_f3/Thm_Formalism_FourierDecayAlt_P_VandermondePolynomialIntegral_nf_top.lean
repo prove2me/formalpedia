@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f3.Thm_Formalism_FourierDecayAlt_P_VandermondePolynomialIntegral_nf_top
 -- name    : Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.nf_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:51:12.842507+00:00
 -- url     : https://prove2.me/theorems/bbf36c04-7939-5b30-abe3-38872c6d0a6b

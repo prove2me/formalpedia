@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7e.Thm_GlobalTheory_T_finite_vertical_recursion
 -- name    : GlobalTheory.T.finite_vertical_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:07:00.034892+00:00
 -- url     : https://prove2.me/theorems/287e8736-74c6-50bd-bbf9-a5c6629c5c36

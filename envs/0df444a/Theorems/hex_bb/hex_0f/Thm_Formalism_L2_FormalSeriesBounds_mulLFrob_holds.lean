@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0f.Thm_Formalism_L2_FormalSeriesBounds_mulLFrob_holds
 -- name    : Formalism.L2.FormalSeriesBounds.mulLFrob_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:48:53.848358+00:00
 -- url     : https://prove2.me/theorems/bb0fba8d-6de8-4208-8c82-9529e5356d5d

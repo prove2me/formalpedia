@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b6.Thm_NodeStableProj_Main_lemma_3_3_projection
 -- name    : NodeStableProj.Main.lemma_3_3_projection
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:58:57.483761+00:00
 -- url     : https://prove2.me/theorems/c8b645b8-5485-48b3-9da5-1cf9ef69cc6b

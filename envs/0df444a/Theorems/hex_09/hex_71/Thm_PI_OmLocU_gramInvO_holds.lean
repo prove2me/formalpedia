@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_71.Thm_PI_OmLocU_gramInvO_holds
 -- name    : PI.OmLocU.gramInvO_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:46:46.753614+00:00
 -- url     : https://prove2.me/theorems/09719fa3-e859-5b71-b967-e663faec036b

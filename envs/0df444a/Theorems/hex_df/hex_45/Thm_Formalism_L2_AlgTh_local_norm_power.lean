@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_45.Thm_Formalism_L2_AlgTh_local_norm_power
 -- name    : Formalism.L2.AlgTh.local_norm_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:41:59.898168+00:00
 -- url     : https://prove2.me/theorems/df45126e-d08b-5604-9199-a7bf119f9aeb

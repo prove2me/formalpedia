@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_39.Thm_Formalism_MainNotions_GlobalTheoryTheory_ConductorDivisibility_jnt_induces_chps
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.ConductorDivisibility.jnt_induces_chps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T12:43:23.996309+00:00
 -- url     : https://prove2.me/theorems/7c39d2ee-fd04-5bee-9526-db60451b5dbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6f.Thm_GlobalTheory_T_measure_compl_nonvanishingSet_eq_zero_of_dense
 -- name    : GlobalTheory.T.measure_compl_nonvanishingSet_eq_zero_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:02:09.826303+00:00
 -- url     : https://prove2.me/theorems/216f8b4b-0a73-5a95-9f40-fbfd043d8ac5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_83.Thm_Formalism_MainNotions_LiftingTheory_lker_HKer
 -- name    : Formalism.MainNotions.LiftingTheory.lker_HKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:18:53.671146+00:00
 -- url     : https://prove2.me/theorems/8483f57a-06e0-54bd-98b9-7cbe8b56e716

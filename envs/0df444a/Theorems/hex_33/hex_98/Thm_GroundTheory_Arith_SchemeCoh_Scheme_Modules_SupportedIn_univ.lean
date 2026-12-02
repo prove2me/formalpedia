@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_98.Thm_GroundTheory_Arith_SchemeCoh_Scheme_Modules_SupportedIn_univ
 -- name    : GroundTheory.Arith.SchemeCoh.Scheme.Modules.SupportedIn.univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:10:05.031463+00:00
 -- url     : https://prove2.me/theorems/3398020d-3b68-5639-b587-33f6320ce37e

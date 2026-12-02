@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_72.Thm_Formalism_L2_DIV_roundLat
 -- name    : Formalism.L2.DIV.roundLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:00:08.419266+00:00
 -- url     : https://prove2.me/theorems/df72f063-0e1e-570f-8737-7fe6d4485ffe

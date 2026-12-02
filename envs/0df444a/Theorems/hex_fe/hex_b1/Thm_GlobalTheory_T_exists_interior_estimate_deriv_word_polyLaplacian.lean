@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b1.Thm_GlobalTheory_T_exists_interior_estimate_deriv_word_polyLaplacian
 -- name    : GlobalTheory.T.exists_interior_estimate_deriv_word_polyLaplacian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T07:59:07.871227+00:00
 -- url     : https://prove2.me/theorems/feb1124a-a8e3-54d3-84eb-841de162bd26

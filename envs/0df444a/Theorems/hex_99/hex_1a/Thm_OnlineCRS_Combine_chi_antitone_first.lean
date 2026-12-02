@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1a.Thm_OnlineCRS_Combine_chi_antitone_first
 -- name    : OnlineCRS.Combine.chi_antitone_first
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:26:37.39228+00:00
 -- url     : https://prove2.me/theorems/991ad0ba-10c9-4ed7-9031-65f62256f36a

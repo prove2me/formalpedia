@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6c.Thm_UpperTheory_Esk_s_Fhyp
 -- name    : UpperTheory.Esk.s_Fhyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:30:50.806293+00:00
 -- url     : https://prove2.me/theorems/8b6c29f9-6ea2-50c6-a916-3bea9aa611ee

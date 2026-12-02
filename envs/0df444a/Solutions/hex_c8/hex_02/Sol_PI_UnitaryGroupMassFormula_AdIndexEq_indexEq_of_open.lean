@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for PI.UnitaryGroupMassFormula.AdIndexEq.indexEq_of_open
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-02T10:13:33.705795+00:00
+-- url     : https://prove2.me/submissions/df7855e1-561f-4ea5-ab2b-058d23107144
+
+import Definitions.hex_e7.hex_48.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_Assemble
+import Definitions.hex_2d.hex_4f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_LocSplitChiOf
+import Definitions.hex_55.hex_28.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_InertQRG
+import Definitions.hex_ed.hex_be.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_CommensuratedOfIsOpenIsCompact
+import Definitions.hex_83.hex_e9.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_CompactLocalGlobal
+import Definitions.hex_e4.hex_d0.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_LiftMatMapSame
+import Definitions.hex_f6.hex_67.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_Reduce
+import Definitions.hex_3e.hex_3e.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_Partial
+import Theorems.hex_62.hex_8d.Thm_P2M_PI_UnitaryGroupMassFormula_AdIndexEq_lift_unitary__aeacbbc760c2
+import Theorems.hex_f4.hex_1b.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_compact_commensurated
+import Theorems.hex_aa.hex_ea.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_compact_local_global
+import Theorems.hex_d9.hex_13.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_indexEq_of_loc
+import Theorems.hex_6e.hex_c0.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_locInertChi_of_qReflPow
+import Theorems.hex_3a.hex_79.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_locSplitChi_of
+import Theorems.hex_91.hex_9f.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_matrix_v_injective
+import Theorems.hex_02.hex_bd.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_matrix_v_unitary
+import Theorems.hex_1d.hex_3b.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_reduce_local
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.UnitaryGroupMassFormula PI.UnitaryGroupMassFormula.AdIndexEq
+namespace PI.UnitaryGroupMassFormula.AdIndexEq
+theorem _root_.solution (hG : GLChi) (hQ : QReflPow) : PI.AdIndexEq.IndexEq :=
+  indexEq_of_loc compact_commensurated lift_unitary' matrix_v_injective matrix_v_unitary compact_local_global reduce_local
+    (locSplitChi_of hG) (locInertChi_of_qReflPow hQ)
+end PI.UnitaryGroupMassFormula.AdIndexEq

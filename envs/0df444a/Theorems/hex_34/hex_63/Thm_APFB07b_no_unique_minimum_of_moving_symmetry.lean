@@ -7,9 +7,7 @@
 -- title:
 --   A universally moving admissibility- and cost-preserving map excludes uniqueness
 -- statement:
---   If sigma preserves admissibility and cost and moves every admissible configuration, no unique admissible cost minimum exists.
---
---   Publication scope: Expose hadm, hcost, hmove/hflip, fixed adm, continuity, finite Configuration and PreconnectedSpace exactly where used. B07a/B07b wrappers consume their declared forms; A2 source fidelity is not newly certified. Infinite is not continuum; the contradiction does not construct a side-less occupant.
+--   Fix a configuration space, its admissible configurations and their real-valued cost. Suppose a map sends each admissible configuration to an admissible configuration, preserves the cost of every configuration and moves every admissible configuration. Then there cannot be exactly one admissible configuration attaining the least cost. The conclusion also allows the least cost to be unattained.
 -- source:
 --   ['C:/Users/brook/My Drive/__APF Library/Artifacts_2026-11-15_session/astra/sib_v66_publication/source/Theorems/Thm_APFB07b_unique_minimum_symmetry_and_variation.lean:65 (source SHA256 adf52b438bdaaa3d1639c93dd12ea342c0c189ab1e3ef403254b80debf4d395e; APFB07b.no_unique_minimum_of_moving_symmetry)', 'C:/Users/brook/My Drive/__APF Library/Artifacts_2026-11-15_session/astra/sib_v66_publication/reviews/rv2_v66_v22_review.json (SHA256 365ce42aeeada41fa76b7443fe2b5af6017c7fdeb2bb28169266b6dbba622948; modules[Theorems.Thm_APFB07b_unique_minimum_symmetry_and_variation].declarations[APFB07b.no_unique_minimum_of_moving_symmetry])']
 

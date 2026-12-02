@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_62.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_ZeroLinearity_zz_5
 -- name    : ReciprocityTheory.ChartRestriction.G.Out.TLinPf.ZeroLinearity.zz_5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:33:17.397042+00:00
 -- url     : https://prove2.me/theorems/8962968d-df0c-5732-b69a-74927f650cde

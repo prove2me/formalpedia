@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_70.Thm_Formalism_ExponentWindows_E_XDivisibilityOfActions_frame_core
 -- name    : Formalism.ExponentWindows.E.XDivisibilityOfActions.frame_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:34:40.117527+00:00
 -- url     : https://prove2.me/theorems/c770aca4-571e-44ae-93b5-a9aec1b1fe33

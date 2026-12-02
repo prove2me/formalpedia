@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_9f.Thm_P2M_GlobalTheory_CompanionTheory_Ar_PB_FMX_GenFl_gen_of_mat__09f572940cac
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_PB_FMX_GenFl_gen_of_mat__09f572940cac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:50:46.206282+00:00
 -- url     : https://prove2.me/theorems/199fb77f-c3b7-5ebe-880a-3f8ec802ccd9

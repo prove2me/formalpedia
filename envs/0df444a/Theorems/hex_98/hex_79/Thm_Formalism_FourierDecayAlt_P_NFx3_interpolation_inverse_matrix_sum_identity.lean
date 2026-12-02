@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_79.Thm_Formalism_FourierDecayAlt_P_NFx3_interpolation_inverse_matrix_sum_identity
 -- name    : Formalism.FourierDecayAlt.P.NFx3.interpolation_inverse_matrix_sum_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:47:20.458229+00:00
 -- url     : https://prove2.me/theorems/9879d8d8-3069-5a0d-ba85-00b6ae574b8d

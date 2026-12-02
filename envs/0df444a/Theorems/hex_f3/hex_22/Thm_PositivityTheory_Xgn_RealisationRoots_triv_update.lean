@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_22.Thm_PositivityTheory_Xgn_RealisationRoots_triv_update
 -- name    : PositivityTheory.Xgn.RealisationRoots.triv_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:57:35.279128+00:00
 -- url     : https://prove2.me/theorems/f322f7f8-f37e-52d6-a54a-42d0bf582974

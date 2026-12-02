@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a5.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_hint_fs
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.hint_fs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T04:52:46.553536+00:00
 -- url     : https://prove2.me/theorems/d3a56821-75f3-46cd-9083-fe78d20c2e07

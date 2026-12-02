@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4f.Thm_GlobalTheory_T_eisenstein_weierstrass_torsion_conj_transport
 -- name    : GlobalTheory.T.eisenstein_weierstrass_torsion_conj_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:06:31.258172+00:00
 -- url     : https://prove2.me/theorems/2f4f01d3-c033-50c4-8ab0-daaa3b6207c1

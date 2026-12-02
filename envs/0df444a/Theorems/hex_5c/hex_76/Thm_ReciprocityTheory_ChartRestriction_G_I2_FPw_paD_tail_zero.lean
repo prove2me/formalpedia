@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_76.Thm_ReciprocityTheory_ChartRestriction_G_I2_FPw_paD_tail_zero
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.FPw.paD_tail_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:27:49.913466+00:00
 -- url     : https://prove2.me/theorems/5c76f1a3-8849-54f1-b132-805cb0addef3

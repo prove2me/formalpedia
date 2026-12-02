@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_90.Thm_Formalism_FourierDecayAlt_TL_capConj
 -- name    : Formalism.FourierDecayAlt.TL.capConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:24:58.555347+00:00
 -- url     : https://prove2.me/theorems/59909df4-4869-5cb1-8c6f-e7b720a4f1ae

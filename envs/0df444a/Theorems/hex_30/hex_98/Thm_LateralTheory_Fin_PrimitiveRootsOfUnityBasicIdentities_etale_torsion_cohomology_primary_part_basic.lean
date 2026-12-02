@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_98.Thm_LateralTheory_Fin_PrimitiveRootsOfUnityBasicIdentities_etale_torsion_cohomology_primary_part_basic
 -- name    : LateralTheory.Fin.PrimitiveRootsOfUnityBasicIdentities.etale_torsion_cohomology_primary_part_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T19:34:26.240397+00:00
 -- url     : https://prove2.me/theorems/3098717e-f8f3-58e5-a03a-7b211cc5d79f

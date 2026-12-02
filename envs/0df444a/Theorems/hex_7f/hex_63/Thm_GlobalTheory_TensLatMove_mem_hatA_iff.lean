@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_63.Thm_GlobalTheory_TensLatMove_mem_hatA_iff
 -- name    : GlobalTheory.TensLatMove.mem_hatA_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:58:20.218277+00:00
 -- url     : https://prove2.me/theorems/7f63eecf-51f1-5359-98ee-bc419a91c0c9

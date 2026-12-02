@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_40.Thm_GlobalTheory_AeHoloGlue_exists_null
 -- name    : GlobalTheory.AeHoloGlue.exists_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:12:51.017162+00:00
 -- url     : https://prove2.me/theorems/39407c08-7b3b-5e9b-92f5-ee0798416b7a

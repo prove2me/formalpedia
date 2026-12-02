@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0d.Thm_GlobalTheory_CompanionTheory_Ar_GR_lens_exist
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.lens_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T10:05:18.333426+00:00
 -- url     : https://prove2.me/theorems/2d0d8187-5308-527f-b43b-162e623e71cc

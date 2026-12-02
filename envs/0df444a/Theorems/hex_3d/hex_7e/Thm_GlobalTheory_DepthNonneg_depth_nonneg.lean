@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7e.Thm_GlobalTheory_DepthNonneg_depth_nonneg
 -- name    : GlobalTheory.DepthNonneg.depth_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T20:14:40.177306+00:00
 -- url     : https://prove2.me/theorems/3d7e5111-c8b1-4543-8bbc-78489f712fcd

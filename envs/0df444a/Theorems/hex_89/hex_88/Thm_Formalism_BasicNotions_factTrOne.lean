@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_88.Thm_Formalism_BasicNotions_factTrOne
 -- name    : Formalism.BasicNotions.factTrOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:29:39.001399+00:00
 -- url     : https://prove2.me/theorems/898891d5-3fe1-439e-bdf7-32a903bf9ec7

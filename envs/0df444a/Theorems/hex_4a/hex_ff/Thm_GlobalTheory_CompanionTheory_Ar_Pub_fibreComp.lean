@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ff.Thm_GlobalTheory_CompanionTheory_Ar_Pub_fibreComp
 -- name    : GlobalTheory.CompanionTheory.Ar.Pub.fibreComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T12:00:55.271045+00:00
 -- url     : https://prove2.me/theorems/4aff2d65-8ff2-5fea-a8e0-fb5d6c5bf45c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_19.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_A_fix_supX
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.A.fix_supX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:35:03.18413+00:00
 -- url     : https://prove2.me/theorems/d419faf4-b64b-5dc7-ab04-e1fdb023b19b

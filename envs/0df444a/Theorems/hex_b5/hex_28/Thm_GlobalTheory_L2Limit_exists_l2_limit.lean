@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_28.Thm_GlobalTheory_L2Limit_exists_l2_limit
 -- name    : GlobalTheory.L2Limit.exists_l2_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:21:55.30132+00:00
 -- url     : https://prove2.me/theorems/b52894d6-1495-5447-adc3-6b583b7bfd8b

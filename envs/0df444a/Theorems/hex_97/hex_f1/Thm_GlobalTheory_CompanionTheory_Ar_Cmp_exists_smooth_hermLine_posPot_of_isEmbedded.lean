@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f1.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_exists_smooth_hermLine_posPot_of_isEmbedded
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.exists_smooth_hermLine_posPot_of_isEmbedded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:05:20.861386+00:00
 -- url     : https://prove2.me/theorems/97f155f3-65c9-405b-b80e-950a6f2318ea

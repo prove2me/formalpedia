@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_95.Thm_GlobalTheory_PelTan_finrank_derivation_le
 -- name    : GlobalTheory.PelTan.finrank_derivation_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:15:01.05425+00:00
 -- url     : https://prove2.me/theorems/f195ec78-cc80-5bca-85a2-efc87863bc69

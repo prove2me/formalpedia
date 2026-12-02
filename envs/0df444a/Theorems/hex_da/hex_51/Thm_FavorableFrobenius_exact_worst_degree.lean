@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_51.Thm_FavorableFrobenius_exact_worst_degree
 -- name    : FavorableFrobenius.exact_worst_degree
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T12:00:49.035334+00:00
 -- url     : https://prove2.me/theorems/da516d6e-2508-57aa-b8cd-1c03a18d0a2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_48.Thm_MultiIssueMediation_adjacent_strategyProof
 -- name    : MultiIssueMediation.adjacent_strategyProof
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:21:11.853767+00:00
 -- url     : https://prove2.me/theorems/ff48741a-9e44-48eb-a262-d47ceb418ee3

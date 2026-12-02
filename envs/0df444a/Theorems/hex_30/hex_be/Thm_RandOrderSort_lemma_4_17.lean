@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_be.Thm_RandOrderSort_lemma_4_17
 -- name    : RandOrderSort.lemma_4_17
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:04:59.82887+00:00
 -- url     : https://prove2.me/theorems/30be12a8-8dd4-4311-a619-d226d7bda79e

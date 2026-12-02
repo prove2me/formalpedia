@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e6.Thm_ReciprocityTheory_AnForm_R_WData_mult
 -- name    : ReciprocityTheory.AnForm.R.WData.mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:19:20.732385+00:00
 -- url     : https://prove2.me/theorems/15e65376-f9cc-5c33-8c04-d9c9719fc9e8

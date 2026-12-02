@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b6.Thm_PDASNewton_Local_GF_invertible_bounded
 -- name    : PDASNewton.Local.GF_invertible_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T01:08:35.38434+00:00
 -- url     : https://prove2.me/theorems/a8b6fb48-bcaf-4c1a-bc66-67d9469aee2b

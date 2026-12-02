@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6a.Thm_P2M_GroundTheory_Heights__Heights_FourB_HermitianDetMono_full_467b483ba509
 -- name    : P2M_GroundTheory_Heights__Heights_FourB_HermitianDetMono_full_467b483ba509
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:41:55.843125+00:00
 -- url     : https://prove2.me/theorems/c86a9abb-210c-4605-bcea-c47adf43ace6

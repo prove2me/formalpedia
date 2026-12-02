@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_db.Thm_Formalism_MainNotions_flipTwoThree_norm_bound_family_of_theorem
 -- name    : Formalism.MainNotions.flipTwoThree.norm_bound_family_of_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T13:04:09.608742+00:00
 -- url     : https://prove2.me/theorems/98dbf2b6-db0a-5163-8bad-a7d696740171

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_cd.Thm_RegularPositiveNAECore_regular_positive_nae_factor_core
 -- name    : RegularPositiveNAECore.regular_positive_nae_factor_core
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:58:08.559633+00:00
 -- url     : https://prove2.me/theorems/f4cd594e-0cff-5be9-9d15-38487fa6d6a7

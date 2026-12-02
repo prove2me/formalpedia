@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_15.Thm_ReciprocityTheory_ChartRestriction_G_I2_Col_sign_eq_of_proj_two_eq
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.Col.sign_eq_of_proj_two_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:27:30.24048+00:00
 -- url     : https://prove2.me/theorems/b015ec17-1bb7-4853-9d1b-1540a16833a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6c.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_Lp_chC_eq
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.Lp_chC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:54:34.154373+00:00
 -- url     : https://prove2.me/theorems/216c3f06-2a3f-5f75-8283-a3662b302f56

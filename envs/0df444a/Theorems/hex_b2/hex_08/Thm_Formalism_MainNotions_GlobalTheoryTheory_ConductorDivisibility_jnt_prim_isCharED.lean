@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_08.Thm_Formalism_MainNotions_GlobalTheoryTheory_ConductorDivisibility_jnt_prim_isCharED
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.ConductorDivisibility.jnt_prim_isCharED
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T07:25:00.57755+00:00
 -- url     : https://prove2.me/theorems/b2085b39-0034-49c6-a976-adf0e41e673a

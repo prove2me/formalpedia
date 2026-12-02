@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_6d.Thm_GlobalTheory_T_localNormalisation_intertwiner_prime_index
 -- name    : GlobalTheory.T.localNormalisation_intertwiner_prime_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:42:39.571465+00:00
 -- url     : https://prove2.me/theorems/fc6d011b-7869-50ad-9ba4-79b3c012c5bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fc.Thm_GlobalTheory_IndefiniteRowSideFullHecke_SpehProductSatake_infString_one
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.SpehProductSatake.infString_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T19:23:39.364185+00:00
 -- url     : https://prove2.me/theorems/59fca257-973a-5e1b-8e88-46536872716c

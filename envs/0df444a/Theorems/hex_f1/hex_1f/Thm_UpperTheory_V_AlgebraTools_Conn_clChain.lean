@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1f.Thm_UpperTheory_V_AlgebraTools_Conn_clChain
 -- name    : UpperTheory.V.AlgebraTools.Conn.clChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T13:34:21.773146+00:00
 -- url     : https://prove2.me/theorems/f11f5c17-870b-4554-842f-5dbaf4bb3d77

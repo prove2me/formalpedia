@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_02.Thm_GlobalTheory_T_exists_quotient_model_by_tame_finite_group
 -- name    : GlobalTheory.T.exists_quotient_model_by_tame_finite_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:31:46.626132+00:00
 -- url     : https://prove2.me/theorems/f3025fa3-0e8a-5390-9b6d-80d6eefc46ab

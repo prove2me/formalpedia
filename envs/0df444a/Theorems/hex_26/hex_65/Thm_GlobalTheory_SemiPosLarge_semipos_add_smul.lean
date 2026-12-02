@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_65.Thm_GlobalTheory_SemiPosLarge_semipos_add_smul
 -- name    : GlobalTheory.SemiPosLarge.semipos_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T01:50:32.044998+00:00
 -- url     : https://prove2.me/theorems/26657147-36d7-5584-84e1-09b2e038472b

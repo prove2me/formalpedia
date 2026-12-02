@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_77.Thm_PositivityTheory_Xgn_RealisationRoots_tendsto_words
 -- name    : PositivityTheory.Xgn.RealisationRoots.tendsto_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:57:35.335557+00:00
 -- url     : https://prove2.me/theorems/a5777bf0-148f-518b-b3b0-65915a3e002c

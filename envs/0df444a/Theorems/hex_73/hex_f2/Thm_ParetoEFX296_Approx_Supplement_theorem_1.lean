@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f2.Thm_ParetoEFX296_Approx_Supplement_theorem_1
 -- name    : ParetoEFX296.Approx.Supplement.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:31:47.386684+00:00
 -- url     : https://prove2.me/theorems/73f24dfc-b9b3-42ec-8b2f-bc396a8b684e

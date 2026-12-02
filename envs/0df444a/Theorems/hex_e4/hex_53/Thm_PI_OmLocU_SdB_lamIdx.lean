@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_53.Thm_PI_OmLocU_SdB_lamIdx
 -- name    : PI.OmLocU.SdB.lamIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:48:37.460662+00:00
 -- url     : https://prove2.me/theorems/e4535f80-03fa-5395-a3fd-a68b137a4c70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f6.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_rh_of
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.rh_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:54:37.274262+00:00
 -- url     : https://prove2.me/theorems/d9f6c5d5-ec47-56b6-acca-318072787b9b

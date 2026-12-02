@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fa.Thm_GlobalTheory_GaussInner_IsPDer_coeff_X_mul
 -- name    : GlobalTheory.GaussInner.IsPDer.coeff_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:46:22.546054+00:00
 -- url     : https://prove2.me/theorems/31fa0241-5d75-5558-8777-0ee7117ba9cb

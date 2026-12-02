@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f5.Thm_Formalism_FourierDecayAlt_P_Qx6_commute_Tm_qminor
 -- name    : Formalism.FourierDecayAlt.P.Qx6.commute_Tm_qminor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:31:50.744808+00:00
 -- url     : https://prove2.me/theorems/72f54f87-08cb-58b1-a3ae-1b9388dbf6d1

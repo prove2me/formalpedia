@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cc.Thm_Formalism_MainNotions_N_local_input_ten_of_local
 -- name    : Formalism.MainNotions.N.local_input_ten_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:11:37.491075+00:00
 -- url     : https://prove2.me/theorems/5cccf4f9-3141-57b2-8f77-72d39bdfe266

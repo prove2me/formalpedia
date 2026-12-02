@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for ComparatorChallenges.Paper1.OperatorConcaveAll.eq_zero
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-12-02T03:56:30.357428+00:00
+-- url     : https://prove2.me/submissions/01b29542-6aad-4334-9c3e-0a8e7c39d045
+
+import Definitions.hex_22.hex_9b.Def_Quantum_QuantumEntropy_VonNeumann_SSA
+import Definitions.hex_50.hex_45.Def_Quantum_QuantumEntropy_UmegakiDPI_AlphaOneLimit
+import Definitions.hex_36.hex_00.Def_Quantum_QuantumEntropy_UmegakiDPI_AlphaOneSupportLimit
+import Definitions.hex_10.hex_98.Def_Quantum_QuantumEntropy_SandwichedRenyi_TripartiteSSA
+import Definitions.hex_70.hex_45.Def_Quantum_TraceInequality_JensenOperatorInequalityInterval
+import Definitions.hex_7d.hex_8b.Def_Quantum_TraceInequality_LownerHeinz_GlobalDegeneracy
+import Definitions.hex_47.hex_86.Def_Quantum_TraceInequality_JensenOperatorInequalityFinite
+import Definitions.hex_2f.hex_7f.Def_Quantum_QuantumEntropy_SandwichedRenyi_Theorem1
+import Definitions.hex_94.hex_06.Def_Quantum_QuantumMechanics_Channel_Equivalence
+import Definitions.hex_3f.hex_98.Def_Quantum_TraceInequality_LownerHeinz_RpowZeroOne
+import Definitions.hex_8e.hex_6b.Def_Quantum_TraceInequality_LownerHeinz_RpowOneTwo
+import Definitions.hex_c4.hex_ba.Def_Quantum_TraceInequality_LownerHeinz_NegPow
+import Definitions.hex_96.hex_17.Def_Quantum_TraceInequality_JensenOperatorInequality
+import Definitions.hex_31.hex_ac.Def_Quantum_TraceInequality_GeneralizedPerspectiveFunction
+import Definitions.hex_87.hex_fb.Def_Quantum_TraceInequality_LiebAndo_LinearMapsCore
+import Definitions.hex_80.hex_d8.Def_Quantum_QuantumEntropy_SandwichedRenyi_NonNeg_Monotonicity
+import Definitions.hex_95.hex_31.Def_ComparatorChallenges_Paper1Solution
+import Theorems.hex_78.hex_0f.Thm_ComparatorChallenges_Paper1_OperatorConvexAll_eq_zero
+import Theorems.hex_ad.hex_2e.Thm_LownerHeinzCore_OperatorConcaveAll_eq_zero
+import Theorems.hex_fd.hex_bc.Thm_LownerHeinzCore_OperatorConvexAll_eq_zero
+import Theorems.hex_14.hex_3b.Thm_LownerHeinzTheorem_OperatorConcaveAll_eq_zero
+import Theorems.hex_3a.hex_9b.Thm_LownerHeinzTheorem_OperatorConvexAll_eq_zero
+
+
+set_option autoImplicit true
+open ComparatorChallenges ComparatorChallenges.Paper1
+open QuantumState
+open TensorProduct
+open scoped ComplexOrder MatrixOrder Topology
+universe u v w
+attribute [local instance 2000] NormedAlgebra.toAlgebra
+open QuantumChannel LownerHeinzTheorem
+namespace ComparatorChallenges.Paper1
+namespace OperatorConcaveAll
+theorem _root_.solution {f : ℝ → ℝ} (hf : OperatorConcaveAll.{u} f) : f = 0 := by
+  exact LownerHeinzTheorem.OperatorConcaveAll.eq_zero (@hf)
+end OperatorConcaveAll
+end ComparatorChallenges.Paper1

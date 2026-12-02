@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_19.Thm_CompanionTheory_D_Upq_unitary_group_modular_function_trivial
 -- name    : CompanionTheory.D.Upq.unitary_group_modular_function_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T02:44:41.869175+00:00
 -- url     : https://prove2.me/theorems/8919d3d2-c31e-48b5-bfe1-6e95a94ed3b0

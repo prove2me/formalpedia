@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_be.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_Br_GPsi_eq
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.Br.GPsi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:02:13.572184+00:00
 -- url     : https://prove2.me/theorems/61be5e9a-dafa-5c75-aab2-161556a29d91

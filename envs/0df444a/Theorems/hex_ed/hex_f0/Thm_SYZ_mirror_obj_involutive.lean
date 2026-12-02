@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f0.Thm_SYZ_mirror_obj_involutive
 -- name    : SYZ.mirror_obj_involutive
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T16:40:31.765521+00:00
 -- url     : https://prove2.me/theorems/edf0729b-b046-5097-9078-6ba9164aa190

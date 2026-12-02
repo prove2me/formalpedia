@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_91.Thm_GlobalTheory_UHContSmooth_range_mat
 -- name    : GlobalTheory.UHContSmooth.range_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:02:17.640557+00:00
 -- url     : https://prove2.me/theorems/9e91c30d-a070-5cc1-a253-cb6d81629028

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_be.Thm_SmoothAmbEq_Gaussian_step_1_martingale
 -- name    : SmoothAmbEq.Gaussian.step_1_martingale
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:11:24.860428+00:00
 -- url     : https://prove2.me/theorems/00be1a04-9b04-4895-a257-cf49e06311f4

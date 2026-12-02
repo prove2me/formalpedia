@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9c.Thm_P2M_GlobalTheory_TorsionBoundCompare_ioE___8e398c9e3dbc
 -- name    : P2M_GlobalTheory_TorsionBoundCompare_ioE___8e398c9e3dbc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T17:28:34.534373+00:00
 -- url     : https://prove2.me/theorems/999cb644-9ecd-4724-90dd-fac83459e748

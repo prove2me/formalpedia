@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_47.Thm_UpperTheory_V_Pa_claim1
 -- name    : UpperTheory.V.Pa.claim1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:06:01.330074+00:00
 -- url     : https://prove2.me/theorems/5347be4f-1b31-5691-bc21-c32f6fbe96ef

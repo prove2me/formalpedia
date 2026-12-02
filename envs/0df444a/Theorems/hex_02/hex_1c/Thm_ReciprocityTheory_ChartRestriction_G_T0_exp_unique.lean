@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1c.Thm_ReciprocityTheory_ChartRestriction_G_T0_exp_unique
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.exp_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:37:58.948139+00:00
 -- url     : https://prove2.me/theorems/021cb4d6-5e3a-4583-8884-f177e3fa3023

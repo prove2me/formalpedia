@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ec.Thm_Formalism_L2_FormalSeriesBounds_RowTiePE0_endomorphism_limit_all
 -- name    : Formalism.L2.FormalSeriesBounds.RowTiePE0.endomorphism_limit_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T23:11:51.993295+00:00
 -- url     : https://prove2.me/theorems/73ec08ff-f653-5bc5-b390-553ab2373a88

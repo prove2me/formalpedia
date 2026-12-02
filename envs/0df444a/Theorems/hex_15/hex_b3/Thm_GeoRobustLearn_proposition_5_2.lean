@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b3.Thm_GeoRobustLearn_proposition_5_2
 -- name    : GeoRobustLearn.proposition_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T04:08:41.203801+00:00
 -- url     : https://prove2.me/theorems/15b305f5-9abc-4dcf-85dc-24a4ad819b53

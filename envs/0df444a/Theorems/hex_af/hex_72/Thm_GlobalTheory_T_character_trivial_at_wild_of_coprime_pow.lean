@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_72.Thm_GlobalTheory_T_character_trivial_at_wild_of_coprime_pow
 -- name    : GlobalTheory.T.character_trivial_at_wild_of_coprime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:32:48.25018+00:00
 -- url     : https://prove2.me/theorems/af7263f3-7b6f-441b-b25b-2aefa8e9c1fe

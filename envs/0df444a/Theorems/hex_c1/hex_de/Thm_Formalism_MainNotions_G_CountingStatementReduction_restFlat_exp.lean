@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_de.Thm_Formalism_MainNotions_G_CountingStatementReduction_restFlat_exp
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.restFlat_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:44:00.489259+00:00
 -- url     : https://prove2.me/theorems/c1de4a5f-563e-4fd1-bfcc-61db36e02b61

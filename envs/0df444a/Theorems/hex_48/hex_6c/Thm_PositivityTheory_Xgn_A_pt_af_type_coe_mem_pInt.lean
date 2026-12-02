@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6c.Thm_PositivityTheory_Xgn_A_pt_af_type_coe_mem_pInt
 -- name    : PositivityTheory.Xgn.A_pt_af_type.coe_mem_pInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:57:37.528888+00:00
 -- url     : https://prove2.me/theorems/486ca28b-31d0-5560-b6f2-bb85193d33b0

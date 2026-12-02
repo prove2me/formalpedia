@@ -1,0 +1,100 @@
+-- Prove2me | Theorems.hex_1b.hex_50.Thm_sudoku16_xor_84_remaining_70_normalized_cases_after_the_fifteen_panel_family
+-- name    : sudoku16_xor_84_remaining_70_normalized_cases_after_the_fifteen_panel_family
+-- status  : Open
+-- author  : @Gonçalo Perdigão
+-- created : 2026-12-02T12:39:25.925723+00:00
+-- url     : https://prove2.me/theorems/1b5065bf-5477-56cf-927f-dc3c0ae54126
+-- title:
+--   The remaining 70 normalized 84-clue cases after the fifteen-panel theorem
+-- statement:
+--   The accepted fifteen-panel theorem settles index 59, the normalized weight pattern 63. It remains to exclude a counterexample in each of the other seventy cases in the same 84-cell classification.
+--
+--   ### Reproducible certificates and independent Lean work units
+--
+--   Gonçalo Perdigão has made the 71 per-case receipts, input generator, independent proof checker and a pinned Lean project available for individual replay. The audit records 95,388,817 checked deductions. Its archive SHA-256 is `9198037530f6243236d3f684efe2b6e89d551026b2994fb3067c5cf84533ef34`. The downloadable original formula and proof for weight 49 can be checked without repeating the search. The index gives each initial-formula and proof-stream SHA-256 and points to the exact public Lean obligation. [Audit archive](https://github.com/gperdigao/xor-sudoku-85/releases/download/audit-v1/xor-sudoku-71-audit.zip) · [Versioned index of 71 cases](https://github.com/gperdigao/xor-sudoku-85/blob/45d9cd713ea7f56a850615688a5c652ecafe5031/cases.csv) · [Original weight-49 proof](https://github.com/gperdigao/xor-sudoku-85/releases/download/audit-v1/whole-49.lrat.gz) · [Verification instructions](https://github.com/gperdigao/xor-sudoku-85)
+--
+--   A Prove2Me-accepted proof sketch splits the remaining obligation into 70 independent public branches. Each accepted branch can be credited to its contributor and used by the same final theorem. The first completed branch is [index 59](https://prove2.me/theorems/5cc5a66b-a992-592f-991c-fae343bd57f8). Two additional branches, [index 34](https://prove2.me/theorems/e51db53a-82a8-5049-9b53-57f955a59ed3) and [index 46](https://prove2.me/theorems/64ffbb45-f63c-5253-8e19-a1bfe8f4f914), had complete local Lean proofs awaiting platform transfer when the index was released on 2 December 2026. [Live case register](https://prove2.me/theorems/1b5065bf-5477-56cf-927f-dc3c0ae54126)
+--
+--   | Index | Computational work unit | Checked deductions |
+--   |---:|---|---:|
+--   | 0 | [whole-0](https://prove2.me/theorems/571f1b37-c66d-5e46-9d7f-b10a8d46c3f4) | 513,924 |
+--   | 1 | [whole-1](https://prove2.me/theorems/e408c084-9674-5188-af18-8b5f85290262) | 496,070 |
+--   | 2 | [whole-2](https://prove2.me/theorems/f8efde41-dec6-595b-8ef1-cca9eb89566d) | 947,491 |
+--   | 3 | [whole-3](https://prove2.me/theorems/b84fb19f-474a-5dcf-b5f4-b043d79e2775) | 893,304 |
+--   | 4 | [whole-4](https://prove2.me/theorems/e75dd74d-7f5f-55e9-8365-d331e7acbbdb) | 440,227 |
+--   | 5 | [whole-5](https://prove2.me/theorems/ad5402e9-199f-583e-8b5a-80f53864918b) | 4,255,574 |
+--   | 6 | [whole-6](https://prove2.me/theorems/b73d55b0-b317-50d1-9cdd-473b53ae0bd4) | 2,980,500 |
+--   | 7 | [whole-7](https://prove2.me/theorems/7572ac05-c12e-5ee8-881d-fe2f9c742c81) | 589,931 |
+--   | 8 | [whole-8](https://prove2.me/theorems/9eaab10a-5a3b-53c8-90a7-65f7b7129452) | 2,588,193 |
+--   | 9 | [whole-9](https://prove2.me/theorems/13851f49-0603-5f1b-9588-ef6fd8c7bc92) | 1,876,780 |
+--   | 10 | [whole-10](https://prove2.me/theorems/03f77e89-a13b-5104-9d25-5af3fb3999a9) | 649,134 |
+--   | 11 | [whole-11](https://prove2.me/theorems/c16f1b20-e624-52e7-a9e2-85fdaf6cac92) | 457,489 |
+--   | 12 | [whole-14](https://prove2.me/theorems/9713aa40-7187-56b5-b08b-4a8ec0c24381) | 1,689,727 |
+--   | 13 | [whole-15](https://prove2.me/theorems/92968f64-c03d-504e-a6b7-41ed6ba21c6c) | 2,835,564 |
+--   | 14 | [whole-16](https://prove2.me/theorems/d9370c70-46dc-5823-a6e1-bda142f28e68) | 8,004,531 |
+--   | 15 | [whole-17](https://prove2.me/theorems/30c7b86f-d2a9-5402-a766-60435cc11cd5) | 1,039,757 |
+--   | 16 | [whole-18](https://prove2.me/theorems/c3d62f16-b494-5d12-8d7e-194bb3084ea3) | 2,461,511 |
+--   | 17 | [whole-19](https://prove2.me/theorems/6365fe57-1e24-57d6-8d17-291e3d6f7c0c) | 1,990,281 |
+--   | 18 | [whole-20](https://prove2.me/theorems/a116f350-66a3-558a-8790-85a77720e367) | 583,194 |
+--   | 19 | [whole-21](https://prove2.me/theorems/788b656a-57cb-591a-a6e6-b6a8bc63a079) | 2,349,945 |
+--   | 20 | [whole-22](https://prove2.me/theorems/8d9f1abf-a83c-5747-9a0f-64f2811b02ff) | 1,975,390 |
+--   | 21 | [whole-23](https://prove2.me/theorems/952cfe37-1cab-58a0-9b73-4bc3ba4d02bc) | 2,800,582 |
+--   | 22 | [whole-24](https://prove2.me/theorems/ad972f1b-af31-5f31-8bc3-50c48df1e83f) | 486,233 |
+--   | 23 | [whole-25](https://prove2.me/theorems/6e545ac6-f914-5a3b-8082-b044b78cf964) | 2,170,778 |
+--   | 24 | [whole-26](https://prove2.me/theorems/a5c0211f-a6f7-58be-9c1f-e9d7886dbdf6) | 2,413,626 |
+--   | 25 | [whole-27](https://prove2.me/theorems/5b9f488b-3c8f-50a3-a9a1-a23cc687048e) | 650,948 |
+--   | 26 | [whole-28](https://prove2.me/theorems/749234ed-2100-50c1-aaaf-a63034da7342) | 620,580 |
+--   | 27 | [whole-29](https://prove2.me/theorems/019c4c27-5f32-50a8-9e07-f3b47270ee05) | 505,844 |
+--   | 28 | [whole-30](https://prove2.me/theorems/19844d54-164f-5435-8cb5-d00283b76c74) | 476,664 |
+--   | 29 | [whole-31](https://prove2.me/theorems/61ca2da4-2a8f-535a-945d-f57a9b1f83dc) | 896,019 |
+--   | 30 | [whole-32](https://prove2.me/theorems/5b8864ad-aa4c-5961-81af-22fead0ab6ca) | 471,031 |
+--   | 31 | [whole-33](https://prove2.me/theorems/b570e4fd-1475-5977-a30d-9f38e47fc0ef) | 450,073 |
+--   | 32 | [whole-34](https://prove2.me/theorems/5eb80dfb-bfd1-551d-b434-1dacf12669e2) | 617,897 |
+--   | 33 | [whole-35](https://prove2.me/theorems/e21747a9-a060-51fa-bc40-f643cb6520fd) | 654,218 |
+--   | 34 | [whole-36](https://prove2.me/theorems/e51db53a-82a8-5049-9b53-57f955a59ed3) | 359,916 |
+--   | 35 | [whole-37](https://prove2.me/theorems/3c4d7dcd-03e9-594d-aaea-016bd5639187) | 639,322 |
+--   | 36 | [whole-38](https://prove2.me/theorems/94ad0285-b355-52cd-a235-b885e2081ac3) | 906,270 |
+--   | 37 | [whole-39](https://prove2.me/theorems/84f08bd3-dbc2-5aa9-971e-3b617ef05adb) | 369,313 |
+--   | 38 | [whole-41](https://prove2.me/theorems/5112d316-1e21-56a6-9bc9-0b4bfb80afa7) | 4,533,859 |
+--   | 39 | [whole-42](https://prove2.me/theorems/2e40f44a-c6b4-5e73-8e11-25e8c677852a) | 1,037,216 |
+--   | 40 | [whole-43](https://prove2.me/theorems/59367de5-d0a1-5f83-97cd-cf5d0ebd4d80) | 2,805,721 |
+--   | 41 | [whole-44](https://prove2.me/theorems/0485915d-1eda-59bb-9a73-e2f3bd56005c) | 627,024 |
+--   | 42 | [whole-45](https://prove2.me/theorems/0a039faa-b239-5c8b-b89a-aa17ee43264b) | 665,711 |
+--   | 43 | [whole-46](https://prove2.me/theorems/9b4275f7-7f5e-572c-ae8e-9fec9c3cf2e9) | 876,643 |
+--   | 44 | [whole-47](https://prove2.me/theorems/89378104-7870-519f-a1d3-2f1a6e10055e) | 675,506 |
+--   | 45 | [whole-48](https://prove2.me/theorems/aa40246a-d400-53bf-9357-8298ab7d6894) | 384,854 |
+--   | 46 | [whole-49](https://prove2.me/theorems/64ffbb45-f63c-5253-8e19-a1bfe8f4f914) | 391,957 |
+--   | 47 | [whole-50](https://prove2.me/theorems/425e022e-7021-5f86-bb5e-762afdaca14c) | 526,081 |
+--   | 48 | [whole-51](https://prove2.me/theorems/006645bc-3776-5d63-a8e8-99f2ddbcba4b) | 539,269 |
+--   | 49 | [whole-52](https://prove2.me/theorems/2e1cb85e-16f9-52c1-8546-9bf80bb780ae) | 3,983,837 |
+--   | 50 | [whole-53](https://prove2.me/theorems/aaa6bd1c-6e53-5bb0-aa56-10b72bc744cf) | 1,145,190 |
+--   | 51 | [whole-54](https://prove2.me/theorems/273abde0-f824-4e6f-8b48-e18383c27023) | 1,156,439 |
+--   | 52 | [whole-55](https://prove2.me/theorems/1f924c0d-68e3-5dc0-94ba-bd58e2b9ecea) | 613,064 |
+--   | 53 | [whole-57](https://prove2.me/theorems/d97753a7-4247-58ef-b14b-2e5bc78d1071) | 2,833,101 |
+--   | 54 | [whole-58](https://prove2.me/theorems/d374bccb-d74f-50d4-acd6-3692703cec90) | 437,617 |
+--   | 55 | [whole-59](https://prove2.me/theorems/417e3840-d17a-5ed3-b4c6-d034dbcf5cf8) | 318,759 |
+--   | 56 | [whole-60](https://prove2.me/theorems/7e4319bd-7f39-5846-923f-dacd22728865) | 404,577 |
+--   | 57 | [whole-61](https://prove2.me/theorems/109a3250-02ad-552e-ba86-1982313b87fb) | 532,743 |
+--   | 58 | [whole-62](https://prove2.me/theorems/c8d4bda6-91b2-563a-93b4-1eb2730b1313) | 527,724 |
+--   | 59 | [whole-63](https://prove2.me/theorems/5cc5a66b-a992-592f-991c-fae343bd57f8) | 376,087 |
+--   | 60 | [restricted-12](https://prove2.me/theorems/31a6a15f-cbc7-5b44-b0f4-09bfdc8023d2) | 2,203,376 |
+--   | 61 | [restricted-13](https://prove2.me/theorems/bacab84d-8c95-56f7-ace0-980bb1d5d840) | 968,066 |
+--   | 62 | [restricted-40](https://prove2.me/theorems/84e3c303-630a-5638-b56c-0ad4c5bb1fc3) | 2,316,392 |
+--   | 63 | [transversal-0](https://prove2.me/theorems/b80d1205-1da4-52cd-9f29-d04a16528756) | 846,663 |
+--   | 64 | [transversal-1](https://prove2.me/theorems/2291a7fb-4158-53c1-9a80-ff5f8de32628) | 769,012 |
+--   | 65 | [transversal-2](https://prove2.me/theorems/5bee8422-74f6-501b-9271-bb4022e0bf36) | 904,340 |
+--   | 66 | [transversal-3](https://prove2.me/theorems/44b74ec9-95af-5653-bff5-13ae92fed9fc) | 1,391,004 |
+--   | 67 | [transversal-4](https://prove2.me/theorems/e34b0169-2bf1-5865-9627-5da394495c26) | 938,401 |
+--   | 68 | [transversal-5](https://prove2.me/theorems/0f63bc72-0ff1-59ff-a94e-dbafe1544cba) | 1,242,676 |
+--   | 69 | [transversal-6](https://prove2.me/theorems/7db3775f-9adb-51a9-ad86-d777409c0c35) | 2,038,603 |
+--   | 70 | [transversal-7](https://prove2.me/theorems/5c75e9e7-39d7-5c4b-9c27-5af23c53bdae) | 1,269,474 |
+--
+--   ### Existing formal results and proof sources
+--
+--   The [project register](https://github.com/gperdigao/xor-sudoku-85/blob/main/PROOFS.md) links every fixed-grid theorem and definition listed under this project on the captain’s profile, including accepted supporting results. The two complete local Lean source trees for weights 36 and 49 contain 674 modules. Each root was checked against its exact public case statement. [Lean source download](https://github.com/gperdigao/xor-sudoku-85/releases/download/audit-v1/lean-families-36-and-49.zip) · [Example of a proof checked directly from the public download](https://github.com/gperdigao/xor-sudoku-85/blob/main/examples/whole-49-replay.json)
+-- source:
+--   https://prove2.me/theorems/07828c02-240c-5b4d-b74f-758b0ab90b90
+
+import Definitions.hex_70.hex_09.Def_sudoku16_xor_84_normalized_case
+
+theorem sudoku16_xor_84_remaining_70_normalized_cases_after_the_fifteen_panel_family : ∀ i : Fin 71, i≠59 → sudoku16_xor_84_normalized_case i := by sorry

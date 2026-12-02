@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d2.Thm_GlobalTheory_MatMulDet_det_real_mul_mul
 -- name    : GlobalTheory.MatMulDet.det_real_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:43:11.134386+00:00
 -- url     : https://prove2.me/theorems/c6d28410-766a-59b0-9ffa-a986992137ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_eb.Thm_GroundTheory_Global_continuous_infiniteLocalSymbol
 -- name    : GroundTheory.Global.continuous_infiniteLocalSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:34:06.11114+00:00
 -- url     : https://prove2.me/theorems/6debe613-b089-5c2f-acc0-b529d0b3204a

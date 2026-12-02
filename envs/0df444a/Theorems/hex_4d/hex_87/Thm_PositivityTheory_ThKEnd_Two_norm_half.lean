@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_87.Thm_PositivityTheory_ThKEnd_Two_norm_half
 -- name    : PositivityTheory.ThKEnd.Two.norm_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:41:46.096479+00:00
 -- url     : https://prove2.me/theorems/4d874091-f839-5fad-8d9d-87fef6ac36f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4f.Thm_SkipListConc_lemma_4_7
 -- name    : SkipListConc.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:53:51.175799+00:00
 -- url     : https://prove2.me/theorems/ec4f9d09-6184-4df1-bc83-fa201512c08f

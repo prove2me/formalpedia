@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_35.Thm_PI_UnitaryGroupMassFormula_LCG_latCountAll_of_index
 -- name    : PI.UnitaryGroupMassFormula.LCG.latCountAll_of_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:41:42.760378+00:00
 -- url     : https://prove2.me/theorems/c1357728-0316-4b5f-b06d-b9cd90c12c58

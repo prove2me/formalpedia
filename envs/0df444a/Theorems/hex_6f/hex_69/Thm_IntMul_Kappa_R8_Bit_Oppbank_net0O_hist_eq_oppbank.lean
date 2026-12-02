@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_69.Thm_IntMul_Kappa_R8_Bit_Oppbank_net0O_hist_eq_oppbank
 -- name    : IntMul.Kappa.R8.Bit.Oppbank.net0O_hist_eq_oppbank
--- status  : Open
+-- status  : Disproved
 -- author  : @Ethan Cheung Wang
 -- created : 2026-10-28T17:03:52.796204+00:00
 -- url     : https://prove2.me/theorems/6f69c0b2-b367-40c8-9cbc-959862ee693f

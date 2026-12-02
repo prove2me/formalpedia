@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_68.Thm_DRConvexOpt_Spread_mean_pos_neg_parts
 -- name    : DRConvexOpt.Spread.mean_pos_neg_parts
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:39:45.883267+00:00
 -- url     : https://prove2.me/theorems/8368741e-7769-48a6-a0df-ed0161a228d7

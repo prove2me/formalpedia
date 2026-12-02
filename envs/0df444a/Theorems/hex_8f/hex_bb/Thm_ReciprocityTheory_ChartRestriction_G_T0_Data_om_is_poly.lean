@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bb.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_om_is_poly
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.om_is_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T16:15:32.926163+00:00
 -- url     : https://prove2.me/theorems/8fbb9747-c220-4fc7-a35c-bbafdba0f31b

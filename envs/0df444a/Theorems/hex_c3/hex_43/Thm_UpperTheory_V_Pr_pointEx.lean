@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_43.Thm_UpperTheory_V_Pr_pointEx
 -- name    : UpperTheory.V.Pr.pointEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:02:30.728318+00:00
 -- url     : https://prove2.me/theorems/c3435181-8f06-5611-bc72-9ebe8e29e4ac

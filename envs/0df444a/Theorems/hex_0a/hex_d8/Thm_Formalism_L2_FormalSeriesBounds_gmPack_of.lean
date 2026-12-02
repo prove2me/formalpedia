@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d8.Thm_Formalism_L2_FormalSeriesBounds_gmPack_of
 -- name    : Formalism.L2.FormalSeriesBounds.gmPack_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:34:02.007136+00:00
 -- url     : https://prove2.me/theorems/0ad85000-3771-568e-8fc5-912699f05e82

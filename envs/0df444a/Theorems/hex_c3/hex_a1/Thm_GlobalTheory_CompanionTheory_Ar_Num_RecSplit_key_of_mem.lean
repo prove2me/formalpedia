@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a1.Thm_GlobalTheory_CompanionTheory_Ar_Num_RecSplit_key_of_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.RecSplit.key_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:30:47.165121+00:00
 -- url     : https://prove2.me/theorems/c3a148c5-fef8-5133-88b5-c6a08df1db3c

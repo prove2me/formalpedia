@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4f.Thm_ReciprocityTheory_ChartRestriction_G_I2_rsm_ball_mass
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.rsm_ball_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:29:46.745343+00:00
 -- url     : https://prove2.me/theorems/784f8ca8-4b75-4532-9cbb-5205e9f26b66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ba.Thm_Formalism_L2_DIV_nabDelFree
 -- name    : Formalism.L2.DIV.nabDelFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:42:58.017148+00:00
 -- url     : https://prove2.me/theorems/1aba1f97-2049-5810-9e03-6a8f9a22ecc3

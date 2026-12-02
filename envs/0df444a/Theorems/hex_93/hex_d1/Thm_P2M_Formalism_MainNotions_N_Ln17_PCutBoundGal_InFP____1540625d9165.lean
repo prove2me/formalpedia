@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d1.Thm_P2M_Formalism_MainNotions_N_Ln17_PCutBoundGal_InFP____1540625d9165
 -- name    : P2M_Formalism_MainNotions_N_Ln17_PCutBoundGal_InFP____1540625d9165
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:04:33.246489+00:00
 -- url     : https://prove2.me/theorems/93d178f6-6207-5297-87ba-85860268451b

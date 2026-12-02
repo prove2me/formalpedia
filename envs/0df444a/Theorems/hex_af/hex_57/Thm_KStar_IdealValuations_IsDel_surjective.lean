@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_57.Thm_KStar_IdealValuations_IsDel_surjective
 -- name    : KStar.IdealValuations.IsDel.surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:02:08.934546+00:00
 -- url     : https://prove2.me/theorems/af572307-740c-4e38-b293-1aa96505e5a3

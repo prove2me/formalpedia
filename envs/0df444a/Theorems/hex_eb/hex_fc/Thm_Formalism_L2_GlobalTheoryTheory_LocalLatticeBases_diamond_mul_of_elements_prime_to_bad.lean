@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_fc.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_diamond_mul_of_elements_prime_to_bad
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.diamond_mul_of_elements_prime_to_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:27:47.149539+00:00
 -- url     : https://prove2.me/theorems/ebfcd9e6-b89c-59d5-baf8-47e1fc172253

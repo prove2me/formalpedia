@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_71.Thm_PositivityTheory_HtPt_Ra_map_linFun
 -- name    : PositivityTheory.HtPt.Ra.map_linFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:26:59.213349+00:00
 -- url     : https://prove2.me/theorems/9271d4d4-7a14-45a1-84d1-eeb08f1a3aac

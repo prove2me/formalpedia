@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1b.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_GS___qA_mem_6e408e7290b1
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_GS___qA_mem_6e408e7290b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:56:34.081461+00:00
 -- url     : https://prove2.me/theorems/581b8832-d98b-5798-8d1e-9370779f0424

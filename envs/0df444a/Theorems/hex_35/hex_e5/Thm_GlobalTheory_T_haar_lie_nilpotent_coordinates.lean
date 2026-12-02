@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e5.Thm_GlobalTheory_T_haar_lie_nilpotent_coordinates
 -- name    : GlobalTheory.T.haar_lie_nilpotent_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:21:29.256244+00:00
 -- url     : https://prove2.me/theorems/35e59c4f-6da3-504a-ad6b-8309da3d2b3f

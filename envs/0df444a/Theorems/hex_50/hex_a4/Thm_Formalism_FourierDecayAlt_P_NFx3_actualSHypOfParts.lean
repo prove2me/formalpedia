@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a4.Thm_Formalism_FourierDecayAlt_P_NFx3_actualSHypOfParts
 -- name    : Formalism.FourierDecayAlt.P.NFx3.actualSHypOfParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:47:16.262707+00:00
 -- url     : https://prove2.me/theorems/50a47738-7c97-5f43-9c91-7079b758bf07

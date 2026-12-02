@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b1.Thm_GlobalTheory_ZH_ClosLift_exists_lift
 -- name    : GlobalTheory.ZH.ClosLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:11:23.867326+00:00
 -- url     : https://prove2.me/theorems/88b13e80-bb10-53b2-8002-6f597c4012fb

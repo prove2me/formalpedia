@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_da.Thm_GreedNorm_lemma_3_14_prefix
 -- name    : GreedNorm.lemma_3_14_prefix
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T21:44:50.21876+00:00
 -- url     : https://prove2.me/theorems/bedacadd-390b-4aba-96ab-ccebb5a2922c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_38.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_depth_of_weight_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.depth_of_weight_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:29:53.603436+00:00
 -- url     : https://prove2.me/theorems/0d38f676-ffa2-536a-b532-361a02fea565

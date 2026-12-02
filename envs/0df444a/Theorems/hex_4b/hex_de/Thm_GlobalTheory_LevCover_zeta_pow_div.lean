@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_de.Thm_GlobalTheory_LevCover_zeta_pow_div
 -- name    : GlobalTheory.LevCover.zeta_pow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T14:17:41.200129+00:00
 -- url     : https://prove2.me/theorems/4bde9908-c719-467d-885c-9c10a5b700b8

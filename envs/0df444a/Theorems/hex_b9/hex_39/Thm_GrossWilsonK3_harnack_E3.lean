@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_39.Thm_GrossWilsonK3_harnack_E3
 -- name    : GrossWilsonK3.harnack_E3
--- status  : Open
+-- status  : Proved
 -- author  : @sideart314
 -- created : 2026-12-01T04:28:00.073438+00:00
 -- url     : https://prove2.me/theorems/b93933aa-5765-505c-adad-2d6f9303cedb

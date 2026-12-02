@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9e.Thm_DRConvexOpt_Spread_lower_cond_mean
 -- name    : DRConvexOpt.Spread.lower_cond_mean
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:39:41.848995+00:00
 -- url     : https://prove2.me/theorems/759eecba-d017-4b5e-b79e-7c65ee7e59fb

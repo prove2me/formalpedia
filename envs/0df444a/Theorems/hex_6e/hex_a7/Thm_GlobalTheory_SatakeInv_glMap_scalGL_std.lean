@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a7.Thm_GlobalTheory_SatakeInv_glMap_scalGL_std
 -- name    : GlobalTheory.SatakeInv.glMap_scalGL_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:49:14.691224+00:00
 -- url     : https://prove2.me/theorems/6ea780c3-0168-5b3d-9213-d1d4daa76b72

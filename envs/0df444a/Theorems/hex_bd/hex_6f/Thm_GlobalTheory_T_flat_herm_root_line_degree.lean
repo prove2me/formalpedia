@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6f.Thm_GlobalTheory_T_flat_herm_root_line_degree
 -- name    : GlobalTheory.T.flat_herm_root_line_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:22:23.878128+00:00
 -- url     : https://prove2.me/theorems/bd6fdff4-cbcf-5319-b419-a687e61fc1b0

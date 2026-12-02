@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b5.Thm_RAREPricing_Existence_theorem_1
 -- name    : RAREPricing.Existence.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:26:01.161442+00:00
 -- url     : https://prove2.me/theorems/a4b5c4c9-6a82-4206-9748-965db2b51b2f

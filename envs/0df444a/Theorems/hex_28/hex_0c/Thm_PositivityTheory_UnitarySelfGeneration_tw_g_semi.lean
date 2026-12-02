@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0c.Thm_PositivityTheory_UnitarySelfGeneration_tw_g_semi
 -- name    : PositivityTheory.UnitarySelfGeneration.tw_g_semi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T23:51:45.072799+00:00
 -- url     : https://prove2.me/theorems/280c92b7-bd4c-404f-9efc-3bb932e7bb1d

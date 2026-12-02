@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_29.Thm_P2M_GroundTheory_Heights__Heights_Inter_cycR_eq_vertR_of_dimOne_68048616a4d8
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_cycR_eq_vertR_of_dimOne_68048616a4d8
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T01:33:42.538535+00:00
 -- url     : https://prove2.me/theorems/832989b2-6840-43e6-8162-cce4791064bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_61.Thm_GlobalTheory_T_cupProduct_assoc_of_pairing_assoc
 -- name    : GlobalTheory.T.cupProduct_assoc_of_pairing_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T20:16:53.474487+00:00
 -- url     : https://prove2.me/theorems/00611075-e264-5808-967d-6b22c89c83ac

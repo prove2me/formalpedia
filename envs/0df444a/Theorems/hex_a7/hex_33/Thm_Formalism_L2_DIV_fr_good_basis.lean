@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_33.Thm_Formalism_L2_DIV_fr_good_basis
 -- name    : Formalism.L2.DIV.fr_good_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:12:26.35882+00:00
 -- url     : https://prove2.me/theorems/a7330da2-7f18-5d09-8008-a5f534e8f4bc

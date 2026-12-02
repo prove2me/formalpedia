@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_75.Thm_Formalism_MainNotions_N_Ln17_jumps_of_surjective_lattice_map
 -- name    : Formalism.MainNotions.N.Ln17.jumps_of_surjective_lattice_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:41:56.247819+00:00
 -- url     : https://prove2.me/theorems/7275db72-efbc-5372-821b-b8d483707c6e

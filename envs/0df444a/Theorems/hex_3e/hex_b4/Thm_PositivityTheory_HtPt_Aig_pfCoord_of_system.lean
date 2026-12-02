@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b4.Thm_PositivityTheory_HtPt_Aig_pfCoord_of_system
 -- name    : PositivityTheory.HtPt.Aig.pfCoord_of_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:06:25.916346+00:00
 -- url     : https://prove2.me/theorems/3eb4e71d-08ea-4510-b337-d8a002d566de

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DoubleMoralHazard.Baseline.theorem_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-03T21:43:45.449391+00:00
 -- url     : https://prove2.me/submissions/79a77768-4514-40cd-9df9-7bce1b26a365
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_7d.hex_59.Def_DoubleMoralHazard_Baseline_Params

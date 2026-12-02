@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_08.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_rename_mem_dualWeyl
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.rename_mem_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:35:35.980132+00:00
 -- url     : https://prove2.me/theorems/9f08aba6-fd2c-5c23-b73c-ac889ff846b2

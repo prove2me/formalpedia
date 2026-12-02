@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d5.Thm_GlobalTheory_CompanionTheory_Ar_Crv_ConjEq_hodge_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Crv.ConjEq.hodge_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:58:36.925304+00:00
 -- url     : https://prove2.me/theorems/28d580f8-8b44-5191-9d03-8f32dc3c575a

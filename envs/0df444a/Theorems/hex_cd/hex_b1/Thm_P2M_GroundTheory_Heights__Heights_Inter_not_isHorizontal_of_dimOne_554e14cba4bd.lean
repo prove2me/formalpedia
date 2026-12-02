@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b1.Thm_P2M_GroundTheory_Heights__Heights_Inter_not_isHorizontal_of_dimOne_554e14cba4bd
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_not_isHorizontal_of_dimOne_554e14cba4bd
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:20:46.755964+00:00
 -- url     : https://prove2.me/theorems/cdb17b00-6e12-42a9-8966-28c1b245fd1d

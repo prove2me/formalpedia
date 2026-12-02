@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6b.Thm_Formalism_L2_Fam_DivCQ_vddOf_unram
 -- name    : Formalism.L2.Fam.DivCQ.vddOf_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:30:02.386144+00:00
 -- url     : https://prove2.me/theorems/5c6bb53d-bba1-559f-9bdb-5a5b332048cf

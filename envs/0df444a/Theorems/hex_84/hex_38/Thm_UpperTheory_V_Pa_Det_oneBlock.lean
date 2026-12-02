@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_38.Thm_UpperTheory_V_Pa_Det_oneBlock
 -- name    : UpperTheory.V.Pa.Det.oneBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T13:18:55.030947+00:00
 -- url     : https://prove2.me/theorems/8438b3c7-e7ae-5c36-89cd-7f5ff8c46da4

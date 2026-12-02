@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_7c.Thm_P2M_GroundTheory_Heights__Heights_Targets_ContractMixed_of_contract_0b436cb19d20
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_ContractMixed_of_contract_0b436cb19d20
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T04:40:44.151745+00:00
 -- url     : https://prove2.me/theorems/947c30cb-4918-4402-9f3d-4430ff171a53

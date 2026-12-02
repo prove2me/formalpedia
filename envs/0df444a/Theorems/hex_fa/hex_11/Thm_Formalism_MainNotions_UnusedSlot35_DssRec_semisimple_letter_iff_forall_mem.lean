@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_11.Thm_Formalism_MainNotions_UnusedSlot35_DssRec_semisimple_letter_iff_forall_mem
 -- name    : Formalism.MainNotions.UnusedSlot35.DssRec.semisimple_letter_iff_forall_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:32:46.987441+00:00
 -- url     : https://prove2.me/theorems/fa11af29-7ec5-44a0-bbce-4e8fd62a2494

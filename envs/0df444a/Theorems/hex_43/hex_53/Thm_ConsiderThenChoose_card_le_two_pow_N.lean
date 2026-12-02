@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_53.Thm_ConsiderThenChoose_card_le_two_pow_N
 -- name    : ConsiderThenChoose.card_le_two_pow_N
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:37:25.984822+00:00
 -- url     : https://prove2.me/theorems/43539e09-cc78-401f-9830-ac84615b6751

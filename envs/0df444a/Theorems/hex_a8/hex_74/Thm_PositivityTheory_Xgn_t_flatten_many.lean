@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_74.Thm_PositivityTheory_Xgn_t_flatten_many
 -- name    : PositivityTheory.Xgn.t_flatten_many
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:21:29.986625+00:00
 -- url     : https://prove2.me/theorems/a8744a17-899b-537f-af19-604d0634ddeb

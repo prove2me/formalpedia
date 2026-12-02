@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b4.Thm_GlobalTheory_T_depth_nonneg_integral_operator_integral_vectors
 -- name    : GlobalTheory.T.depth_nonneg_integral_operator_integral_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T22:07:07.136903+00:00
 -- url     : https://prove2.me/theorems/49b4b103-c427-4b46-a7a3-16a56c2fe0e0

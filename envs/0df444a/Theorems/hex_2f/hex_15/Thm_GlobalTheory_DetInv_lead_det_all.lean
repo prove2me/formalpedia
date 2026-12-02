@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_15.Thm_GlobalTheory_DetInv_lead_det_all
 -- name    : GlobalTheory.DetInv.lead_det_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T12:04:19.841376+00:00
 -- url     : https://prove2.me/theorems/2f15917b-ec28-446e-80f6-4df32d3fe857

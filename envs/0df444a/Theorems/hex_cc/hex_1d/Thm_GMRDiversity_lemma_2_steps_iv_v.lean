@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1d.Thm_GMRDiversity_lemma_2_steps_iv_v
 -- name    : GMRDiversity.lemma_2_steps_iv_v
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-12T06:38:28.967515+00:00
 -- url     : https://prove2.me/theorems/cc1d6233-4b62-46ee-a634-a72f718e3a7a

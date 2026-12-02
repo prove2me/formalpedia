@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ad.Thm_PositivityTheory_Xgn_A_coherent_gens_spanOver_mono
 -- name    : PositivityTheory.Xgn.A_coherent_gens.spanOver_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:56:42.566798+00:00
 -- url     : https://prove2.me/theorems/4fad0bcf-a220-5218-a5cf-7d8b1be7cd57

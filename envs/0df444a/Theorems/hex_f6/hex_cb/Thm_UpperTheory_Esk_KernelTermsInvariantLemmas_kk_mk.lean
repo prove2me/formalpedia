@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_cb.Thm_UpperTheory_Esk_KernelTermsInvariantLemmas_kk_mk
 -- name    : UpperTheory.Esk.KernelTermsInvariantLemmas.kk_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:06:35.70813+00:00
 -- url     : https://prove2.me/theorems/f6cbfc32-eb60-4f9b-8467-04c07854345d

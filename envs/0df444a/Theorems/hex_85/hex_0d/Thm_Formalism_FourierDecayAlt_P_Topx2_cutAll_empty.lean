@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0d.Thm_Formalism_FourierDecayAlt_P_Topx2_cutAll_empty
 -- name    : Formalism.FourierDecayAlt.P.Topx2.cutAll_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:02:13.211954+00:00
 -- url     : https://prove2.me/theorems/850d9962-7c4b-58cc-8682-fc07d7ee77e0

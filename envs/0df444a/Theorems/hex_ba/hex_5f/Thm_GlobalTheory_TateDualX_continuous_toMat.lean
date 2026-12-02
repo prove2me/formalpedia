@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5f.Thm_GlobalTheory_TateDualX_continuous_toMat
 -- name    : GlobalTheory.TateDualX.continuous_toMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:56:23.043016+00:00
 -- url     : https://prove2.me/theorems/ba5fecc3-de1f-5dad-b528-d8a12cd058b8

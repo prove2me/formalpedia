@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_3c.Thm_WeightedSetCoverWorstCase_Dynamic_lemma_6_2
 -- name    : WeightedSetCoverWorstCase.Dynamic.lemma_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T20:30:03.899765+00:00
 -- url     : https://prove2.me/theorems/113c30eb-15d3-4f14-8f84-d667a0ef1218

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_62.Thm_GlobalTheory_CMVal_TrivAbove_exists_rep_trivial_above
 -- name    : GlobalTheory.CMVal.TrivAbove.exists_rep_trivial_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:35:57.816473+00:00
 -- url     : https://prove2.me/theorems/8a6292a1-e843-56d0-9c60-bd2f7f9ebd91

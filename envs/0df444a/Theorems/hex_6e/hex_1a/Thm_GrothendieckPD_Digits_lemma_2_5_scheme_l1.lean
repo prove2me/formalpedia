@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_1a.Thm_GrothendieckPD_Digits_lemma_2_5_scheme_l1
 -- name    : GrothendieckPD.Digits.lemma_2_5_scheme_l1
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:49:23.583661+00:00
 -- url     : https://prove2.me/theorems/6e1abecf-ab4c-42d4-8245-309f5ed47004

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ca.Thm_GlobalTheory_LettersCheck_unit_of_x0Orth
 -- name    : GlobalTheory.LettersCheck.unit_of_x0Orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:44:19.804431+00:00
 -- url     : https://prove2.me/theorems/00caed41-90ef-5e81-8b00-6d0896335893

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_15.Thm_UpperTheory_Esk_kernel_series_converges_holds
 -- name    : UpperTheory.Esk.kernel_series_converges_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T21:30:54.876912+00:00
 -- url     : https://prove2.me/theorems/0f150739-eea9-5910-b042-2f94db323aee

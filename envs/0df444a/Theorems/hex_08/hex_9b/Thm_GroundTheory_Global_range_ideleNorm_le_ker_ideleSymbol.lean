@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9b.Thm_GroundTheory_Global_range_ideleNorm_le_ker_ideleSymbol
 -- name    : GroundTheory.Global.range_ideleNorm_le_ker_ideleSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:41:56.465602+00:00
 -- url     : https://prove2.me/theorems/089b05bc-6d54-5f86-b55b-249b29aec5de

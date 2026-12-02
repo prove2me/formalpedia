@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_84.Thm_Formalism_L2_DIV_nd_mem_dual
 -- name    : Formalism.L2.DIV.nd_mem_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:12:40.509786+00:00
 -- url     : https://prove2.me/theorems/9984ba73-f570-5273-b8a2-68ec93b56949

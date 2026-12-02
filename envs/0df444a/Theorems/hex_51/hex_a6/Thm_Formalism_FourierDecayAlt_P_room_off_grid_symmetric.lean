@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a6.Thm_Formalism_FourierDecayAlt_P_room_off_grid_symmetric
 -- name    : Formalism.FourierDecayAlt.P.room_off_grid_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:39:14.952358+00:00
 -- url     : https://prove2.me/theorems/51a61838-5153-450e-9aa2-23431e2eb171

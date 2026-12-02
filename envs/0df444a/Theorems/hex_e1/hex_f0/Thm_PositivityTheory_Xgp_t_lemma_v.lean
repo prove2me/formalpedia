@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f0.Thm_PositivityTheory_Xgp_t_lemma_v
 -- name    : PositivityTheory.Xgp.t_lemma_v
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:10:44.56601+00:00
 -- url     : https://prove2.me/theorems/e1f01daf-4e6c-5f87-b3b8-00d7a8b091aa

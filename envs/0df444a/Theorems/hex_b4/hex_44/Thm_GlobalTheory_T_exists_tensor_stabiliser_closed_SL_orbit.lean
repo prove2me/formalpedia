@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_44.Thm_GlobalTheory_T_exists_tensor_stabiliser_closed_SL_orbit
 -- name    : GlobalTheory.T.exists_tensor_stabiliser_closed_SL_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T22:21:22.819858+00:00
 -- url     : https://prove2.me/theorems/b444375f-e1dc-4c38-b29f-be1f70923f65

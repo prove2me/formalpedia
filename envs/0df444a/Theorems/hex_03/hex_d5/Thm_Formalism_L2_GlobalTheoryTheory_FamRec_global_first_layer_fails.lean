@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d5.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_global_first_layer_fails
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.global_first_layer_fails
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:34:36.805746+00:00
 -- url     : https://prove2.me/theorems/03d5527e-3364-54c9-92e4-f108af567976

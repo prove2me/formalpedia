@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_63.Thm_Formalism_MainNotions_TypePrimeCongruences_CongruenceModules_congruence_annihilates_character_part
 -- name    : Formalism.MainNotions.TypePrimeCongruences.CongruenceModules.congruence_annihilates_character_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:51:32.868338+00:00
 -- url     : https://prove2.me/theorems/0963f3a2-2f85-5879-be1f-aaffb76e4aac

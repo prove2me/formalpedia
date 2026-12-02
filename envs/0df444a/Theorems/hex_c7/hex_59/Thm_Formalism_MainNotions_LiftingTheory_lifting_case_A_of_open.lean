@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_59.Thm_Formalism_MainNotions_LiftingTheory_lifting_case_A_of_open
 -- name    : Formalism.MainNotions.LiftingTheory.lifting_case_A_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:12:38.408223+00:00
 -- url     : https://prove2.me/theorems/c75913f8-2d25-5690-9f5c-82ea1303b72c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f9.Thm_GlobalTheory_BlockSum_hasRelCompl_finset
 -- name    : GlobalTheory.BlockSum.hasRelCompl_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:33:48.19678+00:00
 -- url     : https://prove2.me/theorems/fff9c9a7-854c-53e7-9f54-ac7413614e40

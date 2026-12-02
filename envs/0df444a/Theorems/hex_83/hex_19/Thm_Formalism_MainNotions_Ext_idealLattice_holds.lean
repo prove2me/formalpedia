@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_19.Thm_Formalism_MainNotions_Ext_idealLattice_holds
 -- name    : Formalism.MainNotions.Ext.idealLattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:29:28.002226+00:00
 -- url     : https://prove2.me/theorems/831966c8-04dc-46ae-b546-3ab385bd70b7

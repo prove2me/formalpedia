@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e1.Thm_GlobalTheory_TorsionSection_pow_eq_one_iff_left
 -- name    : GlobalTheory.TorsionSection.pow_eq_one_iff_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T21:48:07.46777+00:00
 -- url     : https://prove2.me/theorems/e5e105f3-a074-5a5d-8a09-d9c397b039ec

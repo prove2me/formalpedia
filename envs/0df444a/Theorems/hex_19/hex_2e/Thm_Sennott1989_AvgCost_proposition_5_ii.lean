@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2e.Thm_Sennott1989_AvgCost_proposition_5_ii
 -- name    : Sennott1989.AvgCost.proposition_5_ii
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:42:32.005072+00:00
 -- url     : https://prove2.me/theorems/192ea318-8758-4c37-bd84-d8296e8fa29c

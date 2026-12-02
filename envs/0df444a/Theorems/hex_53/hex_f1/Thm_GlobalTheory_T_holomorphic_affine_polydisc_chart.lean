@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f1.Thm_GlobalTheory_T_holomorphic_affine_polydisc_chart
 -- name    : GlobalTheory.T.holomorphic_affine_polydisc_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:45:14.877806+00:00
 -- url     : https://prove2.me/theorems/53f1ebd1-5ad7-5a02-8f5a-b8e014f8688c

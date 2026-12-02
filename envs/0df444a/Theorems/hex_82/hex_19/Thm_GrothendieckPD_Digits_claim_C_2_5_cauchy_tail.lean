@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_19.Thm_GrothendieckPD_Digits_claim_C_2_5_cauchy_tail
 -- name    : GrothendieckPD.Digits.claim_C_2_5_cauchy_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:24:22.79353+00:00
 -- url     : https://prove2.me/theorems/8219bea2-68d4-4e21-a585-f90ef781d2df

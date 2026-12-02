@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f5.Thm_Formalism_MainNotions_RamifiedCoefficientChains_S9_lemmaGs_L
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.S9.lemmaGs_L
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:43:31.290134+00:00
 -- url     : https://prove2.me/theorems/e3f5214a-de23-5678-8bce-ec758c6e95d3

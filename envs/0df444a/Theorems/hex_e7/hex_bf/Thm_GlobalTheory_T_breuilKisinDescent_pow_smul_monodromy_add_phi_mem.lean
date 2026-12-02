@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bf.Thm_GlobalTheory_T_breuilKisinDescent_pow_smul_monodromy_add_phi_mem
 -- name    : GlobalTheory.T.breuilKisinDescent_pow_smul_monodromy_add_phi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:18:13.120259+00:00
 -- url     : https://prove2.me/theorems/e7bff1e3-3f16-55b6-bf00-2d7094f7a309

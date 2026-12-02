@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_07.Thm_ReciprocityTheory_ChartRestriction_G_I2_FPw_paTh_continuous
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.FPw.paTh_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:27:19.620326+00:00
 -- url     : https://prove2.me/theorems/9307bd12-e79d-5a71-ad11-78102a2f9c7f

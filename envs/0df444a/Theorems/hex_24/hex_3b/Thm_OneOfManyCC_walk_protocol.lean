@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3b.Thm_OneOfManyCC_walk_protocol
 -- name    : OneOfManyCC.walk_protocol
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:55:41.880855+00:00
 -- url     : https://prove2.me/theorems/243bcd1e-e1fc-4634-b21b-83c66d856333

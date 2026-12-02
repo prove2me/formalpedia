@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_05.Thm_GlobalTheory_CompanionTheory_Ar_Num_Link_change_line
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.Link.change_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:53:00.71065+00:00
 -- url     : https://prove2.me/theorems/1905ddbe-06be-5e77-918e-093226e7ca89

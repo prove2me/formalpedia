@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_96.Thm_MinDilationTree_Sublinear_mst_upper_bound
 -- name    : MinDilationTree.Sublinear.mst_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:25:36.56258+00:00
 -- url     : https://prove2.me/theorems/fb9696fc-16d2-49b7-b0f0-8dc93185a6f7

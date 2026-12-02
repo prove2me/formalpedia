@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ab.Thm_GreedNorm_glb_load_monotone_subadditive
 -- name    : GreedNorm.glb_load_monotone_subadditive
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T21:46:10.050252+00:00
 -- url     : https://prove2.me/theorems/23abe69f-4661-418c-8cde-9b93ea8ffabc

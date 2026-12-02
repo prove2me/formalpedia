@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_92.Thm_GlobalTheory_BK_lpow_Epow_twistedMon_decomp
 -- name    : GlobalTheory.BK.lpow_Epow_twistedMon_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:26:07.340511+00:00
 -- url     : https://prove2.me/theorems/0792369c-f7bf-52c1-a171-6e6475c46080

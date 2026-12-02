@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_49.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_Br_primitiveCharacter_chi0_eq_one_iff
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.Br.primitiveCharacter_chi0_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:56:27.403133+00:00
 -- url     : https://prove2.me/theorems/20491c5c-4cea-5253-bd6a-6606e6641eb1

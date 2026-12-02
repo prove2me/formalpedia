@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4b.Thm_Formalism_L2_PairingIndexBounds_Ent_transposed_frame_image_blockwise_holds
 -- name    : Formalism.L2.PairingIndexBounds.Ent.transposed_frame_image_blockwise_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:37:18.378386+00:00
 -- url     : https://prove2.me/theorems/8e4b7e69-3554-5661-b5ea-9455f52913dd

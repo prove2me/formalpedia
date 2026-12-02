@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_72.Thm_IncApproxVC_Oblivious_lemma_6_7
 -- name    : IncApproxVC.Oblivious.lemma_6_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T04:44:00.067102+00:00
 -- url     : https://prove2.me/theorems/4c728302-0c89-4c22-a4b8-f9154f39a319

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b0.Thm_Formalism_L2_GlobalTheoryTheory_MergeGL2_analyticEndTied
 -- name    : Formalism.L2.GlobalTheoryTheory.MergeGL2.analyticEndTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:50:34.639978+00:00
 -- url     : https://prove2.me/theorems/4eb0f7dd-78f4-57e1-9282-f6ae3185e918

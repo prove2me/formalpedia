@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_37.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_KrullHeightOne_full_db1d37eccc94
 -- name    : P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_FourB_KrullHeightOne_full_db1d37eccc94
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T06:48:01.736002+00:00
 -- url     : https://prove2.me/theorems/2f375459-b656-5a48-878b-5c4fff7405f7

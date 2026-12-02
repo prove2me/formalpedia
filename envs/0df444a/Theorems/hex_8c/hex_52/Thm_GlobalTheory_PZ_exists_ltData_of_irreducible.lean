@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_52.Thm_GlobalTheory_PZ_exists_ltData_of_irreducible
 -- name    : GlobalTheory.PZ.exists_ltData_of_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T18:06:42.678554+00:00
 -- url     : https://prove2.me/theorems/8c522d8c-107c-590a-9139-cca4836fb231

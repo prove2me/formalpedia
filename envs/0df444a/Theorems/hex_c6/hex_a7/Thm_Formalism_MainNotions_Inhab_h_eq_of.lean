@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a7.Thm_Formalism_MainNotions_Inhab_h_eq_of
 -- name    : Formalism.MainNotions.Inhab.h_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:53:27.116578+00:00
 -- url     : https://prove2.me/theorems/c6a72580-7e64-52d3-93af-1bd47e71b1b1

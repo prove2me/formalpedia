@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d3.Thm_Formalism_FourierDecayAlt_P_PBH_rrform_tr
 -- name    : Formalism.FourierDecayAlt.P.PBH.rrform_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:09:12.114302+00:00
 -- url     : https://prove2.me/theorems/96d3ab3a-3f20-53fb-b2e4-5084aa1cc696

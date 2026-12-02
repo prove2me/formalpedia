@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_48.Thm_GIGnBounds_Tail_lemma_6
 -- name    : GIGnBounds.Tail.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:13.684863+00:00
 -- url     : https://prove2.me/theorems/9e488f31-4fcd-4e6d-b346-575a58b5e50d

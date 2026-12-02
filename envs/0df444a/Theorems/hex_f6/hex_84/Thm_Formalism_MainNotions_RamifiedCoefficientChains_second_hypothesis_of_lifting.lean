@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_84.Thm_Formalism_MainNotions_RamifiedCoefficientChains_second_hypothesis_of_lifting
 -- name    : Formalism.MainNotions.RamifiedCoefficientChains.second_hypothesis_of_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:56:34.886313+00:00
 -- url     : https://prove2.me/theorems/f684f2e5-174a-4dcb-9fd6-acc7572ca1de

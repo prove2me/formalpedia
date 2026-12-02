@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_80.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_zero_window_bound_holds
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.zero_window_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T09:15:05.845099+00:00
 -- url     : https://prove2.me/theorems/63809a77-e931-48ab-b7da-27dd15b85c38

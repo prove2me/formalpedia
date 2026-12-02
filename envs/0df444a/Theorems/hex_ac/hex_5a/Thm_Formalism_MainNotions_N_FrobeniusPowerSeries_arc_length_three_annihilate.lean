@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5a.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_arc_length_three_annihilate
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.arc_length_three_annihilate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:37:30.01214+00:00
 -- url     : https://prove2.me/theorems/ac5aa877-0133-50ea-bc65-ee41f54cfafb

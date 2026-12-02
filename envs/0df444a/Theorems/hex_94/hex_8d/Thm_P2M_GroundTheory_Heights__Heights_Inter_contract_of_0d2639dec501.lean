@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_Inter_contract_of_0d2639dec501
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_contract_of_0d2639dec501
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T03:24:45.778816+00:00
 -- url     : https://prove2.me/theorems/948da9eb-9309-4ccb-9a5c-f54aa23fa505

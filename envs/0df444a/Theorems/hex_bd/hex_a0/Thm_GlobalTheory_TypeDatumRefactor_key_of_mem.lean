@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a0.Thm_GlobalTheory_TypeDatumRefactor_key_of_mem
 -- name    : GlobalTheory.TypeDatumRefactor.key_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:10:29.115461+00:00
 -- url     : https://prove2.me/theorems/bda01146-3a8a-56c6-ada3-faef4be45f5d

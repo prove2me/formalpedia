@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_94.Thm_MaxIsoVertexCuts_Shredders_proposition_3_3
 -- name    : MaxIsoVertexCuts.Shredders.proposition_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:00:36.627711+00:00
 -- url     : https://prove2.me/theorems/4594ff8f-9400-44d9-a9e6-90296ade0b5a

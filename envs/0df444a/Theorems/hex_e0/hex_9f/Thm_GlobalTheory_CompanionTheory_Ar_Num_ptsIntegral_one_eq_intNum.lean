@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_9f.Thm_GlobalTheory_CompanionTheory_Ar_Num_ptsIntegral_one_eq_intNum
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.ptsIntegral_one_eq_intNum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:42:32.501386+00:00
 -- url     : https://prove2.me/theorems/e09f1660-f350-5572-9f41-b6be3211ce1a

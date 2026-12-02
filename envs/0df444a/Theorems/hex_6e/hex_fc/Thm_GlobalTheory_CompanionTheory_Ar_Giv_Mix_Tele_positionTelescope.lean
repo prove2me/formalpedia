@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fc.Thm_GlobalTheory_CompanionTheory_Ar_Giv_Mix_Tele_positionTelescope
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.Mix.Tele.positionTelescope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:00:37.631952+00:00
 -- url     : https://prove2.me/theorems/6efc328b-9e56-584c-a907-10271085d8e2

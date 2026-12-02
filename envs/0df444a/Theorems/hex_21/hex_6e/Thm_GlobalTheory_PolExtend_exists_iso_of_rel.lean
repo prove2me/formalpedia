@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6e.Thm_GlobalTheory_PolExtend_exists_iso_of_rel
 -- name    : GlobalTheory.PolExtend.exists_iso_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T21:42:56.494295+00:00
 -- url     : https://prove2.me/theorems/216e40cb-015d-4e93-971b-3086908a2c50

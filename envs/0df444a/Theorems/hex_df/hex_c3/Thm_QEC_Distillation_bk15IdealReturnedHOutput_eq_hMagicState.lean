@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c3.Thm_QEC_Distillation_bk15IdealReturnedHOutput_eq_hMagicState
 -- name    : QEC.Distillation.bk15IdealReturnedHOutput_eq_hMagicState
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:31:32.609513+00:00
 -- url     : https://prove2.me/theorems/dfc31e7f-14f3-43e1-aef0-710d11f794db

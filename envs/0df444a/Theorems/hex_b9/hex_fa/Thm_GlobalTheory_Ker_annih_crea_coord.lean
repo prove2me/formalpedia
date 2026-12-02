@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fa.Thm_GlobalTheory_Ker_annih_crea_coord
 -- name    : GlobalTheory.Ker.annih_crea_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:00:24.372267+00:00
 -- url     : https://prove2.me/theorems/b9fa12a5-19d9-43c3-a946-8ac5d7091f98

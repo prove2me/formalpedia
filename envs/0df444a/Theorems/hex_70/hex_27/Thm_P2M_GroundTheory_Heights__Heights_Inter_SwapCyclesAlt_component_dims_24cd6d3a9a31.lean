@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_27.Thm_P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_component_dims_24cd6d3a9a31
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_component_dims_24cd6d3a9a31
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T03:33:27.031715+00:00
 -- url     : https://prove2.me/theorems/7027625c-6a2a-5a7f-9e93-6ae223422889

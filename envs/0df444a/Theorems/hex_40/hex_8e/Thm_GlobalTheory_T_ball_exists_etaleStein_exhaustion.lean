@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8e.Thm_GlobalTheory_T_ball_exists_etaleStein_exhaustion
 -- name    : GlobalTheory.T.ball_exists_etaleStein_exhaustion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:25:49.871434+00:00
 -- url     : https://prove2.me/theorems/408e64fb-0a6b-4b9b-a5ed-a70e69213109

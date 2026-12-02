@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0d.Thm_GlobalTheory_T_lattice_family_model_bundles
 -- name    : GlobalTheory.T.lattice_family_model_bundles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:40:22.880151+00:00
 -- url     : https://prove2.me/theorems/a70daf71-6e31-4a03-8436-41cb726f60a8

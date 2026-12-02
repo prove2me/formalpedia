@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_dd.Thm_Formalism_L2_SG_RowDict_D_eq_holds
 -- name    : Formalism.L2.SG.RowDict.D_eq_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:24:40.614769+00:00
 -- url     : https://prove2.me/theorems/04dd1e59-d5b1-597d-a29c-daaa98465dda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_cf.Thm_Formalism_L2_FormalSeriesBounds_LimTy_lim_mem
 -- name    : Formalism.L2.FormalSeriesBounds.LimTy.lim_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T20:17:02.92671+00:00
 -- url     : https://prove2.me/theorems/ebcf9bfd-6b0d-552b-82ba-545caa9309da

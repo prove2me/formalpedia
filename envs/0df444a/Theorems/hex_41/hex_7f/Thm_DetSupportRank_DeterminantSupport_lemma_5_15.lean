@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7f.Thm_DetSupportRank_DeterminantSupport_lemma_5_15
 -- name    : DetSupportRank.DeterminantSupport.lemma_5_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:25:04.929121+00:00
 -- url     : https://prove2.me/theorems/417f703c-5117-4b46-ac04-31266e68061e

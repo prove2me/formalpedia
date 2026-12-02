@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_64.Thm_OnlineCRS_Combine_fkg_active_set
 -- name    : OnlineCRS.Combine.fkg_active_set
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:27:05.523498+00:00
 -- url     : https://prove2.me/theorems/7264fe8d-6598-4948-9196-d6d4713ee6b4

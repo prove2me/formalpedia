@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ce.Thm_GlobalTheory_CompanionTheory_Ar_TwistAutProof_twistAut
 -- name    : GlobalTheory.CompanionTheory.Ar.TwistAutProof.twistAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:11:08.397763+00:00
 -- url     : https://prove2.me/theorems/3acec6d6-39b6-5551-8ba8-184cd64f069f

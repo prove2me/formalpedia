@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_32.Thm_QueueBandit_EarlyLower_corollary_20
 -- name    : QueueBandit.EarlyLower.corollary_20
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T23:33:41.052782+00:00
 -- url     : https://prove2.me/theorems/27320cc7-5a8d-48c4-a64b-773aa2879e6d

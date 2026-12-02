@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_17.Thm_Formalism_MainNotions_UnusedSlot35_DssRec_semisimpleProductTheorem_iff_dssMem
 -- name    : Formalism.MainNotions.UnusedSlot35.DssRec.semisimpleProductTheorem_iff_dssMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:04:34.094248+00:00
 -- url     : https://prove2.me/theorems/7617e3bc-377c-525a-b1ec-51d6e8bb40c7

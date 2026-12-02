@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_78.Thm_Formalism_MainNotions_N_local_input_three_of_local
 -- name    : Formalism.MainNotions.N.local_input_three_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:00:15.784165+00:00
 -- url     : https://prove2.me/theorems/6d783153-2324-58ad-b326-c34d956992e1

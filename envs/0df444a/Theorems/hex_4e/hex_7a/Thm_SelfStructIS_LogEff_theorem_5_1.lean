@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7a.Thm_SelfStructIS_LogEff_theorem_5_1
 -- name    : SelfStructIS.LogEff.theorem_5_1
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:30:18.05899+00:00
 -- url     : https://prove2.me/theorems/4e7a58ba-cf82-4a28-b25b-52941f911b99

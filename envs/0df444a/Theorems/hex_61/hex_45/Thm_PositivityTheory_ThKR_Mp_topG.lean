@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_45.Thm_PositivityTheory_ThKR_Mp_topG
 -- name    : PositivityTheory.ThKR.Mp.topG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:30:30.562858+00:00
 -- url     : https://prove2.me/theorems/6145050f-142d-49e9-9cdf-f591bb514e2f

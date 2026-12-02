@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4c.Thm_Formalism_MainNotions_LatticeVariant_conclusion_iff_withoutFirstConjunct
 -- name    : Formalism.MainNotions.LatticeVariant.conclusion_iff_withoutFirstConjunct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:48:33.308412+00:00
 -- url     : https://prove2.me/theorems/494cd948-aba0-54c0-a27f-7b5431c81f37

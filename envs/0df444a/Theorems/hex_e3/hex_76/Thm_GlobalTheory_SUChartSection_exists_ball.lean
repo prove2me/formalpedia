@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_76.Thm_GlobalTheory_SUChartSection_exists_ball
 -- name    : GlobalTheory.SUChartSection.exists_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T10:11:33.572435+00:00
 -- url     : https://prove2.me/theorems/e37642be-1261-55fd-9b9a-fb02439e4cc9

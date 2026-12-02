@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_77.Thm_Formalism_MainNotions_Lnk_charF
 -- name    : Formalism.MainNotions.Lnk.charF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T14:10:07.038114+00:00
 -- url     : https://prove2.me/theorems/7777892c-73e1-5293-b52c-a0d93c684e71

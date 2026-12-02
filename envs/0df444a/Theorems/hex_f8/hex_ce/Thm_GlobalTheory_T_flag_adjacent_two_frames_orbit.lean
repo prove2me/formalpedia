@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ce.Thm_GlobalTheory_T_flag_adjacent_two_frames_orbit
 -- name    : GlobalTheory.T.flag_adjacent_two_frames_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:11:52.177262+00:00
 -- url     : https://prove2.me/theorems/f8ce62b1-7671-5a78-b091-5f72867df642

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BlindProphetSec.Blind.corollary_4_4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-04T02:12:38.706041+00:00
 -- url     : https://prove2.me/submissions/0eecef1e-0c0b-49a9-afb7-55de38a0f758
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_0d.hex_d1.Def_BlindProphetSec_Blind_Setting

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b5.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_archimedean_local_height_term
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.archimedean_local_height_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T06:00:30.155486+00:00
 -- url     : https://prove2.me/theorems/80b5f2fd-e72e-41c1-b98f-9cc9dc443e39

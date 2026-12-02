@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d6.Thm_Formalism_FourierDecayAlt_P5_TwistedTransfer_plus_F
 -- name    : Formalism.FourierDecayAlt.P5.TwistedTransfer.plus_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:10:19.367616+00:00
 -- url     : https://prove2.me/theorems/7fd68053-fa96-405b-a3b3-641edcf4de00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_02.Thm_Full_exactCutoff
 -- name    : Full.exactCutoff
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T12:04:38.756719+00:00
 -- url     : https://prove2.me/theorems/7602cb09-98f6-5505-9ac4-32254812d752

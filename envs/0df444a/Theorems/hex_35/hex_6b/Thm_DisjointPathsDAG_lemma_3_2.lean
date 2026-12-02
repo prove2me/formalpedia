@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6b.Thm_DisjointPathsDAG_lemma_3_2
 -- name    : DisjointPathsDAG.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T22:31:57.967709+00:00
 -- url     : https://prove2.me/theorems/356b2b1d-f520-41e8-933c-86b5972a84d6

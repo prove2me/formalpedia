@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_da.Thm_GlobalTheory_OTY_etale_zmap_main
 -- name    : GlobalTheory.OTY.etale_zmap_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:13:56.62545+00:00
 -- url     : https://prove2.me/theorems/eadab0d4-b1eb-48b0-916f-96141042a61d

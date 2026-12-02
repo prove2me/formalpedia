@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4c.Thm_Formalism_L2_FormalSeriesBounds_VS_hRow_eqS
 -- name    : Formalism.L2.FormalSeriesBounds.VS.hRow_eqS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:14:44.111878+00:00
 -- url     : https://prove2.me/theorems/294c52d8-fb5a-55f0-b0d9-e46524e45751

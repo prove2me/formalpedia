@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ec.Thm_HardCoreBochner_theorem_1_2
 -- name    : HardCoreBochner.theorem_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:32:39.769901+00:00
 -- url     : https://prove2.me/theorems/c6ece660-f7f1-4fa9-a76c-f28b4ad7df9f

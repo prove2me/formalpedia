@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ae.Thm_SubsysAQEC_Sufficient_eq_5
 -- name    : SubsysAQEC.Sufficient.eq_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T17:32:15.567111+00:00
 -- url     : https://prove2.me/theorems/15ae9204-a163-4994-8ef0-e4df638f5d5f

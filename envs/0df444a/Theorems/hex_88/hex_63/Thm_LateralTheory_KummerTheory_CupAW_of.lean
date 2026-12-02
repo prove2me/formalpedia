@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_63.Thm_LateralTheory_KummerTheory_CupAW_of
 -- name    : LateralTheory.KummerTheory.CupAW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T19:40:57.660153+00:00
 -- url     : https://prove2.me/theorems/8863b759-eeb2-5c48-9724-316471f9c28d

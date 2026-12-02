@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_28.Thm_sc_reference_exists
 -- name    : sc_reference_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T11:18:14.180465+00:00
 -- url     : https://prove2.me/theorems/5b28adab-0dba-4ae8-a6ca-10fda3712a15

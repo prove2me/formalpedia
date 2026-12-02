@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b3.Thm_GlobalTheory_CompanionTheory_Ar_PB_re_pot
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.re_pot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:05:21.626729+00:00
 -- url     : https://prove2.me/theorems/7bb306a8-40dc-57d8-aa99-3c04ba386a22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_89.Thm_FasterExactColoring_ThreeColor_residual_subcubic
 -- name    : FasterExactColoring.ThreeColor.residual_subcubic
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:11:48.805328+00:00
 -- url     : https://prove2.me/theorems/7389bb14-f702-4337-83b8-a4f2bbc86e57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_98.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombHookBranch_full_dfa743f64290
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombHookBranch_full_dfa743f64290
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:02:52.917294+00:00
 -- url     : https://prove2.me/theorems/1398ba2e-7530-5fd6-945c-3a9cf115387e

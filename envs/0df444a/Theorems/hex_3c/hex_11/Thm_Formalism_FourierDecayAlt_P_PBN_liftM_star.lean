@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_11.Thm_Formalism_FourierDecayAlt_P_PBN_liftM_star
 -- name    : Formalism.FourierDecayAlt.P.PBN.liftM_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:57:49.472809+00:00
 -- url     : https://prove2.me/theorems/3c11c10f-84e3-5a10-b513-5f1a25b91b9f

@@ -21011,10 +21011,10 @@
 {"parent": "FullPriceTime_IsFullPriceDecisionMaker", "child": "FullPriceTime_buyerUtility", "via": ["statement"]}
 {"parent": "FullPriceTime_IsOptimalPlan", "child": "FullPriceTime_IsFeasiblePlan", "via": ["statement"]}
 {"parent": "FullPriceTime_buyerUtility", "child": "FullPriceTime_IsFeasiblePlan", "via": ["statement"]}
-{"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_2_1", "child": "FullRankSmallSetQLTC_IndependentChecks_BalancedProduct", "via": ["statement"]}
-{"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_3_4", "child": "FullRankSmallSetQLTC_IndependentChecks_Graph", "via": ["statement"]}
-{"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_3_5", "child": "FullRankSmallSetQLTC_IndependentChecks_Cubical", "via": ["statement"]}
-{"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_3_5", "child": "FullRankSmallSetQLTC_IndependentChecks_Graph", "via": ["statement"]}
+{"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_2_1", "child": "FullRankSmallSetQLTC_IndependentChecks_BalancedProduct", "via": ["solution", "statement"]}
+{"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_3_4", "child": "FullRankSmallSetQLTC_IndependentChecks_Graph", "via": ["solution", "statement"]}
+{"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_3_5", "child": "FullRankSmallSetQLTC_IndependentChecks_Cubical", "via": ["solution", "statement"]}
+{"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_3_5", "child": "FullRankSmallSetQLTC_IndependentChecks_Graph", "via": ["solution", "statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_4_3", "child": "FullRankSmallSetQLTC_IndependentChecks_Quaternion", "via": ["statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_4_5", "child": "FullRankSmallSetQLTC_IndependentChecks_Quaternion", "via": ["statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_4_7", "child": "FullRankSmallSetQLTC_IndependentChecks_Cubical", "via": ["statement"]}
@@ -21022,7 +21022,7 @@
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.lemma_A_1", "child": "FullRankSmallSetQLTC_IndependentChecks_Quaternion", "via": ["statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.proposition_4_4", "child": "FullRankSmallSetQLTC_IndependentChecks_Quaternion", "via": ["statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.small_set_estimate", "child": "FullRankSmallSetQLTC_IndependentChecks_BalancedProduct", "via": ["statement"]}
-{"parent": "FullRankSmallSetQLTC.IndependentChecks.theorem_2_2", "child": "FullRankSmallSetQLTC_IndependentChecks_BalancedProduct", "via": ["statement"]}
+{"parent": "FullRankSmallSetQLTC.IndependentChecks.theorem_2_2", "child": "FullRankSmallSetQLTC_IndependentChecks_BalancedProduct", "via": ["solution", "statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.theorem_4_2", "child": "FullRankSmallSetQLTC_IndependentChecks_Quaternion", "via": ["statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.theorem_4_6", "child": "FullRankSmallSetQLTC_IndependentChecks_Cubical", "via": ["statement"]}
 {"parent": "FullRankSmallSetQLTC.IndependentChecks.theorem_4_6", "child": "FullRankSmallSetQLTC_IndependentChecks_Quaternion", "via": ["statement"]}
@@ -36044,9 +36044,9 @@
 {"parent": "GIGnBounds.Tail.lemma_3", "child": "GIGnBounds.Tail.lemma_8", "via": ["solution"]}
 {"parent": "GIGnBounds.Tail.lemma_3", "child": "GIGnBounds.Tail.lemma_9", "via": ["solution"]}
 {"parent": "GIGnBounds.Tail.lemma_3", "child": "GIGnBounds_Tail_Setting", "via": ["solution", "statement"]}
-{"parent": "GIGnBounds.Tail.lemma_4", "child": "GIGnBounds_Tail_Setting", "via": ["statement"]}
-{"parent": "GIGnBounds.Tail.lemma_5", "child": "GIGnBounds_Tail_Setting", "via": ["statement"]}
-{"parent": "GIGnBounds.Tail.lemma_6", "child": "GIGnBounds_Tail_Setting", "via": ["statement"]}
+{"parent": "GIGnBounds.Tail.lemma_4", "child": "GIGnBounds_Tail_Setting", "via": ["solution", "statement"]}
+{"parent": "GIGnBounds.Tail.lemma_5", "child": "GIGnBounds_Tail_Setting", "via": ["solution", "statement"]}
+{"parent": "GIGnBounds.Tail.lemma_6", "child": "GIGnBounds_Tail_Setting", "via": ["solution", "statement"]}
 {"parent": "GIGnBounds.Tail.lemma_7", "child": "GIGnBounds.Tail.lemma_14", "via": ["solution"]}
 {"parent": "GIGnBounds.Tail.lemma_7", "child": "GIGnBounds.Tail.server_comparison", "via": ["solution"]}
 {"parent": "GIGnBounds.Tail.lemma_7", "child": "GIGnBounds_Tail_Setting", "via": ["solution", "statement"]}
@@ -37733,12 +37733,12 @@
 {"parent": "GMCPBandit.Regret.lemma_EC_8_3", "child": "GMCPBandit_Regret_Model", "via": ["solution", "statement"]}
 {"parent": "GMCPBandit.Regret.proposition_2", "child": "GMCPBandit_Regret_Algorithm", "via": ["solution", "statement"]}
 {"parent": "GMCPBandit.Regret.proposition_2", "child": "GMCPBandit_Regret_Model", "via": ["solution", "statement"]}
-{"parent": "GMCPBandit.Regret.proposition_4", "child": "GMCPBandit_Regret_Algorithm", "via": ["statement"]}
-{"parent": "GMCPBandit.Regret.proposition_4", "child": "GMCPBandit_Regret_Model", "via": ["statement"]}
+{"parent": "GMCPBandit.Regret.proposition_4", "child": "GMCPBandit_Regret_Algorithm", "via": ["solution", "statement"]}
+{"parent": "GMCPBandit.Regret.proposition_4", "child": "GMCPBandit_Regret_Model", "via": ["solution", "statement"]}
 {"parent": "GMCPBandit.Regret.proposition_6", "child": "GMCPBandit_Regret_Algorithm", "via": ["statement"]}
 {"parent": "GMCPBandit.Regret.proposition_6", "child": "GMCPBandit_Regret_Model", "via": ["statement"]}
-{"parent": "GMCPBandit.Regret.theorem_1", "child": "GMCPBandit_Regret_Algorithm", "via": ["statement"]}
-{"parent": "GMCPBandit.Regret.theorem_1", "child": "GMCPBandit_Regret_Model", "via": ["statement"]}
+{"parent": "GMCPBandit.Regret.theorem_1", "child": "GMCPBandit_Regret_Algorithm", "via": ["solution", "statement"]}
+{"parent": "GMCPBandit.Regret.theorem_1", "child": "GMCPBandit_Regret_Model", "via": ["solution", "statement"]}
 {"parent": "GMCPBandit_Regret_Algorithm", "child": "GMCPBandit_Regret_Model", "via": ["statement"]}
 {"parent": "GMFGLearn.B_subset_F", "child": "GMFGLearn_Smoothing", "via": ["statement"]}
 {"parent": "GMFGLearn.appendixA_metric_complete", "child": "GMFGLearn_GMFG", "via": ["statement"]}
@@ -37864,22 +37864,22 @@
 {"parent": "GMRDiversity.Supplement.theorem_1", "child": "GMRDiversity_Supplement_value", "via": ["statement"]}
 {"parent": "GMRDiversity.Supplement.theorem_2", "child": "GMRDiversity_Supplement_value", "via": ["statement"]}
 {"parent": "GMRDiversity.Supplement.theorem_4", "child": "GMRDiversity_Supplement_MemoryPolicy", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_1", "child": "GMRDiversity_value", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_1_coset", "child": "ExtremalForrelation_Nonadaptive_Basic", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_1_display", "child": "GMRDiversity_value", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_1_span", "child": "GMRDiversity_LivePoolPolicy", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_1_span", "child": "GMRDiversity_poolSpan", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_2", "child": "GMRDiversity_value", "via": ["statement"]}
+{"parent": "GMRDiversity.lemma_1", "child": "GMRDiversity_value", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.lemma_1_coset", "child": "ExtremalForrelation_Nonadaptive_Basic", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.lemma_1_display", "child": "GMRDiversity_value", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.lemma_1_span", "child": "GMRDiversity_LivePoolPolicy", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.lemma_1_span", "child": "GMRDiversity_poolSpan", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.lemma_2", "child": "GMRDiversity_value", "via": ["solution", "statement"]}
 {"parent": "GMRDiversity.lemma_2_query_count", "child": "GMRDiversity_expectedHit", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_2_small_w", "child": "GMRDiversity_expectedHit", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_2_small_w", "child": "GMRDiversity_genOnly", "via": ["statement"]}
+{"parent": "GMRDiversity.lemma_2_small_w", "child": "GMRDiversity_expectedHit", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.lemma_2_small_w", "child": "GMRDiversity_genOnly", "via": ["solution", "statement"]}
 {"parent": "GMRDiversity.lemma_2_step_i_decomp", "child": "GMRDiversity_Nondeg", "via": ["solution", "statement"]}
-{"parent": "GMRDiversity.lemma_2_step_i_extend", "child": "GMRDiversity_Nondeg", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_2_step_ii", "child": "GMRDiversity_Nondeg", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_2_step_iii", "child": "GMRDiversity_Nondeg", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_2_steps_iv_v", "child": "ExtremalForrelation_Nonadaptive_Basic", "via": ["statement"]}
-{"parent": "GMRDiversity.lemma_2_truncation", "child": "GMRDiversity_expectedHit", "via": ["statement"]}
-{"parent": "GMRDiversity.theorem_3", "child": "GMRDiversity_value", "via": ["statement"]}
+{"parent": "GMRDiversity.lemma_2_step_i_extend", "child": "GMRDiversity_Nondeg", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.lemma_2_step_ii", "child": "GMRDiversity_Nondeg", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.lemma_2_step_iii", "child": "GMRDiversity_Nondeg", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.lemma_2_steps_iv_v", "child": "ExtremalForrelation_Nonadaptive_Basic", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.lemma_2_truncation", "child": "GMRDiversity_expectedHit", "via": ["solution", "statement"]}
+{"parent": "GMRDiversity.theorem_3", "child": "GMRDiversity_value", "via": ["solution", "statement"]}
 {"parent": "GMRDiversity_Cand", "child": "ExtremalForrelation_Nonadaptive_Basic", "via": ["statement"]}
 {"parent": "GMRDiversity_LivePoolPolicy", "child": "GMRDiversity_Cand", "via": ["statement"]}
 {"parent": "GMRDiversity_Nondeg", "child": "ExtremalForrelation_Nonadaptive_Basic", "via": ["statement"]}
@@ -38167,11 +38167,11 @@
 {"parent": "GPhNGIDiffusion.EMError.lemma_2_2", "child": "GPhNGIDiffusion_EMError_Model", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_1_ergodicity", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_1_ergodicity", "child": "EthierKurtz_SDEState", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_ergodicity", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_ergodicity", "child": "GPhNGIDiffusion_EMError_Distances", "via": ["statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_ergodicity", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_ergodicity", "child": "GPhNGIDiffusion_EMError_Distances", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_1_ergodicity", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_1_ergodicity", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_ergodicity", "child": "GPhNGIDiffusion_EMError_Model", "via": ["statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_ergodicity", "child": "GPhNGIDiffusion_EMError_Model", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_1_generator", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_1_generator", "child": "EthierKurtz_SDEState", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_1_generator", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["solution", "statement"]}
@@ -38179,13 +38179,13 @@
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_1_generator", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_1_generator", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_1_generator", "child": "GPhNGIDiffusion_EMError_Model", "via": ["solution", "statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "EthierKurtz_SDEState", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "GPhNGIDiffusion_EMError_Distances", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "GPhNGIDiffusion_EMError_Model", "via": ["statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "EthierKurtz_SDEState", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "GPhNGIDiffusion_EMError_Distances", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_1_moments", "child": "GPhNGIDiffusion_EMError_Model", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_2", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_2", "child": "EthierKurtz_SDEState", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_2", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["statement"]}
@@ -38193,20 +38193,20 @@
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_2", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_2", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lemma_A_2", "child": "GPhNGIDiffusion_EMError_Model", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "EthierKurtz_SDEState", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "GPhNGIDiffusion_EMError_Distances", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "GPhNGIDiffusion_EMError_Model", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "EthierKurtz_SDEState", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_Distances", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_Model", "via": ["statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "EthierKurtz_SDEState", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "GPhNGIDiffusion_EMError_Distances", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_3", "child": "GPhNGIDiffusion_EMError_Model", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "EthierKurtz_SDEState", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_Distances", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.EMError.lemma_A_4", "child": "GPhNGIDiffusion_EMError_Model", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "EthierKurtz_SDEState", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "GPhNGIDiffusion_EMError_Diffusion", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.EMError.lyapunov_A4_A7", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["solution", "statement"]}
@@ -38239,19 +38239,19 @@
 {"parent": "GPhNGIDiffusion.EMError.theorem_1_2_i", "child": "GPhNGIDiffusion_EMError_EulerMaruyama", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.theorem_1_2_i", "child": "GPhNGIDiffusion_EMError_Lyapunov", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.EMError.theorem_1_2_i", "child": "GPhNGIDiffusion_EMError_Model", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_2", "child": "GPhNGIDiffusion_OccupationCLT_Occupation", "via": ["statement"]}
+{"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_2", "child": "GPhNGIDiffusion_OccupationCLT_Occupation", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_3", "child": "GPhNGIDiffusion_OccupationCLT_Diffusion", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_3", "child": "GPhNGIDiffusion_OccupationCLT_Ito", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_3", "child": "GPhNGIDiffusion_OccupationCLT_Jacobian", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_4", "child": "GPhNGIDiffusion_OccupationCLT_Diffusion", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_4", "child": "GPhNGIDiffusion_OccupationCLT_Mollified", "via": ["solution", "statement"]}
-{"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_5", "child": "GPhNGIDiffusion_OccupationCLT_Diffusion", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_5", "child": "GPhNGIDiffusion_OccupationCLT_Jacobian", "via": ["statement"]}
+{"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_5", "child": "GPhNGIDiffusion_OccupationCLT_Diffusion", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_5", "child": "GPhNGIDiffusion_OccupationCLT_Jacobian", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_6", "child": "GPhNGIDiffusion_OccupationCLT_Diffusion", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_6", "child": "GPhNGIDiffusion_OccupationCLT_Ito", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion.OccupationCLT.lemma_3_6", "child": "GPhNGIDiffusion_OccupationCLT_Jacobian", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.OccupationCLT.proposition_3_1", "child": "GPhNGIDiffusion_OccupationCLT_Occupation", "via": ["statement"]}
-{"parent": "GPhNGIDiffusion.OccupationCLT.proposition_3_7", "child": "GPhNGIDiffusion_OccupationCLT_Occupation", "via": ["statement"]}
+{"parent": "GPhNGIDiffusion.OccupationCLT.proposition_3_1", "child": "GPhNGIDiffusion_OccupationCLT_Occupation", "via": ["solution", "statement"]}
+{"parent": "GPhNGIDiffusion.OccupationCLT.proposition_3_7", "child": "GPhNGIDiffusion_OccupationCLT_Occupation", "via": ["solution", "statement"]}
 {"parent": "GPhNGIDiffusion.OccupationCLT.theorem_1_3", "child": "GPhNGIDiffusion_OccupationCLT_Occupation", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion_EMError_Diffusion", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
 {"parent": "GPhNGIDiffusion_EMError_Diffusion", "child": "EthierKurtz_SDEState", "via": ["statement"]}
@@ -45639,8 +45639,8 @@
 {"parent": "GenTuranHard.corollary_3_3", "child": "GenTuranHard_AddApproxNPHard", "via": ["statement"]}
 {"parent": "GenTuranHard.corollary_3_3", "child": "GenTuranHard_cutR", "via": ["statement"]}
 {"parent": "GenTuranHard.corollary_3_3", "child": "GenTuranHard_exT", "via": ["statement"]}
-{"parent": "GenTuranHard.eq_4_5", "child": "GenTuranHard_A0", "via": ["statement"]}
-{"parent": "GenTuranHard.eq_4_5", "child": "GenTuranHard_Zgraph", "via": ["statement"]}
+{"parent": "GenTuranHard.eq_4_5", "child": "GenTuranHard_A0", "via": ["solution", "statement"]}
+{"parent": "GenTuranHard.eq_4_5", "child": "GenTuranHard_Zgraph", "via": ["solution", "statement"]}
 {"parent": "GenTuranHard.ineq_4_11", "child": "GenTuranHard_FinGraph", "via": ["statement"]}
 {"parent": "GenTuranHard.ineq_4_12_4_13", "child": "GenTuranHard_A0", "via": ["statement"]}
 {"parent": "GenTuranHard.ineq_4_12_4_13", "child": "GenTuranHard_Zgraph", "via": ["statement"]}
@@ -64983,7 +64983,7 @@
 {"parent": "GenericBudgets.AlmostEqual.lemma_4_3", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
 {"parent": "GenericBudgets.AlmostEqual.lemma_5_5", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
 {"parent": "GenericBudgets.AlmostEqual.lemma_6_3", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
-{"parent": "GenericBudgets.AlmostEqual.not_mem_R_of_almost_equal", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
+{"parent": "GenericBudgets.AlmostEqual.not_mem_R_of_almost_equal", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["solution", "statement"]}
 {"parent": "GenericBudgets.AlmostEqual.proposition_4_1", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
 {"parent": "GenericBudgets.AlmostEqual.proposition_5_1", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
 {"parent": "GenericBudgets.AlmostEqual.theorem_7_1", "child": "GenericBudgets_AlmostEqual_Setting", "via": ["statement"]}
@@ -65177,7 +65177,7 @@
 {"parent": "GeoRobustLearn.Supplement.theorem_A_2", "child": "GeoRobustLearn_Supplement_BoundaryVolumeMu", "via": ["statement"]}
 {"parent": "GeoRobustLearn.Supplement.theorem_A_2", "child": "GeoRobustLearn_Supplement_LogConcaveMarginal", "via": ["statement"]}
 {"parent": "GeoRobustLearn.fact_3_3", "child": "GeoRobustLearn_BoundaryVolume", "via": ["statement"]}
-{"parent": "GeoRobustLearn.fact_5_8", "child": "GeoRobustLearn_CertDefect", "via": ["statement"]}
+{"parent": "GeoRobustLearn.fact_5_8", "child": "GeoRobustLearn_CertDefect", "via": ["solution", "statement"]}
 {"parent": "GeoRobustLearn.lemma_4_1", "child": "GeoRobustLearn_BoundaryVolume", "via": ["statement"]}
 {"parent": "GeoRobustLearn.lemma_4_1", "child": "GeoRobustLearn_CertDefect", "via": ["statement"]}
 {"parent": "GeoRobustLearn.lemma_4_1", "child": "GeoRobustLearn_OffsetLift", "via": ["statement"]}
@@ -65202,15 +65202,15 @@
 {"parent": "GeoRobustLearn.lemma_B_3", "child": "GeoRobustLearn_BoundaryVolume", "via": ["statement"]}
 {"parent": "GeoRobustLearn.lemma_B_3", "child": "GeoRobustLearn_CertDefect", "via": ["statement"]}
 {"parent": "GeoRobustLearn.lemma_B_3", "child": "GeoRobustLearn_OffsetLift", "via": ["statement"]}
-{"parent": "GeoRobustLearn.proposition_5_2", "child": "GeoRobustLearn_CertDefect", "via": ["statement"]}
-{"parent": "GeoRobustLearn.proposition_5_2", "child": "GeoRobustLearn_OffsetLift", "via": ["statement"]}
-{"parent": "GeoRobustLearn.proposition_5_4", "child": "GeoRobustLearn_CertDefect", "via": ["statement"]}
-{"parent": "GeoRobustLearn.proposition_5_5", "child": "GeoRobustLearn_CertDefect", "via": ["statement"]}
-{"parent": "GeoRobustLearn.proposition_5_5", "child": "GeoRobustLearn_OffsetLift", "via": ["statement"]}
-{"parent": "GeoRobustLearn.proposition_5_7", "child": "GeoRobustLearn_CertDefect", "via": ["statement"]}
-{"parent": "GeoRobustLearn.proposition_5_7", "child": "GeoRobustLearn_OffsetLift", "via": ["statement"]}
-{"parent": "GeoRobustLearn.theorem_5_3", "child": "GeoRobustLearn_CertDefect", "via": ["statement"]}
-{"parent": "GeoRobustLearn.theorem_5_3", "child": "GeoRobustLearn_OffsetLift", "via": ["statement"]}
+{"parent": "GeoRobustLearn.proposition_5_2", "child": "GeoRobustLearn_CertDefect", "via": ["solution", "statement"]}
+{"parent": "GeoRobustLearn.proposition_5_2", "child": "GeoRobustLearn_OffsetLift", "via": ["solution", "statement"]}
+{"parent": "GeoRobustLearn.proposition_5_4", "child": "GeoRobustLearn_CertDefect", "via": ["solution", "statement"]}
+{"parent": "GeoRobustLearn.proposition_5_5", "child": "GeoRobustLearn_CertDefect", "via": ["solution", "statement"]}
+{"parent": "GeoRobustLearn.proposition_5_5", "child": "GeoRobustLearn_OffsetLift", "via": ["solution", "statement"]}
+{"parent": "GeoRobustLearn.proposition_5_7", "child": "GeoRobustLearn_CertDefect", "via": ["solution", "statement"]}
+{"parent": "GeoRobustLearn.proposition_5_7", "child": "GeoRobustLearn_OffsetLift", "via": ["solution", "statement"]}
+{"parent": "GeoRobustLearn.theorem_5_3", "child": "GeoRobustLearn_CertDefect", "via": ["solution", "statement"]}
+{"parent": "GeoRobustLearn.theorem_5_3", "child": "GeoRobustLearn_OffsetLift", "via": ["solution", "statement"]}
 {"parent": "GeoRobustLearn.theorem_6_1", "child": "GeoLipLearn_Agnostic_Learner", "via": ["statement"]}
 {"parent": "GeoRobustLearn.theorem_6_1", "child": "GeoRobustLearn_ArithmeticOnly", "via": ["statement"]}
 {"parent": "GeoRobustLearn.theorem_6_1", "child": "GeoRobustLearn_BoundaryVolume", "via": ["statement"]}
@@ -65414,7 +65414,7 @@
 {"parent": "GeomDL.EGNN.eq_35_perm_equivariant", "child": "GeomDL_EGNN_Defs", "via": ["solution", "statement"]}
 {"parent": "GeomDL.EGNN.layer_E3_equivariant", "child": "GeomDL_EGNN_Defs", "via": ["solution", "statement"]}
 {"parent": "GeomDL.EGNN.layer_is_message_passing", "child": "GeomDL_EGNN_Defs", "via": ["statement"]}
-{"parent": "GeomDL.Filters.eq_24_lap_mul_apply", "child": "GeomDL_Filters_Defs", "via": ["statement"]}
+{"parent": "GeomDL.Filters.eq_24_lap_mul_apply", "child": "GeomDL_Filters_Defs", "via": ["solution", "statement"]}
 {"parent": "GeomDL.Filters.eq_24_perm_equivariant", "child": "GeomDL_Filters_Defs", "via": ["solution", "statement"]}
 {"parent": "GeomDL.Filters.polynomial_filter_localised", "child": "GeomDL_Filters_Defs", "via": ["solution", "statement"]}
 {"parent": "GeomDL.Filters.sidenote_p64_symm_eigenbasis", "child": "GeomDL_Filters_Defs", "via": ["statement"]}
@@ -98396,22 +98396,22 @@
 {"parent": "GlobalTheory.ChF.Lift.exists_char_lift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Clauses", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.Lift.exists_char_lift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.Lift.exists_char_lift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_IsEigBasisIff", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_AbelianPartCokernelLengthLe", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_EmbeddingsLiftIntegersIdempotentsConjugation", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_RangeIdempotentRankSumEigenspaceDimStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_DualLattices_LenEx", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_DualLattices_LengthDegreeAbelianVariety", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_DualLattices_LinPairStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_DualLattices_SubMemOfCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_DualLattices_TowerZeroSurjective", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Clauses", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_Biextensions_GenericFiberCubeInclusion", "via": ["statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_IsEigBasisIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_AbelianPartCokernelLengthLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_EmbeddingsLiftIntegersIdempotentsConjugation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_RangeIdempotentRankSumEigenspaceDimStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_DualLattices_LenEx", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_DualLattices_LengthDegreeAbelianVariety", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_DualLattices_LinPairStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_DualLattices_SubMemOfCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_DualLattices_TowerZeroSurjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Clauses", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.abelian_coker_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_Biextensions_GenericFiberCubeInclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.bxChart_nsmul_and_killed", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.bxChart_nsmul_and_killed", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_IsEigBasisIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.bxChart_nsmul_and_killed", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_AbelianFunctorNilChartNsmulAndKilledByPPow", "via": ["solution", "statement"]}
@@ -98495,26 +98495,26 @@
 {"parent": "GlobalTheory.ChF.cokE_surj_res_quot", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.cokE_surj_res_quot", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.cokE_surj_res_quot", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_Biextensions_GenericFiberCubeInclusion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_IsEigBasisIff", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_AbelianPartCokernelLengthLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ColengthBoundSplitPlaceLinearData", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_DiscrPowerBasis", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_EigenbasisRestrictionSurjectiveEquivariant", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_EigenspaceDimAddSplitExactTransposeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsAbelianTorusGeneratorsAtPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HasLenExistsMonoFp", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_LatticeInequalityValuationIntegersStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_PadicUnitQuotientPrincipalBasis", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_DualLattices_LengthDegreeAbelianVariety", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_DualLattices_LinPairStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_DualLattices_SubMemOfCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_DualLattices_TowerZeroSurjective", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Clauses", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH", "via": ["statement"]}
-{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_Biextensions_GenericFiberCubeInclusion", "via": ["statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_IsEigBasisIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_AbelianPartCokernelLengthLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ColengthBoundSplitPlaceLinearData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_DiscrPowerBasis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_EigenbasisRestrictionSurjectiveEquivariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_EigenspaceDimAddSplitExactTransposeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ExistsAbelianTorusGeneratorsAtPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HasLenExistsMonoFp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_LatticeInequalityValuationIntegersStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_PadicUnitQuotientPrincipalBasis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_DualLattices_LengthDegreeAbelianVariety", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_DualLattices_LinPairStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_DualLattices_SubMemOfCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_DualLattices_TowerZeroSurjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_Clauses", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_RosVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_LePreimageOfNil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartFH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChF.colength_bound_linDat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_Biextensions_GenericFiberCubeInclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.dl_pairSer_eq_height", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.dl_pairSer_eq_height", "child": "Development_AbelianVarietyTheory_Definitions_TeichmullerDepth_IsEigBasisIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChF.dl_pairSer_eq_height", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_LinearPartPairingSeriesEqHeight", "via": ["solution", "statement"]}

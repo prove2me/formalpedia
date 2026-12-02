@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e8.Thm_UpperTheory_Esk_s_KapInt
 -- name    : UpperTheory.Esk.s_KapInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:30:51.691134+00:00
 -- url     : https://prove2.me/theorems/54e829dc-8493-5a5f-9a2e-c8e6643d6e2b

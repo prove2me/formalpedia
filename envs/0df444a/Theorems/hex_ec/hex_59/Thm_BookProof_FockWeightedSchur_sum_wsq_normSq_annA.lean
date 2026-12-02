@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_59.Thm_BookProof_FockWeightedSchur_sum_wsq_normSq_annA
 -- name    : BookProof.FockWeightedSchur.sum_wsq_normSq_annA
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:22:15.408465+00:00
 -- url     : https://prove2.me/theorems/ec59c834-16c7-45cc-827a-9b11940a2e43

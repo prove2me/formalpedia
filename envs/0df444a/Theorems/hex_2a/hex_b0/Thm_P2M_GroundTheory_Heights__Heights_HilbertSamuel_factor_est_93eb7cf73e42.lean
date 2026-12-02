@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b0.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_factor_est_93eb7cf73e42
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_factor_est_93eb7cf73e42
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:27:19.994801+00:00
 -- url     : https://prove2.me/theorems/2ab060a2-9018-57e9-ab7e-add556aa2efc

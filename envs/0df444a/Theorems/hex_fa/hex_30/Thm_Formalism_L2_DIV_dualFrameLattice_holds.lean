@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_30.Thm_Formalism_L2_DIV_dualFrameLattice_holds
 -- name    : Formalism.L2.DIV.dualFrameLattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T06:40:42.443057+00:00
 -- url     : https://prove2.me/theorems/fa30a830-2b3b-56e6-bc97-3811bc7b9bee

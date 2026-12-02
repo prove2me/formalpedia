@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_8d.Thm_Formalism_FourierDecayAlt_P_TLC_xf_equiv
 -- name    : Formalism.FourierDecayAlt.P.TLC.xf_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:01:58.973287+00:00
 -- url     : https://prove2.me/theorems/3b8db130-677c-5b58-af9b-0dcc3360b3e5

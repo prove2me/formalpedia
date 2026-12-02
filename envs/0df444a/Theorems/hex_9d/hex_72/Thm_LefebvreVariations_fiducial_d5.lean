@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_72.Thm_LefebvreVariations_fiducial_d5
 -- name    : LefebvreVariations.fiducial_d5
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T00:12:08.688932+00:00
 -- url     : https://prove2.me/theorems/9d72a616-24b1-4332-a59f-331fb758e934

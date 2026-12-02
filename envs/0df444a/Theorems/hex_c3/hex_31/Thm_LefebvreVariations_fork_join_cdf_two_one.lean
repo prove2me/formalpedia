@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_31.Thm_LefebvreVariations_fork_join_cdf_two_one
 -- name    : LefebvreVariations.fork_join_cdf_two_one
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:27:58.840803+00:00
 -- url     : https://prove2.me/theorems/c33172e8-d0a6-492e-823e-ad4c0b8c87c9

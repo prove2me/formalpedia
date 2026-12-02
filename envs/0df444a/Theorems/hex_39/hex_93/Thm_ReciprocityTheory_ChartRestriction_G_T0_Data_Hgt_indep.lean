@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_93.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_Hgt_indep
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.Hgt_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T05:43:32.820927+00:00
 -- url     : https://prove2.me/theorems/3993e159-fabb-5247-9700-e6f7fa7efbc1

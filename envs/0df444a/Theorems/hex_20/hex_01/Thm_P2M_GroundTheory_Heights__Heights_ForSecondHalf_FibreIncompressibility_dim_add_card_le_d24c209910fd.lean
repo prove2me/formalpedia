@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_01.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_FibreIncompressibility_dim_add_card_le_d24c209910fd
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_FibreIncompressibility_dim_add_card_le_d24c209910fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T03:41:56.537327+00:00
 -- url     : https://prove2.me/theorems/2001a519-f651-4d3d-b140-78db27b433ef

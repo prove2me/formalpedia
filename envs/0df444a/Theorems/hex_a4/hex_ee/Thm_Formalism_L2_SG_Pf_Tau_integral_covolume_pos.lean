@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ee.Thm_Formalism_L2_SG_Pf_Tau_integral_covolume_pos
 -- name    : Formalism.L2.SG.Pf.Tau.integral_covolume_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:37:28.500728+00:00
 -- url     : https://prove2.me/theorems/a4ee3eb3-3e62-5502-9805-956c8ac2f04e

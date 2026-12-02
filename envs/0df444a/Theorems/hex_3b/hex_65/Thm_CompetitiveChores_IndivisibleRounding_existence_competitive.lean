@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_65.Thm_CompetitiveChores_IndivisibleRounding_existence_competitive
 -- name    : CompetitiveChores.IndivisibleRounding.existence_competitive
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T10:58:13.201773+00:00
 -- url     : https://prove2.me/theorems/3b656ec2-49a8-4b2f-a766-e1e90bd54fed

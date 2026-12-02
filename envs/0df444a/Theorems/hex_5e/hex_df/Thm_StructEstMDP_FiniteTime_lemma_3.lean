@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_df.Thm_StructEstMDP_FiniteTime_lemma_3
 -- name    : StructEstMDP.FiniteTime.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:12:12.925067+00:00
 -- url     : https://prove2.me/theorems/5edf400b-6c86-4476-890b-c048fd58d7f4

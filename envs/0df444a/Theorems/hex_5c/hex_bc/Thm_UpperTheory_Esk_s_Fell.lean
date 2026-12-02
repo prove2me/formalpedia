@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_bc.Thm_UpperTheory_Esk_s_Fell
 -- name    : UpperTheory.Esk.s_Fell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:30:52.787222+00:00
 -- url     : https://prove2.me/theorems/5cbc96e5-cbf1-5fac-ad3e-c931fc2d9f9b

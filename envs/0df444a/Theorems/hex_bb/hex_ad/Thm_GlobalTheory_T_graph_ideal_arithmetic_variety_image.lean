@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ad.Thm_GlobalTheory_T_graph_ideal_arithmetic_variety_image
 -- name    : GlobalTheory.T.graph_ideal_arithmetic_variety_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:37:38.567854+00:00
 -- url     : https://prove2.me/theorems/bbadf38a-7a38-539f-aba0-a1f8f096a1dd

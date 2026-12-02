@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d8.Thm_GlobalTheory_CompanionTheory_Ar_Giv_nbarLeviChartReg
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.nbarLeviChartReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:47:08.539219+00:00
 -- url     : https://prove2.me/theorems/91d8a18e-29b2-521f-8051-489769f9f03c

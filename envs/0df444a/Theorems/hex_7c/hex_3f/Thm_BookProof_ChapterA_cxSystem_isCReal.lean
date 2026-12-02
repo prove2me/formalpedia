@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3f.Thm_BookProof_ChapterA_cxSystem_isCReal
 -- name    : BookProof.ChapterA.cxSystem_isCReal
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-02T13:31:55.856032+00:00
 -- url     : https://prove2.me/theorems/7c3f852e-9660-44f3-a529-e4d2e6fbd052

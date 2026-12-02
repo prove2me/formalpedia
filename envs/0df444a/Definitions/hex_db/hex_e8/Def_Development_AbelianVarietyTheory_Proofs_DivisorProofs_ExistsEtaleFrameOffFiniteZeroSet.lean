@@ -1,0 +1,41 @@
+-- Prove2me | Definitions.hex_db.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEtaleFrameOffFiniteZeroSet
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEtaleFrameOffFiniteZeroSet
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-02T18:27:35.55826+00:00
+-- url     : https://prove2.me/theorems/dbe80503-4ee2-5414-aa5a-68b85b65ef18
+-- title:
+--   Exists Etale Frame Off Finite Zero Set
+-- statement:
+--   Definitions and structural lemmas for Exists Etale Frame Off Finite Zero Set, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsEtaleFrameOffFiniteZeroSet.lean
+
+import Mathlib
+import Definitions.hex_af.hex_7f.Def_ReciprocityTheory_L2DbarEstimates_Imports
+import Definitions.hex_66.hex_b8.Def_ReciprocityTheory_L2DbarEstimates_PlurisubharmonicCharts_FourSignHolds
+import Definitions.hex_83.hex_ba.Def_ReciprocityTheory_L2DbarEstimates_PlurisubharmonicCharts_LintegralBallRpowLtTop
+import Definitions.hex_b7.hex_e2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__L2ExtensionLogCanonical_fb563d4d44e4f50d
+import Definitions.hex_98.hex_f5.Def_Development_AbelianVarietyTheory_Definitions_Divisors_EtaleEmpty
+import Definitions.hex_3f.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SectionsCoordsAndNonvanishingAtFinsetStatement
+import Definitions.hex_ce.hex_48.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsJacobianSectionCanonicalWeightStatement
+import Definitions.hex_82.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsEtaleCoordinatesSectionQuotientsStatement
+import Definitions.hex_05.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinCombSectionsNeZeroOnFinsetStatement
+import Definitions.hex_c7.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AtlasSectionsMulDivNonvanishingIsOpenStatement
+import Definitions.hex_56.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiposAddSmulStatement
+import Definitions.hex_7d.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DenseNonvanishingSetOfNeZeroOnComponentsStatement
+import Definitions.hex_07.hex_82.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteDisjointMeetsComponentsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Filter Topology Metric ReciprocityTheory.L2DbarEstimates ReciprocityTheory.L2DbarEstimates.Y GlobalTheory.OTY GlobalTheory.Published.L2Extension
+open scoped ENNReal ContDiff
+namespace GlobalTheory
+end GlobalTheory
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_53.Thm_Formalism_MainNotions_UnusedSlot80_InvCutPfL_genUnits
 -- name    : Formalism.MainNotions.UnusedSlot80.InvCutPfL.genUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T12:24:39.391993+00:00
 -- url     : https://prove2.me/theorems/85538141-3e02-5b02-ba95-d4c3c4587053

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9c.Thm_Formalism_FourierDecayAlt_P5_Rad_jf_smoothLev
 -- name    : Formalism.FourierDecayAlt.P5.Rad.jf_smoothLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T07:28:23.290427+00:00
 -- url     : https://prove2.me/theorems/659cecfe-ae65-477a-a64d-d98c17a8ddf6

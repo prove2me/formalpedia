@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_1c.Thm_OnlineCRS_Combine_chi_fkg
 -- name    : OnlineCRS.Combine.chi_fkg
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:20:28.410955+00:00
 -- url     : https://prove2.me/theorems/391c1160-a1fb-437a-bd0e-b441c02e6f4d

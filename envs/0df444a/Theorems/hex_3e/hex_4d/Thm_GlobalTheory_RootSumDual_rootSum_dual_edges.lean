@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4d.Thm_GlobalTheory_RootSumDual_rootSum_dual_edges
 -- name    : GlobalTheory.RootSumDual.rootSum_dual_edges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:42:03.620132+00:00
 -- url     : https://prove2.me/theorems/3e4d8df8-3ecc-52be-b9dd-55a61fac996d

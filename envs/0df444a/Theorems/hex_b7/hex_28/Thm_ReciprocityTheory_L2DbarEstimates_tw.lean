@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_28.Thm_ReciprocityTheory_L2DbarEstimates_tw
 -- name    : ReciprocityTheory.L2DbarEstimates.tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:50:02.821815+00:00
 -- url     : https://prove2.me/theorems/b728decf-310a-53d9-b68f-a8d9e05bec33

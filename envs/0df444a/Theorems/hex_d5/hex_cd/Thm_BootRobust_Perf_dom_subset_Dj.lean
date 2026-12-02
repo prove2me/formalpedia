@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cd.Thm_BootRobust_Perf_dom_subset_Dj
 -- name    : BootRobust.Perf.dom_subset_Dj
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:07:06.288983+00:00
 -- url     : https://prove2.me/theorems/d5cd83a0-4d18-40c5-b4d8-b117715c2762

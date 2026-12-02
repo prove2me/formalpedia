@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ef.Thm_Formalism_FourierDecayAlt_P_frame_general_linear
 -- name    : Formalism.FourierDecayAlt.P.frame_general_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:04:43.888596+00:00
 -- url     : https://prove2.me/theorems/b0ef996d-15b4-4ce4-b10a-a75868f04970

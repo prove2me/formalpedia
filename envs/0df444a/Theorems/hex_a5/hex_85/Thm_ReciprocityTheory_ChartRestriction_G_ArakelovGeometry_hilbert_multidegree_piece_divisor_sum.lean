@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_85.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_hilbert_multidegree_piece_divisor_sum
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.hilbert_multidegree_piece_divisor_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:10:06.919601+00:00
 -- url     : https://prove2.me/theorems/a585d38d-595f-54b8-8f63-0bfb4250ff03

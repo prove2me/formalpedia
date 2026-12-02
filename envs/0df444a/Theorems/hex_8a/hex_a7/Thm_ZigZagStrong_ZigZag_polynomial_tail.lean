@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a7.Thm_ZigZagStrong_ZigZag_polynomial_tail
 -- name    : ZigZagStrong.ZigZag.polynomial_tail
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:05:33.391868+00:00
 -- url     : https://prove2.me/theorems/8aa79c85-f334-42e6-b14d-2b89c28916f3

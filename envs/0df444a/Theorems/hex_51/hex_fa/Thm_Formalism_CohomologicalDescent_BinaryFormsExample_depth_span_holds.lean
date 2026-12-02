@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fa.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_depth_span_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.depth_span_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:33:06.589057+00:00
 -- url     : https://prove2.me/theorems/51faf523-5b83-438b-838f-9f1549199d1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_08.Thm_QubitTracking_lemma_7_6
 -- name    : QubitTracking.lemma_7_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-11T08:29:43.601483+00:00
 -- url     : https://prove2.me/theorems/fb08a46e-628a-4b51-acd5-ecabe0f7c650

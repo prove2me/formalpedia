@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_35.Thm_RobustUncLP_WorstCase_finite_subsystem_infeasible
 -- name    : RobustUncLP.WorstCase.finite_subsystem_infeasible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T05:51:46.873253+00:00
 -- url     : https://prove2.me/theorems/7835901b-87e1-45da-a4e7-96beac7b7960

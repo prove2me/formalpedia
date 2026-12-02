@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_33.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_sum_logHeight_upper_bound
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.sum_logHeight_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T06:17:35.09224+00:00
 -- url     : https://prove2.me/theorems/a033d63b-41fa-4f10-9e7c-e481f2fa1838

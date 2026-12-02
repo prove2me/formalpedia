@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f6.Thm_TDHamSim_QueryOptimal_eq_81
 -- name    : TDHamSim.QueryOptimal.eq_81
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:17:28.531601+00:00
 -- url     : https://prove2.me/theorems/c8f6eabf-24fc-4ebf-8502-cc4f9ce1d0b0

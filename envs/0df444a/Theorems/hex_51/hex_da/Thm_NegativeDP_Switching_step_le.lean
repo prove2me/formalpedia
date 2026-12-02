@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_da.Thm_NegativeDP_Switching_step_le
 -- name    : NegativeDP.Switching.step_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:55:18.829988+00:00
 -- url     : https://prove2.me/theorems/51da7647-178e-4c57-a65d-56368484c5a5

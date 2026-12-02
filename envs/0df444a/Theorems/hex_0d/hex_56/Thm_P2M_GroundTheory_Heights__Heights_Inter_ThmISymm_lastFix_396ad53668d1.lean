@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_56.Thm_P2M_GroundTheory_Heights__Heights_Inter_ThmISymm_lastFix_396ad53668d1
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ThmISymm_lastFix_396ad53668d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T03:24:08.341714+00:00
 -- url     : https://prove2.me/theorems/0d56d104-f992-48a2-ac87-77e5b09edbea

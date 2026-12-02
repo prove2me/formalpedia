@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c9.Thm_GlobalTheory_EigenPartialSum_rank_le_two_mul
 -- name    : GlobalTheory.EigenPartialSum.rank_le_two_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:54:05.517718+00:00
 -- url     : https://prove2.me/theorems/bfc971dd-f021-4c68-9502-590cdf7ddbbe

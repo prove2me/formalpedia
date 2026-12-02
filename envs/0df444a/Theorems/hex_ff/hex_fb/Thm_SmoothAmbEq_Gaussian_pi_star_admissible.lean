@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fb.Thm_SmoothAmbEq_Gaussian_pi_star_admissible
 -- name    : SmoothAmbEq.Gaussian.pi_star_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:11:24.14173+00:00
 -- url     : https://prove2.me/theorems/fffb5d2f-7d0a-4fba-903b-9d22c2cc459f

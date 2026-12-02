@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_af.Thm_JailletLu_sq_sum_ge
 -- name    : JailletLu.sq_sum_ge
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:31:16.465+00:00
 -- url     : https://prove2.me/theorems/8eafeca3-fd53-4227-8837-c60ca7309216

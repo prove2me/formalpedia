@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_95.Thm_DetTerminalEmbedding1373_Real_selected_vector_subgradient
 -- name    : DetTerminalEmbedding1373.Real.selected_vector_subgradient
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:26:39.613617+00:00
 -- url     : https://prove2.me/theorems/93958bf6-9b1b-45f1-98ba-51194ee88f83

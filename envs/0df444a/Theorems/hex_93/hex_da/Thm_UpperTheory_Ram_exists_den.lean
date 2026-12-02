@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_da.Thm_UpperTheory_Ram_exists_den
 -- name    : UpperTheory.Ram.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:24:16.112472+00:00
 -- url     : https://prove2.me/theorems/93da88ce-e307-5c3a-9abe-204b7c6c35a8

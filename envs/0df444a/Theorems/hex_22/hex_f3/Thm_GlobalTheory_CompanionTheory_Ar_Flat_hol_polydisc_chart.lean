@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_Flat_hol_polydisc_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.hol_polydisc_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:05:53.045617+00:00
 -- url     : https://prove2.me/theorems/22f3717f-f81b-447e-bb22-1e1ad94b74bd

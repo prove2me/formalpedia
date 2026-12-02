@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_92.Thm_GlobalTheory_ZH_exists_geoTest_tMap_and_centre
 -- name    : GlobalTheory.ZH.exists_geoTest_tMap_and_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:26:59.637313+00:00
 -- url     : https://prove2.me/theorems/b392a03c-b1f8-5768-933a-6bf61957c6b4

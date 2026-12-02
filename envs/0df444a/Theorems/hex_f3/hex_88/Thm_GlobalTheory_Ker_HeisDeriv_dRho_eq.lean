@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_88.Thm_GlobalTheory_Ker_HeisDeriv_dRho_eq
 -- name    : GlobalTheory.Ker.HeisDeriv.dRho_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:40:08.720659+00:00
 -- url     : https://prove2.me/theorems/f38836db-e772-5e02-8c37-5133f3748a55

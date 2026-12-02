@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_1d.Thm_GlobalTheory_T_intersection_family_flat_herm
 -- name    : GlobalTheory.T.intersection_family_flat_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:47:56.931139+00:00
 -- url     : https://prove2.me/theorems/5b1d4993-e1a2-54c6-a874-ff92f0359f30

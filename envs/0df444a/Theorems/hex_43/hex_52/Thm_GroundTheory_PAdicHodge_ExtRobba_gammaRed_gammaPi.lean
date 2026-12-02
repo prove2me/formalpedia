@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_52.Thm_GroundTheory_PAdicHodge_ExtRobba_gammaRed_gammaPi
 -- name    : GroundTheory.PAdicHodge.ExtRobba.gammaRed_gammaPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:34:45.621456+00:00
 -- url     : https://prove2.me/theorems/43520c6d-04ec-4354-9e79-927d754ff101

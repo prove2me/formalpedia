@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_bc.Thm_GlobalTheory_T_beta_model_coefficients_invert_l
 -- name    : GlobalTheory.T.beta_model_coefficients_invert_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:03:33.140482+00:00
 -- url     : https://prove2.me/theorems/f7bc0938-80c4-5e87-a01b-35e6e8113a0f

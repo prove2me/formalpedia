@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e7.Thm_GlobalTheory_normalised_theta_value_bound
 -- name    : GlobalTheory.normalised_theta_value_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T17:33:44.651799+00:00
 -- url     : https://prove2.me/theorems/75e7d48d-b38a-5453-9264-65580194f71e

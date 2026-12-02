@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_39.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OntoC_horm_step
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OntoC.horm_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:01:57.124201+00:00
 -- url     : https://prove2.me/theorems/3e394843-80c4-5de2-994c-8a422ab12f08

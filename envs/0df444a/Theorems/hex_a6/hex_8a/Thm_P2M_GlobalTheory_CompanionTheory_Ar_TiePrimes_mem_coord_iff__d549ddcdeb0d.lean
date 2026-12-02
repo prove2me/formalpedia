@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8a.Thm_P2M_GlobalTheory_CompanionTheory_Ar_TiePrimes_mem_coord_iff__d549ddcdeb0d
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_TiePrimes_mem_coord_iff__d549ddcdeb0d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T13:27:21.244551+00:00
 -- url     : https://prove2.me/theorems/a68a93f4-b032-4e26-a5d0-c98a9936474b

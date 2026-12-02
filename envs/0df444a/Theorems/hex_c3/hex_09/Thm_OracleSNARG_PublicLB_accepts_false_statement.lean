@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_09.Thm_OracleSNARG_PublicLB_accepts_false_statement
 -- name    : OracleSNARG.PublicLB.accepts_false_statement
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:48:27.709108+00:00
 -- url     : https://prove2.me/theorems/c30944f7-fcf1-47f5-9b0e-1d09ab206d99

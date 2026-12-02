@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3d.Thm_ThreshRankBIS_eq_7
 -- name    : ThreshRankBIS.eq_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:08:44.540815+00:00
 -- url     : https://prove2.me/theorems/6d3d57f9-619f-402e-999d-9620d06eb55c

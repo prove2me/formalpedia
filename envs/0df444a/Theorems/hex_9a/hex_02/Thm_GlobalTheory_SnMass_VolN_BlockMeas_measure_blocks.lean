@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_02.Thm_GlobalTheory_SnMass_VolN_BlockMeas_measure_blocks
 -- name    : GlobalTheory.SnMass.VolN.BlockMeas.measure_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:31:17.623158+00:00
 -- url     : https://prove2.me/theorems/9a0247f9-53be-5297-b62e-334b5407adcf

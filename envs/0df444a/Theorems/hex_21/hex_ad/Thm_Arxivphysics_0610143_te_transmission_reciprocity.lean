@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ad.Thm_Arxivphysics_0610143_te_transmission_reciprocity
 -- name    : Arxivphysics_0610143.te_transmission_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T19:40:14.681206+00:00
 -- url     : https://prove2.me/theorems/21ada135-a524-4f02-b19c-737ed327acb7

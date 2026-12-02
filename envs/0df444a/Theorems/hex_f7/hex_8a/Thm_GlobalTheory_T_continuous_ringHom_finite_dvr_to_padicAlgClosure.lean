@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8a.Thm_GlobalTheory_T_continuous_ringHom_finite_dvr_to_padicAlgClosure
 -- name    : GlobalTheory.T.continuous_ringHom_finite_dvr_to_padicAlgClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:36:15.568872+00:00
 -- url     : https://prove2.me/theorems/f78ae882-f2fa-48fb-86c3-92e260b3848d

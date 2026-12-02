@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_af.Thm_GlobalTheory_CMVal_TrivAbove_mem_hatOUnits
 -- name    : GlobalTheory.CMVal.TrivAbove.mem_hatOUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:36:19.610296+00:00
 -- url     : https://prove2.me/theorems/39afa573-4871-527d-9a1f-9929c630f652

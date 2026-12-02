@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f9.Thm_SignSymRat_Hierarchy_approximation_3_1
 -- name    : SignSymRat.Hierarchy.approximation_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:06:51.537996+00:00
 -- url     : https://prove2.me/theorems/caf97031-7b80-46bf-a4c8-e465b52712f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_db.Thm_QAlgorithms_Papers_Independent_Intakethird100_P13_bellDiagonal_onlyPauli
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P13.bellDiagonal_onlyPauli
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:53:04.661118+00:00
 -- url     : https://prove2.me/theorems/8edb6b50-6b73-44d3-afca-5d5952d07bd6

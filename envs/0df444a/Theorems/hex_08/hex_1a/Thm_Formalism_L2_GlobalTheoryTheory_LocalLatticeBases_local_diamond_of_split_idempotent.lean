@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_1a.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_local_diamond_of_split_idempotent
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.local_diamond_of_split_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T09:11:58.505061+00:00
 -- url     : https://prove2.me/theorems/081a013d-e7e6-5828-bc5d-64282553f04d

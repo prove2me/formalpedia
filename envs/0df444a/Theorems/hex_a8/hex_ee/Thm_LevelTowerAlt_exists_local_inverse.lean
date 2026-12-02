@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ee.Thm_LevelTowerAlt_exists_local_inverse
 -- name    : LevelTowerAlt.exists_local_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:33:05.233081+00:00
 -- url     : https://prove2.me/theorems/a8eee694-263d-5e08-94a0-42a567539b03

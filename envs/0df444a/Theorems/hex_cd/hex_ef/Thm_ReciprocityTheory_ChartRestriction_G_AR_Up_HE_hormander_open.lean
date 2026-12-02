@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ef.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_HE_hormander_open
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.HE.hormander_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T15:19:39.782549+00:00
 -- url     : https://prove2.me/theorems/cdeffe5a-4982-5a4f-8fd7-e3d6c092a4d4

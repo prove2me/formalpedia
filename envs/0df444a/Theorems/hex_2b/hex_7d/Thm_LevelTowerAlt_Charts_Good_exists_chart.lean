@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_7d.Thm_LevelTowerAlt_Charts_Good_exists_chart
 -- name    : LevelTowerAlt.Charts.Good.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:58:20.324558+00:00
 -- url     : https://prove2.me/theorems/2b7d15ce-1f12-586b-b935-2531b5d2f391

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2a.Thm_GlobalTheory_ZH_Mod_integral_of_weight_zero_dominates
 -- name    : GlobalTheory.ZH.Mod.integral_of_weight_zero_dominates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:27:19.464461+00:00
 -- url     : https://prove2.me/theorems/fc2a1820-fdab-5d9f-93db-7c7329a8a01c

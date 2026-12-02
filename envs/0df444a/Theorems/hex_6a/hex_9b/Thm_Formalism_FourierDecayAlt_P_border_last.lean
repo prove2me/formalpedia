@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_9b.Thm_Formalism_FourierDecayAlt_P_border_last
 -- name    : Formalism.FourierDecayAlt.P.border_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:18:28.363702+00:00
 -- url     : https://prove2.me/theorems/6a9b8d05-d2f0-4e04-a92d-1804bb9227eb

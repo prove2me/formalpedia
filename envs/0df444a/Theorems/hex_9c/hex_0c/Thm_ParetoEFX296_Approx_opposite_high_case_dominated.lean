@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0c.Thm_ParetoEFX296_Approx_opposite_high_case_dominated
 -- name    : ParetoEFX296.Approx.opposite_high_case_dominated
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:24:57.400225+00:00
 -- url     : https://prove2.me/theorems/9c0c090d-360a-48aa-aa76-0eae5791d53b

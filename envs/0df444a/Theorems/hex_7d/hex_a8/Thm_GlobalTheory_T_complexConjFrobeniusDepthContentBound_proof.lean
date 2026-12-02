@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a8.Thm_GlobalTheory_T_complexConjFrobeniusDepthContentBound_proof
 -- name    : GlobalTheory.T.complexConjFrobeniusDepthContentBound_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:39:07.49826+00:00
 -- url     : https://prove2.me/theorems/7da83a4c-f3d4-4deb-9e8d-97057491898c

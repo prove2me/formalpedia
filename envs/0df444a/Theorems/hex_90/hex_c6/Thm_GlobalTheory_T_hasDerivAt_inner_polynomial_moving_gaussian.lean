@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c6.Thm_GlobalTheory_T_hasDerivAt_inner_polynomial_moving_gaussian
 -- name    : GlobalTheory.T.hasDerivAt_inner_polynomial_moving_gaussian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:37:31.1198+00:00
 -- url     : https://prove2.me/theorems/90c67b6c-16f6-5e49-bcef-ed6ccba87952

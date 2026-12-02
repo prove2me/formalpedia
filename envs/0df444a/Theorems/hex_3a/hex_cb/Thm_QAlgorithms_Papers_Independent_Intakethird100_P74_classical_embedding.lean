@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_cb.Thm_QAlgorithms_Papers_Independent_Intakethird100_P74_classical_embedding
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P74.classical_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T10:10:11.780484+00:00
 -- url     : https://prove2.me/theorems/3acb7213-a3d3-42d7-956d-5b3271e47e01

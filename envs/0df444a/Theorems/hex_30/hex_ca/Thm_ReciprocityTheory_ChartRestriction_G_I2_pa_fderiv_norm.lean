@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ca.Thm_ReciprocityTheory_ChartRestriction_G_I2_pa_fderiv_norm
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.pa_fderiv_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:29:56.189437+00:00
 -- url     : https://prove2.me/theorems/30ca0502-d7dd-41bf-b91d-6b37a29239d3

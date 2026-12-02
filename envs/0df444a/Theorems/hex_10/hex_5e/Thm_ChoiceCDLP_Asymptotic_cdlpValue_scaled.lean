@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5e.Thm_ChoiceCDLP_Asymptotic_cdlpValue_scaled
 -- name    : ChoiceCDLP.Asymptotic.cdlpValue_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T06:44:57.164849+00:00
 -- url     : https://prove2.me/theorems/105eb8e0-782c-46c2-a11a-581d41e2315f

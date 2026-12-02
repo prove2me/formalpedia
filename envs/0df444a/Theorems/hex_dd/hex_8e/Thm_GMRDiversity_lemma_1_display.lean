@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8e.Thm_GMRDiversity_lemma_1_display
 -- name    : GMRDiversity.lemma_1_display
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-12T06:42:59.240191+00:00
 -- url     : https://prove2.me/theorems/dd8e91a1-af05-4739-bfab-b3f475343c02

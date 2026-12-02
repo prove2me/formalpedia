@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_95.Thm_P2M_PI_UnitaryGroupMassFormula_InHHClassFin_Frame_J__herm_f162ae3ace7f
 -- name    : P2M_PI_UnitaryGroupMassFormula_InHHClassFin_Frame_J__herm_f162ae3ace7f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:34:10.55594+00:00
 -- url     : https://prove2.me/theorems/2395be3c-71b3-4779-8f83-797041eb0db8

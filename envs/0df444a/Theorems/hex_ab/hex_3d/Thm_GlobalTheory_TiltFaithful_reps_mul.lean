@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3d.Thm_GlobalTheory_TiltFaithful_reps_mul
 -- name    : GlobalTheory.TiltFaithful.reps_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:32:19.971311+00:00
 -- url     : https://prove2.me/theorems/ab3d0676-b350-42fe-a380-f89f6326b8a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_12.Thm_PositivityTheory_HtPt_Ge_chart_sequence
 -- name    : PositivityTheory.HtPt.Ge.chart_sequence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:48:46.456124+00:00
 -- url     : https://prove2.me/theorems/db1257f2-0983-53c5-a75c-43344770bdeb

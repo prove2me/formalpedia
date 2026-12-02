@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_bf.Thm_P2M_Formalism_L2_G_Pend_ltIso_of__0069cbdc765d
 -- name    : P2M_Formalism_L2_G_Pend_ltIso_of__0069cbdc765d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:03:14.091514+00:00
 -- url     : https://prove2.me/theorems/2ebf9739-d2c1-42e2-b6f0-c9e7ab598f41

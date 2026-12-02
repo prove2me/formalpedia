@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_91.Thm_Formalism_L2_FormalSeriesBounds_FunEq_pderiv_triple_multiplication_maximal
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.pderiv_triple_multiplication_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T12:09:49.219171+00:00
 -- url     : https://prove2.me/theorems/a19140a6-2677-438f-b864-a034a1868ec0

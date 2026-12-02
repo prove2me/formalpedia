@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_69.Thm_GlobalTheory_AmpSides_haarLie_eq
 -- name    : GlobalTheory.AmpSides.haarLie_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:13:57.852394+00:00
 -- url     : https://prove2.me/theorems/b4691c72-53d1-51d6-9a30-00e8f3e712f6

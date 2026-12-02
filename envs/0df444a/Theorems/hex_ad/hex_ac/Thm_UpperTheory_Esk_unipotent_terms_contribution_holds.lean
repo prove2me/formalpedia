@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ac.Thm_UpperTheory_Esk_unipotent_terms_contribution_holds
 -- name    : UpperTheory.Esk.unipotent_terms_contribution_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:30:51.136798+00:00
 -- url     : https://prove2.me/theorems/adac383d-90dd-55d7-ac29-42f7ad2bae0b

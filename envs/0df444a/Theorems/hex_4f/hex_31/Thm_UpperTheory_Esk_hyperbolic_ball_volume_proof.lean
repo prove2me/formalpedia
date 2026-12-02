@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_31.Thm_UpperTheory_Esk_hyperbolic_ball_volume_proof
 -- name    : UpperTheory.Esk.hyperbolic_ball_volume_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:24:49.769355+00:00
 -- url     : https://prove2.me/theorems/4f3179c0-5a0b-4eb5-8dd1-94b2d5eed90a

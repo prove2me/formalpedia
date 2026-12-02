@@ -5,7 +5,7 @@
 -- created : 2026-11-30T21:28:00.590264+00:00
 -- url     : https://prove2.me/theorems/00c8f6d5-4933-5dc8-9b02-9e1a468c8a23
 -- title:
---   Composition lemma (3): $\mathrm{OPT}(\Xi(\Phi))=3m+\mathrm{OPT}(\Phi)$
+--   Composition lemma (3): OPT(Ξ(Φ)) = 3m + OPT(Φ)
 -- statement:
 --   If $o$ is the maximum number of clauses of the MAX NAE-3SAT instance $\Phi$ (with $m$ clauses) satisfiable by one assignment, then $3m+o$ is the maximum number of clauses of $\Xi(\Phi)$ satisfiable by one assignment, for every choice of the signs of the fresh literals.
 -- source:

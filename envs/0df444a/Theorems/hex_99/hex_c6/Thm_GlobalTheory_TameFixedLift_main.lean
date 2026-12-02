@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c6.Thm_GlobalTheory_TameFixedLift_main
 -- name    : GlobalTheory.TameFixedLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T13:23:44.689082+00:00
 -- url     : https://prove2.me/theorems/99c6b25e-925a-558d-9ff3-b58bcdfa7b30

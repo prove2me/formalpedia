@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6e.Thm_CompetitiveChores_IndivisibleRounding_cycle_elimination
 -- name    : CompetitiveChores.IndivisibleRounding.cycle_elimination
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T10:59:18.020817+00:00
 -- url     : https://prove2.me/theorems/106e6987-bc38-4d30-b76f-1f03b3818f10

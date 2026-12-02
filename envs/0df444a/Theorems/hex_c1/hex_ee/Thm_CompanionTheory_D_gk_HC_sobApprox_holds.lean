@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ee.Thm_CompanionTheory_D_gk_HC_sobApprox_holds
 -- name    : CompanionTheory.D.gk.HC.sobApprox_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:37:47.52346+00:00
 -- url     : https://prove2.me/theorems/c1ee2e50-763b-5ef7-a41c-1a857c247cb2

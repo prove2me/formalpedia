@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_49.Thm_MultiCorrectPAC_Demo_lemma_37
 -- name    : MultiCorrectPAC.Demo.lemma_37
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:45:33.093453+00:00
 -- url     : https://prove2.me/theorems/09497415-019b-4662-9760-a39a67ee0b86

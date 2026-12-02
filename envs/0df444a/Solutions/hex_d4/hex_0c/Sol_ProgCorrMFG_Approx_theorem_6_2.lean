@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ProgCorrMFG.Approx.theorem_6_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-03T13:04:10.5442+00:00
 -- url     : https://prove2.me/submissions/8badee92-fa2a-4dbf-b13c-5497366c6d2d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_76.hex_19.Def_ProgCorrMFG_Approx_Model

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_94.Thm_PositivityTheory_GreenCharacters_isCuspOf_character
 -- name    : PositivityTheory.GreenCharacters.isCuspOf_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:04:31.750114+00:00
 -- url     : https://prove2.me/theorems/3294a6ae-035d-58b9-a95b-ca130cce5cb7

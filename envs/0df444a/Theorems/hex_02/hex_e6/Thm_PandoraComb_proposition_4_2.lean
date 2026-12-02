@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e6.Thm_PandoraComb_proposition_4_2
 -- name    : PandoraComb.proposition_4_2
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-10-31T04:11:57.923199+00:00
 -- url     : https://prove2.me/theorems/02e6b845-d9c0-4dad-ad0c-2876e7af1b6c

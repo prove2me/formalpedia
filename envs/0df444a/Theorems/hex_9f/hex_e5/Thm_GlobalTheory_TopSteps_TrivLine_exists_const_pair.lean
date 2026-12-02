@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e5.Thm_GlobalTheory_TopSteps_TrivLine_exists_const_pair
 -- name    : GlobalTheory.TopSteps.TrivLine.exists_const_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:02:42.303001+00:00
 -- url     : https://prove2.me/theorems/9fe55773-edbd-5dbd-bcab-e031eb10ee16

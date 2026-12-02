@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1a.Thm_GlobalTheory_FlagCurve_blk_curve_main
 -- name    : GlobalTheory.FlagCurve.blk_curve_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T13:25:05.423179+00:00
 -- url     : https://prove2.me/theorems/2b1a0459-0dca-543f-b6b2-f62dad9ae041

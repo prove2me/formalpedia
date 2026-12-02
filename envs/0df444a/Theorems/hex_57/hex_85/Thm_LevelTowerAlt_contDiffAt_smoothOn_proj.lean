@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_85.Thm_LevelTowerAlt_contDiffAt_smoothOn_proj
 -- name    : LevelTowerAlt.contDiffAt_smoothOn_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:33:09.659443+00:00
 -- url     : https://prove2.me/theorems/5785d117-e148-5dda-9915-38bac76c3c38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ae.Thm_GlobalTheory_TopSteps_CharAllCoef_cls_eq_zero_of_flat
 -- name    : GlobalTheory.TopSteps.CharAllCoef.cls_eq_zero_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:04:33.833371+00:00
 -- url     : https://prove2.me/theorems/a4aeb58a-cdf9-564b-ad74-a3baa78c8345

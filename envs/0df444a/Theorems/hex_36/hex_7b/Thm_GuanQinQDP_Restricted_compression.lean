@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7b.Thm_GuanQinQDP_Restricted_compression
 -- name    : GuanQinQDP.Restricted.compression
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:42:28.975718+00:00
 -- url     : https://prove2.me/theorems/367bc266-f9ca-4259-85a9-87980f9fbedd

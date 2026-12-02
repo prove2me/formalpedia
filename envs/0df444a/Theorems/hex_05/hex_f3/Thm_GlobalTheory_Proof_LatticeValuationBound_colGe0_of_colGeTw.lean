@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f3.Thm_GlobalTheory_Proof_LatticeValuationBound_colGe0_of_colGeTw
 -- name    : GlobalTheory.Proof.LatticeValuationBound.colGe0_of_colGeTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T14:10:42.500442+00:00
 -- url     : https://prove2.me/theorems/05f3bd07-ad66-5e88-8a2b-679187ac87e5

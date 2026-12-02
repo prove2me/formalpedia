@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b4.Thm_StrongWeakEq_Discrete_best_response
 -- name    : StrongWeakEq.Discrete.best_response
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:39:30.724372+00:00
 -- url     : https://prove2.me/theorems/42b40bfc-2418-4616-b956-390613da0dda

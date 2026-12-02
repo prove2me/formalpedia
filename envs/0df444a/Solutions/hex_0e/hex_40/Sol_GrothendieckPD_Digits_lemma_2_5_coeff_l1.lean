@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GrothendieckPD.Digits.lemma_2_5_coeff_l1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:35:58.188797+00:00
 -- url     : https://prove2.me/submissions/6c58bf0c-afa9-4ee0-990f-e858175e7c92
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_c5.hex_f9.Thm_GrothendieckPD_Digits_lemma_2_5_parseval

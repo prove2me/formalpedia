@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_38.Thm_GlobalTheory_LKRes_frobQ_iterate_self
 -- name    : GlobalTheory.LKRes.frobQ_iterate_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:44:35.138699+00:00
 -- url     : https://prove2.me/theorems/5438f5cd-3f41-5eb1-8f45-b887204684d4

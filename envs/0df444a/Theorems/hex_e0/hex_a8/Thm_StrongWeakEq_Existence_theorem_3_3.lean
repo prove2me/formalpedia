@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a8.Thm_StrongWeakEq_Existence_theorem_3_3
 -- name    : StrongWeakEq.Existence.theorem_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:39:48.514208+00:00
 -- url     : https://prove2.me/theorems/e0a8d0d3-d248-4197-9ceb-e707cafd5892

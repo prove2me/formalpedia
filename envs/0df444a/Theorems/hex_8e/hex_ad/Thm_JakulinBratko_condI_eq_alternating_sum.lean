@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ad.Thm_JakulinBratko_condI_eq_alternating_sum
 -- name    : JakulinBratko.condI_eq_alternating_sum
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T16:04:18.886347+00:00
 -- url     : https://prove2.me/theorems/8ead900b-35e4-41d2-834c-478f4509d659

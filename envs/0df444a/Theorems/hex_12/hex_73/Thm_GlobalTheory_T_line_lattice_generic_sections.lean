@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_73.Thm_GlobalTheory_T_line_lattice_generic_sections
 -- name    : GlobalTheory.T.line_lattice_generic_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T10:43:20.908928+00:00
 -- url     : https://prove2.me/theorems/12738fca-9dd0-4d36-878d-945c6b2e598a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1b.Thm_GlobalTheory_ThetaBound_norm_polyDeriv_pullback_tensor_le
 -- name    : GlobalTheory.ThetaBound.norm_polyDeriv_pullback_tensor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T15:43:40.056449+00:00
 -- url     : https://prove2.me/theorems/b91b9e9c-d821-4b95-ab02-94748932b3a6

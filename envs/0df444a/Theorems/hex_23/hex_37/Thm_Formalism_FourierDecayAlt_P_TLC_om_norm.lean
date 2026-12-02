@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_37.Thm_Formalism_FourierDecayAlt_P_TLC_om_norm
 -- name    : Formalism.FourierDecayAlt.P.TLC.om_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:01:34.502257+00:00
 -- url     : https://prove2.me/theorems/23379aa2-1cc0-5c08-8ba3-fb448d5c0f7a

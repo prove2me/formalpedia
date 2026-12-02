@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ef.Thm_DiscIsoCurvature_Cube_fact_4_10
 -- name    : DiscIsoCurvature.Cube.fact_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:09:16.121263+00:00
 -- url     : https://prove2.me/theorems/f4ef1eee-7dc0-455c-a2ab-4e50de6e8f16

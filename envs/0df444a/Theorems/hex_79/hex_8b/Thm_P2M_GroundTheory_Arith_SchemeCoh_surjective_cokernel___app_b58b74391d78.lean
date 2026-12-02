@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8b.Thm_P2M_GroundTheory_Arith_SchemeCoh_surjective_cokernel___app_b58b74391d78
 -- name    : P2M_GroundTheory_Arith_SchemeCoh_surjective_cokernel___app_b58b74391d78
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:17:20.775138+00:00
 -- url     : https://prove2.me/theorems/798bdf65-05d8-5942-992d-21813bbe3a50

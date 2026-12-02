@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5e.Thm_Formalism_ExponentWindows_G_PT_tp_mul
 -- name    : Formalism.ExponentWindows.G.PT.tp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:40:26.165051+00:00
 -- url     : https://prove2.me/theorems/dd5e63ad-7f39-5b0b-b136-71fbe7af5a90

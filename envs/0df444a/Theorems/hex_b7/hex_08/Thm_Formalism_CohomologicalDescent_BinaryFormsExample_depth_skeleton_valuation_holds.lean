@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_08.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_depth_skeleton_valuation_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.depth_skeleton_valuation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:28:39.050683+00:00
 -- url     : https://prove2.me/theorems/b708ab79-0639-5a63-af0b-133bba5267ba

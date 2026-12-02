@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_98.Thm_Formalism_FourierDecayAlt_P_qr_frameGl_of
 -- name    : Formalism.FourierDecayAlt.P.qr_frameGl_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:04:39.794186+00:00
 -- url     : https://prove2.me/theorems/9b98d469-12a0-5196-a761-e652caf6fef1

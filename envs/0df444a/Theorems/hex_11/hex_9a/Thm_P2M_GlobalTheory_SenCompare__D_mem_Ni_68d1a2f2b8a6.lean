@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9a.Thm_P2M_GlobalTheory_SenCompare__D_mem_Ni_68d1a2f2b8a6
 -- name    : P2M_GlobalTheory_SenCompare__D_mem_Ni_68d1a2f2b8a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:57:40.271385+00:00
 -- url     : https://prove2.me/theorems/119a6b23-cc50-484b-a0a3-aac626697745

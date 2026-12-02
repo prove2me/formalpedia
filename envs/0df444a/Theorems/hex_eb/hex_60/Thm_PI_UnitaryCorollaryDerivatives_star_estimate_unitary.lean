@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_60.Thm_PI_UnitaryCorollaryDerivatives_star_estimate_unitary
 -- name    : PI.UnitaryCorollaryDerivatives.star_estimate_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T06:04:20.440231+00:00
 -- url     : https://prove2.me/theorems/eb60fc0e-1786-4cd9-8c5d-9ebfaf82ac62

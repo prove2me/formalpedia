@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d7.Thm_GlobalTheory_CompanionTheory_Ar_Top_rootTower_proportional_of_unif
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.rootTower_proportional_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T13:58:51.31251+00:00
 -- url     : https://prove2.me/theorems/b1d72ad1-5570-5f9f-af3a-cc6f8cf6fb55

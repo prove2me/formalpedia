@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e5.Thm_PositivityTheory_Xgn_RealisationRoots_add_update
 -- name    : PositivityTheory.Xgn.RealisationRoots.add_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:50:28.132283+00:00
 -- url     : https://prove2.me/theorems/74e565ca-77a6-5798-8810-81c55d1b2452

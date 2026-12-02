@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_47.Thm_RAREPricing_Existence_lemma_11
 -- name    : RAREPricing.Existence.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:25:56.859484+00:00
 -- url     : https://prove2.me/theorems/9047fa92-f454-46f1-814f-8b2215e0a729

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9d.Thm_Formalism_MainNotions_N_Ln34_LevelExpansions_mix_local
 -- name    : Formalism.MainNotions.N.Ln34.LevelExpansions.mix_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:42:43.252664+00:00
 -- url     : https://prove2.me/theorems/969d5a2a-d784-4b8b-83eb-ac47d15fa410

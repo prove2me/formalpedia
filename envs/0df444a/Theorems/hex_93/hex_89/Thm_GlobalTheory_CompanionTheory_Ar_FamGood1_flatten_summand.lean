@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_89.Thm_GlobalTheory_CompanionTheory_Ar_FamGood1_flatten_summand
 -- name    : GlobalTheory.CompanionTheory.Ar.FamGood1.flatten_summand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:29:56.963158+00:00
 -- url     : https://prove2.me/theorems/93896fd4-b203-5dea-9a32-25f1d0bc1da1

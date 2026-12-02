@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ab.Thm_UpperTheory_Esk_imaginary_part_bound_holds
 -- name    : UpperTheory.Esk.imaginary_part_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:30:51.904135+00:00
 -- url     : https://prove2.me/theorems/75ab7908-665c-5c28-8aae-4b4994377d23

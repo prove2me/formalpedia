@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c0.Thm_Formalism_MainNotions_Lnk_dl_at_of
 -- name    : Formalism.MainNotions.Lnk.dl_at_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:22:57.590476+00:00
 -- url     : https://prove2.me/theorems/90c0e846-ae3b-505a-b28e-8534ecbbdb5f

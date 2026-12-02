@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f4.Thm_GlobalTheory_ThetaTransl_transl_holds
 -- name    : GlobalTheory.ThetaTransl.transl_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:08:50.413983+00:00
 -- url     : https://prove2.me/theorems/52f48f73-ca05-5dc0-a926-bde71e182deb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_35.Thm_Formalism_MainNotions_N_local_input_fifteen_of_local
 -- name    : Formalism.MainNotions.N.local_input_fifteen_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:29:24.429512+00:00
 -- url     : https://prove2.me/theorems/ae357888-aeba-4542-bf2f-e9765e2fdb6d

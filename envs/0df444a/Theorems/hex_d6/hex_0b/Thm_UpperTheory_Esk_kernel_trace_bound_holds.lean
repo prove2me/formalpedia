@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0b.Thm_UpperTheory_Esk_kernel_trace_bound_holds
 -- name    : UpperTheory.Esk.kernel_trace_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:30:52.589469+00:00
 -- url     : https://prove2.me/theorems/d60babf8-3ffb-59e6-b6f8-73415e2fb50c

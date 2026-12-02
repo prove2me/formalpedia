@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fa.Thm_PPN_gr_alpha_zeta_parameters
 -- name    : PPN.gr_alpha_zeta_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T14:02:01.213002+00:00
 -- url     : https://prove2.me/theorems/11fa0518-b2b0-50c2-a364-6a477aacf088

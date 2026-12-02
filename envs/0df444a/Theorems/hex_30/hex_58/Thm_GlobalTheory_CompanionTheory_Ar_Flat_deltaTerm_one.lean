@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_58.Thm_GlobalTheory_CompanionTheory_Ar_Flat_deltaTerm_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.deltaTerm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:15:10.305128+00:00
 -- url     : https://prove2.me/theorems/3058c29c-cd1c-5c6c-ac6f-da7bed7f83c4

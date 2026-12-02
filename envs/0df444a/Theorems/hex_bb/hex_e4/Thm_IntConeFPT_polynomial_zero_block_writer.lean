@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e4.Thm_IntConeFPT_polynomial_zero_block_writer
 -- name    : IntConeFPT.polynomial_zero_block_writer
--- status  : Open
+-- status  : Proved
 -- author  : @ohnesorgefelix
 -- created : 2026-11-24T14:27:38.122696+00:00
 -- url     : https://prove2.me/theorems/bbe44f70-eef6-41e8-8eb3-61f062b7eaa9

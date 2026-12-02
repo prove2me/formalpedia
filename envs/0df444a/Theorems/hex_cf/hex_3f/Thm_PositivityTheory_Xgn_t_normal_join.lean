@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3f.Thm_PositivityTheory_Xgn_t_normal_join
 -- name    : PositivityTheory.Xgn.t_normal_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:27:45.577707+00:00
 -- url     : https://prove2.me/theorems/cf3f36ee-aeaa-5e58-9334-c7cadee7ff27

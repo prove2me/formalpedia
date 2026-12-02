@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1b.Thm_Formalism_FourierDecayAlt_P_Topx1_typ_dOp_skew
 -- name    : Formalism.FourierDecayAlt.P.Topx1.typ_dOp_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:51:08.267012+00:00
 -- url     : https://prove2.me/theorems/b31b038e-8d9c-4842-822f-12031f72a0d3

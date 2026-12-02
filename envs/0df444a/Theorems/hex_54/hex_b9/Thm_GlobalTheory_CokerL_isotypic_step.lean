@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b9.Thm_GlobalTheory_CokerL_isotypic_step
 -- name    : GlobalTheory.CokerL.isotypic_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:49:38.493952+00:00
 -- url     : https://prove2.me/theorems/54b90fa0-e534-55e3-a659-7ea30b1c80b7

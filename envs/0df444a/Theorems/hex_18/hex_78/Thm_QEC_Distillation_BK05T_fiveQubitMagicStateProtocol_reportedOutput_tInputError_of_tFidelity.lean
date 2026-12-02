@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_78.Thm_QEC_Distillation_BK05T_fiveQubitMagicStateProtocol_reportedOutput_tInputError_of_tFidelity
 -- name    : QEC.Distillation.BK05T.fiveQubitMagicStateProtocol_reportedOutput_tInputError_of_tFidelity
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T07:42:58.983601+00:00
 -- url     : https://prove2.me/theorems/1878c5c8-e902-49d0-9ac8-f3049e3c800d

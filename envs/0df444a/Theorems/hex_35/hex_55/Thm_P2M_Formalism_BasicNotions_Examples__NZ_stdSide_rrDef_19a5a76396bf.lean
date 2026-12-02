@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_55.Thm_P2M_Formalism_BasicNotions_Examples__NZ_stdSide_rrDef_19a5a76396bf
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_stdSide_rrDef_19a5a76396bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:08:33.867347+00:00
 -- url     : https://prove2.me/theorems/35555e1e-26b2-504b-bb50-eb649e9fa5ae

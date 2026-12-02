@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f0.Thm_PureDPQR_lemma_20
 -- name    : PureDPQR.lemma_20
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:58:57.84707+00:00
 -- url     : https://prove2.me/theorems/3df0da53-d78e-46f1-8e40-ae4d609d9ba5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5e.Thm_GlobalTheory_T_isEtaleCoordinates_section_quotients
 -- name    : GlobalTheory.T.isEtaleCoordinates_section_quotients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:40:45.946136+00:00
 -- url     : https://prove2.me/theorems/045e60f0-ae7b-59d1-8418-9177faa8b6f1

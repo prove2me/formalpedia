@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_66.Thm_QEC_Distillation_traceNorm_tensor_pair_resource_le
 -- name    : QEC.Distillation.traceNorm_tensor_pair_resource_le
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:31:23.562496+00:00
 -- url     : https://prove2.me/theorems/2f66ba60-55ce-427a-814b-616782b82f93

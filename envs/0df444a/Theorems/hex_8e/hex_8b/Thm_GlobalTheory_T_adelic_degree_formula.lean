@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8b.Thm_GlobalTheory_T_adelic_degree_formula
 -- name    : GlobalTheory.T.adelic_degree_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:59:33.577921+00:00
 -- url     : https://prove2.me/theorems/8e8baf83-5809-59f6-a797-5ea488e8c2dd

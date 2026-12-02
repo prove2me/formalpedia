@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_24.Thm_GlobalTheory_Models_ModTh_exists_jordanHolder_through_line
 -- name    : GlobalTheory.Models.ModTh.exists_jordanHolder_through_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T13:56:57.907179+00:00
 -- url     : https://prove2.me/theorems/19240edb-0773-4517-8e45-002084aad8a5

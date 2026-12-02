@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ee.Thm_RieszMF_Linear_lemma_2_3
 -- name    : RieszMF.Linear.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:16:01.558209+00:00
 -- url     : https://prove2.me/theorems/26ee12b6-ec28-4d20-bd5b-b3c328e1d78c

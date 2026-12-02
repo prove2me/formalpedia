@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_bf.Thm_GlobalTheory_T_positive_homogeneous_potential
 -- name    : GlobalTheory.T.positive_homogeneous_potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:10:52.593304+00:00
 -- url     : https://prove2.me/theorems/d4bffc60-7f99-578e-9e72-42cd8fc2e921

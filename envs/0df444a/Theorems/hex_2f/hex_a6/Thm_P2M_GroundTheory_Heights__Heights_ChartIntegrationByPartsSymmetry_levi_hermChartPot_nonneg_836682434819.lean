@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a6.Thm_P2M_GroundTheory_Heights__Heights_ChartIntegrationByPartsSymmetry_levi_hermChartPot_nonneg_836682434819
 -- name    : P2M_GroundTheory_Heights__Heights_ChartIntegrationByPartsSymmetry_levi_hermChartPot_nonneg_836682434819
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T04:36:53.282798+00:00
 -- url     : https://prove2.me/theorems/2fa60f9c-c9a2-4099-a747-9d39f1a10be6

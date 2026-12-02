@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_cd.Thm_P2M_GroundTheory_Heights__Heights_Inter_R1_proof_5e729333b915
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_R1_proof_5e729333b915
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:20:09.373984+00:00
 -- url     : https://prove2.me/theorems/77cdc25e-44eb-4bae-9929-eba7e25e796a

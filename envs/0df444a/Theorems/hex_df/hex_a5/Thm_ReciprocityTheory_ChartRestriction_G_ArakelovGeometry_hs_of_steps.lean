@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a5.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_hs_of_steps
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.hs_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T14:11:29.361157+00:00
 -- url     : https://prove2.me/theorems/dfa5327c-40ca-572e-abcb-8b0afb74a2cb

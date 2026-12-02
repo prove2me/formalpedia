@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7d.Thm_Formalism_FourierDecayAlt_P_radialDecompositionSpectral_of_branching
 -- name    : Formalism.FourierDecayAlt.P.radialDecompositionSpectral_of_branching
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T06:08:05.946483+00:00
 -- url     : https://prove2.me/theorems/917d901c-fd13-4836-b3a5-b8cc22991d53

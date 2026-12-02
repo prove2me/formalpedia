@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_66.Thm_Formalism_FourierDecayAlt_P_branching_compact
 -- name    : Formalism.FourierDecayAlt.P.branching_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:41:15.566415+00:00
 -- url     : https://prove2.me/theorems/c76691c8-3e1e-404c-81fb-5a6d95c5f5e2

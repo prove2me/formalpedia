@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e9.Thm_GlobalTheory_T_isUnitarySphericalSatakeMultiset_map_inv
 -- name    : GlobalTheory.T.isUnitarySphericalSatakeMultiset_map_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:44:25.806845+00:00
 -- url     : https://prove2.me/theorems/58e98e2a-be28-51af-9f86-c9b3017e1e42

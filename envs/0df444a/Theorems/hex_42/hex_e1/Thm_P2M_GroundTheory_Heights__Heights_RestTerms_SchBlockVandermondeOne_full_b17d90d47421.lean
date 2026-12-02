@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e1.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchBlockVandermondeOne_full_b17d90d47421
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchBlockVandermondeOne_full_b17d90d47421
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:01:48.483212+00:00
 -- url     : https://prove2.me/theorems/42e10a97-7bac-5a73-b2bb-df179383764a

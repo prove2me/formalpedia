@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_22.Thm_PositivityTheory_Rg_Sw_lv
 -- name    : PositivityTheory.Rg.Sw.lv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T14:02:55.798097+00:00
 -- url     : https://prove2.me/theorems/ef227e50-dba9-5e87-b1c7-e9aec69ee4e6

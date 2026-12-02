@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_da.Thm_PositivityTheory_Xgp_t_sq_R
 -- name    : PositivityTheory.Xgp.t_sq_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:10:52.482869+00:00
 -- url     : https://prove2.me/theorems/33da603f-2fef-53c9-a197-1fb9151b633d

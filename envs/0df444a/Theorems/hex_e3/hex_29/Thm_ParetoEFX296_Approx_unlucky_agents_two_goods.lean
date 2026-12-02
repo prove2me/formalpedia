@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_29.Thm_ParetoEFX296_Approx_unlucky_agents_two_goods
 -- name    : ParetoEFX296.Approx.unlucky_agents_two_goods
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:24:48.667011+00:00
 -- url     : https://prove2.me/theorems/e32908d9-2913-45d5-9a1a-75bd7de7cc45

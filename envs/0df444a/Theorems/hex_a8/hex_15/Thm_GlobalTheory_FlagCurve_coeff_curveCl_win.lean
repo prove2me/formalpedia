@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_15.Thm_GlobalTheory_FlagCurve_coeff_curveCl_win
 -- name    : GlobalTheory.FlagCurve.coeff_curveCl_win
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:25:06.201145+00:00
 -- url     : https://prove2.me/theorems/a81567d8-faf6-5529-af16-f7f5a77a2aca

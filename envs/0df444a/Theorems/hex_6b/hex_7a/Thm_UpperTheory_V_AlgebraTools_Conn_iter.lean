@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7a.Thm_UpperTheory_V_AlgebraTools_Conn_iter
 -- name    : UpperTheory.V.AlgebraTools.Conn.iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T00:16:01.335708+00:00
 -- url     : https://prove2.me/theorems/6b7af330-97c4-544f-9427-ff724fc61e19

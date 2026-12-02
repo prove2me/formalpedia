@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_03.Thm_Formalism_L2_Col_vl_map_mem_intSpan
 -- name    : Formalism.L2.Col.vl_map_mem_intSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T10:25:21.957058+00:00
 -- url     : https://prove2.me/theorems/12031fa1-5adb-52c8-a21f-a5e6d5e900b9

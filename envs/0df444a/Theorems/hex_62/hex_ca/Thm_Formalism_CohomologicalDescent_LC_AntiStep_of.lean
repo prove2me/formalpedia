@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ca.Thm_Formalism_CohomologicalDescent_LC_AntiStep_of
 -- name    : Formalism.CohomologicalDescent.LC.AntiStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:28:54.643957+00:00
 -- url     : https://prove2.me/theorems/62ca6749-435a-576b-97fe-16689917c328

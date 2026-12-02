@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a4.Thm_BBDisclosure_Total_proposition_3a
 -- name    : BBDisclosure.Total.proposition_3a
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:24:13.348585+00:00
 -- url     : https://prove2.me/theorems/12a413ee-5e40-4e0a-9229-af6992d5dab7

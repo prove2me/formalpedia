@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c3.Thm_FullRankSmallSetQLTC_IndependentChecks_theorem_2_2
 -- name    : FullRankSmallSetQLTC.IndependentChecks.theorem_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:05:37.069958+00:00
 -- url     : https://prove2.me/theorems/ddc33de2-0e13-4e7e-8055-11ab07c47155

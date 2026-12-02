@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5b.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_theorem_zero_of_named_inputs
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.theorem_zero_of_named_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:48:56.850776+00:00
 -- url     : https://prove2.me/theorems/325b0557-529e-5303-922b-fe2e642f4cf7

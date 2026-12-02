@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a3.Thm_PositivityTheory_ThKR_Mp_nrmUp
 -- name    : PositivityTheory.ThKR.Mp.nrmUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:29:37.314704+00:00
 -- url     : https://prove2.me/theorems/53a393ea-2274-5b1e-b3ed-521dfc8d31dd

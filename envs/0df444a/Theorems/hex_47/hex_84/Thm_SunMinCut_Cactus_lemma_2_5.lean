@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_84.Thm_SunMinCut_Cactus_lemma_2_5
 -- name    : SunMinCut.Cactus.lemma_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T19:24:45.716171+00:00
 -- url     : https://prove2.me/theorems/478477a6-03cd-4070-9d0a-5478500d2a4e

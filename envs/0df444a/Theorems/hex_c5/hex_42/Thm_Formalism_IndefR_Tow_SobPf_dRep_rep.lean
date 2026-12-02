@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_42.Thm_Formalism_IndefR_Tow_SobPf_dRep_rep
 -- name    : Formalism.IndefR.Tow.SobPf.dRep_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:19:15.045209+00:00
 -- url     : https://prove2.me/theorems/c54237b1-0ec4-57ac-bca0-5e0bb0d94b6e

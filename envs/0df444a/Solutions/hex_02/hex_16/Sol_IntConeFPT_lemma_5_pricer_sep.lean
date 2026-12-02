@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IntConeFPT.lemma_5_pricer_sep
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ohnesorgefelix
 -- created : 2026-11-28T10:00:32.553048+00:00
 -- url     : https://prove2.me/submissions/d39a29f0-8845-49be-b9e8-f6e34e139273
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_10.hex_1d.Def_OnlineCRS_Combine_Sym

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P03_partial_precision
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P03.partial_precision
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T03:56:08.192604+00:00
 -- url     : https://prove2.me/theorems/3c5a0081-4758-49b8-9177-450db32d29a9

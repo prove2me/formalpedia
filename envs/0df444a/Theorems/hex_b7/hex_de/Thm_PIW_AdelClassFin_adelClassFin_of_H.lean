@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_de.Thm_PIW_AdelClassFin_adelClassFin_of_H
 -- name    : PIW.AdelClassFin.adelClassFin_of_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T05:49:41.23954+00:00
 -- url     : https://prove2.me/theorems/b7de8544-9e48-4beb-8547-f1206dbefb79

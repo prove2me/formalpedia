@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4b.Thm_PI_OmLocU_SdB_sdVolH_of_cond
 -- name    : PI.OmLocU.SdB.sdVolH_of_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:48:43.302522+00:00
 -- url     : https://prove2.me/theorems/f44b91aa-8a54-5539-8b96-98785a21508b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_25.Thm_QueueBandit_EarlyLower_lemma_19
 -- name    : QueueBandit.EarlyLower.lemma_19
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T23:33:32.044831+00:00
 -- url     : https://prove2.me/theorems/c525abd8-e467-4b4d-b133-9c24ccb344a6

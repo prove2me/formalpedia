@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_16.Thm_IntConeFPT_lemma_5_pricer_sep
 -- name    : IntConeFPT.lemma_5_pricer_sep
--- status  : Open
+-- status  : Proved
 -- author  : @ohnesorgefelix
 -- created : 2026-11-28T10:00:13.952434+00:00
 -- url     : https://prove2.me/theorems/02162d54-d6ea-46ed-9fca-fef9a4b720b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0e.Thm_LateralTheory_Fin_EtaleKummerTriangleExists_etale_kummer_torsor_roots_of_unity_torsion_exists_of_components
 -- name    : LateralTheory.Fin.EtaleKummerTriangleExists.etale_kummer_torsor_roots_of_unity_torsion_exists_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T21:55:09.785544+00:00
 -- url     : https://prove2.me/theorems/6f0e0dc8-2059-5ba9-92d7-f6f9c8f8c64c

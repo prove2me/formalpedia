@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ea.Thm_UpperTheory_relativeCupProduct_realizes_product_of_representative
 -- name    : UpperTheory.relativeCupProduct_realizes_product_of_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T19:53:11.038283+00:00
 -- url     : https://prove2.me/theorems/6cea8281-036a-58b0-bd1c-ecb46152e18d

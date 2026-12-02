@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7d.Thm_QAlgorithms_Papers_Independent_Intakenext100_P03_canonical_exists
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P03.canonical_exists
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T03:48:10.155957+00:00
 -- url     : https://prove2.me/theorems/9a7db8fb-147b-4bff-9b84-2782ecb7b08c

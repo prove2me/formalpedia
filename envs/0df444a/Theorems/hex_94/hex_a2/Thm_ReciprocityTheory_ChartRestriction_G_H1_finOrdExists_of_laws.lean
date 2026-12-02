@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a2.Thm_ReciprocityTheory_ChartRestriction_G_H1_finOrdExists_of_laws
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.finOrdExists_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T00:50:08.702535+00:00
 -- url     : https://prove2.me/theorems/94a2ad39-5511-4100-8e26-3e82d394d6ff

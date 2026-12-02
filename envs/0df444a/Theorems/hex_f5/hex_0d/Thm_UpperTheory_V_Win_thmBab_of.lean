@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0d.Thm_UpperTheory_V_Win_thmBab_of
 -- name    : UpperTheory.V.Win.thmBab_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:39:23.074532+00:00
 -- url     : https://prove2.me/theorems/f50df18d-1163-55cd-a676-f9ed6f9ca1bd

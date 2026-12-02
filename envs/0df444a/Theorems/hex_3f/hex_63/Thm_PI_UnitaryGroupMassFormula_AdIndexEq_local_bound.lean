@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_63.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_local_bound
 -- name    : PI.UnitaryGroupMassFormula.AdIndexEq.local_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:39:47.343463+00:00
 -- url     : https://prove2.me/theorems/3f635ee6-3a5b-4cf4-8afb-0cf4bd02d42e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f1.Thm_FlowAllocationGames_UnitRanking_maxCirc_spec
 -- name    : FlowAllocationGames.UnitRanking.maxCirc_spec
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:38:31.142804+00:00
 -- url     : https://prove2.me/theorems/bbf19a18-c7fd-475f-83f7-bef9de1b093f

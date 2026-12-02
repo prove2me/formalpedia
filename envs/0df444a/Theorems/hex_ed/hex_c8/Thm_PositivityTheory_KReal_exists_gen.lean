@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c8.Thm_PositivityTheory_KReal_exists_gen
 -- name    : PositivityTheory.KReal.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:49:37.308469+00:00
 -- url     : https://prove2.me/theorems/edc8cfcb-4a76-538d-b8fd-bf51aee9da6d

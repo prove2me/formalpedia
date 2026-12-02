@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9d.Thm_GlobalTheory_CompanionTheory_Ar_TorusUnif_gramAt_continuous_anTop
 -- name    : GlobalTheory.CompanionTheory.Ar.TorusUnif.gramAt_continuous_anTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:07:09.17227+00:00
 -- url     : https://prove2.me/theorems/739d6b08-08d5-554e-92c3-94200f311dab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_05.Thm_Formalism_HC_TiedAll_tiedEvOf
 -- name    : Formalism.HC.TiedAll.tiedEvOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:26:27.969082+00:00
 -- url     : https://prove2.me/theorems/f6052159-7d0f-4e8f-ab80-36ce5ac7ca64

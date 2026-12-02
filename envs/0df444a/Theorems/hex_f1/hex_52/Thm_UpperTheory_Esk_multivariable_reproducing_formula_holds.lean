@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_52.Thm_UpperTheory_Esk_multivariable_reproducing_formula_holds
 -- name    : UpperTheory.Esk.multivariable_reproducing_formula_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:30:54.908068+00:00
 -- url     : https://prove2.me/theorems/f152d625-dd16-5206-8579-3482306042a3

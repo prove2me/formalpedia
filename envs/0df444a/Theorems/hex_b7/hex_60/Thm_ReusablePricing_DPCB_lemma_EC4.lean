@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_60.Thm_ReusablePricing_DPCB_lemma_EC4
 -- name    : ReusablePricing.DPCB.lemma_EC4
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-09T20:10:03.687969+00:00
 -- url     : https://prove2.me/theorems/b760e4eb-7357-4a0c-8272-3d80b6c528e9

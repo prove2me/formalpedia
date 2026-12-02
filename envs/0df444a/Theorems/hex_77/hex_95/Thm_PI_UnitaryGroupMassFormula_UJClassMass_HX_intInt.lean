@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_95.Thm_PI_UnitaryGroupMassFormula_UJClassMass_HX_intInt
 -- name    : PI.UnitaryGroupMassFormula.UJClassMass.HX.intInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:05:13.689538+00:00
 -- url     : https://prove2.me/theorems/779586f4-25d6-4766-ae84-97d28de55d03

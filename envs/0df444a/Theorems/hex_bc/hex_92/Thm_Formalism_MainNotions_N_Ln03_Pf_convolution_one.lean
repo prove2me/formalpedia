@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_92.Thm_Formalism_MainNotions_N_Ln03_Pf_convolution_one
 -- name    : Formalism.MainNotions.N.Ln03.Pf.convolution_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:49:30.040234+00:00
 -- url     : https://prove2.me/theorems/bc927084-9329-51ec-b32f-9abde218cdce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_54.Thm_P2M_ReciprocityTheory_ChartRestriction_G_T0_Data_h_four__7f84493cdec2
 -- name    : P2M_ReciprocityTheory_ChartRestriction_G_T0_Data_h_four__7f84493cdec2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T05:38:29.62064+00:00
 -- url     : https://prove2.me/theorems/dd54c6af-e33a-5ed3-9dbb-a74b83cc1637

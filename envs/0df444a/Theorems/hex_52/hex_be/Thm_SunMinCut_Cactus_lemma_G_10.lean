@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_be.Thm_SunMinCut_Cactus_lemma_G_10
 -- name    : SunMinCut.Cactus.lemma_G_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T19:25:04.813129+00:00
 -- url     : https://prove2.me/theorems/52bec40d-20a1-462c-aa4a-7ff2ac49e973

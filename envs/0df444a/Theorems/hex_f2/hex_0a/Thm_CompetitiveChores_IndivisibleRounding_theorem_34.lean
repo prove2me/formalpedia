@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0a.Thm_CompetitiveChores_IndivisibleRounding_theorem_34
 -- name    : CompetitiveChores.IndivisibleRounding.theorem_34
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T10:59:45.776156+00:00
 -- url     : https://prove2.me/theorems/f20adc1c-14fa-4f95-9f77-d656072154ec

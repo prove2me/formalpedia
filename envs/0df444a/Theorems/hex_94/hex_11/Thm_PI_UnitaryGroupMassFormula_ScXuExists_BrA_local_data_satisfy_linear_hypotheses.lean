@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_11.Thm_PI_UnitaryGroupMassFormula_ScXuExists_BrA_local_data_satisfy_linear_hypotheses
 -- name    : PI.UnitaryGroupMassFormula.ScXuExists.BrA.local_data_satisfy_linear_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T06:03:37.116469+00:00
 -- url     : https://prove2.me/theorems/94110cb3-4c5b-4280-8b92-bd37da38e0bd

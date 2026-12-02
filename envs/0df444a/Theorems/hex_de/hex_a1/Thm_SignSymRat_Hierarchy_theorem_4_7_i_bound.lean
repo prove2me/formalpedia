@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a1.Thm_SignSymRat_Hierarchy_theorem_4_7_i_bound
 -- name    : SignSymRat.Hierarchy.theorem_4_7_i_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:08:31.129991+00:00
 -- url     : https://prove2.me/theorems/dea12298-5829-4454-95c1-9b50e0d616e3

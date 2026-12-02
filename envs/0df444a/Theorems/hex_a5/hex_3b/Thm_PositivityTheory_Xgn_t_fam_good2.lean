@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3b.Thm_PositivityTheory_Xgn_t_fam_good2
 -- name    : PositivityTheory.Xgn.t_fam_good2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:50:06.42179+00:00
 -- url     : https://prove2.me/theorems/a53b9993-b2f0-432d-a28d-a4a06c88a72b

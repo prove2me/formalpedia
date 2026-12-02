@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_69.Thm_Formalism_FourierDecayAlt_P_CutEXMT_cd_Wm
 -- name    : Formalism.FourierDecayAlt.P.CutEXMT.cd_Wm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:34:04.031399+00:00
 -- url     : https://prove2.me/theorems/4069dad9-8d44-54be-9261-dec1e9b99473

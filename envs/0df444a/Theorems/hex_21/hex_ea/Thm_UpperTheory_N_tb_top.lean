@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ea.Thm_UpperTheory_N_tb_top
 -- name    : UpperTheory.N.tb_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:19:50.468369+00:00
 -- url     : https://prove2.me/theorems/21eae59f-791e-507e-a34d-a4437d432eba

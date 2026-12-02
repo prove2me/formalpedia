@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e6.Thm_Formalism_L2_G_Pend_exRat_of
 -- name    : Formalism.L2.G.Pend.exRat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:47:02.304057+00:00
 -- url     : https://prove2.me/theorems/bde676ac-caf6-59f2-b4dc-98d20b91eceb

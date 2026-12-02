@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_54.Thm_UpperTheory_V_X_soBar
 -- name    : UpperTheory.V.X.soBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:02:14.067734+00:00
 -- url     : https://prove2.me/theorems/6c5450b3-0eb6-58af-a6de-bb0c9501238e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_93.Thm_GlobalTheory_Pass_LocDirect_lenMod_span_sUnion_le_of_directed
 -- name    : GlobalTheory.Pass.LocDirect.lenMod_span_sUnion_le_of_directed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:13:22.507341+00:00
 -- url     : https://prove2.me/theorems/e993fb3e-331a-5e69-8d56-5014efdd03fa

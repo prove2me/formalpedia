@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_22.Thm_OneOfManyCC_covering_distribution
 -- name    : OneOfManyCC.covering_distribution
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:54:33.897245+00:00
 -- url     : https://prove2.me/theorems/d8223bad-c1d3-4a8b-9a0d-e99ac7d298e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d5.Thm_Formalism_L2_AlgTh_ImageLatticeRepresentatives_alternating_form_fourth_block
 -- name    : Formalism.L2.AlgTh.ImageLatticeRepresentatives.alternating_form_fourth_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:11:05.765375+00:00
 -- url     : https://prove2.me/theorems/cbd533b3-9d8a-5b84-961f-f43f7c556296

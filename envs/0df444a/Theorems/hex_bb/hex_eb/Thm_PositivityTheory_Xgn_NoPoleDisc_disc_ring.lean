@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_eb.Thm_PositivityTheory_Xgn_NoPoleDisc_disc_ring
 -- name    : PositivityTheory.Xgn.NoPoleDisc.disc_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:29:40.400559+00:00
 -- url     : https://prove2.me/theorems/bbebb8da-26ea-5b56-b787-6cbb585768a7

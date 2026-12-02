@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_28.Thm_MFIrrev_Equilibrium_thresholds_continuous
 -- name    : MFIrrev.Equilibrium.thresholds_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T06:08:23.56586+00:00
 -- url     : https://prove2.me/theorems/0028ea8a-7772-551e-92f2-ab603f98033f

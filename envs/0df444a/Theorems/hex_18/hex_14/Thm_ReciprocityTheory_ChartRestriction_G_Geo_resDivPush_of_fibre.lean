@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_14.Thm_ReciprocityTheory_ChartRestriction_G_Geo_resDivPush_of_fibre
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.resDivPush_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:26:50.28986+00:00
 -- url     : https://prove2.me/theorems/18142bc2-eb17-4394-a76d-01e89540abda

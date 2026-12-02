@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c8.Thm_GlobalTheory_TorsionSection_pow_eq_one_iff_of_isGrpPullback
 -- name    : GlobalTheory.TorsionSection.pow_eq_one_iff_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:27:50.466143+00:00
 -- url     : https://prove2.me/theorems/4cc857b6-ea70-47ac-8eda-653d3ab3c371

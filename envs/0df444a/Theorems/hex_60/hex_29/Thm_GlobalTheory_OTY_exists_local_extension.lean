@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_29.Thm_GlobalTheory_OTY_exists_local_extension
 -- name    : GlobalTheory.OTY.exists_local_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:03:55.42113+00:00
 -- url     : https://prove2.me/theorems/60294e30-7cb5-5de4-a715-67ad461ee8aa

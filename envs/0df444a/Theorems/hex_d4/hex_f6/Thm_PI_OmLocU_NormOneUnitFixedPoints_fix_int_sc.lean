@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f6.Thm_PI_OmLocU_NormOneUnitFixedPoints_fix_int_sc
 -- name    : PI.OmLocU.NormOneUnitFixedPoints.fix_int_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:57:53.010579+00:00
 -- url     : https://prove2.me/theorems/d4f6e32c-4d5d-5de4-a902-f356a621b17f

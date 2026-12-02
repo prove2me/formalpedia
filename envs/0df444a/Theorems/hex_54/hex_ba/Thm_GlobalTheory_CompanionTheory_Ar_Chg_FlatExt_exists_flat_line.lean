@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ba.Thm_GlobalTheory_CompanionTheory_Ar_Chg_FlatExt_exists_flat_line
 -- name    : GlobalTheory.CompanionTheory.Ar.Chg.FlatExt.exists_flat_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:02:26.076155+00:00
 -- url     : https://prove2.me/theorems/54ba9e5b-5c2a-4ab3-a577-61d327c8137d

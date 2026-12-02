@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9d.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_hasymp_all
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.hasymp_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:10:32.919924+00:00
 -- url     : https://prove2.me/theorems/299ddd6f-b290-4b78-a4ad-3402a30e41e6

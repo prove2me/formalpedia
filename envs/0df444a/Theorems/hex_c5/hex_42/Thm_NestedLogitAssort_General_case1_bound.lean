@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_42.Thm_NestedLogitAssort_General_case1_bound
 -- name    : NestedLogitAssort.General.case1_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:51:30.796732+00:00
 -- url     : https://prove2.me/theorems/c542a5b0-fc69-4ab9-b124-b25698bbdae5

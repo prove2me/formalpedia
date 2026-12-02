@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ef.Thm_BayesOptStop_Scheme_lemma_6
 -- name    : BayesOptStop.Scheme.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T21:19:41.193218+00:00
 -- url     : https://prove2.me/theorems/51ef6063-e95f-44ae-aecc-b80d43af5878

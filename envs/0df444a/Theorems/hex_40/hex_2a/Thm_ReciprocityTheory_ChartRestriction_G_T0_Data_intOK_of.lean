@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2a.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_intOK_of
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.intOK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T05:38:39.053239+00:00
 -- url     : https://prove2.me/theorems/402a6d2b-dccf-59ed-abd7-22c515e78025

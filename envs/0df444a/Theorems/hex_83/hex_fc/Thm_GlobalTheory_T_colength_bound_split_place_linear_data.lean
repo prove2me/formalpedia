@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fc.Thm_GlobalTheory_T_colength_bound_split_place_linear_data
 -- name    : GlobalTheory.T.colength_bound_split_place_linear_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T05:57:35.29264+00:00
 -- url     : https://prove2.me/theorems/83fc2d4f-d304-4d63-8ad8-2cefadce14e4

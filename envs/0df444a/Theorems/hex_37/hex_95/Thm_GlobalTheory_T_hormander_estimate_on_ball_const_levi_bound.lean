@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_95.Thm_GlobalTheory_T_hormander_estimate_on_ball_const_levi_bound
 -- name    : GlobalTheory.T.hormander_estimate_on_ball_const_levi_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:33:15.121052+00:00
 -- url     : https://prove2.me/theorems/379542ba-294c-4085-892c-ec65b7e330d3

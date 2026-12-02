@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8d.Thm_PositivityTheory_ThKR_realMetaplecticRepresentation_holds
 -- name    : PositivityTheory.ThKR.realMetaplecticRepresentation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:50:11.603262+00:00
 -- url     : https://prove2.me/theorems/248dc3bb-2592-500e-9588-0cfe5567ba11

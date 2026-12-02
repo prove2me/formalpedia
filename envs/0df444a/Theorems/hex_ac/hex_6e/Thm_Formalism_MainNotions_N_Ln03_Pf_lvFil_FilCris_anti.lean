@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6e.Thm_Formalism_MainNotions_N_Ln03_Pf_lvFil_FilCris_anti
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvFil_FilCris_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:31:26.841888+00:00
 -- url     : https://prove2.me/theorems/ac6eba64-45a2-5c88-aa44-c42d2fbbfa7a

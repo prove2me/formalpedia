@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8d.Thm_Formalism_MainNotions_S_Pv_Frames_orbSqO_le_turn
 -- name    : Formalism.MainNotions.S.Pv.Frames.orbSqO_le_turn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:38:31.734208+00:00
 -- url     : https://prove2.me/theorems/cf8dfaf9-cb40-4c0c-befd-6ecc7936ea53

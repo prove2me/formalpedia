@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3a.Thm_Formalism_L2_G_Pend_adj
 -- name    : Formalism.L2.G.Pend.adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:16:57.890175+00:00
 -- url     : https://prove2.me/theorems/7a3a28ce-f13c-5946-a661-09d3f4e0590c

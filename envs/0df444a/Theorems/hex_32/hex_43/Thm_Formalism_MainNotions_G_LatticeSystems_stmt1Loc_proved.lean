@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_43.Thm_Formalism_MainNotions_G_LatticeSystems_stmt1Loc_proved
 -- name    : Formalism.MainNotions.G.LatticeSystems.stmt1Loc_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:59:52.95377+00:00
 -- url     : https://prove2.me/theorems/3243cfc6-1063-52d1-8e2d-a1716c2ee983

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d0.Thm_UpperTheory_Esk_hyperbolic_ball_volume_holds
 -- name    : UpperTheory.Esk.hyperbolic_ball_volume_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T21:30:51.8684+00:00
 -- url     : https://prove2.me/theorems/d1d01d0c-9945-5f12-865d-fa960624f305

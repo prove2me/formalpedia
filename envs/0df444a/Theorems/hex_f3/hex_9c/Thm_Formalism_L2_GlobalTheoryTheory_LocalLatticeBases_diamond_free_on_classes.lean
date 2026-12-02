@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9c.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_diamond_free_on_classes
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.diamond_free_on_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:49:04.639924+00:00
 -- url     : https://prove2.me/theorems/f39c5fb5-5fbd-5efa-837a-1899a3027aad

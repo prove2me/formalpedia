@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_Flat_GenAgree_generic_agree
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.GenAgree.generic_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:33:07.795772+00:00
 -- url     : https://prove2.me/theorems/9426b07f-8a3e-4c83-bfe6-b592768431b2

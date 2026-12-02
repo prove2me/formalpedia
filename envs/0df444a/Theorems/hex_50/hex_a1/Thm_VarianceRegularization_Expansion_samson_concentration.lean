@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a1.Thm_VarianceRegularization_Expansion_samson_concentration
 -- name    : VarianceRegularization.Expansion.samson_concentration
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T12:15:23.462894+00:00
 -- url     : https://prove2.me/theorems/50a11cf4-e54a-4a8e-a62f-b1a97977238f

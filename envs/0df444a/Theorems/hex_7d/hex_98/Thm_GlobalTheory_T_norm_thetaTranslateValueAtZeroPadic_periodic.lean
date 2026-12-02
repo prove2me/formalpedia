@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_98.Thm_GlobalTheory_T_norm_thetaTranslateValueAtZeroPadic_periodic
 -- name    : GlobalTheory.T.norm_thetaTranslateValueAtZeroPadic_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T14:48:57.593646+00:00
 -- url     : https://prove2.me/theorems/7d98db4b-3677-5918-b2de-cd4356db1fb8

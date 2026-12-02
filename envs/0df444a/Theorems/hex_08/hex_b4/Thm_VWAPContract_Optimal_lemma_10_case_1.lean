@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b4.Thm_VWAPContract_Optimal_lemma_10_case_1
 -- name    : VWAPContract.Optimal.lemma_10_case_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:48:44.074869+00:00
 -- url     : https://prove2.me/theorems/08b435c5-ef5e-447b-8968-fa1633144693

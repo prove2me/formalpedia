@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_38.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_chebyshev_bounds_one_fifth
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.chebyshev_bounds_one_fifth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:02:14.257565+00:00
 -- url     : https://prove2.me/theorems/aa38ab12-a221-57c8-b6eb-061401f2a93c

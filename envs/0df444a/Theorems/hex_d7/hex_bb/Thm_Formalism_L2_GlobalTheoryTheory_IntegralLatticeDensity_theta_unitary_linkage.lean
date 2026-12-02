@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bb.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_theta_unitary_linkage
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_unitary_linkage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:48:54.643727+00:00
 -- url     : https://prove2.me/theorems/d7bba9ca-7745-543b-80a2-71fc2fd2cf75

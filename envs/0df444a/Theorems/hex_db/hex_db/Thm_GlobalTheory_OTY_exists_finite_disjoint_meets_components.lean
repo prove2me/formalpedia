@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_db.Thm_GlobalTheory_OTY_exists_finite_disjoint_meets_components
 -- name    : GlobalTheory.OTY.exists_finite_disjoint_meets_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T01:03:26.215017+00:00
 -- url     : https://prove2.me/theorems/dbdb00a6-7e5b-58ff-a4bb-b61d139f3540

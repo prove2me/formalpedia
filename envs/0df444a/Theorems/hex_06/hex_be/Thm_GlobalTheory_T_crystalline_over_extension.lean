@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_be.Thm_GlobalTheory_T_crystalline_over_extension
 -- name    : GlobalTheory.T.crystalline_over_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:23:48.244136+00:00
 -- url     : https://prove2.me/theorems/06be55ad-a355-573d-9df2-7ce106ce6a18

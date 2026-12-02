@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3d.Thm_GlobalTheory_KS_exists_isConst_of_ksRel_zero
 -- name    : GlobalTheory.KS.exists_isConst_of_ksRel_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T11:32:22.66355+00:00
 -- url     : https://prove2.me/theorems/443d3820-778f-5fb6-a535-71ef45e510ae

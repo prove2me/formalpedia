@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_90.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_HermExtend_proof_2515a286e059
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_HermExtend_proof_2515a286e059
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:05:31.042225+00:00
 -- url     : https://prove2.me/theorems/039010d9-e3e2-5ca4-b333-cd0487923b71

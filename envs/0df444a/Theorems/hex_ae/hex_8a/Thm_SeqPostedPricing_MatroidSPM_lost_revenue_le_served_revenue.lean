@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8a.Thm_SeqPostedPricing_MatroidSPM_lost_revenue_le_served_revenue
 -- name    : SeqPostedPricing.MatroidSPM.lost_revenue_le_served_revenue
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:44:35.493161+00:00
 -- url     : https://prove2.me/theorems/ae8ab663-dbef-4821-8986-60dfedfff6ec

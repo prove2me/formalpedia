@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_7c.Thm_Formalism_L2_DIV_fr_gen_mod
 -- name    : Formalism.L2.DIV.fr_gen_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:12:23.919603+00:00
 -- url     : https://prove2.me/theorems/957caa8d-7ae6-57dd-8ce3-c71aa2ba875e

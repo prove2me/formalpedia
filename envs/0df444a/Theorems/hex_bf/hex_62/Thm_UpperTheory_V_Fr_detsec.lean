@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_62.Thm_UpperTheory_V_Fr_detsec
 -- name    : UpperTheory.V.Fr.detsec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:01:59.04185+00:00
 -- url     : https://prove2.me/theorems/bf62bbdc-d489-560d-9fc6-1dfbcb2ec2b1

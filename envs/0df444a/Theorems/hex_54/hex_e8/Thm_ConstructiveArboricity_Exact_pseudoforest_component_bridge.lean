@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e8.Thm_ConstructiveArboricity_Exact_pseudoforest_component_bridge
 -- name    : ConstructiveArboricity.Exact.pseudoforest_component_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:39:28.944752+00:00
 -- url     : https://prove2.me/theorems/54e8fee3-0394-47f8-a37f-80948c4db86d

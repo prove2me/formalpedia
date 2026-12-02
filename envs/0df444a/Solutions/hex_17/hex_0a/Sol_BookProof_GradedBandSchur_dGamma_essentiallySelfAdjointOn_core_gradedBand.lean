@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BookProof.GradedBandSchur.dGamma_essentiallySelfAdjointOn_core_gradedBand
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @leonardopedro
 -- created : 2026-11-08T16:48:36.158023+00:00
 -- url     : https://prove2.me/submissions/b39a6647-2aca-42a4-bcd7-54739d1667ed
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- Generated from ChapterGradedBandSchurEsa.lean — solution of BookProof.GradedBandSchur.dGamma_essentiallySelfAdjointOn_core_gradedBand
 import Mathlib

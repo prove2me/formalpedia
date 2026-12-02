@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_fc.Thm_Formalism_L2_FormalSeriesBounds_UpFBr_chart_hypothesis_self_unramified_of_forms
 -- name    : Formalism.L2.FormalSeriesBounds.UpFBr.chart_hypothesis_self_unramified_of_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:53:37.84817+00:00
 -- url     : https://prove2.me/theorems/15fc4106-d097-5234-bda0-1a752a00c5d7

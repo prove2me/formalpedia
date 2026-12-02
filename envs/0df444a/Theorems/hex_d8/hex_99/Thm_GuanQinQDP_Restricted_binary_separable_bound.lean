@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_99.Thm_GuanQinQDP_Restricted_binary_separable_bound
 -- name    : GuanQinQDP.Restricted.binary_separable_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:42:49.353667+00:00
 -- url     : https://prove2.me/theorems/d8999728-53ec-4e34-a98f-3d76bd01bc5a

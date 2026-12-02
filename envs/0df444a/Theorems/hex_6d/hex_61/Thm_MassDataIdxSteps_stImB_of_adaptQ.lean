@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_61.Thm_MassDataIdxSteps_stImB_of_adaptQ
 -- name    : MassDataIdxSteps.stImB_of_adaptQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:55:34.393247+00:00
 -- url     : https://prove2.me/theorems/6d61fab3-86b5-519c-8614-0e2dd53e84e5

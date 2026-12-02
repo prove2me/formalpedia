@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_75.Thm_NestedLogitAssort_DeltaGrid_constraint_nonempty
 -- name    : NestedLogitAssort.DeltaGrid.constraint_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:12:35.136982+00:00
 -- url     : https://prove2.me/theorems/cd75edf8-13fa-487c-9f75-c551c12339c2

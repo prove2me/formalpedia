@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e9.Thm_PositivityTheory_HtPt_Rc_lens
 -- name    : PositivityTheory.HtPt.Rc.lens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T09:33:01.451257+00:00
 -- url     : https://prove2.me/theorems/d9e9d782-4116-54ca-a00f-7984b3949557

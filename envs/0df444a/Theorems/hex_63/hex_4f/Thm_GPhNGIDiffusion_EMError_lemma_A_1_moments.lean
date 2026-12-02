@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4f.Thm_GPhNGIDiffusion_EMError_lemma_A_1_moments
 -- name    : GPhNGIDiffusion.EMError.lemma_A_1_moments
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:32:34.088073+00:00
 -- url     : https://prove2.me/theorems/634f27e7-1095-4e0f-9282-f88f5d22cc0c

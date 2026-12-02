@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_4a.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchAntisymmetrizePlace_full_e8bcbb290184
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchAntisymmetrizePlace_full_e8bcbb290184
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:08:29.686206+00:00
 -- url     : https://prove2.me/theorems/f24aea4b-b23f-40ce-9e13-0f4199450d1c

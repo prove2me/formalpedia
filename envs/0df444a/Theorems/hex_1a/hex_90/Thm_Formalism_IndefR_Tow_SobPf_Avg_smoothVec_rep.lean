@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_90.Thm_Formalism_IndefR_Tow_SobPf_Avg_smoothVec_rep
 -- name    : Formalism.IndefR.Tow.SobPf.Avg.smoothVec_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:53:54.173534+00:00
 -- url     : https://prove2.me/theorems/1a90b5e6-6c43-51e0-95a5-5f7a22239622

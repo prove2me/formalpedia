@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_53.Thm_Formalism_MainNotions_LiftingTheory_local_theory_closed_form
 -- name    : Formalism.MainNotions.LiftingTheory.local_theory_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:14:26.967981+00:00
 -- url     : https://prove2.me/theorems/1953b454-8a07-59c3-96ec-8fbafdbba395

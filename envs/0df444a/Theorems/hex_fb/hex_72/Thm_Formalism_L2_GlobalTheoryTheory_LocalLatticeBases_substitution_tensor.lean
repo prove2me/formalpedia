@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_72.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_substitution_tensor
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.substitution_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T09:45:46.950188+00:00
 -- url     : https://prove2.me/theorems/fb7222e6-8ec3-4a5d-8c67-b990bd2b1e88

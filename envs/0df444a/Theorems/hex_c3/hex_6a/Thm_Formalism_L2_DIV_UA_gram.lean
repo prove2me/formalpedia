@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_6a.Thm_Formalism_L2_DIV_UA_gram
 -- name    : Formalism.L2.DIV.UA_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T00:50:38.017921+00:00
 -- url     : https://prove2.me/theorems/c36a6fef-2064-53f8-9e22-4b1cd0e5c0ed

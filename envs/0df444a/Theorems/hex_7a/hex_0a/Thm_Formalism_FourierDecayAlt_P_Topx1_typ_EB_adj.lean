@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0a.Thm_Formalism_FourierDecayAlt_P_Topx1_typ_EB_adj
 -- name    : Formalism.FourierDecayAlt.P.Topx1.typ_EB_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:01:49.971419+00:00
 -- url     : https://prove2.me/theorems/7a0aab38-9dd4-5eeb-833c-cb454f43e5ba

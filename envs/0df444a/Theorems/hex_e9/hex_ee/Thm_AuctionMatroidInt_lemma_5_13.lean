@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ee.Thm_AuctionMatroidInt_lemma_5_13
 -- name    : AuctionMatroidInt.lemma_5_13
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:26:36.593051+00:00
 -- url     : https://prove2.me/theorems/e9eef5e4-c8cd-4433-b72d-d1dd03d92b6b

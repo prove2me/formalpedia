@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_bd.Thm_GlobalTheory_SW_KernSum_bd_const_mul
 -- name    : GlobalTheory.SW.KernSum.bd_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:44:37.887575+00:00
 -- url     : https://prove2.me/theorems/6abd03f3-a5fc-5962-884f-0a0e36b4207c

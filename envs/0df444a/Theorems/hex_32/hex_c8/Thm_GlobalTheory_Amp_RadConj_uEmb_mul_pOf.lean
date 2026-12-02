@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c8.Thm_GlobalTheory_Amp_RadConj_uEmb_mul_pOf
 -- name    : GlobalTheory.Amp.RadConj.uEmb_mul_pOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:21:22.343063+00:00
 -- url     : https://prove2.me/theorems/32c86cdf-7736-52d1-9c75-75d399375fc8

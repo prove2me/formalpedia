@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c4.Thm_GlobalTheory_T_cupProduct_eq_zero_of_vanishing_on_cover
 -- name    : GlobalTheory.T.cupProduct_eq_zero_of_vanishing_on_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T23:29:30.79721+00:00
 -- url     : https://prove2.me/theorems/e3c48064-359c-561b-8c9c-527f532de8a4

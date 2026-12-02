@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_0b.Thm_GlobalTheory_InertContent_main
 -- name    : GlobalTheory.InertContent.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:05:11.548405+00:00
 -- url     : https://prove2.me/theorems/370b41b6-c73a-5281-92e8-f6f08a0d69fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6e.Thm_UpperTheory_V_Fr_o1
 -- name    : UpperTheory.V.Fr.o1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T13:57:42.597028+00:00
 -- url     : https://prove2.me/theorems/5e6ec016-b3ef-59aa-83b9-27c1e89069d3

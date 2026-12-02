@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ec.Thm_GlobalTheory_T_log_norm_integral_vertical_invariance
 -- name    : GlobalTheory.T.log_norm_integral_vertical_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:21:57.485456+00:00
 -- url     : https://prove2.me/theorems/2decbf0c-afe6-5e92-8c5e-bc8208901b69

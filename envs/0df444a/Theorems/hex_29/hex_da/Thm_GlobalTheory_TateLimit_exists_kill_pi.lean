@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_da.Thm_GlobalTheory_TateLimit_exists_kill_pi
 -- name    : GlobalTheory.TateLimit.exists_kill_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:56:19.127256+00:00
 -- url     : https://prove2.me/theorems/29da8366-99da-5168-8450-889e27bc04a9

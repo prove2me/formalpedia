@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_af.Thm_GlobalTheory_CompanionTheory_TorusCh_DegLam_det_compress
 -- name    : GlobalTheory.CompanionTheory.TorusCh.DegLam.det_compress
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:26:03.908287+00:00
 -- url     : https://prove2.me/theorems/82af029f-eb2b-53a6-9d43-ddaff42c4ff4

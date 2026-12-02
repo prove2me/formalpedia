@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5c.Thm_Formalism_L2_DIV_lc_entries_same
 -- name    : Formalism.L2.DIV.lc_entries_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:44:28.994895+00:00
 -- url     : https://prove2.me/theorems/ec5c25ba-f4ff-59ed-8321-7c467197bd8c

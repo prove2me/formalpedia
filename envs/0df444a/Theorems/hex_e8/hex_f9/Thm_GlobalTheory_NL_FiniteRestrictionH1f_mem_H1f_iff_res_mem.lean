@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f9.Thm_GlobalTheory_NL_FiniteRestrictionH1f_mem_H1f_iff_res_mem
 -- name    : GlobalTheory.NL.FiniteRestrictionH1f.mem_H1f_iff_res_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:20:48.569849+00:00
 -- url     : https://prove2.me/theorems/e8f98445-e4dd-46c9-be4e-15b9477b0872

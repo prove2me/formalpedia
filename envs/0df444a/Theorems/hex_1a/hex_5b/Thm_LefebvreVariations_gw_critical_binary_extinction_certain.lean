@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_5b.Thm_LefebvreVariations_gw_critical_binary_extinction_certain
 -- name    : LefebvreVariations.gw_critical_binary_extinction_certain
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:25:41.228856+00:00
 -- url     : https://prove2.me/theorems/1a5b0256-5025-5186-92b2-be5ed1fa49b7

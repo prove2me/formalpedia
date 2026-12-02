@@ -1,0 +1,19 @@
+-- Prove2me | solution 1 for Besicovitch.gramCertificates_wLower_16
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-12-02T11:12:43.39672+00:00
+-- url     : https://prove2.me/submissions/c5eaaf9e-74e8-4afb-ace0-427f37db538b
+
+module
+public import Definitions.hex_76.hex_61.Def_Besicovitch_SixPoint_GramCertificateCore
+public import Definitions.hex_a8.hex_36.Def_Besicovitch_SixPoint_GramCertificateData
+
+set_option autoImplicit false
+@[expose] public section
+public section
+noncomputable section
+open Besicovitch
+namespace Besicovitch
+theorem _root_.solution :
+    (gramCertificates 16).wLower = 9 / 10 := rfl
+end Besicovitch

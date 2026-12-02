@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ac.Thm_GlobalTheory_TypeDatumRefactor_isTypeDatum_of_norm
 -- name    : GlobalTheory.TypeDatumRefactor.isTypeDatum_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:27:11.033142+00:00
 -- url     : https://prove2.me/theorems/cbacdb4f-0a0f-41b0-afed-2f1d507b8c75

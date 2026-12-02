@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a8.Thm_GroundTheory_Arith_SchemeCoh_bijective_app_of_iso
 -- name    : GroundTheory.Arith.SchemeCoh.bijective_app_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:17:19.865727+00:00
 -- url     : https://prove2.me/theorems/53a82af5-6e87-581f-aaa3-a62ea6a2865d

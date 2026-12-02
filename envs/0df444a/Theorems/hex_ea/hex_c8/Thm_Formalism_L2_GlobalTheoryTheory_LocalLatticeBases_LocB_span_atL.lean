@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c8.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_LocB_span_atL
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.LocB.span_atL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:11:17.91716+00:00
 -- url     : https://prove2.me/theorems/eac8cb80-5fab-5af0-b3b3-cf3166e968b5

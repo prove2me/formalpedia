@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ae.Thm_UpperTheory_V_Odd_detVal
 -- name    : UpperTheory.V.Odd.detVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T02:28:04.250885+00:00
 -- url     : https://prove2.me/theorems/76ae8811-2df8-40cd-aad0-90b28b9f980a

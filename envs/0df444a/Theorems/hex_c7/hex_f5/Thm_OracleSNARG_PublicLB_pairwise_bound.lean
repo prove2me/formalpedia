@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f5.Thm_OracleSNARG_PublicLB_pairwise_bound
 -- name    : OracleSNARG.PublicLB.pairwise_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:48:39.918729+00:00
 -- url     : https://prove2.me/theorems/c7f55301-f21b-4372-ad79-c224323a00e6

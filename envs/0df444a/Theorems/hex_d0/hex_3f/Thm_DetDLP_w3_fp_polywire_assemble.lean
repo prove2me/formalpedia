@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3f.Thm_DetDLP_w3_fp_polywire_assemble
 -- name    : DetDLP.w3_fp_polywire_assemble
--- status  : Open
+-- status  : Proved
 -- author  : @Bingsheng
 -- created : 2026-11-24T23:22:06.165943+00:00
 -- url     : https://prove2.me/theorems/d03fe60f-9911-4a2d-bece-60280bba71b8

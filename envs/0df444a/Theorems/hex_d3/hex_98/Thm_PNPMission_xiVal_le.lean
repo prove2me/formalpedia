@@ -5,7 +5,7 @@
 -- created : 2026-11-30T21:27:39.37343+00:00
 -- url     : https://prove2.me/theorems/d398e963-cec5-5e41-b3b9-da7b46e6dadc
 -- title:
---   Composition lemma (1): $\mathrm{val}(\Xi(\Phi),\tau)\le 3m+\mathrm{val}(\Phi,\sigma)$
+--   Composition lemma (1): val(Ξ(Φ), τ) ≤ 3m + val(Φ, σ)
 -- statement:
 --   For a MAX NAE-3SAT instance $\Phi$ with $m$ clauses, arbitrary signs of the fresh literals and every assignment $\tau$ of $\Xi(\Phi)$ with restriction $\sigma$ to the variables of $\Phi$, the number of clauses of $\Xi(\Phi)$ satisfied by $\tau$ is at most $3m+\mathrm{val}(\Phi,\sigma)$.
 -- source:

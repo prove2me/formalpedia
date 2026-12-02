@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_66.Thm_BayesOptStop_Scheme_claim_7
 -- name    : BayesOptStop.Scheme.claim_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T21:19:35.629204+00:00
 -- url     : https://prove2.me/theorems/1466dc44-c597-46b9-b307-99af040a9874

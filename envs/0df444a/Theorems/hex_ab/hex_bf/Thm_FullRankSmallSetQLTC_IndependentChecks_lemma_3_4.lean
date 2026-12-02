@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bf.Thm_FullRankSmallSetQLTC_IndependentChecks_lemma_3_4
 -- name    : FullRankSmallSetQLTC.IndependentChecks.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:03:47.729315+00:00
 -- url     : https://prove2.me/theorems/abbff0b9-e6ac-4f08-8520-e9bb2a0fd302

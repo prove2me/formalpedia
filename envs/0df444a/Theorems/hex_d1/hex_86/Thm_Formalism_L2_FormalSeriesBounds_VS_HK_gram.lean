@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_86.Thm_Formalism_L2_FormalSeriesBounds_VS_HK_gram
 -- name    : Formalism.L2.FormalSeriesBounds.VS.HK_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:14:42.74167+00:00
 -- url     : https://prove2.me/theorems/d186587d-f5f8-5db8-b531-65037fa38f31

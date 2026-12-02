@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_8b.Thm_PositivityTheory_Xgn_hodge_gram_complex_conjugate_alt
 -- name    : PositivityTheory.Xgn.hodge_gram_complex_conjugate_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:47:50.942501+00:00
 -- url     : https://prove2.me/theorems/a48b83a5-dab7-5195-aacf-e37ee5947dcd

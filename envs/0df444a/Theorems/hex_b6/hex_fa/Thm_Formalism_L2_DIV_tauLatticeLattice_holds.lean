@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fa.Thm_Formalism_L2_DIV_tauLatticeLattice_holds
 -- name    : Formalism.L2.DIV.tauLatticeLattice_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T06:32:01.293157+00:00
 -- url     : https://prove2.me/theorems/b6fa2db9-e30d-4216-b3f3-7f71e71d09b5

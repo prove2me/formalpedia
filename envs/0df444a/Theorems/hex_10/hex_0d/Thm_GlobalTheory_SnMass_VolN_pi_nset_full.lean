@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0d.Thm_GlobalTheory_SnMass_VolN_pi_nset_full
 -- name    : GlobalTheory.SnMass.VolN.pi_nset_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:31:10.298701+00:00
 -- url     : https://prove2.me/theorems/100d95f3-9496-5081-814d-26d88ff4ff05

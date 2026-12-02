@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_47.Thm_PositivityTheory_Xgn_t_coherent_gens
 -- name    : PositivityTheory.Xgn.t_coherent_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:05:20.744327+00:00
 -- url     : https://prove2.me/theorems/6a47fcff-5e9f-5c16-af60-8b4a51b8cd8a

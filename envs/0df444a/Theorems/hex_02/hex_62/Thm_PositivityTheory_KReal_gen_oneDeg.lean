@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_62.Thm_PositivityTheory_KReal_gen_oneDeg
 -- name    : PositivityTheory.KReal.gen_oneDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:55:11.736572+00:00
 -- url     : https://prove2.me/theorems/0262295b-6127-56f7-878b-c7912e467644

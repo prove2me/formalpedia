@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7b.Thm_GlobalTheory_OTY_contDiffAt_psi_of_notMem_zeroSet
 -- name    : GlobalTheory.OTY.contDiffAt_psi_of_notMem_zeroSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:04:11.883808+00:00
 -- url     : https://prove2.me/theorems/0f7b2644-5068-5e45-99aa-9f333020d3be

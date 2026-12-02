@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8b.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_PhiI_localQuot
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.PhiI.localQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T12:55:28.388133+00:00
 -- url     : https://prove2.me/theorems/9a8be886-d6ff-5b4a-9495-26be5883fd93

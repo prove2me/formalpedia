@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3d.Thm_P2M_GlobalTheory_BK_zeta_Y__fine_bound_50f8de239f9a
 -- name    : P2M_GlobalTheory_BK_zeta_Y__fine_bound_50f8de239f9a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T04:05:01.903133+00:00
 -- url     : https://prove2.me/theorems/333d0bf7-0439-5ef9-97ca-1c906c9f9348

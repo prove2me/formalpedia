@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_38.Thm_GlobalTheory_Unif_PolyStep_nilpotent_ker
 -- name    : GlobalTheory.Unif.PolyStep.nilpotent_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T11:39:48.335809+00:00
 -- url     : https://prove2.me/theorems/403863b9-9eb7-5e9d-ba57-10aea11f0f1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c0.Thm_GlobalTheory_EtaleMeasure_rho_measurable
 -- name    : GlobalTheory.EtaleMeasure.rho_measurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:12:35.640049+00:00
 -- url     : https://prove2.me/theorems/18c07d1e-7b93-57ae-82e5-9567f2fe5546

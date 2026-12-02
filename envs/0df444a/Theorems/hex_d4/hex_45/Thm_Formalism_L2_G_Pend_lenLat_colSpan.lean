@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_45.Thm_Formalism_L2_G_Pend_lenLat_colSpan
 -- name    : Formalism.L2.G.Pend.lenLat_colSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:47:09.775054+00:00
 -- url     : https://prove2.me/theorems/d445542a-3aed-5636-ad6f-85fe6a497121

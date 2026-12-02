@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_13.Thm_ReciprocityTheory_ChartRestriction_G_Geo_arithmeticPoincareLelong_of
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.arithmeticPoincareLelong_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:27:30.358227+00:00
 -- url     : https://prove2.me/theorems/3213dda0-9213-4db8-96e7-b552c23caa26

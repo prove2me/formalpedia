@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b2.Thm_Formalism_FourierDecayAlt_P5_Rad_ret_at
 -- name    : Formalism.FourierDecayAlt.P5.Rad.ret_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:04:22.19739+00:00
 -- url     : https://prove2.me/theorems/a9b2c471-6f6a-51f3-9b73-3fc664ab4f3b

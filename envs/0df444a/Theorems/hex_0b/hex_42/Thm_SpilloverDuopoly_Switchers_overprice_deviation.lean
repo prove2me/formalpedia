@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_42.Thm_SpilloverDuopoly_Switchers_overprice_deviation
 -- name    : SpilloverDuopoly.Switchers.overprice_deviation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:37:35.75628+00:00
 -- url     : https://prove2.me/theorems/0b42ff88-097c-40c3-85eb-fb8798d0e580

@@ -82384,11 +82384,11 @@
 {"parent": "LawlerCompress.TardyJobs.lemma_2_1_without_EDD", "child": "LawlerCompress_TardyJobs_Canonical", "via": ["solution", "statement"]}
 {"parent": "LawlerCompress.TardyJobs.lemma_2_3", "child": "LawlerCompress_TardyJobs_Canonical", "via": ["solution", "statement"]}
 {"parent": "LawlerCompress.TardyJobs.lemma_3_1", "child": "LawlerCompress_TardyJobs_Canonical", "via": ["solution", "statement"]}
-{"parent": "LawlerCompress.TardyJobs.lemma_3_2", "child": "LawlerCompress_TardyJobs_Interface", "via": ["statement"]}
+{"parent": "LawlerCompress.TardyJobs.lemma_3_2", "child": "LawlerCompress_TardyJobs_Interface", "via": ["solution", "statement"]}
 {"parent": "LawlerCompress.TardyJobs.lemma_3_3", "child": "LawlerCompress_TardyJobs_DynamicProgram", "via": ["solution", "statement"]}
-{"parent": "LawlerCompress.TardyJobs.lemma_3_4", "child": "LawlerCompress_TardyJobs_Programs", "via": ["statement"]}
-{"parent": "LawlerCompress.TardyJobs.lemma_3_5", "child": "LawlerCompress_TardyJobs_Backlinks", "via": ["statement"]}
-{"parent": "LawlerCompress.TardyJobs.theorem_1_1", "child": "LawlerCompress_TardyJobs_Interface", "via": ["statement"]}
+{"parent": "LawlerCompress.TardyJobs.lemma_3_4", "child": "LawlerCompress_TardyJobs_Programs", "via": ["solution", "statement"]}
+{"parent": "LawlerCompress.TardyJobs.lemma_3_5", "child": "LawlerCompress_TardyJobs_Backlinks", "via": ["solution", "statement"]}
+{"parent": "LawlerCompress.TardyJobs.theorem_1_1", "child": "LawlerCompress_TardyJobs_Interface", "via": ["solution", "statement"]}
 {"parent": "LawlerCompress.TardyJobs.theorem_2_2", "child": "LawlerCompress_TardyJobs_Canonical", "via": ["solution", "statement"]}
 {"parent": "LawlerCompress_TardyJobs_Backlinks", "child": "LawlerCompress_TardyJobs_Programs", "via": ["statement"]}
 {"parent": "LawlerCompress_TardyJobs_Canonical", "child": "LawlerCompress_TardyJobs_Model", "via": ["statement"]}
@@ -97531,17 +97531,17 @@
 {"parent": "LeeYangGap_SpectralGap_Model", "child": "LeeYangGap_SpectralGap_MatrixTools", "via": ["statement"]}
 {"parent": "LeeYangGap_SpectralGap_Trotter", "child": "LeeYangGap_SpectralGap_Model", "via": ["statement"]}
 {"parent": "LefebvreVariations.algebraic_mul_pow_sub_pow_finite", "child": "SubspaceTheorem.p_adic_subspace_theorem", "via": ["solution"]}
-{"parent": "LefebvreVariations.alltop_gabor_five", "child": "CompressedSensingRadar_Basic", "via": ["statement"]}
+{"parent": "LefebvreVariations.alltop_gabor_five", "child": "CompressedSensingRadar_Basic", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.alltop_recovery_one_sparse_five", "child": "CompressedSensingRadar_Basic", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.alltop_recovery_three_sparse_twenty_nine", "child": "CompressedSensingRadar_Basic", "via": ["statement"]}
-{"parent": "LefebvreVariations.alltop_recovery_two_sparse_eleven", "child": "CompressedSensingRadar_Basic", "via": ["statement"]}
+{"parent": "LefebvreVariations.alltop_recovery_three_sparse_twenty_nine", "child": "CompressedSensingRadar_Basic", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.alltop_recovery_two_sparse_eleven", "child": "CompressedSensingRadar_Basic", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.ame_five_three", "child": "AME125_Defs", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.ame_five_two", "child": "AME125_Defs", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.ame_four_four", "child": "AME125_Defs", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.ame_four_three", "child": "AME125_Defs", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.ame_six_two", "child": "AME125_Defs", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.binomial_at_least_mean_le_six", "child": "NeymanPearsonClassification_Basic", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.bk_balanced_kneser_chromatic_r3_le_fourteen", "child": "BalancedKneser_KG", "via": ["statement"]}
+{"parent": "LefebvreVariations.bk_balanced_kneser_chromatic_r3_le_fourteen", "child": "BalancedKneser_KG", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.bk_balanced_kneser_g43_chromatic_number", "child": "BalancedKneser_KG", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.burau_four_injective_on_braid_three", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
 {"parent": "LefebvreVariations.burau_four_kernel_le_commutator", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
@@ -97589,7 +97589,7 @@
 {"parent": "LefebvreVariations.four_ball_full_packing_dim4", "child": "SymplecticBallPacking", "via": ["statement"]}
 {"parent": "LefebvreVariations.frankl_union_inter_closed", "child": "TenChallenges_Challenge_09", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.gegenbauer_positive_definite", "child": "KissingNumber", "via": ["statement"]}
-{"parent": "LefebvreVariations.gepp_growth_three_by_three_max_four", "child": "GEPPGrowth_Main_Process", "via": ["statement"]}
+{"parent": "LefebvreVariations.gepp_growth_three_by_three_max_four", "child": "GEPPGrowth_Main_Process", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.gilbreath_first_hundred_rows", "child": "gilbreath_triangle", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.kakeya_set_conjecture_dim_one", "child": "FCP_Kakeya", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.kissing_number_eight_lower", "child": "KissingNumber", "via": ["solution", "statement"]}
@@ -97622,16 +97622,16 @@
 {"parent": "LefebvreVariations.kunen_inconsistency_zfc_nonempty", "child": "KunenZF_stationary", "via": ["solution"]}
 {"parent": "LefebvreVariations.kunen_inconsistency_zfc_nonempty", "child": "KunenZF_theory", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.lagrange_weights_degree_three", "child": "SAInterp_Res2_Interp", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.laplace_prabhakar_three_one_two", "child": "FractionalCalc_caputoDeriv", "via": ["statement"]}
-{"parent": "LefebvreVariations.laplace_prabhakar_three_one_two", "child": "FractionalCalc_mittagLeffler", "via": ["statement"]}
-{"parent": "LefebvreVariations.laplace_prabhakar_three_one_two", "child": "FractionalCalc_rlDeriv", "via": ["statement"]}
-{"parent": "LefebvreVariations.laplace_prabhakar_three_one_two", "child": "FractionalCalc_rlIntegral", "via": ["statement"]}
-{"parent": "LefebvreVariations.laplace_prabhakar_three_one_two", "child": "QueueingFundamentals_Transient_laplace", "via": ["statement"]}
-{"parent": "LefebvreVariations.laplace_rlDeriv_half_exp", "child": "FractionalCalc_caputoDeriv", "via": ["statement"]}
-{"parent": "LefebvreVariations.laplace_rlDeriv_half_exp", "child": "FractionalCalc_mittagLeffler", "via": ["statement"]}
-{"parent": "LefebvreVariations.laplace_rlDeriv_half_exp", "child": "FractionalCalc_rlDeriv", "via": ["statement"]}
-{"parent": "LefebvreVariations.laplace_rlDeriv_half_exp", "child": "FractionalCalc_rlIntegral", "via": ["statement"]}
-{"parent": "LefebvreVariations.laplace_rlDeriv_half_exp", "child": "QueueingFundamentals_Transient_laplace", "via": ["statement"]}
+{"parent": "LefebvreVariations.laplace_prabhakar_three_one_two", "child": "FractionalCalc_caputoDeriv", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.laplace_prabhakar_three_one_two", "child": "FractionalCalc_mittagLeffler", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.laplace_prabhakar_three_one_two", "child": "FractionalCalc_rlDeriv", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.laplace_prabhakar_three_one_two", "child": "FractionalCalc_rlIntegral", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.laplace_prabhakar_three_one_two", "child": "QueueingFundamentals_Transient_laplace", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.laplace_rlDeriv_half_exp", "child": "FractionalCalc_caputoDeriv", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.laplace_rlDeriv_half_exp", "child": "FractionalCalc_mittagLeffler", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.laplace_rlDeriv_half_exp", "child": "FractionalCalc_rlDeriv", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.laplace_rlDeriv_half_exp", "child": "FractionalCalc_rlIntegral", "via": ["solution", "statement"]}
+{"parent": "LefebvreVariations.laplace_rlDeriv_half_exp", "child": "QueueingFundamentals_Transient_laplace", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.lonely_runner_eight_nine_small_gcd_sum", "child": "LonelyRunnerConjecture_Defs", "via": ["statement"]}
 {"parent": "LefebvreVariations.lonely_runner_seven_small_gcd_sum", "child": "LonelyRunnerConjecture_Defs", "via": ["statement"]}
 {"parent": "LefebvreVariations.lonely_runner_small_coprime_no_top_gap", "child": "LonelyRunnerConjecture_Defs", "via": ["statement"]}
@@ -97651,7 +97651,7 @@
 {"parent": "LefebvreVariations.mub_exists_four", "child": "DesignTest_IsMUBFamily", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.mub_exists_nine", "child": "DesignTest_IsMUBFamily", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.mub_exists_prime", "child": "DesignTest_IsMUBFamily", "via": ["solution", "statement"]}
-{"parent": "LefebvreVariations.mub_exists_sixteen", "child": "DesignTest_IsMUBFamily", "via": ["statement"]}
+{"parent": "LefebvreVariations.mub_exists_sixteen", "child": "DesignTest_IsMUBFamily", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.multibrot_five_real_slice", "child": "mandelbrot_sets", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.multibrot_four_real_slice", "child": "mandelbrot_sets", "via": ["solution", "statement"]}
 {"parent": "LefebvreVariations.multibrot_inradius", "child": "mandelbrot_sets", "via": ["solution", "statement"]}
@@ -97716,7 +97716,7 @@
 {"parent": "LegalAssign.lemma_A_1", "child": "LegalAssign_legalSeq", "via": ["solution", "statement"]}
 {"parent": "LegalAssign.lemma_A_3", "child": "LegalAssign_Instance", "via": ["statement"]}
 {"parent": "LegalAssign.lemma_A_3", "child": "LegalAssign_legalSeq", "via": ["statement"]}
-{"parent": "LegalAssign.lemma_A_4", "child": "LegalAssign_Instance", "via": ["statement"]}
+{"parent": "LegalAssign.lemma_A_4", "child": "LegalAssign_Instance", "via": ["solution", "statement"]}
 {"parent": "LegalAssign.lemma_A_5", "child": "LegalAssign_Instance", "via": ["statement"]}
 {"parent": "LegalAssign.lemma_A_6", "child": "LegalAssign_Instance", "via": ["statement"]}
 {"parent": "LegalAssign.lemma_A_6", "child": "LegalAssign_legalSeq", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f0.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_nsg_smul
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.nsg_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:07:18.615583+00:00
 -- url     : https://prove2.me/theorems/f8f05f40-018d-52d3-ab8c-93f4ea0c54a5

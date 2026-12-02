@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_42.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_up_cauchy
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.up_cauchy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T05:16:41.180069+00:00
 -- url     : https://prove2.me/theorems/2c421f70-d13a-5731-8f77-e7381e20f744

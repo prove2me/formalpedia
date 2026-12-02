@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_28.Thm_GlobalTheory_ZH_ThetaData_exists_theta
 -- name    : GlobalTheory.ZH.ThetaData.exists_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T16:18:14.582179+00:00
 -- url     : https://prove2.me/theorems/952855c6-c4cc-51c4-8e88-6cf1100a6bb7

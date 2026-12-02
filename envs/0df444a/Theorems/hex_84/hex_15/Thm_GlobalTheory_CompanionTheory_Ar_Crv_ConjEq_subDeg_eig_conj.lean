@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_15.Thm_GlobalTheory_CompanionTheory_Ar_Crv_ConjEq_subDeg_eig_conj
 -- name    : GlobalTheory.CompanionTheory.Ar.Crv.ConjEq.subDeg_eig_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:58:50.176245+00:00
 -- url     : https://prove2.me/theorems/84157e62-0af1-53b5-a086-6ed78eb6a4b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d7.Thm_GlobalTheory_T_exists_finite_measure_cover_unitary_lattice
 -- name    : GlobalTheory.T.exists_finite_measure_cover_unitary_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T15:44:03.040209+00:00
 -- url     : https://prove2.me/theorems/bfd7c9ef-74f7-58a6-bd4d-ff155d5b30d0

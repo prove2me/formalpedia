@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f7.Thm_Formalism_ExponentWindows_E_XDivisibilityOfActions_Th_iff
 -- name    : Formalism.ExponentWindows.E.XDivisibilityOfActions.Th_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:34:16.599246+00:00
 -- url     : https://prove2.me/theorems/a2f791f4-c8cd-53dd-ba41-eae43b8f3b2c

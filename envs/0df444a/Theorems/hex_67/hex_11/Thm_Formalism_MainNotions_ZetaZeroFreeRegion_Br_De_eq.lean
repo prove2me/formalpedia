@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_11.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_Br_De_eq
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.Br.De_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T20:56:39.606576+00:00
 -- url     : https://prove2.me/theorems/671197fd-6630-5997-b4d9-8b35d954d68b

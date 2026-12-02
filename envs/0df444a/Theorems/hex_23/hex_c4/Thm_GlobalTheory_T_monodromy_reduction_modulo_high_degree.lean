@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c4.Thm_GlobalTheory_T_monodromy_reduction_modulo_high_degree
 -- name    : GlobalTheory.T.monodromy_reduction_modulo_high_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T17:35:11.201416+00:00
 -- url     : https://prove2.me/theorems/23c41add-2562-57b8-8bea-37beb9fb6fd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7c.Thm_UpperTheory_Reformulated_B_Qh2_diagz
 -- name    : UpperTheory.Reformulated.B.Qh2.diagz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T03:48:03.915082+00:00
 -- url     : https://prove2.me/theorems/d17cec08-474a-5da0-808e-7d4ce03fd881

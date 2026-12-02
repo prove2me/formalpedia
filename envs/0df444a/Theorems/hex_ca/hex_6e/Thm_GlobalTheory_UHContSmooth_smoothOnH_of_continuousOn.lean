@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6e.Thm_GlobalTheory_UHContSmooth_smoothOnH_of_continuousOn
 -- name    : GlobalTheory.UHContSmooth.smoothOnH_of_continuousOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:10:12.650131+00:00
 -- url     : https://prove2.me/theorems/ca6ed233-04b1-5ab6-b35f-6b779afbde29

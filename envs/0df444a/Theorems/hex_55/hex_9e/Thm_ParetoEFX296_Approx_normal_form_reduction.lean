@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9e.Thm_ParetoEFX296_Approx_normal_form_reduction
 -- name    : ParetoEFX296.Approx.normal_form_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:24:48.853456+00:00
 -- url     : https://prove2.me/theorems/559eb49b-e77b-4a92-a396-9733b30b0ae6

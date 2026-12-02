@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f5.Thm_Formalism_MainNotions_G_LatticeSystems_jEquiv
 -- name    : Formalism.MainNotions.G.LatticeSystems.jEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:46:52.084155+00:00
 -- url     : https://prove2.me/theorems/aef5898e-d790-53a6-a8c0-c6074c88cf69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_87.Thm_PI_UnitaryGroupMassFormula_UnimodLocStd_keyStart_of_keyStartRam
 -- name    : PI.UnitaryGroupMassFormula.UnimodLocStd.keyStart_of_keyStartRam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T05:40:36.913978+00:00
 -- url     : https://prove2.me/theorems/4587f93a-cf60-5d2e-b992-5e71f4c05d2d

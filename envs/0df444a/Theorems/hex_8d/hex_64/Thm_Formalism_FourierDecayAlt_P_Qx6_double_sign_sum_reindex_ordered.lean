@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_64.Thm_Formalism_FourierDecayAlt_P_Qx6_double_sign_sum_reindex_ordered
 -- name    : Formalism.FourierDecayAlt.P.Qx6.double_sign_sum_reindex_ordered
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:58:00.960453+00:00
 -- url     : https://prove2.me/theorems/8d64d86a-35d6-5c3d-a03a-824eb9165af3

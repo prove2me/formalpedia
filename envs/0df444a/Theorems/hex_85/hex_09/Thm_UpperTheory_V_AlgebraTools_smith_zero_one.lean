@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_09.Thm_UpperTheory_V_AlgebraTools_smith_zero_one
 -- name    : UpperTheory.V.AlgebraTools.smith_zero_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T03:47:17.159936+00:00
 -- url     : https://prove2.me/theorems/8509048d-2131-4b3b-8d79-260bfa03994f

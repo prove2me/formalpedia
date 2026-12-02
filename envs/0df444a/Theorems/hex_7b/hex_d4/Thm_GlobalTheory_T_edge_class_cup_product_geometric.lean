@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d4.Thm_GlobalTheory_T_edge_class_cup_product_geometric
 -- name    : GlobalTheory.T.edge_class_cup_product_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T18:33:00.901635+00:00
 -- url     : https://prove2.me/theorems/7bd4ddbb-5e1f-51ee-baac-6b264b2b9bf4

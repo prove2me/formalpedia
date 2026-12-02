@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_bb.Thm_UpperTheory_V_X_soVec
 -- name    : UpperTheory.V.X.soVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:51:01.525768+00:00
 -- url     : https://prove2.me/theorems/cbbbf6d4-5f0d-5d9e-9bb3-7cf898532e6e

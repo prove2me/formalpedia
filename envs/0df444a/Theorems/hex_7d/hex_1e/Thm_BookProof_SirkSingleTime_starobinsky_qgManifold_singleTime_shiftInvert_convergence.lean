@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_1e.Thm_BookProof_SirkSingleTime_starobinsky_qgManifold_singleTime_shiftInvert_convergence
 -- name    : BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-02T11:18:45.203634+00:00
 -- url     : https://prove2.me/theorems/7d1e65a1-eafb-4b4c-92d4-160e058e26b3

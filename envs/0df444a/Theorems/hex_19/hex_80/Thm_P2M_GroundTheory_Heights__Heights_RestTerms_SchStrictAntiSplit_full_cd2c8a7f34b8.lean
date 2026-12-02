@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_80.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchStrictAntiSplit_full_cd2c8a7f34b8
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchStrictAntiSplit_full_cd2c8a7f34b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T07:03:09.236422+00:00
 -- url     : https://prove2.me/theorems/198063ff-c838-5c5c-8e9f-45b8026870f1

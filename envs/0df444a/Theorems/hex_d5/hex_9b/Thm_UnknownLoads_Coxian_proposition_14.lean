@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_9b.Thm_UnknownLoads_Coxian_proposition_14
 -- name    : UnknownLoads.Coxian.proposition_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:36:49.606288+00:00
 -- url     : https://prove2.me/theorems/d59b6bd6-43cc-4ce2-9844-64167124a722

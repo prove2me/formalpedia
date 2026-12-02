@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c5.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_frobenius_no_kernel_of_frobenius_similitude
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.frobenius_no_kernel_of_frobenius_similitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:23:14.001286+00:00
 -- url     : https://prove2.me/theorems/70c5c4cc-4463-5d12-bec7-c9e4633cd1ef

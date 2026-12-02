@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_31.Thm_RefWPHP_eq_3_39
 -- name    : RefWPHP.eq_3_39
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:01:48.696731+00:00
 -- url     : https://prove2.me/theorems/3f31f3d2-0c36-41ca-8054-b8f8f0552360

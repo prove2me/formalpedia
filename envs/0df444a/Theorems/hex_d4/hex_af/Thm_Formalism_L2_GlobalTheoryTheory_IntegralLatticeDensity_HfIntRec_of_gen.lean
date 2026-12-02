@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_af.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_HfIntRec_of_gen
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.HfIntRec_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:54:37.668483+00:00
 -- url     : https://prove2.me/theorems/d4af6179-3666-4ac9-b08c-91236e5386cb

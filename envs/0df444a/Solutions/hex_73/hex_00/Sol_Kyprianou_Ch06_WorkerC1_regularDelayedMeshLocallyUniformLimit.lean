@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.WorkerC1.regularDelayedMeshLocallyUniformLimit
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-30T04:57:34.996583+00:00
 -- url     : https://prove2.me/submissions/aab40d9c-402e-430f-aef9-f84b1d8fc08a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Topology.Instances.NNReal.Lemmas
 import Mathlib.Tactic

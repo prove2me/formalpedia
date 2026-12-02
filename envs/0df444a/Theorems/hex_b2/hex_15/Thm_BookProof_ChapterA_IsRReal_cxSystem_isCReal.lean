@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_15.Thm_BookProof_ChapterA_IsRReal_cxSystem_isCReal
 -- name    : BookProof.ChapterA.IsRReal.cxSystem_isCReal
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-02T13:31:55.552209+00:00
 -- url     : https://prove2.me/theorems/b2158837-44b1-4b79-8121-7a75e45a141a

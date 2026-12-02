@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8a.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RuleGlue_kerPt_residue
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RuleGlue.kerPt_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:36:02.933199+00:00
 -- url     : https://prove2.me/theorems/228acd1b-669a-4c13-83e7-860b8c4842f3

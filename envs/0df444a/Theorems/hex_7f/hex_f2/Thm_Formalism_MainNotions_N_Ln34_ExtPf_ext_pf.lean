@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f2.Thm_Formalism_MainNotions_N_Ln34_ExtPf_ext_pf
 -- name    : Formalism.MainNotions.N.Ln34.ExtPf.ext_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:50:47.534585+00:00
 -- url     : https://prove2.me/theorems/7ff2e864-f510-5744-90c2-c8a5395b6664

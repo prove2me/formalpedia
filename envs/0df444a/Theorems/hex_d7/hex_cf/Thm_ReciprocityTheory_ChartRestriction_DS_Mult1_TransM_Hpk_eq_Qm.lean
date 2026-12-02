@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cf.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_TransM_Hpk_eq_Qm
 -- name    : ReciprocityTheory.ChartRestriction.DS.Mult1.TransM.Hpk_eq_Qm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:03:20.745593+00:00
 -- url     : https://prove2.me/theorems/d7cf4ff8-cecf-5e80-bd5a-9c512064e8fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_df.Thm_GlobalTheory_BlockSum_blockSub_stable
 -- name    : GlobalTheory.BlockSum.blockSub_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:33:46.317129+00:00
 -- url     : https://prove2.me/theorems/44df99ac-2019-5fc0-9acb-7e9904cf6531

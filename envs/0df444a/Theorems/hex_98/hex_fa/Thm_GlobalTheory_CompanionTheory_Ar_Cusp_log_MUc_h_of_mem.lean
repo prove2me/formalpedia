@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_fa.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_log_MUc_h_of_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.log_MUc_h_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:19:11.120258+00:00
 -- url     : https://prove2.me/theorems/98fa75f1-e8fc-535d-b971-be06012c220f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fe.Thm_RAREPricing_Existence_observation_2
 -- name    : RAREPricing.Existence.observation_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:25:44.387688+00:00
 -- url     : https://prove2.me/theorems/67fefe3c-d5c1-4e24-a667-99ca622cff39

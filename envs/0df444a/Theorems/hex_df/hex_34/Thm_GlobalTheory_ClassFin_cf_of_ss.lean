@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_34.Thm_GlobalTheory_ClassFin_cf_of_ss
 -- name    : GlobalTheory.ClassFin.cf_of_ss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:56:59.993558+00:00
 -- url     : https://prove2.me/theorems/df34cdd7-5c60-53f6-9248-4db2e7877396

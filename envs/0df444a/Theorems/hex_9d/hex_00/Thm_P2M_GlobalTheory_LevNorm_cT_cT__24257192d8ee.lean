@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_00.Thm_P2M_GlobalTheory_LevNorm_cT_cT__24257192d8ee
 -- name    : P2M_GlobalTheory_LevNorm_cT_cT__24257192d8ee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:23:41.599955+00:00
 -- url     : https://prove2.me/theorems/9d00f52b-78a1-43d1-9576-3e82be57b8d0

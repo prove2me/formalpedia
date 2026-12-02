@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ad.Thm_GlobalTheory_MinorShiftJet_window_letterDet
 -- name    : GlobalTheory.MinorShiftJet.window_letterDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T00:51:42.454982+00:00
 -- url     : https://prove2.me/theorems/e4ad5192-5461-5d33-b2cd-dec3ff1071d0

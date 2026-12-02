@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_fc.Thm_SubstitutePricing_Mixed_value_step
 -- name    : SubstitutePricing.Mixed.value_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:17:52.976296+00:00
 -- url     : https://prove2.me/theorems/4dfcbebb-c17f-4959-88fe-3daa3acef686

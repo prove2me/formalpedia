@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_36.Thm_PIW_AdelClassFin_stDict
 -- name    : PIW.AdelClassFin.stDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T08:52:51.177128+00:00
 -- url     : https://prove2.me/theorems/bd36b7fd-4150-5ad9-b94f-7937f843fbea

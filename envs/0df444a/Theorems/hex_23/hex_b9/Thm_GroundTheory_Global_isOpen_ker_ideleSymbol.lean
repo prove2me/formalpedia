@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b9.Thm_GroundTheory_Global_isOpen_ker_ideleSymbol
 -- name    : GroundTheory.Global.isOpen_ker_ideleSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T12:41:20.924665+00:00
 -- url     : https://prove2.me/theorems/23b9fc7b-be3f-5caf-a4a0-338a242d6542

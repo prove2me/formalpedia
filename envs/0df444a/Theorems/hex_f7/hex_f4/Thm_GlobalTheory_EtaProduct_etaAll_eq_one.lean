@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f4.Thm_GlobalTheory_EtaProduct_etaAll_eq_one
 -- name    : GlobalTheory.EtaProduct.etaAll_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:04:10.136145+00:00
 -- url     : https://prove2.me/theorems/f7f43c1f-b84b-58cf-9d72-bf801b6c0a10

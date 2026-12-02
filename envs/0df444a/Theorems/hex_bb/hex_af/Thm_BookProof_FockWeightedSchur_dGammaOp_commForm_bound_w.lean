@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_af.Thm_BookProof_FockWeightedSchur_dGammaOp_commForm_bound_w
 -- name    : BookProof.FockWeightedSchur.dGammaOp_commForm_bound_w
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:28:05.42804+00:00
 -- url     : https://prove2.me/theorems/bbaf0bec-dc10-4c89-abeb-26b9f88ef795

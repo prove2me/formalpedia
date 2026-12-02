@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e7.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_theorem_zero_of_refined_inputs
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.theorem_zero_of_refined_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:58:04.789378+00:00
 -- url     : https://prove2.me/theorems/59e756d7-960b-59ed-9ac2-1c942963f18b

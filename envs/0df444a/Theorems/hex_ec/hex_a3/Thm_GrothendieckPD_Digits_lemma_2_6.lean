@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a3.Thm_GrothendieckPD_Digits_lemma_2_6
 -- name    : GrothendieckPD.Digits.lemma_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:06:14.767904+00:00
 -- url     : https://prove2.me/theorems/eca3ba6e-cc12-4c75-92c2-076197a2d2a2

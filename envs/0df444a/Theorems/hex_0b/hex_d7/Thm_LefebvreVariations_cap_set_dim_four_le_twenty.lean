@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d7.Thm_LefebvreVariations_cap_set_dim_four_le_twenty
 -- name    : LefebvreVariations.cap_set_dim_four_le_twenty
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T01:01:49.978305+00:00
 -- url     : https://prove2.me/theorems/0bd7907f-5bcf-4045-9305-ea272049ef56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b5.Thm_GlobalTheory_OTY_GlueEnergy_energy_glue_le
 -- name    : GlobalTheory.OTY.GlueEnergy.energy_glue_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T01:03:35.391043+00:00
 -- url     : https://prove2.me/theorems/deb5a679-5a39-5f23-92a7-c65f5fe90bd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_35.Thm_BookProof_QgTimeIndependent_starobinsky_qgManifold_timeIndependent_singleTime
 -- name    : BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-07T23:29:20.561371+00:00
 -- url     : https://prove2.me/theorems/0635939a-f7f6-4040-bacd-7d28a99d7acd

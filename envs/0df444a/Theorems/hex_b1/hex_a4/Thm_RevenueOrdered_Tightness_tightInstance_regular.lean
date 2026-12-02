@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a4.Thm_RevenueOrdered_Tightness_tightInstance_regular
 -- name    : RevenueOrdered.Tightness.tightInstance_regular
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:18:11.508145+00:00
 -- url     : https://prove2.me/theorems/b1a430c2-c14d-4dfe-8e14-f32800f8115a

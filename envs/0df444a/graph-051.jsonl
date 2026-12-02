@@ -3764,8 +3764,8 @@
 {"parent": "Uniformization.jankov_von_neumann", "child": "BicausalOT_DescriptiveSetTheory_Tree", "via": ["solution", "statement"]}
 {"parent": "Uniformization.jankov_von_neumann", "child": "SolutionJvN", "via": ["solution", "statement"]}
 {"parent": "Uniformization.jankov_von_neumann", "child": "jankov_von_neumann", "via": ["solution", "statement"]}
-{"parent": "UninformedMG.divergence_uniform_start", "child": "UninformedMG_divRes", "via": ["statement"]}
-{"parent": "UninformedMG.divergence_uniform_start", "child": "UninformedMG_grid", "via": ["statement"]}
+{"parent": "UninformedMG.divergence_uniform_start", "child": "UninformedMG_divRes", "via": ["solution", "statement"]}
+{"parent": "UninformedMG.divergence_uniform_start", "child": "UninformedMG_grid", "via": ["solution", "statement"]}
 {"parent": "UninformedMG.lemma_B_1", "child": "UninformedMG_Run", "via": ["statement"]}
 {"parent": "UninformedMG.lemma_B_1", "child": "UninformedMG_grid", "via": ["statement"]}
 {"parent": "UninformedMG.lemma_B_1", "child": "UninformedMG_potQ", "via": ["statement"]}
@@ -4760,17 +4760,17 @@
 {"parent": "UnitOfRootAlt.Bridge.CrisLoc.unitOfRootSeries.succ_mul_term", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_TruncLogEqOfPowEqZero", "via": ["solution", "statement"]}
 {"parent": "UnitOfRootAlt.Bridge.CrisLoc.unitOfRootSeries.succ_mul_term", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_UniformContinuousConstSMulOfIsIsometricSMul", "via": ["solution", "statement"]}
 {"parent": "UnitOfRootAlt.Bridge.CrisLoc.unitOfRootSeries.succ_mul_term", "child": "Reformulated.AutPerF.AcrisZero.factorial_mul_gamma", "via": ["solution"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AbelianVarietyTheory_CrystallinePeriods_CrystallineLogarithm_ExistsPowDivFactorial", "via": ["statement"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_Action", "via": ["statement"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_DeRham", "via": ["statement"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_DeRhamMap", "via": ["statement"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_Embedding", "via": ["statement"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_ExistsFactorialMulEqPow", "via": ["statement"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_MapEqPadicPowCyclotomicCharacter", "via": ["statement"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_PadicField", "via": ["statement"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_Period", "via": ["statement"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_TruncLogEqOfPowEqZero", "via": ["statement"]}
-{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_UniformContinuousConstSMulOfIsIsometricSMul", "via": ["statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AbelianVarietyTheory_CrystallinePeriods_CrystallineLogarithm_ExistsPowDivFactorial", "via": ["solution", "statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_Action", "via": ["solution", "statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_DeRham", "via": ["solution", "statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_DeRhamMap", "via": ["solution", "statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_Embedding", "via": ["solution", "statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_ExistsFactorialMulEqPow", "via": ["solution", "statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_MapEqPadicPowCyclotomicCharacter", "via": ["solution", "statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_PadicField", "via": ["solution", "statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_Period", "via": ["solution", "statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_TruncLogEqOfPowEqZero", "via": ["solution", "statement"]}
+{"parent": "UnitOfRootAlt.Bridge.CrisLoc.unit_of_root", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_UniformContinuousConstSMulOfIsIsometricSMul", "via": ["solution", "statement"]}
 {"parent": "UnitSquarePack.NPHard.corollary_30", "child": "UnitSquarePack_NPHard_ReferenceCenters", "via": ["statement"]}
 {"parent": "UnitSquarePack.NPHard.lemma_20", "child": "KingTerrain_NPHard_Complexity", "via": ["statement"]}
 {"parent": "UnitSquarePack.NPHard.lemma_20", "child": "UnitSquarePack_NPHard_MonotoneLayeredPlanar3SAT", "via": ["statement"]}
@@ -5349,11 +5349,11 @@
 {"parent": "UnknownCovDP_General_Supplement_RelPrior", "child": "UnknownCovDP_General_Model", "via": ["statement"]}
 {"parent": "UnknownCovDP_General_TestEvents", "child": "UnknownCovDP_General_Sampler", "via": ["statement"]}
 {"parent": "UnknownLoads.Coxian.fluid_u_limits", "child": "UnknownLoads_Coxian_Model", "via": ["solution", "statement"]}
-{"parent": "UnknownLoads.Coxian.lemma_15", "child": "UnknownLoads_Coxian_Construction", "via": ["statement"]}
-{"parent": "UnknownLoads.Coxian.proposition_14", "child": "UnknownLoads_Coxian_NicePaths", "via": ["statement"]}
-{"parent": "UnknownLoads.Coxian.proposition_16", "child": "UnknownLoads_Coxian_NicePaths", "via": ["statement"]}
-{"parent": "UnknownLoads.Coxian.proposition_17", "child": "UnknownLoads_Coxian_NicePaths", "via": ["statement"]}
-{"parent": "UnknownLoads.Coxian.proposition_18", "child": "UnknownLoads_Coxian_NicePaths", "via": ["statement"]}
+{"parent": "UnknownLoads.Coxian.lemma_15", "child": "UnknownLoads_Coxian_Construction", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Coxian.proposition_14", "child": "UnknownLoads_Coxian_NicePaths", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Coxian.proposition_16", "child": "UnknownLoads_Coxian_NicePaths", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Coxian.proposition_17", "child": "UnknownLoads_Coxian_NicePaths", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Coxian.proposition_18", "child": "UnknownLoads_Coxian_NicePaths", "via": ["solution", "statement"]}
 {"parent": "UnknownLoads.Coxian.theorem_3", "child": "UnknownLoads.Coxian.fluid_u_limits", "via": ["solution"]}
 {"parent": "UnknownLoads.Coxian.theorem_3", "child": "UnknownLoads.Coxian.proposition_16", "via": ["solution"]}
 {"parent": "UnknownLoads.Coxian.theorem_3", "child": "UnknownLoads.Coxian.proposition_17", "via": ["solution"]}
@@ -5361,44 +5361,44 @@
 {"parent": "UnknownLoads.Coxian.theorem_3", "child": "UnknownLoads_Coxian_Construction", "via": ["statement"]}
 {"parent": "UnknownLoads.Coxian.theorem_3", "child": "UnknownLoads_Coxian_NicePaths", "via": ["solution"]}
 {"parent": "UnknownLoads.Coxian.wellposed_6_1_1", "child": "UnknownLoads_Coxian_Construction", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.corollary_11", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.corollary_11", "child": "UnknownLoads_Refined_Construction", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.corollary_11", "child": "UnknownLoads_Refined_Load", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.corollary_11", "child": "UnknownLoads_Refined_System", "via": ["statement"]}
+{"parent": "UnknownLoads.Refined.corollary_11", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.corollary_11", "child": "UnknownLoads_Refined_Construction", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.corollary_11", "child": "UnknownLoads_Refined_Load", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.corollary_11", "child": "UnknownLoads_Refined_System", "via": ["solution", "statement"]}
 {"parent": "UnknownLoads.Refined.lemma_12", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.lemma_12", "child": "UnknownLoads_Refined_Construction", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.lemma_12", "child": "UnknownLoads_Refined_Load", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.lemma_12", "child": "UnknownLoads_Refined_System", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.lemma_13", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.lemma_13", "child": "UnknownLoads_Refined_Construction", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.lemma_13", "child": "UnknownLoads_Refined_Load", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.lemma_13", "child": "UnknownLoads_Refined_System", "via": ["statement"]}
+{"parent": "UnknownLoads.Refined.lemma_13", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.lemma_13", "child": "UnknownLoads_Refined_Construction", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.lemma_13", "child": "UnknownLoads_Refined_Load", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.lemma_13", "child": "UnknownLoads_Refined_System", "via": ["solution", "statement"]}
 {"parent": "UnknownLoads.Refined.lemma_21", "child": "UnknownLoads_Refined_Load", "via": ["solution", "statement"]}
-{"parent": "UnknownLoads.Refined.lemma_22", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.lemma_22", "child": "UnknownLoads_Refined_Construction", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.lemma_22", "child": "UnknownLoads_Refined_Load", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.lemma_22", "child": "UnknownLoads_Refined_System", "via": ["statement"]}
+{"parent": "UnknownLoads.Refined.lemma_22", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.lemma_22", "child": "UnknownLoads_Refined_Construction", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.lemma_22", "child": "UnknownLoads_Refined_Load", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.lemma_22", "child": "UnknownLoads_Refined_System", "via": ["solution", "statement"]}
 {"parent": "UnknownLoads.Refined.lemma_5", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.lemma_5", "child": "UnknownLoads_Refined_Construction", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.lemma_5", "child": "UnknownLoads_Refined_Load", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.lemma_5", "child": "UnknownLoads_Refined_System", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.lemma_6", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_10", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_10", "child": "UnknownLoads_Refined_Construction", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_10", "child": "UnknownLoads_Refined_Load", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_10", "child": "UnknownLoads_Refined_System", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_4", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_4", "child": "UnknownLoads_Refined_Construction", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_4", "child": "UnknownLoads_Refined_Load", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_4", "child": "UnknownLoads_Refined_System", "via": ["statement"]}
+{"parent": "UnknownLoads.Refined.lemma_6", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_10", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_10", "child": "UnknownLoads_Refined_Construction", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_10", "child": "UnknownLoads_Refined_Load", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_10", "child": "UnknownLoads_Refined_System", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_4", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_4", "child": "UnknownLoads_Refined_Construction", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_4", "child": "UnknownLoads_Refined_Load", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_4", "child": "UnknownLoads_Refined_System", "via": ["solution", "statement"]}
 {"parent": "UnknownLoads.Refined.proposition_7", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.proposition_7", "child": "UnknownLoads_Refined_Construction", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.proposition_7", "child": "UnknownLoads_Refined_Load", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.proposition_7", "child": "UnknownLoads_Refined_System", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_8", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_8", "child": "UnknownLoads_Refined_Construction", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_8", "child": "UnknownLoads_Refined_Load", "via": ["statement"]}
-{"parent": "UnknownLoads.Refined.proposition_8", "child": "UnknownLoads_Refined_System", "via": ["statement"]}
+{"parent": "UnknownLoads.Refined.proposition_8", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_8", "child": "UnknownLoads_Refined_Construction", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_8", "child": "UnknownLoads_Refined_Load", "via": ["solution", "statement"]}
+{"parent": "UnknownLoads.Refined.proposition_8", "child": "UnknownLoads_Refined_System", "via": ["solution", "statement"]}
 {"parent": "UnknownLoads.Refined.proposition_9", "child": "BesbesZeevi_Parametric_PoissonProcess", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.proposition_9", "child": "UnknownLoads_Refined_Construction", "via": ["statement"]}
 {"parent": "UnknownLoads.Refined.proposition_9", "child": "UnknownLoads_Refined_Load", "via": ["statement"]}
@@ -5869,8 +5869,8 @@
 {"parent": "UpperTheory.Esk.HeightsOnQuotientLemmas.htY_mk", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormula", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Esk.HeightsOnQuotientLemmas.htY_prod", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HeightsOnQuotientProof", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Esk.HeightsOnQuotientLemmas.htY_prod", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormula", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.Esk.HeightsOnQuotientLemmas.htY_smul", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HeightsOnQuotientProof", "via": ["statement"]}
-{"parent": "UpperTheory.Esk.HeightsOnQuotientLemmas.htY_smul", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormula", "via": ["statement"]}
+{"parent": "UpperTheory.Esk.HeightsOnQuotientLemmas.htY_smul", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HeightsOnQuotientProof", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Esk.HeightsOnQuotientLemmas.htY_smul", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormula", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Esk.HeightsOnQuotientLemmas.htY_smulc", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HeightsOnQuotientProof", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Esk.HeightsOnQuotientLemmas.htY_smulc", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_MultivariableReproducingFormula", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Esk.HeightsOnQuotientLemmas.lin_ne", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_JacquetLanglands_TorusKernels_HeightsOnQuotientProof", "via": ["solution", "statement"]}
@@ -8347,10 +8347,10 @@
 {"parent": "UpperTheory.V.Bern.b_primmap", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_Condmap", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Bern.b_primmap", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_MapGenBChar", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Bern.b_primmap", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_Primmap", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.V.Bern.b_primmem", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_Denchar", "via": ["statement"]}
-{"parent": "UpperTheory.V.Bern.b_primmem", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_MapGenBChar", "via": ["statement"]}
-{"parent": "UpperTheory.V.Bern.b_primmem", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_Primmem", "via": ["statement"]}
-{"parent": "UpperTheory.V.Bern.b_primmem", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_Primval", "via": ["statement"]}
+{"parent": "UpperTheory.V.Bern.b_primmem", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_Denchar", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Bern.b_primmem", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_MapGenBChar", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Bern.b_primmem", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_Primmem", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.V.Bern.b_primmem", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_Primval", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Bern.b_raabe", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_BRaabe", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Bern.b_raabe", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_Bcoef", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Bern.b_raabe", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_BernoulliNumbers_MapGenBChar", "via": ["solution", "statement"]}
@@ -13729,9 +13729,9 @@
 {"parent": "VAS5Reach.lemma_6_11", "child": "VAS5Reach_VASS", "via": ["statement"]}
 {"parent": "VAS5Reach.lemma_6_11", "child": "VAS5Reach_VASS_IsRun", "via": ["statement"]}
 {"parent": "VAS5Reach.lemma_6_11", "child": "VAS5Reach_supNorm", "via": ["statement"]}
-{"parent": "VAS5Reach.lemma_6_13", "child": "VAS5Reach_VASS_IsRun", "via": ["statement"]}
-{"parent": "VAS5Reach.lemma_6_13", "child": "VAS5Reach_VASS_IsSeqDecomp", "via": ["statement"]}
-{"parent": "VAS5Reach.lemma_6_13", "child": "VAS5Reach_VASS_cycleSpace", "via": ["statement"]}
+{"parent": "VAS5Reach.lemma_6_13", "child": "VAS5Reach_VASS_IsRun", "via": ["solution", "statement"]}
+{"parent": "VAS5Reach.lemma_6_13", "child": "VAS5Reach_VASS_IsSeqDecomp", "via": ["solution", "statement"]}
+{"parent": "VAS5Reach.lemma_6_13", "child": "VAS5Reach_VASS_cycleSpace", "via": ["solution", "statement"]}
 {"parent": "VAS5Reach.lemma_6_17", "child": "VAS5Reach_HybridSet", "via": ["statement"]}
 {"parent": "VAS5Reach.lemma_6_17", "child": "VAS5Reach_IsTAThreshold", "via": ["statement"]}
 {"parent": "VAS5Reach.lemma_6_17", "child": "VAS5Reach_IsVASRun", "via": ["statement"]}
@@ -14036,18 +14036,18 @@
 {"parent": "VRPTWColGen92_Bound_CoveringLP", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
 {"parent": "VRPTWColGen92_Bound_Fig1", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
 {"parent": "VRPTWColGen92_Bound_WindowReduction", "child": "VRPTWColGen92_Bound_Network", "via": ["statement"]}
-{"parent": "VWAPContract.Optimal.lemma_10_case_1", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
-{"parent": "VWAPContract.Optimal.lemma_11_case_1", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
-{"parent": "VWAPContract.Optimal.lemma_12_equality", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
-{"parent": "VWAPContract.Optimal.lemma_12_inequality", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
-{"parent": "VWAPContract.Optimal.lemma_3_expected_cost", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
-{"parent": "VWAPContract.Optimal.lemma_3_first_best", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
-{"parent": "VWAPContract.Optimal.lemma_3_jensen", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
-{"parent": "VWAPContract.Optimal.lemma_3_volume_shares", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
-{"parent": "VWAPContract.Optimal.lemma_4_sufficiency", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
+{"parent": "VWAPContract.Optimal.lemma_10_case_1", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
+{"parent": "VWAPContract.Optimal.lemma_11_case_1", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
+{"parent": "VWAPContract.Optimal.lemma_12_equality", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
+{"parent": "VWAPContract.Optimal.lemma_12_inequality", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
+{"parent": "VWAPContract.Optimal.lemma_3_expected_cost", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
+{"parent": "VWAPContract.Optimal.lemma_3_first_best", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
+{"parent": "VWAPContract.Optimal.lemma_3_jensen", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
+{"parent": "VWAPContract.Optimal.lemma_3_volume_shares", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
+{"parent": "VWAPContract.Optimal.lemma_4_sufficiency", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
 {"parent": "VWAPContract.Optimal.proposition_5", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
-{"parent": "VWAPContract.Optimal.proposition_5_full_insurance", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
-{"parent": "VWAPContract.Optimal.proposition_5_strict_ic", "child": "VWAPContract_Optimal_Model", "via": ["statement"]}
+{"parent": "VWAPContract.Optimal.proposition_5_full_insurance", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
+{"parent": "VWAPContract.Optimal.proposition_5_strict_ic", "child": "VWAPContract_Optimal_Model", "via": ["solution", "statement"]}
 {"parent": "VWZClique.IntegerRAM.NativeArena.compiled_of_projection", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["solution"]}
 {"parent": "VWZClique.IntegerRAM.NativeArena.compiled_of_projection", "child": "VWZClique_Contraction", "via": ["solution"]}
 {"parent": "VWZClique.IntegerRAM.NativeArena.compiled_of_projection", "child": "VWZClique_Count", "via": ["solution"]}
@@ -14320,25 +14320,25 @@
 {"parent": "ValiantModel.Supplement.theorem_5_4", "child": "ValiantModel_Supplement_StarNumber", "via": ["statement"]}
 {"parent": "ValiantModel.Supplement.theorem_A_1", "child": "ValiantModel_Supplement_GeneralModel", "via": ["statement"]}
 {"parent": "ValiantModel.Supplement.theorem_A_1", "child": "ValiantModel_Supplement_Halfspaces", "via": ["statement"]}
-{"parent": "ValiantModel.Supplement.theorem_A_11", "child": "HighDimProb_Chaining_VcDim", "via": ["statement"]}
-{"parent": "ValiantModel.Supplement.theorem_A_11", "child": "ValiantModel_Supplement_OnePointClosure", "via": ["statement"]}
+{"parent": "ValiantModel.Supplement.theorem_A_11", "child": "HighDimProb_Chaining_VcDim", "via": ["solution", "statement"]}
+{"parent": "ValiantModel.Supplement.theorem_A_11", "child": "ValiantModel_Supplement_OnePointClosure", "via": ["solution", "statement"]}
 {"parent": "ValiantModel.Supplement.theorem_A_8", "child": "ValiantModel_IsCompressionRate", "via": ["statement"]}
 {"parent": "ValiantModel.Supplement.theorem_A_8", "child": "ValiantModel_Learnable", "via": ["statement"]}
-{"parent": "ValiantModel.lemma_4_8", "child": "HighDimProb_Chaining_VcDim", "via": ["statement"]}
-{"parent": "ValiantModel.lemma_4_8", "child": "ValiantModel_ClosureClass", "via": ["statement"]}
+{"parent": "ValiantModel.lemma_4_8", "child": "HighDimProb_Chaining_VcDim", "via": ["solution", "statement"]}
+{"parent": "ValiantModel.lemma_4_8", "child": "ValiantModel_ClosureClass", "via": ["solution", "statement"]}
 {"parent": "ValiantModel.lemma_B_1", "child": "ValiantModel_Learnable", "via": ["statement"]}
 {"parent": "ValiantModel.remark_3_1", "child": "ValiantModel_Learnable", "via": ["statement"]}
 {"parent": "ValiantModel.remark_3_1", "child": "ValiantModel_ProtocolShape", "via": ["statement"]}
-{"parent": "ValiantModel.theorem_1_1_characterization", "child": "ValiantModel_IsCompressionScheme", "via": ["statement"]}
-{"parent": "ValiantModel.theorem_1_1_characterization", "child": "ValiantModel_Learnable", "via": ["statement"]}
+{"parent": "ValiantModel.theorem_1_1_characterization", "child": "ValiantModel_IsCompressionScheme", "via": ["solution", "statement"]}
+{"parent": "ValiantModel.theorem_1_1_characterization", "child": "ValiantModel_Learnable", "via": ["solution", "statement"]}
 {"parent": "ValiantModel.theorem_4_10", "child": "HighDimProb_Chaining_VcDim", "via": ["statement"]}
 {"parent": "ValiantModel.theorem_4_10", "child": "ValiantModel_Learnable", "via": ["statement"]}
 {"parent": "ValiantModel.theorem_4_4", "child": "ValiantModel_Learnable", "via": ["statement"]}
 {"parent": "ValiantModel.theorem_4_5", "child": "ValiantModel_HasUniformSuccess", "via": ["statement"]}
-{"parent": "ValiantModel.theorem_4_6", "child": "HighDimProb_Chaining_VcDim", "via": ["statement"]}
-{"parent": "ValiantModel.theorem_4_6", "child": "ValiantModel_IsCompressionScheme", "via": ["statement"]}
-{"parent": "ValiantModel.theorem_4_6", "child": "ValiantModel_IsWeakScheme", "via": ["statement"]}
-{"parent": "ValiantModel.theorem_4_6", "child": "ValiantModel_Learnable", "via": ["statement"]}
+{"parent": "ValiantModel.theorem_4_6", "child": "HighDimProb_Chaining_VcDim", "via": ["solution", "statement"]}
+{"parent": "ValiantModel.theorem_4_6", "child": "ValiantModel_IsCompressionScheme", "via": ["solution", "statement"]}
+{"parent": "ValiantModel.theorem_4_6", "child": "ValiantModel_IsWeakScheme", "via": ["solution", "statement"]}
+{"parent": "ValiantModel.theorem_4_6", "child": "ValiantModel_Learnable", "via": ["solution", "statement"]}
 {"parent": "ValiantModel.theorem_4_7", "child": "HighDimProb_Chaining_VcDim", "via": ["statement"]}
 {"parent": "ValiantModel.theorem_4_7", "child": "ValiantModel_IsWeakScheme", "via": ["statement"]}
 {"parent": "ValiantModel.theorem_4_7", "child": "ValiantModel_Learnable", "via": ["statement"]}
@@ -40621,11 +40621,11 @@
 {"parent": "WassFSG_Lip_Setting", "child": "ModelRiskOT_Duality_extIntegral", "via": ["statement"]}
 {"parent": "WassFSG_Lip_Setting", "child": "RWPI_SqrtLasso_transportCost", "via": ["statement"]}
 {"parent": "WassFSG_Lip_Setting", "child": "WassFSG_Conc_Setting", "via": ["statement"]}
-{"parent": "WassInvCov.Shrinkage.eq_17", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
+{"parent": "WassInvCov.Shrinkage.eq_17", "child": "WassInvCov_Shrinkage_Setting", "via": ["solution", "statement"]}
 {"parent": "WassInvCov.Shrinkage.pd_case_optimal_in_6", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
-{"parent": "WassInvCov.Shrinkage.phi16b_unique_root", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
+{"parent": "WassInvCov.Shrinkage.phi16b_unique_root", "child": "WassInvCov_Shrinkage_Setting", "via": ["solution", "statement"]}
 {"parent": "WassInvCov.Shrinkage.proposition_2_8", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
-{"parent": "WassInvCov.Shrinkage.rho_sq_gamma_sq_eq_sum", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
+{"parent": "WassInvCov.Shrinkage.rho_sq_gamma_sq_eq_sum", "child": "WassInvCov_Shrinkage_Setting", "via": ["solution", "statement"]}
 {"parent": "WassInvCov.Shrinkage.theorem_2_6", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
 {"parent": "WassInvCov.Shrinkage.theorem_3_1", "child": "WassInvCov_Shrinkage_Setting", "via": ["solution", "statement"]}
 {"parent": "WassInvCov.Shrinkage.worstCaseExp_eq_covariance_sup", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
@@ -40698,7 +40698,7 @@
 {"parent": "WassMMSE.Sandwich.theorem_2_7", "child": "WassMMSE_Sandwich_Setting", "via": ["statement"]}
 {"parent": "WassMMSE.Sandwich.theorem_2_7", "child": "WassersteinDRO_Gelbrich_covarianceMatrix", "via": ["statement"]}
 {"parent": "WassMMSE.Sandwich.theorem_2_7", "child": "WassersteinDRO_Gelbrich_meanVector", "via": ["statement"]}
-{"parent": "WassMMSE.Sandwich.theorem_4_1", "child": "WassMMSE_Sandwich_Setting", "via": ["statement"]}
+{"parent": "WassMMSE.Sandwich.theorem_4_1", "child": "WassMMSE_Sandwich_Setting", "via": ["solution", "statement"]}
 {"parent": "WassMMSE_Sandwich_Programs", "child": "WassersteinDRO_Gelbrich_psdSqrt", "via": ["statement"]}
 {"parent": "WassMMSE_Sandwich_Setting", "child": "WassersteinDRO_Gelbrich_covarianceMatrix", "via": ["statement"]}
 {"parent": "WassMMSE_Sandwich_Setting", "child": "WassersteinDRO_Gelbrich_meanCovarianceUncertaintySet", "via": ["statement"]}

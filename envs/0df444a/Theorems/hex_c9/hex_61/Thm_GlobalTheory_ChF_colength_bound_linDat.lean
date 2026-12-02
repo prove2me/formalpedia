@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_61.Thm_GlobalTheory_ChF_colength_bound_linDat
 -- name    : GlobalTheory.ChF.colength_bound_linDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T05:56:03.789801+00:00
 -- url     : https://prove2.me/theorems/c961d51b-ecb3-4792-baa4-15be83f62fe5

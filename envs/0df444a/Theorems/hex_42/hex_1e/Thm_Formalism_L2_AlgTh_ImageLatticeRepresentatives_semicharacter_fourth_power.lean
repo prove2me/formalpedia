@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1e.Thm_Formalism_L2_AlgTh_ImageLatticeRepresentatives_semicharacter_fourth_power
 -- name    : Formalism.L2.AlgTh.ImageLatticeRepresentatives.semicharacter_fourth_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:11:04.914102+00:00
 -- url     : https://prove2.me/theorems/421ecef2-aacb-517a-b503-6000f382eeea

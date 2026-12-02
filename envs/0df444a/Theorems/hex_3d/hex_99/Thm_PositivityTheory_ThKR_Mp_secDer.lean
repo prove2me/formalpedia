@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_99.Thm_PositivityTheory_ThKR_Mp_secDer
 -- name    : PositivityTheory.ThKR.Mp.secDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:38:28.998909+00:00
 -- url     : https://prove2.me/theorems/3d99684c-c380-5557-a950-8c92b9af51c5

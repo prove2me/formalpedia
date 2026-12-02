@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ee.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_proposition_eleven_two_of_characters
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.proposition_eleven_two_of_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:11:22.283937+00:00
 -- url     : https://prove2.me/theorems/e3ee3eba-714a-54c0-af26-7a3f6f9fbf04

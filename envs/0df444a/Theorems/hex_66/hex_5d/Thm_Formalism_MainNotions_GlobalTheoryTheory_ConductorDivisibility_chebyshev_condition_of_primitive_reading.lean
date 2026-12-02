@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5d.Thm_Formalism_MainNotions_GlobalTheoryTheory_ConductorDivisibility_chebyshev_condition_of_primitive_reading
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.ConductorDivisibility.chebyshev_condition_of_primitive_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:01:02.388367+00:00
 -- url     : https://prove2.me/theorems/665d5df3-5d82-5f68-aff6-1be936fae16f

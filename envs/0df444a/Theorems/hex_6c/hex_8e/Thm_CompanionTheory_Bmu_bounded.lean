@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8e.Thm_CompanionTheory_Bmu_bounded
 -- name    : CompanionTheory.Bmu.bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T17:17:18.502155+00:00
 -- url     : https://prove2.me/theorems/6c8eb2ef-412a-5867-9b0a-213f0de9bed5

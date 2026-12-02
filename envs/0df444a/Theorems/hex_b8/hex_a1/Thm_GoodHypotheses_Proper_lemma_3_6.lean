@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a1.Thm_GoodHypotheses_Proper_lemma_3_6
 -- name    : GoodHypotheses.Proper.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:14:15.81069+00:00
 -- url     : https://prove2.me/theorems/b8a1ef8e-44af-41aa-ac8a-cca5bd60cdbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c1.Thm_NestedSeatAlloc_IntPolicy_d9_scalar_cutoff_max_of_concave_subdiff
 -- name    : NestedSeatAlloc.IntPolicy.d9_scalar_cutoff_max_of_concave_subdiff
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-08T01:36:18.336778+00:00
 -- url     : https://prove2.me/theorems/85c1bbfd-5b9a-4c0f-806f-38b7a4fe9aa5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_af.Thm_GlobalTheory_T_frameSection_slice_eq_poly_div_det_pow
 -- name    : GlobalTheory.T.frameSection_slice_eq_poly_div_det_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:38:21.592193+00:00
 -- url     : https://prove2.me/theorems/6faf30f1-db71-5ce4-ba8e-709d3e86ffd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_de.Thm_LevelTowerAlt_exists_div_coord
 -- name    : LevelTowerAlt.exists_div_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:44:27.869517+00:00
 -- url     : https://prove2.me/theorems/cdde0aaa-abe3-57b7-9e11-f521b3b43174

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_71.Thm_DeepQOperator_reply_simulation
 -- name    : DeepQOperator.reply_simulation
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-12T06:06:06.869554+00:00
 -- url     : https://prove2.me/theorems/b171a607-9453-4c11-b8a6-82966aa8a951

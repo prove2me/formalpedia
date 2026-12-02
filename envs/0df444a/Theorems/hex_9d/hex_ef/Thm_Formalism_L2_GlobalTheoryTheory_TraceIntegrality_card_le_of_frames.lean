@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ef.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_card_le_of_frames
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.card_le_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:27:42.042821+00:00
 -- url     : https://prove2.me/theorems/9defeeaf-14dc-559e-8877-83617aabf12d

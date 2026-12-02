@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ec.Thm_GlobalTheory_CompanionTheory_Ar_Num_pt_af_type_main
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.pt_af_type_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:20:20.798344+00:00
 -- url     : https://prove2.me/theorems/96ec5d2e-c85f-5d58-800c-4340210a5aca

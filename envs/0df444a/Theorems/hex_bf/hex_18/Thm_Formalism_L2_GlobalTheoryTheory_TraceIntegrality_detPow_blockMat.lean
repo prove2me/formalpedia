@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_18.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_detPow_blockMat
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.detPow_blockMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:27:42.016704+00:00
 -- url     : https://prove2.me/theorems/bf18d259-5a4a-5173-a09b-9c189817f402

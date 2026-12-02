@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f8.Thm_KallMayerSLP_GenConcave_proposition_2_2_consequence
 -- name    : KallMayerSLP.GenConcave.proposition_2_2_consequence
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:11:53.872695+00:00
 -- url     : https://prove2.me/theorems/9df8643b-5749-4f85-83ad-8280b0a1a94e

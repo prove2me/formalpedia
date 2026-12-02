@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1c.Thm_NestedSeatAlloc_ProbCond_corollary2_right_deriv
 -- name    : NestedSeatAlloc.ProbCond.corollary2_right_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T15:59:31.935389+00:00
 -- url     : https://prove2.me/theorems/341cef5e-f1c5-4b4b-9c9a-7e558beb3ea9

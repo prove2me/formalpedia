@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_90.Thm_TestableSanitization_Robust_lemma_11
 -- name    : TestableSanitization.Robust.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:51:50.676174+00:00
 -- url     : https://prove2.me/theorems/7290f73a-ad79-4cfc-91a5-90d008e991a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8d.Thm_GlobalTheory_RatSubst_isThetaFunO_comp
 -- name    : GlobalTheory.RatSubst.isThetaFunO_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:31:14.660246+00:00
 -- url     : https://prove2.me/theorems/e88d8c52-bf28-556b-aced-2f0bc6b9649f

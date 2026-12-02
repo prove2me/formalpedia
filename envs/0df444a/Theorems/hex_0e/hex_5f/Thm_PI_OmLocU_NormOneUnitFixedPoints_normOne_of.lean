@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5f.Thm_PI_OmLocU_NormOneUnitFixedPoints_normOne_of
 -- name    : PI.OmLocU.NormOneUnitFixedPoints.normOne_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:58:03.812212+00:00
 -- url     : https://prove2.me/theorems/0e5f1f2e-8ef5-5f87-a896-0cd59d1d5bad

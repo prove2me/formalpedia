@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9e.Thm_LefebvreVariations_ringel_seven_edges
 -- name    : LefebvreVariations.ringel_seven_edges
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:33:07.717827+00:00
 -- url     : https://prove2.me/theorems/149e596c-785f-4530-b30a-d0497fa6556f

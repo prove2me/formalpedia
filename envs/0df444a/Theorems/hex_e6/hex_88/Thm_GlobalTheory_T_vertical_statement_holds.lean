@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_88.Thm_GlobalTheory_T_vertical_statement_holds
 -- name    : GlobalTheory.T.vertical_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:42:46.613898+00:00
 -- url     : https://prove2.me/theorems/e6886418-2488-5548-98dc-0c42804f7246

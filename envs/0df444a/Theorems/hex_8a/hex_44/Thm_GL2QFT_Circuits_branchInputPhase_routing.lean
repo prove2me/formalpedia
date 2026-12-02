@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_44.Thm_GL2QFT_Circuits_branchInputPhase_routing
 -- name    : GL2QFT.Circuits.branchInputPhase_routing
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T07:25:51.450827+00:00
 -- url     : https://prove2.me/theorems/8a443f54-ba60-5aeb-b23e-77abf8849868

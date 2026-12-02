@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_dd.Thm_BSSN_evolution_equation_auxiliary_variables
 -- name    : BSSN.evolution_equation_auxiliary_variables
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T13:53:48.901434+00:00
 -- url     : https://prove2.me/theorems/cfdd6256-fbe8-59d1-822a-f6759753033f

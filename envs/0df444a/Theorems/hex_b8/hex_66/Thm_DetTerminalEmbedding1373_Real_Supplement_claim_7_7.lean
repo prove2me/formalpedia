@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_66.Thm_DetTerminalEmbedding1373_Real_Supplement_claim_7_7
 -- name    : DetTerminalEmbedding1373.Real.Supplement.claim_7_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T08:17:07.093807+00:00
 -- url     : https://prove2.me/theorems/b866f7cd-5a6b-4cbf-b152-a1e105bc6962

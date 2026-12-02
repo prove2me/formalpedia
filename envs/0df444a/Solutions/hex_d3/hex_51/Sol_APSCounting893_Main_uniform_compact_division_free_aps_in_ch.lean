@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for APSCounting893.Main.uniform_compact_division_free_aps_in_ch
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-11-30T15:13:59.108245+00:00
 -- url     : https://prove2.me/submissions/36da1ab2-aaf5-4067-9717-c465844ea20a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_d4.hex_0b.Def_APSCounting893_Main_CountingHierarchy
 import Definitions.hex_38.hex_2c.Def_Complexitylib_0ebd467_Computability_Machines_Turing_MultiTape_Complexity_PolyTime_BitString

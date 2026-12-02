@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_8c.Thm_GlobalTheory_T_breuilRing_mod_high_degree_property
 -- name    : GlobalTheory.T.breuilRing_mod_high_degree_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T13:42:39.32541+00:00
 -- url     : https://prove2.me/theorems/bc8c421e-a3b9-5b93-9a58-ef3e9359d482

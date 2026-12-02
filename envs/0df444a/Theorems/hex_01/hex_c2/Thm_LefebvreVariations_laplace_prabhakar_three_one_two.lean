@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c2.Thm_LefebvreVariations_laplace_prabhakar_three_one_two
 -- name    : LefebvreVariations.laplace_prabhakar_three_one_two
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:34:24.399148+00:00
 -- url     : https://prove2.me/theorems/01c20f2e-3832-42a0-997f-59c1142165d1

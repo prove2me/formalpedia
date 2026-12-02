@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2b.Thm_GlobalTheory_DualStepBound_dual_step_bound
 -- name    : GlobalTheory.DualStepBound.dual_step_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:55:48.892244+00:00
 -- url     : https://prove2.me/theorems/732b1e6d-b2b7-5abe-b542-d7f0b1c6dd41

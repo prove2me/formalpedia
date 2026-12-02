@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d8.Thm_PI_OmLocU_countU_of_bas
 -- name    : PI.OmLocU.countU_of_bas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:30:05.293751+00:00
 -- url     : https://prove2.me/theorems/9dd8031b-f775-5116-bb10-53063b62af00

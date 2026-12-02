@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_57.Thm_GlobalTheory_T_determinant_valuation_iota_scalar
 -- name    : GlobalTheory.T.determinant_valuation_iota_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:22:22.68532+00:00
 -- url     : https://prove2.me/theorems/d857cfae-5400-488c-a6ef-72cfdac8e788

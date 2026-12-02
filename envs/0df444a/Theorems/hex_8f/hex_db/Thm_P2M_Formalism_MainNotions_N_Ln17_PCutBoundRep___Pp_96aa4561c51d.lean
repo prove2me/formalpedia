@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_db.Thm_P2M_Formalism_MainNotions_N_Ln17_PCutBoundRep___Pp_96aa4561c51d
 -- name    : P2M_Formalism_MainNotions_N_Ln17_PCutBoundRep___Pp_96aa4561c51d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T15:03:32.997603+00:00
 -- url     : https://prove2.me/theorems/8fdb9eeb-3348-592a-a3f5-23744e213134

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1b.Thm_GlobalTheory_TensLatMove_hatA_le
 -- name    : GlobalTheory.TensLatMove.hatA_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:22:01.509166+00:00
 -- url     : https://prove2.me/theorems/a41b0729-0741-5b26-b7f2-41707385e22a

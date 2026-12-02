@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b1.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_muReg_smooth_log
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.muReg_smooth_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:59:53.897482+00:00
 -- url     : https://prove2.me/theorems/b5b122ee-4f46-5656-968f-97ee524d517e

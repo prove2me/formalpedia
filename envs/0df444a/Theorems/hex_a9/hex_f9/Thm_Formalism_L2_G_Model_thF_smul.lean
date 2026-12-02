@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f9.Thm_Formalism_L2_G_Model_thF_smul
 -- name    : Formalism.L2.G.Model.thF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:16:23.611047+00:00
 -- url     : https://prove2.me/theorems/a9f90aa7-e64b-50a7-a386-5d3ef526e02c

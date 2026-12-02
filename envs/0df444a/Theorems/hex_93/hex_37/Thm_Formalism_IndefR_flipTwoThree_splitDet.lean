@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_37.Thm_Formalism_IndefR_flipTwoThree_splitDet
 -- name    : Formalism.IndefR.flipTwoThree.splitDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:34:49.836792+00:00
 -- url     : https://prove2.me/theorems/93374be3-f100-5253-9627-892f5af3593b

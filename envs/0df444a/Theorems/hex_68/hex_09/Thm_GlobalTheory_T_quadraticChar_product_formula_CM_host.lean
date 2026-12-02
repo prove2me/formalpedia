@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_09.Thm_GlobalTheory_T_quadraticChar_product_formula_CM_host
 -- name    : GlobalTheory.T.quadraticChar_product_formula_CM_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:48:53.196016+00:00
 -- url     : https://prove2.me/theorems/68092597-c2a5-5995-b345-29d3616d83e4

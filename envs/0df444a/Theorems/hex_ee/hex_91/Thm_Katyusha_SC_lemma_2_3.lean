@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_91.Thm_Katyusha_SC_lemma_2_3
 -- name    : Katyusha.SC.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T06:35:43.767303+00:00
 -- url     : https://prove2.me/theorems/ee910e68-27f8-4ef8-a479-de723cf54058

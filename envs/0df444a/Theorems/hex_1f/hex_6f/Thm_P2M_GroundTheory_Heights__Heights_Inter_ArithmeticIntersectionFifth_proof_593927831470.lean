@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6f.Thm_P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionFifth_proof_593927831470
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionFifth_proof_593927831470
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:35:43.273114+00:00
 -- url     : https://prove2.me/theorems/1f6f014c-55d3-4c17-a672-d3d246afbf98

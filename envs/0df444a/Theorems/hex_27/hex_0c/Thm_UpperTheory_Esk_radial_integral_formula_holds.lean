@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_0c.Thm_UpperTheory_Esk_radial_integral_formula_holds
 -- name    : UpperTheory.Esk.radial_integral_formula_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:30:54.811407+00:00
 -- url     : https://prove2.me/theorems/270c7001-c31b-5279-8ec0-bf2c741ba8c2

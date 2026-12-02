@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7c.Thm_GlobalTheory_OTY_jdet_isFrameOn_kap
 -- name    : GlobalTheory.OTY.jdet_isFrameOn_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:12:04.561418+00:00
 -- url     : https://prove2.me/theorems/4e7c2060-516d-407a-896f-5720e75021dc

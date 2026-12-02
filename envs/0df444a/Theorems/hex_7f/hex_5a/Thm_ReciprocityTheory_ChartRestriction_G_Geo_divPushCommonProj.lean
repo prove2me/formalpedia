@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_divPushCommonProj
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.divPushCommonProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:34:59.476625+00:00
 -- url     : https://prove2.me/theorems/7f5ab44d-b957-498d-af41-17b6dec05cc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_73.Thm_CompanionTheory_D_Upq_Sm_smooth_cyclic_vectors
 -- name    : CompanionTheory.D.Upq.Sm.smooth_cyclic_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:18:21.862519+00:00
 -- url     : https://prove2.me/theorems/017375bc-4438-406f-bbb7-727990c8fc7f

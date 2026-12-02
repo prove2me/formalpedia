@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3b.Thm_GroundTheory_Global_restrictNormal_ideleSymbol
 -- name    : GroundTheory.Global.restrictNormal_ideleSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T12:47:59.118133+00:00
 -- url     : https://prove2.me/theorems/5b3b6b9a-5076-573e-8afe-5f487bfcbd9d

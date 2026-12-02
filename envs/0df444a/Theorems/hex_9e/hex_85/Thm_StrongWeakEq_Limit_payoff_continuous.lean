@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_85.Thm_StrongWeakEq_Limit_payoff_continuous
 -- name    : StrongWeakEq.Limit.payoff_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T23:32:12.161661+00:00
 -- url     : https://prove2.me/theorems/9e85b83f-3dd2-42e7-af18-dc8574a15248

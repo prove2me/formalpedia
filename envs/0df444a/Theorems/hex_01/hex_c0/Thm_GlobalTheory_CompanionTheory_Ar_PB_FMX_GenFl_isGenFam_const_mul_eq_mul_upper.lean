@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c0.Thm_GlobalTheory_CompanionTheory_Ar_PB_FMX_GenFl_isGenFam_const_mul_eq_mul_upper
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FMX.GenFl.isGenFam_const_mul_eq_mul_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T10:31:30.112278+00:00
 -- url     : https://prove2.me/theorems/01c07329-650b-4e79-b2d5-90fdb1bd34af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_37.Thm_Formalism_MainNotions_SumRepresentations_At_inertia_props_of_idempotent_choice
 -- name    : Formalism.MainNotions.SumRepresentations.At.inertia_props_of_idempotent_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:19:51.249834+00:00
 -- url     : https://prove2.me/theorems/6837d9e5-5737-46a1-b026-27aadca84d1b

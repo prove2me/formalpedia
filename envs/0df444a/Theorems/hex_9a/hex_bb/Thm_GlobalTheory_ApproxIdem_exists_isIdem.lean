@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_bb.Thm_GlobalTheory_ApproxIdem_exists_isIdem
 -- name    : GlobalTheory.ApproxIdem.exists_isIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:22:57.565137+00:00
 -- url     : https://prove2.me/theorems/9abbdf08-7240-591f-a0cb-f8d9b926cdaa

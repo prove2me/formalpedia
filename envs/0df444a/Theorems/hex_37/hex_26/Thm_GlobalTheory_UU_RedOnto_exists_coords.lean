@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_26.Thm_GlobalTheory_UU_RedOnto_exists_coords
 -- name    : GlobalTheory.UU.RedOnto.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T07:22:03.171735+00:00
 -- url     : https://prove2.me/theorems/372668aa-1794-5097-9d39-d882b7f823bd

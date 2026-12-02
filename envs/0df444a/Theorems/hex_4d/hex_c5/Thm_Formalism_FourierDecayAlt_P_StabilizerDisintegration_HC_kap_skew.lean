@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c5.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_kap_skew
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.kap_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:59:09.67748+00:00
 -- url     : https://prove2.me/theorems/4dc5d3ec-41b3-5c11-ab1f-5ac9c95a46c6

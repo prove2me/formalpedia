@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_04.Thm_GlobalTheory_ClassFin_exists_tensor_stabiliser_closed_orbit
 -- name    : GlobalTheory.ClassFin.exists_tensor_stabiliser_closed_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T20:45:18.089711+00:00
 -- url     : https://prove2.me/theorems/f10414bf-c8b1-57c4-8335-f5c6b9fcd5ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3a.Thm_GlobalTheory_PolynomialPushoutEquivalence_main
 -- name    : GlobalTheory.PolynomialPushoutEquivalence.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T19:17:45.693527+00:00
 -- url     : https://prove2.me/theorems/ba3a4db2-ef57-59a9-a5e9-952e97665fe1

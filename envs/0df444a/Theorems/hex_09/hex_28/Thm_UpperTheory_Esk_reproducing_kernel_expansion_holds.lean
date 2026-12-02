@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_28.Thm_UpperTheory_Esk_reproducing_kernel_expansion_holds
 -- name    : UpperTheory.Esk.reproducing_kernel_expansion_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T21:30:52.730834+00:00
 -- url     : https://prove2.me/theorems/09280a5d-cbdf-5274-8c5a-3a827d0519ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_48.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_KU_OmF_lact
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.KU.OmF_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:00:13.384913+00:00
 -- url     : https://prove2.me/theorems/b3488757-9655-4e11-9505-b6f799ad9576

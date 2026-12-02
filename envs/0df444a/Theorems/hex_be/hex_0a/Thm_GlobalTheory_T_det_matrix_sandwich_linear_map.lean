@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0a.Thm_GlobalTheory_T_det_matrix_sandwich_linear_map
 -- name    : GlobalTheory.T.det_matrix_sandwich_linear_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:23:07.443149+00:00
 -- url     : https://prove2.me/theorems/be0a6771-716e-5f8a-a803-506f5d95acf0

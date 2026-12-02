@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f4.Thm_ReciprocityTheory_ChartRestriction_G_H1_reducedBasis_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.reducedBasis_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:26:16.334601+00:00
 -- url     : https://prove2.me/theorems/61f4806a-00e7-5325-901a-439808f84d26

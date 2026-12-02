@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7e.Thm_GlobalTheory_OTY_peak_section
 -- name    : GlobalTheory.OTY.peak_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:03:36.647916+00:00
 -- url     : https://prove2.me/theorems/457e3539-1041-56e0-b85a-a23667075242

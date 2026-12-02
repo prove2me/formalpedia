@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_78.Thm_GreedNorm_tbounded_cost_le
 -- name    : GreedNorm.tbounded_cost_le
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-09T21:47:18.811464+00:00
 -- url     : https://prove2.me/theorems/3d782577-e110-441d-8184-32e4a5737706

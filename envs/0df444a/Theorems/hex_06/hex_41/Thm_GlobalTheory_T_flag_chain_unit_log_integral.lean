@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_41.Thm_GlobalTheory_T_flag_chain_unit_log_integral
 -- name    : GlobalTheory.T.flag_chain_unit_log_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:29:16.346374+00:00
 -- url     : https://prove2.me/theorems/0641a0a1-7f68-5bab-b3b5-046308346147

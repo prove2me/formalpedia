@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_9d.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_LiftsAtT_letter
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.LiftsAtT.letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:04:24.260701+00:00
 -- url     : https://prove2.me/theorems/fa9d261d-0795-411a-8cfb-f5f58bbe79d3

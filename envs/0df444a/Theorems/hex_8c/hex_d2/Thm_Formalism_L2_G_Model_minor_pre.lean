@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d2.Thm_Formalism_L2_G_Model_minor_pre
 -- name    : Formalism.L2.G.Model.minor_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:16:01.765471+00:00
 -- url     : https://prove2.me/theorems/8cd27de9-1ae2-5810-a686-cc535d92ec31

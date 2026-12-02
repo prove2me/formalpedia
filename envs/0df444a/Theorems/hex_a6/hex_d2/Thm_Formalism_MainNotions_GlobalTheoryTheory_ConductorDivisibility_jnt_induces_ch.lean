@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d2.Thm_Formalism_MainNotions_GlobalTheoryTheory_ConductorDivisibility_jnt_induces_ch
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.ConductorDivisibility.jnt_induces_ch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T09:19:40.950362+00:00
 -- url     : https://prove2.me/theorems/a6d2a47e-2d4c-4653-aced-3ba28deaf9db

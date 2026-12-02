@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_08.Thm_Formalism_FourierDecayAlt_TL_zetaQQ
 -- name    : Formalism.FourierDecayAlt.TL.zetaQQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:41:15.443416+00:00
 -- url     : https://prove2.me/theorems/07080d02-06ce-5476-9720-bf97a027bd01

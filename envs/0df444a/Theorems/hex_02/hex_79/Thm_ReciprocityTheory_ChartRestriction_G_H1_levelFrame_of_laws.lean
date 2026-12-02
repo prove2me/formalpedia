@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_79.Thm_ReciprocityTheory_ChartRestriction_G_H1_levelFrame_of_laws
 -- name    : ReciprocityTheory.ChartRestriction.G.H1.levelFrame_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T07:16:32.983743+00:00
 -- url     : https://prove2.me/theorems/027936aa-ab49-4ef6-b23b-d21329415471

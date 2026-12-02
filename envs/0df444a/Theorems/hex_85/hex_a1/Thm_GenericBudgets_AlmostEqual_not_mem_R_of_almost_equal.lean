@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a1.Thm_GenericBudgets_AlmostEqual_not_mem_R_of_almost_equal
 -- name    : GenericBudgets.AlmostEqual.not_mem_R_of_almost_equal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T03:34:48.512404+00:00
 -- url     : https://prove2.me/theorems/85a12fdc-eced-47d6-abf1-136994d2a6b1

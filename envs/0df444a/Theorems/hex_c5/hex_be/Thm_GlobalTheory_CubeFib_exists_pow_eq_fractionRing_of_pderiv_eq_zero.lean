@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_be.Thm_GlobalTheory_CubeFib_exists_pow_eq_fractionRing_of_pderiv_eq_zero
 -- name    : GlobalTheory.CubeFib.exists_pow_eq_fractionRing_of_pderiv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T00:53:11.838744+00:00
 -- url     : https://prove2.me/theorems/c5be1a09-b6e4-41dd-b1a2-9ca99eb4c2a3

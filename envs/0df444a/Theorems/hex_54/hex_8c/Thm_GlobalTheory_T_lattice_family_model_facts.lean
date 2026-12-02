@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_8c.Thm_GlobalTheory_T_lattice_family_model_facts
 -- name    : GlobalTheory.T.lattice_family_model_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:39:08.928285+00:00
 -- url     : https://prove2.me/theorems/548cbf11-4474-40e3-9f22-2d640d9abaf6

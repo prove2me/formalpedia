@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c3.Thm_GlobalTheory_FlatRigidity_normal_form
 -- name    : GlobalTheory.FlatRigidity.normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:01:13.984932+00:00
 -- url     : https://prove2.me/theorems/37c31284-3379-5d65-b292-451a18250503

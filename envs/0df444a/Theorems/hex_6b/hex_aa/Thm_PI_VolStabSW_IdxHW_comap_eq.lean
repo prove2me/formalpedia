@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_aa.Thm_PI_VolStabSW_IdxHW_comap_eq
 -- name    : PI.VolStabSW.IdxHW.comap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:53:49.336801+00:00
 -- url     : https://prove2.me/theorems/6baaec2d-75b8-41dd-b75e-60abf2f64d13

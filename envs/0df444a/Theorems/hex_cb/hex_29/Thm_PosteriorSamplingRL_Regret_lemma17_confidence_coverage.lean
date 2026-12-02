@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_29.Thm_PosteriorSamplingRL_Regret_lemma17_confidence_coverage
 -- name    : PosteriorSamplingRL.Regret.lemma17_confidence_coverage
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T21:06:08.257034+00:00
 -- url     : https://prove2.me/theorems/cb29741a-b293-4dc6-893e-35b7f2649b7c

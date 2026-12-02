@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_dd.Thm_Formalism_MainNotions_N_Ln34_LevelExpansions_expansion_low_coeffs_integral
 -- name    : Formalism.MainNotions.N.Ln34.LevelExpansions.expansion_low_coeffs_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:22:26.237246+00:00
 -- url     : https://prove2.me/theorems/fbdd7ce1-b6b5-5321-8884-4af35841cb0a

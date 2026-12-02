@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c1.Thm_Formalism_ExponentWindows_G_lattice_transfer_holds
 -- name    : Formalism.ExponentWindows.G.lattice_transfer_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:41:57.574964+00:00
 -- url     : https://prove2.me/theorems/e4c1b346-91da-5203-9938-8a37df8185ce

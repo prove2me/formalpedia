@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_25.Thm_Arxiv1803_10134_near_field_green_tensor
 -- name    : Arxiv1803_10134.near_field_green_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:09:50.408875+00:00
 -- url     : https://prove2.me/theorems/20251b32-fdf2-564d-b845-b897da7ddf95

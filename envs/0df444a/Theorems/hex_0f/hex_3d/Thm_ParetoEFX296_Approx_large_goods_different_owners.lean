@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3d.Thm_ParetoEFX296_Approx_large_goods_different_owners
 -- name    : ParetoEFX296.Approx.large_goods_different_owners
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T10:24:30.818833+00:00
 -- url     : https://prove2.me/theorems/0f3d8ba2-165b-4771-af61-288d965a81d2

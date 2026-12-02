@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d8.Thm_MatMulTimeLP_lemma_A_3
 -- name    : MatMulTimeLP.lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T05:52:00.485134+00:00
 -- url     : https://prove2.me/theorems/24d87685-b18c-487f-90b7-bd883be4230e

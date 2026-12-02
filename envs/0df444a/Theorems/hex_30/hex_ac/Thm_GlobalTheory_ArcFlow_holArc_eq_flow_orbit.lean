@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ac.Thm_GlobalTheory_ArcFlow_holArc_eq_flow_orbit
 -- name    : GlobalTheory.ArcFlow.holArc_eq_flow_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:23:38.602319+00:00
 -- url     : https://prove2.me/theorems/30ac9d15-e099-5808-ba4d-a3281fb959f0

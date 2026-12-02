@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_32.Thm_GlobalTheory_TopSteps_ExtPair_exists_model_repr_inZZ
 -- name    : GlobalTheory.TopSteps.ExtPair.exists_model_repr_inZZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:03:05.382122+00:00
 -- url     : https://prove2.me/theorems/c9328cb5-b07a-5ee5-a372-5e2cecb63a5d

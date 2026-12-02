@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c4.Thm_RoundOptVSS_lemma_8_4
 -- name    : RoundOptVSS.lemma_8_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T05:06:05.991802+00:00
 -- url     : https://prove2.me/theorems/c0c409f6-e9cf-4cb5-829f-f09cffb631e6

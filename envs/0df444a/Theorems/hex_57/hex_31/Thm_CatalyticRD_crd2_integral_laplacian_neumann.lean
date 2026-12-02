@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_31.Thm_CatalyticRD_crd2_integral_laplacian_neumann
 -- name    : CatalyticRD.crd2_integral_laplacian_neumann
--- status  : Open
+-- status  : Proved
 -- author  : @shivm
 -- created : 2026-10-04T18:27:29.260898+00:00
 -- url     : https://prove2.me/theorems/57319d0a-ef65-4c12-a6f2-be3ea03f3bb6

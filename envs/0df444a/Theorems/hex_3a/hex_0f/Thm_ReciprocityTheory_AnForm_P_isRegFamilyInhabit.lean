@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_0f.Thm_ReciprocityTheory_AnForm_P_isRegFamilyInhabit
 -- name    : ReciprocityTheory.AnForm.P.isRegFamilyInhabit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T00:09:39.070862+00:00
 -- url     : https://prove2.me/theorems/3a0fc07f-aebd-5b49-9c35-893ed1fa1ddf

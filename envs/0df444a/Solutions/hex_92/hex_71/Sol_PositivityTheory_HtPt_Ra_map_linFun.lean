@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for PositivityTheory.HtPt.Ra.map_linFun
+-- status  : ACCEPTED   (prove)
+-- author  : @Yasufumi Nakata
+-- created : 2026-12-02T17:42:16.980058+00:00
+-- url     : https://prove2.me/submissions/9b768b56-2fa6-44fe-990d-2db7d1039d68
+
+import Definitions.hex_d1.hex_c5.Def_ReciprocityTheory_DualLattices_PrimeHopfOrderOfAddEquiv
+import Definitions.hex_fe.hex_60.Def_Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsTight
+import Mathlib.LinearAlgebra.Quotient.Basic
+set_option autoImplicit false
+set_option maxHeartbeats 1000000
+noncomputable section
+open ReciprocityTheory.PGsh.L2 ReciprocityTheory.PGsh.Up GlobalTheory.CompanionTheory.Ar.GR
+theorem solution {C : Type} [Field C] {R : Type} [CommRing R] [Algebra R C]
+    {X Y : Type} [AddCommGroup X] [Fintype X] [DecidableEq X]
+    [AddCommGroup Y] [Fintype Y] [DecidableEq Y] (p : ℕ) (e : X ≃+ Y) :
+    (linFun R p Y).map (pbE (C := C) (R := R) e : (Y → C) →ₗ[R] (X → C)) = linFun R p X := by
+  let E := pbE (C := C) (R := R) e
+  have hint : (intFun (C := C) R Y).map E.toLinearMap = intFun R X := by
+    ext f
+    rw [Submodule.mem_map_equiv]
+    change (∀ y, ∃ r : R, algebraMap R C r = f (e.symm y)) ↔
+      (∀ x, ∃ r : R, algebraMap R C r = f x)
+    constructor
+    · intro hf x
+      simpa only [AddEquiv.symm_apply_apply] using hf (e x)
+    · intro hf y
+      exact hf (e.symm y)
+  have hadd : (addFun (C := C) R p Y).map E.toLinearMap = addFun R p X := by
+    ext f
+    rw [Submodule.mem_map_equiv]
+    change (∀ y z, f (e.symm (y + z)) - f (e.symm y) - f (e.symm z) ∈ pInt R p) ↔
+      (∀ x w, f (x + w) - f x - f w ∈ pInt R p)
+    constructor
+    · intro hf x w
+      simpa only [map_add, AddEquiv.symm_apply_apply] using hf (e x) (e w)
+    · intro hf y z
+      simpa only [map_add] using hf (e.symm y) (e.symm z)
+  change (linFun R p Y).map E.toLinearMap = linFun R p X
+  rw [linFun, Submodule.map_inf _ E.injective, hint, hadd, linFun]
+
+#check solution
+#print axioms solution

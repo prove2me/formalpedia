@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c3.Thm_Formalism_L2_Col_mti_span_map
 -- name    : Formalism.L2.Col.mti_span_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:16:34.864802+00:00
 -- url     : https://prove2.me/theorems/24c3d712-a122-5834-9415-18653d19ac9a

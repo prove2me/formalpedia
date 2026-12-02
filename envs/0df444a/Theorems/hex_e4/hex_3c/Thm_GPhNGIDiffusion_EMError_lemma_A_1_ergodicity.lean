@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3c.Thm_GPhNGIDiffusion_EMError_lemma_A_1_ergodicity
 -- name    : GPhNGIDiffusion.EMError.lemma_A_1_ergodicity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:32:34.618771+00:00
 -- url     : https://prove2.me/theorems/e43c364d-44b5-49e5-bbba-4751e1959725

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d8.Thm_GlobalTheory_T_exists_basis_subset_of_saturated_submodule
 -- name    : GlobalTheory.T.exists_basis_subset_of_saturated_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:10:56.907006+00:00
 -- url     : https://prove2.me/theorems/30d8a907-a5b7-554c-92e5-d8e4836a247a

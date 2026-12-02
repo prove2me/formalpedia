@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f8.Thm_GlobalTheory_Amp_AbsRangeUniform_abs_range_constants_first
 -- name    : GlobalTheory.Amp.AbsRangeUniform.abs_range_constants_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:18:05.146026+00:00
 -- url     : https://prove2.me/theorems/d5f8994e-62bd-5cd4-b42d-5a68f4e11563

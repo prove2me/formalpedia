@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8c.Thm_Kyprianou_Ch04_eventLocalizedPoissonKernel
 -- name    : Kyprianou.Ch04.eventLocalizedPoissonKernel
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-24T22:01:54.484359+00:00
 -- url     : https://prove2.me/theorems/698cc863-8cac-4773-a989-18cf649863c6

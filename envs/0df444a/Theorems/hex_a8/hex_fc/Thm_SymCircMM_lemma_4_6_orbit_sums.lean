@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fc.Thm_SymCircMM_lemma_4_6_orbit_sums
 -- name    : SymCircMM.lemma_4_6_orbit_sums
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:31:34.362236+00:00
 -- url     : https://prove2.me/theorems/a8fca2f8-b598-47b0-a32a-8ffb77dd3c70

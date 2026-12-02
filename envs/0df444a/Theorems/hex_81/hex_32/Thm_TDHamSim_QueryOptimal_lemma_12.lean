@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_32.Thm_TDHamSim_QueryOptimal_lemma_12
 -- name    : TDHamSim.QueryOptimal.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:17:19.025777+00:00
 -- url     : https://prove2.me/theorems/8132462d-96a9-4885-aa60-6ad5ce53eec0

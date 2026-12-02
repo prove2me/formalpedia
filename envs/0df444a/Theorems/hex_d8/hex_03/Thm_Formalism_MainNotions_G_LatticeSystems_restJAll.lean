@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_03.Thm_Formalism_MainNotions_G_LatticeSystems_restJAll
 -- name    : Formalism.MainNotions.G.LatticeSystems.restJAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:47:32.021671+00:00
 -- url     : https://prove2.me/theorems/d80317b4-bcdf-53bd-b7f9-b5354df6de2b

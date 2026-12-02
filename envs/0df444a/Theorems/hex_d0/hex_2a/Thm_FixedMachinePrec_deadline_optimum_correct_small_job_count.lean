@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_2a.Thm_FixedMachinePrec_deadline_optimum_correct_small_job_count
 -- name    : FixedMachinePrec.deadline_optimum_correct_small_job_count
--- status  : Open
+-- status  : Proved
 -- author  : @kj
 -- created : 2026-11-27T11:24:51.222546+00:00
 -- url     : https://prove2.me/theorems/d02a363c-5590-5dcd-9afe-169b78712f49

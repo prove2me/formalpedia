@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ba.Thm_Formalism_FourierDecayAlt_P5_HerD_hsInner_self_ofRealI
 -- name    : Formalism.FourierDecayAlt.P5.HerD.hsInner_self_ofRealI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:04:44.896753+00:00
 -- url     : https://prove2.me/theorems/05ba622a-b144-59a9-a886-d6a46883c335

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4c.Thm_Formalism_L2_Th1_G_theta_zero_even_holds
 -- name    : Formalism.L2.Th1.G.theta_zero_even_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:55:43.773953+00:00
 -- url     : https://prove2.me/theorems/a74c90c4-beb0-59c3-a625-544c52bc3266

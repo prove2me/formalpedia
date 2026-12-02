@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5b.Thm_Formalism_FourierDecayAlt_P_VandermondePolynomialIntegral_ptMatN_zb
 -- name    : Formalism.FourierDecayAlt.P.VandermondePolynomialIntegral.ptMatN_zb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:20:19.378652+00:00
 -- url     : https://prove2.me/theorems/cb5b34a7-8d8e-56de-80b1-713c764ffbb8

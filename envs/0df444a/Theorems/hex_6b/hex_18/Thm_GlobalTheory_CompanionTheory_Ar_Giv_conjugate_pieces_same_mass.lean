@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_18.Thm_GlobalTheory_CompanionTheory_Ar_Giv_conjugate_pieces_same_mass
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.conjugate_pieces_same_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:11:18.860251+00:00
 -- url     : https://prove2.me/theorems/6b183415-1045-50f8-97df-da3b597f8a4c

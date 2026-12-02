@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1c.Thm_CosetTreeSVP_SVP_lemma_4_4
 -- name    : CosetTreeSVP.SVP.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:33:25.316862+00:00
 -- url     : https://prove2.me/theorems/e91ce9c3-b967-4042-bb05-3ca4fbe471b2

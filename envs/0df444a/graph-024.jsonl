@@ -67005,7 +67005,7 @@
 {"parent": "Moise.isPLMap_comp", "child": "Moise_EuclideanComplex", "via": ["statement"]}
 {"parent": "Moise.manifoldBoundary_chart_invariant", "child": "Moise_Ch0_Ch1_Extra", "via": ["statement"]}
 {"parent": "Moise.polygonal_jordan_curve", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
-{"parent": "Moise.polygonal_schoenflies_2d", "child": "Moise_EuclideanComplex", "via": ["statement"]}
+{"parent": "Moise.polygonal_schoenflies_2d", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.polygonal_schoenflies_2d_disk", "child": "Moise_EuclideanComplex", "via": ["statement"]}
 {"parent": "Moise.simplicialMap_continuous", "child": "Moise_EuclideanComplex", "via": ["statement"]}
 {"parent": "Moise_Ch0_Ch1_Extra", "child": "Moise_EuclideanComplex", "via": ["statement"]}
@@ -67788,10 +67788,10 @@
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_ExponentialLaws", "via": ["statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_3", "child": "SecondBestBT_gft", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_ExponentialLaws", "via": ["statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_4", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_ExponentialLaws", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_6", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_ExponentialLaws", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_6", "child": "SecondBestBT_firstBest", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_7", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["solution", "statement"]}
@@ -67799,10 +67799,10 @@
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_7", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_7", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_GeometricLaw", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_7", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_JointObjectives", "via": ["solution", "statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_8", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_8", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_8", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_8", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_GeometricLaw", "via": ["statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_8", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_8", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_8", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.lemma_5_8", "child": "MoneyBurningTrade_IndependentSurplus_Supplement_GeometricLaw", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.theorem_4_2", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.theorem_4_2", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.Supplement.theorem_4_2", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["statement"]}
@@ -67828,10 +67828,10 @@
 {"parent": "MoneyBurningTrade.IndependentSurplus.claim_A_2", "child": "MoneyBurningTrade_IndependentSurplus_Regions", "via": ["statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.claim_A_2", "child": "MoneyBurningTrade_IndependentSurplus_SeparationGrid", "via": ["statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.claim_A_2", "child": "SecondBestBT_IsSBB", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_3", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_3", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_3", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["statement"]}
-{"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_3", "child": "MoneyBurningTrade_IndependentSurplus_NormalizedMechanism", "via": ["statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_3", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_3", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_3", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_3", "child": "MoneyBurningTrade_IndependentSurplus_NormalizedMechanism", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_5", "child": "MoneyBurningTrade_IndependentSurplus_IsDSIC", "via": ["statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_5", "child": "MoneyBurningTrade_IndependentSurplus_IsIR", "via": ["statement"]}
 {"parent": "MoneyBurningTrade.IndependentSurplus.lemma_4_5", "child": "MoneyBurningTrade_IndependentSurplus_IsWBB", "via": ["statement"]}
@@ -68744,26 +68744,26 @@
 {"parent": "MonoidProdQ.adv_lower_bound", "child": "MonoidProdQ_advPm", "via": ["statement"]}
 {"parent": "MonoidProdQ.adv_lower_bound", "child": "MonoidProdQ_prodMap", "via": ["statement"]}
 {"parent": "MonoidProdQ.adv_lower_bound", "child": "MonoidProdQ_productBreadth", "via": ["statement"]}
-{"parent": "MonoidProdQ.core_prefix_word", "child": "MonoidProdQ_IsAperiodic", "via": ["statement"]}
-{"parent": "MonoidProdQ.core_prefix_word", "child": "MonoidProdQ_productBreadth", "via": ["statement"]}
+{"parent": "MonoidProdQ.core_prefix_word", "child": "MonoidProdQ_IsAperiodic", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.core_prefix_word", "child": "MonoidProdQ_productBreadth", "via": ["solution", "statement"]}
 {"parent": "MonoidProdQ.dual_certifies_adv", "child": "MonoidProdQ_DualFeasible", "via": ["statement"]}
 {"parent": "MonoidProdQ.dual_certifies_adv", "child": "MonoidProdQ_advPm", "via": ["statement"]}
 {"parent": "MonoidProdQ.dual_certifies_adv", "child": "MonoidProdQ_dualCost", "via": ["statement"]}
 {"parent": "MonoidProdQ.eq_2", "child": "MonoidProdQ_Q13", "via": ["statement"]}
 {"parent": "MonoidProdQ.eq_2", "child": "MonoidProdQ_advPm", "via": ["statement"]}
-{"parent": "MonoidProdQ.lemma_20", "child": "MonoidProdQ_IsAperiodic", "via": ["statement"]}
-{"parent": "MonoidProdQ.lemma_20", "child": "MonoidProdQ_kappaG", "via": ["statement"]}
-{"parent": "MonoidProdQ.lemma_20", "child": "MonoidProdQ_productBreadth", "via": ["statement"]}
+{"parent": "MonoidProdQ.lemma_20", "child": "MonoidProdQ_IsAperiodic", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.lemma_20", "child": "MonoidProdQ_kappaG", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.lemma_20", "child": "MonoidProdQ_productBreadth", "via": ["solution", "statement"]}
 {"parent": "MonoidProdQ.lemma_9", "child": "MonoidProdQ_IsAperiodic", "via": ["solution", "statement"]}
-{"parent": "MonoidProdQ.proposition_19", "child": "MonoidProdQ_IsAperiodic", "via": ["statement"]}
-{"parent": "MonoidProdQ.proposition_19", "child": "MonoidProdQ_IsJTrivial", "via": ["statement"]}
-{"parent": "MonoidProdQ.proposition_19", "child": "MonoidProdQ_IsLTrivial", "via": ["statement"]}
-{"parent": "MonoidProdQ.proposition_19", "child": "MonoidProdQ_IsRTrivial", "via": ["statement"]}
-{"parent": "MonoidProdQ.subset_product_summary", "child": "MonoidProdQ_IncrementalSummary_HasEssWidthLE", "via": ["statement"]}
-{"parent": "MonoidProdQ.subset_product_summary", "child": "MonoidProdQ_IsAperiodic", "via": ["statement"]}
-{"parent": "MonoidProdQ.subset_product_summary", "child": "MonoidProdQ_prodMap", "via": ["statement"]}
-{"parent": "MonoidProdQ.subset_product_summary", "child": "MonoidProdQ_productBreadth", "via": ["statement"]}
-{"parent": "MonoidProdQ.subset_product_summary", "child": "MonoidProdQ_subsetProd", "via": ["statement"]}
+{"parent": "MonoidProdQ.proposition_19", "child": "MonoidProdQ_IsAperiodic", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.proposition_19", "child": "MonoidProdQ_IsJTrivial", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.proposition_19", "child": "MonoidProdQ_IsLTrivial", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.proposition_19", "child": "MonoidProdQ_IsRTrivial", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.subset_product_summary", "child": "MonoidProdQ_IncrementalSummary_HasEssWidthLE", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.subset_product_summary", "child": "MonoidProdQ_IsAperiodic", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.subset_product_summary", "child": "MonoidProdQ_prodMap", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.subset_product_summary", "child": "MonoidProdQ_productBreadth", "via": ["solution", "statement"]}
+{"parent": "MonoidProdQ.subset_product_summary", "child": "MonoidProdQ_subsetProd", "via": ["solution", "statement"]}
 {"parent": "MonoidProdQ.theorem_14", "child": "MonoidProdQ_IncrementalSummary_HasEssWidthLE", "via": ["statement"]}
 {"parent": "MonoidProdQ.theorem_14", "child": "MonoidProdQ_Q13", "via": ["statement"]}
 {"parent": "MonoidProdQ.theorem_14", "child": "MonoidProdQ_advPm", "via": ["statement"]}
@@ -70999,7 +70999,7 @@
 {"parent": "MultiAllocToAlloc.Subadditive.theorem_13", "child": "MultiAllocToAlloc_Subadditive_PickingGame", "via": ["statement"]}
 {"parent": "MultiAllocToAlloc.Subadditive.theorem_13", "child": "MultiAllocToAlloc_Subadditive_Valuation", "via": ["statement"]}
 {"parent": "MultiAllocToAlloc_Subadditive_PickingGame", "child": "FairShares_gameVal", "via": ["statement"]}
-{"parent": "MultiChoiceSecretary.Alg.binomial_min_bound", "child": "MultiChoiceSecretary_Alg_Setting", "via": ["statement"]}
+{"parent": "MultiChoiceSecretary.Alg.binomial_min_bound", "child": "MultiChoiceSecretary_Alg_Setting", "via": ["solution", "statement"]}
 {"parent": "MultiChoiceSecretary.Alg.card_inter_top_binomial", "child": "MultiChoiceSecretary_Alg_Setting", "via": ["solution", "statement"]}
 {"parent": "MultiChoiceSecretary.Alg.combine_estimates", "child": "MultiChoiceSecretary_Alg_Setting", "via": ["solution", "statement"]}
 {"parent": "MultiChoiceSecretary.Alg.expected_abs_q_sub_le_sqrt", "child": "MultiChoiceSecretary_Alg_Setting", "via": ["statement"]}
@@ -71141,19 +71141,19 @@
 {"parent": "MultiCorrectPAC.Demo.corollary_26", "child": "MultiCorrectPAC_Demo_Dimensions", "via": ["statement"]}
 {"parent": "MultiCorrectPAC.Demo.corollary_26", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["statement"]}
 {"parent": "MultiCorrectPAC.Demo.corollary_26", "child": "MultiCorrectPAC_Demo_Learning", "via": ["statement"]}
-{"parent": "MultiCorrectPAC.Demo.lemma_11", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["statement"]}
-{"parent": "MultiCorrectPAC.Demo.lemma_11", "child": "MultiCorrectPAC_Demo_Learning", "via": ["statement"]}
+{"parent": "MultiCorrectPAC.Demo.lemma_11", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["solution", "statement"]}
+{"parent": "MultiCorrectPAC.Demo.lemma_11", "child": "MultiCorrectPAC_Demo_Learning", "via": ["solution", "statement"]}
 {"parent": "MultiCorrectPAC.Demo.lemma_21", "child": "MultiCorrectPAC_Demo_Counting", "via": ["statement"]}
 {"parent": "MultiCorrectPAC.Demo.lemma_21", "child": "MultiCorrectPAC_Demo_Dimensions", "via": ["statement"]}
 {"parent": "MultiCorrectPAC.Demo.lemma_21", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["statement"]}
-{"parent": "MultiCorrectPAC.Demo.lemma_37", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["statement"]}
-{"parent": "MultiCorrectPAC.Demo.lemma_37", "child": "MultiCorrectPAC_Demo_Learning", "via": ["statement"]}
+{"parent": "MultiCorrectPAC.Demo.lemma_37", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["solution", "statement"]}
+{"parent": "MultiCorrectPAC.Demo.lemma_37", "child": "MultiCorrectPAC_Demo_Learning", "via": ["solution", "statement"]}
 {"parent": "MultiCorrectPAC.Demo.lemma_40", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["statement"]}
 {"parent": "MultiCorrectPAC.Demo.lemma_40", "child": "MultiCorrectPAC_Demo_Learning", "via": ["statement"]}
-{"parent": "MultiCorrectPAC.Demo.lemma_8", "child": "MultiCorrectPAC_Demo_Dimensions", "via": ["statement"]}
-{"parent": "MultiCorrectPAC.Demo.lemma_8", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["statement"]}
-{"parent": "MultiCorrectPAC.Demo.lemma_9", "child": "MultiCorrectPAC_Demo_Dimensions", "via": ["statement"]}
-{"parent": "MultiCorrectPAC.Demo.lemma_9", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["statement"]}
+{"parent": "MultiCorrectPAC.Demo.lemma_8", "child": "MultiCorrectPAC_Demo_Dimensions", "via": ["solution", "statement"]}
+{"parent": "MultiCorrectPAC.Demo.lemma_8", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["solution", "statement"]}
+{"parent": "MultiCorrectPAC.Demo.lemma_9", "child": "MultiCorrectPAC_Demo_Dimensions", "via": ["solution", "statement"]}
+{"parent": "MultiCorrectPAC.Demo.lemma_9", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["solution", "statement"]}
 {"parent": "MultiCorrectPAC.Demo.theorem_16", "child": "MultiCorrectPAC_Demo_Dimensions", "via": ["statement"]}
 {"parent": "MultiCorrectPAC.Demo.theorem_16", "child": "MultiCorrectPAC_Demo_Hypotheses", "via": ["statement"]}
 {"parent": "MultiCorrectPAC.Demo.theorem_16", "child": "MultiCorrectPAC_Demo_Learning", "via": ["statement"]}
@@ -71205,19 +71205,19 @@
 {"parent": "MultiInterm_Compete_Efficiency", "child": "MultiInterm_Compete_Equilibrium", "via": ["statement"]}
 {"parent": "MultiInterm_Compete_Equilibrium", "child": "MultiInterm_Compete_CompositeGame", "via": ["statement"]}
 {"parent": "MultiInterm_Compete_ValueDistribution", "child": "DSICCompComp_IsRegular", "via": ["statement"]}
-{"parent": "MultiIssueMediation.adjacent_individuallyRational_efficient", "child": "MultiIssueMediation_AdjacentRule", "via": ["statement"]}
-{"parent": "MultiIssueMediation.adjacent_strategyProof", "child": "MultiIssueMediation_AdjacentRule", "via": ["statement"]}
+{"parent": "MultiIssueMediation.adjacent_individuallyRational_efficient", "child": "MultiIssueMediation_AdjacentRule", "via": ["solution", "statement"]}
+{"parent": "MultiIssueMediation.adjacent_strategyProof", "child": "MultiIssueMediation_AdjacentRule", "via": ["solution", "statement"]}
 {"parent": "MultiIssueMediation.consistent_orderings_richness", "child": "MultiIssueMediation_MediationRule", "via": ["statement"]}
 {"parent": "MultiIssueMediation.consistent_orderings_richness", "child": "MultiIssueMediation_UnanimousStep", "via": ["statement"]}
-{"parent": "MultiIssueMediation.exists_precedence_order", "child": "MultiIssueMediation_RuleGeometry", "via": ["statement"]}
+{"parent": "MultiIssueMediation.exists_precedence_order", "child": "MultiIssueMediation_RuleGeometry", "via": ["solution", "statement"]}
 {"parent": "MultiIssueMediation.lemma_1", "child": "MultiIssueMediation_RuleGeometry", "via": ["statement"]}
 {"parent": "MultiIssueMediation.lemma_2", "child": "MultiIssueMediation_RuleGeometry", "via": ["statement"]}
 {"parent": "MultiIssueMediation.lemma_3", "child": "MultiIssueMediation_RuleGeometry", "via": ["statement"]}
 {"parent": "MultiIssueMediation.lemma_4", "child": "MultiIssueMediation_RuleGeometry", "via": ["statement"]}
 {"parent": "MultiIssueMediation.lemma_5", "child": "MultiIssueMediation_RuleGeometry", "via": ["statement"]}
 {"parent": "MultiIssueMediation.lemma_6", "child": "MultiIssueMediation_RuleGeometry", "via": ["statement"]}
-{"parent": "MultiIssueMediation.part_i", "child": "MultiIssueMediation_MediationRule", "via": ["statement"]}
-{"parent": "MultiIssueMediation.part_ii", "child": "MultiIssueMediation_MediationRule", "via": ["statement"]}
+{"parent": "MultiIssueMediation.part_i", "child": "MultiIssueMediation_MediationRule", "via": ["solution", "statement"]}
+{"parent": "MultiIssueMediation.part_ii", "child": "MultiIssueMediation_MediationRule", "via": ["solution", "statement"]}
 {"parent": "MultiIssueMediation.theorem_1", "child": "MultiIssueMediation.adjacent_individuallyRational_efficient", "via": ["solution"]}
 {"parent": "MultiIssueMediation.theorem_1", "child": "MultiIssueMediation.adjacent_strategyProof", "via": ["solution"]}
 {"parent": "MultiIssueMediation.theorem_1", "child": "MultiIssueMediation.exists_precedence_order", "via": ["solution"]}
@@ -72146,11 +72146,11 @@
 {"parent": "MultiSelectPandora.lemma_3_29", "child": "MultiSelectPandora_Inst", "via": ["statement"]}
 {"parent": "MultiSelectPandora.lemma_3_29", "child": "MultiSelectPandora_Inst_Valid", "via": ["statement"]}
 {"parent": "MultiSelectPandora.lemma_3_29", "child": "MultiSelectPandora_OPT", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_7", "child": "MultiSelectPandora_DPData_value", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_7", "child": "MultiSelectPandora_Inst", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_7", "child": "MultiSelectPandora_Inst_Valid", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_7", "child": "MultiSelectPandora_Inst_dp", "via": ["statement"]}
-{"parent": "MultiSelectPandora.lemma_3_7", "child": "MultiSelectPandora_IsSortedState", "via": ["statement"]}
+{"parent": "MultiSelectPandora.lemma_3_7", "child": "MultiSelectPandora_DPData_value", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_7", "child": "MultiSelectPandora_Inst", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_7", "child": "MultiSelectPandora_Inst_Valid", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_7", "child": "MultiSelectPandora_Inst_dp", "via": ["solution", "statement"]}
+{"parent": "MultiSelectPandora.lemma_3_7", "child": "MultiSelectPandora_IsSortedState", "via": ["solution", "statement"]}
 {"parent": "MultiSelectPandora.lemma_3_8", "child": "MultiSelectPandora_Inst", "via": ["statement"]}
 {"parent": "MultiSelectPandora.lemma_3_8", "child": "MultiSelectPandora_Inst_Valid", "via": ["statement"]}
 {"parent": "MultiSelectPandora.lemma_3_8", "child": "MultiSelectPandora_Inst_mean", "via": ["statement"]}
@@ -72603,13 +72603,13 @@
 {"parent": "MultiStoreAssort.Pricing.theorem6_full_assortment_markup", "child": "MultiStoreAssort_Pricing_Model", "via": ["solution", "statement"]}
 {"parent": "MultiStoreAssort.Pricing.theta_exists_unique", "child": "MultiStoreAssort_Pricing_Model", "via": ["solution", "statement"]}
 {"parent": "MultiStoreAssort.SMR.proposition2_omnichannel", "child": "MultiStoreAssort_SMR_Model", "via": ["statement"]}
-{"parent": "MultiStoreAssort.SMR.propositionA1_threshold", "child": "MultiStoreAssort_SMR_Model", "via": ["statement"]}
-{"parent": "MultiStoreAssort.SMR.propositionA2_monotone", "child": "MultiStoreAssort_SMR_Model", "via": ["statement"]}
+{"parent": "MultiStoreAssort.SMR.propositionA1_threshold", "child": "MultiStoreAssort_SMR_Model", "via": ["solution", "statement"]}
+{"parent": "MultiStoreAssort.SMR.propositionA2_monotone", "child": "MultiStoreAssort_SMR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiStoreAssort.SMR.stilde_exists", "child": "MultiStoreAssort_SMR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiStoreAssort.SMR.storeRevM_eq_revA1", "child": "MultiStoreAssort_SMR_Model", "via": ["solution", "statement"]}
-{"parent": "MultiStoreAssort.SMR.storewise_bound", "child": "MultiStoreAssort_SMR_Model", "via": ["statement"]}
+{"parent": "MultiStoreAssort.SMR.storewise_bound", "child": "MultiStoreAssort_SMR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiStoreAssort.SMR.theorem1_smr_optimal", "child": "MultiStoreAssort_SMR_Model", "via": ["solution", "statement"]}
-{"parent": "MultiStoreAssort.SMR.theorem5a_sqr_ge_smr", "child": "MultiStoreAssort_SMR_Model", "via": ["statement"]}
+{"parent": "MultiStoreAssort.SMR.theorem5a_sqr_ge_smr", "child": "MultiStoreAssort_SMR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiStoreAssort.SQR.claimB1_card_antitone", "child": "MultiStoreAssort_SQR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiStoreAssort.SQR.eqB4_case1", "child": "MultiStoreAssort_SQR_Model", "via": ["solution", "statement"]}
 {"parent": "MultiStoreAssort.SQR.eqB5_case2", "child": "MultiStoreAssort_SQR_Model", "via": ["solution", "statement"]}
@@ -97649,8 +97649,8 @@
 {"parent": "Nash1950_Countering_Setting", "child": "agt_games", "via": ["statement"]}
 {"parent": "NashAmplification.Filtering.Supplement.theorem_4_1", "child": "NashAmplification_Filtering_Supplement_Solvers", "via": ["statement"]}
 {"parent": "NashAmplification.Filtering.lemma_2_1", "child": "NashAmplification_Filtering_Model", "via": ["statement"]}
-{"parent": "NashAmplification.Filtering.lemma_2_2", "child": "NashAmplification_Filtering_Filter", "via": ["statement"]}
-{"parent": "NashAmplification.Filtering.lemma_2_3", "child": "NashAmplification_Filtering_Filter", "via": ["statement"]}
+{"parent": "NashAmplification.Filtering.lemma_2_2", "child": "NashAmplification_Filtering_Filter", "via": ["solution", "statement"]}
+{"parent": "NashAmplification.Filtering.lemma_2_3", "child": "NashAmplification_Filtering_Filter", "via": ["solution", "statement"]}
 {"parent": "NashAmplification.Filtering.lemma_2_4", "child": "NashAmplification_Filtering_Process", "via": ["statement"]}
 {"parent": "NashAmplification.Filtering.lemma_2_6", "child": "NashAmplification_Filtering_Errors", "via": ["statement"]}
 {"parent": "NashAmplification.Filtering.lemma_3_1", "child": "NashAmplification_Filtering_Process", "via": ["statement"]}
@@ -98120,8 +98120,8 @@
 {"parent": "NashWilliams61.TreePacking.lemma_4", "child": "NagamochiIbaraki_EdgeConn_Multigraph", "via": ["statement"]}
 {"parent": "NashWilliams61.TreePacking.lemma_4", "child": "NashWilliams61_TreePacking_Fusions", "via": ["statement"]}
 {"parent": "NashWilliams61.TreePacking.lemma_4", "child": "NashWilliams61_TreePacking_Graphs", "via": ["statement"]}
-{"parent": "NashWilliams61.TreePacking.lemma_5", "child": "NagamochiIbaraki_EdgeConn_Multigraph", "via": ["statement"]}
-{"parent": "NashWilliams61.TreePacking.lemma_5", "child": "NashWilliams61_TreePacking_Graphs", "via": ["statement"]}
+{"parent": "NashWilliams61.TreePacking.lemma_5", "child": "NagamochiIbaraki_EdgeConn_Multigraph", "via": ["solution", "statement"]}
+{"parent": "NashWilliams61.TreePacking.lemma_5", "child": "NashWilliams61_TreePacking_Graphs", "via": ["solution", "statement"]}
 {"parent": "NashWilliams61.TreePacking.lemma_6", "child": "NagamochiIbaraki_EdgeConn_Multigraph", "via": ["statement"]}
 {"parent": "NashWilliams61.TreePacking.lemma_6", "child": "NashWilliams61_TreePacking_Graphs", "via": ["statement"]}
 {"parent": "NashWilliams61.TreePacking.star", "child": "NagamochiIbaraki_EdgeConn_Multigraph", "via": ["solution", "statement"]}
@@ -98129,8 +98129,8 @@
 {"parent": "NashWilliams61.TreePacking.star", "child": "NashWilliams61_TreePacking_Graphs", "via": ["solution", "statement"]}
 {"parent": "NashWilliams61.TreePacking.theorem_1", "child": "NagamochiIbaraki_EdgeConn_Multigraph", "via": ["statement"]}
 {"parent": "NashWilliams61.TreePacking.theorem_1", "child": "NashWilliams61_TreePacking_Graphs", "via": ["solution", "statement"]}
-{"parent": "NashWilliams61.TreePacking.theorem_1_necessity", "child": "NagamochiIbaraki_EdgeConn_Multigraph", "via": ["statement"]}
-{"parent": "NashWilliams61.TreePacking.theorem_1_necessity", "child": "NashWilliams61_TreePacking_Graphs", "via": ["statement"]}
+{"parent": "NashWilliams61.TreePacking.theorem_1_necessity", "child": "NagamochiIbaraki_EdgeConn_Multigraph", "via": ["solution", "statement"]}
+{"parent": "NashWilliams61.TreePacking.theorem_1_necessity", "child": "NashWilliams61_TreePacking_Graphs", "via": ["solution", "statement"]}
 {"parent": "NashWilliams61_TreePacking_Couples", "child": "NagamochiIbaraki_EdgeConn_Multigraph", "via": ["statement"]}
 {"parent": "NashWilliams61_TreePacking_Couples", "child": "NashWilliams61_TreePacking_Graphs", "via": ["statement"]}
 {"parent": "NashWilliams61_TreePacking_Fusions", "child": "NagamochiIbaraki_EdgeConn_Multigraph", "via": ["statement"]}

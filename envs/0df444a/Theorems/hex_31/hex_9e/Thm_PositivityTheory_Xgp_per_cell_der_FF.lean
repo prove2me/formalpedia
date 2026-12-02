@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9e.Thm_PositivityTheory_Xgp_per_cell_der_FF
 -- name    : PositivityTheory.Xgp.per_cell.der_FF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T09:53:04.173089+00:00
 -- url     : https://prove2.me/theorems/319e34f6-6162-55b3-be2c-e1676c04dab6

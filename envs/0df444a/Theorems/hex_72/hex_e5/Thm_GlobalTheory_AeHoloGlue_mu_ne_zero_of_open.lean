@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e5.Thm_GlobalTheory_AeHoloGlue_mu_ne_zero_of_open
 -- name    : GlobalTheory.AeHoloGlue.mu_ne_zero_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:13:08.66111+00:00
 -- url     : https://prove2.me/theorems/72e5ddda-de3f-53f7-b52e-3a807a6c2d49

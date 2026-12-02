@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_59.Thm_QAlgorithms_Papers_Independent_Intakethird100_P03_random_bit_simulation
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P03.random_bit_simulation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T03:58:22.512387+00:00
 -- url     : https://prove2.me/theorems/2c59c52d-729d-4116-a2ee-515b8b064b47

@@ -1,0 +1,32 @@
+-- Prove2me | Theorems.hex_1b.hex_51.Thm_UnitaryProducts_PaperProof_integral_abs_centered_half
+-- name    : UnitaryProducts.PaperProof.integral_abs_centered_half
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-12-01T15:21:05.26716+00:00
+-- url     : https://prove2.me/theorems/1b510406-6825-5eca-80c8-9f8a1c5eefb2
+-- title:
+--   Paper Proof: integral abs centered half
+-- statement:
+--   The scalar integral responsible for the coefficient one quarter.
+--
+--   Source: https://github.com/mjarret/products-of-unitaries-lean/blob/e466af3c130b08e9f6376fe0bc7f4d04f47ad0a6/UnitaryProducts/PaperProof/CenteredDuhamel.lean#L223-L237
+-- source:
+--   https://github.com/mjarret/products-of-unitaries-lean/blob/e466af3c130b08e9f6376fe0bc7f4d04f47ad0a6/UnitaryProducts/PaperProof/CenteredDuhamel.lean#L223-L237
+
+module
+public import Definitions.hex_16.hex_a8.Def_UnitaryProducts_Walks_LogarithmDerivative
+public import Mathlib.MeasureTheory.Function.JacobianOneDim
+public import Definitions.hex_83.hex_25.Def_UnitaryProducts_PaperProof_CenteredDuhamel
+set_option autoImplicit true
+@[expose] public section
+public section
+noncomputable section
+open Complex Real Set Filter MeasureTheory Matrix
+open scoped Topology Matrix.Norms.L2Operator
+open UnitaryProducts UnitaryProducts.Corrector
+open UnitaryProducts UnitaryProducts.PaperProof
+variable {d : ℕ}
+local notation "𝕄" => Matrix (Fin d) (Fin d) ℂ
+
+theorem UnitaryProducts.PaperProof.integral_abs_centered_half :
+    (∫ τ in (-1 / 2 : ℝ)..(1 / 2 : ℝ), |τ|) = 1 / 4 := by sorry

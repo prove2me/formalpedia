@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9d.Thm_Formalism_L2_Col_twistPolynomial_eval_point
 -- name    : Formalism.L2.Col.twistPolynomial_eval_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:11:38.225236+00:00
 -- url     : https://prove2.me/theorems/e19d8563-b1ed-5940-baaf-bd2b163b7503

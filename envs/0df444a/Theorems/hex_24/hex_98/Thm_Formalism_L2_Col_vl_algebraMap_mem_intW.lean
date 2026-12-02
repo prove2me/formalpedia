@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_98.Thm_Formalism_L2_Col_vl_algebraMap_mem_intW
 -- name    : Formalism.L2.Col.vl_algebraMap_mem_intW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:11:29.682922+00:00
 -- url     : https://prove2.me/theorems/2498bbab-4cee-5b82-ad14-7a0244d7f9b0

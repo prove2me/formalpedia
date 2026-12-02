@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_50.Thm_GlobalTheory_T_exists_geometricTest_map_classicalPoint
 -- name    : GlobalTheory.T.exists_geometricTest_map_classicalPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:33:52.454155+00:00
 -- url     : https://prove2.me/theorems/f950f9f0-5c81-5da8-9905-bdbd95e0ec26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_4a.Thm_GlobalTheory_FinalJoin_concl_of_inputs4
 -- name    : GlobalTheory.FinalJoin.concl_of_inputs4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:37:20.314715+00:00
 -- url     : https://prove2.me/theorems/444a7cf8-b0b1-5be9-a4f6-86fe87adf3ab

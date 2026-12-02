@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_59.Thm_GroundTheory_Global_RationalSymbol_padicRingEquiv_finiteProj
 -- name    : GroundTheory.Global.RationalSymbol.padicRingEquiv_finiteProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:48:40.236199+00:00
 -- url     : https://prove2.me/theorems/ff59693e-b0bd-5a31-aee3-dace10d7ab88

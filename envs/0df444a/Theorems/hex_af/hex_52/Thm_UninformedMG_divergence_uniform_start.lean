@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_52.Thm_UninformedMG_divergence_uniform_start
 -- name    : UninformedMG.divergence_uniform_start
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T01:41:27.660714+00:00
 -- url     : https://prove2.me/theorems/af5258da-bbae-4836-93c9-155a15e149da

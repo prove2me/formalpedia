@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bd.Thm_Arxiv1803_10134_quasi_mode_expansion
 -- name    : Arxiv1803_10134.quasi_mode_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:10:32.004274+00:00
 -- url     : https://prove2.me/theorems/6dbdc40b-d191-4d1e-9e25-d7b9959d3d14

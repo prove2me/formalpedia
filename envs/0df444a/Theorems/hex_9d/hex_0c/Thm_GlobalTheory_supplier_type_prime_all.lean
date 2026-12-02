@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0c.Thm_GlobalTheory_supplier_type_prime_all
 -- name    : GlobalTheory.supplier_type_prime_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:15:21.195256+00:00
 -- url     : https://prove2.me/theorems/9d0c8405-cdb6-59a3-b438-0513bcd64a77

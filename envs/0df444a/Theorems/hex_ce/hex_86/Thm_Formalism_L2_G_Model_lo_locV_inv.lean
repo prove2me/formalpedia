@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_86.Thm_Formalism_L2_G_Model_lo_locV_inv
 -- name    : Formalism.L2.G.Model.lo_locV_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:16:14.285056+00:00
 -- url     : https://prove2.me/theorems/ce86cb20-140e-5bad-a7a7-952e93fa97a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d6.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_qReflPow_of
 -- name    : PI.UnitaryGroupMassFormula.AdIndexEq.qReflPow_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T05:40:59.010811+00:00
 -- url     : https://prove2.me/theorems/fdd6adc9-6248-4e34-80eb-b1b8e160dd6f

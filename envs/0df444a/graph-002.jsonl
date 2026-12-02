@@ -572,14 +572,14 @@
 {"parent": "BestBothWorlds_SAO_Exp3P", "child": "BestBothWorlds_SAO_Interaction", "via": ["statement"]}
 {"parent": "BestBothWorlds_SAO_RunNotation", "child": "BestBothWorlds_SAO_Algorithm", "via": ["statement"]}
 {"parent": "BestBothWorlds_SAO_RunNotation", "child": "BestBothWorlds_SAO_Interaction", "via": ["statement"]}
-{"parent": "BetheKS.appF_frobenius_bound", "child": "BetheKS_outlierSpace", "via": ["statement"]}
+{"parent": "BetheKS.appF_frobenius_bound", "child": "BetheKS_outlierSpace", "via": ["solution", "statement"]}
 {"parent": "BetheKS.appF_joint_limits", "child": "BetheKS_HasProjProperty", "via": ["statement"]}
 {"parent": "BetheKS.appF_joint_limits", "child": "BetheKS_roundingAlg", "via": ["statement"]}
 {"parent": "BetheKS.corollary_5_4", "child": "BetheKS_transferOp", "via": ["statement"]}
 {"parent": "BetheKS.corollary_5_4", "child": "BetheKS_treeVertexField", "via": ["statement"]}
-{"parent": "BetheKS.lemma_3_2", "child": "BetheKS_cavityIter", "via": ["statement"]}
-{"parent": "BetheKS.lemma_A_3", "child": "BetheKS_GWTree", "via": ["statement"]}
-{"parent": "BetheKS.lemma_A_3", "child": "BetheKS_cavityIter", "via": ["statement"]}
+{"parent": "BetheKS.lemma_3_2", "child": "BetheKS_cavityIter", "via": ["solution", "statement"]}
+{"parent": "BetheKS.lemma_A_3", "child": "BetheKS_GWTree", "via": ["solution", "statement"]}
+{"parent": "BetheKS.lemma_A_3", "child": "BetheKS_cavityIter", "via": ["solution", "statement"]}
 {"parent": "BetheKS.lemma_A_4", "child": "BetheKS_GWTree", "via": ["statement"]}
 {"parent": "BetheKS.lemma_D_2", "child": "BetheKS_vertexFieldGraph", "via": ["statement"]}
 {"parent": "BetheKS.lemma_D_4", "child": "BetheKS_vertexFieldGraph", "via": ["statement"]}
@@ -591,7 +591,7 @@
 {"parent": "BetheKS.lemma_D_7", "child": "BetheKS_treeVertexField", "via": ["statement"]}
 {"parent": "BetheKS.lemma_E_1", "child": "BetheKS_sbmProb", "via": ["statement"]}
 {"parent": "BetheKS.lemma_E_1", "child": "BetheKS_treeVertexField", "via": ["statement"]}
-{"parent": "BetheKS.observation_4_2", "child": "BetheKS_GWTree", "via": ["statement"]}
+{"parent": "BetheKS.observation_4_2", "child": "BetheKS_GWTree", "via": ["solution", "statement"]}
 {"parent": "BetheKS.proposition_4_4", "child": "BetheKS_cavityIter", "via": ["statement"]}
 {"parent": "BetheKS.proposition_4_4", "child": "BetheKS_transferOp", "via": ["statement"]}
 {"parent": "BetheKS.proposition_4_5", "child": "BetheKS_cavityIter", "via": ["statement"]}
@@ -609,8 +609,8 @@
 {"parent": "BetheKS.proposition_7_2", "child": "BetheKS_treeVertexField", "via": ["statement"]}
 {"parent": "BetheKS.ref12_corollary_3_4", "child": "BetheKS_betheHessian", "via": ["statement"]}
 {"parent": "BetheKS.ref12_corollary_3_4", "child": "BetheKS_sbmProb", "via": ["statement"]}
-{"parent": "BetheKS.sec4_hatL_norm", "child": "BetheKS_cavityIter", "via": ["statement"]}
-{"parent": "BetheKS.sec4_hatL_norm", "child": "BetheKS_transferOp", "via": ["statement"]}
+{"parent": "BetheKS.sec4_hatL_norm", "child": "BetheKS_cavityIter", "via": ["solution", "statement"]}
+{"parent": "BetheKS.sec4_hatL_norm", "child": "BetheKS_transferOp", "via": ["solution", "statement"]}
 {"parent": "BetheKS.theorem_2_2", "child": "BetheKS_HasProjProperty", "via": ["statement"]}
 {"parent": "BetheKS.theorem_2_2_ai_formula", "child": "BetheKS_transferOp", "via": ["statement"]}
 {"parent": "BetheKS.theorem_2_2_ai_formula", "child": "BetheKS_treeVertexField", "via": ["statement"]}
@@ -13693,7 +13693,7 @@
 {"parent": "BipartiteMatchingHT.Delay.lemma_1", "child": "BipartiteMatchingHT_Delay_Aggregates", "via": ["statement"]}
 {"parent": "BipartiteMatchingHT.Delay.lemma_2", "child": "BipartiteMatchingHT_Delay_Aggregates", "via": ["statement"]}
 {"parent": "BipartiteMatchingHT.Delay.lemma_3", "child": "BipartiteMatchingHT_Delay_Aggregates", "via": ["statement"]}
-{"parent": "BipartiteMatchingHT.Delay.lemma_4", "child": "BipartiteMatchingHT_Delay_Aggregates", "via": ["statement"]}
+{"parent": "BipartiteMatchingHT.Delay.lemma_4", "child": "BipartiteMatchingHT_Delay_Aggregates", "via": ["solution", "statement"]}
 {"parent": "BipartiteMatchingHT.Delay.lemma_5", "child": "BipartiteMatchingHT_Delay_Aggregates", "via": ["statement"]}
 {"parent": "BipartiteMatchingHT.Delay.lemma_6", "child": "BipartiteMatchingHT_Delay_Aggregates", "via": ["statement"]}
 {"parent": "BipartiteMatchingHT.Delay.lemma_8", "child": "BipartiteMatchingHT_Delay_Aggregates", "via": ["statement"]}
@@ -13709,7 +13709,7 @@
 {"parent": "BipartiteMatchingHT_Delay_Queue", "child": "BipartiteMatchingHT_Delay_Primitives", "via": ["statement"]}
 {"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_2", "child": "BipartiteVRM_Competitive_Supplement_Paths", "via": ["statement"]}
 {"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_3", "child": "BipartiteVRM_Competitive_Supplement_Paths", "via": ["statement"]}
-{"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_4", "child": "BipartiteVRM_Competitive_Supplement_Paths", "via": ["statement"]}
+{"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_4", "child": "BipartiteVRM_Competitive_Supplement_Paths", "via": ["solution", "statement"]}
 {"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_5", "child": "BipartiteVRM_Competitive_Supplement_Specifications", "via": ["statement"]}
 {"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_6", "child": "BipartiteVRM_Competitive_Supplement_Specifications", "via": ["statement"]}
 {"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_7", "child": "BipartiteVRM_Competitive_Supplement_Specifications", "via": ["statement"]}
@@ -19973,7 +19973,7 @@
 {"parent": "BlindProphetSec.Blind.lemma_3_3", "child": "BlindProphetSec_Blind_Setting", "via": ["solution", "statement"]}
 {"parent": "BlindProphetSec.Blind.lemma_4_1", "child": "BlindProphetSec_Blind_Setting", "via": ["solution", "statement"]}
 {"parent": "BlindProphetSec.Blind.lemma_4_2", "child": "BlindProphetSec_Blind_Setting", "via": ["solution", "statement"]}
-{"parent": "BlindProphetSec.Blind.lemma_4_3", "child": "BlindProphetSec_Blind_Setting", "via": ["statement"]}
+{"parent": "BlindProphetSec.Blind.lemma_4_3", "child": "BlindProphetSec_Blind_Setting", "via": ["solution", "statement"]}
 {"parent": "BlindProphetSec.Blind.theorem_1_1", "child": "BlindProphetSec.Blind.corollary_4_4", "via": ["solution"]}
 {"parent": "BlindProphetSec.Blind.theorem_1_1", "child": "BlindProphetSec_Blind_Setting", "via": ["solution", "statement"]}
 {"parent": "BlindProphetSec.Upper.expected_max_hard", "child": "BlindProphetSec_Upper_Setting", "via": ["solution", "statement"]}
@@ -22223,17 +22223,17 @@
 {"parent": "BookProof.BrstReducedTransfer.exactStates_le_physicalStates", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
 {"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_eq_inc", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_eq_inc", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
-{"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_eq_of_comm_explicit", "child": "ChapterBrstReducedTransfer", "via": ["statement"]}
+{"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_eq_of_comm_explicit", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_eq_of_comm_explicit", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
 {"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_inc", "child": "BookProof.BrstReducedTransfer.infDist_exactStates_eq_inc", "via": ["solution"]}
 {"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_inc", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_inc", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_inc", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_inc", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
-{"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit", "child": "ChapterBrstReducedTransfer", "via": ["statement"]}
-{"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit", "child": "ChapterStoneResolvent", "via": ["statement"]}
-{"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit", "child": "ChapterStoneUnitary", "via": ["statement"]}
+{"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
+{"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.mem_physicalStates", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.mem_physicalStates", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
 {"parent": "BookProof.BrstReducedTransfer.stoneTransfer_bijective", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
@@ -22254,18 +22254,18 @@
 {"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_inc", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_inc", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_inc", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
-{"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_of_comm_explicit", "child": "ChapterBrstReducedTransfer", "via": ["statement"]}
-{"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_of_comm_explicit", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_of_comm_explicit", "child": "ChapterStoneResolvent", "via": ["statement"]}
-{"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_of_comm_explicit", "child": "ChapterStoneUnitary", "via": ["statement"]}
+{"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_of_comm_explicit", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
+{"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_of_comm_explicit", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_of_comm_explicit", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.BrstReducedTransfer.stoneU_mem_physicalStates_of_comm_explicit", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_inc", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_inc", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_inc", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_inc", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
-{"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_of_comm_explicit", "child": "ChapterBrstReducedTransfer", "via": ["statement"]}
-{"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_of_comm_explicit", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_of_comm_explicit", "child": "ChapterStoneResolvent", "via": ["statement"]}
-{"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_of_comm_explicit", "child": "ChapterStoneUnitary", "via": ["statement"]}
+{"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_of_comm_explicit", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
+{"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_of_comm_explicit", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_of_comm_explicit", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.BrstReducedTransfer.stoneU_sub_mem_exactStates_of_comm_explicit", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.transfer_apply_transfer", "child": "BookProof.BrstReducedTransfer.transfer_comp", "via": ["solution"]}
 {"parent": "BookProof.BrstReducedTransfer.transfer_apply_transfer", "child": "ChapterBrstReducedTransfer", "via": ["solution", "statement"]}
 {"parent": "BookProof.BrstReducedTransfer.transfer_apply_transfer", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
@@ -23147,10 +23147,10 @@
 {"parent": "BookProof.ChapterA.cplxSub_isSubsystem", "child": "ChapterA1d", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterA.cplxify_commutes", "child": "ChapterA", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterA.cplxify_commutes", "child": "ChapterA2c", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterA.cxSystem_isCReal", "child": "ChapterA", "via": ["statement"]}
-{"parent": "BookProof.ChapterA.cxSystem_isCReal", "child": "ChapterA1", "via": ["statement"]}
-{"parent": "BookProof.ChapterA.cxSystem_isCReal", "child": "ChapterA1c", "via": ["statement"]}
-{"parent": "BookProof.ChapterA.cxSystem_isCReal", "child": "Complexification", "via": ["statement"]}
+{"parent": "BookProof.ChapterA.cxSystem_isCReal", "child": "ChapterA", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterA.cxSystem_isCReal", "child": "ChapterA1", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterA.cxSystem_isCReal", "child": "ChapterA1c", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterA.cxSystem_isCReal", "child": "Complexification", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterA.cxSystem_reducible_of_commuting_rImaginary", "child": "BookProof.ChapterA.rImagCx_commutes", "via": ["solution"]}
 {"parent": "BookProof.ChapterA.cxSystem_reducible_of_commuting_rImaginary", "child": "BookProof.ChapterA.rImagCx_sq", "via": ["solution"]}
 {"parent": "BookProof.ChapterA.cxSystem_reducible_of_commuting_rImaginary", "child": "BookProof.Complexification.Cx.smul_I", "via": ["solution"]}
@@ -24647,12 +24647,12 @@
 {"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_inc", "child": "ChapterLinftyMaximalAbelian", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_inc", "child": "ChapterLinftyMultiplication", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_inc", "child": "ChapterSpectralCommutant", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterAbelianCyclicCommutant", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterAbelianCyclicModel", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterAbelianGelfandModel", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterLinftyMaximalAbelian", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterLinftyMultiplication", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterSpectralCommutant", "via": ["statement"]}
+{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterAbelianCyclicCommutant", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterAbelianCyclicModel", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterAbelianGelfandModel", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterLinftyMaximalAbelian", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterLinftyMultiplication", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianCyclicCommutant.commutant_repSet_isCommutative_of_cyclic_explicit", "child": "ChapterSpectralCommutant", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianCyclicCommutant.commutesWithContMult_conjRepSymm", "child": "BookProof.ChapterAbelianCyclicModel.cyclicRepUnitary_intertwines", "via": ["solution"]}
 {"parent": "BookProof.ChapterAbelianCyclicCommutant.commutesWithContMult_conjRepSymm", "child": "ChapterAbelianCyclicCommutant", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianCyclicCommutant.commutesWithContMult_conjRepSymm", "child": "ChapterAbelianCyclicModel", "via": ["solution", "statement"]}
@@ -24708,8 +24708,8 @@
 {"parent": "BookProof.ChapterAbelianCyclicModel.cyclic_representation_multiplication_model_inc", "child": "BookProof.ChapterAbelianCyclicModel.isProbabilityMeasure_repMeasure", "via": ["solution"]}
 {"parent": "BookProof.ChapterAbelianCyclicModel.cyclic_representation_multiplication_model_inc", "child": "ChapterAbelianCyclicModel", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianCyclicModel.cyclic_representation_multiplication_model_inc", "child": "ChapterAbelianGelfandModel", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterAbelianCyclicModel.cyclic_representation_multiplication_model_of_cyclic_explicit", "child": "ChapterAbelianCyclicModel", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianCyclicModel.cyclic_representation_multiplication_model_of_cyclic_explicit", "child": "ChapterAbelianGelfandModel", "via": ["statement"]}
+{"parent": "BookProof.ChapterAbelianCyclicModel.cyclic_representation_multiplication_model_of_cyclic_explicit", "child": "ChapterAbelianCyclicModel", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianCyclicModel.cyclic_representation_multiplication_model_of_cyclic_explicit", "child": "ChapterAbelianGelfandModel", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianCyclicModel.integral_repMeasure", "child": "BookProof.ChapterAbelianGelfandModel.integral_stateMeasure", "via": ["solution"]}
 {"parent": "BookProof.ChapterAbelianCyclicModel.integral_repMeasure", "child": "ChapterAbelianCyclicModel", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianCyclicModel.integral_repMeasure", "child": "ChapterAbelianGelfandModel", "via": ["solution", "statement"]}
@@ -24749,8 +24749,8 @@
 {"parent": "BookProof.ChapterAbelianGelfandModel.exists_probabilityMeasure_of_state_inc", "child": "BookProof.ChapterAbelianGelfandModel.isProbabilityMeasure_stateMeasure", "via": ["solution"]}
 {"parent": "BookProof.ChapterAbelianGelfandModel.exists_probabilityMeasure_of_state_inc", "child": "ChapterAbelianGelfandModel", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianGelfandModel.exists_probabilityMeasure_of_state_inc", "child": "ChapterLinftyMultiplication", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterAbelianGelfandModel.exists_probabilityMeasure_of_state_of_positive_explicit", "child": "ChapterAbelianGelfandModel", "via": ["statement"]}
-{"parent": "BookProof.ChapterAbelianGelfandModel.exists_probabilityMeasure_of_state_of_positive_explicit", "child": "ChapterLinftyMultiplication", "via": ["statement"]}
+{"parent": "BookProof.ChapterAbelianGelfandModel.exists_probabilityMeasure_of_state_of_positive_explicit", "child": "ChapterAbelianGelfandModel", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterAbelianGelfandModel.exists_probabilityMeasure_of_state_of_positive_explicit", "child": "ChapterLinftyMultiplication", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianGelfandModel.gelfandModel_isometry", "child": "ChapterAbelianGelfandModel", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianGelfandModel.gelfandModel_isometry", "child": "ChapterLinftyMultiplication", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterAbelianGelfandModel.inner_oneVec_mulRep", "child": "BookProof.ChapterAbelianGelfandModel.oneVec_coeFn", "via": ["solution"]}
@@ -32662,11 +32662,11 @@
 {"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_harmonic", "child": "ChapterRadialLaplacian", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_harmonic", "child": "ChapterSolidHarmonic", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_harmonic", "child": "ChapterSolidHarmonicTools", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit", "child": "ChapterLaplacianProduct", "via": ["statement"]}
-{"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit", "child": "ChapterLegendrePolynomial", "via": ["statement"]}
-{"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit", "child": "ChapterRadialLaplacian", "via": ["statement"]}
-{"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit", "child": "ChapterSolidHarmonic", "via": ["statement"]}
-{"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit", "child": "ChapterSolidHarmonicTools", "via": ["statement"]}
+{"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit", "child": "ChapterLaplacianProduct", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit", "child": "ChapterLegendrePolynomial", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit", "child": "ChapterRadialLaplacian", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit", "child": "ChapterSolidHarmonic", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_frames_explicit", "child": "ChapterSolidHarmonicTools", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_inc", "child": "BookProof.ChapterSolidHarmonic.inner_e_spherePt_inc", "via": ["solution"]}
 {"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_inc", "child": "BookProof.ChapterSolidHarmonic.inner_u_spherePt_inc", "via": ["solution"]}
 {"parent": "BookProof.ChapterSolidHarmonic.solidHarmonic_spherical_inc", "child": "BookProof.ChapterSolidHarmonic.inner_v_spherePt_inc", "via": ["solution"]}
@@ -32882,11 +32882,11 @@
 {"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_inc", "child": "ChapterCyclicDirectSum", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_inc", "child": "ChapterSpectralDirectSum", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_inc", "child": "ChapterSpectralMultiplication", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit", "child": "ChapterAbelianGelfandModel", "via": ["statement"]}
-{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit", "child": "ChapterCyclicDecomposition", "via": ["statement"]}
-{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit", "child": "ChapterCyclicDirectSum", "via": ["statement"]}
-{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit", "child": "ChapterSpectralDirectSum", "via": ["statement"]}
-{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit", "child": "ChapterSpectralMultiplication", "via": ["statement"]}
+{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit", "child": "ChapterAbelianGelfandModel", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit", "child": "ChapterCyclicDecomposition", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit", "child": "ChapterCyclicDirectSum", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit", "child": "ChapterSpectralDirectSum", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_general_normal_explicit", "child": "ChapterSpectralMultiplication", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_inc", "child": "BookProof.ChapterCyclicDecomposition.exists_cyclic_decomposition", "via": ["solution"]}
 {"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_inc", "child": "BookProof.ChapterSpectralDirectSum.countable_orthogonalCyclicFamily", "via": ["solution"]}
 {"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_inc", "child": "BookProof.ChapterSpectralDirectSum.cyclicEmbedding_intertwines", "via": ["solution"]}
@@ -32897,11 +32897,11 @@
 {"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_inc", "child": "ChapterCyclicDirectSum", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_inc", "child": "ChapterSpectralDirectSum", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_inc", "child": "ChapterSpectralMultiplication", "via": ["solution", "statement"]}
-{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_normal_explicit", "child": "ChapterAbelianGelfandModel", "via": ["statement"]}
-{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_normal_explicit", "child": "ChapterCyclicDecomposition", "via": ["statement"]}
-{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_normal_explicit", "child": "ChapterCyclicDirectSum", "via": ["statement"]}
-{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_normal_explicit", "child": "ChapterSpectralDirectSum", "via": ["statement"]}
-{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_normal_explicit", "child": "ChapterSpectralMultiplication", "via": ["statement"]}
+{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_normal_explicit", "child": "ChapterAbelianGelfandModel", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_normal_explicit", "child": "ChapterCyclicDecomposition", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_normal_explicit", "child": "ChapterCyclicDirectSum", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_normal_explicit", "child": "ChapterSpectralDirectSum", "via": ["solution", "statement"]}
+{"parent": "BookProof.ChapterSpectralDirectSum.spectral_multiplication_model_separable_normal_explicit", "child": "ChapterSpectralMultiplication", "via": ["solution", "statement"]}
 {"parent": "BookProof.ChapterSpectralEnergyBound.evolve_lipschitz", "child": "BookProof.ChapterSpectralEnergyBound.hasDerivAt_evolve", "via": ["solution"]}
 {"parent": "BookProof.ChapterSpectralEnergyBound.evolve_lipschitz", "child": "BookProof.ChapterSpectralEnergyBound.norm_deriv_evolve_le", "via": ["solution"]}
 {"parent": "BookProof.ChapterSpectralEnergyBound.evolve_lipschitz", "child": "ChapterAbelianAtomicCondensation", "via": ["statement"]}
@@ -34940,19 +34940,19 @@
 {"parent": "BookProof.FarisLavineOnly.sqSumOp_esa_farisLavine", "child": "ChapterQgOuterFockInteractionFL", "via": ["solution", "statement"]}
 {"parent": "BookProof.FarisLavineOnly.sqSumOp_esa_farisLavine", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FarisLavineOnly.sqSumOp_esa_farisLavine", "child": "ChapterSqSumOuterFamily", "via": ["solution", "statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterComplexShiftCore", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterE4", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterFiniteSectionSingleTime", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterNavierStokesIkebeKato", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterQgTimeIndependentFlowPromoted", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterQgTruncationResolvent", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterQymTimeIndependentFlow", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterSirkSingleTimeShift", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterStoneBridge", "via": ["statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterE4", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterFiniteSectionSingleTime", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterQgTimeIndependentFlowPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterQgTruncationResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterQymTimeIndependentFlow", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterSirkSingleTimeShift", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.FiniteSectionSingleTime.inner_basisVec_prime", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockCubicQuarticStability.cubic_form_eq", "child": "BookProof.FockCubicUnbounded.cubeA_apply", "via": ["solution"]}
 {"parent": "BookProof.FockCubicQuarticStability.cubic_form_eq", "child": "BookProof.FockSecondQuantization.inner_creA_right", "via": ["solution"]}
 {"parent": "BookProof.FockCubicQuarticStability.cubic_form_eq", "child": "ChapterFockCubicQuarticStability", "via": ["solution", "statement"]}
@@ -36660,7 +36660,7 @@
 {"parent": "BookProof.FockWeightedSchur.dGammaOp_coreRelBound_w", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.dGammaOp_coreRelBound_w", "child": "ChapterNavierStokesEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.dGammaOp_coreRelBound_w", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
-{"parent": "BookProof.FockWeightedSchur.dGammaOp_coreRelBound_w", "child": "ChapterSirkBandLedger", "via": ["statement"]}
+{"parent": "BookProof.FockWeightedSchur.dGammaOp_coreRelBound_w", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.dGammaOp_coreRelBound_w", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.dGammaOp_coreRelBound_w", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.dGamma_essentiallySelfAdjointOn_core_w", "child": "BookProof.FockSecondQuantization.dGammaOp_symmetricOn", "via": ["solution"]}
@@ -36716,7 +36716,7 @@
 {"parent": "BookProof.FockWeightedSchur.im_inner_dGamma_wgt_bound", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.FockWeightedSchur.im_inner_dGamma_wgt_bound", "child": "ChapterFockSchurEsa", "via": ["statement"]}
 {"parent": "BookProof.FockWeightedSchur.im_inner_dGamma_wgt_bound", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.im_inner_dGamma_wgt_bound", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["statement"]}
+{"parent": "BookProof.FockWeightedSchur.im_inner_dGamma_wgt_bound", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.im_inner_dGamma_wgt_bound", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
 {"parent": "BookProof.FockWeightedSchur.im_inner_dGamma_wgt_bound", "child": "ChapterNavierStokesIkebeKato", "via": ["statement"]}
 {"parent": "BookProof.FockWeightedSchur.im_inner_dGamma_wgt_bound", "child": "ChapterSirkBandLedger", "via": ["statement"]}
@@ -36759,39 +36759,39 @@
 {"parent": "BookProof.FockWeightedSchur.ndeg_le_wdeg", "child": "ChapterSirkBandLedger", "via": ["statement"]}
 {"parent": "BookProof.FockWeightedSchur.ndeg_le_wdeg", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
 {"parent": "BookProof.FockWeightedSchur.ndeg_le_wdeg", "child": "ChapterStoneBridge", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterCoreBoundsEsa", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterFockSchurEsa", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterNavierStokesIkebeKato", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterSirkBandLedger", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterStoneBridge", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterCoreBoundsEsa", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterFockSchurEsa", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterNavierStokesIkebeKato", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterSirkBandLedger", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterStoneBridge", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterCoreBoundsEsa", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterFockSchurEsa", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterNavierStokesIkebeKato", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterSirkBandLedger", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterStoneBridge", "via": ["statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterCoreBoundsEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterFockSchurEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_of_sector", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterCoreBoundsEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterFockSchurEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_dGamma_le_w", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterCoreBoundsEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterFockSchurEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterNavierStokesIkebeKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.FockWeightedSchur.normSq_toLp_wgt", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.norm_oscCol_apply", "child": "BookProof.FockWeightedSchur.oscCol_apply", "via": ["solution"]}
 {"parent": "BookProof.FockWeightedSchur.norm_oscCol_apply", "child": "ChapterCoreBoundsEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.norm_oscCol_apply", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
@@ -36980,7 +36980,7 @@
 {"parent": "BookProof.FockWeightedSchur.sum_wsq_normSq_annA", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.FockWeightedSchur.sum_wsq_normSq_annA", "child": "ChapterFockSchurEsa", "via": ["statement"]}
 {"parent": "BookProof.FockWeightedSchur.sum_wsq_normSq_annA", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.FockWeightedSchur.sum_wsq_normSq_annA", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["statement"]}
+{"parent": "BookProof.FockWeightedSchur.sum_wsq_normSq_annA", "child": "ChapterFockWeightedSchurEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.FockWeightedSchur.sum_wsq_normSq_annA", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
 {"parent": "BookProof.FockWeightedSchur.sum_wsq_normSq_annA", "child": "ChapterNavierStokesIkebeKato", "via": ["statement"]}
 {"parent": "BookProof.FockWeightedSchur.sum_wsq_normSq_annA", "child": "ChapterSirkBandLedger", "via": ["statement"]}
@@ -37480,8 +37480,8 @@
 {"parent": "BookProof.FriedrichsExtension.friedrichs_extension_exists_complete", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.friedrichs_extension_exists_complete", "child": "ChapterQgOuterFockFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.friedrichs_extension_exists_complete", "child": "ChapterYangMillsFriedrichs", "via": ["solution", "statement"]}
-{"parent": "BookProof.FriedrichsExtension.friedrichs_extension_exists_of_complete_explicit", "child": "ChapterFriedrichsExtension", "via": ["statement"]}
-{"parent": "BookProof.FriedrichsExtension.friedrichs_extension_semibounded_of_complete_explicit", "child": "ChapterFriedrichsExtension", "via": ["statement"]}
+{"parent": "BookProof.FriedrichsExtension.friedrichs_extension_exists_of_complete_explicit", "child": "ChapterFriedrichsExtension", "via": ["solution", "statement"]}
+{"parent": "BookProof.FriedrichsExtension.friedrichs_extension_semibounded_of_complete_explicit", "child": "ChapterFriedrichsExtension", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.friedrichs_hashimoto_selects", "child": "BookProof.FriedrichsCanonical.friedrichsOp_isPositiveSelfAdjointExtension", "via": ["solution"]}
 {"parent": "BookProof.FriedrichsExtension.friedrichs_hashimoto_selects", "child": "BookProof.HashimotoShiftInvert.hashimoto_shiftInvert_selects_friedrichs", "via": ["solution"]}
 {"parent": "BookProof.FriedrichsExtension.friedrichs_hashimoto_selects", "child": "BookProof.HermiteGalerkin.finiteModeDomain_dense", "via": ["solution"]}
@@ -37493,7 +37493,7 @@
 {"parent": "BookProof.FriedrichsExtension.friedrichs_hashimoto_selects", "child": "ChapterHashimotoShiftInvert", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.friedrichs_hashimoto_selects", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.friedrichs_hashimoto_selects", "child": "ChapterYangMillsFriedrichs", "via": ["solution", "statement"]}
-{"parent": "BookProof.FriedrichsExtension.friedrichs_hypothesis_holds_of_complete_explicit", "child": "ChapterFriedrichsExtension", "via": ["statement"]}
+{"parent": "BookProof.FriedrichsExtension.friedrichs_hypothesis_holds_of_complete_explicit", "child": "ChapterFriedrichsExtension", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.unbounded_friedrichs_example", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.unbounded_friedrichs_example", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.unbounded_friedrichs_example", "child": "ChapterFarisLavineCore", "via": ["solution", "statement"]}
@@ -37501,7 +37501,7 @@
 {"parent": "BookProof.FriedrichsExtension.unbounded_friedrichs_example", "child": "ChapterHashimotoShiftInvert", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.unbounded_friedrichs_example", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.unbounded_friedrichs_example", "child": "ChapterYangMillsFriedrichs", "via": ["solution", "statement"]}
-{"parent": "BookProof.FriedrichsExtension.weyl_friedrichs_extension_of_complete_explicit", "child": "ChapterFriedrichsExtension", "via": ["statement"]}
+{"parent": "BookProof.FriedrichsExtension.weyl_friedrichs_extension_of_complete_explicit", "child": "ChapterFriedrichsExtension", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.weyl_hashimoto_selects_friedrichs", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.weyl_hashimoto_selects_friedrichs", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.FriedrichsExtension.weyl_hashimoto_selects_friedrichs", "child": "ChapterFarisLavineCore", "via": ["solution", "statement"]}
@@ -37951,23 +37951,23 @@
 {"parent": "BookProof.FullQuadratic.fqQuadPoly_hermiteMv", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.FullQuadratic.fqQuadPoly_hermiteMv", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
 {"parent": "BookProof.FullQuadratic.fqQuadPoly_hermiteMv", "child": "ChapterYangMillsHermite", "via": ["solution", "statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterCarlemanSimplexPromoted", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterCarlemanTwoStepPromoted", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterFullQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterGaussCoreQuadBounds", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterHermiteProductCore", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterHermiteRelativeBound", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterHyperbolicQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterModeQuadraticEsaPromoted", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterNavierStokesDifferentialL2", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterQuadratureEsa", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterStoneBridge", "via": ["statement"]}
-{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterYangMillsHermite", "via": ["statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterCarlemanSimplexPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterCarlemanTwoStepPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterFullQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterGaussCoreQuadBounds", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterHermiteRelativeBound", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterHyperbolicQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterModeQuadraticEsaPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterQuadratureEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
+{"parent": "BookProof.FullQuadratic.fqQuadPoly_rotMat", "child": "ChapterYangMillsHermite", "via": ["solution", "statement"]}
 {"parent": "BookProof.FullQuadratic.fqTerm_hermiteMv", "child": "BookProof.FullQuadratic.momsq_gen", "via": ["solution"]}
 {"parent": "BookProof.FullQuadratic.fqTerm_hermiteMv", "child": "BookProof.FullQuadratic.weyl_hermiteMv_gen", "via": ["solution"]}
 {"parent": "BookProof.FullQuadratic.fqTerm_hermiteMv", "child": "BookProof.FullQuadratic.weylxp_gen", "via": ["solution"]}
@@ -41466,7 +41466,7 @@
 {"parent": "BookProof.ModeQuadratic.mqOp_symmetric", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.mqOp_symmetric", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.mqOp_symmetric", "child": "ChapterFarisLavineCore", "via": ["solution", "statement"]}
-{"parent": "BookProof.ModeQuadratic.mqOp_symmetric", "child": "ChapterGaussCoreQuadBounds", "via": ["statement"]}
+{"parent": "BookProof.ModeQuadratic.mqOp_symmetric", "child": "ChapterGaussCoreQuadBounds", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.mqOp_symmetric", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.mqOp_symmetric", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.mqOp_symmetric", "child": "ChapterHermiteRelativeBound", "via": ["solution", "statement"]}
@@ -41508,21 +41508,21 @@
 {"parent": "BookProof.ModeQuadratic.mulXPoly_eq_lop", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
 {"parent": "BookProof.ModeQuadratic.mulXPoly_eq_lop", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.mulXPoly_eq_lop", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterCarlemanTwoStepPromoted", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterGaussCoreQuadBounds", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterHermiteProductCore", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterHermiteRelativeBound", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterHyperbolicQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterModeQuadraticEsaPromoted", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterNavierStokesDifferentialL2", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterQuadratureEsa", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterSirkFinitePrecision", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterStoneBridge", "via": ["statement"]}
-{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterYangMillsHermite", "via": ["statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterCarlemanTwoStepPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterGaussCoreQuadBounds", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterHermiteRelativeBound", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterHyperbolicQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterModeQuadraticEsaPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterQuadratureEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterSirkFinitePrecision", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
+{"parent": "BookProof.ModeQuadratic.polySym_mqPoly", "child": "ChapterYangMillsHermite", "via": ["solution", "statement"]}
 {"parent": "BookProof.ModeQuadratic.polySym_mqQuadPoly", "child": "BookProof.HermiteRelative.polySym_momPoly", "via": ["solution"]}
 {"parent": "BookProof.ModeQuadratic.polySym_mqQuadPoly", "child": "BookProof.HermiteRelative.polySym_mulXPoly", "via": ["solution"]}
 {"parent": "BookProof.ModeQuadratic.polySym_mqQuadPoly", "child": "BookProof.HermiteRelative.polySym_sum", "via": ["solution"]}
@@ -49452,31 +49452,31 @@
 {"parent": "BookProof.QgTimeIndependent.qgOuterFock_timeIndependent_singleTime", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgTimeIndependent.qgOuterFock_timeIndependent_singleTime", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgTimeIndependent.qgOuterFock_timeIndependent_singleTime", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterQgBrstDerivativeGaugeV2", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterQgContinuumModeInstance", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterQgTimeIndependentFlowPromoted", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterQgTruncationResolvent", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterScalaronFiberFL", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterScalaronOuterFockFL", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterStoneResolvent", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterStoneUnitary", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterQgManifoldModeInstance", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterQgTimeIndependentFlowPromoted", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterQgTruncationResolvent", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterScalaronFiberFL", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterScalaronOuterFockFL", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterSirkBandLedger", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterStoneResolvent", "via": ["statement"]}
-{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterStoneUnitary", "via": ["statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterQgBrstDerivativeGaugeV2", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterQgContinuumModeInstance", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterQgTimeIndependentFlowPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterQgTruncationResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterScalaronFiberFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterScalaronOuterFockFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_brstGaugeFixed_timeIndependent_singleTime", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterQgManifoldModeInstance", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterQgTimeIndependentFlowPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterQgTruncationResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterScalaronFiberFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterScalaronOuterFockFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTimeIndependent.starobinsky_qgManifold_timeIndependent_singleTime", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgTimeStepping.exists_domain_two_approx", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgTimeStepping.exists_domain_two_approx", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgTimeStepping.exists_domain_two_approx", "child": "ChapterQgOuterFockCoreFL", "via": ["solution", "statement"]}
@@ -49527,22 +49527,22 @@
 {"parent": "BookProof.QgTruncationResolvent.esa_core_of_ext", "child": "ChapterScalaronOuterFockFL", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgTruncationResolvent.esa_core_of_ext", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgTruncationResolvent.esa_core_of_ext", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterComplexShiftCore", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterDirectSumEsa", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterQgOuterFockCoreFL", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterQgTimeIndependentFlow", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterQgTruncationResolvent", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterScalaronCoreEsa", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterScalaronFiberFL", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterScalaronOuterFockFL", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterStoneBridge", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterStoneConverse", "via": ["statement"]}
-{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterStoneResolvent", "via": ["statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterDirectSumEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterQgOuterFockCoreFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterQgTimeIndependentFlow", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterQgTruncationResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterScalaronCoreEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterScalaronFiberFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterScalaronOuterFockFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterStoneBridge", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterStoneConverse", "via": ["solution", "statement"]}
+{"parent": "BookProof.QgTruncationResolvent.isShiftInvertC_neg_resCLM", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
 {"parent": "BookProof.QgTruncationResolvent.momWindow_exhausts", "child": "ChapterDirectSumEsa", "via": ["statement"]}
 {"parent": "BookProof.QgTruncationResolvent.momWindow_exhausts", "child": "ChapterEsaClosureCore", "via": ["statement"]}
 {"parent": "BookProof.QgTruncationResolvent.momWindow_exhausts", "child": "ChapterFarisLavine", "via": ["statement"]}
@@ -49749,7 +49749,7 @@
 {"parent": "BookProof.QuadFockEsa.hermCol_apply", "child": "ChapterGradedBandSchurEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.hermCol_apply", "child": "ChapterGradedBandSchurEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.hermCol_apply", "child": "ChapterHermiteBandCalculus", "via": ["solution", "statement"]}
-{"parent": "BookProof.QuadFockEsa.hermCol_apply", "child": "ChapterHermiteBandCalculusHigher", "via": ["statement"]}
+{"parent": "BookProof.QuadFockEsa.hermCol_apply", "child": "ChapterHermiteBandCalculusHigher", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.hermCol_apply", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.hermCol_apply", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.hermCol_apply", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
@@ -49765,7 +49765,7 @@
 {"parent": "BookProof.QuadFockEsa.hermCol_eq_coef", "child": "ChapterGradedBandSchurEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.hermCol_eq_coef", "child": "ChapterGradedBandSchurEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.hermCol_eq_coef", "child": "ChapterHermiteBandCalculus", "via": ["solution", "statement"]}
-{"parent": "BookProof.QuadFockEsa.hermCol_eq_coef", "child": "ChapterHermiteBandCalculusHigher", "via": ["statement"]}
+{"parent": "BookProof.QuadFockEsa.hermCol_eq_coef", "child": "ChapterHermiteBandCalculusHigher", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.hermCol_eq_coef", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.hermCol_eq_coef", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.hermCol_eq_coef", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
@@ -49780,7 +49780,7 @@
 {"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterGradedBandSchurEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterGradedBandSchurEsaPromoted", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterHermiteBandCalculus", "via": ["solution", "statement"]}
-{"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterHermiteBandCalculusHigher", "via": ["statement"]}
+{"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterHermiteBandCalculusHigher", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
@@ -49788,34 +49788,34 @@
 {"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterQuadraticFockEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadFockEsa.inner_hermiteMvLp_hcomb", "child": "ChapterYangMillsHermite", "via": ["solution", "statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterFullQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterGradedBandSchurEsa", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterGradedBandSchurEsaPromoted", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterHermiteBandCalculus", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterHermiteBandCalculusHigher", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterHermiteProductCore", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterNavierStokesDifferentialL2", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterQuadraticFockEsa", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterYangMillsHermite", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterFullQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterGradedBandSchurEsa", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterGradedBandSchurEsaPromoted", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterHermiteBandCalculus", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterHermiteBandCalculusHigher", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterHermiteProductCore", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterNavierStokesDifferentialL2", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterQuadraticFockEsa", "via": ["statement"]}
-{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterYangMillsHermite", "via": ["statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterFullQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterGradedBandSchurEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterGradedBandSchurEsaPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterHermiteBandCalculus", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterHermiteBandCalculusHigher", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterQuadraticFockEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.pgLp_hcomb", "child": "ChapterYangMillsHermite", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterFarisLavine", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterFullQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterGradedBandSchurEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterGradedBandSchurEsaPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterHermiteBandCalculus", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterHermiteBandCalculusHigher", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterHermiteGalerkinFriedrichs", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterHermiteProductBasis", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterNavierStokesAffineFiberEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterNavierStokesDifferentialL2", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterQuadraticFockEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.QuadFockEsa.symm_equiv_hermBasisN", "child": "ChapterYangMillsHermite", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuadraticRotation.eq_zero_of_inner_core", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.QuadraticRotation.eq_zero_of_inner_core", "child": "ChapterHermiteProductBasis", "via": ["statement"]}
 {"parent": "BookProof.QuadraticRotation.eq_zero_of_inner_core", "child": "ChapterHermiteProductCore", "via": ["statement"]}
@@ -50755,7 +50755,7 @@
 {"parent": "BookProof.QuantumGravityDensitized.qgModeHamiltonian_essentiallySelfAdjoint", "child": "ChapterQuantumGravityDensitized", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.qgSymbol_eq_metric_form", "child": "ChapterBddBelowFiberSumEsa", "via": ["statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.qgSymbol_eq_metric_form", "child": "ChapterFarisLavine", "via": ["statement"]}
-{"parent": "BookProof.QuantumGravityDensitized.qgSymbol_eq_metric_form", "child": "ChapterQuantumGravityDensitized", "via": ["statement"]}
+{"parent": "BookProof.QuantumGravityDensitized.qgSymbol_eq_metric_form", "child": "ChapterQuantumGravityDensitized", "via": ["solution", "statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.qgSymbol_homogeneous", "child": "ChapterBddBelowFiberSumEsa", "via": ["statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.qgSymbol_homogeneous", "child": "ChapterFarisLavine", "via": ["statement"]}
 {"parent": "BookProof.QuantumGravityDensitized.qgSymbol_homogeneous", "child": "ChapterQuantumGravityDensitized", "via": ["solution", "statement"]}
@@ -54155,35 +54155,35 @@
 {"parent": "BookProof.SirkSingleTime.sirk_single_time_shiftInvert_bound", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.SirkSingleTime.sirk_single_time_shiftInvert_bound", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
 {"parent": "BookProof.SirkSingleTime.sirk_single_time_shiftInvert_bound", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterComplexShiftCore", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterQgBrstDerivativeGauge", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterQgContinuumModeInstance", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterQgTimeIndependentFlowPromoted", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterQgTruncationResolvent", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterScalaronFiberFL", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterScalaronOuterFockFL", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterSirkSingleTimeShift", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterStoneResolvent", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterStoneUnitary", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterComplexShiftCore", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterEsaClosureCore", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterFockSecondQuantization", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterHashimotoComplexShifts", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterQgManifoldModeInstance", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterQgTimeIndependentFlow", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterQgTruncationResolvent", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterScalaronFiberFL", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterScalaronOuterFockFL", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterSirkBandLedger", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterSirkSingleTimeShift", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterSirkTrotterKato", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterStoneResolvent", "via": ["statement"]}
-{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterStoneUnitary", "via": ["statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterQgBrstDerivativeGauge", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterQgContinuumModeInstance", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterQgTimeIndependentFlowPromoted", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterQgTruncationResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterScalaronFiberFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterScalaronOuterFockFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterSirkSingleTimeShift", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgContinuum_singleTime_shiftInvert_convergence", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterEsaClosureCore", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterFockSecondQuantization", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterHashimotoComplexShifts", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterQgManifoldModeInstance", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterQgTimeIndependentFlow", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterQgTruncationResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterScalaronFiberFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterScalaronOuterFockFL", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterSirkBandLedger", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterSirkSingleTimeShift", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterStoneResolvent", "via": ["solution", "statement"]}
+{"parent": "BookProof.SirkSingleTime.starobinsky_qgManifold_singleTime_shiftInvert_convergence", "child": "ChapterStoneUnitary", "via": ["solution", "statement"]}
 {"parent": "BookProof.SirkSingleTime.strongResAt_neg", "child": "BookProof.SirkSingleTime.norm_res_neg", "via": ["solution"]}
 {"parent": "BookProof.SirkSingleTime.strongResAt_neg", "child": "ChapterComplexShiftCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.SirkSingleTime.strongResAt_neg", "child": "ChapterQgTimeIndependentFlow", "via": ["statement"]}
@@ -54823,7 +54823,7 @@
 {"parent": "BookProof.SmDiracYukawa.yukawa_entry_bound", "child": "ChapterSmOneParticle", "via": ["solution", "statement"]}
 {"parent": "BookProof.SmFockEsa.smFockHam_esa", "child": "ChapterFarisLavineCore", "via": ["statement"]}
 {"parent": "BookProof.SmFockEsa.smFockHam_esa", "child": "ChapterSmFockEsa", "via": ["statement"]}
-{"parent": "BookProof.SmFockEsa.smSecMomIdx_injective", "child": "ChapterSmFockEsa", "via": ["statement"]}
+{"parent": "BookProof.SmFockEsa.smSecMomIdx_injective", "child": "ChapterSmFockEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.SmFockEsa.smSectorHam_esa", "child": "ChapterFarisLavineCore", "via": ["statement"]}
 {"parent": "BookProof.SmFockEsa.smSectorHam_esa", "child": "ChapterHermiteProductCore", "via": ["statement"]}
 {"parent": "BookProof.SmFockEsa.smSectorHam_esa", "child": "ChapterSmFockEsa", "via": ["statement"]}
@@ -55360,7 +55360,7 @@
 {"parent": "BookProof.SmOuterFock.sm_dGamma_stone_flow", "child": "ChapterFriedrichsExtension", "via": ["solution", "statement"]}
 {"parent": "BookProof.SmOuterFock.sm_dGamma_stone_flow", "child": "ChapterHermiteProductCore", "via": ["solution", "statement"]}
 {"parent": "BookProof.SmOuterFock.sm_dGamma_stone_flow", "child": "ChapterQgOuterFockEsa", "via": ["solution", "statement"]}
-{"parent": "BookProof.SmOuterFock.sm_dGamma_stone_flow", "child": "ChapterShiftedQuadraticEsa", "via": ["statement"]}
+{"parent": "BookProof.SmOuterFock.sm_dGamma_stone_flow", "child": "ChapterShiftedQuadraticEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.SmOuterFock.sm_dGamma_stone_flow", "child": "ChapterSirkTrotterKato", "via": ["solution", "statement"]}
 {"parent": "BookProof.SmOuterFock.sm_dGamma_stone_flow", "child": "ChapterSmHamiltonian", "via": ["solution", "statement"]}
 {"parent": "BookProof.SmOuterFock.sm_dGamma_stone_flow", "child": "ChapterSmOneParticle", "via": ["solution", "statement"]}
@@ -58573,7 +58573,7 @@
 {"parent": "BookProof.YangMillsNonAbelianEsa.realCoeff_weylPotPoly", "child": "ChapterTensorGraphCore", "via": ["statement"]}
 {"parent": "BookProof.YangMillsNonAbelianEsa.realCoeff_weylPotPoly", "child": "ChapterYangMillsFriedrichs", "via": ["statement"]}
 {"parent": "BookProof.YangMillsNonAbelianEsa.realCoeff_weylPotPoly", "child": "ChapterYangMillsHermite", "via": ["statement"]}
-{"parent": "BookProof.YangMillsNonAbelianEsa.realCoeff_weylPotPoly", "child": "ChapterYangMillsNonAbelianEsa", "via": ["statement"]}
+{"parent": "BookProof.YangMillsNonAbelianEsa.realCoeff_weylPotPoly", "child": "ChapterYangMillsNonAbelianEsa", "via": ["solution", "statement"]}
 {"parent": "BookProof.YangMillsNonAbelianEsa.sum_momOp_eq_kinPolyS", "child": "BookProof.YangMillsNonAbelianEsa.momOp_momOp_d", "via": ["solution"]}
 {"parent": "BookProof.YangMillsNonAbelianEsa.sum_momOp_eq_kinPolyS", "child": "ChapterBddBelowFiberSumEsa", "via": ["statement"]}
 {"parent": "BookProof.YangMillsNonAbelianEsa.sum_momOp_eq_kinPolyS", "child": "ChapterDegKatoEsa", "via": ["solution", "statement"]}
@@ -61626,7 +61626,7 @@
 {"parent": "BootRobust.Perf.Cj_convex", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
 {"parent": "BootRobust.Perf.Dj_partition", "child": "BootRobust_Perf_Setting", "via": ["solution", "statement"]}
 {"parent": "BootRobust.Perf.corollary_2", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
-{"parent": "BootRobust.Perf.dom_subset_Dj", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
+{"parent": "BootRobust.Perf.dom_subset_Dj", "child": "BootRobust_Perf_Setting", "via": ["solution", "statement"]}
 {"parent": "BootRobust.Perf.event_eq_union_Cj", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
 {"parent": "BootRobust.Perf.inf_Cj_ge", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
 {"parent": "BootRobust.Perf.nw_C_convex_inf", "child": "BootRobust_Perf_Setting", "via": ["statement"]}
@@ -71464,11 +71464,11 @@
 {"parent": "BudgetedAffine_Disjoint_OnlineCover", "child": "BudgetedAffine_Disjoint_Model", "via": ["statement"]}
 {"parent": "BudgetedAffine_NetworkGap_Instance", "child": "BudgetedAffine_NetworkGap_LotSizing", "via": ["statement"]}
 {"parent": "BudgetedAffine_NetworkGap_Supplement_Setting", "child": "BudgetedAffine_Budget_Model", "via": ["statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.Supplement.bse_strictly_exceeds_single_pair", "child": "BudgetedAuctionLearning_Robustness_Supplement_BudgetedGame", "via": ["statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.bellman_potential_bound", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.Supplement.bse_strictly_exceeds_single_pair", "child": "BudgetedAuctionLearning_Robustness_Supplement_BudgetedGame", "via": ["solution", "statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.bellman_potential_bound", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
 {"parent": "BudgetedAuctionLearning.Robustness.bse_strong_duality", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.dual_separate_convexity", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
-{"parent": "BudgetedAuctionLearning.Robustness.dual_threshold_at_zero", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.dual_separate_convexity", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
+{"parent": "BudgetedAuctionLearning.Robustness.dual_threshold_at_zero", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["solution", "statement"]}
 {"parent": "BudgetedAuctionLearning.Robustness.dual_threshold_eventually_zero", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
 {"parent": "BudgetedAuctionLearning.Robustness.dual_threshold_monotone", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
 {"parent": "BudgetedAuctionLearning.Robustness.pacing_budget_identity", "child": "BudgetedAuctionLearning_Robustness_DualPotential", "via": ["statement"]}
@@ -72169,7 +72169,7 @@
 {"parent": "ByzSigT.lemma_4_8", "child": "ByzSigT_ExistsIn", "via": ["statement"]}
 {"parent": "ByzSigT.lemma_4_9", "child": "ByzSigT_ExistsIn", "via": ["statement"]}
 {"parent": "ByzSigT.observation_4_7", "child": "ByzSigT_ExistsIn", "via": ["statement"]}
-{"parent": "ByzSigT.theorem_4_1", "child": "ByzSigT_Secure", "via": ["statement"]}
+{"parent": "ByzSigT.theorem_4_1", "child": "ByzSigT_Secure", "via": ["solution", "statement"]}
 {"parent": "ByzSigT_ExistsIn", "child": "ByzSigT_Secure", "via": ["statement"]}
 {"parent": "ByzSigT_ExistsIn", "child": "ByzSigT_kSigT", "via": ["statement"]}
 {"parent": "ByzSigT_IsExecution", "child": "ByzSigT_Protocol", "via": ["statement"]}

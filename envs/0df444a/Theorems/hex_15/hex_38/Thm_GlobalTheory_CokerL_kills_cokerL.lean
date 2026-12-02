@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_38.Thm_GlobalTheory_CokerL_kills_cokerL
 -- name    : GlobalTheory.CokerL.kills_cokerL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:58:16.449119+00:00
 -- url     : https://prove2.me/theorems/1538f869-c3c6-40b2-a959-00fd1f35faed

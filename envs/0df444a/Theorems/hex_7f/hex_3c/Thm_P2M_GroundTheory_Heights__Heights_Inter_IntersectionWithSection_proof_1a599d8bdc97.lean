@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3c.Thm_P2M_GroundTheory_Heights__Heights_Inter_IntersectionWithSection_proof_1a599d8bdc97
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_IntersectionWithSection_proof_1a599d8bdc97
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:56:44.309998+00:00
 -- url     : https://prove2.me/theorems/7f3c3c50-e8a6-467e-8953-0781bf639e4f

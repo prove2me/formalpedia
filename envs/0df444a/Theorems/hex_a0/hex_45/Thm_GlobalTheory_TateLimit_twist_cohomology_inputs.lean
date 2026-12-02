@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_45.Thm_GlobalTheory_TateLimit_twist_cohomology_inputs
 -- name    : GlobalTheory.TateLimit.twist_cohomology_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:16:46.877512+00:00
 -- url     : https://prove2.me/theorems/a045ccd7-c554-5507-aa6b-bf3f7605a242

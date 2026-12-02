@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8a.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_LocB_exists_isLocBasis
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.LocB.exists_isLocBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T07:00:23.143738+00:00
 -- url     : https://prove2.me/theorems/a88adc2a-b744-4747-a110-3922acbb4d34

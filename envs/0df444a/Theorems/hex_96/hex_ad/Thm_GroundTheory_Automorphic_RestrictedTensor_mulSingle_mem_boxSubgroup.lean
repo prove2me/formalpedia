@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ad.Thm_GroundTheory_Automorphic_RestrictedTensor_mulSingle_mem_boxSubgroup
 -- name    : GroundTheory.Automorphic.RestrictedTensor.mulSingle_mem_boxSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T00:18:13.610064+00:00
 -- url     : https://prove2.me/theorems/96adf98c-292b-42a2-978f-366a486861e9

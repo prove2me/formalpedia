@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ba.Thm_CompanionTheory_D_Upq_QuotSetU_quotient_measure_unitary_group
 -- name    : CompanionTheory.D.Upq.QuotSetU.quotient_measure_unitary_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:15:46.112304+00:00
 -- url     : https://prove2.me/theorems/b3baca18-40b8-50d1-888c-c75e097ad314

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_33.Thm_ReciprocityTheory_ChartRestriction_G_I2_FPw_iteratedFDeriv_tail_zero
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.FPw.iteratedFDeriv_tail_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:28:38.332813+00:00
 -- url     : https://prove2.me/theorems/4833273b-e261-49ec-9897-83dd781fdc12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3e.Thm_Formalism_L2_DIV_nablaIndependence_holds
 -- name    : Formalism.L2.DIV.nablaIndependence_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:45:59.139077+00:00
 -- url     : https://prove2.me/theorems/7c3eae28-a30f-42d7-b950-cf4b5af00c5e

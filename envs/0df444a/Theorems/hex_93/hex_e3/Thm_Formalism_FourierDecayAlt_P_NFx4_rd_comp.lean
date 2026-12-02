@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e3.Thm_Formalism_FourierDecayAlt_P_NFx4_rd_comp
 -- name    : Formalism.FourierDecayAlt.P.NFx4.rd_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:48:38.90978+00:00
 -- url     : https://prove2.me/theorems/93e386e3-5de6-5f89-b6de-32034c8132db

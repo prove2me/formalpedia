@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fe.Thm_PositivityTheory_Xgn_root_of_realisation_telescoping
 -- name    : PositivityTheory.Xgn.root_of_realisation_telescoping
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:08:36.249797+00:00
 -- url     : https://prove2.me/theorems/a5fe5d48-0d18-594c-9ea6-9cadb1424b50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_4f.Thm_GlobalTheory_T_isIntegral_of_weightZeroCoordinate_dominates
 -- name    : GlobalTheory.T.isIntegral_of_weightZeroCoordinate_dominates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:40:32.172252+00:00
 -- url     : https://prove2.me/theorems/034f1bbf-5138-511e-84ef-c0cc0b02c466

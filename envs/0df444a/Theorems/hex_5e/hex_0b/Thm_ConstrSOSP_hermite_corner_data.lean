@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0b.Thm_ConstrSOSP_hermite_corner_data
 -- name    : ConstrSOSP.hermite_corner_data
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:58:43.992756+00:00
 -- url     : https://prove2.me/theorems/5e0b5d50-c01e-4099-b335-d88128e0827c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_27.Thm_GlobalTheory_T_regularized_hodge_metric_smooth
 -- name    : GlobalTheory.T.regularized_hodge_metric_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:09:59.838937+00:00
 -- url     : https://prove2.me/theorems/2f27d093-bac9-5c26-91bf-75925c342439

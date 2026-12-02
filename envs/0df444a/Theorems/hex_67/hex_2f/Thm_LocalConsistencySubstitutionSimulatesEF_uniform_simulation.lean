@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2f.Thm_LocalConsistencySubstitutionSimulatesEF_uniform_simulation
 -- name    : LocalConsistencySubstitutionSimulatesEF.uniform_simulation
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T14:09:04.783807+00:00
 -- url     : https://prove2.me/theorems/672f1273-977a-5b89-8a6b-9e3da7f03c09

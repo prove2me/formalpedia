@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ac.Thm_ChanceStateCtrl_PDE_theorem_2_16
 -- name    : ChanceStateCtrl.PDE.theorem_2_16
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:37.141898+00:00
 -- url     : https://prove2.me/theorems/caacce12-b219-4c94-95fb-1cc9ace7b8ea

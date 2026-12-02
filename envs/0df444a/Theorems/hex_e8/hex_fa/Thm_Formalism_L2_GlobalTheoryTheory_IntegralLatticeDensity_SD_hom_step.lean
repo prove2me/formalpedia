@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_fa.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_SD_hom_step
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.SD.hom_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:17:35.838265+00:00
 -- url     : https://prove2.me/theorems/e8faab8d-7801-5124-a559-ec3056ae67ca

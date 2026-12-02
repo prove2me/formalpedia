@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b0.Thm_Formalism_IndefR_SchurOrthogonalityAlt_expS_continuous
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.expS_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:39:46.243338+00:00
 -- url     : https://prove2.me/theorems/c6b0cf51-b0ee-5c48-a38e-0fbb7bc72689

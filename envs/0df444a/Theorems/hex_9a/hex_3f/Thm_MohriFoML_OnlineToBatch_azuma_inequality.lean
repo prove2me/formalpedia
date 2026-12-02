@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3f.Thm_MohriFoML_OnlineToBatch_azuma_inequality
 -- name    : MohriFoML.OnlineToBatch.azuma_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:07:55.791068+00:00
 -- url     : https://prove2.me/theorems/9a3f896b-6bce-4238-869f-161f2f19af35

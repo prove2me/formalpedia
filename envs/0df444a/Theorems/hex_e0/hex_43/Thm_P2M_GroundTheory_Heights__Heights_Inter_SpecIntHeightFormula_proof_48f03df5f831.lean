@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_43.Thm_P2M_GroundTheory_Heights__Heights_Inter_SpecIntHeightFormula_proof_48f03df5f831
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SpecIntHeightFormula_proof_48f03df5f831
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T00:20:43.951771+00:00
 -- url     : https://prove2.me/theorems/e04330d0-f019-4281-819a-afabfa4f622b

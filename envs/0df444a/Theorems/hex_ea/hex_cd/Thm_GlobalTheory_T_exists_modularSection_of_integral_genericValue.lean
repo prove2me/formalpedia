@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_cd.Thm_GlobalTheory_T_exists_modularSection_of_integral_genericValue
 -- name    : GlobalTheory.T.exists_modularSection_of_integral_genericValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:51:53.624971+00:00
 -- url     : https://prove2.me/theorems/eacd8e71-ebed-4890-ab47-ef8e921adfef

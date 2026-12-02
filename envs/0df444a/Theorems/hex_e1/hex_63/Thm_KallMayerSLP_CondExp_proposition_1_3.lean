@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_63.Thm_KallMayerSLP_CondExp_proposition_1_3
 -- name    : KallMayerSLP.CondExp.proposition_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:10:30.864995+00:00
 -- url     : https://prove2.me/theorems/e1639645-8bb7-4d35-9e7e-c26fa8c6951f

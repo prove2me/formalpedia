@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6b.Thm_OnlineCRS_Knapsack_no_deterministic_knapsack_ocrs
 -- name    : OnlineCRS.Knapsack.no_deterministic_knapsack_ocrs
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:20:45.118363+00:00
 -- url     : https://prove2.me/theorems/676b07ec-8012-44a7-9f07-d00ef2f66d9c

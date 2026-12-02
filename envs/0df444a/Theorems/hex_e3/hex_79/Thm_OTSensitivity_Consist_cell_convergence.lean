@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_79.Thm_OTSensitivity_Consist_cell_convergence
 -- name    : OTSensitivity.Consist.cell_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:35:13.561987+00:00
 -- url     : https://prove2.me/theorems/e37986a1-c084-48a8-b9b0-55bd497a06ad

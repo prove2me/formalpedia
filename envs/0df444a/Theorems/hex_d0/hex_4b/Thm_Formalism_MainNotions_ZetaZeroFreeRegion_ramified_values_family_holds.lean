@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4b.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_ramified_values_family_holds
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.ramified_values_family_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:11:33.457734+00:00
 -- url     : https://prove2.me/theorems/d04bcd16-c3ec-5b19-b06c-be27bea47f16

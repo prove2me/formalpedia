@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c1.Thm_PosIndexNash_PPADS_normalForm_enc_injective
 -- name    : PosIndexNash.PPADS.normalForm_enc_injective
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:03:18.069295+00:00
 -- url     : https://prove2.me/theorems/91c160bf-15af-422b-aca6-3a877eae5411

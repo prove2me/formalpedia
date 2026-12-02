@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b6.Thm_Formalism_L2_FormalSeriesBounds_GmPackP_half
 -- name    : Formalism.L2.FormalSeriesBounds.GmPackP.half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:34:02.011134+00:00
 -- url     : https://prove2.me/theorems/22b6ad7a-1eaa-509b-b95f-fc4f23a1dabd

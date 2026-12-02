@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1c.Thm_Formalism_L2_GlobalTheoryTheory_MergeGL2_noRealZeroSmall
 -- name    : Formalism.L2.GlobalTheoryTheory.MergeGL2.noRealZeroSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:50:33.722841+00:00
 -- url     : https://prove2.me/theorems/721c3d78-1198-5619-aa2b-3f7a8e2b4343

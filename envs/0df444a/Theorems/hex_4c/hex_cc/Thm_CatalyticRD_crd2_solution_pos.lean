@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_cc.Thm_CatalyticRD_crd2_solution_pos
 -- name    : CatalyticRD.crd2_solution_pos
--- status  : Open
+-- status  : Proved
 -- author  : @shivm
 -- created : 2026-10-04T18:17:55.526649+00:00
 -- url     : https://prove2.me/theorems/4cccc646-70ac-4459-a024-5a6f423388c5

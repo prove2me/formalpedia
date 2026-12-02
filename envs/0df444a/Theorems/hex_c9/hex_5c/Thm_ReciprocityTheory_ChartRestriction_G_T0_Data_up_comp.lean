@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_5c.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_up_comp
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.up_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T06:19:27.842498+00:00
 -- url     : https://prove2.me/theorems/c95ceebe-1e05-4cf5-82f9-231160785d77

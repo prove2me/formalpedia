@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9d.Thm_GlobalTheory_HeightsClauseCompare_memLoc_iff
 -- name    : GlobalTheory.HeightsClauseCompare.memLoc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T17:42:07.415662+00:00
 -- url     : https://prove2.me/theorems/849ddd1d-7dd2-51d4-9017-7b4c005f25be

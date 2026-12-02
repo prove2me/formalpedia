@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b7.Thm_GlobalTheory_BlockSum_exists_stable_compl
 -- name    : GlobalTheory.BlockSum.exists_stable_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:33:42.968392+00:00
 -- url     : https://prove2.me/theorems/84b72b66-849c-5ed7-976a-39105b99e07a

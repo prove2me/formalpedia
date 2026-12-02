@@ -69535,13 +69535,13 @@
 {"parent": "BBDisclosure.Total.equation_14", "child": "BBDisclosure_Total_Stage2", "via": ["solution", "statement"]}
 {"parent": "BBDisclosure.Total.equation_16", "child": "BBDisclosure_Total_Game", "via": ["solution", "statement"]}
 {"parent": "BBDisclosure.Total.equation_16", "child": "BBDisclosure_Total_Stage2", "via": ["solution", "statement"]}
-{"parent": "BBDisclosure.Total.equation_17", "child": "BBDisclosure_Total_Game", "via": ["statement"]}
-{"parent": "BBDisclosure.Total.equation_17", "child": "BBDisclosure_Total_Stage2", "via": ["statement"]}
+{"parent": "BBDisclosure.Total.equation_17", "child": "BBDisclosure_Total_Game", "via": ["solution", "statement"]}
+{"parent": "BBDisclosure.Total.equation_17", "child": "BBDisclosure_Total_Stage2", "via": ["solution", "statement"]}
 {"parent": "BBDisclosure.Total.equation_5", "child": "BBDisclosure_Total_Stage2", "via": ["solution", "statement"]}
 {"parent": "BBDisclosure.Total.equation_7", "child": "BBDisclosure_Total_Game", "via": ["solution", "statement"]}
 {"parent": "BBDisclosure.Total.equation_7", "child": "BBDisclosure_Total_Stage2", "via": ["solution", "statement"]}
-{"parent": "BBDisclosure.Total.equation_9", "child": "BBDisclosure_Total_Game", "via": ["statement"]}
-{"parent": "BBDisclosure.Total.equation_9", "child": "BBDisclosure_Total_Stage2", "via": ["statement"]}
+{"parent": "BBDisclosure.Total.equation_9", "child": "BBDisclosure_Total_Game", "via": ["solution", "statement"]}
+{"parent": "BBDisclosure.Total.equation_9", "child": "BBDisclosure_Total_Stage2", "via": ["solution", "statement"]}
 {"parent": "BBDisclosure.Total.proposition_2", "child": "BBDisclosure.Total.equation_17", "via": ["solution"]}
 {"parent": "BBDisclosure.Total.proposition_2", "child": "BBDisclosure.Total.equation_9", "via": ["solution"]}
 {"parent": "BBDisclosure.Total.proposition_2", "child": "BBDisclosure_Total_Game", "via": ["solution", "statement"]}
@@ -87195,11 +87195,11 @@
 {"parent": "BSS.timeT_halting_quartic", "child": "BSSFeasibility", "via": ["statement"]}
 {"parent": "BSSComplexity", "child": "BSSMachine", "via": ["statement"]}
 {"parent": "BSSFeasibility", "child": "BSSComplexity", "via": ["statement"]}
-{"parent": "BSSN.auxiliary_traceless", "child": "BSSN", "via": ["statement"]}
-{"parent": "BSSN.evolution_equation_auxiliary_variables", "child": "BSSN", "via": ["statement"]}
+{"parent": "BSSN.auxiliary_traceless", "child": "BSSN", "via": ["solution", "statement"]}
+{"parent": "BSSN.evolution_equation_auxiliary_variables", "child": "BSSN", "via": ["solution", "statement"]}
 {"parent": "BSSN.extrinsic_curvature_reconstruction", "child": "BSSN", "via": ["solution", "statement"]}
-{"parent": "BSSN.gtrace_conformal_rescale", "child": "BSSN", "via": ["statement"]}
-{"parent": "BSSN.hamiltonian_constraint_auxiliary_variables", "child": "BSSN", "via": ["statement"]}
+{"parent": "BSSN.gtrace_conformal_rescale", "child": "BSSN", "via": ["solution", "statement"]}
+{"parent": "BSSN.hamiltonian_constraint_auxiliary_variables", "child": "BSSN", "via": ["solution", "statement"]}
 {"parent": "BSSSampleRobust.Asymptotic.lemma_EC1", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["statement"]}
 {"parent": "BSSSampleRobust.Asymptotic.lemma_EC2", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["statement"]}
 {"parent": "BSSSampleRobust.Asymptotic.lemma_EC3", "child": "BSSSampleRobust_Asymptotic_Sampling", "via": ["statement"]}
@@ -96739,21 +96739,21 @@
 {"parent": "BasicPackArb.Main.Supplement.theorem_3_2", "child": "BasicPackArb_Main_Supplement_Polyhedron", "via": ["solution", "statement"]}
 {"parent": "BasicPackArb.Main.Supplement.theorem_4_2", "child": "BasicPackArb_Main_Supplement_AlgorithmIO", "via": ["statement"]}
 {"parent": "BasicPackArb.Main.Supplement.theorem_4_3", "child": "BasicPackArb_Main_Supplement_AlgorithmIO", "via": ["statement"]}
-{"parent": "BasicPackArb.Main.claim_2_1", "child": "BasicPackArb_Main_RootedDigraph", "via": ["statement"]}
+{"parent": "BasicPackArb.Main.claim_2_1", "child": "BasicPackArb_Main_RootedDigraph", "via": ["solution", "statement"]}
 {"parent": "BasicPackArb.Main.claim_2_2_a", "child": "BasicPackArb_Main_ProofObjects", "via": ["solution", "statement"]}
 {"parent": "BasicPackArb.Main.claim_2_2_a", "child": "BasicPackArb_Main_RootedDigraph", "via": ["solution", "statement"]}
-{"parent": "BasicPackArb.Main.claim_2_2_b", "child": "BasicPackArb_Main_ProofObjects", "via": ["statement"]}
-{"parent": "BasicPackArb.Main.claim_2_2_b", "child": "BasicPackArb_Main_RootedDigraph", "via": ["statement"]}
-{"parent": "BasicPackArb.Main.claim_2_2_c", "child": "BasicPackArb_Main_ProofObjects", "via": ["statement"]}
-{"parent": "BasicPackArb.Main.claim_2_2_c", "child": "BasicPackArb_Main_RootedDigraph", "via": ["statement"]}
+{"parent": "BasicPackArb.Main.claim_2_2_b", "child": "BasicPackArb_Main_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "BasicPackArb.Main.claim_2_2_b", "child": "BasicPackArb_Main_RootedDigraph", "via": ["solution", "statement"]}
+{"parent": "BasicPackArb.Main.claim_2_2_c", "child": "BasicPackArb_Main_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "BasicPackArb.Main.claim_2_2_c", "child": "BasicPackArb_Main_RootedDigraph", "via": ["solution", "statement"]}
 {"parent": "BasicPackArb.Main.claim_2_3", "child": "BasicPackArb_Main_ProofObjects", "via": ["solution", "statement"]}
 {"parent": "BasicPackArb.Main.claim_2_3", "child": "BasicPackArb_Main_RootedDigraph", "via": ["solution", "statement"]}
-{"parent": "BasicPackArb.Main.claim_2_4", "child": "BasicPackArb_Main_ProofObjects", "via": ["statement"]}
-{"parent": "BasicPackArb.Main.claim_2_4", "child": "BasicPackArb_Main_RootedDigraph", "via": ["statement"]}
-{"parent": "BasicPackArb.Main.eq_4", "child": "BasicPackArb_Main_ProofObjects", "via": ["statement"]}
-{"parent": "BasicPackArb.Main.eq_4", "child": "BasicPackArb_Main_RootedDigraph", "via": ["statement"]}
-{"parent": "BasicPackArb.Main.lifting_step", "child": "BasicPackArb_Main_ProofObjects", "via": ["statement"]}
-{"parent": "BasicPackArb.Main.lifting_step", "child": "BasicPackArb_Main_RootedDigraph", "via": ["statement"]}
+{"parent": "BasicPackArb.Main.claim_2_4", "child": "BasicPackArb_Main_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "BasicPackArb.Main.claim_2_4", "child": "BasicPackArb_Main_RootedDigraph", "via": ["solution", "statement"]}
+{"parent": "BasicPackArb.Main.eq_4", "child": "BasicPackArb_Main_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "BasicPackArb.Main.eq_4", "child": "BasicPackArb_Main_RootedDigraph", "via": ["solution", "statement"]}
+{"parent": "BasicPackArb.Main.lifting_step", "child": "BasicPackArb_Main_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "BasicPackArb.Main.lifting_step", "child": "BasicPackArb_Main_RootedDigraph", "via": ["solution", "statement"]}
 {"parent": "BasicPackArb.Main.theorem_1_6", "child": "BasicPackArb_Main_RootedDigraph", "via": ["solution", "statement"]}
 {"parent": "BasicPackArb.Main.theorem_1_6_necessity", "child": "BasicPackArb_Main_RootedDigraph", "via": ["statement"]}
 {"parent": "BasicPackArb_Main_ProofObjects", "child": "BasicPackArb_Main_RootedDigraph", "via": ["statement"]}
@@ -98497,19 +98497,19 @@
 {"parent": "BayesGroupHard_VertexCover_Supplement_Dynamics", "child": "BayesGroupHard_VertexCover_Model", "via": ["statement"]}
 {"parent": "BayesGroupHard_VertexCover_Supplement_Network", "child": "BayesGroupHard_VertexCover_Supplement_Dynamics", "via": ["statement"]}
 {"parent": "BayesGroupHard_VertexCover_Supplement_Network", "child": "BayesGroupHard_VertexCover_Supplement_RXC3", "via": ["statement"]}
-{"parent": "BayesOptStop.Scheme.claim_1", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
+{"parent": "BayesOptStop.Scheme.claim_1", "child": "BayesOptStop_Scheme_Improvement", "via": ["solution", "statement"]}
 {"parent": "BayesOptStop.Scheme.claim_3", "child": "BayesOptStop_Scheme_Algorithms", "via": ["statement"]}
 {"parent": "BayesOptStop.Scheme.claim_3", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
 {"parent": "BayesOptStop.Scheme.claim_3", "child": "BayesOptStop_Scheme_Machine", "via": ["statement"]}
-{"parent": "BayesOptStop.Scheme.claim_4", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
-{"parent": "BayesOptStop.Scheme.claim_5", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
-{"parent": "BayesOptStop.Scheme.claim_6", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
-{"parent": "BayesOptStop.Scheme.claim_7", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
-{"parent": "BayesOptStop.Scheme.lemma_2", "child": "BayesOptStop_Scheme_Martingale", "via": ["statement"]}
+{"parent": "BayesOptStop.Scheme.claim_4", "child": "BayesOptStop_Scheme_Improvement", "via": ["solution", "statement"]}
+{"parent": "BayesOptStop.Scheme.claim_5", "child": "BayesOptStop_Scheme_Improvement", "via": ["solution", "statement"]}
+{"parent": "BayesOptStop.Scheme.claim_6", "child": "BayesOptStop_Scheme_Improvement", "via": ["solution", "statement"]}
+{"parent": "BayesOptStop.Scheme.claim_7", "child": "BayesOptStop_Scheme_Improvement", "via": ["solution", "statement"]}
+{"parent": "BayesOptStop.Scheme.lemma_2", "child": "BayesOptStop_Scheme_Martingale", "via": ["solution", "statement"]}
 {"parent": "BayesOptStop.Scheme.lemma_4", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
 {"parent": "BayesOptStop.Scheme.lemma_4", "child": "BayesOptStop_Scheme_Machine", "via": ["statement"]}
 {"parent": "BayesOptStop.Scheme.lemma_5", "child": "BayesOptStop_Scheme_Algorithms", "via": ["statement"]}
-{"parent": "BayesOptStop.Scheme.lemma_6", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
+{"parent": "BayesOptStop.Scheme.lemma_6", "child": "BayesOptStop_Scheme_Improvement", "via": ["solution", "statement"]}
 {"parent": "BayesOptStop.Scheme.theorem_3", "child": "BayesOptStop_Scheme_Machine", "via": ["statement"]}
 {"parent": "BayesOptStop.Scheme.theorem_3", "child": "PredAdvice_logStar", "via": ["statement"]}
 {"parent": "BayesOptStop_Scheme_Algorithms", "child": "BayesOptStop_Scheme_Improvement", "via": ["statement"]}
@@ -99179,10 +99179,10 @@
 {"parent": "BeatingGV42.sec_4_5_identities", "child": "BeatingGV42_Psi", "via": ["solution", "statement"]}
 {"parent": "BeatingGV42.sec_4_5_identities", "child": "BeatingGV42_aGV", "via": ["solution", "statement"]}
 {"parent": "BeatingGV42.sec_4_5_identities", "child": "BeatingGV42_rateR", "via": ["solution", "statement"]}
-{"parent": "BeatingGV42.sec_4_5_inequalities", "child": "BeatingGV42_Fgap", "via": ["statement"]}
-{"parent": "BeatingGV42.sec_4_5_inequalities", "child": "BeatingGV42_aGV", "via": ["statement"]}
-{"parent": "BeatingGV42.sec_4_5_uniform", "child": "BeatingGV42_Psi", "via": ["statement"]}
-{"parent": "BeatingGV42.sec_4_5_uniform", "child": "BeatingGV42_aGV", "via": ["statement"]}
+{"parent": "BeatingGV42.sec_4_5_inequalities", "child": "BeatingGV42_Fgap", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.sec_4_5_inequalities", "child": "BeatingGV42_aGV", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.sec_4_5_uniform", "child": "BeatingGV42_Psi", "via": ["solution", "statement"]}
+{"parent": "BeatingGV42.sec_4_5_uniform", "child": "BeatingGV42_aGV", "via": ["solution", "statement"]}
 {"parent": "BeatingGV42.theorem_1_1", "child": "BeatingGV42_HasCodeFamily", "via": ["statement"]}
 {"parent": "BeatingGV42.theorem_1_1", "child": "BeatingGV42_Hq", "via": ["statement"]}
 {"parent": "BeatingGV42.theorem_4_7", "child": "BeatingGV42_IsAsympExact", "via": ["statement"]}
@@ -99271,8 +99271,8 @@
 {"parent": "BehrendWindows.exists_large_noRelation", "child": "BehrendWindows_NoRelation", "via": ["solution", "statement"]}
 {"parent": "BehrendWindows.noRelation_of_atMostTwoPerAP", "child": "BehrendWindows_AtMostTwoPerAP", "via": ["solution", "statement"]}
 {"parent": "BehrendWindows.noRelation_of_atMostTwoPerAP", "child": "BehrendWindows_NoRelation", "via": ["solution", "statement"]}
-{"parent": "BeliefDominance.Supplement.theorem_1", "child": "BeliefDominance_DecisionSpace", "via": ["statement"]}
-{"parent": "BeliefDominance.Supplement.theorem_1", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["statement"]}
+{"parent": "BeliefDominance.Supplement.theorem_1", "child": "BeliefDominance_DecisionSpace", "via": ["solution", "statement"]}
+{"parent": "BeliefDominance.Supplement.theorem_1", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["solution", "statement"]}
 {"parent": "BeliefDominance.Supplement.theorem_2", "child": "BeliefDominance_DecisionSpace", "via": ["statement"]}
 {"parent": "BeliefDominance.Supplement.theorem_2", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["statement"]}
 {"parent": "BeliefDominance.Supplement.theorem_4", "child": "BeliefDominance_DecisionSpace", "via": ["solution", "statement"]}
@@ -99656,11 +99656,11 @@
 {"parent": "BenchmarkTracking.Verification.prop_3_5_existence", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.prop_3_5_existence", "child": "BenchmarkTracking_Verification_Representation", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.prop_3_5_existence", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.prop_3_5_representation", "child": "BenchmarkTracking_Verification_Analysis", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.prop_3_5_representation", "child": "BenchmarkTracking_Verification_Model", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.prop_3_5_representation", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.prop_3_5_representation", "child": "BenchmarkTracking_Verification_Representation", "via": ["statement"]}
-{"parent": "BenchmarkTracking.Verification.prop_3_5_representation", "child": "EthierKurtz_IsStandardBrownian", "via": ["statement"]}
+{"parent": "BenchmarkTracking.Verification.prop_3_5_representation", "child": "BenchmarkTracking_Verification_Analysis", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.prop_3_5_representation", "child": "BenchmarkTracking_Verification_Model", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.prop_3_5_representation", "child": "BenchmarkTracking_Verification_PDE", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.prop_3_5_representation", "child": "BenchmarkTracking_Verification_Representation", "via": ["solution", "statement"]}
+{"parent": "BenchmarkTracking.Verification.prop_3_5_representation", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution", "statement"]}
 {"parent": "BenchmarkTracking.Verification.remark_3_6", "child": "BenchmarkTracking_Verification_Analysis", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.remark_3_6", "child": "BenchmarkTracking_Verification_Model", "via": ["statement"]}
 {"parent": "BenchmarkTracking.Verification.remark_3_6", "child": "BenchmarkTracking_Verification_PDE", "via": ["statement"]}

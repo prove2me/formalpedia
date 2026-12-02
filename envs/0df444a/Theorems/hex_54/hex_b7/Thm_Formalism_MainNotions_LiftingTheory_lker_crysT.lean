@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b7.Thm_Formalism_MainNotions_LiftingTheory_lker_crysT
 -- name    : Formalism.MainNotions.LiftingTheory.lker_crysT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:15:54.729503+00:00
 -- url     : https://prove2.me/theorems/54b7a5b3-7836-57c2-b0fb-8165400e3234

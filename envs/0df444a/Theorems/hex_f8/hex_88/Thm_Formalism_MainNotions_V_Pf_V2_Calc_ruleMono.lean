@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_88.Thm_Formalism_MainNotions_V_Pf_V2_Calc_ruleMono
 -- name    : Formalism.MainNotions.V.Pf.V2.Calc.ruleMono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:39:06.843301+00:00
 -- url     : https://prove2.me/theorems/f8886845-83fc-5b2b-8afa-a88fa7ce9f0a

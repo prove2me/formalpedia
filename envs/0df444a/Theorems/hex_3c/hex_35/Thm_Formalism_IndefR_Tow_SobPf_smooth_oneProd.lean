@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_35.Thm_Formalism_IndefR_Tow_SobPf_smooth_oneProd
 -- name    : Formalism.IndefR.Tow.SobPf.smooth_oneProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:05:25.072003+00:00
 -- url     : https://prove2.me/theorems/3c357cff-5dfe-5ad5-a8fb-b68ad5539b32

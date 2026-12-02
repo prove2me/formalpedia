@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3a.Thm_GlobalTheory_CompanionTheory_Ar_Giv_position_change
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.position_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:18:39.946161+00:00
 -- url     : https://prove2.me/theorems/6a3a72db-ed56-5ba5-942f-0b77d7e17c28

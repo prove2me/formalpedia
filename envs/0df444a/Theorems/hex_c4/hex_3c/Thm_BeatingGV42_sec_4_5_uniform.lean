@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3c.Thm_BeatingGV42_sec_4_5_uniform
 -- name    : BeatingGV42.sec_4_5_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:33:49.38518+00:00
 -- url     : https://prove2.me/theorems/c43ccae1-b3bf-47cb-b79d-ce60c4213028

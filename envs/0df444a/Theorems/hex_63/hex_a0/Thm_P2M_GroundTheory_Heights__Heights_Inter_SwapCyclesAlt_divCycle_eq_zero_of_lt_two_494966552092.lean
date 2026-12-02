@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a0.Thm_P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_divCycle_eq_zero_of_lt_two_494966552092
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_SwapCyclesAlt_divCycle_eq_zero_of_lt_two_494966552092
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T03:24:30.63073+00:00
 -- url     : https://prove2.me/theorems/63a02452-630c-464a-bbba-a8116413994e

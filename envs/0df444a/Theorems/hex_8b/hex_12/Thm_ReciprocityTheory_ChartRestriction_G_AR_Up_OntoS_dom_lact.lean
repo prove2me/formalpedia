@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_12.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OntoS_dom_lact
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OntoS.dom_lact
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T12:57:59.628824+00:00
 -- url     : https://prove2.me/theorems/8b1251cf-e566-4696-9d03-7e2aaa948ed7

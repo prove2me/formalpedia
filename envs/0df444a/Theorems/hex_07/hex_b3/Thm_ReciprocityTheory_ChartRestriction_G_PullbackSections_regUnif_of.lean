@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b3.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_regUnif_of
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.regUnif_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:08:08.266994+00:00
 -- url     : https://prove2.me/theorems/07b33cda-9671-5c08-8888-39f2fa66fb9b

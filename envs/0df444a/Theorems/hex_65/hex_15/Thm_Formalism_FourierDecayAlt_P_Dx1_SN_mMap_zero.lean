@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_15.Thm_Formalism_FourierDecayAlt_P_Dx1_SN_mMap_zero
 -- name    : Formalism.FourierDecayAlt.P.Dx1.SN.mMap_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:44:59.014723+00:00
 -- url     : https://prove2.me/theorems/6515e4db-8edf-567e-b9b7-3be6ddcbd3e8

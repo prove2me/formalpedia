@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ee.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_ArcLengthThreeFiltration__VB_inj_742643464075
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_ArcLengthThreeFiltration__VB_inj_742643464075
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:18:21.665639+00:00
 -- url     : https://prove2.me/theorems/50ee1978-1784-571f-a45d-95cc7c5090a4

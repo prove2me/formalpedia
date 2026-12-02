@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3f.Thm_Formalism_ExponentWindows_G_BR_core_mp
 -- name    : Formalism.ExponentWindows.G.BR.core_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:34:26.031689+00:00
 -- url     : https://prove2.me/theorems/f63f34d7-0103-5186-838b-d72ef645aaed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a9.Thm_Formalism_L2_AlgTh_ImageLatticeRepresentatives_odd_b
 -- name    : Formalism.L2.AlgTh.ImageLatticeRepresentatives.odd_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:11:02.457226+00:00
 -- url     : https://prove2.me/theorems/c5a961b7-d343-5b78-9b50-18e555609320

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a6.Thm_DRConvexOpt_Spread_mean_combination
 -- name    : DRConvexOpt.Spread.mean_combination
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:40:06.34327+00:00
 -- url     : https://prove2.me/theorems/6ca67181-511c-4c9c-a452-f4bc7f5552d8

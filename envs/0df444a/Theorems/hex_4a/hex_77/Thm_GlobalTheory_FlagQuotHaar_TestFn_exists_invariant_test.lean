@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_77.Thm_GlobalTheory_FlagQuotHaar_TestFn_exists_invariant_test
 -- name    : GlobalTheory.FlagQuotHaar.TestFn.exists_invariant_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:21:09.533238+00:00
 -- url     : https://prove2.me/theorems/4a778113-154b-59aa-a023-a71c8a15e92b

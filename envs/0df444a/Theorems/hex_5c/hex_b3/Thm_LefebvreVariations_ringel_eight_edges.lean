@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b3.Thm_LefebvreVariations_ringel_eight_edges
 -- name    : LefebvreVariations.ringel_eight_edges
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:33:21.569786+00:00
 -- url     : https://prove2.me/theorems/5cb357ee-1fb4-488c-9f9b-9a2d18b42fd0

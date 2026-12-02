@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_04.Thm_GlobalTheory_CompanionTheory_Ar_Giv_sum_log_unit_mul_mass_eq_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.sum_log_unit_mul_mass_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:20:47.437644+00:00
 -- url     : https://prove2.me/theorems/470463c9-04b2-584f-a142-7c860893c606

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fd.Thm_GlobalTheory_T_geometric_series_sections_l2_limit
 -- name    : GlobalTheory.T.geometric_series_sections_l2_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:34:08.017127+00:00
 -- url     : https://prove2.me/theorems/abfd0502-79f2-5914-bfb5-364b4d65047f

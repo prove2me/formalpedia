@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6d.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_kaY_orth
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.kaY_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:03:01.159654+00:00
 -- url     : https://prove2.me/theorems/936dfb09-a512-59a2-b1c3-d15d35e8f2ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_49.Thm_BookProof_FriedrichsExtension_friedrichs_extension_exists_of_complete_explicit
 -- name    : BookProof.FriedrichsExtension.friedrichs_extension_exists_of_complete_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:08.135384+00:00
 -- url     : https://prove2.me/theorems/6949e145-0049-4f65-816c-215212c4373f

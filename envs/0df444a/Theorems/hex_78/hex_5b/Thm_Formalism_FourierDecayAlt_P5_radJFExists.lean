@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5b.Thm_Formalism_FourierDecayAlt_P5_radJFExists
 -- name    : Formalism.FourierDecayAlt.P5.radJFExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T07:49:38.664486+00:00
 -- url     : https://prove2.me/theorems/785b7719-a006-4a96-a5ea-3dda2cde91f7

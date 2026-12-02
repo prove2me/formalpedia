@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_76.Thm_P2M_GroundTheory_Heights__Heights_Inter_PFStep_proof_b3c9d63aeff2
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_PFStep_proof_b3c9d63aeff2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T13:32:08.907988+00:00
 -- url     : https://prove2.me/theorems/4c76deed-c523-4d21-8e28-d6dd955fc28b

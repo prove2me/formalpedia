@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ca.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_irreducible_factor_height_bound
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.irreducible_factor_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T04:55:18.3528+00:00
 -- url     : https://prove2.me/theorems/5bcaf282-8efc-4a57-978a-928c4c935ba2

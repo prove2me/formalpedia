@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_39.Thm_Formalism_MainNotions_IntegralHeckeForms_tf_tensor
 -- name    : Formalism.MainNotions.IntegralHeckeForms.tf_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:38:17.316126+00:00
 -- url     : https://prove2.me/theorems/da398281-4c1f-4186-b148-21e65601b3db

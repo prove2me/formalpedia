@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_3a.Thm_MultiStoreAssort_SMR_storewise_bound
 -- name    : MultiStoreAssort.SMR.storewise_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:10:07.756907+00:00
 -- url     : https://prove2.me/theorems/063a5f07-04f2-4b9c-8781-1aa4e46e6c22

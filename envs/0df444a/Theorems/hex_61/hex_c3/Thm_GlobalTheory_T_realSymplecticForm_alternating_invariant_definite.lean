@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c3.Thm_GlobalTheory_T_realSymplecticForm_alternating_invariant_definite
 -- name    : GlobalTheory.T.realSymplecticForm_alternating_invariant_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:17:04.208683+00:00
 -- url     : https://prove2.me/theorems/61c3e610-c4aa-4861-95b2-df162265c1e1

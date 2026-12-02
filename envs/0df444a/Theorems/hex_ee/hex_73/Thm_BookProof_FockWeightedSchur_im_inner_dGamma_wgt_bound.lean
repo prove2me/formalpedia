@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_73.Thm_BookProof_FockWeightedSchur_im_inner_dGamma_wgt_bound
 -- name    : BookProof.FockWeightedSchur.im_inner_dGamma_wgt_bound
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:27:35.399668+00:00
 -- url     : https://prove2.me/theorems/ee73fb74-90ab-4ee8-b5d1-819ffa575537

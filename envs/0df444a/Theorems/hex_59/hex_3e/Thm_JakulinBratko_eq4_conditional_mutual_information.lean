@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3e.Thm_JakulinBratko_eq4_conditional_mutual_information
 -- name    : JakulinBratko.eq4_conditional_mutual_information
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T16:03:57.575208+00:00
 -- url     : https://prove2.me/theorems/593e2a82-73f2-42ed-9bce-79fb58221632

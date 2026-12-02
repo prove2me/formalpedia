@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_70.Thm_GlobalTheory_ZH_ThetaFibre_exists_mem_nonzeroLocus_fibre
 -- name    : GlobalTheory.ZH.ThetaFibre.exists_mem_nonzeroLocus_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T16:03:09.291766+00:00
 -- url     : https://prove2.me/theorems/b2709768-9b93-5d3b-b8ad-ed4906d45836

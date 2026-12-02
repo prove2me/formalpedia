@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3c.Thm_P2M_GlobalTheory_T_exists_isConst_of_ksRel_zero__a39d5d6a3b31
 -- name    : P2M_GlobalTheory_T_exists_isConst_of_ksRel_zero__a39d5d6a3b31
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T13:39:01.061455+00:00
 -- url     : https://prove2.me/theorems/e63cd851-e67d-4db5-a550-7b9c466ccfb6

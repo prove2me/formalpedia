@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0a.Thm_Formalism_CohomologicalDescent_LC_LemmaDSkeleton4_of
 -- name    : Formalism.CohomologicalDescent.LC.LemmaDSkeleton4_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:30:41.310718+00:00
 -- url     : https://prove2.me/theorems/360a6a8d-0361-44ac-8499-182180f2667b

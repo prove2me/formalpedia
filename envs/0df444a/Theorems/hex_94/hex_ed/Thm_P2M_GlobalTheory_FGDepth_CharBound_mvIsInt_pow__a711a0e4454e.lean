@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ed.Thm_P2M_GlobalTheory_FGDepth_CharBound_mvIsInt_pow__a711a0e4454e
 -- name    : P2M_GlobalTheory_FGDepth_CharBound_mvIsInt_pow__a711a0e4454e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T22:35:46.792698+00:00
 -- url     : https://prove2.me/theorems/94ed5a0b-1ea1-5367-aeef-4302e24d5f8d

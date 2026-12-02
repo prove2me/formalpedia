@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_de.Thm_PIQnLT_chatL_cast
 -- name    : PIQnLT.chatL_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T05:49:07.574921+00:00
 -- url     : https://prove2.me/theorems/74de82b9-7755-48b3-a8ff-816defc4e4af

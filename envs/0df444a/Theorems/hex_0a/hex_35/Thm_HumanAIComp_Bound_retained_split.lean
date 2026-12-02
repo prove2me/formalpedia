@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_35.Thm_HumanAIComp_Bound_retained_split
 -- name    : HumanAIComp.Bound.retained_split
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-24T04:37:35.816913+00:00
 -- url     : https://prove2.me/theorems/0a35b7fb-eb19-49c0-8ca3-113107fc08c1

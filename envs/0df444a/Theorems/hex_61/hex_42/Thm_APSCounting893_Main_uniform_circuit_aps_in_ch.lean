@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_42.Thm_APSCounting893_Main_uniform_circuit_aps_in_ch
 -- name    : APSCounting893.Main.uniform_circuit_aps_in_ch
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T10:17:58.431182+00:00
 -- url     : https://prove2.me/theorems/61427c77-4bc3-5541-a1bc-919238bf8855

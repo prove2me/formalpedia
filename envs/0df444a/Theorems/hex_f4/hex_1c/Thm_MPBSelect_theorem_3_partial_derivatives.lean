@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1c.Thm_MPBSelect_theorem_3_partial_derivatives
 -- name    : MPBSelect.theorem_3_partial_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T21:28:53.506764+00:00
 -- url     : https://prove2.me/theorems/f41c867c-edf3-469f-907e-f1e2702440bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e7.Thm_NestedSeatAlloc_IntPolicy_theorem1_conditional_concavity
 -- name    : NestedSeatAlloc.IntPolicy.theorem1_conditional_concavity
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-05T23:34:35.497799+00:00
 -- url     : https://prove2.me/theorems/8ce70da2-6c6b-4e95-9e6b-cfa89ea98f0a

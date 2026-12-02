@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ff.Thm_SubstitutePricing_Unified_eq_23_24
 -- name    : SubstitutePricing.Unified.eq_23_24
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:17:51.249443+00:00
 -- url     : https://prove2.me/theorems/7dfff3a3-474a-4a11-b850-f46aba3d41ef

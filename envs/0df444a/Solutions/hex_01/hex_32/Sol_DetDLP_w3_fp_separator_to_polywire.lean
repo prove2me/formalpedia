@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DetDLP.w3_fp_separator_to_polywire
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Bingsheng
 -- created : 2026-11-24T23:52:40.246209+00:00
 -- url     : https://prove2.me/submissions/1afc6f24-426a-49c0-b144-40b76387f354
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_04.hex_cd.Def_DetDLP_W3_ModMul
 import Definitions.hex_d3.hex_4f.Def_DetDLP_W3_Separator

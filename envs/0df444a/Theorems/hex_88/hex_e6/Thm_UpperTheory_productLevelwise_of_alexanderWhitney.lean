@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e6.Thm_UpperTheory_productLevelwise_of_alexanderWhitney
 -- name    : UpperTheory.productLevelwise_of_alexanderWhitney
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T20:04:27.685141+00:00
 -- url     : https://prove2.me/theorems/88e6985a-c791-5e6f-887b-085ff9b1b364

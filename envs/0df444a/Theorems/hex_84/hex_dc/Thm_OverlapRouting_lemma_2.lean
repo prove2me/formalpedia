@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_dc.Thm_OverlapRouting_lemma_2
 -- name    : OverlapRouting.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-04T05:36:59.774894+00:00
 -- url     : https://prove2.me/theorems/84dc6a2e-c19c-4187-bb1b-5197bcfea05b

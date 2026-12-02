@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_94.Thm_GlobalTheory_Models_ModTh_hom_chr_eq_zero
 -- name    : GlobalTheory.Models.ModTh.hom_chr_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T12:25:02.518721+00:00
 -- url     : https://prove2.me/theorems/75948499-9c96-4fb2-b12b-8a4411b13ac3

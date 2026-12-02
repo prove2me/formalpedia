@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_cf.Thm_GlobalTheory_IntegralityComp_MM_eq_L_add_FilMM
 -- name    : GlobalTheory.IntegralityComp.MM_eq_L_add_FilMM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T20:01:52.004611+00:00
 -- url     : https://prove2.me/theorems/04cf3504-9379-5112-9584-14d6bcd82b94

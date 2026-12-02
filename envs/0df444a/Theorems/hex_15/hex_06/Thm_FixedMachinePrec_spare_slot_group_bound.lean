@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_06.Thm_FixedMachinePrec_spare_slot_group_bound
 -- name    : FixedMachinePrec.spare_slot_group_bound
--- status  : Open
+-- status  : Proved
 -- author  : @kj
 -- created : 2026-11-27T11:20:18.544215+00:00
 -- url     : https://prove2.me/theorems/15061c7e-19e2-4b0b-85ab-9a3450d1e093

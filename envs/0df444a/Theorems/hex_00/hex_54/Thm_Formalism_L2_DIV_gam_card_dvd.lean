@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_54.Thm_Formalism_L2_DIV_gam_card_dvd
 -- name    : Formalism.L2.DIV.gam_card_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:30:08.130702+00:00
 -- url     : https://prove2.me/theorems/00540ddc-a562-578b-95df-31e4a926979a

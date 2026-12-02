@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ec.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_B5_br_exists_ellT
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.B5.br_exists_ellT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:19:54.187935+00:00
 -- url     : https://prove2.me/theorems/09ec57d7-0cec-54ee-b15b-9e6b382d89da

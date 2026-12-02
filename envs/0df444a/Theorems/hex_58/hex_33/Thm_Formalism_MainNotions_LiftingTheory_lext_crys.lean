@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_33.Thm_Formalism_MainNotions_LiftingTheory_lext_crys
 -- name    : Formalism.MainNotions.LiftingTheory.lext_crys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T09:14:58.914826+00:00
 -- url     : https://prove2.me/theorems/583379b6-e222-5bba-8f6d-229f4bbfadc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_CombCellOfWordInj_full_12d4cde37c79
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_CombCellOfWordInj_full_12d4cde37c79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:02:09.465798+00:00
 -- url     : https://prove2.me/theorems/b4d874cc-5d96-5e99-b8e8-68b47d724e85

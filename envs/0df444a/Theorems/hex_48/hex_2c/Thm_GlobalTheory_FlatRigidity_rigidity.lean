@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2c.Thm_GlobalTheory_FlatRigidity_rigidity
 -- name    : GlobalTheory.FlatRigidity.rigidity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:01:04.725462+00:00
 -- url     : https://prove2.me/theorems/482cdecb-704d-59e3-97d4-fe5d642b3dd5

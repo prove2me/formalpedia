@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_94.Thm_GlobalTheory_RowLaws_main
 -- name    : GlobalTheory.RowLaws.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:32:34.999139+00:00
 -- url     : https://prove2.me/theorems/5894e70e-d221-5269-adbb-35b5503f7998

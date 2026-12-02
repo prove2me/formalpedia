@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f9.Thm_UpperTheory_Esk_heights_on_quotient_holds
 -- name    : UpperTheory.Esk.heights_on_quotient_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:30:52.101132+00:00
 -- url     : https://prove2.me/theorems/edf93ebd-d2a9-5f25-a2e1-72aaa5ab9229

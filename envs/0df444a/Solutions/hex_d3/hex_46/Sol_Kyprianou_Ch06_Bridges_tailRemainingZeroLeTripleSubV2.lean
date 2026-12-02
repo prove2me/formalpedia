@@ -1,0 +1,55 @@
+-- Prove2me | solution 1 for Kyprianou.Ch06.Bridges.tailRemainingZeroLeTripleSubV2
+-- status  : ACCEPTED   (prove)
+-- author  : @WillR
+-- created : 2026-12-01T23:51:16.926225+00:00
+-- url     : https://prove2.me/submissions/e38bd220-1f4b-48ad-9c69-4f03304e0af2
+
+import Definitions.hex_6b.hex_3b.Def_Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2
+import Theorems.hex_38.hex_44.Thm_Kyprianou_Ch06_Bridges_tailShiftMapMeasurableV2
+import Theorems.hex_73.hex_15.Thm_Kyprianou_Ch06_Bridges_TailShiftMapMeasurableV2__731543
+import Theorems.hex_d9.hex_d9.Thm_Kyprianou_Ch06_Bridges_tailPriorUnionEqUnivV2
+import Theorems.hex_f4.hex_cc.Thm_Kyprianou_Ch06_Bridges_priorTailPartitionDisjointV2
+import Theorems.hex_30.hex_8c.Thm_Kyprianou_Ch06_Bridges_tailPriorInterEmptyV2
+import Theorems.hex_0b.hex_87.Thm_Kyprianou_Ch06_Bridges_shiftPriorTailUnionCoverV2
+import Theorems.hex_08.hex_cc.Thm_Kyprianou_Ch06_Bridges_tailThresholdMonoSetsV2
+import Theorems.hex_98.hex_83.Thm_Kyprianou_Ch06_Bridges_canonicalExcursionMarkProjectionsMeasurableV2
+import Theorems.hex_45.hex_27.Thm_Kyprianou_Ch06_Bridges_tailShiftPosV2
+import Theorems.hex_e3.hex_4c.Thm_Kyprianou_Ch06_Bridges_tailShiftSubRestoreV2
+import Theorems.hex_87.hex_f3.Thm_Kyprianou_Ch06_Bridges_tailRemainingSubLeSelfV2
+import Theorems.hex_e8.hex_27.Thm_Kyprianou_Ch06_Bridges_tailRemainingSelfLeAddV2
+import Theorems.hex_29.hex_8d.Thm_Kyprianou_Ch06_Bridges_tailRemainingZeroAddDoubleSubV2
+import Theorems.hex_e5.hex_f4.Thm_Kyprianou_Ch06_Bridges_tailRemainingDoubleSubAddZeroV2
+import Theorems.hex_2e.hex_5c.Thm_Kyprianou_Ch06_Bridges_tailRemainingZeroLeDoubleSubV2
+import Theorems.hex_10.hex_75.Thm_Kyprianou_Ch06_Bridges_tailRemainingTripleSubAddZeroV2
+open MeasureTheory Filter
+open scoped NNReal ENNReal
+set_option autoImplicit false
+open Kyprianou.Ch06 Set
+theorem solution
+    (l : WithTop NNReal) (s t u : NNReal) :
+    0 ≤ l.untopD 0 - s - t - u := by
+  have hShift := Kyprianou.Ch06.Bridges.tailShiftMapMeasurableV2 s
+  have hGen := Kyprianou.Ch06.Bridges.TailShiftMapMeasurableV2 (ExcursionMarkV2) s
+  have hUnionTail := Kyprianou.Ch06.Bridges.tailPriorUnionEqUnivV2 s
+  have hPart := Kyprianou.Ch06.Bridges.priorTailPartitionDisjointV2 s
+  have hInterTail := Kyprianou.Ch06.Bridges.tailPriorInterEmptyV2 s
+  have hCover := Kyprianou.Ch06.Bridges.shiftPriorTailUnionCoverV2 s
+  have hMono := Kyprianou.Ch06.Bridges.tailThresholdMonoSetsV2 s s (le_refl s)
+  have hProj := Kyprianou.Ch06.Bridges.canonicalExcursionMarkProjectionsMeasurableV2
+  have hPosPt := Kyprianou.Ch06.Bridges.tailShiftPosV2
+  have hSubRestore := Kyprianou.Ch06.Bridges.tailShiftSubRestoreV2
+  have hSubLe := Kyprianou.Ch06.Bridges.tailRemainingSubLeSelfV2
+  have hSelfLe := Kyprianou.Ch06.Bridges.tailRemainingSelfLeAddV2
+  have hZeroAddDouble := Kyprianou.Ch06.Bridges.tailRemainingZeroAddDoubleSubV2
+  have hDoubleAddZero := Kyprianou.Ch06.Bridges.tailRemainingDoubleSubAddZeroV2
+  have hZeroLeDouble := Kyprianou.Ch06.Bridges.tailRemainingZeroLeDoubleSubV2
+  have hTripleAddZero := Kyprianou.Ch06.Bridges.tailRemainingTripleSubAddZeroV2
+  obtain ⟨hMeasShift, hAddInv, hPosTail, hBounds⟩ := hGen
+  obtain ⟨hInterEmpty, hDisj, hUnivEqPf⟩ := hPart
+  obtain ⟨hUnionEq, hMeasPriorCover, hMeasTailCover⟩ := hCover
+  obtain ⟨hSubTailMono, hSubPriorMono, hMeasTailLt, hMeasPriorLe⟩ := hMono
+  have hLifeMeas : Measurable Kyprianou.Ch06.excursionLifetimeV2 := hProj.1
+  have hDepthMeas : Measurable Kyprianou.Ch06.excursionDepthV2 := hProj.2.1
+  have hTermMeas : Measurable Kyprianou.Ch06.excursionTerminalHeightV2 := hProj.2.2
+  have hNewUse := hSubLe
+  positivity

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ef.Thm_DPCutRelease_Main_lemma_8
 -- name    : DPCutRelease.Main.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T01:12:19.817199+00:00
 -- url     : https://prove2.me/theorems/f7ef9b2a-9393-4eab-85af-30cfe0617e21

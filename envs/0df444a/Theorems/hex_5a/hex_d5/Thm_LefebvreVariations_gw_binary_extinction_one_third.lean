@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d5.Thm_LefebvreVariations_gw_binary_extinction_one_third
 -- name    : LefebvreVariations.gw_binary_extinction_one_third
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:25:23.662077+00:00
 -- url     : https://prove2.me/theorems/5ad525ab-6769-4712-ac0b-7a012b400fbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_40.Thm_TwoAssumptions_hamilton_single_dof
 -- name    : TwoAssumptions.hamilton_single_dof
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-22T23:25:52.663473+00:00
 -- url     : https://prove2.me/theorems/d940c3b0-07ac-41a3-b6bf-718097f0e743

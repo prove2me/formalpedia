@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_16.Thm_Formalism_IndefR_Tow_SobPf_foldBddK_of
 -- name    : Formalism.IndefR.Tow.SobPf.foldBddK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:22:39.723336+00:00
 -- url     : https://prove2.me/theorems/2c16bb3e-3fef-585c-8f53-18facab470f4

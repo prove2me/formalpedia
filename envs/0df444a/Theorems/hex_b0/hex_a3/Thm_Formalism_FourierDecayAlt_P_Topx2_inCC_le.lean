@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a3.Thm_Formalism_FourierDecayAlt_P_Topx2_inCC_le
 -- name    : Formalism.FourierDecayAlt.P.Topx2.inCC_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:02:18.163221+00:00
 -- url     : https://prove2.me/theorems/b0a33a6c-8e78-505f-918d-b6e77314a669

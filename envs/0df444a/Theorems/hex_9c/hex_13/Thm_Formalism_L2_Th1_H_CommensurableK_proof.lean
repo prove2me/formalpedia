@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_13.Thm_Formalism_L2_Th1_H_CommensurableK_proof
 -- name    : Formalism.L2.Th1.H.CommensurableK_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:58:24.008659+00:00
 -- url     : https://prove2.me/theorems/9c13742b-ff1b-5d31-98f1-22989a7e944d

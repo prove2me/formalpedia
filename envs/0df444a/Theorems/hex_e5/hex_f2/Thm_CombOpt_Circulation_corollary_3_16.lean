@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f2.Thm_CombOpt_Circulation_corollary_3_16
 -- name    : CombOpt.Circulation.corollary_3_16
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:02:31.248813+00:00
 -- url     : https://prove2.me/theorems/e5f2da90-e3e7-425d-a4b9-504877556fa4

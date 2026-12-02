@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_60.Thm_LefebvreVariations_alltop_recovery_three_sparse_twenty_nine
 -- name    : LefebvreVariations.alltop_recovery_three_sparse_twenty_nine
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:23:30.549932+00:00
 -- url     : https://prove2.me/theorems/776060ec-9da7-55a7-ac82-191e53636306

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c3.Thm_LefebvreVariations_laplace_rlDeriv_half_exp
 -- name    : LefebvreVariations.laplace_rlDeriv_half_exp
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T21:33:44.790738+00:00
 -- url     : https://prove2.me/theorems/40c35c18-18f4-4d5b-91fe-ea7215a5c3b2

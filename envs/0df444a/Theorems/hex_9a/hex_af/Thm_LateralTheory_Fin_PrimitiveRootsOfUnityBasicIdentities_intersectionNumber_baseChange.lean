@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_af.Thm_LateralTheory_Fin_PrimitiveRootsOfUnityBasicIdentities_intersectionNumber_baseChange
 -- name    : LateralTheory.Fin.PrimitiveRootsOfUnityBasicIdentities.intersectionNumber_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T19:34:34.777594+00:00
 -- url     : https://prove2.me/theorems/9aaf6440-6389-5847-9175-d79c1063ed25

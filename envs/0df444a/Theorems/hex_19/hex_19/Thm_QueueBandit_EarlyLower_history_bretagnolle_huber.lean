@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_19.Thm_QueueBandit_EarlyLower_history_bretagnolle_huber
 -- name    : QueueBandit.EarlyLower.history_bretagnolle_huber
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-11-04T01:35:52.192744+00:00
 -- url     : https://prove2.me/theorems/19198da4-0c51-4d5d-a927-b35e4e25f6d8

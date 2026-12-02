@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_87.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_ncPairs_card_le
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.ncPairs_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:20:34.204313+00:00
 -- url     : https://prove2.me/theorems/ab87e328-a861-5bd2-ae5e-24363971f215

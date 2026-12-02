@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_36.Thm_GlobalTheory_Proof_LatticeValuationBound_VGe_symm
 -- name    : GlobalTheory.Proof.LatticeValuationBound.VGe_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T14:11:07.956104+00:00
 -- url     : https://prove2.me/theorems/ac366c62-0125-501b-af04-613b3aabbea1

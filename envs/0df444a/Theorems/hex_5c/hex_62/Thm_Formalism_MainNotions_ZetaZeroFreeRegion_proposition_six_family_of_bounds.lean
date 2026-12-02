@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_62.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_proposition_six_family_of_bounds
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.proposition_six_family_of_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T07:11:28.12526+00:00
 -- url     : https://prove2.me/theorems/5c621f7c-131a-5fc0-bb7d-52c091d49b40

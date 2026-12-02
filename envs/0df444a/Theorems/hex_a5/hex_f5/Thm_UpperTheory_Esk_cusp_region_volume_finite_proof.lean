@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f5.Thm_UpperTheory_Esk_cusp_region_volume_finite_proof
 -- name    : UpperTheory.Esk.cusp_region_volume_finite_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:24:52.155587+00:00
 -- url     : https://prove2.me/theorems/a5f5d4c3-4356-5b15-bacb-636526668535

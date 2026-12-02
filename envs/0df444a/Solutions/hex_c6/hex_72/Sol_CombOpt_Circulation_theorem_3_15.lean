@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for CombOpt.Circulation.theorem_3_15
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @0xbf
 -- created : 2026-11-12T14:09:23.749418+00:00
 -- url     : https://prove2.me/submissions/8717b0d6-e744-4fd2-9d84-af2dc198659f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_fb.hex_01.Thm_CombOpt_Circulation_solution38_implies_Gale_conditions
 import Theorems.hex_90.hex_65.Thm_CombOpt_Circulation_gale_conditions_imply_solution38

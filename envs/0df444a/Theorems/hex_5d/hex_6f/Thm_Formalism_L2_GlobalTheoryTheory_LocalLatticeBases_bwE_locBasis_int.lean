@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6f.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwE_locBasis_int
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwE_locBasis_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:21:44.1749+00:00
 -- url     : https://prove2.me/theorems/5d6f7a4c-28b4-52ff-bdf1-6e5f3429c182

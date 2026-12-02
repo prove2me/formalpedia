@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_69.Thm_UpperTheory_exists_injective_h1_gm_to_pic
 -- name    : UpperTheory.exists_injective_h1_gm_to_pic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T23:10:56.789776+00:00
 -- url     : https://prove2.me/theorems/5269a792-38c4-5570-ab6b-a5124958bc13

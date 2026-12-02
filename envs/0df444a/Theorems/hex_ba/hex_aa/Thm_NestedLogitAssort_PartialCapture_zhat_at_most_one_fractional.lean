@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_aa.Thm_NestedLogitAssort_PartialCapture_zhat_at_most_one_fractional
 -- name    : NestedLogitAssort.PartialCapture.zhat_at_most_one_fractional
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:50:47.237385+00:00
 -- url     : https://prove2.me/theorems/baaa7929-0fba-4e3e-b9fe-9a70dbccb2c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a0.Thm_GlobalTheory_HeightsClauseCompare_van_other
 -- name    : GlobalTheory.HeightsClauseCompare.van_other
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T17:41:27.580862+00:00
 -- url     : https://prove2.me/theorems/faa03acc-1238-5240-8191-2d7234ec90ef

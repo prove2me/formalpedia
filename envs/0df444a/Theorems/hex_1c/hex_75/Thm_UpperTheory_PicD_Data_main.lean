@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_75.Thm_UpperTheory_PicD_Data_main
 -- name    : UpperTheory.PicD.Data.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T02:25:31.396924+00:00
 -- url     : https://prove2.me/theorems/1c757f8d-eb15-532d-a4fa-269b0373ee47

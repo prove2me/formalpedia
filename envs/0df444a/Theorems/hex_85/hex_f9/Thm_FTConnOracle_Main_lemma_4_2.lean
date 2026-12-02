@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f9.Thm_FTConnOracle_Main_lemma_4_2
 -- name    : FTConnOracle.Main.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:32:44.274805+00:00
 -- url     : https://prove2.me/theorems/85f9dae7-5cdc-499b-8171-6efcc82676ef

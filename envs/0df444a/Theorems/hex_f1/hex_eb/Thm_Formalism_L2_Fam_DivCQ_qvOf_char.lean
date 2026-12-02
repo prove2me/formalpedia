@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_eb.Thm_Formalism_L2_Fam_DivCQ_qvOf_char
 -- name    : Formalism.L2.Fam.DivCQ.qvOf_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:29:53.607238+00:00
 -- url     : https://prove2.me/theorems/f1ebda58-2af8-5988-90bc-28637ae9553c

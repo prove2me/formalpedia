@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_17.Thm_Formalism_FourierDecayAlt_P_phi_pointwise_bound
 -- name    : Formalism.FourierDecayAlt.P.phi_pointwise_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T18:44:52.075834+00:00
 -- url     : https://prove2.me/theorems/a817624b-6e5a-4d8c-9d1b-4ab8886e94f1

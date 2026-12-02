@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a4.Thm_OracleSNARG_PublicLB_final_display
 -- name    : OracleSNARG.PublicLB.final_display
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:49:23.516196+00:00
 -- url     : https://prove2.me/theorems/d3a4d1e6-a667-4d04-8b43-3184bbe8b50d

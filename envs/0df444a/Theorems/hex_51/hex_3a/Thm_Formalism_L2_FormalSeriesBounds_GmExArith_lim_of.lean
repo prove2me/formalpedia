@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_3a.Thm_Formalism_L2_FormalSeriesBounds_GmExArith_lim_of
 -- name    : Formalism.L2.FormalSeriesBounds.GmExArith.lim_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T05:14:36.585807+00:00
 -- url     : https://prove2.me/theorems/513a9e81-bacc-5e2f-8c0f-4b49775f7cfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ce.Thm_OTSensitivity_Consist_theorem_21_1
 -- name    : OTSensitivity.Consist.theorem_21_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:35:17.649358+00:00
 -- url     : https://prove2.me/theorems/e2ce87d3-2b8f-4dbe-bf5d-e7de52b0fccb

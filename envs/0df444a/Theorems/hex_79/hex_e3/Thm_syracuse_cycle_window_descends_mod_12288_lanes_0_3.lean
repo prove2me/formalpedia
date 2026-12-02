@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e3.Thm_syracuse_cycle_window_descends_mod_12288_lanes_0_3
 -- name    : syracuse_cycle_window_descends_mod_12288_lanes_0_3
--- status  : Open
+-- status  : Proved
 -- author  : @Jie Luo
 -- created : 2026-11-26T11:28:30.237711+00:00
 -- url     : https://prove2.me/theorems/79e30196-319f-4fb9-a730-c16a4570b3ac

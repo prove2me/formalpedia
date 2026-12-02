@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e4.Thm_GlobalTheory_CompanionTheory_Ar_Crv_LmuDeg_lmuNum_nonneg_of_conjData
 -- name    : GlobalTheory.CompanionTheory.Ar.Crv.LmuDeg.lmuNum_nonneg_of_conjData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T12:26:45.115935+00:00
 -- url     : https://prove2.me/theorems/84e4f085-e685-46ba-bc60-d48b01b21a7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_15.Thm_GlobalTheory_T_DerivedSeriesDerivation
 -- name    : GlobalTheory.T.DerivedSeriesDerivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:34:59.065453+00:00
 -- url     : https://prove2.me/theorems/af15b895-0296-5bbe-ad0d-3caae3d7c6fe

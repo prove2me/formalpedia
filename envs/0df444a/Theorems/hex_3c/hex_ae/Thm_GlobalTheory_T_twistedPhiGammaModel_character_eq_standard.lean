@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ae.Thm_GlobalTheory_T_twistedPhiGammaModel_character_eq_standard
 -- name    : GlobalTheory.T.twistedPhiGammaModel_character_eq_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T19:16:02.257247+00:00
 -- url     : https://prove2.me/theorems/3caebd84-fa69-5fea-be1a-f1d6ed85e8cf

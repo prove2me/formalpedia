@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_34.Thm_ReflectedRWLDP_SamplePath_lemma_3_8
 -- name    : ReflectedRWLDP.SamplePath.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:36:33.456811+00:00
 -- url     : https://prove2.me/theorems/223437da-3f0f-4dcc-8a05-1652ba4000ee

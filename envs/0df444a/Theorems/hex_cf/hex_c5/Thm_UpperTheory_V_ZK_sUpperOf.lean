@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c5.Thm_UpperTheory_V_ZK_sUpperOf
 -- name    : UpperTheory.V.ZK.sUpperOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T01:31:31.316763+00:00
 -- url     : https://prove2.me/theorems/cfc519d7-2d93-539c-b754-40970c892bcb

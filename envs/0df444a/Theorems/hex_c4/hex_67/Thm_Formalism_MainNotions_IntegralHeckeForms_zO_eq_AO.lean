@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_67.Thm_Formalism_MainNotions_IntegralHeckeForms_zO_eq_AO
 -- name    : Formalism.MainNotions.IntegralHeckeForms.zO_eq_AO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:03:35.007963+00:00
 -- url     : https://prove2.me/theorems/c4673712-c88f-537e-936a-3bea65910ded

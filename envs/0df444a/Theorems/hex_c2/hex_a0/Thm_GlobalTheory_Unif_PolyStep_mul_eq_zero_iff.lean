@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a0.Thm_GlobalTheory_Unif_PolyStep_mul_eq_zero_iff
 -- name    : GlobalTheory.Unif.PolyStep.mul_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T11:56:46.747403+00:00
 -- url     : https://prove2.me/theorems/c2a0552b-4eaa-5bf1-8e80-d3c45f4e4d55

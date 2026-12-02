@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_42.Thm_HZTractability_lemma_A_2
 -- name    : HZTractability.lemma_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T04:10:25.820797+00:00
 -- url     : https://prove2.me/theorems/3e42edba-4c7b-407e-9220-112617f02b3e

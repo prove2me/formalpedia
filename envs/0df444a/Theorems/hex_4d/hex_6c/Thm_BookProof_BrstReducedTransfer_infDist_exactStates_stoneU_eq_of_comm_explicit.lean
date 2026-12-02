@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_6c.Thm_BookProof_BrstReducedTransfer_infDist_exactStates_stoneU_eq_of_comm_explicit
 -- name    : BookProof.BrstReducedTransfer.infDist_exactStates_stoneU_eq_of_comm_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-10-30T08:20:44.331337+00:00
 -- url     : https://prove2.me/theorems/4d6c0b92-8a01-4eb7-9eea-f71df39cc80d

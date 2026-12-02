@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d5.Thm_UpperTheory_V_Pa_defULift
 -- name    : UpperTheory.V.Pa.defULift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:30:52.820254+00:00
 -- url     : https://prove2.me/theorems/71d5c35a-c878-50e3-b126-07bd66f6f2bd

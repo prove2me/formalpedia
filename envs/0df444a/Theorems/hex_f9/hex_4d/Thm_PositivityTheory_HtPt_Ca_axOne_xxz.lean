@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4d.Thm_PositivityTheory_HtPt_Ca_axOne_xxz
 -- name    : PositivityTheory.HtPt.Ca.axOne_xxz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T23:32:46.706638+00:00
 -- url     : https://prove2.me/theorems/f94df7fe-f27e-4b8b-8469-9d5bae5fb519

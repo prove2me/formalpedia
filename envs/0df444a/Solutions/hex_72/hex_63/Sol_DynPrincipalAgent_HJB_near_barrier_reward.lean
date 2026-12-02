@@ -1,0 +1,1274 @@
+-- Prove2me | solution 1 for DynPrincipalAgent.HJB.near_barrier_reward
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-12-01T08:17:40.42018+00:00
+-- url     : https://prove2.me/submissions/fb9ed57b-6bcf-432b-b156-3be9fc0b3fc4
+
+import Mathlib
+import Definitions.hex_ad.hex_3f.Def_Peng1990_SMP_Stochastic
+import Definitions.hex_d8.hex_92.Def_DynPrincipalAgent_HJB_Model
+import Definitions.hex_4a.hex_b9.Def_DynPrincipalAgent_HJB_Controls
+import Theorems.hex_94.hex_be.Thm_Peng1990_SMP_ito_unique_ae
+import Theorems.hex_78.hex_42.Thm_Peng1990_SMP_ito_zero
+import Definitions.hex_28.hex_94.Def_Peng1990_SMP_Calc
+import Theorems.hex_7d.hex_9d.Thm_Peng1990_SMP_ito_add
+import Theorems.hex_33.hex_22.Thm_Peng1990_SMP_ito_smul
+import Theorems.hex_d9.hex_b6.Thm_Peng1990_SMP_ito_isometry
+import Theorems.hex_83.hex_c2.Thm_Peng1990_SMP_ito_memLp
+import Theorems.hex_35.hex_d7.Thm_DynPrincipalAgent_HJB_lemma_2_5
+import Theorems.hex_33.hex_ca.Thm_DynPrincipalAgent_HJB_girsanov_bmo_mean_zero
+
+open MeasureTheory ProbabilityTheory Set Filter Topology
+open scoped NNReal ENNReal
+open Peng1990.SMP
+
+namespace DynPrincipalAgent.HJB
+namespace ZeroJ
+
+variable {Ω : Type} [mΩ : MeasurableSpace Ω]
+
+/-- The one-dimensional Brownian motion of a setting, as a `Fin 1`-dimensional standard one. -/
+lemma stdBrownian (S : Setting Ω) :
+    IsStdBrownian S.P (fun s ω (_ : Fin 1) => S.B s ω) := by
+  have := S.isProb
+  refine ⟨fun s => measurable_pi_lambda _ fun _ => S.meas s, fun _ => S.brownian, ?_⟩
+  exact iIndepFun.of_subsingleton
+
+lemma filt_le (S : Setting Ω) (t : ℝ≥0) (s : ℝ≥0) :
+    S.filt t s ≤ brownianFiltration (stdBrownian S) s := by
+  show (⨆ j ≤ s, MeasurableSpace.comap (S.shiftB t j) inferInstance) ≤
+    (⨆ j ≤ s, MeasurableSpace.comap (fun ω (_ : Fin 1) => S.B j ω) inferInstance)
+  have hB : ∀ k ≤ s, Measurable[⨆ j ≤ s, MeasurableSpace.comap
+      (fun ω (_ : Fin 1) => S.B j ω) inferInstance] (S.B k) := by
+    intro k hk
+    have h1 : Measurable[MeasurableSpace.comap (fun ω (_ : Fin 1) => S.B k ω) inferInstance]
+        (fun ω (_ : Fin 1) => S.B k ω) := comap_measurable _
+    have h2 := (measurable_pi_apply (0 : Fin 1)).comp h1
+    exact h2.mono (le_iSup₂_of_le k hk le_rfl) le_rfl
+  refine iSup₂_le fun j hj => ?_
+  refine Measurable.comap_le ?_
+  by_cases hts : t ≤ s
+  · have : S.shiftB t j = fun ω => S.B (max j t) ω - S.B t ω := rfl
+    rw [this]
+    exact (hB _ (max_le hj hts)).sub (hB _ hts)
+  · have hjt : max j t = t := max_eq_right (le_trans hj (le_of_lt (not_le.1 hts)))
+    have : S.shiftB t j = fun _ => 0 := by
+      funext ω; simp [Setting.shiftB, hjt]
+    rw [this]; exact measurable_const
+
+lemma isStronglyProgressive_mono {𝓕 𝓖 : Filtration ℝ≥0 mΩ} (h : 𝓕 ≤ 𝓖) {u : ℝ≥0 → Ω → ℝ}
+    (hu : IsStronglyProgressive 𝓕 u) : IsStronglyProgressive 𝓖 u := by
+  intro i
+  refine (hu i).mono ?_
+  exact sup_le_sup le_rfl (MeasurableSpace.comap_mono (h i))
+
+/-- Transfer a simple integrand to a larger filtration. -/
+def liftSI {𝓕 𝓖 : Filtration ℝ≥0 mΩ} (h : 𝓕 ≤ 𝓖) {P : Measure Ω} {T : ℝ≥0}
+    (H : SimpleIntegrand 𝓕 P T) : SimpleIntegrand 𝓖 P T where
+  r := H.r
+  t := H.t
+  mono := H.mono
+  start := H.start
+  finish := H.finish
+  ξ := H.ξ
+  meas := fun i => (H.meas i).mono (h _)
+  sq := H.sq
+
+lemma isItoIntegral_mono {𝓕 𝓖 : Filtration ℝ≥0 mΩ} (h : 𝓕 ≤ 𝓖) {P : Measure Ω} {T : ℝ≥0}
+    {W H J : ℝ≥0 → Ω → ℝ} (hJ : IsItoIntegral 𝓕 P T W H J) : IsItoIntegral 𝓖 P T W H J := by
+  obtain ⟨⟨hp, hl⟩, ha, Hs, h1, h2⟩ := hJ
+  exact ⟨⟨isStronglyProgressive_mono h hp, hl⟩, fun i => (ha i).mono (h i),
+    fun m => liftSI h (Hs m), h1, h2⟩
+
+theorem itoIntegral_zero_ae (S : Setting Ω) (t T : ℝ≥0)
+    (J : ℝ≥0 → Ω → ℝ) (hJ : IsItoIntegral (S.filt t) S.P T S.B (fun _ _ => 0) J)
+    (hc : ∀ᵐ ω ∂S.P, ContinuousOn (fun s => J s ω) (Set.Icc t T)) :
+    ∀ᵐ ω ∂S.P, ∀ s : ℝ≥0, t ≤ s → s ≤ T → J s ω = 0 := by
+  have := S.isProb
+  have hB := stdBrownian S
+  have hJ' : IsItoIntegral (brownianFiltration hB) S.P T
+      (fun s ω => (fun s ω (_ : Fin 1) => S.B s ω) s ω 0) (fun _ _ => 0) J :=
+    isItoIntegral_mono (fun s => filt_le S t s) hJ
+  have hpt : ∀ u ≤ T, J u =ᵐ[S.P] fun _ => 0 :=
+    ito_unique_ae (j := 0) hB hJ' ito_zero (Filter.Eventually.of_forall fun _ => rfl)
+  obtain ⟨D, hDc, hDd⟩ := TopologicalSpace.exists_countable_dense ℝ≥0
+  have hD : ∀ᵐ ω ∂S.P, ∀ d ∈ D ∩ Set.Iic T, J d ω = 0 := by
+    rw [ae_ball_iff (hDc.mono inter_subset_left)]
+    intro d hd
+    exact hpt d hd.2
+  by_cases htT : t ≤ T
+  swap
+  · exact Filter.Eventually.of_forall fun ω s hts hsT => absurd (le_trans hts hsT) htT
+  filter_upwards [hD, hc, hpt t htT] with ω hω hcω htω
+  intro s hts hsT
+  rcases eq_or_lt_of_le htT with hEq | hlt
+  · have : s = t := le_antisymm (hEq ▸ hsT) hts
+    rw [this]; exact htω
+  · have hEqOn : EqOn (fun s => J s ω) (fun _ => (0:ℝ)) (Icc t T) := by
+      refine Set.EqOn.of_subset_closure (s := Ioo t T ∩ D) ?_ hcω continuousOn_const
+        (fun d hd => Ioo_subset_Icc_self hd.1) ?_
+      · intro d hd
+        exact hω d ⟨hd.2, le_of_lt hd.1.2⟩
+      · rw [← closure_Ioo (ne_of_lt hlt)]
+        calc closure (Ioo t T) ⊆ closure (closure (Ioo t T ∩ D)) :=
+              closure_mono (hDd.open_subset_closure_inter isOpen_Ioo)
+          _ = closure (Ioo t T ∩ D) := closure_closure
+    exact hEqOn ⟨hts, hsT⟩
+
+end ZeroJ
+end DynPrincipalAgent.HJB
+
+
+
+open MeasureTheory ProbabilityTheory Set Filter Topology
+open scoped NNReal ENNReal
+open Peng1990.SMP
+
+set_option linter.unusedSectionVars false
+
+namespace DynPrincipalAgent.HJB
+namespace Cut
+
+variable {Ω : Type} [mΩ : MeasurableSpace Ω]
+
+/-- Cumulative energy `q(s) = ∫₀ˢ |G|²`. -/
+noncomputable def qq (G : ℝ≥0 → Ω → ℝ) (s : ℝ≥0) (ω : Ω) : ℝ≥0∞ :=
+  ∫⁻ x in Icc (0:ℝ) s, ‖G x.toNNReal ω‖ₑ ^ 2
+
+lemma qq_mono (G : ℝ≥0 → Ω → ℝ) (ω : Ω) : Monotone (fun s => qq G s ω) := fun _ _ h =>
+  lintegral_mono_set (Icc_subset_Icc le_rfl (by exact_mod_cast h))
+
+/-- The cumulative energy of a progressive process is progressive. -/
+lemma qq_prog {𝓕 : Filtration ℝ≥0 mΩ} {G : ℝ≥0 → Ω → ℝ} (hG : IsStronglyProgressive 𝓕 G)
+    (i : ℝ≥0) :
+    Measurable[Subtype.instMeasurableSpace.prod (𝓕 i)] (fun p : Iic i × Ω => qq G p.1 p.2) := by
+  let _ : MeasurableSpace Ω := 𝓕 i
+  have he : Measurable (fun q : (Iic i × Ω) × ℝ =>
+      ((⟨min q.2.toNNReal i, mem_Iic.2 (min_le_right _ _)⟩ : Iic i), q.1.2)) :=
+    ((measurable_real_toNNReal.comp measurable_snd).min measurable_const).subtype_mk.prodMk
+      (measurable_snd.comp measurable_fst)
+  have hg : Measurable (fun q : (Iic i × Ω) × ℝ => ‖G (min q.2.toNNReal i) q.1.2‖ₑ ^ 2) :=
+    (((hG i).comp_measurable he).measurable.enorm).pow_const 2
+  set S : Set ((Iic i × Ω) × ℝ) := {q | 0 ≤ q.2 ∧ q.2 ≤ ((q.1.1 : ℝ≥0) : ℝ)} with hSdef
+  have hS : MeasurableSet S :=
+    (measurableSet_le measurable_const measurable_snd).inter (measurableSet_le measurable_snd
+      ((measurable_subtype_coe.comp (measurable_fst.comp measurable_fst)).coe_nnreal_real))
+  have hf := (hg.indicator hS).lintegral_prod_right' (ν := (volume : Measure ℝ))
+  have heq : (fun p : Iic i × Ω => qq G p.1 p.2) = fun p => ∫⁻ y : ℝ,
+      S.indicator (fun q => ‖G (min q.2.toNNReal i) q.1.2‖ₑ ^ 2) (p, y) := by
+    funext p
+    rw [qq, ← lintegral_indicator measurableSet_Icc]
+    refine lintegral_congr fun x => ?_
+    by_cases hx : x ∈ Icc (0:ℝ) ((p.1 : ℝ≥0) : ℝ)
+    · rw [indicator_of_mem hx, indicator_of_mem (show (p, x) ∈ S from hx)]
+      have : x.toNNReal ≤ i :=
+        Real.toNNReal_le_iff_le_coe.2 (le_trans hx.2 (by exact_mod_cast p.1.2))
+      simp only [min_eq_left this]
+    · rw [indicator_of_notMem hx, indicator_of_notMem (show (p, x) ∉ S from hx)]
+  rw [heq]; exact hf
+
+/-- The quadratic-variation cut `G · 1{q ≤ n}`. -/
+noncomputable def cutQ (n : ℝ≥0∞) (G : ℝ≥0 → Ω → ℝ) : ℝ≥0 → Ω → ℝ :=
+  fun s ω => if qq G s ω ≤ n then G s ω else 0
+
+lemma cutQ_prog {𝓕 : Filtration ℝ≥0 mΩ} {G : ℝ≥0 → Ω → ℝ} (hG : IsStronglyProgressive 𝓕 G)
+    (n : ℝ≥0∞) : IsStronglyProgressive 𝓕 (cutQ n G) := by
+  intro i
+  have hs : MeasurableSet[Subtype.instMeasurableSpace.prod (𝓕 i)]
+      {p : Iic i × Ω | qq G p.1 p.2 ≤ n} := measurableSet_le (qq_prog hG i) measurable_const
+  exact StronglyMeasurable.ite hs (hG i) stronglyMeasurable_const
+
+lemma cutQ_abs (n : ℝ≥0∞) (G : ℝ≥0 → Ω → ℝ) (s : ℝ≥0) (ω : Ω) : |cutQ n G s ω| ≤ |G s ω| := by
+  simp only [cutQ]; split_ifs <;> simp
+
+lemma cutQ_L2F {𝓕 : Filtration ℝ≥0 mΩ} {P : Measure Ω} {T : ℝ≥0} {G : ℝ≥0 → Ω → ℝ}
+    (hG : L2F 𝓕 P T G) (n : ℝ≥0∞) : L2F 𝓕 P T (cutQ n G) := by
+  refine ⟨cutQ_prog hG.1 n, lt_of_le_of_lt (lintegral_mono fun ω => lintegral_mono fun r => ?_) hG.2⟩
+  rw [Real.enorm_eq_ofReal_abs, Real.enorm_eq_ofReal_abs]
+  exact pow_le_pow_left₀ bot_le (ENNReal.ofReal_le_ofReal (cutQ_abs n G _ ω)) 2
+
+/-- The quadratic variation of the cut process is at most `n`. -/
+lemma cutQ_qv (n : ℝ≥0∞) (G : ℝ≥0 → Ω → ℝ) (T : ℝ≥0) (ω : Ω) :
+    ∫⁻ x in Icc (0:ℝ) T, ‖cutQ n G x.toNNReal ω‖ₑ ^ 2 ≤ n := by
+  set f : ℝ → ℝ≥0∞ := fun x => ‖G x.toNNReal ω‖ₑ ^ 2 with hf
+  set D : Set ℝ := {x | qq G x.toNNReal ω ≤ n} with hD
+  have hDm : MeasurableSet D :=
+    measurableSet_le (show Monotone (fun x : ℝ => qq G x.toNNReal ω) from
+      fun _ _ h => qq_mono G ω (Real.toNNReal_le_toNNReal h)).measurable measurable_const
+  have h1 : ∫⁻ x in Icc (0:ℝ) T, ‖cutQ n G x.toNNReal ω‖ₑ ^ 2 = ∫⁻ x in Icc (0:ℝ) T ∩ D, f x := by
+    rw [inter_comm, ← setLIntegral_indicator hDm]
+    refine lintegral_congr fun x => ?_
+    by_cases hx : x ∈ D
+    · rw [indicator_of_mem hx]; simp only [cutQ, show qq G x.toNNReal ω ≤ n from hx, if_true, hf]
+    · rw [indicator_of_notMem hx]
+      simp only [cutQ, show ¬ qq G x.toNNReal ω ≤ n from hx, if_false]; simp
+  rw [h1]
+  set S := Icc (0:ℝ) T ∩ D with hS
+  rcases S.eq_empty_or_nonempty with hSe | hSne
+  · rw [hSe]; simp
+  have hbdd : BddAbove S := ⟨T, fun x hx => hx.1.2⟩
+  obtain ⟨u, hu, hut, huS⟩ := exists_seq_tendsto_sSup hSne hbdd
+  set d := sSup S
+  have hsub : S ⊆ (⋃ k, Icc (0:ℝ) (u k)) ∪ {d} := by
+    intro x hx
+    rcases eq_or_lt_of_le (le_csSup hbdd hx) with h | h
+    · exact Or.inr h
+    · obtain ⟨k, hk⟩ := (hut.eventually (lt_mem_nhds h)).exists
+      exact Or.inl (mem_iUnion.2 ⟨k, hx.1.1, le_of_lt hk⟩)
+  calc ∫⁻ x in S, f x ≤ ∫⁻ x in (⋃ k, Icc (0:ℝ) (u k)) ∪ {d}, f x := lintegral_mono_set hsub
+    _ ≤ (∫⁻ x in ⋃ k, Icc (0:ℝ) (u k), f x) + ∫⁻ x in ({d} : Set ℝ), f x := lintegral_union_le _ _ _
+    _ = ∫⁻ x in ⋃ k, Icc (0:ℝ) (u k), f x := by
+        rw [setLIntegral_measure_zero ({d} : Set ℝ) f (by simp), add_zero]
+    _ = ⨆ k, ∫⁻ x in Icc (0:ℝ) (u k), f x := by
+        rw [← withDensity_apply _ (MeasurableSet.iUnion fun k => measurableSet_Icc),
+          Monotone.measure_iUnion (fun k k' h => Icc_subset_Icc le_rfl (hu h))]
+        exact iSup_congr fun k => withDensity_apply _ measurableSet_Icc
+    _ ≤ n := by
+        refine iSup_le fun k => ?_
+        have hk := (huS k).2
+        have h0 : 0 ≤ u k := (huS k).1.1
+        simp only [hD, mem_setOf_eq, qq, Real.coe_toNNReal _ h0] at hk
+        exact hk
+
+end Cut
+end DynPrincipalAgent.HJB
+
+
+
+open MeasureTheory ProbabilityTheory Set Filter Topology
+open scoped NNReal ENNReal
+open Peng1990.SMP
+
+set_option linter.unusedSectionVars false
+
+namespace DynPrincipalAgent.HJB
+namespace Conv
+
+variable {Ω : Type} [mΩ : MeasurableSpace Ω]
+
+lemma ofReal_int_le {α : Type} [MeasurableSpace α] {μ : Measure α} {f : α → ℝ}
+    (hf : 0 ≤ᵐ[μ] f) : ENNReal.ofReal (∫ x, f x ∂μ) ≤ ∫⁻ x, ENNReal.ofReal (f x) ∂μ := by
+  by_cases hi : Integrable f μ
+  · rw [ofReal_integral_eq_lintegral_ofReal hi hf]
+  · rw [integral_undef hi]; simp
+
+lemma min_toNNReal {T : ℝ≥0} {r : ℝ} (hr : r ≤ T) : min r.toNNReal T = r.toNNReal :=
+  min_eq_left (Real.toNNReal_le_iff_le_coe.2 hr)
+
+lemma prog_joint {𝓕 : Filtration ℝ≥0 mΩ} {u : ℝ≥0 → Ω → ℝ} (hu : IsStronglyProgressive 𝓕 u)
+    (T : ℝ≥0) :
+    StronglyMeasurable (fun p : ℝ × Ω => u (min p.1.toNNReal T) p.2) := by
+  have he : Measurable[borel ℝ |>.prod mΩ, Subtype.instMeasurableSpace.prod (𝓕 T)]
+      (fun p : ℝ × Ω => ((⟨min p.1.toNNReal T, Set.mem_Iic.2 (min_le_right _ _)⟩ : Set.Iic T), p.2)) := by
+    refine Measurable.prodMk ?_ ?_
+    · exact (measurable_real_toNNReal.comp measurable_fst).min measurable_const |>.subtype_mk
+    · exact measurable_snd.mono le_rfl (𝓕.le T)
+  exact (hu T).comp_measurable he
+
+lemma energy_meas {𝓕 : Filtration ℝ≥0 mΩ} {G : ℝ≥0 → Ω → ℝ} (hG : IsStronglyProgressive 𝓕 G)
+    (a s : ℝ≥0) :
+    StronglyMeasurable[𝓕 s] (fun ω => ∫ r in Icc (a : ℝ) s, (G r.toNNReal ω) ^ 2) := by
+  have he : Measurable[borel ℝ |>.prod (𝓕 s), Subtype.instMeasurableSpace.prod (𝓕 s)]
+      (fun p : ℝ × Ω => ((⟨min p.1.toNNReal s, Set.mem_Iic.2 (min_le_right _ _)⟩ : Set.Iic s),
+        p.2)) := by
+    refine Measurable.prodMk ?_ ?_
+    · exact (measurable_real_toNNReal.comp measurable_fst).min measurable_const |>.subtype_mk
+    · exact measurable_snd
+  have hj : StronglyMeasurable[borel ℝ |>.prod (𝓕 s)]
+      (fun p : ℝ × Ω => (G (min p.1.toNNReal s) p.2) ^ 2) :=
+    ((hG s).comp_measurable he).pow 2
+  have hi : StronglyMeasurable[𝓕 s]
+      (fun ω => ∫ r in Icc (a : ℝ) s, (G (min r.toNNReal s) ω) ^ 2) := by
+    let _ : MeasurableSpace Ω := 𝓕 s
+    exact StronglyMeasurable.integral_prod_left' (μ := volume.restrict (Icc (a : ℝ) s)) hj
+  have heq : (fun ω => ∫ r in Icc (a : ℝ) s, (G r.toNNReal ω) ^ 2) =
+      (fun ω => ∫ r in Icc (a : ℝ) s, (G (min r.toNNReal s) ω) ^ 2) :=
+    funext fun ω => setIntegral_congr_fun measurableSet_Icc fun r hr => by
+      simp only [min_toNNReal hr.2]
+  rw [heq]; exact hi
+
+/-- The path `r ↦ G_r(ω)²` is integrable on `[a, T]` when the energy on `[0, T]` is finite. -/
+lemma integrableOn_sq {𝓕 : Filtration ℝ≥0 mΩ} {G : ℝ≥0 → Ω → ℝ} (hG : IsStronglyProgressive 𝓕 G)
+    (T : ℝ≥0) {a : ℝ} (ha : 0 ≤ a) (ω : Ω)
+    (hfin : ∫⁻ r in Icc (0:ℝ) T, ‖G r.toNNReal ω‖ₑ ^ 2 < ⊤) :
+    IntegrableOn (fun r : ℝ => (G r.toNNReal ω) ^ 2) (Icc a T) := by
+  have h0 : Measurable (fun r : ℝ => (G (min r.toNNReal T) ω) ^ 2) :=
+    (Measurable.of_uncurry_right (f := fun (r : ℝ) (ω : Ω) => G (min r.toNNReal T) ω)
+      (prog_joint hG T).measurable).pow_const 2
+  refine ⟨h0.aestronglyMeasurable.congr ((ae_restrict_iff' measurableSet_Icc).2
+      (Eventually.of_forall fun r hr => ?_)), ?_⟩
+  · simp only [min_toNNReal hr.2]
+  · have h1 : ∫⁻ r in Icc a T, ‖G r.toNNReal ω‖ₑ ^ 2 < ⊤ :=
+      lt_of_le_of_lt (lintegral_mono_set (Icc_subset_Icc ha le_rfl)) hfin
+    simpa [HasFiniteIntegral, enorm_pow] using h1
+
+lemma energy_ae_fin {𝓕 : Filtration ℝ≥0 mΩ} {P : Measure Ω} {T : ℝ≥0} {G : ℝ≥0 → Ω → ℝ}
+    (hG : L2F 𝓕 P T G) : ∀ᵐ ω ∂P, ∫⁻ r in Icc (0:ℝ) T, ‖G r.toNNReal ω‖ₑ ^ 2 < ⊤ := by
+  have hGm : Measurable (fun ω => ∫⁻ r in Icc (0:ℝ) T, ‖G r.toNNReal ω‖ₑ ^ 2) := by
+    have hj : Measurable (fun p : ℝ × Ω => ‖G (min p.1.toNNReal T) p.2‖ₑ ^ 2) :=
+      (prog_joint hG.1 T).measurable.enorm.pow_const 2
+    have := hj.lintegral_prod_left' (μ := volume.restrict (Icc (0:ℝ) T))
+    convert this using 1
+    funext ω
+    exact setLIntegral_congr_fun measurableSet_Icc fun r hr => by simp only [min_toNNReal hr.2]
+  exact ae_lt_top' hGm.aemeasurable hG.2.ne
+
+/-- Itô isometry for the difference of two Itô integrals, bounded on `[0, u]`. -/
+lemma ito_iso_diff_u (S : Setting Ω) {t T : ℝ≥0} {H₁ H₂ J₁ J₂ : ℝ≥0 → Ω → ℝ}
+    (h₁ : IsItoIntegral (S.filt t) S.P T S.B H₁ J₁) (h₂ : IsItoIntegral (S.filt t) S.P T S.B H₂ J₂)
+    {u : ℝ≥0} (hu : u ≤ T) :
+    ∫⁻ ω, ‖J₁ u ω - J₂ u ω‖ₑ ^ 2 ∂S.P ≤
+      ∫⁻ ω, ∫⁻ r in Icc (0:ℝ) u, ‖H₁ r.toNNReal ω - H₂ r.toNNReal ω‖ₑ ^ 2 ∂volume ∂S.P := by
+  have := S.isProb
+  have hB := ZeroJ.stdBrownian S
+  have hle : S.filt t ≤ brownianFiltration hB := fun s => ZeroJ.filt_le S t s
+  have h₁' : IsItoIntegral (brownianFiltration hB) S.P T
+      (fun s ω => (fun s ω (_ : Fin 1) => S.B s ω) s ω 0) H₁ J₁ := ZeroJ.isItoIntegral_mono hle h₁
+  have h₂' : IsItoIntegral (brownianFiltration hB) S.P T
+      (fun s ω => (fun s ω (_ : Fin 1) => S.B s ω) s ω 0) H₂ J₂ := ZeroJ.isItoIntegral_mono hle h₂
+  have hd := Peng1990.SMP.ito_add (fun s => S.meas s) h₁' (Peng1990.SMP.ito_smul h₂' (-1))
+  have iso := Peng1990.SMP.ito_isometry (j := 0) (j' := 0) hB hd hd hu
+  have hm := Peng1990.SMP.ito_memLp (j := 0) hB hd hu
+  simp only [if_true] at iso
+  have hL : ∫⁻ ω, ‖J₁ u ω - J₂ u ω‖ₑ ^ 2 ∂S.P =
+      ENNReal.ofReal (∫ ω, (J₁ u ω + -1 * J₂ u ω) * (J₁ u ω + -1 * J₂ u ω) ∂S.P) := by
+    rw [ofReal_integral_eq_lintegral_ofReal (by simpa [sq] using hm.integrable_sq)
+      (Filter.Eventually.of_forall fun ω => mul_self_nonneg _)]
+    refine lintegral_congr fun ω => ?_
+    rw [Real.enorm_eq_ofReal_abs, ← ENNReal.ofReal_pow (abs_nonneg _), sq_abs, sq]
+    ring_nf
+  rw [hL, iso]
+  refine (ofReal_int_le (Filter.Eventually.of_forall fun ω =>
+    setIntegral_nonneg measurableSet_Icc fun r _ => mul_self_nonneg _)).trans
+    (lintegral_mono fun ω => ?_)
+  refine (ofReal_int_le (Filter.Eventually.of_forall fun r => mul_self_nonneg _)).trans ?_
+  refine le_of_eq (lintegral_congr fun r => ?_)
+  rw [Real.enorm_eq_ofReal_abs, ← ENNReal.ofReal_pow (abs_nonneg _), sq_abs, sq]
+  ring_nf
+
+/-- An Itô integral whose integrand vanishes before `t` vanishes at time `t`. -/
+lemma ito_eq_zero_at (S : Setting Ω) {t T : ℝ≥0} (htT : t ≤ T) {H J : ℝ≥0 → Ω → ℝ}
+    (hJ : IsItoIntegral (S.filt t) S.P T S.B H J) (h0 : ∀ s : ℝ≥0, s < t → ∀ ω, H s ω = 0) :
+    J t =ᵐ[S.P] fun _ => 0 := by
+  have hle := ito_iso_diff_u S hJ (ito_zero (W := S.B)) htT
+  have hz : ∀ ω, ∫⁻ r in Icc (0:ℝ) t, ‖H r.toNNReal ω - (fun _ _ => (0:ℝ)) r.toNNReal ω‖ₑ ^ 2
+      = 0 := by
+    intro ω
+    rw [← setLIntegral_congr (Ico_ae_eq_Icc (a := (0:ℝ)) (b := (t:ℝ)))]
+    rw [setLIntegral_congr_fun measurableSet_Ico (g := fun _ => (0:ℝ≥0∞)) fun r hr => ?_]
+    · simp
+    have : r.toNNReal < t := (Real.toNNReal_lt_iff_lt_coe hr.1).2 hr.2
+    simp [h0 _ this ω]
+  simp only [hz, lintegral_zero, nonpos_iff_eq_zero] at hle
+  have hJm : Measurable (J t) := ((hJ.2.1 t).mono ((S.filt t).le t)).measurable
+  have := (lintegral_eq_zero_iff ((hJm.sub measurable_const).enorm.pow_const 2)).1 hle
+  filter_upwards [this] with ω hω
+  simpa using hω
+
+/-- `L²` convergence of Itô integrals from dominated almost-everywhere convergence of the
+integrands (dominated convergence + Itô isometry). -/
+lemma ito_L2_conv (S : Setting Ω) {t T : ℝ≥0} {H : ℕ → ℝ≥0 → Ω → ℝ} {H₀ G : ℝ≥0 → Ω → ℝ}
+    {J : ℕ → ℝ≥0 → Ω → ℝ} {J₀ : ℝ≥0 → Ω → ℝ}
+    (hJ : ∀ N, IsItoIntegral (S.filt t) S.P T S.B (H N) (J N))
+    (hJ₀ : IsItoIntegral (S.filt t) S.P T S.B H₀ J₀)
+    (hG : L2F (S.filt t) S.P T G)
+    (hbd : ∀ N s ω, |H N s ω - H₀ s ω| ≤ |G s ω|)
+    (hconv : ∀ ω, ∫⁻ r in Icc (0:ℝ) T, ‖G r.toNNReal ω‖ₑ ^ 2 < ⊤ →
+      ∀ᵐ r ∂(volume.restrict (Icc (0:ℝ) T)),
+        Tendsto (fun N => H N r.toNNReal ω) atTop (𝓝 (H₀ r.toNNReal ω))) :
+    Tendsto (fun N => ∫⁻ ω, ‖J N T ω - J₀ T ω‖ₑ ^ 2 ∂S.P) atTop (𝓝 0) := by
+  have := S.isProb
+  set P := S.P
+  set e : ℕ → ℝ≥0∞ := fun N => ∫⁻ ω, ∫⁻ r in Icc (0:ℝ) T,
+    ‖H N r.toNNReal ω - H₀ r.toNNReal ω‖ₑ ^ 2 ∂volume ∂P with he
+  have hle : ∀ N, ∫⁻ ω, ‖J N T ω - J₀ T ω‖ₑ ^ 2 ∂P ≤ e N := fun N =>
+    ito_iso_diff_u S (hJ N) hJ₀ le_rfl
+  have hpt : ∀ N ω r, ‖H N r ω - H₀ r ω‖ₑ ^ 2 ≤ ‖G r ω‖ₑ ^ 2 := by
+    intro N ω r
+    rw [Real.enorm_eq_ofReal_abs, Real.enorm_eq_ofReal_abs]
+    exact pow_le_pow_left₀ bot_le (ENNReal.ofReal_le_ofReal (hbd N r ω)) 2
+  have hGm : Measurable (fun ω => ∫⁻ r in Icc (0:ℝ) T, ‖G r.toNNReal ω‖ₑ ^ 2) := by
+    have hj : Measurable (fun p : ℝ × Ω => ‖G (min p.1.toNNReal T) p.2‖ₑ ^ 2) :=
+      (prog_joint hG.1 T).measurable.enorm.pow_const 2
+    have := hj.lintegral_prod_left' (μ := volume.restrict (Icc (0:ℝ) T))
+    convert this using 1
+    funext ω
+    exact setLIntegral_congr_fun measurableSet_Icc fun r hr => by simp only [min_toNNReal hr.2]
+  have hjN : ∀ N, Measurable (fun p : ℝ × Ω =>
+      ‖H N (min p.1.toNNReal T) p.2 - H₀ (min p.1.toNNReal T) p.2‖ₑ ^ 2) := fun N =>
+    ((prog_joint (hJ N).1.1 T).measurable.sub
+      (prog_joint hJ₀.1.1 T).measurable).enorm.pow_const 2
+  have hmeasN : ∀ N, Measurable (fun ω => ∫⁻ r in Icc (0:ℝ) T,
+      ‖H N r.toNNReal ω - H₀ r.toNNReal ω‖ₑ ^ 2) := by
+    intro N
+    have := (hjN N).lintegral_prod_left' (μ := volume.restrict (Icc (0:ℝ) T))
+    convert this using 1
+    funext ω
+    refine setLIntegral_congr_fun measurableSet_Icc fun r hr => ?_
+    simp only [min_toNNReal hr.2]
+  have he0 : Tendsto e atTop (𝓝 0) := by
+    have h0 : (0 : ℝ≥0∞) = ∫⁻ ω, (0 : ℝ≥0∞) ∂P := by simp
+    rw [h0]
+    refine tendsto_lintegral_of_dominated_convergence _ hmeasN
+      (fun N => Eventually.of_forall fun ω => lintegral_mono fun r => hpt N ω _) hG.2.ne ?_
+    filter_upwards [ae_lt_top' hGm.aemeasurable hG.2.ne] with ω hω
+    have h0' : (0 : ℝ≥0∞) = ∫⁻ r in Icc (0:ℝ) T, (0 : ℝ≥0∞) := by simp
+    rw [h0']
+    refine tendsto_lintegral_of_dominated_convergence' (fun r => ‖G r.toNNReal ω‖ₑ ^ 2) ?_
+      (fun N => Eventually.of_forall fun r => hpt N ω _) hω.ne ?_
+    · intro N
+      have hm := Measurable.of_uncurry_right (f := fun (r : ℝ) (w : Ω) =>
+        ‖H N (min r.toNNReal T) w - H₀ (min r.toNNReal T) w‖ₑ ^ 2) (hjN N) (y := ω)
+      refine hm.aemeasurable.congr ((ae_restrict_iff' measurableSet_Icc).2
+        (Eventually.of_forall fun r hr => ?_))
+      simp only [min_toNNReal hr.2]
+    · filter_upwards [hconv ω hω] with r hr
+      have h1 : Tendsto (fun N => H N r.toNNReal ω - H₀ r.toNNReal ω) atTop (𝓝 0) := by
+        simpa using hr.sub_const (H₀ r.toNNReal ω)
+      have h2 := (ENNReal.continuous_pow 2).tendsto _ |>.comp (continuous_enorm.tendsto _ |>.comp h1)
+      simpa [Function.comp_def] using h2
+  exact tendsto_of_tendsto_of_tendsto_of_le_of_le tendsto_const_nhds he0 (fun _ => bot_le) hle
+
+/-- `L²` convergence gives almost-everywhere convergence along a subsequence. -/
+lemma subseq_of_L2 {P : Measure Ω} {f : ℕ → Ω → ℝ} {g : Ω → ℝ}
+    (hf : ∀ N, AEMeasurable (f N) P) (hg : AEMeasurable g P)
+    (h : Tendsto (fun N => ∫⁻ ω, ‖f N ω - g ω‖ₑ ^ 2 ∂P) atTop (𝓝 0)) :
+    ∃ ns : ℕ → ℕ, StrictMono ns ∧ ∀ᵐ ω ∂P, Tendsto (fun k => f (ns k) ω) atTop (𝓝 (g ω)) := by
+  refine TendstoInMeasure.exists_seq_tendsto_ae ?_
+  refine tendstoInMeasure_of_ne_top fun ε hε hεt => ?_
+  have hε2 : ε ^ 2 ≠ 0 := pow_ne_zero 2 hε.ne'
+  have hb : ∀ N, P {ω | ε ≤ edist (f N ω) (g ω)} ≤ (∫⁻ ω, ‖f N ω - g ω‖ₑ ^ 2 ∂P) / ε ^ 2 := by
+    intro N
+    refine le_trans (measure_mono fun ω hω => ?_)
+      (meas_ge_le_lintegral_div (((hf N).sub hg).enorm.pow_const 2) hε2 (ENNReal.pow_ne_top hεt))
+    simp only [mem_setOf_eq, edist_eq_enorm_sub] at hω ⊢
+    exact pow_le_pow_left₀ bot_le hω 2
+  have h' := ENNReal.Tendsto.div_const h (Or.inr hε2)
+  rw [ENNReal.zero_div] at h'
+  exact tendsto_of_tendsto_of_tendsto_of_le_of_le tendsto_const_nhds h' (fun _ => bot_le) hb
+
+/-- The cumulative energy is left-continuous: if it exceeds `n` at `r > 0`, it already exceeds
+`n` strictly before `r`. -/
+lemma qq_left (G : ℝ≥0 → Ω → ℝ) (ω : Ω) {r : ℝ≥0} (hr : 0 < r) {n : ℝ≥0∞}
+    (h : n < Cut.qq G r ω) : ∃ s < r, n < Cut.qq G s ω := by
+  obtain ⟨u, hu, hu1, hu2⟩ := exists_seq_strictMono_tendsto' hr
+  set f : ℝ → ℝ≥0∞ := fun x => ‖G x.toNNReal ω‖ₑ ^ 2 with hf
+  have hsub : Ico (0:ℝ) r ⊆ ⋃ k, Icc (0:ℝ) (u k) := by
+    intro x hx
+    have hx' : x.toNNReal < r := (Real.toNNReal_lt_iff_lt_coe hx.1).2 hx.2
+    obtain ⟨k, hk⟩ := (hu2.eventually (lt_mem_nhds hx')).exists
+    refine mem_iUnion.2 ⟨k, hx.1, ?_⟩
+    have := (Real.toNNReal_lt_iff_lt_coe hx.1).1 hk
+    exact this.le
+  have hq : Cut.qq G r ω ≤ ⨆ k, Cut.qq G (u k) ω := by
+    calc Cut.qq G r ω = ∫⁻ x in Ico (0:ℝ) r, f x := by
+          rw [Cut.qq]; exact (setLIntegral_congr Ico_ae_eq_Icc).symm
+      _ ≤ ∫⁻ x in ⋃ k, Icc (0:ℝ) (u k), f x := lintegral_mono_set hsub
+      _ = ⨆ k, ∫⁻ x in Icc (0:ℝ) (u k), f x := by
+          rw [← withDensity_apply _ (MeasurableSet.iUnion fun k => measurableSet_Icc),
+            Monotone.measure_iUnion (fun k k' h => Icc_subset_Icc le_rfl
+              (by exact_mod_cast hu.monotone h))]
+          exact iSup_congr fun k => withDensity_apply _ measurableSet_Icc
+      _ = ⨆ k, Cut.qq G (u k) ω := rfl
+  obtain ⟨k, hk⟩ := lt_iSup_iff.1 (lt_of_lt_of_le h hq)
+  exact ⟨u k, (hu1 k).2, hk⟩
+
+end Conv
+end DynPrincipalAgent.HJB
+
+
+
+open MeasureTheory ProbabilityTheory Set Filter Topology
+open scoped NNReal ENNReal
+open Peng1990.SMP
+
+namespace DynPrincipalAgent.HJB
+set_option linter.unusedSectionVars false
+set_option linter.deprecated false
+
+namespace L34
+
+variable {Θ : Type} [MeasurableSpace Θ] (M : Model Θ)
+
+lemma Λ₀_pos (hM : M.A22) : 0 < M.Λ₀ := lt_of_lt_of_le one_pos hM.Λ₀_ge_one
+
+lemma dh_strictMono (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) :
+    StrictMono (deriv (M.h θ s)) := by
+  have hΛ := Λ₀_pos M hM
+  apply strictMono_of_deriv_pos
+  intro α
+  exact lt_of_lt_of_le (by positivity) (hM.h_deriv2 θ s hs α).1
+
+lemma dh_zero (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) :
+    deriv (M.h θ s) 0 = 0 := by
+  have hmin : IsLocalMin (M.h θ s) 0 := Filter.Eventually.of_forall (fun α => by
+    rw [hM.h_zero θ s hs]; exact hM.h_nonneg θ s hs α)
+  exact hmin.deriv_eq_zero
+
+lemma Ih_zero (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) : M.Ih θ s 0 = 0 := by
+  have hinj := (dh_strictMono M hM θ hs).injective
+  unfold Model.Ih
+  conv_lhs => rw [← dh_zero M hM θ hs]
+  exact Function.leftInverse_invFun hinj 0
+
+lemma H_zero (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) : M.H θ s 0 = 0 := by
+  unfold Model.H
+  rw [Ih_zero M hM θ hs, hM.h_zero θ s hs]; ring
+
+lemma f_strictMonoOn (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) :
+    StrictMonoOn (M.f θ s) (Iic M.C₀) := by
+  have hΛ := Λ₀_pos M hM
+  apply strictMonoOn_of_deriv_pos (convex_Iic _)
+  · exact (hM.f_diff θ s hs).1.continuous.continuousOn
+  · intro x hx
+    rw [interior_Iic] at hx
+    exact lt_of_lt_of_le (by positivity) (hM.f_deriv_ge θ s hs x (le_of_lt hx))
+
+/-- `f'(η) ≥ f'(C₀) + (C₀ - η)/Λ₀` for `η ≤ C₀`. -/
+lemma df_lower (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) {η : ℝ} (hη : η ≤ M.C₀) :
+    deriv (M.f θ s) M.C₀ + (M.C₀ - η) / M.Λ₀ ≤ deriv (M.f θ s) η := by
+  have hΛ := Λ₀_pos M hM
+  obtain ⟨hd1, hd2⟩ := hM.f_diff θ s hs
+  set g : ℝ → ℝ := fun y => deriv (M.f θ s) y + y / M.Λ₀ with hg
+  have hgd : ∀ y, HasDerivAt g (deriv (deriv (M.f θ s)) y + 1 / M.Λ₀) y := by
+    intro y
+    have h1 := (hd2 y).hasDerivAt
+    have h2 := (hasDerivAt_id y).div_const M.Λ₀
+    have := h1.add h2
+    simp only [id] at this
+    exact this
+  have hanti : AntitoneOn g (Iic M.C₀) := by
+    apply antitoneOn_of_deriv_nonpos (convex_Iic _)
+    · exact (continuous_iff_continuousAt.2 fun y => (hgd y).continuousAt).continuousOn
+    · exact fun y _ => (hgd y).differentiableAt.differentiableWithinAt
+    · intro y hy
+      rw [interior_Iic] at hy
+      rw [(hgd y).deriv]
+      have := hM.f_deriv2_le θ s hs y (le_of_lt hy)
+      have : -1 / M.Λ₀ + 1 / M.Λ₀ = 0 := by ring
+      linarith
+  have := hanti hη (le_refl M.C₀) hη
+  simp only [g] at this
+  have e : (M.C₀ - η) / M.Λ₀ = M.C₀ / M.Λ₀ - η / M.Λ₀ := by ring
+  linarith
+
+/-- Quadratic bound: `f(η) ≤ f(C₀) - (C₀ - η)^2 / (2 Λ₀)` for `η ≤ C₀`. -/
+lemma f_quad (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) {η : ℝ} (hη : η ≤ M.C₀) :
+    M.f θ s η ≤ M.f θ s M.C₀ - (M.C₀ - η) ^ 2 / (2 * M.Λ₀) := by
+  have hΛ := Λ₀_pos M hM
+  obtain ⟨hd1, hd2⟩ := hM.f_diff θ s hs
+  set ψ : ℝ → ℝ := fun y => M.f θ s y + (M.C₀ - y) ^ 2 / (2 * M.Λ₀) with hψ
+  have hψd : ∀ y, HasDerivAt ψ (deriv (M.f θ s) y - (M.C₀ - y) / M.Λ₀) y := by
+    intro y
+    have h1 := (hd1 y).hasDerivAt
+    have h2 : HasDerivAt (fun y => (M.C₀ - y) ^ 2 / (2 * M.Λ₀))
+        (2 * (M.C₀ - y) ^ 1 * (-1) / (2 * M.Λ₀)) y := by
+      have := ((hasDerivAt_id y).const_sub M.C₀).pow 2
+      simpa using this.div_const (2 * M.Λ₀)
+    have : M.Λ₀ ≠ 0 := hΛ.ne'
+    exact (h1.add h2).congr_deriv (by field_simp; ring)
+  have hmono : MonotoneOn ψ (Iic M.C₀) := by
+    apply monotoneOn_of_deriv_nonneg (convex_Iic _)
+    · exact (continuous_iff_continuousAt.2 fun y => (hψd y).continuousAt).continuousOn
+    · exact fun y _ => (hψd y).differentiableAt.differentiableWithinAt
+    · intro y hy
+      rw [interior_Iic] at hy
+      rw [(hψd y).deriv]
+      have h1 := df_lower M hM θ hs (le_of_lt hy)
+      have h2 := hM.f_deriv_ge θ s hs M.C₀ le_rfl
+      have : 0 < 1 / M.Λ₀ := by positivity
+      linarith
+  have := hmono hη (le_refl M.C₀) hη
+  simp only [ψ, sub_self] at this
+  have h0 : (0:ℝ) ^ 2 / (2 * M.Λ₀) = 0 := by simp
+  linarith
+
+lemma f_continuous (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) :
+    Continuous (M.f θ s) := (hM.f_diff θ s hs).1.continuous
+
+/-- Existence of a preimage `η ≤ C₀` of any `y ≤ f(C₀)`. -/
+lemma f_surj (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) {y : ℝ}
+    (hy : y ≤ M.f θ s M.C₀) : ∃ η, η ≤ M.C₀ ∧ M.f θ s η = y := by
+  have hΛ := Λ₀_pos M hM
+  set η₀ := M.C₀ - Real.sqrt (2 * M.Λ₀ * (M.f θ s M.C₀ - y)) with hη₀
+  have hsq : 0 ≤ Real.sqrt (2 * M.Λ₀ * (M.f θ s M.C₀ - y)) := Real.sqrt_nonneg _
+  have hle : η₀ ≤ M.C₀ := by linarith
+  have hfη₀ : M.f θ s η₀ ≤ y := by
+    have := f_quad M hM θ hs hle
+    have e : (M.C₀ - η₀) ^ 2 = 2 * M.Λ₀ * (M.f θ s M.C₀ - y) := by
+      rw [hη₀, sub_sub_cancel, Real.sq_sqrt (by nlinarith)]
+    rw [e] at this
+    have : 2 * M.Λ₀ * (M.f θ s M.C₀ - y) / (2 * M.Λ₀) = M.f θ s M.C₀ - y := by
+      field_simp
+    linarith
+  obtain ⟨η, hη, hfη⟩ := intermediate_value_Icc hle (f_continuous M hM θ hs).continuousOn
+    ⟨hfη₀, hy⟩
+  exact ⟨η, hη.2, hfη⟩
+
+lemma If_spec (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) {y : ℝ}
+    (hy : y ≤ M.f θ s M.C₀) : M.If θ s y ≤ M.C₀ ∧ M.f θ s (M.If θ s y) = y := by
+  obtain ⟨η, hη, hfη⟩ := f_surj M hM θ hs hy
+  refine ⟨(Function.invFun (fun η : Set.Iic M.C₀ => M.f θ s η) y).2, ?_⟩
+  have := @Function.invFun_eq (Set.Iic M.C₀) ℝ ⟨⟨M.C₀, Set.mem_Iic.mpr le_rfl⟩⟩
+    (fun η : Set.Iic M.C₀ => M.f θ s η) y ⟨⟨η, hη⟩, hfη⟩
+  exact this
+
+lemma If_sq (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) {y : ℝ}
+    (hy : y ≤ M.f θ s M.C₀) :
+    (M.C₀ - M.If θ s y) ^ 2 ≤ 2 * M.Λ₀ * (M.f θ s M.C₀ - y) := by
+  have hΛ := Λ₀_pos M hM
+  obtain ⟨h1, h2⟩ := If_spec M hM θ hs hy
+  have := f_quad M hM θ hs h1
+  rw [h2] at this
+  have h3 : (M.C₀ - M.If θ s y) ^ 2 / (2 * M.Λ₀) ≤ M.f θ s M.C₀ - y := by linarith
+  rwa [div_le_iff₀ (by positivity), mul_comm] at h3
+
+lemma If_le_iff (hM : M.A22) (θ : Θ) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) {y a : ℝ}
+    (hy : y ≤ M.f θ s M.C₀) (ha : a ≤ M.C₀) :
+    M.If θ s y ≤ a ↔ y ≤ M.f θ s a := by
+  obtain ⟨h1, h2⟩ := If_spec M hM θ hs hy
+  conv_rhs => rw [← h2]
+  exact ((f_strictMonoOn M hM θ hs).le_iff_le h1 ha).symm
+
+
+/-! ### The deterministic contract (3.6) -/
+
+section Eta
+variable (θ : Θ) (t : ℝ≥0) (x : ℝ) (n : ℕ)
+
+/-- `ε_n = (L̄ - x)/n`. -/
+noncomputable def eps : ℝ := (M.Lbar θ t - x) / n
+
+lemma eps_nonneg (hx : x ≤ M.Lbar θ t) : 0 ≤ eps M θ t x n := by
+  unfold eps; apply div_nonneg <;> [linarith; positivity]
+
+lemma eta_b1 {s : ℝ} (h1 : (t:ℝ) ≤ s) (h2 : s < t + eps M θ t x n) :
+    M.eta36 θ t x n s = M.If θ s (M.f θ s M.C₀ - n) := by
+  unfold Model.eta36; rw [if_pos ⟨h1, h2⟩]
+
+lemma eta_b2 {s : ℝ} (h1 : (t:ℝ) + eps M θ t x n ≤ s) (h2 : s ≤ M.T) :
+    M.eta36 θ t x n s = M.C₀ := by
+  unfold Model.eta36
+  rw [if_neg (fun h => by unfold eps at h1; linarith [h.2]), if_pos ⟨h1, h2⟩]
+
+lemma s_mem_of (hε : (t:ℝ) + eps M θ t x n ≤ M.T) {s : ℝ} (h1 : (t:ℝ) ≤ s)
+    (h2 : s < t + eps M θ t x n) : s ∈ Icc (0:ℝ) M.T :=
+  ⟨le_trans (NNReal.coe_nonneg t) h1, by linarith⟩
+
+lemma f_eta_b1 (hM : M.A22) (hε : (t:ℝ) + eps M θ t x n ≤ M.T) {s : ℝ} (h1 : (t:ℝ) ≤ s)
+    (h2 : s < t + eps M θ t x n) :
+    M.f θ s (M.eta36 θ t x n s) = M.f θ s M.C₀ - n := by
+  rw [eta_b1 M θ t x n h1 h2]
+  exact (If_spec M hM θ (s_mem_of M θ t x n hε h1 h2) (by linarith [Nat.cast_nonneg (α := ℝ) n])).2
+
+lemma eta_le (hM : M.A22) (hε : (t:ℝ) + eps M θ t x n ≤ M.T) {s : ℝ} (h1 : (t:ℝ) ≤ s) (h2 : s ≤ M.T) :
+    M.eta36 θ t x n s ≤ M.C₀ := by
+  rcases lt_or_ge s (t + eps M θ t x n) with h | h
+  · rw [eta_b1 M θ t x n h1 h]
+    exact (If_spec M hM θ (s_mem_of M θ t x n hε h1 h) (by linarith [Nat.cast_nonneg (α := ℝ) n])).1
+  · rw [eta_b2 M θ t x n h h2]
+
+lemma eta_ge (hM : M.A22) (hε : (t:ℝ) + eps M θ t x n ≤ M.T) {s : ℝ} (h1 : (t:ℝ) ≤ s) (h2 : s ≤ M.T) :
+    M.C₀ - Real.sqrt (2 * M.Λ₀ * n) ≤ M.eta36 θ t x n s := by
+  have hΛ := Λ₀_pos M hM
+  rcases lt_or_ge s (t + eps M θ t x n) with h | h
+  · rw [eta_b1 M θ t x n h1 h]
+    have hs := s_mem_of M θ t x n hε h1 h
+    have hy : M.f θ s M.C₀ - n ≤ M.f θ s M.C₀ := by linarith [Nat.cast_nonneg (α := ℝ) n]
+    have hsq := If_sq M hM θ hs hy
+    have h3 : M.C₀ - M.If θ s (M.f θ s M.C₀ - n) ≤ Real.sqrt (2 * M.Λ₀ * n) := by
+      rw [show M.f θ s M.C₀ - (M.f θ s M.C₀ - n) = (n:ℝ) by ring] at hsq
+      exact Real.le_sqrt_of_sq_le hsq
+    linarith
+  · rw [eta_b2 M θ t x n h h2]
+    linarith [Real.sqrt_nonneg (2 * M.Λ₀ * n)]
+
+lemma If_measSet (hM : M.A22) (A : Set ℝ) (hA : MeasurableSet A) (hAT : A ⊆ Icc (0:ℝ) M.T) (g : ℝ → ℝ)
+    (hg : Measurable g) (hgle : ∀ s ∈ A, g s ≤ M.f θ s M.C₀) (a : ℝ) :
+    MeasurableSet (A ∩ {s | M.If θ s (g s) ≤ a}) := by
+  by_cases ha : M.C₀ ≤ a
+  · have : A ∩ {s | M.If θ s (g s) ≤ a} = A := by
+      ext s; simp only [mem_inter_iff, mem_setOf_eq, and_iff_left_iff_imp]
+      intro hs; exact le_trans (If_spec M hM θ (hAT hs) (hgle s hs)).1 ha
+    rw [this]; exact hA
+  · have : A ∩ {s | M.If θ s (g s) ≤ a} = A ∩ {s | g s ≤ M.f θ s a} := by
+      ext s; simp only [mem_inter_iff, mem_setOf_eq, and_congr_right_iff]
+      intro hs; exact If_le_iff M hM θ (hAT hs) (hgle s hs) (le_of_lt (not_le.1 ha))
+    rw [this]
+    refine hA.inter (measurableSet_le hg ?_)
+    exact hM.f_meas.comp (measurable_const.prodMk (measurable_id.prodMk measurable_const))
+
+lemma f_meas_s (hM : M.A22) {a : ℝ} : Measurable (fun s => M.f θ s a) :=
+  hM.f_meas.comp (measurable_const.prodMk (measurable_id.prodMk measurable_const))
+
+lemma eta_measurable (hM : M.A22) (hε : (t:ℝ) + eps M θ t x n ≤ M.T) :
+    Measurable (fun s : ℝ => M.eta36 θ t x n s) := by
+  apply measurable_of_Iic
+  intro a
+  set e := eps M θ t x n with he
+  have key : (fun s : ℝ => M.eta36 θ t x n s) ⁻¹' Iic a =
+      (Ico (t:ℝ) (t + e) ∩ {s | M.If θ s (M.f θ s M.C₀ - n) ≤ a}) ∪
+      (((Ico (t:ℝ) (t + e))ᶜ ∩ Icc ((t:ℝ) + e) M.T) ∩ {_s | M.C₀ ≤ a}) ∪
+      (((Ico (t:ℝ) (t + e))ᶜ ∩ (Icc ((t:ℝ) + e) M.T)ᶜ) ∩ {_s | (0:ℝ) ≤ a}) := by
+    ext s
+    simp only [mem_preimage, mem_Iic, mem_union, mem_inter_iff, mem_Ico, mem_Icc, mem_compl_iff,
+      mem_setOf_eq, Model.eta36, he, eps]
+    split_ifs <;> tauto
+  rw [key]
+  refine MeasurableSet.union (MeasurableSet.union ?_ ?_) ?_
+  · refine If_measSet M θ hM _ measurableSet_Ico ?_ _ ?_ ?_ a
+    · intro s hs; exact s_mem_of M θ t x n hε hs.1 hs.2
+    · exact (f_meas_s M θ hM).sub measurable_const
+    · intro s _; linarith [Nat.cast_nonneg (α := ℝ) n]
+  · exact (measurableSet_Ico.compl.inter measurableSet_Icc).inter
+      (by by_cases h : M.C₀ ≤ a <;> simp [h])
+  · exact (measurableSet_Ico.compl.inter measurableSet_Icc.compl).inter
+      (by by_cases h : (0:ℝ) ≤ a <;> simp [h])
+
+
+lemma f_eta_eq (hM : M.A22) (hε : (t:ℝ) + eps M θ t x n ≤ M.T) {r : ℝ} (h1 : (t:ℝ) ≤ r)
+    (h2 : r ≤ M.T) :
+    M.f θ r (M.eta36 θ t x n r) =
+      M.f θ r M.C₀ - (if r < t + eps M θ t x n then (n:ℝ) else 0) := by
+  split_ifs with h
+  · exact f_eta_b1 M θ t x n hM hε h1 h
+  · rw [eta_b2 M θ t x n (not_lt.1 h) h2]; ring
+
+lemma f_C₀_bound (hM : M.A22) {r : ℝ} (hr : r ∈ Icc (0:ℝ) M.T) : |M.f θ r M.C₀| ≤ M.Λ₀ := by
+  have hΛ := Λ₀_pos M hM
+  have h1 := hM.f_le θ r hr M.C₀ le_rfl
+  have h2 := hM.f_C₀_ge θ r hr
+  have : 0 < 1 / M.Λ₀ := by positivity
+  have : -1 / M.Λ₀ = -(1 / M.Λ₀) := by ring
+  rw [abs_le]; constructor <;> linarith
+
+lemma intOn_fC₀ (hM : M.A22) {a b : ℝ} (ha : 0 ≤ a) (hb : b ≤ M.T) :
+    IntegrableOn (fun r => M.f θ r M.C₀) (Icc a b) := by
+  refine Measure.integrableOn_of_bounded (M := M.Λ₀) (by simp)
+    (f_meas_s M θ hM).aestronglyMeasurable ?_
+  rw [ae_restrict_iff' measurableSet_Icc]
+  exact Filter.Eventually.of_forall fun r hr =>
+    by rw [Real.norm_eq_abs]; exact f_C₀_bound M θ hM ⟨le_trans ha hr.1, le_trans hr.2 hb⟩
+
+lemma intOn_feta (hM : M.A22) (hε : (t:ℝ) + eps M θ t x n ≤ M.T) {a b : ℝ} (ha : (t:ℝ) ≤ a)
+    (hb : b ≤ M.T) :
+    IntegrableOn (fun r => M.f θ r (M.eta36 θ t x n r)) (Icc a b) := by
+  have hmeas : Measurable (fun r => M.f θ r (M.eta36 θ t x n r)) :=
+    hM.f_meas.comp (measurable_const.prodMk (measurable_id.prodMk (eta_measurable M θ t x n hM hε)))
+  refine Measure.integrableOn_of_bounded (M := M.Λ₀ + n) (by simp) hmeas.aestronglyMeasurable ?_
+  rw [ae_restrict_iff' measurableSet_Icc]
+  refine Filter.Eventually.of_forall fun r hr => ?_
+  have hr1 : (t:ℝ) ≤ r := le_trans ha hr.1
+  have hr2 : r ≤ M.T := le_trans hr.2 hb
+  rw [Real.norm_eq_abs, f_eta_eq M θ t x n hM hε hr1 hr2]
+  have hb' := f_C₀_bound M θ hM ⟨le_trans (NNReal.coe_nonneg t) hr1, hr2⟩
+  have hn : (0:ℝ) ≤ n := Nat.cast_nonneg n
+  split_ifs <;> rw [abs_le] at hb' ⊢ <;> constructor <;> linarith [hb'.1, hb'.2]
+
+lemma int_f_eta (hM : M.A22) (hx : x ≤ M.Lbar θ t) (hε : (t:ℝ) + eps M θ t x n ≤ M.T) {s : ℝ}
+    (h1 : (t:ℝ) ≤ s) (h2 : s ≤ M.T) :
+    ∫ r in Icc (t:ℝ) s, M.f θ r (M.eta36 θ t x n r) =
+      (∫ r in Icc (t:ℝ) s, M.f θ r M.C₀) - n * (min s (t + eps M θ t x n) - t) := by
+  set e := eps M θ t x n with he
+  have he0 : 0 ≤ e := eps_nonneg M θ t x n hx
+  rcases lt_or_ge s (t + e) with hs | hs
+  · rw [min_eq_left hs.le]
+    have : ∫ r in Icc (t:ℝ) s, M.f θ r (M.eta36 θ t x n r) =
+        ∫ r in Icc (t:ℝ) s, (M.f θ r M.C₀ - n) := by
+      refine setIntegral_congr_fun measurableSet_Icc fun r hr => ?_
+      exact f_eta_b1 M θ t x n hM hε hr.1 (lt_of_le_of_lt hr.2 hs)
+    have h3 := integral_sub (μ := volume.restrict (Icc (t:ℝ) s)) (intOn_fC₀ M θ hM (NNReal.coe_nonneg t) h2)
+      (integrableOn_const (C := (n:ℝ)) (by simp))
+    rw [this, h3, setIntegral_const, Real.volume_real_Icc_of_le h1, smul_eq_mul]
+    ring
+  · rw [min_eq_right hs]
+    have hU : Ico (t:ℝ) (t + e) ∪ Icc (t + e) s = Icc (t:ℝ) s :=
+      Set.Ico_union_Icc_eq_Icc (by linarith) hs
+    have hD : Disjoint (Ico (t:ℝ) (t + e)) (Icc (t + e) s) :=
+      Set.disjoint_left.2 fun r h1 h2 => by linarith [h1.2, h2.1]
+    have hI1 : IntegrableOn (fun r => M.f θ r M.C₀) (Ico (t:ℝ) (t + e)) :=
+      (intOn_fC₀ M θ hM (NNReal.coe_nonneg t) h2).mono_set (fun r hr => ⟨hr.1, by linarith [hr.2]⟩)
+    have hI2 : IntegrableOn (fun r => M.f θ r M.C₀) (Icc (t + e) s) :=
+      (intOn_fC₀ M θ hM (NNReal.coe_nonneg t) h2).mono_set (fun r hr => ⟨by have := (mem_Icc.1 hr).1; linarith, hr.2⟩)
+    have hJ1 : IntegrableOn (fun r => M.f θ r (M.eta36 θ t x n r)) (Ico (t:ℝ) (t + e)) :=
+      (intOn_feta M θ t x n hM hε le_rfl h2).mono_set (fun r hr => ⟨hr.1, by linarith [hr.2]⟩)
+    have hJ2 : IntegrableOn (fun r => M.f θ r (M.eta36 θ t x n r)) (Icc (t + e) s) :=
+      (intOn_feta M θ t x n hM hε le_rfl h2).mono_set (fun r hr => ⟨by have := (mem_Icc.1 hr).1; linarith, hr.2⟩)
+    rw [← hU, setIntegral_union hD measurableSet_Icc hJ1 hJ2, setIntegral_union hD measurableSet_Icc hI1 hI2]
+    have e1 : ∫ r in Ico (t:ℝ) (t + e), M.f θ r (M.eta36 θ t x n r) =
+        ∫ r in Ico (t:ℝ) (t + e), (M.f θ r M.C₀ - n) :=
+      setIntegral_congr_fun measurableSet_Ico fun r hr => f_eta_b1 M θ t x n hM hε hr.1 hr.2
+    have e2 : ∫ r in Icc (t + e) s, M.f θ r (M.eta36 θ t x n r) =
+        ∫ r in Icc (t + e) s, M.f θ r M.C₀ :=
+      setIntegral_congr_fun measurableSet_Icc fun r hr => by
+        rw [eta_b2 M θ t x n hr.1 (le_trans hr.2 h2)]
+    have h3 := integral_sub (μ := volume.restrict (Ico (t:ℝ) (t + e))) hI1
+      (integrableOn_const (C := (n:ℝ)) (by simp))
+    rw [e1, e2, h3, setIntegral_const, Real.volume_real_Ico_of_le (by linarith), smul_eq_mul]
+    ring
+
+end Eta
+
+end L34
+end DynPrincipalAgent.HJB
+
+
+
+open MeasureTheory ProbabilityTheory Set Filter Topology
+open scoped NNReal ENNReal
+open Peng1990.SMP
+
+set_option linter.unusedSectionVars false
+set_option linter.deprecated false
+
+namespace DynPrincipalAgent.HJB
+namespace L25
+
+open L34
+
+variable {Θ : Type} [MeasurableSpace Θ] (M : Model Θ) (θ : Θ)
+
+lemma dh_bounds (hM : M.A22) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) (a : ℝ) :
+    |a| / M.Λ₀ ≤ |deriv (M.h θ s) a| ∧ |deriv (M.h θ s) a| ≤ M.Λ₀ * |a| := by
+  have hΛ := Λ₀_pos M hM
+  obtain ⟨hd1, hd2⟩ := hM.h_diff θ s hs
+  -- g(a) = Λ₀ a - h'(a) and k(a) = h'(a) - a/Λ₀ are monotone
+  have hg : Monotone (fun a => M.Λ₀ * a - deriv (M.h θ s) a) := by
+    apply monotone_of_deriv_nonneg
+    · exact ((differentiable_id.const_mul _).sub hd2)
+    · intro y
+      have h1 : HasDerivAt (fun a => M.Λ₀ * a - deriv (M.h θ s) a)
+          (M.Λ₀ * 1 - deriv (deriv (M.h θ s)) y) y :=
+        ((hasDerivAt_id y).const_mul M.Λ₀).sub (hd2 y).hasDerivAt
+      rw [h1.deriv]; linarith [(hM.h_deriv2 θ s hs y).2]
+  have hk : Monotone (fun a => deriv (M.h θ s) a - a / M.Λ₀) := by
+    apply monotone_of_deriv_nonneg
+    · exact hd2.sub (differentiable_id.div_const _)
+    · intro y
+      have h1 : HasDerivAt (fun a => deriv (M.h θ s) a - a / M.Λ₀)
+          (deriv (deriv (M.h θ s)) y - 1 / M.Λ₀) y :=
+        (hd2 y).hasDerivAt.sub ((hasDerivAt_id y).div_const M.Λ₀)
+      rw [h1.deriv]; linarith [(hM.h_deriv2 θ s hs y).1]
+  have h0 := dh_zero M hM θ hs
+  rcases le_total 0 a with ha | ha
+  · have g1 := hg ha
+    have k1 := hk ha
+    simp only [h0, mul_zero, sub_zero, zero_div] at g1 k1
+    have : 0 ≤ a / M.Λ₀ := div_nonneg ha hΛ.le
+    rw [abs_of_nonneg ha, abs_of_nonneg (by linarith)]
+    constructor <;> linarith
+  · have g1 := hg ha
+    have k1 := hk ha
+    simp only [h0, mul_zero, sub_zero, zero_div] at g1 k1
+    have : a / M.Λ₀ ≤ 0 := div_nonpos_of_nonpos_of_nonneg ha hΛ.le
+    rw [abs_of_nonpos ha, abs_of_nonpos (by linarith)]
+    have e : -a / M.Λ₀ = -(a / M.Λ₀) := by ring
+    rw [e]
+    constructor <;> nlinarith
+
+lemma dh_surj (hM : M.A22) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) (z : ℝ) :
+    ∃ a, deriv (M.h θ s) a = z := by
+  have hΛ := Λ₀_pos M hM
+  have hcont : Continuous (deriv (M.h θ s)) := (hM.h_diff θ s hs).2.continuous
+  have hmono := dh_strictMono M hM θ hs
+  have h0 := dh_zero M hM θ hs
+  -- at a = Λ₀ |z| the derivative is ≥ |z|, at a = -Λ₀ |z| it is ≤ -|z|
+  have hp : z ≤ deriv (M.h θ s) (M.Λ₀ * |z|) := by
+    have := (dh_bounds M θ hM hs (M.Λ₀ * |z|)).1
+    have hpos : 0 ≤ deriv (M.h θ s) (M.Λ₀ * |z|) := by
+      rw [← h0]; exact hmono.monotone (by positivity)
+    rw [abs_of_nonneg hpos, abs_of_nonneg (by positivity),
+      mul_div_cancel_left₀ _ hΛ.ne'] at this
+    linarith [le_abs_self z]
+  have hn : deriv (M.h θ s) (-(M.Λ₀ * |z|)) ≤ z := by
+    have := (dh_bounds M θ hM hs (-(M.Λ₀ * |z|))).1
+    have hneg : deriv (M.h θ s) (-(M.Λ₀ * |z|)) ≤ 0 := by
+      rw [← h0]; exact hmono.monotone (by
+        have : 0 ≤ M.Λ₀ * |z| := by positivity
+        linarith)
+    rw [abs_of_nonpos hneg, abs_neg, abs_of_nonneg (by positivity),
+      mul_div_cancel_left₀ _ hΛ.ne'] at this
+    linarith [neg_abs_le z]
+  have hle : -(M.Λ₀ * |z|) ≤ M.Λ₀ * |z| := by
+    have : 0 ≤ M.Λ₀ * |z| := by positivity
+    linarith
+  obtain ⟨a, -, ha⟩ := intermediate_value_Icc hle hcont.continuousOn ⟨hn, hp⟩
+  exact ⟨a, ha⟩
+
+lemma dh_Ih (hM : M.A22) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) (z : ℝ) :
+    deriv (M.h θ s) (M.Ih θ s z) = z :=
+  Function.invFun_eq (dh_surj M θ hM hs z)
+
+lemma Ih_bound (hM : M.A22) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) (z : ℝ) :
+    |M.Ih θ s z| ≤ M.Λ₀ * |z| := by
+  have hΛ := Λ₀_pos M hM
+  have := (dh_bounds M θ hM hs (M.Ih θ s z)).1
+  rw [dh_Ih M θ hM hs z, div_le_iff₀ hΛ] at this
+  linarith
+
+lemma h_lower (hM : M.A22) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) (a : ℝ) :
+    a ^ 2 / (2 * M.Λ₀) ≤ M.h θ s a := by
+  have hΛ := Λ₀_pos M hM
+  obtain ⟨hd1, hd2⟩ := hM.h_diff θ s hs
+  set ψ : ℝ → ℝ := fun a => M.h θ s a - a ^ 2 / (2 * M.Λ₀) with hψ
+  have hψd : ∀ y, HasDerivAt ψ (deriv (M.h θ s) y - y / M.Λ₀) y := by
+    intro y
+    have h2 : HasDerivAt (fun a => a ^ 2 / (2 * M.Λ₀)) (2 * y ^ 1 * 1 / (2 * M.Λ₀)) y := by
+      simpa using ((hasDerivAt_id y).pow 2).div_const (2 * M.Λ₀)
+    have : M.Λ₀ ≠ 0 := hΛ.ne'
+    exact ((hd1 y).hasDerivAt.sub h2).congr_deriv (by field_simp)
+  have hcont : Continuous ψ := continuous_iff_continuousAt.2 fun y => (hψd y).continuousAt
+  have hdiff : Differentiable ℝ ψ := fun y => (hψd y).differentiableAt
+  have hψ0 : ψ 0 = 0 := by simp [ψ, hM.h_zero θ s hs]
+  have hb := fun y => dh_bounds M θ hM hs y
+  have key : 0 ≤ ψ a := by
+    rcases le_total 0 a with ha | ha
+    · have hm : MonotoneOn ψ (Ici 0) := by
+        apply monotoneOn_of_deriv_nonneg (convex_Ici 0) hcont.continuousOn
+          hdiff.differentiableOn
+        intro y hy
+        rw [interior_Ici] at hy
+        rw [(hψd y).deriv]
+        have hy0 : 0 ≤ y := le_of_lt hy
+        have hpos : 0 ≤ deriv (M.h θ s) y := by
+          rw [← dh_zero M hM θ hs]; exact (dh_strictMono M hM θ hs).monotone hy0
+        have := (hb y).1
+        rw [abs_of_nonneg hy0, abs_of_nonneg hpos] at this
+        linarith
+      have := hm (le_refl (0:ℝ)) ha ha
+      rwa [hψ0] at this
+    · have hm : AntitoneOn ψ (Iic 0) := by
+        apply antitoneOn_of_deriv_nonpos (convex_Iic 0) hcont.continuousOn
+          hdiff.differentiableOn
+        intro y hy
+        rw [interior_Iic] at hy
+        rw [(hψd y).deriv]
+        have hy0 : y ≤ 0 := le_of_lt hy
+        have hneg : deriv (M.h θ s) y ≤ 0 := by
+          rw [← dh_zero M hM θ hs]; exact (dh_strictMono M hM θ hs).monotone hy0
+        have := (hb y).1
+        rw [abs_of_nonpos hy0, abs_of_nonpos hneg] at this
+        have e : -y / M.Λ₀ = -(y / M.Λ₀) := by ring
+        linarith
+      have := hm ha (le_refl (0:ℝ)) ha
+      rwa [hψ0] at this
+  simp only [ψ] at key
+  linarith
+
+/-- `|z|² ≤ 2 Λ₀³ h(I^h(z))`. -/
+lemma z_sq_le (hM : M.A22) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) (z : ℝ) :
+    z ^ 2 ≤ 2 * M.Λ₀ ^ 3 * M.h θ s (M.Ih θ s z) := by
+  have hΛ := Λ₀_pos M hM
+  set a := M.Ih θ s z
+  have h1 := (dh_bounds M θ hM hs a).2
+  rw [dh_Ih M θ hM hs z] at h1
+  have h2 := h_lower M θ hM hs a
+  have h3 : z ^ 2 ≤ M.Λ₀ ^ 2 * a ^ 2 := by
+    have := mul_self_le_mul_self (abs_nonneg z) h1
+    rw [← sq_abs z, ← sq_abs a]; nlinarith [sq_abs z, sq_abs a]
+  rw [div_le_iff₀ (by positivity)] at h2
+  nlinarith
+
+/-- `C₀ - η ≤ Λ₀ (f(C₀) - f(η))` for `η ≤ C₀`. -/
+lemma C₀_sub_le (hM : M.A22) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) {η : ℝ} (hη : η ≤ M.C₀) :
+    M.C₀ - η ≤ M.Λ₀ * (M.f θ s M.C₀ - M.f θ s η) := by
+  have hΛ := Λ₀_pos M hM
+  obtain ⟨hd1, -⟩ := hM.f_diff θ s hs
+  have hm : MonotoneOn (fun y => M.f θ s y - y / M.Λ₀) (Iic M.C₀) := by
+    have hd : ∀ y, HasDerivAt (fun y => M.f θ s y - y / M.Λ₀) (deriv (M.f θ s) y - 1 / M.Λ₀) y :=
+      fun y => (hd1 y).hasDerivAt.sub ((hasDerivAt_id y).div_const M.Λ₀)
+    apply monotoneOn_of_deriv_nonneg (convex_Iic _)
+      (continuous_iff_continuousAt.2 fun y => (hd y).continuousAt).continuousOn
+      (fun y _ => (hd y).differentiableAt.differentiableWithinAt)
+    intro y hy
+    rw [interior_Iic] at hy
+    rw [(hd y).deriv]
+    linarith [hM.f_deriv_ge θ s hs y (le_of_lt hy)]
+  have := hm hη (le_refl M.C₀) hη
+  simp only at this
+  have e : (M.C₀ - η) = M.Λ₀ * (M.C₀ / M.Λ₀ - η / M.Λ₀) := by field_simp
+  rw [e]
+  exact mul_le_mul_of_nonneg_left (by linarith) hΛ.le
+
+/-- `η² ≤ (2 C₀² + 4 Λ₀)(1 - f(η))` for `η ≤ C₀`. -/
+lemma eta_sq_le (hM : M.A22) {s : ℝ} (hs : s ∈ Icc (0:ℝ) M.T) {η : ℝ} (hη : η ≤ M.C₀) :
+    η ^ 2 ≤ (2 * M.C₀ ^ 2 + 4 * M.Λ₀) * (1 - M.f θ s η) := by
+  have hΛ := Λ₀_pos M hM
+  have hq := f_quad M hM θ hs hη
+  have hfC := hM.f_le θ s hs M.C₀ le_rfl
+  have hfη := hM.f_le θ s hs η hη
+  have : 0 < 1 / M.Λ₀ := by positivity
+  have e : -1 / M.Λ₀ = -(1 / M.Λ₀) := by ring
+  have h1 : (M.C₀ - η) ^ 2 ≤ 2 * M.Λ₀ * (- M.f θ s η) := by
+    have : (M.C₀ - η) ^ 2 / (2 * M.Λ₀) ≤ - M.f θ s η := by linarith
+    rwa [div_le_iff₀ (by positivity), mul_comm] at this
+  have h2 : η ^ 2 ≤ 2 * M.C₀ ^ 2 + 2 * (M.C₀ - η) ^ 2 := by nlinarith [sq_nonneg (M.C₀ + (M.C₀ - η))]
+  have h3 : 0 ≤ 2 * M.C₀ ^ 2 := by positivity
+  nlinarith
+
+end L25
+end DynPrincipalAgent.HJB
+
+
+
+open MeasureTheory ProbabilityTheory Set Filter Topology
+open scoped NNReal ENNReal
+
+set_option linter.unusedSectionVars false
+
+namespace DynPrincipalAgent.HJB
+namespace R35
+
+variable {Θ : Type} [MeasurableSpace Θ] (M : Model Θ)
+
+lemma Lbar_le_zero (hM : M.A22) (θ : Θ) {a : ℝ} (ha : 0 ≤ a) (haT : a ≤ M.T) : M.Lbar θ a ≤ 0 := by
+  unfold Model.Lbar
+  rw [intervalIntegral.integral_of_le haT]
+  refine setIntegral_nonpos measurableSet_Ioc fun r hr => ?_
+  have := hM.f_le θ r ⟨ha.trans hr.1.le, hr.2⟩ M.C₀ le_rfl
+  have hp : 0 < 1 / M.Λ₀ := by have := L34.Λ₀_pos M hM; positivity
+  have : -1 / M.Λ₀ = -(1 / M.Λ₀) := by ring
+  linarith
+
+lemma Lund_ge (h31 : M.A31) (θ : Θ) {a : ℝ} (ha : a ∈ Icc (0:ℝ) M.T) : -2 * M.Λ₀ ≤ M.Lund θ a := by
+  have h1 := (h31.a27.R_bounds θ a ha).1
+  have h2 := (abs_le.1 (h31.c_bdd θ a ha)).2
+  unfold Model.Lund; linarith
+
+lemma Lbar_eq_set (θ : Θ) {a : ℝ} (haT : a ≤ M.T) :
+    M.Lbar θ a = ∫ r in Icc a M.T, M.f θ r M.C₀ := by
+  unfold Model.Lbar
+  rw [intervalIntegral.integral_of_le haT, integral_Icc_eq_integral_Ioc]
+
+/-- Remark 3.5 (deterministic part): for `δ > 0` one index `n` and one bound `K` serve every
+restart `(τ, X)` with `τ ≤ T − δ` and `L̲^θ_τ ≤ X ≤ L̄^θ_τ`. -/
+theorem uniform (hM : M.A22) (h31 : M.A31) {δ : ℝ} (hδ : 0 < δ) :
+    ∃ n : ℕ, ∃ K : ℝ, 0 < n ∧ ∀ (θ : Θ) (τ : ℝ≥0) (X : ℝ), (τ : ℝ) ≤ M.T - δ →
+      M.Lund θ τ ≤ X → X ≤ M.Lbar θ τ →
+      (τ : ℝ) + (M.Lbar θ τ - X) / n < M.T ∧
+      (∀ s : ℝ, (τ : ℝ) ≤ s → s ≤ M.T → -K ≤ M.eta36 θ τ X n s ∧ M.eta36 θ τ X n s ≤ M.C₀) ∧
+      ∫ s in Icc (τ : ℝ) M.T, M.f θ s (M.eta36 θ τ X n s) = X := by
+  have hΛ := L34.Λ₀_pos M hM
+  obtain ⟨n, hn⟩ := exists_nat_gt (2 * M.Λ₀ / δ)
+  have hn0 : (0:ℝ) < n := lt_trans (by positivity) hn
+  refine ⟨n, |M.C₀| + Real.sqrt (2 * M.Λ₀ * n), Nat.cast_pos.1 hn0, ?_⟩
+  intro θ τ X hτ hX1 hX2
+  have hτ0 : (τ : ℝ) ∈ Icc (0:ℝ) M.T := ⟨τ.2, by linarith⟩
+  have hgap : M.Lbar θ τ - X ≤ 2 * M.Λ₀ := by
+    have := Lbar_le_zero M hM θ hτ0.1 hτ0.2
+    have := Lund_ge M h31 θ hτ0
+    linarith
+  have hε : (M.Lbar θ τ - X) / n < δ := by
+    rw [div_lt_iff₀ hn0]
+    have : 2 * M.Λ₀ < δ * n := by
+      have h' := hn; rw [div_lt_iff₀ hδ] at h'; linarith
+    linarith
+  have hεT : (τ : ℝ) + L34.eps M θ τ X n ≤ M.T := by unfold L34.eps; linarith
+  refine ⟨by linarith, fun s h1 h2 => ⟨?_, L34.eta_le M θ τ X n hM hεT h1 h2⟩, ?_⟩
+  · have := L34.eta_ge M θ τ X n hM hεT h1 h2
+    have := neg_abs_le M.C₀
+    linarith
+  · rw [L34.int_f_eta M θ τ X n hM hX2 hεT hτ0.2 le_rfl, min_eq_right hεT,
+      ← Lbar_eq_set M θ hτ0.2]
+    unfold L34.eps
+    field_simp
+    ring
+end R35
+end DynPrincipalAgent.HJB
+
+
+
+open MeasureTheory ProbabilityTheory Set Filter Topology
+open scoped NNReal ENNReal
+open Peng1990.SMP
+
+set_option linter.unusedSectionVars false
+
+namespace DynPrincipalAgent.HJB
+namespace Q28a
+
+lemma amgm' {l a : ℝ} (hl : 0 < l) : a ≤ (l * a ^ 2 + 1 / l) / 2 := by
+  have key : l * ((l * a ^ 2 + 1 / l) / 2) = ((l * a) ^ 2 + 1) / 2 := by field_simp
+  have h2 : l * a ≤ l * ((l * a ^ 2 + 1 / l) / 2) := by
+    rw [key]; nlinarith [sq_nonneg (l * a - 1)]
+  exact le_of_mul_le_mul_left h2 hl
+
+lemma pt {l Λ C0 z e ih : ℝ} (hl : 0 < l) (hΛ : 0 ≤ Λ) (hih : |ih| ≤ Λ * |z|) (he : e ≤ C0) :
+    |ih| + (C0 - e) ≤ (Λ * l / 2 + 1) * (z ^ 2 + C0 - e) + Λ / (2 * l) := by
+  have h1 := amgm' (a := |z|) hl
+  rw [sq_abs] at h1
+  have h2 : Λ * |z| ≤ Λ * ((l * z ^ 2 + 1 / l) / 2) := mul_le_mul_of_nonneg_left h1 hΛ
+  have h3 : Λ * ((l * z ^ 2 + 1 / l) / 2) = Λ * l / 2 * z ^ 2 + Λ / (2 * l) := by
+    field_simp
+  have h4 : 0 ≤ Λ * l / 2 * (C0 - e) := by
+    have := sub_nonneg.2 he; positivity
+  nlinarith
+
+/-- Main estimate with a free parameter `l > 0`. -/
+theorem bound_l (T : ℝ≥0) (C₀ Λ₀ : ℝ) : ∃ C2 : ℝ, 0 < C2 ∧
+    ∀ {Θ : Type} [MeasurableSpace Θ] (M : Model Θ), M.T = T → M.C₀ = C₀ → M.Λ₀ = Λ₀ → M.A22 →
+    ∀ {Ω : Type} [MeasurableSpace Ω] (S : Setting Ω) (θ : Θ) (t : ℝ≥0) (x : ℝ),
+      t < M.T → x ≤ M.Lbar θ t →
+      ∀ η Z : ℝ≥0 → Ω → ℝ, M.InA S θ t x η Z →
+      ∀ I : ℝ≥0 → Ω → ℝ,
+        IsItoIntegral (S.filt t) S.P M.T S.B (startAt t (M.alpha (fun _ _ => θ) Z)) I →
+      ∀ l : ℝ, 0 < l →
+        ∫⁻ ω, ∫⁻ r in Icc (t : ℝ) M.T,
+            ENNReal.ofReal (|M.Ih θ r (Z r.toNNReal ω)| + (M.C₀ - η r.toNNReal ω))
+            ∂volume ∂(M.girsanov S t (M.alpha (fun _ _ => θ) Z) I)
+          ≤ ENNReal.ofReal ((M.Λ₀ * l / 2 + 1) * (C2 * (M.Lbar θ t - x)) +
+              M.Λ₀ / (2 * l) * ((M.T : ℝ) - t)) := by
+  obtain ⟨C2, hC2, h25⟩ := lemma_2_5 T C₀ Λ₀
+  refine ⟨C2, hC2, ?_⟩
+  intro Θ _ M hT hC hΛ hM Ω _ S θ t x ht hx η Z hA I hI l hl0
+  obtain ⟨h1, -⟩ := h25 M hT hC hΛ hM S θ t x ht hx η Z hA I hI
+  have hA' := hA
+  obtain ⟨J, ⟨hηp, Kη, hηb⟩, ⟨hZp, Kz, hZb⟩, ⟨hJ, _⟩, _⟩ := hA'
+  have hΛp := L34.Λ₀_pos M hM
+  set K' : ℝ := max (max Kz 0) M.Λ₀ with hK'
+  have hZK : ∀ s : ℝ≥0, t ≤ s → s ≤ M.T → ∀ A : Set Ω, MeasurableSet[S.filt t s] A →
+      ∫⁻ ω in A, ∫⁻ r in Icc (s : ℝ) M.T, ‖Z r.toNNReal ω‖ₑ ^ 2 ∂volume ∂S.P
+        ≤ ENNReal.ofReal K' * S.P A := fun s h1 h2 A hA' =>
+    (hZb s h1 h2 A hA').trans (by
+      gcongr; exact (le_max_left _ _).trans (le_max_left _ _))
+  have hαZ : ∀ r : ℝ≥0, t ≤ r → r ≤ M.T → ∀ ω,
+      |M.alpha (fun _ _ => θ) Z r ω| ≤ K' * |Z r ω| := fun r _ hr ω =>
+    (L25.Ih_bound M θ hM ⟨r.2, by exact_mod_cast hr⟩ _).trans
+      (mul_le_mul_of_nonneg_right (le_max_right _ _) (abs_nonneg _))
+  have hQprob : IsProbabilityMeasure (M.girsanov S t (M.alpha (fun _ _ => θ) Z) I) :=
+    (girsanov_bmo_mean_zero S t M.T ht.le Z _ J I K' hZK hαZ hJ hI).1
+  set Q := M.girsanov S t (M.alpha (fun _ _ => θ) Z) I with hQ
+  set b : ℝ := (M.T : ℝ) - t with hb
+  set c : ℝ := M.Λ₀ * l / 2 + 1 with hc
+  have hc0 : 0 ≤ c := by positivity
+  have hj1 : Measurable (fun p : ℝ × Ω => ENNReal.ofReal
+      ((Z (min p.1.toNNReal M.T) p.2) ^ 2 + M.C₀ - η (min p.1.toNNReal M.T) p.2)) :=
+    ENNReal.measurable_ofReal.comp ((((Conv.prog_joint hZp M.T).measurable.pow_const 2).add_const _).sub
+      (Conv.prog_joint hηp M.T).measurable)
+  set F1 : Ω → ℝ≥0∞ := fun ω => ∫⁻ r in Icc (t : ℝ) M.T,
+    ENNReal.ofReal ((Z r.toNNReal ω) ^ 2 + M.C₀ - η r.toNNReal ω) with hF1
+  have hF1m : Measurable F1 := by
+    have := hj1.lintegral_prod_left' (μ := volume.restrict (Icc (t : ℝ) M.T))
+    convert this using 1
+    funext ω
+    refine setLIntegral_congr_fun measurableSet_Icc fun r hr => ?_
+    simp only [Conv.min_toNNReal hr.2]
+  have hpt : ∀ ω, ∀ r ∈ Icc (t : ℝ) M.T,
+      ENNReal.ofReal (|M.Ih θ r (Z r.toNNReal ω)| + (M.C₀ - η r.toNNReal ω)) ≤
+        ENNReal.ofReal c * ENNReal.ofReal ((Z r.toNNReal ω) ^ 2 + M.C₀ - η r.toNNReal ω)
+          + ENNReal.ofReal (M.Λ₀ / (2 * l)) := by
+    intro ω r hr
+    have hr0 : r ∈ Icc (0:ℝ) M.T := ⟨(NNReal.coe_nonneg t).trans hr.1, hr.2⟩
+    have htr : t ≤ r.toNNReal := (Real.le_toNNReal_iff_coe_le hr0.1).2 hr.1
+    have hrT : r.toNNReal ≤ M.T := by
+      rw [← Real.toNNReal_coe (r := M.T)]; exact Real.toNNReal_le_toNNReal hr.2
+    have hηr := (hηb r.toNNReal htr hrT ω).2
+    have hp := pt (l := l) (C0 := M.C₀) hl0 hΛp.le
+      (L25.Ih_bound M θ hM hr0 (Z r.toNNReal ω)) hηr
+    have hq1 : 0 ≤ (Z r.toNNReal ω) ^ 2 + M.C₀ - η r.toNNReal ω := by
+      nlinarith [sq_nonneg (Z r.toNNReal ω)]
+    rw [← ENNReal.ofReal_mul hc0, ← ENNReal.ofReal_add (by positivity) (by positivity)]
+    exact ENNReal.ofReal_le_ofReal hp
+  have hinner : ∀ ω, ∫⁻ r in Icc (t : ℝ) M.T,
+      ENNReal.ofReal (|M.Ih θ r (Z r.toNNReal ω)| + (M.C₀ - η r.toNNReal ω)) ≤
+        ENNReal.ofReal c * F1 ω + ENNReal.ofReal (M.Λ₀ / (2 * l)) * ENNReal.ofReal b := by
+    intro ω
+    calc ∫⁻ r in Icc (t : ℝ) M.T,
+          ENNReal.ofReal (|M.Ih θ r (Z r.toNNReal ω)| + (M.C₀ - η r.toNNReal ω))
+        ≤ ∫⁻ r in Icc (t : ℝ) M.T, (ENNReal.ofReal c *
+            ENNReal.ofReal ((Z r.toNNReal ω) ^ 2 + M.C₀ - η r.toNNReal ω)
+              + ENNReal.ofReal (M.Λ₀ / (2 * l))) :=
+          setLIntegral_mono' measurableSet_Icc (hpt ω)
+      _ = ENNReal.ofReal c * F1 ω + ENNReal.ofReal (M.Λ₀ / (2 * l)) * ENNReal.ofReal b := by
+          rw [lintegral_add_right _ measurable_const, lintegral_const_mul' _ _ ENNReal.ofReal_ne_top,
+            lintegral_const, Measure.restrict_apply_univ, Real.volume_Icc]
+  calc ∫⁻ ω, ∫⁻ r in Icc (t : ℝ) M.T,
+        ENNReal.ofReal (|M.Ih θ r (Z r.toNNReal ω)| + (M.C₀ - η r.toNNReal ω)) ∂volume ∂Q
+      ≤ ∫⁻ ω, (ENNReal.ofReal c * F1 ω + ENNReal.ofReal (M.Λ₀ / (2 * l)) * ENNReal.ofReal b) ∂Q :=
+        lintegral_mono hinner
+    _ = ENNReal.ofReal c * ∫⁻ ω, F1 ω ∂Q
+          + ENNReal.ofReal (M.Λ₀ / (2 * l)) * ENNReal.ofReal b := by
+        rw [lintegral_add_right _ measurable_const, lintegral_const_mul _ hF1m, lintegral_const,
+          measure_univ, mul_one]
+    _ ≤ ENNReal.ofReal c * ENNReal.ofReal (C2 * (M.Lbar θ t - x))
+          + ENNReal.ofReal (M.Λ₀ / (2 * l)) * ENNReal.ofReal b := by
+        gcongr
+    _ = _ := by
+        have hA0 : 0 ≤ C2 * (M.Lbar θ t - x) := by have := sub_nonneg.2 hx; positivity
+        have ht' : (t : ℝ) < M.T := by exact_mod_cast ht
+        have hb0 : 0 ≤ b := by rw [hb]; linarith
+        rw [← ENNReal.ofReal_mul hc0, ← ENNReal.ofReal_mul (by positivity),
+          ← ENNReal.ofReal_add (by positivity) (by positivity)]
+
+/-- Proof of Proposition 2.8, Case 1: near the upper barrier the principal's reward is close to
+`−C₀ (T − t)`. -/
+theorem near_barrier (T : ℝ≥0) (C₀ Λ₀ : ℝ) : ∃ C : ℝ, 0 < C ∧
+    ∀ {Θ : Type} [MeasurableSpace Θ] (M : Model Θ), M.T = T → M.C₀ = C₀ → M.Λ₀ = Λ₀ → M.A22 →
+    ∀ {Ω : Type} [MeasurableSpace Ω] (S : Setting Ω) (θ : Θ) (t : ℝ≥0) (x : ℝ),
+      t < M.T → x ≤ M.Lbar θ t →
+      ∀ η Z : ℝ≥0 → Ω → ℝ, M.InA S θ t x η Z →
+      ∀ I : ℝ≥0 → Ω → ℝ,
+        IsItoIntegral (S.filt t) S.P M.T S.B (startAt t (M.alpha (fun _ _ => θ) Z)) I →
+        ∫⁻ ω, ∫⁻ r in Icc (t : ℝ) M.T,
+            ENNReal.ofReal (|M.Ih θ r (Z r.toNNReal ω)| + (M.C₀ - η r.toNNReal ω))
+            ∂volume ∂(M.girsanov S t (M.alpha (fun _ _ => θ) Z) I)
+          ≤ ENNReal.ofReal (C * (Real.sqrt (M.Lbar θ t - x) + (M.Lbar θ t - x))) := by
+  obtain ⟨C2, hC2, hb⟩ := bound_l T C₀ Λ₀
+  refine ⟨|Λ₀| * (C2 + T) / 2 + C2 + 1, by positivity, ?_⟩
+  intro Θ _ M hT hC hΛ hM Ω _ S θ t x ht hx η Z hA I hI
+  have hΛp := L34.Λ₀_pos M hM
+  have hT0 := hM.T_pos
+  have ht' : (t : ℝ) < M.T := by exact_mod_cast ht
+  have hL := hb M hT hC hΛ hM S θ t x ht hx η Z hA I hI
+  have habs : |Λ₀| = M.Λ₀ := by rw [← hΛ]; exact abs_of_pos hΛp
+  have hTT : ((T : ℝ≥0) : ℝ) = M.T := by rw [hT]
+  rw [habs, hTT]
+  set d : ℝ := M.Lbar θ t - x with hd
+  have hd0 : 0 ≤ d := sub_nonneg.2 hx
+  set b : ℝ := (M.T : ℝ) - t with hbdef
+  have hb0 : 0 < b := by rw [hbdef]; linarith
+  have hbT : b ≤ M.T := by rw [hbdef]; linarith [NNReal.coe_nonneg t]
+  rcases hd0.lt_or_eq with hdpos | hdzero
+  · -- choose `l = 1/√d`
+    set q := Real.sqrt d with hq
+    have hq0 : 0 < q := Real.sqrt_pos.2 hdpos
+    have hqq : q * q = d := Real.mul_self_sqrt hd0
+    refine (hL (1 / q) (by positivity)).trans (ENNReal.ofReal_le_ofReal ?_)
+    have e1 : (M.Λ₀ * (1 / q) / 2 + 1) * (C2 * d) = M.Λ₀ * C2 / 2 * q + C2 * d := by
+      rw [← hqq]; field_simp
+    have e2 : M.Λ₀ / (2 * (1 / q)) * b = M.Λ₀ * b / 2 * q := by field_simp
+    rw [e1, e2]
+    have h3 : M.Λ₀ * b / 2 * q ≤ M.Λ₀ * M.T / 2 * q := by gcongr
+    have i1 : 0 ≤ C2 * q := by positivity
+    have i2 : 0 ≤ M.Λ₀ * (C2 + M.T) / 2 * d := by have := hT0.le; positivity
+    have i3 : 0 ≤ C2 * d := by positivity
+    have e3 : (M.Λ₀ * (C2 + M.T) / 2 + C2 + 1) * (q + d) = M.Λ₀ * C2 / 2 * q + M.Λ₀ * M.T / 2 * q
+        + C2 * q + q + M.Λ₀ * (C2 + M.T) / 2 * d + C2 * d + d := by ring
+    rw [e3]; linarith
+  · -- `d = 0`: the bound holds for every `l`, so the integral vanishes
+    rw [← hdzero, Real.sqrt_zero, add_zero, mul_zero]
+    refine ENNReal.le_of_forall_pos_le_add fun ε hε _ => ?_
+    set l : ℝ := M.Λ₀ * b / (2 * ε) with hl
+    have hl0 : 0 < l := by have : (0:ℝ) < ε := hε; positivity
+    refine (hL l hl0).trans ?_
+    rw [← hdzero, mul_zero, mul_zero, zero_add, ENNReal.ofReal_zero, zero_add]
+    have : M.Λ₀ / (2 * l) * b = ε := by
+      rw [hl]; have : (ε : ℝ) ≠ 0 := ne_of_gt hε; field_simp
+    rw [this, ENNReal.ofReal_coe_nnreal]
+
+end Q28a
+end DynPrincipalAgent.HJB
+
+open DynPrincipalAgent.HJB in
+theorem solution (T : ℝ≥0) (C₀ Λ₀ : ℝ) : ∃ C : ℝ, 0 < C ∧
+    ∀ {Θ : Type} [MeasurableSpace Θ] (M : Model Θ), M.T = T → M.C₀ = C₀ → M.Λ₀ = Λ₀ → M.A22 →
+    ∀ {Ω : Type} [MeasurableSpace Ω] (S : Setting Ω) (θ : Θ) (t : ℝ≥0) (x : ℝ),
+      t < M.T → x ≤ M.Lbar θ t →
+      ∀ η Z : ℝ≥0 → Ω → ℝ, M.InA S θ t x η Z →
+      ∀ I : ℝ≥0 → Ω → ℝ,
+        IsItoIntegral (S.filt t) S.P M.T S.B (startAt t (M.alpha (fun _ _ => θ) Z)) I →
+        ∫⁻ ω, ∫⁻ r in Icc (t : ℝ) M.T,
+            ENNReal.ofReal (|M.Ih θ r (Z r.toNNReal ω)| + (M.C₀ - η r.toNNReal ω))
+            ∂volume ∂(M.girsanov S t (M.alpha (fun _ _ => θ) Z) I)
+          ≤ ENNReal.ofReal (C * (Real.sqrt (M.Lbar θ t - x) + (M.Lbar θ t - x))) :=
+  DynPrincipalAgent.HJB.Q28a.near_barrier T C₀ Λ₀

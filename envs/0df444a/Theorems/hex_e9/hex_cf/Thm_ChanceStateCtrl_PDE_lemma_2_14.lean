@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_cf.Thm_ChanceStateCtrl_PDE_lemma_2_14
 -- name    : ChanceStateCtrl.PDE.lemma_2_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:42.637173+00:00
 -- url     : https://prove2.me/theorems/e9cf201a-816a-4bbf-bc88-30d4635d3ad1

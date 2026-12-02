@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d6.Thm_IntConeFPT_lemma_6
 -- name    : IntConeFPT.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T00:44:12.500464+00:00
 -- url     : https://prove2.me/theorems/cdd612ea-d891-4f2e-8f35-1e790795e78e

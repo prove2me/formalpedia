@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b1.Thm_Formalism_IndefR_Tow_SobPf_Avg_contDiff_avgTerm
 -- name    : Formalism.IndefR.Tow.SobPf.Avg.contDiff_avgTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:31:39.062488+00:00
 -- url     : https://prove2.me/theorems/ddb141ba-f265-5e0e-96b6-d64108ed54c8

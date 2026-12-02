@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9f.Thm_MultiStoreAssort_SMR_propositionA2_monotone
 -- name    : MultiStoreAssort.SMR.propositionA2_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:10:08.742043+00:00
 -- url     : https://prove2.me/theorems/a69fae75-afb3-4c8b-894a-fc1464b5c2ac

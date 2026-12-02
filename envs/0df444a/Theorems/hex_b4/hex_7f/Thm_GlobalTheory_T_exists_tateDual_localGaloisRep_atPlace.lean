@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7f.Thm_GlobalTheory_T_exists_tateDual_localGaloisRep_atPlace
 -- name    : GlobalTheory.T.exists_tateDual_localGaloisRep_atPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:32:15.81554+00:00
 -- url     : https://prove2.me/theorems/b47f20ba-aea4-5bbd-8392-6e9fdf81bc91

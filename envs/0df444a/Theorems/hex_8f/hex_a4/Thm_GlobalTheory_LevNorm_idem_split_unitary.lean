@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a4.Thm_GlobalTheory_LevNorm_idem_split_unitary
 -- name    : GlobalTheory.LevNorm.idem_split_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:47:19.840723+00:00
 -- url     : https://prove2.me/theorems/8fa48240-4577-5d1b-99ea-003c1a5ad24f

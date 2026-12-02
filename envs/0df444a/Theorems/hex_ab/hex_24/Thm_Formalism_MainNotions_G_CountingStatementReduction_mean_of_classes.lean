@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_24.Thm_Formalism_MainNotions_G_CountingStatementReduction_mean_of_classes
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.mean_of_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:42:02.563648+00:00
 -- url     : https://prove2.me/theorems/ab2466a9-aae5-4a78-a2d5-0595fa9fe412

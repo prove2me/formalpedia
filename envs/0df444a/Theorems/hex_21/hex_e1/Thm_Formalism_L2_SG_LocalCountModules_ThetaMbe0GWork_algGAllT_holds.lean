@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e1.Thm_Formalism_L2_SG_LocalCountModules_ThetaMbe0GWork_algGAllT_holds
 -- name    : Formalism.L2.SG.LocalCountModules.ThetaMbe0GWork.algGAllT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:11:28.239848+00:00
 -- url     : https://prove2.me/theorems/21e16819-4d07-5ab4-b54b-a9f02a490166

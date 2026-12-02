@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_77.Thm_GlobalTheory_T_exists_linComb_sections_ne_zero_on_finset
 -- name    : GlobalTheory.T.exists_linComb_sections_ne_zero_on_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:30:12.637419+00:00
 -- url     : https://prove2.me/theorems/0677e67c-50af-56ea-9936-c79d0ee80e58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_bd.Thm_GlobalTheory_TateLimit_ptShaAt
 -- name    : GlobalTheory.TateLimit.ptShaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:56:53.484434+00:00
 -- url     : https://prove2.me/theorems/24bd066e-33a9-5b40-83e4-119613a0ad6c

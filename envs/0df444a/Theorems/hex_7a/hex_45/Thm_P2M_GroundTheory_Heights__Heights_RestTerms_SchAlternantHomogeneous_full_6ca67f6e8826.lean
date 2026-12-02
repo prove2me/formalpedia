@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_45.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchAlternantHomogeneous_full_6ca67f6e8826
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchAlternantHomogeneous_full_6ca67f6e8826
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:01:42.094141+00:00
 -- url     : https://prove2.me/theorems/7a45643c-a3ca-55b1-8acc-e1a54b576777

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d1.Thm_GlobalTheory_ThetaPar_ModelPoint_model_point
 -- name    : GlobalTheory.ThetaPar.ModelPoint.model_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:02:54.092867+00:00
 -- url     : https://prove2.me/theorems/83d153e0-7f32-5e4c-8eaf-9a8da0ea2f46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_32.Thm_MFIrrev_Equilibrium_thresholds_lower_bound
 -- name    : MFIrrev.Equilibrium.thresholds_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T06:08:23.537388+00:00
 -- url     : https://prove2.me/theorems/c832879e-8d7f-5bd5-b23a-de02d2d36ffb

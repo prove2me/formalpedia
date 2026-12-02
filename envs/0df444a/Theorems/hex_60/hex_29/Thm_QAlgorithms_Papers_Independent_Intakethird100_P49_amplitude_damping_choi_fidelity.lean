@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_29.Thm_QAlgorithms_Papers_Independent_Intakethird100_P49_amplitude_damping_choi_fidelity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P49.amplitude_damping_choi_fidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:45:04.857791+00:00
 -- url     : https://prove2.me/theorems/6029e42c-9715-4c95-b6b7-bb5e4efb2a27

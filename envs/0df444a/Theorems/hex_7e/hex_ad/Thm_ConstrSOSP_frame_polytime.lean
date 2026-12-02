@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ad.Thm_ConstrSOSP_frame_polytime
 -- name    : ConstrSOSP.frame_polytime
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T21:09:45.375517+00:00
 -- url     : https://prove2.me/theorems/7ead9cab-e88e-45fb-9560-b66e29471229

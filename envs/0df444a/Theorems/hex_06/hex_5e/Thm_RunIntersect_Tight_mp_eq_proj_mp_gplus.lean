@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5e.Thm_RunIntersect_Tight_mp_eq_proj_mp_gplus
 -- name    : RunIntersect.Tight.mp_eq_proj_mp_gplus
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T15:36:29.50597+00:00
 -- url     : https://prove2.me/theorems/065e4e70-ef16-4873-866e-1d174be4e7bf

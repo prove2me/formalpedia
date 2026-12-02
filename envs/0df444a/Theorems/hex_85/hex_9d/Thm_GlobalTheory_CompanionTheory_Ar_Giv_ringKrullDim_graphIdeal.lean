@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9d.Thm_GlobalTheory_CompanionTheory_Ar_Giv_ringKrullDim_graphIdeal
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.ringKrullDim_graphIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:51:59.455704+00:00
 -- url     : https://prove2.me/theorems/859d4056-ae91-5f9d-8bce-eea5072a633b

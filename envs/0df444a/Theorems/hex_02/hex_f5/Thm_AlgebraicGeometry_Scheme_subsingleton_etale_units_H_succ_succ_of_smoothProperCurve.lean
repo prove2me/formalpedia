@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f5.Thm_AlgebraicGeometry_Scheme_subsingleton_etale_units_H_succ_succ_of_smoothProperCurve
 -- name    : AlgebraicGeometry.Scheme.subsingleton_etale_units_H_succ_succ_of_smoothProperCurve
--- status  : Open
+-- status  : Proved
 -- author  : @tomasz
 -- created : 2026-11-29T07:03:23.970363+00:00
 -- url     : https://prove2.me/theorems/02f50177-f6a2-504e-92cd-f4fa8344eba4

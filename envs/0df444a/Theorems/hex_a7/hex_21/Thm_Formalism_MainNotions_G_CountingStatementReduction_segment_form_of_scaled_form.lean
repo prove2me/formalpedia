@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_21.Thm_Formalism_MainNotions_G_CountingStatementReduction_segment_form_of_scaled_form
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.segment_form_of_scaled_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:33:59.81118+00:00
 -- url     : https://prove2.me/theorems/a72162bc-5c38-537c-8e40-7aac942a1fed

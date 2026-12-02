@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f0.Thm_UpperTheory_Esk_heights_on_quotient_proof
 -- name    : UpperTheory.Esk.heights_on_quotient_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T02:24:57.574292+00:00
 -- url     : https://prove2.me/theorems/c6f02883-5b0b-423b-a6ef-43f785fdfb03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8a.Thm_OneOfManyCC_forced_rectangle_solvable
 -- name    : OneOfManyCC.forced_rectangle_solvable
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:54:42.496581+00:00
 -- url     : https://prove2.me/theorems/368a61af-a638-4f10-976e-dc722dec8803

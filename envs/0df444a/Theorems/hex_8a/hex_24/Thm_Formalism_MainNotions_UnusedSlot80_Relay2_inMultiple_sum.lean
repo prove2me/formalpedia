@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_24.Thm_Formalism_MainNotions_UnusedSlot80_Relay2_inMultiple_sum
 -- name    : Formalism.MainNotions.UnusedSlot80.Relay2.inMultiple_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T23:09:23.086207+00:00
 -- url     : https://prove2.me/theorems/8a2490b5-dc13-5671-97b9-d1c360650551

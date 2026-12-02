@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_fb.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_hat_Dipow
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.hat_Dipow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:52:54.893055+00:00
 -- url     : https://prove2.me/theorems/a7fb0a7a-3333-4214-abd0-4666f0772e45

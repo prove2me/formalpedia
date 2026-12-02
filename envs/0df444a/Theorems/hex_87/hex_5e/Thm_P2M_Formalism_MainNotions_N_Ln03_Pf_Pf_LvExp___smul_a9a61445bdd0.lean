@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5e.Thm_P2M_Formalism_MainNotions_N_Ln03_Pf_Pf_LvExp___smul_a9a61445bdd0
 -- name    : P2M_Formalism_MainNotions_N_Ln03_Pf_Pf_LvExp___smul_a9a61445bdd0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:54:09.144204+00:00
 -- url     : https://prove2.me/theorems/875e2a00-9aab-40dd-925f-231a2f6d479e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_84.Thm_Formalism_FourierDecayAlt_P_normalFormFromModule_statement
 -- name    : Formalism.FourierDecayAlt.P.normalFormFromModule_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T06:28:45.010955+00:00
 -- url     : https://prove2.me/theorems/9484862f-ab70-5923-9d74-ed1f94d8cd52

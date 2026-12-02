@@ -7,7 +7,7 @@
 -- title:
 --   Bill of repeated draw
 -- statement:
---   Suppose each record set K(n+1) is K(n) union a disjoint new set N(n), and every N(n) has the same weighted bill b. Then the bill of K(n) is the initial bill plus n b. The set-growth and constant-increment hypotheses are explicit.
+--   At a fixed starting context, consider a sequence of complete words and their actual kept records. Suppose each next set is the union of the previous set and a disjoint increment, and every increment has the same total charge b. With the B06 price per record, the calibrated bill of word n equals the initial bill plus n times b. The underlying finite-sum theorem also permits arbitrary real record weights.
 -- source:
 --   Sib v44 Theorems/Thm_APFPaper5_K1_bill_is_a_sum.lean:52
 

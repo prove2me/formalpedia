@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_61.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_DFD_dfd_closure_A__09b17b8ab2bf
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_DFD_dfd_closure_A__09b17b8ab2bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:04:24.95331+00:00
 -- url     : https://prove2.me/theorems/ea61fdd2-7818-539a-a568-24d4411bf116

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_85.Thm_Formalism_FourierDecayAlt_P_qr_ecLie_of
 -- name    : Formalism.FourierDecayAlt.P.qr_ecLie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:04:35.524322+00:00
 -- url     : https://prove2.me/theorems/f685baf3-cdc9-5b31-84d0-7a29942ed4af

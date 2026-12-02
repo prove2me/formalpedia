@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_34.Thm_GlobalTheory_DualSwap_continuous_dualG
 -- name    : GlobalTheory.DualSwap.continuous_dualG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:17:12.488386+00:00
 -- url     : https://prove2.me/theorems/30346397-a1a6-57d6-b9e3-a742669dbeaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e5.Thm_KAQROM_lemma_5_10
 -- name    : KAQROM.lemma_5_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:33:04.07242+00:00
 -- url     : https://prove2.me/theorems/1de525c7-663c-4fd9-9859-6b401f6c4e16

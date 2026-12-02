@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_35.Thm_OpenProblems_QEDM094_claim
 -- name    : OpenProblems.QEDM094.claim
--- status  : Open
+-- status  : Proved
 -- author  : @floration
 -- created : 2026-11-28T10:52:23.133233+00:00
 -- url     : https://prove2.me/theorems/4035334d-14f4-5e47-91bd-b1b43864513a

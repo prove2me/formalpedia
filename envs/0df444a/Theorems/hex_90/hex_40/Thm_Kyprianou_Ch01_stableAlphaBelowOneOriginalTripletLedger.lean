@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_40.Thm_Kyprianou_Ch01_stableAlphaBelowOneOriginalTripletLedger
 -- name    : Kyprianou.Ch01.stableAlphaBelowOneOriginalTripletLedger
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-19T19:35:08.093691+00:00
 -- url     : https://prove2.me/theorems/90403905-2cc4-40b4-8f23-13706a3c82b5

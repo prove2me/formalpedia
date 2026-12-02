@@ -7,7 +7,7 @@
 -- title:
 --   Distinct objects of later record
 -- statement:
---   Supporting lemma: distinct objects of later record. The exact quantified statement supplied with this entry is controlling, including every displayed hypothesis. E is only a supplied map: no inverse equations for D and E are assumed. hnow, hrev, hmotion and hfact remain explicit. This proves a distinction witness, not a physical rate coordinate or rate derivation.
+--   For a readout on the original states, suppose each proposition that it takes a specified value descends to the B01 quotient for the same continuation profile. Two states with different readout values then represent different physical classes.
 -- source:
 --   Sib v44 Theorems/Thm_APFB01_reversal_and_the_rate.lean:67
 

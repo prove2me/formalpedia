@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_62.Thm_SparseSDP_TwoSided_corollary_2_6
 -- name    : SparseSDP.TwoSided.corollary_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:55:27.570979+00:00
 -- url     : https://prove2.me/theorems/3f6202fe-b597-4876-8f9c-151786d8a107

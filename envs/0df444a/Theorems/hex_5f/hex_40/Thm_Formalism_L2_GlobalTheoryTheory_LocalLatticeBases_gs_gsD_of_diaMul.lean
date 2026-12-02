@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_40.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_gs_gsD_of_diaMul
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.gs_gsD_of_diaMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:49:10.485055+00:00
 -- url     : https://prove2.me/theorems/5f40e16b-22e2-58c2-88b1-92bdbe128c71

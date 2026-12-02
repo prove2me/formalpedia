@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ec.Thm_PositivityTheory_Mirab_finrank_mirabInducedSpace
 -- name    : PositivityTheory.Mirab.finrank_mirabInducedSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T00:31:45.569359+00:00
 -- url     : https://prove2.me/theorems/46ec3cd8-0557-4ca8-8c4a-aec6b24e3fb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1c.Thm_LefebvreVariations_cfsg_order_lt_168
 -- name    : LefebvreVariations.cfsg_order_lt_168
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T01:00:04.808117+00:00
 -- url     : https://prove2.me/theorems/1e1c6d2f-2ea1-4de4-a00b-d637622922bf

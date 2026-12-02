@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7a.Thm_GlobalTheory_CompanionTheory_Ar_Giv_coneTangent_disc
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.coneTangent_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:46:56.291866+00:00
 -- url     : https://prove2.me/theorems/9a7af5cc-5da4-53de-ab28-50ef441eb276

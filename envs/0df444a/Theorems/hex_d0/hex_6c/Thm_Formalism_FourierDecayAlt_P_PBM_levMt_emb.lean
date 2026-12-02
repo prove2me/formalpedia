@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6c.Thm_Formalism_FourierDecayAlt_P_PBM_levMt_emb
 -- name    : Formalism.FourierDecayAlt.P.PBM.levMt_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T09:43:20.440072+00:00
 -- url     : https://prove2.me/theorems/d06c986c-5230-5e19-9bc0-aca19afecb75

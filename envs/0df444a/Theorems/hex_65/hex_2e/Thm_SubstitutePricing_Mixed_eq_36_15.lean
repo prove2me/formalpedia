@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2e.Thm_SubstitutePricing_Mixed_eq_36_15
 -- name    : SubstitutePricing.Mixed.eq_36_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:18:01.789309+00:00
 -- url     : https://prove2.me/theorems/652edf2e-829e-40a1-8712-414a71ec705e

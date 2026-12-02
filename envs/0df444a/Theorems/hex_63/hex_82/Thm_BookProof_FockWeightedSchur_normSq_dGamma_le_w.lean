@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_82.Thm_BookProof_FockWeightedSchur_normSq_dGamma_le_w
 -- name    : BookProof.FockWeightedSchur.normSq_dGamma_le_w
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:26:32.573862+00:00
 -- url     : https://prove2.me/theorems/63822a54-5d35-462b-a3e4-15fe4306e9c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_96.Thm_UpperTheory_V_X_So_locTors
 -- name    : UpperTheory.V.X.So.locTors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:19:38.224649+00:00
 -- url     : https://prove2.me/theorems/7596384f-1bb3-53cf-afc6-ea31ac7c2b04

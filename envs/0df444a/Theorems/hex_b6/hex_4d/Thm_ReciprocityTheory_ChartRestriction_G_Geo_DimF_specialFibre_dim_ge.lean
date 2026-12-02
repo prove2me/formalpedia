@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4d.Thm_ReciprocityTheory_ChartRestriction_G_Geo_DimF_specialFibre_dim_ge
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.DimF.specialFibre_dim_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:23:56.330075+00:00
 -- url     : https://prove2.me/theorems/b64d000d-db6e-4fa3-af1f-d8e7acbb5178

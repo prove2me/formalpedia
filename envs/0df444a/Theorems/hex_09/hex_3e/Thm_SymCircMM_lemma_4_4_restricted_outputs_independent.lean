@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3e.Thm_SymCircMM_lemma_4_4_restricted_outputs_independent
 -- name    : SymCircMM.lemma_4_4_restricted_outputs_independent
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:31:40.780922+00:00
 -- url     : https://prove2.me/theorems/093edeee-fd98-4827-9be3-3ce01110fce3

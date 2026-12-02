@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8c.Thm_Formalism_L2_SG_LocalCountModules_AlgGSplit_formSplit_holds
 -- name    : Formalism.L2.SG.LocalCountModules.AlgGSplit.formSplit_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:19:52.62768+00:00
 -- url     : https://prove2.me/theorems/af8c836b-2134-54f3-ae59-cc7295dbb88b

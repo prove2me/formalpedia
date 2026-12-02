@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ef.Thm_UpperTheory_V_Pa_dualEx
 -- name    : UpperTheory.V.Pa.dualEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:04:20.249222+00:00
 -- url     : https://prove2.me/theorems/f6efb1c9-189a-5284-9588-074cd7a11ee0

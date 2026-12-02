@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a7.Thm_SymNormLoad_lemma_2_7
 -- name    : SymNormLoad.lemma_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T01:32:43.189502+00:00
 -- url     : https://prove2.me/theorems/e8a74e8e-0e5c-4f24-860c-0a516851428d

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BookProof.FockWeightedSchur.osc_stone_flow
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @leonardopedro
 -- created : 2026-11-08T11:27:43.073215+00:00
 -- url     : https://prove2.me/submissions/c6bd5cf5-326c-4a52-aca9-84d96705e921
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- Generated from ChapterFockWeightedSchurEsa.lean — solution of BookProof.FockWeightedSchur.osc_stone_flow
 import Mathlib

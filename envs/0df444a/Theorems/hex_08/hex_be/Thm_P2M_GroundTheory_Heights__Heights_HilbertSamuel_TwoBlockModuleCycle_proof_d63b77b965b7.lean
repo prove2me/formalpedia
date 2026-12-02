@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_be.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_TwoBlockModuleCycle_proof_d63b77b965b7
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_TwoBlockModuleCycle_proof_d63b77b965b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T12:11:06.801787+00:00
 -- url     : https://prove2.me/theorems/08be4648-956e-5f38-8ba3-4169277117a2

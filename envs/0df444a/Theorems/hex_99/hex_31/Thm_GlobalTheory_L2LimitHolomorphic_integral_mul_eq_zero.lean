@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_31.Thm_GlobalTheory_L2LimitHolomorphic_integral_mul_eq_zero
 -- name    : GlobalTheory.L2LimitHolomorphic.integral_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T00:20:17.413422+00:00
 -- url     : https://prove2.me/theorems/99317037-0406-5f4a-ad28-1af0e5275e8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_70.Thm_ReciprocityTheory_L2DbarEstimates_F_hStatement_of
 -- name    : ReciprocityTheory.L2DbarEstimates.F.hStatement_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T16:49:21.024841+00:00
 -- url     : https://prove2.me/theorems/ed70bd82-1024-58b2-8e79-1a46f733f819

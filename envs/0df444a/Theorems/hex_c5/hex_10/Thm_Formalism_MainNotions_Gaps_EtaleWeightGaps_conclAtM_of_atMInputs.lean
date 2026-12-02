@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_10.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_conclAtM_of_atMInputs
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.conclAtM_of_atMInputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:09:01.167576+00:00
 -- url     : https://prove2.me/theorems/c5101958-3ac5-5b9d-a746-cf1c12f8ea73

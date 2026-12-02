@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cd.Thm_UpperTheory_V_Fr_c1ch
 -- name    : UpperTheory.V.Fr.c1ch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T13:49:58.300491+00:00
 -- url     : https://prove2.me/theorems/93cddcaa-4bdb-59dd-a470-9cb25e504d5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_de.Thm_NestedSeatAlloc_ProbCond_lemma1_cond_concave
 -- name    : NestedSeatAlloc.ProbCond.lemma1_cond_concave
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T15:59:08.971356+00:00
 -- url     : https://prove2.me/theorems/4ede8d10-2c84-4dcd-b1af-582f861be308

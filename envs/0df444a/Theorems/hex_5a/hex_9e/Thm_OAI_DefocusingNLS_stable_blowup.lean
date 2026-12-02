@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9e.Thm_OAI_DefocusingNLS_stable_blowup
 -- name    : OAI.DefocusingNLS.stable_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-11-30T22:26:08.945176+00:00
 -- url     : https://prove2.me/theorems/5a9edf79-3a10-5ddc-91dd-f20184472740

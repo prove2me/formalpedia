@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_82.Thm_GlobalTheory_CompanionTheory_Ar_Num_RecSplit_finsum_term
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.RecSplit.finsum_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:31:00.252691+00:00
 -- url     : https://prove2.me/theorems/5c8253ad-a177-50a8-a1e2-f6b3c907d821

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_dc.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_MI_Wf_rmul_not_dom
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_not_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:50:00.752146+00:00
 -- url     : https://prove2.me/theorems/36dc05b2-6a50-5752-adf9-056126a2b9d9

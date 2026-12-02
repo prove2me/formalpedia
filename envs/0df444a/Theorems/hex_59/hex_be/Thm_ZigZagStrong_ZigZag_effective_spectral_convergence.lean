@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_be.Thm_ZigZagStrong_ZigZag_effective_spectral_convergence
 -- name    : ZigZagStrong.ZigZag.effective_spectral_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:05:13.332448+00:00
 -- url     : https://prove2.me/theorems/59bebeff-112c-4e29-922e-532c064b23b0

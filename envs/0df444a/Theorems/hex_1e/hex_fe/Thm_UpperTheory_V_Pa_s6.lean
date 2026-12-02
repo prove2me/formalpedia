@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fe.Thm_UpperTheory_V_Pa_s6
 -- name    : UpperTheory.V.Pa.s6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:51:10.247572+00:00
 -- url     : https://prove2.me/theorems/1efeee94-a89c-5a27-b1b7-147715775db3

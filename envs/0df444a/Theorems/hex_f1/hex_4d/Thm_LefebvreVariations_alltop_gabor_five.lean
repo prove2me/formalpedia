@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4d.Thm_LefebvreVariations_alltop_gabor_five
 -- name    : LefebvreVariations.alltop_gabor_five
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T22:22:07.636164+00:00
 -- url     : https://prove2.me/theorems/f14da2e1-5341-5065-bcf5-5c73c564860b

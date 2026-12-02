@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ee.Thm_GlobalTheory_CompanionTheory_Ar_Giv_VbLimit_potential_nbarQ
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.VbLimit.potential_nbarQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T16:33:16.744215+00:00
 -- url     : https://prove2.me/theorems/26ee0271-d870-5e5d-b450-fcb5b725e8cb

@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.G.I2.N_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-02T12:43:28.028449+00:00
+-- url     : https://prove2.me/submissions/ba44a568-d53b-4f0f-9c18-628ca743c95b
+
+import Definitions.hex_54.hex_56.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ExtProof
+import Definitions.hex_b9.hex_4a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ImportsAlt
+import Definitions.hex_8a.hex_45.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_Imports
+import Definitions.hex_f4.hex_07.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ColEmpty
+import Definitions.hex_13.hex_11.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_HfNormLeTwo
+import Definitions.hex_23.hex_ae.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_PerFactor
+import Definitions.hex_81.hex_e6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_LemmaN
+import Definitions.hex_0d.hex_06.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ContDiffOfDifferentiableFd
+import Definitions.hex_c0.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchy
+import Definitions.hex_ae.hex_81.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_PaThDiffLe
+import Definitions.hex_19.hex_9a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_LemmaS
+import Definitions.hex_19.hex_0e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_DimStatement
+import Definitions.hex_d2.hex_46.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchyHolds
+import Theorems.hex_ca.hex_7b.Thm_ReciprocityTheory_ChartRestriction_G_I2_dim_holds
+import Theorems.hex_bc.hex_1f.Thm_ReciprocityTheory_ChartRestriction_G_I2_lemmaN
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.I2
+namespace ReciprocityTheory.ChartRestriction.G.I2
+theorem _root_.solution : NStatement := lemmaN dim_holds
+end ReciprocityTheory.ChartRestriction.G.I2

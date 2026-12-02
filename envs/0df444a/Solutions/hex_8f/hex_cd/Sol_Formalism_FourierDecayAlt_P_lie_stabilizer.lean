@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.lie_stabilizer
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-01T11:55:24.293793+00:00
+-- url     : https://prove2.me/submissions/9a574a1c-8676-4e2d-a3ea-8b9f06a12350
+
+import Definitions.hex_aa.hex_50.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_IrreducibleCapelliModules
+import Definitions.hex_e8.hex_da.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_GroupGeneratedByExp
+import Definitions.hex_db.hex_88.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LieBracketMultiplication
+import Definitions.hex_83.hex_61.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LieListProducts
+import Definitions.hex_6e.hex_5b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormRankFour
+import Definitions.hex_b3.hex_92.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ExistsFrameTwo
+import Definitions.hex_33.hex_81.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameCompletion
+import Definitions.hex_ea.hex_c0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameExtension
+import Definitions.hex_ea.hex_69.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ProductIntervalFrames
+import Definitions.hex_4c.hex_9e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RadialDecompositionSpectralOfBranching
+import Definitions.hex_33.hex_3a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DifferentialOperatorBracket
+import Theorems.hex_fb.hex_c8.Thm_Formalism_FourierDecayAlt_P_differential_operator_adjoint
+import Theorems.hex_9e.hex_df.Thm_Formalism_FourierDecayAlt_P_representation_exp
+import Theorems.hex_88.hex_b9.Thm_Formalism_FourierDecayAlt_P_qr_dOpBracket_of
+import Theorems.hex_01.hex_0f.Thm_Formalism_FourierDecayAlt_P_differential_operator_linear
+import Theorems.hex_f6.hex_85.Thm_Formalism_FourierDecayAlt_P_qr_ecLie_of
+import Theorems.hex_2b.hex_c8.Thm_Formalism_FourierDecayAlt_P_exp_generates
+import Theorems.hex_73.hex_12.Thm_Formalism_FourierDecayAlt_P_qr_lieStab_of
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.Q
+theorem solution : Qr.LieStab := by
+  first
+  | exact (Formalism.FourierDecayAlt.P.qr_lieStab_of Formalism.FourierDecayAlt.P.exp_generates Formalism.FourierDecayAlt.P.representation_exp (Formalism.FourierDecayAlt.P.qr_ecLie_of Formalism.FourierDecayAlt.P.differential_operator_linear (Formalism.FourierDecayAlt.P.qr_dOpBracket_of Formalism.FourierDecayAlt.P.representation_exp Formalism.FourierDecayAlt.P.differential_operator_linear Formalism.FourierDecayAlt.P.differential_operator_adjoint)))
+  | (intros; exact (Formalism.FourierDecayAlt.P.qr_lieStab_of Formalism.FourierDecayAlt.P.exp_generates Formalism.FourierDecayAlt.P.representation_exp (Formalism.FourierDecayAlt.P.qr_ecLie_of Formalism.FourierDecayAlt.P.differential_operator_linear (Formalism.FourierDecayAlt.P.qr_dOpBracket_of Formalism.FourierDecayAlt.P.representation_exp Formalism.FourierDecayAlt.P.differential_operator_linear Formalism.FourierDecayAlt.P.differential_operator_adjoint))))
+  | (apply Formalism.FourierDecayAlt.P.qr_lieStab_of <;> first | assumption | infer_instance)

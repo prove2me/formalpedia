@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fe.Thm_GroundTheory_PAdicHodge_tendsto_fwdConst_terms
 -- name    : GroundTheory.PAdicHodge.tendsto_fwdConst_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T13:48:15.132792+00:00
 -- url     : https://prove2.me/theorems/56fee8d9-8b40-435f-9f26-16de1e27e93d

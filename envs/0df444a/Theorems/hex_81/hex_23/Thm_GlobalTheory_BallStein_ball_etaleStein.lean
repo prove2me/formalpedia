@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_23.Thm_GlobalTheory_BallStein_ball_etaleStein
 -- name    : GlobalTheory.BallStein.ball_etaleStein
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:28:28.793838+00:00
 -- url     : https://prove2.me/theorems/81230a40-8c7e-5f5c-b07c-979f2ed2107a

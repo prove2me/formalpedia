@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_9f.Thm_GlobalTheory_oddBlock_supply
 -- name    : GlobalTheory.oddBlock_supply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:39:44.672128+00:00
 -- url     : https://prove2.me/theorems/4f9fb366-c5e7-56f5-9836-389da2de0934

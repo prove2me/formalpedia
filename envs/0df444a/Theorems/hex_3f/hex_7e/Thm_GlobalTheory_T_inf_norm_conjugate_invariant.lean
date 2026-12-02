@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7e.Thm_GlobalTheory_T_inf_norm_conjugate_invariant
 -- name    : GlobalTheory.T.inf_norm_conjugate_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:42:59.646902+00:00
 -- url     : https://prove2.me/theorems/3f7ec176-13c6-5944-8a77-8bfe19c6d0e0

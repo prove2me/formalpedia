@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_1b.Thm_EquivalencePrinciple_eotvos_universality
 -- name    : EquivalencePrinciple.eotvos_universality
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T00:56:47.918056+00:00
 -- url     : https://prove2.me/theorems/5e1b4217-2b46-589d-b7a4-60ff489ee10b

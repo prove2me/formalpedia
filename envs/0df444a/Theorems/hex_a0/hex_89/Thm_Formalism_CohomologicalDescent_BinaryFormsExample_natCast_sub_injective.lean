@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_89.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_natCast_sub_injective
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.natCast_sub_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:32:12.865059+00:00
 -- url     : https://prove2.me/theorems/a089712a-e4d8-5853-8487-8d2b0a9c6c3d

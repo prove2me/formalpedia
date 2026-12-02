@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_dc.Thm_DiscIsoCurvature_Cube_example_3_9
 -- name    : DiscIsoCurvature.Cube.example_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:08:39.849757+00:00
 -- url     : https://prove2.me/theorems/f4dccf70-ce5e-454c-83d2-b6951e7f2363

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ba.Thm_Formalism_IndefR_Mult_goodPar_parA_rec
 -- name    : Formalism.IndefR.Mult.goodPar_parA_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:28:36.735038+00:00
 -- url     : https://prove2.me/theorems/77ba34c5-83cd-5d7c-9348-ee44bf6bff99

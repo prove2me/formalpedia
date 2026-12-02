@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_88.Thm_Formalism_MainNotions_N_Ln03_Pf_lvFil_tensor_injective
 -- name    : Formalism.MainNotions.N.Ln03.Pf.lvFil_tensor_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:58:01.948056+00:00
 -- url     : https://prove2.me/theorems/7b8828ff-9c2c-57d0-a86b-b1a67ba5f916

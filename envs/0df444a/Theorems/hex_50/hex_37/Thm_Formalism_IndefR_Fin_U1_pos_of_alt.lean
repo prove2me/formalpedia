@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_37.Thm_Formalism_IndefR_Fin_U1_pos_of_alt
 -- name    : Formalism.IndefR.Fin.U1.pos_of_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:53:44.525991+00:00
 -- url     : https://prove2.me/theorems/50376f98-4ac5-5aae-8ed5-f7b416ac20d8

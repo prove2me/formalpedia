@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7c.Thm_Formalism_L2_PairingIndexBounds_Rec_modelXiNZ_of
 -- name    : Formalism.L2.PairingIndexBounds.Rec.modelXiNZ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:29:25.147878+00:00
 -- url     : https://prove2.me/theorems/2c7cb8dd-b14f-585d-a953-ac80af670349

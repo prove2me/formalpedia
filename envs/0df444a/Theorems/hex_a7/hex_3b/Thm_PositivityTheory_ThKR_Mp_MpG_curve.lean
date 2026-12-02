@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3b.Thm_PositivityTheory_ThKR_Mp_MpG_curve
 -- name    : PositivityTheory.ThKR.Mp.MpG.curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:38:49.115465+00:00
 -- url     : https://prove2.me/theorems/a73b18b7-c4d0-489e-987b-7d5f4af350b1

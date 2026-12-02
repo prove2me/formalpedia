@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_71.Thm_GlobalTheory_T_formalGroupDeterminantPowDepth_eq_zero_of_lt_prime
 -- name    : GlobalTheory.T.formalGroupDeterminantPowDepth_eq_zero_of_lt_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:23:15.601902+00:00
 -- url     : https://prove2.me/theorems/e171b92c-bcfb-45e2-832d-cf986f85de2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_af.Thm_UnitOfRootAlt_Bridge_CrisLoc_unit_of_root
 -- name    : UnitOfRootAlt.Bridge.CrisLoc.unit_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T10:24:31.065562+00:00
 -- url     : https://prove2.me/theorems/85afcaf2-c7f8-4447-851c-a2e46c7df2d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_14.Thm_GlobalTheory_FGDepth_detDepth_eq_zero_of_lt
 -- name    : GlobalTheory.FGDepth.detDepth_eq_zero_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T21:59:20.555432+00:00
 -- url     : https://prove2.me/theorems/c2140e0f-e104-42dc-983f-6ffee93d011b

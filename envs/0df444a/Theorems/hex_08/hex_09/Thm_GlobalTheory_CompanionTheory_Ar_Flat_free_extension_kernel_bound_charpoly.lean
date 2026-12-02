@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_Flat_free_extension_kernel_bound_charpoly
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.free_extension_kernel_bound_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T09:55:34.641843+00:00
 -- url     : https://prove2.me/theorems/08099a8e-55c2-4251-90e6-36a2677d95d4

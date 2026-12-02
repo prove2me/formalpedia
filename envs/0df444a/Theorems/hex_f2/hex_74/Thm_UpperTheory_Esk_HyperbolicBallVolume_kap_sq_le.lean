@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_74.Thm_UpperTheory_Esk_HyperbolicBallVolume_kap_sq_le
 -- name    : UpperTheory.Esk.HyperbolicBallVolume.kap_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:58:02.940936+00:00
 -- url     : https://prove2.me/theorems/f274bbd8-b294-5329-bbe7-10e55a536e20

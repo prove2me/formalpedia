@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c6.Thm_Formalism_IndefR_SchurOrthogonalityAlt_hasDerivAt_tau_gv
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.hasDerivAt_tau_gv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:39:46.903536+00:00
 -- url     : https://prove2.me/theorems/04c6564f-a221-501c-b130-5fc1f58c08df

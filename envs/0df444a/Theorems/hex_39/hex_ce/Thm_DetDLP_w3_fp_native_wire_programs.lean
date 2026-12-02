@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ce.Thm_DetDLP_w3_fp_native_wire_programs
 -- name    : DetDLP.w3_fp_native_wire_programs
--- status  : Open
+-- status  : Proved
 -- author  : @Bingsheng
 -- created : 2026-11-23T21:40:35.991026+00:00
 -- url     : https://prove2.me/theorems/39cecf3e-ee17-4d10-b64d-723d6f053f5f

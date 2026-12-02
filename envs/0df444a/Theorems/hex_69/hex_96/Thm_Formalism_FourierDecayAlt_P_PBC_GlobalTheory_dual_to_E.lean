@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_96.Thm_Formalism_FourierDecayAlt_P_PBC_GlobalTheory_dual_to_E
 -- name    : Formalism.FourierDecayAlt.P.PBC.GlobalTheory.dual_to_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:50:27.433868+00:00
 -- url     : https://prove2.me/theorems/69968921-0d32-51a7-ae3c-f7292ca9d4ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4a.Thm_Formalism_CohomologicalDescent_BinaryFormsExample_iota_kernel_holds
 -- name    : Formalism.CohomologicalDescent.BinaryFormsExample.iota_kernel_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:28:43.11853+00:00
 -- url     : https://prove2.me/theorems/154a3e41-0218-5b10-a4eb-57bad670bcd9

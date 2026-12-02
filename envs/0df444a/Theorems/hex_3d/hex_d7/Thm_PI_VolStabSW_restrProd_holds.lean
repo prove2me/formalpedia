@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d7.Thm_PI_VolStabSW_restrProd_holds
 -- name    : PI.VolStabSW.restrProd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:03:23.721308+00:00
 -- url     : https://prove2.me/theorems/3dd71ec9-8d67-4231-84b8-f470fdd648b1

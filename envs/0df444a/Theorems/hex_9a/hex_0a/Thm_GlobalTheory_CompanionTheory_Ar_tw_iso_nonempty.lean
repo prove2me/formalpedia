@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0a.Thm_GlobalTheory_CompanionTheory_Ar_tw_iso_nonempty
 -- name    : GlobalTheory.CompanionTheory.Ar.tw_iso_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:00:51.557452+00:00
 -- url     : https://prove2.me/theorems/9a0af46e-6dc4-5b51-95ea-403d9ba88f86

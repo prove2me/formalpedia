@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_91.Thm_GL2QFT_Circuits_branchInputLiteral_select
 -- name    : GL2QFT.Circuits.branchInputLiteral_select
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T07:34:43.930578+00:00
 -- url     : https://prove2.me/theorems/b69141cd-1a78-5062-a55c-2b90c8c61383

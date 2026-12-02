@@ -7,7 +7,7 @@
 -- title:
 --   Retracing orbit same now different later
 -- statement:
---   For a two-sided orbit whose present readings agree at opposite indices, if the readings one step before and after n differ, the states at n and minus n have equal present readings but different readings after one step. Strict order preservation is a substantive hypothesis, not a consequence of smoothness in these theorems. Recurrence, retracing and change are supplied; no physical rate is derived.
+--   For a supplied self-map of one B01 physical-state quotient, consider an integer-indexed orbit whose readings agree at opposite indices. If the readings at n−1 and n+1 differ, the two classes indexed by −n and n have equal current readings and different readings after the same map. The orbit, its mirror symmetry in the chosen reading, and the neighboring inequality are explicit hypotheses.
 -- source:
 --   [{'path': 'Papers/Paper 05 - Quantum Structure - Hilbert Space and Born Rule/Paper_5_Quantum_Structure_Hilbert_Born_Supplement_v7.33.tex', 'locator': '1621-1650'}, {'path': 'source/Theorems/Thm_APFPaper5_K3_number_alone_cannot_return.lean', 'sha256': '65e45c5ff991b83e9e257c2ef097ddee683754d4dffcae8d314b06443fa3bd17', 'line': 82, 'declaration': 'APFPaper5.K3.retracing_orbit_same_now_different_later'}]
 

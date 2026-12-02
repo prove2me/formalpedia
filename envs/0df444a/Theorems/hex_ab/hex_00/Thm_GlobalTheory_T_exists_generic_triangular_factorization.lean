@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_00.Thm_GlobalTheory_T_exists_generic_triangular_factorization
 -- name    : GlobalTheory.T.exists_generic_triangular_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:31:50.271406+00:00
 -- url     : https://prove2.me/theorems/ab0038cc-8e25-442e-a277-618e213c20a0

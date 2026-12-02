@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4c.Thm_UpperTheory_V_Win_partA
 -- name    : UpperTheory.V.Win.partA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:30:08.599576+00:00
 -- url     : https://prove2.me/theorems/b54c70b9-6acf-5d6a-ba44-39fae11654fc

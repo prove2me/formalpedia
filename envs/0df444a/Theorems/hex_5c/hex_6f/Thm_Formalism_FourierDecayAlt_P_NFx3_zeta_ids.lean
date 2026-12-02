@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6f.Thm_Formalism_FourierDecayAlt_P_NFx3_zeta_ids
 -- name    : Formalism.FourierDecayAlt.P.NFx3.zeta_ids
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:47:24.742064+00:00
 -- url     : https://prove2.me/theorems/5c6f00ae-69a5-5574-a0a4-360e026a7cbb

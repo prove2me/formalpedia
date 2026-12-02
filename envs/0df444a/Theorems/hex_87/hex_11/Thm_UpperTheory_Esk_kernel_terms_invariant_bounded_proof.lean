@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_11.Thm_UpperTheory_Esk_kernel_terms_invariant_bounded_proof
 -- name    : UpperTheory.Esk.kernel_terms_invariant_bounded_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T02:24:35.64019+00:00
 -- url     : https://prove2.me/theorems/87110014-19f1-5c8c-a935-394bf0c5f5a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e8.Thm_RAREPricing_Existence_corollary_1
 -- name    : RAREPricing.Existence.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:26:16.84959+00:00
 -- url     : https://prove2.me/theorems/d9e8d047-8c4d-4c7e-a3fb-66f0c378a831

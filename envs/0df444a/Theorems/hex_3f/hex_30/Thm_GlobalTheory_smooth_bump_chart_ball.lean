@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_30.Thm_GlobalTheory_smooth_bump_chart_ball
 -- name    : GlobalTheory.smooth_bump_chart_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:45:40.296659+00:00
 -- url     : https://prove2.me/theorems/3f30b608-bbff-4162-8b75-40c84009060d

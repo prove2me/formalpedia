@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_41.Thm_SemanticVariableIndependenceFrege_fixing_implies_polybounded
 -- name    : SemanticVariableIndependenceFrege.fixing_implies_polybounded
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T14:10:45.890623+00:00
 -- url     : https://prove2.me/theorems/384106e3-f518-5647-92a8-8946f829c5a3

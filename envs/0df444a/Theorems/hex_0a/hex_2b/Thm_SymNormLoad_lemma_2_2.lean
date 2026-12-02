@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2b.Thm_SymNormLoad_lemma_2_2
 -- name    : SymNormLoad.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T01:30:48.841262+00:00
 -- url     : https://prove2.me/theorems/0a2b97d2-4382-41de-8b18-b274f126aa37

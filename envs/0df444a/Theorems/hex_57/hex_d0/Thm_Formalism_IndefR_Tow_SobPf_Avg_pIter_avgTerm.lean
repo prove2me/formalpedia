@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_d0.Thm_Formalism_IndefR_Tow_SobPf_Avg_pIter_avgTerm
 -- name    : Formalism.IndefR.Tow.SobPf.Avg.pIter_avgTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:47:11.974694+00:00
 -- url     : https://prove2.me/theorems/57d0c6a1-2473-43c6-8e17-9b8cb793bf59

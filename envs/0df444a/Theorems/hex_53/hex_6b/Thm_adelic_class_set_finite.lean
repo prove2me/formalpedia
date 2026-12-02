@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6b.Thm_adelic_class_set_finite
 -- name    : adelic_class_set_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:17:30.710311+00:00
 -- url     : https://prove2.me/theorems/536bc848-2eb7-4b99-b179-6e9e04ef862d

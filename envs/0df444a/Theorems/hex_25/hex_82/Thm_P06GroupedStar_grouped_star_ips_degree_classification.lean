@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_82.Thm_P06GroupedStar_grouped_star_ips_degree_classification
 -- name    : P06GroupedStar.grouped_star_ips_degree_classification
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T11:26:54.106448+00:00
 -- url     : https://prove2.me/theorems/2582c176-d133-5108-9053-40c27336a697

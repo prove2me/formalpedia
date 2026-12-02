@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d9.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_gaussNorm_fwdSum_sub_le
 -- name    : GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwdSum_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T13:22:55.55089+00:00
 -- url     : https://prove2.me/theorems/33d9e9b6-3e08-5649-a55b-469381814635

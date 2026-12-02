@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6a.Thm_LateralTheory_E_FreeSheafGeneratorLifts_LeafHAWBounds_proved
 -- name    : LateralTheory.E.FreeSheafGeneratorLifts.LeafHAWBounds_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T20:27:45.00731+00:00
 -- url     : https://prove2.me/theorems/c46ab60a-c1e4-4db8-8c02-5feb0adfb228

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_45.Thm_DynEdgeOrient_claim_4_11
 -- name    : DynEdgeOrient.claim_4_11
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T06:38:50.937589+00:00
 -- url     : https://prove2.me/theorems/4b456aa9-eca3-4eaf-b0c3-906c698b57c0

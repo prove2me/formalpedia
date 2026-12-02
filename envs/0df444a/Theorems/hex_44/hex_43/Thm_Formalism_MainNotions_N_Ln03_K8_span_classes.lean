@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_43.Thm_Formalism_MainNotions_N_Ln03_K8_span_classes
 -- name    : Formalism.MainNotions.N.Ln03.K8.span_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T20:28:27.260337+00:00
 -- url     : https://prove2.me/theorems/44435126-8a2f-50aa-b3d4-a71aef681610

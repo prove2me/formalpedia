@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d5.Thm_MultiCorrectPAC_Demo_lemma_9
 -- name    : MultiCorrectPAC.Demo.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:45:32.94037+00:00
 -- url     : https://prove2.me/theorems/f1d59307-2b69-4fad-93fd-02d69c314544

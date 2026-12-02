@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_72.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_theorem_A_closed_of_all_remaining_bounds
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.theorem_A_closed_of_all_remaining_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:09:03.649373+00:00
 -- url     : https://prove2.me/theorems/fb7298ca-cef0-5973-ba78-f6a8a8f014ef

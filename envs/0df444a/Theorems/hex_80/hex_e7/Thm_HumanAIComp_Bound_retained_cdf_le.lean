@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e7.Thm_HumanAIComp_Bound_retained_cdf_le
 -- name    : HumanAIComp.Bound.retained_cdf_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-24T04:37:51.165847+00:00
 -- url     : https://prove2.me/theorems/80e7ed4b-780b-4cef-93ed-01680058fc3c

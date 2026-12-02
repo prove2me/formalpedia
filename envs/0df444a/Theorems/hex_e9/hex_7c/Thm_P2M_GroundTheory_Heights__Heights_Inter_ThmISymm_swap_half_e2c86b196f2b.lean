@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7c.Thm_P2M_GroundTheory_Heights__Heights_Inter_ThmISymm_swap_half_e2c86b196f2b
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ThmISymm_swap_half_e2c86b196f2b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T03:24:46.954427+00:00
 -- url     : https://prove2.me/theorems/e97cd696-f258-4551-a69e-2586d324900e

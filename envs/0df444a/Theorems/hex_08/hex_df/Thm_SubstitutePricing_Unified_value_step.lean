@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_df.Thm_SubstitutePricing_Unified_value_step
 -- name    : SubstitutePricing.Unified.value_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:18:43.158684+00:00
 -- url     : https://prove2.me/theorems/08dfc1ee-eaf3-4388-a04b-f5cf19953ed3

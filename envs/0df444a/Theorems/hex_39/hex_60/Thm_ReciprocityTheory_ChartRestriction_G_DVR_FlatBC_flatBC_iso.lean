@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_60.Thm_ReciprocityTheory_ChartRestriction_G_DVR_FlatBC_flatBC_iso
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.FlatBC.flatBC_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T14:20:40.525801+00:00
 -- url     : https://prove2.me/theorems/396019f2-0830-5726-af6e-16cb0d85f492

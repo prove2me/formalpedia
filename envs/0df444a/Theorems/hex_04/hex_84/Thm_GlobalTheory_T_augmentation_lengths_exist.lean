@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_84.Thm_GlobalTheory_T_augmentation_lengths_exist
 -- name    : GlobalTheory.T.augmentation_lengths_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:48:20.575355+00:00
 -- url     : https://prove2.me/theorems/04845c72-4ed8-5c63-aebb-3a7c26fce67e

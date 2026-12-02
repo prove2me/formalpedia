@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d0.Thm_UpperTheory_Esk_ExponentialSlopeDerivatives_fin_card
 -- name    : UpperTheory.Esk.ExponentialSlopeDerivatives.fin_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T00:04:14.169482+00:00
 -- url     : https://prove2.me/theorems/add0014f-0a9a-4b42-84c8-0817d3ae7427

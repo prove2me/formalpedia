@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_75.Thm_HardCoreBochner_lemma_2_3
 -- name    : HardCoreBochner.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:32:20.503523+00:00
 -- url     : https://prove2.me/theorems/4f7558b7-8a67-4c84-869a-d8a7688705a6

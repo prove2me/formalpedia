@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d0.Thm_GlobalTheory_CompanionTheory_Ar_Flat_ptsIntegral_eq_mean
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.ptsIntegral_eq_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:50:17.23417+00:00
 -- url     : https://prove2.me/theorems/62d08f4c-3cab-5eb3-a616-11870137aad6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d5.Thm_GlobalTheory_OTY_nz_sub_closure
 -- name    : GlobalTheory.OTY.nz_sub_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:03:32.336133+00:00
 -- url     : https://prove2.me/theorems/04d50e51-5e32-510a-a079-75ab59bc904a

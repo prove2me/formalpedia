@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GPhNGIDiffusion.EMError.proposition_2_1_unique_moments
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-01T06:23:29.031817+00:00
 -- url     : https://prove2.me/submissions/65e2993d-1008-4f86-a9c2-cca3125acf62
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_94.hex_f8.Def_EthierKurtz_SDEState

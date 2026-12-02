@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4a.Thm_PositivityTheory_Xgp_t_per_point
 -- name    : PositivityTheory.Xgp.t_per_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:10:58.356012+00:00
 -- url     : https://prove2.me/theorems/ef4a3efd-8320-50a9-8eb6-e016c581b0f3

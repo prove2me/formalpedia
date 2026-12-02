@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_15.Thm_GlobalTheory_Amp_RadConj_lintegral_lebN
 -- name    : GlobalTheory.Amp.RadConj.lintegral_lebN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:18:38.96933+00:00
 -- url     : https://prove2.me/theorems/4415faa9-e220-5d6c-8248-65978b94c622

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1d.Thm_SeqPostedPricing_PartitionSPM_rank_bound
 -- name    : SeqPostedPricing.PartitionSPM.rank_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:13:27.367432+00:00
 -- url     : https://prove2.me/theorems/9d1dd007-1925-437c-8713-c97b09453048

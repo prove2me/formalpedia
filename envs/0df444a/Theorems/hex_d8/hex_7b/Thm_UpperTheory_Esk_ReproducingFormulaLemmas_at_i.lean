@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7b.Thm_UpperTheory_Esk_ReproducingFormulaLemmas_at_i
 -- name    : UpperTheory.Esk.ReproducingFormulaLemmas.at_i
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T00:06:22.478034+00:00
 -- url     : https://prove2.me/theorems/d87b3ca9-abb3-533f-9c79-1ddfbcfbc5db

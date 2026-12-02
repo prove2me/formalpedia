@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b5.Thm_OffloadGNEP_Mono_jacobian_psd_of_Bs_psd
 -- name    : OffloadGNEP.Mono.jacobian_psd_of_Bs_psd
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:46:37.747159+00:00
 -- url     : https://prove2.me/theorems/e9b5e412-0caf-44d5-91b8-a22685580d05

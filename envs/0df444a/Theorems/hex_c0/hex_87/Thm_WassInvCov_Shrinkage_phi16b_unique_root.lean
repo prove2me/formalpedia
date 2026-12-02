@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_87.Thm_WassInvCov_Shrinkage_phi16b_unique_root
 -- name    : WassInvCov.Shrinkage.phi16b_unique_root
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:30:38.141089+00:00
 -- url     : https://prove2.me/theorems/c0875344-8596-4fc0-b199-16a282d8fbd5

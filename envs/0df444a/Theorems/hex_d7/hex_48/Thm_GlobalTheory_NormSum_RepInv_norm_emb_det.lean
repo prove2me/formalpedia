@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_48.Thm_GlobalTheory_NormSum_RepInv_norm_emb_det
 -- name    : GlobalTheory.NormSum.RepInv.norm_emb_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:49:54.727837+00:00
 -- url     : https://prove2.me/theorems/d748824a-9665-505d-8cb9-fceac8c40871

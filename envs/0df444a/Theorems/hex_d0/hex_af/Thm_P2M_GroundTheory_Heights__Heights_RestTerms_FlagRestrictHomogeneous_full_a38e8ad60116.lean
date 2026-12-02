@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_af.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagRestrictHomogeneous_full_a38e8ad60116
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagRestrictHomogeneous_full_a38e8ad60116
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T07:01:02.596455+00:00
 -- url     : https://prove2.me/theorems/d0afbe1d-129b-5364-8938-5d1a6cf3d330

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2a.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_FibreDimB_trdeg_of_isArithVar_591484d6a292
 -- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_FibreDimB_trdeg_of_isArithVar_591484d6a292
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T19:25:51.973666+00:00
 -- url     : https://prove2.me/theorems/e72a5ea1-f061-59e8-884f-190b477f9ecf

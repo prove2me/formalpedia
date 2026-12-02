@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c1.Thm_Formalism_FourierDecayAlt_P_LieListProducts_list_prod_apply
 -- name    : Formalism.FourierDecayAlt.P.LieListProducts.list_prod_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:47:10.946219+00:00
 -- url     : https://prove2.me/theorems/d6c11148-24b2-5518-9c91-d7abafc463b0

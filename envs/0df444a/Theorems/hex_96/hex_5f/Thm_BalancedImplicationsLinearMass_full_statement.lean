@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_5f.Thm_BalancedImplicationsLinearMass_full_statement
 -- name    : BalancedImplicationsLinearMass.full_statement
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:44:21.440319+00:00
 -- url     : https://prove2.me/theorems/965feb54-8ddf-5d84-af82-f0c1788c5256

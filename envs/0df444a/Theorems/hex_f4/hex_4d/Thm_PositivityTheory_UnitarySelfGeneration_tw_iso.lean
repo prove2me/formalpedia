@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4d.Thm_PositivityTheory_UnitarySelfGeneration_tw_iso
 -- name    : PositivityTheory.UnitarySelfGeneration.tw_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:56:29.944301+00:00
 -- url     : https://prove2.me/theorems/f44dbcfd-213c-594a-8d85-f96cdecf083b

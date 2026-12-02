@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ab.Thm_GlobalTheory_cohOn_zeroEquiv_pull
 -- name    : GlobalTheory.cohOn.zeroEquiv_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:36:08.555732+00:00
 -- url     : https://prove2.me/theorems/65ab7e07-2835-5c76-8542-8b675d6eab9a

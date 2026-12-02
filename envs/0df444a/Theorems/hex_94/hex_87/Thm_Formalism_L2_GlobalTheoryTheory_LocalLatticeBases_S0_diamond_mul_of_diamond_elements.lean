@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_87.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_diamond_mul_of_diamond_elements
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.diamond_mul_of_diamond_elements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T18:35:41.58178+00:00
 -- url     : https://prove2.me/theorems/948756a3-f57f-5d2a-b035-d612bdbf3a53

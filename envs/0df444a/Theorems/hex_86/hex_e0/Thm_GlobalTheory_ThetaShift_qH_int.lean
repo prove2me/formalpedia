@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e0.Thm_GlobalTheory_ThetaShift_qH_int
 -- name    : GlobalTheory.ThetaShift.qH_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:06:25.357373+00:00
 -- url     : https://prove2.me/theorems/86e04c44-feb8-57f8-a86a-8b5d1055f2e3

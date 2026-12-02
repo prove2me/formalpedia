@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5c.Thm_Formalism_L2_GlobalTheoryTheory_Loss_windows_ev
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.windows_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T15:08:27.11794+00:00
 -- url     : https://prove2.me/theorems/ec5c4649-be09-504d-894b-2de084a4fadd

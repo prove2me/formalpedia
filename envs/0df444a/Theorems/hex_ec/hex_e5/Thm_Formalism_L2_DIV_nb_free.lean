@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e5.Thm_Formalism_L2_DIV_nb_free
 -- name    : Formalism.L2.DIV.nb_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:26:40.751381+00:00
 -- url     : https://prove2.me/theorems/ece558f6-cfc7-51e1-a590-c2cc2b84f91e

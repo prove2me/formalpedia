@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bd.Thm_Formalism_MainNotions_IntegralHeckeForms_algebraicity_of_commutation
 -- name    : Formalism.MainNotions.IntegralHeckeForms.algebraicity_of_commutation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:38:15.924261+00:00
 -- url     : https://prove2.me/theorems/4dbdd6c6-e5da-5ef0-9fed-4b95353d2f30

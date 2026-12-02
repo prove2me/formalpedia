@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_24.Thm_UpperTheory_Esk_HyperbolicBallVolume_inner_le
 -- name    : UpperTheory.Esk.HyperbolicBallVolume.inner_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:04:37.018024+00:00
 -- url     : https://prove2.me/theorems/4424e074-bbab-4974-ab3a-8b2c0de3c587

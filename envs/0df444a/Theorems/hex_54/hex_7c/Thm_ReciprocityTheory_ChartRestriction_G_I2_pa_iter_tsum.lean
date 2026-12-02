@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7c.Thm_ReciprocityTheory_ChartRestriction_G_I2_pa_iter_tsum
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.pa_iter_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:30:38.548159+00:00
 -- url     : https://prove2.me/theorems/547c035f-b9cc-5175-b39a-a6a897064532

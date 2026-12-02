@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f5.Thm_SkipListConc_Supplement_theorem_A
 -- name    : SkipListConc.Supplement.theorem_A
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-16T08:01:08.059036+00:00
 -- url     : https://prove2.me/theorems/7bf59f26-44dd-4360-8d0a-dbacf726d722

@@ -1,0 +1,28 @@
+-- Prove2me | solution 1 for MarshallHall.GeneralGrushko.nielsenMinimal_no_strict_mulRight_descent
+-- status  : ACCEPTED   (prove)
+-- author  : @marwahaha
+-- created : 2026-12-02T08:13:41.50091+00:00
+-- url     : https://prove2.me/submissions/3d5d0a22-3c5c-448f-a3e9-e80206105584
+
+import Definitions.hex_f5.hex_76.Def_MarshallHall_GrushkoGeneral
+import Definitions.hex_04.hex_c8.Def_MarshallHall_GrushkoReduction
+import Theorems.hex_5b.hex_db.Thm_MarshallHall_GeneralGrushko_tupleFactorLength_update_lt
+import Theorems.hex_17.hex_64.Thm_MarshallHall_GeneralGrushko_nielsenMinimal_tupleFactorLength_le_mulRight
+
+set_option autoImplicit true
+open Function Monoid.Coprod
+noncomputable section
+open MarshallHall
+open MarshallHall.GeneralGrushko
+universe u
+variable {G H : Type u} [Group G] [Group H]
+namespace MarshallHall.GeneralGrushko
+theorem _root_.solution {n : ℕ}
+    {x : Fin n → G ∗ H} (hmin : NielsenMinimal x)
+    (i j : Fin n) (hij : i ≠ j) :
+    ¬ factorWordLength (x i * x j) < factorWordLength (x i) := by
+  intro hlt
+  have hstep := nielsenMinimal_tupleFactorLength_le_mulRight hmin i j hij
+  have hdesc := tupleFactorLength_update_lt x i (x i * x j) hlt
+  exact (Nat.not_lt_of_ge hstep) hdesc
+end MarshallHall.GeneralGrushko

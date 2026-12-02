@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_29.Thm_QEC_Distillation_bk05TCompleteSemanticSchedule_realizes_actual_run
 -- name    : QEC.Distillation.bk05TCompleteSemanticSchedule_realizes_actual_run
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-21T22:50:27.092858+00:00
 -- url     : https://prove2.me/theorems/b3299bdb-5fd6-4349-b68e-e2e1710c95d1

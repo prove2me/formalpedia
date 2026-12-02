@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_19.Thm_PositivityTheory_Xgp_per_diag_levi_diagonal_of_isPeriodChart
 -- name    : PositivityTheory.Xgp.per_diag.levi_diagonal_of_isPeriodChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:57:31.34601+00:00
 -- url     : https://prove2.me/theorems/3019a6d8-bfc7-59d6-b8a3-c69ba94cab14

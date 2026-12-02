@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_9d.Thm_GlobalTheory_T_conjugate_eigen_sub_degree_eq
 -- name    : GlobalTheory.T.conjugate_eigen_sub_degree_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T12:05:19.825133+00:00
 -- url     : https://prove2.me/theorems/af9da356-4fa6-534b-bdf0-66037d50a243

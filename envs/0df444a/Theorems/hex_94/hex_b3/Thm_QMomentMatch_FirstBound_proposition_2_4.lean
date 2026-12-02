@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b3.Thm_QMomentMatch_FirstBound_proposition_2_4
 -- name    : QMomentMatch.FirstBound.proposition_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T18:59:49.968355+00:00
 -- url     : https://prove2.me/theorems/94b3a108-3b59-475c-9130-969f69dfecce

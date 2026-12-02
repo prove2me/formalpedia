@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8a.Thm_GlobalTheory_T_exists_differentiableOn_ae_eq_of_weighted_L2_limit
 -- name    : GlobalTheory.T.exists_differentiableOn_ae_eq_of_weighted_L2_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:28:06.959144+00:00
 -- url     : https://prove2.me/theorems/998a9e38-d7b3-5adc-a68a-63e0b515d68e

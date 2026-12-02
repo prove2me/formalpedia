@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_57.Thm_GlobalTheory_T_cm_projective_module_pairing_p
 -- name    : GlobalTheory.T.cm_projective_module_pairing_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:16:22.892305+00:00
 -- url     : https://prove2.me/theorems/a45715d2-755b-4ac1-b9a1-66b893422849

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_14.Thm_UpperTheory_V_Pa_hat_ex
 -- name    : UpperTheory.V.Pa.hat_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:39:23.240128+00:00
 -- url     : https://prove2.me/theorems/2f145908-8741-5728-861d-17535302fcff

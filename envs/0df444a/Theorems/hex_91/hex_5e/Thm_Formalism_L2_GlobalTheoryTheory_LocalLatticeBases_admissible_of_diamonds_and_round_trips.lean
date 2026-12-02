@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_5e.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_admissible_of_diamonds_and_round_trips
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.admissible_of_diamonds_and_round_trips
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:49:01.570082+00:00
 -- url     : https://prove2.me/theorems/915e8e58-eee3-5265-85af-d28cc5a9bae0

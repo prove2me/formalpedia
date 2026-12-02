@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_bc.Thm_SelfStructIS_LogEff_lemma_A_5
 -- name    : SelfStructIS.LogEff.lemma_A_5
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:30:25.308809+00:00
 -- url     : https://prove2.me/theorems/23bc7c34-2ff7-4b8d-aed0-1cbe98a3232a

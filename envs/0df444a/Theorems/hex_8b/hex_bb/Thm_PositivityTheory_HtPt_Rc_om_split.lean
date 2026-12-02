@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_bb.Thm_PositivityTheory_HtPt_Rc_om_split
 -- name    : PositivityTheory.HtPt.Rc.om_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:23:41.787277+00:00
 -- url     : https://prove2.me/theorems/8bbb9d33-65f8-5d3f-8dd3-9af01cc8bd47

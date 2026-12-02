@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_84.Thm_ReciprocityTheory_ChartRestriction_G_Geo_ptsIndep_of
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.ptsIndep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:30:05.337069+00:00
 -- url     : https://prove2.me/theorems/5d849ed2-ca1f-4e30-a3b6-461a6047b067

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d0.Thm_Formalism_IndefR_Fock_Alg_ccrDerivAt
 -- name    : Formalism.IndefR.Fock.Alg.ccrDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:28:47.290217+00:00
 -- url     : https://prove2.me/theorems/45d08d0e-6c7d-5bab-9682-817e31a73015

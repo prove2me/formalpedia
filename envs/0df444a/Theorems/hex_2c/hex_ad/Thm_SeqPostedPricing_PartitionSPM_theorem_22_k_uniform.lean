@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ad.Thm_SeqPostedPricing_PartitionSPM_theorem_22_k_uniform
 -- name    : SeqPostedPricing.PartitionSPM.theorem_22_k_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:16:58.079953+00:00
 -- url     : https://prove2.me/theorems/2cad2da9-51e5-4849-8de3-d6b0777752c2

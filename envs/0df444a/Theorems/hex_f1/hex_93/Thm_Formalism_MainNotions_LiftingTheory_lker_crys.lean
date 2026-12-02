@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_93.Thm_Formalism_MainNotions_LiftingTheory_lker_crys
 -- name    : Formalism.MainNotions.LiftingTheory.lker_crys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:15:55.470127+00:00
 -- url     : https://prove2.me/theorems/f193f961-0f3f-5241-8789-a715778b6b8f

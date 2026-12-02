@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c7.Thm_ReciprocityTheory_PGsh_Up_wdet_of_smith_normal_form
 -- name    : ReciprocityTheory.PGsh.Up.wdet_of_smith_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T17:08:32.075802+00:00
 -- url     : https://prove2.me/theorems/1dc7067b-9319-5d7b-97ac-8f1182a1edf4

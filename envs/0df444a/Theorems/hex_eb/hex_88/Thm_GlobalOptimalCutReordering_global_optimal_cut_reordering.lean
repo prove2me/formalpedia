@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_88.Thm_GlobalOptimalCutReordering_global_optimal_cut_reordering
 -- name    : GlobalOptimalCutReordering.global_optimal_cut_reordering
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T15:02:54.66616+00:00
 -- url     : https://prove2.me/theorems/eb885a22-fed9-5ce3-9e0d-0d21ffd13fd7

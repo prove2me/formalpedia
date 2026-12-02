@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2b.Thm_VWAPContract_Optimal_proposition_5_strict_ic
 -- name    : VWAPContract.Optimal.proposition_5_strict_ic
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:48:54.448121+00:00
 -- url     : https://prove2.me/theorems/bd2b72d9-437d-4c28-86f8-752fbd247c51

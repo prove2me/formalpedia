@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_46.Thm_Formalism_ExponentWindows_G_PT_coeffs_zero
 -- name    : Formalism.ExponentWindows.G.PT.coeffs_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:33:45.695958+00:00
 -- url     : https://prove2.me/theorems/38466f65-bf90-5f24-8531-c9e22fb01754

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6a.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_Br_proposition_eleven_one_at_scale
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.Br.proposition_eleven_one_at_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:56:32.46485+00:00
 -- url     : https://prove2.me/theorems/776a3de1-0b92-55c9-abdb-39f4285f616f

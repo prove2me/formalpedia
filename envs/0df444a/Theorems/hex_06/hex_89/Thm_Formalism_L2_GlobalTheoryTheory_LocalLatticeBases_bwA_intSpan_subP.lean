@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_89.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwA_intSpan_subP
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwA_intSpan_subP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T10:03:41.10359+00:00
 -- url     : https://prove2.me/theorems/0689d8b4-e8cd-5d11-896c-ba3f711ca099

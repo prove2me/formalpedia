@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f4.Thm_P2M_GlobalTheory_TiltAlgClosed_eval__pow_p_93bbff49e0a3
 -- name    : P2M_GlobalTheory_TiltAlgClosed_eval__pow_p_93bbff49e0a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:21:30.559635+00:00
 -- url     : https://prove2.me/theorems/6bf4fbf5-c225-4155-a289-3397dfa9b812

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_88.Thm_MultiCorrectPAC_Demo_lemma_8
 -- name    : MultiCorrectPAC.Demo.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:45:39.228852+00:00
 -- url     : https://prove2.me/theorems/ca889ff4-544d-41cb-9787-f53d84a87d2a

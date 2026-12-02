@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b3.Thm_CutwidthCircuitLB_lemma_4_1
 -- name    : CutwidthCircuitLB.lemma_4_1
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-11-06T07:29:51.755293+00:00
 -- url     : https://prove2.me/theorems/61b33fd5-ff7a-4fb0-9ee5-e87b07529c0a

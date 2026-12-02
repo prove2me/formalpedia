@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_24.Thm_BoundedPrimalTreewidthLogDegreeIPS_bounded_primal_treewidth_log_degree_ips
 -- name    : BoundedPrimalTreewidthLogDegreeIPS.bounded_primal_treewidth_log_degree_ips
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T14:12:37.993179+00:00
 -- url     : https://prove2.me/theorems/f3242d8c-724c-58e1-8c73-1d00e142b05c

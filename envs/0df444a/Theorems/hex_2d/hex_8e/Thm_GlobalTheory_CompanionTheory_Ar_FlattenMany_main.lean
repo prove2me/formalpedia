@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8e.Thm_GlobalTheory_CompanionTheory_Ar_FlattenMany_main
 -- name    : GlobalTheory.CompanionTheory.Ar.FlattenMany.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:32:24.671191+00:00
 -- url     : https://prove2.me/theorems/2d8ef655-a046-51b2-b106-5aceed8bad63

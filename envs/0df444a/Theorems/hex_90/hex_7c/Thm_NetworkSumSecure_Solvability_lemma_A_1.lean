@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_7c.Thm_NetworkSumSecure_Solvability_lemma_A_1
 -- name    : NetworkSumSecure.Solvability.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T05:04:31.420141+00:00
 -- url     : https://prove2.me/theorems/907ca72f-5c08-47da-8914-61f9ab27b06d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4e.Thm_PI_VolStabSW_unfold_holds
 -- name    : PI.VolStabSW.unfold_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T23:36:30.493317+00:00
 -- url     : https://prove2.me/theorems/9c4e405d-be7f-5d07-bfe0-7fcd485bfccc

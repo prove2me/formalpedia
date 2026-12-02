@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f4.Thm_GlobalTheory_TorsionSection_exists_section_extending_level
 -- name    : GlobalTheory.TorsionSection.exists_section_extending_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:01:06.931673+00:00
 -- url     : https://prove2.me/theorems/6af43059-d13f-5614-84e6-fb3855421117

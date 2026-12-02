@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8f.Thm_Formalism_L2_DIV_gamma_card_stabilizer_at
 -- name    : Formalism.L2.DIV.gamma_card_stabilizer_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:38:00.691132+00:00
 -- url     : https://prove2.me/theorems/5e8f7f9f-5966-433f-bceb-3852a82264d6

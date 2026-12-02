@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_08.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_hintIS_bounds
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.hintIS_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T04:50:42.506006+00:00
 -- url     : https://prove2.me/theorems/6908dcf5-1156-5280-9197-6c096f12db8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e4.Thm_GlobalTheory_T_amplitude_one_side_of_good_local_data
 -- name    : GlobalTheory.T.amplitude_one_side_of_good_local_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:24:44.992187+00:00
 -- url     : https://prove2.me/theorems/82e44d77-b47d-5496-88af-9a6bf12cbf6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a4.Thm_Formalism_MainNotions_LiftingTheory_lext_act_mul
 -- name    : Formalism.MainNotions.LiftingTheory.lext_act_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:16:17.619666+00:00
 -- url     : https://prove2.me/theorems/3ea4f9b8-e1ff-5955-8fbd-e769a5e93dcf

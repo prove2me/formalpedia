@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_cf.Thm_GlobalTheory_UU_RedOnto_existsUnique_red
 -- name    : GlobalTheory.UU.RedOnto.existsUnique_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T07:16:48.643901+00:00
 -- url     : https://prove2.me/theorems/e1cf21b1-b0b6-4887-ae40-76e6eda8b33b

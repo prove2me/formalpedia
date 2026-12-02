@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_54.Thm_PI_OmLocU_SdB_hm_mem
 -- name    : PI.OmLocU.SdB.hm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:57:16.01493+00:00
 -- url     : https://prove2.me/theorems/74542839-0f85-4441-99fe-d734c6710d04

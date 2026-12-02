@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_52.Thm_Formalism_RepresentationBoundsCohomology_SplitClassesAll_source_two_cases_holds
 -- name    : Formalism.RepresentationBoundsCohomology.SplitClassesAll.source_two_cases_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:08:16.944344+00:00
 -- url     : https://prove2.me/theorems/2852c4ca-1de6-545f-afe7-b577ffedc52b

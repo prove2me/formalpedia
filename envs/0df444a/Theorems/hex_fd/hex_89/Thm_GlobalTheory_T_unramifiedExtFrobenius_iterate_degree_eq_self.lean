@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_89.Thm_GlobalTheory_T_unramifiedExtFrobenius_iterate_degree_eq_self
 -- name    : GlobalTheory.T.unramifiedExtFrobenius_iterate_degree_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:52:27.988653+00:00
 -- url     : https://prove2.me/theorems/fd898fa0-2ea4-574e-8223-28489013e88f

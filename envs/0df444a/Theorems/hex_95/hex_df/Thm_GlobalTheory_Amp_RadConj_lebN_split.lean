@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_df.Thm_GlobalTheory_Amp_RadConj_lebN_split
 -- name    : GlobalTheory.Amp.RadConj.lebN_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:18:32.303135+00:00
 -- url     : https://prove2.me/theorems/95df6245-6ce3-5312-a86b-673e4f66efb5

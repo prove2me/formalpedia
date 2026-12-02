@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a7.Thm_GlobalTheory_CompanionTheory_Ar_Conj_beta_rhoH_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.beta_rhoH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:50:56.392983+00:00
 -- url     : https://prove2.me/theorems/d2a7b030-0bf8-5fc7-b24b-23adfa919866

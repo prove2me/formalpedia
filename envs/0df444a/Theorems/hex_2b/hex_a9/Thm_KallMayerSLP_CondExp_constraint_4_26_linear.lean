@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a9.Thm_KallMayerSLP_CondExp_constraint_4_26_linear
 -- name    : KallMayerSLP.CondExp.constraint_4_26_linear
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:11:25.706868+00:00
 -- url     : https://prove2.me/theorems/2ba95505-1b56-44f2-bd69-8da9dfbd138f

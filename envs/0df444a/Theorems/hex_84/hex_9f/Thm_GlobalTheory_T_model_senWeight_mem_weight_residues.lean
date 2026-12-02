@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9f.Thm_GlobalTheory_T_model_senWeight_mem_weight_residues
 -- name    : GlobalTheory.T.model_senWeight_mem_weight_residues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T12:42:26.668621+00:00
 -- url     : https://prove2.me/theorems/849f2aa3-388d-495d-b031-5f32ee1cb20c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0c.Thm_ProgCorrMFG_Approx_theorem_6_2
 -- name    : ProgCorrMFG.Approx.theorem_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:20:35.639709+00:00
 -- url     : https://prove2.me/theorems/d40c9a7a-a55b-4e05-a6f9-c124b424dc3b

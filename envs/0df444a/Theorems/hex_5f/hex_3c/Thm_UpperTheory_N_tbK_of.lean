@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3c.Thm_UpperTheory_N_tbK_of
 -- name    : UpperTheory.N.tbK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:19:44.099171+00:00
 -- url     : https://prove2.me/theorems/5f3c6f0d-c45b-544b-a494-c3d95debf5f7

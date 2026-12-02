@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e8.Thm_PositivityTheory_jumpWindows_conjugation_units_open
 -- name    : PositivityTheory.jumpWindows.conjugation_units_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:47:30.072847+00:00
 -- url     : https://prove2.me/theorems/03e8376c-3c5c-5a19-bf29-a7c4e563d933

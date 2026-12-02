@@ -7,9 +7,7 @@
 -- title:
 --   SUM and KEEP equate whole and prefix budget tests
 -- statement:
---   Under SUM and universal KEEP, a word belongs to Cont exactly when it executes and every prefix meets the same starting-context budget.
---
---   The whole-word bill is calibration(resource(word)); SUM is a finite sum over kept records, not additivity over fragments or equality with the original A2 distinction-cost sum. The author ruling records readings, changes no FOUNDATION_INPUTS, and leaves the hypotheses in Lean. No physical realization or unconditional C1/C3/W-her is certified. KEEP and AFTER are quantified over all typed words/fragments, without an admitted-execution guard. The author call says admitted steps; the Lean hypothesis is stronger and stays explicit. AFTER is a structural record inclusion, stronger than the numerical bill inequality. CAPACITY is also separate and compares source to intermediate context budgets along every typed word. No Max or additive-fragment-load assumption is present.
+--   A word belongs to Cont from x exactly when it executes from x and every prefix fits the budget of its starting context g. The theorem assumes that each calibrated bill sums nonnegative prices over kept records and that appending a fragment retains earlier records. On the original RecordBill data, each distinct record costs ε(g), and the fragment union includes every earlier kept record at that same billing context.
 -- source:
 --   C:\Users\brook\My Drive\__APF Library\Artifacts_2026-11-14_session\astra\sib_v58_publication\source\Theorems\Thm_APFPaper1_Cont_prefix_from_sum_and_keep.lean:125
 

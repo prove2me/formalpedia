@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e8.Thm_Formalism_HC_TiedAll_tiedWin
 -- name    : Formalism.HC.TiedAll.tiedWin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:26:47.146667+00:00
 -- url     : https://prove2.me/theorems/4fe8a5de-1a92-4dfb-8f15-aec79917ff20

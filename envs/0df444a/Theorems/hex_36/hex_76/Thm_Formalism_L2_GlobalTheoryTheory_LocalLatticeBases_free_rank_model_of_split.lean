@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_76.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_free_rank_model_of_split
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.free_rank_model_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:25:29.888162+00:00
 -- url     : https://prove2.me/theorems/36763629-53c4-5280-80d6-03fdfb261e77

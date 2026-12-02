@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_62.Thm_ARGFContract_Hardness_independent_gain_properties
 -- name    : ARGFContract.Hardness.independent_gain_properties
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:45:15.065331+00:00
 -- url     : https://prove2.me/theorems/3162fa58-1afe-46df-bb92-c51d9f791d9d

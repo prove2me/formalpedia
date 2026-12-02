@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_70.Thm_GlobalTheory_Unif_PolyStep_ker_factor
 -- name    : GlobalTheory.Unif.PolyStep.ker_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T11:31:36.512785+00:00
 -- url     : https://prove2.me/theorems/1d70812d-084c-47e3-9ea7-0847c6dfd162

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7d.Thm_PositivityTheory_Xgn_A_pt_af_type_congr_lin
 -- name    : PositivityTheory.Xgn.A_pt_af_type.congr_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:57:29.307187+00:00
 -- url     : https://prove2.me/theorems/ca7d2499-6420-5e6c-888a-f7d0eea63290

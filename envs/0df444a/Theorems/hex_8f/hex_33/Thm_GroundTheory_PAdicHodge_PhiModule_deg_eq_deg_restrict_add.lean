@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_33.Thm_GroundTheory_PAdicHodge_PhiModule_deg_eq_deg_restrict_add
 -- name    : GroundTheory.PAdicHodge.PhiModule.deg_eq_deg_restrict_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:48:31.845107+00:00
 -- url     : https://prove2.me/theorems/8f33759d-33e3-54ea-bcf7-be9b2e3f3821

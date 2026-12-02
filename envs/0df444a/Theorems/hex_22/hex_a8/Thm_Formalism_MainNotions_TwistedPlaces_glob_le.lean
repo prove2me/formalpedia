@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a8.Thm_Formalism_MainNotions_TwistedPlaces_glob_le
 -- name    : Formalism.MainNotions.TwistedPlaces.glob_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:49:15.094674+00:00
 -- url     : https://prove2.me/theorems/22a826db-159f-5d10-af05-fec22ea9b137

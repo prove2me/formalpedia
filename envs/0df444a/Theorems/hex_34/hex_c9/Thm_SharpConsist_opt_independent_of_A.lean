@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c9.Thm_SharpConsist_opt_independent_of_A
 -- name    : SharpConsist.opt_independent_of_A
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T12:13:36.640197+00:00
 -- url     : https://prove2.me/theorems/34c95f7b-2db1-46b2-90fb-cc952ad64a1b

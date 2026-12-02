@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_18.Thm_GlobalTheory_CutEnergy_dbarEnergy_cutoff_mul_section_le
 -- name    : GlobalTheory.CutEnergy.dbarEnergy_cutoff_mul_section_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:40:16.682826+00:00
 -- url     : https://prove2.me/theorems/50180890-af20-558c-a25b-b62da84aa1f6

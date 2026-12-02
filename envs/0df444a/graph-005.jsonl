@@ -30931,9 +30931,9 @@
 {"parent": "DHRUniq.traceNorm_partialTrace_le", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "DHRUniq.traceNorm_partialTrace_le", "child": "WildeQIT_partialTrace", "via": ["statement"]}
 {"parent": "DHRUniq.traceNorm_partialTrace_le", "child": "WildeQIT_traceNorm", "via": ["statement"]}
-{"parent": "DHRUniq.traceNorm_pureState_sub", "child": "DHRUniq_IsUnitVec", "via": ["statement"]}
-{"parent": "DHRUniq.traceNorm_pureState_sub", "child": "ObliviousRSP_pureState", "via": ["statement"]}
-{"parent": "DHRUniq.traceNorm_pureState_sub", "child": "WildeQIT_traceNorm", "via": ["statement"]}
+{"parent": "DHRUniq.traceNorm_pureState_sub", "child": "DHRUniq_IsUnitVec", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.traceNorm_pureState_sub", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
+{"parent": "DHRUniq.traceNorm_pureState_sub", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
 {"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_BipartiteFunctional", "via": ["statement"]}
 {"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_IsUnitVec", "via": ["statement"]}
 {"parent": "DHRUniq.uniqueness_theorem", "child": "DHRUniq_P0", "via": ["statement"]}
@@ -31241,8 +31241,8 @@
 {"parent": "DPCutRelease.Main.lemma_23", "child": "DPCutRelease_Main_Algorithms", "via": ["statement"]}
 {"parent": "DPCutRelease.Main.lemma_23", "child": "DPCutRelease_Main_EdgeDP", "via": ["statement"]}
 {"parent": "DPCutRelease.Main.lemma_23", "child": "DPCutRelease_Main_SDP", "via": ["statement"]}
-{"parent": "DPCutRelease.Main.lemma_8", "child": "DPCutRelease_Main_Adaptive", "via": ["statement"]}
-{"parent": "DPCutRelease.Main.lemma_8", "child": "DPCutRelease_Main_EdgeDP", "via": ["statement"]}
+{"parent": "DPCutRelease.Main.lemma_8", "child": "DPCutRelease_Main_Adaptive", "via": ["solution", "statement"]}
+{"parent": "DPCutRelease.Main.lemma_8", "child": "DPCutRelease_Main_EdgeDP", "via": ["solution", "statement"]}
 {"parent": "DPCutRelease.Main.lemma_9", "child": "DPCutRelease_Main_Adaptive", "via": ["statement"]}
 {"parent": "DPCutRelease.Main.lemma_9", "child": "DPCutRelease_Main_EdgeDP", "via": ["statement"]}
 {"parent": "DPCutRelease.Main.theorem_1", "child": "DPCutRelease_Main_EdgeDP", "via": ["statement"]}
@@ -31718,16 +31718,16 @@
 {"parent": "DRConvexOpt.Reform.theorem_1", "child": "DRConvexOpt.Reform.theorem_1_if", "via": ["solution"]}
 {"parent": "DRConvexOpt.Reform.theorem_1", "child": "DRConvexOpt_Reform_Setting", "via": ["solution", "statement"]}
 {"parent": "DRConvexOpt.Reform.theorem_1_if", "child": "DRConvexOpt_Reform_Setting", "via": ["solution", "statement"]}
-{"parent": "DRConvexOpt.Spread.lower_cond_mean", "child": "DRConvexOpt_Spread_Setting", "via": ["statement"]}
-{"parent": "DRConvexOpt.Spread.marginal_subset_spreadSet", "child": "DRConvexOpt_Spread_Setting", "via": ["statement"]}
-{"parent": "DRConvexOpt.Spread.mean_combination", "child": "DRConvexOpt_Spread_Setting", "via": ["statement"]}
-{"parent": "DRConvexOpt.Spread.mean_pos_neg_parts", "child": "DRConvexOpt_Spread_Setting", "via": ["statement"]}
+{"parent": "DRConvexOpt.Spread.lower_cond_mean", "child": "DRConvexOpt_Spread_Setting", "via": ["solution", "statement"]}
+{"parent": "DRConvexOpt.Spread.marginal_subset_spreadSet", "child": "DRConvexOpt_Spread_Setting", "via": ["solution", "statement"]}
+{"parent": "DRConvexOpt.Spread.mean_combination", "child": "DRConvexOpt_Spread_Setting", "via": ["solution", "statement"]}
+{"parent": "DRConvexOpt.Spread.mean_pos_neg_parts", "child": "DRConvexOpt_Spread_Setting", "via": ["solution", "statement"]}
 {"parent": "DRConvexOpt.Spread.proposition_2", "child": "DRConvexOpt_Spread_Setting", "via": ["solution", "statement"]}
-{"parent": "DRConvexOpt.Spread.proposition_3_3", "child": "DRConvexOpt_Spread_Huber", "via": ["statement"]}
-{"parent": "DRConvexOpt.Spread.proposition_3_3", "child": "GenEmpLik_Expansion_huber", "via": ["statement"]}
-{"parent": "DRConvexOpt.Spread.spreadSet_subset_marginal", "child": "DRConvexOpt_Spread_Setting", "via": ["statement"]}
-{"parent": "DRConvexOpt.Spread.spread_le_sigma", "child": "DRConvexOpt_Spread_Setting", "via": ["statement"]}
-{"parent": "DRConvexOpt.Spread.upper_cond_mean", "child": "DRConvexOpt_Spread_Setting", "via": ["statement"]}
+{"parent": "DRConvexOpt.Spread.proposition_3_3", "child": "DRConvexOpt_Spread_Huber", "via": ["solution", "statement"]}
+{"parent": "DRConvexOpt.Spread.proposition_3_3", "child": "GenEmpLik_Expansion_huber", "via": ["solution", "statement"]}
+{"parent": "DRConvexOpt.Spread.spreadSet_subset_marginal", "child": "DRConvexOpt_Spread_Setting", "via": ["solution", "statement"]}
+{"parent": "DRConvexOpt.Spread.spread_le_sigma", "child": "DRConvexOpt_Spread_Setting", "via": ["solution", "statement"]}
+{"parent": "DRConvexOpt.Spread.upper_cond_mean", "child": "DRConvexOpt_Spread_Setting", "via": ["solution", "statement"]}
 {"parent": "DRConvexOpt_Lifting_Setting", "child": "DRConvexOpt_Reform_Setting", "via": ["statement"]}
 {"parent": "DRConvexOpt_Spread_Huber", "child": "GenEmpLik_Expansion_huber", "via": ["statement"]}
 {"parent": "DRJointCC.Individual.Supplement.theorem_2_1", "child": "DRJointCC_Individual_Supplement_ZICC", "via": ["solution", "statement"]}
@@ -60752,19 +60752,19 @@
 {"parent": "DeepQOperator.eq_47", "child": "DeepQOperator_Sampling", "via": ["solution", "statement"]}
 {"parent": "DeepQOperator.eq_48", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
 {"parent": "DeepQOperator.eq_48", "child": "DeepQOperator_Quantizer", "via": ["solution", "statement"]}
-{"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_Family", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_Quantizer", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_ReplyProtocol", "via": ["statement"]}
-{"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_Sampling", "via": ["statement"]}
+{"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_Quantizer", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_ReplyProtocol", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.eq_49_budget", "child": "DeepQOperator_Sampling", "via": ["solution", "statement"]}
 {"parent": "DeepQOperator.eq_69", "child": "DeepQOperator_ScoreMatrix", "via": ["statement"]}
 {"parent": "DeepQOperator.floor_facts", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
-{"parent": "DeepQOperator.prior_D4", "child": "DeepQOperator_ExactDesign", "via": ["statement"]}
-{"parent": "DeepQOperator.prior_D4", "child": "DeepQOperator_Family", "via": ["statement"]}
-{"parent": "DeepQOperator.prior_D4", "child": "DeepQOperator_ScoreMatrix", "via": ["statement"]}
-{"parent": "DeepQOperator.reply_simulation", "child": "DeepQOperator_ExactDesign", "via": ["statement"]}
-{"parent": "DeepQOperator.reply_simulation", "child": "DeepQOperator_Family", "via": ["statement"]}
-{"parent": "DeepQOperator.reply_simulation", "child": "DeepQOperator_Quantizer", "via": ["statement"]}
-{"parent": "DeepQOperator.reply_simulation", "child": "DeepQOperator_ReplyProtocol", "via": ["statement"]}
+{"parent": "DeepQOperator.prior_D4", "child": "DeepQOperator_ExactDesign", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.prior_D4", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.prior_D4", "child": "DeepQOperator_ScoreMatrix", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.reply_simulation", "child": "DeepQOperator_ExactDesign", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.reply_simulation", "child": "DeepQOperator_Family", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.reply_simulation", "child": "DeepQOperator_Quantizer", "via": ["solution", "statement"]}
+{"parent": "DeepQOperator.reply_simulation", "child": "DeepQOperator_ReplyProtocol", "via": ["solution", "statement"]}
 {"parent": "DeepQOperator.theorem_2", "child": "DeepQOperator_Family", "via": ["statement"]}
 {"parent": "DeepQOperator.theorem_2", "child": "DeepQOperator_Quantizer", "via": ["statement"]}
 {"parent": "DeepQOperator.theorem_2", "child": "DeepQOperator_ReplyProtocol", "via": ["statement"]}
@@ -60783,12 +60783,12 @@
 {"parent": "DeepQOperator_Supplement_Envelope", "child": "DeepQOperator_Family", "via": ["statement"]}
 {"parent": "DeepQOperator_Supplement_Normalized", "child": "DeepQOperator_Family", "via": ["statement"]}
 {"parent": "DeepQOperator_Supplement_Promise", "child": "DeepQOperator_Family", "via": ["statement"]}
-{"parent": "DeepSets.Supplement.lemma_4_powerSum_injOn", "child": "DeepSets_Supplement_powerSumMap", "via": ["statement"]}
-{"parent": "DeepSets.Supplement.lemma_4_powerSum_injOn", "child": "DeepSets_Supplement_sortedUnitCube", "via": ["statement"]}
-{"parent": "DeepSets.Supplement.lemma_6_powerSum_continuous_inverse", "child": "DeepSets_Supplement_powerSumMap", "via": ["statement"]}
-{"parent": "DeepSets.Supplement.lemma_6_powerSum_continuous_inverse", "child": "DeepSets_Supplement_sortedUnitCube", "via": ["statement"]}
-{"parent": "DeepSets.Supplement.theorem_7_continuous_sum_decomposition", "child": "DeepSets_Supplement_IsPermInvariantOn", "via": ["statement"]}
-{"parent": "DeepSets.Supplement.theorem_9_universal_approximation", "child": "DeepSets_Supplement_IsPermInvariantOn", "via": ["statement"]}
+{"parent": "DeepSets.Supplement.lemma_4_powerSum_injOn", "child": "DeepSets_Supplement_powerSumMap", "via": ["solution", "statement"]}
+{"parent": "DeepSets.Supplement.lemma_4_powerSum_injOn", "child": "DeepSets_Supplement_sortedUnitCube", "via": ["solution", "statement"]}
+{"parent": "DeepSets.Supplement.lemma_6_powerSum_continuous_inverse", "child": "DeepSets_Supplement_powerSumMap", "via": ["solution", "statement"]}
+{"parent": "DeepSets.Supplement.lemma_6_powerSum_continuous_inverse", "child": "DeepSets_Supplement_sortedUnitCube", "via": ["solution", "statement"]}
+{"parent": "DeepSets.Supplement.theorem_7_continuous_sum_decomposition", "child": "DeepSets_Supplement_IsPermInvariantOn", "via": ["solution", "statement"]}
+{"parent": "DeepSets.Supplement.theorem_9_universal_approximation", "child": "DeepSets_Supplement_IsPermInvariantOn", "via": ["solution", "statement"]}
 {"parent": "DeepSets.exists_rho_of_four_pow_code", "child": "DeepSets.four_pow_code_injective", "via": ["solution"]}
 {"parent": "DeepSets.invariant_factors_through_set", "child": "DeepSets_IsPermInvariant", "via": ["solution", "statement"]}
 {"parent": "DeepSets.sum_decomposition_isPermInvariant", "child": "DeepSets_IsPermInvariant", "via": ["solution", "statement"]}
@@ -73989,7 +73989,7 @@
 {"parent": "DetDLP.scalar_contraction_local_uniform_close_v4", "child": "DetDLP_BTN", "via": ["statement"]}
 {"parent": "DetDLP.scalar_contraction_local_uniform_close_v4", "child": "DetDLP_ContractionContinuation", "via": ["statement"]}
 {"parent": "DetDLP.scalar_contraction_local_uniform_close_v4", "child": "OAIQ081S000", "via": ["statement"]}
-{"parent": "DetDLP.scalar_contraction_probe_def_import2", "child": "OAIQ081S000", "via": ["statement"]}
+{"parent": "DetDLP.scalar_contraction_probe_def_import2", "child": "OAIQ081S000", "via": ["solution", "statement"]}
 {"parent": "DetDLP.scalar_contraction_stack_driver", "child": "DetDLP.depth_first_contraction_control_machine", "via": ["solution"]}
 {"parent": "DetDLP.scalar_contraction_stack_driver", "child": "DetDLP.scalar_contraction_local_instructions", "via": ["solution"]}
 {"parent": "DetDLP.scalar_contraction_stack_driver", "child": "DetDLP_BTN", "via": ["statement"]}
@@ -74136,7 +74136,7 @@
 {"parent": "DetDLP.w3_fp_native_wire_programs", "child": "DetDLP.w3_fp_separator_btn", "via": ["solution"]}
 {"parent": "DetDLP.w3_fp_native_wire_programs", "child": "DetDLP.w3_fp_separator_to_polywire", "via": ["solution"]}
 {"parent": "DetDLP.w3_fp_native_wire_programs", "child": "DetDLP_W3_ModMul", "via": ["solution", "statement"]}
-{"parent": "DetDLP.w3_fp_native_wire_programs", "child": "DetDLP_W3_WireCore", "via": ["statement"]}
+{"parent": "DetDLP.w3_fp_native_wire_programs", "child": "DetDLP_W3_WireCore", "via": ["solution", "statement"]}
 {"parent": "DetDLP.w3_fp_polywire_assemble", "child": "DetDLP.w3_fp_polywire_query_witness", "via": ["solution"]}
 {"parent": "DetDLP.w3_fp_polywire_assemble", "child": "DetDLP_M3A_FpPolyDefs", "via": ["solution", "statement"]}
 {"parent": "DetDLP.w3_fp_polywire_assemble", "child": "DetDLP_M3A_FpWireCore", "via": ["solution", "statement"]}
@@ -74161,10 +74161,10 @@
 {"parent": "DetDLP.w3_fp_separator_to_polywire", "child": "DetDLP.M3A.FpPolyDefs.fpEntry_poly", "via": ["solution"]}
 {"parent": "DetDLP.w3_fp_separator_to_polywire", "child": "DetDLP.M3A.FpWireCore.native_core_family", "via": ["solution"]}
 {"parent": "DetDLP.w3_fp_separator_to_polywire", "child": "DetDLP.w3_fp_polywire_assemble", "via": ["solution"]}
-{"parent": "DetDLP.w3_fp_separator_to_polywire", "child": "DetDLP_PolyTBridge", "via": ["statement"]}
+{"parent": "DetDLP.w3_fp_separator_to_polywire", "child": "DetDLP_PolyTBridge", "via": ["solution", "statement"]}
 {"parent": "DetDLP.w3_fp_separator_to_polywire", "child": "DetDLP_W3_ModMul", "via": ["solution", "statement"]}
 {"parent": "DetDLP.w3_fp_separator_to_polywire", "child": "DetDLP_W3_Separator", "via": ["solution", "statement"]}
-{"parent": "DetDLP.w3_fp_separator_to_polywire", "child": "DetDLP_W3_WireCore", "via": ["statement"]}
+{"parent": "DetDLP.w3_fp_separator_to_polywire", "child": "DetDLP_W3_WireCore", "via": ["solution", "statement"]}
 {"parent": "DetDLP.w3_fp_small_driver", "child": "DetDLP.w3_bounded_word_machine", "via": ["solution"]}
 {"parent": "DetDLP.w3_fp_small_driver", "child": "DetDLP.w3_small_prime_bound", "via": ["solution"]}
 {"parent": "DetDLP.w3_fp_small_driver", "child": "DetDLP_PolyTBridge", "via": ["solution", "statement"]}
@@ -75089,7 +75089,7 @@
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_AlternatingMatrices", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_Pfaffian", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.Supplement.theorem_4_8", "child": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.claim_3_5", "child": "DetSupportRank_DeterminantSupport_DegreeVarieties", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.claim_3_5", "child": "DetSupportRank_DeterminantSupport_DegreeVarieties", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.corollary_6_5", "child": "DetSupportRank_DeterminantSupport_Permutations", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.fact_5_7", "child": "DetSupportRank_DeterminantSupport_Regrading", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.fact_5_8", "child": "DetSupportRank_DeterminantSupport_KPolynomials", "via": ["statement"]}
@@ -75097,19 +75097,19 @@
 {"parent": "DetSupportRank.DeterminantSupport.k_hilbert_agreement", "child": "DetSupportRank_DeterminantSupport_HilbertSeries", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.k_resolution_independent", "child": "DetSupportRank_DeterminantSupport_KPolynomials", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_3_11", "child": "DetSupportRank_DeterminantSupport_DegreeRelations", "via": ["solution", "statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.lemma_5_15", "child": "DetSupportRank_DeterminantSupport_Cokernels", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.lemma_5_15", "child": "DetSupportRank_DeterminantSupport_Cokernels", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_16", "child": "DetSupportRank_DeterminantSupport_Cokernels", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_17", "child": "DetSupportRank_DeterminantSupport_Cokernels", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.lemma_5_19", "child": "DetSupportRank_DeterminantSupport_Cokernels", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.lemma_5_19", "child": "DetSupportRank_DeterminantSupport_Cokernels", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_2", "child": "DetSupportRank_DeterminantSupport_DeterminantFamily", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_2", "child": "DetSupportRank_DeterminantSupport_TestIdeal", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.lemma_5_24", "child": "DetSupportRank_DeterminantSupport_Specialization", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.lemma_5_24", "child": "DetSupportRank_DeterminantSupport_Specialization", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_25", "child": "DetSupportRank_DeterminantSupport_InitialModules", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_25", "child": "DetSupportRank_DeterminantSupport_Regrading", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_26", "child": "DetSupportRank_DeterminantSupport_Regrading", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_5_3", "child": "DetSupportRank_DeterminantSupport_TestIdeal", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.lemma_6_4", "child": "DetSupportRank_DeterminantSupport_Permutations", "via": ["statement"]}
-{"parent": "DetSupportRank.DeterminantSupport.partition_rank_attained", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["statement"]}
+{"parent": "DetSupportRank.DeterminantSupport.partition_rank_attained", "child": "DetSupportRank_DeterminantSupport_PartitionRank", "via": ["solution", "statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.proposition_3_10", "child": "DetSupportRank_DeterminantSupport_DegreeRelations", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.proposition_5_18", "child": "DetSupportRank_DeterminantSupport_InitialModules", "via": ["statement"]}
 {"parent": "DetSupportRank.DeterminantSupport.proposition_5_22", "child": "DetSupportRank_DeterminantSupport_InitialModules", "via": ["statement"]}
@@ -75144,20 +75144,20 @@
 {"parent": "DetSupportRank_DeterminantSupport_Supplement_PolynomialMatrices", "child": "DetSupportRank_DeterminantSupport_Supplement_OrderedSubmatrices", "via": ["statement"]}
 {"parent": "DetSupportRank_DeterminantSupport_TestIdeal", "child": "DetSupportRank_DeterminantSupport_DegreeVarieties", "via": ["statement"]}
 {"parent": "DetTerminalEmbedding1373.Real.Supplement.claim_7_3", "child": "DetTerminalEmbedding1373_Real_Supplement_chd", "via": ["solution", "statement"]}
-{"parent": "DetTerminalEmbedding1373.Real.Supplement.claim_7_7", "child": "CalamaiMore_Convergence_proj", "via": ["statement"]}
-{"parent": "DetTerminalEmbedding1373.Real.Supplement.claim_7_7", "child": "DetTerminalEmbedding1373_Real_Supplement_roundedProjection", "via": ["statement"]}
+{"parent": "DetTerminalEmbedding1373.Real.Supplement.claim_7_7", "child": "CalamaiMore_Convergence_proj", "via": ["solution", "statement"]}
+{"parent": "DetTerminalEmbedding1373.Real.Supplement.claim_7_7", "child": "DetTerminalEmbedding1373_Real_Supplement_roundedProjection", "via": ["solution", "statement"]}
 {"parent": "DetTerminalEmbedding1373.Real.Supplement.deterministic_terminal_embedding_finite_bit", "child": "DetTerminalEmbedding1373_Real_Supplement_bitModel", "via": ["statement"]}
-{"parent": "DetTerminalEmbedding1373.Real.correlation_extension", "child": "DetTerminalEmbedding1373_Real_solver", "via": ["statement"]}
+{"parent": "DetTerminalEmbedding1373.Real.correlation_extension", "child": "DetTerminalEmbedding1373_Real_solver", "via": ["solution", "statement"]}
 {"parent": "DetTerminalEmbedding1373.Real.deterministic_signing", "child": "DetTerminalEmbedding1373_Real_execution", "via": ["statement"]}
 {"parent": "DetTerminalEmbedding1373.Real.deterministic_terminal_embedding", "child": "DetTerminalEmbedding1373_Real_execution", "via": ["statement"]}
 {"parent": "DetTerminalEmbedding1373.Real.efficient_signing", "child": "DetTerminalEmbedding1373_Real_execution", "via": ["statement"]}
-{"parent": "DetTerminalEmbedding1373.Real.empirical_average_certificate", "child": "DetTerminalEmbedding1373_Real_potential", "via": ["statement"]}
-{"parent": "DetTerminalEmbedding1373.Real.initial_potential", "child": "DetTerminalEmbedding1373_Real_potential", "via": ["statement"]}
-{"parent": "DetTerminalEmbedding1373.Real.objective_lipschitz", "child": "DetTerminalEmbedding1373_Real_solver", "via": ["statement"]}
-{"parent": "DetTerminalEmbedding1373.Real.potential_certifies_tests", "child": "DetTerminalEmbedding1373_Real_potential", "via": ["statement"]}
+{"parent": "DetTerminalEmbedding1373.Real.empirical_average_certificate", "child": "DetTerminalEmbedding1373_Real_potential", "via": ["solution", "statement"]}
+{"parent": "DetTerminalEmbedding1373.Real.initial_potential", "child": "DetTerminalEmbedding1373_Real_potential", "via": ["solution", "statement"]}
+{"parent": "DetTerminalEmbedding1373.Real.objective_lipschitz", "child": "DetTerminalEmbedding1373_Real_solver", "via": ["solution", "statement"]}
+{"parent": "DetTerminalEmbedding1373.Real.potential_certifies_tests", "child": "DetTerminalEmbedding1373_Real_potential", "via": ["solution", "statement"]}
 {"parent": "DetTerminalEmbedding1373.Real.projected_subgradient_solution", "child": "DetTerminalEmbedding1373_Real_execution", "via": ["statement"]}
-{"parent": "DetTerminalEmbedding1373.Real.selected_vector_subgradient", "child": "DetTerminalEmbedding1373_Real_solver", "via": ["statement"]}
-{"parent": "DetTerminalEmbedding1373.Real.sign_pattern_exists", "child": "DetTerminalEmbedding1373_Real_potential", "via": ["statement"]}
+{"parent": "DetTerminalEmbedding1373.Real.selected_vector_subgradient", "child": "DetTerminalEmbedding1373_Real_solver", "via": ["solution", "statement"]}
+{"parent": "DetTerminalEmbedding1373.Real.sign_pattern_exists", "child": "DetTerminalEmbedding1373_Real_potential", "via": ["solution", "statement"]}
 {"parent": "DetTerminalEmbedding1373_Real_Supplement_bitModel", "child": "DetTerminalEmbedding1373_Real_Supplement_roundedProjection", "via": ["statement"]}
 {"parent": "DetTerminalEmbedding1373_Real_Supplement_bitModel", "child": "HMBinPacking_OutputsWithin", "via": ["statement"]}
 {"parent": "DetTerminalEmbedding1373_Real_Supplement_bitModel", "child": "QAlgorithms_ClassicalRationalEncoding", "via": ["statement"]}

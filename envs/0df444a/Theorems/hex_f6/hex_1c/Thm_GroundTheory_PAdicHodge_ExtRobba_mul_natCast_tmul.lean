@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_1c.Thm_GroundTheory_PAdicHodge_ExtRobba_mul_natCast_tmul
 -- name    : GroundTheory.PAdicHodge.ExtRobba.mul_natCast_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:46:48.898051+00:00
 -- url     : https://prove2.me/theorems/f61c04e3-aa43-494a-ac7a-24d3d9537c42

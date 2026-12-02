@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_35.Thm_StandardModelLagrangian_dirac_clifford
 -- name    : StandardModelLagrangian.dirac_clifford
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-28T13:30:06.721901+00:00
 -- url     : https://prove2.me/theorems/3735bbab-748b-5aa5-a934-d6debcd596e2

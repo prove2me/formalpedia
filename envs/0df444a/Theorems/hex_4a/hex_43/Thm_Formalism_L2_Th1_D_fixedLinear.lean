@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_43.Thm_Formalism_L2_Th1_D_fixedLinear
 -- name    : Formalism.L2.Th1.D.fixedLinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T08:08:17.349421+00:00
 -- url     : https://prove2.me/theorems/4a43740c-5a49-48a4-b2c9-fd9315cc8f40

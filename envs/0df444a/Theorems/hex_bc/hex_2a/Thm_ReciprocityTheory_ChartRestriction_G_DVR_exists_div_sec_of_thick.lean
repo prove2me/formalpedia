@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2a.Thm_ReciprocityTheory_ChartRestriction_G_DVR_exists_div_sec_of_thick
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.exists_div_sec_of_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T14:24:47.317587+00:00
 -- url     : https://prove2.me/theorems/bc2aa1a4-3474-5639-81b1-2af0bb47c62e

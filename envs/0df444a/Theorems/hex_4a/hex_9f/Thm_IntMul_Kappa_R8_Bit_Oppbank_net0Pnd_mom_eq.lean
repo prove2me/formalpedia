@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9f.Thm_IntMul_Kappa_R8_Bit_Oppbank_net0Pnd_mom_eq
 -- name    : IntMul.Kappa.R8.Bit.Oppbank.net0Pnd_mom_eq
--- status  : Open
+-- status  : Disproved
 -- author  : @Ethan Cheung Wang
 -- created : 2026-10-28T16:42:47.147665+00:00
 -- url     : https://prove2.me/theorems/4a9f221c-05ab-471e-9cda-4ec1bcac6283

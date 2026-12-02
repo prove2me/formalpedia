@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e1.Thm_OnlineCRS_Combine_chi_third_antitone
 -- name    : OnlineCRS.Combine.chi_third_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:20:19.245059+00:00
 -- url     : https://prove2.me/theorems/26e131cc-1ea1-445b-9f13-19fbc47757e2

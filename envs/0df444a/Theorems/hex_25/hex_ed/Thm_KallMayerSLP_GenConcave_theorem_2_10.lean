@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ed.Thm_KallMayerSLP_GenConcave_theorem_2_10
 -- name    : KallMayerSLP.GenConcave.theorem_2_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:11:42.687307+00:00
 -- url     : https://prove2.me/theorems/25edbd15-0d0f-4561-a8f2-89f3941ac5fe

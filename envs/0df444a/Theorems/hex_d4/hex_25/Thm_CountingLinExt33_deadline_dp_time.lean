@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_25.Thm_CountingLinExt33_deadline_dp_time
 -- name    : CountingLinExt33.deadline_dp_time
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-30T03:21:26.203028+00:00
 -- url     : https://prove2.me/theorems/d425d94d-33bd-5c86-ba17-2cdb72cef40d

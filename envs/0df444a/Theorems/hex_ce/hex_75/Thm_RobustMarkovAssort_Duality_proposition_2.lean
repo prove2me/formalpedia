@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_75.Thm_RobustMarkovAssort_Duality_proposition_2
 -- name    : RobustMarkovAssort.Duality.proposition_2
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T23:18:33.115288+00:00
 -- url     : https://prove2.me/theorems/ce75c277-e1c2-42c8-a287-43a1882590c2

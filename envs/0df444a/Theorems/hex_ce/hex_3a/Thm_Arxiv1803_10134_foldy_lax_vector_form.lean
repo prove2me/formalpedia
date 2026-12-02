@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_3a.Thm_Arxiv1803_10134_foldy_lax_vector_form
 -- name    : Arxiv1803_10134.foldy_lax_vector_form
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-26T13:09:19.46947+00:00
 -- url     : https://prove2.me/theorems/ce3a6ac1-6698-49f5-9e86-c6dbace15fed

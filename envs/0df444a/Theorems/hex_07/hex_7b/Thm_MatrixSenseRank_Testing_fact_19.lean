@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_7b.Thm_MatrixSenseRank_Testing_fact_19
 -- name    : MatrixSenseRank.Testing.fact_19
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T13:47:02.554178+00:00
 -- url     : https://prove2.me/theorems/077b6369-e4a9-4f2b-8ce3-3ec3e9f8f36f

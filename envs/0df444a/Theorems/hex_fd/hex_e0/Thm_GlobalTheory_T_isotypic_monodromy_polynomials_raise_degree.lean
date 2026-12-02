@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e0.Thm_GlobalTheory_T_isotypic_monodromy_polynomials_raise_degree
 -- name    : GlobalTheory.T.isotypic_monodromy_polynomials_raise_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T21:58:11.432708+00:00
 -- url     : https://prove2.me/theorems/fde01cd7-51ac-48e1-a3ac-7ac7b86d0245

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_86.Thm_UnknownLoads_Refined_theorem_2
 -- name    : UnknownLoads.Refined.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:37:18.988151+00:00
 -- url     : https://prove2.me/theorems/ea867c15-c0f6-453e-953f-0258cc74a97c

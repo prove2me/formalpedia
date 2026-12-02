@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a7.Thm_PI_OmLocU_SdB_latIdx
 -- name    : PI.OmLocU.SdB.latIdx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:48:35.261325+00:00
 -- url     : https://prove2.me/theorems/38a74786-8dbe-5214-b732-e7b064a3ab67

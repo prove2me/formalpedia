@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_01.Thm_Formalism_L2_FormalSeriesBounds_cEqDer_of
 -- name    : Formalism.L2.FormalSeriesBounds.cEqDer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:30:26.820241+00:00
 -- url     : https://prove2.me/theorems/1e016d7d-a932-5f87-bf0d-91df014217e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_97.Thm_QEC_Distillation_hActualRawTree_leaf_weight_nonneg
 -- name    : QEC.Distillation.hActualRawTree_leaf_weight_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:32:05.91654+00:00
 -- url     : https://prove2.me/theorems/e597cf88-d8a2-483d-bba1-3ba8a864fa0a

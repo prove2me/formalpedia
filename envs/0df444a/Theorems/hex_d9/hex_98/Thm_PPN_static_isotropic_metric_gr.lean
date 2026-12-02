@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_98.Thm_PPN_static_isotropic_metric_gr
 -- name    : PPN.static_isotropic_metric_gr
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T14:02:28.259732+00:00
 -- url     : https://prove2.me/theorems/d99852b0-4f22-4ced-b77f-73e002e4824d

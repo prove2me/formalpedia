@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_44.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_SchRootOfUnityRowsPerm_full_39935a2b6559
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_SchRootOfUnityRowsPerm_full_39935a2b6559
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:19:52.4191+00:00
 -- url     : https://prove2.me/theorems/f8442232-a9eb-4ffa-a4fa-95458ef7cd69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_04.Thm_GlobalTheory_T_oddLevelBlock_bound_attained
 -- name    : GlobalTheory.T.oddLevelBlock_bound_attained
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T15:34:51.691318+00:00
 -- url     : https://prove2.me/theorems/ae04eb70-74f1-5c27-95cb-fde862582fc2

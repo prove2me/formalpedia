@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_61.Thm_GlobalTheory_T_exists_phiGammaModel_extension_cocycle_pair
 -- name    : GlobalTheory.T.exists_phiGammaModel_extension_cocycle_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:14:07.175383+00:00
 -- url     : https://prove2.me/theorems/de61965c-8720-54fb-8241-27d64efb7f66

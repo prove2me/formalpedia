@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_62.Thm_SymCircMM_proposition_3_4_index_bound
 -- name    : SymCircMM.proposition_3_4_index_bound
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:29:40.207195+00:00
 -- url     : https://prove2.me/theorems/0e626651-eda8-4ec8-8ed6-aa01290d7de3

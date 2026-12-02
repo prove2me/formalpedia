@@ -7,7 +7,7 @@
 -- title:
 --   A moving cycle has no strictly increasing scalar update
 -- statement:
---   If a state orbit closes at positive time and its real-valued observation changes on the first step, no strictly increasing real function globally gives the observation after the map from the observation before it. Strict order preservation is a substantive hypothesis, not a consequence of smoothness in these theorems. Recurrence, retracing and change are supplied; no physical rate is derived.
+--   Let a supplied self-map act on the B01 physical classes of one continuation profile, and let a real-valued reading of those classes change on the first step of a positively closing orbit. No strictly increasing real function then gives the next reading from the current reading on every class. For an injective self-map with a finite process type, the Foundation return theorem supplies the required return for the iterate orbit.
 -- source:
 --   [{'path': 'Papers/Paper 05 - Quantum Structure - Hilbert Space and Born Rule/Paper_5_Quantum_Structure_Hilbert_Born_Supplement_v7.33.tex', 'locator': '1621-1650'}, {'path': 'source/Theorems/Thm_APFPaper5_K3_number_alone_cannot_return.lean', 'sha256': '65e45c5ff991b83e9e257c2ef097ddee683754d4dffcae8d314b06443fa3bd17', 'line': 66, 'declaration': 'APFPaper5.K3.number_alone_does_not_fix_next'}]
 

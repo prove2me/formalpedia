@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for MultiIssueMediation.theorem_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @martelus trismortuus
 -- created : 2026-11-18T06:18:59.364672+00:00
 -- url     : https://prove2.me/submissions/387231ec-6490-40ad-9f70-3f988ae79a6f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_c0.hex_e2.Def_MultiIssueMediation_AdjacentRule

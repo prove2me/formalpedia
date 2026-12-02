@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ee.Thm_GlobalTheory_T_unitaryChartSectionFrameEntriesFDeriv_skew
 -- name    : GlobalTheory.T.unitaryChartSectionFrameEntriesFDeriv_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T11:42:08.281562+00:00
 -- url     : https://prove2.me/theorems/40ee101f-4034-4245-9c41-b2e41dc5fe9b

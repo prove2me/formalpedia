@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_38.Thm_ReciprocityTheory_ChartRestriction_G_I2_Col_herm_im_proj_two
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.Col.herm_im_proj_two
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T16:53:26.005099+00:00
 -- url     : https://prove2.me/theorems/de385823-b710-47a8-9c42-86a3a77e8f3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d1.Thm_Formalism_FourierDecayAlt_P_CutEXMT_upper_utc
 -- name    : Formalism.FourierDecayAlt.P.CutEXMT.upper_utc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:41:27.465153+00:00
 -- url     : https://prove2.me/theorems/65d173bd-fdb2-504b-94bb-c4b605ab1037

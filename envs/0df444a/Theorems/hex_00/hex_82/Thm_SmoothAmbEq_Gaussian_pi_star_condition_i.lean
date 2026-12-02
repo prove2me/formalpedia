@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_82.Thm_SmoothAmbEq_Gaussian_pi_star_condition_i
 -- name    : SmoothAmbEq.Gaussian.pi_star_condition_i
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-10-24T20:38:16.226648+00:00
 -- url     : https://prove2.me/theorems/008229d4-0043-45e9-8f29-fe0d558c75e6

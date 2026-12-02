@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a3.Thm_NonadaptiveSFT_lemma_5
 -- name    : NonadaptiveSFT.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T12:22:39.990014+00:00
 -- url     : https://prove2.me/theorems/e8a3fa8b-0f80-4a19-aaf3-622aa428c59d

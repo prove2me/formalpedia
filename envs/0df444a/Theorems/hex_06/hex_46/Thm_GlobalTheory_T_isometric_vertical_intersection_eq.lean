@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_46.Thm_GlobalTheory_T_isometric_vertical_intersection_eq
 -- name    : GlobalTheory.T.isometric_vertical_intersection_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:07:33.194638+00:00
 -- url     : https://prove2.me/theorems/06467a05-4f55-5424-a6c2-e53849fc1e28

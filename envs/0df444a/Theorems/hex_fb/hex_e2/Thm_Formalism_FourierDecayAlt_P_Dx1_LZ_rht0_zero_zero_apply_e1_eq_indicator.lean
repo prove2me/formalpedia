@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e2.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_rht0_zero_zero_apply_e1_eq_indicator
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.rht0_zero_zero_apply_e1_eq_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:42:17.797031+00:00
 -- url     : https://prove2.me/theorems/fbe27a0a-136e-5578-845a-09d472fa3612

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_6a.Thm_TenChallenges_wagner_isPlanar
 -- name    : TenChallenges.wagner_isPlanar
--- status  : Open
+-- status  : Proved
 -- author  : @Davide
 -- created : 2026-11-18T12:23:44.899135+00:00
 -- url     : https://prove2.me/theorems/516ae02a-7294-4d9a-9ae5-ee8568bf833d

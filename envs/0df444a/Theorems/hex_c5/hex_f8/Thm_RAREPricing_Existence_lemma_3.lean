@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f8.Thm_RAREPricing_Existence_lemma_3
 -- name    : RAREPricing.Existence.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:25:49.295806+00:00
 -- url     : https://prove2.me/theorems/c5f83de2-0387-40e1-87de-134aace4e3b1

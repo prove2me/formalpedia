@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_94.Thm_HighUncertHT_Game_theorem_2_1
 -- name    : HighUncertHT.Game.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:37:23.233213+00:00
 -- url     : https://prove2.me/theorems/bd94827d-4d37-47ba-839b-c9bc2d613254

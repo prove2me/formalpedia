@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d7.Thm_ReciprocityTheory_L2DbarEstimates_skoda
 -- name    : ReciprocityTheory.L2DbarEstimates.skoda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:11:07.714082+00:00
 -- url     : https://prove2.me/theorems/30d7173c-3307-529b-b745-fc4f17d6d10e

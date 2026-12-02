@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c0.Thm_GlobalTheory_OTY_isOpen_nz_and_mem_nz_iff
 -- name    : GlobalTheory.OTY.isOpen_nz_and_mem_nz_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:10:17.958601+00:00
 -- url     : https://prove2.me/theorems/c4c0d8be-8d5c-478b-870f-4ab91eb27dc1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1d.Thm_GlobalTheory_SW_Lev_dat_pos
 -- name    : GlobalTheory.SW.Lev.dat_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:24:19.335828+00:00
 -- url     : https://prove2.me/theorems/501d9815-c9a5-5cf3-a2ab-8751b01dea5c

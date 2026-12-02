@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9a.Thm_Formalism_MainNotions_TwistedPlaces_stmtU_holds
 -- name    : Formalism.MainNotions.TwistedPlaces.stmtU_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:49:27.338139+00:00
 -- url     : https://prove2.me/theorems/0b9a45c3-e4a4-5610-85cd-14629a9a0da0

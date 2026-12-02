@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0a.Thm_PositivityTheory_HtPt_Aig_genDeg_of_coord
 -- name    : PositivityTheory.HtPt.Aig.genDeg_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:07:10.504881+00:00
 -- url     : https://prove2.me/theorems/5c0aa60d-ae70-515e-abec-3b3f769f9451

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_25.Thm_Formalism_L2_FormalSeriesBounds_LiftedCoordinateEvaluation_group_law_zero_two_points
 -- name    : Formalism.L2.FormalSeriesBounds.LiftedCoordinateEvaluation.group_law_zero_two_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:13:58.079305+00:00
 -- url     : https://prove2.me/theorems/4c256107-e106-58c6-aedf-679a10f47d9d

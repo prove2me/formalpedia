@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f3.Thm_PI_VolStabSW_volAA_of_lift
 -- name    : PI.VolStabSW.volAA_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T13:59:12.2442+00:00
 -- url     : https://prove2.me/theorems/8cf31aed-bd88-4166-bab5-bc9256608594

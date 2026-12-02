@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_48.Thm_Formalism_MainNotions_N_Ln34_integrality_from_metric_of_large_constant
 -- name    : Formalism.MainNotions.N.Ln34.integrality_from_metric_of_large_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:56:01.178671+00:00
 -- url     : https://prove2.me/theorems/9b481fe6-ef99-5077-9549-f75aef5d8a35

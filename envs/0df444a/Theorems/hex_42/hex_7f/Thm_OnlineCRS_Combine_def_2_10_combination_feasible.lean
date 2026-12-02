@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_7f.Thm_OnlineCRS_Combine_def_2_10_combination_feasible
 -- name    : OnlineCRS.Combine.def_2_10_combination_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:25:37.893416+00:00
 -- url     : https://prove2.me/theorems/427fd514-1810-423b-b2b8-af4dbf6416bd

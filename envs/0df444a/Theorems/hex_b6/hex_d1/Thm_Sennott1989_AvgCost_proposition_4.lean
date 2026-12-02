@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d1.Thm_Sennott1989_AvgCost_proposition_4
 -- name    : Sennott1989.AvgCost.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:42:42.32987+00:00
 -- url     : https://prove2.me/theorems/b6d1c1c8-6f6b-4bea-b9e3-f25c3f15669d

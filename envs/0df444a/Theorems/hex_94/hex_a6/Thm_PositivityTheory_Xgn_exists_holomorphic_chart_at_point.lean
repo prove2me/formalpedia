@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a6.Thm_PositivityTheory_Xgn_exists_holomorphic_chart_at_point
 -- name    : PositivityTheory.Xgn.exists_holomorphic_chart_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:46:59.087083+00:00
 -- url     : https://prove2.me/theorems/94a621e7-4e81-5292-a164-379b4c4030bd

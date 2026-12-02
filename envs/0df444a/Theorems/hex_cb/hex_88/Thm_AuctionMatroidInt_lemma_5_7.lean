@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_88.Thm_AuctionMatroidInt_lemma_5_7
 -- name    : AuctionMatroidInt.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:31:00.182774+00:00
 -- url     : https://prove2.me/theorems/cb88317c-c447-424f-83d2-b14fb48f1e28

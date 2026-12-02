@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_50.Thm_Formalism_L2_Geo_Rec_StarEmbeddingNorm_span_E_top
 -- name    : Formalism.L2.Geo.Rec.StarEmbeddingNorm.span_E_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:35:33.695578+00:00
 -- url     : https://prove2.me/theorems/6c50bf1a-5263-58ae-bd69-ec926b506a3c

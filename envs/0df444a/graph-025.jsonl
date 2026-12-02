@@ -43,7 +43,7 @@
 {"parent": "NegativeDP.OptEq.theorem52d", "child": "DiscountedDP_Stationary_Model", "via": ["statement"]}
 {"parent": "NegativeDP.OptEq.theorem52d", "child": "DiscountedDP_Stationary_Operators", "via": ["statement"]}
 {"parent": "NegativeDP.OptEq.theorem52d", "child": "DiscountedDP_Stationary_Return", "via": ["statement"]}
-{"parent": "NegativeDP.OptEq.theorem52d", "child": "NegativeDP_OptEq_Model", "via": ["statement"]}
+{"parent": "NegativeDP.OptEq.theorem52d", "child": "NegativeDP_OptEq_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.OptEq.theorem52e", "child": "DiscountedDP_Stationary_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.OptEq.theorem52e", "child": "DiscountedDP_Stationary_Operators", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.OptEq.theorem52e", "child": "DiscountedDP_Stationary_Return", "via": ["solution", "statement"]}
@@ -53,9 +53,9 @@
 {"parent": "NegativeDP.OptEq.theorem52f", "child": "DiscountedDP_Stationary_Return", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.OptEq.theorem52f", "child": "NegativeDP_OptEq_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.OptEq.theorem52g", "child": "DiscountedDP_Stationary_Model", "via": ["statement"]}
-{"parent": "NegativeDP.OptEq.theorem52g", "child": "DiscountedDP_Stationary_Operators", "via": ["statement"]}
+{"parent": "NegativeDP.OptEq.theorem52g", "child": "DiscountedDP_Stationary_Operators", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.OptEq.theorem52g", "child": "DiscountedDP_Stationary_Return", "via": ["statement"]}
-{"parent": "NegativeDP.OptEq.theorem52g", "child": "NegativeDP_OptEq_Model", "via": ["statement"]}
+{"parent": "NegativeDP.OptEq.theorem52g", "child": "NegativeDP_OptEq_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.OptEq.theorem61", "child": "DiscountedDP_Stationary_Model", "via": ["statement"]}
 {"parent": "NegativeDP.OptEq.theorem61", "child": "DiscountedDP_Stationary_Operators", "via": ["statement"]}
 {"parent": "NegativeDP.OptEq.theorem61", "child": "DiscountedDP_Stationary_Return", "via": ["statement"]}
@@ -105,7 +105,7 @@
 {"parent": "NegativeDP.Stationary.theorem51a", "child": "NegativeDP_Stationary_Model", "via": ["statement"]}
 {"parent": "NegativeDP.Stationary.theorem51bce", "child": "DiscountedDP_Stationary_Model", "via": ["statement"]}
 {"parent": "NegativeDP.Stationary.theorem51bce", "child": "DiscountedDP_Stationary_Return", "via": ["statement"]}
-{"parent": "NegativeDP.Stationary.theorem51bce", "child": "NegativeDP_Stationary_Model", "via": ["statement"]}
+{"parent": "NegativeDP.Stationary.theorem51bce", "child": "NegativeDP_Stationary_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.Stationary.theorem51d", "child": "DiscountedDP_Stationary_Model", "via": ["statement"]}
 {"parent": "NegativeDP.Stationary.theorem51d", "child": "DiscountedDP_Stationary_Return", "via": ["statement"]}
 {"parent": "NegativeDP.Stationary.theorem51d", "child": "NegativeDP_Stationary_Model", "via": ["statement"]}
@@ -114,15 +114,15 @@
 {"parent": "NegativeDP.Stationary.theorem51f", "child": "NegativeDP_Stationary_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.Stationary.theorem51g", "child": "DiscountedDP_Stationary_Model", "via": ["statement"]}
 {"parent": "NegativeDP.Stationary.theorem51g", "child": "DiscountedDP_Stationary_Return", "via": ["statement"]}
-{"parent": "NegativeDP.Stationary.theorem51g", "child": "NegativeDP_Stationary_Model", "via": ["statement"]}
+{"parent": "NegativeDP.Stationary.theorem51g", "child": "NegativeDP_Stationary_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.Stationary.theorem83", "child": "DiscountedDP_Stationary_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.Stationary.theorem83", "child": "DiscountedDP_Stationary_Return", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.Stationary.theorem83", "child": "NegativeDP_Stationary_Model", "via": ["solution", "statement"]}
-{"parent": "NegativeDP.Switching.InH_ge", "child": "NegativeDP_Switching_Model", "via": ["statement"]}
-{"parent": "NegativeDP.Switching.InH_mono", "child": "NegativeDP_Switching_Model", "via": ["statement"]}
+{"parent": "NegativeDP.Switching.InH_ge", "child": "NegativeDP_Switching_Model", "via": ["solution", "statement"]}
+{"parent": "NegativeDP.Switching.InH_mono", "child": "NegativeDP_Switching_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.Switching.InH_zero", "child": "NegativeDP_Switching_Model", "via": ["solution", "statement"]}
-{"parent": "NegativeDP.Switching.step_eq", "child": "NegativeDP_Switching_Model", "via": ["statement"]}
-{"parent": "NegativeDP.Switching.step_le", "child": "NegativeDP_Switching_Model", "via": ["statement"]}
+{"parent": "NegativeDP.Switching.step_eq", "child": "NegativeDP_Switching_Model", "via": ["solution", "statement"]}
+{"parent": "NegativeDP.Switching.step_le", "child": "NegativeDP_Switching_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP.Switching.theorem93", "child": "NegativeDP_Switching_Model", "via": ["solution", "statement"]}
 {"parent": "NegativeDP_EssFinite_Model", "child": "DiscountedDP_Stationary_Model", "via": ["statement"]}
 {"parent": "NegativeDP_EssFinite_Model", "child": "DiscountedDP_Stationary_Return", "via": ["statement"]}
@@ -1235,10 +1235,10 @@
 {"parent": "NestedCRP_sweep", "child": "NestedCRP_pathWeight", "via": ["statement"]}
 {"parent": "NestedCRP_topicMass", "child": "NestedCRP_Corpus", "via": ["statement"]}
 {"parent": "NestedCRP_topicMass", "child": "NestedCRP_dirichletMeasure", "via": ["statement"]}
-{"parent": "NestedLogitAssort.DeltaGrid.constraint_nonempty", "child": "NestedLogitAssort_DeltaGrid_Feasible15", "via": ["statement"]}
-{"parent": "NestedLogitAssort.DeltaGrid.constraint_nonempty", "child": "NestedLogitAssort_DeltaGrid_InLevelRange", "via": ["statement"]}
-{"parent": "NestedLogitAssort.DeltaGrid.constraint_nonempty", "child": "NestedLogitAssort_DeltaGrid_IsApprox15", "via": ["statement"]}
-{"parent": "NestedLogitAssort.DeltaGrid.constraint_nonempty", "child": "NestedLogitAssort_DeltaGrid_T", "via": ["statement"]}
+{"parent": "NestedLogitAssort.DeltaGrid.constraint_nonempty", "child": "NestedLogitAssort_DeltaGrid_Feasible15", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.DeltaGrid.constraint_nonempty", "child": "NestedLogitAssort_DeltaGrid_InLevelRange", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.DeltaGrid.constraint_nonempty", "child": "NestedLogitAssort_DeltaGrid_IsApprox15", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.DeltaGrid.constraint_nonempty", "child": "NestedLogitAssort_DeltaGrid_T", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.DeltaGrid.constraint_zero_weight", "child": "NestedLogitAssort_DeltaGrid_T", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.DeltaGrid.first_constraint", "child": "NestedLogitAssort_DeltaGrid_Instance", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.DeltaGrid.grid_scaled_feasible", "child": "NestedLogitAssort_DeltaGrid_CandGrid", "via": ["solution", "statement"]}
@@ -1249,34 +1249,34 @@
 {"parent": "NestedLogitAssort.DeltaGrid.ineq36", "child": "NestedLogitAssort_DeltaGrid_T", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.DeltaGrid.window_level_exists", "child": "NestedLogitAssort_DeltaGrid_InLevelRange", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.DeltaGrid.window_level_exists", "child": "NestedLogitAssort_DeltaGrid_Window", "via": ["solution", "statement"]}
-{"parent": "NestedLogitAssort.DeltaGrid.xhat_nonneg", "child": "NestedLogitAssort_DeltaGrid_IsOpt4", "via": ["statement"]}
-{"parent": "NestedLogitAssort.General.case1_bound", "child": "NestedLogitAssort_General_Listed", "via": ["statement"]}
-{"parent": "NestedLogitAssort.General.case1_bound", "child": "NestedLogitAssort_General_NBR", "via": ["statement"]}
-{"parent": "NestedLogitAssort.General.case1_bound", "child": "NestedLogitAssort_General_T", "via": ["statement"]}
+{"parent": "NestedLogitAssort.DeltaGrid.xhat_nonneg", "child": "NestedLogitAssort_DeltaGrid_IsOpt4", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.General.case1_bound", "child": "NestedLogitAssort_General_Listed", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.General.case1_bound", "child": "NestedLogitAssort_General_NBR", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.General.case1_bound", "child": "NestedLogitAssort_General_T", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.General.case2_bound", "child": "NestedLogitAssort_General_NBR", "via": ["statement"]}
 {"parent": "NestedLogitAssort.General.case2_bound", "child": "NestedLogitAssort_General_T", "via": ["statement"]}
 {"parent": "NestedLogitAssort.General.case2_integral", "child": "NestedLogitAssort_General_NBR", "via": ["statement"]}
 {"parent": "NestedLogitAssort.General.case2_integral", "child": "NestedLogitAssort_General_indic", "via": ["statement"]}
 {"parent": "NestedLogitAssort.General.case2_integral", "child": "NestedLogitAssort_General_obj31", "via": ["statement"]}
-{"parent": "NestedLogitAssort.General.case3_bound", "child": "NestedLogitAssort_General_T", "via": ["statement"]}
+{"parent": "NestedLogitAssort.General.case3_bound", "child": "NestedLogitAssort_General_T", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.General.factor12_feasible", "child": "NestedLogitAssort_General_CandGen", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.General.factor12_feasible", "child": "NestedLogitAssort_General_Feas3", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.General.factor12_feasible", "child": "NestedLogitAssort_General_IsOpt4", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.General.factor12_feasible", "child": "NestedLogitAssort_General_IsWeightOrder", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.General.factor12_feasible", "child": "NestedLogitAssort_General_factor12", "via": ["solution", "statement"]}
-{"parent": "NestedLogitAssort.General.factor_two_nest", "child": "NestedLogitAssort_General_Shat", "via": ["statement"]}
-{"parent": "NestedLogitAssort.General.factor_two_nest", "child": "NestedLogitAssort_General_T", "via": ["statement"]}
+{"parent": "NestedLogitAssort.General.factor_two_nest", "child": "NestedLogitAssort_General_Shat", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.General.factor_two_nest", "child": "NestedLogitAssort_General_T", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.General.lemma6_prefix", "child": "NestedLogitAssort_General_Fobj", "via": ["statement"]}
 {"parent": "NestedLogitAssort.General.lemma6_prefix", "child": "NestedLogitAssort_General_prefixVec", "via": ["statement"]}
-{"parent": "NestedLogitAssort.General.lemma9_identity", "child": "NestedLogitAssort_General_T", "via": ["statement"]}
-{"parent": "NestedLogitAssort.General.lemma9_identity", "child": "NestedLogitAssort_General_val10", "via": ["statement"]}
+{"parent": "NestedLogitAssort.General.lemma9_identity", "child": "NestedLogitAssort_General_T", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.General.lemma9_identity", "child": "NestedLogitAssort_General_val10", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.General.shat_mem_collection", "child": "NestedLogitAssort_General_IsWeightOrder", "via": ["statement"]}
 {"parent": "NestedLogitAssort.General.shat_mem_collection", "child": "NestedLogitAssort_General_NK", "via": ["statement"]}
 {"parent": "NestedLogitAssort.General.shat_mem_collection", "child": "NestedLogitAssort_General_Shat", "via": ["statement"]}
-{"parent": "NestedLogitAssort.General.xhat_nonneg", "child": "NestedLogitAssort_General_CandGen", "via": ["statement"]}
-{"parent": "NestedLogitAssort.General.xhat_nonneg", "child": "NestedLogitAssort_General_IsOpt4", "via": ["statement"]}
-{"parent": "NestedLogitAssort.PartialCapture.K_le_Khat", "child": "NestedLogitAssort_PartialCapture_K", "via": ["statement"]}
-{"parent": "NestedLogitAssort.PartialCapture.K_le_Khat", "child": "NestedLogitAssort_PartialCapture_Khat", "via": ["statement"]}
+{"parent": "NestedLogitAssort.General.xhat_nonneg", "child": "NestedLogitAssort_General_CandGen", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.General.xhat_nonneg", "child": "NestedLogitAssort_General_IsOpt4", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.PartialCapture.K_le_Khat", "child": "NestedLogitAssort_PartialCapture_K", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.PartialCapture.K_le_Khat", "child": "NestedLogitAssort_PartialCapture_Khat", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.PartialCapture.case1_bound", "child": "NestedLogitAssort_PartialCapture_Shat", "via": ["statement"]}
 {"parent": "NestedLogitAssort.PartialCapture.case1_bound", "child": "NestedLogitAssort_PartialCapture_T", "via": ["statement"]}
 {"parent": "NestedLogitAssort.PartialCapture.case1_bound", "child": "NestedLogitAssort_PartialCapture_val10", "via": ["statement"]}
@@ -1286,13 +1286,13 @@
 {"parent": "NestedLogitAssort.PartialCapture.factor_two_feasible", "child": "NestedLogitAssort_PartialCapture_Cand", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.PartialCapture.factor_two_feasible", "child": "NestedLogitAssort_PartialCapture_Feas3", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.PartialCapture.factor_two_feasible", "child": "NestedLogitAssort_PartialCapture_IsOpt4", "via": ["solution", "statement"]}
-{"parent": "NestedLogitAssort.PartialCapture.feas3_iff_feas10", "child": "NestedLogitAssort_PartialCapture_Feas10", "via": ["statement"]}
-{"parent": "NestedLogitAssort.PartialCapture.feas3_iff_feas10", "child": "NestedLogitAssort_PartialCapture_Feas3", "via": ["statement"]}
-{"parent": "NestedLogitAssort.PartialCapture.lemma9_identity", "child": "NestedLogitAssort_PartialCapture_T", "via": ["statement"]}
-{"parent": "NestedLogitAssort.PartialCapture.lemma9_identity", "child": "NestedLogitAssort_PartialCapture_val10", "via": ["statement"]}
-{"parent": "NestedLogitAssort.PartialCapture.xhat_nonneg", "child": "NestedLogitAssort_PartialCapture_Cand", "via": ["statement"]}
-{"parent": "NestedLogitAssort.PartialCapture.xhat_nonneg", "child": "NestedLogitAssort_PartialCapture_IsOpt4", "via": ["statement"]}
-{"parent": "NestedLogitAssort.PartialCapture.zhat_at_most_one_fractional", "child": "NestedLogitAssort_PartialCapture_zhat", "via": ["statement"]}
+{"parent": "NestedLogitAssort.PartialCapture.feas3_iff_feas10", "child": "NestedLogitAssort_PartialCapture_Feas10", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.PartialCapture.feas3_iff_feas10", "child": "NestedLogitAssort_PartialCapture_Feas3", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.PartialCapture.lemma9_identity", "child": "NestedLogitAssort_PartialCapture_T", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.PartialCapture.lemma9_identity", "child": "NestedLogitAssort_PartialCapture_val10", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.PartialCapture.xhat_nonneg", "child": "NestedLogitAssort_PartialCapture_Cand", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.PartialCapture.xhat_nonneg", "child": "NestedLogitAssort_PartialCapture_IsOpt4", "via": ["solution", "statement"]}
+{"parent": "NestedLogitAssort.PartialCapture.zhat_at_most_one_fractional", "child": "NestedLogitAssort_PartialCapture_zhat", "via": ["solution", "statement"]}
 {"parent": "NestedLogitAssort.PartialCapture.zhat_optimal", "child": "NestedLogitAssort_PartialCapture_Feas11", "via": ["statement"]}
 {"parent": "NestedLogitAssort.PartialCapture.zhat_optimal", "child": "NestedLogitAssort_PartialCapture_zhat", "via": ["statement"]}
 {"parent": "NestedLogitAssort_DeltaGrid_CandGrid", "child": "NestedLogitAssort_DeltaGrid_Feasible15", "via": ["statement"]}
@@ -1629,7 +1629,7 @@
 {"parent": "NestedSeatAlloc.IntPolicy.condRevenue_one_concave_nonneg_fare", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.condRevenue_one_frozen_formula", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.conditionalRevenue_succ_expected_piecewise", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
-{"parent": "NestedSeatAlloc.IntPolicy.conditionalRevenue_succ_expected_piecewise_prob", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.conditionalRevenue_succ_expected_piecewise_prob", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.conditionalRevenue_succ_piecewise", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.conditional_revenue_dominance_fixed", "child": "NestedSeatAlloc.IntPolicy.three_branch_policy_dominance", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.conditional_revenue_dominance_fixed", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
@@ -1657,13 +1657,13 @@
 {"parent": "NestedSeatAlloc.IntPolicy.corollary1_integrate_conditional_concavity", "child": "condRevenue_eq_integral_prefix_law", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.corollary1_integrate_conditional_concavity", "child": "measurable_prefixRevenueRebuild", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.corollary1_integrate_conditional_concavity", "child": "revenue_integrable_of_seat_model", "via": ["solution"]}
-{"parent": "NestedSeatAlloc.IntPolicy.d9_scalar_cutoff_max_of_concave_subdiff", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.d9_scalar_cutoff_max_of_concave_subdiff", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.eq27_er1_clbi", "child": "NestedSeatAlloc_IntPolicy_CLBI", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.eq27_er1_clbi", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.eq28_eq29_one_sided_derivs", "child": "NestedSeatAlloc_IntPolicy_CLBI", "via": ["statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.eq28_eq29_one_sided_derivs", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.eq30_eventually_below_fare", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
-{"parent": "NestedSeatAlloc.IntPolicy.expRevenue_conditional_integral_bridge", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.expRevenue_conditional_integral_bridge", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.expRevenue_eq_integral_condRevenue", "child": "NestedSeatAlloc.IntPolicy.condRevenue_eq_integral_actual_prefix", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.expRevenue_eq_integral_condRevenue", "child": "NestedSeatAlloc.IntPolicy.integrable_product_prefix_revenue", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.expRevenue_eq_integral_condRevenue", "child": "NestedSeatAlloc.IntPolicy.measurable_prefix_vector", "via": ["solution"]}
@@ -1679,7 +1679,7 @@
 {"parent": "NestedSeatAlloc.IntPolicy.expRevenue_one_concave_nonneg_fare", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.expRevenue_one_concave_nonneg_fare", "child": "concaveOn_of_ae_integral_representation", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.expRevenue_one_concave_nonneg_fare", "child": "revenue_integrable_of_seat_model", "via": ["solution"]}
-{"parent": "NestedSeatAlloc.IntPolicy.expRevenue_one_eq_integral_mul_min", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.expRevenue_one_eq_integral_mul_min", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.expRevenue_one_integral_of_frozen", "child": "NestedSeatAlloc.IntPolicy.condRevenue_one_frozen_formula", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.expRevenue_one_integral_of_frozen", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.expRevenue_one_right_derivative", "child": "NestedSeatAlloc.IntPolicy.eq27_er1_clbi", "via": ["solution"]}
@@ -1701,7 +1701,7 @@
 {"parent": "NestedSeatAlloc.IntPolicy.integrable_product_prefix_revenue", "child": "prefixRevenueRebuild", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.integrable_product_prefix_revenue", "child": "revenue_integrable_of_seat_model", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.integrable_product_prefix_revenue", "child": "revenue_joint_measurable", "via": ["solution"]}
-{"parent": "NestedSeatAlloc.IntPolicy.integrable_truncated_payoff_of_isSeatModel", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.integrable_truncated_payoff_of_isSeatModel", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.integral_expRevenue_mul_next_event_indicator", "child": "NestedSeatAlloc.IntPolicy.revenue_extensional_on_prefix", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.integral_expRevenue_mul_next_event_indicator", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.integral_expRevenue_mul_next_event_indicator", "child": "extendFinitePrefix", "via": ["solution"]}
@@ -1721,7 +1721,7 @@
 {"parent": "NestedSeatAlloc.IntPolicy.revenue_frozen_prefix_rebuild", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.revenue_frozen_prefix_rebuild", "child": "prefixRevenueRebuild", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.revenue_policy_agree_below", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
-{"parent": "NestedSeatAlloc.IntPolicy.revenue_random_integrable_under_seat_model", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.revenue_random_integrable_under_seat_model", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.revenue_succ_eq_atom_tail_pointwise", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.sfinite_prefix_demand_law", "child": "NestedSeatAlloc.IntPolicy.measurable_prefix_vector", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.sfinite_prefix_demand_law", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
@@ -1733,7 +1733,7 @@
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_conditional_concavity_assembly", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_conditional_concavity_base", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_conditional_concavity_step", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
-{"parent": "NestedSeatAlloc.IntPolicy.theorem1_fare_one_nonneg_of_min_increment_data", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.theorem1_fare_one_nonneg_of_min_increment_data", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_global_optimality", "child": "NestedSeatAlloc.IntPolicy.theorem1_global_optimality_assembly", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_global_optimality", "child": "NestedSeatAlloc.IntPolicy.theorem1_global_optimality_base", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_global_optimality", "child": "NestedSeatAlloc.IntPolicy.theorem1_global_optimality_step", "via": ["solution"]}
@@ -1754,11 +1754,11 @@
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_of_first_class_concavity", "child": "NestedSeatAlloc.IntPolicy.corollary1_integrate_conditional_concavity", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_of_first_class_concavity", "child": "NestedSeatAlloc.IntPolicy.theorem1_global_optimality_of_prefix_concavity", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_of_first_class_concavity", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
-{"parent": "NestedSeatAlloc.IntPolicy.theorem1_one_step_expected_revenue_residual_identity", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.theorem1_one_step_expected_revenue_residual_identity", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_optimal_of_conditional_concavity_and_base", "child": "NestedSeatAlloc.IntPolicy.corollary1_integrate_conditional_concavity", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_optimal_of_conditional_concavity_and_base", "child": "NestedSeatAlloc.IntPolicy.theorem1_global_optimality_of_prefix_concavity", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_optimal_of_conditional_concavity_and_base", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
-{"parent": "NestedSeatAlloc.IntPolicy.theorem1_scalar_cutoff_max_of_concave_subdiff", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.theorem1_scalar_cutoff_max_of_concave_subdiff", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_subdiff_condition_optimal", "child": "NestedSeatAlloc.IntPolicy.first_fare_positive_of_subdiff_condition", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_subdiff_condition_optimal", "child": "NestedSeatAlloc.IntPolicy.theorem1_conditional_concavity", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem1_subdiff_condition_optimal", "child": "NestedSeatAlloc.IntPolicy.theorem1_global_optimality", "via": ["solution"]}
@@ -1778,8 +1778,8 @@
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_base_step", "child": "NestedSeatAlloc.IntPolicy.theorem2_base_tail_bound_positive", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_base_step", "child": "NestedSeatAlloc_IntPolicy_CLBI", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_base_step", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
-{"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_extension_step", "child": "NestedSeatAlloc_IntPolicy_CLBI", "via": ["statement"]}
-{"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_extension_step", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_extension_step", "child": "NestedSeatAlloc_IntPolicy_CLBI", "via": ["solution", "statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_extension_step", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_subdiff_policy_exists", "child": "NestedSeatAlloc.IntPolicy.clbi_propagation", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_subdiff_policy_exists", "child": "NestedSeatAlloc.IntPolicy.eq27_er1_clbi", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_subdiff_policy_exists", "child": "NestedSeatAlloc.IntPolicy.theorem2_integer_base_step", "via": ["solution"]}
@@ -1789,8 +1789,8 @@
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_integer_subdiff_policy_exists", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_policy_assembly", "child": "NestedSeatAlloc_IntPolicy_CLBI", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_policy_assembly", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
-{"parent": "NestedSeatAlloc.IntPolicy.theorem2_policy_assembly_with_clbi_invariant", "child": "NestedSeatAlloc_IntPolicy_CLBI", "via": ["statement"]}
-{"parent": "NestedSeatAlloc.IntPolicy.theorem2_policy_assembly_with_clbi_invariant", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.theorem2_policy_assembly_with_clbi_invariant", "child": "NestedSeatAlloc_IntPolicy_CLBI", "via": ["solution", "statement"]}
+{"parent": "NestedSeatAlloc.IntPolicy.theorem2_policy_assembly_with_clbi_invariant", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_prefix_extension_bridge", "child": "NestedSeatAlloc_IntPolicy_CLBI", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_prefix_extension_bridge", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.IntPolicy.theorem2_tail_derivative_bridge", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["solution", "statement"]}
@@ -1798,12 +1798,12 @@
 {"parent": "NestedSeatAlloc.IntPolicy.three_branch_policy_dominance", "child": "NestedSeatAlloc.IntPolicy.clamped_surplus_dominance", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.three_branch_policy_dominance", "child": "NestedSeatAlloc.IntPolicy.three_branch_eq_clamped_allocation", "via": ["solution"]}
 {"parent": "NestedSeatAlloc.IntPolicy.three_branch_policy_dominance", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
-{"parent": "NestedSeatAlloc.ProbCond.corollary1_concave", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["statement"]}
-{"parent": "NestedSeatAlloc.ProbCond.corollary2_right_deriv", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.ProbCond.corollary1_concave", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["solution", "statement"]}
+{"parent": "NestedSeatAlloc.ProbCond.corollary2_right_deriv", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.ProbCond.eq27_er1_one_sided_derivs", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["solution", "statement"]}
-{"parent": "NestedSeatAlloc.ProbCond.lemma1_cond_concave", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["statement"]}
-{"parent": "NestedSeatAlloc.ProbCond.lemma2_cond_right_deriv", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["statement"]}
-{"parent": "NestedSeatAlloc.ProbCond.theorem1_subdiff_condition_optimal", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["statement"]}
+{"parent": "NestedSeatAlloc.ProbCond.lemma1_cond_concave", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["solution", "statement"]}
+{"parent": "NestedSeatAlloc.ProbCond.lemma2_cond_right_deriv", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["solution", "statement"]}
+{"parent": "NestedSeatAlloc.ProbCond.theorem1_subdiff_condition_optimal", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc.ProbCond.theorem3_prob_condition_optimal", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["solution", "statement"]}
 {"parent": "NestedSeatAlloc_IntPolicy_CLBI", "child": "NestedSeatAlloc_IntPolicy_Model", "via": ["statement"]}
 {"parent": "NesterovFB.Rates.eq13_energy_step", "child": "NesterovFB_Rates_Algorithm", "via": ["solution", "statement"]}
@@ -2329,14 +2329,14 @@
 {"parent": "NetworkQuality.PotentialMax.potMax_isNash", "child": "NetworkQuality_PotentialMax_Setting", "via": ["solution", "statement"]}
 {"parent": "NetworkQuality.PotentialMax.proposition_1", "child": "NetworkQuality_PotentialMax_Setting", "via": ["solution", "statement"]}
 {"parent": "NetworkStatements", "child": "ThreeSatStatement", "via": ["statement"]}
-{"parent": "NetworkSumSecure.Solvability.Supplement.lemma_7", "child": "NetworkSumSecure_Solvability_algebra", "via": ["statement"]}
+{"parent": "NetworkSumSecure.Solvability.Supplement.lemma_7", "child": "NetworkSumSecure_Solvability_algebra", "via": ["solution", "statement"]}
 {"parent": "NetworkSumSecure.Solvability.Supplement.theorem_2", "child": "NetworkSumSecure_Solvability_algorithm", "via": ["statement"]}
 {"parent": "NetworkSumSecure.Solvability.Supplement.theorem_4", "child": "NetworkSumSecure_Solvability_Supplement_path_starts", "via": ["statement"]}
 {"parent": "NetworkSumSecure.Solvability.Supplement.theorem_4", "child": "NetworkSumSecure_Solvability_encoding", "via": ["statement"]}
 {"parent": "NetworkSumSecure.Solvability.algorithm_1", "child": "NetworkSumSecure_Solvability_algorithm", "via": ["statement"]}
-{"parent": "NetworkSumSecure.Solvability.lemma_A_1", "child": "NetworkSumSecure_Solvability_algebra", "via": ["statement"]}
+{"parent": "NetworkSumSecure.Solvability.lemma_A_1", "child": "NetworkSumSecure_Solvability_algebra", "via": ["solution", "statement"]}
 {"parent": "NetworkSumSecure.Solvability.theorem_1", "child": "NetworkSumSecure_Solvability_encoding", "via": ["statement"]}
-{"parent": "NetworkSumSecure.Solvability.theorem_5", "child": "NetworkSumSecure_Solvability_algebra", "via": ["statement"]}
+{"parent": "NetworkSumSecure.Solvability.theorem_5", "child": "NetworkSumSecure_Solvability_algebra", "via": ["solution", "statement"]}
 {"parent": "NetworkSumSecure.Solvability.theorem_6", "child": "NetworkSumSecure_Solvability_transformation", "via": ["statement"]}
 {"parent": "NetworkSumSecure_Solvability_Supplement_path_starts", "child": "NetworkSumSecure_Solvability_network", "via": ["statement"]}
 {"parent": "NetworkSumSecure_Solvability_algebra", "child": "NetworkSumSecure_Solvability_encoding", "via": ["statement"]}
@@ -3133,7 +3133,7 @@
 {"parent": "NewtonLCP.Supplement.theorem_7_6", "child": "NewtonLCP_MatrixClasses", "via": ["statement"]}
 {"parent": "NewtonLCP.Supplement.theorem_7_6", "child": "NewtonLCP_Rump", "via": ["statement"]}
 {"parent": "NewtonLCP.Supplement.theorem_7_6", "child": "NewtonLCP_Supplement_Cayley", "via": ["statement"]}
-{"parent": "NewtonLCP.corollary_2_5", "child": "NewtonLCP_MatrixClasses", "via": ["statement"]}
+{"parent": "NewtonLCP.corollary_2_5", "child": "NewtonLCP_MatrixClasses", "via": ["solution", "statement"]}
 {"parent": "NewtonLCP.lemma_4_3", "child": "NewtonLCP_Handicap", "via": ["statement"]}
 {"parent": "NewtonLCP.lemma_4_3", "child": "NewtonLCP_NewtonStep", "via": ["statement"]}
 {"parent": "NewtonLCP.lemma_4_4", "child": "NewtonLCP_Handicap", "via": ["statement"]}
@@ -8851,10 +8851,10 @@
 {"parent": "Node.equiv_symm", "child": "Bdd_Nary", "via": ["solution", "statement"]}
 {"parent": "Node.equiv_symm", "child": "Nary.restrict_const", "via": ["solution"]}
 {"parent": "Node.equiv_symm", "child": "Pointer.equiv_symm", "via": ["solution"]}
-{"parent": "NodeStableProj.Main.app_C_adaptive_composition", "child": "PFRelease_Indist", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.app_C_size_estimate", "child": "NodeStableProj_Main_SizeEstimate", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.app_C_size_estimate", "child": "PFRelease_Indist", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.app_C_size_estimate_order", "child": "NodeStableProj_Main_SizeEstimate", "via": ["statement"]}
+{"parent": "NodeStableProj.Main.app_C_adaptive_composition", "child": "PFRelease_Indist", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.app_C_size_estimate", "child": "NodeStableProj_Main_SizeEstimate", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.app_C_size_estimate", "child": "PFRelease_Indist", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.app_C_size_estimate_order", "child": "NodeStableProj_Main_SizeEstimate", "via": ["solution", "statement"]}
 {"parent": "NodeStableProj.Main.app_C_size_estimate_order", "child": "PFRelease_Indist", "via": ["statement"]}
 {"parent": "NodeStableProj.Main.app_C_size_estimate_order_delta_le_half", "child": "NodeStableProj_Main_SizeEstimate", "via": ["solution", "statement"]}
 {"parent": "NodeStableProj.Main.claim_3_8", "child": "NodeStableProj_Main_Concurrent", "via": ["statement"]}
@@ -8862,8 +8862,8 @@
 {"parent": "NodeStableProj.Main.eq_3", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
 {"parent": "NodeStableProj.Main.lemma_3_3_efficiency", "child": "NodeStableProj_Main_Machine", "via": ["statement"]}
 {"parent": "NodeStableProj.Main.lemma_3_3_efficiency", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.lemma_3_3_projection", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
-{"parent": "NodeStableProj.Main.lemma_3_3_projection", "child": "NodeStableProj_Main_Stability", "via": ["statement"]}
+{"parent": "NodeStableProj.Main.lemma_3_3_projection", "child": "NodeStableProj_Main_Projection", "via": ["solution", "statement"]}
+{"parent": "NodeStableProj.Main.lemma_3_3_projection", "child": "NodeStableProj_Main_Stability", "via": ["solution", "statement"]}
 {"parent": "NodeStableProj.Main.lemma_3_3_simplification", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
 {"parent": "NodeStableProj.Main.lemma_3_3_stability", "child": "NodeStableProj_Main_Projection", "via": ["statement"]}
 {"parent": "NodeStableProj.Main.lemma_3_3_stability", "child": "NodeStableProj_Main_Stability", "via": ["statement"]}
@@ -8908,7 +8908,7 @@
 {"parent": "NoetherianScheme.quasiCompact_of_isNoetherianScheme", "child": "NoetherianScheme_defs", "via": ["solution", "statement"]}
 {"parent": "NoetherianScheme.ringOfIntegers_cyclotomic_infinite", "child": "NoetherianScheme_defs", "via": ["solution", "statement"]}
 {"parent": "NogoodColoring1137.Main.Supplement.binary_csp", "child": "NogoodColoring1137_Main_Supplement_CSPComputation", "via": ["statement"]}
-{"parent": "NogoodColoring1137.Main.connector_forcing", "child": "NogoodColoring1137_Main_Folds", "via": ["statement"]}
+{"parent": "NogoodColoring1137.Main.connector_forcing", "child": "NogoodColoring1137_Main_Folds", "via": ["solution", "statement"]}
 {"parent": "NogoodColoring1137.Main.disjoint_coverage", "child": "NogoodColoring1137_Main_Replay", "via": ["statement"]}
 {"parent": "NogoodColoring1137.Main.domain_reduction", "child": "NogoodColoring1137_Main_DomainEncoding", "via": ["statement"]}
 {"parent": "NogoodColoring1137.Main.fold_patterns", "child": "NogoodColoring1137_Main_Folds", "via": ["statement"]}
@@ -8917,8 +8917,8 @@
 {"parent": "NogoodColoring1137.Main.main_theorem", "child": "NogoodColoring1137_Main_Computation", "via": ["statement"]}
 {"parent": "NogoodColoring1137.Main.nogood_oracle", "child": "NogoodColoring1137_Main_DomainEncoding", "via": ["statement"]}
 {"parent": "NogoodColoring1137.Main.nogood_oracle", "child": "NogoodColoring1137_Main_Folds", "via": ["statement"]}
-{"parent": "NogoodColoring1137.Main.slice_inequality", "child": "NogoodColoring1137_Main_Codes", "via": ["statement"]}
-{"parent": "NogoodColoring1137.Main.sound_updates", "child": "NogoodColoring1137_Main_Codes", "via": ["statement"]}
+{"parent": "NogoodColoring1137.Main.slice_inequality", "child": "NogoodColoring1137_Main_Codes", "via": ["solution", "statement"]}
+{"parent": "NogoodColoring1137.Main.sound_updates", "child": "NogoodColoring1137_Main_Codes", "via": ["solution", "statement"]}
 {"parent": "NogoodColoring1137.Main.task_equivalence", "child": "NogoodColoring1137_Main_Reductions", "via": ["statement"]}
 {"parent": "NogoodColoring1137.Main.two_list_counting", "child": "NogoodColoring1137_Main_TwoListRecursion", "via": ["statement"]}
 {"parent": "NogoodColoring1137_Main_Computation", "child": "IntMul_MultitapeModel", "via": ["statement"]}
@@ -9224,17 +9224,17 @@
 {"parent": "NonStrongConvexGM_QuasiStrong_Model", "child": "NecoaraNG_Chain_Setting", "via": ["statement"]}
 {"parent": "NonadaptiveSFT.Supplement.theorem_32", "child": "NonadaptiveSFT_Machine", "via": ["statement"]}
 {"parent": "NonadaptiveSFT.Supplement.theorem_36", "child": "NonadaptiveSFT_Machine", "via": ["statement"]}
-{"parent": "NonadaptiveSFT.corollary_17", "child": "NonadaptiveSFT_Recovery", "via": ["statement"]}
+{"parent": "NonadaptiveSFT.corollary_17", "child": "NonadaptiveSFT_Recovery", "via": ["solution", "statement"]}
 {"parent": "NonadaptiveSFT.lemma_14", "child": "NonadaptiveSFT_LeastSquares", "via": ["statement"]}
 {"parent": "NonadaptiveSFT.lemma_14", "child": "NonadaptiveSFT_Machine", "via": ["statement"]}
-{"parent": "NonadaptiveSFT.lemma_16", "child": "NonadaptiveSFT_Recovery", "via": ["statement"]}
-{"parent": "NonadaptiveSFT.lemma_20", "child": "NonadaptiveSFT_Recovery", "via": ["statement"]}
-{"parent": "NonadaptiveSFT.lemma_23", "child": "NonadaptiveSFT_Recovery", "via": ["statement"]}
-{"parent": "NonadaptiveSFT.lemma_31", "child": "NonadaptiveSFT_Fourier", "via": ["statement"]}
-{"parent": "NonadaptiveSFT.lemma_5", "child": "NonadaptiveSFT_Fourier", "via": ["statement"]}
+{"parent": "NonadaptiveSFT.lemma_16", "child": "NonadaptiveSFT_Recovery", "via": ["solution", "statement"]}
+{"parent": "NonadaptiveSFT.lemma_20", "child": "NonadaptiveSFT_Recovery", "via": ["solution", "statement"]}
+{"parent": "NonadaptiveSFT.lemma_23", "child": "NonadaptiveSFT_Recovery", "via": ["solution", "statement"]}
+{"parent": "NonadaptiveSFT.lemma_31", "child": "NonadaptiveSFT_Fourier", "via": ["solution", "statement"]}
+{"parent": "NonadaptiveSFT.lemma_5", "child": "NonadaptiveSFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "NonadaptiveSFT.proposition_13", "child": "NonadaptiveSFT_Machine", "via": ["statement"]}
-{"parent": "NonadaptiveSFT.proposition_8", "child": "NonadaptiveSFT_Subgroups", "via": ["statement"]}
-{"parent": "NonadaptiveSFT.proposition_9", "child": "NonadaptiveSFT_Subgroups", "via": ["statement"]}
+{"parent": "NonadaptiveSFT.proposition_8", "child": "NonadaptiveSFT_Subgroups", "via": ["solution", "statement"]}
+{"parent": "NonadaptiveSFT.proposition_9", "child": "NonadaptiveSFT_Subgroups", "via": ["solution", "statement"]}
 {"parent": "NonadaptiveSFT.theorem_1", "child": "NonadaptiveSFT_Machine", "via": ["statement"]}
 {"parent": "NonadaptiveSFT.theorem_15", "child": "NonadaptiveSFT_Machine", "via": ["statement"]}
 {"parent": "NonadaptiveSFT_LeastSquares", "child": "NonadaptiveSFT_Fourier", "via": ["statement"]}

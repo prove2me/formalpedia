@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_93.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_adelic_function_ext
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.adelic_function_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T12:04:33.557231+00:00
 -- url     : https://prove2.me/theorems/969376f6-5322-49bb-87f8-2864cf352e96

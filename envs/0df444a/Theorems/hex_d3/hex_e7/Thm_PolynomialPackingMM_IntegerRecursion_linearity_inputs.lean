@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e7.Thm_PolynomialPackingMM_IntegerRecursion_linearity_inputs
 -- name    : PolynomialPackingMM.IntegerRecursion.linearity_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:05:51.686877+00:00
 -- url     : https://prove2.me/theorems/d3e7ee98-6f12-409c-9655-be375bda9ec4

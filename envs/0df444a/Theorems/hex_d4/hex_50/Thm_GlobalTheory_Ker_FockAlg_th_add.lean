@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_50.Thm_GlobalTheory_Ker_FockAlg_th_add
 -- name    : GlobalTheory.Ker.FockAlg.th_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:40:43.022133+00:00
 -- url     : https://prove2.me/theorems/d4505920-6013-5a37-8640-a80e027341ce

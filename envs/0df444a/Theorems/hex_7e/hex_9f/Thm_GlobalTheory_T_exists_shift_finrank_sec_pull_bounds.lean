@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9f.Thm_GlobalTheory_T_exists_shift_finrank_sec_pull_bounds
 -- name    : GlobalTheory.T.exists_shift_finrank_sec_pull_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T16:35:40.135037+00:00
 -- url     : https://prove2.me/theorems/7e9f6592-7c07-5ab6-9151-6c2f9cc48f6a

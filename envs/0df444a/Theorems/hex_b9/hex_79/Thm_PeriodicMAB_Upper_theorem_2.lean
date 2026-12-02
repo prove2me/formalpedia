@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_79.Thm_PeriodicMAB_Upper_theorem_2
 -- name    : PeriodicMAB.Upper.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:00.578568+00:00
 -- url     : https://prove2.me/theorems/b979844f-3eb9-4d0c-8a81-b996bc855d1d

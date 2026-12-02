@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8e.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_ZeroLinearity_zz_sameSum
 -- name    : ReciprocityTheory.ChartRestriction.G.Out.TLinPf.ZeroLinearity.zz_sameSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:40:52.585363+00:00
 -- url     : https://prove2.me/theorems/188e91fc-b6a1-4197-9db5-1d366fa232b7

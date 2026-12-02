@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8b.Thm_GlobalTheory_OscPairDer_derForm_X_inl
 -- name    : GlobalTheory.OscPairDer.derForm_X_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T01:08:05.156559+00:00
 -- url     : https://prove2.me/theorems/578b2a24-d37e-598f-b6ab-5a7c2aeda82c

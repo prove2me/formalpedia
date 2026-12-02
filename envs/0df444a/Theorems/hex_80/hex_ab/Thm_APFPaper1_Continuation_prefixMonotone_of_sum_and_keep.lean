@@ -7,9 +7,7 @@
 -- title:
 --   SUM and KEEP imply prefix-monotone bills
 -- statement:
---   Assume each whole-word bill is the finite sum of its kept nonnegative record costs and every appended fragment preserves those records. Every prefix bill is at most the whole-word bill.
---
---   The whole-word bill is calibration(resource(word)); SUM is a finite sum over kept records, not additivity over fragments or equality with the original A2 distinction-cost sum. The author ruling records readings, changes no FOUNDATION_INPUTS, and leaves the hypotheses in Lean. No physical realization or unconditional C1/C3/W-her is certified. KEEP and AFTER are quantified over all typed words/fragments, without an admitted-execution guard. The author call says admitted steps; the Lean hypothesis is stronger and stays explicit. AFTER is a structural record inclusion, stronger than the numerical bill inequality. CAPACITY is also separate and compares source to intermediate context budgets along every typed word. No Max or additive-fragment-load assumption is present.
+--   Suppose each word's calibrated bill is the sum of nonnegative prices over the records it keeps, and appending a fragment preserves the earlier kept set. Then each prefix bills at most the whole word. On the original RecordBill data, each distinct record costs the starting context's positive price ε(g). The fragment union retains the prefix's records at that same billing context, even when the word ends elsewhere.
 -- source:
 --   C:\Users\brook\My Drive\__APF Library\Artifacts_2026-11-14_session\astra\sib_v58_publication\source\Theorems\Thm_APFPaper1_Cont_prefix_from_sum_and_keep.lean:94
 

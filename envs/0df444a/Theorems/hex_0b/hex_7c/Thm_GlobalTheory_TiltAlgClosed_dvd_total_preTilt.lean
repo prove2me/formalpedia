@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_7c.Thm_GlobalTheory_TiltAlgClosed_dvd_total_preTilt
 -- name    : GlobalTheory.TiltAlgClosed.dvd_total_preTilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T17:40:37.713844+00:00
 -- url     : https://prove2.me/theorems/0b7c7ba0-3ada-4611-8faa-d634d382a90d

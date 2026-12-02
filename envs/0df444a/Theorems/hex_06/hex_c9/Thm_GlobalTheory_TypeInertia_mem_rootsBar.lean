@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c9.Thm_GlobalTheory_TypeInertia_mem_rootsBar
 -- name    : GlobalTheory.TypeInertia.mem_rootsBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:37:52.352733+00:00
 -- url     : https://prove2.me/theorems/06c9ea83-74b9-4e7d-9635-338acd4f3410

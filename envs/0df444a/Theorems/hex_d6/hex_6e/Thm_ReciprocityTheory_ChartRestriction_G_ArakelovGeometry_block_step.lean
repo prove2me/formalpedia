@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_6e.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_block_step
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.block_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:02:37.615772+00:00
 -- url     : https://prove2.me/theorems/d66ef268-e58c-50d7-b566-25cf7c5b93c3

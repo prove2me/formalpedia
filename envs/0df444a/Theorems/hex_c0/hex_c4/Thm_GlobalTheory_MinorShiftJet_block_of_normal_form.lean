@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c4.Thm_GlobalTheory_MinorShiftJet_block_of_normal_form
 -- name    : GlobalTheory.MinorShiftJet.block_of_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:13:09.798649+00:00
 -- url     : https://prove2.me/theorems/c0c404b5-2ae7-56ae-81f0-cd24d6f623f0

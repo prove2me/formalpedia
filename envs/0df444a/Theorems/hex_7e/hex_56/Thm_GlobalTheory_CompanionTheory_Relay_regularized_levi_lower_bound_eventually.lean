@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_56.Thm_GlobalTheory_CompanionTheory_Relay_regularized_levi_lower_bound_eventually
 -- name    : GlobalTheory.CompanionTheory.Relay.regularized_levi_lower_bound_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T16:00:31.520731+00:00
 -- url     : https://prove2.me/theorems/7e56e1ca-d5ff-52b9-b085-185774bdd08a

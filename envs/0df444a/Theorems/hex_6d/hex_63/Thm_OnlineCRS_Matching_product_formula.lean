@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_63.Thm_OnlineCRS_Matching_product_formula
 -- name    : OnlineCRS.Matching.product_formula
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:23:28.458402+00:00
 -- url     : https://prove2.me/theorems/6d6361cb-fec4-43da-8c2e-b273fd8a0c0a

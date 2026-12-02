@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d4.Thm_Formalism_MainNotions_G_stability_of_trivial_stabilisers
 -- name    : Formalism.MainNotions.G.stability_of_trivial_stabilisers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:24:06.479588+00:00
 -- url     : https://prove2.me/theorems/bdd41d51-eb01-5f78-ab5c-6d70a23fc996

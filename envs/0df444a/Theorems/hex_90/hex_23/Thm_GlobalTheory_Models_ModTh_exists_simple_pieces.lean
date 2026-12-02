@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_23.Thm_GlobalTheory_Models_ModTh_exists_simple_pieces
 -- name    : GlobalTheory.Models.ModTh.exists_simple_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T13:46:12.23357+00:00
 -- url     : https://prove2.me/theorems/902359f6-8f7b-4b3b-8d46-064b3abb70de

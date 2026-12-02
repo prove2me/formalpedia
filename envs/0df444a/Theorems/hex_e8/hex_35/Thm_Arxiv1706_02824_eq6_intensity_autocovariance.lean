@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_35.Thm_Arxiv1706_02824_eq6_intensity_autocovariance
 -- name    : Arxiv1706_02824.eq6_intensity_autocovariance
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T00:48:45.620291+00:00
 -- url     : https://prove2.me/theorems/e8357c73-d6b1-4efa-a41f-132afe54bebb

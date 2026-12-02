@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_39.Thm_NestedSeatAlloc_IntPolicy_conditionalRevenue_succ_expected_piecewise_prob
 -- name    : NestedSeatAlloc.IntPolicy.conditionalRevenue_succ_expected_piecewise_prob
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-08T03:45:57.056982+00:00
 -- url     : https://prove2.me/theorems/8f39e977-ede7-449c-99b4-7daca1276c25

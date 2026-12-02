@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_7a.Thm_Formalism_FourierDecayAlt_P_PBI_chartCoefficient_apply
 -- name    : Formalism.FourierDecayAlt.P.PBI.chartCoefficient_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:37:11.525278+00:00
 -- url     : https://prove2.me/theorems/427a9452-f5f0-5a42-b33d-ec5b27ae9f37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d0.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_EigB_e_mem_loc_adm
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.EigB.e_mem_loc_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T20:25:55.707797+00:00
 -- url     : https://prove2.me/theorems/88d08b82-dc47-5851-9add-74f13bb92265

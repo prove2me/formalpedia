@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ac.Thm_Formalism_CohomologicalDescent_LC_good_swap_exists
 -- name    : Formalism.CohomologicalDescent.LC.good_swap_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:28:48.977668+00:00
 -- url     : https://prove2.me/theorems/30ac3666-43fd-5eeb-b092-e2403fad8a96

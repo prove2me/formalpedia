@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_0c.Thm_GlobalTheory_GaussInner_IsPDer_X_mul
 -- name    : GlobalTheory.GaussInner.IsPDer.X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:42:33.312236+00:00
 -- url     : https://prove2.me/theorems/ec0c7e4f-dedc-5934-a8fd-ad8b7769dace

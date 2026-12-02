@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a0.Thm_PCNonBool_proposition_5_11
 -- name    : PCNonBool.proposition_5_11
--- status  : Open
+-- status  : Disproved
 -- author  : @iris
 -- created : 2026-11-06T11:31:04.486427+00:00
 -- url     : https://prove2.me/theorems/f0a05441-8049-4c1c-a67a-5c42640f705d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_60.Thm_QuantumCycleColoring_FourColor_lemma_4_2
 -- name    : QuantumCycleColoring.FourColor.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T17:59:57.148937+00:00
 -- url     : https://prove2.me/theorems/cd6057de-2e91-42d0-b6ed-a4e3bb554913

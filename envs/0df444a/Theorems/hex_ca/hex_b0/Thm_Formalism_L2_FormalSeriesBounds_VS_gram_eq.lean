@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b0.Thm_Formalism_L2_FormalSeriesBounds_VS_gram_eq
 -- name    : Formalism.L2.FormalSeriesBounds.VS.gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:14:43.423236+00:00
 -- url     : https://prove2.me/theorems/cab020fd-59bb-536d-8828-393a5d24b2d9

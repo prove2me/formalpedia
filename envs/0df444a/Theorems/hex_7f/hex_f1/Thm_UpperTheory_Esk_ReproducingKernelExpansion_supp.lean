@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f1.Thm_UpperTheory_Esk_ReproducingKernelExpansion_supp
 -- name    : UpperTheory.Esk.ReproducingKernelExpansion.supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:44:10.849632+00:00
 -- url     : https://prove2.me/theorems/7ff196c1-f07b-4032-bffc-f278970a3813

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ec.Thm_Formalism_IndefR_Fin_U1_mkE_cP_cQ
 -- name    : Formalism.IndefR.Fin.U1.mkE_cP_cQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T13:07:54.717343+00:00
 -- url     : https://prove2.me/theorems/e7ec0784-6378-5551-8e84-b0ef56ae5c61

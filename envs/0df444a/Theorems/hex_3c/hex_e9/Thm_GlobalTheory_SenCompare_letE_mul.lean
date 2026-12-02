@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e9.Thm_GlobalTheory_SenCompare_letE_mul
 -- name    : GlobalTheory.SenCompare.letE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:11:15.955205+00:00
 -- url     : https://prove2.me/theorems/3ce97a17-59a7-5d40-b1f3-000f0ff943b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_94.Thm_Formalism_L2_FormalSeriesBounds_MulLFrob_jac_mulL
 -- name    : Formalism.L2.FormalSeriesBounds.MulLFrob.jac_mulL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:14:35.97706+00:00
 -- url     : https://prove2.me/theorems/02949881-538e-5d52-9d3e-4dd871901d39

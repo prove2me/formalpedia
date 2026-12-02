@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e2.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_multi_diamond_of_group_elem
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.multi_diamond_of_group_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:26:21.985368+00:00
 -- url     : https://prove2.me/theorems/47e2c449-e006-5391-916d-1f52954703c7

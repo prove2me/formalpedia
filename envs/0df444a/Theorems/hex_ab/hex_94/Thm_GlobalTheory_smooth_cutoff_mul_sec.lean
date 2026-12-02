@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_94.Thm_GlobalTheory_smooth_cutoff_mul_sec
 -- name    : GlobalTheory.smooth_cutoff_mul_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:44:32.819163+00:00
 -- url     : https://prove2.me/theorems/ab94eeba-3fa2-47cd-90de-bd57c475bb91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_dc.Thm_LefebvreVariations_gw_extinction_least_root
 -- name    : LefebvreVariations.gw_extinction_least_root
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:48:25.997305+00:00
 -- url     : https://prove2.me/theorems/c2dc013b-8fff-4d06-a5d8-6ed330c65c05

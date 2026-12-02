@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ce.Thm_GlobalTheory_CompanionTheory_Ar_Giv_pieceDegree
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.pieceDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:34:15.569455+00:00
 -- url     : https://prove2.me/theorems/d8ce1f68-d5bd-5b3b-afe6-37c790ac3388

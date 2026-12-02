@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e4.Thm_Formalism_RepresentationBoundsCohomology_SplitClassesAll_srcNB
 -- name    : Formalism.RepresentationBoundsCohomology.SplitClassesAll.srcNB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T21:08:18.957419+00:00
 -- url     : https://prove2.me/theorems/1ae4aa4e-ff48-5ddd-97ab-8cbfa894632c

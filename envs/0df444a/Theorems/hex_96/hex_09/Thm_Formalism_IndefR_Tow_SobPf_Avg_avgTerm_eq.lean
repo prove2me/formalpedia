@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_09.Thm_Formalism_IndefR_Tow_SobPf_Avg_avgTerm_eq
 -- name    : Formalism.IndefR.Tow.SobPf.Avg.avgTerm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:31:39.076987+00:00
 -- url     : https://prove2.me/theorems/96092dcf-1b3b-5946-b0ba-46d5ba4097e8

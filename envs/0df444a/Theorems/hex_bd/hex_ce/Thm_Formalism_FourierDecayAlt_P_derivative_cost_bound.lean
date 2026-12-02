@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ce.Thm_Formalism_FourierDecayAlt_P_derivative_cost_bound
 -- name    : Formalism.FourierDecayAlt.P.derivative_cost_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T17:13:09.179073+00:00
 -- url     : https://prove2.me/theorems/bdce71ee-81f1-45ab-8381-4dc334ceb6d3

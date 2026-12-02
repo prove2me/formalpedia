@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_01.Thm_GlobalTheory_WildChar_pow_sub_lt
 -- name    : GlobalTheory.WildChar.pow_sub_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:54:35.921487+00:00
 -- url     : https://prove2.me/theorems/010130ee-71c6-5dc2-8fd6-a6bf314088aa

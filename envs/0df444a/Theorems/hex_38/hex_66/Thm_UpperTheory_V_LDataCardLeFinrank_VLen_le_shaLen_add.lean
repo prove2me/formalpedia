@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_66.Thm_UpperTheory_V_LDataCardLeFinrank_VLen_le_shaLen_add
 -- name    : UpperTheory.V.LDataCardLeFinrank.VLen_le_shaLen_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:22:18.371148+00:00
 -- url     : https://prove2.me/theorems/3866bcf6-70e4-55e5-a496-f07507fb05f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_56.Thm_GlobalTheory_SUChartSection_yF_hasStrictFDerivAt
 -- name    : GlobalTheory.SUChartSection.yF_hasStrictFDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T11:04:33.779516+00:00
 -- url     : https://prove2.me/theorems/ff56aa42-fd73-4c3f-a412-f6fee7dec115

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3f.Thm_ne_zero_of_not_min
 -- name    : ne_zero_of_not_min
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-20T12:15:05.876355+00:00
 -- url     : https://prove2.me/theorems/313f60ea-c0c5-4829-8721-7e751cd932d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_62.Thm_UpperTheory_Esk_s_KapSum
 -- name    : UpperTheory.Esk.s_KapSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:30:54.77502+00:00
 -- url     : https://prove2.me/theorems/f76261fd-f662-581c-8e76-4d92190aebef

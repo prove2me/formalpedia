@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6c.Thm_HumanAIComp_Bound_retained_coupling
 -- name    : HumanAIComp.Bound.retained_coupling
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-24T04:37:36.208146+00:00
 -- url     : https://prove2.me/theorems/506caac0-2e48-47b4-9d6a-c0274a4ca681

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_37.Thm_QAlgorithms_Papers_Independent_Intakethird100_P39_traceFidelity_frobenius
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P39.traceFidelity_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:45:08.884571+00:00
 -- url     : https://prove2.me/theorems/bc37abe7-5b3b-4dfe-93cc-5f843bde85cd

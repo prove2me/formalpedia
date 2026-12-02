@@ -89886,9 +89886,9 @@
 {"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_13_1", "child": "WeightedSetCoverWorstCase_Dynamic_Algorithm", "via": ["statement"]}
 {"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_13_1", "child": "WeightedSetCoverWorstCase_Dynamic_Machine", "via": ["statement"]}
 {"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_13_1", "child": "WeightedSetCoverWorstCase_Dynamic_Problem", "via": ["statement"]}
-{"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_6_2", "child": "DynSetCover_Instance", "via": ["statement"]}
-{"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_6_2", "child": "WeightedSetCoverWorstCase_Dynamic_HPC", "via": ["statement"]}
-{"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_6_2", "child": "WeightedSetCoverWorstCase_Dynamic_Problem", "via": ["statement"]}
+{"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_6_2", "child": "DynSetCover_Instance", "via": ["solution", "statement"]}
+{"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_6_2", "child": "WeightedSetCoverWorstCase_Dynamic_HPC", "via": ["solution", "statement"]}
+{"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_6_2", "child": "WeightedSetCoverWorstCase_Dynamic_Problem", "via": ["solution", "statement"]}
 {"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_7_3", "child": "DynSetCover_Instance", "via": ["statement"]}
 {"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_7_3", "child": "WeightedSetCoverWorstCase_Dynamic_Algorithm", "via": ["statement"]}
 {"parent": "WeightedSetCoverWorstCase.Dynamic.lemma_7_3", "child": "WeightedSetCoverWorstCase_Dynamic_Analysis", "via": ["statement"]}
@@ -94990,7 +94990,7 @@
 {"parent": "WilliamsonShmoys.WilliamsonShmoys_planar_graph_edge_extension__p2m_126bf562_f451_4e0b_b87e_ef5c21746e7b_a6", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.add_edge_between_nonreachable_vertices", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
 {"parent": "WilliamsonShmoys.add_edge_between_unreachable_vertices__p2m_32d05c5b_cefc_47fd_9e95_8882d3153e81_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.add_edge_between_unreachable_vertices_preserving_planar_drawing_34a43dbc_488e_44ec_bac5_5fafefe41c67", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.add_edge_between_unreachable_vertices_preserving_planar_drawing_34a43dbc_488e_44ec_bac5_5fafefe41c67", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.add_one_edge_subgraph__p2m_f10e52ed_7e34_4f15_bfd4_3ce6b850e38c_a2", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.addable_bridge_gives_strict_planar_supergraph__p2m_6953b2d1_377a_4f12_a204_4d1226429a63_a1", "child": "WilliamsonShmoys.bridge_augmented_graph_has_planar_drawing__p2m_6d41a7cc_0330_45c8_a22c_836a8a445d01_a1", "via": ["solution"]}
 {"parent": "WilliamsonShmoys.addable_bridge_gives_strict_planar_supergraph__p2m_6953b2d1_377a_4f12_a204_4d1226429a63_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}

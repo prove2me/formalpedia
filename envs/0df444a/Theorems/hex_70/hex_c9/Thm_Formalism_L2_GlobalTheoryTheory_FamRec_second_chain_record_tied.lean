@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c9.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_second_chain_record_tied
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.second_chain_record_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:34:27.662313+00:00
 -- url     : https://prove2.me/theorems/70c9d78b-7eed-5508-ac5c-a1a1e05013df

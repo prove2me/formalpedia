@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9b.Thm_QueueBandit_QUCB_lemma_17
 -- name    : QueueBandit.QUCB.lemma_17
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:40:32.079011+00:00
 -- url     : https://prove2.me/theorems/769bed77-5bd1-47c7-b851-8cfd4b440fd6

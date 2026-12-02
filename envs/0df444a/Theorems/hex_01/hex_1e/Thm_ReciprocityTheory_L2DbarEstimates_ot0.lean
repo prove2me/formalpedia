@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1e.Thm_ReciprocityTheory_L2DbarEstimates_ot0
 -- name    : ReciprocityTheory.L2DbarEstimates.ot0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:39:43.607708+00:00
 -- url     : https://prove2.me/theorems/011ea5bb-e4a7-50fc-9b87-ebd8c7358e9c

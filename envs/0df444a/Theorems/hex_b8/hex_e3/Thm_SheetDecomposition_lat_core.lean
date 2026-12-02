@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e3.Thm_SheetDecomposition_lat_core
 -- name    : SheetDecomposition.lat_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T23:27:41.414172+00:00
 -- url     : https://prove2.me/theorems/b8e3a3fd-eae0-5f3b-8531-b4c639f0afe7

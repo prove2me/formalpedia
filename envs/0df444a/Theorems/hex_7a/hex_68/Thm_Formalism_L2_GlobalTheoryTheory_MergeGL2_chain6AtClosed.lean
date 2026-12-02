@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_68.Thm_Formalism_L2_GlobalTheoryTheory_MergeGL2_chain6AtClosed
 -- name    : Formalism.L2.GlobalTheoryTheory.MergeGL2.chain6AtClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:34:35.87106+00:00
 -- url     : https://prove2.me/theorems/7a68dd2d-5484-4322-aee2-b686714e3f1a

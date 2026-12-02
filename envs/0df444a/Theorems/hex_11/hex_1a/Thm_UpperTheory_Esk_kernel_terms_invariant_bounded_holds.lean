@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1a.Thm_UpperTheory_Esk_kernel_terms_invariant_bounded_holds
 -- name    : UpperTheory.Esk.kernel_terms_invariant_bounded_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:30:51.116657+00:00
 -- url     : https://prove2.me/theorems/111ad743-d0ed-50f4-8d6c-391de55b0cd7

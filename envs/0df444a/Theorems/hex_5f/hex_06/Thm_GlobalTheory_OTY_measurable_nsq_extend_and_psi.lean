@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_06.Thm_GlobalTheory_OTY_measurable_nsq_extend_and_psi
 -- name    : GlobalTheory.OTY.measurable_nsq_extend_and_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:03:52.78814+00:00
 -- url     : https://prove2.me/theorems/5f06db1b-8686-53c8-b89a-375a0ed5a60b

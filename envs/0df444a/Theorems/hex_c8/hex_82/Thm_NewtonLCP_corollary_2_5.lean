@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_82.Thm_NewtonLCP_corollary_2_5
 -- name    : NewtonLCP.corollary_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:28:42.589536+00:00
 -- url     : https://prove2.me/theorems/c882000e-3a5b-4d54-8bd8-6d24ccddb64f

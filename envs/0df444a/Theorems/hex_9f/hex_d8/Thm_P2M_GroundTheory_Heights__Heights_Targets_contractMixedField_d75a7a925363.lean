@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_Targets_contractMixedField_d75a7a925363
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_contractMixedField_d75a7a925363
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T13:42:17.858899+00:00
 -- url     : https://prove2.me/theorems/9fd8ca32-2dab-5233-8a7f-0221ad7de5d5

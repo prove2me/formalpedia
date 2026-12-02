@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_54.Thm_LevelTowerAlt_tied_regularization_asymptotic
 -- name    : LevelTowerAlt.tied_regularization_asymptotic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T15:43:51.123772+00:00
 -- url     : https://prove2.me/theorems/795492b0-d676-5d24-8693-08001a33d01a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_80.Thm_PositivityTheory_UnitarySelfGeneration_tw_g_padic
 -- name    : PositivityTheory.UnitarySelfGeneration.tw_g_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T23:51:24.316809+00:00
 -- url     : https://prove2.me/theorems/49805c52-8e54-4c65-afe2-3abaca6f3711

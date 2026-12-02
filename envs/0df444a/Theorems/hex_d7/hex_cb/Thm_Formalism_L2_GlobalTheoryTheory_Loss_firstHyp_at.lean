@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cb.Thm_Formalism_L2_GlobalTheoryTheory_Loss_firstHyp_at
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.firstHyp_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:07:55.703799+00:00
 -- url     : https://prove2.me/theorems/d7cba9bf-258e-5303-bd71-cf0b9f11a9b8

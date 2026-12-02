@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f1.Thm_GlobalTheory_T_uniformiser_product_type_primes
 -- name    : GlobalTheory.T.uniformiser_product_type_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:53:37.409643+00:00
 -- url     : https://prove2.me/theorems/13f172c0-5d6c-5417-a48e-c9d2a6ce411b

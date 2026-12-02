@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b9.Thm_GlobalTheory_RowsCount_D_eq_finrank_HHX
 -- name    : GlobalTheory.RowsCount.D_eq_finrank_HHX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T19:56:21.624425+00:00
 -- url     : https://prove2.me/theorems/c4b9b9c0-fef6-530c-9451-46cb7ebeae85

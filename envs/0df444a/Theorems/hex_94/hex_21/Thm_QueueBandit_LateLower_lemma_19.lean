@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_21.Thm_QueueBandit_LateLower_lemma_19
 -- name    : QueueBandit.LateLower.lemma_19
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:39:59.532532+00:00
 -- url     : https://prove2.me/theorems/94217d9e-abc2-4236-8626-59569f5a6750

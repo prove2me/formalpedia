@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e3.Thm_GIGnBounds_Tail_theorem_2
 -- name    : GIGnBounds.Tail.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:22:19.839809+00:00
 -- url     : https://prove2.me/theorems/80e3003c-60a6-469b-981e-97512bacef70

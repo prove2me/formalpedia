@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ff.Thm_ComplexityUnpred_Catalytic_observation_4_15
 -- name    : ComplexityUnpred.Catalytic.observation_4_15
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T17:04:32.584939+00:00
 -- url     : https://prove2.me/theorems/faffcd27-37b3-4122-80a9-be8b54430a7f

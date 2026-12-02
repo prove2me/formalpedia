@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_68.Thm_Formalism_L2_DIV_isSplitSet_of_typeDatum
 -- name    : Formalism.L2.DIV.isSplitSet_of_typeDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:29:48.203135+00:00
 -- url     : https://prove2.me/theorems/25688f39-083e-504f-8140-296dd39b599a

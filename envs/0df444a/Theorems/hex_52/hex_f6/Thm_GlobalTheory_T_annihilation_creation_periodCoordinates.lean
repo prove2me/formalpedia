@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f6.Thm_GlobalTheory_T_annihilation_creation_periodCoordinates
 -- name    : GlobalTheory.T.annihilation_creation_periodCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:52:56.0575+00:00
 -- url     : https://prove2.me/theorems/52f6d391-27aa-5aaa-b3cc-b945f34060a2

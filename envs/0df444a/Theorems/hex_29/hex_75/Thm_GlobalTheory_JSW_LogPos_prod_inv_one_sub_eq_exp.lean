@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_75.Thm_GlobalTheory_JSW_LogPos_prod_inv_one_sub_eq_exp
 -- name    : GlobalTheory.JSW.LogPos.prod_inv_one_sub_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T17:48:11.201575+00:00
 -- url     : https://prove2.me/theorems/2975951c-c28c-5a46-adcd-3488ec4ed134

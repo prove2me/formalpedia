@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_85.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_lemGB_q_unit
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.lemGB_q_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:22:57.989261+00:00
 -- url     : https://prove2.me/theorems/938510b5-2af0-4d1f-bdec-25ee7a6f3c83

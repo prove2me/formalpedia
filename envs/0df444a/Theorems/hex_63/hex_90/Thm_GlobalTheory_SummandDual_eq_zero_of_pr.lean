@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_90.Thm_GlobalTheory_SummandDual_eq_zero_of_pr
 -- name    : GlobalTheory.SummandDual.eq_zero_of_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:28:40.16508+00:00
 -- url     : https://prove2.me/theorems/6390786e-21cf-454d-8bcb-80c8f145fb58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d3.Thm_GuanQinQDP_Restricted_Supplement_unrestricted_composition
 -- name    : GuanQinQDP.Restricted.Supplement.unrestricted_composition
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T12:37:08.386492+00:00
 -- url     : https://prove2.me/theorems/48d38a5b-e636-47b8-b991-2aefbdf58042

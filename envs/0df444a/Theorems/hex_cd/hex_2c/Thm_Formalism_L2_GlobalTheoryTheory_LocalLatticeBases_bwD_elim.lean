@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2c.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwD_elim
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwD_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:01:04.544127+00:00
 -- url     : https://prove2.me/theorems/cd2ca862-1ef0-50e3-ad69-a374ffb85ff2

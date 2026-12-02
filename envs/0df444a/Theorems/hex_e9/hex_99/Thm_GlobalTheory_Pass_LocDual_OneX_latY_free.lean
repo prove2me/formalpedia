@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_99.Thm_GlobalTheory_Pass_LocDual_OneX_latY_free
 -- name    : GlobalTheory.Pass.LocDual.OneX.latY_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:13:46.234212+00:00
 -- url     : https://prove2.me/theorems/e999e467-1a0c-55c3-b5c4-dfe04eceafa5

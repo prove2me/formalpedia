@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ec.Thm_PIW_AdelClassFin_adelClassFin_of_open
 -- name    : PIW.AdelClassFin.adelClassFin_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T05:48:34.900402+00:00
 -- url     : https://prove2.me/theorems/f9ec130a-bb7e-4651-9b0f-454d2047bdaa

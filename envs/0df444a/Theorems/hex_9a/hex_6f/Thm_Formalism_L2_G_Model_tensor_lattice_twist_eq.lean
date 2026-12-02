@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6f.Thm_Formalism_L2_G_Model_tensor_lattice_twist_eq
 -- name    : Formalism.L2.G.Model.tensor_lattice_twist_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:39:26.529048+00:00
 -- url     : https://prove2.me/theorems/9a6fc817-8f69-4e9d-b8f5-aef67c9a3968

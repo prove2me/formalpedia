@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b7.Thm_HardCoreBochner_eq_4
 -- name    : HardCoreBochner.eq_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:32:28.741028+00:00
 -- url     : https://prove2.me/theorems/9bb757e1-670a-411d-888e-105150126546

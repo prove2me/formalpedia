@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_73.Thm_GlobalTheory_UnramDisjoint_linearIndependent_Kur
 -- name    : GlobalTheory.UnramDisjoint.linearIndependent_Kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T23:19:52.917883+00:00
 -- url     : https://prove2.me/theorems/b1739468-33a8-46b8-aece-e1ea4a0bed71

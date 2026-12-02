@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6c.Thm_P2M_Formalism_L2_S_Pv_Mom_momF__of_gap_742c553f53f6
 -- name    : P2M_Formalism_L2_S_Pv_Mom_momF__of_gap_742c553f53f6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:20:13.799868+00:00
 -- url     : https://prove2.me/theorems/506c649e-47de-5ed4-9440-bc5a125672eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_56.Thm_Formalism_MainNotions_TwistedPlaces_export_bound_of_admissible
 -- name    : Formalism.MainNotions.TwistedPlaces.export_bound_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T15:49:24.290686+00:00
 -- url     : https://prove2.me/theorems/2f56565f-2701-5c43-86e8-30a36cb4a6f8

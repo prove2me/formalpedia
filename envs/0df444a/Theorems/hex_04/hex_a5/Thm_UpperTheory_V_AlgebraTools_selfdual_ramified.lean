@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a5.Thm_UpperTheory_V_AlgebraTools_selfdual_ramified
 -- name    : UpperTheory.V.AlgebraTools.selfdual_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T02:28:38.262765+00:00
 -- url     : https://prove2.me/theorems/04a5af9d-8396-479e-8ca9-efd1e684b0f4

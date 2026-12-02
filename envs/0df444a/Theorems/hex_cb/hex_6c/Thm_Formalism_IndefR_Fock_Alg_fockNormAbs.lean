@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6c.Thm_Formalism_IndefR_Fock_Alg_fockNormAbs
 -- name    : Formalism.IndefR.Fock.Alg.fockNormAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:28:47.531822+00:00
 -- url     : https://prove2.me/theorems/cb6cf576-533f-5b32-b5bb-fab85d605401

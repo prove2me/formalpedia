@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f1.Thm_GlobalTheory_CompanionTheory_Ar_Lattice_exists_basis_span_eq_of_saturated
 -- name    : GlobalTheory.CompanionTheory.Ar.Lattice.exists_basis_span_eq_of_saturated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:53:33.573566+00:00
 -- url     : https://prove2.me/theorems/a8f19a9e-812c-4493-af1c-c645b94fd0b0

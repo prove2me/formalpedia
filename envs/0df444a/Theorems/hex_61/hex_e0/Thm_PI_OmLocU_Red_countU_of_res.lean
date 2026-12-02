@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e0.Thm_PI_OmLocU_Red_countU_of_res
 -- name    : PI.OmLocU.Red.countU_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:11:17.113768+00:00
 -- url     : https://prove2.me/theorems/61e0adb5-d8e9-5187-a2e5-777040ca8562

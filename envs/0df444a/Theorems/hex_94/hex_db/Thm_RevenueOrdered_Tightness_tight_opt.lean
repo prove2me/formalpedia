@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_db.Thm_RevenueOrdered_Tightness_tight_opt
 -- name    : RevenueOrdered.Tightness.tight_opt
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T04:18:22.805577+00:00
 -- url     : https://prove2.me/theorems/94dbcee9-1f5a-4c66-8555-7511749213cb

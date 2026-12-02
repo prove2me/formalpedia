@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0a.Thm_Arxiv1706_02824_eq17_factorized_source_spectrum
 -- name    : Arxiv1706_02824.eq17_factorized_source_spectrum
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T01:12:31.673657+00:00
 -- url     : https://prove2.me/theorems/890a1379-4d40-4727-9eb2-73bcab353434

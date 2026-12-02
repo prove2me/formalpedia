@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_37.Thm_QAlgorithms_Papers_Independent_Intake100_P63_rank_one_sum_domination
 -- name    : QAlgorithms.Papers.Independent.Intake100.P63.rank_one_sum_domination
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:27:12.602075+00:00
 -- url     : https://prove2.me/theorems/fc37a484-318e-4ad9-82a8-5e2a2b5ccfee

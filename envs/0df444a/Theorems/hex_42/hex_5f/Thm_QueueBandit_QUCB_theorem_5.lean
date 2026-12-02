@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5f.Thm_QueueBandit_QUCB_theorem_5
 -- name    : QueueBandit.QUCB.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T22:42:37.123157+00:00
 -- url     : https://prove2.me/theorems/425f9474-4539-48a3-a2c4-ca471fdfa46e

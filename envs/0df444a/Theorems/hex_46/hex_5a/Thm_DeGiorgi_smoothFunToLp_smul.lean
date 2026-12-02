@@ -1,0 +1,31 @@
+-- Prove2me | Theorems.hex_46.hex_5a.Thm_DeGiorgi_smoothFunToLp_smul
+-- name    : DeGiorgi.smoothFunToLp_smul
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-12-01T15:55:12.284297+00:00
+-- url     : https://prove2.me/theorems/465a9ea9-379c-5ca1-8733-3995835b175f
+-- title:
+--   De Giorgi: smooth Fun To Lp smul
+-- statement:
+--   The De Giorgi construction uses the smooth Fun To Lp smul property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/scottnarmstrong/DeGiorgi/blob/4c1b3077d3782b24065184df4ba59501b2e56fc7/DeGiorgi/WeakFormulation/SmoothTests.lean#L178-L186
+-- source:
+--   https://github.com/scottnarmstrong/DeGiorgi/blob/4c1b3077d3782b24065184df4ba59501b2e56fc7/DeGiorgi/WeakFormulation/SmoothTests.lean#L178-L186
+
+import Definitions.hex_f4.hex_45.Def_DeGiorgi_WeakFormulation_SolutionInterfaces
+import Definitions.hex_fd.hex_99.Def_DeGiorgi_WeakFormulation_SmoothTests
+import Theorems.hex_51.hex_32.Thm_DeGiorgi_MemW01p_smul
+
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Filter
+open scoped InnerProductSpace
+open DeGiorgi
+variable {d : ℕ} [NeZero d]
+local notation "E" => AmbientSpace d
+
+theorem DeGiorgi.smoothFunToLp_smul
+    {Ω : Set E} (hΩ : IsOpen Ω) (c : ℝ) {u : E → ℝ}
+    (hu : IsSmoothTestOn Ω u) :
+    smoothFunToLp hΩ (hu.smul c) = c • smoothFunToLp hΩ hu := by sorry

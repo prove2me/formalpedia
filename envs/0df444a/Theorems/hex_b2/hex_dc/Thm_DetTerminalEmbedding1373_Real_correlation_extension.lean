@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_dc.Thm_DetTerminalEmbedding1373_Real_correlation_extension
 -- name    : DetTerminalEmbedding1373.Real.correlation_extension
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:26:29.087457+00:00
 -- url     : https://prove2.me/theorems/b2dc6be6-b12f-48c8-9634-7df92bc48816

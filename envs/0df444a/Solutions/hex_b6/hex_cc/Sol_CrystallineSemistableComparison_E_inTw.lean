@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.E.inTw
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-02T12:58:43.405748+00:00
+-- url     : https://prove2.me/submissions/b9539d50-750f-4467-8153-fb1ad7aa9223
+
+import Mathlib
+import Definitions.hex_a6.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothSurjectiveCechDescentCohomology
+import Definitions.hex_58.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NeZeroOfDvd
+import Definitions.hex_00.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistSectionsLocallyGenerated
+import Definitions.hex_64.hex_55.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchClsCocycleSec
+import Definitions.hex_62.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistResolutionPairingSpecAndCupUnique
+import Definitions.hex_23.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateTwistReductionResolutionMapGenerator
+import Definitions.hex_f1.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsKummerTorsorSplittingKummerTorsorSplitting
+import Definitions.hex_16.hex_b3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernClassTateTwistCocycleUniqueNaturalAddi
+import Definitions.hex_26.hex_b2.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_EvExt
+import Definitions.hex_ef.hex_9e.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_KummerCupProducts_Inputs
+import Theorems.hex_62.hex_bc.Thm_GlobalTheory_EtC_TensLocBij_main
+import Theorems.hex_68.hex_03.Thm_GlobalTheory_EtC_TwPairUniq_main
+import Theorems.hex_90.hex_a8.Thm_GlobalTheory_EtC_ZcFun_main
+import Theorems.hex_ff.hex_3b.Thm_GlobalTheory_EtC_flatExtAcyc_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option linter.unusedVariables false
+set_option backward.isDefEq.respectTransparency false
+open CategoryTheory GlobalTheory.EtC
+open CrystallineSemistableComparison CrystallineSemistableComparison.E
+namespace CrystallineSemistableComparison.E
+theorem _root_.solution : InTw := fun q _ i j => (GlobalTheory.EtC.TwPairUniq.main q i j).1
+end CrystallineSemistableComparison.E

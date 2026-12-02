@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_dd.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_Br_proposition_eleven_two_at_scale
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.Br.proposition_eleven_two_at_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T14:02:29.737324+00:00
 -- url     : https://prove2.me/theorems/d4dd5986-ebed-5df0-a43e-74ca1c8baa68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e4.Thm_GlobalTheory_GLm_MirStep_psi_ne_zero
 -- name    : GlobalTheory.GLm.MirStep.psi_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:37:44.109431+00:00
 -- url     : https://prove2.me/theorems/69e44e5c-2655-4030-bb1e-f56abb30de58

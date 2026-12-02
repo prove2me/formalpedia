@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_09.Thm_GlobalTheory_T_breuilKisin_pow_kills_lattice_cokernel
 -- name    : GlobalTheory.T.breuilKisin_pow_kills_lattice_cokernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:26:03.751943+00:00
 -- url     : https://prove2.me/theorems/28091343-55cf-4f9a-be9c-7646d657f699

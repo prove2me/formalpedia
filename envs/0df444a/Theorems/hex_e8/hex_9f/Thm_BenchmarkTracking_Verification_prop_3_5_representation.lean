@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9f.Thm_BenchmarkTracking_Verification_prop_3_5_representation
 -- name    : BenchmarkTracking.Verification.prop_3_5_representation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T06:26:05.63805+00:00
 -- url     : https://prove2.me/theorems/e89f5d4c-f5cb-4b93-90e8-07613f431392

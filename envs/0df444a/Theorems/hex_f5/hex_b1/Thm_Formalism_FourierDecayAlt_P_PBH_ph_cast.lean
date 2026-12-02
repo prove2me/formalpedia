@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b1.Thm_Formalism_FourierDecayAlt_P_PBH_ph_cast
 -- name    : Formalism.FourierDecayAlt.P.PBH.ph_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T20:31:43.864216+00:00
 -- url     : https://prove2.me/theorems/f5b16865-c3e5-51a4-8a8d-f606e7f5065a

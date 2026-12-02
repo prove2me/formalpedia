@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BlindProphetSec.Blind.theorem_1_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-11-04T02:13:38.316258+00:00
 -- url     : https://prove2.me/submissions/822a352e-7831-4540-b45f-3bc55db7b67c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_0d.hex_d1.Def_BlindProphetSec_Blind_Setting

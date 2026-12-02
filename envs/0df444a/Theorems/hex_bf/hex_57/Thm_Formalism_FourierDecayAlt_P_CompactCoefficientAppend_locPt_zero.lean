@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_57.Thm_Formalism_FourierDecayAlt_P_CompactCoefficientAppend_locPt_zero
 -- name    : Formalism.FourierDecayAlt.P.CompactCoefficientAppend.locPt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:41:05.636052+00:00
 -- url     : https://prove2.me/theorems/bf57ec35-521a-5ea5-86e8-477c9dcfc87d

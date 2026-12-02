@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_cb.Thm_GlobalTheory_CompanionTheory_Relay_exists_potential_from_snc_charts
 -- name    : GlobalTheory.CompanionTheory.Relay.exists_potential_from_snc_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:07:27.924309+00:00
 -- url     : https://prove2.me/theorems/8dcb25ce-28fb-52e7-af38-4d797160fb00

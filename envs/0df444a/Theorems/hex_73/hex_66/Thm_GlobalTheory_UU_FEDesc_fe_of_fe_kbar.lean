@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_66.Thm_GlobalTheory_UU_FEDesc_fe_of_fe_kbar
 -- name    : GlobalTheory.UU.FEDesc.fe_of_fe_kbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T17:33:31.349602+00:00
 -- url     : https://prove2.me/theorems/7366d987-8a7f-5e22-b9bc-eafe53504e6f

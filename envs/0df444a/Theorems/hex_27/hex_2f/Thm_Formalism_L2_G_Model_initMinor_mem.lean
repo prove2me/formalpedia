@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2f.Thm_Formalism_L2_G_Model_initMinor_mem
 -- name    : Formalism.L2.G.Model.initMinor_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:16:09.805565+00:00
 -- url     : https://prove2.me/theorems/272f19be-4883-584c-9276-ec0f8d155d69

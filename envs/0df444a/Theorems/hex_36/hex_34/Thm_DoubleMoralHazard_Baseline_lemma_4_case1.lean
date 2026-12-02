@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_34.Thm_DoubleMoralHazard_Baseline_lemma_4_case1
 -- name    : DoubleMoralHazard.Baseline.lemma_4_case1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T20:52:15.065022+00:00
 -- url     : https://prove2.me/theorems/36349cee-6ef0-444e-aeed-9121f7562b4d

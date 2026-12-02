@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_2d.Thm_PositivityTheory_Rg_Sw_HSt_det_unit_of_inK
 -- name    : PositivityTheory.Rg.Sw.HSt.det_unit_of_inK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:19:24.759762+00:00
 -- url     : https://prove2.me/theorems/7f2d07e7-0358-5c9f-b8d0-8bda202ff0cd

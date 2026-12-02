@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e6.Thm_GlobalTheory_FrameGen_Rel_refl
 -- name    : GlobalTheory.FrameGen.Rel.refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T19:37:43.203809+00:00
 -- url     : https://prove2.me/theorems/dfe6d17f-7fb6-5867-9476-303c1bcc8755

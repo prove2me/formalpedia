@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_16.Thm_SFLOracleLowerBound_Hardness_concave_cardinality
 -- name    : SFLOracleLowerBound.Hardness.concave_cardinality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T02:25:59.671619+00:00
 -- url     : https://prove2.me/theorems/1016dd69-70ba-4806-97b8-86370ef370b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_Giv_metricLocal
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.metricLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:52:49.607849+00:00
 -- url     : https://prove2.me/theorems/98c70505-8fe6-554a-9b6f-027d5920194f

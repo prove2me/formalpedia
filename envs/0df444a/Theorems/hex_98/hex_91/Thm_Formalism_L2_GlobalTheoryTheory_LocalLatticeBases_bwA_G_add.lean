@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_91.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwA_G_add
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwA_G_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:22:19.47275+00:00
 -- url     : https://prove2.me/theorems/9891ffab-0093-5b69-bea4-b429a04785c4

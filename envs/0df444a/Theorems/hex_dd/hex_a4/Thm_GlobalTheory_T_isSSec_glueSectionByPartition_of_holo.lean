@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a4.Thm_GlobalTheory_T_isSSec_glueSectionByPartition_of_holo
 -- name    : GlobalTheory.T.isSSec_glueSectionByPartition_of_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:40:47.311916+00:00
 -- url     : https://prove2.me/theorems/dda4dc5f-6785-5120-9ef1-2eeec2526117

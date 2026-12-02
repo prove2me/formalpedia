@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c2.Thm_GlobalTheory_TypeDatumRefactor_key
 -- name    : GlobalTheory.TypeDatumRefactor.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:58:09.734067+00:00
 -- url     : https://prove2.me/theorems/b2c2d04f-c6b9-5c06-bbf3-89dd6c022e30

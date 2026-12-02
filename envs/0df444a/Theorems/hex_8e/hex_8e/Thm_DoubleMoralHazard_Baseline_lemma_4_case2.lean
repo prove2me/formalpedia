@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8e.Thm_DoubleMoralHazard_Baseline_lemma_4_case2
 -- name    : DoubleMoralHazard.Baseline.lemma_4_case2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T20:52:37.179706+00:00
 -- url     : https://prove2.me/theorems/8e8e448f-8735-43e2-812e-8e2c9a293072

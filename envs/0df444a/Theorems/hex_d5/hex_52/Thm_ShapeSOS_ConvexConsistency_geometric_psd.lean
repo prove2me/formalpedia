@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_52.Thm_ShapeSOS_ConvexConsistency_geometric_psd
 -- name    : ShapeSOS.ConvexConsistency.geometric_psd
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-29T23:22:34.98742+00:00
 -- url     : https://prove2.me/theorems/d552fdc1-7112-4717-b4aa-95a278445a80

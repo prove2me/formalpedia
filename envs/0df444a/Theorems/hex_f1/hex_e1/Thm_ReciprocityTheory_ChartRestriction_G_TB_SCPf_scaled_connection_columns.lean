@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e1.Thm_ReciprocityTheory_ChartRestriction_G_TB_SCPf_scaled_connection_columns
 -- name    : ReciprocityTheory.ChartRestriction.G.TB.SCPf.scaled_connection_columns
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T17:07:35.094005+00:00
 -- url     : https://prove2.me/theorems/f1e13f96-f9db-4d42-91b5-60cf0756c2c8

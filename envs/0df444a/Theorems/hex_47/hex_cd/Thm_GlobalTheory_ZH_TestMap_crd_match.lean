@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_cd.Thm_GlobalTheory_ZH_TestMap_crd_match
 -- name    : GlobalTheory.ZH.TestMap.crd_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:28:12.690207+00:00
 -- url     : https://prove2.me/theorems/47cdbc34-fe7f-52e0-8a5b-3d77a106919e

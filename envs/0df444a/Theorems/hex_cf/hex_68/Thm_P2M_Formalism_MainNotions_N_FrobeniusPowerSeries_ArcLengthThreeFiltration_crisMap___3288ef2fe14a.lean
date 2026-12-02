@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_68.Thm_P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_ArcLengthThreeFiltration_crisMap___3288ef2fe14a
 -- name    : P2M_Formalism_MainNotions_N_FrobeniusPowerSeries_ArcLengthThreeFiltration_crisMap___3288ef2fe14a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:57:12.852054+00:00
 -- url     : https://prove2.me/theorems/cf689021-6f79-575f-b8ac-087962c5a817

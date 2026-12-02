@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_af.Thm_ReciprocityTheory_ChartRestriction_G_T0_hTX5_C_mul_X_pow_mul_pow
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.hTX5_C_mul_X_pow_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:44:55.409134+00:00
 -- url     : https://prove2.me/theorems/bbaf451c-4a9c-4d0a-a160-388e0b3127d3

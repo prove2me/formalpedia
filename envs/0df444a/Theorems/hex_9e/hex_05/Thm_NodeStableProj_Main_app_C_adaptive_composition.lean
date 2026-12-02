@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_05.Thm_NodeStableProj_Main_app_C_adaptive_composition
 -- name    : NodeStableProj.Main.app_C_adaptive_composition
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:57:08.668983+00:00
 -- url     : https://prove2.me/theorems/9e05a977-da57-4da1-9dc3-cac6dff94f9e

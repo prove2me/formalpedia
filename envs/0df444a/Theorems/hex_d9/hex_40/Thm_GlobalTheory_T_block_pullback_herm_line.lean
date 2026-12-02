@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_40.Thm_GlobalTheory_T_block_pullback_herm_line
 -- name    : GlobalTheory.T.block_pullback_herm_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:15:55.554469+00:00
 -- url     : https://prove2.me/theorems/d9400a4d-1ddd-43e8-862b-4df4709a2624

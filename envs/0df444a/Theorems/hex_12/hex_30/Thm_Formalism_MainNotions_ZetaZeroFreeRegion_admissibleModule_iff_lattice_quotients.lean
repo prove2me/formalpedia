@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_30.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_admissibleModule_iff_lattice_quotients
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.admissibleModule_iff_lattice_quotients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:10:19.254357+00:00
 -- url     : https://prove2.me/theorems/1230c5d3-268e-55d4-9e71-b62ec53d3b78

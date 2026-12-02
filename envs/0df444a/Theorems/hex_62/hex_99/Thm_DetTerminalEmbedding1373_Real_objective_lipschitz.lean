@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_99.Thm_DetTerminalEmbedding1373_Real_objective_lipschitz
 -- name    : DetTerminalEmbedding1373.Real.objective_lipschitz
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:26:42.703844+00:00
 -- url     : https://prove2.me/theorems/62997a94-e2c7-41f3-aea0-311310ad38ac

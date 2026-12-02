@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1c.Thm_Kyprianou_Ch06_WorkerC_maximumOccupationProportionality
 -- name    : Kyprianou.Ch06.WorkerC.maximumOccupationProportionality
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T23:23:38.100129+00:00
 -- url     : https://prove2.me/theorems/d31cb5ae-0f47-5712-ab06-c0b15730d615

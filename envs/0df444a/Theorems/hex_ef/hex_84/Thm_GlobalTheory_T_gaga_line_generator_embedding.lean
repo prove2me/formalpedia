@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_84.Thm_GlobalTheory_T_gaga_line_generator_embedding
 -- name    : GlobalTheory.T.gaga_line_generator_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:50:21.305251+00:00
 -- url     : https://prove2.me/theorems/ef843927-d9a7-49f3-8d71-2e245bfc6d22

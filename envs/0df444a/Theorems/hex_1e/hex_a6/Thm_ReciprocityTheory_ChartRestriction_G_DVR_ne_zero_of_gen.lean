@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a6.Thm_ReciprocityTheory_ChartRestriction_G_DVR_ne_zero_of_gen
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.ne_zero_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:44:29.737056+00:00
 -- url     : https://prove2.me/theorems/1ea6abab-e853-5ebb-9fe4-616c72b79f13

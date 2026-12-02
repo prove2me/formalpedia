@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b2.Thm_GlobalTheory_nz_dense_of_ne_zero_on_components
 -- name    : GlobalTheory.nz_dense_of_ne_zero_on_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:38:03.707194+00:00
 -- url     : https://prove2.me/theorems/25b20330-c4c0-58b9-a7d3-8d4dbf6ae800

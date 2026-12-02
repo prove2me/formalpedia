@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_14.Thm_Formalism_MainNotions_EmbeddingTypes_length_quot_ne_top
 -- name    : Formalism.MainNotions.EmbeddingTypes.length_quot_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:37:55.478083+00:00
 -- url     : https://prove2.me/theorems/d0147a84-9dbc-45d4-b325-5b9915649716

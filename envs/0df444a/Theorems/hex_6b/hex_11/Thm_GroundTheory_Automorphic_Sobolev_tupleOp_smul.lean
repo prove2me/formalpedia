@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_11.Thm_GroundTheory_Automorphic_Sobolev_tupleOp_smul
 -- name    : GroundTheory.Automorphic.Sobolev.tupleOp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:32:53.961696+00:00
 -- url     : https://prove2.me/theorems/6b116dac-0128-4a50-af52-4df5053b8355

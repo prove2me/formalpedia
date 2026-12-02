@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_aa.Thm_BipartiteMatchingHT_Delay_lemma_1
 -- name    : BipartiteMatchingHT.Delay.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T19:14:35.802986+00:00
 -- url     : https://prove2.me/theorems/8aaa2801-ec64-4fbd-9b47-2f4a3dc3a416

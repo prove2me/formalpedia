@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_83.Thm_SpilloverDuopoly_Switchers_cheaper_takes_market
 -- name    : SpilloverDuopoly.Switchers.cheaper_takes_market
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:37:28.026846+00:00
 -- url     : https://prove2.me/theorems/07832101-4554-4445-9738-cd9cb326d04f

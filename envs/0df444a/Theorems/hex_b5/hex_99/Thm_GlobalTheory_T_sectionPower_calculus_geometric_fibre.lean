@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_99.Thm_GlobalTheory_T_sectionPower_calculus_geometric_fibre
 -- name    : GlobalTheory.T.sectionPower_calculus_geometric_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:50:59.464138+00:00
 -- url     : https://prove2.me/theorems/b599edcc-1549-585b-be37-294b1fba18d5

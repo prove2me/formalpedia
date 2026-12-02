@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2d.Thm_P2M_GlobalTheory_Frames_NonzeroGenerates_spMap_id__b5c209050a05
 -- name    : P2M_GlobalTheory_Frames_NonzeroGenerates_spMap_id__b5c209050a05
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T13:41:07.975323+00:00
 -- url     : https://prove2.me/theorems/012df616-6d55-5dd5-99c8-8d0df6572052

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1c.Thm_NestedLogitAssort_PartialCapture_feas3_iff_feas10
 -- name    : NestedLogitAssort.PartialCapture.feas3_iff_feas10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T18:48:04.320613+00:00
 -- url     : https://prove2.me/theorems/e71ce56c-0c51-4592-9af9-131a6b599751

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0b.Thm_GlobalTheory_T_tateTwistCupProduct_assoc
 -- name    : GlobalTheory.T.tateTwistCupProduct_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T01:26:28.323184+00:00
 -- url     : https://prove2.me/theorems/890b5096-8631-5060-922d-5a1307506ba1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_eb.Thm_Formalism_L2_FormalSeriesBounds_ZeroPointGroupLaw_group_law_zero_right_one
 -- name    : Formalism.L2.FormalSeriesBounds.ZeroPointGroupLaw.group_law_zero_right_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:14:54.154276+00:00
 -- url     : https://prove2.me/theorems/87eb1cdd-443c-5333-ae1a-01592fd98a03

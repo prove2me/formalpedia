@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for BookProof.QuadFockEsa.hermCol_eq_coef
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @leonardopedro
 -- created : 2026-11-08T21:09:30.508728+00:00
 -- url     : https://prove2.me/submissions/bfee8a05-0893-4cbd-9e04-e186031c03ad
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- Generated from ChapterQuadraticFockEsa.lean — solution of BookProof.QuadFockEsa.hermCol_eq_coef
 import Mathlib

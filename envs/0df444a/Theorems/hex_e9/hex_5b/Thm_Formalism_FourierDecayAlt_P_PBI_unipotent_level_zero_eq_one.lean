@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5b.Thm_Formalism_FourierDecayAlt_P_PBI_unipotent_level_zero_eq_one
 -- name    : Formalism.FourierDecayAlt.P.PBI.unipotent_level_zero_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:13:01.051176+00:00
 -- url     : https://prove2.me/theorems/e95ba2ea-7381-442f-b686-b73ba12684d1

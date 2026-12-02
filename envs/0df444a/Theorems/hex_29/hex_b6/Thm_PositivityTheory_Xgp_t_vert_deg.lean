@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b6.Thm_PositivityTheory_Xgp_t_vert_deg
 -- name    : PositivityTheory.Xgp.t_vert_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:11:06.955478+00:00
 -- url     : https://prove2.me/theorems/29b62b70-9d44-5148-bcab-89a7eeca7f93

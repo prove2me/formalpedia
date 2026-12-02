@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1e.Thm_Formalism_L2_G_Model_mul_mem_riemannRochSpace_add
 -- name    : Formalism.L2.G.Model.mul_mem_riemannRochSpace_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:46:40.397242+00:00
 -- url     : https://prove2.me/theorems/561edeb1-d4b5-5fc7-a5d7-09038f232a9c

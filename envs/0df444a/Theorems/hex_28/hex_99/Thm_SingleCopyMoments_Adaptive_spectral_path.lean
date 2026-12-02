@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_99.Thm_SingleCopyMoments_Adaptive_spectral_path
 -- name    : SingleCopyMoments.Adaptive.spectral_path
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T09:48:33.7064+00:00
 -- url     : https://prove2.me/theorems/2899f7f8-5484-4360-bfdf-a251714ebc4a

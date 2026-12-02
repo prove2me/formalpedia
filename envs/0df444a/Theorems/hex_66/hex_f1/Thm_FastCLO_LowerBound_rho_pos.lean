@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f1.Thm_FastCLO_LowerBound_rho_pos
 -- name    : FastCLO.LowerBound.rho_pos
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:23:11.123989+00:00
 -- url     : https://prove2.me/theorems/66f1ef7f-aa3d-4f93-a902-f8be01e947e3

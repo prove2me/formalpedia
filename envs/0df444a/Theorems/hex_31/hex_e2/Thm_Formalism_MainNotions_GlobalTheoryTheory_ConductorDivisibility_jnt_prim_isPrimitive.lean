@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e2.Thm_Formalism_MainNotions_GlobalTheoryTheory_ConductorDivisibility_jnt_prim_isPrimitive
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.ConductorDivisibility.jnt_prim_isPrimitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T20:06:16.575783+00:00
 -- url     : https://prove2.me/theorems/31e2e4dd-35b2-5b46-88c5-77c49448c68b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d3.Thm_StructEstMDP_FiniteTime_gradLhat_lipschitz
 -- name    : StructEstMDP.FiniteTime.gradLhat_lipschitz
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-01T06:26:02.952797+00:00
 -- url     : https://prove2.me/theorems/7fd3c6b6-e17a-5980-acea-0bb5cddf045e

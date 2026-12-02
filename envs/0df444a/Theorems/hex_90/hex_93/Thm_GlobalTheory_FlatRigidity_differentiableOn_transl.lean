@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_93.Thm_GlobalTheory_FlatRigidity_differentiableOn_transl
 -- name    : GlobalTheory.FlatRigidity.differentiableOn_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T14:00:31.550651+00:00
 -- url     : https://prove2.me/theorems/9093372e-f6e1-5518-8c9b-8f7bf33543ac

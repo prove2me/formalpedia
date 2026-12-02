@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_cf.Thm_GlobalTheory_SW_InvKill_polyDeriv_C
 -- name    : GlobalTheory.SW.InvKill.polyDeriv_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:40:44.829075+00:00
 -- url     : https://prove2.me/theorems/c3cf855b-ceac-458f-9406-d071433f07a8

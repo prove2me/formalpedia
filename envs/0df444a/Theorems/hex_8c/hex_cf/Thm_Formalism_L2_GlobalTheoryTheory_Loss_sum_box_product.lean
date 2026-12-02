@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_cf.Thm_Formalism_L2_GlobalTheoryTheory_Loss_sum_box_product
 -- name    : Formalism.L2.GlobalTheoryTheory.Loss.sum_box_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:37:14.788263+00:00
 -- url     : https://prove2.me/theorems/8ccf4da0-bd25-4ea6-b7ac-1d91b9f84b56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a1.Thm_PI_VolStabSW_volAA_of_chInf
 -- name    : PI.VolStabSW.volAA_of_chInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T08:47:57.719411+00:00
 -- url     : https://prove2.me/theorems/2fa1e73c-c535-529b-8f01-9640049b1518

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d7.Thm_Formalism_L2_SG_LocalCountModules_AlgGSplit_fs_split
 -- name    : Formalism.L2.SG.LocalCountModules.AlgGSplit.fs_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:15:33.238734+00:00
 -- url     : https://prove2.me/theorems/51d7445d-84c3-5dc5-a4d8-cc64f5650b1d

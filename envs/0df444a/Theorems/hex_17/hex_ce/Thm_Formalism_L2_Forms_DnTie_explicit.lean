@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ce.Thm_Formalism_L2_Forms_DnTie_explicit
 -- name    : Formalism.L2.Forms.DnTie.explicit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:35:28.72252+00:00
 -- url     : https://prove2.me/theorems/17ce8005-86af-46b1-94c8-eaa440224b4d

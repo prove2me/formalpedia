@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d1.Thm_P2M_GroundTheory_Heights__Heights_ObjectsChow_divSupp_X_aa0b689a50fa
 -- name    : P2M_GroundTheory_Heights__Heights_ObjectsChow_divSupp_X_aa0b689a50fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:57:05.865228+00:00
 -- url     : https://prove2.me/theorems/69d1b607-d269-5132-ae69-143b61f1247e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f9.Thm_GlobalTheory_T_isotropic_quotient_structure
 -- name    : GlobalTheory.T.isotropic_quotient_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T10:18:20.866135+00:00
 -- url     : https://prove2.me/theorems/cbf932e0-a49e-5c6c-8b94-ed30d2cb63c7

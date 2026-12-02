@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_bb.Thm_Arxivphysics_0610143_tm_zeroth_order_amplitudes_equal
 -- name    : Arxivphysics_0610143.tm_zeroth_order_amplitudes_equal
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T19:39:01.990543+00:00
 -- url     : https://prove2.me/theorems/23bb7df5-b24d-58ef-baba-345f5045f894

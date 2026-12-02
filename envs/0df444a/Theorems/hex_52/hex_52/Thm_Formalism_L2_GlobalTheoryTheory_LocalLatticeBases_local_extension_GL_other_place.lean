@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_52.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_local_extension_GL_other_place
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.local_extension_GL_other_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:23:13.055197+00:00
 -- url     : https://prove2.me/theorems/5252f7df-b05e-5601-b072-2bf0c352593d

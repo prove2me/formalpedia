@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d6.Thm_MultiIssueMediation_part_ii
 -- name    : MultiIssueMediation.part_ii
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T09:19:38.920076+00:00
 -- url     : https://prove2.me/theorems/1ed63f5e-603b-419c-aa49-68d432385a65

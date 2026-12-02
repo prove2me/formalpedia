@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b8.Thm_GlobalTheory_UHContSmooth_exists_contDiff_entry
 -- name    : GlobalTheory.UHContSmooth.exists_contDiff_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:12:50.187213+00:00
 -- url     : https://prove2.me/theorems/a1b8cc24-c2c3-5699-9eca-2eea8fbf83a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b3.Thm_Formalism_MainNotions_N_local_input_sixteen_of_local
 -- name    : Formalism.MainNotions.N.local_input_sixteen_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:30:11.714547+00:00
 -- url     : https://prove2.me/theorems/e8b3aeec-3cb6-5a5c-812d-933bcc9dacd8

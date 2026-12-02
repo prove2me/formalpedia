@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_60.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_theorem_zero_bundled_of_lift
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.theorem_zero_bundled_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:50:44.984837+00:00
 -- url     : https://prove2.me/theorems/f960e2da-8245-528c-bad4-cc030ee7a542

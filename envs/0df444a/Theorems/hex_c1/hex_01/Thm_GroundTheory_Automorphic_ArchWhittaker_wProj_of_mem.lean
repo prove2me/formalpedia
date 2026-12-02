@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_01.Thm_GroundTheory_Automorphic_ArchWhittaker_wProj_of_mem
 -- name    : GroundTheory.Automorphic.ArchWhittaker.wProj_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:24:57.316233+00:00
 -- url     : https://prove2.me/theorems/c1010907-bf64-4bda-9e32-1e905abfe025

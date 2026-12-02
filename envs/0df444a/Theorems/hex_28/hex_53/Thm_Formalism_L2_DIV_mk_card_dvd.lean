@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_53.Thm_Formalism_L2_DIV_mk_card_dvd
 -- name    : Formalism.L2.DIV.mk_card_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:34:13.807053+00:00
 -- url     : https://prove2.me/theorems/285316e3-2669-5223-8c9f-6584a8b8ec57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ff.Thm_GlobalTheory_cohOn_zeroEquiv_pushforwardEquiv
 -- name    : GlobalTheory.cohOn.zeroEquiv_pushforwardEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T08:11:20.443001+00:00
 -- url     : https://prove2.me/theorems/75ff697f-3a46-5a47-b800-8479390becd8

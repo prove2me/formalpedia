@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_de.Thm_SpecialRelativity_time_dilation
 -- name    : SpecialRelativity.time_dilation
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T01:49:19.142895+00:00
 -- url     : https://prove2.me/theorems/01deba3f-2569-55b9-9a1d-b6d57a503757

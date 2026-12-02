@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_78.Thm_Arxiv1506_04764_eq29_standard_vczt_recovered
 -- name    : Arxiv1506_04764.eq29_standard_vczt_recovered
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T15:36:08.705923+00:00
 -- url     : https://prove2.me/theorems/dd78fee4-0bb3-4c0e-9ce2-9c390ea85d14

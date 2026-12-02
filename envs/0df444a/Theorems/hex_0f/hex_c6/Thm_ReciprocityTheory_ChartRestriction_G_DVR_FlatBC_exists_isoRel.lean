@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c6.Thm_ReciprocityTheory_ChartRestriction_G_DVR_FlatBC_exists_isoRel
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.FlatBC.exists_isoRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:10:26.930417+00:00
 -- url     : https://prove2.me/theorems/0fc63cba-fad6-5ed1-83bb-cb257d157e8e

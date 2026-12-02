@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0b.Thm_SeqPostedPricing_PartitionSPM_theorem_21_one_uniform
 -- name    : SeqPostedPricing.PartitionSPM.theorem_21_one_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:15:24.46146+00:00
 -- url     : https://prove2.me/theorems/8f0b7323-a2a6-4359-89b4-0382134a4ac2

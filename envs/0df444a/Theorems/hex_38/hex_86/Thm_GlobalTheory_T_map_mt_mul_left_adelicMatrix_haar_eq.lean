@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_86.Thm_GlobalTheory_T_map_mt_mul_left_adelicMatrix_haar_eq
 -- name    : GlobalTheory.T.map_mt_mul_left_adelicMatrix_haar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:00:58.482658+00:00
 -- url     : https://prove2.me/theorems/3886252e-69e8-528f-841c-f909d5063821

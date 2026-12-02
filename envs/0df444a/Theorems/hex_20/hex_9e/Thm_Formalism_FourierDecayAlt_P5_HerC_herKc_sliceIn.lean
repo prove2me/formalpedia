@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9e.Thm_Formalism_FourierDecayAlt_P5_HerC_herKc_sliceIn
 -- name    : Formalism.FourierDecayAlt.P5.HerC.herKc_sliceIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:05:26.850685+00:00
 -- url     : https://prove2.me/theorems/209e42e3-db0e-5de9-a297-d8c9572b3709

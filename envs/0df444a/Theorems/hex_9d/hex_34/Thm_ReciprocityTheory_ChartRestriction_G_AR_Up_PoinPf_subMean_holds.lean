@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_34.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_subMean_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.subMean_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:07:20.792819+00:00
 -- url     : https://prove2.me/theorems/9d34829b-d613-56dc-bb14-eaff5374cf68

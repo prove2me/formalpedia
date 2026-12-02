@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a2.Thm_GlobalTheory_SUChartSection_gsB_differentiableAt
 -- name    : GlobalTheory.SUChartSection.gsB_differentiableAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T11:04:56.549839+00:00
 -- url     : https://prove2.me/theorems/0ca20060-b22b-4049-ae5b-debb3d9c3f2a

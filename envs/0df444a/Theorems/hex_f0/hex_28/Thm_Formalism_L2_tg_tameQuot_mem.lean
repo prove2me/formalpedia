@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_28.Thm_Formalism_L2_tg_tameQuot_mem
 -- name    : Formalism.L2.tg_tameQuot_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:12:36.684565+00:00
 -- url     : https://prove2.me/theorems/f02802c5-1573-5149-8995-c9247a6e9d7c

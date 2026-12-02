@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6c.Thm_Formalism_MainNotions_SumRepresentations_list_prod_fin
 -- name    : Formalism.MainNotions.SumRepresentations.list_prod_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T17:48:46.960935+00:00
 -- url     : https://prove2.me/theorems/866cd2e7-51ae-4587-937a-b259ea808794

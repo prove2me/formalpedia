@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c9.Thm_GroundTheory_Global_RationalSymbol_mem_of_neg_one_mem_of_primeRat_mem
 -- name    : GroundTheory.Global.RationalSymbol.mem_of_neg_one_mem_of_primeRat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:38:52.630725+00:00
 -- url     : https://prove2.me/theorems/50c9ea14-fe41-58e3-b67e-7181fe880da2

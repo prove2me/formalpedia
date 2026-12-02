@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_02.Thm_UpperTheory_V_Fr_finrank_frameSpace_eq
 -- name    : UpperTheory.V.Fr.finrank_frameSpace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:38:05.460936+00:00
 -- url     : https://prove2.me/theorems/9402820e-a755-57df-9b05-116307bc86d8

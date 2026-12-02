@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b7.Thm_Formalism_L2_DIV_baseChangeSpace_holds
 -- name    : Formalism.L2.DIV.baseChangeSpace_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T07:58:12.45163+00:00
 -- url     : https://prove2.me/theorems/b1b71ae1-a3d5-4b8d-8d7b-d92f5c3c340b

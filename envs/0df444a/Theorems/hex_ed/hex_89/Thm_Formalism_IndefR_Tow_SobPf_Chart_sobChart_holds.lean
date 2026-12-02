@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_89.Thm_Formalism_IndefR_Tow_SobPf_Chart_sobChart_holds
 -- name    : Formalism.IndefR.Tow.SobPf.Chart.sobChart_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:01:11.168146+00:00
 -- url     : https://prove2.me/theorems/ed89fa32-bb37-553f-8f78-e0a49f42ecc7

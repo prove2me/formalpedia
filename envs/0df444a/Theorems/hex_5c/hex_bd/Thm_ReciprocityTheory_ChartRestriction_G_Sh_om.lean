@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_bd.Thm_ReciprocityTheory_ChartRestriction_G_Sh_om
 -- name    : ReciprocityTheory.ChartRestriction.G.Sh.om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T23:57:31.732871+00:00
 -- url     : https://prove2.me/theorems/5cbd7701-89a7-4073-80b7-0ded84f09ed6

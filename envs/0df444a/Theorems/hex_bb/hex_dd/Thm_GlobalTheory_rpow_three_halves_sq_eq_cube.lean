@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_dd.Thm_GlobalTheory_rpow_three_halves_sq_eq_cube
 -- name    : GlobalTheory.rpow_three_halves_sq_eq_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:53:39.941969+00:00
 -- url     : https://prove2.me/theorems/bbddbeda-b643-4ce1-b08f-ee4b1dfe5b7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c5.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_transport_iso_of_diamond_elements
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.transport_iso_of_diamond_elements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:49:35.970372+00:00
 -- url     : https://prove2.me/theorems/31c588fd-193a-5a36-b948-0b7787d52948

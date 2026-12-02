@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1d.Thm_KurtzProtter91_Integrals_stepApprox_dist_le
 -- name    : KurtzProtter91.Integrals.stepApprox_dist_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T13:15:44.705969+00:00
 -- url     : https://prove2.me/theorems/d21d0ffc-0755-4ebc-9f93-db84aea9c764

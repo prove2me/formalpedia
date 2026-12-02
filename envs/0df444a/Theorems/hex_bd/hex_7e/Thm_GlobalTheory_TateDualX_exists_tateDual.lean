@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_7e.Thm_GlobalTheory_TateDualX_exists_tateDual
 -- name    : GlobalTheory.TateDualX.exists_tateDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:56:28.334069+00:00
 -- url     : https://prove2.me/theorems/bd7eb114-1dd8-5080-8783-efff1db4dd71

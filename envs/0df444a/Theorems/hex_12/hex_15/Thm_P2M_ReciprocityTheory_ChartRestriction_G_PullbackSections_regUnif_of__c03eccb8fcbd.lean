@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_15.Thm_P2M_ReciprocityTheory_ChartRestriction_G_PullbackSections_regUnif_of__c03eccb8fcbd
 -- name    : P2M_ReciprocityTheory_ChartRestriction_G_PullbackSections_regUnif_of__c03eccb8fcbd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:04:56.335373+00:00
 -- url     : https://prove2.me/theorems/12152d23-aae4-55c6-bb37-f70f16e6d172

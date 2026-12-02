@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d8.Thm_AbsorptionPathCache_grouped_path_witnesses
 -- name    : AbsorptionPathCache.grouped_path_witnesses
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:18:06.675853+00:00
 -- url     : https://prove2.me/theorems/b6d8cdac-ec57-54e8-9380-860e1939f848

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_9f.Thm_Formalism_IndefR_NX_hecke_commute_of_compatibility
 -- name    : Formalism.IndefR.NX.hecke_commute_of_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:28:42.48208+00:00
 -- url     : https://prove2.me/theorems/8d9fab93-8111-55c2-8814-d020cc3705c4

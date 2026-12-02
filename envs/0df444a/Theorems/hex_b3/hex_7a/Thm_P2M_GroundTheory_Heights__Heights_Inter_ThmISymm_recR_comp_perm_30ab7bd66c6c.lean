@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7a.Thm_P2M_GroundTheory_Heights__Heights_Inter_ThmISymm_recR_comp_perm_30ab7bd66c6c
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_ThmISymm_recR_comp_perm_30ab7bd66c6c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T03:26:40.145797+00:00
 -- url     : https://prove2.me/theorems/b37a2c15-f8b4-44b3-948d-bf78d9f5ec4b

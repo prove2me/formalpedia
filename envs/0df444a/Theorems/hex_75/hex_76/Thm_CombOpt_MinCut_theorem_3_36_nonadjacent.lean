@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_76.Thm_CombOpt_MinCut_theorem_3_36_nonadjacent
 -- name    : CombOpt.MinCut.theorem_3_36_nonadjacent
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T22:02:50.576292+00:00
 -- url     : https://prove2.me/theorems/75766026-020d-41fe-bf1c-492cc9fd49de

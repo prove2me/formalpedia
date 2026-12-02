@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_96.Thm_Formalism_L2_G_Pend_numE
 -- name    : Formalism.L2.G.Pend.numE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:50:47.663987+00:00
 -- url     : https://prove2.me/theorems/f996cdf7-5b36-591b-8932-4b2fd0599848

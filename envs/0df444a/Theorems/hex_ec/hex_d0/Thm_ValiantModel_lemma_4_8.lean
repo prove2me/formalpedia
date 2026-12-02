@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d0.Thm_ValiantModel_lemma_4_8
 -- name    : ValiantModel.lemma_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T06:37:13.19148+00:00
 -- url     : https://prove2.me/theorems/ecd013d4-160b-4494-a1f4-69d211d4c36f

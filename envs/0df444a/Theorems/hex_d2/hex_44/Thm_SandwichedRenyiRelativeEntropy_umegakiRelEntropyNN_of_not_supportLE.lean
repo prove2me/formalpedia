@@ -1,0 +1,27 @@
+-- Prove2me | Theorems.hex_d2.hex_44.Thm_SandwichedRenyiRelativeEntropy_umegakiRelEntropyNN_of_not_supportLE
+-- name    : SandwichedRenyiRelativeEntropy.umegakiRelEntropyNN_of_not_supportLE
+-- status  : Proved
+-- author  : @marwahaha
+-- created : 2026-12-02T00:54:23.103403+00:00
+-- url     : https://prove2.me/theorems/d2443306-c3a7-5009-b0d0-0885fa428108
+-- title:
+--   Sandwiched Renyi Relative Entropy: umegaki Rel Entropy NN of not support LE
+-- statement:
+--   When support inclusion fails, the extended entropy is infinite.
+--
+--   Source: https://github.com/Hayata-Yamasaki-Group/lean-quantum/blob/a1256b75b8df99c8b2112a771f5a470d5e06648e/Quantum/QuantumEntropy/UmegakiDPI/AlphaOneCore.lean#L58-L61
+-- source:
+--   https://github.com/Hayata-Yamasaki-Group/lean-quantum/blob/a1256b75b8df99c8b2112a771f5a470d5e06648e/Quantum/QuantumEntropy/UmegakiDPI/AlphaOneCore.lean#L58-L61
+
+import Definitions.hex_d1.hex_bb.Def_Quantum_QuantumEntropy_Common_Support
+import Definitions.hex_91.hex_12.Def_Quantum_QuantumEntropy_CFCTransport
+import Definitions.hex_42.hex_dd.Def_Quantum_QuantumEntropy_UmegakiDPI_AlphaOneCore
+set_option autoImplicit true
+open SandwichedRenyiRelativeEntropy
+open GeneralizedPerspectiveFunction QuantumState QuantumChannel MeasureTheory
+open scoped ComplexOrder NNReal Topology
+universe u
+variable {ℋ : Type u} [Qudit ℋ] [Nontrivial ℋ]
+
+theorem SandwichedRenyiRelativeEntropy.umegakiRelEntropyNN_of_not_supportLE {ρ σ : L ℋ} (h : ¬ SupportLE ρ σ) :
+    umegakiRelEntropyNN ρ σ = ⊤ := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_94.Thm_LateralTheory_KummerTheory_GhostPf_Ghost_of
 -- name    : LateralTheory.KummerTheory.GhostPf.Ghost_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T19:21:50.332172+00:00
 -- url     : https://prove2.me/theorems/0794c852-e88f-5c88-8b70-e326f5de9935

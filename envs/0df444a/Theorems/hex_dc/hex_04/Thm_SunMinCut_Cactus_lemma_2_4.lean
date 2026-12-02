@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_04.Thm_SunMinCut_Cactus_lemma_2_4
 -- name    : SunMinCut.Cactus.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T19:22:43.576199+00:00
 -- url     : https://prove2.me/theorems/dc040e96-6faa-477e-bd00-c8bdf1fc3e5f

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.branchInputPhase_routing
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-11-30T07:35:55.16696+00:00
 -- url     : https://prove2.me/submissions/7365ae80-69cc-46e7-88b9-a010f471507d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_82.hex_06.Def_GL2QFT_Circuits_BranchInputOperands
 import Definitions.hex_8a.hex_31.Def_QuantumMaxCutFiniteNumericRuntime

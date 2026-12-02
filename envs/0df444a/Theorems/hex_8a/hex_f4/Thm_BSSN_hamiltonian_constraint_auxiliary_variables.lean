@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f4.Thm_BSSN_hamiltonian_constraint_auxiliary_variables
 -- name    : BSSN.hamiltonian_constraint_auxiliary_variables
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T13:56:58.977433+00:00
 -- url     : https://prove2.me/theorems/8af40ca3-113a-513c-95eb-ed36b6246ac1

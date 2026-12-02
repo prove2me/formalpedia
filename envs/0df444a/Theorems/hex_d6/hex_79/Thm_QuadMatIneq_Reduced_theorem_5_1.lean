@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_79.Thm_QuadMatIneq_Reduced_theorem_5_1
 -- name    : QuadMatIneq.Reduced.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T21:00:11.539352+00:00
 -- url     : https://prove2.me/theorems/d679bcac-e3b4-4de0-9195-2e5712467f62

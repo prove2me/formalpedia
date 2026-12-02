@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_2d.Thm_Formalism_ExponentWindows_E_XDivisibilityOfActions_inv_core
 -- name    : Formalism.ExponentWindows.E.XDivisibilityOfActions.inv_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:34:48.968792+00:00
 -- url     : https://prove2.me/theorems/cd2ddc85-7163-4f3e-9ae6-ab5597165202

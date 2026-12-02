@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d1.Thm_GroundTheory_Arith_SchemeCoh_mem_range_app_iff
 -- name    : GroundTheory.Arith.SchemeCoh.mem_range_app_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T09:25:12.244488+00:00
 -- url     : https://prove2.me/theorems/4fd1945e-b74c-5dd7-9c7d-5dde64bfa86d

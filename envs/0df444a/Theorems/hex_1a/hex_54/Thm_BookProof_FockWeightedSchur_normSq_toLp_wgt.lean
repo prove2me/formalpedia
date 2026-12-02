@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_54.Thm_BookProof_FockWeightedSchur_normSq_toLp_wgt
 -- name    : BookProof.FockWeightedSchur.normSq_toLp_wgt
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-08T09:27:26.947799+00:00
 -- url     : https://prove2.me/theorems/1a54d9dd-5a65-4b31-a623-6a61e33fb379

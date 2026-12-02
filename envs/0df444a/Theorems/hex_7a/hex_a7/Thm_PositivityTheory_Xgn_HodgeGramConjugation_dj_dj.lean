@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a7.Thm_PositivityTheory_Xgn_HodgeGramConjugation_dj_dj
 -- name    : PositivityTheory.Xgn.HodgeGramConjugation.dj_dj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:21:38.309889+00:00
 -- url     : https://prove2.me/theorems/7aa73fd6-2d74-5fc4-b344-a7ad74a74c81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a8.Thm_Formalism_IndefR_PeterssonHilbertSpace_isHermPos_mult
 -- name    : Formalism.IndefR.PeterssonHilbertSpace.isHermPos_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:58:05.750613+00:00
 -- url     : https://prove2.me/theorems/33a8847f-55dd-5800-9a8e-9d7df20bdfed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_9f.Thm_GlobalTheory_T_exists_finite_disjoint_meeting_every_component
 -- name    : GlobalTheory.T.exists_finite_disjoint_meeting_every_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:30:54.080861+00:00
 -- url     : https://prove2.me/theorems/d19f17b2-e5ab-5edc-aa50-4a66a1e3e5d7

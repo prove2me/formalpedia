@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_95.Thm_SmallClassesNeighbourhood_Linear_minimal_diverse_restriction
 -- name    : SmallClassesNeighbourhood.Linear.minimal_diverse_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T16:35:03.745207+00:00
 -- url     : https://prove2.me/theorems/ed9588c2-ad50-4120-9954-bcbc49b07f18

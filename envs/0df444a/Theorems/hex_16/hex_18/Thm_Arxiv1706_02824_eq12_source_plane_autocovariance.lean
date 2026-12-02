@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_18.Thm_Arxiv1706_02824_eq12_source_plane_autocovariance
 -- name    : Arxiv1706_02824.eq12_source_plane_autocovariance
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T01:01:31.174691+00:00
 -- url     : https://prove2.me/theorems/1618ac75-bb30-40b3-b151-198f4d274a00

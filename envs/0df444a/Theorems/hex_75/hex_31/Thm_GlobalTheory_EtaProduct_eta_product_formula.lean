@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_31.Thm_GlobalTheory_EtaProduct_eta_product_formula
 -- name    : GlobalTheory.EtaProduct.eta_product_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T23:04:10.645763+00:00
 -- url     : https://prove2.me/theorems/753154cd-b67d-5c59-86a0-18db99eb48be

@@ -1,0 +1,2447 @@
+-- Prove2me | solution 1 for DoubleMoralHazard.Baseline.proposition_1
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-12-01T08:39:04.94575+00:00
+-- url     : https://prove2.me/submissions/f74df999-2874-45fb-a2be-09b34d46da7c
+
+import Mathlib
+import Definitions.hex_7d.hex_59.Def_DoubleMoralHazard_Baseline_Params
+import Definitions.hex_69.hex_60.Def_DoubleMoralHazard_Baseline_Arrivals
+import Definitions.hex_c8.hex_25.Def_DoubleMoralHazard_Baseline_Contracts
+import Definitions.hex_ba.hex_85.Def_DoubleMoralHazard_Baseline_TenureContracts
+import Definitions.hex_a8.hex_4e.Def_DoubleMoralHazard_Baseline_HJB
+import Theorems.hex_36.hex_34.Thm_DoubleMoralHazard_Baseline_lemma_4_case1
+import Theorems.hex_8e.hex_8e.Thm_DoubleMoralHazard_Baseline_lemma_4_case2
+import Theorems.hex_b2.hex_1b.Thm_DoubleMoralHazard_Baseline_lemma_4_case3
+
+-- ===== Solutions/DMH/LawCons.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory
+open scoped ENNReal
+
+/-- Prepend a coordinate. -/
+def consΩ (y : ℝ × Bool) (ω : Omega) : Omega := fun k => Nat.casesOn k y ω
+
+lemma measurable_consΩ : Measurable (fun q : (ℝ × Bool) × Omega => consΩ q.1 q.2) := by
+  rw [measurable_pi_iff]
+  intro k
+  cases k with
+  | zero => exact measurable_fst
+  | succ k => exact (measurable_pi_apply k).comp measurable_snd
+
+noncomputable def stepLaw (P : Params) : Measure (ℝ × Bool) := (expMeasure 1).prod (markLaw P)
+
+instance (P : Params) : IsProbabilityMeasure (markLaw P) := by
+  unfold markLaw; infer_instance
+
+instance (P : Params) : IsProbabilityMeasure (stepLaw P) := by
+  unfold stepLaw; infer_instance
+
+instance (P : Params) : IsProbabilityMeasure (law P) := by
+  unfold law; infer_instance
+
+lemma law_map_cons (P : Params) :
+    ((stepLaw P).prod (law P)).map (fun q => consΩ q.1 q.2) = law P := by
+  rw [show law P = Measure.infinitePi (fun _ => stepLaw P) from rfl]
+  apply Measure.eq_infinitePi
+  intro s t ht
+  classical
+  rw [Measure.map_apply measurable_consΩ (MeasurableSet.pi s.countable_toSet (fun i _ => ht i))]
+  have hpre : (fun q : (ℝ × Bool) × Omega => consΩ q.1 q.2) ⁻¹' (Set.pi (↑s) t) =
+      (if 0 ∈ s then t 0 else Set.univ) ×ˢ
+        Set.pi (↑(s.preimage Nat.succ (Nat.succ_injective.injOn))) (fun k => t (k + 1)) := by
+    ext ⟨y, ω⟩
+    simp only [Set.mem_preimage, Set.mem_pi, Finset.mem_coe, Set.mem_prod, Finset.mem_preimage]
+    constructor
+    · intro h
+      refine ⟨?_, fun k hk => h (k+1) hk⟩
+      split_ifs with h0
+      · exact h 0 h0
+      · trivial
+    · rintro ⟨h0, h1⟩ i hi
+      cases i with
+      | zero => simp only [hi, if_true] at h0; exact h0
+      | succ k => exact h1 k hi
+  rw [hpre, Measure.prod_prod, Measure.infinitePi_pi _ (fun i _ => ht (i+1))]
+  -- split the product over s
+  have hs : ∏ i ∈ s, stepLaw P (t i) =
+      (if 0 ∈ s then stepLaw P (t 0) else 1) *
+        ∏ k ∈ s.preimage Nat.succ (Nat.succ_injective.injOn), stepLaw P (t (k + 1)) := by
+    rw [← Finset.prod_filter_mul_prod_filter_not s (fun i => i = 0)]
+    congr 1
+    · split_ifs with h0
+      · rw [Finset.filter_eq' s 0, if_pos h0, Finset.prod_singleton]
+      · rw [Finset.filter_eq' s 0, if_neg h0, Finset.prod_empty]
+    · rw [show (∏ k ∈ s.preimage Nat.succ (Nat.succ_injective.injOn), stepLaw P (t (k + 1))) =
+          ∏ k ∈ s.preimage Nat.succ (Nat.succ_injective.injOn), (fun i => stepLaw P (t i)) (Nat.succ k)
+          from rfl]
+      rw [Finset.prod_preimage' Nat.succ s _ (fun i => stepLaw P (t i))]
+      apply Finset.prod_congr
+      · ext i
+        simp only [Finset.mem_filter, Set.mem_range]
+        constructor
+        · rintro ⟨h1, h2⟩
+          obtain ⟨k, rfl⟩ := Nat.exists_eq_succ_of_ne_zero h2
+          exact ⟨h1, ⟨k, rfl⟩⟩
+        · rintro ⟨h1, ⟨k, rfl⟩⟩
+          exact ⟨h1, Nat.succ_ne_zero k⟩
+      · intro i _; rfl
+  rw [hs]
+  congr 1
+  split_ifs <;> simp
+
+lemma lintegral_law_cons (P : Params) {f : Omega → ℝ≥0∞} (hf : Measurable f) :
+    ∫⁻ ω, f ω ∂(law P) = ∫⁻ y, ∫⁻ ω, f (consΩ y ω) ∂(law P) ∂(stepLaw P) := by
+  conv_lhs => rw [← law_map_cons P]
+  rw [lintegral_map hf measurable_consΩ]
+  exact lintegral_prod _ (hf.comp measurable_consΩ).aemeasurable
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Sbar.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory
+open scoped ENNReal
+
+lemma nextArrival_true (P : Params) (a ε : ℝ) :
+    nextArrival P (fun _ => true) a ε = ENNReal.ofReal (a + max ε 0 / P.mu) := by
+  have hmu := P.mu_pos
+  unfold nextArrival
+  simp only [if_true, intervalIntegral.integral_const, smul_eq_mul, mul_one]
+  apply le_antisymm
+  · refine iInf₂_le (a + max ε 0 / P.mu) ⟨?_, ?_⟩
+    · have : 0 ≤ max ε 0 / P.mu := div_nonneg (le_max_right _ _) hmu.le
+      linarith
+    · rw [add_sub_cancel_left, mul_div_cancel₀ _ hmu.ne']
+      exact le_max_left _ _
+  · refine le_iInf₂ (fun t ht => ENNReal.ofReal_le_ofReal ?_)
+    obtain ⟨h1, h2⟩ := ht
+    rcases le_total ε 0 with h | h
+    · rw [max_eq_right h, zero_div, add_zero]; exact h1
+    · rw [max_eq_left h]
+      have : ε / P.mu ≤ t - a := by rw [div_le_iff₀ hmu]; linarith
+      linarith
+
+/-- Arrival time of the `k`-th customer under full effort. -/
+noncomputable def sT (P : Params) (ω : Omega) (k : ℕ) : ℝ :=
+  ∑ j ∈ Finset.range k, max (ω j).1 0 / P.mu
+
+lemma sT_nonneg (P : Params) (ω : Omega) (k : ℕ) : 0 ≤ sT P ω k :=
+  Finset.sum_nonneg (fun _ _ => div_nonneg (le_max_right _ _) P.mu_pos.le)
+
+lemma sT_succ (P : Params) (ω : Omega) (k : ℕ) :
+    sT P ω (k + 1) = sT P ω k + max (ω k).1 0 / P.mu := by
+  unfold sT; rw [Finset.sum_range_succ]
+
+lemma sT_mono (P : Params) (ω : Omega) : Monotone (sT P ω) := by
+  apply monotone_nat_of_le_succ
+  intro k; rw [sT_succ]
+  have : 0 ≤ max (ω k).1 0 / P.mu := div_nonneg (le_max_right _ _) P.mu_pos.le
+  linarith
+
+lemma sT_cons (P : Params) (y : ℝ × Bool) (ω : Omega) (k : ℕ) :
+    sT P (consΩ y ω) (k + 1) = max y.1 0 / P.mu + sT P ω k := by
+  unfold sT; rw [Finset.sum_range_succ']; rw [add_comm]; rfl
+
+/-- The agent's history under `sbar`. -/
+noncomputable def hist (P : Params) (ω : Omega) (k : ℕ) : AgentHistory :=
+  (List.range k).map (fun j => (sT P ω (j + 1), (ω j).2, true))
+
+lemma run_sbar (P : Params) (ω : Omega) (k : ℕ) :
+    run P sbar ω k = (hist P ω k, ENNReal.ofReal (sT P ω k)) := by
+  induction k with
+  | zero => simp [run, hist, sT]
+  | succ k ih =>
+    rw [run, ih]
+    simp only [ENNReal.ofReal_ne_top, if_false]
+    rw [ENNReal.toReal_ofReal (sT_nonneg P ω k)]
+    have hn : nextArrival P (sbar.effort (hist P ω k)) (sT P ω k) (ω k).1 =
+        ENNReal.ofReal (sT P ω (k + 1)) := by
+      rw [sT_succ]; exact nextArrival_true P _ _
+    rw [hn]
+    simp only [ENNReal.ofReal_ne_top, if_false, ENNReal.toReal_ofReal (sT_nonneg P ω (k + 1))]
+    congr 1
+    simp only [hist, List.range_succ, List.map_append, List.map_cons, List.map_nil]
+    congr 2
+    cases (ω k).2 <;> rfl
+
+/-- Public history under `sbar`. -/
+noncomputable def pub (P : Params) (ω : Omega) (k : ℕ) : PubHistory :=
+  (List.range k).map (fun j => (sT P ω (j + 1), (ω j).2))
+
+lemma publicPart_hist (P : Params) (ω : Omega) (k : ℕ) :
+    publicPart (hist P ω k) = pub P ω k := by
+  unfold publicPart hist pub
+  rw [List.filter_map]
+  simp only [Function.comp_def, Bool.or_true, List.filter_true, List.map_map]
+
+lemma pub_succ (P : Params) (ω : Omega) (k : ℕ) :
+    pub P ω (k + 1) = pub P ω k ++ [(sT P ω (k + 1), (ω k).2)] := by
+  simp [pub, List.range_succ]
+
+lemma pub_cons (P : Params) (y : ℝ × Bool) (ω : Omega) (k : ℕ) :
+    pub P (consΩ y ω) (k + 1) = (max y.1 0 / P.mu, y.2) ::
+      (pub P ω k).map (fun e => (max y.1 0 / P.mu + e.1, e.2)) := by
+  simp only [pub, List.range_succ_eq_map, List.map_cons, List.map_map]
+  congr 1
+  · simp [sT, consΩ]
+  · apply List.map_congr_left
+    intro j _
+    simp only [Function.comp_apply, Nat.succ_eq_add_one]
+    rw [sT_cons]; rfl
+
+lemma arrival_sbar (P : Params) (ω : Omega) (k : ℕ) :
+    arrival P sbar ω k = some (sT P ω (k + 1), (ω k).2, true) := by
+  unfold arrival
+  rw [run_sbar]
+  simp [hist]
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Tenure.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory
+open scoped ENNReal
+
+/-- One update of the tenure state. -/
+noncomputable def tStep (P : Params) (wbar ju jo : ℝ) (st : ℝ × ℝ × ℝ) (e : ℝ × Bool) :
+    ℝ × ℝ × ℝ :=
+  let Wm := flow P wbar st.1 st.2.1 e.1
+  let j := if e.2 then ju else jo
+  (min (Wm + j) wbar, e.1, st.2.2 + max (Wm + j - wbar) 0)
+
+lemma tenureState_eq_foldl (P : Params) (wbar ju jo w : ℝ) (h : PubHistory) :
+    tenureState P wbar ju jo w h = h.foldl (tStep P wbar ju jo) (w, 0, 0) := rfl
+
+lemma flow_shift (P : Params) (wbar W s t Δ : ℝ) :
+    flow P wbar W (Δ + s) (Δ + t) = flow P wbar W s t := by
+  unfold flow; congr 3; ring
+
+lemma foldl_shift (P : Params) (wbar ju jo Δ : ℝ) (h : PubHistory) :
+    ∀ (W s c c' : ℝ),
+    (h.map (fun e => (Δ + e.1, e.2))).foldl (tStep P wbar ju jo) (W, Δ + s, c) =
+      ((h.foldl (tStep P wbar ju jo) (W, s, c')).1,
+       Δ + (h.foldl (tStep P wbar ju jo) (W, s, c')).2.1,
+       c - c' + (h.foldl (tStep P wbar ju jo) (W, s, c')).2.2) := by
+  induction h with
+  | nil => intro W s c c'; simp
+  | cons e h ih =>
+    intro W s c c'
+    simp only [List.map_cons, List.foldl_cons]
+    have hstep : tStep P wbar ju jo (W, Δ + s, c) (Δ + e.1, e.2) =
+        ((tStep P wbar ju jo (W, s, c') e).1, Δ + (tStep P wbar ju jo (W, s, c') e).2.1,
+          c - c' + (tStep P wbar ju jo (W, s, c') e).2.2) := by
+      simp only [tStep, flow_shift]
+      refine Prod.ext rfl (Prod.ext rfl ?_)
+      ring
+    rw [hstep]
+    set st := tStep P wbar ju jo (W, s, c') e
+    have := ih st.1 st.2.1 (c - c' + st.2.2) st.2.2
+    rw [this]
+    simp only [add_sub_cancel_right, Prod.mk.eta]
+
+/-- The tenure state after the `k`-th arrival under `sbar`. -/
+noncomputable def tS (P : Params) (wbar ju jo w : ℝ) (ω : Omega) (k : ℕ) : ℝ × ℝ × ℝ :=
+  tenureState P wbar ju jo w (pub P ω k)
+
+lemma tS_succ (P : Params) (wbar ju jo w : ℝ) (ω : Omega) (k : ℕ) :
+    tS P wbar ju jo w ω (k + 1) =
+      tStep P wbar ju jo (tS P wbar ju jo w ω k) (sT P ω (k + 1), (ω k).2) := by
+  simp only [tS, tenureState_eq_foldl, pub_succ, List.foldl_append, List.foldl_cons,
+    List.foldl_nil]
+
+lemma tS_time (P : Params) (wbar ju jo w : ℝ) (ω : Omega) (k : ℕ) :
+    (tS P wbar ju jo w ω k).2.1 = sT P ω k := by
+  cases k with
+  | zero => simp [tS, pub, tenureState, sT]
+  | succ k => rw [tS_succ]; rfl
+
+/-- Offset of the first arrival. -/
+noncomputable def dT (P : Params) (y : ℝ × Bool) : ℝ := max y.1 0 / P.mu
+
+lemma dT_nonneg (P : Params) (y : ℝ × Bool) : 0 ≤ dT P y :=
+  div_nonneg (le_max_right _ _) P.mu_pos.le
+
+/-- The tenure state right after the first arrival. -/
+noncomputable def st1 (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) : ℝ × ℝ × ℝ :=
+  tStep P wbar ju jo (w, 0, 0) (dT P y, y.2)
+
+lemma tS_cons (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) (k : ℕ) :
+    tS P wbar ju jo w (consΩ y ω) (k + 1) =
+      ((tS P wbar ju jo (st1 P wbar ju jo w y).1 ω k).1,
+       dT P y + (tS P wbar ju jo (st1 P wbar ju jo w y).1 ω k).2.1,
+       (st1 P wbar ju jo w y).2.2 + (tS P wbar ju jo (st1 P wbar ju jo w y).1 ω k).2.2) := by
+  simp only [tS, tenureState_eq_foldl, pub_cons, List.foldl_cons]
+  have h1 : tStep P wbar ju jo (w, 0, 0) (max y.1 0 / P.mu, y.2) =
+      ((st1 P wbar ju jo w y).1, dT P y + 0, (st1 P wbar ju jo w y).2.2) := by
+    simp only [st1, dT, add_zero]; rfl
+  rw [h1]
+  rw [show (fun e : ℝ × Bool => (max y.1 0 / P.mu + e.1, e.2)) =
+      (fun e : ℝ × Bool => (dT P y + e.1, e.2)) from rfl]
+  rw [foldl_shift P wbar ju jo (dT P y) _ _ 0 _ 0]
+  simp
+
+lemma iInf_nat_split {α : Type*} [CompleteLattice α] (f : ℕ → α) :
+    ⨅ k, f k = f 0 ⊓ ⨅ k, f (k + 1) := by
+  apply le_antisymm
+  · exact le_inf (iInf_le f 0) (le_iInf fun k => iInf_le f (k + 1))
+  · refine le_iInf fun k => ?_
+    cases k with
+    | zero => exact inf_le_left
+    | succ k => exact inf_le_right.trans (iInf_le _ k)
+
+lemma hitZero_shift (P : Params) (wbar W Δ s : ℝ) (hΔ : 0 ≤ Δ) (hs : 0 ≤ s) :
+    hitZero P wbar W (Δ + s) = ENNReal.ofReal Δ + hitZero P wbar W s := by
+  unfold hitZero
+  split_ifs with h1 h2
+  · exact ENNReal.ofReal_add hΔ hs
+  · simp
+  · push Not at h1 h2
+    have hx : 0 ≤ Real.log (wbar / (wbar - W)) / P.r := by
+      apply div_nonneg _ P.r_pos.le
+      apply Real.log_nonneg
+      rw [le_div_iff₀ (by linarith)]; linarith
+    rw [add_assoc, ENNReal.ofReal_add hΔ (by linarith)]
+
+/-- Termination offset from state `W` (relative time). -/
+noncomputable def theta (P : Params) (wbar W : ℝ) : ℝ≥0∞ := hitZero P wbar W 0
+
+noncomputable def stopK (P : Params) (wbar ju jo w : ℝ) (ω : Omega) (k : ℕ) : ℝ≥0∞ :=
+  hitZero P wbar (tS P wbar ju jo w ω k).1 (tS P wbar ju jo w ω k).2.1
+
+lemma termTime_sbar (P : Params) (wbar ju jo w : ℝ) (ω : Omega) :
+    termTime P (tenureContract P wbar ju jo w) sbar ω =
+      ⨅ (k : ℕ) (_ : stopK P wbar ju jo w ω k < ENNReal.ofReal (sT P ω (k + 1))),
+        max (ENNReal.ofReal (sT P ω k)) (stopK P wbar ju jo w ω k) := by
+  unfold termTime
+  simp only [run_sbar, publicPart_hist]
+  rfl
+
+lemma stopK_cons (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) (k : ℕ) :
+    stopK P wbar ju jo w (consΩ y ω) (k + 1) =
+      ENNReal.ofReal (dT P y) + stopK P wbar ju jo (st1 P wbar ju jo w y).1 ω k := by
+  unfold stopK
+  rw [tS_cons]
+  exact hitZero_shift P wbar _ _ _ (dT_nonneg P y) (by rw [tS_time]; exact sT_nonneg P ω k)
+
+lemma stopK_zero (P : Params) (wbar ju jo w : ℝ) (ω : Omega) :
+    stopK P wbar ju jo w ω 0 = theta P wbar w := by
+  simp [stopK, tS, pub, tenureState, theta]
+
+lemma sT_cons' (P : Params) (y : ℝ × Bool) (ω : Omega) (k : ℕ) :
+    sT P (consΩ y ω) (k + 1) = dT P y + sT P ω k := sT_cons P y ω k
+
+/-- First-arrival recursion for the termination time of a tenure contract under `sbar`. -/
+lemma termTime_cons (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) :
+    termTime P (tenureContract P wbar ju jo w) sbar (consΩ y ω) =
+      if theta P wbar w < ENNReal.ofReal (dT P y) then theta P wbar w
+      else ENNReal.ofReal (dT P y) +
+        termTime P (tenureContract P wbar ju jo (st1 P wbar ju jo w y).1) sbar ω := by
+  rw [termTime_sbar, termTime_sbar, iInf_nat_split]
+  have hΔ := dT_nonneg P y
+  have h0 : sT P (consΩ y ω) 1 = dT P y := by
+    rw [show (1 : ℕ) = 0 + 1 from rfl, sT_cons']; simp [sT]
+  have hsucc : ∀ k, (⨅ (_ : stopK P wbar ju jo w (consΩ y ω) (k + 1) <
+        ENNReal.ofReal (sT P (consΩ y ω) (k + 1 + 1))),
+        max (ENNReal.ofReal (sT P (consΩ y ω) (k + 1))) (stopK P wbar ju jo w (consΩ y ω) (k + 1)))
+      = ENNReal.ofReal (dT P y) +
+        ⨅ (_ : stopK P wbar ju jo (st1 P wbar ju jo w y).1 ω k < ENNReal.ofReal (sT P ω (k + 1))),
+          max (ENNReal.ofReal (sT P ω k)) (stopK P wbar ju jo (st1 P wbar ju jo w y).1 ω k) := by
+    intro k
+    rw [stopK_cons, sT_cons', sT_cons', ENNReal.ofReal_add hΔ (sT_nonneg P ω _),
+      ENNReal.ofReal_add hΔ (sT_nonneg P ω _)]
+    rw [ENNReal.add_lt_add_iff_left ENNReal.ofReal_ne_top]
+    by_cases hc : stopK P wbar ju jo (st1 P wbar ju jo w y).1 ω k < ENNReal.ofReal (sT P ω (k + 1))
+    · simp only [hc, iInf_pos]
+      exact (max_add_add_left (ENNReal.ofReal (dT P y)) _ _)
+    · simp [hc]
+  simp only [hsucc]
+  rw [← ENNReal.add_iInf, stopK_zero, h0]
+  simp only [sT, Finset.range_zero, Finset.sum_empty, ENNReal.ofReal_zero, zero_le, max_eq_right]
+  split_ifs with hθ
+  · simp only [hθ, iInf_pos]
+    exact inf_eq_left.mpr (hθ.le.trans le_self_add)
+  · simp [hθ]
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Step.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory Filter Topology
+open scoped ENNReal
+
+/-- Index of the first jump time strictly after `x`. -/
+noncomputable def firstAfter (t : ℕ → ℝ) (ht : Tendsto t atTop atTop) (x : ℝ) : ℕ :=
+  Nat.find ((ht.eventually_gt_atTop x).exists)
+
+lemma lt_firstAfter_iff (t : ℕ → ℝ) (hmono : StrictMono t) (ht : Tendsto t atTop atTop) (x : ℝ)
+    (k : ℕ) : k < firstAfter t ht x ↔ t k ≤ x := by
+  unfold firstAfter
+  rw [Nat.lt_find_iff]
+  constructor
+  · intro h; exact not_lt.mp (h k le_rfl)
+  · intro h m hm; exact not_lt.mpr ((hmono.monotone hm).trans h)
+
+lemma firstAfter_spec (t : ℕ → ℝ) (ht : Tendsto t atTop atTop) (x : ℝ) :
+    x < t (firstAfter t ht x) :=
+  Nat.find_spec ((ht.eventually_gt_atTop x).exists)
+
+lemma firstAfter_mono (t : ℕ → ℝ) (hmono : StrictMono t) (ht : Tendsto t atTop atTop) :
+    Monotone (firstAfter t ht) := by
+  intro x y hxy
+  by_contra h
+  push Not at h
+  have := (lt_firstAfter_iff t hmono ht x _).mp h
+  exact absurd (this.trans hxy) (not_le.mpr (firstAfter_spec t ht y))
+
+lemma firstAfter_eq_of_mem (t : ℕ → ℝ) (hmono : StrictMono t) (ht : Tendsto t atTop atTop)
+    (x y : ℝ) (hxy : x ≤ y) (hy : y < t (firstAfter t ht x)) :
+    firstAfter t ht y = firstAfter t ht x := by
+  apply le_antisymm
+  · by_contra h
+    push Not at h
+    have := (lt_firstAfter_iff t hmono ht y _).mp h
+    linarith
+  · exact firstAfter_mono t hmono ht hxy
+
+/-- The Stieltjes measure of a right-continuous pure-jump path with jumps `a k ≥ 0` at strictly
+increasing times `t k → ∞` is the sum of the point masses `a k δ_{t k}`. -/
+lemma stieltjes_step_measure (f : ℝ → ℝ) (hf : Monotone f) (t : ℕ → ℝ) (hmono : StrictMono t)
+    (ht : Tendsto t atTop atTop) (a : ℕ → ℝ) (ha : ∀ k, 0 ≤ a k)
+    (hfx : ∀ x, f x = ∑ k ∈ Finset.range (firstAfter t ht x), a k) :
+    hf.stieltjesFunction.measure =
+      Measure.sum (fun k => ENNReal.ofReal (a k) • Measure.dirac (t k)) := by
+  -- right continuity
+  have hrc : ∀ x, hf.stieltjesFunction x = f x := by
+    intro x
+    rw [Monotone.stieltjesFunction_eq]
+    apply rightLim_eq_of_tendsto
+    apply tendsto_const_nhds.congr'
+    have hmem : Set.Ioo x (t (firstAfter t ht x)) ∈ 𝓝[>] x :=
+      Ioo_mem_nhdsGT (firstAfter_spec t ht x)
+    filter_upwards [hmem] with y hy
+    rw [hfx y, hfx x, firstAfter_eq_of_mem t hmono ht x y hy.1.le hy.2]
+  refine Measure.ext_of_Ioc _ _ (fun x y hxy => ?_)
+  rw [StieltjesFunction.measure_Ioc, hrc, hrc, hfx, hfx]
+  rw [Measure.sum_apply _ measurableSet_Ioc]
+  simp only [Measure.smul_apply, Measure.dirac_apply' _ measurableSet_Ioc, smul_eq_mul]
+  have hle : firstAfter t ht x ≤ firstAfter t ht y := firstAfter_mono t hmono ht hxy.le
+  rw [← Finset.sum_range_add_sum_Ico _ hle, add_sub_cancel_left]
+  rw [ENNReal.ofReal_sum_of_nonneg (fun k _ => ha k)]
+  rw [tsum_eq_sum (s := Finset.Ico (firstAfter t ht x) (firstAfter t ht y))]
+  · apply Finset.sum_congr rfl
+    intro k hk
+    rw [Finset.mem_Ico] at hk
+    have h1 : x < t k := by
+      by_contra h; push Not at h
+      exact absurd ((lt_firstAfter_iff t hmono ht x k).mpr h) (not_lt.mpr hk.1)
+    have h2 : t k ≤ y := (lt_firstAfter_iff t hmono ht y k).mp hk.2
+    simp [Set.indicator, h1, h2]
+  · intro k hk
+    rw [Finset.mem_Ico, not_and_or] at hk
+    have : t k ∉ Set.Ioc x y := by
+      rintro ⟨h1, h2⟩
+      rcases hk with hk | hk
+      · exact hk (not_lt.mp (fun h => absurd ((lt_firstAfter_iff t hmono ht x k).mp h) (not_le.mpr h1)))
+      · exact hk ((lt_firstAfter_iff t hmono ht y k).mpr h2)
+    simp [Set.indicator, this]
+
+/-- Integral of `g` over a measurable set against the pure-jump Stieltjes measure. -/
+lemma setLIntegral_step (f : ℝ → ℝ) (hf : Monotone f) (t : ℕ → ℝ) (hmono : StrictMono t)
+    (ht : Tendsto t atTop atTop) (a : ℕ → ℝ) (ha : ∀ k, 0 ≤ a k)
+    (hfx : ∀ x, f x = ∑ k ∈ Finset.range (firstAfter t ht x), a k)
+    (S : Set ℝ) (hS : MeasurableSet S) (g : ℝ → ℝ≥0∞) :
+    ∫⁻ x in S, g x ∂hf.stieltjesFunction.measure =
+      ∑' k, ENNReal.ofReal (a k) * S.indicator g (t k) := by
+  rw [stieltjes_step_measure f hf t hmono ht a ha hfx, ← lintegral_indicator hS,
+    lintegral_sum_measure]
+  congr 1; ext k
+  rw [lintegral_smul_measure, lintegral_dirac, smul_eq_mul]
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Pathwise.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory Filter Topology
+open scoped ENNReal
+
+/-- Good sample points: all clocks positive and arrival times unbounded. -/
+def IsGood (P : Params) (ω : Omega) : Prop :=
+  (∀ k, 0 < (ω k).1) ∧ Tendsto (sT P ω) atTop atTop
+
+lemma sT_succ_strictMono (P : Params) (ω : Omega) (hω : IsGood P ω) :
+    StrictMono (fun k => sT P ω (k + 1)) := by
+  apply strictMono_nat_of_lt_succ
+  intro k
+  rw [sT_succ P ω (k + 1)]
+  have : 0 < max (ω (k + 1)).1 0 / P.mu :=
+    div_pos (lt_max_of_lt_left (hω.1 (k + 1))) P.mu_pos
+  linarith
+
+lemma sT_succ_tendsto (P : Params) (ω : Omega) (hω : IsGood P ω) :
+    Tendsto (fun k => sT P ω (k + 1)) atTop atTop :=
+  hω.2.comp (tendsto_add_atTop_nat 1)
+
+lemma sT_one_pos (P : Params) (ω : Omega) (hω : IsGood P ω) : 0 < sT P ω 1 := by
+  rw [sT_succ]; simp only [sT, Finset.range_zero, Finset.sum_empty, zero_add]
+  exact div_pos (lt_max_of_lt_left (hω.1 0)) P.mu_pos
+
+/-- Payment made at the `(k+1)`-st arrival. -/
+noncomputable def payInc (P : Params) (wbar ju jo w : ℝ) (ω : Omega) (k : ℕ) : ℝ :=
+  (tS P wbar ju jo w ω (k + 1)).2.2 - (tS P wbar ju jo w ω k).2.2
+
+lemma payInc_nonneg (P : Params) (wbar ju jo w : ℝ) (ω : Omega) (k : ℕ) :
+    0 ≤ payInc P wbar ju jo w ω k := by
+  unfold payInc; rw [tS_succ]; simp only [tStep]
+  have := le_max_right ((flow P wbar (tS P wbar ju jo w ω k).1 (tS P wbar ju jo w ω k).2.1
+    (sT P ω (k + 1)) + if (ω k).2 then ju else jo) - wbar) 0
+  linarith
+
+lemma tS_pay_eq_sum (P : Params) (wbar ju jo w : ℝ) (ω : Omega) (n : ℕ) :
+    (tS P wbar ju jo w ω n).2.2 = ∑ k ∈ Finset.range n, payInc P wbar ju jo w ω k := by
+  unfold payInc
+  rw [Finset.sum_range_sub (fun k => (tS P wbar ju jo w ω k).2.2)]
+  simp [tS, pub, tenureState]
+
+lemma numArrivals_sbar (P : Params) (ω : Omega) (hω : IsGood P ω) (x : ℝ) (hx : 0 ≤ x) :
+    numArrivals P sbar ω x =
+      firstAfter (fun k => sT P ω (k + 1)) (sT_succ_tendsto P ω hω) x := by
+  unfold numArrivals
+  simp only [run_sbar]
+  have hset : {k : ℕ | 0 < k ∧ ENNReal.ofReal (sT P ω k) ≤ ENNReal.ofReal x} =
+      (fun j => j + 1) '' ↑(Finset.range
+        (firstAfter (fun k => sT P ω (k + 1)) (sT_succ_tendsto P ω hω) x)) := by
+    ext k
+    simp only [Set.mem_ofPred_eq, Set.mem_image, Finset.coe_range, Set.mem_Iio]
+    constructor
+    · rintro ⟨hk, hle⟩
+      obtain ⟨j, rfl⟩ := Nat.exists_eq_add_of_lt hk
+      refine ⟨j, ?_, by ring⟩
+      rw [lt_firstAfter_iff _ (sT_succ_strictMono P ω hω)]
+      simpa [ENNReal.ofReal_le_ofReal_iff hx, add_comm] using hle
+    · rintro ⟨j, hj, rfl⟩
+      refine ⟨Nat.succ_pos j, ?_⟩
+      rw [lt_firstAfter_iff _ (sT_succ_strictMono P ω hω)] at hj
+      exact ENNReal.ofReal_le_ofReal hj
+  rw [hset, Set.ncard_image_of_injective _ (add_left_injective 1), Set.ncard_coe_finset,
+    Finset.card_range]
+
+lemma payPath_sbar (P : Params) (wbar ju jo w : ℝ) (ω : Omega) (hω : IsGood P ω) (x : ℝ) :
+    payPath P (tenureContract P wbar ju jo w) sbar ω x =
+      ∑ k ∈ Finset.range (firstAfter (fun k => sT P ω (k + 1)) (sT_succ_tendsto P ω hω) x),
+        payInc P wbar ju jo w ω k := by
+  unfold payPath
+  split_ifs with hx
+  · have : firstAfter (fun k => sT P ω (k + 1)) (sT_succ_tendsto P ω hω) x = 0 := by
+      by_contra h
+      have h0 := (lt_firstAfter_iff _ (sT_succ_strictMono P ω hω) (sT_succ_tendsto P ω hω) x 0).mp
+        (Nat.pos_of_ne_zero h)
+      have := sT_one_pos P ω hω
+      simp only [zero_add] at h0
+      linarith
+    rw [this]; simp
+  · push Not at hx
+    rw [numArrivals_sbar P ω hω x hx, run_sbar, publicPart_hist]
+    simp only [tenureContract, if_neg (not_lt.mpr hx)]
+    rw [← tS_pay_eq_sum]; rfl
+
+lemma payPath_sbar_mono (P : Params) (wbar ju jo w : ℝ) (ω : Omega) (hω : IsGood P ω) :
+    Monotone (payPath P (tenureContract P wbar ju jo w) sbar ω) := by
+  intro x y hxy
+  rw [payPath_sbar P wbar ju jo w ω hω, payPath_sbar P wbar ju jo w ω hω]
+  apply Finset.sum_le_sum_of_subset_of_nonneg
+  · exact Finset.range_mono (firstAfter_mono _ (sT_succ_strictMono P ω hω) _ hxy)
+  · intro k _ _; exact payInc_nonneg P wbar ju jo w ω k
+
+lemma measurableSet_employed (τ : ℝ≥0∞) : MeasurableSet (employed τ) := by
+  unfold employed
+  exact (measurableSet_le measurable_const measurable_id).inter
+    (measurableSet_le ENNReal.measurable_ofReal measurable_const)
+
+/-- Generic discounted sum over arrivals before `τ`. -/
+noncomputable def Gsum (P : Params) (ω : Omega) (τ : ℝ≥0∞) (c : ℕ → ℝ≥0∞) : ℝ≥0∞ :=
+  ∑' k, if ENNReal.ofReal (sT P ω (k + 1)) ≤ τ then
+    ENNReal.ofReal (Real.exp (-(P.r * sT P ω (k + 1)))) * c k else 0
+
+lemma discPayment_sbar (P : Params) (wbar ju jo w : ℝ) (ω : Omega) (hω : IsGood P ω) :
+    discPayment P (tenureContract P wbar ju jo w) sbar ω =
+      Gsum P ω (termTime P (tenureContract P wbar ju jo w) sbar ω)
+        (fun k => ENNReal.ofReal (payInc P wbar ju jo w ω k)) := by
+  unfold discPayment
+  rw [dif_pos (payPath_sbar_mono P wbar ju jo w ω hω)]
+  rw [setLIntegral_step _ _ (fun k => sT P ω (k + 1)) (sT_succ_strictMono P ω hω)
+    (sT_succ_tendsto P ω hω) (payInc P wbar ju jo w ω) (payInc_nonneg P wbar ju jo w ω)
+    (payPath_sbar P wbar ju jo w ω hω) _ (measurableSet_employed _)]
+  unfold Gsum
+  congr 1; ext k
+  simp only [Set.indicator, employed, Set.mem_ofPred_eq, sT_nonneg, true_and]
+  split_ifs <;> simp [mul_comm]
+
+/-- Fee of a channel. -/
+noncomputable def Rm (P : Params) (b : Bool) : ℝ := if b then P.Ru else P.Ro
+
+lemma revenue_sbar (P : Params) (γ : Contract) (ω : Omega) :
+    revenue P γ sbar ω = Gsum P ω (termTime P γ sbar ω)
+      (fun k => ENNReal.ofReal (Rm P (ω k).2)) := by
+  unfold revenue Gsum
+  congr 1; ext k
+  rw [arrival_sbar]
+  simp only
+  split_ifs with h1 h2 <;> simp_all [Rm, ENNReal.ofReal_mul (Real.exp_pos _).le]
+
+lemma divertedCash_sbar (P : Params) (γ : Contract) (ω : Omega) :
+    divertedCash P γ sbar ω = 0 := by
+  unfold divertedCash
+  simp [arrival_sbar]
+
+/-- Closed form of the discounted effort cost over `[0, τ]`. -/
+noncomputable def costF (P : Params) (τ : ℝ≥0∞) : ℝ≥0∞ :=
+  if τ = ⊤ then ENNReal.ofReal (P.c / P.r)
+  else ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * τ.toReal))))
+
+lemma employed_top : employed ⊤ = Set.Ici 0 := by
+  ext t; simp [employed]
+
+lemma employed_fin (τ : ℝ≥0∞) (h : τ ≠ ⊤) : employed τ = Set.Icc 0 τ.toReal := by
+  ext t
+  simp only [employed, Set.mem_ofPred_eq, Set.mem_Icc]
+  constructor
+  · rintro ⟨h1, h2⟩; exact ⟨h1, (ENNReal.ofReal_le_iff_le_toReal h).mp h2⟩
+  · rintro ⟨h1, h2⟩; exact ⟨h1, (ENNReal.ofReal_le_iff_le_toReal h).mpr h2⟩
+
+lemma effortCost_eq (P : Params) (γ : Contract) (σ : Strategy) (ω : Omega) :
+    effortCost P γ σ ω = costF P (termTime P γ σ ω) := by
+  unfold effortCost costF
+  have hr := P.r_pos
+  have hc := P.c_pos
+  set τ := termTime P γ σ ω
+  have hint : ∀ T : ℝ, ∫ t in (0 : ℝ)..T, Real.exp (-(P.r * t)) * P.c =
+      P.c / P.r * (1 - Real.exp (-(P.r * T))) := by
+    intro T
+    have hd : ∀ x ∈ Set.uIcc (0 : ℝ) T,
+        HasDerivAt (fun t => -(P.c / P.r) * Real.exp (-(P.r * t)))
+          (Real.exp (-(P.r * x)) * P.c) x := by
+      intro x _
+      have h1 : HasDerivAt (fun t => -(P.r * t)) (-(P.r * 1)) x :=
+        ((hasDerivAt_id x).const_mul P.r).neg
+      have h2 := (h1.exp).const_mul (-(P.c / P.r))
+      refine h2.congr_deriv ?_
+      have hr0 : P.r ≠ 0 := hr.ne'
+      field_simp
+    rw [intervalIntegral.integral_eq_sub_of_hasDerivAt hd
+      ((by fun_prop : Continuous (fun t => Real.exp (-(P.r * t)) * P.c)).intervalIntegrable _ _)]
+    simp only [mul_zero, neg_zero, Real.exp_zero]
+    ring
+  split_ifs with hτ
+  · rw [hτ, employed_top, ← setLIntegral_congr Ioi_ae_eq_Ici]
+    have hI : IntegrableOn (fun t => Real.exp (-(P.r * t)) * P.c) (Set.Ioi 0) := by
+      have := (integrableOn_exp_mul_Ioi (a := -P.r) (by linarith) 0).mul_const P.c
+      simp only [neg_mul] at this
+      exact this
+    rw [← ofReal_integral_eq_lintegral_ofReal hI
+      (Filter.Eventually.of_forall (fun t => by positivity))]
+    congr 1
+    rw [integral_mul_const]
+    have := integral_exp_mul_Ioi (a := -P.r) (by linarith) 0
+    simp only [neg_mul, mul_zero, Real.exp_zero] at this
+    rw [this]; field_simp
+  · rw [employed_fin τ hτ]
+    have hI : IntegrableOn (fun t => Real.exp (-(P.r * t)) * P.c) (Set.Icc 0 τ.toReal) :=
+      (by fun_prop : Continuous (fun t => Real.exp (-(P.r * t)) * P.c)).integrableOn_Icc
+    rw [← ofReal_integral_eq_lintegral_ofReal hI
+      (Filter.Eventually.of_forall (fun t => by positivity))]
+    congr 1
+    rw [MeasureTheory.integral_Icc_eq_integral_Ioc, ← intervalIntegral.integral_of_le
+      ENNReal.toReal_nonneg, hint]
+
+lemma effortCost_sbar (P : Params) (γ : Contract) (ω : Omega) :
+    effortCost P γ sbar ω = costF P (termTime P γ sbar ω) := effortCost_eq P γ sbar ω
+
+lemma Gsum_cons_stop (P : Params) (y : ℝ × Bool) (ω : Omega) (τ : ℝ≥0∞) (c : ℕ → ℝ≥0∞)
+    (h : τ < ENNReal.ofReal (dT P y)) : Gsum P (consΩ y ω) τ c = 0 := by
+  unfold Gsum
+  apply ENNReal.tsum_eq_zero.mpr
+  intro k
+  rw [if_neg]
+  rw [not_le]
+  refine lt_of_lt_of_le h (ENNReal.ofReal_le_ofReal ?_)
+  rw [sT_cons']
+  have := sT_nonneg P ω k
+  linarith
+
+lemma Gsum_cons_cont (P : Params) (y : ℝ × Bool) (ω : Omega) (τ : ℝ≥0∞) (c : ℕ → ℝ≥0∞) :
+    Gsum P (consΩ y ω) (ENNReal.ofReal (dT P y) + τ) c =
+      ENNReal.ofReal (Real.exp (-(P.r * dT P y))) * (c 0 + Gsum P ω τ (fun k => c (k + 1))) := by
+  unfold Gsum
+  rw [tsum_eq_zero_add' ENNReal.summable]
+  have hΔ := dT_nonneg P y
+  have h0 : sT P (consΩ y ω) (0 + 1) = dT P y := by rw [sT_cons']; simp [sT]
+  rw [h0, if_pos le_self_add, mul_add, ← ENNReal.tsum_mul_left]
+  congr 1
+  congr 1; ext k
+  rw [sT_cons', ENNReal.ofReal_add hΔ (sT_nonneg P ω _)]
+  have hiff : ENNReal.ofReal (dT P y) + ENNReal.ofReal (sT P ω (k + 1)) ≤
+      ENNReal.ofReal (dT P y) + τ ↔ ENNReal.ofReal (sT P ω (k + 1)) ≤ τ :=
+    ENNReal.add_le_add_iff_left ENNReal.ofReal_ne_top
+  by_cases hc : ENNReal.ofReal (sT P ω (k + 1)) ≤ τ
+  · rw [if_pos (hiff.mpr hc), if_pos hc]
+    rw [← mul_assoc, ← ENNReal.ofReal_mul (Real.exp_pos _).le, ← Real.exp_add]
+    congr 3; ring
+  · rw [if_neg (mt hiff.mp hc), if_neg hc, mul_zero]
+
+lemma costF_cons (P : Params) (Δ : ℝ) (hΔ : 0 ≤ Δ) (τ : ℝ≥0∞) :
+    costF P (ENNReal.ofReal Δ + τ) = ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * Δ)))) +
+      ENNReal.ofReal (Real.exp (-(P.r * Δ))) * costF P τ := by
+  have hr := P.r_pos
+  have hc := P.c_pos
+  have he1 : Real.exp (-(P.r * Δ)) ≤ 1 := Real.exp_le_one_iff.mpr (by nlinarith)
+  unfold costF
+  by_cases hτ : τ = ⊤
+  · simp only [hτ, add_top, if_true]
+    rw [← ENNReal.ofReal_mul (Real.exp_pos _).le, ← ENNReal.ofReal_add
+      (by apply mul_nonneg (by positivity); linarith) (by positivity)]
+    congr 1; ring
+  · have hne : ENNReal.ofReal Δ + τ ≠ ⊤ := ENNReal.add_ne_top.mpr ⟨ENNReal.ofReal_ne_top, hτ⟩
+    rw [if_neg hne, if_neg hτ, ENNReal.toReal_add ENNReal.ofReal_ne_top hτ,
+      ENNReal.toReal_ofReal hΔ]
+    have he2 : Real.exp (-(P.r * τ.toReal)) ≤ 1 :=
+      Real.exp_le_one_iff.mpr (by have := ENNReal.toReal_nonneg (a := τ); nlinarith)
+    rw [← ENNReal.ofReal_mul (Real.exp_pos _).le, ← ENNReal.ofReal_add
+      (by apply mul_nonneg (by positivity); linarith)
+      (mul_nonneg (Real.exp_pos _).le (mul_nonneg (by positivity) (by linarith)))]
+    congr 1
+    rw [mul_add P.r, neg_add, Real.exp_add]
+    ring
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Recursion.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory Filter Topology
+open scoped ENNReal
+
+lemma tS_zero (P : Params) (wbar ju jo w : ℝ) (ω : Omega) :
+    tS P wbar ju jo w ω 0 = (w, 0, 0) := by
+  simp [tS, pub, tenureState]
+
+lemma payInc_cons_zero (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) :
+    payInc P wbar ju jo w (consΩ y ω) 0 = (st1 P wbar ju jo w y).2.2 := by
+  unfold payInc
+  rw [tS_cons, tS_zero, tS_zero]; simp
+
+lemma payInc_cons_succ (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) (k : ℕ) :
+    payInc P wbar ju jo w (consΩ y ω) (k + 1) =
+      payInc P wbar ju jo (st1 P wbar ju jo w y).1 ω k := by
+  unfold payInc
+  rw [tS_cons, tS_cons]; ring
+
+lemma isGood_cons (P : Params) (y : ℝ × Bool) (ω : Omega) (hy : 0 < y.1) (hω : IsGood P ω) :
+    IsGood P (consΩ y ω) := by
+  refine ⟨fun k => ?_, ?_⟩
+  · cases k with
+    | zero => exact hy
+    | succ k => exact hω.1 k
+  · rw [← tendsto_add_atTop_iff_nat 1]
+    have : (fun k => sT P (consΩ y ω) (k + 1)) = fun k => dT P y + sT P ω k :=
+      funext (sT_cons' P y ω)
+    rw [this]
+    exact tendsto_atTop_add_const_left _ _ hω.2
+
+/-- Abbreviation for the realized termination time of a tenure contract under `sbar`. -/
+noncomputable def tauT (P : Params) (wbar ju jo w : ℝ) (ω : Omega) : ℝ≥0∞ :=
+  termTime P (tenureContract P wbar ju jo w) sbar ω
+
+lemma disc_cons (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) (hy : 0 < y.1)
+    (hω : IsGood P ω) :
+    discPayment P (tenureContract P wbar ju jo w) sbar (consΩ y ω) =
+      if theta P wbar w < ENNReal.ofReal (dT P y) then 0
+      else ENNReal.ofReal (Real.exp (-(P.r * dT P y))) *
+        (ENNReal.ofReal (st1 P wbar ju jo w y).2.2 +
+          discPayment P (tenureContract P wbar ju jo (st1 P wbar ju jo w y).1) sbar ω) := by
+  rw [discPayment_sbar P wbar ju jo w _ (isGood_cons P y ω hy hω), termTime_cons]
+  split_ifs with h
+  · exact Gsum_cons_stop P y ω _ _ h
+  · rw [Gsum_cons_cont, discPayment_sbar P wbar ju jo _ ω hω, payInc_cons_zero]
+    simp only [payInc_cons_succ]
+
+lemma rev_cons (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) :
+    revenue P (tenureContract P wbar ju jo w) sbar (consΩ y ω) =
+      if theta P wbar w < ENNReal.ofReal (dT P y) then 0
+      else ENNReal.ofReal (Real.exp (-(P.r * dT P y))) *
+        (ENNReal.ofReal (Rm P y.2) +
+          revenue P (tenureContract P wbar ju jo (st1 P wbar ju jo w y).1) sbar ω) := by
+  rw [revenue_sbar, termTime_cons]
+  split_ifs with h
+  · exact Gsum_cons_stop P y ω _ _ h
+  · rw [Gsum_cons_cont, revenue_sbar]
+    rfl
+
+lemma cost_cons (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) :
+    effortCost P (tenureContract P wbar ju jo w) sbar (consΩ y ω) =
+      if theta P wbar w < ENNReal.ofReal (dT P y) then costF P (theta P wbar w)
+      else ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P y)))) +
+        ENNReal.ofReal (Real.exp (-(P.r * dT P y))) *
+          effortCost P (tenureContract P wbar ju jo (st1 P wbar ju jo w y).1) sbar ω := by
+  rw [effortCost_sbar, termTime_cons]
+  split_ifs with h
+  · rfl
+  · rw [costF_cons P _ (dT_nonneg P y), effortCost_sbar]
+
+lemma shirk_sbar (P : Params) (γ : Contract) (ω : Omega) : shirkBenefit P γ sbar ω = 0 := by
+  unfold shirkBenefit effortAt
+  simp [sbar]
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Meas.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory Filter Topology
+open scoped ENNReal
+
+lemma measurable_sT (P : Params) (k : ℕ) : Measurable (fun ω : Omega => sT P ω k) := by
+  unfold sT
+  refine Finset.measurable_sum _ (fun j _ => ?_)
+  exact ((measurable_pi_apply j).fst.max measurable_const).div_const _
+
+lemma measurable_tStep (P : Params) (wbar ju jo : ℝ) :
+    Measurable (fun q : (ℝ × ℝ × ℝ) × (ℝ × Bool) => tStep P wbar ju jo q.1 q.2) := by
+  have hj : Measurable (fun q : (ℝ × ℝ × ℝ) × (ℝ × Bool) => if q.2.2 then ju else jo) :=
+    (measurable_of_countable (fun b : Bool => if b then ju else jo)).comp measurable_snd.snd
+  have hflow : Measurable (fun q : (ℝ × ℝ × ℝ) × (ℝ × Bool) =>
+      flow P wbar q.1.1 q.1.2.1 q.2.1) := by
+    unfold flow
+    fun_prop
+  unfold tStep
+  refine Measurable.prodMk ?_ (Measurable.prodMk ?_ ?_)
+  · exact (hflow.add hj).min measurable_const
+  · exact measurable_snd.fst
+  · exact measurable_fst.snd.snd.add (((hflow.add hj).sub measurable_const).max measurable_const)
+
+lemma measurable_tS (P : Params) (wbar ju jo w : ℝ) (k : ℕ) :
+    Measurable (fun ω : Omega => tS P wbar ju jo w ω k) := by
+  induction k with
+  | zero => simp only [tS_zero]; exact measurable_const
+  | succ k ih =>
+    simp only [tS_succ]
+    exact (measurable_tStep P wbar ju jo).comp
+      (ih.prodMk ((measurable_sT P (k + 1)).prodMk (measurable_pi_apply k).snd))
+
+lemma measurable_hitZero (P : Params) (wbar : ℝ) :
+    Measurable (fun q : ℝ × ℝ => hitZero P wbar q.1 q.2) := by
+  unfold hitZero
+  refine Measurable.ite (measurableSet_le measurable_fst measurable_const)
+    (ENNReal.measurable_ofReal.comp measurable_snd) ?_
+  refine Measurable.ite (measurableSet_le measurable_const measurable_fst) measurable_const ?_
+  refine ENNReal.measurable_ofReal.comp ?_
+  exact measurable_snd.add ((Real.measurable_log.comp
+    (measurable_const.div (measurable_const.sub measurable_fst))).div_const _)
+
+lemma measurable_stopK (P : Params) (wbar ju jo w : ℝ) (k : ℕ) :
+    Measurable (fun ω : Omega => stopK P wbar ju jo w ω k) := by
+  unfold stopK
+  exact (measurable_hitZero P wbar).comp
+    ((measurable_tS P wbar ju jo w k).fst.prodMk (measurable_tS P wbar ju jo w k).snd.fst)
+
+lemma measurable_tauT (P : Params) (wbar ju jo w : ℝ) :
+    Measurable (fun ω : Omega => tauT P wbar ju jo w ω) := by
+  unfold tauT
+  simp only [termTime_sbar]
+  refine Measurable.iInf (fun k => ?_)
+  have : (fun ω : Omega => ⨅ (_ : stopK P wbar ju jo w ω k < ENNReal.ofReal (sT P ω (k + 1))),
+      max (ENNReal.ofReal (sT P ω k)) (stopK P wbar ju jo w ω k)) =
+      fun ω => if stopK P wbar ju jo w ω k < ENNReal.ofReal (sT P ω (k + 1)) then
+        max (ENNReal.ofReal (sT P ω k)) (stopK P wbar ju jo w ω k) else ⊤ := by
+    funext ω; split_ifs with h <;> simp [h]
+  rw [this]
+  refine Measurable.ite (measurableSet_lt (measurable_stopK P wbar ju jo w k)
+    (ENNReal.measurable_ofReal.comp (measurable_sT P (k + 1)))) ?_ measurable_const
+  exact (ENNReal.measurable_ofReal.comp (measurable_sT P k)).max (measurable_stopK P wbar ju jo w k)
+
+lemma measurable_Gsum (P : Params) (τ : Omega → ℝ≥0∞) (hτ : Measurable τ)
+    (c : Omega → ℕ → ℝ≥0∞) (hc : ∀ k, Measurable (fun ω => c ω k)) :
+    Measurable (fun ω => Gsum P ω (τ ω) (c ω)) := by
+  unfold Gsum
+  refine Measurable.ennreal_tsum (fun k => ?_)
+  refine Measurable.ite (measurableSet_le (ENNReal.measurable_ofReal.comp
+    (measurable_sT P (k + 1))) hτ) ?_ measurable_const
+  exact (ENNReal.measurable_ofReal.comp (Real.measurable_exp.comp
+    ((measurable_sT P (k + 1)).const_mul P.r).neg)).mul (hc k)
+
+lemma measurable_costF (P : Params) : Measurable (costF P) := by
+  unfold costF
+  refine Measurable.ite (measurableSet_singleton ⊤) measurable_const ?_
+  exact ENNReal.measurable_ofReal.comp (measurable_const.mul (measurable_const.sub
+    (Real.measurable_exp.comp (ENNReal.measurable_toReal.const_mul P.r).neg)))
+
+/-- Closed forms of the three expected quantities. -/
+noncomputable def PayC (P : Params) (wbar ju jo w : ℝ) (ω : Omega) : ℝ≥0∞ :=
+  Gsum P ω (tauT P wbar ju jo w ω) (fun k => ENNReal.ofReal (payInc P wbar ju jo w ω k))
+
+noncomputable def RevC (P : Params) (wbar ju jo w : ℝ) (ω : Omega) : ℝ≥0∞ :=
+  Gsum P ω (tauT P wbar ju jo w ω) (fun k => ENNReal.ofReal (Rm P (ω k).2))
+
+noncomputable def CostC (P : Params) (wbar ju jo w : ℝ) (ω : Omega) : ℝ≥0∞ :=
+  costF P (tauT P wbar ju jo w ω)
+
+lemma measurable_PayC (P : Params) (wbar ju jo w : ℝ) :
+    Measurable (PayC P wbar ju jo w) := by
+  refine measurable_Gsum P _ (measurable_tauT P wbar ju jo w) _ (fun k => ?_)
+  unfold payInc
+  exact ENNReal.measurable_ofReal.comp
+    ((measurable_tS P wbar ju jo w (k + 1)).snd.snd.sub (measurable_tS P wbar ju jo w k).snd.snd)
+
+lemma measurable_RevC (P : Params) (wbar ju jo w : ℝ) :
+    Measurable (RevC P wbar ju jo w) := by
+  refine measurable_Gsum P _ (measurable_tauT P wbar ju jo w) _ (fun k => ?_)
+  exact ENNReal.measurable_ofReal.comp
+    ((measurable_of_countable (Rm P)).comp (measurable_pi_apply k).snd)
+
+lemma measurable_CostC (P : Params) (wbar ju jo w : ℝ) :
+    Measurable (CostC P wbar ju jo w) :=
+  (measurable_costF P).comp (measurable_tauT P wbar ju jo w)
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Integrals.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory Filter Topology Set
+open scoped ENNReal
+
+lemma lintegral_expOne (g : ℝ → ℝ≥0∞) (hg : Measurable g) :
+    ∫⁻ x, g x ∂(expMeasure 1) = ∫⁻ x in Ioi 0, ENNReal.ofReal (Real.exp (-x)) * g x := by
+  have hd : expMeasure 1 = volume.withDensity (exponentialPDF 1) := rfl
+  have hm : Measurable (exponentialPDF 1) := (measurable_exponentialPDFReal 1).ennreal_ofReal
+  rw [hd, lintegral_withDensity_eq_lintegral_mul _ hm hg]
+  rw [setLIntegral_congr Ioi_ae_eq_Ici, ← lintegral_indicator measurableSet_Ici]
+  congr 1; ext x
+  simp only [Pi.mul_apply, Set.indicator, Set.mem_Ici]
+  split_ifs with hx
+  · rw [exponentialPDF_of_nonneg hx]; simp
+  · rw [exponentialPDF_of_neg (not_le.mp hx), zero_mul]
+
+lemma lintegral_markLaw (P : Params) (f : Bool → ℝ≥0∞) :
+    ∫⁻ b, f b ∂(markLaw P) =
+      ENNReal.ofReal P.p * f true + ENNReal.ofReal (1 - P.p) * f false := by
+  unfold markLaw bernoulliMeasure
+  rw [lintegral_add_measure, lintegral_smul_measure, lintegral_smul_measure, lintegral_dirac,
+    lintegral_dirac]
+  congr 1
+  · simp [ENNReal.smul_def, ENNReal.ofReal, Real.toNNReal_of_nonneg P.p_pos.le]
+    rfl
+  · simp only [ENNReal.smul_def, smul_eq_mul]
+    congr 1
+    rw [ENNReal.ofReal, Real.toNNReal_of_nonneg (by linarith [P.p_lt_one])]
+    rfl
+
+lemma lintegral_stepLaw (P : Params) (f : ℝ × Bool → ℝ≥0∞) (hf : Measurable f) :
+    ∫⁻ y, f y ∂(stepLaw P) = ∫⁻ x in Ioi 0, ENNReal.ofReal (Real.exp (-x)) *
+      (ENNReal.ofReal P.p * f (x, true) + ENNReal.ofReal (1 - P.p) * f (x, false)) := by
+  unfold stepLaw
+  rw [lintegral_prod _ hf.aemeasurable]
+  simp only [lintegral_markLaw]
+  apply lintegral_expOne
+  exact ((measurable_const.mul (hf.comp (measurable_id.prodMk measurable_const))).add
+    (measurable_const.mul (hf.comp (measurable_id.prodMk measurable_const))))
+
+lemma meas_disc_dT (P : Params) :
+    Measurable (fun y : ℝ × Bool => ENNReal.ofReal (Real.exp (-(P.r * dT P y)))) :=
+  ENNReal.measurable_ofReal.comp (Real.measurable_exp.comp
+    (((measurable_fst.max measurable_const).div_const _).const_mul P.r).neg)
+
+lemma meas_disc_sT (P : Params) (n : ℕ) :
+    Measurable (fun ω : Omega => ENNReal.ofReal (Real.exp (-(P.r * sT P ω n)))) :=
+  ENNReal.measurable_ofReal.comp (Real.measurable_exp.comp
+    ((measurable_sT P n).const_mul P.r).neg)
+
+/-- The discount factor of one inter-arrival time: `E e^{-r Δ} = µ / (µ + r)`. -/
+lemma lintegral_disc (P : Params) :
+    ∫⁻ y, ENNReal.ofReal (Real.exp (-(P.r * dT P y))) ∂(stepLaw P) =
+      ENNReal.ofReal (P.mu / (P.mu + P.r)) := by
+  have hmu := P.mu_pos
+  have hr := P.r_pos
+  rw [lintegral_stepLaw P _ (meas_disc_dT P)]
+  have h1 : ∀ x ∈ Ioi (0 : ℝ), ENNReal.ofReal (Real.exp (-x)) *
+      (ENNReal.ofReal P.p * ENNReal.ofReal (Real.exp (-(P.r * dT P (x, true)))) +
+        ENNReal.ofReal (1 - P.p) * ENNReal.ofReal (Real.exp (-(P.r * dT P (x, false))))) =
+      ENNReal.ofReal (Real.exp ((-(1 + P.r / P.mu)) * x)) := by
+    intro x hx
+    have hx' : (0 : ℝ) < x := hx
+    simp only [dT, max_eq_left hx'.le]
+    rw [← add_mul, ← ENNReal.ofReal_add P.p_pos.le (by linarith [P.p_lt_one])]
+    rw [show P.p + (1 - P.p) = 1 by ring, ENNReal.ofReal_one, one_mul,
+      ← ENNReal.ofReal_mul (Real.exp_pos _).le, ← Real.exp_add]
+    congr 2; field_simp; ring
+  rw [setLIntegral_congr_fun measurableSet_Ioi h1]
+  rw [← ofReal_integral_eq_lintegral_ofReal]
+  · congr 1
+    rw [integral_exp_mul_Ioi (by have : 0 < P.r / P.mu := div_pos hr hmu; linarith)]
+    simp only [mul_zero, Real.exp_zero]
+    field_simp
+  · exact integrableOn_exp_mul_Ioi (by have : 0 < P.r / P.mu := div_pos hr hmu; linarith) 0
+  · exact Filter.Eventually.of_forall (fun x => (Real.exp_pos _).le)
+
+lemma lintegral_disc_sT (P : Params) (n : ℕ) :
+    ∫⁻ ω, ENNReal.ofReal (Real.exp (-(P.r * sT P ω n))) ∂(law P) =
+      ENNReal.ofReal (P.mu / (P.mu + P.r)) ^ n := by
+  induction n with
+  | zero => simp [sT]
+  | succ n ih =>
+    rw [lintegral_law_cons P (meas_disc_sT P (n + 1))]
+    have : ∀ y : ℝ × Bool, ∫⁻ ω, ENNReal.ofReal (Real.exp (-(P.r * sT P (consΩ y ω) (n + 1))))
+        ∂(law P) = ENNReal.ofReal (Real.exp (-(P.r * dT P y))) *
+          ENNReal.ofReal (P.mu / (P.mu + P.r)) ^ n := by
+      intro y
+      simp only [sT_cons']
+      have : ∀ ω, ENNReal.ofReal (Real.exp (-(P.r * (dT P y + sT P ω n)))) =
+          ENNReal.ofReal (Real.exp (-(P.r * dT P y))) *
+            ENNReal.ofReal (Real.exp (-(P.r * sT P ω n))) := by
+        intro ω
+        rw [← ENNReal.ofReal_mul (Real.exp_pos _).le, ← Real.exp_add]; congr 2; ring
+      simp only [this]
+      rw [lintegral_const_mul _ (meas_disc_sT P n), ih]
+    simp only [this]
+    rw [lintegral_mul_const _ (meas_disc_dT P), lintegral_disc, pow_succ, mul_comm]
+
+/-- `E Σₙ e^{-r T_{n+1}} = µ / r < ∞`. -/
+noncomputable def Zsum (P : Params) (ω : Omega) : ℝ≥0∞ :=
+  ∑' n, ENNReal.ofReal (Real.exp (-(P.r * sT P ω (n + 1))))
+
+lemma measurable_Zsum (P : Params) : Measurable (Zsum P) :=
+  Measurable.ennreal_tsum (fun n => meas_disc_sT P (n + 1))
+
+lemma qdisc_lt_one (P : Params) : P.mu / (P.mu + P.r) < 1 := by
+  rw [div_lt_one (by linarith [P.mu_pos, P.r_pos])]; linarith [P.r_pos]
+
+lemma qdisc_lt_one' (P : Params) : ENNReal.ofReal (P.mu / (P.mu + P.r)) < 1 :=
+  ENNReal.ofReal_lt_one.mpr (qdisc_lt_one P)
+
+lemma lintegral_Zsum (P : Params) : ∫⁻ ω, Zsum P ω ∂(law P) =
+    ENNReal.ofReal (P.mu / (P.mu + P.r)) * (1 - ENNReal.ofReal (P.mu / (P.mu + P.r)))⁻¹ := by
+  unfold Zsum
+  rw [lintegral_tsum (fun n => (meas_disc_sT P (n + 1)).aemeasurable)]
+  simp only [lintegral_disc_sT, pow_succ]
+  rw [ENNReal.tsum_mul_right, ENNReal.tsum_geometric, mul_comm]
+
+lemma lintegral_Zsum_ne_top (P : Params) : ∫⁻ ω, Zsum P ω ∂(law P) ≠ ⊤ := by
+  rw [lintegral_Zsum]
+  apply ENNReal.mul_ne_top ENNReal.ofReal_ne_top
+  apply ENNReal.inv_ne_top.mpr
+  exact (tsub_pos_of_lt (qdisc_lt_one' P)).ne'
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Good.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory Filter Topology Set
+open scoped ENNReal
+
+lemma stepLaw_nonpos (P : Params) : stepLaw P {y | y.1 ≤ 0} = 0 := by
+  have hS : MeasurableSet {y : ℝ × Bool | y.1 ≤ 0} :=
+    measurableSet_le measurable_fst measurable_const
+  rw [← lintegral_indicator_one hS, lintegral_stepLaw P _ ((measurable_one).indicator hS)]
+  apply setLIntegral_eq_zero measurableSet_Ioi
+  intro x hx
+  have hx' : ¬ x ≤ 0 := not_le.mpr hx
+  simp [Set.indicator, hx']
+
+lemma ae_clock_pos (P : Params) : ∀ᵐ ω ∂(law P), ∀ k, 0 < (ω k).1 := by
+  rw [ae_all_iff]
+  intro k
+  have hmp : MeasurePreserving (fun ω : Omega => ω k) (law P) (stepLaw P) :=
+    measurePreserving_eval_infinitePi (fun _ => stepLaw P) k
+  have : (law P) {ω | ¬ 0 < (ω k).1} = 0 := by
+    have hS : MeasurableSet {y : ℝ × Bool | y.1 ≤ 0} :=
+      measurableSet_le measurable_fst measurable_const
+    have := hmp.measure_preimage hS.nullMeasurableSet
+    simp only [Set.preimage_setOf_eq] at this
+    simp only [not_lt]
+    rw [this, stepLaw_nonpos]
+  exact measure_eq_zero_iff_ae_notMem.mp this |>.mono (fun ω h => by simpa using h)
+
+lemma ae_sT_tendsto (P : Params) : ∀ᵐ ω ∂(law P), Tendsto (sT P ω) atTop atTop := by
+  have hfin := ae_lt_top (measurable_Zsum P) (lintegral_Zsum_ne_top P)
+  filter_upwards [hfin] with ω hω
+  have h1 := ENNReal.tendsto_atTop_zero_of_tsum_ne_top hω.ne
+  have h2 : Tendsto (fun n => Real.exp (-(P.r * sT P ω (n + 1)))) atTop (𝓝 0) := by
+    have := (ENNReal.tendsto_toReal ENNReal.zero_ne_top).comp h1
+    simpa [Function.comp_def, ENNReal.toReal_ofReal (Real.exp_pos _).le] using this
+  have h3 : Tendsto (fun n => Real.exp (-(P.r * sT P ω (n + 1)))) atTop (𝓝[>] 0) :=
+    tendsto_nhdsWithin_iff.mpr ⟨h2, Eventually.of_forall (fun n => Real.exp_pos _)⟩
+  have h4 := Real.tendsto_log_nhdsGT_zero.comp h3
+  simp only [Function.comp_def, Real.log_exp] at h4
+  have h5 : Tendsto (fun n => sT P ω (n + 1)) atTop atTop := by
+    have := (tendsto_neg_atBot_atTop.comp h4)
+    have h6 := this.atTop_div_const P.r_pos
+    refine h6.congr (fun n => ?_)
+    simp only [Function.comp_def, neg_neg]
+    field_simp [P.r_pos.ne']
+  exact (tendsto_add_atTop_iff_nat 1).mp h5
+
+lemma ae_good (P : Params) : ∀ᵐ ω ∂(law P), IsGood P ω := by
+  filter_upwards [ae_clock_pos P, ae_sT_tendsto P] with ω h1 h2
+  exact ⟨h1, h2⟩
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Ana.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open Set Filter Topology
+
+/-- Generic value-function equation for a tenure contract with threshold `wbar` and jumps
+`ju` (u-arrivals), `jo` (o-arrivals). Scenario i is the instance (w̄ⁱ, jumps of γⁱ). -/
+def IsSolG (P : Params) (wbar ju jo : ℝ) (F : ℝ → ℝ) : Prop :=
+  ContinuousOn F (Ici 0) ∧
+  (∀ w, wbar ≤ w → F w = F wbar - (w - wbar)) ∧
+  (∀ w ∈ Ico 0 wbar, DifferentiableWithinAt ℝ F (Ici 0) w ∧
+    P.r * F w = P.r * P.Vbar + P.mu * P.p * (F (w + ju) - F w)
+      + P.mu * (1 - P.p) * (F (w + jo) - F w)
+      + P.r * (w - wbar) * derivWithin F (Ici 0) w) ∧
+  F 0 = 0
+
+/-- Time for the flow started at `w ∈ [0, wbar)` to reach `0`. -/
+noncomputable def hitT (P : Params) (wbar w : ℝ) : ℝ := Real.log (wbar / (wbar - w)) / P.r
+
+lemma hitT_nonneg (P : Params) (wbar w : ℝ) (hwb : 0 < wbar) (hw0 : 0 ≤ w) (hw1 : w < wbar) :
+    0 ≤ hitT P wbar w := by
+  unfold hitT
+  apply div_nonneg _ P.r_pos.le
+  apply Real.log_nonneg
+  rw [le_div_iff₀ (by linarith)]; linarith
+
+lemma exp_r_hitT (P : Params) (wbar w : ℝ) (hwb : 0 < wbar) (hw1 : w < wbar) :
+    Real.exp (P.r * hitT P wbar w) = wbar / (wbar - w) := by
+  unfold hitT
+  rw [mul_div_cancel₀ _ P.r_pos.ne', Real.exp_log (div_pos hwb (by linarith))]
+
+lemma flow_zero_eq (P : Params) (wbar w t : ℝ) :
+    flow P wbar w 0 t = wbar - (wbar - w) * Real.exp (P.r * t) := by
+  simp [flow]
+
+lemma ana_agent (P : Params) (wbar ju jo w : ℝ) (hwb : 0 < wbar)
+    (hj : P.r * wbar = P.mu * (P.p * ju + (1 - P.p) * jo)) (hw0 : 0 ≤ w) (hw1 : w < wbar) :
+    ∫ t in (0 : ℝ)..(hitT P wbar w), P.mu * Real.exp (-((P.mu + P.r) * t)) *
+      (flow P wbar w 0 t + (P.p * ju + (1 - P.p) * jo)) = w := by
+  have hd : ∀ x ∈ uIcc (0 : ℝ) (hitT P wbar w),
+      HasDerivAt (fun t => -wbar * Real.exp (-((P.mu + P.r) * t))
+        + (wbar - w) * Real.exp (-(P.mu * t)))
+      (P.mu * Real.exp (-((P.mu + P.r) * x)) *
+        (flow P wbar w 0 x + (P.p * ju + (1 - P.p) * jo))) x := by
+    intro x _
+    have h1 : HasDerivAt (fun t => -((P.mu + P.r) * t)) (-((P.mu + P.r) * 1)) x :=
+      ((hasDerivAt_id x).const_mul _).neg
+    have h2 : HasDerivAt (fun t => -(P.mu * t)) (-(P.mu * 1)) x :=
+      ((hasDerivAt_id x).const_mul _).neg
+    have h3 := ((h1.exp).const_mul (-wbar)).add ((h2.exp).const_mul (wbar - w))
+    refine h3.congr_deriv ?_
+    rw [flow_zero_eq]
+    have he : Real.exp (-(P.mu * x)) = Real.exp (-((P.mu + P.r) * x)) * Real.exp (P.r * x) := by
+      rw [← Real.exp_add]; ring_nf
+    rw [he]
+    linear_combination (Real.exp (-((P.mu + P.r) * x))) * hj
+  rw [intervalIntegral.integral_eq_sub_of_hasDerivAt hd
+    ((by unfold flow; fun_prop : Continuous (fun t => P.mu * Real.exp (-((P.mu + P.r) * t)) *
+      (flow P wbar w 0 t + (P.p * ju + (1 - P.p) * jo)))).intervalIntegrable _ _)]
+  simp only [mul_zero, neg_zero, Real.exp_zero, mul_one]
+  have hX := exp_r_hitT P wbar w hwb hw1
+  have he : Real.exp (-(P.mu * hitT P wbar w)) =
+      Real.exp (-((P.mu + P.r) * hitT P wbar w)) * Real.exp (P.r * hitT P wbar w) := by
+    rw [← Real.exp_add]; ring_nf
+  rw [he, hX]
+  have hD : wbar - w ≠ 0 := by linarith
+  field_simp
+  ring
+
+lemma ana_principal (P : Params) (wbar ju jo : ℝ) (F : ℝ → ℝ) (hF : IsSolG P wbar ju jo F)
+    (hwb : 0 < wbar) (hju : 0 ≤ ju) (hjo : 0 ≤ jo) (w : ℝ) (hw0 : 0 ≤ w) (hw1 : w < wbar) :
+    F w = ∫ t in (0 : ℝ)..(hitT P wbar w), Real.exp (-((P.mu + P.r) * t)) *
+      (P.r * P.Vbar + P.mu * (P.p * F (flow P wbar w 0 t + ju)
+        + (1 - P.p) * F (flow P wbar w 0 t + jo))) := by
+  obtain ⟨hcont, hext, hode, hF0⟩ := hF
+  have hr := P.r_pos
+  have hT0 := hitT_nonneg P wbar w hwb hw0 hw1
+  have hX := exp_r_hitT P wbar w hwb hw1
+  have hDpos : 0 < wbar - w := by linarith
+  have hφc : Continuous (fun t => flow P wbar w 0 t) := by unfold flow; fun_prop
+  have hφnn : ∀ t ∈ Icc 0 (hitT P wbar w), 0 ≤ flow P wbar w 0 t := by
+    intro t ht; rw [flow_zero_eq]
+    have : Real.exp (P.r * t) ≤ wbar / (wbar - w) := by
+      rw [← hX]; exact Real.exp_le_exp.mpr (by nlinarith [ht.2])
+    rw [le_div_iff₀ hDpos] at this; nlinarith
+  have hφpos : ∀ t ∈ Ioo 0 (hitT P wbar w), 0 < flow P wbar w 0 t := by
+    intro t ht; rw [flow_zero_eq]
+    have : Real.exp (P.r * t) < wbar / (wbar - w) := by
+      rw [← hX]; exact Real.exp_lt_exp.mpr (by nlinarith [ht.2])
+    rw [lt_div_iff₀ hDpos] at this; nlinarith
+  have hφle : ∀ t ∈ Ioo 0 (hitT P wbar w), flow P wbar w 0 t ≤ w := by
+    intro t ht; rw [flow_zero_eq]
+    have : 1 ≤ Real.exp (P.r * t) := Real.one_le_exp (by nlinarith [ht.1])
+    nlinarith
+  have hGc : ContinuousOn (fun t => Real.exp (-((P.mu + P.r) * t)) * F (flow P wbar w 0 t))
+      (Icc 0 (hitT P wbar w)) := by
+    apply ContinuousOn.mul (by fun_prop)
+    exact hcont.comp hφc.continuousOn (fun t ht => mem_Ici.mpr (hφnn t ht))
+  have hGd : ∀ t ∈ Ioo 0 (hitT P wbar w),
+      HasDerivAt (fun t => Real.exp (-((P.mu + P.r) * t)) * F (flow P wbar w 0 t))
+        (-(Real.exp (-((P.mu + P.r) * t)) *
+          (P.r * P.Vbar + P.mu * (P.p * F (flow P wbar w 0 t + ju)
+            + (1 - P.p) * F (flow P wbar w 0 t + jo))))) t := by
+    intro t ht
+    have hmem : flow P wbar w 0 t ∈ Ico 0 wbar :=
+      ⟨(hφpos t ht).le, lt_of_le_of_lt (hφle t ht) hw1⟩
+    obtain ⟨hdw, hE⟩ := hode _ hmem
+    have hFd : HasDerivAt F (derivWithin F (Ici 0) (flow P wbar w 0 t)) (flow P wbar w 0 t) :=
+      hdw.hasDerivWithinAt.hasDerivAt (Ici_mem_nhds (hφpos t ht))
+    have hφd : HasDerivAt (fun t => flow P wbar w 0 t)
+        (-((wbar - w) * (Real.exp (P.r * t) * (P.r * 1)))) t := by
+      have := (((hasDerivAt_id t).const_mul P.r).exp.const_mul (wbar - w)).const_sub wbar
+      refine (this.congr_deriv (by simp)).congr_of_eventuallyEq ?_
+      exact Eventually.of_forall (fun s => by simp [flow_zero_eq])
+    have h1 : HasDerivAt (fun t => -((P.mu + P.r) * t)) (-((P.mu + P.r) * 1)) t :=
+      ((hasDerivAt_id t).const_mul _).neg
+    have hprod := (h1.exp).mul (hFd.comp t hφd)
+    refine hprod.congr_deriv ?_
+    have hφt := flow_zero_eq P wbar w t
+    simp only [Function.comp_apply]
+    linear_combination (-(Real.exp (-((P.mu + P.r) * t)))) * hE
+      - Real.exp (-((P.mu + P.r) * t)) * P.r * derivWithin F (Ici 0) (flow P wbar w 0 t) * hφt
+  have hgc : ContinuousOn (fun t => -(Real.exp (-((P.mu + P.r) * t)) *
+          (P.r * P.Vbar + P.mu * (P.p * F (flow P wbar w 0 t + ju)
+            + (1 - P.p) * F (flow P wbar w 0 t + jo))))) (Icc 0 (hitT P wbar w)) := by
+    have hju' : ContinuousOn (fun t => F (flow P wbar w 0 t + ju)) (Icc 0 (hitT P wbar w)) :=
+      hcont.comp (hφc.add continuous_const).continuousOn
+        (fun t ht => mem_Ici.mpr (by have := hφnn t ht; linarith))
+    have hjo' : ContinuousOn (fun t => F (flow P wbar w 0 t + jo)) (Icc 0 (hitT P wbar w)) :=
+      hcont.comp (hφc.add continuous_const).continuousOn
+        (fun t ht => mem_Ici.mpr (by have := hφnn t ht; linarith))
+    apply ContinuousOn.neg
+    apply ContinuousOn.mul (by fun_prop)
+    exact continuousOn_const.add (continuousOn_const.mul
+      ((continuousOn_const.mul hju').add (continuousOn_const.mul hjo')))
+  have key := intervalIntegral.integral_eq_sub_of_hasDerivAt_of_le hT0 hGc hGd
+    (hgc.intervalIntegrable_of_Icc hT0)
+  rw [intervalIntegral.integral_neg] at key
+  have hφT : flow P wbar w 0 (hitT P wbar w) = 0 := by
+    rw [flow_zero_eq, hX]; field_simp; ring
+  have hφ0 : flow P wbar w 0 0 = w := by rw [flow_zero_eq]; simp
+  simp only [hφT, hφ0, hF0, mul_zero, neg_zero, Real.exp_zero, one_mul, zero_sub] at key
+  linarith
+
+lemma ana_wbar (P : Params) (wbar ju jo : ℝ) (F : ℝ → ℝ) (hF : IsSolG P wbar ju jo F)
+    (hwb : 0 < wbar) (hju : 0 ≤ ju) (hjo : 0 ≤ jo)
+    (hj : P.r * wbar = P.mu * (P.p * ju + (1 - P.p) * jo))
+    (hconc : ConcaveOn ℝ (Ici 0) F) (hdiff : DifferentiableOn ℝ F (Ici 0))
+    (hder : ∀ w : ℝ, 0 ≤ w → -1 ≤ derivWithin F (Ici 0) w) :
+    F wbar = P.Vbar - wbar := by
+  obtain ⟨hcont, hext, hode, hF0⟩ := hF
+  have hr := P.r_pos
+  obtain ⟨C, hC⟩ := isCompact_Icc.exists_bound_of_continuousOn
+    (hcont.mono (Icc_subset_Ici_self : Icc (0 : ℝ) wbar ⊆ Ici 0))
+  have hC0 : 0 ≤ C := le_trans (norm_nonneg _) (hC 0 ⟨le_rfl, hwb.le⟩)
+  set M := 1 + 2 * C / wbar with hM
+  have hbd : ∀ w ∈ Ioo (wbar / 2) wbar, |derivWithin F (Ici 0) w| ≤ M := by
+    intro w hw
+    have hw0 : 0 < w := by linarith [hw.1]
+    have h1 := hder w hw0.le
+    have h2 := hconc.derivWithin_le_slope (x := 0) (y := w) (mem_Ici.mpr le_rfl)
+      (mem_Ici.mpr hw0.le) hw0 (hdiff w (mem_Ici.mpr hw0.le))
+    rw [slope_def_field, hF0, sub_zero, sub_zero] at h2
+    have hFw : F w ≤ C := (abs_le.mp (by simpa using hC w ⟨hw0.le, hw.2.le⟩)).2
+    have h3 : F w / w ≤ 2 * C / wbar := by
+      rw [div_le_div_iff₀ hw0 hwb]; nlinarith [hw.1]
+    have h4 : 0 ≤ 2 * C / wbar := by positivity
+    rw [abs_le]; constructor <;> linarith
+  have hT1 : Tendsto (fun w => P.r * (w - wbar) * derivWithin F (Ici 0) w) (𝓝[<] wbar) (𝓝 0) := by
+    have hlim : Tendsto (fun w => P.r * (wbar - w) * M) (𝓝[<] wbar) (𝓝 0) := by
+      have : Tendsto (fun w => P.r * (wbar - w) * M) (𝓝 wbar) (𝓝 (P.r * (wbar - wbar) * M)) :=
+        ((by fun_prop : Continuous (fun w => P.r * (wbar - w) * M)).tendsto wbar)
+      simpa using this.mono_left nhdsWithin_le_nhds
+    apply squeeze_zero_norm' _ hlim
+    have hmem : Ioo (wbar / 2) wbar ∈ 𝓝[<] wbar := Ioo_mem_nhdsLT (by linarith)
+    filter_upwards [hmem] with w hw
+    rw [Real.norm_eq_abs, abs_mul, abs_mul, abs_of_pos hr, abs_of_neg (by linarith [hw.2])]
+    have := hbd w hw
+    have : 0 ≤ P.r * -(w - wbar) := by nlinarith [hw.2]
+    nlinarith
+  have hFa : ∀ x, 0 < x → ContinuousAt F x := fun x hx => hcont.continuousAt (Ici_mem_nhds hx)
+  have hcA : ContinuousAt (fun w => P.r * F w - P.r * P.Vbar - P.mu * P.p * (F (w + ju) - F w)
+      - P.mu * (1 - P.p) * (F (w + jo) - F w)) wbar := by
+    have a1 := hFa wbar hwb
+    have a2 : ContinuousAt (fun w => F (w + ju)) wbar :=
+      ContinuousAt.comp (g := F) (f := fun w => w + ju) (x := wbar)
+        (hFa (wbar + ju) (by linarith)) (continuous_add_right ju).continuousAt
+    have a3 : ContinuousAt (fun w => F (w + jo)) wbar :=
+      ContinuousAt.comp (g := F) (f := fun w => w + jo) (x := wbar)
+        (hFa (wbar + jo) (by linarith)) (continuous_add_right jo).continuousAt
+    exact ((((continuousAt_const.mul a1).sub continuousAt_const).sub
+      (continuousAt_const.mul (a2.sub a1))).sub (continuousAt_const.mul (a3.sub a1)))
+  have hT2 := hcA.tendsto.mono_left (nhdsWithin_le_nhds (s := Iio wbar))
+  have heq : (fun w => P.r * F w - P.r * P.Vbar - P.mu * P.p * (F (w + ju) - F w)
+      - P.mu * (1 - P.p) * (F (w + jo) - F w)) =ᶠ[𝓝[<] wbar]
+      (fun w => P.r * (w - wbar) * derivWithin F (Ici 0) w) := by
+    have hmem : Ioo 0 wbar ∈ 𝓝[<] wbar := Ioo_mem_nhdsLT hwb
+    filter_upwards [hmem] with w hw
+    have := (hode w ⟨hw.1.le, hw.2⟩).2
+    linarith
+  have hlim0 := tendsto_nhds_unique (hT2.congr' heq) hT1
+  rw [hext (wbar + ju) (by linarith), hext (wbar + jo) (by linarith)] at hlim0
+  have h5 : P.r * (F wbar - (P.Vbar - wbar)) = 0 := by linear_combination hlim0 + hj
+  rcases mul_eq_zero.mp h5 with h | h
+  · linarith
+  · linarith
+
+lemma isSolG_of_1 (P : Params) (F : ℝ → ℝ) (hF : IsSol1 P F) : IsSolG P P.wbar1 P.Ru 0 F := by
+  obtain ⟨h1, h2, h3, h4⟩ := hF
+  refine ⟨h1, h2, fun w hw => ⟨(h3 w hw).1, ?_⟩, h4⟩
+  have := (h3 w hw).2
+  simp only [add_zero, sub_self, mul_zero]
+  linarith
+
+lemma isSolG_of_2 (P : Params) (F : ℝ → ℝ) (hF : IsSol2 P F) :
+    IsSolG P P.wbar2 P.Ru P.betaO F := hF
+
+lemma isSolG_of_3 (P : Params) (F : ℝ → ℝ) (hF : IsSol3 P F) :
+    IsSolG P P.wbar3 P.beta P.beta F := by
+  obtain ⟨h1, h2, h3, h4⟩ := hF
+  refine ⟨h1, h2, fun w hw => ⟨(h3 w hw).1, ?_⟩, h4⟩
+  have := (h3 w hw).2
+  linear_combination this
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Conv.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory Filter Topology Set
+open scoped ENNReal
+
+lemma dT_pos_eq (P : Params) (x : ℝ) (b : Bool) (hx : 0 < x) : dT P (x, b) = x / P.mu := by
+  simp [dT, max_eq_left hx.le]
+
+lemma measurable_dT (P : Params) : Measurable (fun y : ℝ × Bool => dT P y) :=
+  (measurable_fst.max measurable_const).div_const _
+
+/-- Generic one-stage integral, finite horizon `T`. -/
+lemma stage_fin (P : Params) (T : ℝ) (hT : 0 ≤ T) (φ : ℝ → Bool → ℝ)
+    (hφ : ∀ t ∈ Icc 0 T, ∀ b, 0 ≤ φ t b) (hc : ∀ b, ContinuousOn (fun t => φ t b) (Icc 0 T)) :
+    ∫⁻ y, (if ENNReal.ofReal T < ENNReal.ofReal (dT P y) then 0 else
+      ENNReal.ofReal (Real.exp (-(P.r * dT P y)) * φ (dT P y) y.2)) ∂(stepLaw P) =
+    ENNReal.ofReal (∫ t in (0 : ℝ)..T, P.mu * Real.exp (-((P.mu + P.r) * t)) *
+      (P.p * φ t true + (1 - P.p) * φ t false)) := by
+  have hmu := P.mu_pos
+  have hr := P.r_pos
+  have hp0 := P.p_pos
+  have hp1 := P.p_lt_one
+  -- clamped version
+  set ψ : ℝ → Bool → ℝ := fun t b => φ (projIcc 0 T hT t) b with hψ
+  have hψc : ∀ b, Continuous (fun t => ψ t b) := fun b =>
+    (hc b).comp_continuous (continuous_subtype_val.comp continuous_projIcc) (fun t => Subtype.mem _)
+  have hψn : ∀ t b, 0 ≤ ψ t b := fun t b => hφ _ (Subtype.mem _) b
+  have hψeq : ∀ t ∈ Icc 0 T, ∀ b, ψ t b = φ t b := by
+    intro t ht b; simp only [hψ, projIcc_of_mem hT ht]
+  -- replace φ by ψ in the integrand
+  have hcongr : ∀ y : ℝ × Bool, (if ENNReal.ofReal T < ENNReal.ofReal (dT P y) then 0 else
+      ENNReal.ofReal (Real.exp (-(P.r * dT P y)) * φ (dT P y) y.2)) =
+      (if ENNReal.ofReal T < ENNReal.ofReal (dT P y) then 0 else
+      ENNReal.ofReal (Real.exp (-(P.r * dT P y)) * ψ (dT P y) y.2)) := by
+    intro y
+    split_ifs with h
+    · rfl
+    · have hd : dT P y ≤ T := by
+        rw [not_lt, ENNReal.ofReal_le_ofReal_iff hT] at h; exact h
+      rw [hψeq _ ⟨dT_nonneg P y, hd⟩]
+  simp only [hcongr]
+  have hmeas : Measurable (fun y : ℝ × Bool => if ENNReal.ofReal T < ENNReal.ofReal (dT P y)
+      then 0 else ENNReal.ofReal (Real.exp (-(P.r * dT P y)) * ψ (dT P y) y.2)) := by
+    refine Measurable.ite (measurableSet_lt measurable_const
+      (ENNReal.measurable_ofReal.comp (measurable_dT P))) measurable_const ?_
+    refine ENNReal.measurable_ofReal.comp ?_
+    refine (Real.measurable_exp.comp ((measurable_dT P).const_mul P.r).neg).mul ?_
+    have : Measurable (fun q : ℝ × Bool => ψ q.1 q.2) :=
+      measurable_from_prod_countable_left (fun b => (hψc b).measurable)
+    exact this.comp ((measurable_dT P).prodMk measurable_snd)
+  rw [lintegral_stepLaw P _ hmeas]
+  -- the real integrand on (0, ∞)
+  set g : ℝ → ℝ := fun t => Real.exp (-(P.mu * t)) * (P.p * (Real.exp (-(P.r * t)) * ψ t true)
+    + (1 - P.p) * (Real.exp (-(P.r * t)) * ψ t false)) with hg
+  have hgc : Continuous g := by
+    simp only [hg]
+    have := hψc true; have := hψc false
+    fun_prop
+  have hgn : ∀ t, 0 ≤ g t := by
+    intro t; simp only [hg]
+    have := hψn t true; have := hψn t false
+    have : 0 ≤ 1 - P.p := by linarith
+    positivity
+  have hpt : ∀ x ∈ Ioi (0 : ℝ), ENNReal.ofReal (Real.exp (-x)) *
+      (ENNReal.ofReal P.p * (if ENNReal.ofReal T < ENNReal.ofReal (dT P (x, true)) then 0 else
+        ENNReal.ofReal (Real.exp (-(P.r * dT P (x, true))) * ψ (dT P (x, true)) true)) +
+       ENNReal.ofReal (1 - P.p) * (if ENNReal.ofReal T < ENNReal.ofReal (dT P (x, false)) then 0
+        else ENNReal.ofReal (Real.exp (-(P.r * dT P (x, false))) * ψ (dT P (x, false)) false))) =
+      (Ioc 0 (P.mu * T)).indicator (fun x => ENNReal.ofReal (g (x / P.mu))) x := by
+    intro x hx
+    have hx' : (0 : ℝ) < x := hx
+    rw [dT_pos_eq P x true hx', dT_pos_eq P x false hx']
+    have hxm : 0 < x / P.mu := div_pos hx' hmu
+    simp only [ENNReal.ofReal_lt_ofReal_iff hxm]
+    by_cases h : T < x / P.mu
+    · have : x ∉ Ioc 0 (P.mu * T) := by
+        rintro ⟨_, h2⟩
+        rw [lt_div_iff₀ hmu] at h; linarith
+      simp [h, this]
+    · have hmem : x ∈ Ioc 0 (P.mu * T) := by
+        refine ⟨hx', ?_⟩
+        push Not at h
+        rw [div_le_iff₀ hmu] at h; linarith
+      rw [indicator_of_mem hmem, if_neg h, if_neg h]
+      have e1 : Real.exp (-x) = Real.exp (-(P.mu * (x / P.mu))) := by
+        rw [mul_div_cancel₀ _ hmu.ne']
+      have h1 := hψn (x / P.mu) true
+      have h2 := hψn (x / P.mu) false
+      have hq : 0 ≤ 1 - P.p := by linarith
+      rw [← ENNReal.ofReal_mul hp0.le, ← ENNReal.ofReal_mul hq,
+        ← ENNReal.ofReal_add (by positivity) (by positivity),
+        ← ENNReal.ofReal_mul (Real.exp_pos _).le, e1]
+  rw [setLIntegral_congr_fun measurableSet_Ioi hpt, lintegral_indicator measurableSet_Ioc]
+  have hsub : Ioc (0 : ℝ) (P.mu * T) ⊆ Ioi 0 := Ioc_subset_Ioi_self
+  rw [Measure.restrict_restrict measurableSet_Ioc, inter_eq_left.mpr hsub]
+  have hgc' : Continuous (fun x => g (x / P.mu)) := hgc.comp (continuous_id.div_const _)
+  rw [← ofReal_integral_eq_lintegral_ofReal
+    (hgc'.integrableOn_Icc.mono_set Ioc_subset_Icc_self)
+    (Eventually.of_forall (fun x => hgn _))]
+  congr 1
+  rw [← intervalIntegral.integral_of_le (by positivity), intervalIntegral.integral_comp_div _ hmu.ne']
+  rw [zero_div, mul_div_cancel_left₀ _ hmu.ne', smul_eq_mul, ← intervalIntegral.integral_const_mul]
+  apply intervalIntegral.integral_congr
+  intro t ht
+  rw [uIcc_of_le hT] at ht
+  simp only [hg, hψeq t ht]
+  rw [show -((P.mu + P.r) * t) = -(P.mu * t) + -(P.r * t) by ring, Real.exp_add]
+  ring
+
+/-- No-termination one-stage integral (constant continuation payoff per channel). -/
+lemma stage_inf (P : Params) (φ : Bool → ℝ) :
+    ∫⁻ y, ENNReal.ofReal (Real.exp (-(P.r * dT P y))) * ENNReal.ofReal (φ y.2) ∂(stepLaw P) =
+      ENNReal.ofReal (P.mu / (P.mu + P.r)) *
+        (ENNReal.ofReal P.p * ENNReal.ofReal (φ true) +
+          ENNReal.ofReal (1 - P.p) * ENNReal.ofReal (φ false)) := by
+  set e1 : ℝ → ℝ≥0∞ := fun x => ENNReal.ofReal (Real.exp (-(P.r * (max x 0 / P.mu)))) with he1
+  have he1m : Measurable e1 := ENNReal.measurable_ofReal.comp (Real.measurable_exp.comp
+    (((measurable_id.max measurable_const).div_const _).const_mul P.r).neg)
+  have hgm : Measurable (fun b : Bool => ENNReal.ofReal (φ b)) := measurable_of_countable _
+  have h1 : ∫⁻ y, ENNReal.ofReal (Real.exp (-(P.r * dT P y))) * ENNReal.ofReal (φ y.2)
+      ∂(stepLaw P) = (∫⁻ x, e1 x ∂(expMeasure 1)) * ∫⁻ b, ENNReal.ofReal (φ b) ∂(markLaw P) :=
+    lintegral_prod_mul he1m.aemeasurable hgm.aemeasurable
+  have h2 : ∫⁻ y, ENNReal.ofReal (Real.exp (-(P.r * dT P y))) ∂(stepLaw P) =
+      (∫⁻ x, e1 x ∂(expMeasure 1)) * ∫⁻ b, (1 : ℝ≥0∞) ∂(markLaw P) := by
+    have := lintegral_prod_mul (μ := expMeasure 1) (ν := markLaw P) he1m.aemeasurable
+      (measurable_const (a := (1 : ℝ≥0∞))).aemeasurable
+    simp only [mul_one] at this
+    exact this
+  rw [lintegral_disc, lintegral_const, measure_univ, mul_one, mul_one] at h2
+  rw [h1, ← h2, lintegral_markLaw]
+
+lemma integral_exp_neg_const_mul (a T : ℝ) (ha : 0 < a) :
+    ∫ t in (0 : ℝ)..T, Real.exp (-(a * t)) = (1 - Real.exp (-(a * T))) / a := by
+  have hd : ∀ x ∈ uIcc (0 : ℝ) T, HasDerivAt (fun t => -(1 / a) * Real.exp (-(a * t)))
+      (Real.exp (-(a * x))) x := by
+    intro x _
+    have h1 : HasDerivAt (fun t => -(a * t)) (-(a * 1)) x := ((hasDerivAt_id x).const_mul a).neg
+    refine ((h1.exp).const_mul (-(1 / a))).congr_deriv ?_
+    field_simp
+  rw [intervalIntegral.integral_eq_sub_of_hasDerivAt hd
+    ((by fun_prop : Continuous (fun t => Real.exp (-(a * t)))).intervalIntegrable _ _)]
+  simp only [mul_zero, neg_zero, Real.exp_zero]
+  field_simp; ring
+
+/-- Expected effort cost of one stage with termination horizon `T`. -/
+lemma stagecost_fin (P : Params) (T : ℝ) (hT : 0 ≤ T) :
+    ∫⁻ y, (if ENNReal.ofReal T < ENNReal.ofReal (dT P y) then costF P (ENNReal.ofReal T)
+      else ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P y))))) ∂(stepLaw P) =
+    ENNReal.ofReal (P.c / (P.mu + P.r) * (1 - Real.exp (-((P.mu + P.r) * T)))) := by
+  have hmu := P.mu_pos
+  have hr := P.r_pos
+  have hc := P.c_pos
+  set s : ℝ → ℝ := fun d => P.c / P.r * (1 - Real.exp (-(P.r * min d T))) with hs
+  have hsn : ∀ d, 0 ≤ d → 0 ≤ s d := by
+    intro d hd; simp only [hs]
+    have : Real.exp (-(P.r * min d T)) ≤ 1 :=
+      Real.exp_le_one_iff.mpr (by have := le_min hd hT; nlinarith)
+    have : 0 ≤ P.c / P.r := by positivity
+    nlinarith
+  have hpt : ∀ y : ℝ × Bool, (if ENNReal.ofReal T < ENNReal.ofReal (dT P y)
+      then costF P (ENNReal.ofReal T)
+      else ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P y))))) =
+      ENNReal.ofReal (s (dT P y)) := by
+    intro y
+    have hd := dT_nonneg P y
+    split_ifs with h
+    · rw [ENNReal.ofReal_lt_ofReal_iff_of_nonneg hT] at h
+      simp only [costF, ENNReal.ofReal_ne_top, if_false, ENNReal.toReal_ofReal hT, hs,
+        min_eq_right h.le]
+    · rw [not_lt, ENNReal.ofReal_le_ofReal_iff hT] at h
+      simp only [hs, min_eq_left h]
+  simp only [hpt]
+  have hsc : Continuous s := by simp only [hs]; fun_prop
+  have hm : Measurable (fun y : ℝ × Bool => ENNReal.ofReal (s (dT P y))) :=
+    ENNReal.measurable_ofReal.comp (hsc.measurable.comp (measurable_dT P))
+  rw [lintegral_stepLaw P _ hm]
+  have hpt2 : ∀ x ∈ Ioi (0 : ℝ), ENNReal.ofReal (Real.exp (-x)) *
+      (ENNReal.ofReal P.p * ENNReal.ofReal (s (dT P (x, true))) +
+        ENNReal.ofReal (1 - P.p) * ENNReal.ofReal (s (dT P (x, false)))) =
+      ENNReal.ofReal (Real.exp (-x) * s (x / P.mu)) := by
+    intro x hx
+    rw [dT_pos_eq P x true hx, dT_pos_eq P x false hx, ← add_mul,
+      ← ENNReal.ofReal_add P.p_pos.le (by linarith [P.p_lt_one])]
+    rw [show P.p + (1 - P.p) = 1 by ring, ENNReal.ofReal_one, one_mul,
+      ← ENNReal.ofReal_mul (Real.exp_pos _).le]
+  rw [setLIntegral_congr_fun measurableSet_Ioi hpt2]
+  have hμT : 0 ≤ P.mu * T := by positivity
+  rw [← Ioc_union_Ioi_eq_Ioi hμT, lintegral_union measurableSet_Ioi
+    (Ioc_disjoint_Ioi le_rfl)]
+  -- piece 1
+  have hcont : Continuous (fun x => Real.exp (-x) * s (x / P.mu)) :=
+    (by fun_prop : Continuous fun x : ℝ => Real.exp (-x)).mul (hsc.comp (continuous_id.div_const _))
+  set I := ∫ x in (0 : ℝ)..(P.mu * T), Real.exp (-x) * s (x / P.mu) with hIdef
+  have hInn : 0 ≤ I := by
+    apply intervalIntegral.integral_nonneg hμT
+    intro x hx
+    exact mul_nonneg (Real.exp_pos _).le (hsn _ (div_nonneg hx.1 hmu.le))
+  have hA : ∫⁻ x in Ioc 0 (P.mu * T), ENNReal.ofReal (Real.exp (-x) * s (x / P.mu)) =
+      ENNReal.ofReal I := by
+    rw [← ofReal_integral_eq_lintegral_ofReal
+      (hcont.integrableOn_Icc.mono_set Ioc_subset_Icc_self)]
+    · rw [hIdef, intervalIntegral.integral_of_le hμT]
+    · refine (ae_restrict_iff' measurableSet_Ioc).mpr (Eventually.of_forall (fun x hx => ?_))
+      exact mul_nonneg (Real.exp_pos _).le (hsn _ (div_nonneg hx.1.le hmu.le))
+  have hIval : I = P.c / P.r * ((1 - Real.exp (-(P.mu * T))) -
+        (1 - Real.exp (-((P.mu + P.r) * T))) * (P.mu / (P.mu + P.r))) := by
+    have heq : ∀ x ∈ uIcc (0 : ℝ) (P.mu * T), Real.exp (-x) * s (x / P.mu) =
+        P.c / P.r * (Real.exp (-(1 * x)) - Real.exp (-(((P.mu + P.r) / P.mu) * x))) := by
+      intro x hx
+      rw [uIcc_of_le hμT] at hx
+      have hle : x / P.mu ≤ T := by rw [div_le_iff₀ hmu]; linarith [hx.2]
+      simp only [hs, min_eq_left hle]
+      rw [show ((P.mu + P.r) / P.mu) * x = x + P.r * (x / P.mu) by field_simp,
+        neg_add, Real.exp_add, one_mul]
+      ring
+    rw [hIdef, intervalIntegral.integral_congr heq, intervalIntegral.integral_const_mul,
+      intervalIntegral.integral_sub
+        ((by fun_prop : Continuous fun x : ℝ => Real.exp (-(1 * x))).intervalIntegrable _ _)
+        ((by fun_prop : Continuous fun x : ℝ =>
+          Real.exp (-(((P.mu + P.r) / P.mu) * x))).intervalIntegrable _ _),
+      integral_exp_neg_const_mul 1 _ one_pos,
+      integral_exp_neg_const_mul _ _ (by positivity)]
+    rw [show (P.mu + P.r) / P.mu * (P.mu * T) = (P.mu + P.r) * T by field_simp]
+    field_simp
+  -- piece 2
+  have hB : ∫⁻ x in Ioi (P.mu * T), ENNReal.ofReal (Real.exp (-x) * s (x / P.mu)) =
+      ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * T))) * Real.exp (-(P.mu * T))) := by
+    have heq : ∀ x ∈ Ioi (P.mu * T), ENNReal.ofReal (Real.exp (-x) * s (x / P.mu)) =
+        ENNReal.ofReal (Real.exp (-x) * (P.c / P.r * (1 - Real.exp (-(P.r * T))))) := by
+      intro x hx
+      have hle : T ≤ x / P.mu := by rw [le_div_iff₀ hmu]; linarith [show P.mu * T < x from hx]
+      simp only [hs, min_eq_right hle]
+    rw [setLIntegral_congr_fun measurableSet_Ioi heq]
+    have hC : 0 ≤ P.c / P.r * (1 - Real.exp (-(P.r * T))) := by
+      have := hsn T hT; simpa [hs] using this
+    rw [← ofReal_integral_eq_lintegral_ofReal ((integrableOn_exp_neg_Ioi _).mul_const _)
+      (Eventually.of_forall (fun x => mul_nonneg (Real.exp_pos _).le hC))]
+    rw [integral_mul_const, integral_exp_neg_Ioi, mul_comm]
+  rw [hA, hB, ← ENNReal.ofReal_add hInn]
+  · congr 1
+    rw [hIval, show -((P.mu + P.r) * T) = -(P.mu * T) + -(P.r * T) by ring, Real.exp_add]
+    field_simp
+    ring
+  · have := hsn T hT
+    have : 0 ≤ P.c / P.r * (1 - Real.exp (-(P.r * T))) := by simpa [hs] using this
+    positivity
+
+lemma stagecost_inf (P : Params) :
+    ∫⁻ y, ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P y)))) ∂(stepLaw P) =
+      ENNReal.ofReal (P.c / (P.mu + P.r)) := by
+  have hmu := P.mu_pos
+  have hr := P.r_pos
+  have hc := P.c_pos
+  have hm : Measurable (fun y : ℝ × Bool =>
+      ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P y))))) :=
+    ENNReal.measurable_ofReal.comp ((by fun_prop : Continuous fun d : ℝ =>
+      P.c / P.r * (1 - Real.exp (-(P.r * d)))).measurable.comp (measurable_dT P))
+  rw [lintegral_stepLaw P _ hm]
+  set a : ℝ := (P.mu + P.r) / P.mu with ha
+  have ha1 : 1 < a := by rw [ha, lt_div_iff₀ hmu]; linarith
+  have hpt : ∀ x ∈ Ioi (0 : ℝ), ENNReal.ofReal (Real.exp (-x)) *
+      (ENNReal.ofReal P.p * ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P (x, true))))) +
+        ENNReal.ofReal (1 - P.p) *
+          ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P (x, false)))))) =
+      ENNReal.ofReal (P.c / P.r * (Real.exp (-x) - Real.exp ((-a) * x))) := by
+    intro x hx
+    rw [dT_pos_eq P x true hx, dT_pos_eq P x false hx, ← add_mul,
+      ← ENNReal.ofReal_add P.p_pos.le (by linarith [P.p_lt_one])]
+    rw [show P.p + (1 - P.p) = 1 by ring, ENNReal.ofReal_one, one_mul,
+      ← ENNReal.ofReal_mul (Real.exp_pos _).le]
+    congr 1
+    rw [show (-a) * x = -x + -(P.r * (x / P.mu)) by rw [ha]; field_simp; ring, Real.exp_add]
+    ring
+  rw [setLIntegral_congr_fun measurableSet_Ioi hpt]
+  have hI1 : IntegrableOn (fun x : ℝ => Real.exp (-x)) (Ioi 0) := integrableOn_exp_neg_Ioi 0
+  have hI2 : IntegrableOn (fun x : ℝ => Real.exp ((-a) * x)) (Ioi 0) :=
+    integrableOn_exp_mul_Ioi (by linarith) 0
+  have hI3 : IntegrableOn (fun x : ℝ => P.c / P.r * (Real.exp (-x) - Real.exp ((-a) * x)))
+      (Ioi 0) := (hI1.sub hI2).const_mul _
+  rw [← ofReal_integral_eq_lintegral_ofReal hI3]
+  · congr 1
+    rw [integral_const_mul, integral_sub hI1 hI2, integral_exp_neg_Ioi_zero,
+      integral_exp_mul_Ioi (by linarith) 0]
+    simp only [mul_zero, Real.exp_zero, ha]
+    field_simp
+    ring
+  · refine (ae_restrict_iff' measurableSet_Ioi).mpr (Eventually.of_forall (fun x hx => ?_))
+    have hx' : (0 : ℝ) < x := hx
+    apply mul_nonneg (by positivity)
+    rw [sub_nonneg, Real.exp_le_exp]; nlinarith
+
+lemma theta_lt (P : Params) (wbar w : ℝ) (hwb : 0 < wbar) (hw0 : 0 ≤ w) (hw1 : w < wbar) :
+    theta P wbar w = ENNReal.ofReal (hitT P wbar w) := by
+  unfold theta hitZero hitT
+  split_ifs with h1 h2
+  · have : w = 0 := le_antisymm h1 hw0
+    subst this; simp
+  · exact absurd h2 (not_le.mpr hw1)
+  · rw [zero_add]
+
+lemma theta_top (P : Params) (wbar : ℝ) (hwb : 0 < wbar) : theta P wbar wbar = ⊤ := by
+  unfold theta hitZero
+  rw [if_neg (not_le.mpr hwb), if_pos le_rfl]
+
+lemma flow_nonneg_le (P : Params) (wbar w t : ℝ) (hwb : 0 < wbar) (hw1 : w < wbar)
+    (ht : t ≤ hitT P wbar w) : 0 ≤ flow P wbar w 0 t := by
+  rw [flow_zero_eq]
+  have h1 : Real.exp (P.r * t) ≤ Real.exp (P.r * hitT P wbar w) :=
+    Real.exp_le_exp.mpr (mul_le_mul_of_nonneg_left ht P.r_pos.le)
+  rw [exp_r_hitT P wbar w hwb hw1] at h1
+  have hd : 0 < wbar - w := by linarith
+  have : (wbar - w) * Real.exp (P.r * t) ≤ wbar := by
+    calc (wbar - w) * Real.exp (P.r * t) ≤ (wbar - w) * (wbar / (wbar - w)) :=
+          mul_le_mul_of_nonneg_left h1 hd.le
+      _ = wbar := by field_simp
+  linarith
+
+lemma flow_const (P : Params) (wbar t : ℝ) : flow P wbar wbar 0 t = wbar := by
+  simp [flow]
+
+lemma st1_fst (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) :
+    (st1 P wbar ju jo w y).1 = min (flow P wbar w 0 (dT P y) + (if y.2 then ju else jo)) wbar := rfl
+
+lemma st1_pay (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) :
+    (st1 P wbar ju jo w y).2.2 =
+      max (flow P wbar w 0 (dT P y) + (if y.2 then ju else jo) - wbar) 0 := by
+  simp [st1, tStep]
+
+lemma max_add_min_eq (a b : ℝ) : max (a - b) 0 + min a b = a := by
+  rcases le_total a b with h | h
+  · rw [max_eq_right (by linarith), min_eq_left h]; ring
+  · rw [max_eq_left (by linarith), min_eq_right h]; ring
+
+lemma H_cap (P : Params) (wbar ju jo : ℝ) (F : ℝ → ℝ) (hF : IsSolG P wbar ju jo F) (a : ℝ) :
+    F (min a wbar) + min a wbar = F a + a := by
+  rcases le_total a wbar with h | h
+  · rw [min_eq_left h]
+  · rw [min_eq_right h, hF.2.1 a h]; ring
+
+/-- Discount over the first inter-arrival time. -/
+noncomputable def eDisc (P : Params) (y : ℝ × Bool) : ℝ≥0∞ :=
+  ENNReal.ofReal (Real.exp (-(P.r * dT P y)))
+
+/-- Effort cost of the first stage (until the first arrival or termination). -/
+noncomputable def stageCost (P : Params) (wbar w : ℝ) (y : ℝ × Bool) : ℝ≥0∞ :=
+  if theta P wbar w < ENNReal.ofReal (dT P y) then costF P (theta P wbar w)
+  else ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P y))))
+
+/-- Promise keeping over one stage: the agent's value `w` equals the expected discounted value
+right after the first arrival (payment plus new promised utility). -/
+lemma conv_agent (P : Params) (wbar ju jo : ℝ) (hwb : 0 < wbar) (hju : 0 ≤ ju) (hjo : 0 ≤ jo)
+    (hj : P.r * wbar = P.mu * (P.p * ju + (1 - P.p) * jo)) (w : ℝ) (hw0 : 0 ≤ w)
+    (hw1 : w ≤ wbar) :
+    ∫⁻ y, (if theta P wbar w < ENNReal.ofReal (dT P y) then 0 else
+      eDisc P y * (ENNReal.ofReal (st1 P wbar ju jo w y).2.2 +
+        ENNReal.ofReal (st1 P wbar ju jo w y).1)) ∂(stepLaw P) = ENNReal.ofReal w := by
+  have hmu := P.mu_pos
+  have hr := P.r_pos
+  have hp0 := P.p_pos
+  have hp1 := P.p_lt_one
+  have hjb : ∀ b : Bool, 0 ≤ (if b then ju else jo) := fun b => by cases b <;> simp [hju, hjo]
+  rcases lt_or_eq_of_le hw1 with hlt | heq
+  · set T := hitT P wbar w with hTdef
+    have hT0 : 0 ≤ T := hitT_nonneg P wbar w hwb hw0 hlt
+    rw [theta_lt P wbar w hwb hw0 hlt]
+    set φ : ℝ → Bool → ℝ := fun t b => flow P wbar w 0 t + (if b then ju else jo) with hφ
+    have hcongr : ∀ y : ℝ × Bool, (if ENNReal.ofReal T < ENNReal.ofReal (dT P y) then 0 else
+        eDisc P y * (ENNReal.ofReal (st1 P wbar ju jo w y).2.2 +
+          ENNReal.ofReal (st1 P wbar ju jo w y).1)) =
+        (if ENNReal.ofReal T < ENNReal.ofReal (dT P y) then 0 else
+          ENNReal.ofReal (Real.exp (-(P.r * dT P y)) * φ (dT P y) y.2)) := by
+      intro y
+      split_ifs with h
+      · rfl
+      · rw [not_lt, ENNReal.ofReal_le_ofReal_iff hT0] at h
+        have hfl := flow_nonneg_le P wbar w (dT P y) hwb hlt h
+        have ha : 0 ≤ flow P wbar w 0 (dT P y) + (if y.2 then ju else jo) := by
+          have := hjb y.2; linarith
+        rw [st1_pay, st1_fst, ← ENNReal.ofReal_add (le_max_right _ _) (le_min ha hwb.le),
+          max_add_min_eq, eDisc, ← ENNReal.ofReal_mul (Real.exp_pos _).le]
+    rw [lintegral_congr hcongr]
+    rw [stage_fin P T hT0 φ]
+    · congr 1
+      rw [← ana_agent P wbar ju jo w hwb hj hw0 hlt]
+      apply intervalIntegral.integral_congr
+      intro t _
+      simp only [hφ, Bool.false_eq_true, if_true, if_false]
+      ring
+    · intro t ht b
+      have := flow_nonneg_le P wbar w t hwb hlt ht.2
+      have := hjb b
+      simp only [hφ]; linarith
+    · intro b
+      exact (by unfold flow; fun_prop : Continuous fun t =>
+        flow P wbar w 0 t + (if b then ju else jo)).continuousOn
+  · subst heq
+    rw [theta_top P w hwb]
+    have hcongr : ∀ y : ℝ × Bool, (if (⊤ : ℝ≥0∞) < ENNReal.ofReal (dT P y) then 0 else
+        eDisc P y * (ENNReal.ofReal (st1 P w ju jo w y).2.2 +
+          ENNReal.ofReal (st1 P w ju jo w y).1)) =
+        ENNReal.ofReal (Real.exp (-(P.r * dT P y))) *
+          ENNReal.ofReal (w + (if y.2 then ju else jo)) := by
+      intro y
+      rw [if_neg (not_lt.mpr le_top), st1_pay, st1_fst, flow_const, eDisc,
+        ← ENNReal.ofReal_add (le_max_right _ _) (le_min (by linarith [hjb y.2]) hwb.le),
+        max_add_min_eq]
+    have hq : 0 ≤ 1 - P.p := by linarith
+    rw [lintegral_congr hcongr, stage_inf P (fun b => w + if b then ju else jo)]
+    simp only [if_true, Bool.false_eq_true, if_false]
+    have h1 := hjb true; have h2 := hjb false
+    simp only [if_true, Bool.false_eq_true, if_false] at h1 h2
+    rw [← ENNReal.ofReal_mul hp0.le, ← ENNReal.ofReal_mul hq,
+      ← ENNReal.ofReal_add (by positivity) (by positivity),
+      ← ENNReal.ofReal_mul (by positivity)]
+    congr 1
+    field_simp
+    linear_combination (-1 : ℝ) * hj
+
+/-- One-stage identity for the principal, with `H = F + id`. -/
+lemma conv_principal (P : Params) (wbar ju jo : ℝ) (F : ℝ → ℝ) (hF : IsSolG P wbar ju jo F)
+    (hFw : F wbar = P.Vbar - wbar) (hH : ∀ x, 0 ≤ x → 0 ≤ F x + x)
+    (hwb : 0 < wbar) (hju : 0 ≤ ju) (hjo : 0 ≤ jo)
+    (hj : P.r * wbar = P.mu * (P.p * ju + (1 - P.p) * jo)) (w : ℝ) (hw0 : 0 ≤ w)
+    (hw1 : w ≤ wbar) :
+    ∫⁻ y, (if theta P wbar w < ENNReal.ofReal (dT P y) then 0 else
+      eDisc P y * (ENNReal.ofReal (Rm P y.2) +
+        ENNReal.ofReal (F (st1 P wbar ju jo w y).1 + (st1 P wbar ju jo w y).1))) ∂(stepLaw P) =
+      ENNReal.ofReal (F w + w) + ∫⁻ y, stageCost P wbar w y ∂(stepLaw P) := by
+  have hmu := P.mu_pos
+  have hr := P.r_pos
+  have hc := P.c_pos
+  have hp0 := P.p_pos
+  have hp1 := P.p_lt_one
+  have hq : 0 ≤ 1 - P.p := by linarith
+  have hjb : ∀ b : Bool, 0 ≤ (if b then ju else jo) := fun b => by cases b <;> simp [hju, hjo]
+  have hRm : ∀ b, 0 ≤ Rm P b := fun b => by
+    cases b <;> simp [Rm, P.Ru_pos.le, P.Ro_nonneg]
+  have hVbar : P.r * P.Vbar = P.mu * (P.p * P.Ru + (1 - P.p) * P.Ro) - P.c := by
+    unfold Params.Vbar; field_simp
+  rcases lt_or_eq_of_le hw1 with hlt | heq
+  · set T := hitT P wbar w with hTdef
+    have hT0 : 0 ≤ T := hitT_nonneg P wbar w hwb hw0 hlt
+    have hth : theta P wbar w = ENNReal.ofReal T := theta_lt P wbar w hwb hw0 hlt
+    set φ : ℝ → Bool → ℝ := fun t b => Rm P b + (F (flow P wbar w 0 t + (if b then ju else jo))
+      + (flow P wbar w 0 t + (if b then ju else jo))) with hφ
+    have hcongr : ∀ y : ℝ × Bool, (if theta P wbar w < ENNReal.ofReal (dT P y) then 0 else
+        eDisc P y * (ENNReal.ofReal (Rm P y.2) +
+          ENNReal.ofReal (F (st1 P wbar ju jo w y).1 + (st1 P wbar ju jo w y).1))) =
+        (if ENNReal.ofReal T < ENNReal.ofReal (dT P y) then 0 else
+          ENNReal.ofReal (Real.exp (-(P.r * dT P y)) * φ (dT P y) y.2)) := by
+      intro y
+      rw [hth]
+      split_ifs with h
+      · rfl
+      · rw [not_lt, ENNReal.ofReal_le_ofReal_iff hT0] at h
+        have hfl := flow_nonneg_le P wbar w (dT P y) hwb hlt h
+        have ha : 0 ≤ flow P wbar w 0 (dT P y) + (if y.2 then ju else jo) := by
+          have := hjb y.2; linarith
+        rw [st1_fst, H_cap P wbar ju jo F hF, ← ENNReal.ofReal_add (hRm _) (hH _ ha), eDisc,
+          ← ENNReal.ofReal_mul (Real.exp_pos _).le]
+    have hcost : ∀ y : ℝ × Bool, stageCost P wbar w y =
+        (if ENNReal.ofReal T < ENNReal.ofReal (dT P y) then costF P (ENNReal.ofReal T)
+          else ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P y))))) := by
+      intro y; simp only [stageCost, hth]
+    rw [lintegral_congr hcongr, lintegral_congr hcost, stagecost_fin P T hT0]
+    have hflc : ∀ b : Bool, ContinuousOn (fun t => flow P wbar w 0 t + (if b then ju else jo))
+        (Icc 0 T) := fun b =>
+      (by unfold flow; fun_prop : Continuous fun t =>
+        flow P wbar w 0 t + (if b then ju else jo)).continuousOn
+    have hmaps : ∀ b : Bool, MapsTo (fun t => flow P wbar w 0 t + (if b then ju else jo))
+        (Icc 0 T) (Ici 0) := by
+      intro b t ht
+      have := flow_nonneg_le P wbar w t hwb hlt ht.2
+      have := hjb b
+      show (0 : ℝ) ≤ _; linarith
+    have hFc : ∀ b : Bool, ContinuousOn (fun t => F (flow P wbar w 0 t + (if b then ju else jo)))
+        (Icc 0 T) := fun b => hF.1.comp (hflc b) (hmaps b)
+    rw [stage_fin P T hT0 φ]
+    · rw [← ENNReal.ofReal_add (hH w hw0) (by
+        have : Real.exp (-((P.mu + P.r) * T)) ≤ 1 :=
+          Real.exp_le_one_iff.mpr (by nlinarith)
+        have : 0 ≤ P.c / (P.mu + P.r) := by positivity
+        nlinarith)]
+      congr 1
+      -- real identity
+      have hA := ana_agent P wbar ju jo w hwb hj hw0 hlt
+      have hP := ana_principal P wbar ju jo F hF hwb hju hjo w hw0 hlt
+      have hC : ∫ t in (0 : ℝ)..T, P.c * Real.exp (-((P.mu + P.r) * t)) =
+          P.c / (P.mu + P.r) * (1 - Real.exp (-((P.mu + P.r) * T))) := by
+        rw [intervalIntegral.integral_const_mul, integral_exp_neg_const_mul _ _ (by linarith)]
+        ring
+      have hii : ∀ (g : ℝ → ℝ), ContinuousOn g (Icc 0 T) →
+          IntervalIntegrable g MeasureTheory.volume 0 T := by
+        intro g hg
+        exact (hg.mono (by rw [uIcc_of_le hT0])).intervalIntegrable
+      have hE : Continuous fun t : ℝ => Real.exp (-((P.mu + P.r) * t)) := by fun_prop
+      have hfl' : ∀ b : Bool, Continuous fun t => flow P wbar w 0 t + (if b then ju else jo) :=
+        fun b => by unfold flow; fun_prop
+      have i1 : IntervalIntegrable (fun t => Real.exp (-((P.mu + P.r) * t)) *
+          (P.r * P.Vbar + P.mu * (P.p * F (flow P wbar w 0 t + ju)
+            + (1 - P.p) * F (flow P wbar w 0 t + jo)))) MeasureTheory.volume 0 T := by
+        apply hii
+        have h1 := hFc true; have h2 := hFc false
+        simp only [if_true, Bool.false_eq_true, if_false] at h1 h2
+        exact hE.continuousOn.mul (continuousOn_const.add (continuousOn_const.mul
+          ((continuousOn_const.mul h1).add (continuousOn_const.mul h2))))
+      have i2 : IntervalIntegrable (fun t => P.mu * Real.exp (-((P.mu + P.r) * t)) *
+          (flow P wbar w 0 t + (P.p * ju + (1 - P.p) * jo))) MeasureTheory.volume 0 T := by
+        apply hii
+        exact ((continuous_const.mul hE).mul ((by unfold flow; fun_prop : Continuous fun t =>
+          flow P wbar w 0 t).add continuous_const)).continuousOn
+      have i3 : IntervalIntegrable (fun t => P.c * Real.exp (-((P.mu + P.r) * t)))
+          MeasureTheory.volume 0 T := (continuous_const.mul hE).intervalIntegrable _ _
+      have key : F w + w + P.c / (P.mu + P.r) * (1 - Real.exp (-((P.mu + P.r) * T))) =
+          (∫ t in (0 : ℝ)..T, Real.exp (-((P.mu + P.r) * t)) *
+            (P.r * P.Vbar + P.mu * (P.p * F (flow P wbar w 0 t + ju)
+              + (1 - P.p) * F (flow P wbar w 0 t + jo)))) +
+          (∫ t in (0 : ℝ)..T, P.mu * Real.exp (-((P.mu + P.r) * t)) *
+            (flow P wbar w 0 t + (P.p * ju + (1 - P.p) * jo))) +
+          (∫ t in (0 : ℝ)..T, P.c * Real.exp (-((P.mu + P.r) * t))) := by
+        rw [← hP, hA, hC]
+      rw [key, ← intervalIntegral.integral_add i1 i2,
+        ← intervalIntegral.integral_add (i1.add i2) i3]
+      apply intervalIntegral.integral_congr
+      intro t _
+      simp only [hφ, if_true, Bool.false_eq_true, if_false, Rm, Pi.add_apply]
+      rw [hVbar]
+      ring
+    · intro t ht b
+      have := flow_nonneg_le P wbar w t hwb hlt ht.2
+      have := hjb b
+      have := hRm b
+      have := hH (flow P wbar w 0 t + (if b then ju else jo)) (by linarith)
+      simp only [hφ]; linarith
+    · intro b
+      exact continuousOn_const.add ((hFc b).add (hflc b))
+  · subst heq
+    have hth := theta_top P w hwb
+    have hcongr : ∀ y : ℝ × Bool, (if theta P w w < ENNReal.ofReal (dT P y) then 0 else
+        eDisc P y * (ENNReal.ofReal (Rm P y.2) +
+          ENNReal.ofReal (F (st1 P w ju jo w y).1 + (st1 P w ju jo w y).1))) =
+        ENNReal.ofReal (Real.exp (-(P.r * dT P y))) * ENNReal.ofReal (Rm P y.2 + (F w + w)) := by
+      intro y
+      rw [hth, if_neg (not_lt.mpr le_top), st1_fst, flow_const, eDisc,
+        ← ENNReal.ofReal_add (hRm _) (hH _ (le_min (by linarith [hjb y.2]) hwb.le))]
+      congr 2
+      rw [min_eq_right (by linarith [hjb y.2])]
+    have hcost : ∀ y : ℝ × Bool, stageCost P w w y =
+        ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P y)))) := by
+      intro y; simp only [stageCost, hth, if_neg (not_lt.mpr le_top)]
+    rw [lintegral_congr hcongr, lintegral_congr hcost,
+      stage_inf P (fun b => Rm P b + (F w + w)), stagecost_inf]
+    have hH0 := hH w hw0
+    rw [← ENNReal.ofReal_mul hp0.le, ← ENNReal.ofReal_mul hq,
+      ← ENNReal.ofReal_add (mul_nonneg hp0.le (add_nonneg (hRm _) hH0))
+        (mul_nonneg hq (add_nonneg (hRm _) hH0)),
+      ← ENNReal.ofReal_mul (by positivity), ← ENNReal.ofReal_add hH0 (by positivity)]
+    congr 1
+    simp only [Rm, if_true, Bool.false_eq_true, if_false]
+    rw [hFw]
+    field_simp
+    linear_combination (-1 : ℝ) * hVbar
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Value.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory Filter Topology Set
+open scoped ENNReal
+
+/-! ### Generic contraction in `ℝ≥0∞` -/
+
+lemma enn_contraction (S : Set ℝ) (X Y : ℝ → ℝ≥0∞) (q : ℝ≥0∞) (hq : q < 1) (B : ℝ≥0∞)
+    (hB : B ≠ ⊤) (hXB : ∀ w ∈ S, X w ≤ B) (hYB : ∀ w ∈ S, Y w ≤ B)
+    (hXY : ∀ c : ℝ≥0∞, (∀ v ∈ S, X v ≤ Y v + c) → ∀ w ∈ S, X w ≤ Y w + q * c)
+    (hYX : ∀ c : ℝ≥0∞, (∀ v ∈ S, Y v ≤ X v + c) → ∀ w ∈ S, Y w ≤ X w + q * c) :
+    ∀ w ∈ S, X w = Y w := by
+  set M := ⨆ w ∈ S, max (X w - Y w) (Y w - X w) with hM
+  have hMle : M ≤ B := iSup₂_le (fun w hw =>
+    max_le (tsub_le_self.trans (hXB w hw)) (tsub_le_self.trans (hYB w hw)))
+  have hMtop : M ≠ ⊤ := ne_top_of_le_ne_top hB hMle
+  have h1 : ∀ v ∈ S, X v ≤ Y v + M := by
+    intro v hv
+    have : X v - Y v ≤ M := (le_max_left _ _).trans (le_iSup₂ (f := fun w _ =>
+      max (X w - Y w) (Y w - X w)) v hv)
+    rw [add_comm]; exact tsub_le_iff_right.mp this
+  have h2 : ∀ v ∈ S, Y v ≤ X v + M := by
+    intro v hv
+    have : Y v - X v ≤ M := (le_max_right _ _).trans (le_iSup₂ (f := fun w _ =>
+      max (X w - Y w) (Y w - X w)) v hv)
+    rw [add_comm]; exact tsub_le_iff_right.mp this
+  have hMq : M ≤ q * M := by
+    refine iSup₂_le (fun w hw => max_le ?_ ?_)
+    · exact tsub_le_iff_right.mpr (by rw [add_comm]; exact hXY M h1 w hw)
+    · exact tsub_le_iff_right.mpr (by rw [add_comm]; exact hYX M h2 w hw)
+  have hM0 : M = 0 := by
+    by_contra hne
+    have hqtop : q ≠ ⊤ := ne_top_of_lt hq
+    have : q * M < 1 * M := ENNReal.mul_lt_mul_left hne hMtop hq
+    rw [one_mul] at this
+    exact absurd hMq (not_le.mpr this)
+  intro w hw
+  have hx : X w - Y w = 0 := le_antisymm (by
+    rw [← hM0]; exact (le_max_left _ _).trans (le_iSup₂ (f := fun w _ =>
+      max (X w - Y w) (Y w - X w)) w hw)) (zero_le)
+  have hy : Y w - X w = 0 := le_antisymm (by
+    rw [← hM0]; exact (le_max_right _ _).trans (le_iSup₂ (f := fun w _ =>
+      max (X w - Y w) (Y w - X w)) w hw)) (zero_le)
+  exact le_antisymm (tsub_eq_zero_iff_le.mp hx) (tsub_eq_zero_iff_le.mp hy)
+
+lemma step_bound {ν : Measure (ℝ × Bool)} (S : Set ℝ) (stop : ℝ × Bool → Prop)
+    [DecidablePred stop] (s0 s1 e : ℝ × Bool → ℝ≥0∞) (K : ℝ × Bool → ℝ)
+    (hK : ∀ y, ¬ stop y → K y ∈ S) (hm : Measurable (fun y => if stop y then 0 else e y))
+    (q : ℝ≥0∞) (hq : ∫⁻ y, (if stop y then 0 else e y) ∂ν ≤ q) (X Y : ℝ → ℝ≥0∞)
+    (xw yw : ℝ≥0∞)
+    (hX : xw = ∫⁻ y, (if stop y then s0 y else s1 y + e y * X (K y)) ∂ν)
+    (hY : yw = ∫⁻ y, (if stop y then s0 y else s1 y + e y * Y (K y)) ∂ν)
+    (c : ℝ≥0∞) (hc : ∀ v ∈ S, X v ≤ Y v + c) : xw ≤ yw + q * c := by
+  rw [hX, hY]
+  calc ∫⁻ y, (if stop y then s0 y else s1 y + e y * X (K y)) ∂ν
+      ≤ ∫⁻ y, ((if stop y then s0 y else s1 y + e y * Y (K y)) +
+          (if stop y then 0 else e y) * c) ∂ν := by
+        apply lintegral_mono
+        intro y
+        by_cases hs : stop y
+        · simp [hs]
+        · simp only [hs, if_false]
+          rw [add_assoc, ← mul_add]
+          gcongr
+          exact hc _ (hK y hs)
+    _ = ∫⁻ y, (if stop y then s0 y else s1 y + e y * Y (K y)) ∂ν +
+          (∫⁻ y, (if stop y then 0 else e y) ∂ν) * c := by
+        rw [lintegral_add_right _ (hm.mul_const c), lintegral_mul_const _ hm]
+    _ ≤ _ := by gcongr
+
+/-! ### Closed-form recursions -/
+
+lemma PayC_cons (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) :
+    PayC P wbar ju jo w (consΩ y ω) =
+      if theta P wbar w < ENNReal.ofReal (dT P y) then 0
+      else eDisc P y * ENNReal.ofReal (st1 P wbar ju jo w y).2.2 +
+        eDisc P y * PayC P wbar ju jo (st1 P wbar ju jo w y).1 ω := by
+  unfold PayC tauT
+  rw [termTime_cons]
+  split_ifs with h
+  · exact Gsum_cons_stop P y ω _ _ h
+  · rw [Gsum_cons_cont, payInc_cons_zero, mul_add]
+    simp only [payInc_cons_succ]
+    rfl
+
+lemma RevC_cons (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) :
+    RevC P wbar ju jo w (consΩ y ω) =
+      if theta P wbar w < ENNReal.ofReal (dT P y) then 0
+      else eDisc P y * ENNReal.ofReal (Rm P y.2) +
+        eDisc P y * RevC P wbar ju jo (st1 P wbar ju jo w y).1 ω := by
+  unfold RevC tauT
+  rw [termTime_cons]
+  split_ifs with h
+  · exact Gsum_cons_stop P y ω _ _ h
+  · rw [Gsum_cons_cont, mul_add]
+    rfl
+
+lemma CostC_cons (P : Params) (wbar ju jo w : ℝ) (y : ℝ × Bool) (ω : Omega) :
+    CostC P wbar ju jo w (consΩ y ω) =
+      if theta P wbar w < ENNReal.ofReal (dT P y) then costF P (theta P wbar w)
+      else ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P y)))) +
+        eDisc P y * CostC P wbar ju jo (st1 P wbar ju jo w y).1 ω := by
+  unfold CostC tauT
+  rw [termTime_cons]
+  split_ifs with h
+  · rfl
+  · rw [costF_cons P _ (dT_nonneg P y)]; rfl
+
+/-! ### Expected values and their recursions -/
+
+noncomputable def VP (P : Params) (wbar ju jo w : ℝ) : ℝ≥0∞ :=
+  ∫⁻ ω, PayC P wbar ju jo w ω ∂(law P)
+noncomputable def VR (P : Params) (wbar ju jo w : ℝ) : ℝ≥0∞ :=
+  ∫⁻ ω, RevC P wbar ju jo w ω ∂(law P)
+noncomputable def VC (P : Params) (wbar ju jo w : ℝ) : ℝ≥0∞ :=
+  ∫⁻ ω, CostC P wbar ju jo w ω ∂(law P)
+
+lemma lintegral_ite_const_add_mul (P : Params) (b : Prop) [Decidable b] (s0 s1 e : ℝ≥0∞)
+    (f : Omega → ℝ≥0∞) (hf : Measurable f) :
+    ∫⁻ ω, (if b then s0 else s1 + e * f ω) ∂(law P) =
+      if b then s0 else s1 + e * ∫⁻ ω, f ω ∂(law P) := by
+  split_ifs
+  · simp
+  · rw [lintegral_add_left measurable_const, lintegral_const_mul _ hf]
+    simp
+
+lemma VP_rec (P : Params) (wbar ju jo w : ℝ) :
+    VP P wbar ju jo w = ∫⁻ y, (if theta P wbar w < ENNReal.ofReal (dT P y) then 0
+      else eDisc P y * ENNReal.ofReal (st1 P wbar ju jo w y).2.2 +
+        eDisc P y * VP P wbar ju jo (st1 P wbar ju jo w y).1) ∂(stepLaw P) := by
+  unfold VP
+  rw [lintegral_law_cons P (measurable_PayC P wbar ju jo w)]
+  congr 1; ext y
+  simp only [PayC_cons]
+  exact lintegral_ite_const_add_mul P _ _ _ _ _ (measurable_PayC P wbar ju jo _)
+
+lemma VR_rec (P : Params) (wbar ju jo w : ℝ) :
+    VR P wbar ju jo w = ∫⁻ y, (if theta P wbar w < ENNReal.ofReal (dT P y) then 0
+      else eDisc P y * ENNReal.ofReal (Rm P y.2) +
+        eDisc P y * VR P wbar ju jo (st1 P wbar ju jo w y).1) ∂(stepLaw P) := by
+  unfold VR
+  rw [lintegral_law_cons P (measurable_RevC P wbar ju jo w)]
+  congr 1; ext y
+  simp only [RevC_cons]
+  exact lintegral_ite_const_add_mul P _ _ _ _ _ (measurable_RevC P wbar ju jo _)
+
+lemma VC_rec (P : Params) (wbar ju jo w : ℝ) :
+    VC P wbar ju jo w = ∫⁻ y, (if theta P wbar w < ENNReal.ofReal (dT P y)
+      then costF P (theta P wbar w)
+      else ENNReal.ofReal (P.c / P.r * (1 - Real.exp (-(P.r * dT P y)))) +
+        eDisc P y * VC P wbar ju jo (st1 P wbar ju jo w y).1) ∂(stepLaw P) := by
+  unfold VC
+  rw [lintegral_law_cons P (measurable_CostC P wbar ju jo w)]
+  congr 1; ext y
+  simp only [CostC_cons]
+  exact lintegral_ite_const_add_mul P _ _ _ _ _ (measurable_CostC P wbar ju jo _)
+
+/-! ### Stage weights, invariance, bounds -/
+
+lemma measurable_eDisc (P : Params) : Measurable (eDisc P) := meas_disc_dT P
+
+lemma measurable_stopSet (P : Params) (wbar w : ℝ) :
+    MeasurableSet {y : ℝ × Bool | theta P wbar w < ENNReal.ofReal (dT P y)} :=
+  measurableSet_lt measurable_const (ENNReal.measurable_ofReal.comp (measurable_dT P))
+
+lemma measurable_weight (P : Params) (wbar w : ℝ) :
+    Measurable (fun y => if theta P wbar w < ENNReal.ofReal (dT P y) then 0 else eDisc P y) :=
+  Measurable.ite (measurable_stopSet P wbar w) measurable_const (measurable_eDisc P)
+
+lemma weight_le (P : Params) (wbar w : ℝ) :
+    ∫⁻ y, (if theta P wbar w < ENNReal.ofReal (dT P y) then 0 else eDisc P y) ∂(stepLaw P) ≤
+      ENNReal.ofReal (P.mu / (P.mu + P.r)) := by
+  rw [← lintegral_disc P]
+  apply lintegral_mono
+  intro y
+  simp only
+  split_ifs
+  · exact zero_le
+  · exact le_rfl
+
+lemma flow_le (P : Params) (wbar W s t : ℝ) (hW : W ≤ wbar) : flow P wbar W s t ≤ wbar := by
+  unfold flow
+  have : 0 ≤ (wbar - W) * Real.exp (P.r * (t - s)) :=
+    mul_nonneg (by linarith) (Real.exp_pos _).le
+  linarith
+
+lemma flow_nonneg_of_cont (P : Params) (wbar w : ℝ) (hwb : 0 < wbar) (hw0 : 0 ≤ w)
+    (hw1 : w ≤ wbar) (y : ℝ × Bool) (hc : ¬ theta P wbar w < ENNReal.ofReal (dT P y)) :
+    0 ≤ flow P wbar w 0 (dT P y) := by
+  rw [not_lt] at hc
+  unfold theta hitZero at hc
+  unfold flow
+  have hΔ := dT_nonneg P y
+  split_ifs at hc with h1 h2
+  · -- w ≤ 0, so w = 0 and Δ = 0
+    have hw : w = 0 := le_antisymm h1 hw0
+    simp only [ENNReal.ofReal_zero, nonpos_iff_eq_zero, ENNReal.ofReal_eq_zero] at hc
+    have : dT P y = 0 := le_antisymm hc hΔ
+    rw [this, hw]; simp
+  · have hw : w = wbar := le_antisymm hw1 h2
+    rw [hw]; simp only [sub_self, zero_mul, sub_zero]; exact hwb.le
+  · push Not at h1 h2
+    rw [zero_add, ENNReal.ofReal_le_ofReal_iff (by
+      apply div_nonneg _ P.r_pos.le; apply Real.log_nonneg
+      rw [le_div_iff₀ (by linarith)]; linarith)] at hc
+    have h3 : P.r * (dT P y - 0) ≤ Real.log (wbar / (wbar - w)) := by
+      rw [sub_zero]; rw [le_div_iff₀ P.r_pos] at hc; linarith
+    have h4 : Real.exp (P.r * (dT P y - 0)) ≤ wbar / (wbar - w) := by
+      calc _ ≤ Real.exp (Real.log (wbar / (wbar - w))) := Real.exp_le_exp.mpr h3
+        _ = _ := Real.exp_log (div_pos hwb (by linarith))
+    rw [le_div_iff₀ (by linarith)] at h4
+    nlinarith
+
+lemma st1_mem (P : Params) (wbar ju jo w : ℝ) (hwb : 0 < wbar) (hju : 0 ≤ ju) (hjo : 0 ≤ jo)
+    (hw0 : 0 ≤ w) (hw1 : w ≤ wbar) (y : ℝ × Bool)
+    (hc : ¬ theta P wbar w < ENNReal.ofReal (dT P y)) :
+    (st1 P wbar ju jo w y).1 ∈ Icc 0 wbar := by
+  have hf := flow_nonneg_of_cont P wbar w hwb hw0 hw1 y hc
+  simp only [st1, tStep]
+  refine ⟨le_min ?_ hwb.le, min_le_right _ _⟩
+  split_ifs <;> linarith
+
+lemma tS_fst_le (P : Params) (wbar ju jo w : ℝ) (hw : w ≤ wbar) (ω : Omega) (k : ℕ) :
+    (tS P wbar ju jo w ω k).1 ≤ wbar := by
+  cases k with
+  | zero => rw [tS_zero]; exact hw
+  | succ k => rw [tS_succ]; exact min_le_right _ _
+
+lemma payInc_le (P : Params) (wbar ju jo w : ℝ) (hw : w ≤ wbar) (hju : 0 ≤ ju) (hjo : 0 ≤ jo)
+    (ω : Omega) (k : ℕ) : payInc P wbar ju jo w ω k ≤ ju + jo := by
+  unfold payInc
+  rw [tS_succ]
+  simp only [tStep, add_sub_cancel_left]
+  have := flow_le P wbar (tS P wbar ju jo w ω k).1 (tS P wbar ju jo w ω k).2.1 (sT P ω (k + 1))
+    (tS_fst_le P wbar ju jo w hw ω k)
+  apply max_le _ (by linarith)
+  split_ifs <;> linarith
+
+lemma Gsum_le (P : Params) (ω : Omega) (τ : ℝ≥0∞) (c : ℕ → ℝ≥0∞) (C : ℝ≥0∞) (hc : ∀ k, c k ≤ C) :
+    Gsum P ω τ c ≤ C * Zsum P ω := by
+  unfold Gsum Zsum
+  rw [← ENNReal.tsum_mul_left]
+  refine ENNReal.tsum_le_tsum (fun k => ?_)
+  split_ifs
+  · rw [mul_comm]; gcongr; exact hc k
+  · exact zero_le
+
+lemma VP_le (P : Params) (wbar ju jo w : ℝ) (hw : w ≤ wbar) (hju : 0 ≤ ju) (hjo : 0 ≤ jo) :
+    VP P wbar ju jo w ≤ ENNReal.ofReal (ju + jo) * ∫⁻ ω, Zsum P ω ∂(law P) := by
+  unfold VP
+  rw [← lintegral_const_mul _ (measurable_Zsum P)]
+  exact lintegral_mono (fun ω => Gsum_le P ω _ _ _ (fun k =>
+    ENNReal.ofReal_le_ofReal (payInc_le P wbar ju jo w hw hju hjo ω k)))
+
+lemma VR_le (P : Params) (wbar ju jo w : ℝ) :
+    VR P wbar ju jo w ≤ ENNReal.ofReal (P.Ru + P.Ro) * ∫⁻ ω, Zsum P ω ∂(law P) := by
+  unfold VR
+  rw [← lintegral_const_mul _ (measurable_Zsum P)]
+  refine lintegral_mono (fun ω => Gsum_le P ω _ _ _ (fun k => ENNReal.ofReal_le_ofReal ?_))
+  unfold Rm; have := P.Ru_pos; have := P.Ro_nonneg
+  split_ifs <;> linarith
+
+lemma costF_le (P : Params) (τ : ℝ≥0∞) : costF P τ ≤ ENNReal.ofReal (P.c / P.r) := by
+  unfold costF
+  split_ifs
+  · exact le_rfl
+  · apply ENNReal.ofReal_le_ofReal
+    have : 0 ≤ P.c / P.r := div_nonneg P.c_pos.le P.r_pos.le
+    have := Real.exp_pos (-(P.r * τ.toReal))
+    nlinarith
+
+lemma VC_le (P : Params) (wbar ju jo w : ℝ) : VC P wbar ju jo w ≤ ENNReal.ofReal (P.c / P.r) := by
+  unfold VC
+  calc ∫⁻ ω, CostC P wbar ju jo w ω ∂(law P) ≤ ∫⁻ _ω, ENNReal.ofReal (P.c / P.r) ∂(law P) :=
+        lintegral_mono (fun ω => costF_le P _)
+    _ = _ := by simp
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Prop1Gen.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory Filter Topology Set
+open scoped ENNReal
+
+lemma measurable_st1 (P : Params) (wbar ju jo w : ℝ) :
+    Measurable (fun y : ℝ × Bool => st1 P wbar ju jo w y) := by
+  unfold st1
+  exact (measurable_tStep P wbar ju jo).comp
+    (measurable_const.prodMk ((measurable_dT P).prodMk measurable_snd))
+
+lemma Zfin (P : Params) (C : ℝ) : ENNReal.ofReal C * ∫⁻ ω, Zsum P ω ∂(law P) ≠ ⊤ :=
+  ENNReal.mul_ne_top ENNReal.ofReal_ne_top (lintegral_Zsum_ne_top P)
+
+theorem prop1_agent (P : Params) (wbar ju jo : ℝ) (hwb : 0 < wbar) (hju : 0 ≤ ju) (hjo : 0 ≤ jo)
+    (hj : P.r * wbar = P.mu * (P.p * ju + (1 - P.p) * jo)) :
+    ∀ w ∈ Icc 0 wbar, VP P wbar ju jo w = ENNReal.ofReal w := by
+  have hrec : ∀ w ∈ Icc (0 : ℝ) wbar, ENNReal.ofReal w = ∫⁻ y,
+      (if theta P wbar w < ENNReal.ofReal (dT P y) then 0
+        else eDisc P y * ENNReal.ofReal (st1 P wbar ju jo w y).2.2 +
+          eDisc P y * ENNReal.ofReal (st1 P wbar ju jo w y).1) ∂(stepLaw P) := by
+    intro w hw
+    rw [← conv_agent P wbar ju jo hwb hju hjo hj w hw.1 hw.2]
+    congr 1; ext y; split_ifs <;> simp [mul_add]
+  apply enn_contraction (Icc 0 wbar) (VP P wbar ju jo) ENNReal.ofReal _ (qdisc_lt_one' P)
+    (ENNReal.ofReal (ju + jo) * ∫⁻ ω, Zsum P ω ∂(law P) + ENNReal.ofReal wbar)
+    (ENNReal.add_ne_top.mpr ⟨Zfin P _, ENNReal.ofReal_ne_top⟩)
+  · intro w hw
+    exact (VP_le P wbar ju jo w hw.2 hju hjo).trans le_self_add
+  · intro w hw
+    exact (ENNReal.ofReal_le_ofReal hw.2).trans le_add_self
+  · intro c hc w hw
+    exact step_bound (Icc 0 wbar) (fun y => theta P wbar w < ENNReal.ofReal (dT P y)) _ _ _ _
+      (fun y hy => st1_mem P wbar ju jo w hwb hju hjo hw.1 hw.2 y hy)
+      (measurable_weight P wbar w) _ (weight_le P wbar w) _ _ _ _
+      (VP_rec P wbar ju jo w) (hrec w hw) c hc
+  · intro c hc w hw
+    exact step_bound (Icc 0 wbar) (fun y => theta P wbar w < ENNReal.ofReal (dT P y)) _ _ _ _
+      (fun y hy => st1_mem P wbar ju jo w hwb hju hjo hw.1 hw.2 y hy)
+      (measurable_weight P wbar w) _ (weight_le P wbar w) _ _ _ _
+      (hrec w hw) (VP_rec P wbar ju jo w) c hc
+
+lemma measurable_stageCost (P : Params) (wbar w : ℝ) : Measurable (stageCost P wbar w) := by
+  unfold stageCost
+  refine Measurable.ite (measurable_stopSet P wbar w) measurable_const ?_
+  exact ENNReal.measurable_ofReal.comp (measurable_const.mul (measurable_const.sub
+    (Real.measurable_exp.comp ((measurable_dT P).const_mul P.r).neg)))
+
+theorem prop1_principal (P : Params) (wbar ju jo : ℝ) (hwb : 0 < wbar) (hju : 0 ≤ ju)
+    (hjo : 0 ≤ jo) (hj : P.r * wbar = P.mu * (P.p * ju + (1 - P.p) * jo))
+    (F : ℝ → ℝ) (hF : IsSolG P wbar ju jo F) (hFw : F wbar = P.Vbar - wbar)
+    (hH : ∀ x, 0 ≤ x → 0 ≤ F x + x) :
+    ∀ w ∈ Icc 0 wbar, VR P wbar ju jo w =
+      VC P wbar ju jo w + ENNReal.ofReal (F w + w) := by
+  set Fm : ℝ → ℝ := fun x => F (max x 0) with hFm
+  have hFmc : Continuous Fm := by
+    apply hF.1.comp_continuous (continuous_id.max continuous_const)
+    intro x; exact Set.mem_Ici.mpr (le_max_right x 0)
+  have hFmS : ∀ x, 0 ≤ x → Fm x = F x := by
+    intro x hx; simp [hFm, max_eq_left hx]
+  set Y : ℝ → ℝ≥0∞ := fun v => VC P wbar ju jo v + ENNReal.ofReal (Fm v + v) with hY
+  -- bound for H on [0, wbar]
+  have hcont : ContinuousOn (fun x => Fm x + x) (Icc (0 : ℝ) wbar) :=
+    (hFmc.add continuous_id).continuousOn
+  obtain ⟨Hb, hHb⟩ := isCompact_Icc.exists_bound_of_continuousOn hcont
+  have hYrec : ∀ w ∈ Icc (0 : ℝ) wbar, Y w = ∫⁻ y,
+      (if theta P wbar w < ENNReal.ofReal (dT P y) then 0
+        else eDisc P y * ENNReal.ofReal (Rm P y.2) +
+          eDisc P y * Y (st1 P wbar ju jo w y).1) ∂(stepLaw P) := by
+    intro w hw
+    have hconv := conv_principal P wbar ju jo F hF hFw hH hwb hju hjo hj w hw.1 hw.2
+    have hA : Measurable (fun y => if theta P wbar w < ENNReal.ofReal (dT P y) then 0 else
+        eDisc P y * (ENNReal.ofReal (Rm P y.2) +
+          ENNReal.ofReal (Fm (st1 P wbar ju jo w y).1 + (st1 P wbar ju jo w y).1))) := by
+      refine Measurable.ite (measurable_stopSet P wbar w) measurable_const ?_
+      have h1 : Measurable (fun y : ℝ × Bool => ENNReal.ofReal (Rm P y.2)) :=
+        ENNReal.measurable_ofReal.comp ((measurable_of_countable (Rm P)).comp measurable_snd)
+      have h2 : Measurable (fun y : ℝ × Bool =>
+          ENNReal.ofReal (Fm (st1 P wbar ju jo w y).1 + (st1 P wbar ju jo w y).1)) :=
+        ENNReal.measurable_ofReal.comp
+          ((hFmc.measurable.comp (measurable_st1 P wbar ju jo w).fst).add
+            (measurable_st1 P wbar ju jo w).fst)
+      exact (measurable_eDisc P).mul (h1.add h2)
+    have hconv' : ∫⁻ y, (if theta P wbar w < ENNReal.ofReal (dT P y) then 0 else
+        eDisc P y * (ENNReal.ofReal (Rm P y.2) +
+          ENNReal.ofReal (Fm (st1 P wbar ju jo w y).1 + (st1 P wbar ju jo w y).1))) ∂(stepLaw P)
+        = ENNReal.ofReal (F w + w) + ∫⁻ y, stageCost P wbar w y ∂(stepLaw P) := by
+      rw [← hconv]
+      congr 1; ext y
+      split_ifs with h
+      · rfl
+      · rw [hFmS _ (st1_mem P wbar ju jo w hwb hju hjo hw.1 hw.2 y h).1]
+    calc Y w = VC P wbar ju jo w + ENNReal.ofReal (F w + w) := by
+          simp only [hY, hFmS w hw.1]
+      _ = ENNReal.ofReal (F w + w) + (∫⁻ y, stageCost P wbar w y ∂(stepLaw P) +
+            ∫⁻ y, (if theta P wbar w < ENNReal.ofReal (dT P y) then 0 else
+              eDisc P y * VC P wbar ju jo (st1 P wbar ju jo w y).1) ∂(stepLaw P)) := by
+          rw [add_comm, ← lintegral_add_left (measurable_stageCost P wbar w), VC_rec]
+          congr 2; ext y
+          unfold stageCost
+          split_ifs <;> simp
+      _ = _ := by
+          rw [← add_assoc, ← hconv', ← lintegral_add_left hA]
+          congr 1; ext y
+          split_ifs
+          · simp
+          · simp only [hY]; ring
+  have key : ∀ w ∈ Icc 0 wbar, VR P wbar ju jo w = Y w := by
+    apply enn_contraction (Icc 0 wbar) (VR P wbar ju jo) Y _ (qdisc_lt_one' P)
+      (ENNReal.ofReal (P.Ru + P.Ro) * ∫⁻ ω, Zsum P ω ∂(law P) +
+        (ENNReal.ofReal (P.c / P.r) + ENNReal.ofReal Hb))
+      (ENNReal.add_ne_top.mpr ⟨Zfin P _, ENNReal.add_ne_top.mpr ⟨ENNReal.ofReal_ne_top,
+        ENNReal.ofReal_ne_top⟩⟩)
+    · intro w _
+      exact (VR_le P wbar ju jo w).trans le_self_add
+    · intro w hw
+      refine le_trans ?_ le_add_self
+      exact add_le_add (VC_le P wbar ju jo w) (ENNReal.ofReal_le_ofReal
+        ((le_abs_self _).trans (by simpa [Real.norm_eq_abs] using hHb w hw)))
+    · intro c hc w hw
+      exact step_bound (Icc 0 wbar) (fun y => theta P wbar w < ENNReal.ofReal (dT P y)) _ _ _ _
+        (fun y hy => st1_mem P wbar ju jo w hwb hju hjo hw.1 hw.2 y hy)
+        (measurable_weight P wbar w) _ (weight_le P wbar w) _ _ _ _
+        (VR_rec P wbar ju jo w) (hYrec w hw) c hc
+    · intro c hc w hw
+      exact step_bound (Icc 0 wbar) (fun y => theta P wbar w < ENNReal.ofReal (dT P y)) _ _ _ _
+        (fun y hy => st1_mem P wbar ju jo w hwb hju hjo hw.1 hw.2 y hy)
+        (measurable_weight P wbar w) _ (weight_le P wbar w) _ _ _ _
+        (hYrec w hw) (VR_rec P wbar ju jo w) c hc
+  intro w hw
+  rw [key w hw]
+  simp only [hY, hFmS w hw.1]
+
+end DoubleMoralHazard.Baseline
+
+
+-- ===== Solutions/DMH/Prop1Final.lean =====
+
+namespace DoubleMoralHazard.Baseline
+open MeasureTheory ProbabilityTheory Filter Topology Set
+open scoped ENNReal
+
+theorem prop1_tenure (P : Params) (wbar ju jo : ℝ) (hwb : 0 < wbar) (hju : 0 ≤ ju)
+    (hjo : 0 ≤ jo) (hj : P.r * wbar = P.mu * (P.p * ju + (1 - P.p) * jo))
+    (F : ℝ → ℝ) (hF : IsSolG P wbar ju jo F) (hFw : F wbar = P.Vbar - wbar)
+    (hH : ∀ x, 0 ≤ x → 0 ≤ F x + x) (w : ℝ) (hw : w ∈ Icc 0 wbar) :
+    U P (tenureContract P wbar ju jo w) = F w ∧
+      u P (tenureContract P wbar ju jo w) sbar = ENNReal.ofReal w := by
+  have hdisc : ∫⁻ ω, discPayment P (tenureContract P wbar ju jo w) sbar ω ∂(law P) =
+      VP P wbar ju jo w := by
+    unfold VP PayC
+    apply lintegral_congr_ae
+    filter_upwards [ae_good P] with ω hω
+    exact discPayment_sbar P wbar ju jo w ω hω
+  have hu : u P (tenureContract P wbar ju jo w) sbar = VP P wbar ju jo w := by
+    unfold u
+    simp only [divertedCash_sbar, shirk_sbar, zero_add, add_zero]
+    exact hdisc
+  have hrev : ∫⁻ ω, revenue P (tenureContract P wbar ju jo w) sbar ω ∂(law P) =
+      VR P wbar ju jo w := by
+    unfold VR RevC tauT
+    simp only [revenue_sbar]
+  have hcost : ∫⁻ ω, effortCost P (tenureContract P wbar ju jo w) sbar ω ∂(law P) =
+      VC P wbar ju jo w := by
+    unfold VC CostC tauT
+    simp only [effortCost_sbar]
+  have hVP := prop1_agent P wbar ju jo hwb hju hjo hj w hw
+  have hVR := prop1_principal P wbar ju jo hwb hju hjo hj F hF hFw hH w hw
+  refine ⟨?_, hu.trans hVP⟩
+  unfold U
+  rw [hrev, hdisc, hcost, hVR, hVP]
+  have hVC : VC P wbar ju jo w ≠ ⊤ := ne_top_of_le_ne_top ENNReal.ofReal_ne_top (VC_le P _ _ _ _)
+  rw [ENNReal.toReal_add hVC ENNReal.ofReal_ne_top, ENNReal.toReal_ofReal (hH w hw.1),
+    ENNReal.toReal_ofReal hw.1]
+  ring
+
+/-- Properties of a value function transferred from Lemma 4. -/
+lemma lemma4_consequences (P : Params) (wbar ju jo : ℝ) (hwb : 0 < wbar) (hju : 0 ≤ ju)
+    (hjo : 0 ≤ jo) (hj : P.r * wbar = P.mu * (P.p * ju + (1 - P.p) * jo))
+    (F G : ℝ → ℝ) (hF : IsSolG P wbar ju jo F) (hFG : EqOn F G (Ici 0))
+    (hconc : ConcaveOn ℝ (Ici 0) G) (hdiff : DifferentiableOn ℝ G (Ici 0))
+    (hder : ∀ w : ℝ, 0 ≤ w → -1 ≤ derivWithin G (Ici 0) w) :
+    F wbar = P.Vbar - wbar ∧ ∀ x, 0 ≤ x → 0 ≤ F x + x := by
+  have hGF : EqOn G F (Ici 0) := hFG.symm
+  have hconcF : ConcaveOn ℝ (Ici 0) F := hconc.congr hGF
+  have hdiffF : DifferentiableOn ℝ F (Ici 0) := hdiff.congr hFG
+  have hderF : ∀ w : ℝ, 0 ≤ w → -1 ≤ derivWithin F (Ici 0) w := by
+    intro w hw
+    rw [derivWithin_congr hFG (hFG hw)]; exact hder w hw
+  refine ⟨ana_wbar P wbar ju jo F hF hwb hju hjo hj hconcF hdiffF hderF, ?_⟩
+  -- F + id is monotone on [0, ∞)
+  have hmono : MonotoneOn (fun x => F x + x) (Ici 0) := by
+    apply monotoneOn_of_deriv_nonneg (convex_Ici 0)
+    · exact hF.1.add continuousOn_id
+    · rw [interior_Ici]
+      exact ((hdiffF.mono Ioi_subset_Ici_self).add differentiableOn_id).mono le_rfl
+    · intro x hx
+      rw [interior_Ici] at hx
+      have hx' : (0 : ℝ) < x := hx
+      have hdF : HasDerivAt F (derivWithin F (Ici 0) x) x := by
+        have := (hdiffF x hx'.le).hasDerivWithinAt
+        exact this.hasDerivAt (Ici_mem_nhds hx')
+      have h2 : HasDerivAt (fun x => F x + x) (derivWithin F (Ici 0) x + 1) x :=
+        hdF.add (hasDerivAt_id x)
+      rw [h2.deriv]
+      have := hderF x hx'.le
+      linarith
+  intro x hx
+  have := hmono (Set.self_mem_Ici) hx hx
+  simp only at this
+  rw [hF.2.2.2, add_zero] at this
+  exact this
+
+end DoubleMoralHazard.Baseline
+
+open DoubleMoralHazard.Baseline Set in
+theorem solution (P : Params) :
+    (P.c ≤ P.mu * P.p * P.Ru → ∀ F : ℝ → ℝ, IsSol1 P F → ∀ w ∈ Icc 0 P.wbar1,
+      U P (gamma1 P w) = F w ∧ u P (gamma1 P w) sbar = ENNReal.ofReal w) ∧
+    (P.mu * P.p * P.Ru < P.c ∧ P.c < P.mu * P.Ru → ∀ F : ℝ → ℝ, IsSol2 P F →
+      ∀ w ∈ Icc 0 P.wbar2,
+      U P (gamma2 P w) = F w ∧ u P (gamma2 P w) sbar = ENNReal.ofReal w) ∧
+    (P.mu * P.Ru ≤ P.c → ∀ F : ℝ → ℝ, IsSol3 P F → ∀ w ∈ Icc 0 P.wbar3,
+      U P (gamma3 P w) = F w ∧ u P (gamma3 P w) sbar = ENNReal.ofReal w) := by
+  have hr := P.r_pos
+  have hmu := P.mu_pos
+  have hp := P.p_pos
+  have hp1 := P.p_lt_one
+  have hR := P.Ru_pos
+  have hc := P.c_pos
+  refine ⟨?_, ?_, ?_⟩
+  · intro hcase F hF w hw
+    obtain ⟨G, _, huniq, hconc, hdiff, hder⟩ := lemma_4_case1 P hcase
+    have hwb : 0 < P.wbar1 := by unfold Params.wbar1; positivity
+    have hj : P.r * P.wbar1 = P.mu * (P.p * P.Ru + (1 - P.p) * 0) := by
+      unfold Params.wbar1; field_simp; ring
+    have hG := isSolG_of_1 P F hF
+    obtain ⟨hFw, hH⟩ := lemma4_consequences P _ _ _ hwb hR.le le_rfl hj F G hG (huniq F hF)
+      hconc hdiff hder
+    exact prop1_tenure P _ _ _ hwb hR.le le_rfl hj F hG hFw hH w hw
+  · intro hcase F hF w hw
+    obtain ⟨G, _, huniq, hconc, hdiff, hder⟩ := lemma_4_case2 P hcase
+    have hwb : 0 < P.wbar2 := by unfold Params.wbar2; positivity
+    have hbo : 0 < P.betaO := by
+      unfold Params.betaO Params.beta
+      apply div_pos _ (by linarith)
+      rw [sub_pos, lt_div_iff₀ hmu]; nlinarith [hcase.1]
+    have hj : P.r * P.wbar2 = P.mu * (P.p * P.Ru + (1 - P.p) * P.betaO) := by
+      unfold Params.wbar2 Params.betaO Params.beta
+      have : (1 - P.p) ≠ 0 := by linarith
+      field_simp
+      ring
+    have hG := isSolG_of_2 P F hF
+    obtain ⟨hFw, hH⟩ := lemma4_consequences P _ _ _ hwb hR.le hbo.le hj F G hG (huniq F hF)
+      hconc hdiff hder
+    exact prop1_tenure P _ _ _ hwb hR.le hbo.le hj F hG hFw hH w hw
+  · intro hcase F hF w hw
+    obtain ⟨G, _, huniq, hconc, hdiff, hder⟩ := lemma_4_case3 P hcase
+    have hwb : 0 < P.wbar3 := by unfold Params.wbar3 Params.wbar2; positivity
+    have hb : 0 < P.beta := by unfold Params.beta; positivity
+    have hj : P.r * P.wbar3 = P.mu * (P.p * P.beta + (1 - P.p) * P.beta) := by
+      unfold Params.wbar3 Params.wbar2 Params.beta
+      field_simp
+      ring
+    have hG := isSolG_of_3 P F hF
+    obtain ⟨hFw, hH⟩ := lemma4_consequences P _ _ _ hwb hb.le hb.le hj F G hG (huniq F hF)
+      hconc hdiff hder
+    exact prop1_tenure P _ _ _ hwb hb.le hb.le hj F hG hFw hH w hw

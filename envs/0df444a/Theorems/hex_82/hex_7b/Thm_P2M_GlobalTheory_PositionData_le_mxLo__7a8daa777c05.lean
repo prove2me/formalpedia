@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_7b.Thm_P2M_GlobalTheory_PositionData_le_mxLo__7a8daa777c05
 -- name    : P2M_GlobalTheory_PositionData_le_mxLo__7a8daa777c05
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:53:23.489706+00:00
 -- url     : https://prove2.me/theorems/827be3d4-4f0d-4356-99de-9cb6e9756b14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_4a.Thm_Formalism_MainNotions_Gaps_EtaleWeightGaps_lenPoleL_all
 -- name    : Formalism.MainNotions.Gaps.EtaleWeightGaps.lenPoleL_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:48:46.017059+00:00
 -- url     : https://prove2.me/theorems/284aeeb0-2a8e-59a0-8400-79770eee564b

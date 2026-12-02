@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ea.Thm_GlobalTheory_T_graph_statement_holds
 -- name    : GlobalTheory.T.graph_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:07:32.897824+00:00
 -- url     : https://prove2.me/theorems/deeaa220-0b6c-5b11-a84f-c0899db6e14a

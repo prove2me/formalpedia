@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_69.Thm_ReciprocityTheory_ChartRestriction_G_T0_Data_height_minMax_eq_sum_heights
 -- name    : ReciprocityTheory.ChartRestriction.G.T0.Data.height_minMax_eq_sum_heights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T06:01:44.513881+00:00
 -- url     : https://prove2.me/theorems/cf699024-3841-4e8f-bca2-9607abf69ec1

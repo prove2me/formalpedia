@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fa.Thm_GlobalTheory_CompanionTheory_Ar_Top_FlDeg_Base_ptsIntegral_bot
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.FlDeg.Base.ptsIntegral_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:11:33.315292+00:00
 -- url     : https://prove2.me/theorems/70fa4172-8363-41bb-bcf9-a48cddfbceab

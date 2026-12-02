@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ef.Thm_LL_NormMainGrid1201_norm_main_part_grid_ge_pos_1
 -- name    : LL_NormMainGrid1201.norm_main_part_grid_ge_pos_1
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-01T05:54:36.779235+00:00
 -- url     : https://prove2.me/theorems/0beffad2-fead-50fc-8c3f-97f0b89f1f69

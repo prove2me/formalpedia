@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8d.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_fixed_class_mem_level_general
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.fixed_class_mem_level_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:23:01.384051+00:00
 -- url     : https://prove2.me/theorems/168da062-f6f2-513d-9816-2428192e6b01

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for CountingLinExt33.theorem_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Helton
 -- created : 2026-12-01T05:57:55.865449+00:00
 -- url     : https://prove2.me/submissions/68b11eaa-29bb-40d1-b41e-4abc758a7a67
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_f6.hex_10.Thm_CountingLinExt33_eq_2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d2.Thm_GlobalTheory_exists_isPEL_of_tmap
 -- name    : GlobalTheory.exists_isPEL_of_tmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:20:08.689741+00:00
 -- url     : https://prove2.me/theorems/41d201b6-58c0-59f8-93ca-233cb9942fe7

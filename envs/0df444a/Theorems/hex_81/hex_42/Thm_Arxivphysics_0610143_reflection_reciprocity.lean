@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_42.Thm_Arxivphysics_0610143_reflection_reciprocity
 -- name    : Arxivphysics_0610143.reflection_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-25T19:40:48.638159+00:00
 -- url     : https://prove2.me/theorems/81421f9c-4af7-5883-9761-39a1c2a2a5c5

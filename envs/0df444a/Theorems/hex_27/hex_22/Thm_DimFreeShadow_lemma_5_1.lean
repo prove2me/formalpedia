@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_22.Thm_DimFreeShadow_lemma_5_1
 -- name    : DimFreeShadow.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:01:49.055199+00:00
 -- url     : https://prove2.me/theorems/2722cbed-c699-40ff-98e4-0584c5c32658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e2.Thm_HighUncertHT_Game_eq_55
 -- name    : HighUncertHT.Game.eq_55
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:37:30.285623+00:00
 -- url     : https://prove2.me/theorems/77e290d4-8cf6-41b7-b6d3-1605e39cd3ac

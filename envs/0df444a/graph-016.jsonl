@@ -11042,14 +11042,14 @@
 {"parent": "GlobalTheory.norm_surj_of_finite_reduced_involution", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FieldCase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.norm_surj_of_finite_reduced_involution", "child": "GlobalTheory.binQuad_represents_unit_of_finite_reduced", "via": ["solution"]}
 {"parent": "GlobalTheory.norm_tensorProduct_map_left", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_NormTensorProductMapLeft", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.norm_thAn_le", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_FlatMemLatIffStdLat", "via": ["statement"]}
-{"parent": "GlobalTheory.norm_thAn_le", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_CardToMultisetEqDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.norm_thAn_le", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_PointwiseNormSqPullbackTensorEqProd", "via": ["statement"]}
-{"parent": "GlobalTheory.norm_thAn_le", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SupLeL2PrincipalTorus", "via": ["statement"]}
-{"parent": "GlobalTheory.norm_thAn_le", "child": "ReciprocityTheory.ChartRestriction.G.I2.dim", "via": ["statement"]}
-{"parent": "GlobalTheory.norm_thAn_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.norm_thAn_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_L2NormFundamentalDomain", "via": ["statement"]}
-{"parent": "GlobalTheory.norm_thAn_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_TorusAtData", "via": ["statement"]}
+{"parent": "GlobalTheory.norm_thAn_le", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_FlatMemLatIffStdLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.norm_thAn_le", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_CardToMultisetEqDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.norm_thAn_le", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_PointwiseNormSqPullbackTensorEqProd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.norm_thAn_le", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SupLeL2PrincipalTorus", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.norm_thAn_le", "child": "ReciprocityTheory.ChartRestriction.G.I2.dim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.norm_thAn_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_GCauchyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.norm_thAn_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_L2NormFundamentalDomain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.norm_thAn_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_TorusAtData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.norm_trace_le_card_mul_l2_opNorm", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_L2OpNormConjTransposeExpMulSignMulExpSubLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.norm_trace_le_card_mul_l2_opNorm", "child": "GlobalTheory.norm_diag_le_l2_opNorm", "via": ["solution"]}
 {"parent": "GlobalTheory.norm_uniformiser_eq_inv_absNorm", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_NormUniformiserEqInvAbsNorm", "via": ["solution", "statement"]}
@@ -11093,16 +11093,16 @@
 {"parent": "GlobalTheory.normalisedPeriod_algebraic_estimate", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MatrixMulEntryNormLeUltrametricStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.normalisedPeriod_algebraic_estimate", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_NormalisedPeriodAlgebraicEstimate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.normalisedPeriod_algebraic_estimate", "child": "GlobalTheory.T.norm_mul_apply_le_of_ultrametric", "via": ["solution"]}
-{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_FlatMemLatIffStdLat", "via": ["statement"]}
-{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ContinuousThetaSectionPointwiseNormSq", "via": ["statement"]}
-{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsBasisSpanEqOfCommensurable", "via": ["statement"]}
-{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_LeMulNormFlatOfSelfDual", "via": ["statement"]}
-{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_NormalisedThetaValueBound", "via": ["statement"]}
-{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_PointwiseNormSqPullbackTensorEqProd", "via": ["statement"]}
-{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SupLeL2PrincipalTorus", "via": ["statement"]}
-{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_TraceHermNondegenerate", "via": ["statement"]}
-{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "ReciprocityTheory.ChartRestriction.G.I2.dim", "via": ["statement"]}
-{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_L2NormFundamentalDomain", "via": ["statement"]}
+{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_FlatMemLatIffStdLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ContinuousThetaSectionPointwiseNormSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsBasisSpanEqOfCommensurable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_LeMulNormFlatOfSelfDual", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_NormalisedThetaValueBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_PointwiseNormSqPullbackTensorEqProd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SupLeL2PrincipalTorus", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_TraceHermNondegenerate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "ReciprocityTheory.ChartRestriction.G.I2.dim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.normalised_theta_value_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_L2NormFundamentalDomain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.normalization_basicOpen_cover", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormalizationBasicOpenCover", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.normalization_trans_baseChange", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsIsoNormalizationPullbackOfToIntegralClosure", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.normalization_trans_baseChange", "child": "GlobalTheory.eq_normalizationAction", "via": ["solution"]}
@@ -14959,9 +14959,9 @@
 {"parent": "GlobalTheory.section_mem_component_generic_of_closed", "child": "GlobalTheory.T.disjoint_closure_and_union_eq_univ_of_genericFibre_partition", "via": ["solution"]}
 {"parent": "GlobalTheory.section_mem_component_generic_of_closed", "child": "GlobalTheory.isOpen_component_fibre_subtype", "via": ["solution"]}
 {"parent": "GlobalTheory.section_mem_component_generic_of_closed", "child": "GlobalTheory.separated_of_isOpen_component_subtype", "via": ["solution"]}
-{"parent": "GlobalTheory.section_slice_eq_poly_div_det_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameSectionSliceEqPolyDivDetPow", "via": ["statement"]}
-{"parent": "GlobalTheory.section_slice_eq_poly_div_det_pow", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_Signature", "via": ["statement"]}
-{"parent": "GlobalTheory.section_slice_eq_poly_div_det_pow", "child": "ReciprocityTheory_SemistableReduction_LatAll", "via": ["statement"]}
+{"parent": "GlobalTheory.section_slice_eq_poly_div_det_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameSectionSliceEqPolyDivDetPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.section_slice_eq_poly_div_det_pow", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_Signature", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.section_slice_eq_poly_div_det_pow", "child": "ReciprocityTheory_SemistableReduction_LatAll", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.sectionsOn.equivOfSMul_apply", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_HdimEqZeroOfSubsingleton", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.sectionsOn.equivOfSMul_apply", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_ToAbSheafPreservesFiniteLimits", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.sectionsOn.res_map", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_HdimEqZeroOfSubsingleton", "via": ["solution", "statement"]}
@@ -17175,9 +17175,9 @@
 {"parent": "GlobalTheory.summable_shiftedLattice_normSq_rpow", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_NonemptyRayDataOfNeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.summable_shiftedLattice_normSq_rpow", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LatticeEpsteinZetaContinuation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.summable_shiftedLattice_normSq_rpow", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LatticeThetaAsymptoticsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.sup_le_l2_principal_torus", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FiniteInterClosedBallOfSeparated", "via": ["statement"]}
-{"parent": "GlobalTheory.sup_le_l2_principal_torus", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SupLeL2PrincipalTorus", "via": ["statement"]}
-{"parent": "GlobalTheory.sup_le_l2_principal_torus", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_LemmaS", "via": ["statement"]}
+{"parent": "GlobalTheory.sup_le_l2_principal_torus", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FiniteInterClosedBallOfSeparated", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.sup_le_l2_principal_torus", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SupLeL2PrincipalTorus", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.sup_le_l2_principal_torus", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_LemmaS", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.sup_pow_smul_top_eq_top", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_ExistsIsRegularQuotSMulTop", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.sup_pow_smul_top_eq_top", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IsRegularOfSupportDimQuotientAddLengthLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.sup_pow_smul_top_eq_top", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IsWeaklyRegularIffIsQuasiRegularSeqOfIsLocalRing", "via": ["solution", "statement"]}
@@ -20473,7 +20473,7 @@
 {"parent": "GoldProxGap.corollary_5_2", "child": "GoldProxGap_reedSolomon", "via": ["statement"]}
 {"parent": "GoldProxGap.eq_5_7", "child": "GoldProxGap_goldMoment", "via": ["statement"]}
 {"parent": "GoldProxGap.eq_5_7", "child": "HScattered_Hyperplanes_gaussBinom", "via": ["statement"]}
-{"parent": "GoldProxGap.gaussBinom_size", "child": "HScattered_Hyperplanes_gaussBinom", "via": ["statement"]}
+{"parent": "GoldProxGap.gaussBinom_size", "child": "HScattered_Hyperplanes_gaussBinom", "via": ["solution", "statement"]}
 {"parent": "GoldProxGap.lemma_3_11", "child": "GoldProxGap_reedSolomon", "via": ["statement"]}
 {"parent": "GoldProxGap.lemma_3_13", "child": "GoldProxGap_domainFinset", "via": ["statement"]}
 {"parent": "GoldProxGap.lemma_3_13", "child": "GoldProxGap_locator", "via": ["statement"]}
@@ -31322,40 +31322,40 @@
 {"parent": "GreedNorm.Supplement.theorem_4_6", "child": "GreedNorm_Supplement_pwlThreshInitState", "via": ["statement"]}
 {"parent": "GreedNorm.Supplement.theorem_4_6", "child": "GreedNorm_glbLoad", "via": ["statement"]}
 {"parent": "GreedNorm.Supplement.theorem_4_6", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["statement"]}
-{"parent": "GreedNorm.coverage_monotone_submodular", "child": "GreedNorm_cov", "via": ["statement"]}
-{"parent": "GreedNorm.coverage_monotone_submodular", "child": "NonmonotoneSubmod_Shared_Submodular", "via": ["statement"]}
-{"parent": "GreedNorm.coverage_monotone_submodular", "child": "SubsamplingSM_Offline_IsMonotoneSetFn", "via": ["statement"]}
-{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "GreedNorm_glbLoad", "via": ["statement"]}
-{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "GreedNorm_partialLoadVec", "via": ["statement"]}
-{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "GreedNorm_vecOn", "via": ["statement"]}
-{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "SubmodOrder_Subadditive", "via": ["statement"]}
-{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "SubsamplingSM_Offline_IsMonotoneSetFn", "via": ["statement"]}
-{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["statement"]}
-{"parent": "GreedNorm.lemma_3_12_feasibility", "child": "GreedNorm_IsTBoundedConf", "via": ["statement"]}
-{"parent": "GreedNorm.lemma_3_12_feasibility", "child": "GreedNorm_IsThreshold", "via": ["statement"]}
-{"parent": "GreedNorm.lemma_3_12_feasibility", "child": "GreedNorm_IsValidConf", "via": ["statement"]}
+{"parent": "GreedNorm.coverage_monotone_submodular", "child": "GreedNorm_cov", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.coverage_monotone_submodular", "child": "NonmonotoneSubmod_Shared_Submodular", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.coverage_monotone_submodular", "child": "SubsamplingSM_Offline_IsMonotoneSetFn", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "GreedNorm_glbLoad", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "GreedNorm_partialLoadVec", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "GreedNorm_vecOn", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "SubmodOrder_Subadditive", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "SubsamplingSM_Offline_IsMonotoneSetFn", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.glb_load_monotone_subadditive", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.lemma_3_12_feasibility", "child": "GreedNorm_IsTBoundedConf", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.lemma_3_12_feasibility", "child": "GreedNorm_IsThreshold", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.lemma_3_12_feasibility", "child": "GreedNorm_IsValidConf", "via": ["solution", "statement"]}
 {"parent": "GreedNorm.lemma_3_12_feasibility", "child": "GreedNorm_POS", "via": ["statement"]}
 {"parent": "GreedNorm.lemma_3_14", "child": "GreedNorm_Machine", "via": ["statement"]}
 {"parent": "GreedNorm.lemma_3_14", "child": "GreedNorm_vecOn", "via": ["statement"]}
 {"parent": "GreedNorm.lemma_3_14", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["statement"]}
-{"parent": "GreedNorm.lemma_3_14_prefix", "child": "GreedNorm_vecOn", "via": ["statement"]}
-{"parent": "GreedNorm.lemma_3_14_prefix", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["statement"]}
-{"parent": "GreedNorm.lemma_3_4_aggregation", "child": "GreedNorm_partialLoadVec", "via": ["statement"]}
-{"parent": "GreedNorm.lemma_3_4_aggregation", "child": "SubmodOrder_Subadditive", "via": ["statement"]}
-{"parent": "GreedNorm.lemma_3_4_aggregation", "child": "SubsamplingSM_Offline_IsMonotoneSetFn", "via": ["statement"]}
-{"parent": "GreedNorm.lemma_3_4_aggregation", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["statement"]}
+{"parent": "GreedNorm.lemma_3_14_prefix", "child": "GreedNorm_vecOn", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.lemma_3_14_prefix", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.lemma_3_4_aggregation", "child": "GreedNorm_partialLoadVec", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.lemma_3_4_aggregation", "child": "SubmodOrder_Subadditive", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.lemma_3_4_aggregation", "child": "SubsamplingSM_Offline_IsMonotoneSetFn", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.lemma_3_4_aggregation", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["solution", "statement"]}
 {"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_IsTBoundedConf", "via": ["statement"]}
 {"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_IsThreshold", "via": ["statement"]}
 {"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_IsValidConf", "via": ["statement"]}
 {"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_POS", "via": ["statement"]}
-{"parent": "GreedNorm.prune_configuration_set", "child": "GreedNorm_IsTBoundedConf", "via": ["statement"]}
-{"parent": "GreedNorm.prune_configuration_set", "child": "GreedNorm_IsValidConf", "via": ["statement"]}
-{"parent": "GreedNorm.prune_configuration_set", "child": "GreedNorm_cov", "via": ["statement"]}
-{"parent": "GreedNorm.prune_configuration_set", "child": "SubsamplingSM_Offline_IsMonotoneSetFn", "via": ["statement"]}
-{"parent": "GreedNorm.tbounded_cost_le", "child": "GreedNorm_IsTBoundedVec", "via": ["statement"]}
-{"parent": "GreedNorm.tbounded_cost_le", "child": "GreedNorm_IsThreshold", "via": ["statement"]}
-{"parent": "GreedNorm.tbounded_cost_le", "child": "GreedNorm_expansion", "via": ["statement"]}
-{"parent": "GreedNorm.tbounded_cost_le", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["statement"]}
+{"parent": "GreedNorm.prune_configuration_set", "child": "GreedNorm_IsTBoundedConf", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.prune_configuration_set", "child": "GreedNorm_IsValidConf", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.prune_configuration_set", "child": "GreedNorm_cov", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.prune_configuration_set", "child": "SubsamplingSM_Offline_IsMonotoneSetFn", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.tbounded_cost_le", "child": "GreedNorm_IsTBoundedVec", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.tbounded_cost_le", "child": "GreedNorm_IsThreshold", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.tbounded_cost_le", "child": "GreedNorm_expansion", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.tbounded_cost_le", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["solution", "statement"]}
 {"parent": "GreedNorm.theorem_1_3", "child": "GreedNorm_Machine", "via": ["statement"]}
 {"parent": "GreedNorm.theorem_1_3", "child": "GreedNorm_OPT", "via": ["statement"]}
 {"parent": "GreedNorm.theorem_1_3", "child": "GreedNorm_glbCost", "via": ["statement"]}
@@ -33275,22 +33275,22 @@
 {"parent": "GrothendieckPD.Digits.claim_C_2_5", "child": "GrothendieckPD.Digits.claim_C_2_5_numeric", "via": ["solution"]}
 {"parent": "GrothendieckPD.Digits.claim_C_2_5", "child": "GrothendieckPD_Digits_ArcsineTail", "via": ["solution"]}
 {"parent": "GrothendieckPD.Digits.claim_C_2_5", "child": "GrothendieckPD_Digits_RoundingScheme", "via": ["statement"]}
-{"parent": "GrothendieckPD.Digits.claim_C_2_5_arcsine_tail", "child": "GrothendieckPD_Digits_ArcsineTail", "via": ["statement"]}
-{"parent": "GrothendieckPD.Digits.claim_C_2_5_cauchy_tail", "child": "GrothendieckPD_Digits_RoundingScheme", "via": ["statement"]}
-{"parent": "GrothendieckPD.Digits.claim_C_2_5_numeric", "child": "GrothendieckPD_Digits_ArcsineTail", "via": ["statement"]}
+{"parent": "GrothendieckPD.Digits.claim_C_2_5_arcsine_tail", "child": "GrothendieckPD_Digits_ArcsineTail", "via": ["solution", "statement"]}
+{"parent": "GrothendieckPD.Digits.claim_C_2_5_cauchy_tail", "child": "GrothendieckPD_Digits_RoundingScheme", "via": ["solution", "statement"]}
+{"parent": "GrothendieckPD.Digits.claim_C_2_5_numeric", "child": "GrothendieckPD_Digits_ArcsineTail", "via": ["solution", "statement"]}
 {"parent": "GrothendieckPD.Digits.gameValueInf_le_gameValueB1Inf", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["statement"]}
-{"parent": "GrothendieckPD.Digits.lemma_2_1", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["statement"]}
+{"parent": "GrothendieckPD.Digits.lemma_2_1", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["solution", "statement"]}
 {"parent": "GrothendieckPD.Digits.lemma_2_5", "child": "GrothendieckPD.Digits.lemma_2_5_coeff_l1", "via": ["solution"]}
 {"parent": "GrothendieckPD.Digits.lemma_2_5", "child": "GrothendieckPD.Digits.lemma_2_5_scheme_l1", "via": ["solution"]}
-{"parent": "GrothendieckPD.Digits.lemma_2_5", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["statement"]}
-{"parent": "GrothendieckPD.Digits.lemma_2_5_coeff_integrable", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["statement"]}
+{"parent": "GrothendieckPD.Digits.lemma_2_5", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["solution", "statement"]}
+{"parent": "GrothendieckPD.Digits.lemma_2_5_coeff_integrable", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["solution", "statement"]}
 {"parent": "GrothendieckPD.Digits.lemma_2_5_coeff_l1", "child": "GrothendieckPD.Digits.lemma_2_5_parseval", "via": ["solution"]}
-{"parent": "GrothendieckPD.Digits.lemma_2_5_coeff_l1", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["statement"]}
-{"parent": "GrothendieckPD.Digits.lemma_2_5_parseval", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["statement"]}
+{"parent": "GrothendieckPD.Digits.lemma_2_5_coeff_l1", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["solution", "statement"]}
+{"parent": "GrothendieckPD.Digits.lemma_2_5_parseval", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["solution", "statement"]}
 {"parent": "GrothendieckPD.Digits.lemma_2_5_scheme_l1", "child": "GrothendieckPD.Digits.lemma_2_5_coeff_integrable", "via": ["solution"]}
 {"parent": "GrothendieckPD.Digits.lemma_2_5_scheme_l1", "child": "GrothendieckPD.Digits.lemma_2_5_coeff_l1", "via": ["solution"]}
 {"parent": "GrothendieckPD.Digits.lemma_2_5_scheme_l1", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["solution", "statement"]}
-{"parent": "GrothendieckPD.Digits.lemma_2_6", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["statement"]}
+{"parent": "GrothendieckPD.Digits.lemma_2_6", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["solution", "statement"]}
 {"parent": "GrothendieckPD.Digits.lemma_3_3", "child": "GrothendieckPD_Digits_GradedSpace", "via": ["statement"]}
 {"parent": "GrothendieckPD.Digits.lemma_B_1", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["statement"]}
 {"parent": "GrothendieckPD.Digits.lemma_C_1", "child": "GrothendieckPD_Digits_RoundingScheme", "via": ["statement"]}
@@ -33300,7 +33300,7 @@
 {"parent": "GrothendieckPD.Digits.lemma_C_3", "child": "GrothendieckPD_Digits_RoundingScheme", "via": ["statement"]}
 {"parent": "GrothendieckPD.Digits.lemma_C_4", "child": "GrothendieckPD_Digits_RoundingScheme", "via": ["statement"]}
 {"parent": "GrothendieckPD.Digits.proposition_B_2", "child": "GrothendieckPD_Digits_OneVariable", "via": ["statement"]}
-{"parent": "GrothendieckPD.Digits.qCert_discretization_bridge", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["statement"]}
+{"parent": "GrothendieckPD.Digits.qCert_discretization_bridge", "child": "GrothendieckPD_Digits_FiniteGames", "via": ["solution", "statement"]}
 {"parent": "GrothendieckPD.Digits.theorem_1_1", "child": "GrothendieckConstantDefs", "via": ["solution", "statement"]}
 {"parent": "GrothendieckPD.Digits.theorem_1_1", "child": "GrothendieckPD.Digits.theorem_4_1", "via": ["solution"]}
 {"parent": "GrothendieckPD.Digits.theorem_1_1", "child": "GrothendieckPD.Digits.theorem_4_2", "via": ["solution"]}
@@ -34768,9 +34768,9 @@
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.res_theta", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjLaurent", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.single_mem_LDeg", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjLaurent", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.single_mem_LDeg", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjSpace", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_H", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjCechCompute", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_H", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjTwistLeray", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_H", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_H", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjCechCompute", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_H", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjTwistLeray", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_H", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_cechH_of_gt", "child": "GroundTheory.Arith.SchemeCoh.CechOrdered.subsingleton_cechH", "via": ["solution"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_cechH_of_gt", "child": "GroundTheory.Arith.SchemeCoh.ProjSpace.awayDegEquiv_apply", "via": ["solution"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.subsingleton_cechH_of_gt", "child": "GroundTheory.Arith.SchemeCoh.ProjSpace.lval_add", "via": ["solution"]}
@@ -43169,9 +43169,9 @@
 {"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.harishChandra_regularity_real", "child": "GroundTheory_AutomorphicForms_HarishChandraRegularity_TupleOp", "via": ["statement"]}
 {"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.harishChandra_regularity_real", "child": "GroundTheory_AutomorphicForms_PartialDifferential_AnalyticHypoelliptic", "via": ["statement"]}
 {"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.harishChandra_regularity_real", "child": "GroundTheory_AutomorphicForms_PartialDifferential_EllipticParametrix", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.hasCompactSupport_convDeriv", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStableConv", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.hasCompactSupport_convDeriv", "child": "GroundTheory_AutomorphicForms_DixmierMalliavinBasic", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.hasCompactSupport_convDeriv", "child": "GroundTheory_AutomorphicForms_HarishChandraRegularity", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.hasCompactSupport_convDeriv", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces_GKStableConv", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.hasCompactSupport_convDeriv", "child": "GroundTheory_AutomorphicForms_DixmierMalliavinBasic", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.hasCompactSupport_convDeriv", "child": "GroundTheory_AutomorphicForms_HarishChandraRegularity", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.hasDerivAt_Ad_expG", "child": "GroundTheory.Automorphic.IsExpLieAlgebra.AdL_apply", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.hasDerivAt_Ad_expG", "child": "GroundTheory.Automorphic.IsExpLieAlgebra.Ad_one", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.IsExpLieAlgebra.hasDerivAt_Ad_expG", "child": "GroundTheory.Automorphic.IsExpLieAlgebra.coe_Ad", "via": ["solution"]}
@@ -49124,10 +49124,10 @@
 {"parent": "GroundTheory.Automorphic.RestrictedTensor.mem_span_mOrbit", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_Operators", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedTensor.mem_span_orbit", "child": "GroundTheory.Automorphic.RestrictedTensor.orbitSpan_eq_top", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.RestrictedTensor.mem_span_orbit", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_MatrixCoeff", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.RestrictedTensor.mulSingle_mem_boxSubgroup", "child": "GroundTheory_AutomorphicForms_SmoothRep", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.RestrictedTensor.mulSingle_mem_boxSubgroup", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_Restricted", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.RestrictedTensor.mulSingle_mem_boxSubgroup", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_Smooth", "via": ["statement"]}
-{"parent": "GroundTheory.Automorphic.RestrictedTensor.mulSingle_mem_boxSubgroup", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_TotallyDisconnectedSpaceRestrictedProduct", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.RestrictedTensor.mulSingle_mem_boxSubgroup", "child": "GroundTheory_AutomorphicForms_SmoothRep", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.RestrictedTensor.mulSingle_mem_boxSubgroup", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_Restricted", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.RestrictedTensor.mulSingle_mem_boxSubgroup", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_Smooth", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Automorphic.RestrictedTensor.mulSingle_mem_boxSubgroup", "child": "GroundTheory_AutomorphicForms_TensorProductTheorem_TotallyDisconnectedSpaceRestrictedProduct", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedTensor.nonempty_equiv_fst_of_equiv", "child": "GroundTheory.Automorphic.RestrictedTensor.contractRight_outerTensor", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.RestrictedTensor.nonempty_equiv_fst_of_equiv", "child": "GroundTheory.Automorphic.RestrictedTensor.exists_contractRight_ne_zero", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.RestrictedTensor.nonempty_equiv_fst_of_equiv", "child": "GroundTheory.Automorphic.RestrictedTensor.nontrivial_of_irreducible", "via": ["solution"]}
@@ -55731,10 +55731,10 @@
 {"parent": "GroundTheory.Automorphic.vecOfCoords_vecCoords", "child": "GroundTheory.Automorphic.unitaryPiEquiv_apply", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.vecOfCoords_vecCoords", "child": "GroundTheory_AutomorphicForms_DefiniteClassNumber_HermTraceSelfOfHermValue", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.vecOfCoords_vecCoords", "child": "GroundTheory_AutomorphicForms_DefiniteClassNumber_Places", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.coeff_qdetPoly_top", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.prod", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.coeff_qdetPoly_top", "child": "Formalism.FourierDecayAlt.P.Mx8.Ent.prod", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.coeff_qdetPoly_top", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_QdetSub", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.coeff_qdetPoly_top", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_RotationOfDiagonalGenerator", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.coeff_qdetPoly_top", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.prod", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.coeff_qdetPoly_top", "child": "Formalism.FourierDecayAlt.P.Mx8.Ent.prod", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.coeff_qdetPoly_top", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_QdetSub", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.coeff_qdetPoly_top", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_RotationOfDiagonalGenerator", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.evU_apply", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.id", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.evU_apply", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_QdetSub", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.evU_apply", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_RotationOfDiagonalGenerator", "via": ["solution", "statement"]}
@@ -55756,10 +55756,10 @@
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_le", "child": "Formalism.FourierDecayAlt.P.Mx8.Ent.prod", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_le", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_QdetSub", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_le", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_RotationOfDiagonalGenerator", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_ne_one", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.prod", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_ne_one", "child": "Formalism.FourierDecayAlt.P.Mx8.Ent.prod", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_ne_one", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_QdetSub", "via": ["statement"]}
-{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_ne_one", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_RotationOfDiagonalGenerator", "via": ["statement"]}
+{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_ne_one", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.prod", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_ne_one", "child": "Formalism.FourierDecayAlt.P.Mx8.Ent.prod", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_ne_one", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_QdetSub", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_prod_ne_one", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_RotationOfDiagonalGenerator", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_qdetPoly_le", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_QdetSub", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_qdetPoly_le", "child": "GroundTheory_IdeleRoots_ConstantFrames_GaugeExistence_RotationOfDiagonalGenerator", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.BlockD.FourierDecayAlt.GaugeExists.natDegree_tmPoly_le", "child": "Formalism.FourierDecayAlt.P.TwoByOneBlock.trans", "via": ["solution"]}
@@ -73007,8 +73007,8 @@
 {"parent": "GroundTheory.LocalField.unitsMeasureOf_selfDualMeasure", "child": "GroundTheory.LocalField.unitsMeasureOf_eq", "via": ["solution"]}
 {"parent": "GroundTheory.LocalField.unitsMeasureOf_selfDualMeasure", "child": "GroundTheory_LocalFields_LocalFourierMult", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.unitsMeasureOf_selfDualMeasure", "child": "GroundTheory_LocalFields_LocalFourierPadic", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.LocalField.unitsModCoset_subset", "child": "GroundTheory_LocalFields_LocalZetaEpsilon", "via": ["statement"]}
-{"parent": "GroundTheory.LocalField.unitsModCoset_subset", "child": "GroundTheory_LocalFields_LocalZetaGauss", "via": ["statement"]}
+{"parent": "GroundTheory.LocalField.unitsModCoset_subset", "child": "GroundTheory_LocalFields_LocalZetaEpsilon", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.LocalField.unitsModCoset_subset", "child": "GroundTheory_LocalFields_LocalZetaGauss", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.unitsModRep_mem", "child": "GroundTheory_LocalFields_LocalZetaEpsilon", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.unitsModRep_mem", "child": "GroundTheory_LocalFields_LocalZetaGauss", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.LocalField.unitsOfIntProd_eq", "child": "GroundTheory.LocalField.coe_normUnits", "via": ["solution"]}
@@ -73516,13 +73516,13 @@
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_log", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_log", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_log", "child": "GroundTheory_PAdicHodge_LogPowSeries", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_logJ", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_logJ", "child": "GroundTheory_PAdicHodge_FundamentalSeqLog", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_logJ", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_logJ", "child": "GroundTheory_PAdicHodge_FundamentalSeqLog", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_logTerm", "child": "GroundTheory_PAdicHodge_ACrisLog", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_logTerm", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_logTerm", "child": "GroundTheory_PAdicHodge_LogPowSeries", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_logTermJA", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.phi_logTermJA", "child": "GroundTheory_PAdicHodge_FundamentalSeqLog", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_logTermJA", "child": "GroundTheory_PAdicHodge_ACrisPhi", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.phi_logTermJA", "child": "GroundTheory_PAdicHodge_FundamentalSeqLog", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_AInfXi", "via": ["statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_FactorizationFactorialLe", "via": ["statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.phi_of", "child": "GroundTheory_PAdicHodge_ThetaPlus", "via": ["statement"]}
@@ -74005,12 +74005,12 @@
 {"parent": "GroundTheory.PAdicHodge.AnnulusRing.isUnit_of_lowIndex_eq_highIndex", "child": "GroundTheory_PAdicHodge_RobbaClosed", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.AnnulusRing.isUnit_of_lowIndex_eq_highIndex", "child": "GroundTheory_PAdicHodge_RobbaNewton", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.AnnulusRing.isUnit_of_lowIndex_eq_highIndex", "child": "GroundTheory_PAdicHodge_RobbaSeries", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_HighIndexSingleZeroOne", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_RobbaBounded", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_RobbaClosed", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_RobbaNewton", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_RobbaSeries", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_RobbaUnitApprox", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_HighIndexSingleZeroOne", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_RobbaBounded", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_RobbaClosed", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_RobbaNewton", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_RobbaSeries", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.AnnulusRing.lowIndex_eq_highIndex_of_isUnit", "child": "GroundTheory_PAdicHodge_RobbaUnitApprox", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.CompletedAlgClosure.norm_embedding", "child": "GroundTheory.PAdicHodge.SpectralAlgClosure.norm_eq_spectralNorm", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.CompletedAlgClosure.norm_embedding", "child": "GroundTheory_PAdicHodge_CompletedAlgClosure", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.DMTeich.FixedUnif.red_eq_zero_iff", "child": "GroundTheory_PAdicHodge_DMTeichBasic", "via": ["solution", "statement"]}
@@ -75676,9 +75676,9 @@
 {"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_congr", "child": "GroundTheory_PAdicHodge_SlopePhiSub", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_iterate", "child": "GroundTheory.PAdicHodge.PhiModule.isUnit_det_iterate", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_iterate", "child": "GroundTheory_PAdicHodge_SlopePhiModule", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_quot", "child": "GroundTheory_PAdicHodge_SlopeBezout", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_quot", "child": "GroundTheory_PAdicHodge_SlopePhiModule", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_quot", "child": "GroundTheory_PAdicHodge_SlopePhiSub", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_quot", "child": "GroundTheory_PAdicHodge_SlopeBezout", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_quot", "child": "GroundTheory_PAdicHodge_SlopePhiModule", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_quot", "child": "GroundTheory_PAdicHodge_SlopePhiSub", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_restrict", "child": "GroundTheory_PAdicHodge_SlopeBezout", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_restrict", "child": "GroundTheory_PAdicHodge_SlopePhiModule", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.PhiModule.isPhiModule_restrict", "child": "GroundTheory_PAdicHodge_SlopePhiSub", "via": ["solution", "statement"]}
@@ -75924,12 +75924,12 @@
 {"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.exists_sol_big", "child": "GroundTheory_PAdicHodge_ExtRobbaDMSplit", "via": ["statement"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_coeffB_toB", "child": "GroundTheory_PAdicHodge_ExtRobbaBounded", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_coeffB_toB", "child": "GroundTheory_PAdicHodge_ExtRobbaFrob", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwdSum_sub_le", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwdSum_sub_le", "child": "GroundTheory_PAdicHodge_ExtRobbaDMSplit", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwdSum_sub_le", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwdSum_sub_le", "child": "GroundTheory_PAdicHodge_ExtRobbaDMSplit", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwd_iterate", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwd_iterate", "child": "GroundTheory_PAdicHodge_ExtRobbaDMSplit", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwd_iterate_le", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwd_iterate_le", "child": "GroundTheory_PAdicHodge_ExtRobbaDMSplit", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwd_iterate_le", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_fwd_iterate_le", "child": "GroundTheory_PAdicHodge_ExtRobbaDMSplit", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_toB_iterate", "child": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_coeffB_toB", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_toB_iterate", "child": "GroundTheory.PAdicHodge.TeichLift.coeff_ofCoeff", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.TeichLift.TeichFrob.gaussNorm_toB_iterate", "child": "GroundTheory.PAdicHodge.TeichLift.coeff_zero_elem", "via": ["solution"]}
@@ -77684,8 +77684,8 @@
 {"parent": "GroundTheory.PAdicHodge.frobeniusEquiv_symm_pow_apply_pow", "child": "GroundTheory_PAdicHodge_KerFontaineThetaCompFrobeniusEquivSymmPow", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.frobeniusEquiv_symm_pow_apply_pow", "child": "GroundTheory_PAdicHodge_KerTheta", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.frobeniusEquiv_symm_pow_apply_pow", "child": "GroundTheory_PAdicHodge_TiltValuation", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.fwdConst_nonneg", "child": "GroundTheory_PAdicHodge_ExtRobbaDMApprox", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.fwdConst_nonneg", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.fwdConst_nonneg", "child": "GroundTheory_PAdicHodge_ExtRobbaDMApprox", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.fwdConst_nonneg", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.galBdRHom_toBDeRhamPlus", "child": "GroundTheory.PAdicHodge.IsPerfectoidField.evalB_toBDeRhamPlus", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.galBdRHom_toBDeRhamPlus", "child": "GroundTheory_PAdicHodge_AInfGalois", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.galBdRHom_toBDeRhamPlus", "child": "GroundTheory_PAdicHodge_BdRGalois", "via": ["solution", "statement"]}
@@ -77819,8 +77819,8 @@
 {"parent": "GroundTheory.PAdicHodge.le_cyclotomicLayer", "child": "GroundTheory_PAdicHodge_CyclotomicField", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.le_cyclotomicLayer", "child": "GroundTheory_PAdicHodge_NormalizedTrace", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.le_cyclotomicLayer", "child": "GroundTheory_PAdicHodge_NormalizedTraceTower", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.le_fwdConst", "child": "GroundTheory_PAdicHodge_ExtRobbaDMApprox", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.le_fwdConst", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.le_fwdConst", "child": "GroundTheory_PAdicHodge_ExtRobbaDMApprox", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.le_fwdConst", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.le_natDegree_minpoly_of_linearDisjoint", "child": "GroundTheory.PAdicHodge.mem_lifts_of_dvd_map_of_splits", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.le_natDegree_minpoly_of_linearDisjoint", "child": "GroundTheory_PAdicHodge_BCrisTensorKAlg", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.le_norm_smul_add_of_far", "child": "GroundTheory_PAdicHodge_OrthoBasis", "via": ["solution", "statement"]}
@@ -78721,9 +78721,9 @@
 {"parent": "GroundTheory.PAdicHodge.residueFieldBDeRhamPlusEquiv_residue", "child": "GroundTheory_PAdicHodge_KerTheta", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.residueFieldBDeRhamPlusEquiv_residue", "child": "GroundTheory_PAdicHodge_ThetaPlus", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.restrictAut_mul", "child": "GroundTheory_PAdicHodge_FWGlue", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ringEquiv_pow_apply_symm_pow_apply", "child": "GroundTheory_PAdicHodge_KerFontaineThetaCompFrobeniusEquivSymmPow", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ringEquiv_pow_apply_symm_pow_apply", "child": "GroundTheory_PAdicHodge_KerTheta", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.ringEquiv_pow_apply_symm_pow_apply", "child": "GroundTheory_PAdicHodge_TiltValuation", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ringEquiv_pow_apply_symm_pow_apply", "child": "GroundTheory_PAdicHodge_KerFontaineThetaCompFrobeniusEquivSymmPow", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ringEquiv_pow_apply_symm_pow_apply", "child": "GroundTheory_PAdicHodge_KerTheta", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.ringEquiv_pow_apply_symm_pow_apply", "child": "GroundTheory_PAdicHodge_TiltValuation", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ringEquiv_symm_pow_apply_pow_apply", "child": "GroundTheory_PAdicHodge_KerFontaineThetaCompFrobeniusEquivSymmPow", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ringEquiv_symm_pow_apply_pow_apply", "child": "GroundTheory_PAdicHodge_KerTheta", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ringEquiv_symm_pow_apply_pow_apply", "child": "GroundTheory_PAdicHodge_TiltValuation", "via": ["solution", "statement"]}
@@ -78852,8 +78852,8 @@
 {"parent": "GroundTheory.PAdicHodge.tateTrace_of_mem", "child": "GroundTheory_PAdicHodge_NormalizedTraceClosure", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.tateTrace_of_mem", "child": "GroundTheory_PAdicHodge_NormalizedTraceTower", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.tateTrace_of_mem", "child": "GroundTheory_PAdicHodge_TateNormalizedTrace", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.tendsto_fwdConst_terms", "child": "GroundTheory_PAdicHodge_ExtRobbaDMApprox", "via": ["statement"]}
-{"parent": "GroundTheory.PAdicHodge.tendsto_fwdConst_terms", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.tendsto_fwdConst_terms", "child": "GroundTheory_PAdicHodge_ExtRobbaDMApprox", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.PAdicHodge.tendsto_fwdConst_terms", "child": "GroundTheory_PAdicHodge_ExtRobbaDMForward", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.tendsto_seriesEval", "child": "GroundTheory.PAdicHodge.seriesEval_sub_sum_mem", "via": ["solution"]}
 {"parent": "GroundTheory.PAdicHodge.tendsto_seriesEval", "child": "GroundTheory_PAdicHodge_BdRSeries", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.thetaBDeRhamPlusField_gal_smul", "child": "GroundTheory_PAdicHodge_AInfGalois", "via": ["solution", "statement"]}

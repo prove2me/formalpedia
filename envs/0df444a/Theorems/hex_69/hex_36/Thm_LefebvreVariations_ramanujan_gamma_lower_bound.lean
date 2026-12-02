@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_36.Thm_LefebvreVariations_ramanujan_gamma_lower_bound
 -- name    : LefebvreVariations.ramanujan_gamma_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:48:52.01592+00:00
 -- url     : https://prove2.me/theorems/69365df7-682e-4068-8a0d-128a01cbc540

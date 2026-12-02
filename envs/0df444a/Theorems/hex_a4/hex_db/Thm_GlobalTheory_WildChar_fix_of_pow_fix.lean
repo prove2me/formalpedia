@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_db.Thm_GlobalTheory_WildChar_fix_of_pow_fix
 -- name    : GlobalTheory.WildChar.fix_of_pow_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:30:39.679399+00:00
 -- url     : https://prove2.me/theorems/a4dbd10f-c491-51a6-a192-73b8506e851d

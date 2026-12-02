@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_42.Thm_SymCircMM_lemma_C_1_product_bidegree
 -- name    : SymCircMM.lemma_C_1_product_bidegree
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:30:34.203703+00:00
 -- url     : https://prove2.me/theorems/39420e23-c78a-4c74-840d-3b85e70b986b

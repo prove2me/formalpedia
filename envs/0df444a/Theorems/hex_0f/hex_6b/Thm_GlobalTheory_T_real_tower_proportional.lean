@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6b.Thm_GlobalTheory_T_real_tower_proportional
 -- name    : GlobalTheory.T.real_tower_proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:20:05.614567+00:00
 -- url     : https://prove2.me/theorems/0f6b5c8d-0d9d-5756-a03b-494b12721a8e

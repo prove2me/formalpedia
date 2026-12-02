@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3c.Thm_LateralTheory_EtaleFoundations_PrimPf_cyclotomic_primitive_root_product_identities_of_adjoin_root
 -- name    : LateralTheory.EtaleFoundations.PrimPf.cyclotomic_primitive_root_product_identities_of_adjoin_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T19:25:58.502059+00:00
 -- url     : https://prove2.me/theorems/ed3c17eb-aab7-5496-b2d6-5b9001bedbfb

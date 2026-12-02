@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ee.Thm_UpperTheory_V_Pr_nice_specialization_twist_satisfies_third_condition
 -- name    : UpperTheory.V.Pr.nice_specialization_twist_satisfies_third_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:23:25.996119+00:00
 -- url     : https://prove2.me/theorems/44ee82a4-8989-5118-bee8-6bfb48797863

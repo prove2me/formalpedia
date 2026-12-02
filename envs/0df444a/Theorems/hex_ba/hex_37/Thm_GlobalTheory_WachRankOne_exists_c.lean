@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_37.Thm_GlobalTheory_WachRankOne_exists_c
 -- name    : GlobalTheory.WachRankOne.exists_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T23:09:10.701461+00:00
 -- url     : https://prove2.me/theorems/ba3707b4-5464-5bbe-a291-27b6fdca2914

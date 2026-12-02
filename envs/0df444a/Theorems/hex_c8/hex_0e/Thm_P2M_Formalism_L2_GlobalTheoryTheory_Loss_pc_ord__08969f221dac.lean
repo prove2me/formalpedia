@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0e.Thm_P2M_Formalism_L2_GlobalTheoryTheory_Loss_pc_ord__08969f221dac
 -- name    : P2M_Formalism_L2_GlobalTheoryTheory_Loss_pc_ord__08969f221dac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:00:23.726958+00:00
 -- url     : https://prove2.me/theorems/c80e951e-f564-50ea-8d50-5421773fc5e3

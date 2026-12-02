@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d3.Thm_UnitOfRootAlt_Bridge_CrisLoc_unitOfRootSeries_dvd_log
 -- name    : UnitOfRootAlt.Bridge.CrisLoc.unitOfRootSeries.dvd_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:21:55.842677+00:00
 -- url     : https://prove2.me/theorems/ded37176-25cc-4732-89a0-8dbaaa8f3c56

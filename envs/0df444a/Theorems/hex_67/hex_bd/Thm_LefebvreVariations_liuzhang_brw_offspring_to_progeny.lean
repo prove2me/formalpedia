@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_bd.Thm_LefebvreVariations_liuzhang_brw_offspring_to_progeny
 -- name    : LefebvreVariations.liuzhang_brw_offspring_to_progeny
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:49:05.918306+00:00
 -- url     : https://prove2.me/theorems/67bdbf25-1878-4035-bc9d-89ae3d0b7262

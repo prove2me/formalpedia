@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f1.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_EigB_star_natCast_E
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.EigB.star_natCast_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:43:24.264213+00:00
 -- url     : https://prove2.me/theorems/bff15459-8601-415e-a3e3-499be914e912

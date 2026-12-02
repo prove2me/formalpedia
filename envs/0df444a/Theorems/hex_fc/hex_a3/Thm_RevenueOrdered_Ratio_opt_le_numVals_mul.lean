@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a3.Thm_RevenueOrdered_Ratio_opt_le_numVals_mul
 -- name    : RevenueOrdered.Ratio.opt_le_numVals_mul
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T12:48:09.045518+00:00
 -- url     : https://prove2.me/theorems/fca3bdab-fbea-40ab-9127-5816d1d1016d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0c.Thm_Formalism_L2_G_Model_lo_at
 -- name    : Formalism.L2.G.Model.lo_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:16:10.573375+00:00
 -- url     : https://prove2.me/theorems/680c82c2-ab32-5ebc-bff7-1e10515e3c15

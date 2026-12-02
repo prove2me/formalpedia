@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_5b.Thm_Formalism_MainNotions_N_Ln03_Pf_filAnti_holds
 -- name    : Formalism.MainNotions.N.Ln03.Pf.filAnti_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:37:54.136474+00:00
 -- url     : https://prove2.me/theorems/4d5b237b-75f6-438e-a4e8-af58912485b3

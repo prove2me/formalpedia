@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d4.Thm_ReciprocityTheory_ChartRestriction_G_I2_paTh_data
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.paTh_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:31:17.05093+00:00
 -- url     : https://prove2.me/theorems/2fd4faf3-291c-52c9-856a-5334655a4e90

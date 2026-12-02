@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_76.Thm_CodeSW_lemma_29
 -- name    : CodeSW.lemma_29
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:28:45.8391+00:00
 -- url     : https://prove2.me/theorems/93763b34-59fc-4187-83f9-9fa18bd6a239

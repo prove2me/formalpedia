@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0a.Thm_PI_OmLocU_countU_of_redU
 -- name    : PI.OmLocU.countU_of_redU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:48:30.935704+00:00
 -- url     : https://prove2.me/theorems/c20af0c7-1f8f-512c-905b-ab6afadddbe3

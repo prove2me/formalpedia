@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9b.Thm_DiscIsoCurvature_Cube_lemma_6_5
 -- name    : DiscIsoCurvature.Cube.lemma_6_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:09:25.22769+00:00
 -- url     : https://prove2.me/theorems/209b0941-ad28-4e8d-94b9-4978db99e089

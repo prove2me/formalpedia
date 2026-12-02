@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a9.Thm_UpperTheory_V_W_exists_determinantPair_over_algebraicIntegers
 -- name    : UpperTheory.V.W.exists_determinantPair_over_algebraicIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:44:30.583445+00:00
 -- url     : https://prove2.me/theorems/38a95369-0bbb-54da-a2a8-a0cc79abb2e0

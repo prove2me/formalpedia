@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b8.Thm_Formalism_MainNotions_Ext_induced_type_from_K_holds
 -- name    : Formalism.MainNotions.Ext.induced_type_from_K_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:56:35.387533+00:00
 -- url     : https://prove2.me/theorems/fbb8a697-0f3b-5e18-8b33-33448d667f63

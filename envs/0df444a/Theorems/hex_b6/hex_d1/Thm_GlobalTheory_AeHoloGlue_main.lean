@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d1.Thm_GlobalTheory_AeHoloGlue_main
 -- name    : GlobalTheory.AeHoloGlue.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T21:12:59.544286+00:00
 -- url     : https://prove2.me/theorems/b6d1a13c-c4a6-526d-b06f-63eda70e481b

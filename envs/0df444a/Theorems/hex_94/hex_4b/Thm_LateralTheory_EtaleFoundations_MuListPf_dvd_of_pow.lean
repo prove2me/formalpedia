@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4b.Thm_LateralTheory_EtaleFoundations_MuListPf_dvd_of_pow
 -- name    : LateralTheory.EtaleFoundations.MuListPf.dvd_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T20:52:30.531757+00:00
 -- url     : https://prove2.me/theorems/944b82e9-2053-4e8e-86b0-ee9eb8617d79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_12.Thm_Formalism_IndefR_Mult_card_sgA
 -- name    : Formalism.IndefR.Mult.card_sgA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T15:57:38.757368+00:00
 -- url     : https://prove2.me/theorems/b512d021-ef97-571c-b7d5-d95c3fe59868

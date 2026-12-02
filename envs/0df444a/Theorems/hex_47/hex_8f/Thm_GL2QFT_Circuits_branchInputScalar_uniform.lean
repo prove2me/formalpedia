@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_8f.Thm_GL2QFT_Circuits_branchInputScalar_uniform
 -- name    : GL2QFT.Circuits.branchInputScalar_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T07:34:43.76559+00:00
 -- url     : https://prove2.me/theorems/478f2a6d-5ff5-53de-a803-eb6a0faeca3a

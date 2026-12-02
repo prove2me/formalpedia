@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0f.Thm_Formalism_IndefR_NX_hkGA_dosetInd_KpC
 -- name    : Formalism.IndefR.NX.hkGA_dosetInd_KpC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:29:22.577858+00:00
 -- url     : https://prove2.me/theorems/240f8670-bab1-545c-8221-6caa1a8cf97f

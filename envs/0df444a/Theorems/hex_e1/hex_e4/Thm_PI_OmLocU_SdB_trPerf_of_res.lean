@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e4.Thm_PI_OmLocU_SdB_trPerf_of_res
 -- name    : PI.OmLocU.SdB.trPerf_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:04:55.217438+00:00
 -- url     : https://prove2.me/theorems/e1e42fd6-28b2-5d6d-ac32-984150d4feba

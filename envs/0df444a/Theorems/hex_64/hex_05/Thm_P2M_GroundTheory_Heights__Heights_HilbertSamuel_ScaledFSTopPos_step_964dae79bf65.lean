@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_05.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ScaledFSTopPos_step_964dae79bf65
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ScaledFSTopPos_step_964dae79bf65
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:50:05.373442+00:00
 -- url     : https://prove2.me/theorems/640509fc-a7ea-57e2-b371-f5955695ba75

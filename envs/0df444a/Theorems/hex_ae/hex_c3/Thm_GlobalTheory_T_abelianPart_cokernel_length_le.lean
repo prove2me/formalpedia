@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c3.Thm_GlobalTheory_T_abelianPart_cokernel_length_le
 -- name    : GlobalTheory.T.abelianPart_cokernel_length_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T05:22:53.411984+00:00
 -- url     : https://prove2.me/theorems/aec3674c-1d16-5cd0-bb48-aa6cb08f8dd1

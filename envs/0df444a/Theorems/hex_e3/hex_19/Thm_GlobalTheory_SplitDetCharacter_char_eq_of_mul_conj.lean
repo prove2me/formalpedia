@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_19.Thm_GlobalTheory_SplitDetCharacter_char_eq_of_mul_conj
 -- name    : GlobalTheory.SplitDetCharacter.char_eq_of_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:06:23.961795+00:00
 -- url     : https://prove2.me/theorems/e3193322-caef-5814-b2c5-16dcf0ff5608

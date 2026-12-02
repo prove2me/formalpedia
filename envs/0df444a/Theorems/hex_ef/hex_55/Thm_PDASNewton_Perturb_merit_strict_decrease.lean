@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_55.Thm_PDASNewton_Perturb_merit_strict_decrease
 -- name    : PDASNewton.Perturb.merit_strict_decrease
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T03:10:58.61692+00:00
 -- url     : https://prove2.me/theorems/ef55bc04-1c71-4943-9318-46cf894e9db3

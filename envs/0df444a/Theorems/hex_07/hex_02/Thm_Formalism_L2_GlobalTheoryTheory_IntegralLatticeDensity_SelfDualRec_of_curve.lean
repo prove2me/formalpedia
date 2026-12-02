@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_02.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_SelfDualRec_of_curve
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.SelfDualRec_of_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:23:32.055465+00:00
 -- url     : https://prove2.me/theorems/0702a9eb-babf-5ad5-9ede-42b8ace6d695

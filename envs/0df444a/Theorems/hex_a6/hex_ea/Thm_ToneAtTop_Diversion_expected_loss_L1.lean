@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ea.Thm_ToneAtTop_Diversion_expected_loss_L1
 -- name    : ToneAtTop.Diversion.expected_loss_L1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T05:53:01.514892+00:00
 -- url     : https://prove2.me/theorems/a6ea8891-bc71-4c7e-b7ca-ca968d4758ca

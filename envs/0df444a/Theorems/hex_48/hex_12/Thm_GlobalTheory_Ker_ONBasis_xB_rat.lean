@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_12.Thm_GlobalTheory_Ker_ONBasis_xB_rat
 -- name    : GlobalTheory.Ker.ONBasis.xB_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:17:27.44048+00:00
 -- url     : https://prove2.me/theorems/48122c46-af6f-52d0-844f-45406c41ae66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_94.Thm_Formalism_FourierDecayAlt_P_GermRealisation_germLoc_of_realised
 -- name    : Formalism.FourierDecayAlt.P.GermRealisation.germLoc_of_realised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T08:09:11.833817+00:00
 -- url     : https://prove2.me/theorems/e194aeff-cca7-5310-a5ac-03fa7be3a1ad

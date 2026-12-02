@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cb.Thm_Formalism_L2_G_Cmp_isTr_one
 -- name    : Formalism.L2.G.Cmp.isTr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:26:09.63113+00:00
 -- url     : https://prove2.me/theorems/18cb6845-272d-4e8a-be97-c6d32959517c

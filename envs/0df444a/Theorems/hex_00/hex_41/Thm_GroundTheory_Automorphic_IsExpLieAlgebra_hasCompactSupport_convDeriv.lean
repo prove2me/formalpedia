@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_41.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_hasCompactSupport_convDeriv
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.hasCompactSupport_convDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T12:52:19.766513+00:00
 -- url     : https://prove2.me/theorems/00414be4-1a0f-4acc-ba37-95dec3a1ffca

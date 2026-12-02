@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_54.Thm_Formalism_BasicNotions_SkeletonIndexLemmas_lidx_latOf
 -- name    : Formalism.BasicNotions.SkeletonIndexLemmas.lidx_latOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:35:44.473203+00:00
 -- url     : https://prove2.me/theorems/a654521d-a25c-4798-8f2d-2497e11381e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_34.Thm_Formalism_MainNotions_EmbeddingTypes_bound_of_norm_estimate
 -- name    : Formalism.MainNotions.EmbeddingTypes.bound_of_norm_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:54:02.1684+00:00
 -- url     : https://prove2.me/theorems/04341c2b-7768-5691-a194-8d21c6bdc459

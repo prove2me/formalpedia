@@ -8828,19 +8828,19 @@
 {"parent": "Grunbaum2003_rayMachineStep", "child": "Grunbaum2003_RayInstruction", "via": ["statement"]}
 {"parent": "Grunbaum2003_reconstructionIncidenceCode", "child": "Grunbaum2003_containmentBitBlock", "via": ["statement"]}
 {"parent": "Grunbaum2003_skeletonCarrier", "child": "Grunbaum2003_SkeletonFace", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.Supplement.measure_prepare_sandwich", "child": "GuanQinQDP_Restricted_Supplement_Model", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.Supplement.signed_unitary_decomposition", "child": "GuanQinQDP_Restricted_Supplement_Model", "via": ["statement"]}
+{"parent": "GuanQinQDP.Restricted.Supplement.measure_prepare_sandwich", "child": "GuanQinQDP_Restricted_Supplement_Model", "via": ["solution", "statement"]}
+{"parent": "GuanQinQDP.Restricted.Supplement.signed_unitary_decomposition", "child": "GuanQinQDP_Restricted_Supplement_Model", "via": ["solution", "statement"]}
 {"parent": "GuanQinQDP.Restricted.Supplement.transport_contraction", "child": "GuanQinQDP_Restricted_Supplement_Model", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.Supplement.unrestricted_composition", "child": "GuanQinQDP_Restricted_Measurements", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.Supplement.unrestricted_composition", "child": "GuanQinQDP_Restricted_Supplement_Model", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.binary_separable_bound", "child": "GuanQinQDP_Restricted_Model", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.binary_separable_bound", "child": "QAlgorithms_Defs_BipartiteSeparability", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.compression", "child": "GuanQinQDP_Restricted_Model", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.exact_sdp_characterization", "child": "GuanQinQDP_Restricted_Model", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.maximum_rule", "child": "GuanQinQDP_Restricted_Measurements", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.maximum_rule", "child": "GuanQinQDP_Restricted_Model", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.pure_member", "child": "GuanQinQDP_Restricted_Model", "via": ["statement"]}
-{"parent": "GuanQinQDP.Restricted.reachability_from_pure", "child": "GuanQinQDP_Restricted_Model", "via": ["statement"]}
+{"parent": "GuanQinQDP.Restricted.Supplement.unrestricted_composition", "child": "GuanQinQDP_Restricted_Measurements", "via": ["solution", "statement"]}
+{"parent": "GuanQinQDP.Restricted.Supplement.unrestricted_composition", "child": "GuanQinQDP_Restricted_Supplement_Model", "via": ["solution", "statement"]}
+{"parent": "GuanQinQDP.Restricted.binary_separable_bound", "child": "GuanQinQDP_Restricted_Model", "via": ["solution", "statement"]}
+{"parent": "GuanQinQDP.Restricted.binary_separable_bound", "child": "QAlgorithms_Defs_BipartiteSeparability", "via": ["solution", "statement"]}
+{"parent": "GuanQinQDP.Restricted.compression", "child": "GuanQinQDP_Restricted_Model", "via": ["solution", "statement"]}
+{"parent": "GuanQinQDP.Restricted.exact_sdp_characterization", "child": "GuanQinQDP_Restricted_Model", "via": ["solution", "statement"]}
+{"parent": "GuanQinQDP.Restricted.maximum_rule", "child": "GuanQinQDP_Restricted_Measurements", "via": ["solution", "statement"]}
+{"parent": "GuanQinQDP.Restricted.maximum_rule", "child": "GuanQinQDP_Restricted_Model", "via": ["solution", "statement"]}
+{"parent": "GuanQinQDP.Restricted.pure_member", "child": "GuanQinQDP_Restricted_Model", "via": ["solution", "statement"]}
+{"parent": "GuanQinQDP.Restricted.reachability_from_pure", "child": "GuanQinQDP_Restricted_Model", "via": ["solution", "statement"]}
 {"parent": "GuanQinQDP_Restricted_Measurements", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "GuanQinQDP_Restricted_Measurements", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["statement"]}
 {"parent": "GuanQinQDP_Restricted_Model", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
@@ -11707,7 +11707,7 @@
 {"parent": "HMBinPacking_Oracles", "child": "HMBinPacking_Encoding", "via": ["statement"]}
 {"parent": "HMS.elliptic_curve_self_mirror", "child": "HMS", "via": ["solution", "statement"]}
 {"parent": "HMS.k3_betti_poincare_duality", "child": "HMS", "via": ["statement"]}
-{"parent": "HMS.mirror_diamond_involutive", "child": "HMS", "via": ["statement"]}
+{"parent": "HMS.mirror_diamond_involutive", "child": "HMS", "via": ["solution", "statement"]}
 {"parent": "HMS.mirror_exchange_preserves_calabi_yau", "child": "HMS", "via": ["statement"]}
 {"parent": "HMS.mirror_pair_symmetric", "child": "HMS", "via": ["statement"]}
 {"parent": "HMajConsensus.Supplement.theorem_8_4_lower_bound", "child": "HMajConsensus_Supplement_wPathLaw", "via": ["statement"]}
@@ -12155,7 +12155,7 @@
 {"parent": "HZTractability.Supplement.theorem_5_7", "child": "HZTractability_kappa", "via": ["statement"]}
 {"parent": "HZTractability.hz_general_mem_ppad", "child": "HZTractability_HZGeneral", "via": ["statement"]}
 {"parent": "HZTractability.hz_general_mem_ppad", "child": "QuasiStrictNE_PPAD", "via": ["statement"]}
-{"parent": "HZTractability.lemma_2_3", "child": "HZTractability_IsNormAddEq", "via": ["statement"]}
+{"parent": "HZTractability.lemma_2_3", "child": "HZTractability_IsNormAddEq", "via": ["solution", "statement"]}
 {"parent": "HZTractability.lemma_4_10", "child": "HZTractability_IsNormAddEq", "via": ["statement"]}
 {"parent": "HZTractability.lemma_4_10", "child": "HZTractability_IsThresholdSol", "via": ["statement"]}
 {"parent": "HZTractability.lemma_4_10", "child": "HZTractability_IsUnitBundle", "via": ["statement"]}
@@ -12177,22 +12177,22 @@
 {"parent": "HZTractability.lemma_4_9", "child": "HZTractability_admissible", "via": ["statement"]}
 {"parent": "HZTractability.lemma_4_9", "child": "HZTractability_decode", "via": ["statement"]}
 {"parent": "HZTractability.lemma_4_9", "child": "HZTractability_kappa", "via": ["statement"]}
-{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_FvQ", "via": ["statement"]}
-{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_Lp", "via": ["statement"]}
-{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_SRFQ", "via": ["statement"]}
-{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_admissible", "via": ["statement"]}
-{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_bvQ", "via": ["statement"]}
-{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_kappa", "via": ["statement"]}
-{"parent": "HZTractability.lemma_A_2", "child": "HZTractability_Lp", "via": ["statement"]}
-{"parent": "HZTractability.lemma_A_2", "child": "HZTractability_admissible", "via": ["statement"]}
-{"parent": "HZTractability.lemma_A_2", "child": "HZTractability_bvQ", "via": ["statement"]}
-{"parent": "HZTractability.lemma_A_2", "child": "HZTractability_kappa", "via": ["statement"]}
+{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_FvQ", "via": ["solution", "statement"]}
+{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_Lp", "via": ["solution", "statement"]}
+{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_SRFQ", "via": ["solution", "statement"]}
+{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_admissible", "via": ["solution", "statement"]}
+{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_bvQ", "via": ["solution", "statement"]}
+{"parent": "HZTractability.lemma_A_1", "child": "HZTractability_kappa", "via": ["solution", "statement"]}
+{"parent": "HZTractability.lemma_A_2", "child": "HZTractability_Lp", "via": ["solution", "statement"]}
+{"parent": "HZTractability.lemma_A_2", "child": "HZTractability_admissible", "via": ["solution", "statement"]}
+{"parent": "HZTractability.lemma_A_2", "child": "HZTractability_bvQ", "via": ["solution", "statement"]}
+{"parent": "HZTractability.lemma_A_2", "child": "HZTractability_kappa", "via": ["solution", "statement"]}
 {"parent": "HZTractability.lemma_A_3", "child": "HZTractability_Market", "via": ["statement"]}
 {"parent": "HZTractability.lemma_A_3", "child": "HZTractability_ThrGraph", "via": ["statement"]}
 {"parent": "HZTractability.lemma_A_3", "child": "HZTractability_admissible", "via": ["statement"]}
 {"parent": "HZTractability.lemma_A_3", "child": "HZTractability_kappa", "via": ["statement"]}
-{"parent": "HZTractability.lemma_B_1", "child": "HZTractability_IsNormAddEq", "via": ["statement"]}
-{"parent": "HZTractability.lemma_B_1", "child": "HZTractability_IsOptDual", "via": ["statement"]}
+{"parent": "HZTractability.lemma_B_1", "child": "HZTractability_IsNormAddEq", "via": ["solution", "statement"]}
+{"parent": "HZTractability.lemma_B_1", "child": "HZTractability_IsOptDual", "via": ["solution", "statement"]}
 {"parent": "HZTractability.lemma_B_2", "child": "HZTractability_IsNormAddEq", "via": ["statement"]}
 {"parent": "HZTractability.lemma_B_2", "child": "HZTractability_IsUnitBundle", "via": ["statement"]}
 {"parent": "HZTractability.lemma_B_2", "child": "HZTractability_Lp", "via": ["statement"]}
@@ -15190,59 +15190,59 @@
 {"parent": "HararySachs_Hyper_TensorPhi", "child": "HararySachs_Hyper_CharPoly", "via": ["statement"]}
 {"parent": "HararySachs_Hyper_TensorPhi", "child": "HararySachs_Hyper_Operators", "via": ["statement"]}
 {"parent": "HararySachs_Hyper_Veblen", "child": "HararySachs_Hyper_Digraph", "via": ["statement"]}
-{"parent": "HardCoreBochner.comparison_display", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["statement"]}
-{"parent": "HardCoreBochner.comparison_display", "child": "HardCoreBochner_dirP", "via": ["statement"]}
-{"parent": "HardCoreBochner.comparison_display", "child": "HardCoreBochner_gen", "via": ["statement"]}
-{"parent": "HardCoreBochner.comparison_display", "child": "HardCoreBochner_ip", "via": ["statement"]}
-{"parent": "HardCoreBochner.comparison_display", "child": "HardCoreBochner_rmax", "via": ["statement"]}
-{"parent": "HardCoreBochner.comparison_display", "child": "mm_mcmc", "via": ["statement"]}
+{"parent": "HardCoreBochner.comparison_display", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.comparison_display", "child": "HardCoreBochner_dirP", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.comparison_display", "child": "HardCoreBochner_gen", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.comparison_display", "child": "HardCoreBochner_ip", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.comparison_display", "child": "HardCoreBochner_rmax", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.comparison_display", "child": "mm_mcmc", "via": ["solution", "statement"]}
 {"parent": "HardCoreBochner.eq_4", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["statement"]}
 {"parent": "HardCoreBochner.eq_4", "child": "HardCoreBochner_dirP", "via": ["statement"]}
 {"parent": "HardCoreBochner.eq_4", "child": "HardCoreBochner_gen", "via": ["statement"]}
 {"parent": "HardCoreBochner.eq_4", "child": "HardCoreBochner_ip", "via": ["statement"]}
-{"parent": "HardCoreBochner.eq_4", "child": "HardCoreBochner_rmax", "via": ["statement"]}
+{"parent": "HardCoreBochner.eq_4", "child": "HardCoreBochner_rmax", "via": ["solution", "statement"]}
 {"parent": "HardCoreBochner.eq_4", "child": "mm_mcmc", "via": ["statement"]}
-{"parent": "HardCoreBochner.gap_equiv", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["statement"]}
-{"parent": "HardCoreBochner.gap_equiv", "child": "HardCoreBochner_gen", "via": ["statement"]}
-{"parent": "HardCoreBochner.gap_equiv", "child": "HardCoreBochner_ip", "via": ["statement"]}
-{"parent": "HardCoreBochner.hardcore_M", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["statement"]}
-{"parent": "HardCoreBochner.hardcore_M", "child": "HardCoreBochner_Mmat", "via": ["statement"]}
-{"parent": "HardCoreBochner.hardcore_M", "child": "HardCoreBochner_avail", "via": ["statement"]}
-{"parent": "HardCoreBochner.hardcore_M", "child": "mm_coupling", "via": ["statement"]}
-{"parent": "HardCoreBochner.lamMin_induced_ge", "child": "HardCoreBochner_lamMin", "via": ["statement"]}
-{"parent": "HardCoreBochner.lamMin_le_neg_sqrt_two", "child": "HardCoreBochner_lamMin", "via": ["statement"]}
-{"parent": "HardCoreBochner.lemma_2_1", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["statement"]}
-{"parent": "HardCoreBochner.lemma_2_1", "child": "HardCoreBochner_gen", "via": ["statement"]}
-{"parent": "HardCoreBochner.lemma_2_1", "child": "HardCoreBochner_ip", "via": ["statement"]}
-{"parent": "HardCoreBochner.lemma_2_2", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["statement"]}
-{"parent": "HardCoreBochner.lemma_2_2", "child": "HardCoreBochner_gen", "via": ["statement"]}
-{"parent": "HardCoreBochner.lemma_2_2", "child": "HardCoreBochner_pinGen", "via": ["statement"]}
-{"parent": "HardCoreBochner.lemma_2_3", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["statement"]}
-{"parent": "HardCoreBochner.lemma_2_3", "child": "HardCoreBochner_gen", "via": ["statement"]}
-{"parent": "HardCoreBochner.lemma_2_3", "child": "HardCoreBochner_ip", "via": ["statement"]}
-{"parent": "HardCoreBochner.log_inv_muMin_le", "child": "HardCoreBochner_lamMin", "via": ["statement"]}
-{"parent": "HardCoreBochner.log_inv_muMin_le", "child": "HardCoreBochner_muMin", "via": ["statement"]}
-{"parent": "HardCoreBochner.log_inv_muMin_le", "child": "mm_coupling", "via": ["statement"]}
-{"parent": "HardCoreBochner.theorem_1_1", "child": "HardCoreBochner_hcChain", "via": ["statement"]}
-{"parent": "HardCoreBochner.theorem_1_1", "child": "HardCoreBochner_lamMin", "via": ["statement"]}
-{"parent": "HardCoreBochner.theorem_1_1", "child": "mm_coupling", "via": ["statement"]}
-{"parent": "HardCoreBochner.theorem_1_1", "child": "mm_mcmc", "via": ["statement"]}
-{"parent": "HardCoreBochner.theorem_1_1", "child": "mm_mixing", "via": ["statement"]}
+{"parent": "HardCoreBochner.gap_equiv", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.gap_equiv", "child": "HardCoreBochner_gen", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.gap_equiv", "child": "HardCoreBochner_ip", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.hardcore_M", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.hardcore_M", "child": "HardCoreBochner_Mmat", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.hardcore_M", "child": "HardCoreBochner_avail", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.hardcore_M", "child": "mm_coupling", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lamMin_induced_ge", "child": "HardCoreBochner_lamMin", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lamMin_le_neg_sqrt_two", "child": "HardCoreBochner_lamMin", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lemma_2_1", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lemma_2_1", "child": "HardCoreBochner_gen", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lemma_2_1", "child": "HardCoreBochner_ip", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lemma_2_2", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lemma_2_2", "child": "HardCoreBochner_gen", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lemma_2_2", "child": "HardCoreBochner_pinGen", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lemma_2_3", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lemma_2_3", "child": "HardCoreBochner_gen", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.lemma_2_3", "child": "HardCoreBochner_ip", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.log_inv_muMin_le", "child": "HardCoreBochner_lamMin", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.log_inv_muMin_le", "child": "HardCoreBochner_muMin", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.log_inv_muMin_le", "child": "mm_coupling", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.theorem_1_1", "child": "HardCoreBochner_hcChain", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.theorem_1_1", "child": "HardCoreBochner_lamMin", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.theorem_1_1", "child": "mm_coupling", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.theorem_1_1", "child": "mm_mcmc", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.theorem_1_1", "child": "mm_mixing", "via": ["solution", "statement"]}
 {"parent": "HardCoreBochner.theorem_1_2", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["statement"]}
-{"parent": "HardCoreBochner.theorem_1_2", "child": "HardCoreBochner_Mmat", "via": ["statement"]}
+{"parent": "HardCoreBochner.theorem_1_2", "child": "HardCoreBochner_Mmat", "via": ["solution", "statement"]}
 {"parent": "HardCoreBochner.theorem_1_2", "child": "HardCoreBochner_gen", "via": ["statement"]}
 {"parent": "HardCoreBochner.theorem_1_2", "child": "HardCoreBochner_ip", "via": ["statement"]}
 {"parent": "HardCoreBochner.theorem_1_2_display", "child": "HardCoreBochner_IsDownClosedLaw", "via": ["statement"]}
-{"parent": "HardCoreBochner.theorem_1_2_display", "child": "HardCoreBochner_Mmat", "via": ["statement"]}
+{"parent": "HardCoreBochner.theorem_1_2_display", "child": "HardCoreBochner_Mmat", "via": ["solution", "statement"]}
 {"parent": "HardCoreBochner.theorem_1_2_display", "child": "HardCoreBochner_gen", "via": ["statement"]}
 {"parent": "HardCoreBochner.theorem_1_2_display", "child": "HardCoreBochner_ip", "via": ["statement"]}
-{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "HardCoreBochner_dirP", "via": ["statement"]}
-{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "HardCoreBochner_hcChain", "via": ["statement"]}
-{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "HardCoreBochner_ip", "via": ["statement"]}
-{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "HardCoreBochner_muMin", "via": ["statement"]}
-{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "mm_coupling", "via": ["statement"]}
-{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "mm_mcmc", "via": ["statement"]}
-{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "mm_mixing", "via": ["statement"]}
+{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "HardCoreBochner_dirP", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "HardCoreBochner_hcChain", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "HardCoreBochner_ip", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "HardCoreBochner_muMin", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "mm_coupling", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "mm_mcmc", "via": ["solution", "statement"]}
+{"parent": "HardCoreBochner.tmix_le_of_gap", "child": "mm_mixing", "via": ["solution", "statement"]}
 {"parent": "HardCoreBochner_Mmat", "child": "HardCoreBochner_rate", "via": ["statement"]}
 {"parent": "HardCoreBochner_dirP", "child": "HardCoreBochner_ip", "via": ["statement"]}
 {"parent": "HardCoreBochner_gen", "child": "HardCoreBochner_Dplus", "via": ["statement"]}
@@ -23820,7 +23820,7 @@
 {"parent": "HawkesParking.Spine.lemma_1", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
 {"parent": "HawkesParking.Spine.lemma_2", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
 {"parent": "HawkesParking.Spine.lemma_2_change_of_variables", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
-{"parent": "HawkesParking.Spine.proposition_1", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
+{"parent": "HawkesParking.Spine.proposition_1", "child": "HawkesParking_Spine_Model", "via": ["solution", "statement"]}
 {"parent": "HawkesParking.Spine.proposition_2", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
 {"parent": "HawkesParking.Spine.proposition_3", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
 {"parent": "HawkesParking.Spine.theorem_1", "child": "HawkesParking_Spine_Model", "via": ["statement"]}
@@ -27118,13 +27118,13 @@
 {"parent": "HellingerSubadd.combined_bound", "child": "HellingerSubadd_condHellingerSum", "via": ["statement"]}
 {"parent": "HellingerSubadd.combined_bound", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
 {"parent": "HellingerSubadd.combined_bound", "child": "HellingerSubadd_seqLaw", "via": ["statement"]}
-{"parent": "HellingerSubadd.hellingerSq_convex", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
-{"parent": "HellingerSubadd.hellinger_triangle", "child": "HellingerSubadd_hellinger", "via": ["statement"]}
+{"parent": "HellingerSubadd.hellingerSq_convex", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.hellinger_triangle", "child": "HellingerSubadd_hellinger", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.kl_chain_rule_le", "child": "HellingerSubadd_condKLSum", "via": ["statement"]}
 {"parent": "HellingerSubadd.kl_chain_rule_le", "child": "HellingerSubadd_seqLaw", "via": ["statement"]}
 {"parent": "HellingerSubadd.lemmaA10_klDiv_le", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
-{"parent": "HellingerSubadd.lemmaA11_eq94", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
-{"parent": "HellingerSubadd.lemmaA11_eq95", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
+{"parent": "HellingerSubadd.lemmaA11_eq94", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.lemmaA11_eq95", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.lemmaA13_hellinger_subadditivity", "child": "HellingerSubadd_condHellingerSum", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.lemmaA13_hellinger_subadditivity", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.lemmaA13_hellinger_subadditivity", "child": "HellingerSubadd_seqLaw", "via": ["solution", "statement"]}
@@ -30209,46 +30209,46 @@
 {"parent": "HighResODE_NAGC_Setting", "child": "HighResODE_NAGSC_FunctionClass", "via": ["statement"]}
 {"parent": "HighResODE_NAGC_Setting", "child": "HighResODE_NAGSC_Setting", "via": ["statement"]}
 {"parent": "HighResODE_NAGSC_Setting", "child": "HighResODE_NAGSC_FunctionClass", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.betaStar_admissible", "child": "HighUncertHT_Game_Priority", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.betaStar_admissible", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.betaStar_admissible", "child": "HighUncertHT_Game_Strategy", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.betaStar_admissible", "child": "HighUncertHT_Game_System", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_47", "child": "HighUncertHT_Game_Control", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_47", "child": "HighUncertHT_Game_HJB", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_47", "child": "HighUncertHT_Game_Priority", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_47", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_47", "child": "HighUncertHT_Game_System", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_Control", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_HJB", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_Lindley", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_Priority", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_System", "via": ["statement"]}
+{"parent": "HighUncertHT.Game.betaStar_admissible", "child": "HighUncertHT_Game_Priority", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.betaStar_admissible", "child": "HighUncertHT_Game_Setting", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.betaStar_admissible", "child": "HighUncertHT_Game_Strategy", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.betaStar_admissible", "child": "HighUncertHT_Game_System", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_47", "child": "HighUncertHT_Game_Control", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_47", "child": "HighUncertHT_Game_HJB", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_47", "child": "HighUncertHT_Game_Priority", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_47", "child": "HighUncertHT_Game_Setting", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_47", "child": "HighUncertHT_Game_System", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_Control", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_HJB", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_Lindley", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_Priority", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_Setting", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.eq_55", "child": "HighUncertHT_Game_System", "via": ["solution", "statement"]}
 {"parent": "HighUncertHT.Game.lemma_2", "child": "HighUncertHT_Game_Control", "via": ["solution", "statement"]}
 {"parent": "HighUncertHT.Game.lemma_2", "child": "HighUncertHT_Game_Setting", "via": ["solution", "statement"]}
 {"parent": "HighUncertHT.Game.lemma_2", "child": "HighUncertHT_Game_Strategy", "via": ["solution", "statement"]}
 {"parent": "HighUncertHT.Game.lemma_2", "child": "HighUncertHT_Game_System", "via": ["solution", "statement"]}
-{"parent": "HighUncertHT.Game.lemma_3", "child": "HighUncertHT_Game_Control", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_3", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_3", "child": "HighUncertHT_Game_Strategy", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_3", "child": "HighUncertHT_Game_System", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_4", "child": "HighUncertHT_Game_Control", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_4", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_4", "child": "HighUncertHT_Game_Strategy", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_4", "child": "HighUncertHT_Game_System", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_5", "child": "HighUncertHT_Game_Control", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_5", "child": "HighUncertHT_Game_Priority", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_5", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.lemma_5", "child": "HighUncertHT_Game_System", "via": ["statement"]}
+{"parent": "HighUncertHT.Game.lemma_3", "child": "HighUncertHT_Game_Control", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_3", "child": "HighUncertHT_Game_Setting", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_3", "child": "HighUncertHT_Game_Strategy", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_3", "child": "HighUncertHT_Game_System", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_4", "child": "HighUncertHT_Game_Control", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_4", "child": "HighUncertHT_Game_Setting", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_4", "child": "HighUncertHT_Game_Strategy", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_4", "child": "HighUncertHT_Game_System", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_5", "child": "HighUncertHT_Game_Control", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_5", "child": "HighUncertHT_Game_Priority", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_5", "child": "HighUncertHT_Game_Setting", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.lemma_5", "child": "HighUncertHT_Game_System", "via": ["solution", "statement"]}
 {"parent": "HighUncertHT.Game.proposition_1_1", "child": "HighUncertHT_Game_HJB", "via": ["statement"]}
 {"parent": "HighUncertHT.Game.proposition_1_1", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
 {"parent": "HighUncertHT.Game.proposition_1_3", "child": "HighUncertHT_Game_HJB", "via": ["statement"]}
 {"parent": "HighUncertHT.Game.proposition_1_3", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.theorem_1", "child": "HighUncertHT_Game_Control", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.theorem_1", "child": "HighUncertHT_Game_Priority", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.theorem_1", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.theorem_1", "child": "HighUncertHT_Game_Strategy", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.theorem_1", "child": "HighUncertHT_Game_System", "via": ["statement"]}
+{"parent": "HighUncertHT.Game.theorem_1", "child": "HighUncertHT_Game_Control", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.theorem_1", "child": "HighUncertHT_Game_Priority", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.theorem_1", "child": "HighUncertHT_Game_Setting", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.theorem_1", "child": "HighUncertHT_Game_Strategy", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.theorem_1", "child": "HighUncertHT_Game_System", "via": ["solution", "statement"]}
 {"parent": "HighUncertHT.Game.theorem_2_1", "child": "HighUncertHT.Game.betaStar_admissible", "via": ["solution"]}
 {"parent": "HighUncertHT.Game.theorem_2_1", "child": "HighUncertHT.Game.eq_47", "via": ["solution"]}
 {"parent": "HighUncertHT.Game.theorem_2_1", "child": "HighUncertHT.Game.eq_55", "via": ["solution"]}
@@ -30261,8 +30261,8 @@
 {"parent": "HighUncertHT.Game.theorem_2_1", "child": "HighUncertHT_Game_Setting", "via": ["solution", "statement"]}
 {"parent": "HighUncertHT.Game.theorem_2_1", "child": "HighUncertHT_Game_Strategy", "via": ["solution", "statement"]}
 {"parent": "HighUncertHT.Game.theorem_2_1", "child": "HighUncertHT_Game_System", "via": ["solution", "statement"]}
-{"parent": "HighUncertHT.Game.theorem_2_2", "child": "HighUncertHT_Game_HJB", "via": ["statement"]}
-{"parent": "HighUncertHT.Game.theorem_2_2", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
+{"parent": "HighUncertHT.Game.theorem_2_2", "child": "HighUncertHT_Game_HJB", "via": ["solution", "statement"]}
+{"parent": "HighUncertHT.Game.theorem_2_2", "child": "HighUncertHT_Game_Setting", "via": ["solution", "statement"]}
 {"parent": "HighUncertHT_Game_Control", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
 {"parent": "HighUncertHT_Game_Control", "child": "HighUncertHT_Game_Strategy", "via": ["statement"]}
 {"parent": "HighUncertHT_Game_Control", "child": "HighUncertHT_Game_System", "via": ["statement"]}
@@ -30854,7 +30854,7 @@
 {"parent": "Hirsch.plane_bound_general", "child": "LinearOptimization.lp_basic_solutions_finite", "via": ["solution"]}
 {"parent": "Hirsch.plane_bound_general", "child": "LinearOptimization.lp_vertex_extreme_bfs_equiv", "via": ["solution"]}
 {"parent": "Hirsch.plane_bound_general", "child": "Vertex", "via": ["solution"]}
-{"parent": "Hirsch.polynomial_hirsch_conjecture", "child": "Hirsch_model", "via": ["statement"]}
+{"parent": "Hirsch.polynomial_hirsch_conjecture", "child": "Hirsch_model", "via": ["solution", "statement"]}
 {"parent": "Hirsch.relaxation_exit_vertex", "child": "Hirsch_model", "via": ["solution", "statement"]}
 {"parent": "Hirsch.relaxation_no_new_neighbours", "child": "Hirsch_model", "via": ["solution", "statement"]}
 {"parent": "Hirsch.relaxation_vertex", "child": "Hirsch_model", "via": ["solution", "statement"]}

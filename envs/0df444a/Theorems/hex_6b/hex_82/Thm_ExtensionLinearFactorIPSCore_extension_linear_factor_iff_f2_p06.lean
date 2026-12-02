@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_82.Thm_ExtensionLinearFactorIPSCore_extension_linear_factor_iff_f2_p06
 -- name    : ExtensionLinearFactorIPSCore.extension_linear_factor_iff_f2_p06
--- status  : Open
+-- status  : Proved
 -- author  : @hao jia
 -- created : 2026-11-30T13:58:08.795927+00:00
 -- url     : https://prove2.me/theorems/6b828f5f-3147-5650-8a92-3e38d7affe2b

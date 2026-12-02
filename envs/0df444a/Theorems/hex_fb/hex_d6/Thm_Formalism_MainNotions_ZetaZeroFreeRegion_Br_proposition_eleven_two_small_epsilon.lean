@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d6.Thm_Formalism_MainNotions_ZetaZeroFreeRegion_Br_proposition_eleven_two_small_epsilon
 -- name    : Formalism.MainNotions.ZetaZeroFreeRegion.Br.proposition_eleven_two_small_epsilon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T14:02:03.802199+00:00
 -- url     : https://prove2.me/theorems/fbd6cddb-874d-5bf2-81a4-904b406c99c2

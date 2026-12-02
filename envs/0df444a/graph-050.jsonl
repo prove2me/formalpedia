@@ -44189,23 +44189,23 @@
 {"parent": "ThreshRankBIS.corollary_13", "child": "ThreshRankBIS_thresholdRank", "via": ["statement"]}
 {"parent": "ThreshRankBIS.eq_16", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["statement"]}
 {"parent": "ThreshRankBIS.eq_16", "child": "ThreshRankBIS_mWeight", "via": ["statement"]}
-{"parent": "ThreshRankBIS.eq_7", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["statement"]}
-{"parent": "ThreshRankBIS.lemma_10", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["statement"]}
+{"parent": "ThreshRankBIS.eq_7", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.lemma_10", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_11", "child": "ThreshRankBIS_mWeight", "via": ["statement"]}
-{"parent": "ThreshRankBIS.lemma_4", "child": "ThreshRankBIS_closure", "via": ["statement"]}
-{"parent": "ThreshRankBIS.lemma_4", "child": "ThreshRankBIS_hardcoreZ", "via": ["statement"]}
-{"parent": "ThreshRankBIS.lemma_5", "child": "ThreshRankBIS_closure", "via": ["statement"]}
-{"parent": "ThreshRankBIS.lemma_5", "child": "ThreshRankBIS_hardcoreZ", "via": ["statement"]}
-{"parent": "ThreshRankBIS.lemma_5", "child": "ThreshRankBIS_thresholdRank", "via": ["statement"]}
+{"parent": "ThreshRankBIS.lemma_4", "child": "ThreshRankBIS_closure", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.lemma_4", "child": "ThreshRankBIS_hardcoreZ", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.lemma_5", "child": "ThreshRankBIS_closure", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.lemma_5", "child": "ThreshRankBIS_hardcoreZ", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.lemma_5", "child": "ThreshRankBIS_thresholdRank", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_6_geometry", "child": "ThreshRankBIS_thresholdRank", "via": ["statement"]}
 {"parent": "ThreshRankBIS.lemma_7", "child": "ThreshRankBIS_countInput", "via": ["statement"]}
 {"parent": "ThreshRankBIS.lemma_7", "child": "ThreshRankBIS_hardcoreZ", "via": ["statement"]}
-{"parent": "ThreshRankBIS.lemma_8", "child": "ThreshRankBIS_mWeight", "via": ["statement"]}
-{"parent": "ThreshRankBIS.lemma_8", "child": "ThreshRankBIS_unionTrial", "via": ["statement"]}
+{"parent": "ThreshRankBIS.lemma_8", "child": "ThreshRankBIS_mWeight", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.lemma_8", "child": "ThreshRankBIS_unionTrial", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.lemma_9_counting", "child": "ThreshRankBIS_unionTrial", "via": ["statement"]}
 {"parent": "ThreshRankBIS.lemma_9_trial", "child": "ThreshRankBIS_unionTrial", "via": ["statement"]}
-{"parent": "ThreshRankBIS.recovery_covers", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["statement"]}
-{"parent": "ThreshRankBIS.recovery_covers", "child": "ThreshRankBIS_hardcoreZ", "via": ["statement"]}
+{"parent": "ThreshRankBIS.recovery_covers", "child": "ThreshRankBIS_SatisfiesEq7", "via": ["solution", "statement"]}
+{"parent": "ThreshRankBIS.recovery_covers", "child": "ThreshRankBIS_hardcoreZ", "via": ["solution", "statement"]}
 {"parent": "ThreshRankBIS.theorem_1", "child": "ThreshRankBIS_countInput", "via": ["statement"]}
 {"parent": "ThreshRankBIS.theorem_1", "child": "ThreshRankBIS_hardcoreZ", "via": ["statement"]}
 {"parent": "ThreshRankBIS.theorem_1", "child": "ThreshRankBIS_thresholdRank", "via": ["statement"]}
@@ -44605,7 +44605,7 @@
 {"parent": "TightCoreset2027_Euclidean_queryConstruction", "child": "TightCoreset2027_Euclidean_coresetModel", "via": ["statement"]}
 {"parent": "TightCoreset2027_Euclidean_queryConstruction", "child": "TightCoreset2027_Euclidean_projectionModel", "via": ["statement"]}
 {"parent": "TightPQRepetition.Main.claim_5_4_1", "child": "TightPQRepetition_Main_Encryption", "via": ["statement"]}
-{"parent": "TightPQRepetition.Main.corollary_3_10", "child": "TightPQRepetition_Main_Jordan", "via": ["statement"]}
+{"parent": "TightPQRepetition.Main.corollary_3_10", "child": "TightPQRepetition_Main_Jordan", "via": ["solution", "statement"]}
 {"parent": "TightPQRepetition.Main.corollary_5_3", "child": "TightPQRepetition_Main_Preprocess", "via": ["statement"]}
 {"parent": "TightPQRepetition.Main.lemma_3_5", "child": "TightPQRepetition_Main_Preprocess", "via": ["statement"]}
 {"parent": "TightPQRepetition.Main.lemma_3_7", "child": "TightPQRepetition_Main_Preprocess", "via": ["statement"]}
@@ -45314,7 +45314,7 @@
 {"parent": "Timetabling85.ClassTeacher.figure_1_example", "child": "Timetabling85_ClassTeacher_Problems", "via": ["solution", "statement"]}
 {"parent": "Timetabling85.ClassTeacher.min_days", "child": "Timetabling85.ClassTeacher.prop_2_2", "via": ["solution"]}
 {"parent": "Timetabling85.ClassTeacher.min_days", "child": "Timetabling85_ClassTeacher_Problems", "via": ["solution", "statement"]}
-{"parent": "Timetabling85.ClassTeacher.one_day_slice", "child": "Timetabling85_ClassTeacher_Problems", "via": ["statement"]}
+{"parent": "Timetabling85.ClassTeacher.one_day_slice", "child": "Timetabling85_ClassTeacher_Problems", "via": ["solution", "statement"]}
 {"parent": "Timetabling85.ClassTeacher.prop_2_1", "child": "Timetabling85_ClassTeacher_Problems", "via": ["solution", "statement"]}
 {"parent": "Timetabling85.ClassTeacher.prop_2_2", "child": "Timetabling85.ClassTeacher.prop_2_1", "via": ["solution"]}
 {"parent": "Timetabling85.ClassTeacher.prop_2_2", "child": "Timetabling85_ClassTeacher_Problems", "via": ["solution", "statement"]}
@@ -46780,11 +46780,11 @@
 {"parent": "TolProdTest_omegaHi", "child": "TolProdTest_highProj", "via": ["statement"]}
 {"parent": "TolProdTest_zk", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["statement"]}
 {"parent": "TolProdTest_zk", "child": "TolProdTest_symProjOn", "via": ["statement"]}
-{"parent": "ToneAtTop.Diversion.expected_loss_L1", "child": "ToneAtTop_Diversion_Model", "via": ["statement"]}
-{"parent": "ToneAtTop.Diversion.expected_loss_L2", "child": "ToneAtTop_Diversion_Model", "via": ["statement"]}
+{"parent": "ToneAtTop.Diversion.expected_loss_L1", "child": "ToneAtTop_Diversion_Model", "via": ["solution", "statement"]}
+{"parent": "ToneAtTop.Diversion.expected_loss_L2", "child": "ToneAtTop_Diversion_Model", "via": ["solution", "statement"]}
 {"parent": "ToneAtTop.Diversion.foc_A4", "child": "ToneAtTop_Diversion_Model", "via": ["solution", "statement"]}
 {"parent": "ToneAtTop.Diversion.lemma_1_convex", "child": "ToneAtTop_Diversion_Model", "via": ["solution", "statement"]}
-{"parent": "ToneAtTop.Diversion.lemma_1_increasing", "child": "ToneAtTop_Diversion_Model", "via": ["statement"]}
+{"parent": "ToneAtTop.Diversion.lemma_1_increasing", "child": "ToneAtTop_Diversion_Model", "via": ["solution", "statement"]}
 {"parent": "ToneAtTop.Diversion.proposition_1", "child": "ToneAtTop_Diversion_Model", "via": ["solution", "statement"]}
 {"parent": "ToneAtTop.Diversion.threshold_A5", "child": "ToneAtTop_Diversion_Model", "via": ["solution", "statement"]}
 {"parent": "ToneAtTop.Diversion.tipping_point", "child": "ToneAtTop_Diversion_Model", "via": ["solution", "statement"]}
@@ -48459,9 +48459,9 @@
 {"parent": "TreeCoverLB.lemma_4_4", "child": "TreeCoverLB_IsConeTriangulation", "via": ["statement"]}
 {"parent": "TreeCoverLB.lemma_4_4", "child": "TreeCoverLB_IsTriangulation", "via": ["statement"]}
 {"parent": "TreeCoverLB.lemma_4_4", "child": "TreeCoverLB_scaledCone", "via": ["statement"]}
-{"parent": "TreeCoverLB.lemma_4_5", "child": "TreeCoverLB_EJoin", "via": ["statement"]}
-{"parent": "TreeCoverLB.lemma_4_5", "child": "TreeCoverLB_realization", "via": ["statement"]}
-{"parent": "TreeCoverLB.lemma_4_5", "child": "TreeCoverLB_scaledCone", "via": ["statement"]}
+{"parent": "TreeCoverLB.lemma_4_5", "child": "TreeCoverLB_EJoin", "via": ["solution", "statement"]}
+{"parent": "TreeCoverLB.lemma_4_5", "child": "TreeCoverLB_realization", "via": ["solution", "statement"]}
+{"parent": "TreeCoverLB.lemma_4_5", "child": "TreeCoverLB_scaledCone", "via": ["solution", "statement"]}
 {"parent": "TreeCoverLB.lemma_4_6", "child": "TreeCoverLB_EJoin", "via": ["statement"]}
 {"parent": "TreeCoverLB.lemma_4_6", "child": "TreeCoverLB_IsAgreementIndexMap", "via": ["statement"]}
 {"parent": "TreeCoverLB.lemma_4_6", "child": "TreeCoverLB_IsConeTriangulation", "via": ["statement"]}
@@ -48483,9 +48483,9 @@
 {"parent": "TreeCoverLB.proposition_5_9", "child": "TreeCoverLB_agreementComplex", "via": ["statement"]}
 {"parent": "TreeCoverLB.proposition_5_9", "child": "TreeCoverLB_marginal", "via": ["statement"]}
 {"parent": "TreeCoverLB.proposition_5_9", "child": "TreeCoverLB_realization", "via": ["statement"]}
-{"parent": "TreeCoverLB.theorem_1_1", "child": "TreeCoverLB_IsFinMetric", "via": ["statement"]}
-{"parent": "TreeCoverLB.theorem_1_1", "child": "TreeCoverLB_IsTreeCover", "via": ["statement"]}
-{"parent": "TreeCoverLB.theorem_1_1", "child": "TreeCoverLB_WeightedTree", "via": ["statement"]}
+{"parent": "TreeCoverLB.theorem_1_1", "child": "TreeCoverLB_IsFinMetric", "via": ["solution", "statement"]}
+{"parent": "TreeCoverLB.theorem_1_1", "child": "TreeCoverLB_IsTreeCover", "via": ["solution", "statement"]}
+{"parent": "TreeCoverLB.theorem_1_1", "child": "TreeCoverLB_WeightedTree", "via": ["solution", "statement"]}
 {"parent": "TreeCoverLB.theorem_3_9", "child": "TreeCoverLB_EJoin", "via": ["statement"]}
 {"parent": "TreeCoverLB.theorem_3_9", "child": "TreeCoverLB_realization", "via": ["statement"]}
 {"parent": "TreeCoverLB.theorem_4_3", "child": "TreeCoverLB_EJoin", "via": ["statement"]}
@@ -55951,7 +55951,7 @@
 {"parent": "TriangleFreeSegments.Probes.diagonal_meets_iff", "child": "TriangleFreeSegments_Probes_Setting", "via": ["statement"]}
 {"parent": "TriangleFreeSegments.Probes.diagonals_extend", "child": "TriangleFreeSegments_Probes_Setting", "via": ["statement"]}
 {"parent": "TriangleFreeSegments.Probes.lemma_2", "child": "TriangleFreeSegments_Probes_Setting", "via": ["statement"]}
-{"parent": "TriangleFreeSegments.Probes.lemma_2_base", "child": "TriangleFreeSegments_Probes_Setting", "via": ["statement"]}
+{"parent": "TriangleFreeSegments.Probes.lemma_2_base", "child": "TriangleFreeSegments_Probes_Setting", "via": ["solution", "statement"]}
 {"parent": "TriangleFreeSegments.Probes.lemma_2_step", "child": "TriangleFreeSegments_Probes_Setting", "via": ["statement"]}
 {"parent": "TriangleFreeSegments.Probes.theorem_1", "child": "TriangleFreeSegments_Probes_Setting", "via": ["solution", "statement"]}
 {"parent": "Triangular", "child": "Triangular_Theorems", "via": ["statement"]}

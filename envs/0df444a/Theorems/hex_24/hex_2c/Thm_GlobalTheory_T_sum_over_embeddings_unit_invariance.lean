@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2c.Thm_GlobalTheory_T_sum_over_embeddings_unit_invariance
 -- name    : GlobalTheory.T.sum_over_embeddings_unit_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:18:52.690681+00:00
 -- url     : https://prove2.me/theorems/242c3d64-6075-596d-a46f-bb48029ccdfb

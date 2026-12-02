@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9b.Thm_PI_OmLocU_one_add_inv
 -- name    : PI.OmLocU.one_add_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T04:47:09.15931+00:00
 -- url     : https://prove2.me/theorems/b79b982d-18a1-5ee6-887a-863e2a49c25f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ea.Thm_PositivityTheory_RgUd_TP_Nil_Orb_modBound0
 -- name    : PositivityTheory.RgUd.TP.Nil.Orb.modBound0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:20:58.863725+00:00
 -- url     : https://prove2.me/theorems/13eac993-11e9-5e45-ae68-e5927ce7fb2c

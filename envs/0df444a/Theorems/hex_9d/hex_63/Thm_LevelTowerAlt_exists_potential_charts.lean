@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_63.Thm_LevelTowerAlt_exists_potential_charts
 -- name    : LevelTowerAlt.exists_potential_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T16:49:02.616768+00:00
 -- url     : https://prove2.me/theorems/9d63912f-0dba-5e85-8e56-4c007d655ae0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_76.Thm_Formalism_FourierDecayAlt_P_derivative_cost_of_parts
 -- name    : Formalism.FourierDecayAlt.P.derivative_cost_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:31:08.138267+00:00
 -- url     : https://prove2.me/theorems/fc76dab6-d7c5-44ea-9d01-0bc88f837ad8

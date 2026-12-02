@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c0.Thm_GlobalTheory_T_real_tower_geometric_agreement
 -- name    : GlobalTheory.T.real_tower_geometric_agreement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:49:22.633142+00:00
 -- url     : https://prove2.me/theorems/c3c05981-62a2-5c82-a71a-81fcf31c7710

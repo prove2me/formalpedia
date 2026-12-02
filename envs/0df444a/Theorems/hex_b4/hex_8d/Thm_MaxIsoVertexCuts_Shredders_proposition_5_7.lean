@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_8d.Thm_MaxIsoVertexCuts_Shredders_proposition_5_7
 -- name    : MaxIsoVertexCuts.Shredders.proposition_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:00:51.074038+00:00
 -- url     : https://prove2.me/theorems/b48d3529-7d53-478e-9061-30252310b585

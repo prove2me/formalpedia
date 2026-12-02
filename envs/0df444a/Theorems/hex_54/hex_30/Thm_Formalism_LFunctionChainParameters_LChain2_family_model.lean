@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_30.Thm_Formalism_LFunctionChainParameters_LChain2_family_model
 -- name    : Formalism.LFunctionChainParameters.LChain2.family_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T11:58:24.192644+00:00
 -- url     : https://prove2.me/theorems/5430c86e-abd6-598b-9bfa-70eebd04faa9

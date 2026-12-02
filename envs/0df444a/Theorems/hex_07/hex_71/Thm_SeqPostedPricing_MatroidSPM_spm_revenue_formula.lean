@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_71.Thm_SeqPostedPricing_MatroidSPM_spm_revenue_formula
 -- name    : SeqPostedPricing.MatroidSPM.spm_revenue_formula
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:43:10.605583+00:00
 -- url     : https://prove2.me/theorems/07714365-145e-497a-9056-0d24466b441f

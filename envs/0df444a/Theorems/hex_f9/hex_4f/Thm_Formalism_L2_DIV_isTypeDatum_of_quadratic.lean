@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4f.Thm_Formalism_L2_DIV_isTypeDatum_of_quadratic
 -- name    : Formalism.L2.DIV.isTypeDatum_of_quadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:29:53.589476+00:00
 -- url     : https://prove2.me/theorems/f94f495c-beb7-5cee-b025-ba8ab0fe3ecb

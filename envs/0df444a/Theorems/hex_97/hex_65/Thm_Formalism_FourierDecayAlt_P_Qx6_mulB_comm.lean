@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_65.Thm_Formalism_FourierDecayAlt_P_Qx6_mulB_comm
 -- name    : Formalism.FourierDecayAlt.P.Qx6.mulB_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T05:19:41.673108+00:00
 -- url     : https://prove2.me/theorems/9765378d-4e85-448c-8816-aa83eb96d622

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_01.Thm_GlobalTheory_OneBasis_Calc_cmb_of_lin
 -- name    : GlobalTheory.OneBasis.Calc.cmb_of_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:34:50.362074+00:00
 -- url     : https://prove2.me/theorems/0e01a3bc-fa86-4528-97b9-7e2446764b0a

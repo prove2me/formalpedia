@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_01.Thm_GlobalTheory_T_leviAt_log_nsq_ratio_eq_leviAt_ph
 -- name    : GlobalTheory.T.leviAt_log_nsq_ratio_eq_leviAt_ph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:43:08.73368+00:00
 -- url     : https://prove2.me/theorems/d2012e87-b2cc-582b-aff9-df1d02f7b5fb

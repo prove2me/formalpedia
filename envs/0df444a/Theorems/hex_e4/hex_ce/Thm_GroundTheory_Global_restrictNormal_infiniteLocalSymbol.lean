@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ce.Thm_GroundTheory_Global_restrictNormal_infiniteLocalSymbol
 -- name    : GroundTheory.Global.restrictNormal_infiniteLocalSymbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T12:47:50.698368+00:00
 -- url     : https://prove2.me/theorems/e4cef693-a69c-55b6-a713-62a52cebaae0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_90.Thm_Formalism_FourierDecayAlt_P_PBC_GlobalTheory_QL_symm_apply
 -- name    : Formalism.FourierDecayAlt.P.PBC.GlobalTheory.QL_symm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:50:26.389066+00:00
 -- url     : https://prove2.me/theorems/2f904db8-073b-5f9b-adfa-84301c1399bb

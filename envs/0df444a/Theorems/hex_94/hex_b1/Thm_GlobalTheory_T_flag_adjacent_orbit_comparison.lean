@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b1.Thm_GlobalTheory_T_flag_adjacent_orbit_comparison
 -- name    : GlobalTheory.T.flag_adjacent_orbit_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:53:53.07113+00:00
 -- url     : https://prove2.me/theorems/94b14997-bf4c-5aa5-94d2-2beb1a4faf51

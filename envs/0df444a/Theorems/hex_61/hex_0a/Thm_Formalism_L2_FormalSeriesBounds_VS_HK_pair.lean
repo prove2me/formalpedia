@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_0a.Thm_Formalism_L2_FormalSeriesBounds_VS_HK_pair
 -- name    : Formalism.L2.FormalSeriesBounds.VS.HK_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:14:43.619829+00:00
 -- url     : https://prove2.me/theorems/610af6b5-c567-5a17-b420-a51f199f731b

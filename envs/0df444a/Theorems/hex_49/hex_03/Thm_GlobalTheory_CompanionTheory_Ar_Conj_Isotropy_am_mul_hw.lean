@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_03.Thm_GlobalTheory_CompanionTheory_Ar_Conj_Isotropy_am_mul_hw
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.Isotropy.am_mul_hw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:50:00.738115+00:00
 -- url     : https://prove2.me/theorems/4903aeeb-8036-5d53-9c3c-b93533be3f85

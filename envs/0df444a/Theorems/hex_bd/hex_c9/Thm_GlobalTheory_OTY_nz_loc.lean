@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c9.Thm_GlobalTheory_OTY_nz_loc
 -- name    : GlobalTheory.OTY.nz_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:03:31.683457+00:00
 -- url     : https://prove2.me/theorems/bdc9ac6b-b9c9-5ade-9348-615a6592875b

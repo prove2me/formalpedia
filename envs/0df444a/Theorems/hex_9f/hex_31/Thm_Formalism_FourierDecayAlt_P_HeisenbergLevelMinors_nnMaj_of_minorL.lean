@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_31.Thm_Formalism_FourierDecayAlt_P_HeisenbergLevelMinors_nnMaj_of_minorL
 -- name    : Formalism.FourierDecayAlt.P.HeisenbergLevelMinors.nnMaj_of_minorL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T11:28:49.326077+00:00
 -- url     : https://prove2.me/theorems/9f312de3-48ff-4a96-b629-670ba6166f6f

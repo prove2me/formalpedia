@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_25.Thm_GPhNGIDiffusion_OccupationCLT_proposition_3_7
 -- name    : GPhNGIDiffusion.OccupationCLT.proposition_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:32:38.235128+00:00
 -- url     : https://prove2.me/theorems/ce254a3a-88e1-4997-8d6c-70e087f4c0e1

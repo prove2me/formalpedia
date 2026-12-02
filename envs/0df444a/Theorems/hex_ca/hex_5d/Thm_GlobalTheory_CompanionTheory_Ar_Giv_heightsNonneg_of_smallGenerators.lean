@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5d.Thm_GlobalTheory_CompanionTheory_Ar_Giv_heightsNonneg_of_smallGenerators
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.heightsNonneg_of_smallGenerators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:21:00.283163+00:00
 -- url     : https://prove2.me/theorems/ca5d23a5-9749-5073-8635-bb197a56dfe6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b5.Thm_GlobalTheory_T_intersection_vertical_perturbation_bound
 -- name    : GlobalTheory.T.intersection_vertical_perturbation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:37:45.291766+00:00
 -- url     : https://prove2.me/theorems/31b55e8d-b8e4-47cd-9cb1-b8097558761a

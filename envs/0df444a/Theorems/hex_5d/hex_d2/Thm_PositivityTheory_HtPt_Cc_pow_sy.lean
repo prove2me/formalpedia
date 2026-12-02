@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d2.Thm_PositivityTheory_HtPt_Cc_pow_sy
 -- name    : PositivityTheory.HtPt.Cc.pow_sy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:07:14.772373+00:00
 -- url     : https://prove2.me/theorems/5dd24d1d-bcf4-5f0a-b670-7e987b1ba7cf

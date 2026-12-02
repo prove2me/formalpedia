@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d7.Thm_BudgetedAuctionLearning_Robustness_Supplement_bse_strictly_exceeds_single_pair
 -- name    : BudgetedAuctionLearning.Robustness.Supplement.bse_strictly_exceeds_single_pair
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T17:32:31.244206+00:00
 -- url     : https://prove2.me/theorems/fbd74400-e542-4ab4-8382-294d10b5818d

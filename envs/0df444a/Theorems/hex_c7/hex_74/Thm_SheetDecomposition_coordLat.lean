@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_74.Thm_SheetDecomposition_coordLat
 -- name    : SheetDecomposition.coordLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T23:27:25.1732+00:00
 -- url     : https://prove2.me/theorems/c77419ee-3c07-5b56-bde3-2a789f10912d

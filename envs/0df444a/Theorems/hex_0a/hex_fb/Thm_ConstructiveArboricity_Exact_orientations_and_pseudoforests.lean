@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fb.Thm_ConstructiveArboricity_Exact_orientations_and_pseudoforests
 -- name    : ConstructiveArboricity.Exact.orientations_and_pseudoforests
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:39:30.701685+00:00
 -- url     : https://prove2.me/theorems/0afbd3aa-ec74-4429-abff-fa5c59717535

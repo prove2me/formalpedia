@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c5.Thm_GlobalTheory_cohOn_map_pull
 -- name    : GlobalTheory.cohOn.map_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T08:33:54.444457+00:00
 -- url     : https://prove2.me/theorems/ffc574df-71ae-5621-bca1-bcaf3a2e902b

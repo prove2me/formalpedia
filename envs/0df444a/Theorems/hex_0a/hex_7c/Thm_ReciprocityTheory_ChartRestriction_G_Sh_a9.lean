@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_7c.Thm_ReciprocityTheory_ChartRestriction_G_Sh_a9
 -- name    : ReciprocityTheory.ChartRestriction.G.Sh.a9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T02:24:27.620066+00:00
 -- url     : https://prove2.me/theorems/0a7c089f-0f53-4097-8c38-721db94365c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0d.Thm_PoWMining_Equilibrium_at_least_two_active
 -- name    : PoWMining.Equilibrium.at_least_two_active
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:43:02.656557+00:00
 -- url     : https://prove2.me/theorems/150d8a90-0f1a-437d-8bd4-c15e4070b66d

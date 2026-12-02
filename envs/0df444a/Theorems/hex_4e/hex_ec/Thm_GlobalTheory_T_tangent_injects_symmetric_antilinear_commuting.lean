@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ec.Thm_GlobalTheory_T_tangent_injects_symmetric_antilinear_commuting
 -- name    : GlobalTheory.T.tangent_injects_symmetric_antilinear_commuting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:50:14.604569+00:00
 -- url     : https://prove2.me/theorems/4eec8b37-a508-5e82-b695-8482b8821248

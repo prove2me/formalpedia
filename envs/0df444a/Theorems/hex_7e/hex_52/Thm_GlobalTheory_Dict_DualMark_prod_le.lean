@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_52.Thm_GlobalTheory_Dict_DualMark_prod_le
 -- name    : GlobalTheory.Dict.DualMark.prod_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:40:07.827199+00:00
 -- url     : https://prove2.me/theorems/7e52bef2-e238-5ce8-bdae-0c7ab4c35282

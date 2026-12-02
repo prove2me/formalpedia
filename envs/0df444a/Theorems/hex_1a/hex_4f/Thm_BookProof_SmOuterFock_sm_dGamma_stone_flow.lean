@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_4f.Thm_BookProof_SmOuterFock_sm_dGamma_stone_flow
 -- name    : BookProof.SmOuterFock.sm_dGamma_stone_flow
--- status  : Open
+-- status  : Proved
 -- author  : @leonardopedro
 -- created : 2026-11-03T22:37:59.344865+00:00
 -- url     : https://prove2.me/theorems/1a4f1de3-a9d3-48a1-98f0-37bf677301d2

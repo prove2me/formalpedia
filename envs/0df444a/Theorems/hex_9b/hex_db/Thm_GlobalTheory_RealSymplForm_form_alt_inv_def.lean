@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_db.Thm_GlobalTheory_RealSymplForm_form_alt_inv_def
 -- name    : GlobalTheory.RealSymplForm.form_alt_inv_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:57:29.08821+00:00
 -- url     : https://prove2.me/theorems/9bdb1b8c-61c1-57a6-a0c6-cac6e3cdc1c0

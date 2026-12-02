@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_90.Thm_ReciprocityTheory_ChartRestriction_G_Geo_DimF_height_eq_of_isMaximal_int
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.DimF.height_eq_of_isMaximal_int
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T06:21:02.458721+00:00
 -- url     : https://prove2.me/theorems/76902599-fd9e-4354-9949-72f4e433ed94

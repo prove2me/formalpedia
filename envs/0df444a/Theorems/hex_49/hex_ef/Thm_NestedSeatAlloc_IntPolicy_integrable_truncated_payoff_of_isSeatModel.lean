@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ef.Thm_NestedSeatAlloc_IntPolicy_integrable_truncated_payoff_of_isSeatModel
 -- name    : NestedSeatAlloc.IntPolicy.integrable_truncated_payoff_of_isSeatModel
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-10-06T15:24:16.949664+00:00
 -- url     : https://prove2.me/theorems/49efec90-5672-4da4-b8ed-b874af37e710

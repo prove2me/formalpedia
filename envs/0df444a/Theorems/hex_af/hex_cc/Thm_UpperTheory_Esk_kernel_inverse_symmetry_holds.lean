@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_cc.Thm_UpperTheory_Esk_kernel_inverse_symmetry_holds
 -- name    : UpperTheory.Esk.kernel_inverse_symmetry_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T21:30:50.796653+00:00
 -- url     : https://prove2.me/theorems/afcca59d-81a2-54eb-8bf9-10d84e80c52c

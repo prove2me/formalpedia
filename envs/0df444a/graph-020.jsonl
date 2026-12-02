@@ -23961,7 +23961,7 @@
 {"parent": "LocalConjugacy_Proof_SupersolvableStructure", "child": "LocalConjugacy_Proof_StructuralImages", "via": ["statement"]}
 {"parent": "LocalConjugacy_Proof_SupersolvableStructure", "child": "LocalConjugacy_Targets", "via": ["statement"]}
 {"parent": "LocalConjugacy_Targets", "child": "LocalConjugacy_Examples", "via": ["statement"]}
-{"parent": "LocalDOvS.SUS.case_I", "child": "LocalDOvS_SUS_DiscConvex", "via": ["statement"]}
+{"parent": "LocalDOvS.SUS.case_I", "child": "LocalDOvS_SUS_DiscConvex", "via": ["solution", "statement"]}
 {"parent": "LocalDOvS.SUS.case_II", "child": "LocalDOvS_SUS_DiscConvex", "via": ["statement"]}
 {"parent": "LocalDOvS.SUS.eq_2", "child": "LocalDOvS_SUS_DiscConvex", "via": ["statement"]}
 {"parent": "LocalDOvS.SUS.eq_2", "child": "LocalDOvS_SUS_interp", "via": ["statement"]}
@@ -24622,7 +24622,7 @@
 {"parent": "LocalProbeMIS871.Greedy.lemma_3_6", "child": "LocalProbeMIS871_Greedy_Elimination", "via": ["solution", "statement"]}
 {"parent": "LocalProbeMIS871.Greedy.lemma_3_7", "child": "LocalProbeMIS871_Greedy_Elimination", "via": ["solution"]}
 {"parent": "LocalProbeMIS871.Greedy.lemma_3_7", "child": "LocalProbeMIS871_Greedy_Weighted", "via": ["solution", "statement"]}
-{"parent": "LocalProbeMIS871.Greedy.lemma_3_8", "child": "LocalProbeMIS871_Greedy_Elimination", "via": ["statement"]}
+{"parent": "LocalProbeMIS871.Greedy.lemma_3_8", "child": "LocalProbeMIS871_Greedy_Elimination", "via": ["solution", "statement"]}
 {"parent": "LocalProbeMIS871.Greedy.lemma_3_9", "child": "LocalProbeMIS871_Greedy_Coefficients", "via": ["statement"]}
 {"parent": "LocalProbeMIS871.Greedy.lemma_3_9", "child": "LocalProbeMIS871_Greedy_Elimination", "via": ["statement"]}
 {"parent": "LocalProbeMIS871.Greedy.lemma_A_1", "child": "LocalProbeMIS871_Greedy_Coefficients", "via": ["solution", "statement"]}
@@ -28823,16 +28823,16 @@
 {"parent": "LowTempGlauber.lemma_12", "child": "mm_mcmc", "via": ["statement"]}
 {"parent": "LowTempGlauber.lemma_12", "child": "mm_mixing", "via": ["statement"]}
 {"parent": "LowTempGlauber.lemma_14", "child": "LowTempGlauber_Gibbs", "via": ["statement"]}
-{"parent": "LowTempGlauber.lemma_15", "child": "LowTempGlauber_Gibbs", "via": ["statement"]}
+{"parent": "LowTempGlauber.lemma_15", "child": "LowTempGlauber_Gibbs", "via": ["solution", "statement"]}
 {"parent": "LowTempGlauber.lemma_16", "child": "LowTempGlauber_ChainLayer", "via": ["statement"]}
 {"parent": "LowTempGlauber.lemma_16", "child": "LowTempGlauber_Gibbs", "via": ["statement"]}
 {"parent": "LowTempGlauber.lemma_16", "child": "SKWeakPoincare_fMean", "via": ["statement"]}
 {"parent": "LowTempGlauber.lemma_16", "child": "mm_mixing", "via": ["statement"]}
 {"parent": "LowTempGlauber.lemma_29", "child": "LowTempGlauber_HardCore", "via": ["statement"]}
-{"parent": "LowTempGlauber.lemma_4", "child": "LowTempGlauber_ChainLayer", "via": ["statement"]}
-{"parent": "LowTempGlauber.lemma_4", "child": "SKWeakPoincare_fMean", "via": ["statement"]}
-{"parent": "LowTempGlauber.lemma_4", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "LowTempGlauber.lemma_5", "child": "LowTempGlauber_ChainLayer", "via": ["statement"]}
+{"parent": "LowTempGlauber.lemma_4", "child": "LowTempGlauber_ChainLayer", "via": ["solution", "statement"]}
+{"parent": "LowTempGlauber.lemma_4", "child": "SKWeakPoincare_fMean", "via": ["solution", "statement"]}
+{"parent": "LowTempGlauber.lemma_4", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "LowTempGlauber.lemma_5", "child": "LowTempGlauber_ChainLayer", "via": ["solution", "statement"]}
 {"parent": "LowTempGlauber.lemma_7", "child": "LowTempGlauber_ChainLayer", "via": ["statement"]}
 {"parent": "LowTempGlauber.lemma_7", "child": "LowTempGlauber_Disagreement", "via": ["statement"]}
 {"parent": "LowTempGlauber.lemma_7", "child": "mm_coupling", "via": ["statement"]}

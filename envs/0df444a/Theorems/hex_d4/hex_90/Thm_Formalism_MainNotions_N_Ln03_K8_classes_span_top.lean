@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_90.Thm_Formalism_MainNotions_N_Ln03_K8_classes_span_top
 -- name    : Formalism.MainNotions.N.Ln03.K8.classes_span_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T20:31:20.511684+00:00
 -- url     : https://prove2.me/theorems/d490b9c0-9ffc-50d7-b303-6fa0cecf0829

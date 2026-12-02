@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b2.Thm_PI_VolStabSW_unfold_of
 -- name    : PI.VolStabSW.unfold_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T23:04:40.773399+00:00
 -- url     : https://prove2.me/theorems/eab2cf52-7d7a-5ae5-9866-56db07ee7317

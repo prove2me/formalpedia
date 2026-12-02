@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5f.Thm_Formalism_FourierDecayAlt_P_germ_local_of_fibres
 -- name    : Formalism.FourierDecayAlt.P.germ_local_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T11:42:03.737407+00:00
 -- url     : https://prove2.me/theorems/3f5f5a34-ce94-4d68-9b7f-e1d939556031

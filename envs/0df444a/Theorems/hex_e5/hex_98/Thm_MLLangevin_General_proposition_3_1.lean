@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_98.Thm_MLLangevin_General_proposition_3_1
 -- name    : MLLangevin.General.proposition_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T04:10:17.753935+00:00
 -- url     : https://prove2.me/theorems/e5985448-0cbe-4ad5-a1bb-be284afb0664

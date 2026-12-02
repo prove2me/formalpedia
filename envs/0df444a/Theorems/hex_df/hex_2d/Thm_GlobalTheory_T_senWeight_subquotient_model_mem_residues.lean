@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2d.Thm_GlobalTheory_T_senWeight_subquotient_model_mem_residues
 -- name    : GlobalTheory.T.senWeight_subquotient_model_mem_residues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T13:19:02.612578+00:00
 -- url     : https://prove2.me/theorems/df2d808c-8e4f-5ac8-b511-7a3af819437d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9b.Thm_PositivityTheory_Xgn_TorusUniformizationContinuity_lie_valAt
 -- name    : PositivityTheory.Xgn.TorusUniformizationContinuity.lie_valAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T11:04:31.548219+00:00
 -- url     : https://prove2.me/theorems/489b82d8-3dc2-4bb5-a9c4-aab0ee9583c2

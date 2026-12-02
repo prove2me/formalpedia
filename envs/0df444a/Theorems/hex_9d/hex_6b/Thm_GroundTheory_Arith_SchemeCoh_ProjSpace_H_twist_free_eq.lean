@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6b.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_H_twist_free_eq
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.H_twist_free_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:39:52.307124+00:00
 -- url     : https://prove2.me/theorems/9d6bcd7f-8206-473b-b037-9c59a2397b02

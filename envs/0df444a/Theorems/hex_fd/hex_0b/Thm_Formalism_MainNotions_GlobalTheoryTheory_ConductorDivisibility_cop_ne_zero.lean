@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0b.Thm_Formalism_MainNotions_GlobalTheoryTheory_ConductorDivisibility_cop_ne_zero
 -- name    : Formalism.MainNotions.GlobalTheoryTheory.ConductorDivisibility.cop_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T20:01:06.558698+00:00
 -- url     : https://prove2.me/theorems/fd0ba6c5-0f28-5356-ab97-f9fe7555b407

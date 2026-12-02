@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4a.Thm_GroundTheory_PAdicHodge_ACris_phi_logTermJA
 -- name    : GroundTheory.PAdicHodge.ACris.phi_logTermJA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T13:21:40.956571+00:00
 -- url     : https://prove2.me/theorems/004a87b0-3796-51a6-a172-bda2089ed0ee

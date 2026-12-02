@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_00.Thm_Formalism_ExponentWindows_G_filtration_isomorphism_holds
 -- name    : Formalism.ExponentWindows.G.filtration_isomorphism_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:40:31.54268+00:00
 -- url     : https://prove2.me/theorems/3700565b-3401-56b9-a992-530164199881

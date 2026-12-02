@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_09.Thm_GlobalTheory_SplitDetCharacter_exists_character
 -- name    : GlobalTheory.SplitDetCharacter.exists_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:09:21.804594+00:00
 -- url     : https://prove2.me/theorems/f00960a4-f182-5cad-b2e3-948b32421e9f

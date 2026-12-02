@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e4.Thm_NashWilliams61_TreePacking_theorem_1_necessity
 -- name    : NashWilliams61.TreePacking.theorem_1_necessity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:27:50.761286+00:00
 -- url     : https://prove2.me/theorems/2ce40d46-b834-4b25-8b9e-6d6cefaa9841

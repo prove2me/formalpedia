@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bf.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_dnDilLoc_of_V
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.dnDilLoc_of_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:23:47.061043+00:00
 -- url     : https://prove2.me/theorems/4fbfe4bb-7078-52ed-8b39-210beb3f30a9

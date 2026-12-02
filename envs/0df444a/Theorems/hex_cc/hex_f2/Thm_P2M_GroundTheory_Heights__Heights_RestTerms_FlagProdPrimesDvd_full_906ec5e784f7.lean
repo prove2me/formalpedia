@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f2.Thm_P2M_GroundTheory_Heights__Heights_RestTerms_FlagProdPrimesDvd_full_906ec5e784f7
 -- name    : P2M_GroundTheory_Heights__Heights_RestTerms_FlagProdPrimesDvd_full_906ec5e784f7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:01:24.496255+00:00
 -- url     : https://prove2.me/theorems/ccf229e0-89fb-55c7-bd73-20f1ccaa0d3a

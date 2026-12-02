@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_26.Thm_ReciprocityTheory_ChartRestriction_G_Geo_pointsIntegral_degree_zero_eq_mongeAmpereIntegral
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.pointsIntegral_degree_zero_eq_mongeAmpereIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:25:16.343797+00:00
 -- url     : https://prove2.me/theorems/49261b68-f09e-5967-9ea6-8f5d45fa0d93

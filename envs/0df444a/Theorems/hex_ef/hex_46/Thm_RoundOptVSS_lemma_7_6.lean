@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_46.Thm_RoundOptVSS_lemma_7_6
 -- name    : RoundOptVSS.lemma_7_6
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T05:08:25.289569+00:00
 -- url     : https://prove2.me/theorems/ef4662b5-d662-4962-ace7-41205bc0774e

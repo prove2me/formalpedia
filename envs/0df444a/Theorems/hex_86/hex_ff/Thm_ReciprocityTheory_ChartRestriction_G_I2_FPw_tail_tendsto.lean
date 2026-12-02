@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ff.Thm_ReciprocityTheory_ChartRestriction_G_I2_FPw_tail_tendsto
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.FPw.tail_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:27:31.520035+00:00
 -- url     : https://prove2.me/theorems/86ff3585-436c-401f-b3b5-d87732d2945d
