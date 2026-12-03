@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9e.Thm_Formalism_L2_SG_Pf_GluingBases_family_dual_holds
 -- name    : Formalism.L2.SG.Pf.GluingBases.family_dual_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:09:05.2158+00:00
 -- url     : https://prove2.me/theorems/329e7519-25ee-5a1e-ab79-980ce1059486

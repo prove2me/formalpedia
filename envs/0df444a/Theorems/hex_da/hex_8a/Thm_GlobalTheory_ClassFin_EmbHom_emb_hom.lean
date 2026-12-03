@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8a.Thm_GlobalTheory_ClassFin_EmbHom_emb_hom
 -- name    : GlobalTheory.ClassFin.EmbHom.emb_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T12:21:41.231237+00:00
 -- url     : https://prove2.me/theorems/da8aee92-1f2e-5a75-a88b-13e895399a74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b9.Thm_GlobalTheory_T_regularized_weight_dominates_eventually
 -- name    : GlobalTheory.T.regularized_weight_dominates_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:42:01.297981+00:00
 -- url     : https://prove2.me/theorems/57b999af-6eba-463c-b243-5cd67dba96a5

@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet.gramVec_cont
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T05:28:50.974304+00:00
+-- url     : https://prove2.me/submissions/8f7f2fe0-f26b-406a-8ad1-27b35394c6f4
+
+import Definitions.hex_3c.hex_27.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SupportPhiZeroSubset
+import Definitions.hex_72.hex_fc.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_MajorantEstimate
+import Definitions.hex_4a.hex_00.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FixedPointsGramVector
+import Definitions.hex_9c.hex_1a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_IsoRightInv
+import Definitions.hex_b5.hex_15.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_ZhatNormLinearBound
+import Definitions.hex_ca.hex_07.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_NsqMulVecLe
+import Definitions.hex_d2.hex_a6.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryQuotientCompactness_UnitaryWeylCompact
+import Definitions.hex_2c.hex_0b.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_DensityLemma_PointwiseBoundHolds
+import Definitions.hex_71.hex_7a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FlagStabilizerFixesFrame
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet
+open Finset Matrix Formalism.QuantumDeterminants Formalism.FourierDecayAlt PI.PolynomialProperness PI.PolynomialProperness.CoreW
+open scoped ComplexConjugate
+noncomputable section
+variable {k r : ℕ}
+namespace Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet
+theorem _root_.solution (z z' : Fin (2 * r + k + 1) → ℂ) : Continuous fun g : B.Mat k r => gramVec k r z z' g := by
+  refine continuous_pi fun i => ?_
+  cases i with
+  | inl a => exact continuous_const
+  | inr b => exact continuous_id.matrix_mulVec continuous_const
+end Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet

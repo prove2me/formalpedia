@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b1.Thm_HellingerSubadd_termII_bound
 -- name    : HellingerSubadd.termII_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:52:33.046785+00:00
 -- url     : https://prove2.me/theorems/ddb174a4-0e6d-434b-a4b8-c408e000072a

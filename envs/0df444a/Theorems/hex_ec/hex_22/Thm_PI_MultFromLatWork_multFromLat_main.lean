@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_22.Thm_PI_MultFromLatWork_multFromLat_main
 -- name    : PI.MultFromLatWork.multFromLat_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T13:47:14.48884+00:00
 -- url     : https://prove2.me/theorems/ec229e68-d569-4057-bd9c-79399dde29d3

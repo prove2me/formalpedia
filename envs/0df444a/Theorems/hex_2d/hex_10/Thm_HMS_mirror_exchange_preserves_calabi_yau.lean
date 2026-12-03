@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_10.Thm_HMS_mirror_exchange_preserves_calabi_yau
 -- name    : HMS.mirror_exchange_preserves_calabi_yau
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T14:44:45.432716+00:00
 -- url     : https://prove2.me/theorems/2d102cce-c070-57e1-835b-6dac512ffee5

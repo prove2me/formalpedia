@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.lemma_6_8
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dmitry
 -- created : 2026-11-22T06:48:13.193654+00:00
 -- url     : https://prove2.me/submissions/2b2367ce-8b1d-4861-85c7-e81e7fd21ffe
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_4c.hex_35.Def_GL2QFT_Uniform
 import Definitions.hex_37.hex_1b.Def_GL2QFT_Circuits_Combinators

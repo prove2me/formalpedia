@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d6.Thm_Formalism_FourierDecayAlt_P_corollary_u1_truncated_alt
 -- name    : Formalism.FourierDecayAlt.P.corollary_u1_truncated_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T17:35:20.680154+00:00
 -- url     : https://prove2.me/theorems/72d6abb4-9327-4f88-8932-ab6c8a597aaf

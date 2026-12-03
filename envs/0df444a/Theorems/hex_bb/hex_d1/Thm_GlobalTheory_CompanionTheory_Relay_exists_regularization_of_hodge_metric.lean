@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d1.Thm_GlobalTheory_CompanionTheory_Relay_exists_regularization_of_hodge_metric
 -- name    : GlobalTheory.CompanionTheory.Relay.exists_regularization_of_hodge_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T17:21:29.68168+00:00
 -- url     : https://prove2.me/theorems/bbd18dfd-9d35-5425-bd22-bc354bb9c0ec

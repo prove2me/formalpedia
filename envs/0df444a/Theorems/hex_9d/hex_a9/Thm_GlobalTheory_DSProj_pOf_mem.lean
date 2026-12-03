@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a9.Thm_GlobalTheory_DSProj_pOf_mem
 -- name    : GlobalTheory.DSProj.pOf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:43:13.366809+00:00
 -- url     : https://prove2.me/theorems/9da9bad0-cc93-5e42-b0bb-bb9d3327fe90

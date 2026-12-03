@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1c.Thm_Formalism_L2_SG_Count_level_set_le_compact
 -- name    : Formalism.L2.SG.Count.level_set_le_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:37:03.981971+00:00
 -- url     : https://prove2.me/theorems/881c267e-57aa-48e2-8b18-54275e5741fd

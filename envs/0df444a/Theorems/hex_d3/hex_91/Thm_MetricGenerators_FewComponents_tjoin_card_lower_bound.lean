@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_91.Thm_MetricGenerators_FewComponents_tjoin_card_lower_bound
 -- name    : MetricGenerators.FewComponents.tjoin_card_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T04:01:26.491552+00:00
 -- url     : https://prove2.me/theorems/d3911e41-f842-4889-8120-080860c777d7

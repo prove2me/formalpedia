@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b8.Thm_stabPairs
 -- name    : stabPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T17:25:28.55437+00:00
 -- url     : https://prove2.me/theorems/edb8151a-db6f-4462-b6d3-40c0a29a8528

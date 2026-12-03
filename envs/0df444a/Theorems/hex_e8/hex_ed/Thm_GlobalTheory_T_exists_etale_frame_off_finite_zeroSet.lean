@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ed.Thm_GlobalTheory_T_exists_etale_frame_off_finite_zeroSet
 -- name    : GlobalTheory.T.exists_etale_frame_off_finite_zeroSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:30:56.92654+00:00
 -- url     : https://prove2.me/theorems/e8ed4c5a-881f-5c82-ad7c-ec5e32269195

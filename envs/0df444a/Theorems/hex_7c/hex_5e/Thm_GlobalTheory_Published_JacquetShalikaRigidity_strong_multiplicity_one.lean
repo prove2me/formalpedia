@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5e.Thm_GlobalTheory_Published_JacquetShalikaRigidity_strong_multiplicity_one
 -- name    : GlobalTheory.Published.JacquetShalikaRigidity.strong_multiplicity_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:48:54.377982+00:00
 -- url     : https://prove2.me/theorems/7c5e0fb0-c33b-461b-8d6f-d8054e23a8f5

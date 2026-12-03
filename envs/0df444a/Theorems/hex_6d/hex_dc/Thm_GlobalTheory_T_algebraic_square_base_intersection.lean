@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_dc.Thm_GlobalTheory_T_algebraic_square_base_intersection
 -- name    : GlobalTheory.T.algebraic_square_base_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:19:14.170628+00:00
 -- url     : https://prove2.me/theorems/6ddcc50e-fdcc-5289-bd6e-56c598337f5e

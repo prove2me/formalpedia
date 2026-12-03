@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fc.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_rn_mul
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.rn_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T10:28:26.504205+00:00
 -- url     : https://prove2.me/theorems/60fc60f6-fbb9-5233-804f-7502652fab43

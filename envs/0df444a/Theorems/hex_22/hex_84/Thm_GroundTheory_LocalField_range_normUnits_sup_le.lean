@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_84.Thm_GroundTheory_LocalField_range_normUnits_sup_le
 -- name    : GroundTheory.LocalField.range_normUnits_sup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T13:55:55.766563+00:00
 -- url     : https://prove2.me/theorems/2284f7fb-e52d-5849-b362-b2522734fcca

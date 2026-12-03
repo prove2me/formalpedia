@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b7.Thm_GroundTheory_LocalField_addCharConductor_traceChar_of_eq_zero
 -- name    : GroundTheory.LocalField.addCharConductor_traceChar_of_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T09:23:30.606645+00:00
 -- url     : https://prove2.me/theorems/30b78ebb-4f49-42e4-a194-0a3a4d0c4d73

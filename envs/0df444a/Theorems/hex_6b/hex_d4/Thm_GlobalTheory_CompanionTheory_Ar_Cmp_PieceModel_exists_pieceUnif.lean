@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d4.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_PieceModel_exists_pieceUnif
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.PieceModel.exists_pieceUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:27:42.722156+00:00
 -- url     : https://prove2.me/theorems/6bd4579e-c337-5f3c-af01-3d8c3a85a0d7

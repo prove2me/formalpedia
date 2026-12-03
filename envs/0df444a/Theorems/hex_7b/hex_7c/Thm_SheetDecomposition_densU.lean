@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_7c.Thm_SheetDecomposition_densU
 -- name    : SheetDecomposition.densU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:20:38.060956+00:00
 -- url     : https://prove2.me/theorems/7b7cf2d5-886b-5502-850b-1f7a48ea1a37

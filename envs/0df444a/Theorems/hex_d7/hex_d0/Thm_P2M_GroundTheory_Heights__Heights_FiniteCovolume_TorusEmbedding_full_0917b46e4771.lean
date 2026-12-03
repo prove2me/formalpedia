@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d0.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_TorusEmbedding_full_0917b46e4771
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_TorusEmbedding_full_0917b46e4771
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T17:28:07.925608+00:00
 -- url     : https://prove2.me/theorems/d7d0eb27-2940-52b8-a3da-79b50bfd8c97

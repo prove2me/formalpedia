@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_10.Thm_GlobalTheory_TorsionLift_existsUnique_quotient
 -- name    : GlobalTheory.TorsionLift.existsUnique_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T00:03:06.4136+00:00
 -- url     : https://prove2.me/theorems/3910b62e-e73d-4ff0-a6e9-20634af7494d

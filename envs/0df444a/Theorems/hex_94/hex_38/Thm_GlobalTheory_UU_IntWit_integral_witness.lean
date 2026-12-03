@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_38.Thm_GlobalTheory_UU_IntWit_integral_witness
 -- name    : GlobalTheory.UU.IntWit.integral_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T16:34:34.284833+00:00
 -- url     : https://prove2.me/theorems/94380712-6ac1-42af-b7b3-7d4b71970258

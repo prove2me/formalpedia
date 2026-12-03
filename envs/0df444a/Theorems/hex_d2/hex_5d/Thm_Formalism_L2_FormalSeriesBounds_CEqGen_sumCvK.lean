@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_5d.Thm_Formalism_L2_FormalSeriesBounds_CEqGen_sumCvK
 -- name    : Formalism.L2.FormalSeriesBounds.CEqGen.sumCvK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:13:41.699053+00:00
 -- url     : https://prove2.me/theorems/d25d51d6-a30d-5c5d-9cfe-28edd916fee6

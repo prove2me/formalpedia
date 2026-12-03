@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6b.Thm_Exchangeability_DeFinetti_ViaMartingale_comap_consRV_eq_sup
 -- name    : Exchangeability.DeFinetti.ViaMartingale.comap_consRV_eq_sup
--- status  : Open
+-- status  : Proved
 -- author  : @timmy
 -- created : 2026-12-01T16:16:14.279241+00:00
 -- url     : https://prove2.me/theorems/096bcf7f-6867-5c9f-8f0e-9c0b1bf9e976

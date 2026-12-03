@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_83.Thm_CompanionTheory_D_gk_HC_casimirActsByScalar_indefUnitary
 -- name    : CompanionTheory.D.gk.HC.casimirActsByScalar_indefUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T16:41:32.078846+00:00
 -- url     : https://prove2.me/theorems/1183071a-b725-56f1-83a4-54ba2266acc2

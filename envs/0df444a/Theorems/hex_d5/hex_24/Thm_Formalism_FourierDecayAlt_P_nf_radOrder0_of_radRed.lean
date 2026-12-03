@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_24.Thm_Formalism_FourierDecayAlt_P_nf_radOrder0_of_radRed
 -- name    : Formalism.FourierDecayAlt.P.nf_radOrder0_of_radRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:02:22.500288+00:00
 -- url     : https://prove2.me/theorems/d5245c23-3116-5958-9116-63c9684db590

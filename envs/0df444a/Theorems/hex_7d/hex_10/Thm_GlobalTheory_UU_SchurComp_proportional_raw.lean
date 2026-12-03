@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_10.Thm_GlobalTheory_UU_SchurComp_proportional_raw
 -- name    : GlobalTheory.UU.SchurComp.proportional_raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T16:12:41.459558+00:00
 -- url     : https://prove2.me/theorems/7d10699e-4adc-422a-9ca9-fc926c9ff7a8

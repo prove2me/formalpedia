@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_34.Thm_GlobalTheory_ThetaVeryAmple_constFn_eq_appLE
 -- name    : GlobalTheory.ThetaVeryAmple.constFn_eq_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:58:23.453825+00:00
 -- url     : https://prove2.me/theorems/ea345721-3c98-5dae-8a6c-6b2ff976887b

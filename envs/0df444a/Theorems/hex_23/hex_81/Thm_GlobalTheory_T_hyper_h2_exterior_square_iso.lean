@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_81.Thm_GlobalTheory_T_hyper_h2_exterior_square_iso
 -- name    : GlobalTheory.T.hyper_h2_exterior_square_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T08:01:34.437823+00:00
 -- url     : https://prove2.me/theorems/2381adf3-307a-5f5b-80c1-a9ec94e26b50

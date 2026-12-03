@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_99.Thm_HessianDamping_IGAHDSC_sc_lip_ineqs
 -- name    : HessianDamping.IGAHDSC.sc_lip_ineqs
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T22:05:51.163493+00:00
 -- url     : https://prove2.me/theorems/2b99f171-ecfd-48da-b7f6-68da7d9ab3bb

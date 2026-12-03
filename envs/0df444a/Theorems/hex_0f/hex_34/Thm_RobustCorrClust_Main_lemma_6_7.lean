@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_34.Thm_RobustCorrClust_Main_lemma_6_7
 -- name    : RobustCorrClust.Main.lemma_6_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:39:23.578125+00:00
 -- url     : https://prove2.me/theorems/0f346a0a-c339-4a8c-8be0-0cc3b3afca0d

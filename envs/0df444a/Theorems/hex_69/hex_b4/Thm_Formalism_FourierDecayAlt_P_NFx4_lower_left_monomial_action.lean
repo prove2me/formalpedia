@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b4.Thm_Formalism_FourierDecayAlt_P_NFx4_lower_left_monomial_action
 -- name    : Formalism.FourierDecayAlt.P.NFx4.lower_left_monomial_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:48:35.270103+00:00
 -- url     : https://prove2.me/theorems/69b4fc14-afa4-5527-8b5f-d00629ff2804

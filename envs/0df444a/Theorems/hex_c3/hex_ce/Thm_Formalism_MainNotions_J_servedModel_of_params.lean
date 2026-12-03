@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ce.Thm_Formalism_MainNotions_J_servedModel_of_params
 -- name    : Formalism.MainNotions.J.servedModel_of_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T20:10:14.345984+00:00
 -- url     : https://prove2.me/theorems/c3cea392-b671-5f58-be36-afebccd4f0d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ee.Thm_GlobalTheory_T_isometric_family_intersection_eq
 -- name    : GlobalTheory.T.isometric_family_intersection_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:24:37.521521+00:00
 -- url     : https://prove2.me/theorems/0ceedf33-1bda-5ca9-bbc5-2ea0905a5449

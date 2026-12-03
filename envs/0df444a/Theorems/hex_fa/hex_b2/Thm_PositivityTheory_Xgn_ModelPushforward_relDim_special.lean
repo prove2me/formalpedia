@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b2.Thm_PositivityTheory_Xgn_ModelPushforward_relDim_special
 -- name    : PositivityTheory.Xgn.ModelPushforward.relDim_special
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:36:46.225955+00:00
 -- url     : https://prove2.me/theorems/fab2fa79-1e50-5d8f-b545-43a0e48289a5

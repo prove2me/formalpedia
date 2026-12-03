@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_bf.Thm_GlobalTheory_InertSign_exists_move
 -- name    : GlobalTheory.InertSign.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:11:40.030536+00:00
 -- url     : https://prove2.me/theorems/5abf3670-0f72-5a5a-b597-3d4267ad9478

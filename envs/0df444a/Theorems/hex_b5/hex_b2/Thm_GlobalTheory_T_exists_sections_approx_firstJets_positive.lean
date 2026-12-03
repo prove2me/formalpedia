@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b2.Thm_GlobalTheory_T_exists_sections_approx_firstJets_positive
 -- name    : GlobalTheory.T.exists_sections_approx_firstJets_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:21:57.923922+00:00
 -- url     : https://prove2.me/theorems/b5b29ce0-2584-52d8-aa3a-2b6dae2d1f0b

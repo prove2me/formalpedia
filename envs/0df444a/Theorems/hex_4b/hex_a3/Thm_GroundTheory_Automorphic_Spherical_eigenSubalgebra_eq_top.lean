@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a3.Thm_GroundTheory_Automorphic_Spherical_eigenSubalgebra_eq_top
 -- name    : GroundTheory.Automorphic.Spherical.eigenSubalgebra_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T15:48:27.63908+00:00
 -- url     : https://prove2.me/theorems/4ba3d378-759f-58a2-895c-c699b24d690d

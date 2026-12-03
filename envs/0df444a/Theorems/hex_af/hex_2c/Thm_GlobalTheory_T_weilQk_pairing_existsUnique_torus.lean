@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2c.Thm_GlobalTheory_T_weilQk_pairing_existsUnique_torus
 -- name    : GlobalTheory.T.weilQk_pairing_existsUnique_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:46:47.923802+00:00
 -- url     : https://prove2.me/theorems/af2c6096-a4c7-5e65-921e-196ae478b20b

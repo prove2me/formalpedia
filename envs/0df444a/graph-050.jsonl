@@ -44558,15 +44558,15 @@
 {"parent": "TightClock_treeWeight", "child": "TightClock_Tree", "via": ["statement"]}
 {"parent": "TightClock_treeWeight", "child": "TightClock_a", "via": ["statement"]}
 {"parent": "TightClock_y", "child": "TightClock_M", "via": ["statement"]}
-{"parent": "TightContinualCounting.LowerBounds.lemma_10", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["statement"]}
+{"parent": "TightContinualCounting.LowerBounds.lemma_10", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["solution", "statement"]}
 {"parent": "TightContinualCounting.LowerBounds.lemma_11", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["statement"]}
-{"parent": "TightContinualCounting.LowerBounds.lemma_12", "child": "ContinualCounting_IsDP", "via": ["statement"]}
-{"parent": "TightContinualCounting.LowerBounds.lemma_12", "child": "TightContinualCounting_LowerBounds_parameters", "via": ["statement"]}
-{"parent": "TightContinualCounting.LowerBounds.lemma_12", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["statement"]}
-{"parent": "TightContinualCounting.LowerBounds.lemma_3", "child": "ContinualCounting_IsApproxDP", "via": ["statement"]}
-{"parent": "TightContinualCounting.LowerBounds.lemma_3", "child": "TightContinualCounting_LowerBounds_parameters", "via": ["statement"]}
+{"parent": "TightContinualCounting.LowerBounds.lemma_12", "child": "ContinualCounting_IsDP", "via": ["solution", "statement"]}
+{"parent": "TightContinualCounting.LowerBounds.lemma_12", "child": "TightContinualCounting_LowerBounds_parameters", "via": ["solution", "statement"]}
+{"parent": "TightContinualCounting.LowerBounds.lemma_12", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["solution", "statement"]}
+{"parent": "TightContinualCounting.LowerBounds.lemma_3", "child": "ContinualCounting_IsApproxDP", "via": ["solution", "statement"]}
+{"parent": "TightContinualCounting.LowerBounds.lemma_3", "child": "TightContinualCounting_LowerBounds_parameters", "via": ["solution", "statement"]}
 {"parent": "TightContinualCounting.LowerBounds.lemma_4", "child": "TightContinualCounting_LowerBounds_probes", "via": ["solution", "statement"]}
-{"parent": "TightContinualCounting.LowerBounds.lemma_6", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["statement"]}
+{"parent": "TightContinualCounting.LowerBounds.lemma_6", "child": "TightContinualCounting_LowerBounds_sampling", "via": ["solution", "statement"]}
 {"parent": "TightContinualCounting.LowerBounds.theorem_1", "child": "ContinualCounting_IsDP", "via": ["statement"]}
 {"parent": "TightContinualCounting.LowerBounds.theorem_1", "child": "TightContinualCounting_LowerBounds_errors", "via": ["statement"]}
 {"parent": "TightContinualCounting.LowerBounds.theorem_1", "child": "TightContinualCounting_LowerBounds_parameters", "via": ["statement"]}
@@ -44779,8 +44779,8 @@
 {"parent": "TiltedCvx.Supplement.theorem_15", "child": "TiltedCvx_psi", "via": ["statement"]}
 {"parent": "TiltedCvx.Supplement.theorem_17", "child": "TiltedCvx_Supplement_lscEnv", "via": ["statement"]}
 {"parent": "TiltedCvx.Supplement.theorem_17", "child": "TiltedCvx_classMono", "via": ["statement"]}
-{"parent": "TiltedCvx.Supplement.theorem_18", "child": "TiltedCvx_Supplement_binMean", "via": ["statement"]}
-{"parent": "TiltedCvx.Supplement.theorem_18", "child": "TiltedCvx_TiltedSecant", "via": ["statement"]}
+{"parent": "TiltedCvx.Supplement.theorem_18", "child": "TiltedCvx_Supplement_binMean", "via": ["solution", "statement"]}
+{"parent": "TiltedCvx.Supplement.theorem_18", "child": "TiltedCvx_TiltedSecant", "via": ["solution", "statement"]}
 {"parent": "TiltedCvx.Supplement.theorem_18", "child": "TiltedCvx_effDom", "via": ["statement"]}
 {"parent": "TiltedCvx.Supplement.theorem_19", "child": "TiltedCvx_Supplement_lscEnv", "via": ["statement"]}
 {"parent": "TiltedCvx.Supplement.theorem_19", "child": "TiltedCvx_TiltedSecant", "via": ["statement"]}
@@ -47802,7 +47802,7 @@
 {"parent": "TractableDRO.MeanSupport.theorem_1_upper", "child": "TractableDRO_MeanSupport_Model", "via": ["solution", "statement"]}
 {"parent": "TractableDRO.Unified.pi_le_piOf", "child": "TractableDRO_Unified_Model", "via": ["solution", "statement"]}
 {"parent": "TractableDRO.Unified.theorem_1_upper", "child": "TractableDRO_Unified_Model", "via": ["solution", "statement"]}
-{"parent": "TractableDRO.Unified.theorem_2_upper", "child": "TractableDRO_Unified_Model", "via": ["statement"]}
+{"parent": "TractableDRO.Unified.theorem_2_upper", "child": "TractableDRO_Unified_Model", "via": ["solution", "statement"]}
 {"parent": "TractableDRO.Unified.theorem_3", "child": "TractableDRO_Unified_Model", "via": ["statement"]}
 {"parent": "TractableDRO.Unified.theorem_4", "child": "TractableDRO_Unified_Model", "via": ["solution", "statement"]}
 {"parent": "TractableDRO_MeanCov_Model", "child": "MomentDRO_Conf_Setting", "via": ["statement"]}
@@ -48125,7 +48125,7 @@
 {"parent": "TranslationReversal.uncertifiedToCertified_injective", "child": "TranslationReversal.reverseSimpleClassifiedReturn_injective", "via": ["solution"]}
 {"parent": "TransparencyTeamContracts.Submodular.Supplement.lemma_A_1", "child": "TransparencyTeamContracts_Submodular_Supplement_Mixed", "via": ["statement"]}
 {"parent": "TransparencyTeamContracts.Submodular.Supplement.lemma_B_4", "child": "TransparencyTeamContracts_Submodular_Supplement_SingleAgent", "via": ["statement"]}
-{"parent": "TransparencyTeamContracts.Submodular.Supplement.lemma_B_5", "child": "TransparencyTeamContracts_Submodular_Supplement_SingleAgent", "via": ["statement"]}
+{"parent": "TransparencyTeamContracts.Submodular.Supplement.lemma_B_5", "child": "TransparencyTeamContracts_Submodular_Supplement_SingleAgent", "via": ["solution", "statement"]}
 {"parent": "TransparencyTeamContracts.Submodular.Supplement.lemma_B_6", "child": "TransparencyTeamContracts_Submodular_Supplement_SingleAgent", "via": ["statement"]}
 {"parent": "TransparencyTeamContracts.Submodular.Supplement.lemma_D_1", "child": "TransparencyTeamContracts_Submodular_Supplement_Benchmarks", "via": ["statement"]}
 {"parent": "TransparencyTeamContracts.Submodular.Supplement.lemma_D_2", "child": "TransparencyTeamContracts_Submodular_Supplement_OracleMachine", "via": ["statement"]}
@@ -71819,9 +71819,9 @@
 {"parent": "TwoMachines_Main", "child": "ToTuring_Poly_Comb", "via": ["statement"]}
 {"parent": "TwoMachines_Main", "child": "TwoMachines_Defs", "via": ["statement"]}
 {"parent": "TwoMachines_Main", "child": "Wrap_CodingExists", "via": ["statement"]}
-{"parent": "TwoMasterRoommates.Capped.Supplement.lemma_C_2", "child": "TwoMasterRoommates_Capped_Supplement_OneMaster", "via": ["statement"]}
+{"parent": "TwoMasterRoommates.Capped.Supplement.lemma_C_2", "child": "TwoMasterRoommates_Capped_Supplement_OneMaster", "via": ["solution", "statement"]}
 {"parent": "TwoMasterRoommates.Capped.Supplement.lemma_C_3", "child": "TwoMasterRoommates_Capped_Supplement_OneMaster", "via": ["statement"]}
-{"parent": "TwoMasterRoommates.Capped.Supplement.lemma_C_4", "child": "TwoMasterRoommates_Capped_Supplement_OneMaster", "via": ["statement"]}
+{"parent": "TwoMasterRoommates.Capped.Supplement.lemma_C_4", "child": "TwoMasterRoommates_Capped_Supplement_OneMaster", "via": ["solution", "statement"]}
 {"parent": "TwoMasterRoommates.Capped.Supplement.lemma_D_5", "child": "TwoMasterRoommates_Capped_Supplement_Hardness", "via": ["statement"]}
 {"parent": "TwoMasterRoommates.Capped.Supplement.theorem_C_1", "child": "CookPvsNP_defs", "via": ["statement"]}
 {"parent": "TwoMasterRoommates.Capped.Supplement.theorem_C_1", "child": "TwoMasterRoommates_Capped_Supplement_OneMaster", "via": ["statement"]}

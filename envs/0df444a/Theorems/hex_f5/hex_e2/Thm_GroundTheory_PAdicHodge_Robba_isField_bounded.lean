@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e2.Thm_GroundTheory_PAdicHodge_Robba_isField_bounded
 -- name    : GroundTheory.PAdicHodge.Robba.isField_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:48:44.061486+00:00
 -- url     : https://prove2.me/theorems/f5e2151c-5069-521c-be6d-e851894ca28c

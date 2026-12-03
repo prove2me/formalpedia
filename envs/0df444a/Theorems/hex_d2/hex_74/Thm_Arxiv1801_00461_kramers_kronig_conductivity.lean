@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_74.Thm_Arxiv1801_00461_kramers_kronig_conductivity
 -- name    : Arxiv1801_00461.kramers_kronig_conductivity
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:10:19.21148+00:00
 -- url     : https://prove2.me/theorems/d274882e-8d7a-4b05-9103-5ca9babfa3ed

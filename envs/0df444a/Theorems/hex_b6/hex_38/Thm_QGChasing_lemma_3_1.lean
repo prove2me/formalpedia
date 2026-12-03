@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_38.Thm_QGChasing_lemma_3_1
 -- name    : QGChasing.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T02:25:31.441237+00:00
 -- url     : https://prove2.me/theorems/b63829f0-4815-4cac-82c6-afa4d5d4f519

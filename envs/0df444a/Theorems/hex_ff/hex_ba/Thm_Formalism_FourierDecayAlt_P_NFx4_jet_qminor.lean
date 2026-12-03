@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ba.Thm_Formalism_FourierDecayAlt_P_NFx4_jet_qminor
 -- name    : Formalism.FourierDecayAlt.P.NFx4.jet_qminor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:48:37.995441+00:00
 -- url     : https://prove2.me/theorems/ffba0a77-d7e4-53b1-a0db-c3909001cf09

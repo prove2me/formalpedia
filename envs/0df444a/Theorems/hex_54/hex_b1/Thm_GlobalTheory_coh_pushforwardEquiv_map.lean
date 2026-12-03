@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b1.Thm_GlobalTheory_coh_pushforwardEquiv_map
 -- name    : GlobalTheory.coh.pushforwardEquiv_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:21:44.345308+00:00
 -- url     : https://prove2.me/theorems/54b14e9b-0434-5e88-bc27-d70d0506c4a4

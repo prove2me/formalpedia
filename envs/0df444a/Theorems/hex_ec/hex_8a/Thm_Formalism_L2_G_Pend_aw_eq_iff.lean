@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8a.Thm_Formalism_L2_G_Pend_aw_eq_iff
 -- name    : Formalism.L2.G.Pend.aw_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:42:28.004433+00:00
 -- url     : https://prove2.me/theorems/ec8aa2e7-6cfb-43a6-8ff8-dc4bde65043e

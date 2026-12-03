@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_46.Thm_MCAListDecoding_PowersGenerator_corollary_5_3
 -- name    : MCAListDecoding.PowersGenerator.corollary_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:18:12.156688+00:00
 -- url     : https://prove2.me/theorems/2c466050-fe9f-41b3-b702-0395476970d2

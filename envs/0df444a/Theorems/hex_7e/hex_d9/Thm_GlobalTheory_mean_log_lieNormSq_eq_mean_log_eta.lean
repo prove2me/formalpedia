@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d9.Thm_GlobalTheory_mean_log_lieNormSq_eq_mean_log_eta
 -- name    : GlobalTheory.mean_log_lieNormSq_eq_mean_log_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T12:51:41.227564+00:00
 -- url     : https://prove2.me/theorems/7ed99e64-a1d1-52ad-b4c6-63f5b59edfa3

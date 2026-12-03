@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_25.Thm_P2M_PositivityTheory_RgBcC_frMulK__e7e4dd6ac1c6
 -- name    : P2M_PositivityTheory_RgBcC_frMulK__e7e4dd6ac1c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:42:52.525155+00:00
 -- url     : https://prove2.me/theorems/d5258404-cdf6-5a35-8ffa-bd6022ac0937

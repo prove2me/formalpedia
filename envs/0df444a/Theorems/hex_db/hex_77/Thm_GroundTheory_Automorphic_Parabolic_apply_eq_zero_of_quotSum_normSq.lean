@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_77.Thm_GroundTheory_Automorphic_Parabolic_apply_eq_zero_of_quotSum_normSq
 -- name    : GroundTheory.Automorphic.Parabolic.apply_eq_zero_of_quotSum_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:09:30.954357+00:00
 -- url     : https://prove2.me/theorems/db77da9c-e2b7-56f8-afa3-85f5e025567f

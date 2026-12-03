@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_21.Thm_GlobalTheory_Mem_ColsModel_nonempty_cols0
 -- name    : GlobalTheory.Mem.ColsModel.nonempty_cols0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:37:33.718405+00:00
 -- url     : https://prove2.me/theorems/db21ae9a-0d1f-4ef1-8edf-92e878222bac

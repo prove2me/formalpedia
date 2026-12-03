@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_71.Thm_GlobalTheory_EtProj_fRatio_self
 -- name    : GlobalTheory.EtProj.fRatio_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:33:02.70454+00:00
 -- url     : https://prove2.me/theorems/63715457-8cf8-41d4-915e-f28bc20f6267

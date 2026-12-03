@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0e.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_LocalCoefficient_of_open_ad6b77eba464
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_LocalCoefficient_of_open_ad6b77eba464
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T06:47:21.073895+00:00
 -- url     : https://prove2.me/theorems/e10ed152-bafd-42dd-b4bc-b2a5988ea730

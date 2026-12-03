@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c4.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_HermitianLiftIdentities_fsE_right
 -- name    : ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.fsE_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T14:20:54.282414+00:00
 -- url     : https://prove2.me/theorems/b7c4defc-e68b-549d-b995-c24dca686105

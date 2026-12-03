@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_17.Thm_Formalism_L2_DIV_rh_emb_mem_blkOf
 -- name    : Formalism.L2.DIV.rh_emb_mem_blkOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:12:52.719409+00:00
 -- url     : https://prove2.me/theorems/be17d1b2-a4c9-53cd-965e-2196d91c06b6

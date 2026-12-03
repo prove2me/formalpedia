@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a1.Thm_GlobalTheory_TorusQuotientLift_Graded_exists_lift
 -- name    : GlobalTheory.TorusQuotientLift.Graded.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T16:14:31.715012+00:00
 -- url     : https://prove2.me/theorems/d1a1ec6c-86ea-4ce4-a927-eb326667013a

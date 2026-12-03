@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_80.Thm_Formalism_L2_SG_Count_level_subgroup_le_compact
 -- name    : Formalism.L2.SG.Count.level_subgroup_le_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:45:15.916432+00:00
 -- url     : https://prove2.me/theorems/8e802eb9-a1f9-513a-aaee-1732d6dbe944

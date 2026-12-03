@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_39.Thm_UpperTheory_G2_RowLab_Hyp_ge_half
 -- name    : UpperTheory.G2.RowLab.Hyp.ge_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:17:52.621082+00:00
 -- url     : https://prove2.me/theorems/e6395173-fb01-548c-97b2-cb185d96815d

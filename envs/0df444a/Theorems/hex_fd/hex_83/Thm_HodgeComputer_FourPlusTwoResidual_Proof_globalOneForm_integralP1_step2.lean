@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_83.Thm_HodgeComputer_FourPlusTwoResidual_Proof_globalOneForm_integralP1_step2
 -- name    : HodgeComputer.FourPlusTwoResidual.Proof.globalOneForm_integralP1_step2
--- status  : Open
+-- status  : Proved
 -- author  : @benediamond
 -- created : 2026-12-02T18:31:22.875158+00:00
 -- url     : https://prove2.me/theorems/fd83d855-73e6-5a9b-926b-a5caac102831

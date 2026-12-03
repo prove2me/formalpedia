@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e8.Thm_ConicQuadIPM_Complementarity_equality_case
 -- name    : ConicQuadIPM.Complementarity.equality_case
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:13:36.436345+00:00
 -- url     : https://prove2.me/theorems/b7e8a172-c1fc-4e14-abf9-6ebd8b3f81e4

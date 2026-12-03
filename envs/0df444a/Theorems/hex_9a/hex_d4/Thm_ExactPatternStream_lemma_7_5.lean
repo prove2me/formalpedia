@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d4.Thm_ExactPatternStream_lemma_7_5
 -- name    : ExactPatternStream.lemma_7_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T11:04:36.637781+00:00
 -- url     : https://prove2.me/theorems/9ad4ecb7-cd68-4507-b6b8-499cccc8c858

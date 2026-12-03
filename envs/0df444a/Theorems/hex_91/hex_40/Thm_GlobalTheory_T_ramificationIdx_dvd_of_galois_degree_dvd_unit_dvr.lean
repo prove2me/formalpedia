@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_40.Thm_GlobalTheory_T_ramificationIdx_dvd_of_galois_degree_dvd_unit_dvr
 -- name    : GlobalTheory.T.ramificationIdx_dvd_of_galois_degree_dvd_unit_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T01:33:21.89179+00:00
 -- url     : https://prove2.me/theorems/9140481a-e59f-43f2-9603-2000b7361665

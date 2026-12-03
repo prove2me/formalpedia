@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9a.Thm_GlobalTheory_T_stokes_limit_statement_holds
 -- name    : GlobalTheory.T.stokes_limit_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T16:42:18.760987+00:00
 -- url     : https://prove2.me/theorems/7d9ada41-3bd5-5936-9978-0eed6cf3f3ce

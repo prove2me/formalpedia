@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_74.Thm_Formalism_MainNotions_AdmissibleThreePrime_theorem_three_prime_holds
 -- name    : Formalism.MainNotions.AdmissibleThreePrime.theorem_three_prime_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T21:27:14.284497+00:00
 -- url     : https://prove2.me/theorems/0474d4df-abb8-44d6-bf5b-f9f6c14cf97c

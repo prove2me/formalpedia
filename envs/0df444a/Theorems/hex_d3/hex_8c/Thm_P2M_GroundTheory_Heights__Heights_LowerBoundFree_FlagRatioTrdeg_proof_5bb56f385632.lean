@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_8c.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagRatioTrdeg_proof_5bb56f385632
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagRatioTrdeg_proof_5bb56f385632
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T09:26:52.305601+00:00
 -- url     : https://prove2.me/theorems/d38c5ede-b182-4964-953f-9163f0415ec8

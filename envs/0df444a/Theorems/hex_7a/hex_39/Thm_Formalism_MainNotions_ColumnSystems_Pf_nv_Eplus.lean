@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_39.Thm_Formalism_MainNotions_ColumnSystems_Pf_nv_Eplus
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.nv_Eplus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:39:16.071535+00:00
 -- url     : https://prove2.me/theorems/7a39aa7d-d81e-54d5-892a-3c2884ff7e2c

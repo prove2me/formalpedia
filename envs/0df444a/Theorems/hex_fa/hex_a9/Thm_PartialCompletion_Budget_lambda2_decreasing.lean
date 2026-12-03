@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a9.Thm_PartialCompletion_Budget_lambda2_decreasing
 -- name    : PartialCompletion.Budget.lambda2_decreasing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:51:47.13929+00:00
 -- url     : https://prove2.me/theorems/faa9b1da-db29-4c04-aa24-b533a869f938

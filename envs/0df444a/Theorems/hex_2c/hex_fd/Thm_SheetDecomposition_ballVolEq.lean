@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fd.Thm_SheetDecomposition_ballVolEq
 -- name    : SheetDecomposition.ballVolEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:26:09.44016+00:00
 -- url     : https://prove2.me/theorems/2cfda905-75ab-5064-ac83-738a6dfd3d30

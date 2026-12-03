@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b4.Thm_GlobalTheory_ThetaEigen_sval_pow
 -- name    : GlobalTheory.ThetaEigen.sval_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T15:42:31.694304+00:00
 -- url     : https://prove2.me/theorems/a9b4c294-29af-4875-a66f-06f05adf6117

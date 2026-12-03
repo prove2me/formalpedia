@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c8.Thm_GlobalTheory_TiltAlgClosed_exists_root_preTilt
 -- name    : GlobalTheory.TiltAlgClosed.exists_root_preTilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T17:27:51.22194+00:00
 -- url     : https://prove2.me/theorems/dcc85095-728f-4843-a4e9-b7baee3db9e3

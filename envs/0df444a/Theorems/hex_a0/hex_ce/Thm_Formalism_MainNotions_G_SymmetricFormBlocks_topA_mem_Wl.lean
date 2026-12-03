@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ce.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_topA_mem_Wl
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.topA_mem_Wl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:19:20.950564+00:00
 -- url     : https://prove2.me/theorems/a0ce55f4-c563-5bb6-a25f-8caefd5a1308

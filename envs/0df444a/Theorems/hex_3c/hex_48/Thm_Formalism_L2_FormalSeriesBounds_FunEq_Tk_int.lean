@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_48.Thm_Formalism_L2_FormalSeriesBounds_FunEq_Tk_int
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.Tk_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:13:59.071326+00:00
 -- url     : https://prove2.me/theorems/3c48f131-da1f-5d0d-80fd-d5b24091972b

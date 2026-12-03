@@ -28394,10 +28394,10 @@
 {"parent": "ExpanderBIS.Colorings.theorem_5_reduction", "child": "ExpanderBIS_Colorings_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.HardCore.eq_8", "child": "ExpanderBIS_HardCore_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.HardCore.g2_connected_count", "child": "ExpanderBIS_HardCore_Setting", "via": ["statement"]}
-{"parent": "ExpanderBIS.HardCore.hcWeight_le", "child": "ExpanderBIS_HardCore_Setting", "via": ["statement"]}
+{"parent": "ExpanderBIS.HardCore.hcWeight_le", "child": "ExpanderBIS_HardCore_Setting", "via": ["solution", "statement"]}
 {"parent": "ExpanderBIS.HardCore.lemma_18", "child": "ExpanderBIS_HardCore_Setting", "via": ["solution", "statement"]}
 {"parent": "ExpanderBIS.HardCore.lemma_20", "child": "ExpanderBIS_HardCore_Setting", "via": ["statement"]}
-{"parent": "ExpanderBIS.HardCore.sparse_card_le", "child": "ExpanderBIS_HardCore_Setting", "via": ["statement"]}
+{"parent": "ExpanderBIS.HardCore.sparse_card_le", "child": "ExpanderBIS_HardCore_Setting", "via": ["solution", "statement"]}
 {"parent": "ExpanderBIS.HardCore.theorem_1_reduction", "child": "ExpanderBIS_HardCore_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.HardCore.ztilde_eq", "child": "ExpanderBIS_HardCore_Setting", "via": ["statement"]}
 {"parent": "ExpanderBIS.Potts.eq_5", "child": "ExpanderBIS_Potts_Setting", "via": ["statement"]}
@@ -55372,12 +55372,12 @@
 {"parent": "FRBSplitting.ThreeOp.energy_nonneg", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.ThreeOp.eq_48", "child": "FRBSplitting_ThreeOp_Setting", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.ThreeOp.eq_48", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
-{"parent": "FRBSplitting.ThreeOp.lemma_5_1", "child": "FRBSplitting_ThreeOp_Setting", "via": ["statement"]}
-{"parent": "FRBSplitting.ThreeOp.lemma_5_1", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
+{"parent": "FRBSplitting.ThreeOp.lemma_5_1", "child": "FRBSplitting_ThreeOp_Setting", "via": ["solution", "statement"]}
+{"parent": "FRBSplitting.ThreeOp.lemma_5_1", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.ThreeOp.theorem_5_2", "child": "FRBSplitting_ThreeOp_Setting", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.ThreeOp.theorem_5_2", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
-{"parent": "FRBSplitting.Weak.bound_after_24", "child": "FRBSplitting_Weak_Setting", "via": ["statement"]}
-{"parent": "FRBSplitting.Weak.bound_after_24", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
+{"parent": "FRBSplitting.Weak.bound_after_24", "child": "FRBSplitting_Weak_Setting", "via": ["solution", "statement"]}
+{"parent": "FRBSplitting.Weak.bound_after_24", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.Weak.bounded_and_steps_vanish", "child": "FRBSplitting_Weak_Setting", "via": ["statement"]}
 {"parent": "FRBSplitting.Weak.bounded_and_steps_vanish", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
 {"parent": "FRBSplitting.Weak.dist_sq_converges", "child": "FRBSplitting_Weak_Setting", "via": ["statement"]}
@@ -55386,10 +55386,10 @@
 {"parent": "FRBSplitting.Weak.eq_26", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
 {"parent": "FRBSplitting.Weak.lemma_2_2", "child": "FRBSplitting_Weak_Setting", "via": ["statement"]}
 {"parent": "FRBSplitting.Weak.lemma_2_2", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
-{"parent": "FRBSplitting.Weak.lemma_2_4", "child": "FRBSplitting_Weak_Setting", "via": ["statement"]}
-{"parent": "FRBSplitting.Weak.lemma_2_4", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
-{"parent": "FRBSplitting.Weak.proposition_2_3", "child": "FRBSplitting_Weak_Setting", "via": ["statement"]}
-{"parent": "FRBSplitting.Weak.proposition_2_3", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["statement"]}
+{"parent": "FRBSplitting.Weak.lemma_2_4", "child": "FRBSplitting_Weak_Setting", "via": ["solution", "statement"]}
+{"parent": "FRBSplitting.Weak.lemma_2_4", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
+{"parent": "FRBSplitting.Weak.proposition_2_3", "child": "FRBSplitting_Weak_Setting", "via": ["solution", "statement"]}
+{"parent": "FRBSplitting.Weak.proposition_2_3", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.Weak.theorem_2_5", "child": "FRBSplitting_Weak_Setting", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.Weak.theorem_2_5", "child": "ThreeOpSplitting_Accel_MonotoneOperators", "via": ["solution", "statement"]}
 {"parent": "FRBSplitting.Weak.weak_cluster_mem_zeroSet", "child": "FRBSplitting_Weak_Setting", "via": ["statement"]}
@@ -55973,14 +55973,14 @@
 {"parent": "FZEchelon.NormalDemand.Phi2_comp_deriv", "child": "FZEchelon_NormalDemand_Model", "via": ["statement"]}
 {"parent": "FZEchelon.NormalDemand.Theta_deriv", "child": "FZEchelon_NormalDemand_BivariateNormal", "via": ["solution", "statement"]}
 {"parent": "FZEchelon.NormalDemand.conditional_normal_identities", "child": "FZEchelon_NormalDemand_Model", "via": ["statement"]}
-{"parent": "FZEchelon.NormalDemand.eps1_deriv", "child": "FZEchelon_NormalDemand_Model", "via": ["statement"]}
-{"parent": "FZEchelon.NormalDemand.eps2_deriv", "child": "FZEchelon_NormalDemand_Model", "via": ["statement"]}
+{"parent": "FZEchelon.NormalDemand.eps1_deriv", "child": "FZEchelon_NormalDemand_Model", "via": ["solution", "statement"]}
+{"parent": "FZEchelon.NormalDemand.eps2_deriv", "child": "FZEchelon_NormalDemand_Model", "via": ["solution", "statement"]}
 {"parent": "FZEchelon.NormalDemand.eq11_R_formula", "child": "FZEchelon_NormalDemand_Model", "via": ["statement"]}
-{"parent": "FZEchelon.NormalDemand.eq12_PL_integral", "child": "FZEchelon_NormalDemand_Model", "via": ["statement"]}
+{"parent": "FZEchelon.NormalDemand.eq12_PL_integral", "child": "FZEchelon_NormalDemand_Model", "via": ["solution", "statement"]}
 {"parent": "FZEchelon.NormalDemand.eq13_penalty_closed_form", "child": "FZEchelon_NormalDemand_Model", "via": ["solution", "statement"]}
 {"parent": "FZEchelon.NormalDemand.eq14_PL_deriv", "child": "FZEchelon_NormalDemand_Model", "via": ["statement"]}
 {"parent": "FZEchelon.NormalDemand.eq15_PL_deriv_bivariate", "child": "FZEchelon_NormalDemand_Model", "via": ["statement"]}
-{"parent": "FZEchelon.NormalDemand.iota_deriv_limit", "child": "FZEchelon_NormalDemand_Model", "via": ["statement"]}
+{"parent": "FZEchelon.NormalDemand.iota_deriv_limit", "child": "FZEchelon_NormalDemand_Model", "via": ["solution", "statement"]}
 {"parent": "FZEchelon.NormalDemand.kappa_deriv_limit", "child": "FZEchelon_NormalDemand_Model", "via": ["statement"]}
 {"parent": "FZEchelon.NormalDemand.tau3_simplified", "child": "FZEchelon_NormalDemand_Model", "via": ["solution", "statement"]}
 {"parent": "FZEchelon_AverageCost_Policies", "child": "FZEchelon_AverageCost_Model", "via": ["statement"]}
@@ -56768,8 +56768,8 @@
 {"parent": "FairKMeans.Supplement.theorem_7", "child": "KMedianThreshold", "via": ["statement"]}
 {"parent": "FairKMeans.lemma_15_part_2", "child": "FairKMeans_CandidateSets", "via": ["statement"]}
 {"parent": "FairKMeans.lemma_15_part_2", "child": "FairKMeans_Model", "via": ["statement"]}
-{"parent": "FairKMeans.lemma_17", "child": "FairKMeans_Model", "via": ["statement"]}
-{"parent": "FairKMeans.lemma_17", "child": "FairKMeans_RelaxedSolution", "via": ["statement"]}
+{"parent": "FairKMeans.lemma_17", "child": "FairKMeans_Model", "via": ["solution", "statement"]}
+{"parent": "FairKMeans.lemma_17", "child": "FairKMeans_RelaxedSolution", "via": ["solution", "statement"]}
 {"parent": "FairKMeans.lemma_18", "child": "FairKMeans_Model", "via": ["statement"]}
 {"parent": "FairKMeans.lemma_18", "child": "FairKMeans_RelaxedSolution", "via": ["statement"]}
 {"parent": "FairKMeans.lemma_19", "child": "FairKMeans_Model", "via": ["statement"]}
@@ -62751,7 +62751,7 @@
 {"parent": "FeedbackSwitching.lemma_11", "child": "UnderstandingML_Online", "via": ["statement"]}
 {"parent": "FeedbackSwitching.lemma_12", "child": "FeedbackSwitching_FeedbackGraph", "via": ["statement"]}
 {"parent": "FeedbackSwitching.lemma_4", "child": "FeedbackSwitching_holdingP", "via": ["statement"]}
-{"parent": "FeedbackSwitching.lemma_5", "child": "FeedbackSwitching_tScore", "via": ["statement"]}
+{"parent": "FeedbackSwitching.lemma_5", "child": "FeedbackSwitching_tScore", "via": ["solution", "statement"]}
 {"parent": "FeedbackSwitching.lemma_6", "child": "FeedbackSwitching_CSet", "via": ["statement"]}
 {"parent": "FeedbackSwitching.lemma_7", "child": "FeedbackSwitching_CSet", "via": ["statement"]}
 {"parent": "FeedbackSwitching.lemma_7", "child": "FeedbackSwitching_IsBalancedEstimator", "via": ["statement"]}
@@ -86568,8 +86568,8 @@
 {"parent": "Formalism.BaseCaseIdentities.weighted_pow_rule", "child": "Formalism_FrobeniusBaseCase_CoeffOfFirstMultiplier", "via": ["solution", "statement"]}
 {"parent": "Formalism.BaseCaseIdentities.weighted_pow_rule", "child": "Formalism_FrobeniusBaseCase_FrobeniusBaseCaseProofs_BaseCaseFalseGeneralHolds", "via": ["solution", "statement"]}
 {"parent": "Formalism.BaseCaseIdentities.weighted_pow_rule", "child": "Formalism_FrobeniusBaseCase_FrobeniusBaseCaseProofs_SecondWayHolds", "via": ["solution", "statement"]}
-{"parent": "Formalism.BasicNotions.D7.perCol_add", "child": "Formalism_LocalRingCardinality_DataBu", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.D7.perCol_add", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["statement"]}
+{"parent": "Formalism.BasicNotions.D7.perCol_add", "child": "Formalism_LocalRingCardinality_DataBu", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.D7.perCol_add", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.D7.perCol_zero", "child": "Formalism.FrobeniusOrbits.galEquiv_apply", "via": ["solution"]}
 {"parent": "Formalism.BasicNotions.D7.perCol_zero", "child": "Formalism.GaloisCohomology.scalRep_apply", "via": ["solution"]}
 {"parent": "Formalism.BasicNotions.D7.perCol_zero", "child": "Formalism.GradedWeylDivisibility.rowDivL_apply", "via": ["solution"]}
@@ -87194,19 +87194,19 @@
 {"parent": "Formalism.BasicNotions.TH.omE_pos", "child": "Formalism_LocalRingCardinality_DataTheta", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.TH.omE_pos", "child": "Formalism_LocalRingCardinality_RhoDetPrimeEqMuTildeMulChiPow", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.TH.omE_pos", "child": "Formalism_SatakeDualWeyl_Statement", "via": ["solution", "statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_FrobeniusOrbits_HostCorollaries", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_GradedWeylDivisibility_FinalB", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_GradedWeylDivisibility_FinalD", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_GradedWeylDivisibility_StatementE", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_HarderNarasimhan_ShiftInvariance", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_LocalRingCardinality_HostCls", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_FrameCyclicGenerator", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_ThetaLiftIndependence_FinalThetaLiftAMFKIndep", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "P2M_Def_Formalism_LocalRingCardinality_DataParams__2f04736ecd6a9218", "via": ["statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_FrobeniusOrbits_HostCorollaries", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_GradedWeylDivisibility_FinalB", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_GradedWeylDivisibility_FinalD", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_GradedWeylDivisibility_StatementE", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_HarderNarasimhan_ShiftInvariance", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_LocalRingCardinality_HostCls", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_FrameCyclicGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "Formalism_ThetaLiftIndependence_FinalThetaLiftAMFKIndep", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.anisotropicLine_indep_of_member", "child": "P2M_Def_Formalism_LocalRingCardinality_DataParams__2f04736ecd6a9218", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.baseSpace_posDef", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.baseSpace_posDef", "child": "Formalism_FrobeniusOrbits_HostCorollaries", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.baseSpace_posDef", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
@@ -88203,19 +88203,19 @@
 {"parent": "Formalism.BasicNotions.primeClass_two", "child": "Formalism_LocalRingCardinality_DataHost", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.primeClass_two", "child": "Formalism_LocalRingCardinality_HostCls", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.primeClass_two", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_HostFacts", "via": ["solution", "statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_FrobeniusOrbits_HostCorollaries", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_GradedWeylDivisibility_FinalB", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_GradedWeylDivisibility_FinalD", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_GradedWeylDivisibility_StatementE", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_HarderNarasimhan_ShiftInvariance", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_LocalRingCardinality_HostCls", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_FrameCyclicGenerator", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_ThetaLiftIndependence_FinalThetaLiftAMFKIndep", "via": ["statement"]}
-{"parent": "Formalism.BasicNotions.rank_base_space", "child": "P2M_Def_Formalism_LocalRingCardinality_DataParams__2f04736ecd6a9218", "via": ["statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_FrobeniusOrbits_HostCorollaries", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_GradedWeylDivisibility_FinalB", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_GradedWeylDivisibility_FinalD", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_GradedWeylDivisibility_StatementE", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_HarderNarasimhan_ShiftInvariance", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_LocalRingCardinality_HostCls", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_SatakeDualWeyl_KpqSubgroupCompact", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_FrameCyclicGenerator", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "Formalism_ThetaLiftIndependence_FinalThetaLiftAMFKIndep", "via": ["solution", "statement"]}
+{"parent": "Formalism.BasicNotions.rank_base_space", "child": "P2M_Def_Formalism_LocalRingCardinality_DataParams__2f04736ecd6a9218", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.resChar_mem", "child": "Formalism.UG.Final.KpqSubgroupCompact", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.resChar_mem", "child": "Formalism_FrobeniusOrbits_HostCorollaries", "via": ["solution", "statement"]}
 {"parent": "Formalism.BasicNotions.resChar_mem", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}

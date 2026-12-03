@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5a.Thm_P2M_PositivityTheory_RgBcC_frCont__66d37cb0f934
 -- name    : P2M_PositivityTheory_RgBcC_frCont__66d37cb0f934
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:46:32.958407+00:00
 -- url     : https://prove2.me/theorems/355a096f-a3e9-543b-9ea0-d1b7684635c0

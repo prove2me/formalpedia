@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_22.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_fundSet_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.fundSet_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:08:20.855793+00:00
 -- url     : https://prove2.me/theorems/0a222867-d44f-498e-a193-9ac83cab9c88

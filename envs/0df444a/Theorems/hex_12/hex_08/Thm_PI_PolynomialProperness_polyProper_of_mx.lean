@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_08.Thm_PI_PolynomialProperness_polyProper_of_mx
 -- name    : PI.PolynomialProperness.polyProper_of_mx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T06:03:56.472737+00:00
 -- url     : https://prove2.me/theorems/1208bc55-94de-5a8d-90ec-21880a012583

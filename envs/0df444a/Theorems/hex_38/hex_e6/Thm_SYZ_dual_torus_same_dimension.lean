@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e6.Thm_SYZ_dual_torus_same_dimension
 -- name    : SYZ.dual_torus_same_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T16:40:09.515972+00:00
 -- url     : https://prove2.me/theorems/38e6808b-4f15-54c2-bff8-17cd8e943e58

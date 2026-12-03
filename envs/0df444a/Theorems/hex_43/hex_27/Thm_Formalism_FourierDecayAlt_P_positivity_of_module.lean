@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_27.Thm_Formalism_FourierDecayAlt_P_positivity_of_module
 -- name    : Formalism.FourierDecayAlt.P.positivity_of_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T06:38:14.991276+00:00
 -- url     : https://prove2.me/theorems/432786e1-45d6-479a-ac56-6ddd67ea5b6e

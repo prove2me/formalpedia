@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d9.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_gram_matrix_nondegenerate
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.gram_matrix_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T19:30:03.020114+00:00
 -- url     : https://prove2.me/theorems/f6d97c50-3752-5ea6-bb8e-78c496e2656c

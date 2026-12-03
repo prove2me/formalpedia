@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_fc.Thm_GlobalTheory_FiniteFock_om_pureTensorO_of_finite
 -- name    : GlobalTheory.FiniteFock.om_pureTensorO_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:46:54.576141+00:00
 -- url     : https://prove2.me/theorems/bffc8931-f64f-4d25-80d2-4c7f4854a0a1

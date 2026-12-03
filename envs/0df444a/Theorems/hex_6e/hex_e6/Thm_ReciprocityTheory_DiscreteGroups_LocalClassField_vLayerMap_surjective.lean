@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e6.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_vLayerMap_surjective
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T16:46:14.875806+00:00
 -- url     : https://prove2.me/theorems/6ee6a2d6-6028-5315-aca7-c23535a9e5f2

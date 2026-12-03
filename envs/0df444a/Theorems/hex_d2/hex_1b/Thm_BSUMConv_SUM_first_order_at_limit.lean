@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1b.Thm_BSUMConv_SUM_first_order_at_limit
 -- name    : BSUMConv.SUM.first_order_at_limit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:14:29.803103+00:00
 -- url     : https://prove2.me/theorems/d21baa6f-f115-45c6-affd-6bcf024412a9

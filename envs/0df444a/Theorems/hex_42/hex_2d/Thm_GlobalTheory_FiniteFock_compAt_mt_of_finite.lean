@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2d.Thm_GlobalTheory_FiniteFock_compAt_mt_of_finite
 -- name    : GlobalTheory.FiniteFock.compAt_mt_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:36:57.332332+00:00
 -- url     : https://prove2.me/theorems/422d85f8-396e-5770-9469-665e2402c00b

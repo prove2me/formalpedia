@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_55.Thm_IQCAlg_Main_eq_3_10
 -- name    : IQCAlg.Main.eq_3_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:22:12.917257+00:00
 -- url     : https://prove2.me/theorems/5f55fdca-1ccc-411a-9220-faa10b7977c6

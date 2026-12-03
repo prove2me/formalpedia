@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_db.Thm_GOSNIZK_DLINCommit_completeness
 -- name    : GOSNIZK.DLINCommit.completeness
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:25:59.216359+00:00
 -- url     : https://prove2.me/theorems/11db1f09-3166-4f0f-893c-d3fe92ee3a98

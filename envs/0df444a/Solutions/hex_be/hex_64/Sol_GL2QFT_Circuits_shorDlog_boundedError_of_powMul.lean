@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.shorDlog_boundedError_of_powMul
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-12-02T16:10:59.53641+00:00
 -- url     : https://prove2.me/submissions/688753b3-e114-4e43-9cfc-9075cf910af8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_14.hex_d3.Thm_GL2QFT_Circuits_shorDlog_frequencyMass
 import Theorems.hex_cf.hex_b8.Thm_GL2QFT_Circuits_shorDlog_jointGcd_tail

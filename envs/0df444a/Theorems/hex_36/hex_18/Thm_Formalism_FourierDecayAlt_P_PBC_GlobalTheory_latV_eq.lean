@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_18.Thm_Formalism_FourierDecayAlt_P_PBC_GlobalTheory_latV_eq
 -- name    : Formalism.FourierDecayAlt.P.PBC.GlobalTheory.latV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T10:13:34.6749+00:00
 -- url     : https://prove2.me/theorems/3618469f-d007-5593-b549-f547da017b9d

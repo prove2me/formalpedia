@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_42.Thm_Formalism_FourierDecayAlt_P_Dx3_om_lower
 -- name    : Formalism.FourierDecayAlt.P.Dx3.om_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T09:36:13.300223+00:00
 -- url     : https://prove2.me/theorems/d142e7c9-2553-4f6b-8965-8dd242d15005

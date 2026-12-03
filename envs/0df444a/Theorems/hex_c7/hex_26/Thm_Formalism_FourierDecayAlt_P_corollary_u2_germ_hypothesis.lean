@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_26.Thm_Formalism_FourierDecayAlt_P_corollary_u2_germ_hypothesis
 -- name    : Formalism.FourierDecayAlt.P.corollary_u2_germ_hypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T18:44:11.924854+00:00
 -- url     : https://prove2.me/theorems/c7262245-5843-4a79-a010-142acbfb449c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_fb.Thm_BSUMConv_SUM_eq_10_11
 -- name    : BSUMConv.SUM.eq_10_11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:14:29.939803+00:00
 -- url     : https://prove2.me/theorems/00fbab3b-387f-4254-bd66-a9675336a0f2

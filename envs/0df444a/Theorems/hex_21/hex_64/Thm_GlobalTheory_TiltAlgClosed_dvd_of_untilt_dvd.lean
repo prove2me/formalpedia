@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_64.Thm_GlobalTheory_TiltAlgClosed_dvd_of_untilt_dvd
 -- name    : GlobalTheory.TiltAlgClosed.dvd_of_untilt_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T18:21:45.531328+00:00
 -- url     : https://prove2.me/theorems/2164bf4b-821e-41ca-a7b3-d9ec14cd371f

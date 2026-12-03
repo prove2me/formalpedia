@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_aa.Thm_GlobalTheory_T_lbIso_pw_sq_pull_pow_of_isLocalRing
 -- name    : GlobalTheory.T.lbIso_pw_sq_pull_pow_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T15:32:59.232417+00:00
 -- url     : https://prove2.me/theorems/2eaada93-45d4-4043-bad1-6c1ca1c80261

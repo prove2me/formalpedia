@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_84.Thm_GroundTheory_Arith_SchemeCoh_bijective_pullbackUnitApp_of_isClosedImmersion
 -- name    : GroundTheory.Arith.SchemeCoh.bijective_pullbackUnitApp_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T13:33:25.430115+00:00
 -- url     : https://prove2.me/theorems/8f84e407-a679-5cc1-9291-82dcafcc9efa

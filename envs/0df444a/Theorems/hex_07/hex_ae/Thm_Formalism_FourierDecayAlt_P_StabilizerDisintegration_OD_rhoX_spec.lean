@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ae.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OD_rhoX_spec
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OD.rhoX_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:37:40.158952+00:00
 -- url     : https://prove2.me/theorems/07aef777-bc64-5a1f-b7d3-44350ef56ea6

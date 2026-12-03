@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_59.Thm_Formalism_MainNotions_AdmissibleThreePrime_place_law_idempotents_six_of_lifting
 -- name    : Formalism.MainNotions.AdmissibleThreePrime.place_law_idempotents_six_of_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:26:40.026875+00:00
 -- url     : https://prove2.me/theorems/1059d245-aaad-4da6-8398-d45bac071fe3

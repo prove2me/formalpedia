@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_39.Thm_GlobalTheory_TorusQuotientLift_Graded_isLocalization
 -- name    : GlobalTheory.TorusQuotientLift.Graded.isLocalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T16:13:52.298883+00:00
 -- url     : https://prove2.me/theorems/a439d7bb-228e-40f1-9ab5-630d8fd0b8fa

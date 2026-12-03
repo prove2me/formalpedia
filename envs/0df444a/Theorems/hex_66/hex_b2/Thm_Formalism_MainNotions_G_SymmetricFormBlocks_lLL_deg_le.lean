@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b2.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_lLL_deg_le
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.lLL_deg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T12:15:01.241764+00:00
 -- url     : https://prove2.me/theorems/66b218b8-b82c-567f-a032-58016b4552da

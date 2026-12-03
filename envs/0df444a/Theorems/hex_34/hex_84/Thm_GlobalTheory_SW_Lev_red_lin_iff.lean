@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_84.Thm_GlobalTheory_SW_Lev_red_lin_iff
 -- name    : GlobalTheory.SW.Lev.red_lin_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:24:24.191153+00:00
 -- url     : https://prove2.me/theorems/3484d9a6-5507-5ff4-a9e4-09ce78c34394

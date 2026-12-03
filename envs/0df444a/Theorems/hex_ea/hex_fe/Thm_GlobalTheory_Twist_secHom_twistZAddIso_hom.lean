@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_fe.Thm_GlobalTheory_Twist_secHom_twistZAddIso_hom
 -- name    : GlobalTheory.Twist.secHom_twistZAddIso_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:58:43.622231+00:00
 -- url     : https://prove2.me/theorems/eafe907c-ad2f-4fc8-b7fb-cd668d51028f

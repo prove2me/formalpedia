@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d2.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_exists_bddB_eq___mul_add_6d3e9472df63
 -- name    : P2M_GroundTheory_PAdicHodge_TeichLift_exists_bddB_eq___mul_add_6d3e9472df63
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T23:51:49.005059+00:00
 -- url     : https://prove2.me/theorems/17d2f074-414e-554c-aaa7-d38e81fb2ef2

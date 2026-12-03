@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_eb.Thm_GroundTheory_LocalField_sum_enatMin_lowerIndex_coset
 -- name    : GroundTheory.LocalField.sum_enatMin_lowerIndex_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T08:51:11.278098+00:00
 -- url     : https://prove2.me/theorems/91eb6b52-bafb-5e55-85d1-9e7296e36929

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f9.Thm_CrystallineSemistableComparison_Jump_corr_ht
 -- name    : CrystallineSemistableComparison.Jump.corr_ht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T20:31:24.489+00:00
 -- url     : https://prove2.me/theorems/49f968cb-cda1-5f1a-aa7d-62a342b50529

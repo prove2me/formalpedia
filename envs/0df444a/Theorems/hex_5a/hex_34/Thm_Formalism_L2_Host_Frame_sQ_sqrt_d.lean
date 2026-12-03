@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_34.Thm_Formalism_L2_Host_Frame_sQ_sqrt_d
 -- name    : Formalism.L2.Host.Frame.sQ_sqrt_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:31:15.957666+00:00
 -- url     : https://prove2.me/theorems/5a34ba93-ec4c-587d-8926-199cea750b55

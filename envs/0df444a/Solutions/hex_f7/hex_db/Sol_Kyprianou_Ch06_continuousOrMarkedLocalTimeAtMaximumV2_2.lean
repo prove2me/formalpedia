@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for Kyprianou.Ch06.continuousOrMarkedLocalTimeAtMaximumV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-01T06:32:39.102548+00:00
 -- url     : https://prove2.me/submissions/0d8d080f-0dc5-4e34-bea9-9a8821deb692
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_73.hex_3d.Thm_Kyprianou_Ch06_WorkerC_regularContinuousLocalTimeExistUnique
 import Theorems.hex_a5.hex_8f.Thm_Kyprianou_Ch06_WorkerC_continuousLocalTimeImpliesClosedRegular

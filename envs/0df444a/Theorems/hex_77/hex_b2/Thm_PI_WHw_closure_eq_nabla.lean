@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b2.Thm_PI_WHw_closure_eq_nabla
 -- name    : PI.WHw.closure_eq_nabla
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T05:46:34.495609+00:00
 -- url     : https://prove2.me/theorems/77b2f82e-e360-4621-bd82-ed92de6832f5

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.mackeyEnc_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-11-30T00:16:29.121853+00:00
 -- url     : https://prove2.me/submissions/833d5631-95ce-4812-bc0b-8399f9c40a95
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_e1.hex_25.Thm_GL2QFT_Circuits_lemma_6_8_log_g
 import Theorems.hex_db.hex_0e.Thm_GL2QFT_Circuits_uniformlyImplementsOn_seq

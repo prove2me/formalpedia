@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c3.Thm_GlobalTheory_LBPush_exists_push
 -- name    : GlobalTheory.LBPush.exists_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T17:55:59.693224+00:00
 -- url     : https://prove2.me/theorems/7ac391da-21c5-4086-9d7d-c149612483a5

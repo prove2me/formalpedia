@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for LateralTheory.E.LeafA6nat_xy7V2Cut.goal_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-03T02:27:11.500148+00:00
+-- url     : https://prove2.me/submissions/4f7a6c7c-dca7-4ecc-9adb-d3cc9bf731aa
+
+import Definitions.hex_c5.hex_13.Def_Development_EtaleCohomology_EtaleSheaves_InstCommRingR
+import Definitions.hex_f1.hex_09.Def_Development_EtaleCohomology_EtaleSheaves_TwPairExists
+import Definitions.hex_63.hex_68.Def_Development_EtaleCohomology_EtaleSheaves_LeafNatCupPf
+import Definitions.hex_65.hex_f5.Def_Development_EtaleCohomology_EtaleSheaves_LeafNatOnePf
+import Definitions.hex_7e.hex_5b.Def_Development_EtaleCohomology_EtaleSheaves_FirstChernNaturality
+import Definitions.hex_16.hex_23.Def_Development_EtaleCohomology_EtaleSheaves_LeafOneSpecPf
+import Definitions.hex_c0.hex_ec.Def_Development_EtaleCohomology_EtaleSheaves_UnitExistence_CocycleOfSec
+import Definitions.hex_35.hex_51.Def_Development_EtaleCohomology_EtaleSheaves_UnitSections
+import Definitions.hex_c0.hex_ea.Def_Development_EtaleCohomology_EtaleSheaves_LeafPrimCoverPf
+import Definitions.hex_22.hex_88.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassRootLocalization
+import Definitions.hex_89.hex_cc.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassEvaluation
+import Definitions.hex_db.hex_7e.Def_Development_EtaleCohomology_EtaleSheaves_LeafEvMkPf
+import Definitions.hex_5f.hex_07.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassValueFirst
+import Definitions.hex_0b.hex_93.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassValueSecond
+import Definitions.hex_31.hex_fe.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassCocycleFirst
+import Definitions.hex_31.hex_8d.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassCocycleSecond
+import Definitions.hex_60.hex_f0.Def_Development_EtaleCohomology_EtaleSheaves_ChernClassCocycleThird
+import Definitions.hex_43.hex_ee.Def_Development_EtaleCohomology_EtaleSheaves_LeafRootLocPf
+import Definitions.hex_04.hex_75.Def_Development_EtaleCohomology_TateTwists_EtaleKummerTorsorRootsOfUnityListTorsionExistsOf
+import Definitions.hex_2c.hex_aa.Def_Development_EtaleCohomology_TateTwists_HoldsOf
+import Definitions.hex_51.hex_03.Def_Development_EtaleCohomology_EtaleSheaves_EtaleFirstChernClassRepresentedByChernCocycle
+import Theorems.hex_0d.hex_35.Thm_LateralTheory_E_LeafA6nat_xy7V2Cut_oneSpec
+import Theorems.hex_23.hex_08.Thm_LateralTheory_E_LeafA6nat_xy7V2Cut_etaleFirstChernClass_represented_by_chern_cocycle
+import Theorems.hex_5d.hex_45.Thm_LateralTheory_E_LeafA6nat_xy7V2Cut_natKum
+import Theorems.hex_b9.hex_73.Thm_LateralTheory_E_FirstChernNaturality_etale_first_chern_class_natural_of_spec
+import Theorems.hex_0c.hex_3c.Thm_LateralTheory_E_LeafNatCupPf_LeafNatCup_of
+import Theorems.hex_28.hex_46.Thm_LateralTheory_E_LeafNatOnePf_LeafNatOne_of
+import Theorems.hex_11.hex_c7.Thm_LateralTheory_Fix_CupProductTensor_cupSpec
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.E LateralTheory.E.LeafA6nat_xy7V2Cut
+namespace LateralTheory.E.LeafA6nat_xy7V2Cut
+theorem _root_.solution : LateralTheory.E.D2.LeafA6nat := fun q _ =>
+  ⟨LateralTheory.E.LeafNatCupPf.LeafNatCup_of LateralTheory.Fix.CupProductTensor.cupSpec q,
+   LateralTheory.E.LeafNatOnePf.LeafNatOne_of oneSpec q,
+   LateralTheory.E.FirstChernNaturality.etale_first_chern_class_natural_of_spec etaleFirstChernClass_represented_by_chern_cocycle q,
+   natKum q⟩
+end LateralTheory.E.LeafA6nat_xy7V2Cut

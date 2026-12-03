@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0c.Thm_GlobalTheory_arc_abLocus_of_traitData
 -- name    : GlobalTheory.arc_abLocus_of_traitData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:09:49.868191+00:00
 -- url     : https://prove2.me/theorems/d00c37fb-b30b-44dc-8a99-31d0aa4683b3

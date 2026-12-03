@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_10.Thm_MarketplaceLeakage_Communication_etaStar_unique_crossing
 -- name    : MarketplaceLeakage.Communication.etaStar_unique_crossing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:05:39.556677+00:00
 -- url     : https://prove2.me/theorems/0010c9cf-e832-40a4-aaa1-055b60c232c5

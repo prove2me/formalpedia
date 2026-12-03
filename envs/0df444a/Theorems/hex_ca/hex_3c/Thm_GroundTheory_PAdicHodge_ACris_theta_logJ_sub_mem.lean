@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_3c.Thm_GroundTheory_PAdicHodge_ACris_theta_logJ_sub_mem
 -- name    : GroundTheory.PAdicHodge.ACris.theta_logJ_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T13:13:37.393999+00:00
 -- url     : https://prove2.me/theorems/ca3c9db6-c7c4-4b36-ab3b-679c703dabc1

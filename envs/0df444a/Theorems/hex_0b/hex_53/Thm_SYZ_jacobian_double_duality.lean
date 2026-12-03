@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_53.Thm_SYZ_jacobian_double_duality
 -- name    : SYZ.jacobian_double_duality
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T16:42:17.714857+00:00
 -- url     : https://prove2.me/theorems/0b533c61-8ceb-43d9-9620-8368c1e4352b

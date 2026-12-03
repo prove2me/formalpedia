@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7f.Thm_GlobalTheory_IndefiniteRowSideFullHecke_SpehProductSatake_satString_two
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.SpehProductSatake.satString_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T19:23:40.86529+00:00
 -- url     : https://prove2.me/theorems/ce7f4e32-a4c5-555c-8071-3ff1afb50db7

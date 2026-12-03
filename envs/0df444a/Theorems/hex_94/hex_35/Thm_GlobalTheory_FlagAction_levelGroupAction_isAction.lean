@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_35.Thm_GlobalTheory_FlagAction_levelGroupAction_isAction
 -- name    : GlobalTheory.FlagAction.levelGroupAction_isAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:16:29.31348+00:00
 -- url     : https://prove2.me/theorems/9435997a-3dc4-544c-a57d-a17dedfc1f62

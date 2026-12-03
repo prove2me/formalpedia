@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ba.Thm_Formalism_MainNotions_G_kaJ_le
 -- name    : Formalism.MainNotions.G.kaJ_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T15:24:25.874081+00:00
 -- url     : https://prove2.me/theorems/19ba5cb1-63e5-579c-acdc-17f39ef89a48

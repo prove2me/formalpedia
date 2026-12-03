@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c3.Thm_highest_weight_irreducible
 -- name    : highest_weight_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T03:03:18.358449+00:00
 -- url     : https://prove2.me/theorems/81c31ae9-41fb-4525-9358-f775d61f160a

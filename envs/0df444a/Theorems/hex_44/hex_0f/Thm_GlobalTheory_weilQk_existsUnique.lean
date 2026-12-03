@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0f.Thm_GlobalTheory_weilQk_existsUnique
 -- name    : GlobalTheory.weilQk_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T23:25:59.597865+00:00
 -- url     : https://prove2.me/theorems/440fc460-ccd6-4f9f-aeba-92ddb51bcbf9

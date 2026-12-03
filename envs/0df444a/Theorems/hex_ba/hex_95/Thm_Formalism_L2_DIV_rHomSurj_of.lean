@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_95.Thm_Formalism_L2_DIV_rHomSurj_of
 -- name    : Formalism.L2.DIV.rHomSurj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T10:15:26.480536+00:00
 -- url     : https://prove2.me/theorems/ba952787-d33b-5ef3-a688-5b7a738f3735

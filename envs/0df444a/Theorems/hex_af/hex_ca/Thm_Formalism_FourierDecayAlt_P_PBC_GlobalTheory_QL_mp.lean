@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ca.Thm_Formalism_FourierDecayAlt_P_PBC_GlobalTheory_QL_mp
 -- name    : Formalism.FourierDecayAlt.P.PBC.GlobalTheory.QL_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:50:26.009381+00:00
 -- url     : https://prove2.me/theorems/afca1fa5-82d9-5d85-8363-77428006f138

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4c.Thm_NeedPersuasion_Threshold_theorem_1_dichotomy
 -- name    : NeedPersuasion.Threshold.theorem_1_dichotomy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T01:04:52.236553+00:00
 -- url     : https://prove2.me/theorems/f44c88e4-f7fb-4d5b-a79b-abfdc79fe2fa

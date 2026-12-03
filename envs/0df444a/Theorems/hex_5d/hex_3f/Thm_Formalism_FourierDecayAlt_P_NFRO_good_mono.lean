@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3f.Thm_Formalism_FourierDecayAlt_P_NFRO_good_mono
 -- name    : Formalism.FourierDecayAlt.P.NFRO.good_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T05:26:54.508394+00:00
 -- url     : https://prove2.me/theorems/5d3f67e8-5af1-451a-ae96-a8012384b31c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ce.Thm_GlobalTheory_exists_isMonHom_splitTorus_of_sq_eq_bot
 -- name    : GlobalTheory.exists_isMonHom_splitTorus_of_sq_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T15:44:05.146013+00:00
 -- url     : https://prove2.me/theorems/01ce3475-65d8-4b21-af28-124d282d6f59

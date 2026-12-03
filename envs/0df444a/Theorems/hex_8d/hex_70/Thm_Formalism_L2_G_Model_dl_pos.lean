@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_70.Thm_Formalism_L2_G_Model_dl_pos
 -- name    : Formalism.L2.G.Model.dl_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:15:48.308755+00:00
 -- url     : https://prove2.me/theorems/8d70dfc4-cb75-5239-9c3a-c13768cee1c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cd.Thm_Formalism_HermitianLattices_Ext_L3_UnimodularLocalization_vd_cut_eq_zero
 -- name    : Formalism.HermitianLattices.Ext.L3.UnimodularLocalization.vd_cut_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T04:25:18.2078+00:00
 -- url     : https://prove2.me/theorems/02cd7826-bf12-450c-b106-8375960d2e60

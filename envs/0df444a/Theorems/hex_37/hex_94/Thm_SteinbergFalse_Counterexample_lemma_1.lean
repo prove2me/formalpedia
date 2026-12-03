@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_94.Thm_SteinbergFalse_Counterexample_lemma_1
 -- name    : SteinbergFalse.Counterexample.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T21:10:53.562974+00:00
 -- url     : https://prove2.me/theorems/37940f82-44ab-430b-bf4c-bfdf311da517

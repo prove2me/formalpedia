@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_51.Thm_GlobalTheory_Frames_NonzeroGenerates_pull_mul_iff
 -- name    : GlobalTheory.Frames.NonzeroGenerates.pull_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:47:46.727886+00:00
 -- url     : https://prove2.me/theorems/8251b167-96d3-543b-92df-f69cde58646d

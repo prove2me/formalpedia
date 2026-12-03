@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_1e.Thm_GroundTheory_Global_distribHaarChar_finiteAdeleRing
 -- name    : GroundTheory.Global.distribHaarChar_finiteAdeleRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T01:13:50.776384+00:00
 -- url     : https://prove2.me/theorems/a51e8bc5-8892-44f6-ae0d-05ea88b3649f

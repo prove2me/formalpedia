@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ba.Thm_CatalanHashing_Dynamic_theorem_1_3
 -- name    : CatalanHashing.Dynamic.theorem_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:06:21.307528+00:00
 -- url     : https://prove2.me/theorems/29bac013-c964-4da7-8bd8-168bdd9e332b

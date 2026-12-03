@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d7.Thm_GlobalTheory_TorsionIntegral_exists_torsion_extend
 -- name    : GlobalTheory.TorsionIntegral.exists_torsion_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T16:26:08.597234+00:00
 -- url     : https://prove2.me/theorems/56d7a974-904d-5b87-ac16-48339e5d8525

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ba.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_op_identity
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.op_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:48:15.042489+00:00
 -- url     : https://prove2.me/theorems/f5bacaa7-8671-5b26-a5c3-79fc6c3b18f1

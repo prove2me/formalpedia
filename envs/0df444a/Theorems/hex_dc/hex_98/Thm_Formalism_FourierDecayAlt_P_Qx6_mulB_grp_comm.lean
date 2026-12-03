@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_98.Thm_Formalism_FourierDecayAlt_P_Qx6_mulB_grp_comm
 -- name    : Formalism.FourierDecayAlt.P.Qx6.mulB_grp_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:57:55.996315+00:00
 -- url     : https://prove2.me/theorems/dc986e5d-0085-5cf3-8291-cbe08703d37e

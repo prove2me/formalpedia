@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_99.Thm_GlobalTheory_Amp_DegSide_side_bound
 -- name    : GlobalTheory.Amp.DegSide.side_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:47:43.126829+00:00
 -- url     : https://prove2.me/theorems/3099480a-ee59-5083-88ec-5579013a061a

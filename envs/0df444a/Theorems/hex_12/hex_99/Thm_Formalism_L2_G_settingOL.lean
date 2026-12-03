@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_99.Thm_Formalism_L2_G_settingOL
 -- name    : Formalism.L2.G.settingOL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:18:54.821377+00:00
 -- url     : https://prove2.me/theorems/12990e36-b695-5c64-9b32-58141d2b41dd

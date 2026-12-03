@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_15.hex_8a.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_PushDownOfArithIntersectionSystem
+-- name    : Development_AutomorphicSpectrum_Proofs_MetricProofs_PushDownOfArithIntersectionSystem
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-02T23:00:20.80484+00:00
+-- url     : https://prove2.me/theorems/158a1d80-a4c8-5fa2-b4e2-d7cd2ef43a26
+-- title:
+--   Push Down Of Arith Intersection System
+-- statement:
+--   Definitions and structural lemmas for Push Down Of Arith Intersection System, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/MetricProofs/PushDownOfArithIntersectionSystem.lean
+
+import Mathlib
+import Definitions.hex_39.hex_04.Def_Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded
+import Definitions.hex_59.hex_8b.Def_Development_AutomorphicSpectrum_Definitions_MetricPeriods_MetricsProjectionFormulaNef
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed
+import Definitions.hex_f8.hex_01.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement
+import Definitions.hex_4a.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt
+import Definitions.hex_f7.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_KernelsLattice
+import Definitions.hex_b0.hex_c8.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown
+import Definitions.hex_b7.hex_59.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PPushDown
+import Definitions.hex_ef.hex_0f.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PHodgeFlagArith
+import Definitions.hex_8a.hex_db.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PHodgeFlagNeZero
+import Definitions.hex_c2.hex_e3.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PHodgeFlagRatioTrdeg
+import Definitions.hex_96.hex_d4.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PHodgeFlagRatioFieldEq
+import Definitions.hex_dc.hex_72.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PHodgeFlagMinorTrdeg
+import Definitions.hex_27.hex_78.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_ProjectionFormulaOfArithSystem
+import Definitions.hex_16.hex_f4.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_GenericDegreeOfArithSystemStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.AI.I1 ReciprocityTheory.ChartRestriction.G.AI.I4
+namespace GlobalTheory.CompanionTheory.Ar.Giv
+end GlobalTheory.CompanionTheory.Ar.Giv
+
+

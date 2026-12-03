@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e2.Thm_HodgeComputer_FourPlusTwoResidual_certificate
 -- name    : HodgeComputer.FourPlusTwoResidual.certificate
--- status  : Open
+-- status  : Proved
 -- author  : @benediamond
 -- created : 2026-11-05T22:02:46.477469+00:00
 -- url     : https://prove2.me/theorems/a2e2bf50-dad9-4802-a2ec-9e0cdde364be

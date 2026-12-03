@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2f.Thm_LittleCharity_GMMS_lemma_17_b
 -- name    : LittleCharity.GMMS.lemma_17_b
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T10:19:21.504158+00:00
 -- url     : https://prove2.me/theorems/772f7a1d-d896-4b8f-a12f-856c36bd6538

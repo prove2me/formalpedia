@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_74.Thm_PI_GGConvScalarW_averaging_operator_idempotent
 -- name    : PI.GGConvScalarW.averaging_operator_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:31:40.916873+00:00
 -- url     : https://prove2.me/theorems/707416da-9abf-544f-a7dc-9aeb68b9858e

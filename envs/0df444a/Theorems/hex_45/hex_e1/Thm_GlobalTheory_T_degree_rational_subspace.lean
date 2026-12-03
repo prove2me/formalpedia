@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e1.Thm_GlobalTheory_T_degree_rational_subspace
 -- name    : GlobalTheory.T.degree_rational_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:03:46.751135+00:00
 -- url     : https://prove2.me/theorems/45e18675-d303-539d-aa19-3cc1399ade0c

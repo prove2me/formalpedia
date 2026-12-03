@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_cf.Thm_Formalism_MainNotions_SumRepresentations_parameter_of_good_is_cuspidal
 -- name    : Formalism.MainNotions.SumRepresentations.parameter_of_good_is_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T18:09:16.592207+00:00
 -- url     : https://prove2.me/theorems/0ccf1050-8305-4189-b84c-314f7bfc66d9

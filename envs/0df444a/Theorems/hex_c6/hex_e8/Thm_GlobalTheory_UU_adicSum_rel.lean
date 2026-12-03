@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e8.Thm_GlobalTheory_UU_adicSum_rel
 -- name    : GlobalTheory.UU.adicSum_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T16:32:55.614211+00:00
 -- url     : https://prove2.me/theorems/c6e8bf72-89a6-4b47-bfae-0105910abfbe

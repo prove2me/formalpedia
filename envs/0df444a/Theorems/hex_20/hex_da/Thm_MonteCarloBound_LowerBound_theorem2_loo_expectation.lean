@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_da.Thm_MonteCarloBound_LowerBound_theorem2_loo_expectation
 -- name    : MonteCarloBound.LowerBound.theorem2_loo_expectation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:30:06.365178+00:00
 -- url     : https://prove2.me/theorems/20daa2a0-fe33-4ac7-aab4-de344bd5e5e4

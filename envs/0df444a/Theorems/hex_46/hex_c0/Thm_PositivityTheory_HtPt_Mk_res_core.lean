@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c0.Thm_PositivityTheory_HtPt_Mk_res_core
 -- name    : PositivityTheory.HtPt.Mk.res_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:13:44.568447+00:00
 -- url     : https://prove2.me/theorems/46c05c9a-0be0-569b-aa5a-250328c83d77

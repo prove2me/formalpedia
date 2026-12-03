@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6b.Thm_GlobalTheory_KS_Cocycle_exists_ksCoc
 -- name    : GlobalTheory.KS.Cocycle.exists_ksCoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T16:17:36.719942+00:00
 -- url     : https://prove2.me/theorems/fd6b20fb-46b3-4f38-881d-69d2bd9f1ec3

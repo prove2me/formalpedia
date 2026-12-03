@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_41.Thm_Formalism_FourierDecayAlt_P_NFRO_radOrder0_of
 -- name    : Formalism.FourierDecayAlt.P.NFRO.radOrder0_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:47:01.38007+00:00
 -- url     : https://prove2.me/theorems/9641827f-8a1b-5efa-a896-83e4b06c0686

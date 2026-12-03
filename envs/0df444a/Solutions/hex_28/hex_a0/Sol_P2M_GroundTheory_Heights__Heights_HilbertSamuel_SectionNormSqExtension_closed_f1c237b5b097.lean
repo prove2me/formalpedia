@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_HilbertSamuel_SectionNormSqExtension_closed_f1c237b5b097
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-03T03:47:15.235151+00:00
+-- url     : https://prove2.me/submissions/c4acf96a-0e77-4d0c-bc03-7e1acf1f9172
+
+import Mathlib
+import Definitions.hex_fc.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSectionNormSqExtension
+import Definitions.hex_5a.hex_a4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PLeviLogFlat
+import Definitions.hex_a0.hex_80.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PLeviHolPerturb
+import Definitions.hex_ff.hex_55.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PLeviCompHol
+import Definitions.hex_4e.hex_a2.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PLeviFSInvariant
+import Definitions.hex_03.hex_97.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PSectionNormSqExtensionX
+import Theorems.hex_82.hex_60.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LeviCompHol_proof_ac6eb674e06f
+import Theorems.hex_90.hex_2b.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LeviFSInvariant_proof_c22be552d2d4
+import Theorems.hex_72.hex_e5.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LeviHolPerturb_proof_3ba4b9f3a36e
+import Theorems.hex_e9.hex_84.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LeviLogFlat_proof_10f8b07328e5
+import Theorems.hex_83.hex_56.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SectionNormSqExtension_proof_e8528f08945a
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.HilbertSamuel
+namespace GroundTheory.Heights₂.Heights.HilbertSamuel
+namespace SectionNormSqExtension
+theorem _root_.solution : SectionNormSqExtension.Statement :=
+  SectionNormSqExtension.proof LeviLogFlat.proof LeviHolPerturb.proof LeviCompHol.proof LeviFSInvariant.proof
+end SectionNormSqExtension
+end GroundTheory.Heights₂.Heights.HilbertSamuel

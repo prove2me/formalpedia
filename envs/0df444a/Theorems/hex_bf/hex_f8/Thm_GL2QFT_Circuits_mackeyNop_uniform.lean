@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f8.Thm_GL2QFT_Circuits_mackeyNop_uniform
 -- name    : GL2QFT.Circuits.mackeyNop_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:33.808815+00:00
 -- url     : https://prove2.me/theorems/bff87b90-39ed-455c-87c3-02831f5aac18

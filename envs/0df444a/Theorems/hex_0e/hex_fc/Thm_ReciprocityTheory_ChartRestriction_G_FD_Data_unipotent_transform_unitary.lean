@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fc.Thm_ReciprocityTheory_ChartRestriction_G_FD_Data_unipotent_transform_unitary
 -- name    : ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_transform_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:17:24.688458+00:00
 -- url     : https://prove2.me/theorems/0efc5ce3-4f31-45cc-bbf0-1237de1ee952

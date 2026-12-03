@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_5c.Thm_MarketplaceLeakage_Communication_ban_profit_is_max
 -- name    : MarketplaceLeakage.Communication.ban_profit_is_max
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:03:28.585885+00:00
 -- url     : https://prove2.me/theorems/c95c8a02-12b6-493b-b817-f877f1bb1d8d

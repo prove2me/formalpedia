@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_20.Thm_GL2QFT_Circuits_branchSourceExponent_uniform
 -- name    : GL2QFT.Circuits.branchSourceExponent_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T02:13:40.304236+00:00
 -- url     : https://prove2.me/theorems/af20da8b-6c5a-5a69-a09e-ef52e901d0f5

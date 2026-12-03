@@ -1,0 +1,33 @@
+-- Prove2me | Definitions.hex_92.hex_6f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_ExistsUnobstructed
+-- name    : Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_ExistsUnobstructed
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-02T21:33:37.085488+00:00
+-- url     : https://prove2.me/theorems/926f12f1-4560-59bd-bcba-8352c9f2b495
+-- title:
+--   Exists Unobstructed
+-- statement:
+--   Definitions and structural lemmas for Exists Unobstructed, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/ExistsUnobstructed.lean
+
+import Definitions.hex_9f.hex_c7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_ExistsSetLift
+import Definitions.hex_45.hex_f1.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_ExistsGradedLiftUnitaryLocalTame
+import Definitions.hex_39.hex_75.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_ExistsLiftD
+import Definitions.hex_19.hex_fe.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_ExistsLiftU
+import Definitions.hex_2b.hex_fa.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_ExistsSmallExtensionFactorizationOfFunctional
+import Definitions.hex_f9.hex_70.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_LiftAlongSurjectionGraded
+import Definitions.hex_3f.hex_92.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_CardDualResidueFieldEqCardOfMaximalIdealSmulEqZe
+import Definitions.hex_65.hex_44.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_GradedMatrixMulInv
+import Definitions.hex_03.hex_cd.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_UnitaryThreeDeformations_LocAtPushOfLocAt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix IsLocalRing ReciprocityTheory.Gal UpperTheory.V.U3 UpperTheory.V.Alg UpperTheory.V.UnitaryThreeInertia
+
+

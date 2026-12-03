@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_13.Thm_Formalism_L2_DIV_sd_span_bid
 -- name    : Formalism.L2.DIV.sd_span_bid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:13:04.643461+00:00
 -- url     : https://prove2.me/theorems/dc13edf4-1427-5153-97ba-4a79b81663c5

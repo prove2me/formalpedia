@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_22.Thm_GlobalTheory_Unfold_muF_lact
 -- name    : GlobalTheory.Unfold.muF_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T21:25:03.480725+00:00
 -- url     : https://prove2.me/theorems/b3229200-00c2-4ebd-867d-7d12a84ca5ac

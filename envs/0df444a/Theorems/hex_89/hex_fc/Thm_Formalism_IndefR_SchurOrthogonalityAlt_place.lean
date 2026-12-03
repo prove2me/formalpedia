@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fc.Thm_Formalism_IndefR_SchurOrthogonalityAlt_place
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:18:42.181158+00:00
 -- url     : https://prove2.me/theorems/89fc1a4d-9345-5b75-90c9-cebfb224591a

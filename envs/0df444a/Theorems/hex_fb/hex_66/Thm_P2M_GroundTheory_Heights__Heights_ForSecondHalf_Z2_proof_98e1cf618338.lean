@@ -1,0 +1,60 @@
+-- Prove2me | Theorems.hex_fb.hex_66.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_Z2_proof_98e1cf618338
+-- name    : P2M_GroundTheory_Heights__Heights_ForSecondHalf_Z2_proof_98e1cf618338
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-02T23:46:27.673917+00:00
+-- url     : https://prove2.me/theorems/fb66c8e7-d6e3-5261-a1b6-c588894059e4
+-- title:
+--   P2 M Ground Theory Heights  Heights For Second Half Z2 proof 98e1cf618338: P2 M Ground Theory Heights  Heights For Second Half Z2 proof 98e1cf618338
+-- statement:
+--   The P2 M Ground Theory Heights  Heights For Second Half Z2 proof 98e1cf618338 construction uses the P2 M Ground Theory Heights  Heights For Second Half Z2 proof 98e1cf618338 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/SemipositiveHeights/ImportsBis.lean#L19-L100
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/SemipositiveHeights/ImportsBis.lean#L19-L100
+
+import Mathlib
+import Definitions.hex_4a.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt
+import Definitions.hex_eb.hex_32.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ExistsSmallOfArVolPPos
+import Definitions.hex_75.hex_e0.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PTopConstantTwist
+import Definitions.hex_72.hex_7a.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBirationalModelExists
+import Definitions.hex_4f.hex_34.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSmallSectionPointHeight
+import Definitions.hex_33.hex_cd.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSectionOrderAtPoint
+import Definitions.hex_db.hex_20.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PCurvePointsFinite
+import Definitions.hex_7f.hex_1f.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNefOnGenericOfSemipos
+import Definitions.hex_97.hex_a6.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_ImportsBis
+import Theorems.hex_dd.hex_36.Thm_P2M_GroundTheory_Heights__Heights_ConeTrdeg_proof_69ca55d428ae
+import Theorems.hex_82.hex_08.Thm_P2M_GroundTheory_Heights__Heights_CoordConeArithVar_proof_c88814975c4f
+import Theorems.hex_b0.hex_a2.Thm_P2M_GroundTheory_Heights__Heights_HeightAsIntersection_proof_9d47be4786fd
+import Theorems.hex_99.hex_12.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_BirationalModelExists_proof_cbc4c0b8ad90
+import Theorems.hex_27.hex_91.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_CurvePointsFinite_proof_1a53106a6849
+import Theorems.hex_68.hex_7b.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LatticeWithoutBigness_proof_659440c71541
+import Theorems.hex_2a.hex_fe.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LocalRep_proof_3326d405f9e2
+import Theorems.hex_01.hex_a5.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_NefOnGenericOfSemipos_proof_a7229eba716d
+import Theorems.hex_5e.hex_a7.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SectionOrderAtPoint_proof_9e1d62452371
+import Theorems.hex_e0.hex_52.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SmallSectionPointHeight_proof_87ad698f8998
+import Theorems.hex_e2.hex_e7.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_TopConstantTwist_proof_a1c9cf0d204c
+import Theorems.hex_77.hex_cd.Thm_P2M_GroundTheory_Heights__Heights_Inter_R1_proof_5e729333b915
+import Theorems.hex_bc.hex_7c.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityAdditive_proof_017e746c1ac6
+import Theorems.hex_2f.hex_46.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityIndependence_proof_efef31d39b61
+import Theorems.hex_e0.hex_43.Thm_P2M_GroundTheory_Heights__Heights_Inter_SpecIntHeightFormula_proof_48f03df5f831
+import Theorems.hex_94.hex_36.Thm_P2M_GroundTheory_Heights__Heights_PtsIntegralZeroLowerNE_proof_865dae93a4ea
+import Theorems.hex_ac.hex_49.Thm_P2M_GroundTheory_Heights__Heights_Telescope_proof_1fa19b0518b8
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.ForSecondHalf
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry ReciprocityTheory.ChartRestriction.G.AI.I2 Filter Topology
+open GroundTheory.Heights₂.Heights.HilbertSamuel GroundTheory.Heights₂.Heights.HilbertSamuel.LatticeWithoutBigness
+noncomputable section
+
+theorem P2M_GroundTheory_Heights__Heights_ForSecondHalf_Z2_proof_98e1cf618338 (hMo : MoriwakiBigStatement) : SuccessiveMinimaUpperBound := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«ForSecondHalf».«Z2».«proof» := P2M_GroundTheory_Heights__Heights_ForSecondHalf_Z2_proof_98e1cf618338

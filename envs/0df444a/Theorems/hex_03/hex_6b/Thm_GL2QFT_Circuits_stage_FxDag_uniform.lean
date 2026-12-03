@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6b.Thm_GL2QFT_Circuits_stage_FxDag_uniform
 -- name    : GL2QFT.Circuits.stage_FxDag_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:41.278972+00:00
 -- url     : https://prove2.me/theorems/036b2bd5-6d54-49b6-aeaf-dfd905809ebe

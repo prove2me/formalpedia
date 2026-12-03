@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ca.Thm_PI_UnitaryGroupMassFormula_InHHClassFin_frameGram
 -- name    : PI.UnitaryGroupMassFormula.InHHClassFin.frameGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T05:39:47.12697+00:00
 -- url     : https://prove2.me/theorems/e6ca5f7e-1409-4350-b981-d1a17a19585d

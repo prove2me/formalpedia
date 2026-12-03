@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1a.Thm_Formalism_FourierDecayAlt_P_density_lemma_of_slice_data
 -- name    : Formalism.FourierDecayAlt.P.density_lemma_of_slice_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:27:00.574586+00:00
 -- url     : https://prove2.me/theorems/971a0ff9-588e-514e-8643-41d64e2b1a6d

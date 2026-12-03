@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_02.Thm_Formalism_L2_G_Cmp_actX_map
 -- name    : Formalism.L2.G.Cmp.actX_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T10:54:07.02179+00:00
 -- url     : https://prove2.me/theorems/570275fa-8a21-55b6-b272-7a344071f019

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b1.Thm_GlobalTheory_UU_lbIso_pw_pull_pow_local
 -- name    : GlobalTheory.UU.lbIso_pw_pull_pow_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T15:08:51.652883+00:00
 -- url     : https://prove2.me/theorems/10b16c17-6c3d-43c8-a566-0145ddfaf4c0

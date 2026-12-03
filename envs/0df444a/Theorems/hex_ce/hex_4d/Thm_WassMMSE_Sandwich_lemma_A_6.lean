@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4d.Thm_WassMMSE_Sandwich_lemma_A_6
 -- name    : WassMMSE.Sandwich.lemma_A_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:21:25.965663+00:00
 -- url     : https://prove2.me/theorems/ce4d9696-1b4c-4b7c-baac-6c053f93e34f

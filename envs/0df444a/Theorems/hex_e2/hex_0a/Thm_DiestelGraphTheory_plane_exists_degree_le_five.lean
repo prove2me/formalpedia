@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0a.Thm_DiestelGraphTheory_plane_exists_degree_le_five
 -- name    : DiestelGraphTheory.plane_exists_degree_le_five
--- status  : Open
+-- status  : Proved
 -- author  : @tiago duque marques
 -- created : 2026-11-18T11:37:44.579502+00:00
 -- url     : https://prove2.me/theorems/e20a28b5-66d7-4aeb-9e2a-76859b648b93

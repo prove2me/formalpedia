@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ea.Thm_GlobalTheory_SemiRigid_family_square_eq_one
 -- name    : GlobalTheory.SemiRigid.family_square_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T15:28:45.435509+00:00
 -- url     : https://prove2.me/theorems/dbeaac22-77e4-49e2-be8c-71b159dab32e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_de.Thm_GlobalTheory_SS_PowLocus_card_torsion_powLocus_le
 -- name    : GlobalTheory.SS.PowLocus.card_torsion_powLocus_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:38:07.952785+00:00
 -- url     : https://prove2.me/theorems/52dec4d9-955a-4d65-9421-877a588027fb

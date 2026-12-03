@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_58.Thm_UnaryParityLifting_Exact_Supplement_endpoint_identity
 -- name    : UnaryParityLifting.Exact.Supplement.endpoint_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:50:18.78774+00:00
 -- url     : https://prove2.me/theorems/5f58fb8e-4ae6-4ce7-b53f-c1333bbdb3d2

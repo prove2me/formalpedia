@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_37.Thm_Formalism_L2_NG_AutRep_iso_equivalence
 -- name    : Formalism.L2.NG.AutRep.iso_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:40:31.970745+00:00
 -- url     : https://prove2.me/theorems/473742d8-5a29-5e73-a6be-15f0ec8c9022

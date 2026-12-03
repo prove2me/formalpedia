@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5e.Thm_Formalism_FourierDecayAlt_P_NFx4_diagonal_monomial_vanish
 -- name    : Formalism.FourierDecayAlt.P.NFx4.diagonal_monomial_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T05:24:53.803922+00:00
 -- url     : https://prove2.me/theorems/475e9001-9daa-448c-801f-66016f74c5c9

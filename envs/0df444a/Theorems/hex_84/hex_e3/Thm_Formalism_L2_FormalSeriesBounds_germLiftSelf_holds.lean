@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e3.Thm_Formalism_L2_FormalSeriesBounds_germLiftSelf_holds
 -- name    : Formalism.L2.FormalSeriesBounds.germLiftSelf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:45:01.733118+00:00
 -- url     : https://prove2.me/theorems/84e3c6f8-b8c3-5329-af69-a70d801eb5f4

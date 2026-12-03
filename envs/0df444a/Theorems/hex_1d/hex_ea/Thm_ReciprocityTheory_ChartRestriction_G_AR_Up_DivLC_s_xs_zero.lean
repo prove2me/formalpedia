@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ea.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_DivLC_s_xs_zero
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T23:56:05.828658+00:00
 -- url     : https://prove2.me/theorems/1dea152b-e935-407a-b56e-09bd871fa901

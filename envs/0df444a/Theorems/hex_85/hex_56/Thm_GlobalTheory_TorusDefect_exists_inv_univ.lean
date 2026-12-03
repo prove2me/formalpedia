@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_56.Thm_GlobalTheory_TorusDefect_exists_inv_univ
 -- name    : GlobalTheory.TorusDefect.exists_inv_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T15:42:49.060101+00:00
 -- url     : https://prove2.me/theorems/85569f48-33c5-4537-96d3-fe4f6831bb10

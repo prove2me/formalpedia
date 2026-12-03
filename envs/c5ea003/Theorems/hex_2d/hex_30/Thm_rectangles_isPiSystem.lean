@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_30.Thm_rectangles_isPiSystem
 -- name    : rectangles_isPiSystem
--- status  : Open
+-- status  : Proved
 -- author  : @timmy
 -- created : 2026-12-01T16:16:13.07032+00:00
 -- url     : https://prove2.me/theorems/2d301103-8152-5570-b3b3-ab82d7fc24d2

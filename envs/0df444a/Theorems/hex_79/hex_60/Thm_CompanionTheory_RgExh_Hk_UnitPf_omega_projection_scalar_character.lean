@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_60.Thm_CompanionTheory_RgExh_Hk_UnitPf_omega_projection_scalar_character
 -- name    : CompanionTheory.RgExh.Hk.UnitPf.omega_projection_scalar_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:29:58.630426+00:00
 -- url     : https://prove2.me/theorems/7960bf9f-4ea6-56bb-acf0-172da1a50de9

@@ -344,7 +344,7 @@
 {"parent": "UnaryParityLifting.Exact.Supplement.coefficient_lower_bound", "child": "UnaryParityLifting_Exact_Supplement_generalSA", "via": ["statement"]}
 {"parent": "UnaryParityLifting.Exact.Supplement.coefficient_lower_bound", "child": "UnaryParityLifting_Exact_Supplement_resolution", "via": ["statement"]}
 {"parent": "UnaryParityLifting.Exact.Supplement.coefficient_lower_bound", "child": "UnaryParityLifting_Exact_Supplement_sinkDAG", "via": ["statement"]}
-{"parent": "UnaryParityLifting.Exact.Supplement.endpoint_identity", "child": "UnaryParityLifting_Exact_Supplement_reversible", "via": ["statement"]}
+{"parent": "UnaryParityLifting.Exact.Supplement.endpoint_identity", "child": "UnaryParityLifting_Exact_Supplement_reversible", "via": ["solution", "statement"]}
 {"parent": "UnaryParityLifting.Exact.Supplement.incomparability", "child": "UnaryParityLifting_Exact_Supplement_resolution", "via": ["statement"]}
 {"parent": "UnaryParityLifting.Exact.Supplement.incomparability", "child": "UnaryParityLifting_Exact_Supplement_sinkDAG", "via": ["statement"]}
 {"parent": "UnaryParityLifting.Exact.Supplement.incomparability", "child": "UnaryParityLifting_Exact_Supplement_tseitin", "via": ["statement"]}
@@ -14160,9 +14160,9 @@
 {"parent": "VWZClique_NativeProjectionContract", "child": "VWZClique_Operators", "via": ["statement"]}
 {"parent": "VWZClique_NativeProjectionContract", "child": "VWZClique_Weighted", "via": ["statement"]}
 {"parent": "VWZClique_Weighted", "child": "OAI_MatrixMultiplication_Arithmetic_omega", "via": ["statement"]}
-{"parent": "VaccineAMC.Framework.accounting_6", "child": "VaccineAMC_Framework_Model", "via": ["statement"]}
+{"parent": "VaccineAMC.Framework.accounting_6", "child": "VaccineAMC_Framework_Model", "via": ["solution", "statement"]}
 {"parent": "VaccineAMC.Framework.full_capacity", "child": "VaccineAMC_Framework_Model", "via": ["statement"]}
-{"parent": "VaccineAMC.Framework.joint_surplus_7", "child": "VaccineAMC_Framework_Model", "via": ["statement"]}
+{"parent": "VaccineAMC.Framework.joint_surplus_7", "child": "VaccineAMC_Framework_Model", "via": ["solution", "statement"]}
 {"parent": "VaccineAMC.Framework.lemma_1", "child": "VaccineAMC_Framework_Model", "via": ["statement"]}
 {"parent": "VaccineAMC.Framework.profit_8", "child": "VaccineAMC_Framework_Model", "via": ["statement"]}
 {"parent": "VaccineAMC.Framework.proposition_1", "child": "VaccineAMC_Framework_Model", "via": ["statement"]}
@@ -40068,10 +40068,10 @@
 {"parent": "WaitFreeTasks.Characterization.decision_map_carried", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["statement"]}
 {"parent": "WaitFreeTasks.Characterization.dimension_bound", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["statement"]}
 {"parent": "WaitFreeTasks.Characterization.final_sperner", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["statement"]}
-{"parent": "WaitFreeTasks.Characterization.initial_sperner", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["statement"]}
+{"parent": "WaitFreeTasks.Characterization.initial_sperner", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["solution", "statement"]}
 {"parent": "WaitFreeTasks.Characterization.map_implies_algorithm", "child": "WaitFreeTasks_Characterization_SharedMemory", "via": ["statement"]}
-{"parent": "WaitFreeTasks.Characterization.original_colors", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["statement"]}
-{"parent": "WaitFreeTasks.Characterization.preimage_subcomplexes", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["statement"]}
+{"parent": "WaitFreeTasks.Characterization.original_colors", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["solution", "statement"]}
+{"parent": "WaitFreeTasks.Characterization.preimage_subcomplexes", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["solution", "statement"]}
 {"parent": "WaitFreeTasks.Characterization.proper_iff_no_shallow", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["statement"]}
 {"parent": "WaitFreeTasks.Characterization.proper_refinement", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["statement"]}
 {"parent": "WaitFreeTasks.Characterization.refinement_invariants", "child": "WaitFreeTasks_Characterization_Refinement", "via": ["statement"]}
@@ -40622,13 +40622,13 @@
 {"parent": "WassFSG_Lip_Setting", "child": "RWPI_SqrtLasso_transportCost", "via": ["statement"]}
 {"parent": "WassFSG_Lip_Setting", "child": "WassFSG_Conc_Setting", "via": ["statement"]}
 {"parent": "WassInvCov.Shrinkage.eq_17", "child": "WassInvCov_Shrinkage_Setting", "via": ["solution", "statement"]}
-{"parent": "WassInvCov.Shrinkage.pd_case_optimal_in_6", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
+{"parent": "WassInvCov.Shrinkage.pd_case_optimal_in_6", "child": "WassInvCov_Shrinkage_Setting", "via": ["solution", "statement"]}
 {"parent": "WassInvCov.Shrinkage.phi16b_unique_root", "child": "WassInvCov_Shrinkage_Setting", "via": ["solution", "statement"]}
 {"parent": "WassInvCov.Shrinkage.proposition_2_8", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
 {"parent": "WassInvCov.Shrinkage.rho_sq_gamma_sq_eq_sum", "child": "WassInvCov_Shrinkage_Setting", "via": ["solution", "statement"]}
 {"parent": "WassInvCov.Shrinkage.theorem_2_6", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
 {"parent": "WassInvCov.Shrinkage.theorem_3_1", "child": "WassInvCov_Shrinkage_Setting", "via": ["solution", "statement"]}
-{"parent": "WassInvCov.Shrinkage.worstCaseExp_eq_covariance_sup", "child": "WassInvCov_Shrinkage_Setting", "via": ["statement"]}
+{"parent": "WassInvCov.Shrinkage.worstCaseExp_eq_covariance_sup", "child": "WassInvCov_Shrinkage_Setting", "via": ["solution", "statement"]}
 {"parent": "WassInvCov_Shrinkage_Setting", "child": "WassMMSE_Sandwich_Programs", "via": ["statement"]}
 {"parent": "WassInvCov_Shrinkage_Setting", "child": "WassersteinDRO_Gelbrich_psdSqrt", "via": ["statement"]}
 {"parent": "WassInvCov_Shrinkage_Setting", "child": "WassersteinDRO_Gelbrich_wassersteinDistance", "via": ["statement"]}
@@ -40672,15 +40672,15 @@
 {"parent": "WassKF_Reform_maximinValue", "child": "WassKF_Reform_expectedLoss", "via": ["statement"]}
 {"parent": "WassKF_Reform_minimaxValue", "child": "WassKF_Reform_GaussianBall", "via": ["statement"]}
 {"parent": "WassKF_Reform_minimaxValue", "child": "WassKF_Reform_expectedLoss", "via": ["statement"]}
-{"parent": "WassMMSE.FW.beta_le_betaBar", "child": "WassMMSE_FW_Setting", "via": ["statement"]}
-{"parent": "WassMMSE.FW.eq_6_10", "child": "WassMMSE_FW_Setting", "via": ["statement"]}
-{"parent": "WassMMSE.FW.eq_6_11", "child": "WassMMSE_FW_Setting", "via": ["statement"]}
-{"parent": "WassMMSE.FW.eq_6_12", "child": "WassMMSE_FW_Setting", "via": ["statement"]}
-{"parent": "WassMMSE.FW.eq_6_8", "child": "WassMMSE_FW_Setting", "via": ["statement"]}
-{"parent": "WassMMSE.FW.eq_6_9", "child": "WassMMSE_FW_Setting", "via": ["statement"]}
-{"parent": "WassMMSE.FW.inner_loop_terminates", "child": "WassMMSE_FW_Setting", "via": ["statement"]}
-{"parent": "WassMMSE.FW.lemma_6_3_i", "child": "WassMMSE_FW_Setting", "via": ["statement"]}
-{"parent": "WassMMSE.FW.lemma_6_3_ii", "child": "WassMMSE_FW_Setting", "via": ["statement"]}
+{"parent": "WassMMSE.FW.beta_le_betaBar", "child": "WassMMSE_FW_Setting", "via": ["solution", "statement"]}
+{"parent": "WassMMSE.FW.eq_6_10", "child": "WassMMSE_FW_Setting", "via": ["solution", "statement"]}
+{"parent": "WassMMSE.FW.eq_6_11", "child": "WassMMSE_FW_Setting", "via": ["solution", "statement"]}
+{"parent": "WassMMSE.FW.eq_6_12", "child": "WassMMSE_FW_Setting", "via": ["solution", "statement"]}
+{"parent": "WassMMSE.FW.eq_6_8", "child": "WassMMSE_FW_Setting", "via": ["solution", "statement"]}
+{"parent": "WassMMSE.FW.eq_6_9", "child": "WassMMSE_FW_Setting", "via": ["solution", "statement"]}
+{"parent": "WassMMSE.FW.inner_loop_terminates", "child": "WassMMSE_FW_Setting", "via": ["solution", "statement"]}
+{"parent": "WassMMSE.FW.lemma_6_3_i", "child": "WassMMSE_FW_Setting", "via": ["solution", "statement"]}
+{"parent": "WassMMSE.FW.lemma_6_3_ii", "child": "WassMMSE_FW_Setting", "via": ["solution", "statement"]}
 {"parent": "WassMMSE.FW.theorem_6_2", "child": "WassMMSE_FW_Setting", "via": ["solution", "statement"]}
 {"parent": "WassMMSE.Sandwich.eq_3_5", "child": "WassMMSE_Sandwich_Setting", "via": ["statement"]}
 {"parent": "WassMMSE.Sandwich.eq_3_8", "child": "WassMMSE_Sandwich_Programs", "via": ["statement"]}

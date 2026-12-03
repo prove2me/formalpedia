@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_bd.Thm_Formalism_MainNotions_G_CountingStatementReduction_RES_eval
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.RES_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T15:31:02.623695+00:00
 -- url     : https://prove2.me/theorems/5cbdaa91-abf0-5616-b499-aa5d30a407ac

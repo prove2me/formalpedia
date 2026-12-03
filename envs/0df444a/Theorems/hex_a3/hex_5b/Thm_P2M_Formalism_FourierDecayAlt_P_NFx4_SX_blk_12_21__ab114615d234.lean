@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5b.Thm_P2M_Formalism_FourierDecayAlt_P_NFx4_SX_blk_12_21__ab114615d234
 -- name    : P2M_Formalism_FourierDecayAlt_P_NFx4_SX_blk_12_21__ab114615d234
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:57:31.841307+00:00
 -- url     : https://prove2.me/theorems/a35b3367-432d-5fd3-a53c-7a566bcb5a08

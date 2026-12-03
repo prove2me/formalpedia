@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7f.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IL_dens_cont
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IL.dens_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:21:07.298158+00:00
 -- url     : https://prove2.me/theorems/8b7f8a7f-13f8-5f09-9934-11c859d76a6f

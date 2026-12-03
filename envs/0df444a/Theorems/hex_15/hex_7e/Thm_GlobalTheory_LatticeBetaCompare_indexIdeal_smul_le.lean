@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7e.Thm_GlobalTheory_LatticeBetaCompare_indexIdeal_smul_le
 -- name    : GlobalTheory.LatticeBetaCompare.indexIdeal_smul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T17:30:05.582161+00:00
 -- url     : https://prove2.me/theorems/157ec51e-18e2-42bf-b152-f662a110323d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_93.Thm_Formalism_FourierDecayAlt_P_normal_form_order_zero_of_parts
 -- name    : Formalism.FourierDecayAlt.P.normal_form_order_zero_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:41:22.064952+00:00
 -- url     : https://prove2.me/theorems/f593d79f-b562-5799-a168-588534123c57

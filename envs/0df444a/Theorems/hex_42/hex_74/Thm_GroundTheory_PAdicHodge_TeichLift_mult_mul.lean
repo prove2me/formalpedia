@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_74.Thm_GroundTheory_PAdicHodge_TeichLift_mult_mul
 -- name    : GroundTheory.PAdicHodge.TeichLift.mult_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:24:59.739565+00:00
 -- url     : https://prove2.me/theorems/4274bf62-f54a-5686-8e1c-967b418baa33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_3b.Thm_PI_LevelKSplit_W_NCH_heisenberg_parabolic
 -- name    : PI.LevelKSplit.W.NCH.heisenberg_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:32:20.998894+00:00
 -- url     : https://prove2.me/theorems/ee3b2c3c-6d50-518c-8a2c-fc4f35d02fb6

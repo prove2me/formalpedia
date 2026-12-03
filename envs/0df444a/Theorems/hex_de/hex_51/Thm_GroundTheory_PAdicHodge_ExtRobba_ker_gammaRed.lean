@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_51.Thm_GroundTheory_PAdicHodge_ExtRobba_ker_gammaRed
 -- name    : GroundTheory.PAdicHodge.ExtRobba.ker_gammaRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:32:47.29509+00:00
 -- url     : https://prove2.me/theorems/de51f16d-6ef5-4966-898b-f7528020346a

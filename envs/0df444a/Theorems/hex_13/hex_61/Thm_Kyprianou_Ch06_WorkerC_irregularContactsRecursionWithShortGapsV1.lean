@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_61.Thm_Kyprianou_Ch06_WorkerC_irregularContactsRecursionWithShortGapsV1
 -- name    : Kyprianou.Ch06.WorkerC.irregularContactsRecursionWithShortGapsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T05:13:04.611084+00:00
 -- url     : https://prove2.me/theorems/1361d00e-c0ac-5c32-ae94-4f026543baf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_00.Thm_SheetDecomposition_moebVol
 -- name    : SheetDecomposition.moebVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:22:53.250156+00:00
 -- url     : https://prove2.me/theorems/eb007c65-bea7-5c7c-adfc-037c6c97997f

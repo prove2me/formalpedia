@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_af.Thm_OnlineCombOpt_Exp2LB_lemma_3
 -- name    : OnlineCombOpt.Exp2LB.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T16:02:12.210916+00:00
 -- url     : https://prove2.me/theorems/b3afc9f7-37ea-47a2-ac39-6d2684b5329c

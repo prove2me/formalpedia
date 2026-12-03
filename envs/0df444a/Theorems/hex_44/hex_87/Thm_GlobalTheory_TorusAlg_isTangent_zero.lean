@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_87.Thm_GlobalTheory_TorusAlg_isTangent_zero
 -- name    : GlobalTheory.TorusAlg.isTangent_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T17:21:26.214671+00:00
 -- url     : https://prove2.me/theorems/44875cd2-20a1-4bfa-903f-d3bf60ee2f1f

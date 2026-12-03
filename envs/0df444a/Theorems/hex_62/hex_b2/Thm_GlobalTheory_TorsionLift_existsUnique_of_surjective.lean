@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b2.Thm_GlobalTheory_TorsionLift_existsUnique_of_surjective
 -- name    : GlobalTheory.TorsionLift.existsUnique_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T00:03:42.568394+00:00
 -- url     : https://prove2.me/theorems/62b23693-b65f-4a03-8e2c-1ef99ecc6315

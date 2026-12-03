@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bb.Thm_StandardModelGauge_curvature_covariant_under_constant_gauge_transform
 -- name    : StandardModelGauge.curvature_covariant_under_constant_gauge_transform
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T03:43:59.85259+00:00
 -- url     : https://prove2.me/theorems/debb7bcb-3edc-4e5f-987b-929777922c14

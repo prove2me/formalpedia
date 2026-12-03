@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a9.Thm_ConstDepthUnitary_fHat_wSamp
 -- name    : ConstDepthUnitary.fHat_wSamp
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:47:43.831296+00:00
 -- url     : https://prove2.me/theorems/66a9da22-fc86-4b3a-aa5d-4e906f5f8c27

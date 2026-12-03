@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_Num_GeoModel_geoFun_toA_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.GeoModel.geoFun_toA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T10:58:19.153688+00:00
 -- url     : https://prove2.me/theorems/7f5359a9-7991-5380-bc45-2d0bb80f01fc

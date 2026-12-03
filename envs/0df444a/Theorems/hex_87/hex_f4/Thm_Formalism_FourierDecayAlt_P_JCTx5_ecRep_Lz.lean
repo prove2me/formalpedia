@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f4.Thm_Formalism_FourierDecayAlt_P_JCTx5_ecRep_Lz
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.ecRep_Lz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:46:56.692766+00:00
 -- url     : https://prove2.me/theorems/87f47ebe-4219-5544-b9e0-42b762ee9795

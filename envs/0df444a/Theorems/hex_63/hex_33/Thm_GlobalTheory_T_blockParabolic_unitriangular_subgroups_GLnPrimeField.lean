@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_33.Thm_GlobalTheory_T_blockParabolic_unitriangular_subgroups_GLnPrimeField
 -- name    : GlobalTheory.T.blockParabolic_unitriangular_subgroups_GLnPrimeField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T19:23:27.130292+00:00
 -- url     : https://prove2.me/theorems/63338b37-4374-5c79-879b-6461ba6dc44a

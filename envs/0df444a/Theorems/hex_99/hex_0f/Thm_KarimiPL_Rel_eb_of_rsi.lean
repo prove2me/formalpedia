@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0f.Thm_KarimiPL_Rel_eb_of_rsi
 -- name    : KarimiPL.Rel.eb_of_rsi
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T01:41:58.026626+00:00
 -- url     : https://prove2.me/theorems/990f89d7-4f9b-4be3-9f64-55417df40372

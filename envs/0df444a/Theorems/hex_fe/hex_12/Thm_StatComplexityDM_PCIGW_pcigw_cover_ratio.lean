@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_12.Thm_StatComplexityDM_PCIGW_pcigw_cover_ratio
 -- name    : StatComplexityDM.PCIGW.pcigw_cover_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T22:13:43.459984+00:00
 -- url     : https://prove2.me/theorems/fe1203d2-28f5-46fa-804f-236e4efd202b

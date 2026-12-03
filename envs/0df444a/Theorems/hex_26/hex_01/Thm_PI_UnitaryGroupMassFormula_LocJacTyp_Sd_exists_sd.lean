@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_01.Thm_PI_UnitaryGroupMassFormula_LocJacTyp_Sd_exists_sd
 -- name    : PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:27:44.006891+00:00
 -- url     : https://prove2.me/theorems/2601c97f-5651-4bbe-b1fa-753efafdbcfa

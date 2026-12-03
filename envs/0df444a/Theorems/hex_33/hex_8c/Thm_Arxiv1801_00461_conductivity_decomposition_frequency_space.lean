@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_8c.Thm_Arxiv1801_00461_conductivity_decomposition_frequency_space
 -- name    : Arxiv1801_00461.conductivity_decomposition_frequency_space
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:09:35.394289+00:00
 -- url     : https://prove2.me/theorems/338c983d-7836-4d4c-bb53-06ce9aeda891

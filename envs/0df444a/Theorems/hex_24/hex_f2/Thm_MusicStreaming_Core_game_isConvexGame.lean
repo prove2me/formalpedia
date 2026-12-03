@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f2.Thm_MusicStreaming_Core_game_isConvexGame
 -- name    : MusicStreaming.Core.game_isConvexGame
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:07:31.377274+00:00
 -- url     : https://prove2.me/theorems/24f299b9-6bb5-4fa5-95d6-78118e3e815b

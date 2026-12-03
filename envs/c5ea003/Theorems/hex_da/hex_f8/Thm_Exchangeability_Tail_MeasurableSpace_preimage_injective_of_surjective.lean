@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f8.Thm_Exchangeability_Tail_MeasurableSpace_preimage_injective_of_surjective
 -- name    : Exchangeability.Tail.MeasurableSpace.preimage_injective_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @timmy
 -- created : 2026-12-01T16:16:08.073156+00:00
 -- url     : https://prove2.me/theorems/daf8d45f-7208-5129-85b9-fd879215ed71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_06.Thm_GroundTheory_Automorphic_Reduction_exists_reduced_of
 -- name    : GroundTheory.Automorphic.Reduction.exists_reduced_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T05:10:54.401946+00:00
 -- url     : https://prove2.me/theorems/33068b49-276b-431c-b965-986b777c1a98

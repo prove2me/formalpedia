@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_08.Thm_NonsmoothLojasiewicz_Continuous_crit_eq_slope_preimage_zero
 -- name    : NonsmoothLojasiewicz.Continuous.crit_eq_slope_preimage_zero
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T09:14:46.251361+00:00
 -- url     : https://prove2.me/theorems/ba086110-8df5-48da-84a2-070b49e0add6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_89.Thm_KarimiPL_Rel_pl_of_eb
 -- name    : KarimiPL.Rel.pl_of_eb
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T01:42:21.290974+00:00
 -- url     : https://prove2.me/theorems/75897e7d-bbc5-462d-9fc1-d361d99f33c4

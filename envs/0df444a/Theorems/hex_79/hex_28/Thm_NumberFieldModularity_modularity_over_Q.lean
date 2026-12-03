@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_28.Thm_NumberFieldModularity_modularity_over_Q
 -- name    : NumberFieldModularity.modularity_over_Q
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-11-26T21:05:57.193152+00:00
 -- url     : https://prove2.me/theorems/79289f12-47e2-5643-ad64-664a2db412b1

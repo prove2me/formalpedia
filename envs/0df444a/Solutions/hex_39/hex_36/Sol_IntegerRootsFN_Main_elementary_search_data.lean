@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for IntegerRootsFN.Main.elementary_search_data
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:47:59.800959+00:00
 -- url     : https://prove2.me/submissions/3b65984d-9acb-4b66-9474-a033e5a037b5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_c7.hex_a0.Def_IntegerRootsFN_Main_Binary

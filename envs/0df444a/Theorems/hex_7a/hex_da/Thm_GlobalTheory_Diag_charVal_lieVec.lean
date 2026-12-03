@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_da.Thm_GlobalTheory_Diag_charVal_lieVec
 -- name    : GlobalTheory.Diag.charVal_lieVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T15:27:25.07379+00:00
 -- url     : https://prove2.me/theorems/7adad53f-dbf9-4f4d-8830-4a31ae38b801

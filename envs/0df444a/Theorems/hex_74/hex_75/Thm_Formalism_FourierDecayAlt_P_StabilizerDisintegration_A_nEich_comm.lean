@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_75.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_A_nEich_comm
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.A.nEich_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:35:09.68841+00:00
 -- url     : https://prove2.me/theorems/7475de0a-45b1-51cd-b53e-c7945f32c407

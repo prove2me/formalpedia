@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b3.Thm_BipartiteVRM_Competitive_Supplement_lemma_5_2
 -- name    : BipartiteVRM.Competitive.Supplement.lemma_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:29:33.949786+00:00
 -- url     : https://prove2.me/theorems/7eb390f9-24cc-4059-a16f-5e3771d0771f

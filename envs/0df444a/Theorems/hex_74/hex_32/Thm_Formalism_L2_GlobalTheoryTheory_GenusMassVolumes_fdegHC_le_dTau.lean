@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_32.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_fdegHC_le_dTau
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.fdegHC_le_dTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T12:45:19.556587+00:00
 -- url     : https://prove2.me/theorems/74320ead-ac35-53ca-b1cd-476c0ee091b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4e.Thm_GlobalTheory_CompanionTheory_Ar_Num_TopLink_link_monomial
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.TopLink.link_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T10:48:17.616374+00:00
 -- url     : https://prove2.me/theorems/134e93ff-12be-46ae-874d-643234e104ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_da.Thm_GlobalTheory_T_zeta_mem_pow_inv_phiModule_lattice
 -- name    : GlobalTheory.T.zeta_mem_pow_inv_phiModule_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T06:53:25.380289+00:00
 -- url     : https://prove2.me/theorems/5fdac89a-68b5-55dc-b4c5-0b3b8cfdf90b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_02.Thm_GlobalTheory_CompanionTheory_Ar_LieModel_htLat_eq_htOmK
 -- name    : GlobalTheory.CompanionTheory.Ar.LieModel.htLat_eq_htOmK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:08:58.908269+00:00
 -- url     : https://prove2.me/theorems/5d021410-a424-5db2-afad-85d20d08bd04

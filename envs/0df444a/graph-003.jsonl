@@ -21481,14 +21481,14 @@
 {"parent": "CSOffTheGrid.system_matrix_bounds", "child": "CSOffTheGrid_Basic", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.claim_4_2", "child": "CSPIdealMem_RowsAP", "via": ["statement"]}
 {"parent": "CSPIdealMem.lemma_2_1", "child": "CSPIdealMem_GenIdeal", "via": ["statement"]}
-{"parent": "CSPIdealMem.lemma_3_1", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
+{"parent": "CSPIdealMem.lemma_3_1", "child": "CSPIdealMem_Indicator", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.lemma_3_2", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
 {"parent": "CSPIdealMem.lemma_3_3", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
 {"parent": "CSPIdealMem.lemma_3_4", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
 {"parent": "CSPIdealMem.lemma_4_1", "child": "CSPIdealMem_RowsAP", "via": ["statement"]}
-{"parent": "CSPIdealMem.lemma_5_1", "child": "CSPIdealMem_EvalSpace", "via": ["statement"]}
-{"parent": "CSPIdealMem.lemma_5_3", "child": "CSPIdealMem_Polymorphism", "via": ["statement"]}
-{"parent": "CSPIdealMem.lemma_5_5", "child": "CSPIdealMem_Polymorphism", "via": ["statement"]}
+{"parent": "CSPIdealMem.lemma_5_1", "child": "CSPIdealMem_EvalSpace", "via": ["solution", "statement"]}
+{"parent": "CSPIdealMem.lemma_5_3", "child": "CSPIdealMem_Polymorphism", "via": ["solution", "statement"]}
+{"parent": "CSPIdealMem.lemma_5_5", "child": "CSPIdealMem_Polymorphism", "via": ["solution", "statement"]}
 {"parent": "CSPIdealMem.theorem_2_2", "child": "CSPIdealMem_Polymorphism", "via": ["statement"]}
 {"parent": "CSPIdealMem.theorem_3_5", "child": "CSPIdealMem_EvalSpace", "via": ["statement"]}
 {"parent": "CSPIdealMem.theorem_3_5", "child": "CSPIdealMem_Indicator", "via": ["statement"]}
@@ -21502,11 +21502,11 @@
 {"parent": "CSPIdealMem_Supplement_Kappa", "child": "CSPIdealMem_EvalSpace", "via": ["statement"]}
 {"parent": "CSPSubsample.Supplement.theorem_6_1", "child": "CSPSubsample_Supplement_FreeGame", "via": ["statement"]}
 {"parent": "CSPSubsample.Supplement.theorem_6_1", "child": "CSPSubsample_Supplement_subgameValue", "via": ["statement"]}
-{"parent": "CSPSubsample.claim_4_3", "child": "CSPSubsample_multinomialExp", "via": ["statement"]}
+{"parent": "CSPSubsample.claim_4_3", "child": "CSPSubsample_multinomialExp", "via": ["solution", "statement"]}
 {"parent": "CSPSubsample.claim_5_2", "child": "CSPSubsample_Instance", "via": ["statement"]}
 {"parent": "CSPSubsample.claim_5_2", "child": "CSPSubsample_extender", "via": ["statement"]}
 {"parent": "CSPSubsample.claim_5_2", "child": "CSPSubsample_valbal", "via": ["statement"]}
-{"parent": "CSPSubsample.claim_A_2", "child": "CSPSubsample_probWR", "via": ["statement"]}
+{"parent": "CSPSubsample.claim_A_2", "child": "CSPSubsample_probWR", "via": ["solution", "statement"]}
 {"parent": "CSPSubsample.lemma_3_1", "child": "CSPSubsample_Instance", "via": ["statement"]}
 {"parent": "CSPSubsample.lemma_3_1", "child": "CSPSubsample_probWR", "via": ["statement"]}
 {"parent": "CSPSubsample.lemma_3_1", "child": "CSPSubsample_val", "via": ["statement"]}
@@ -24228,8 +24228,8 @@
 {"parent": "CatSymplectic.Hemistrict.theorem_4_3", "child": "CatSymplectic_Hemistrict_Basic", "via": ["solution", "statement"]}
 {"parent": "CatSymplectic.Hemistrict.unique_hamVF", "child": "CatSymplectic_Hemistrict_Basic", "via": ["solution", "statement"]}
 {"parent": "CatSymplectic_Hemistrict_Basic", "child": "ContWeatherall_defs", "via": ["statement"]}
-{"parent": "CatalanHashing.Dynamic.lemma_3_2", "child": "CatalanHashing_Dynamic_Static", "via": ["statement"]}
-{"parent": "CatalanHashing.Dynamic.lemma_3_3", "child": "CatalanHashing_Dynamic_Static", "via": ["statement"]}
+{"parent": "CatalanHashing.Dynamic.lemma_3_2", "child": "CatalanHashing_Dynamic_Static", "via": ["solution", "statement"]}
+{"parent": "CatalanHashing.Dynamic.lemma_3_3", "child": "CatalanHashing_Dynamic_Static", "via": ["solution", "statement"]}
 {"parent": "CatalanHashing.Dynamic.lemma_4_2", "child": "CatalanHashing_Dynamic_Static", "via": ["statement"]}
 {"parent": "CatalanHashing.Dynamic.lemma_6_3", "child": "CatalanHashing_Dynamic_Buddy", "via": ["statement"]}
 {"parent": "CatalanHashing.Dynamic.lemma_A_1", "child": "CatalanHashing_Dynamic_Static", "via": ["statement"]}

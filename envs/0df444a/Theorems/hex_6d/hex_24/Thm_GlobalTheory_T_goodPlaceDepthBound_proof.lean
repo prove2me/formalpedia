@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_24.Thm_GlobalTheory_T_goodPlaceDepthBound_proof
 -- name    : GlobalTheory.T.goodPlaceDepthBound_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:34:18.014919+00:00
 -- url     : https://prove2.me/theorems/6d24e491-2b3e-5dbd-8d2d-3b5e810bcb12

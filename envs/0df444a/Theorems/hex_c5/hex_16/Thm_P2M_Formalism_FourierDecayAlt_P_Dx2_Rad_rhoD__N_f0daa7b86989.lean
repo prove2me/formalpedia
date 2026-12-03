@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_16.Thm_P2M_Formalism_FourierDecayAlt_P_Dx2_Rad_rhoD__N_f0daa7b86989
 -- name    : P2M_Formalism_FourierDecayAlt_P_Dx2_Rad_rhoD__N_f0daa7b86989
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:55:59.891149+00:00
 -- url     : https://prove2.me/theorems/c516da8e-cce2-5dec-8b33-0643f6a312b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_30.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_valueGroup_eq_zmultiples_of_pos
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.valueGroup_eq_zmultiples_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T08:01:42.4188+00:00
 -- url     : https://prove2.me/theorems/8d309c90-1022-4e6f-bba5-934b719d188d

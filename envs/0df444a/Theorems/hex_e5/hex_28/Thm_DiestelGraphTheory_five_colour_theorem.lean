@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_28.Thm_DiestelGraphTheory_five_colour_theorem
 -- name    : DiestelGraphTheory.five_colour_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @tiago duque marques
 -- created : 2026-11-18T11:38:27.540676+00:00
 -- url     : https://prove2.me/theorems/e528a128-1d2e-4eab-bcce-e77cd3238775

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_09.Thm_GL2QFT_Circuits_shorDlog_of_powMul
 -- name    : GL2QFT.Circuits.shorDlog_of_powMul
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-29T18:20:54.882761+00:00
 -- url     : https://prove2.me/theorems/1809690c-6da5-5aa1-b0a4-39054e2a58ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0e.Thm_SublinearChoresMMS_Disposal_costShare_spec
 -- name    : SublinearChoresMMS.Disposal.costShare_spec
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T03:30:23.493168+00:00
 -- url     : https://prove2.me/theorems/900eb1c5-6c46-4b65-87d6-a7b927bb61bc

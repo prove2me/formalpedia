@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a9.Thm_MonteCarloBound_LowerBound_theorem2_monotone
 -- name    : MonteCarloBound.LowerBound.theorem2_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:30:09.463607+00:00
 -- url     : https://prove2.me/theorems/b8a9c427-e630-4b31-ab2a-64f357002302

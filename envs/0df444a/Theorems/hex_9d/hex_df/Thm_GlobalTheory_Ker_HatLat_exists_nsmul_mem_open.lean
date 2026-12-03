@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_df.Thm_GlobalTheory_Ker_HatLat_exists_nsmul_mem_open
 -- name    : GlobalTheory.Ker.HatLat.exists_nsmul_mem_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:04:54.569129+00:00
 -- url     : https://prove2.me/theorems/9ddfc9ac-2db9-5bdb-a0fc-1d6929dd7e5c

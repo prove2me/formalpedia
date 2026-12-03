@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_8c.Thm_GlobalTheory_CompanionTheory_OnlyStab_conj_nrm
 -- name    : GlobalTheory.CompanionTheory.OnlyStab.conj_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T22:04:31.44101+00:00
 -- url     : https://prove2.me/theorems/f08c9d68-ff90-5341-8e12-93bfb7d89b13

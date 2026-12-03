@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e5.Thm_GL2QFT_Circuits_stage_Dgate_uniform
 -- name    : GL2QFT.Circuits.stage_Dgate_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:01:03.899867+00:00
 -- url     : https://prove2.me/theorems/5ae596a7-9db3-45ab-88cb-8e0e6b455212

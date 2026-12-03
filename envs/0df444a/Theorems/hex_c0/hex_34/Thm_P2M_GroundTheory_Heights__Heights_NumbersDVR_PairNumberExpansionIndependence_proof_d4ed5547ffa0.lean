@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_34.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberExpansionIndependence_proof_d4ed5547ffa0
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberExpansionIndependence_proof_d4ed5547ffa0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:58:48.753536+00:00
 -- url     : https://prove2.me/theorems/c0347b69-3f8e-5349-9e77-7437c0aebef4

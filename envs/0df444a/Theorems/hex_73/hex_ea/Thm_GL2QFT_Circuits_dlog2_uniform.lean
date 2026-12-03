@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ea.Thm_GL2QFT_Circuits_dlog2_uniform
 -- name    : GL2QFT.Circuits.dlog2_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T08:18:42.163596+00:00
 -- url     : https://prove2.me/theorems/73ea1d8a-d491-4505-8e9a-83f8cc55e026

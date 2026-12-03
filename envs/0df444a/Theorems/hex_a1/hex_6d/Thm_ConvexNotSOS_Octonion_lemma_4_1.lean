@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_6d.Thm_ConvexNotSOS_Octonion_lemma_4_1
 -- name    : ConvexNotSOS.Octonion.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:15:47.356526+00:00
 -- url     : https://prove2.me/theorems/a16df65f-0824-4b7b-9511-ae8659e8fd0d

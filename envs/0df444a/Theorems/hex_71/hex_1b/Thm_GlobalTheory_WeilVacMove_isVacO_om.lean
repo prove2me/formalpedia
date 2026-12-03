@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1b.Thm_GlobalTheory_WeilVacMove_isVacO_om
 -- name    : GlobalTheory.WeilVacMove.isVacO_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:20:10.22162+00:00
 -- url     : https://prove2.me/theorems/711bf348-65b6-5b9b-9742-b3d29c77a3c4

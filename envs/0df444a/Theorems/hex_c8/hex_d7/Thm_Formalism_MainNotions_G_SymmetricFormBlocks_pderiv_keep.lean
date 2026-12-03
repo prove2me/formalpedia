@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d7.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_pderiv_keep
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.pderiv_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:34:07.45939+00:00
 -- url     : https://prove2.me/theorems/c8d73096-def0-5199-94fa-e374f14d5785

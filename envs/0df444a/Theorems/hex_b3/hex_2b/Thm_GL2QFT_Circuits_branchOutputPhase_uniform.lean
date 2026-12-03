@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2b.Thm_GL2QFT_Circuits_branchOutputPhase_uniform
 -- name    : GL2QFT.Circuits.branchOutputPhase_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T01:44:39.815764+00:00
 -- url     : https://prove2.me/theorems/b32b98e0-5fbe-5547-8568-51882b0ec349

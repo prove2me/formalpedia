@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_fa.Thm_Formalism_BasicNotions_FBC_toO_injective
 -- name    : Formalism.BasicNotions.FBC.toO_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T05:30:58.698982+00:00
 -- url     : https://prove2.me/theorems/e4fa5055-b05f-4ab5-b5a3-3ef3cd6b3951

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_62.Thm_MarketplaceLeakage_Communication_piL_deriv_and_monotonicity
 -- name    : MarketplaceLeakage.Communication.piL_deriv_and_monotonicity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:05:08.091925+00:00
 -- url     : https://prove2.me/theorems/a062d669-b88b-455c-8991-8569e85301fb

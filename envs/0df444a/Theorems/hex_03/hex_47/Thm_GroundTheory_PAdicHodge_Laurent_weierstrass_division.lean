@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_47.Thm_GroundTheory_PAdicHodge_Laurent_weierstrass_division
 -- name    : GroundTheory.PAdicHodge.Laurent.weierstrass_division
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T13:22:30.619826+00:00
 -- url     : https://prove2.me/theorems/0347be94-1dd3-5667-835d-2a3cae6189a1

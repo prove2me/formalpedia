@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_00.Thm_GroundTheory_LocalField_continuous_localArtinMap
 -- name    : GroundTheory.LocalField.continuous_localArtinMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:04:31.160849+00:00
 -- url     : https://prove2.me/theorems/9500cec3-8bb5-5fec-90f0-0da023c1531b

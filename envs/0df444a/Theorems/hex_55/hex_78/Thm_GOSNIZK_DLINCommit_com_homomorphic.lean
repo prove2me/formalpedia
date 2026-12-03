@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_78.Thm_GOSNIZK_DLINCommit_com_homomorphic
 -- name    : GOSNIZK.DLINCommit.com_homomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:26:47.389769+00:00
 -- url     : https://prove2.me/theorems/55784346-ebf4-4bf2-bdb0-7cc4dfd089ff

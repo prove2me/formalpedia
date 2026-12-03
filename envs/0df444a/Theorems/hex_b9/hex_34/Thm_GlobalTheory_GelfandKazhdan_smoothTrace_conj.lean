@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_34.Thm_GlobalTheory_GelfandKazhdan_smoothTrace_conj
 -- name    : GlobalTheory.GelfandKazhdan.smoothTrace_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:47:51.953304+00:00
 -- url     : https://prove2.me/theorems/b934732b-fecb-5b78-b749-79e1df111a64

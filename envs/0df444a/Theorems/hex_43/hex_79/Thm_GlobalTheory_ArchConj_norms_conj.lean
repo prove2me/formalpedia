@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_79.Thm_GlobalTheory_ArchConj_norms_conj
 -- name    : GlobalTheory.ArchConj.norms_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:10:18.212595+00:00
 -- url     : https://prove2.me/theorems/4379e04d-1f1f-5bd6-9ca1-2147c539e886

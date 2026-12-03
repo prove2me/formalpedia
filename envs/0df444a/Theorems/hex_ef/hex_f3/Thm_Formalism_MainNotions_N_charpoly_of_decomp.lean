@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f3.Thm_Formalism_MainNotions_N_charpoly_of_decomp
 -- name    : Formalism.MainNotions.N.charpoly_of_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T19:23:12.936992+00:00
 -- url     : https://prove2.me/theorems/eff35511-866f-5ee6-986b-9bcdca0d0c99

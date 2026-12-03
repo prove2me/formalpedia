@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ac.Thm_Kyprianou_Ch06_WorkerC2_irregularMarkedFiltrationClockRemainingBridge
 -- name    : Kyprianou.Ch06.WorkerC2.irregularMarkedFiltrationClockRemainingBridge
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T04:15:20.857643+00:00
 -- url     : https://prove2.me/theorems/82ace20b-c193-5fe7-8395-3ee57270ef55

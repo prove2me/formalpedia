@@ -75821,9 +75821,9 @@
 {"parent": "OneStepProx.oneStep_bound", "child": "OneStepProx_IsProperConvex", "via": ["statement"]}
 {"parent": "OneStepProx.oneStep_bound", "child": "OneStepProx_eigenRatioSqrt", "via": ["statement"]}
 {"parent": "OneStepProx.oneStep_bound", "child": "OneStepProx_scaledProx", "via": ["statement"]}
-{"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_IsProperConvex", "via": ["statement"]}
-{"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_scaledProx", "via": ["statement"]}
-{"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_scaledSqNorm", "via": ["statement"]}
+{"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_IsProperConvex", "via": ["solution", "statement"]}
+{"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_scaledProx", "via": ["solution", "statement"]}
+{"parent": "OneStepProx.scaledProx_firmlyNonexpansive", "child": "OneStepProx_scaledSqNorm", "via": ["solution", "statement"]}
 {"parent": "OneStepProx.scaledProx_lipschitz", "child": "OneStepProx_IsProperConvex", "via": ["statement"]}
 {"parent": "OneStepProx.scaledProx_lipschitz", "child": "OneStepProx_eigenRatioSqrt", "via": ["statement"]}
 {"parent": "OneStepProx.scaledProx_lipschitz", "child": "OneStepProx_scaledProx", "via": ["statement"]}
@@ -85148,7 +85148,7 @@
 {"parent": "OrgAnalytics.proposition_6_ii", "child": "OrgAnalytics_Model", "via": ["statement"]}
 {"parent": "OrgAnalytics.proposition_7", "child": "OrgAnalytics_Model", "via": ["statement"]}
 {"parent": "OrgDiversity.Optimal.lemma_1", "child": "OrgDiversity_Optimal_Model", "via": ["solution", "statement"]}
-{"parent": "OrgDiversity.Optimal.lemma_2", "child": "OrgDiversity_Optimal_Model", "via": ["statement"]}
+{"parent": "OrgDiversity.Optimal.lemma_2", "child": "OrgDiversity_Optimal_Model", "via": ["solution", "statement"]}
 {"parent": "OrgDiversity.Optimal.lemma_A1", "child": "OrgDiversity_Optimal_Model", "via": ["statement"]}
 {"parent": "OrgDiversity.Optimal.lemma_A2", "child": "OrgDiversity_Optimal_Model", "via": ["statement"]}
 {"parent": "OrgDiversity.Optimal.lemma_A3", "child": "OrgDiversity_Optimal_Model", "via": ["statement"]}

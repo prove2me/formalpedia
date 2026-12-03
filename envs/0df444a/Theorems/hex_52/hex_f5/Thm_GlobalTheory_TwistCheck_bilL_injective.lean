@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f5.Thm_GlobalTheory_TwistCheck_bilL_injective
 -- name    : GlobalTheory.TwistCheck.bilL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T00:00:29.865281+00:00
 -- url     : https://prove2.me/theorems/52f5daae-c34d-4158-9001-e30aacb4837b

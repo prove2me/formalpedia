@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8b.Thm_GroundTheory_PAdicHodge_TeichLift_highIndex_coeffB_mul_of
 -- name    : GroundTheory.PAdicHodge.TeichLift.highIndex_coeffB_mul_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:48:48.020689+00:00
 -- url     : https://prove2.me/theorems/358badfb-603d-4e04-a798-d3604677a1a8

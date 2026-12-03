@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b2.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_hcoord_mp
 -- name    : ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.hcoord_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T09:54:38.739811+00:00
 -- url     : https://prove2.me/theorems/4fb2c269-aa74-5a18-9fef-019ff17b600d

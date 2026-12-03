@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_fa.Thm_NearestDSM_lemma_2_3
 -- name    : NearestDSM.lemma_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-03T05:18:23.232182+00:00
 -- url     : https://prove2.me/theorems/73fa48f2-f456-4535-9517-b6930b7b63b2

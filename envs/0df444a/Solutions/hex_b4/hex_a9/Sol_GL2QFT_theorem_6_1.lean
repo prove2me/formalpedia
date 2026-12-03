@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.theorem_6_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dmitry
 -- created : 2026-11-22T05:11:26.453833+00:00
 -- url     : https://prove2.me/submissions/f6c142fc-4e68-4fe6-a852-368c4c9f4346
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_4c.hex_35.Def_GL2QFT_Uniform
 import Theorems.hex_a9.hex_f5.Thm_GL2QFT_theorem_6_13

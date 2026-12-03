@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1c.Thm_GlobalTheory_TorusQuotientGlue_isOpenImmersion_basicOpen
 -- name    : GlobalTheory.TorusQuotientGlue.isOpenImmersion_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T08:20:27.024729+00:00
 -- url     : https://prove2.me/theorems/641c4e8c-74a0-5fa3-b7b9-c39a6b013113

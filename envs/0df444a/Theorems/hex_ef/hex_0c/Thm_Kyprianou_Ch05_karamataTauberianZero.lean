@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0c.Thm_Kyprianou_Ch05_karamataTauberianZero
 -- name    : Kyprianou.Ch05.karamataTauberianZero
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-15T09:54:09.287484+00:00
 -- url     : https://prove2.me/theorems/ef0ca1cc-bc74-4ceb-9d34-b9abbac4d14e

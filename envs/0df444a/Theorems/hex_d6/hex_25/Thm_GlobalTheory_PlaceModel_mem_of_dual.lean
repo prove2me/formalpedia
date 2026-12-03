@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_25.Thm_GlobalTheory_PlaceModel_mem_of_dual
 -- name    : GlobalTheory.PlaceModel.mem_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:43:03.447748+00:00
 -- url     : https://prove2.me/theorems/d625f6b1-0125-5e6e-b28c-fd3d9b6c921d

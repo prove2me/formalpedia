@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_11.Thm_IQCAlg_ConvexIQC_eq_3_13c
 -- name    : IQCAlg.ConvexIQC.eq_3_13c
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:21:34.388747+00:00
 -- url     : https://prove2.me/theorems/0d1187be-4964-48e6-8b78-002bf5f307f9

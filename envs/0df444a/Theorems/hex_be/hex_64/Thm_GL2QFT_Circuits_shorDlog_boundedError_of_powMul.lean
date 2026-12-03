@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_64.Thm_GL2QFT_Circuits_shorDlog_boundedError_of_powMul
 -- name    : GL2QFT.Circuits.shorDlog_boundedError_of_powMul
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-12-02T14:42:35.618279+00:00
 -- url     : https://prove2.me/theorems/be644358-65e4-5cdb-8e36-bed709a30c1f

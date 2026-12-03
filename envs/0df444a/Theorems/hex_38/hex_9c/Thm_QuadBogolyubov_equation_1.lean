@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9c.Thm_QuadBogolyubov_equation_1
 -- name    : QuadBogolyubov.equation_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:01:21.699948+00:00
 -- url     : https://prove2.me/theorems/389c2c05-9f09-4ddd-a70b-4d394f1a7521

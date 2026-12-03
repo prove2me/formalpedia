@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ce.Thm_PI_UnitaryGroupMassFormula_LCG_latCountAll_of_idx
 -- name    : PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:47:18.861854+00:00
 -- url     : https://prove2.me/theorems/bfce110c-2a81-5ddc-8f6c-466535d8f722

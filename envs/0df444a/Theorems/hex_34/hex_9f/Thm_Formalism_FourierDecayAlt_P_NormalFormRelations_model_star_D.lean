@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9f.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_model_star_D
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.model_star_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:37:50.718053+00:00
 -- url     : https://prove2.me/theorems/349f9a91-8919-56f5-b9bf-ef119ce52f58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_68.Thm_DataDepProb_Discrete_fact_4_7
 -- name    : DataDepProb.Discrete.fact_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:10:36.972229+00:00
 -- url     : https://prove2.me/theorems/876848df-7d38-40c5-97a8-b9fb1d80096f

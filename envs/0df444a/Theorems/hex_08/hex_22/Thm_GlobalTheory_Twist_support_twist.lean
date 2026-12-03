@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_22.Thm_GlobalTheory_Twist_support_twist
 -- name    : GlobalTheory.Twist.support_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T12:13:29.299109+00:00
 -- url     : https://prove2.me/theorems/0822cb66-d74e-4972-9ede-cf43e0b43e55

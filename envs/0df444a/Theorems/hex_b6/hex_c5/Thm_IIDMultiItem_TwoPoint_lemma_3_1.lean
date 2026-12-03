@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c5.Thm_IIDMultiItem_TwoPoint_lemma_3_1
 -- name    : IIDMultiItem.TwoPoint.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:57:39.368459+00:00
 -- url     : https://prove2.me/theorems/b6c50bd9-c2a4-4dc8-9a4d-0dd81ba14523

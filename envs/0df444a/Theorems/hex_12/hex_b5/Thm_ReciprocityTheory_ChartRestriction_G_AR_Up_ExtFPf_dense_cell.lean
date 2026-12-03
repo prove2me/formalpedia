@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b5.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_ExtFPf_dense_cell
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.dense_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T09:59:19.615842+00:00
 -- url     : https://prove2.me/theorems/12b5414d-ccc3-52d6-aedc-6463ddc6f4c8

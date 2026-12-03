@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a4.Thm_HessianDamping_DINSC_lyap_le_exp
 -- name    : HessianDamping.DINSC.lyap_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:07:13.43118+00:00
 -- url     : https://prove2.me/theorems/1da48df7-c2e3-4265-96b1-a1b891ad19d3

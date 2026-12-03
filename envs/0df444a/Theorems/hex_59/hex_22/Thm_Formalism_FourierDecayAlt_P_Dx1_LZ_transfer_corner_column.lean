@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_22.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_transfer_corner_column
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.transfer_corner_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:46:27.693386+00:00
 -- url     : https://prove2.me/theorems/59229067-f8d8-46a3-9a84-0deb4c343258

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_32.Thm_Formalism_MainNotions_G_Joints_Lit_span_inf_span
 -- name    : Formalism.MainNotions.G.Joints.Lit.span_inf_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T12:49:50.426588+00:00
 -- url     : https://prove2.me/theorems/5932e78b-1f3c-5d13-b81a-45f99aa8f507

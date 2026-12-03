@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a2.Thm_GoldenRatioVI_eq_26_cross_term_bound
 -- name    : GoldenRatioVI.eq_26_cross_term_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:25:19.523741+00:00
 -- url     : https://prove2.me/theorems/dea2c677-4a99-4425-bbde-9bbd66213622

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_8d.Thm_GlobalTheory_ToricFactor_thEval_remove
 -- name    : GlobalTheory.ToricFactor.thEval_remove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T03:38:22.219002+00:00
 -- url     : https://prove2.me/theorems/608d7846-96af-457b-9949-1d4527e15042

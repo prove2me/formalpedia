@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0e.Thm_Formalism_FourierDecayAlt_P_Dx1_d_thmPPosOfModule
 -- name    : Formalism.FourierDecayAlt.P.Dx1.d_thmPPosOfModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:34:37.750802+00:00
 -- url     : https://prove2.me/theorems/850eeaed-6317-5183-afef-584fcd7bf6d2

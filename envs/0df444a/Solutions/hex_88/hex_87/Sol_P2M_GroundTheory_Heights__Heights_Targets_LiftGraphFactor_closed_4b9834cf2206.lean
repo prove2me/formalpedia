@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_Targets_LiftGraphFactor_closed_4b9834cf2206
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T04:43:28.282528+00:00
+-- url     : https://prove2.me/submissions/2bd20ac7-fbb3-4818-8f82-d0fb06ac7377
+
+import Mathlib
+import Definitions.hex_1e.hex_fe.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PLiftGraphFactor
+import Definitions.hex_03.hex_97.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PSectionNormSqExtensionX
+import Definitions.hex_ec.hex_a9.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PLiftGraphFactorX
+import Theorems.hex_82.hex_60.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LeviCompHol_proof_ac6eb674e06f
+import Theorems.hex_90.hex_2b.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LeviFSInvariant_proof_c22be552d2d4
+import Theorems.hex_72.hex_e5.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LeviHolPerturb_proof_3ba4b9f3a36e
+import Theorems.hex_e9.hex_84.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_LeviLogFlat_proof_10f8b07328e5
+import Theorems.hex_4e.hex_9c.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_PowerBlockMetric_proof_76e1b6a8b94f
+import Theorems.hex_28.hex_a0.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SectionNormSqExtension_closed_f1c237b5b097
+import Theorems.hex_83.hex_56.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_SectionNormSqExtension_proof_e8528f08945a
+import Theorems.hex_ae.hex_73.Thm_P2M_GroundTheory_Heights__Heights_Targets_LiftGraphFactor_proof_57b24cd7ba31
+import Theorems.hex_8a.hex_a6.Thm_P2M_GroundTheory_Heights__Heights_Targets_LiftGraphMetric_proof_c089978d912b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.Targets
+namespace GroundTheory.Heights₂.Heights.Targets
+namespace LiftGraphFactor
+theorem _root_.solution : LiftGraphFactor.Statement :=
+  LiftGraphFactor.proof GroundTheory.Heights₂.Heights.HilbertSamuel.SectionNormSqExtension.closed
+end LiftGraphFactor
+end GroundTheory.Heights₂.Heights.Targets

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_16.Thm_GlobalTheory_T_card_torsion_pullbackPowerLocus_le
 -- name    : GlobalTheory.T.card_torsion_pullbackPowerLocus_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:18:51.042102+00:00
 -- url     : https://prove2.me/theorems/da162197-f5bc-5837-8187-2b3f5b7277ba

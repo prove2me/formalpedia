@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_fe.Thm_QMomentMatch_FirstBound_lemma_3_4
 -- name    : QMomentMatch.FirstBound.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T18:59:48.02185+00:00
 -- url     : https://prove2.me/theorems/c6fe35f1-80e0-4eba-aebc-77b93ad73120

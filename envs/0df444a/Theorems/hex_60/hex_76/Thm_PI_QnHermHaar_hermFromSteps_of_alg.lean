@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_76.Thm_PI_QnHermHaar_hermFromSteps_of_alg
 -- name    : PI.QnHermHaar.hermFromSteps_of_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:55:54.032128+00:00
 -- url     : https://prove2.me/theorems/60763adb-73d2-4950-896c-8b67d15e4214

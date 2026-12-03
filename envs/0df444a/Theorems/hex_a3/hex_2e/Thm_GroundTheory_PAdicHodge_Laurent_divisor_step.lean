@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2e.Thm_GroundTheory_PAdicHodge_Laurent_divisor_step
 -- name    : GroundTheory.PAdicHodge.Laurent.divisor_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T09:40:15.006157+00:00
 -- url     : https://prove2.me/theorems/a32e10ee-48cd-5135-b9f6-35ec6ba62c6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_3c.Thm_GlobalTheory_ThetaScalar_weil_eq_one_of_scalar
 -- name    : GlobalTheory.ThetaScalar.weil_eq_one_of_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T21:08:19.526278+00:00
 -- url     : https://prove2.me/theorems/c73cca1b-3412-4ec9-a5c5-91053bfc7080

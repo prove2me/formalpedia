@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c6.Thm_PNPMission_sat_np_complete
 -- name    : PNPMission.sat_np_complete
--- status  : Open
+-- status  : Proved
 -- author  : @Frank Vega
 -- created : 2026-11-30T21:23:10.873325+00:00
 -- url     : https://prove2.me/theorems/20c6f51b-ccb0-52c4-a8c0-97a6f71c6872

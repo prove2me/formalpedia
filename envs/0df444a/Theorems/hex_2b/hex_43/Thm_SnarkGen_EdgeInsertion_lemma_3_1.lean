@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_43.Thm_SnarkGen_EdgeInsertion_lemma_3_1
 -- name    : SnarkGen.EdgeInsertion.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:06:19.63228+00:00
 -- url     : https://prove2.me/theorems/2b4392ca-27d2-46a1-8255-96ec6bf69b20

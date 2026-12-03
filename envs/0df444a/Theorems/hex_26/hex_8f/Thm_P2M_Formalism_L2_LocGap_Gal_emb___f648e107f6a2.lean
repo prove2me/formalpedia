@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_8f.Thm_P2M_Formalism_L2_LocGap_Gal_emb___f648e107f6a2
 -- name    : P2M_Formalism_L2_LocGap_Gal_emb___f648e107f6a2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:57:20.342559+00:00
 -- url     : https://prove2.me/theorems/268f1542-78c7-4bc0-9089-f166de17beec

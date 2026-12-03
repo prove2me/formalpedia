@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_85.Thm_GlobalTheory_GLq_WhMul_wh_hcT
 -- name    : GlobalTheory.GLq.WhMul.wh_hcT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T05:10:04.237201+00:00
 -- url     : https://prove2.me/theorems/eb851150-301b-5f1c-9b59-da2686ee7d7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c4.Thm_DeliveryDisclosure_InfoEffort_h_tendsto_zero
 -- name    : DeliveryDisclosure.InfoEffort.h_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:46:25.174335+00:00
 -- url     : https://prove2.me/theorems/92c4f43c-4278-44d3-aece-2fc4fc753264

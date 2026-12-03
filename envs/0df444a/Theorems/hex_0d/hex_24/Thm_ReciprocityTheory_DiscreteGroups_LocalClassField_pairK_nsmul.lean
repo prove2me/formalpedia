@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_24.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairK_nsmul
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:18:21.718313+00:00
 -- url     : https://prove2.me/theorems/0d24e1d9-767d-5e95-ac6c-21610bc66711

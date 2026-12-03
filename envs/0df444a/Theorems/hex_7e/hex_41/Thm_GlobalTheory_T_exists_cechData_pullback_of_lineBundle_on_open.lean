@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_41.Thm_GlobalTheory_T_exists_cechData_pullback_of_lineBundle_on_open
 -- name    : GlobalTheory.T.exists_cechData_pullback_of_lineBundle_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T20:34:12.957771+00:00
 -- url     : https://prove2.me/theorems/7e41ed08-9c76-437c-af3e-b65255d923b3

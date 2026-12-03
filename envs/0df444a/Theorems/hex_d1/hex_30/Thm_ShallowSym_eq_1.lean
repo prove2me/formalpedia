@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_30.Thm_ShallowSym_eq_1
 -- name    : ShallowSym.eq_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:59:52.280658+00:00
 -- url     : https://prove2.me/theorems/d130cf68-2cb0-45f2-a3ef-bc4709dd136f

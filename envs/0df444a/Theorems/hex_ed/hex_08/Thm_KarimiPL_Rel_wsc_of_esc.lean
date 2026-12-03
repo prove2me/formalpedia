@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_08.Thm_KarimiPL_Rel_wsc_of_esc
 -- name    : KarimiPL.Rel.wsc_of_esc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T01:41:59.034826+00:00
 -- url     : https://prove2.me/theorems/ed0809c4-34a8-48b7-b7b4-74ad2cb19845

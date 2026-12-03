@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_df.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_koszul_finset_1a72aab2fcc7
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_koszul_finset_1a72aab2fcc7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T08:07:14.621746+00:00
 -- url     : https://prove2.me/theorems/44df8cdf-5f92-4e33-9ef7-19345a525baf

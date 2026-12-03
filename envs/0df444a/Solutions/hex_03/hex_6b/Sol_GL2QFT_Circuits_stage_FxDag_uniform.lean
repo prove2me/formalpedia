@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.stage_FxDag_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dmitry
 -- created : 2026-11-22T06:53:46.570854+00:00
 -- url     : https://prove2.me/submissions/0ed383bd-be1d-4691-9679-021f811dad62
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fe.hex_3f.Def_GL2QFT_Circuits_Leaves
 import Theorems.hex_ac.hex_4a.Thm_GL2QFT_Circuits_lemma_6_8_Fmult

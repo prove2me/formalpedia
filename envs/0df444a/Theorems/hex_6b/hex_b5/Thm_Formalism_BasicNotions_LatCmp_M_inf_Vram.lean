@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b5.Thm_Formalism_BasicNotions_LatCmp_M_inf_Vram
 -- name    : Formalism.BasicNotions.LatCmp.M_inf_Vram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:30:47.06939+00:00
 -- url     : https://prove2.me/theorems/6bb5b781-0f4c-56cd-81d1-d08c5012e0f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_68.Thm_Kyprianou_Ch06_Bridges_canonicalStateFromTripleMeasurableV3
 -- name    : Kyprianou.Ch06.Bridges.canonicalStateFromTripleMeasurableV3
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-12-02T18:32:28.825728+00:00
 -- url     : https://prove2.me/theorems/1168777a-e036-5719-bee8-681f933ba3c3

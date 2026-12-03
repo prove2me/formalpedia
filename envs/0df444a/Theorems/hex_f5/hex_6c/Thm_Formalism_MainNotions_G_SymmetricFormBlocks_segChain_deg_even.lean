@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6c.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_segChain_deg_even
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.segChain_deg_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:36:11.714153+00:00
 -- url     : https://prove2.me/theorems/f56c0cc5-fa84-5781-bdc4-691875cb55de

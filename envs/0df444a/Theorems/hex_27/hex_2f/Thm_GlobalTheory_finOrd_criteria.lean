@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2f.Thm_GlobalTheory_finOrd_criteria
 -- name    : GlobalTheory.finOrd_criteria
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T07:17:19.831791+00:00
 -- url     : https://prove2.me/theorems/272f73d3-2569-5487-b2e8-aad4882d57b8

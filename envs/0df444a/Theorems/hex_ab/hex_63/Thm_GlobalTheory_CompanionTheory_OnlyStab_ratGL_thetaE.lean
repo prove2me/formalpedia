@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_63.Thm_GlobalTheory_CompanionTheory_OnlyStab_ratGL_thetaE
 -- name    : GlobalTheory.CompanionTheory.OnlyStab.ratGL_thetaE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:36:42.433049+00:00
 -- url     : https://prove2.me/theorems/ab63aa1f-9d8f-5562-9c06-30a87dff1be0

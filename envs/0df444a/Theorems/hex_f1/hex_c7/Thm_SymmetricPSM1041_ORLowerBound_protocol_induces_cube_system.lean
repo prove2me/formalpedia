@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c7.Thm_SymmetricPSM1041_ORLowerBound_protocol_induces_cube_system
 -- name    : SymmetricPSM1041.ORLowerBound.protocol_induces_cube_system
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T12:57:44.576632+00:00
 -- url     : https://prove2.me/theorems/f1c7d960-3dd9-47a0-9bbf-907f275a9564

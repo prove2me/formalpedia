@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_45.Thm_P2M_GlobalTheory_UU_UnitCob_appTop_ev__8715276f39bc
 -- name    : P2M_GlobalTheory_UU_UnitCob_appTop_ev__8715276f39bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T16:44:38.450782+00:00
 -- url     : https://prove2.me/theorems/01452412-2110-51a8-b2fb-8af415680170

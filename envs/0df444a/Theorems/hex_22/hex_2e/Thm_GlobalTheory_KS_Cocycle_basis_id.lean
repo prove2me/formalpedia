@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2e.Thm_GlobalTheory_KS_Cocycle_basis_id
 -- name    : GlobalTheory.KS.Cocycle.basis_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T16:17:12.898596+00:00
 -- url     : https://prove2.me/theorems/222edf01-7733-4ad9-bea0-8b51bd2421aa

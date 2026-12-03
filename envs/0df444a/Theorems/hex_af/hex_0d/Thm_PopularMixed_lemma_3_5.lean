@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0d.Thm_PopularMixed_lemma_3_5
 -- name    : PopularMixed.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:56:49.27439+00:00
 -- url     : https://prove2.me/theorems/af0d4d67-ad00-44b9-b859-02b50c9e4a44

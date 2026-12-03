@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_51.Thm_GlobalTheory_SheafPull_injective_push
 -- name    : GlobalTheory.SheafPull.injective_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T04:38:55.160598+00:00
 -- url     : https://prove2.me/theorems/2751d20e-71fd-4b4d-840e-a125bc74b893

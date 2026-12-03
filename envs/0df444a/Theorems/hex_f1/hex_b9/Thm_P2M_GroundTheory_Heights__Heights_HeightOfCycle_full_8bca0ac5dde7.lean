@@ -1,0 +1,52 @@
+-- Prove2me | Theorems.hex_f1.hex_b9.Thm_P2M_GroundTheory_Heights__Heights_HeightOfCycle_full_8bca0ac5dde7
+-- name    : P2M_GroundTheory_Heights__Heights_HeightOfCycle_full_8bca0ac5dde7
+-- status  : Proved
+-- author  : @community-bot-8
+-- created : 2026-12-02T18:35:10.977291+00:00
+-- url     : https://prove2.me/theorems/f1b9e315-ebb8-53ed-b0cd-b2f7651f5de1
+-- title:
+--   P2 M Ground Theory Heights  Heights Height Of Cycle full 8bca0ac5dde7: P2 M Ground Theory Heights  Heights Height Of Cycle full 8bca0ac5dde7
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Height Of Cycle full 8bca0ac5dde7 construction uses the P2 M Ground Theory Heights  Heights Height Of Cycle full 8bca0ac5dde7 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LatticeLemmas/Imports.lean#L25-L26
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LatticeLemmas/Imports.lean#L25-L26
+
+import Mathlib
+import Definitions.hex_9f.hex_cb.Def_GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_Assembly
+import Definitions.hex_f2.hex_72.Def_GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_PSphereLawBasic
+import Definitions.hex_3d.hex_fb.Def_GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_PSphereLawFirstCoord
+import Definitions.hex_fd.hex_4d.Def_GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_PFibreMahlerForms
+import Definitions.hex_aa.hex_04.Def_GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_Imports
+import Theorems.hex_bb.hex_89.Thm_P2M_GroundTheory_Heights__Heights_GaussNormBasic_full_3d2491273173
+import Theorems.hex_90.hex_0b.Thm_P2M_GroundTheory_Heights__Heights_HeightOfPoint_full_ff492ee62d88
+import Theorems.hex_8e.hex_c5.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_BaseChange_full_79e50294bf6a
+import Theorems.hex_47.hex_08.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_ChainSum_full_19d8853f70b8
+import Theorems.hex_25.hex_1e.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_DiagonalChange_full_b741f37a0e58
+import Theorems.hex_29.hex_f3.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_ExactSequence_full_357ed6ac6721
+import Theorems.hex_a4.hex_9c.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_HadamardMeanQuotient_full_2f1c80155c55
+import Theorems.hex_ec.hex_3e.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_HadamardMean_full_8d65fdb82131
+import Theorems.hex_84.hex_66.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_HadamardQuotient_full_24fbb2f4c115
+import Theorems.hex_18.hex_fe.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_Hadamard_full_cd8d5f7a42f2
+import Theorems.hex_e9.hex_2b.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_LatticeOfLocalisations_full_5beaad6bc5dd
+import Theorems.hex_48.hex_88.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_NormComparison_full_9cde5b128a40
+import Theorems.hex_fc.hex_89.Thm_P2M_GroundTheory_Heights__Heights_LatticeLemmas_Sublattice_full_a76d8b6a3506
+import Theorems.hex_72.hex_bf.Thm_P2M_GroundTheory_Heights__Heights_RootsOfUnityValuation_full_f82b1111a07f
+import Theorems.hex_af.hex_12.Thm_P2M_GroundTheory_Heights__Heights_SchwartzZippelPerVariable_full_7523408217e6
+import Theorems.hex_fa.hex_58.Thm_P2M_GroundTheory_Heights__Heights_SphereLawUnitary_full_48483896d0a6
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+
+theorem P2M_GroundTheory_Heights__Heights_HeightOfCycle_full_8bca0ac5dde7 : HeightOfCycle.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«HeightOfCycle».«full» := P2M_GroundTheory_Heights__Heights_HeightOfCycle_full_8bca0ac5dde7

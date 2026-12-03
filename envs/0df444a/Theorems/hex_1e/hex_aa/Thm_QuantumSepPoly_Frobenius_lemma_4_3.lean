@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_aa.Thm_QuantumSepPoly_Frobenius_lemma_4_3
 -- name    : QuantumSepPoly.Frobenius.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:11:10.055148+00:00
 -- url     : https://prove2.me/theorems/1eaa3d37-0f9a-4690-8e2f-9743f1e05d07

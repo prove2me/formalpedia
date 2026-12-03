@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_08.Thm_P7ThreeColor_Lemma11_display_1
 -- name    : P7ThreeColor.Lemma11.display_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:45:18.067807+00:00
 -- url     : https://prove2.me/theorems/f3087c2d-cd84-47ee-97e8-021714b1e98d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_04.Thm_Kyprianou_Ch02_bvLevyPositiveJumpSumSeriesSummableV1
 -- name    : Kyprianou.Ch02.bvLevyPositiveJumpSumSeriesSummableV1
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T22:55:41.187192+00:00
 -- url     : https://prove2.me/theorems/d5048308-fa05-483c-9f4f-4a1ba6500465

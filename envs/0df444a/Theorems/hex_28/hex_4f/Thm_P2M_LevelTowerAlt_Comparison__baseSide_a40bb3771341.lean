@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_4f.Thm_P2M_LevelTowerAlt_Comparison__baseSide_a40bb3771341
 -- name    : P2M_LevelTowerAlt_Comparison__baseSide_a40bb3771341
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:36:00.972128+00:00
 -- url     : https://prove2.me/theorems/284fc9d6-40ef-5f85-ab5d-7bb28665ba32

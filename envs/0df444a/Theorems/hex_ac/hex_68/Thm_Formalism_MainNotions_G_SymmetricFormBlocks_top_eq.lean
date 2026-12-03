@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_68.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_top_eq
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.top_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:46:20.348653+00:00
 -- url     : https://prove2.me/theorems/ac682a1d-77b3-5fd3-812d-023da0402bb0

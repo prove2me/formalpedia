@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_99.Thm_ShallowSym_crt_exact_weight
 -- name    : ShallowSym.crt_exact_weight
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T16:59:07.196332+00:00
 -- url     : https://prove2.me/theorems/0199d881-6dd7-4ed5-84e1-685814dfa2de

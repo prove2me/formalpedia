@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d4.Thm_Arxiv1801_00461_model_case_x_pm_half
 -- name    : Arxiv1801_00461.model_case_x_pm_half
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:16:36.865265+00:00
 -- url     : https://prove2.me/theorems/50d445ec-5906-41d6-b62f-3b9d71e59d01

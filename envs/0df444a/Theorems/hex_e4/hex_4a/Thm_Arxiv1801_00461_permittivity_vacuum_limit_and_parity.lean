@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4a.Thm_Arxiv1801_00461_permittivity_vacuum_limit_and_parity
 -- name    : Arxiv1801_00461.permittivity_vacuum_limit_and_parity
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:07:29.527821+00:00
 -- url     : https://prove2.me/theorems/e44a4ac1-1ba3-4f5e-b907-ee85e4d4b03d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1a.Thm_fold_l2_bound_c
 -- name    : fold_l2_bound_c
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T03:14:48.696067+00:00
 -- url     : https://prove2.me/theorems/731a106b-ab2f-4b0a-a168-3f40b574eacf

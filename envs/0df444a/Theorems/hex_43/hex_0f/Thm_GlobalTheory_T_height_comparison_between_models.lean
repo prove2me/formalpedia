@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_0f.Thm_GlobalTheory_T_height_comparison_between_models
 -- name    : GlobalTheory.T.height_comparison_between_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:05:15.551786+00:00
 -- url     : https://prove2.me/theorems/430ffee9-cebb-53ca-92f1-6e3ddfd56fc5

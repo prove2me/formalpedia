@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.qftGL2_of_mackey_bridge
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dmitry
 -- created : 2026-11-22T07:01:41.010934+00:00
 -- url     : https://prove2.me/submissions/78bbd05c-575f-47ed-ac80-62cdd3669a37
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fe.hex_3f.Def_GL2QFT_Circuits_Leaves
 import Theorems.hex_68.hex_36.Thm_GL2QFT_Circuits_qftGL2_eq_mackey_factorization

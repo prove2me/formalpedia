@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4d.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_vK_surjective
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.vK_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T08:01:08.780814+00:00
 -- url     : https://prove2.me/theorems/db4d1fcd-5f87-4efc-bacb-787f8bd5573b

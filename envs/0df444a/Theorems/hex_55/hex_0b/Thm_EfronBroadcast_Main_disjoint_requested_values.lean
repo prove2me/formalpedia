@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0b.Thm_EfronBroadcast_Main_disjoint_requested_values
 -- name    : EfronBroadcast.Main.disjoint_requested_values
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:05:45.864361+00:00
 -- url     : https://prove2.me/theorems/550b2ac7-6004-496f-b2a9-fe91e3846b44

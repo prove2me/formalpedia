@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f6.Thm_ExpanderBIS_HardCore_hcWeight_le
 -- name    : ExpanderBIS.HardCore.hcWeight_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T04:34:05.936899+00:00
 -- url     : https://prove2.me/theorems/e2f6e9b9-a069-4662-9310-9857397722f6

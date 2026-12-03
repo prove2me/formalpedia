@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_3a.Thm_PI_StabPairs_Conv_converseStep_of
 -- name    : PI.StabPairs.Conv.converseStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:39:01.557011+00:00
 -- url     : https://prove2.me/theorems/863a9184-f8e5-4051-abf3-9c5048bfe330

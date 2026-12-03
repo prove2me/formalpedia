@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_27.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RootSum_sum_arMono
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RootSum.sum_arMono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:15:06.637173+00:00
 -- url     : https://prove2.me/theorems/382780a4-aa36-5bce-8a5d-b4ceb00ec3e8

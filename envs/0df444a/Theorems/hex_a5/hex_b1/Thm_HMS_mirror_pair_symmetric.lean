@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b1.Thm_HMS_mirror_pair_symmetric
 -- name    : HMS.mirror_pair_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T14:45:04.676802+00:00
 -- url     : https://prove2.me/theorems/a5b161fc-0e36-5e54-8af2-059e56041075

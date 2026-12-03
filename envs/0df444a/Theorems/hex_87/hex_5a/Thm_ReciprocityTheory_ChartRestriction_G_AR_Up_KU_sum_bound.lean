@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5a.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_KU_sum_bound
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.KU.sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:04:19.570667+00:00
 -- url     : https://prove2.me/theorems/875a44c3-5823-5f84-adf5-66d46c832ae6

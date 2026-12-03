@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_73.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_cm_top
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.cm_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:36:34.268468+00:00
 -- url     : https://prove2.me/theorems/1173d62c-0d2a-5f7c-8799-f09b738ecc76

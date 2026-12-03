@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e9.Thm_Formalism_L2_SG_Pf_UnitPairSolutions_unit_part_c
 -- name    : Formalism.L2.SG.Pf.UnitPairSolutions.unit_part_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T07:48:27.592503+00:00
 -- url     : https://prove2.me/theorems/4be9587b-8832-4798-a839-ba48f3fd5171

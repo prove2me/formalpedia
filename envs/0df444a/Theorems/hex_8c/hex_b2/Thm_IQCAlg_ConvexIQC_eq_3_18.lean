@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b2.Thm_IQCAlg_ConvexIQC_eq_3_18
 -- name    : IQCAlg.ConvexIQC.eq_3_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:21:51.536097+00:00
 -- url     : https://prove2.me/theorems/8cb28b60-8b4b-4311-a3d0-47027c77e54e

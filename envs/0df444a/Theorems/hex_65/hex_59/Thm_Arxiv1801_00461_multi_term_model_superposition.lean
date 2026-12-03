@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_59.Thm_Arxiv1801_00461_multi_term_model_superposition
 -- name    : Arxiv1801_00461.multi_term_model_superposition
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:18:34.161255+00:00
 -- url     : https://prove2.me/theorems/65594190-e022-4344-9548-b6018ae4fd75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_51.Thm_GlobalTheory_RigidBundleGlue_exists_glue
 -- name    : GlobalTheory.RigidBundleGlue.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T08:52:12.519678+00:00
 -- url     : https://prove2.me/theorems/b651b794-8e43-5110-a912-928017758e95

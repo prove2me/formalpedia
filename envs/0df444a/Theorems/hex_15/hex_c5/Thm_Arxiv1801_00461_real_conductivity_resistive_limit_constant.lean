@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c5.Thm_Arxiv1801_00461_real_conductivity_resistive_limit_constant
 -- name    : Arxiv1801_00461.real_conductivity_resistive_limit_constant
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:14:13.909049+00:00
 -- url     : https://prove2.me/theorems/15c56207-9189-4c53-83e4-2285afd95d4f

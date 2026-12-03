@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_05.Thm_P2M_Formalism_BasicNotions_SizeData__EDef_zeroAbove_024239778cb9
 -- name    : P2M_Formalism_BasicNotions_SizeData__EDef_zeroAbove_024239778cb9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:51:00.513108+00:00
 -- url     : https://prove2.me/theorems/6f0541c6-bb7f-514b-987c-db321a937426

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_eb.Thm_PositivityTheory_Xgn_ModelPushforward_sum_subring
 -- name    : PositivityTheory.Xgn.ModelPushforward.sum_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:36:42.210847+00:00
 -- url     : https://prove2.me/theorems/9bebe5dc-51ad-5f56-b6cb-7e4d8c4003ce

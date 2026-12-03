@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c5.Thm_Formalism_FourierDecayAlt_P_Dx2_VV_mp_Tp
 -- name    : Formalism.FourierDecayAlt.P.Dx2.VV.mp_Tp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:46:24.535058+00:00
 -- url     : https://prove2.me/theorems/f6c56203-0d12-5ea3-a8f4-599b8cdf3f53

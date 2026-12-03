@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_53.Thm_Formalism_FourierDecayAlt_P_NFx4_exp_adjoin
 -- name    : Formalism.FourierDecayAlt.P.NFx4.exp_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:48:34.331859+00:00
 -- url     : https://prove2.me/theorems/1453db5d-8b10-5850-8767-00811f5b7041

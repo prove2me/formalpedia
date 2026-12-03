@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f9.Thm_GlobalTheory_exists_adapted_lieBasis
 -- name    : GlobalTheory.exists_adapted_lieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T14:51:13.102113+00:00
 -- url     : https://prove2.me/theorems/21f9ae2a-f1de-44b0-9964-c3e8d271e423

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4c.Thm_RevisitXor_reduction_k_two
 -- name    : RevisitXor.reduction_k_two
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:04:23.081334+00:00
 -- url     : https://prove2.me/theorems/264c74e0-1614-46b9-81b2-e01741d9c979

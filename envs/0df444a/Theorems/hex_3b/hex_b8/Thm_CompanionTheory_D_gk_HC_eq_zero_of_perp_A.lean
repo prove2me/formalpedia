@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b8.Thm_CompanionTheory_D_gk_HC_eq_zero_of_perp_A
 -- name    : CompanionTheory.D.gk.HC.eq_zero_of_perp_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T16:31:58.010678+00:00
 -- url     : https://prove2.me/theorems/3bb8dbd2-5309-5c3f-ad4c-eca04d83837a

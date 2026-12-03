@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f4.Thm_Formalism_L2_G_Cmp_evC_blk
 -- name    : Formalism.L2.G.Cmp.evC_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T13:39:40.464187+00:00
 -- url     : https://prove2.me/theorems/2ff4b28b-cd8b-5df3-bea1-a93d5af0eebb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_35.Thm_EfronBroadcast_Main_bisect_complexity
 -- name    : EfronBroadcast.Main.bisect_complexity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:04:12.525019+00:00
 -- url     : https://prove2.me/theorems/a035590d-8af8-4b60-bb09-1a010ac4c355

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_35.Thm_ReciprocityTheory_ChartRestriction_L1_prodSer_low
 -- name    : ReciprocityTheory.ChartRestriction.L1.prodSer_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:46:56.159979+00:00
 -- url     : https://prove2.me/theorems/4e35b5f3-8fce-4bf3-b1f9-39ff64ed6af9

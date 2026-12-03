@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_94.Thm_GroundTheory_LocalField_surjective_restrictAb_localArtinMap
 -- name    : GroundTheory.LocalField.surjective_restrictAb_localArtinMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:04:07.163604+00:00
 -- url     : https://prove2.me/theorems/21940393-eb6d-508b-a48d-460c89972df4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_3d.Thm_ConicQuadIPM_Complementarity_inequality_chain
 -- name    : ConicQuadIPM.Complementarity.inequality_chain
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:12:25.238307+00:00
 -- url     : https://prove2.me/theorems/cc3dca0a-07e7-469e-8017-af323cc8878e

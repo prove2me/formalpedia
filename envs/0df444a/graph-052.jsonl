@@ -94248,7 +94248,7 @@
 {"parent": "WildeQIT.Covering.lemma_17_2_1", "child": "WildeQIT_FinDist", "via": ["statement"]}
 {"parent": "WildeQIT.Covering.lemma_17_2_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "WildeQIT.Covering.lemma_17_2_1", "child": "WildeQIT_iid", "via": ["statement"]}
-{"parent": "WildeQIT.Covering.lemma_17_3_2", "child": "WildeQIT_Covering_expectation", "via": ["statement"]}
+{"parent": "WildeQIT.Covering.lemma_17_3_2", "child": "WildeQIT_Covering_expectation", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Covering.lemma_17_3_3", "child": "WildeQIT_Covering_expectation", "via": ["statement"]}
 {"parent": "WildeQIT.Covering.lemma_17_3_3", "child": "WildeQIT_Covering_matrixMeasurableSpace", "via": ["statement"]}
 {"parent": "WildeQIT.Covering.lemma_17_3_3", "child": "WildeQIT_Covering_opNorm", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e5.Thm_RevisitXor_lemma_6_mean
 -- name    : RevisitXor.lemma_6_mean
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:06:30.874838+00:00
 -- url     : https://prove2.me/theorems/ade50833-cb73-43df-a03c-846df9754529

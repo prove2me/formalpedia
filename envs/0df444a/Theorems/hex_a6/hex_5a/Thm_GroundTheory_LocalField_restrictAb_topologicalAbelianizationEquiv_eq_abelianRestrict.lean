@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5a.Thm_GroundTheory_LocalField_restrictAb_topologicalAbelianizationEquiv_eq_abelianRestrict
 -- name    : GroundTheory.LocalField.restrictAb_topologicalAbelianizationEquiv_eq_abelianRestrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:10:14.001381+00:00
 -- url     : https://prove2.me/theorems/a65abb5c-ec02-5eb4-ab3f-0806f6f3d679

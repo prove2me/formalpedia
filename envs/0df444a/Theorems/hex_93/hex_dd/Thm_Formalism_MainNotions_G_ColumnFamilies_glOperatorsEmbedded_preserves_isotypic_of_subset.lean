@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_dd.Thm_Formalism_MainNotions_G_ColumnFamilies_glOperatorsEmbedded_preserves_isotypic_of_subset
 -- name    : Formalism.MainNotions.G.ColumnFamilies.glOperatorsEmbedded_preserves_isotypic_of_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:30:11.538496+00:00
 -- url     : https://prove2.me/theorems/93dd3a1f-e247-555b-a8cd-50209f74e6a6

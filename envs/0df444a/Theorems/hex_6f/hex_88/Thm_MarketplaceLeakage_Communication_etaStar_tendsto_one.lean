@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_88.Thm_MarketplaceLeakage_Communication_etaStar_tendsto_one
 -- name    : MarketplaceLeakage.Communication.etaStar_tendsto_one
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:06:13.103523+00:00
 -- url     : https://prove2.me/theorems/6f88c48a-92ff-418c-b7dc-89df632980a4

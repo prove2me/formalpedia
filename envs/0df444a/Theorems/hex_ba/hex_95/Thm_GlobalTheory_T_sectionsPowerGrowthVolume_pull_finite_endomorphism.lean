@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_95.Thm_GlobalTheory_T_sectionsPowerGrowthVolume_pull_finite_endomorphism
 -- name    : GlobalTheory.T.sectionsPowerGrowthVolume_pull_finite_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T11:32:48.001824+00:00
 -- url     : https://prove2.me/theorems/ba950e21-db99-4508-a7c5-a9651eee6b6f

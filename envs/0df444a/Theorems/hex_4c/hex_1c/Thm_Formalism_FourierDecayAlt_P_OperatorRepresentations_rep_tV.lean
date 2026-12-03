@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1c.Thm_Formalism_FourierDecayAlt_P_OperatorRepresentations_rep_tV
 -- name    : Formalism.FourierDecayAlt.P.OperatorRepresentations.rep_tV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T17:10:17.24852+00:00
 -- url     : https://prove2.me/theorems/4c1cb76b-166f-40ab-89dc-964780933d99

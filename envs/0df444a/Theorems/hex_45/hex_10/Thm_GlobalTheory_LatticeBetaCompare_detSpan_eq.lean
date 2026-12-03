@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_10.Thm_GlobalTheory_LatticeBetaCompare_detSpan_eq
 -- name    : GlobalTheory.LatticeBetaCompare.detSpan_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:41:23.466705+00:00
 -- url     : https://prove2.me/theorems/4510adae-92a5-4d5d-ab3f-d3f3acf51ef2

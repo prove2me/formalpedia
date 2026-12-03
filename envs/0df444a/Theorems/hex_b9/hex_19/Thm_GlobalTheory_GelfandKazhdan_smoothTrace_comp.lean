@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_19.Thm_GlobalTheory_GelfandKazhdan_smoothTrace_comp
 -- name    : GlobalTheory.GelfandKazhdan.smoothTrace_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:34:12.269883+00:00
 -- url     : https://prove2.me/theorems/b91981c6-501c-5b87-a457-47c5a3d58024

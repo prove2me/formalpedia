@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_89.Thm_GlobalTheory_BaseRing_etale_RZ
 -- name    : GlobalTheory.BaseRing.etale_RZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T13:15:30.270523+00:00
 -- url     : https://prove2.me/theorems/7e892900-227f-4d6d-b42b-ebd91e6a60df

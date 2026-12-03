@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b8.Thm_GL2QFT_theorem_6_10
 -- name    : GL2QFT.theorem_6_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:22:47.507899+00:00
 -- url     : https://prove2.me/theorems/15b80116-e827-4a1a-8970-e6cd447f50b6

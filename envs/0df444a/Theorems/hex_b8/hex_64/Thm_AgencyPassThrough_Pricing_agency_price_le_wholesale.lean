@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_64.Thm_AgencyPassThrough_Pricing_agency_price_le_wholesale
 -- name    : AgencyPassThrough.Pricing.agency_price_le_wholesale
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:21:18.48515+00:00
 -- url     : https://prove2.me/theorems/b8647388-9c58-4c30-9431-dfc3e8f1da2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a8.Thm_GlobalTheory_T_invariantVectorFields_basis_verticalDerivations
 -- name    : GlobalTheory.T.invariantVectorFields_basis_verticalDerivations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T16:05:46.288367+00:00
 -- url     : https://prove2.me/theorems/66a860b7-360e-5bae-a7e9-58d1922e977f

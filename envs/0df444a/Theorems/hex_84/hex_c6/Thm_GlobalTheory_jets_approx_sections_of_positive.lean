@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c6.Thm_GlobalTheory_jets_approx_sections_of_positive
 -- name    : GlobalTheory.jets_approx_sections_of_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:17:45.282603+00:00
 -- url     : https://prove2.me/theorems/84c6ba95-6ed6-5ef3-81ed-9f650277369d

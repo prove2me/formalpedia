@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_76.Thm_StatComplexityDM_PCIGW_multiplicative_pinsker_hellinger
 -- name    : StatComplexityDM.PCIGW.multiplicative_pinsker_hellinger
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T22:12:27.214981+00:00
 -- url     : https://prove2.me/theorems/bd76e33b-9990-4edc-8914-693b96df960d

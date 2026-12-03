@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8a.Thm_Formalism_MainNotions_IntegralHeckeForms_exportTransfer_mod
 -- name    : Formalism.MainNotions.IntegralHeckeForms.exportTransfer_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:41:47.587825+00:00
 -- url     : https://prove2.me/theorems/ec8ab423-9a61-4ee4-9f27-fbc9cd06c93d

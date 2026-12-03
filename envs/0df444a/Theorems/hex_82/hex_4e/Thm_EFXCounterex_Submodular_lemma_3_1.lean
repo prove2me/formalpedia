@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4e.Thm_EFXCounterex_Submodular_lemma_3_1
 -- name    : EFXCounterex.Submodular.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:45:29.689773+00:00
 -- url     : https://prove2.me/theorems/824ec896-fbe2-4df1-8f68-80f18661ef36

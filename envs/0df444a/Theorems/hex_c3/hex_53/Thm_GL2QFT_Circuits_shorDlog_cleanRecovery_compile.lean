@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_53.Thm_GL2QFT_Circuits_shorDlog_cleanRecovery_compile
 -- name    : GL2QFT.Circuits.shorDlog_cleanRecovery_compile
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-12-02T14:42:35.575202+00:00
 -- url     : https://prove2.me/theorems/c3531071-e1aa-55cd-a313-421d36155337

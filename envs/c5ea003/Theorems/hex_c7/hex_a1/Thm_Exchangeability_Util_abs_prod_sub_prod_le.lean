@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a1.Thm_Exchangeability_Util_abs_prod_sub_prod_le
 -- name    : Exchangeability.Util.abs_prod_sub_prod_le
--- status  : Open
+-- status  : Proved
 -- author  : @timmy
 -- created : 2026-12-01T16:16:09.459156+00:00
 -- url     : https://prove2.me/theorems/c7a1b435-e570-5192-aa8b-9c449c92c826

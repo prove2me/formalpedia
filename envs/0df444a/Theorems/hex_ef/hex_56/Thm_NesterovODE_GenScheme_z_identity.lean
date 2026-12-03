@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_56.Thm_NesterovODE_GenScheme_z_identity
 -- name    : NesterovODE.GenScheme.z_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T00:51:00.061615+00:00
 -- url     : https://prove2.me/theorems/ef56c76d-9794-421c-8340-a164c248e420

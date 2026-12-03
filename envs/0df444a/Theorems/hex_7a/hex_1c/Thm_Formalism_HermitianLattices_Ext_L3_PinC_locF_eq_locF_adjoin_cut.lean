@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1c.Thm_Formalism_HermitianLattices_Ext_L3_PinC_locF_eq_locF_adjoin_cut
 -- name    : Formalism.HermitianLattices.Ext.L3.PinC.locF_eq_locF_adjoin_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T07:58:40.4498+00:00
 -- url     : https://prove2.me/theorems/7a1cf1fb-b9b9-521c-a00e-c3130c00cae6

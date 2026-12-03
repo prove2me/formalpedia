@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_51.Thm_GlobalTheory_ArcPts_IsFactor_hasSum
 -- name    : GlobalTheory.ArcPts.IsFactor.hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:57:11.073116+00:00
 -- url     : https://prove2.me/theorems/60515838-7b84-45e0-afa7-7ac920bc3171

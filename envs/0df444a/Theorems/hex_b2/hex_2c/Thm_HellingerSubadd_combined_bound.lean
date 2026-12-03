@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2c.Thm_HellingerSubadd_combined_bound
 -- name    : HellingerSubadd.combined_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:54:40.501683+00:00
 -- url     : https://prove2.me/theorems/b22cc9f6-94a8-4df7-9271-5e123549a858

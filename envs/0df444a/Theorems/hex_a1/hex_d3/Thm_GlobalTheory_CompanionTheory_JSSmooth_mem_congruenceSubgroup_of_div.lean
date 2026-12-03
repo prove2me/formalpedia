@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d3.Thm_GlobalTheory_CompanionTheory_JSSmooth_mem_congruenceSubgroup_of_div
 -- name    : GlobalTheory.CompanionTheory.JSSmooth.mem_congruenceSubgroup_of_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T15:53:20.467403+00:00
 -- url     : https://prove2.me/theorems/a1d36c56-07ee-5d1f-a49e-1e4ca58af32c

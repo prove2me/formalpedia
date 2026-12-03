@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5b.Thm_Arxiv1801_00461_kramers_kronig_omega_permittivity
 -- name    : Arxiv1801_00461.kramers_kronig_omega_permittivity
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:08:30.300168+00:00
 -- url     : https://prove2.me/theorems/8a5b56ce-fbcb-4e50-8805-0e92742e2c6b

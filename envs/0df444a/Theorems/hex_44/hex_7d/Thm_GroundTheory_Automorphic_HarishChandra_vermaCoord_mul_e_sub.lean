@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_7d.Thm_GroundTheory_Automorphic_HarishChandra_vermaCoord_mul_e_sub
 -- name    : GroundTheory.Automorphic.HarishChandra.vermaCoord_mul_e_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T04:03:37.619587+00:00
 -- url     : https://prove2.me/theorems/447df6f4-e852-4a29-9be1-c06e94587a38

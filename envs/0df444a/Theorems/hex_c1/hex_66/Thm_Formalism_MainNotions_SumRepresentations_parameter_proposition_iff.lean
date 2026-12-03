@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_66.Thm_Formalism_MainNotions_SumRepresentations_parameter_proposition_iff
 -- name    : Formalism.MainNotions.SumRepresentations.parameter_proposition_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T18:01:06.820897+00:00
 -- url     : https://prove2.me/theorems/c166d499-4350-5af3-b71a-f7f8abbf67f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_47.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_ExtFPf_local_ext
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.local_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T09:59:25.319813+00:00
 -- url     : https://prove2.me/theorems/ef472f62-6ebe-5107-9c7c-1a00c3a007ba

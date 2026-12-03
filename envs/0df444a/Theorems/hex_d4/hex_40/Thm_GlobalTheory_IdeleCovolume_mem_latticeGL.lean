@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_40.Thm_GlobalTheory_IdeleCovolume_mem_latticeGL
 -- name    : GlobalTheory.IdeleCovolume.mem_latticeGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:22:58.163851+00:00
 -- url     : https://prove2.me/theorems/d440610f-8e35-5e9e-af2d-767a08783eed

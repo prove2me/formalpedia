@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b7.Thm_P2M_PositivityTheory_RgBcC_frIso__948755b63f9c
 -- name    : P2M_PositivityTheory_RgBcC_frIso__948755b63f9c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:46:33.402175+00:00
 -- url     : https://prove2.me/theorems/1bb7752d-0245-510c-8ee6-67f269c50356

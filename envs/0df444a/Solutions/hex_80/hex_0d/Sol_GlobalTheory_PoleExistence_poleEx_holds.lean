@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GlobalTheory.PoleExistence.poleEx_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-02T18:34:45.172703+00:00
+-- url     : https://prove2.me/submissions/b79ee4a8-2d79-42c7-932d-d539ac4b95b9
+
+import Mathlib
+import Definitions.hex_5d.hex_05.Def_Development_AbelianVarietyTheory_Definitions_UpperBounds_FreeBallIffOfDimXEqZero
+import Definitions.hex_9b.hex_1d.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_MulSgnMatMulConjTranspose
+import Definitions.hex_f8.hex_93.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ExistsSmoothStepSharpSlope
+import Definitions.hex_94.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_ContDiffAtLogMinorProd
+import Definitions.hex_77.hex_24.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OrthoStatementPf
+import Definitions.hex_6b.hex_af.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfS
+import Definitions.hex_c3.hex_f1.Def_ReciprocityTheory_L2DbarEstimates_SkodaWeights_LeviVA
+import Definitions.hex_e0.hex_83.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBlockDetGe
+import Theorems.hex_33.hex_86.Thm_GlobalTheory_PoleExistence_poleEx_of_rhTr
+import Theorems.hex_11.hex_e2.Thm_GlobalTheory_PotentialTransfer_potential_transfer
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField ReciprocityTheory.ChartRestriction.G.FD ReciprocityTheory.ChartRestriction.G.AR ReciprocityTheory.ChartRestriction.G.AR.Inst ReciprocityTheory.ChartRestriction.G.AR.Up ReciprocityTheory.L2DbarEstimates MeasureTheory Topology
+open scoped ContDiff ENNReal Matrix
+open GlobalTheory GlobalTheory.PoleExistence
+open GlobalTheory.Up GlobalTheory.MinorRatioNear
+variable {E : Type} [Field E] [NumberField E] [IsCMField E]
+namespace GlobalTheory.PoleExistence
+theorem _root_.solution : PoleEx (E := E) := poleEx_of_rhTr GlobalTheory.PotentialTransfer.potential_transfer
+end GlobalTheory.PoleExistence

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c8.Thm_GlobalTheory_Unfold_lintegral_unfold
 -- name    : GlobalTheory.Unfold.lintegral_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T21:24:46.468262+00:00
 -- url     : https://prove2.me/theorems/1ac81fb0-3153-4c41-a18f-e6c6154eb0aa

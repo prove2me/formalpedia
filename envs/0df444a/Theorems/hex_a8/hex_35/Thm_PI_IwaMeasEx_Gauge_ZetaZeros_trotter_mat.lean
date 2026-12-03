@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_35.Thm_PI_IwaMeasEx_Gauge_ZetaZeros_trotter_mat
 -- name    : PI.IwaMeasEx.Gauge.ZetaZeros.trotter_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:26:13.670572+00:00
 -- url     : https://prove2.me/theorems/a8355e3f-b2d6-5af0-9dcd-3cf6bb525dce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_50.Thm_GroundTheory_Automorphic_Spherical_satakeHom_injective
 -- name    : GroundTheory.Automorphic.Spherical.satakeHom_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T12:29:18.112801+00:00
 -- url     : https://prove2.me/theorems/05508a3f-5d10-4e52-a44a-03c572accb39

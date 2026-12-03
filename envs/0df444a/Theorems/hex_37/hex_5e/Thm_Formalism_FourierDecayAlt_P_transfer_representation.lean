@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5e.Thm_Formalism_FourierDecayAlt_P_transfer_representation
 -- name    : Formalism.FourierDecayAlt.P.transfer_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T17:08:36.028289+00:00
 -- url     : https://prove2.me/theorems/375ed5bd-bc7e-424b-9964-3094b17e43b1

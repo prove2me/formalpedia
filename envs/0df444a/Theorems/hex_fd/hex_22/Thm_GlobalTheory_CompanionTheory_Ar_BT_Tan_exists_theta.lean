@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_22.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tan_exists_theta
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tan.exists_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:29:17.689768+00:00
 -- url     : https://prove2.me/theorems/fd226c91-4ac2-5a00-8b51-c11073ae94f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ca.Thm_IQCAlg_Main_telescoped
 -- name    : IQCAlg.Main.telescoped
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:21:08.608107+00:00
 -- url     : https://prove2.me/theorems/c0ca5b2e-4d8f-4766-9f33-a37ddb54b91f

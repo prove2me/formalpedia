@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3a.Thm_GlobalTheory_CompanionTheory_Ar_Giv_VbLimit_stokesLimitTVb
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.VbLimit.stokesLimitTVb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T16:33:48.926319+00:00
 -- url     : https://prove2.me/theorems/1c3a6388-2014-551e-8d55-fd32cc0f37a4

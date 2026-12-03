@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b4.Thm_RelSmoothFOM_PrimalGrad_eq_31
 -- name    : RelSmoothFOM.PrimalGrad.eq_31
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:34:44.396409+00:00
 -- url     : https://prove2.me/theorems/8fb4fd43-53c5-4d12-a62d-8351ba0ea59e

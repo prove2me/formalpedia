@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_25.Thm_GlobalTheory_CompanionTheory_Untilt_uToPQ_surjective
 -- name    : GlobalTheory.CompanionTheory.Untilt.uToPQ_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T21:32:55.92307+00:00
 -- url     : https://prove2.me/theorems/db25cb7e-4fe0-5a1a-89dd-ec780782ae66

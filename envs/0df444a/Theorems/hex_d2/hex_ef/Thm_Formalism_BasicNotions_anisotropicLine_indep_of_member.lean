@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ef.Thm_Formalism_BasicNotions_anisotropicLine_indep_of_member
 -- name    : Formalism.BasicNotions.anisotropicLine_indep_of_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T17:34:23.830815+00:00
 -- url     : https://prove2.me/theorems/d2efd6ed-56ad-5d1b-a1a4-2cffba2ceb61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_5d.Thm_Formalism_FourierDecayAlt_P_qr_detHat_of
 -- name    : Formalism.FourierDecayAlt.P.qr_detHat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T02:09:20.656322+00:00
 -- url     : https://prove2.me/theorems/b05dca1d-cee6-48b8-8d04-0ced9f3ad914

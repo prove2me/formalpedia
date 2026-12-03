@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8f.Thm_GroundTheory_LocalField_exists_le_lubinTateField_sup_unramifiedTower
 -- name    : GroundTheory.LocalField.exists_le_lubinTateField_sup_unramifiedTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:04:31.962138+00:00
 -- url     : https://prove2.me/theorems/ea8fdc92-fa61-5a91-9bde-fa88101abc28

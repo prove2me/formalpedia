@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_79.Thm_Exchangeability_Tail_iInf_comap_eq_comap_iInf_of_surjective
 -- name    : Exchangeability.Tail.iInf_comap_eq_comap_iInf_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @timmy
 -- created : 2026-12-01T16:16:08.103839+00:00
 -- url     : https://prove2.me/theorems/61799dea-caf6-5180-beca-008550706c84

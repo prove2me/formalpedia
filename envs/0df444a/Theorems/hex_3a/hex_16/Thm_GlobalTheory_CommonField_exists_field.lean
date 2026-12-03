@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_16.Thm_GlobalTheory_CommonField_exists_field
 -- name    : GlobalTheory.CommonField.exists_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:40:25.552567+00:00
 -- url     : https://prove2.me/theorems/3a164c39-a251-4dc9-a6bd-6b718ee9557e

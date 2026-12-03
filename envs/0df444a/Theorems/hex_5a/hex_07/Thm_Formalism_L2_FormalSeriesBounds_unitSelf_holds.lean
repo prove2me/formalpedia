@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_07.Thm_Formalism_L2_FormalSeriesBounds_unitSelf_holds
 -- name    : Formalism.L2.FormalSeriesBounds.unitSelf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T06:44:52.449286+00:00
 -- url     : https://prove2.me/theorems/5a07c0e3-3ff8-56c6-b8e7-110adeab4895

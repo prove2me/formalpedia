@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1d.Thm_GlobalTheory_SheafPull_closedEquiv_apply
 -- name    : GlobalTheory.SheafPull.closedEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T07:44:19.447748+00:00
 -- url     : https://prove2.me/theorems/b01d2323-97e1-4c30-a515-1d6047493cd2

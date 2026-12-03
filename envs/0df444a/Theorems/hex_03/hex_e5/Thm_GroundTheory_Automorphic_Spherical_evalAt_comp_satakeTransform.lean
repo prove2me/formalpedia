@@ -1,0 +1,41 @@
+-- Prove2me | Theorems.hex_03.hex_e5.Thm_GroundTheory_Automorphic_Spherical_evalAt_comp_satakeTransform
+-- name    : GroundTheory.Automorphic.Spherical.evalAt_comp_satakeTransform
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-03T05:32:55.881888+00:00
+-- url     : https://prove2.me/theorems/03e518de-d433-5a40-8fda-923f18d2a492
+-- title:
+--   Spherical: eval At comp satake Transform
+-- statement:
+--   The Spherical construction uses the eval At comp satake Transform property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/AutomorphicForms/Satake.lean#L83-L86
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/AutomorphicForms/Satake.lean#L83-L86
+
+import Mathlib
+import Definitions.hex_ea.hex_ec.Def_GroundTheory_AutomorphicForms_SatakeTriangular
+import Definitions.hex_69.hex_22.Def_GroundTheory_AutomorphicForms_Spherical
+import Definitions.hex_d1.hex_9b.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsSideLast
+import Definitions.hex_74.hex_40.Def_GroundTheory_AutomorphicForms_Satake
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+universe u
+open GroundTheory GroundTheory.Automorphic
+open MeasureTheory GLnLocal Iwasawa HeckeAlgebra HeckeAlgebraLevel AddMonoidAlgebra
+open GroundTheory.Automorphic.Spherical
+variable {n : ℕ}
+variable {F : Type u} [Field F] [ValuativeRel F] [TopologicalSpace F] [IsNonarchimedeanLocalField F]
+variable [MeasurableSpace (GL (Fin n) F)] [BorelSpace (GL (Fin n) F)]
+  {μ : Measure (GL (Fin n) F)} [μ.IsHaarMeasure]
+
+theorem GroundTheory.Automorphic.Spherical.evalAt_comp_satakeTransform (z : Fin n → ℂˣ) (σ : Equiv.Perm (Fin n))
+    (h : SphericalHecke μ (F := F) (n := n)) :
+    evalAt (z ∘ σ) (satakeTransform μ h) = evalAt z (satakeTransform μ h) := by sorry

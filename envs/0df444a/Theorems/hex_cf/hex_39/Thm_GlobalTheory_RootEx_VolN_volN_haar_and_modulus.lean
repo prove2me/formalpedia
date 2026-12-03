@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_39.Thm_GlobalTheory_RootEx_VolN_volN_haar_and_modulus
 -- name    : GlobalTheory.RootEx.VolN.volN_haar_and_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T21:04:38.714517+00:00
 -- url     : https://prove2.me/theorems/cf3987f9-545a-4c69-b07c-dd216e617437

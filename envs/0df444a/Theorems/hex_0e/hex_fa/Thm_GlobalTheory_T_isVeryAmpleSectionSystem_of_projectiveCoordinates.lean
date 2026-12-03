@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fa.Thm_GlobalTheory_T_isVeryAmpleSectionSystem_of_projectiveCoordinates
 -- name    : GlobalTheory.T.isVeryAmpleSectionSystem_of_projectiveCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:55:26.988711+00:00
 -- url     : https://prove2.me/theorems/0efa56ee-6c0c-4856-bc32-4e33a68b67bc

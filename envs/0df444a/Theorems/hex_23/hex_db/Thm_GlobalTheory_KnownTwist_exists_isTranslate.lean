@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_db.Thm_GlobalTheory_KnownTwist_exists_isTranslate
 -- name    : GlobalTheory.KnownTwist.exists_isTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:21:57.547104+00:00
 -- url     : https://prove2.me/theorems/23db6710-815e-5e21-97f9-37ae3c71fa4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_84.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_FundSetPf_meas_Sat
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.meas_Sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T07:57:00.665854+00:00
 -- url     : https://prove2.me/theorems/e2848f63-d85e-5cd5-95a2-cbf087f511ec

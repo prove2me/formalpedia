@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c1.Thm_Formalism_FourierDecayAlt_P_Dx3_cut_norm
 -- name    : Formalism.FourierDecayAlt.P.Dx3.cut_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T09:56:46.248652+00:00
 -- url     : https://prove2.me/theorems/44c17405-81f3-47ec-8301-fe83ba65512d

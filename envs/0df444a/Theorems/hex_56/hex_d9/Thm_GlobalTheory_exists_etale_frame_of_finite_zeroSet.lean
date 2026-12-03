@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d9.Thm_GlobalTheory_exists_etale_frame_of_finite_zeroSet
 -- name    : GlobalTheory.exists_etale_frame_of_finite_zeroSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:29:15.927726+00:00
 -- url     : https://prove2.me/theorems/56d9f3da-6f85-584e-8817-9cbf666d7221

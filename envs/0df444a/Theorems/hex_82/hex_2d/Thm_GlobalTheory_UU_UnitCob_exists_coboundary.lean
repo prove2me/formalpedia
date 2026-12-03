@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_2d.Thm_GlobalTheory_UU_UnitCob_exists_coboundary
 -- name    : GlobalTheory.UU.UnitCob.exists_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T16:41:38.666231+00:00
 -- url     : https://prove2.me/theorems/822d0761-5b43-5357-be4e-0f9e6671333b

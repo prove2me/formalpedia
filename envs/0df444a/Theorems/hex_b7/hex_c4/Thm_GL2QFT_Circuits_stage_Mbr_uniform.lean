@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c4.Thm_GL2QFT_Circuits_stage_Mbr_uniform
 -- name    : GL2QFT.Circuits.stage_Mbr_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:41.91828+00:00
 -- url     : https://prove2.me/theorems/b7c4af46-9bae-4b4e-84e5-6a5b5f0dc70a

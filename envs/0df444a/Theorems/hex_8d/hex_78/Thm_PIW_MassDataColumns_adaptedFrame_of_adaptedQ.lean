@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_78.Thm_PIW_MassDataColumns_adaptedFrame_of_adaptedQ
 -- name    : PIW.MassDataColumns.adaptedFrame_of_adaptedQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:26:27.893205+00:00
 -- url     : https://prove2.me/theorems/8d783011-0e1f-57e1-ac18-43de62655ca3

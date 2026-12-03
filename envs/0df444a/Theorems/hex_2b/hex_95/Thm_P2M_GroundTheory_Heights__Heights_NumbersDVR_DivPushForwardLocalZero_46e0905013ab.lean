@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_95.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DivPushForwardLocalZero_46e0905013ab
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_DivPushForwardLocalZero_46e0905013ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T15:19:12.156658+00:00
 -- url     : https://prove2.me/theorems/2b952156-7b36-5120-bb0f-b636c3e077be

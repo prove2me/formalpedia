@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fd.Thm_QuantumAdviceAmplification_Separation_lemma_3_1
 -- name    : QuantumAdviceAmplification.Separation.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T06:04:47.445861+00:00
 -- url     : https://prove2.me/theorems/3dfdef28-1703-442c-a967-fc0b0b465b11

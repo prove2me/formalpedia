@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f7.Thm_VaccineAMC_Framework_joint_surplus_7
 -- name    : VaccineAMC.Framework.joint_surplus_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:23:09.470295+00:00
 -- url     : https://prove2.me/theorems/faf73528-570e-4602-87a0-b02952ba253d

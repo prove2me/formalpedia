@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_bf.Thm_Kyprianou_Ch06_WorkerC_irregularContactsFinite
 -- name    : Kyprianou.Ch06.WorkerC.irregularContactsFinite
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-01T04:10:35.470595+00:00
 -- url     : https://prove2.me/theorems/1cbfd234-f130-57e8-a570-302ee2374897

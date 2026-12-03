@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a0.Thm_PI_LevelKSplit_W_NCH_H_isWp
 -- name    : PI.LevelKSplit.W.NCH.H_isWp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:20:15.572303+00:00
 -- url     : https://prove2.me/theorems/7aa0949b-e183-5ddb-8ae3-e6ed36eab416

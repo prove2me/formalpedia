@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_92.Thm_GL2QFT_Circuits_branchInputPhase_uniform
 -- name    : GL2QFT.Circuits.branchInputPhase_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T01:45:06.277213+00:00
 -- url     : https://prove2.me/theorems/95925712-a9cf-4ba2-9694-970400a3aa88

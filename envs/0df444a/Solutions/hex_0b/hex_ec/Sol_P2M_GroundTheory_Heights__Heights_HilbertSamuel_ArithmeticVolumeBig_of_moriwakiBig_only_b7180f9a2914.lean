@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_of_moriwakiBig_only_b7180f9a2914
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-02T23:31:43.434173+00:00
+-- url     : https://prove2.me/submissions/ff8c1902-06fe-4d64-8ceb-532cd3e93f9d
+
+import Mathlib
+import Definitions.hex_07.hex_91.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsArith
+import Definitions.hex_99.hex_6b.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSheet
+import Definitions.hex_06.hex_d9.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterOsgood
+import Definitions.hex_9b.hex_70.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFS
+import Definitions.hex_30.hex_f8.Def_ReciprocityTheory_AnalyticForms_PotentialTheory_PshShiftA
+import Definitions.hex_32.hex_f9.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_FrechetDerivEvaluation
+import Definitions.hex_7f.hex_1f.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNefOnGenericOfSemipos
+import Theorems.hex_01.hex_a5.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_NefOnGenericOfSemipos_proof_a7229eba716d
+import Theorems.hex_5c.hex_b9.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_of_moriwakiBig_a96c93a9165f
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.HilbertSamuel
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry Filter Topology
+noncomputable section
+namespace GroundTheory.Heights₂.Heights.HilbertSamuel
+namespace ArithmeticVolumeBig
+theorem _root_.solution (hM : MoriwakiBigStatement) : ArithmeticVolumeBig.Statement :=
+  ArithmeticVolumeBig.of_moriwakiBig NefOnGenericOfSemipos.proof hM
+end ArithmeticVolumeBig
+end GroundTheory.Heights₂.Heights.HilbertSamuel

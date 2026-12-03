@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7f.Thm_GroundTheory_PAdicHodge_ACris_theta_logTeich_sub_mem
 -- name    : GroundTheory.PAdicHodge.ACris.theta_logTeich_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:51:12.618603+00:00
 -- url     : https://prove2.me/theorems/eb7f0984-a444-5f9e-a888-d6b428e1f61f

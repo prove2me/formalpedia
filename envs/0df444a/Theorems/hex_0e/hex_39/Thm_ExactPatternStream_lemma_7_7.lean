@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_39.Thm_ExactPatternStream_lemma_7_7
 -- name    : ExactPatternStream.lemma_7_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T11:06:54.225747+00:00
 -- url     : https://prove2.me/theorems/0e399e7a-7090-489f-908c-5641ecac0363

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_19.Thm_levy_foundations_public_finite_untilt_isLevyMeasure
 -- name    : levy_foundations_public_finite_untilt_isLevyMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-10T13:53:25.488671+00:00
 -- url     : https://prove2.me/theorems/d319baf9-cedf-4d98-affe-ca67a841655e

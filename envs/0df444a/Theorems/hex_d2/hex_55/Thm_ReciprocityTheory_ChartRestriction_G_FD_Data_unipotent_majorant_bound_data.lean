@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_55.Thm_ReciprocityTheory_ChartRestriction_G_FD_Data_unipotent_majorant_bound_data
 -- name    : ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_majorant_bound_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:12:45.603456+00:00
 -- url     : https://prove2.me/theorems/d2553f68-475f-426b-be02-23bb22a92c0f

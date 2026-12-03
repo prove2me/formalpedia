@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_40.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_FM_inner_le
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.FM.inner_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:09:27.026374+00:00
 -- url     : https://prove2.me/theorems/da40c2d3-243b-54f2-8530-06698d9913dc

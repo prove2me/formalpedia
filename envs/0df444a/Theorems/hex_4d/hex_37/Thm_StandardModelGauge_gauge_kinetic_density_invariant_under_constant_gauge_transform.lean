@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_37.Thm_StandardModelGauge_gauge_kinetic_density_invariant_under_constant_gauge_transform
 -- name    : StandardModelGauge.gauge_kinetic_density_invariant_under_constant_gauge_transform
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T03:44:27.742448+00:00
 -- url     : https://prove2.me/theorems/4d375786-9438-4ac3-b33f-ae4ad9bd11fd

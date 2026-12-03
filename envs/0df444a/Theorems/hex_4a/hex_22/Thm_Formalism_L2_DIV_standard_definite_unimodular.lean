@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_22.Thm_Formalism_L2_DIV_standard_definite_unimodular
 -- name    : Formalism.L2.DIV.standard_definite_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:44:23.164065+00:00
 -- url     : https://prove2.me/theorems/4a228edb-d12e-5e48-a906-2f72dced19c0

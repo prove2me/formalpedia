@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c6.Thm_GlobalTheory_UnramValue_integral_mem
 -- name    : GlobalTheory.UnramValue.integral_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:17:21.194996+00:00
 -- url     : https://prove2.me/theorems/2ac688a4-c63f-5f0a-8205-e35d4ad12e5f

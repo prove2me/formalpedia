@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_85.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_BL_pair_all
 -- name    : ReciprocityTheory.ChartRestriction.DS.Xi.BL.pair_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T09:54:04.632159+00:00
 -- url     : https://prove2.me/theorems/0e85b15b-653f-56da-afed-557b6268b0b3

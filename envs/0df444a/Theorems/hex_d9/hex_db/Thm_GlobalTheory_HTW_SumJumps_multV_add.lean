@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_db.Thm_GlobalTheory_HTW_SumJumps_multV_add
 -- name    : GlobalTheory.HTW.SumJumps.multV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:29:32.33722+00:00
 -- url     : https://prove2.me/theorems/d9db5741-44c3-405e-a1f9-f745dbf31312

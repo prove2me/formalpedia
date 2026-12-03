@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_4e.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_local_diamonds_exist_all
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.local_diamonds_exist_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:49:44.367488+00:00
 -- url     : https://prove2.me/theorems/0f4edc62-215f-5dea-bcde-44001d7eea0b

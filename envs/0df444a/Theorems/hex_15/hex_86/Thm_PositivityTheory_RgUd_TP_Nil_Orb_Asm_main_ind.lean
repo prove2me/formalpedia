@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_86.Thm_PositivityTheory_RgUd_TP_Nil_Orb_Asm_main_ind
 -- name    : PositivityTheory.RgUd.TP.Nil.Orb.Asm.main_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:29:02.45402+00:00
 -- url     : https://prove2.me/theorems/1586cc0e-62fe-5e0f-8aa6-83e53950497d

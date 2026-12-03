@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f1.Thm_Formalism_MainNotions_J_level_primes_ne_type_primes
 -- name    : Formalism.MainNotions.J.level_primes_ne_type_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T12:48:33.311732+00:00
 -- url     : https://prove2.me/theorems/92f1a8e0-9f9f-571c-922f-c32687c7e151

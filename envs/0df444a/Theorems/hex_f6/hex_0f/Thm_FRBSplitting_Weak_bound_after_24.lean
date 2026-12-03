@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0f.Thm_FRBSplitting_Weak_bound_after_24
 -- name    : FRBSplitting.Weak.bound_after_24
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:42:42.953524+00:00
 -- url     : https://prove2.me/theorems/f60faf80-76a9-4501-83ba-12763f44fbfa

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.totalA_nonhard_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-11-30T02:01:17.335597+00:00
 -- url     : https://prove2.me/submissions/3106bde2-4c7f-4ed7-afd3-e6788bb67808
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_51.hex_89.Thm_GL2QFT_Circuits_totalA_nonhard_stage1_uniform
 import Theorems.hex_50.hex_2d.Thm_GL2QFT_Circuits_totalA_nonhard_stage23_uniform

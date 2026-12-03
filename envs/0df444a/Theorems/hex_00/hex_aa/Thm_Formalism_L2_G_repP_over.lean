@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_aa.Thm_Formalism_L2_G_repP_over
 -- name    : Formalism.L2.G.repP_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T14:28:51.061689+00:00
 -- url     : https://prove2.me/theorems/00aa3403-205a-5b7c-b6c0-b6925aba449d

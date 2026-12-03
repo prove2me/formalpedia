@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_49.Thm_Multihoming_Hump_profit_hump_at_r1
 -- name    : Multihoming.Hump.profit_hump_at_r1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:31:40.090584+00:00
 -- url     : https://prove2.me/theorems/fa497d2c-0c7c-4b48-aad0-6dfe1a54a514

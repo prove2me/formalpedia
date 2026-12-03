@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c7.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_iwB
 -- name    : ReciprocityTheory.ChartRestriction.DS.Xi.iwB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T16:30:12.358163+00:00
 -- url     : https://prove2.me/theorems/ebc77c3a-6e2e-45f9-a710-d8555f7c07d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_bd.Thm_GlobalTheory_zh_isotropic_and_half_isotropic
 -- name    : GlobalTheory.zh_isotropic_and_half_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T12:53:37.032856+00:00
 -- url     : https://prove2.me/theorems/35bd6685-1dc6-4f40-aaf5-17c1b0d11f0e

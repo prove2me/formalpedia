@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_81.Thm_MarketplaceLeakage_Communication_seller_prefers_high_price_iff
 -- name    : MarketplaceLeakage.Communication.seller_prefers_high_price_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:02:41.636547+00:00
 -- url     : https://prove2.me/theorems/4981ec1c-81ed-4208-96e9-abbf65834d4f

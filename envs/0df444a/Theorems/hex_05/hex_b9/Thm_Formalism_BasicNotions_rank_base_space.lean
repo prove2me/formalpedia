@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b9.Thm_Formalism_BasicNotions_rank_base_space
 -- name    : Formalism.BasicNotions.rank_base_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T17:57:51.842737+00:00
 -- url     : https://prove2.me/theorems/05b9cb14-21b8-5949-8531-b341aaeda9d2

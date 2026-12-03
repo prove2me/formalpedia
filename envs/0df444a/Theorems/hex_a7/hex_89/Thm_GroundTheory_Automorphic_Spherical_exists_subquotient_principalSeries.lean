@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_89.Thm_GroundTheory_Automorphic_Spherical_exists_subquotient_principalSeries
 -- name    : GroundTheory.Automorphic.Spherical.exists_subquotient_principalSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:24:31.947731+00:00
 -- url     : https://prove2.me/theorems/a789cf5b-0725-526c-8473-6bc3185e2c1e

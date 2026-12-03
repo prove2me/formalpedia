@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ef.Thm_GroundTheory_LocalField_restrictAb_localArtinMap_lubinTate
 -- name    : GroundTheory.LocalField.restrictAb_localArtinMap_lubinTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:17:51.993545+00:00
 -- url     : https://prove2.me/theorems/95ef2f24-3142-5ebd-abe6-ab6f8ddd5fb7

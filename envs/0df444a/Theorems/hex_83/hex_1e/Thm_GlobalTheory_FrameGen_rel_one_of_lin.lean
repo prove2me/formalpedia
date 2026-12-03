@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1e.Thm_GlobalTheory_FrameGen_rel_one_of_lin
 -- name    : GlobalTheory.FrameGen.rel_one_of_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T21:10:18.198223+00:00
 -- url     : https://prove2.me/theorems/831efa5a-326e-59ac-9026-ed6541a6d5db

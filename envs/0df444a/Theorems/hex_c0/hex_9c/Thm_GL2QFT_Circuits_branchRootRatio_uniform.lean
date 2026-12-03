@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9c.Thm_GL2QFT_Circuits_branchRootRatio_uniform
 -- name    : GL2QFT.Circuits.branchRootRatio_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-12-02T13:30:07.424387+00:00
 -- url     : https://prove2.me/theorems/c09caac0-c813-5cae-abdb-d322209f76bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_57.Thm_Formalism_FourierDecayAlt_P_polynomial_map_proper
 -- name    : Formalism.FourierDecayAlt.P.polynomial_map_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T17:26:13.21964+00:00
 -- url     : https://prove2.me/theorems/c457f736-7c2f-4870-9d0a-8e0463dfad99

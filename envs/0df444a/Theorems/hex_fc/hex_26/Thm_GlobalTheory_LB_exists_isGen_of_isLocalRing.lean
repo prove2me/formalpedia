@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_26.Thm_GlobalTheory_LB_exists_isGen_of_isLocalRing
 -- name    : GlobalTheory.LB.exists_isGen_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T08:39:26.828723+00:00
 -- url     : https://prove2.me/theorems/fc266046-4e2f-4111-ab61-aedba2845072

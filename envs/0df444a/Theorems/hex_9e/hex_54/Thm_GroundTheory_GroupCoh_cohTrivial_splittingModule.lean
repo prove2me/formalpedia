@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_54.Thm_GroundTheory_GroupCoh_cohTrivial_splittingModule
 -- name    : GroundTheory.GroupCoh.cohTrivial_splittingModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T07:50:55.019441+00:00
 -- url     : https://prove2.me/theorems/9e546db3-9d64-5574-ae62-c17538ac5742

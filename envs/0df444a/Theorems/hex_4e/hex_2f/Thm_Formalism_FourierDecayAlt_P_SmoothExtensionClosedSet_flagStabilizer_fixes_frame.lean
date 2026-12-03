@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2f.Thm_Formalism_FourierDecayAlt_P_SmoothExtensionClosedSet_flagStabilizer_fixes_frame
 -- name    : Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet.flagStabilizer_fixes_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:00:02.537449+00:00
 -- url     : https://prove2.me/theorems/4e2fec02-d5ec-5d50-a947-f29c29a0eb9c

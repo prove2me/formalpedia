@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c2.Thm_GlobalTheory_isGenerated_of_isQuasiAffine
 -- name    : GlobalTheory.isGenerated_of_isQuasiAffine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T02:21:33.02398+00:00
 -- url     : https://prove2.me/theorems/f6c252d1-6854-44ba-acf7-68a2c56c0fe4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_5b.Thm_PI_UnitaryGroupMassFormula_LocJacTyp_Sd_isOpen_dbox
 -- name    : PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_dbox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T13:04:31.264541+00:00
 -- url     : https://prove2.me/theorems/2b5bd7bb-0704-5c72-89ee-8101f84ed9ac

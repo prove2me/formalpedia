@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_17.Thm_DetSpectralSparsify_Dense_lemma_18
 -- name    : DetSpectralSparsify.Dense.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:59:15.175+00:00
 -- url     : https://prove2.me/theorems/b317e93e-5c36-4126-bf3f-9e6a4e5b9a2c

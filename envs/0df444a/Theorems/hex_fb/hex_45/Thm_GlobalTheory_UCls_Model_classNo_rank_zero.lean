@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_45.Thm_GlobalTheory_UCls_Model_classNo_rank_zero
 -- name    : GlobalTheory.UCls.Model.classNo_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:42:26.963749+00:00
 -- url     : https://prove2.me/theorems/fb4570c7-c443-50d3-8621-7c78725aa5b9

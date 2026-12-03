@@ -36413,17 +36413,17 @@
 {"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.hActualRawTree_retainsComplementLeaf", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["solution", "statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_Universality_FiniteRegisterUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_Universality_GeneratedUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_Universality_IdealResourceUniversality", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Semantics_Channels_ChoiKraus", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Semantics_Channels_TraceNorm", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["statement"]}
-{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_FifteenQubitH_Threshold", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_FiveQubitT_Recurrence", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_MagicStateThreshold_Universality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_Universality_FiniteRegisterUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_Universality_GeneratedUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Distillation_Universality_IdealResourceUniversality", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Semantics_Channels_ChoiKraus", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Semantics_Channels_TraceNorm", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Semantics_Core_OperatorTraceNorm", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Semantics_Dynamics_ThermalEncoding", "via": ["solution", "statement"]}
+{"parent": "QEC.Distillation.hActualRawTree_totalMass", "child": "QEC_Semantics_Entropy_MatrixRelative", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.isClosed_specialUnitaryGeneratedClosure", "child": "QEC_Distillation_Universality_SU2GeneratedDensity", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.isClosed_specialUnitaryGeneratedClosure", "child": "QEC_Distillation_Universality_SU2NonparallelAxes", "via": ["solution", "statement"]}
 {"parent": "QEC.Distillation.mem_coordinateSupport", "child": "QEC.Distillation.assembleTagged_extractBlock", "via": ["solution"]}
@@ -70775,7 +70775,7 @@
 {"parent": "QECDecodingHardness.AllThree.Supplement.theorem_7", "child": "QECDecodingHardness_AllThree_Supplement_logical_operators", "via": ["statement"]}
 {"parent": "QECDecodingHardness.AllThree.colorCodeZ_threeDM_answer_decoder", "child": "QECDecodingHardness_AllThree_search_hardness", "via": ["solution", "statement"]}
 {"parent": "QECDecodingHardness.AllThree.gadget_weight_bound", "child": "QECDecodingHardness_AllThree_gadgets", "via": ["statement"]}
-{"parent": "QECDecodingHardness.AllThree.isolated_defects_nonnegative_excess", "child": "QECDecodingHardness_AllThree_gadgets", "via": ["statement"]}
+{"parent": "QECDecodingHardness.AllThree.isolated_defects_nonnegative_excess", "child": "QECDecodingHardness_AllThree_gadgets", "via": ["solution", "statement"]}
 {"parent": "QECDecodingHardness.AllThree.npOracleHard_of_threeDM_answer_decoder", "child": "PricingWithTips.threeDM_np_hard", "via": ["solution"]}
 {"parent": "QECDecodingHardness.AllThree.npOracleHard_of_threeDM_answer_decoder", "child": "QECDecodingHardness_AllThree_search_hardness", "via": ["solution", "statement"]}
 {"parent": "QECDecodingHardness.AllThree.npOracleHard_of_threeDM_answer_decoder", "child": "Turing.SubsequentialTransducer.tm2_polytime", "via": ["solution"]}

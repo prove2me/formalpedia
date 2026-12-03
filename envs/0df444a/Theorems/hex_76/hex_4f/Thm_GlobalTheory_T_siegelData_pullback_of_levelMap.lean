@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4f.Thm_GlobalTheory_T_siegelData_pullback_of_levelMap
 -- name    : GlobalTheory.T.siegelData_pullback_of_levelMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:50:15.133133+00:00
 -- url     : https://prove2.me/theorems/764fa582-c91c-5bf0-ae7a-5ba4674192bc

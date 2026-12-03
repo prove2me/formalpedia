@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c1.Thm_HessianDamping_DINSC_theorem_7_beta_zero
 -- name    : HessianDamping.DINSC.theorem_7_beta_zero
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:06:57.04728+00:00
 -- url     : https://prove2.me/theorems/34c11465-97b5-4c29-8d1f-f6e30f933aa8

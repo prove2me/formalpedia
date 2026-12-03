@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_64.Thm_CompanionTheory_D_gk_HC_kFiniteVectors_analytic_indefiniteUnitary
 -- name    : CompanionTheory.D.gk.HC.kFiniteVectors_analytic_indefiniteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T16:43:41.591868+00:00
 -- url     : https://prove2.me/theorems/cc648a55-83b0-5fa7-baca-4c2bfc483384

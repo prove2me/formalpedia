@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6d.Thm_Formalism_L2_Host_isGalOf_delta_of_deltaRead
 -- name    : Formalism.L2.Host.isGalOf_delta_of_deltaRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:29:40.224834+00:00
 -- url     : https://prove2.me/theorems/656d65ac-a1b0-4433-8011-5fee495f7b0c

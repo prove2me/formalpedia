@@ -69,10 +69,10 @@
 {"parent": "Formalism.L2.SG.Pf.GluingBases.exists_totPos_congr", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLandSt", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.exists_totPos_congr", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_ExistsTotPosCongr", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.exists_totPos_congr", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_InPOfMemPow", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyDualHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueInlInl", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LinearIndependentOrth", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SmulMemLocFOfSP", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyDualHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueInlInl", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LinearIndependentOrth", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SmulMemLocFOfSP", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.family_gram_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyGramHolds", "via": ["statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.family_gram_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_InPOfMemPow", "via": ["statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.family_top_holds", "child": "Formalism.H.dualEquiv_apply", "via": ["solution"]}
@@ -2532,9 +2532,9 @@
 {"parent": "Formalism.L2.SG.Pf.UnitPairSolutions.unit_part", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_StarAlgebraMap", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.UnitPairSolutions.unit_part", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_InPOfMemPow", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.UnitPairSolutions.unit_part", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SmulMemLocFOfSP", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.UnitPairSolutions.unit_part_c", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_StarAlgebraMap", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.UnitPairSolutions.unit_part_c", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_InPOfMemPow", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.UnitPairSolutions.unit_part_c", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SmulMemLocFOfSP", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.UnitPairSolutions.unit_part_c", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_StarAlgebraMap", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.UnitPairSolutions.unit_part_c", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_InPOfMemPow", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.UnitPairSolutions.unit_part_c", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SmulMemLocFOfSP", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.Weil.QuotInt.exists_fib_eq_one", "child": "Formalism.L2.SG.Pf.Weil.QuotInt.fib_mul", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.Weil.QuotInt.exists_fib_eq_one", "child": "Formalism.L2.SG.Pf.Weil.QuotInt.measurable_fib", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.Weil.QuotInt.exists_fib_eq_one", "child": "Formalism.L2.SG.Pf.Weil.QuotInt.measure_coset_le", "via": ["solution"]}
@@ -2866,10 +2866,10 @@
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_mem", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DiscEquiv", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_mem", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DiscriminantNormShapes", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_mem", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DivMulMemSPOfSub", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_sub", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LocalDensityEighth", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_sub", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DiscEquiv", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_sub", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DiscriminantNormShapes", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_sub", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DivMulMemSPOfSub", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_sub", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_LocalDensityEighth", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_sub", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DiscEquiv", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_sub", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DiscriminantNormShapes", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_sub", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DivMulMemSPOfSub", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.exists_mk_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_CondZIff", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.exists_mk_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_DivMulMemSPOfSub", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.fibreCountingData.exists_mk_mul_iff", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_CondZIff", "via": ["solution", "statement"]}
@@ -44235,14 +44235,14 @@
 {"parent": "Formalism.MainNotions.SumRepresentations.not_over_of_ne", "child": "Formalism_PadicSubsetSums_StableGradedCounts_ContinuousCoeffCharpolyRev", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.SumRepresentations.not_over_of_ne", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.SumRepresentations.not_over_of_ne", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SumRepresentations", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.parameter_of_good_is_cuspidal", "child": "Formalism_PadicSubsetSums_StableGradedCounts_CardLtAddCardGtAddCardEq", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.parameter_of_good_is_cuspidal", "child": "Formalism_PadicSubsetSums_StableGradedCounts_ContinuousCoeffCharpolyRev", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.parameter_of_good_is_cuspidal", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.parameter_of_good_is_cuspidal", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SumRepresentations", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.parameter_proposition_iff", "child": "Formalism_PadicSubsetSums_StableGradedCounts_CardLtAddCardGtAddCardEq", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.parameter_proposition_iff", "child": "Formalism_PadicSubsetSums_StableGradedCounts_ContinuousCoeffCharpolyRev", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.parameter_proposition_iff", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.SumRepresentations.parameter_proposition_iff", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SumRepresentations", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.parameter_of_good_is_cuspidal", "child": "Formalism_PadicSubsetSums_StableGradedCounts_CardLtAddCardGtAddCardEq", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.parameter_of_good_is_cuspidal", "child": "Formalism_PadicSubsetSums_StableGradedCounts_ContinuousCoeffCharpolyRev", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.parameter_of_good_is_cuspidal", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.parameter_of_good_is_cuspidal", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SumRepresentations", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.parameter_proposition_iff", "child": "Formalism_PadicSubsetSums_StableGradedCounts_CardLtAddCardGtAddCardEq", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.parameter_proposition_iff", "child": "Formalism_PadicSubsetSums_StableGradedCounts_ContinuousCoeffCharpolyRev", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.parameter_proposition_iff", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.SumRepresentations.parameter_proposition_iff", "child": "Formalism_SharpRestriction_LevelLetterCocycles_SumRepresentations", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.SumRepresentations.plGw_split", "child": "Formalism_PadicSubsetSums_StableGradedCounts_CardLtAddCardGtAddCardEq", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.SumRepresentations.plGw_split", "child": "Formalism_PadicSubsetSums_StableGradedCounts_ContinuousCoeffCharpolyRev", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.SumRepresentations.plGw_split", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ExistsInertiaCharpolyFactorOfTameType", "via": ["solution", "statement"]}
@@ -96537,7 +96537,7 @@
 {"parent": "FowlerLSQC.GateDistance.gateDist_phase_invariant", "child": "FowlerLSQC_GateDistance_gateDist", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.GateDistance.gateDist_phase_invariant", "child": "FowlerLSQC_GateDistance_phaseShift", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.GateDistance.gateDist_triangle", "child": "FowlerLSQC_GateDistance_gateDist", "via": ["solution", "statement"]}
-{"parent": "FowlerLSQC.Shor.factor_extraction", "child": "FowlerLSQC_Shor_period", "via": ["statement"]}
+{"parent": "FowlerLSQC.Shor.factor_extraction", "child": "FowlerLSQC_Shor_period", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.Shor.measurementProb_of_dvd", "child": "FowlerLSQC_Shor_measurementProb", "via": ["statement"]}
 {"parent": "FowlerLSQC.Shor.useful_convergent", "child": "FowlerLSQC_Shor_binaryLength", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.Shor.useful_convergent", "child": "FowlerLSQC_Shor_period", "via": ["solution", "statement"]}
@@ -96584,7 +96584,7 @@
 {"parent": "FracColorLocal.KrFree.eq_4_1_4_4", "child": "FracColorLocal_KrFree_Shearer", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.eq_4_2", "child": "FracColorLocal_KrFree_Potential", "via": ["solution", "statement"]}
 {"parent": "FracColorLocal.KrFree.eq_5_3", "child": "FracColorLocal_KrFree_Potential", "via": ["statement"]}
-{"parent": "FracColorLocal.KrFree.eta0_pos", "child": "FracColorLocal_KrFree_Shearer", "via": ["statement"]}
+{"parent": "FracColorLocal.KrFree.eta0_pos", "child": "FracColorLocal_KrFree_Shearer", "via": ["solution", "statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_3_1", "child": "FracColorLocal_KrFree_PhiColoring", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_4_1", "child": "FracColorLocal_KrFree_Potential", "via": ["statement"]}
 {"parent": "FracColorLocal.KrFree.lemma_4_1", "child": "FracColorLocal_KrFree_Shearer", "via": ["statement"]}

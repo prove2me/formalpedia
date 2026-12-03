@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_3c.Thm_Formalism_L2_NC_psiL_factor
 -- name    : Formalism.L2.NC.psiL_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:28:55.065465+00:00
 -- url     : https://prove2.me/theorems/2d3c48d4-f12a-4f08-8b7b-cca690eec45e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a2.Thm_Formalism_BasicNotions_hNeZero_of_hP_ne_zero
 -- name    : Formalism.BasicNotions.hNeZero_of_hP_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:24:07.021726+00:00
 -- url     : https://prove2.me/theorems/d0a2f73e-2614-515f-9d91-d9dc5b43ce22

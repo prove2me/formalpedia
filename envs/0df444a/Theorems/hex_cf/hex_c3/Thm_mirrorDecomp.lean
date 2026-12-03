@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c3.Thm_mirrorDecomp
 -- name    : mirrorDecomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:26:21.537937+00:00
 -- url     : https://prove2.me/theorems/cfc368aa-98ea-4da5-9118-ae462206a375

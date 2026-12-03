@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0b.Thm_Formalism_HermitianLattices_Ext_L3_LocalizedFibreSets_form_mem_locR_gmap
 -- name    : Formalism.HermitianLattices.Ext.L3.LocalizedFibreSets.form_mem_locR_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T03:48:17.149446+00:00
 -- url     : https://prove2.me/theorems/2d0bb0a8-22f1-4180-b0e2-001a2266860f

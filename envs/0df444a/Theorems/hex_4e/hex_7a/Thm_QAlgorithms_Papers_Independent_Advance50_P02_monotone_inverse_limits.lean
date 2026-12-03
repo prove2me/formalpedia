@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7a.Thm_QAlgorithms_Papers_Independent_Advance50_P02_monotone_inverse_limits
 -- name    : QAlgorithms.Papers.Independent.Advance50.P02.monotone_inverse_limits
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T15:26:24.251789+00:00
 -- url     : https://prove2.me/theorems/4e7abb2c-498f-419c-8fe3-55f39a290f16

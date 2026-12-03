@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2f.Thm_Formalism_MainNotions_WachCoordinates_closed_form_iff_threshold_form
 -- name    : Formalism.MainNotions.WachCoordinates.closed_form_iff_threshold_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:40:17.07807+00:00
 -- url     : https://prove2.me/theorems/812f60ce-7b9d-5e1c-8d9c-4f1e5c27e297

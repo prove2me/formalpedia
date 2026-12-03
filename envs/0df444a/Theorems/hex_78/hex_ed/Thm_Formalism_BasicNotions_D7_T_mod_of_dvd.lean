@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ed.Thm_Formalism_BasicNotions_D7_T_mod_of_dvd
 -- name    : Formalism.BasicNotions.D7.T_mod_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:31:36.703886+00:00
 -- url     : https://prove2.me/theorems/78ed8c24-4690-4d43-8e25-ff30cc40731c

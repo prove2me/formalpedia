@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_4c.Thm_GlobalTheory_UT_sumV_cancel
 -- name    : GlobalTheory.UT.sumV_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T07:08:24.454985+00:00
 -- url     : https://prove2.me/theorems/5a4c527e-9d0d-4ac3-a099-61e47a7df853

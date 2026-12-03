@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a1.Thm_RelDecoding_markedSpace_two_mul_eq_span
 -- name    : RelDecoding.markedSpace_two_mul_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:23:25.031387+00:00
 -- url     : https://prove2.me/theorems/aba10ba9-6787-4f46-84f9-46c0aababcab

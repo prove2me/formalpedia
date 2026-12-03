@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_3d.Thm_GlobalTheory_TopForm_IsFrame_bijective_coeff
 -- name    : GlobalTheory.TopForm.IsFrame.bijective_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:08:02.974473+00:00
 -- url     : https://prove2.me/theorems/863d21b7-def7-5530-adcb-21745bfd5cd0

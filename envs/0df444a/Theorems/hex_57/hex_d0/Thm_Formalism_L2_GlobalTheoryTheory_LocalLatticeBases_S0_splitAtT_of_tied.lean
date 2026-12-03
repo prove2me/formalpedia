@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_d0.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_S0_splitAtT_of_tied
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.S0.splitAtT_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:55:26.953132+00:00
 -- url     : https://prove2.me/theorems/57d0ef5b-18ce-5a3b-98b1-031243ebaf55

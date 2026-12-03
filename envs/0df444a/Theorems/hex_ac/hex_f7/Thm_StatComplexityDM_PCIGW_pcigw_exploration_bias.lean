@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f7.Thm_StatComplexityDM_PCIGW_pcigw_exploration_bias
 -- name    : StatComplexityDM.PCIGW.pcigw_exploration_bias
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T22:13:56.484818+00:00
 -- url     : https://prove2.me/theorems/acf78827-28d6-4993-951a-e42c549d0973

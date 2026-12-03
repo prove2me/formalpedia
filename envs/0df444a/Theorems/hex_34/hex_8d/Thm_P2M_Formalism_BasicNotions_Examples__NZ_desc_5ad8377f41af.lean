@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8d.Thm_P2M_Formalism_BasicNotions_Examples__NZ_desc_5ad8377f41af
 -- name    : P2M_Formalism_BasicNotions_Examples__NZ_desc_5ad8377f41af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T08:18:56.583482+00:00
 -- url     : https://prove2.me/theorems/348df238-62be-5756-bf27-c77247a436d3

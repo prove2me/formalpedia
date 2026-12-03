@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f6.Thm_GlobalTheory_HTW_SumJumps_equivariant_inl_inr_of_prod_equiv
 -- name    : GlobalTheory.HTW.SumJumps.equivariant_inl_inr_of_prod_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T19:01:41.569381+00:00
 -- url     : https://prove2.me/theorems/1cf632e7-451b-49d8-8259-a798e8bbc9f0

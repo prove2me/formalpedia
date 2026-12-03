@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_5f.Thm_PriceIgnorance_Pairwise_lemma_2_7
 -- name    : PriceIgnorance.Pairwise.lemma_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:13:10.916213+00:00
 -- url     : https://prove2.me/theorems/585f0a2a-283f-48d1-aacd-b71ea32c9069

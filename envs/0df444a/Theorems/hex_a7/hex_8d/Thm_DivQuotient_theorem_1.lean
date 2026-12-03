@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_8d.Thm_DivQuotient_theorem_1
 -- name    : DivQuotient.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:54:18.536182+00:00
 -- url     : https://prove2.me/theorems/a78de9d9-4077-4dc1-9832-2807bd117877

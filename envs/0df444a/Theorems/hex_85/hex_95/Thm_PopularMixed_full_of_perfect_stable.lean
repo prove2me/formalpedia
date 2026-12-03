@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_95.Thm_PopularMixed_full_of_perfect_stable
 -- name    : PopularMixed.full_of_perfect_stable
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:55:40.905842+00:00
 -- url     : https://prove2.me/theorems/85951d31-ca8c-4dbe-b1e8-9553a325c679

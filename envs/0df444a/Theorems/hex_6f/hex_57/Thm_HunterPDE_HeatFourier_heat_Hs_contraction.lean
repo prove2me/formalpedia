@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_57.Thm_HunterPDE_HeatFourier_heat_Hs_contraction
 -- name    : HunterPDE.HeatFourier.heat_Hs_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T00:01:00.995294+00:00
 -- url     : https://prove2.me/theorems/6f57cd3c-c6d4-4c6d-bc21-7666e7e10d35

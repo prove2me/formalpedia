@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_6f.Thm_HellingerSubadd_kl_chain_rule_le
 -- name    : HellingerSubadd.kl_chain_rule_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:50:04.468953+00:00
 -- url     : https://prove2.me/theorems/b86f0161-8b16-4f00-898c-311832808f22

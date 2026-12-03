@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_58.Thm_GlobalTheory_KeyKa_KaHol_differentiableOn_formC
 -- name    : GlobalTheory.KeyKa.KaHol.differentiableOn_formC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:30:44.058939+00:00
 -- url     : https://prove2.me/theorems/f458d7d4-c114-550c-8ccd-377a6510fea4

@@ -1860,9 +1860,9 @@
 {"parent": "NesterovODE.GenScheme.one_step", "child": "NesterovFB_Rates_Algorithm", "via": ["statement"]}
 {"parent": "NesterovODE.GenScheme.one_step", "child": "NesterovODE_GenScheme_Run", "via": ["statement"]}
 {"parent": "NesterovODE.GenScheme.one_step", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["statement"]}
-{"parent": "NesterovODE.GenScheme.z_identity", "child": "NesterovFB_Rates_Algorithm", "via": ["statement"]}
-{"parent": "NesterovODE.GenScheme.z_identity", "child": "NesterovODE_GenScheme_Run", "via": ["statement"]}
-{"parent": "NesterovODE.GenScheme.z_identity", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["statement"]}
+{"parent": "NesterovODE.GenScheme.z_identity", "child": "NesterovFB_Rates_Algorithm", "via": ["solution", "statement"]}
+{"parent": "NesterovODE.GenScheme.z_identity", "child": "NesterovODE_GenScheme_Run", "via": ["solution", "statement"]}
+{"parent": "NesterovODE.GenScheme.z_identity", "child": "ThreeOpSplitting_ConvexRates_Problem", "via": ["solution", "statement"]}
 {"parent": "NesterovODE.Rate.bound_chain", "child": "NesterovODE_Rate_Setting", "via": ["solution", "statement"]}
 {"parent": "NesterovODE.Rate.energy_deriv_nonpos", "child": "NesterovODE_Rate_Setting", "via": ["solution", "statement"]}
 {"parent": "NesterovODE.Rate.energy_hasDerivAt", "child": "NesterovODE_Rate_Setting", "via": ["solution", "statement"]}
@@ -2015,8 +2015,8 @@
 {"parent": "NetFeePlatform.InteropDominance.zeta_characterization", "child": "NetFeePlatform_InteropDominance_Zeta", "via": ["statement"]}
 {"parent": "NetFeePlatform.InteropDominance.zeta_sub", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.InteropDominance.zeta_sub", "child": "NetFeePlatform_InteropDominance_Zeta", "via": ["solution", "statement"]}
-{"parent": "NetFeePlatform.InteropDominance.zeta_tendsto_atTop", "child": "NetFeePlatform_Competition_Setting", "via": ["statement"]}
-{"parent": "NetFeePlatform.InteropDominance.zeta_tendsto_atTop", "child": "NetFeePlatform_InteropDominance_Zeta", "via": ["statement"]}
+{"parent": "NetFeePlatform.InteropDominance.zeta_tendsto_atTop", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
+{"parent": "NetFeePlatform.InteropDominance.zeta_tendsto_atTop", "child": "NetFeePlatform_InteropDominance_Zeta", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.InteropFee.diversion_logit", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.InteropFee.foc_best_response", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.InteropFee.proposition_7a", "child": "NetFeePlatform_Competition_Setting", "via": ["statement"]}
@@ -10381,7 +10381,7 @@
 {"parent": "NonprofitFunds.Capacity.proposition_5", "child": "NonprofitFunds_Capacity_Model", "via": ["statement"]}
 {"parent": "NonsmoothLojasiewicz.Continuous.const_on_crit_component", "child": "NonsmoothLojasiewicz_Continuous_IsSubanalytic", "via": ["statement"]}
 {"parent": "NonsmoothLojasiewicz.Continuous.const_on_crit_component", "child": "NonsmoothLojasiewicz_Continuous_slope", "via": ["statement"]}
-{"parent": "NonsmoothLojasiewicz.Continuous.crit_eq_slope_preimage_zero", "child": "NonsmoothLojasiewicz_Continuous_slope", "via": ["statement"]}
+{"parent": "NonsmoothLojasiewicz.Continuous.crit_eq_slope_preimage_zero", "child": "NonsmoothLojasiewicz_Continuous_slope", "via": ["solution", "statement"]}
 {"parent": "NonsmoothLojasiewicz.Continuous.crit_isClosed", "child": "NonsmoothLojasiewicz_Continuous_slope", "via": ["solution", "statement"]}
 {"parent": "NonsmoothLojasiewicz.Continuous.crit_isSubanalytic", "child": "NonsmoothLojasiewicz_Continuous_IsSubanalytic", "via": ["statement"]}
 {"parent": "NonsmoothLojasiewicz.Continuous.crit_isSubanalytic", "child": "NonsmoothLojasiewicz_Continuous_slope", "via": ["statement"]}
@@ -17341,9 +17341,9 @@
 {"parent": "NumberField.unramified_character_eq_one_of_classNumber_le_seven", "child": "NumberField.inertia_eq_bot_of_absolute_inertia_restrict_eq_one", "via": ["solution"]}
 {"parent": "NumberField.unramified_character_eq_one_of_classNumber_le_seven", "child": "NumberField.not_finrank_seventyOne_of_unramified_cyclic_of_classNumber_le_seven", "via": ["solution"]}
 {"parent": "NumberField.unramified_character_eq_one_of_classNumber_le_seven", "child": "ValuationSubring.exists_mem_inertiaSubgroupIn_restrictNormal_eq", "via": ["solution", "statement"]}
-{"parent": "NumberFieldModularity.modularity_conjecture", "child": "NumberFieldModularity_setup", "via": ["statement"]}
-{"parent": "NumberFieldModularity.modularity_over_Q", "child": "NumberFieldModularity_setup", "via": ["statement"]}
-{"parent": "NumberFieldModularity.modularity_real_quadratic", "child": "NumberFieldModularity_setup", "via": ["statement"]}
+{"parent": "NumberFieldModularity.modularity_conjecture", "child": "NumberFieldModularity_setup", "via": ["solution", "statement"]}
+{"parent": "NumberFieldModularity.modularity_over_Q", "child": "NumberFieldModularity_setup", "via": ["solution", "statement"]}
+{"parent": "NumberFieldModularity.modularity_real_quadratic", "child": "NumberFieldModularity_setup", "via": ["solution", "statement"]}
 {"parent": "NumberField_AdelicBox", "child": "NumberField_AdelicHaar", "via": ["statement"]}
 {"parent": "NumberField_AdelicCentre", "child": "NumberField_AdelicHaar", "via": ["statement"]}
 {"parent": "NumberField_AdelicHeight", "child": "AutomorphicForm_SiegelReduction", "via": ["statement"]}

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.branchRootRatio_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-12-02T14:32:07.820357+00:00
 -- url     : https://prove2.me/submissions/6ceaec45-a2f8-4283-9be6-7598a6631d86
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fe.hex_3f.Def_GL2QFT_Circuits_Leaves
 import Definitions.hex_8a.hex_31.Def_QuantumMaxCutFiniteNumericRuntime

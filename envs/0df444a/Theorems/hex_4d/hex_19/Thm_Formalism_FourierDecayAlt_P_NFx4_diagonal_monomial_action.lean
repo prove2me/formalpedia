@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_19.Thm_Formalism_FourierDecayAlt_P_NFx4_diagonal_monomial_action
 -- name    : Formalism.FourierDecayAlt.P.NFx4.diagonal_monomial_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:48:38.985067+00:00
 -- url     : https://prove2.me/theorems/4d19075e-aa4e-5a95-b2dc-fc9fb221724a

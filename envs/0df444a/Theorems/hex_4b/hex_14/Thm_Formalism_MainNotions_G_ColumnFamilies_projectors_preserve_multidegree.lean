@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_14.Thm_Formalism_MainNotions_G_ColumnFamilies_projectors_preserve_multidegree
 -- name    : Formalism.MainNotions.G.ColumnFamilies.projectors_preserve_multidegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:30:23.723136+00:00
 -- url     : https://prove2.me/theorems/4b149b40-998e-5339-ac2e-21fcb8549c17

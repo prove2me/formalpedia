@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_17.Thm_TransparencyTeamContracts_Submodular_Supplement_lemma_B_5
 -- name    : TransparencyTeamContracts.Submodular.Supplement.lemma_B_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T07:21:30.950897+00:00
 -- url     : https://prove2.me/theorems/f51728e7-5648-402e-868a-6004127b5df8

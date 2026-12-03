@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c5.Thm_GlobalTheory_StandardLatticeSpan_isSDLat_map
 -- name    : GlobalTheory.StandardLatticeSpan.isSDLat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:03:56.604414+00:00
 -- url     : https://prove2.me/theorems/44c5877d-9097-47ca-a109-ca8f140c649a

@@ -21770,14 +21770,14 @@
 {"parent": "AffirmativeChoice.Reserve.theorem_1_forward", "child": "AffirmativeChoice.Reserve.canonical_satisfies_B3_i", "via": ["solution"]}
 {"parent": "AffirmativeChoice.Reserve.theorem_1_forward", "child": "AffirmativeChoice.Reserve.canonical_satisfies_B3_ii", "via": ["solution"]}
 {"parent": "AffirmativeChoice.Reserve.theorem_1_forward", "child": "AffirmativeChoice_Reserve_Model", "via": ["solution", "statement"]}
-{"parent": "AgencyPassThrough.Pricing.agency_price_le_wholesale", "child": "AgencyPassThrough_Pricing_Model", "via": ["statement"]}
-{"parent": "AgencyPassThrough.Pricing.agency_retailer_profit", "child": "AgencyPassThrough_Pricing_Model", "via": ["statement"]}
-{"parent": "AgencyPassThrough.Pricing.agency_supplier_profit", "child": "AgencyPassThrough_Pricing_Model", "via": ["statement"]}
-{"parent": "AgencyPassThrough.Pricing.condition_8_rewrite", "child": "AgencyPassThrough_Pricing_Model", "via": ["statement"]}
+{"parent": "AgencyPassThrough.Pricing.agency_price_le_wholesale", "child": "AgencyPassThrough_Pricing_Model", "via": ["solution", "statement"]}
+{"parent": "AgencyPassThrough.Pricing.agency_retailer_profit", "child": "AgencyPassThrough_Pricing_Model", "via": ["solution", "statement"]}
+{"parent": "AgencyPassThrough.Pricing.agency_supplier_profit", "child": "AgencyPassThrough_Pricing_Model", "via": ["solution", "statement"]}
+{"parent": "AgencyPassThrough.Pricing.condition_8_rewrite", "child": "AgencyPassThrough_Pricing_Model", "via": ["solution", "statement"]}
 {"parent": "AgencyPassThrough.Pricing.piDot_monotone", "child": "AgencyPassThrough_Pricing_Model", "via": ["statement"]}
-{"parent": "AgencyPassThrough.Pricing.piTilde_antitone", "child": "AgencyPassThrough_Pricing_Model", "via": ["statement"]}
+{"parent": "AgencyPassThrough.Pricing.piTilde_antitone", "child": "AgencyPassThrough_Pricing_Model", "via": ["solution", "statement"]}
 {"parent": "AgencyPassThrough.Pricing.proposition_1", "child": "AgencyPassThrough_Pricing_Model", "via": ["solution", "statement"]}
-{"parent": "AgencyPassThrough.Pricing.slope_fact", "child": "AgencyPassThrough_Pricing_Model", "via": ["statement"]}
+{"parent": "AgencyPassThrough.Pricing.slope_fact", "child": "AgencyPassThrough_Pricing_Model", "via": ["solution", "statement"]}
 {"parent": "AggCG.Supplement.theorem_3_3", "child": "AggCG_Supplement_BoundedDensityOn", "via": ["statement"]}
 {"parent": "AggCG.Supplement.theorem_3_3", "child": "AggCG_Supplement_changePoints", "via": ["statement"]}
 {"parent": "AggCG.Supplement.theorem_3_3", "child": "AggCG_Supplement_linkageHierarchy", "via": ["statement"]}
@@ -22574,7 +22574,7 @@
 {"parent": "AgnosticImitate.Reduction.lemma_3_3", "child": "AgnosticImitate_Reduction_Losses", "via": ["solution", "statement"]}
 {"parent": "AgnosticImitate.Reduction.lemma_3_4", "child": "AgnosticImitate_Reduction_Losses", "via": ["statement"]}
 {"parent": "AgnosticImitate.Reduction.lemma_3_5", "child": "AgnosticImitate_Reduction_Losses", "via": ["statement"]}
-{"parent": "AgnosticImitate.Reduction.lemma_3_6", "child": "AgnosticImitate_Reduction_Losses", "via": ["statement"]}
+{"parent": "AgnosticImitate.Reduction.lemma_3_6", "child": "AgnosticImitate_Reduction_Losses", "via": ["solution", "statement"]}
 {"parent": "AgnosticImitate.Reduction.lemma_3_8", "child": "AgnosticImitate_Reduction_Losses", "via": ["statement"]}
 {"parent": "AgnosticImitate.Reduction.theorem_1_1", "child": "AgnosticImitate_Reduction_Oracle", "via": ["statement"]}
 {"parent": "AgnosticImitate.Reduction.theorem_1_1", "child": "AgnosticImitate_Reduction_Setting", "via": ["statement"]}
@@ -67887,14 +67887,14 @@
 {"parent": "ApproxCactus.Main.key_lemma_4_14", "child": "ApproxCactus_Main_Crossing", "via": ["statement"]}
 {"parent": "ApproxCactus.Main.key_lemma_5_1", "child": "ApproxCactus_Main_Crossing", "via": ["statement"]}
 {"parent": "ApproxCactus.Main.key_lemma_6_6", "child": "ApproxCactus_Main_Flowers", "via": ["statement"]}
-{"parent": "ApproxCactus.Main.lemma_10_5", "child": "ApproxCactus_Main_Crossing", "via": ["statement"]}
+{"parent": "ApproxCactus.Main.lemma_10_5", "child": "ApproxCactus_Main_Crossing", "via": ["solution", "statement"]}
 {"parent": "ApproxCactus.Main.lemma_10_6", "child": "ApproxCactus_Main_Flowers", "via": ["statement"]}
 {"parent": "ApproxCactus.Main.lemma_11_10", "child": "ApproxCactus_Main_Torso", "via": ["statement"]}
 {"parent": "ApproxCactus.Main.lemma_11_11", "child": "ApproxCactus_Main_Torso", "via": ["statement"]}
 {"parent": "ApproxCactus.Main.lemma_11_12", "child": "ApproxCactus_Main_Torso", "via": ["statement"]}
-{"parent": "ApproxCactus.Main.lemma_11_3", "child": "ApproxCactus_Main_Torso", "via": ["statement"]}
+{"parent": "ApproxCactus.Main.lemma_11_3", "child": "ApproxCactus_Main_Torso", "via": ["solution", "statement"]}
 {"parent": "ApproxCactus.Main.lemma_11_7", "child": "ApproxCactus_Main_Separations", "via": ["statement"]}
-{"parent": "ApproxCactus.Main.observation_4_11", "child": "ApproxCactus_Main_Separations", "via": ["statement"]}
+{"parent": "ApproxCactus.Main.observation_4_11", "child": "ApproxCactus_Main_Separations", "via": ["solution", "statement"]}
 {"parent": "ApproxCactus.Main.theorem_10_7", "child": "ApproxCactus_Main_Decompositions", "via": ["statement"]}
 {"parent": "ApproxCactus.Main.theorem_1_2", "child": "ApproxCactus_Main_Decompositions", "via": ["statement"]}
 {"parent": "ApproxCactus.Main.theorem_3_5", "child": "ApproxCactus_Main_Flowers", "via": ["statement"]}
@@ -77346,10 +77346,10 @@
 {"parent": "Arxiv1503_02159.two_point_phase_recovery", "child": "Arxiv1503_02159_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1504_01000.hellinger_gamma_closed_form", "child": "Arxiv1504_01000_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1504_01000.oa_independent_of_looks", "child": "Arxiv1504_01000_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv1504_01000.oa_selection_rule", "child": "Arxiv1504_01000_Basic", "via": ["statement"]}
-{"parent": "Arxiv1504_01000.oa_two_maxima", "child": "Arxiv1504_01000_Basic", "via": ["statement"]}
+{"parent": "Arxiv1504_01000.oa_selection_rule", "child": "Arxiv1504_01000_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1504_01000.oa_two_maxima", "child": "Arxiv1504_01000_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1504_01000.relative_hellinger_bounds", "child": "Arxiv1504_01000_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv1504_01000.relative_hellinger_unimodal_in_looks", "child": "Arxiv1504_01000_Basic", "via": ["statement"]}
+{"parent": "Arxiv1504_01000.relative_hellinger_unimodal_in_looks", "child": "Arxiv1504_01000_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1504_01000.sdY4O_conserves_total_power", "child": "Arxiv1504_01000_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1504_01000.sdY4O_negative_powers", "child": "Arxiv1504_01000_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1506_04764.eq13_linearised_distance", "child": "Arxiv1506_04764_Basic", "via": ["solution", "statement"]}
@@ -77408,9 +77408,9 @@
 {"parent": "Arxiv1606_00062.remark12_spectral_radius_bound", "child": "Arxiv1606_00062_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1606_00062.remark4_rate_increases_to_one", "child": "Arxiv1606_00062_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1606_07694.gauge_reduced_taylor_form", "child": "Arxiv1606_07694_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv1606_07694.resummed_scattering_amplitude", "child": "Arxiv1606_07694_Basic", "via": ["statement"]}
-{"parent": "Arxiv1606_07694.series_term_position_space", "child": "Arxiv1606_07694_Basic", "via": ["statement"]}
-{"parent": "Arxiv1606_07694.small_slope_equivalence", "child": "Arxiv1606_07694_Basic", "via": ["statement"]}
+{"parent": "Arxiv1606_07694.resummed_scattering_amplitude", "child": "Arxiv1606_07694_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1606_07694.series_term_position_space", "child": "Arxiv1606_07694_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1606_07694.small_slope_equivalence", "child": "Arxiv1606_07694_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1606_07694.taylor_coefficient_recursions", "child": "Arxiv1606_07694_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1606_07694.vertical_shift_recursion", "child": "Arxiv1606_07694_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1611_09952.boundary_condition_recovery", "child": "Arxiv1611_09952_Basic", "via": ["statement"]}
@@ -77458,26 +77458,26 @@
 {"parent": "Arxiv1707_02146.gaussian_cross_product_fwhm", "child": "Arxiv1707_02146_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1707_02146.shorter_focus_wider_correlation_bandwidth", "child": "Arxiv1707_02146_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1707_02146.spectral_modes_reduced_by_two_sqrt_two", "child": "Arxiv1707_02146_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv1801_00461.admittance_variation_phase", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.apparent_parameters_hilbert_pair", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
+{"parent": "Arxiv1801_00461.admittance_variation_phase", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.apparent_parameters_hilbert_pair", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1801_00461.apparent_parameters_special_cases", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
-{"parent": "Arxiv1801_00461.conductivity_decomposition_frequency_space", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.frequency_dependent_conductivity_complex", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.kramers_kronig_admittance", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.kramers_kronig_conductivity", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.kramers_kronig_omega_permittivity", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.model_admittance_variation_phase", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.model_apparent_admittance_x_minus_half", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.model_apparent_conductivity_deviation", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.model_apparent_conductivity_monotone", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.model_arbitrary_exponent", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.model_case_x_pm_half", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.model_case_x_zero", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.multi_term_model_superposition", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.omega_permDev_lower_half_plane", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.omega_permDev_phase", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.permittivity_vacuum_limit_and_parity", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
-{"parent": "Arxiv1801_00461.real_conductivity_resistive_limit_constant", "child": "Arxiv1801_00461_Basic", "via": ["statement"]}
+{"parent": "Arxiv1801_00461.conductivity_decomposition_frequency_space", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.frequency_dependent_conductivity_complex", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.kramers_kronig_admittance", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.kramers_kronig_conductivity", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.kramers_kronig_omega_permittivity", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.model_admittance_variation_phase", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.model_apparent_admittance_x_minus_half", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.model_apparent_conductivity_deviation", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.model_apparent_conductivity_monotone", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.model_arbitrary_exponent", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.model_case_x_pm_half", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.model_case_x_zero", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.multi_term_model_superposition", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.omega_permDev_lower_half_plane", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.omega_permDev_phase", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.permittivity_vacuum_limit_and_parity", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
+{"parent": "Arxiv1801_00461.real_conductivity_resistive_limit_constant", "child": "Arxiv1801_00461_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1803_10134.foldy_lax_vector_form", "child": "Arxiv1803_10134_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1803_10134.near_field_green_tensor", "child": "Arxiv1803_10134_Basic", "via": ["solution", "statement"]}
 {"parent": "Arxiv1803_10134.optical_theorem_fixes_prefactor", "child": "Arxiv1803_10134_Basic", "via": ["solution", "statement"]}
@@ -78015,7 +78015,7 @@
 {"parent": "AssortRotation.Concealment.theorem_1", "child": "AssortRotation.Concealment.theorem_1_a", "via": ["solution"]}
 {"parent": "AssortRotation.Concealment.theorem_1", "child": "AssortRotation_Concealment_Model", "via": ["solution", "statement"]}
 {"parent": "AssortRotation.Concealment.theorem_1_a", "child": "AssortRotation_Concealment_Model", "via": ["solution", "statement"]}
-{"parent": "AssortSearch.Cannibal.T_increasing", "child": "AssortSearch_Cannibal_Model", "via": ["statement"]}
+{"parent": "AssortSearch.Cannibal.T_increasing", "child": "AssortSearch_Cannibal_Model", "via": ["solution", "statement"]}
 {"parent": "AssortSearch.Cannibal.T_increasing", "child": "RetailVariety_Structure_Model", "via": ["statement"]}
 {"parent": "AssortSearch.Cannibal.change_of_variables", "child": "AssortSearch_Cannibal_Model", "via": ["statement"]}
 {"parent": "AssortSearch.Cannibal.change_of_variables", "child": "RetailVariety_Structure_Model", "via": ["statement"]}
@@ -84011,8 +84011,8 @@
 {"parent": "AutoQMem.Lindblad.lemma_4_4", "child": "AutoQMem_Lindblad_LogicalQubit_inVX", "via": ["statement"]}
 {"parent": "AutoQMem.Lindblad.lemma_4_4", "child": "AutoQMem_Lindblad_diss", "via": ["statement"]}
 {"parent": "AutoQMem.Lindblad.lemma_4_4", "child": "AutoQMem_Lindblad_pauliAt", "via": ["statement"]}
-{"parent": "AutoQMem.Lindblad.lemma_B_1", "child": "AutoQMem_Lindblad_LogicalQubit_inVX", "via": ["statement"]}
-{"parent": "AutoQMem.Lindblad.lemma_B_1", "child": "AutoQMem_Lindblad_SyndromeLindbladian", "via": ["statement"]}
+{"parent": "AutoQMem.Lindblad.lemma_B_1", "child": "AutoQMem_Lindblad_LogicalQubit_inVX", "via": ["solution", "statement"]}
+{"parent": "AutoQMem.Lindblad.lemma_B_1", "child": "AutoQMem_Lindblad_SyndromeLindbladian", "via": ["solution", "statement"]}
 {"parent": "AutoQMem.Lindblad.proposition_4_13", "child": "AutoQMem_Lindblad_IsPropagator", "via": ["statement"]}
 {"parent": "AutoQMem.Lindblad.proposition_4_13", "child": "AutoQMem_Lindblad_LogicalQubit_PhiX", "via": ["statement"]}
 {"parent": "AutoQMem.Lindblad.proposition_4_13", "child": "AutoQMem_Lindblad_LogicalQubit_inVX", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ca.Thm_MarkovIdentityTest_Reversible_lemma_4_4
 -- name    : MarkovIdentityTest.Reversible.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:38:07.091198+00:00
 -- url     : https://prove2.me/theorems/4cca6d72-7932-43ae-99f7-c1a92795c1b0

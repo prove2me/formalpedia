@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_0a.Thm_GlobalTheory_Twist_nonzeroLocus_eq_of_zfun
 -- name    : GlobalTheory.Twist.nonzeroLocus_eq_of_zfun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T18:55:07.339664+00:00
 -- url     : https://prove2.me/theorems/f80ab95e-6508-5541-a897-9aefa41d10e0

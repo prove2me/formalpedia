@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_54.Thm_GL2QFT_Circuits_totalA_routing_and_small_blocks
 -- name    : GL2QFT.Circuits.totalA_routing_and_small_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T04:38:48.25083+00:00
 -- url     : https://prove2.me/theorems/9154023d-7056-404e-bc81-2e9b36dd317a

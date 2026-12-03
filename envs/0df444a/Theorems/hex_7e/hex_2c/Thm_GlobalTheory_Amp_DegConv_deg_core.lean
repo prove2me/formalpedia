@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2c.Thm_GlobalTheory_Amp_DegConv_deg_core
 -- name    : GlobalTheory.Amp.DegConv.deg_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:09:03.703457+00:00
 -- url     : https://prove2.me/theorems/7e2cab1e-8958-59e3-845a-aff068c7f686

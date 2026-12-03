@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5f.Thm_SheetDecomposition_Moeb_moeb_injOn
 -- name    : SheetDecomposition.Moeb.moeb_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:22:58.028069+00:00
 -- url     : https://prove2.me/theorems/aa5fd9d3-e062-50e0-aeb9-190aae1c9295

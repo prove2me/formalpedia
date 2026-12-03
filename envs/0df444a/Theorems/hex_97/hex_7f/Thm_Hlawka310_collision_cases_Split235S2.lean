@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7f.Thm_Hlawka310_collision_cases_Split235S2
 -- name    : Hlawka310.collision_cases_Split235S2
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-12-02T18:28:28.63098+00:00
 -- url     : https://prove2.me/theorems/977f099c-a213-5a26-93ba-dc0aa10726b1

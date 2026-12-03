@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ee.Thm_BlottoFPTAS_Main_eq_3
 -- name    : BlottoFPTAS.Main.eq_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:40:41.10625+00:00
 -- url     : https://prove2.me/theorems/3beec2dc-9703-4aa5-b10b-d51f2f3cfbaa

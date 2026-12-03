@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d9.Thm_GlobalTheory_UU_expF_of_expands
 -- name    : GlobalTheory.UU.expF_of_expands
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T16:12:51.426065+00:00
 -- url     : https://prove2.me/theorems/35d9e0a7-a080-4cd7-8a85-0ccb03bc402d

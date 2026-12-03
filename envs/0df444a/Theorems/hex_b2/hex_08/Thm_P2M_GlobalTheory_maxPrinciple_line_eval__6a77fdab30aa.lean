@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_08.Thm_P2M_GlobalTheory_maxPrinciple_line_eval__6a77fdab30aa
 -- name    : P2M_GlobalTheory_maxPrinciple_line_eval__6a77fdab30aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T00:12:40.158499+00:00
 -- url     : https://prove2.me/theorems/b208738c-e006-431e-9d06-5d256ca53d7c

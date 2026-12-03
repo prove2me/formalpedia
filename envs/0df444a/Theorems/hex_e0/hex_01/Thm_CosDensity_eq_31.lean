@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_01.Thm_CosDensity_eq_31
 -- name    : CosDensity.eq_31
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T11:39:56.409216+00:00
 -- url     : https://prove2.me/theorems/e0014e46-d641-4922-98f9-b7fb23727926

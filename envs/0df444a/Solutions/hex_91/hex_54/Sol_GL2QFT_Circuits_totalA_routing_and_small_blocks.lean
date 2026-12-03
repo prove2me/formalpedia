@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.totalA_routing_and_small_blocks
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dmitry
 -- created : 2026-11-22T06:52:57.511498+00:00
 -- url     : https://prove2.me/submissions/b3b0c003-6a9c-4ad5-b570-4f73768ccc97
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fe.hex_3f.Def_GL2QFT_Circuits_Leaves
 import Theorems.hex_1d.hex_19.Thm_GL2QFT_Circuits_totalA_q2_uniform

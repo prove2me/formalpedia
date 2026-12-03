@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fb.Thm_SqrtQueries_fact_2_1
 -- name    : SqrtQueries.fact_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T13:28:53.362444+00:00
 -- url     : https://prove2.me/theorems/8efb342f-88d5-4067-99b1-9ed1c665c990

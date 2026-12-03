@@ -1,0 +1,548 @@
+-- Prove2me | solution 1 for EfronBroadcast.Main.interval_count_invariant
+-- status  : ACCEPTED   (prove)
+-- author  : @axhoover
+-- created : 2026-12-02T20:04:20.997145+00:00
+-- url     : https://prove2.me/submissions/b5ac8339-e41d-4a31-a115-a66f10d5bbf9
+
+import Mathlib
+import Definitions.hex_0c.hex_c5.Def_EfronBroadcast_Main_Bisect
+set_option autoImplicit false
+namespace EfronBroadcast.Main
+
+def rmStep {X : Type} [DecidableEq X] (S : BisectReceiver X) (F : Finset X)
+    (counts : X → ℕ × ℕ) (st : BisectReceiver X × (List Bool → ℕ)) (x : X) :
+    BisectReceiver X × (List Bool → ℕ) :=
+  let σ := S.node x
+  let l := (counts x).1
+  let r := (counts x).2
+  let goLeft := decide (st.2 σ < l)
+  let node' := σ ++ [!goLeft]
+  let w' := if goLeft then l else r
+  let z' := if goLeft then Function.update st.2 σ (st.2 σ + 1) else st.2
+  (⟨F, Function.update st.1.node x node', Function.update st.1.weight x w'⟩, z')
+
+def rmOrder {X : Type} [DecidableEq X] (P : List X) (F : Finset X) (cnt : X → ℕ × ℕ) : List X :=
+  (P.filter (fun x => x ∉ F)).mergeSort (fun x y =>
+    (cnt x).1 > (cnt y).1 ∨ ((cnt x).1 = (cnt y).1 ∧ P.idxOf x ≤ P.idxOf y))
+
+lemma receiverMove_eq {N : ℕ} {X : Type} [DecidableEq X] (h : ℕ) (A : Finset (Fin N))
+    (P : List X) (S : BisectReceiver X) (messages : X → List BisectMessage) :
+    receiverMove h A P S messages =
+      ((rmOrder P (rejectCounts N h P S messages) (fun x => (firstCount (messages x)).getD (0, 0))).foldl
+        (rmStep S (rejectCounts N h P S messages) (fun x => (firstCount (messages x)).getD (0, 0)))
+        (⟨rejectCounts N h P S messages, S.node, S.weight⟩,
+          fun σ => ((interval (σ ++ [false])) ∩ A).card)).1 := by
+  unfold receiverMove
+  rfl
+
+lemma fold_rmStep {X : Type} [DecidableEq X] (S : BisectReceiver X) (F : Finset X)
+    (cnt : X → ℕ × ℕ) :
+    ∀ (L : List X) (start : BisectReceiver X × (List Bool → ℕ)) (done : List X),
+      start.1.F = F →
+      (∀ z ∈ done, ∃ b, start.1.node z = S.node z ++ [b] ∧
+        (start.1.weight z = (cnt z).1 ∨ start.1.weight z = (cnt z).2)) →
+      (L.foldl (rmStep S F cnt) start).1.F = F ∧
+      ∀ z ∈ done ++ L, ∃ b, (L.foldl (rmStep S F cnt) start).1.node z = S.node z ++ [b] ∧
+        ((L.foldl (rmStep S F cnt) start).1.weight z = (cnt z).1 ∨
+          (L.foldl (rmStep S F cnt) start).1.weight z = (cnt z).2)
+  | [], start, done, hF, hd => by
+    simp only [List.foldl_nil, List.append_nil]; exact ⟨hF, hd⟩
+  | x :: L, start, done, hF, hd => by
+    have := fold_rmStep S F cnt L (rmStep S F cnt start x) (done ++ [x]) (by simp [rmStep]) (by
+      intro z hz
+      by_cases hzx : z = x
+      · subst hzx
+        refine ⟨!decide (start.2 (S.node z) < (cnt z).1), by simp [rmStep], ?_⟩
+        simp only [rmStep, Function.update_self]
+        split_ifs <;> simp
+      · have hz' : z ∈ done := by simpa [hzx] using hz
+        obtain ⟨b, h1, h2⟩ := hd z hz'
+        refine ⟨b, ?_, ?_⟩
+        · simp [rmStep, Function.update_of_ne hzx, h1]
+        · simpa [rmStep, Function.update_of_ne hzx] using h2)
+    simpa [List.foldl_cons, List.append_assoc] using this
+
+lemma receiverMove_spec {N : ℕ} {X : Type} [DecidableEq X] (h : ℕ) (A : Finset (Fin N))
+    (P : List X) (S : BisectReceiver X) (messages : X → List BisectMessage) :
+    (receiverMove h A P S messages).F = rejectCounts N h P S messages ∧
+    ∀ x ∈ P, x ∉ (receiverMove h A P S messages).F → ∃ b l r,
+      (receiverMove h A P S messages).node x = S.node x ++ [b] ∧
+      firstCount (messages x) = some (l, r) ∧ l ≤ N / 2 ^ h ∧ r ≤ N / 2 ^ h ∧
+      ((receiverMove h A P S messages).weight x = l ∨
+        (receiverMove h A P S messages).weight x = r) := by
+  rw [receiverMove_eq]
+  obtain ⟨hF, hall⟩ := fold_rmStep S (rejectCounts N h P S messages)
+    (fun x => (firstCount (messages x)).getD (0, 0))
+    (rmOrder P (rejectCounts N h P S messages) (fun x => (firstCount (messages x)).getD (0, 0)))
+    (⟨rejectCounts N h P S messages, S.node, S.weight⟩,
+      fun σ => ((interval (σ ++ [false])) ∩ A).card) [] rfl (by simp)
+  refine ⟨hF, ?_⟩
+  intro x hx hxF
+  rw [hF] at hxF
+  have hmem : x ∈ rmOrder P (rejectCounts N h P S messages)
+      (fun x => (firstCount (messages x)).getD (0, 0)) := by
+    unfold rmOrder
+    rw [List.mem_mergeSort]
+    simp [hx, hxF]
+  obtain ⟨b, hb1, hb2⟩ := hall x (by simpa using hmem)
+  have hrej := hxF
+  simp only [rejectCounts, Finset.mem_union, Finset.mem_filter, List.mem_toFinset, not_or,
+    not_and] at hrej
+  have hc := hrej.2 hx
+  rcases hfc : firstCount (messages x) with _ | ⟨l, r⟩
+  · simp [hfc] at hc
+  · simp only [hfc, not_or, not_lt] at hc
+    simp only [hfc, Option.getD_some] at hb2
+    exact ⟨b, l, r, hb1, rfl, hc.1, hc.2.1, hb2⟩
+
+lemma bisectState_zero {n : ℕ} (k : ℕ) (q : Party n) (A : Finset (Fin n))
+    (P : List (Party n)) (W : Party n → Finset (Fin n)) (adv : BisectAdversary n) :
+    bisectState k q A P W adv 0 = initialReceiver A P := by
+  simp [bisectState, bisectHistory]
+
+lemma not_corruptAt_of_correct' {n : ℕ} {a : Corruptions n} {p : Party n} (h : IsCorrect a p)
+    (r : ℕ) : ¬ IsCorruptAt a r p := by
+  rintro ⟨s, hs, -⟩
+  simp [IsCorrect] at h
+  simp [h] at hs
+
+lemma bisectState_succ {n : ℕ} (k : ℕ) (q : Party n) (A : Finset (Fin n))
+    (P : List (Party n)) (W : Party n → Finset (Fin n)) (adv : BisectAdversary n)
+    (hq : IsCorrect adv.corruptions q) (h : ℕ) :
+    ∃ msgs, bisectState k q A P W adv (h + 1) =
+      receiverMove (h + 1) A P (bisectState k q A P W adv h) msgs := by
+  have hb : (((bisectHistory k q A P W adv h).getLast?.map BisectLayer.after).getD
+      ⟨initialReceiver A P, fun _ => [], fun _ => []⟩).receiver = bisectState k q A P W adv h := by
+    unfold bisectState
+    rcases (bisectHistory k q A P W adv h).getLast? with _ | l <;> simp
+  have e : bisectState k q A P W adv (h + 1) = (bisectLayer k h q A P W adv
+      (bisectHistory k q A P W adv h) (((bisectHistory k q A P W adv h).getLast?.map
+        BisectLayer.after).getD ⟨initialReceiver A P, fun _ => [], fun _ => []⟩)).after.receiver := by
+    simp [bisectState, bisectHistory]
+  rw [e]
+  simp only [bisectLayer, if_neg (not_corruptAt_of_correct' hq _), hb]
+  exact ⟨_, rfl⟩
+
+lemma survivor_spec {n : ℕ} (k : ℕ) (q : Party n) (A : Finset (Fin n))
+    (P : List (Party n)) (W : Party n → Finset (Fin n)) (adv : BisectAdversary n)
+    (hq : IsCorrect adv.corruptions q) (h : ℕ) :
+    ∀ x ∈ P, x ∉ (bisectState k q A P W adv h).F →
+      ((bisectState k q A P W adv h).node x).length = h := by
+  induction h with
+  | zero => intro x _ _; simp [bisectState_zero, initialReceiver]
+  | succ h ih =>
+    intro x hx hxF
+    obtain ⟨msgs, he⟩ := bisectState_succ k q A P W adv hq h
+    rw [he] at hxF ⊢
+    obtain ⟨hF, hs⟩ := receiverMove_spec (h + 1) A P (bisectState k q A P W adv h) msgs
+    obtain ⟨b, l, r, hn, -⟩ := hs x hx hxF
+    have : x ∉ (bisectState k q A P W adv h).F := by
+      intro hc; apply hxF; rw [hF]; unfold rejectCounts; exact Finset.mem_union_left _ hc
+    rw [hn, List.length_append, ih x hx this]; rfl
+
+lemma survivor_weight {n : ℕ} (k : ℕ) (q : Party n) (A : Finset (Fin n))
+    (P : List (Party n)) (W : Party n → Finset (Fin n)) (adv : BisectAdversary n)
+    (hq : IsCorrect adv.corruptions q) (h : ℕ) :
+    ∀ x ∈ P, x ∉ (bisectState k q A P W adv (h + 1)).F →
+      (bisectState k q A P W adv (h + 1)).weight x ≤ n / 2 ^ (h + 1) := by
+  intro x hx hxF
+  obtain ⟨msgs, he⟩ := bisectState_succ k q A P W adv hq h
+  rw [he] at hxF ⊢
+  obtain ⟨-, hs⟩ := receiverMove_spec (h + 1) A P (bisectState k q A P W adv h) msgs
+  obtain ⟨b, l, r, -, -, hl, hr, hw⟩ := hs x hx hxF
+  rcases hw with hw | hw <;> rw [hw] <;> assumption
+
+/-! Interval tree facts. -/
+
+lemma foldl_sub {α : Type} (g : Finset α → Bool → Finset α) (hg : ∀ I b, g I b ⊆ I) :
+    ∀ (σ : List Bool) (I : Finset α), σ.foldl g I ⊆ I
+  | [], I => by simp
+  | b :: σ, I => by
+    simp only [List.foldl_cons]
+    exact (foldl_sub g hg σ (g I b)).trans (hg I b)
+
+lemma foldl_disj {α : Type} (g : Finset α → Bool → Finset α) (hg : ∀ I b, g I b ⊆ I)
+    (hd : ∀ I, Disjoint (g I false) (g I true)) :
+    ∀ (σ τ : List Bool) (I : Finset α), σ.length = τ.length → σ ≠ τ →
+      Disjoint (σ.foldl g I) (τ.foldl g I)
+  | [], [], _, _, h => absurd rfl h
+  | [], _ :: _, _, h, _ => by simp at h
+  | _ :: _, [], _, h, _ => by simp at h
+  | a :: σ, b :: τ, I, hl, hne => by
+    simp only [List.foldl_cons]
+    by_cases hab : a = b
+    · subst hab
+      exact foldl_disj g hg hd σ τ (g I a) (by simpa using hl) (by simpa using hne)
+    · refine Disjoint.mono (foldl_sub g hg σ _) (foldl_sub g hg τ _) ?_
+      cases a <;> cases b <;> simp at hab
+      · exact hd I
+      · exact (hd I).symm
+
+lemma interval_disjoint {n : ℕ} (σ τ : List Bool) (hl : σ.length = τ.length) (hne : σ ≠ τ) :
+    Disjoint (interval (n := n) σ) (interval τ) := by
+  unfold interval
+  apply foldl_disj
+  · intro I b
+    simp only
+    split_ifs
+    · exact Finset.sdiff_subset
+    · intro x hx
+      rw [List.mem_toFinset] at hx
+      have := List.mem_of_mem_take hx
+      rw [List.mem_mergeSort] at this
+      exact Finset.mem_toList.mp this
+  · intro I
+    simp only [Bool.false_eq_true, if_false, if_true]
+    exact Finset.disjoint_sdiff
+  · exact hl
+  · exact hne
+
+end EfronBroadcast.Main
+
+
+namespace EfronBroadcast.Main
+
+section Fold
+variable {X : Type} [DecidableEq X] (S : BisectReceiver X) (F : Finset X)
+  (cnt : X → ℕ × ℕ) (z₀ : List Bool → ℕ)
+
+/-- Number of processed senders at `σ` that went left. -/
+def leftCount (st : BisectReceiver X × (List Bool → ℕ)) (D : List X) (σ : List Bool) : ℕ :=
+  (D.toFinset.filter (fun y => S.node y = σ ∧ st.1.node y = σ ++ [false])).card
+
+def FoldInv (st : BisectReceiver X × (List Bool → ℕ)) (D : List X) : Prop :=
+  st.1.F = F ∧
+  (∀ y, y ∉ D → st.1.node y = S.node y) ∧
+  (∀ y ∈ D, (st.1.node y = S.node y ++ [false] ∧ st.1.weight y = (cnt y).1) ∨
+    (st.1.node y = S.node y ++ [true] ∧ st.1.weight y = (cnt y).2)) ∧
+  (∀ σ, st.2 σ = z₀ σ + leftCount S st D σ) ∧
+  (∀ y ∈ D, st.1.node y = S.node y ++ [false] →
+    z₀ (S.node y) + leftCount S st D (S.node y) ≤ (cnt y).1) ∧
+  (∀ y ∈ D, st.1.node y = S.node y ++ [true] →
+    (cnt y).1 ≤ z₀ (S.node y) + leftCount S st D (S.node y))
+
+lemma leftCount_step (st : BisectReceiver X × (List Bool → ℕ)) (D : List X) (x : X)
+    (hx : x ∉ D) (σ : List Bool) :
+    leftCount S (rmStep S F cnt st x) (D ++ [x]) σ =
+      leftCount S st D σ +
+        (if S.node x = σ ∧ st.2 (S.node x) < (cnt x).1 then 1 else 0) := by
+  unfold leftCount
+  have hset : (D ++ [x]).toFinset = insert x D.toFinset := by
+    ext y; simp
+  rw [hset, Finset.filter_insert]
+  have hcongr : D.toFinset.filter (fun y => S.node y = σ ∧
+      (rmStep S F cnt st x).1.node y = σ ++ [false]) =
+      D.toFinset.filter (fun y => S.node y = σ ∧ st.1.node y = σ ++ [false]) := by
+    apply Finset.filter_congr
+    intro y hy
+    have hyx : y ≠ x := by rintro rfl; exact hx (List.mem_toFinset.mp hy)
+    simp [rmStep, Function.update_of_ne hyx]
+  have hxn : x ∉ D.toFinset.filter (fun y => S.node y = σ ∧
+      (rmStep S F cnt st x).1.node y = σ ++ [false]) := by
+    simp [hx]
+  have hxc : (S.node x = σ ∧ (rmStep S F cnt st x).1.node x = σ ++ [false]) ↔
+      (S.node x = σ ∧ st.2 (S.node x) < (cnt x).1) := by
+    constructor
+    · rintro ⟨h1, h2⟩
+      refine ⟨h1, ?_⟩
+      subst h1
+      simp only [rmStep, Function.update_self] at h2
+      simpa using h2
+    · rintro ⟨h1, h2⟩
+      refine ⟨h1, ?_⟩
+      subst h1
+      simp [rmStep, h2]
+  by_cases hc : S.node x = σ ∧ st.2 (S.node x) < (cnt x).1
+  · rw [if_pos (hxc.mpr hc), Finset.card_insert_of_notMem hxn, hcongr, if_pos hc]
+  · rw [if_neg (fun h => hc (hxc.mp h)), hcongr, if_neg hc]; simp
+
+lemma foldInv_step (st : BisectReceiver X × (List Bool → ℕ)) (D : List X) (x : X)
+    (hI : FoldInv S F cnt z₀ st D) (hx : x ∉ D) (hle : ∀ y ∈ D, (cnt x).1 ≤ (cnt y).1) :
+    FoldInv S F cnt z₀ (rmStep S F cnt st x) (D ++ [x]) := by
+  obtain ⟨hF, hN, hW, hZ, hL, hR⟩ := hI
+  have hlc := leftCount_step S F cnt st D x hx
+  have hnode : ∀ y, y ≠ x → (rmStep S F cnt st x).1.node y = st.1.node y := by
+    intro y hy; simp [rmStep, Function.update_of_ne hy]
+  have hwt : ∀ y, y ≠ x → (rmStep S F cnt st x).1.weight y = st.1.weight y := by
+    intro y hy; simp [rmStep, Function.update_of_ne hy]
+  have hnx : (rmStep S F cnt st x).1.node x =
+      S.node x ++ [!decide (st.2 (S.node x) < (cnt x).1)] := by simp [rmStep]
+  have hwx : (rmStep S F cnt st x).1.weight x =
+      if st.2 (S.node x) < (cnt x).1 then (cnt x).1 else (cnt x).2 := by
+    simp [rmStep]
+  have hzx : (rmStep S F cnt st x).2 = if st.2 (S.node x) < (cnt x).1 then
+      Function.update st.2 (S.node x) (st.2 (S.node x) + 1) else st.2 := by
+    simp [rmStep]
+  refine ⟨by simp [rmStep], ?_, ?_, ?_, ?_, ?_⟩
+  · intro y hy
+    have hyx : y ≠ x := by rintro rfl; simp at hy
+    rw [hnode y hyx]; exact hN y (by simp_all)
+  · intro y hy
+    by_cases hyx : y = x
+    · subst hyx
+      rw [hnx, hwx]
+      by_cases hg : st.2 (S.node y) < (cnt y).1 <;> simp [hg]
+    · rw [hnode y hyx, hwt y hyx]
+      exact hW y (by simpa [hyx] using hy)
+  · intro σ
+    rw [hlc, hzx]
+    by_cases hg : st.2 (S.node x) < (cnt x).1
+    · rw [if_pos hg]
+      by_cases hσ : S.node x = σ
+      · subst hσ
+        rw [Function.update_self, if_pos ⟨rfl, hg⟩, hZ]
+        omega
+      · rw [Function.update_of_ne (Ne.symm hσ), hZ σ]; simp [hσ]
+    · rw [if_neg hg, hZ σ]; simp [hg]
+  · intro y hy hyl
+    rw [hlc]
+    by_cases hyx : y = x
+    · subst hyx
+      rw [hnx] at hyl
+      have hg : st.2 (S.node y) < (cnt y).1 := by
+        by_contra hg; simp [hg] at hyl
+      rw [if_pos ⟨rfl, hg⟩]
+      have := hZ (S.node y); omega
+    · have hyD : y ∈ D := by simpa [hyx] using hy
+      rw [hnode y hyx] at hyl
+      have h1 := hL y hyD hyl
+      split_ifs with hc
+      · have h2 := hZ (S.node x)
+        have h3 := hle y hyD
+        rw [hc.1] at h2
+        have h4 := hc.2
+        rw [hc.1] at h4
+        omega
+      · omega
+  · intro y hy hyr
+    rw [hlc]
+    by_cases hyx : y = x
+    · subst hyx
+      rw [hnx] at hyr
+      have hg : ¬ st.2 (S.node y) < (cnt y).1 := by
+        intro hg; simp [hg] at hyr
+      have := hZ (S.node y); simp [hg]; omega
+    · have hyD : y ∈ D := by simpa [hyx] using hy
+      rw [hnode y hyx] at hyr
+      have h1 := hR y hyD hyr
+      split_ifs <;> omega
+
+lemma foldInv_foldl : ∀ (L : List X) (st : BisectReceiver X × (List Bool → ℕ)) (D : List X),
+    FoldInv S F cnt z₀ st D → (D ++ L).Nodup →
+    (∀ y ∈ D, ∀ x ∈ L, (cnt x).1 ≤ (cnt y).1) →
+    L.Pairwise (fun a b => (cnt b).1 ≤ (cnt a).1) →
+    FoldInv S F cnt z₀ (L.foldl (rmStep S F cnt) st) (D ++ L)
+  | [], st, D, hI, _, _, _ => by simpa using hI
+  | x :: L, st, D, hI, hnd, hle, hpw => by
+    rw [List.pairwise_cons] at hpw
+    have hxD : x ∉ D := by
+      intro h; rw [List.nodup_append] at hnd; exact hnd.2.2 x h x (by simp) rfl
+    have key := foldInv_foldl L (rmStep S F cnt st x) (D ++ [x])
+      (foldInv_step S F cnt z₀ st D x hI hxD (fun y hy => hle y hy x (by simp)))
+      (by simpa using hnd)
+      (by
+        intro y hy z hz
+        rw [List.mem_append, List.mem_singleton] at hy
+        rcases hy with hy | rfl
+        · exact hle y hy z (by simp [hz])
+        · exact hpw.1 z hz)
+      hpw.2
+    simpa [List.foldl_cons] using key
+
+end Fold
+
+lemma interval_snoc {n : ℕ} (σ : List Bool) (b : Bool) :
+    interval (n := n) (σ ++ [b]) =
+      (if b then interval (n := n) σ \ (((interval (n := n) σ).toList.mergeSort
+          (fun x y => x.val ≤ y.val)).take ((interval (n := n) σ).card / 2)).toFinset
+        else (((interval (n := n) σ).toList.mergeSort
+          (fun x y => x.val ≤ y.val)).take ((interval (n := n) σ).card / 2)).toFinset) := by
+  conv_lhs => unfold interval
+  rw [List.foldl_append]
+  rfl
+
+lemma interval_nil {n : ℕ} : interval (n := n) [] = Finset.univ := by simp [interval]
+
+lemma interval_split_card {n : ℕ} (σ : List Bool) (A : Finset (Fin n)) :
+    ((interval (σ ++ [false])) ∩ A).card + ((interval (σ ++ [true])) ∩ A).card =
+      ((interval σ) ∩ A).card := by
+  rw [interval_snoc σ false, interval_snoc σ true]
+  simp only [Bool.false_eq_true, if_false, if_true]
+  set I := interval (n := n) σ
+  set L := ((I.toList.mergeSort (fun x y => x.val ≤ y.val)).take (I.card / 2)).toFinset
+  have hL : L ⊆ I := by
+    intro x hx
+    rw [List.mem_toFinset] at hx
+    have := List.mem_of_mem_take hx
+    rw [List.mem_mergeSort] at this
+    exact Finset.mem_toList.mp this
+  have heq : I ∩ A = (L ∩ A) ∪ ((I \ L) ∩ A) := by
+    ext v
+    simp only [Finset.mem_inter, Finset.mem_union, Finset.mem_sdiff]
+    constructor
+    · rintro ⟨h1, h2⟩
+      by_cases h3 : v ∈ L
+      · exact Or.inl ⟨h3, h2⟩
+      · exact Or.inr ⟨⟨h1, h3⟩, h2⟩
+    · rintro (⟨h1, h2⟩ | ⟨⟨h1, _⟩, h2⟩)
+      · exact ⟨hL h1, h2⟩
+      · exact ⟨h1, h2⟩
+  rw [heq, Finset.card_union_of_disjoint]
+  rw [Finset.disjoint_left]
+  intro v h1 h2
+  exact (Finset.mem_sdiff.mp (Finset.mem_inter.mp h2).1).2 (Finset.mem_inter.mp h1).1
+
+section Order
+variable {X : Type} [DecidableEq X]
+
+lemma rmOrder_mem (P : List X) (F : Finset X) (cnt : X → ℕ × ℕ) (x : X) :
+    x ∈ rmOrder P F cnt ↔ x ∈ P ∧ x ∉ F := by
+  simp [rmOrder]
+
+lemma rmOrder_nodup (P : List X) (F : Finset X) (cnt : X → ℕ × ℕ) (hP : P.Nodup) :
+    (rmOrder P F cnt).Nodup :=
+  (List.mergeSort_perm _ _).nodup_iff.mpr (hP.filter _)
+
+lemma rmOrder_pairwise (P : List X) (F : Finset X) (cnt : X → ℕ × ℕ) :
+    (rmOrder P F cnt).Pairwise (fun a b => (cnt b).1 ≤ (cnt a).1) := by
+  unfold rmOrder
+  refine (List.pairwise_mergeSort ?_ ?_ _).imp ?_
+  · intro a b c hab hbc
+    simp only [decide_eq_true_eq] at hab hbc ⊢
+    omega
+  · intro a b
+    simp only [Bool.or_eq_true, decide_eq_true_eq]
+    omega
+  · intro a b hab
+    simp only [decide_eq_true_eq] at hab
+    omega
+
+end Order
+
+lemma count_invariant {n : ℕ} (k : ℕ) (q : Party n) (A : Finset (Fin n))
+    (P : List (Party n)) (W : Party n → Finset (Fin n)) (adv : BisectAdversary n)
+    (hq : IsCorrect adv.corruptions q) (hP : P.Nodup) (h : ℕ) :
+    ∀ x ∈ P, x ∉ (bisectState k q A P W adv h).F →
+      (P.toFinset.filter (fun y => y ∉ (bisectState k q A P W adv h).F ∧
+        (bisectState k q A P W adv h).node y = (bisectState k q A P W adv h).node x)).card +
+        ((interval ((bisectState k q A P W adv h).node x)) ∩ A).card ≤
+        (bisectState k q A P W adv h).weight x := by
+  induction h with
+  | zero =>
+    intro x _ _
+    rw [bisectState_zero]
+    simp only [initialReceiver, interval_nil, Finset.univ_inter]
+    refine le_trans (Nat.add_le_add_right
+      ((Finset.card_filter_le _ _).trans (List.toFinset_card_le P)) _) ?_
+    omega
+  | succ h ih =>
+    intro x hx hxF
+    obtain ⟨msgs, he⟩ := bisectState_succ k q A P W adv hq h
+    rw [he] at hxF ⊢
+    set S := bisectState k q A P W adv h with hS
+    set F' := rejectCounts n (h + 1) P S msgs with hF'
+    set cnt : Party n → ℕ × ℕ := fun x => (firstCount (msgs x)).getD (0, 0) with hcnt
+    set z₀ : List Bool → ℕ := fun σ => ((interval (σ ++ [false])) ∩ A).card with hz₀
+    set O := rmOrder P F' cnt with hO
+    have hR := receiverMove_eq (h + 1) A P S msgs
+    have hI := foldInv_foldl S F' cnt z₀ O (⟨F', S.node, S.weight⟩, z₀) []
+      ⟨rfl, fun _ _ => rfl, by simp, by simp [leftCount], by simp, by simp⟩
+      (by simpa using rmOrder_nodup P F' cnt hP) (by simp) (rmOrder_pairwise P F' cnt)
+    rw [List.nil_append] at hI
+    rw [hR] at hxF ⊢
+    set fin := List.foldl (rmStep S F' cnt) (⟨F', S.node, S.weight⟩, z₀) O with hfin
+    obtain ⟨hFF, -, hW, -, hL, hRt⟩ := hI
+    rw [hFF] at hxF ⊢
+    have hSF : S.F ⊆ F' := by
+      intro y hy; rw [hF']; unfold rejectCounts; exact Finset.mem_union_left _ hy
+    have hxS : x ∉ S.F := fun h => hxF (hSF h)
+    have hxO : x ∈ O := (rmOrder_mem P F' cnt x).mpr ⟨hx, hxF⟩
+    -- the rejection test
+    have hrej := hxF
+    rw [hF'] at hrej
+    simp only [rejectCounts, Finset.mem_union, Finset.mem_filter, List.mem_toFinset, not_or,
+      not_and] at hrej
+    have hc := hrej.2 hx
+    obtain ⟨l, r, hfc, hsum⟩ : ∃ l r, firstCount (msgs x) = some (l, r) ∧ S.weight x ≤ l + r := by
+      rcases hfc : firstCount (msgs x) with _ | ⟨l, r⟩
+      · simp [hfc] at hc
+      · simp only [hfc, not_or, not_lt] at hc
+        exact ⟨l, r, rfl, hc.2.2⟩
+    have hcx : cnt x = (l, r) := by simp [hcnt, hfc]
+    set σ := S.node x with hσ
+    -- target sets
+    have hT : ∀ b : Bool, P.toFinset.filter (fun y => y ∉ F' ∧ fin.1.node y = σ ++ [b]) =
+        O.toFinset.filter (fun y => S.node y = σ ∧ fin.1.node y = σ ++ [b]) := by
+      intro b
+      ext y
+      simp only [Finset.mem_filter, List.mem_toFinset]
+      constructor
+      · rintro ⟨hyP, hyF, hyn⟩
+        have hyO : y ∈ O := (rmOrder_mem P F' cnt y).mpr ⟨hyP, hyF⟩
+        refine ⟨hyO, ?_, hyn⟩
+        rcases hW y hyO with ⟨h1, -⟩ | ⟨h1, -⟩ <;>
+          exact List.append_inj_left' (h1.symm.trans hyn) rfl
+      · rintro ⟨hyO, -, hyn⟩
+        exact ⟨((rmOrder_mem P F' cnt y).mp hyO).1, ((rmOrder_mem P F' cnt y).mp hyO).2, hyn⟩
+    have hsplit := interval_split_card σ A
+    rcases hW x hxO with ⟨hn, hw⟩ | ⟨hn, hw⟩
+    · rw [hn, hw, hT false]
+      have := hL x hxO hn
+      simp only [leftCount, hcx, hz₀, ← hσ] at this ⊢
+      omega
+    · rw [hn, hw, hT true]
+      have h1 := hRt x hxO hn
+      rw [hcx] at h1 hw ⊢
+      simp only at h1 ⊢
+      set G := O.toFinset.filter (fun y => S.node y = σ) with hG
+      have hpart := Finset.card_filter_add_card_filter_not
+        (s := G) (fun y => fin.1.node y = σ ++ [false])
+      have e1 : G.filter (fun y => fin.1.node y = σ ++ [false]) =
+          O.toFinset.filter (fun y => S.node y = σ ∧ fin.1.node y = σ ++ [false]) := by
+        rw [hG, Finset.filter_filter]
+      have e2 : G.filter (fun y => ¬ fin.1.node y = σ ++ [false]) =
+          O.toFinset.filter (fun y => S.node y = σ ∧ fin.1.node y = σ ++ [true]) := by
+        rw [hG, Finset.filter_filter]
+        apply Finset.filter_congr
+        intro y hy
+        have hyO := List.mem_toFinset.mp hy
+        constructor
+        · rintro ⟨h1, h2⟩
+          refine ⟨h1, ?_⟩
+          rcases hW y hyO with ⟨h3, -⟩ | ⟨h3, -⟩
+          · exact absurd (h3.trans (by rw [h1])) h2
+          · rw [h3, h1]
+        · rintro ⟨h1, h2⟩
+          refine ⟨h1, ?_⟩
+          rw [h2]; simp
+      rw [e1, e2] at hpart
+      have hGsub : G.card ≤ (P.toFinset.filter (fun y => y ∉ S.F ∧ S.node y = S.node x)).card := by
+        apply Finset.card_le_card
+        intro y hy
+        rw [hG, Finset.mem_filter, List.mem_toFinset] at hy
+        have := (rmOrder_mem P F' cnt y).mp hy.1
+        simp only [Finset.mem_filter, List.mem_toFinset]
+        exact ⟨this.1, fun h => this.2 (hSF h), hy.2⟩
+      have hih := ih x hx hxS
+      simp only [leftCount, hz₀] at h1
+      simp only [← hσ] at h1 hpart hih hGsub hsplit ⊢
+      omega
+
+end EfronBroadcast.Main
+
+open EfronBroadcast.Main in
+/-- Claim 16, p. 11 (PDF p. 12), with integer subtraction. -/
+theorem solution (k t : ℕ) (ht : t < 2 ^ k) (q : Party (2 ^ k))
+    (A : Finset (Fin (2 ^ k))) (P : List (Party (2 ^ k)))
+    (W : Party (2 ^ k) → Finset (Fin (2 ^ k))) (adv : BisectAdversary (2 ^ k))
+    (ha : IsTBounded adv.corruptions t) (hi : SplitInput adv.corruptions A P W)
+    (hq : IsCorrect adv.corruptions q) (h : ℕ) (hh₁ : 1 ≤ h) (hh₂ : h ≤ k) :
+    let S := bisectState k q A P W adv h
+    ∀ x ∈ P, x ∉ S.F →
+      ((P.toFinset.filter (fun y => y ∉ S.F ∧ S.node y = S.node x)).card : ℤ) ≤
+        (S.weight x : ℤ) - (((interval (S.node x)) ∩ A).card : ℤ) := by
+  intro S x hx hxF
+  have e : S = bisectState k q A P W adv h := rfl
+  rw [e] at hxF ⊢
+  have := count_invariant k q A P W adv hq hi.1 h x hx hxF
+  omega

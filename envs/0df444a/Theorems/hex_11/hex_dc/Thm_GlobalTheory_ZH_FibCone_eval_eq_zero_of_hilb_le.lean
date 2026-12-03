@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_dc.Thm_GlobalTheory_ZH_FibCone_eval_eq_zero_of_hilb_le
 -- name    : GlobalTheory.ZH.FibCone.eval_eq_zero_of_hilb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:25:07.136735+00:00
 -- url     : https://prove2.me/theorems/11dca461-d89d-5505-ae53-5b681b183161

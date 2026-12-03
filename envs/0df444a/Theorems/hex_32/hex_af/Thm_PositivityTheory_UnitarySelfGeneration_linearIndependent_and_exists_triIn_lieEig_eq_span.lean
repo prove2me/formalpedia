@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_af.Thm_PositivityTheory_UnitarySelfGeneration_linearIndependent_and_exists_triIn_lieEig_eq_span
 -- name    : PositivityTheory.UnitarySelfGeneration.linearIndependent_and_exists_triIn_lieEig_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:22:16.515727+00:00
 -- url     : https://prove2.me/theorems/32af412f-ee34-5230-8c7b-7fc0db7216ef

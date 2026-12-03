@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f5.Thm_Formalism_HC_D7_norm_mu
 -- name    : Formalism.HC.D7.norm_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T19:39:47.432567+00:00
 -- url     : https://prove2.me/theorems/67f5b089-3b9a-4ea8-a72d-f7ee48fbc758

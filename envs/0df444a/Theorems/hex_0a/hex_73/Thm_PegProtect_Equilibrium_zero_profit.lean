@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_73.Thm_PegProtect_Equilibrium_zero_profit
 -- name    : PegProtect.Equilibrium.zero_profit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:33:27.026353+00:00
 -- url     : https://prove2.me/theorems/0a7395ff-2205-4c9d-a391-48bb4009fc9f

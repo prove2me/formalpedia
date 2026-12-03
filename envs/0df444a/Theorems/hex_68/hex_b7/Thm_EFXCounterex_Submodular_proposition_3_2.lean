@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b7.Thm_EFXCounterex_Submodular_proposition_3_2
 -- name    : EFXCounterex.Submodular.proposition_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:45:37.863459+00:00
 -- url     : https://prove2.me/theorems/68b7ab6e-c4d1-4bc5-97b2-2124e403ffd1

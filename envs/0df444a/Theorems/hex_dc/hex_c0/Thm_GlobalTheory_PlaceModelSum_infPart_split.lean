@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c0.Thm_GlobalTheory_PlaceModelSum_infPart_split
 -- name    : GlobalTheory.PlaceModelSum.infPart_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:13:48.672807+00:00
 -- url     : https://prove2.me/theorems/dcc0fcbc-8adb-4225-be73-5ac61c808efe

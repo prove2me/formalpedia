@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_20.Thm_Formalism_FourierDecayAlt_P_Dx3_maj_int
 -- name    : Formalism.FourierDecayAlt.P.Dx3.maj_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T09:35:57.728654+00:00
 -- url     : https://prove2.me/theorems/962096d4-dcf9-412a-acc9-b60b4606eb5c

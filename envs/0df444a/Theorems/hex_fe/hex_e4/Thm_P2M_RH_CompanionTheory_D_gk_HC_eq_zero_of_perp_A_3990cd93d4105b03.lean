@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e4.Thm_P2M_RH_CompanionTheory_D_gk_HC_eq_zero_of_perp_A_3990cd93d4105b03
 -- name    : P2M_RH_CompanionTheory_D_gk_HC_eq_zero_of_perp_A_3990cd93d4105b03
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T16:31:55.598915+00:00
 -- url     : https://prove2.me/theorems/fee4e14c-6c17-5e0f-b94f-1f6ff8fb345d

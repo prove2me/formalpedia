@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_75.Thm_GlobalTheory_TorusLift_exists_correction
 -- name    : GlobalTheory.TorusLift.exists_correction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:04:44.538603+00:00
 -- url     : https://prove2.me/theorems/157530f2-c9a9-5cf5-b871-dba5a8b75ce1

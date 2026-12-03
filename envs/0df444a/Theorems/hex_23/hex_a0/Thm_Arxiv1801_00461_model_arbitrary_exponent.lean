@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a0.Thm_Arxiv1801_00461_model_arbitrary_exponent
 -- name    : Arxiv1801_00461.model_arbitrary_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:18:07.927807+00:00
 -- url     : https://prove2.me/theorems/23a04497-4141-409c-a49d-bfc111d55c42

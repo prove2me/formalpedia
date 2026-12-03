@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f2.Thm_GlobalTheory_T_generic_point_mem_moduli_of_meets_abelian_locus
 -- name    : GlobalTheory.T.generic_point_mem_moduli_of_meets_abelian_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:10:21.585411+00:00
 -- url     : https://prove2.me/theorems/24f2bb2a-bb58-5692-8fd1-a946a38fe7cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_4c.Thm_Formalism_L2_SG_Pf_Cnt_last_unit_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.last_unit_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T14:35:58.836926+00:00
 -- url     : https://prove2.me/theorems/fe4c2113-40bf-53a8-8501-b94e5c4c6c11

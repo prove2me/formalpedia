@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bb.Thm_LoeffenRenaud2010_tail_example
 -- name    : LoeffenRenaud2010.tail_example
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:10:43.686581+00:00
 -- url     : https://prove2.me/theorems/8fbb3663-30cc-5377-b378-5e068c9929c0

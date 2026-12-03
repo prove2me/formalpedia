@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_64.Thm_GroundTheory_Global_Elliptic_latticeToHom_mul
 -- name    : GroundTheory.Global.Elliptic.latticeToHom_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:46:40.374123+00:00
 -- url     : https://prove2.me/theorems/fd64ab40-68d1-588f-9b05-333aa1d257d2

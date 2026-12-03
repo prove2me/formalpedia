@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_be.Thm_Formalism_L2_NC_res_eq
 -- name    : Formalism.L2.NC.res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:00:23.871706+00:00
 -- url     : https://prove2.me/theorems/52beea40-02bc-5e83-b076-3f05c5070437

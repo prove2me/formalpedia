@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_7f.Thm_QuadStatRE_Main_lemma_4_2
 -- name    : QuadStatRE.Main.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T22:46:36.744441+00:00
 -- url     : https://prove2.me/theorems/697fb2cf-1c2e-433b-81de-8e289e82cfac

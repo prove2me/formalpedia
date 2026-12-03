@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_60.Thm_IQCAlg_ConvexIQC_lemma_8
 -- name    : IQCAlg.ConvexIQC.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:22:08.581752+00:00
 -- url     : https://prove2.me/theorems/f7607547-e2d3-4f12-916c-08a78da4436f

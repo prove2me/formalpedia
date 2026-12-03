@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3a.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_koszul_homogeneous_3d5b5d9ab1aa
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_koszul_homogeneous_3d5b5d9ab1aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T08:08:19.956261+00:00
 -- url     : https://prove2.me/theorems/153ac074-1f1b-5bc3-8b88-6c8b2f42bf22

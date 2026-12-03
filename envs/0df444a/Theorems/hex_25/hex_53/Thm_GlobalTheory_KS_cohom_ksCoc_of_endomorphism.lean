@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_53.Thm_GlobalTheory_KS_cohom_ksCoc_of_endomorphism
 -- name    : GlobalTheory.KS.cohom_ksCoc_of_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T16:11:00.661233+00:00
 -- url     : https://prove2.me/theorems/2553f701-dc99-4ed2-b359-2bfa6ce566b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b4.Thm_GroundTheory_LocalField_restrictAb_localArtinMap_of_le_maximalUnramifiedExtension
 -- name    : GroundTheory.LocalField.restrictAb_localArtinMap_of_le_maximalUnramifiedExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:04:12.821434+00:00
 -- url     : https://prove2.me/theorems/5db4aa12-b928-52c3-a910-8a07d8de81b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4d.Thm_Formalism_FourierDecayAlt_P_Dx1_SN_sliceAt_nil
 -- name    : Formalism.FourierDecayAlt.P.Dx1.SN.sliceAt_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T06:25:38.340221+00:00
 -- url     : https://prove2.me/theorems/074da597-ab8d-4a4c-b4df-135c36c80b73

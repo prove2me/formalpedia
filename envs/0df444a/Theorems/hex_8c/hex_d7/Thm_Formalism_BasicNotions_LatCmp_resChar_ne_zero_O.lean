@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d7.Thm_Formalism_BasicNotions_LatCmp_resChar_ne_zero_O
 -- name    : Formalism.BasicNotions.LatCmp.resChar_ne_zero_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:32:14.948004+00:00
 -- url     : https://prove2.me/theorems/8cd7037f-ec6d-4cd9-9c0a-8b22600255c2

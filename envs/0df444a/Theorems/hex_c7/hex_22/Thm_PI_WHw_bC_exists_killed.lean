@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_22.Thm_PI_WHw_bC_exists_killed
 -- name    : PI.WHw.bC_exists_killed
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T08:58:29.551908+00:00
 -- url     : https://prove2.me/theorems/c722b6e2-40e2-4ffd-8089-da8754207c9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_bc.Thm_GlobalTheory_T_dual_stacked_exceptional_chart
 -- name    : GlobalTheory.T.dual_stacked_exceptional_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T11:19:54.883104+00:00
 -- url     : https://prove2.me/theorems/e8bce204-fe2a-533e-9438-40dd65fe9a28

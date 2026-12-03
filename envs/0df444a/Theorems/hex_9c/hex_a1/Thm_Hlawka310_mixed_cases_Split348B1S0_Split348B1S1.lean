@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a1.Thm_Hlawka310_mixed_cases_Split348B1S0_Split348B1S1
 -- name    : Hlawka310.mixed_cases_Split348B1S0_Split348B1S1
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-12-02T18:32:13.156157+00:00
 -- url     : https://prove2.me/theorems/9ca19935-fd80-5de3-b63e-fbd38648c61e

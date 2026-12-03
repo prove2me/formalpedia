@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2f.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_DivSt_divStart_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T09:57:37.9568+00:00
 -- url     : https://prove2.me/theorems/d52fba27-6fc2-5c97-b81a-0dd311bfa367

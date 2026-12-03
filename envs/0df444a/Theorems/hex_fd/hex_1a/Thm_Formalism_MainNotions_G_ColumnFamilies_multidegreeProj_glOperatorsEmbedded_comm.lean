@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1a.Thm_Formalism_MainNotions_G_ColumnFamilies_multidegreeProj_glOperatorsEmbedded_comm
 -- name    : Formalism.MainNotions.G.ColumnFamilies.multidegreeProj_glOperatorsEmbedded_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:32:21.120582+00:00
 -- url     : https://prove2.me/theorems/fd1a5d6e-3866-559f-a62d-4741d0e64939

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_da.Thm_CoverModular_Supplement_lemma_3
 -- name    : CoverModular.Supplement.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-27T01:17:32.206447+00:00
 -- url     : https://prove2.me/theorems/5eda11a8-b27f-5e46-ab25-b270c3264106

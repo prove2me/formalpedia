@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d5.Thm_GlobalTheory_GLm_ParBasic_par_basic
 -- name    : GlobalTheory.GLm.ParBasic.par_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T19:21:15.193076+00:00
 -- url     : https://prove2.me/theorems/5ed518e8-5e76-423c-9aae-763d281bc509

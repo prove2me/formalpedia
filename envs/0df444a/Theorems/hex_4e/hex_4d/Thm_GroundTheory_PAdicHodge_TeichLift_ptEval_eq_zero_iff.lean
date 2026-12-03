@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4d.Thm_GroundTheory_PAdicHodge_TeichLift_ptEval_eq_zero_iff
 -- name    : GroundTheory.PAdicHodge.TeichLift.ptEval_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:51:23.882819+00:00
 -- url     : https://prove2.me/theorems/4e4df190-67d6-423f-9d8a-d63424797b78

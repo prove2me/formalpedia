@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c9.Thm_Arxiv1801_00461_model_apparent_conductivity_deviation
 -- name    : Arxiv1801_00461.model_apparent_conductivity_deviation
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:15:18.485488+00:00
 -- url     : https://prove2.me/theorems/39c9be7d-23e6-4d20-b02e-6e7f704f44d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4a.Thm_HypercliqueRefutation_FourClique_observation_2_5
 -- name    : HypercliqueRefutation.FourClique.observation_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:54:26.851187+00:00
 -- url     : https://prove2.me/theorems/fc4a01d9-b49e-41c9-9464-badbd9caedad

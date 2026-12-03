@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_cf.Thm_coeFn_finset_sum
 -- name    : coeFn_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @timmy
 -- created : 2026-12-02T16:42:29.738808+00:00
 -- url     : https://prove2.me/theorems/1bcf0bcf-708b-5aa0-a998-265393fe37cb

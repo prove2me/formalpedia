@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_fb.Thm_Formalism_L2_NC_chi_c_read
 -- name    : Formalism.L2.NC.chi_c_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:00:25.346171+00:00
 -- url     : https://prove2.me/theorems/c9fbc3c0-b09b-5e4d-ad46-5e8e308f2f08

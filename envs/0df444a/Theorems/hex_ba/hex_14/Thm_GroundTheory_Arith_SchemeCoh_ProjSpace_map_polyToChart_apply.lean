@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_14.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_map_polyToChart_apply
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.map_polyToChart_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T04:35:01.493039+00:00
 -- url     : https://prove2.me/theorems/ba143d49-db9a-5cd0-8119-5ae5ca5bc779

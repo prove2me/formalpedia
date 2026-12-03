@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9b.Thm_PPADSIS_SubexpSIS_corollary_7_9_rat
 -- name    : PPADSIS.SubexpSIS.corollary_7_9_rat
--- status  : Open
+-- status  : Proved
 -- author  : @arka
 -- created : 2026-11-30T19:33:44.280156+00:00
 -- url     : https://prove2.me/theorems/7a9b88dc-3c6f-5344-a659-beacca4803e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_da.Thm_Formalism_FourierDecayAlt_P_NFRO_jetR_iter
 -- name    : Formalism.FourierDecayAlt.P.NFRO.jetR_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:47:12.339966+00:00
 -- url     : https://prove2.me/theorems/feda0bcf-d6b9-5d31-9d7c-7f0cde5c92bd

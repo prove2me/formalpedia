@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d3.Thm_Formalism_L2_Forms_FormsTied_chi_unit
 -- name    : Formalism.L2.Forms.FormsTied.chi_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:35:21.751087+00:00
 -- url     : https://prove2.me/theorems/8ed3de58-17d9-5092-9575-ff8bec247f65

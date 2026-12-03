@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_95.Thm_ReciprocityTheory_ChartRestriction_G_DVR_tr_pull
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.tr_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:12:35.449639+00:00
 -- url     : https://prove2.me/theorems/0095d492-579e-5ccc-95cf-aa8821c1c829

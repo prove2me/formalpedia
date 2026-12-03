@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1f.Thm_NumberFieldModularity_modularity_real_quadratic
 -- name    : NumberFieldModularity.modularity_real_quadratic
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-11-26T21:06:34.616474+00:00
 -- url     : https://prove2.me/theorems/6d1fb701-2816-44a9-bc47-1ca07e34db9c

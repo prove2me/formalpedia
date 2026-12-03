@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bd.Thm_Arxiv1504_01000_oa_two_maxima
 -- name    : Arxiv1504_01000.oa_two_maxima
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T18:28:58.172473+00:00
 -- url     : https://prove2.me/theorems/babd77a8-493f-4b99-94aa-a5ed9989ea5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_12.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_cycEval_geoVal_cocycle_6cb8c9ec31de
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_cycEval_geoVal_cocycle_6cb8c9ec31de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T04:10:11.027518+00:00
 -- url     : https://prove2.me/theorems/c312610d-5fac-4fff-b1ba-8578be3fd489

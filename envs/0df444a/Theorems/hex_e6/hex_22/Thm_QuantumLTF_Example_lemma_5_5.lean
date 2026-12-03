@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_22.Thm_QuantumLTF_Example_lemma_5_5
 -- name    : QuantumLTF.Example.lemma_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-11-15T20:37:56.107318+00:00
 -- url     : https://prove2.me/theorems/e62279d0-cf0d-4962-bed7-699b57dcaa31

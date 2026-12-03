@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_0a.Thm_GroundTheory_Automorphic_Spherical_integral_mul_sphericalWhittaker
 -- name    : GroundTheory.Automorphic.Spherical.integral_mul_sphericalWhittaker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:48:30.350595+00:00
 -- url     : https://prove2.me/theorems/310a6da1-74f7-51dc-8212-8475a53f9c45

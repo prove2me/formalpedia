@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_55.Thm_GlobalTheory_T_exists_uniform_bound_lintegral_flagDomain_ball_case
 -- name    : GlobalTheory.T.exists_uniform_bound_lintegral_flagDomain_ball_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:28:06.06694+00:00
 -- url     : https://prove2.me/theorems/3c559568-6c56-5fa0-a331-995600f80c00

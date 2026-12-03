@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_77.Thm_GlobalTheory_Ker_isWeak_of_datum
 -- name    : GlobalTheory.Ker.isWeak_of_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:55:32.479984+00:00
 -- url     : https://prove2.me/theorems/4f7783bc-8b21-4d64-ba89-73224d45b353

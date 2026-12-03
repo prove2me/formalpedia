@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c0.Thm_Formalism_MainNotions_J_levelPrime_summary_of_fifth
 -- name    : Formalism.MainNotions.J.levelPrime_summary_of_fifth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T12:45:53.495053+00:00
 -- url     : https://prove2.me/theorems/d6c02ce3-d42c-5f45-b858-d3e8e59b738c

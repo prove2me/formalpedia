@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_36.Thm_CSPSubsample_claim_A_2
 -- name    : CSPSubsample.claim_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T07:25:11.959538+00:00
 -- url     : https://prove2.me/theorems/7b36484c-02a1-4aab-b1b4-ebfb20ecb0b8

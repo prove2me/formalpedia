@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6f.Thm_GlobalTheory_UU_UnitCob_cocycle_of_points
 -- name    : GlobalTheory.UU.UnitCob.cocycle_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T16:42:30.187515+00:00
 -- url     : https://prove2.me/theorems/416f8ba1-d062-56c9-9aad-f80f1edf02ef

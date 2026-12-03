@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_68.Thm_PI_GGConvScalarW_intertwiner_rank_le_one
 -- name    : PI.GGConvScalarW.intertwiner_rank_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T06:09:51.073997+00:00
 -- url     : https://prove2.me/theorems/8f682cb0-a382-5339-8859-6974fd2f647b

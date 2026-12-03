@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_30.Thm_Arxiv1801_00461_model_apparent_conductivity_monotone
 -- name    : Arxiv1801_00461.model_apparent_conductivity_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:17:10.896127+00:00
 -- url     : https://prove2.me/theorems/6830f75a-373e-4e9d-9472-fd0f89677a97

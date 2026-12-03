@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f6.Thm_GroundTheory_PAdicHodge_TeichLift_idx_mul
 -- name    : GroundTheory.PAdicHodge.TeichLift.idx_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:59:31.600212+00:00
 -- url     : https://prove2.me/theorems/8cf6166f-788b-5b6c-94b0-7cfe4c4ec793

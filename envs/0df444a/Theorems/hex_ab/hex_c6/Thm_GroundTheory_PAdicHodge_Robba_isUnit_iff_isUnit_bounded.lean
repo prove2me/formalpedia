@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c6.Thm_GroundTheory_PAdicHodge_Robba_isUnit_iff_isUnit_bounded
 -- name    : GroundTheory.PAdicHodge.Robba.isUnit_iff_isUnit_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T13:11:00.8825+00:00
 -- url     : https://prove2.me/theorems/abc64e61-0012-44bc-b347-1c53b664cd9d

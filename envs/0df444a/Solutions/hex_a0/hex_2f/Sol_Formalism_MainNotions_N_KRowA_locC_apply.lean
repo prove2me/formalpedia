@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.N.KRowA.locC_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-02T18:53:40.484956+00:00
+-- url     : https://prove2.me/submissions/d676f1ae-c13c-45ef-b971-c8ddd0d9a853
+
+import Definitions.hex_0b.hex_25.Def_Formalism_AdmissibleDesigns_RowTopOf
+import Definitions.hex_12.hex_2e.Def_Formalism_AdmissibleDesigns_FiniteClassesLocalEq
+import Definitions.hex_ab.hex_30.Def_Formalism_AdmissibleDesigns_EKSymmCont
+import Definitions.hex_d3.hex_54.Def_Formalism_AdmissibleDesigns_IdempotentPartRepresentationAt
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_d9.hex_c6.Thm_Formalism_MainNotions_N_KLift_heO_br
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+variable [hT2Core : Fact ReciprocityTheory.ChartRestriction.T2.Core]
+noncomputable section
+set_option linter.style.haveILetI false
+open Classical Formalism.BasicNotions
+open Formalism Formalism.MainNotions Formalism.MainNotions.N Formalism.MainNotions.N.KRowA
+open Formalism.MainNotions.N.KHf Module Formalism.MainNotions Formalism.MainNotions.N NumberField IsDedekindDomain Formalism.RepresentationBoundsCohomology.FIN Formalism.NG Formalism.RepresentationBoundsCohomology.BR
+open Formalism.RepresentationBoundsCohomology.ringDataObjects (RingData RingDef)
+attribute [local instance 2000] K.Topo.fracTopology K.Topo.rTopology
+variable {D : D7} (i : D.nd.Loc) (dc : TruncatedSeriesCountingIdentities.Decl D i) (r : D.nd.X i → (GE D.nd →* GL (Fin D.R.nV) (D.nd.O i)))
+  (Dd : RingData (D.nd.O i) (D.nd.X i) (Fin D.R.nV) (GE D.nd) D.R.t (RepresentationBoundsCohomology.blk D.R))
+namespace Formalism.MainNotions.N.KRowA
+theorem _root_.solution {n : ℕ} (hn : K.plOf i dc n ∈ placesOver D.host.E (D.nd.l i)) {k : ℕ}
+    (M : GE D.nd →* Matrix (Fin k) (Fin k) (D.nd.O i)) (g : Br.G D.nbr i _ hn) (a b : Fin k) :
+    TruncatedSeriesCountingIdentities.locC (TruncatedSeriesCountingIdentities.CoefExt.self i _ hn) M g a b = eK (D.nbr i _ hn) (algebraMap (D.nd.O i) (FractionRing (D.nd.O i))
+      (M ((Br.iota D.nbr i _ hn g : Gw D.nd (K.plOf i dc n)) : GE D.nd) a b)) := by
+  rw [← KLift.heO_br i dc hn]
+  rfl
+end Formalism.MainNotions.N.KRowA

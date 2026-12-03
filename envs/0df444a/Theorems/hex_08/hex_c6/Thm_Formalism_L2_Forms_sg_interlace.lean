@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c6.Thm_Formalism_L2_Forms_sg_interlace
 -- name    : Formalism.L2.Forms.sg_interlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:18:55.007859+00:00
 -- url     : https://prove2.me/theorems/08c61dc3-21b3-454d-a253-cadff7ba55ae

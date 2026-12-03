@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_eb.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_arLim_exists_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.arLim_exists_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:49:07.9636+00:00
 -- url     : https://prove2.me/theorems/baeb5a8b-d5cd-5572-9fc0-faa311c26417

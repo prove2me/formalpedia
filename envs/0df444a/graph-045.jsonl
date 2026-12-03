@@ -20496,7 +20496,7 @@
 {"parent": "RandOrderKnapGAP.Integral.eq_B_51", "child": "RandOrderKnapGAP_Integral_Constants", "via": ["statement"]}
 {"parent": "RandOrderKnapGAP.Integral.lemma_2_1", "child": "RandOrderKnapGAP_Integral_RandomOrder", "via": ["statement"]}
 {"parent": "RandOrderKnapGAP.Integral.lemma_B_7", "child": "RandOrderKnapGAP_Integral_Constants", "via": ["statement"]}
-{"parent": "RandOrderKnapGAP.Integral.sec_5_gap_in_gpap", "child": "RandOrderKnapGAP_Integral_Instances", "via": ["statement"]}
+{"parent": "RandOrderKnapGAP.Integral.sec_5_gap_in_gpap", "child": "RandOrderKnapGAP_Integral_Instances", "via": ["solution", "statement"]}
 {"parent": "RandOrderKnapGAP.Integral.sec_B_10_2", "child": "RandOrderKnapGAP_Integral_DummyInsertion", "via": ["statement"]}
 {"parent": "RandOrderKnapGAP.Integral.sec_B_9_4", "child": "RandOrderKnapGAP_Integral_Constants", "via": ["solution", "statement"]}
 {"parent": "RandOrderKnapGAP.Integral.theorem_1_1", "child": "RandOrderKnapGAP_Integral_Instances", "via": ["statement"]}
@@ -20657,8 +20657,8 @@
 {"parent": "RandPurIso.Completion.lemma_3_6", "child": "RandPurIso_Completion_contractionOracle", "via": ["statement"]}
 {"parent": "RandPurIso.Completion.lemma_3_6", "child": "RandPurIso_Completion_opNorm", "via": ["statement"]}
 {"parent": "RandPurIso.Completion.lemma_3_6", "child": "RandPurIso_Completion_traceDist", "via": ["statement"]}
-{"parent": "RandPurIso.Completion.lemma_3_7", "child": "RandPurIso_Completion_IsContraction", "via": ["statement"]}
-{"parent": "RandPurIso.Completion.lemma_3_7", "child": "RandPurIso_Completion_opNorm", "via": ["statement"]}
+{"parent": "RandPurIso.Completion.lemma_3_7", "child": "RandPurIso_Completion_IsContraction", "via": ["solution", "statement"]}
+{"parent": "RandPurIso.Completion.lemma_3_7", "child": "RandPurIso_Completion_opNorm", "via": ["solution", "statement"]}
 {"parent": "RandPurIso.Completion.lemma_5_5", "child": "RandPurIso_Completion_IsCompletion", "via": ["statement"]}
 {"parent": "RandPurIso.Completion.lemma_5_5", "child": "RandPurIso_Completion_gammaT", "via": ["statement"]}
 {"parent": "RandPurIso.Completion.lemma_5_5", "child": "RandPurIso_Completion_relPathRecording", "via": ["statement"]}
@@ -42762,10 +42762,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAMinus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_Central", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAMinus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_Tensor", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAMinus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_WhittakerZeroStatement", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAPlus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_CapelliWhittakerZero", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAPlus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_Central", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAPlus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_Tensor", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAPlus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_WhittakerZeroStatement", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAPlus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_CapelliWhittakerZero", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAPlus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_Central", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAPlus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_Tensor", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAPlus", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_WhittakerZeroStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliB", "child": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelli_whittaker", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliB", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_CapelliWhittakerZero", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliB", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_CapelliIdentity_Central", "via": ["solution", "statement"]}
@@ -46264,14 +46264,14 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_bb", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MatExtBvec", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_conj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermExpand", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_conj", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianFormLiftVecFirstVector", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_expand", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermExpand", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_expand", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianFormLiftVecFirstVector", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_expand", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermExpand", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_expand", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianFormLiftVecFirstVector", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_hpk_r", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.hpk_conjT", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_hpk_r", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.hpk_mul", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_hpk_r", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InvSqrtTwoMulSelf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_hpk_r", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MatExtBvec", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_linF", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermExpand", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_linF", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianFormLiftVecFirstVector", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_linF", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermExpand", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_linF", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianFormLiftVecFirstVector", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_lv", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.hpk_lv", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_lv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianFormLiftVecFirstVector", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_lv", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_LevelDeterminantOfTriangularChange", "via": ["solution", "statement"]}
@@ -46329,8 +46329,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.hpk_ww", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.hpk_apply", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.hpk_ww", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InvSqrtTwoMulSelf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.hpk_ww", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MatExtBvec", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.inner_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InnerBound", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.inner_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MpUnitary", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.inner_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InnerBound", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.inner_bound", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MpUnitary", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.io_bvec_out", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.io_out", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.io_bvec_out", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.mv_bvec", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.io_bvec_out", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InductiveHeisenbergInputs", "via": ["solution", "statement"]}
@@ -46403,8 +46403,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.mv_bvec", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MatExtBvec", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.os_q", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermExpand", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.os_q", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MpUnitary", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.pair_all", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermExpand", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.pair_all", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianFormLiftVecFirstVector", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.pair_all", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermExpand", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.pair_all", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianFormLiftVecFirstVector", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.phi_dot", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.bvec_ne", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.phi_dot", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.bvec_self", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.phi_dot", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.dot_bvec", "via": ["solution"]}
@@ -46915,8 +46915,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.final_alg", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermMatrixMulVecFirst", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.fne", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_DelFormula", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.fne", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_IndexEmbeddingBijective", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.formulaF_all", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_DelFormula", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.formulaF_all", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_IndexEmbeddingBijective", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.formulaF_all", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_DelFormula", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.formulaF_all", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_IndexEmbeddingBijective", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.fsum", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_DelFormula", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.fsum", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HeisenbergDualBaseVectorFormula", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.fsum_lt", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_e_e", "via": ["solution"]}
@@ -46954,8 +46954,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.hc2", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.phi_dot_y", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.hc2", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_DelFormula", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.hc2", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HeisenbergDualBaseVectorFormula", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.hcoord_mp", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_DelFormula", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.hcoord_mp", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_IndexEmbeddingBijective", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.hcoord_mp", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_DelFormula", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.hcoord_mp", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_IndexEmbeddingBijective", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.heis_lift", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HeisenbergDualBaseVectorFormula", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.heis_lift", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermMatrixMulVecFirst", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.heisenberg_dual_base_vector_formula", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.FormulaFAux.d_e_e", "via": ["solution"]}
@@ -47361,8 +47361,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.fsE_fac", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_ProdIicCastLE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.fsE_left", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HpkMulVecMulVec", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.fsE_left", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XphiLinInd", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.fsE_right", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HpkMulVecMulVec", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.fsE_right", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XphiLinInd", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.fsE_right", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HpkMulVecMulVec", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.fsE_right", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XphiLinInd", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.fsR_nonneg", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HpkMulVecMulVec", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.fsR_nonneg", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XphiLinInd", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.HermitianLiftIdentities.herm_inv", "child": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_HermitianLiftIdentities_herm_UH__244872423f2e", "via": ["solution"]}
@@ -48751,8 +48751,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.bAll_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XiExists2", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.bStepBase_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_BStepSuccOf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.bStepBase_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InnerBound", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.bStepSucc_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_BStepSuccOf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.bStepSucc_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InnerBound", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.bStepSucc_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_BStepSuccOf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.bStepSucc_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InnerBound", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.c1", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.J2.bco_zero", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.c1", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.J2.de_sq", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.c1", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.J2.lsq_one", "via": ["solution"]}
@@ -48779,8 +48779,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.det_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianLiftIdentities", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.det_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XiIntStepOf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.det_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XiRNonneg", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.formulaF_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_FormulaFOf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.formulaF_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_IndexEmbeddingBijective", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.formulaF_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_FormulaFOf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.formulaF_of", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_IndexEmbeddingBijective", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.heisenbergHaarFacts_hold", "child": "Formalism.FourierDecayAlt.P.compact_group_haar_exists", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.heisenbergHaarFacts_hold", "child": "Formalism.FourierDecayAlt.P.conjugation_invariance_every_setting", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.heisenbergHaarFacts_hold", "child": "Formalism.FourierDecayAlt.P.haar_measure_inversion", "via": ["solution"]}
@@ -48812,11 +48812,11 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.heisenbergHaarFacts_hold", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SettingExistence", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.heisenbergHaarFacts_hold", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HeisenbergHaarFactsHold", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.heisenbergHaarFacts_hold", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InductiveHeisenbergInputs", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.iw", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianLiftIdentities", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.iw", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XiIntStepOf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.iw", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XiRNonneg", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.iwB", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_ExistsKmat", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.iwB", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_ProdIicCastLE", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.iw", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HermitianLiftIdentities", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.iw", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XiIntStepOf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.iw", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XiRNonneg", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.iwB", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_ExistsKmat", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.iwB", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_ProdIicCastLE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.ker", "child": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_planarKernelBound__2ab15ee63579", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.ker", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_OsOf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.ker", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_OscillatoryBound", "via": ["solution", "statement"]}
@@ -48851,8 +48851,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.subgroupData.sublevel", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_TailInt", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.subgroupData.term_bd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_PolynomialGrowthIntegrals", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.subgroupData.term_bd", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_TailInt", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.tBothH", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_TLeftH", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.tBothH", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XphiLinInd", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.tBothH", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_TLeftH", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.tBothH", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XphiLinInd", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.tLeftH", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_TLeftH", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.tLeftH", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XphiLinInd", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Xi.tailFin_of", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.J2.kc_lt_top", "via": ["solution"]}
@@ -49096,10 +49096,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_comm", "child": "ReciprocityTheory.ChartRestriction.DS.mul_mul_sub_mul_mul_eq_add", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_comm", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirAlgebra_MulMulSubMulMulEqAdd", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_comm", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_IsInfUnitary", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_eq_casVal_of_model", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_SchForm", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_eq_casVal_of_model", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_CFCore", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_eq_casVal_of_model", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_CFCoreA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_eq_casVal_of_model", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_CFCoreB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_eq_casVal_of_model", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_SchForm", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_eq_casVal_of_model", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_CFCore", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_eq_casVal_of_model", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_CFCoreA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_eq_casVal_of_model", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_DiscreteSeriesExistence_CFCoreB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_gap_at_noncompact_weight", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_CasimirGapAtNoncompactWeight", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_gap_at_noncompact_weight", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_BochnerInequality_LayerBound", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.casimir_genSub", "child": "ReciprocityTheory.ChartRestriction.DS.casimir_comm", "via": ["solution"]}
@@ -53439,13 +53439,13 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_inv", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_inv", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_BoundedSectionAlgebra", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_inv", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ModelNefness", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_ArakelovInstances_PointwiseNormInvarianceHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_BigStatementPfB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ModeHalfStatementPfC", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_BoundedSectionAlgebra", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ModelNefness", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_ArakelovInstances_PointwiseNormInvarianceHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_BigStatementPfB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ModeHalfStatementPfC", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_BoundedSectionAlgebra", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_ModelNefness", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.S_pos", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_add", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.S_pos", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.S_pos", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_eq_zero", "via": ["solution"]}
@@ -53646,11 +53646,11 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.nmat_zero_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.nmat_zero_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.nmat_zero_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FourierCoefficientDomain", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_DivStatementPfLB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_DivStatementPfLC", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FourierCoefficientDomain", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_DivStatementPfLB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_DivStatementPfLC", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.s_xs_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FourierCoefficientDomain", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.bchar_zero", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.IW.V_zero_app", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.bchar_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_JetsPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.bchar_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_DivStartPf", "via": ["solution", "statement"]}
@@ -53664,12 +53664,12 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.chi_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.chi_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.chi_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CoefficientConvolutionOfSubCoefficients", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_JetsPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_DivStartPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CoefficientConvolutionOfSubCoefficients", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_JetsPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_DivStartPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_InterpStatementPfH", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.divStart_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CoefficientConvolutionOfSubCoefficients", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.key_real", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_JetsPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.key_real", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_DivStartPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.DivSt.key_real", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["solution", "statement"]}
@@ -54316,9 +54316,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.cpt_cell", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FourierCoefficientDomain", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.cpt_cell", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_OrthogonalFrameDomain", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.cpt_cell", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_OrthonormalFlagTranslateHolds", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.dense_cell", "child": "ReciprocityTheory_L2DbarEstimates_NormFibrations_MvBlowup", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.dense_cell", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.dense_cell", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.dense_cell", "child": "ReciprocityTheory_L2DbarEstimates_NormFibrations_MvBlowup", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.dense_cell", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.dense_cell", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.diag_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.diag_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.diag_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FlowCoefficientBounds", "via": ["solution", "statement"]}
@@ -54369,9 +54369,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.lint_transfer", "child": "ReciprocityTheory_L2DbarEstimates_NormFibrations_MvBlowup", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.lint_transfer", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.lint_transfer", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.local_ext", "child": "ReciprocityTheory_L2DbarEstimates_NormFibrations_MvBlowup", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.local_ext", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.local_ext", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.local_ext", "child": "ReciprocityTheory_L2DbarEstimates_NormFibrations_MvBlowup", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.local_ext", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.local_ext", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.luData_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.luData_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.ExtFPf.luData_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FlowCoefficientBounds", "via": ["solution", "statement"]}
@@ -54537,9 +54537,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_mat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_mat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_mat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPf", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_sOf", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_sOf", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_sOf", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPf", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_sOf", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_sOf", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_sOf", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_uMat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_uMat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_uMat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPf", "via": ["solution", "statement"]}
@@ -54550,8 +54550,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.continuous_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.continuous_rmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.continuous_rmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfC", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.inner_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.inner_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfC", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.inner_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.inner_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.lintegral_ufC", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.lintegral_ufC", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FM.measurableSet_SR", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FrameMeasStatementPfA", "via": ["solution", "statement"]}
@@ -54769,10 +54769,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.det_cpt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPfD", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.det_cpt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.det_cpt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.fundSet_main", "child": "Lemmata_GeneralBFactTer_Imports", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.fundSet_main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPfD", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.fundSet_main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.fundSet_main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.fundSet_main", "child": "Lemmata_GeneralBFactTer_Imports", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.fundSet_main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPfD", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.fundSet_main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.fundSet_main", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.lact_inv", "child": "Lemmata_GeneralBFactTer_Imports", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.lact_inv", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.lact_mul", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.lact_inv", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.lact_one", "via": ["solution"]}
@@ -54791,10 +54791,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.lact_rmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPfD", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.lact_rmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.lact_rmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.meas_Sat", "child": "Lemmata_GeneralBFactTer_Imports", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.meas_Sat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPfD", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.meas_Sat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.meas_Sat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.meas_Sat", "child": "Lemmata_GeneralBFactTer_Imports", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.meas_Sat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPfD", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.meas_Sat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.meas_Sat", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.nb_uniq", "child": "Bl.DetMonotoneStarMulSelf.goal1", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.nb_uniq", "child": "Bl.PosDefOfRealQuadratic.goal1", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.FundSetPf.nb_uniq", "child": "Bl.general_b_fact_alt_form.goal1", "via": ["solution"]}
@@ -55480,12 +55480,12 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kaF_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kaF_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetMeasStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kaF_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfA", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kaUnfold_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kaUnfold_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfC", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_lact_cpt", "child": "Lemmata_GeneralBFactVariant_Imports", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_lact_cpt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_lact_cpt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_lact_cpt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kaUnfold_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kaUnfold_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfC", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_lact_cpt", "child": "Lemmata_GeneralBFactVariant_Imports", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_lact_cpt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_lact_cpt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_lact_cpt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_rmul", "child": "P2M_ReciprocityTheory_ChartRestriction_G_AR_Up_KU_tl_bor___36e688b9c17f", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_rmul", "child": "P2M_ReciprocityTheory_ChartRestriction_G_AR_Up_KU_tl_bor___568b9d8f783e", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_rmul", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.Mx_rmul", "via": ["solution"]}
@@ -55701,10 +55701,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.rmul_mem_S", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.rmul_mem_S", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.rmul_mem_S", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfC", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.sum_bound", "child": "Lemmata_GeneralBFactVariant_Imports", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.sum_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.sum_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.sum_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.sum_bound", "child": "Lemmata_GeneralBFactVariant_Imports", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.sum_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.sum_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.sum_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.tl_D", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.eT_inl", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.tl_D", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.eT_inr", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.KU.tl_D", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_add", "via": ["solution"]}
@@ -56295,12 +56295,12 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.UF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FourierCoefficientDomain", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.UF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_OrthogonalFrameDomain", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.UF_mem", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_OrthonormalFlagTranslateHolds", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_IsOrth", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfH", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfI", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FourierCoefficientDomain", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_OrthogonalFrameDomain", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_OrthonormalFlagTranslateHolds", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_IsOrth", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfH", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfI", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FourierCoefficientDomain", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_OrthogonalFrameDomain", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_OrthonormalFlagTranslateHolds", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.bOf_det", "child": "ReciprocityTheory.ChartRestriction.G.FD.FrameDegreeData.bOf_mem", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.bOf_det", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_IsOrth", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.bOf_det", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfH", "via": ["solution", "statement"]}
@@ -56358,8 +56358,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.continuous_lu", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfF", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.continuous_uf", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfJ", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.continuous_uf", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfK", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.core", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfJ", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.core", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfK", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.core", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfJ", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.core", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfK", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.cpt_eq", "child": "P2M_ReciprocityTheory_ChartRestriction_G_AR_Up_MI_NF__L_d63e5596805a", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.cpt_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfK", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.cpt_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfL", "via": ["solution", "statement"]}
@@ -56424,8 +56424,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.hasFDerivAt_lu", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.hasFDerivAt_entry2", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.hasFDerivAt_lu", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.luD_apply", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.hasFDerivAt_lu", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfA", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.inner_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfJ", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.inner_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfK", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.inner_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfJ", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.inner_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfK", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.inv_blockTriangular", "child": "Lemmata_GeneralBFactForm_Imports", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.inv_blockTriangular", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.MI.inv_blockTriangular", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_MeasInvStatementPfB", "via": ["solution", "statement"]}
@@ -57039,9 +57039,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_B", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_B", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_B", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfS", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_G", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_G", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfE", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_G", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfS", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_G", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_G", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfE", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_G", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfS", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_dom", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_dom", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_dom", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfS", "via": ["solution", "statement"]}
@@ -57959,8 +57959,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.kaY_rmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.kaY_rmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfF", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.kaY_rmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_SumBoundStatementPf", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.ka_comp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfG", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.ka_comp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfH", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.ka_comp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfG", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.ka_comp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfH", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.key_int", "child": "P2M_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_cont_cpt__b03189f8567d", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.key_int", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.isOpen_Bset", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.key_int", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.pow_half_sq", "via": ["solution"]}
@@ -58178,8 +58178,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.orth_mem_dom", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.orth_mem_dom", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfF", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.orth_mem_dom", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_SumBoundStatementPf", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.pert_entry", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfG", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.pert_entry", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfH", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.pert_entry", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfG", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.pert_entry", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_PoinStatementPfH", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.poin_lact", "child": "Lemmata_GeneralBFactVersion_Imports", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.poin_lact", "child": "P2M_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_lact_mul__ed60d44db8d0", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.poin_lact", "child": "ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.chi_ne", "via": ["solution"]}
@@ -58637,10 +58637,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.extF_of", "child": "ReciprocityTheory_L2DbarEstimates_NormFibrations_MvBlowup", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.extF_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPf", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.extF_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.fundSet_holds", "child": "Lemmata_GeneralBFactTer_Imports", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.fundSet_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPfD", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.fundSet_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.fundSet_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.fundSet_holds", "child": "Lemmata_GeneralBFactTer_Imports", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.fundSet_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExhaustFStatementPfD", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.fundSet_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_ExtFStatementPfA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.fundSet_holds", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.kaUnfold_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPf", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.kaUnfold_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_KaUnfoldPfC", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.AR.Up.localUnfoldB_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_LocalUnfoldPfC", "via": ["statement"]}
@@ -59032,10 +59032,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsConeSetB.inter", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_ADensStBA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsConeSetB.inter", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamSt", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsConeSetB.inter", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterFS", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsDensityFor.translate", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamSt", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsDensityFor.translate", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamStA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsDensityFor.translate", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamStB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsDensityFor.translate", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_IsBergDensity", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsDensityFor.translate", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamSt", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsDensityFor.translate", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamStA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsDensityFor.translate", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamStB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsDensityFor.translate", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_IsBergDensity", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsParam.translate", "child": "ReciprocityTheory.CA.ModDepthGE.mono", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsParam.translate", "child": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.gaap_mem_ball_add", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsParam.translate", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamSt", "via": ["solution", "statement"]}
@@ -59748,10 +59748,10 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_fderiv_bound_compact", "child": "ReciprocityTheory.CA.ModDepthGE.mono", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_fderiv_bound_compact", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_ExistsBoundIteratedFDerivCompact", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_fderiv_bound_compact", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_SectionBasisLocalUniformBound", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_finite_param_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamSt", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_finite_param_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamStA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_finite_param_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamStB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_finite_param_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_IsBergDensity", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_finite_param_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamSt", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_finite_param_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamStA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_finite_param_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_AParamStB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_finite_param_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_IsBergDensity", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_indep_sections", "child": "P2M_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_TraceNormBounds_exists_indep_sections__5ad999176174", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_indep_sections", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_EqZeroOfSecTraceMulEqZero", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.exists_indep_sections", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_XZeroPowDvdOfIsHomogeneousAeval", "via": ["solution", "statement"]}
@@ -61050,8 +61050,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.fp_chart", "child": "ReciprocityTheory.ChartRestriction.G.Chart.chart_smooth", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.fp_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DualMapSCompScaleS", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.fp_chart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ScalePowMono", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.frameLieBC", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsGrpPullbackFactor", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.frameLieBC", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushRProdPtsResP", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.frameLieBC", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsGrpPullbackFactor", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.frameLieBC", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushRProdPtsResP", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.fromL_comp", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.fromL_comp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_DualMapSOfIdToRingHom", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.fromL_comp", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_TanSRestrict", "via": ["solution", "statement"]}
@@ -61100,8 +61100,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.isLieBasis_iso", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsLieBasisBaseChange", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.isLieBasis_iso", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsUnivRingBc", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.isLieBasis_iso", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_ChartLawPf", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.isLieBasis_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsGrpPullbackFactor", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.isLieBasis_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushRProdPtsResP", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.isLieBasis_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsGrpPullbackFactor", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.isLieBasis_local", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushRProdPtsResP", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.isLieComb_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsLieBasis", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.isLieComb_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_ChartLaw", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.isLieComb_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_UniversalCharts_DualLiftCompJetSub", "via": ["solution", "statement"]}
@@ -61610,8 +61610,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.tan_lift", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.tan_lift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsUnivRingBc", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.tan_lift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_TanLoc", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.tan_prime_lift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ExistsAwayNotMem", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.tan_prime_lift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PairCompat", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.tan_prime_lift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ExistsAwayNotMem", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.Chart.tan_prime_lift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PairCompat", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.tan_prime_uniq", "child": "P2M_ReciprocityTheory_ChartRestriction_G_Chart_comp_one__39cc6a6ed057", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.tan_prime_uniq", "child": "ReciprocityTheory.ChartRestriction.G.Chart.exists_away_not_mem", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Chart.tan_prime_uniq", "child": "ReciprocityTheory.ChartRestriction.G.Chart.exists_cover", "via": ["solution"]}
@@ -62312,9 +62312,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.flat_G", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_FamMod", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.flat_G", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenDiv", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.flat_G", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenLevel", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.generates_of_ne", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGen", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.generates_of_ne", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenFibre", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.generates_of_ne", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenTerms", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.generates_of_ne", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGen", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.generates_of_ne", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenFibre", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.generates_of_ne", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenTerms", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.hBF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_GsScalJFK", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.hBF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenRank", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.hBF", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenTerms", "via": ["solution", "statement"]}
@@ -62367,11 +62367,11 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.rs_resTop", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenGeneric", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.rs_resTop", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenRank", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.rs_resTop", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_HasGen", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocalC", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenGeneric", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenRank", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_HasGen", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocalC", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenGeneric", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGenRank", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secCorr_scal", "child": "ReciprocityTheory.ChartRestriction.G.DVR.TG.rs_resTop", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secCorr_scal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_HasGen", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.TG.secCorr_scal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocalC", "via": ["solution", "statement"]}
@@ -63122,8 +63122,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.cross_to_K", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PullExp", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.cross_to_K", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PullGen", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.cross_to_K", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_RValue", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.cross_vanish", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_MemFinsetInf", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.cross_vanish", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_RsAppPullGen", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.cross_vanish", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_MemFinsetInf", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.cross_vanish", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_RsAppPullGen", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.cubN_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.cubN_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PullFEPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.cubN_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_XValuePf", "via": ["solution", "statement"]}
@@ -64278,9 +64278,9 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_pr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGen", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_pr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_pr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_pull", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_AppCompatGeneric", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_pull", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdIso", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_pull", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_CubicalStructures_CubicalPullBaseChangeSt", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_pull", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_AppCompatGeneric", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_pull", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdIso", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_pull", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SemiabelianSchemes_CubicalStructures_CubicalPullBaseChangeSt", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_res", "child": "P2M_ReciprocityTheory_ChartRestriction_G_DVR_res_res__b0a8af1c3378", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_res", "child": "ReciprocityTheory.ChartRestriction.G.DVR.tr_def", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.DVR.tr_res", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocal", "via": ["solution", "statement"]}
@@ -65283,8 +65283,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_fixes_e", "child": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_mulVec_formula", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_fixes_e", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajPos", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_fixes_e", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentOnHyperbolicComplement", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_majorant_bound_data", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajorantBoundOrthogonalPart", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_majorant_bound_data", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentSubOneMajorantBound", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_majorant_bound_data", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajorantBoundOrthogonalPart", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_majorant_bound_data", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentSubOneMajorantBound", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_mulVec_formula", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajPos", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_mulVec_formula", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentOnHyperbolicComplement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_on_hyperbolic_complement", "child": "ReciprocityTheory.ChartRestriction.G.FD.Data.hyperbolic_projection_of_perp", "via": ["solution"]}
@@ -65305,8 +65305,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_shift_spec", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentOnHyperbolicComplement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_sub_one_majorant_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentOnHyperbolicComplement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_sub_one_majorant_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentSubOneMajorantBound", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_transform_unitary", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajPos", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_transform_unitary", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentOnHyperbolicComplement", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_transform_unitary", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_MajPos", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unipotent_transform_unitary", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_UnipotentOnHyperbolicComplement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unitaryComplementMove_of_isotropic", "child": "ReciprocityTheory.ChartRestriction.G.FD.Data.Hf_eq", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unitaryComplementMove_of_isotropic", "child": "ReciprocityTheory.ChartRestriction.G.FD.Data.col_mul", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FD.Data.unitaryComplementMove_of_isotropic", "child": "ReciprocityTheory.ChartRestriction.G.FD.Data.gram_unitary", "via": ["solution"]}
@@ -74319,8 +74319,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_ExpNEllMem", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_IteratedFDerivTailZero", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaIPZeroRight", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_int", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_HfEqInner", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_int", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaUContinuous", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_int", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_HfEqInner", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_int", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaUContinuous", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_norm_mul", "child": "ReciprocityTheory.ChartRestriction.G.I2.FPw.Hf_eq_inner", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_norm_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_HfEqInner", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_norm_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaUContinuous", "via": ["solution", "statement"]}
@@ -74337,8 +74337,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.tail_tendsto", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_ExpNEllMem", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.tail_tendsto", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_IteratedFDerivTailZero", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.tail_tendsto", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaIPZeroRight", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.thF_integrable", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_DetMEq", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.thF_integrable", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaThContinuous", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.thF_integrable", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_DetMEq", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.thF_integrable", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaThContinuous", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.unfold_pt", "child": "ReciprocityTheory.ChartRestriction.G.I2.FPw.key2", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.unfold_pt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_DetMEq", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.FPw.unfold_pt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaThContinuous", "via": ["solution", "statement"]}
@@ -75239,8 +75239,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.exists_isU", "child": "ReciprocityTheory.ChartRestriction.G.I2.Hf_im_smul_right", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.exists_isU", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.exists_isU", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitSt", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.exists_maximal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ExistsMaximal", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.exists_maximal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.exists_maximal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ExistsMaximal", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.exists_maximal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.exists_short", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ExistsMaximal", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.exists_short", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.exists_short_vectors_realSpan", "child": "Formalism.H.dualEquiv_apply", "via": ["solution"]}
@@ -76386,11 +76386,11 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_bot", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitR", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_bot", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitU", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_bot", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitV", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitG", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitO", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitR", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitU", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitV", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitG", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitO", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitR", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitU", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.I2.split_pos", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitV", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.sq_le_Qy_of_le_firstMinimum", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ExistsMaximal", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.sq_le_Qy_of_le_firstMinimum", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.I2.sq_le_pow_four_div_sq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitG", "via": ["solution", "statement"]}
@@ -78096,8 +78096,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.tLin_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_CompBaseEq", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.tLin_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_ESecStruct", "via": ["statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.tLin_of", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_ResEqOfResEq", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.u_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_PairProp", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.u_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_ResEqOfResEq", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.u_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_PairProp", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.u_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_ResEqOfResEq", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.v4", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_CanonGenIsGen", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.v4", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_FnOfComp", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.v4", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_ChartPullbacks_TangentLinearity_OrbitMapConjSmulZero", "via": ["solution", "statement"]}
@@ -86942,17 +86942,17 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.Dof_X", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.CZ.pt", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.Dof_X", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_ConnectionSecondOfCommute", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.Dof_X", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_DofComm", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.CZ.pt", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_ConnectionKillsSeries", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_DofComm", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeBilinearTermEqNegDoubleSum", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeExp", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogInv", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_symm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_ConnectionKillsSeries", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_symm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_DofComm", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_symm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeBilinearTermEqNegDoubleSum", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_symm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeExp", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_symm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogInv", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.CZ.pt", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_ConnectionKillsSeries", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_DofComm", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeBilinearTermEqNegDoubleSum", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeExp", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogInv", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_symm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_ConnectionKillsSeries", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_symm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_DofComm", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_symm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeBilinearTermEqNegDoubleSum", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_symm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeExp", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.T_symm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogInv", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.cc_ad", "child": "P2M_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_Nab_cc_ev__53681771e208", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.cc_ad", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.cc_pt", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.cc_ad", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.cc_zero", "via": ["solution"]}
@@ -86992,11 +86992,11 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.cf_inr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ConnectionKillsSeries", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.cf_inr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_ConnectionKillsSeries", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.cf_inr", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogChain", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_ConnectionKillsSeries", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_DofComm", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeBilinearTermEqNegDoubleSum", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeExp", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogInv", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_ConnectionKillsSeries", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_DofComm", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeBilinearTermEqNegDoubleSum", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeExp", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_LogInv", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.coeff_F_y", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.CZ.cons", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.coeff_F_y", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.CZ.nil", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.coeff_F_y", "child": "ReciprocityTheory.ChartRestriction.G.TB.LogPf.CZ.pt", "via": ["solution"]}
@@ -89858,14 +89858,14 @@
 {"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_coeffIn", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModFacSer", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_coeffIn", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmForm", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_coeffIn", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmQ", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_CoeffRescaleExpandOfNotDvd", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModBasic", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModDefs", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModEvalMF", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModEvalSer", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModFacSer", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmForm", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmQ", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_CoeffRescaleExpandOfNotDvd", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModBasic", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModDefs", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModEvalMF", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModEvalSer", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModFacSer", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmForm", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmQ", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_xp", "child": "ReciprocityTheory.ChartRestriction.L1.CoeffIn.xp", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_xp", "child": "ReciprocityTheory.ChartRestriction.L1.IsMF.conv", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.gmQ_xp", "child": "ReciprocityTheory.ChartRestriction.L1.IsMF.ev_eq", "via": ["solution"]}
@@ -91201,14 +91201,14 @@
 {"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_ev", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModFacSer", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_ev", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmForm", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_ev", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmQ", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_CoeffRescaleExpandOfNotDvd", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModBasic", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModDefs", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModEvalMF", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModEvalSer", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModFacSer", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmForm", "via": ["statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmQ", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_CoeffRescaleExpandOfNotDvd", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModBasic", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModDefs", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModEvalMF", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModEvalSer", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModFacSer", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmForm", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.L1.prodSer_low", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModGmQ", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.prod_mem_of_rootPoly", "child": "Formalism.L2.Th1.A.IsDer.toDerivation_apply", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.prod_mem_of_rootPoly", "child": "Formalism.L2.Th1.A.dLDR_apply", "via": ["solution"]}
 {"parent": "ReciprocityTheory.ChartRestriction.L1.prod_mem_of_rootPoly", "child": "Formalism.L2.Th1.A.dLD_apply", "via": ["solution"]}
@@ -94465,8 +94465,8 @@
 {"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.stab_isOpen", "child": "ReciprocityTheory_GroupCohomology_FiniteLevel", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.stab_isOpen", "child": "ReciprocityTheory_GroupCohomology_MemZpowersQuot", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.stab_isOpen", "child": "ReciprocityTheory_GroupCohomology_ModelComparisonDegreeZeroBijective", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.subsingleton_H2_of_procyclic_of_torsion", "child": "ReciprocityTheory_GroupCohomology_MemCoboundariesOfCocycleProcyclic", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.subsingleton_H2_of_procyclic_of_torsion", "child": "ReciprocityTheory_GroupCohomology_ModelComparisonDegreeZeroBijective", "via": ["statement"]}
+{"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.subsingleton_H2_of_procyclic_of_torsion", "child": "ReciprocityTheory_GroupCohomology_MemCoboundariesOfCocycleProcyclic", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.subsingleton_H2_of_procyclic_of_torsion", "child": "ReciprocityTheory_GroupCohomology_ModelComparisonDegreeZeroBijective", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.tr_add", "child": "ReciprocityTheory.Coh.Cx.Hom.H_cls", "via": ["solution"]}
 {"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.tr_add", "child": "ReciprocityTheory.Coh.Cx.Hom.Z_apply", "via": ["solution"]}
 {"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.tr_add", "child": "ReciprocityTheory.Coh.Cx.Hom.comp_f", "via": ["solution"]}
@@ -94677,11 +94677,11 @@
 {"parent": "ReciprocityTheory.Coh.exists_isLow", "child": "ReciprocityTheory_GroupCohomology_IsLowExists", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.exists_isLow", "child": "ReciprocityTheory_GroupCohomology_LowHolds", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.exists_isLow", "child": "ReciprocityTheory_GroupCohomology_TransgressionStatement", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.Coh.finGen_holds", "child": "ReciprocityTheory_GroupCohomology_ConnNatHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.finGen_holds", "child": "ReciprocityTheory_GroupCohomology_CupConnRightStatement", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.finGen_holds", "child": "ReciprocityTheory_GroupCohomology_DEqZeroOfMemB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.finGen_holds", "child": "ReciprocityTheory_GroupCohomology_FinGen", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.finGen_holds", "child": "ReciprocityTheory_GroupCohomology_IsSuccSubset", "via": ["statement"]}
+{"parent": "ReciprocityTheory.Coh.finGen_holds", "child": "ReciprocityTheory_GroupCohomology_ConnNatHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.finGen_holds", "child": "ReciprocityTheory_GroupCohomology_CupConnRightStatement", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.finGen_holds", "child": "ReciprocityTheory_GroupCohomology_DEqZeroOfMemB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.finGen_holds", "child": "ReciprocityTheory_GroupCohomology_FinGen", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.finGen_holds", "child": "ReciprocityTheory_GroupCohomology_IsSuccSubset", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.finiteLevel_holds", "child": "ReciprocityTheory.Coh.FiniteLevelCohomology.exists_level", "via": ["solution"]}
 {"parent": "ReciprocityTheory.Coh.finiteLevel_holds", "child": "ReciprocityTheory.Coh.FiniteLevelCohomology.torsion_finite", "via": ["solution"]}
 {"parent": "ReciprocityTheory.Coh.finiteLevel_holds", "child": "ReciprocityTheory.Coh.InflationRestrictionInvariants.invariants_isInvRep", "via": ["solution"]}
@@ -95114,11 +95114,11 @@
 {"parent": "ReciprocityTheory.Coh.section_holds", "child": "ReciprocityTheory_GroupCohomology_CupConnRightStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.section_holds", "child": "ReciprocityTheory_GroupCohomology_Section", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.section_holds", "child": "ReciprocityTheory_GroupCohomology_SectionA", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.Coh.ses_j", "child": "ReciprocityTheory_GroupCohomology_ConnNatHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.ses_j", "child": "ReciprocityTheory_GroupCohomology_CupConnRightStatement", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.ses_j", "child": "ReciprocityTheory_GroupCohomology_DEqZeroOfMemB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.ses_j", "child": "ReciprocityTheory_GroupCohomology_FinGen", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.ses_j", "child": "ReciprocityTheory_GroupCohomology_IsSuccSubset", "via": ["statement"]}
+{"parent": "ReciprocityTheory.Coh.ses_j", "child": "ReciprocityTheory_GroupCohomology_ConnNatHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.ses_j", "child": "ReciprocityTheory_GroupCohomology_CupConnRightStatement", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.ses_j", "child": "ReciprocityTheory_GroupCohomology_DEqZeroOfMemB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.ses_j", "child": "ReciprocityTheory_GroupCohomology_FinGen", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.ses_j", "child": "ReciprocityTheory_GroupCohomology_IsSuccSubset", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.ses_smul", "child": "ReciprocityTheory.Coh.Cx.Hom.H_cls", "via": ["solution"]}
 {"parent": "ReciprocityTheory.Coh.ses_smul", "child": "ReciprocityTheory.Coh.Cx.Hom.Z_apply", "via": ["solution"]}
 {"parent": "ReciprocityTheory.Coh.ses_smul", "child": "ReciprocityTheory.Coh.Cx.Hom.comp_f", "via": ["solution"]}
@@ -95263,18 +95263,18 @@
 {"parent": "ReciprocityTheory.Coh.trunc_holds", "child": "ReciprocityTheory.Coh.Cx.mem_B_zero", "via": ["solution"]}
 {"parent": "ReciprocityTheory.Coh.trunc_holds", "child": "ReciprocityTheory_GroupCohomology_Localise", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.trunc_holds", "child": "ReciprocityTheory_GroupCohomology_LocaliseA", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_CardLenStatement", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_ConnNatHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_DEqZeroOfMemB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_EqZeroOfLe", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_FiberFirstH0Injective", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_FiniteLevel", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_KilledHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_LengthKerEqCoker", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_LowHolds", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_MemCoboundariesOfCocycleProcyclic", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_PairHomFCoeOfId", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_ProdHolds", "via": ["statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_CardLenStatement", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_ConnNatHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_DEqZeroOfMemB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_EqZeroOfLe", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_FiberFirstH0Injective", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_FiniteLevel", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_KilledHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_LengthKerEqCoker", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_LowHolds", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_MemCoboundariesOfCocycleProcyclic", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_PairHomFCoeOfId", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.zHat_holds", "child": "ReciprocityTheory_GroupCohomology_ProdHolds", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.GlobalClassField.ResCompat.inv", "child": "ReciprocityTheory_ClassFieldTheory_GlobalClassField_AsGabLim", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.GlobalClassField.ResCompat.inv", "child": "ReciprocityTheory_NeutralLocalFields_Reciprocity", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.GlobalClassField.ResCompat.mul", "child": "ReciprocityTheory_ClassFieldTheory_GlobalClassField_AsGabLim", "via": ["solution", "statement"]}
@@ -96807,8 +96807,8 @@
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_uval", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_GalBasic", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_uval", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_UnitsHerbrandE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_uval", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_UnitsHerbrandF", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_vK_eq_one", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_vK_eq_one", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_vK_eq_one", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.exists_vK_eq_one", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.extendScalars_Kn_eq_adjoin", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.UnramifiedExtensions.Kn_le", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.extendScalars_Kn_eq_adjoin", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.UnramifiedExtensions.le_Kn", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.extendScalars_Kn_eq_adjoin", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.UnramifiedExtensions.mem_Kn_of_pow", "via": ["solution"]}
@@ -97716,9 +97716,9 @@
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_eq_pow_fK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsC", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_eq_pow_fK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_eq_pow_fK", "child": "ReciprocityTheory_NeutralLocalFields_LocalFieldComparison_LocalFieldAutomorphisms_ModelF", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_eq_pow_fLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_eq_pow_fLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_eq_pow_fLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsE", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_eq_pow_fLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_eq_pow_fLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_eq_pow_fLK", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_le_pow_finrank", "child": "Lemmata_GeneralBFactUpperTerForm_Imports", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_le_pow_finrank", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.UnramifiedExtensions.comb_injective", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.qK_le_pow_finrank", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.UnramifiedExtensions.exists_lifts", "via": ["solution"]}
@@ -97950,10 +97950,10 @@
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_pow", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_UnrExtD", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_pow", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_UnrExtE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_pow", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_surjective_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_surjective_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_surjective_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_surjective_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_unitOf", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_spec", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_unitOf", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vK_unitOf", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
@@ -97990,18 +97990,18 @@
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_spec", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_spec", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_spec", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsE", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsE", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_toLayer", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.toLayer_val", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_toLayer", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_spec", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_toLayer", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_spec", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_toLayer", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_toLayer", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayerMap_toLayer", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsE", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayer_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayer_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayer_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsE", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayer_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsDvdQKPowSubOne", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayer_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsD", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vLayer_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsE", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_spec", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ExistsIntEKMulVbar", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_spec", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_Herbrand", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_spec", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_KbarRepContAction", "via": ["solution", "statement"]}
@@ -98010,16 +98010,16 @@
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_spec", "child": "ReciprocityTheory_GroupCohomology_CardLenStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_spec", "child": "ReciprocityTheory_GroupCohomology_InfRes", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_spec", "child": "ReciprocityTheory_NeutralLocalFields_Duality", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_surjective_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_surjective_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_surjective", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_surjective_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_surjective_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valuation_intCast_le_one_local_class_field", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_TransportA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valuation_intCast_le_one_local_class_field", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_TransportDefs", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valuation_lt_one_iff_topologically_nilpotent", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_TransportA", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valuation_lt_one_iff_topologically_nilpotent", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_TransportDefs", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valueGroup_eq_zmultiples_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["statement"]}
-{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valueGroup_eq_zmultiples_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valueGroup_eq_zmultiples_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsA", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valueGroup_eq_zmultiples_of_pos", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_ValUnitsB", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valueGroup_le_of_finiteDimensional", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.finDim_extendScalars_of_le", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valueGroup_le_of_finiteDimensional", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.norm_algebraNorm", "via": ["solution"]}
 {"parent": "ReciprocityTheory.DiscreteGroups.LocalClassField.valueGroup_le_of_finiteDimensional", "child": "ReciprocityTheory.DiscreteGroups.LocalClassField.one_lt_p_real", "via": ["solution"]}

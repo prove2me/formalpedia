@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ca.Thm_DiagLinesLDT_lemma_5_1
 -- name    : DiagLinesLDT.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:51:07.247231+00:00
 -- url     : https://prove2.me/theorems/bdcacb0c-11dd-4e5d-9a9a-19d9430df278

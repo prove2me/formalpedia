@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a8.Thm_ReciprocityTheory_ChartRestriction_G_Chart_isLieBasis_local
 -- name    : ReciprocityTheory.ChartRestriction.G.Chart.isLieBasis_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T16:41:57.990045+00:00
 -- url     : https://prove2.me/theorems/a4a80146-463d-5b76-bde2-430286e63bae

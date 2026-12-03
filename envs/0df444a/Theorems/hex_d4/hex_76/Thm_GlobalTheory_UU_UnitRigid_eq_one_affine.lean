@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_76.Thm_GlobalTheory_UU_UnitRigid_eq_one_affine
 -- name    : GlobalTheory.UU.UnitRigid.eq_one_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T16:42:14.427244+00:00
 -- url     : https://prove2.me/theorems/d47630e3-7439-43f2-b36f-38f64e0d71c9

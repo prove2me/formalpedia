@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_07.Thm_Formalism_L2_G_Cmp_range_cmp
 -- name    : Formalism.L2.G.Cmp.range_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:47:09.857547+00:00
 -- url     : https://prove2.me/theorems/a6077574-7edc-51f7-b88c-25c77e243c92

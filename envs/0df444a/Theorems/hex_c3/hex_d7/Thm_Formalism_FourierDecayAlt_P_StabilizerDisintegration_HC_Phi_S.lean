@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d7.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_Phi_S
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.Phi_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:59:13.206727+00:00
 -- url     : https://prove2.me/theorems/c3d75238-541a-5233-bc93-cd7644323bed

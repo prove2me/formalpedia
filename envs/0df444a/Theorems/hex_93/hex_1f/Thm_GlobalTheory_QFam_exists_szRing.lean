@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1f.Thm_GlobalTheory_QFam_exists_szRing
 -- name    : GlobalTheory.QFam.exists_szRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T21:51:31.685123+00:00
 -- url     : https://prove2.me/theorems/931f86dc-f0ab-428e-9df7-5b0961fdceb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_4f.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IL_intOn_of_full
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IL.intOn_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:21:15.70351+00:00
 -- url     : https://prove2.me/theorems/104fbca6-5b51-52d5-9b4a-36ffce711ab0

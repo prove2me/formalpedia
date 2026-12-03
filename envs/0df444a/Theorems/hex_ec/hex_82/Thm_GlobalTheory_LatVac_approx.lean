@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_82.Thm_GlobalTheory_LatVac_approx
 -- name    : GlobalTheory.LatVac.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:33:54.840065+00:00
 -- url     : https://prove2.me/theorems/ec82d1a4-6629-52d2-8f7c-f0bfc452be1f

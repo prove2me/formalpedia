@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_62.Thm_GlobalTheory_UU_UnitCob_exists_coeffs
 -- name    : GlobalTheory.UU.UnitCob.exists_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T16:52:14.44064+00:00
 -- url     : https://prove2.me/theorems/8b628518-7f04-5928-8c36-918d879eb730

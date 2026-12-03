@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0c.Thm_Formalism_BasicNotions_D7_perCol_add
 -- name    : Formalism.BasicNotions.D7.perCol_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T13:53:52.626258+00:00
 -- url     : https://prove2.me/theorems/cf0cdf22-682c-4c98-b5d6-c8a2d0f91ab8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_61.Thm_GlobalTheory_SemiRigid_square_eq_one
 -- name    : GlobalTheory.SemiRigid.square_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T15:39:30.349682+00:00
 -- url     : https://prove2.me/theorems/87616cbd-0791-55d1-9441-c4f7014d2f08

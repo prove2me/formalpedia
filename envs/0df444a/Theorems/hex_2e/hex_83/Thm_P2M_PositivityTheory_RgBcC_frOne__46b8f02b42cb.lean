@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_83.Thm_P2M_PositivityTheory_RgBcC_frOne__46b8f02b42cb
 -- name    : P2M_PositivityTheory_RgBcC_frOne__46b8f02b42cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:49:46.849408+00:00
 -- url     : https://prove2.me/theorems/2e8329b4-430e-44e9-ac7d-f52b9ac70f45

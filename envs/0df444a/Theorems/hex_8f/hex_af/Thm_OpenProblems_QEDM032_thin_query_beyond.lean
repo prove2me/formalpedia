@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_af.Thm_OpenProblems_QEDM032_thin_query_beyond
 -- name    : OpenProblems.QEDM032.thin_query_beyond
--- status  : Open
+-- status  : Disproved
 -- author  : @nirsi_math
 -- created : 2026-12-01T23:03:50.725997+00:00
 -- url     : https://prove2.me/theorems/8faf2c8a-f946-5560-a190-e163102c7794

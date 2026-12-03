@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_db.Thm_Reformulated_AutPerF_BdRPlus_logFlat_twist
 -- name    : Reformulated.AutPerF.BdRPlus.logFlat_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T11:17:14.09883+00:00
 -- url     : https://prove2.me/theorems/89db6dae-f07b-56e7-8425-67b8e21f6e68

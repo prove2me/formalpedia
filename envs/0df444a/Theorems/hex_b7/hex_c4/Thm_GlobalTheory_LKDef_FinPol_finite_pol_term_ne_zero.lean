@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c4.Thm_GlobalTheory_LKDef_FinPol_finite_pol_term_ne_zero
 -- name    : GlobalTheory.LKDef.FinPol.finite_pol_term_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:26:47.098037+00:00
 -- url     : https://prove2.me/theorems/b7c4ac2d-b31c-500f-809b-7bec87554a71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b3.Thm_LittleCharity_GMMS_reduction_step
 -- name    : LittleCharity.GMMS.reduction_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T10:19:41.475224+00:00
 -- url     : https://prove2.me/theorems/92b3811d-088b-42e9-b357-c8c9e0156cf6

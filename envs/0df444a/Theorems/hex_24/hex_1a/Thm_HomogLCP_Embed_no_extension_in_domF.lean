@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1a.Thm_HomogLCP_Embed_no_extension_in_domF
 -- name    : HomogLCP.Embed.no_extension_in_domF
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T14:43:24.785977+00:00
 -- url     : https://prove2.me/theorems/241aaf98-e148-41d4-99bb-832e505afcfb

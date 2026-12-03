@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_85.Thm_GlobalTheory_CuspRep_CG_isUnitary_ofChar
 -- name    : GlobalTheory.CuspRep.CG.isUnitary_ofChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:39:40.939379+00:00
 -- url     : https://prove2.me/theorems/e38502bb-082f-591f-a071-374b4994fff4

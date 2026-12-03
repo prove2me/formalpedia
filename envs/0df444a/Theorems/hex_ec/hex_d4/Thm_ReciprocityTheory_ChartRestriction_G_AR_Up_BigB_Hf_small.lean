@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d4.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_BigB_Hf_small
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.Hf_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T15:11:29.772623+00:00
 -- url     : https://prove2.me/theorems/ecd491f3-2f88-4c91-bbde-2c3ef3dc12de

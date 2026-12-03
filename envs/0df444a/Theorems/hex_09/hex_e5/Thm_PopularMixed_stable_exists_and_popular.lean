@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e5.Thm_PopularMixed_stable_exists_and_popular
 -- name    : PopularMixed.stable_exists_and_popular
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:54:35.421008+00:00
 -- url     : https://prove2.me/theorems/09e56c1c-c26a-42a3-87df-cfd984bef6d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_df.Thm_GroundTheory_Automorphic_Sobolev_norm_mul_hsD_le
 -- name    : GroundTheory.Automorphic.Sobolev.norm_mul_hsD_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T13:18:37.00011+00:00
 -- url     : https://prove2.me/theorems/d7df6589-a526-5ec7-a603-9a7f07e9d188

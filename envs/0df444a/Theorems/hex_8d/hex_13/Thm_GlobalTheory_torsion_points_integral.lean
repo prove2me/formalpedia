@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_13.Thm_GlobalTheory_torsion_points_integral
 -- name    : GlobalTheory.torsion_points_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T16:29:49.284951+00:00
 -- url     : https://prove2.me/theorems/8d1310f1-f2a5-54cf-a6a1-f9232af7c375

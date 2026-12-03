@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7c.Thm_GlobalTheory_SW_KernSym_polyDeriv_barP_symm
 -- name    : GlobalTheory.SW.KernSym.polyDeriv_barP_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:45:26.523554+00:00
 -- url     : https://prove2.me/theorems/497cd178-fabd-5dd4-8300-b917b85dd2be

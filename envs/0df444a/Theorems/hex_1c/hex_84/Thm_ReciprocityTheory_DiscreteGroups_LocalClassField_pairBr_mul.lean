@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_84.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairBr_mul
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairBr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:18:20.041042+00:00
 -- url     : https://prove2.me/theorems/1c84ddae-4fba-559e-b6ac-e0ce92d77c30

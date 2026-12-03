@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_08.Thm_GlobalTheory_Twist_suppDim_twist
 -- name    : GlobalTheory.Twist.suppDim_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:58:25.602564+00:00
 -- url     : https://prove2.me/theorems/6b08e3b8-cf43-4519-a38d-fad292937c4a

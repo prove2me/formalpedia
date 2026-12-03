@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_da.Thm_Erdos462RH_twoScale_of_selberg
 -- name    : Erdos462RH.twoScale_of_selberg
--- status  : Open
+-- status  : Proved
 -- author  : @adamhenr
 -- created : 2026-11-21T09:07:02.367235+00:00
 -- url     : https://prove2.me/theorems/9eda3b84-8d4f-405b-b392-b538ef201d00

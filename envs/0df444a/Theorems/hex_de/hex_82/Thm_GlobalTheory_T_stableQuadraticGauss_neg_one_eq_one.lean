@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_82.Thm_GlobalTheory_T_stableQuadraticGauss_neg_one_eq_one
 -- name    : GlobalTheory.T.stableQuadraticGauss_neg_one_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:05:21.881234+00:00
 -- url     : https://prove2.me/theorems/de8208a1-c1a3-5197-b7b6-e804dd448f86

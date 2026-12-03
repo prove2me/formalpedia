@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_fe.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_MI_Wf_rmul_UF
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.MI.Wf_rmul_UF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:04:48.102194+00:00
 -- url     : https://prove2.me/theorems/79fec9bd-00c2-55c6-a7ca-69e06c990121

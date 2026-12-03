@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7f.Thm_GroundTheory_LocalField_exists_range_normUnits_eq
 -- name    : GroundTheory.LocalField.exists_range_normUnits_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T13:56:09.516154+00:00
 -- url     : https://prove2.me/theorems/687f5d07-094f-5555-aa8a-c23227dcb182

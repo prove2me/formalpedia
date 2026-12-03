@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7b.Thm_GlobalTheory_T_root_model_geometric_generic_number
 -- name    : GlobalTheory.T.root_model_geometric_generic_number
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T11:25:26.174472+00:00
 -- url     : https://prove2.me/theorems/0d7b8d0f-0afa-5d99-aad5-a052d28f0844

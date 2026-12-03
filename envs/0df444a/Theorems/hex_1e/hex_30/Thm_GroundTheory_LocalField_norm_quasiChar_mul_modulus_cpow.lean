@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_30.Thm_GroundTheory_LocalField_norm_quasiChar_mul_modulus_cpow
 -- name    : GroundTheory.LocalField.norm_quasiChar_mul_modulus_cpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:19:38.91438+00:00
 -- url     : https://prove2.me/theorems/1e30b100-f27a-4a66-8e7e-30f06be4a0b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b4.Thm_HMS_k3_betti_poincare_duality
 -- name    : HMS.k3_betti_poincare_duality
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T14:44:20.1559+00:00
 -- url     : https://prove2.me/theorems/71b47450-5948-5226-8ffd-eb4d492a80a0

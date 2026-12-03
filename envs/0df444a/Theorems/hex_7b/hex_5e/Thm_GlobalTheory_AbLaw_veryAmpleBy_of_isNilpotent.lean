@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5e.Thm_GlobalTheory_AbLaw_veryAmpleBy_of_isNilpotent
 -- name    : GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T10:53:26.354913+00:00
 -- url     : https://prove2.me/theorems/7b5e2ad8-e284-47c8-ab81-8c7faa987649

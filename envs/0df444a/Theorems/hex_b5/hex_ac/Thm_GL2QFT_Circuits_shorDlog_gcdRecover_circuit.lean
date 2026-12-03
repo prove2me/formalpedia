@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ac.Thm_GL2QFT_Circuits_shorDlog_gcdRecover_circuit
 -- name    : GL2QFT.Circuits.shorDlog_gcdRecover_circuit
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-29T21:24:53.881019+00:00
 -- url     : https://prove2.me/theorems/b5accb55-101a-4403-9b8a-614bf670a47e

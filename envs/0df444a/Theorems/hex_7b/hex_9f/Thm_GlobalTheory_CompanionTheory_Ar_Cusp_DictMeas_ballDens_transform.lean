@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9f.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_DictMeas_ballDens_transform
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.DictMeas.ballDens_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:15:09.943148+00:00
 -- url     : https://prove2.me/theorems/7b9f68cd-45d8-5341-b4e8-29b9dc2b2393

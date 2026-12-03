@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_54.Thm_GlobalTheory_InertSign_stable_of_inert
 -- name    : GlobalTheory.InertSign.stable_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:09:59.460263+00:00
 -- url     : https://prove2.me/theorems/9d542de4-17e4-5d43-bafa-48ceef734dbe

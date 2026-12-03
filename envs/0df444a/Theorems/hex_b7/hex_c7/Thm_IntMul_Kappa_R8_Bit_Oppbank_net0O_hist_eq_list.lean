@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c7.Thm_IntMul_Kappa_R8_Bit_Oppbank_net0O_hist_eq_list
 -- name    : IntMul.Kappa.R8.Bit.Oppbank.net0O_hist_eq_list
--- status  : Open
+-- status  : Disproved
 -- author  : @Ethan Cheung Wang
 -- created : 2026-10-28T19:55:34.36262+00:00
 -- url     : https://prove2.me/theorems/b7c706c9-a9d9-4d98-a041-1d6718601a9c

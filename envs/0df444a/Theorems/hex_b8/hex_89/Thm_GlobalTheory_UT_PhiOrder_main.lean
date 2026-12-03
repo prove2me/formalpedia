@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_89.Thm_GlobalTheory_UT_PhiOrder_main
 -- name    : GlobalTheory.UT.PhiOrder.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T21:20:46.362807+00:00
 -- url     : https://prove2.me/theorems/b889817a-9944-4561-92c7-3d8a715cb514

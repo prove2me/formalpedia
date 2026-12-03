@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_38.Thm_Formalism_FourierDecayAlt_P_NFx4_ev_MF
 -- name    : Formalism.FourierDecayAlt.P.NFx4.ev_MF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:48:29.310056+00:00
 -- url     : https://prove2.me/theorems/35382b01-10d6-53be-bb59-80573f14c164

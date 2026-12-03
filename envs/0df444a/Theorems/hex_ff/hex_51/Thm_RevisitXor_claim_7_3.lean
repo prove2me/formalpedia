@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_51.Thm_RevisitXor_claim_7_3
 -- name    : RevisitXor.claim_7_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T17:05:06.971198+00:00
 -- url     : https://prove2.me/theorems/ff51a73c-e69b-46c5-9fb4-1692dd7ad8c1

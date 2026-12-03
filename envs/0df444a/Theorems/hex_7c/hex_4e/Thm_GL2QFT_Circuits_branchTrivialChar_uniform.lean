@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4e.Thm_GL2QFT_Circuits_branchTrivialChar_uniform
 -- name    : GL2QFT.Circuits.branchTrivialChar_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-11-30T01:44:40.423166+00:00
 -- url     : https://prove2.me/theorems/7c4e978d-3142-41f5-ada6-f001fabcd2c6

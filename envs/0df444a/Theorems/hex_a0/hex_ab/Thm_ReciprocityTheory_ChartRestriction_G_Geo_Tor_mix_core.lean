@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ab.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_mix_core
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.mix_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:48:29.236853+00:00
 -- url     : https://prove2.me/theorems/a0ab3c8d-92a2-41d3-9bdd-92a0fa54b12e

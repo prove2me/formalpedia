@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a1.Thm_Formalism_FourierDecayAlt_P_mirrorDecomp_statement
 -- name    : Formalism.FourierDecayAlt.P.mirrorDecomp_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T11:45:44.550607+00:00
 -- url     : https://prove2.me/theorems/20a14b65-a2d4-452f-858e-0bdd32cd21f9

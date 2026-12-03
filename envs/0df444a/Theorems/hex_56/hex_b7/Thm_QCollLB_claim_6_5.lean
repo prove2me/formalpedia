@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b7.Thm_QCollLB_claim_6_5
 -- name    : QCollLB.claim_6_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T09:13:47.791783+00:00
 -- url     : https://prove2.me/theorems/56b794c5-d64f-499d-a419-4abe25a1c7db

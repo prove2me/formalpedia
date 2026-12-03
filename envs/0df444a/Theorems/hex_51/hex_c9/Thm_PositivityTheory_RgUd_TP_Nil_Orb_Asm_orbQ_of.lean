@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c9.Thm_PositivityTheory_RgUd_TP_Nil_Orb_Asm_orbQ_of
 -- name    : PositivityTheory.RgUd.TP.Nil.Orb.Asm.orbQ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:28:09.75115+00:00
 -- url     : https://prove2.me/theorems/51c9bab4-32ab-5919-944c-a797d105508b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b5.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_exists_sol_big
 -- name    : GroundTheory.PAdicHodge.TeichLift.TeichFrob.exists_sol_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T13:10:31.397317+00:00
 -- url     : https://prove2.me/theorems/beb54c90-5659-52ab-b2a7-9d09b2759eff

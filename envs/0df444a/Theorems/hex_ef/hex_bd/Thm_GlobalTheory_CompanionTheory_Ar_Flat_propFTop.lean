@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_Flat_propFTop
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.propFTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:19:48.701005+00:00
 -- url     : https://prove2.me/theorems/efbd8baf-3fcb-5d84-adb6-c04692c45828

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6c.Thm_GlobalTheory_QcSub_res_mem_gen_of_mem
 -- name    : GlobalTheory.QcSub.res_mem_gen_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T19:02:59.819611+00:00
 -- url     : https://prove2.me/theorems/8d6cfc1d-5bf7-4534-9d76-8990b0a148d5

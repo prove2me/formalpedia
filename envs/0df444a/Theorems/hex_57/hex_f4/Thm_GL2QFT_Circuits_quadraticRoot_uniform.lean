@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f4.Thm_GL2QFT_Circuits_quadraticRoot_uniform
 -- name    : GL2QFT.Circuits.quadraticRoot_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-12-02T14:30:11.848837+00:00
 -- url     : https://prove2.me/theorems/57f40502-ebc4-5734-8c7e-a83164b1ca69

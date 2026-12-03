@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_40.Thm_GlobalTheory_LevCover_exists_adjust
 -- name    : GlobalTheory.LevCover.exists_adjust
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T14:16:23.233014+00:00
 -- url     : https://prove2.me/theorems/ae407aa2-ac3a-4c18-b313-8cfc34dd09a3

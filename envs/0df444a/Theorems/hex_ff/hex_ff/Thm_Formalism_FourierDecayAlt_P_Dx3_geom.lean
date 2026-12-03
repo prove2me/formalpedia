@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ff.Thm_Formalism_FourierDecayAlt_P_Dx3_geom
 -- name    : Formalism.FourierDecayAlt.P.Dx3.geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T09:34:20.857183+00:00
 -- url     : https://prove2.me/theorems/ffff99fe-53a9-4cc5-8581-9f529be489d6

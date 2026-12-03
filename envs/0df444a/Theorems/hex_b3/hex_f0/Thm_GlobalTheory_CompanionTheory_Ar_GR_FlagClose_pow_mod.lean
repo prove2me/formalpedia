@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f0.Thm_GlobalTheory_CompanionTheory_Ar_GR_FlagClose_pow_mod
 -- name    : GlobalTheory.CompanionTheory.Ar.GR.FlagClose.pow_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:30:50.876531+00:00
 -- url     : https://prove2.me/theorems/b3f09400-deb5-5978-8718-df69be2d85aa

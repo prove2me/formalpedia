@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_HTTie_core_ge
 -- name    : GlobalTheory.CompanionTheory.Ar.HTTie.core_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:17:41.905631+00:00
 -- url     : https://prove2.me/theorems/8c355638-53c1-543d-b6f8-9635c24166ba

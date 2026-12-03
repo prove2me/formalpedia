@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b8.Thm_ReciprocityTheory_ChartRestriction_G_DVR_TG_secB_rank_one
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.TG.secB_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:17:19.574572+00:00
 -- url     : https://prove2.me/theorems/a4b8d9b1-f5bc-4b78-a161-2103c5989b11

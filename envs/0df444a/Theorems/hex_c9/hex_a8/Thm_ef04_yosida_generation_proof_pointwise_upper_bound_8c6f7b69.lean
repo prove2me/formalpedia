@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a8.Thm_ef04_yosida_generation_proof_pointwise_upper_bound_8c6f7b69
 -- name    : ef04_yosida_generation_proof_pointwise_upper_bound_8c6f7b69
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-05T15:21:15.185235+00:00
 -- url     : https://prove2.me/theorems/c9a8d61d-d093-4f61-8250-09ee523ceaaa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_3a.Thm_AvramDividend_Penalty2015_lemma13_1
 -- name    : AvramDividend.Penalty2015.lemma13_1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T07:12:06.434319+00:00
 -- url     : https://prove2.me/theorems/1a3a4a5c-064d-5e67-a810-ea17ce8ad383

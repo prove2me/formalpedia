@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_28.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_prodShift_eeV_of_capelli
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.prodShift_eeV_of_capelli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T05:39:46.911387+00:00
 -- url     : https://prove2.me/theorems/4e283033-e0df-5069-b711-5512f13c9d32

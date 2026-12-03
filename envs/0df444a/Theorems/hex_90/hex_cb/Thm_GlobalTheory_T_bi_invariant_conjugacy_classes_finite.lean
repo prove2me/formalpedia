@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cb.Thm_GlobalTheory_T_bi_invariant_conjugacy_classes_finite
 -- name    : GlobalTheory.T.bi_invariant_conjugacy_classes_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:31:24.834431+00:00
 -- url     : https://prove2.me/theorems/90cbe58d-e20e-5699-a336-5b9ca3e724b2

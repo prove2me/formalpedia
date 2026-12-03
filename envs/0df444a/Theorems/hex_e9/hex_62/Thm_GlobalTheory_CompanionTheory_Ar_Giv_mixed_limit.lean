@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_62.Thm_GlobalTheory_CompanionTheory_Ar_Giv_mixed_limit
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.mixed_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:50:00.442376+00:00
 -- url     : https://prove2.me/theorems/e9620a5b-e083-54ce-b82d-7010645818c2

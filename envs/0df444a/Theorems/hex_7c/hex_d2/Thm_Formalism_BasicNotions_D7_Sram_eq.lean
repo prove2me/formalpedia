@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d2.Thm_Formalism_BasicNotions_D7_Sram_eq
 -- name    : Formalism.BasicNotions.D7.Sram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:30:21.798947+00:00
 -- url     : https://prove2.me/theorems/7cd2e851-d52e-58c9-a747-3409b14e6eec

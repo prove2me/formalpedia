@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_46.Thm_PI_AmpOrbQuot_Phi_ne_zero
 -- name    : PI.AmpOrbQuot.Phi_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T13:41:08.366451+00:00
 -- url     : https://prove2.me/theorems/6b4635f8-4420-58c0-99ec-b92a4b3275ed

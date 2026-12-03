@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_fc.Thm_Arxiv1606_07694_resummed_scattering_amplitude
 -- name    : Arxiv1606_07694.resummed_scattering_amplitude
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T23:37:11.300958+00:00
 -- url     : https://prove2.me/theorems/e9fc5efe-ded6-4a19-bfb6-41e93daccec0

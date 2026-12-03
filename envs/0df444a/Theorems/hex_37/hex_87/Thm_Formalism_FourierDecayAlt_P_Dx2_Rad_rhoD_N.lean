@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_87.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_rhoD_N
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.rhoD_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:43:53.516165+00:00
 -- url     : https://prove2.me/theorems/3787af91-a39d-582c-a3b3-f23a3968984a

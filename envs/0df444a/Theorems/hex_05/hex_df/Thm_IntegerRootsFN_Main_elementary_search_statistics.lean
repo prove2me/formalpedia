@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_df.Thm_IntegerRootsFN_Main_elementary_search_statistics
 -- name    : IntegerRootsFN.Main.elementary_search_statistics
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:43:44.272792+00:00
 -- url     : https://prove2.me/theorems/05df5957-317f-444e-9861-75d9b14d2435

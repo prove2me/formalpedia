@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7c.Thm_MSetBandit_lemma_2
 -- name    : MSetBandit.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T00:41:50.32151+00:00
 -- url     : https://prove2.me/theorems/207c906b-d100-4784-965d-110c17febae6

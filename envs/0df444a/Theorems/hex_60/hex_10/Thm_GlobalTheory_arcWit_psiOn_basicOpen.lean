@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_10.Thm_GlobalTheory_arcWit_psiOn_basicOpen
 -- name    : GlobalTheory.arcWit_psiOn_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T12:21:16.596019+00:00
 -- url     : https://prove2.me/theorems/60102265-f242-5d8f-948c-c6d38934d48c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ad.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_E_mul
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.E_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:57:08.574589+00:00
 -- url     : https://prove2.me/theorems/20adcbd2-4d2d-487f-a566-f83bf3e7ca4b

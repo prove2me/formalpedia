@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_58.Thm_ReadTwiceCount_accuracy_combination
 -- name    : ReadTwiceCount.accuracy_combination
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T21:38:54.488978+00:00
 -- url     : https://prove2.me/theorems/42588b40-7291-4b94-b32e-e5e4eface296

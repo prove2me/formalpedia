@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_77.Thm_GenEllipPot_Potential_lemma_2_2_concave
 -- name    : GenEllipPot.Potential.lemma_2_2_concave
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T00:28:06.512207+00:00
 -- url     : https://prove2.me/theorems/0e77588d-8f11-4459-b3c7-553830187bdf

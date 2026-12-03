@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3d.Thm_DecrNbhdCover_observation_3_9
 -- name    : DecrNbhdCover.observation_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T11:05:33.395566+00:00
 -- url     : https://prove2.me/theorems/a33dbe14-ba12-490f-b230-d01045763be7

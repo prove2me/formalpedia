@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for levy_foundations_semigroup_exponent_conditionally_negative
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-11-10T09:16:16.614291+00:00
 -- url     : https://prove2.me/submissions/c62fac0b-4938-4918-826b-5bb07a60cd5f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Probability.Independence.CharacteristicFunction
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure

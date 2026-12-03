@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f5.Thm_KUModComp_psi_subst
 -- name    : KUModComp.psi_subst
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:58:39.503743+00:00
 -- url     : https://prove2.me/theorems/8bf53d95-83d4-4be6-a0f6-99487d8d4240

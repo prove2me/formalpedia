@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_07.Thm_GlobalTheory_T_minpoly_padic_bounded
 -- name    : GlobalTheory.T.minpoly_padic_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:19:39.773868+00:00
 -- url     : https://prove2.me/theorems/9307d452-8604-5bb2-839a-5692942f7f16

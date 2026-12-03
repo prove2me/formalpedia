@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_09.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_positive_of_dimension_change
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.positive_of_dimension_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:33:59.655017+00:00
 -- url     : https://prove2.me/theorems/9a09bce4-c871-56d6-a93d-31d6bb758c78

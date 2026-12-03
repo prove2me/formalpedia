@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1b.Thm_GroundTheory_Automorphic_Spherical_exists_ker_sphericalCharacter_eq
 -- name    : GroundTheory.Automorphic.Spherical.exists_ker_sphericalCharacter_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T15:24:10.245155+00:00
 -- url     : https://prove2.me/theorems/cc1bc3be-5a46-5dd9-a0da-f5a8e1729ca5

@@ -69193,14 +69193,14 @@
 {"parent": "Monotonicity_Theorem_Window_Loci", "child": "Monotonicity_Theorem_Framework", "via": ["statement"]}
 {"parent": "MonteCarloBound.LowerBound.lower_bound_monotone", "child": "MonteCarloBound_LowerBound_Setting", "via": ["solution", "statement"]}
 {"parent": "MonteCarloBound.LowerBound.lower_bound_monotone", "child": "SolutionQuality_SRP_Setting", "via": ["solution", "statement"]}
-{"parent": "MonteCarloBound.LowerBound.theorem1_lower_bound", "child": "MonteCarloBound_LowerBound_Setting", "via": ["statement"]}
-{"parent": "MonteCarloBound.LowerBound.theorem1_lower_bound", "child": "SolutionQuality_SRP_Setting", "via": ["statement"]}
-{"parent": "MonteCarloBound.LowerBound.theorem2_loo_expectation", "child": "MonteCarloBound_LowerBound_Setting", "via": ["statement"]}
-{"parent": "MonteCarloBound.LowerBound.theorem2_loo_expectation", "child": "SolutionQuality_SRP_Setting", "via": ["statement"]}
-{"parent": "MonteCarloBound.LowerBound.theorem2_loo_pointwise", "child": "MonteCarloBound_LowerBound_Setting", "via": ["statement"]}
-{"parent": "MonteCarloBound.LowerBound.theorem2_loo_pointwise", "child": "SolutionQuality_SRP_Setting", "via": ["statement"]}
-{"parent": "MonteCarloBound.LowerBound.theorem2_monotone", "child": "MonteCarloBound_LowerBound_Setting", "via": ["statement"]}
-{"parent": "MonteCarloBound.LowerBound.theorem2_monotone", "child": "SolutionQuality_SRP_Setting", "via": ["statement"]}
+{"parent": "MonteCarloBound.LowerBound.theorem1_lower_bound", "child": "MonteCarloBound_LowerBound_Setting", "via": ["solution", "statement"]}
+{"parent": "MonteCarloBound.LowerBound.theorem1_lower_bound", "child": "SolutionQuality_SRP_Setting", "via": ["solution", "statement"]}
+{"parent": "MonteCarloBound.LowerBound.theorem2_loo_expectation", "child": "MonteCarloBound_LowerBound_Setting", "via": ["solution", "statement"]}
+{"parent": "MonteCarloBound.LowerBound.theorem2_loo_expectation", "child": "SolutionQuality_SRP_Setting", "via": ["solution", "statement"]}
+{"parent": "MonteCarloBound.LowerBound.theorem2_loo_pointwise", "child": "MonteCarloBound_LowerBound_Setting", "via": ["solution", "statement"]}
+{"parent": "MonteCarloBound.LowerBound.theorem2_loo_pointwise", "child": "SolutionQuality_SRP_Setting", "via": ["solution", "statement"]}
+{"parent": "MonteCarloBound.LowerBound.theorem2_monotone", "child": "MonteCarloBound_LowerBound_Setting", "via": ["solution", "statement"]}
+{"parent": "MonteCarloBound.LowerBound.theorem2_monotone", "child": "SolutionQuality_SRP_Setting", "via": ["solution", "statement"]}
 {"parent": "MonteCarloBound_LowerBound_Setting", "child": "SolutionQuality_SRP_Setting", "via": ["statement"]}
 {"parent": "Montgomery.Dense.card_univ", "child": "Montgomery_Move", "via": ["solution", "statement"]}
 {"parent": "Montgomery.Dense.card_univ", "child": "Montgomery_MoveAll", "via": ["solution", "statement"]}
@@ -70954,8 +70954,8 @@
 {"parent": "MultiAccessLogspace.Halting.definition_3_1_ruler_props", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["solution", "statement"]}
 {"parent": "MultiAccessLogspace.Halting.lemma_3_3", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["solution", "statement"]}
 {"parent": "MultiAccessLogspace.Halting.lemma_3_4", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["solution", "statement"]}
-{"parent": "MultiAccessLogspace.Halting.lemma_3_4_failure_cover", "child": "MultiAccessLogspace_Halting_HyporulerEvents", "via": ["statement"]}
-{"parent": "MultiAccessLogspace.Halting.lemma_3_4_failure_cover", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["statement"]}
+{"parent": "MultiAccessLogspace.Halting.lemma_3_4_failure_cover", "child": "MultiAccessLogspace_Halting_HyporulerEvents", "via": ["solution", "statement"]}
+{"parent": "MultiAccessLogspace.Halting.lemma_3_4_failure_cover", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["solution", "statement"]}
 {"parent": "MultiAccessLogspace.Halting.lemma_3_4_out_of_range", "child": "MultiAccessLogspace_Halting_HyporulerEvents", "via": ["solution", "statement"]}
 {"parent": "MultiAccessLogspace.Halting.lemma_3_4_out_of_range", "child": "MultiAccessLogspace_Halting_Rulers", "via": ["solution", "statement"]}
 {"parent": "MultiAccessLogspace.Halting.lemma_3_4_repetition_bound", "child": "MultiAccessLogspace_Halting_HyporulerEvents", "via": ["statement"]}
@@ -70990,8 +70990,8 @@
 {"parent": "MultiAllocToAlloc.Subadditive.proposition_10", "child": "MultiAllocToAlloc_Subadditive_PickingGame", "via": ["statement"]}
 {"parent": "MultiAllocToAlloc.Subadditive.proposition_10", "child": "MultiAllocToAlloc_Subadditive_Valuation", "via": ["statement"]}
 {"parent": "MultiAllocToAlloc.Subadditive.proposition_10", "child": "SubmodOrder_Subadditive", "via": ["statement"]}
-{"parent": "MultiAllocToAlloc.Subadditive.proposition_8", "child": "MultiAllocToAlloc_Subadditive_PickingGame", "via": ["statement"]}
-{"parent": "MultiAllocToAlloc.Subadditive.proposition_8", "child": "MultiAllocToAlloc_Subadditive_Valuation", "via": ["statement"]}
+{"parent": "MultiAllocToAlloc.Subadditive.proposition_8", "child": "MultiAllocToAlloc_Subadditive_PickingGame", "via": ["solution", "statement"]}
+{"parent": "MultiAllocToAlloc.Subadditive.proposition_8", "child": "MultiAllocToAlloc_Subadditive_Valuation", "via": ["solution", "statement"]}
 {"parent": "MultiAllocToAlloc.Subadditive.theorem_1", "child": "MultiAllocToAlloc_Subadditive_Allocation", "via": ["solution", "statement"]}
 {"parent": "MultiAllocToAlloc.Subadditive.theorem_1", "child": "MultiAllocToAlloc_Subadditive_Valuation", "via": ["solution", "statement"]}
 {"parent": "MultiAllocToAlloc.Subadditive.theorem_1", "child": "SubmodOrder_Subadditive", "via": ["solution", "statement"]}
@@ -71331,7 +71331,7 @@
 {"parent": "MultiItemRev_MultiBuyer_BN", "child": "MultiItemRev_MultiBuyer_Model", "via": ["statement"]}
 {"parent": "MultiItemRev_TwoIID_Model", "child": "MultiItemRev_Decomp_Model", "via": ["statement"]}
 {"parent": "MultiLayerCake.LongKnives.lemma_1", "child": "MultiLayerCake_LongKnives_Model", "via": ["statement"]}
-{"parent": "MultiLayerCake.LongKnives.lemma_2", "child": "MultiLayerCake_LongKnives_Model", "via": ["statement"]}
+{"parent": "MultiLayerCake.LongKnives.lemma_2", "child": "MultiLayerCake_LongKnives_Model", "via": ["solution", "statement"]}
 {"parent": "MultiLayerCake.LongKnives.lemma_3", "child": "MultiLayerCake_LongKnives_Model", "via": ["statement"]}
 {"parent": "MultiLayerCake.LongKnives.theorem_1", "child": "MultiLayerCake_LongKnives_Model", "via": ["statement"]}
 {"parent": "MultiNashRepair.controls_5_7", "child": "MultiNashRepair_Knobs", "via": ["solution", "statement"]}
@@ -72756,10 +72756,10 @@
 {"parent": "MulticalibrationERM.Oracle.corollary_3_9", "child": "NatureSLT_GrowthFunction_vcDim", "via": ["statement"]}
 {"parent": "MulticalibrationERM.Oracle.lemma_2_6", "child": "MulticalibrationERM_Oracle_Setting", "via": ["statement"]}
 {"parent": "MulticalibrationERM.Oracle.lemma_2_6", "child": "NatureSLT_GrowthFunction_vcDim", "via": ["statement"]}
-{"parent": "MulticalibrationERM.Oracle.lemma_3_2", "child": "MulticalibrationERM_Oracle_Forecast", "via": ["statement"]}
-{"parent": "MulticalibrationERM.Oracle.lemma_3_2", "child": "MulticalibrationERM_Oracle_Setting", "via": ["statement"]}
-{"parent": "MulticalibrationERM.Oracle.lemma_3_4", "child": "MulticalibrationERM_Oracle_Forecast", "via": ["statement"]}
-{"parent": "MulticalibrationERM.Oracle.lemma_3_4", "child": "MulticalibrationERM_Oracle_Setting", "via": ["statement"]}
+{"parent": "MulticalibrationERM.Oracle.lemma_3_2", "child": "MulticalibrationERM_Oracle_Forecast", "via": ["solution", "statement"]}
+{"parent": "MulticalibrationERM.Oracle.lemma_3_2", "child": "MulticalibrationERM_Oracle_Setting", "via": ["solution", "statement"]}
+{"parent": "MulticalibrationERM.Oracle.lemma_3_4", "child": "MulticalibrationERM_Oracle_Forecast", "via": ["solution", "statement"]}
+{"parent": "MulticalibrationERM.Oracle.lemma_3_4", "child": "MulticalibrationERM_Oracle_Setting", "via": ["solution", "statement"]}
 {"parent": "MulticalibrationERM.Oracle.lemma_3_5", "child": "MulticalibrationERM_Oracle_Forecast", "via": ["solution", "statement"]}
 {"parent": "MulticalibrationERM.Oracle.lemma_3_5", "child": "MulticalibrationERM_Oracle_Setting", "via": ["solution", "statement"]}
 {"parent": "MulticalibrationERM.Oracle.lemma_6_2", "child": "MulticalibrationERM_Oracle_OEMC", "via": ["statement"]}
@@ -72769,8 +72769,8 @@
 {"parent": "MulticalibrationERM.Oracle.lemma_6_5", "child": "MulticalibrationERM_Oracle_Setting", "via": ["statement"]}
 {"parent": "MulticalibrationERM.Oracle.lemma_6_6", "child": "MulticalibrationERM_Oracle_OEMC", "via": ["statement"]}
 {"parent": "MulticalibrationERM.Oracle.lemma_6_6", "child": "MulticalibrationERM_Oracle_Setting", "via": ["statement"]}
-{"parent": "MulticalibrationERM.Oracle.lemma_6_7", "child": "MulticalibrationERM_Oracle_Forecast", "via": ["statement"]}
-{"parent": "MulticalibrationERM.Oracle.lemma_6_7", "child": "MulticalibrationERM_Oracle_Setting", "via": ["statement"]}
+{"parent": "MulticalibrationERM.Oracle.lemma_6_7", "child": "MulticalibrationERM_Oracle_Forecast", "via": ["solution", "statement"]}
+{"parent": "MulticalibrationERM.Oracle.lemma_6_7", "child": "MulticalibrationERM_Oracle_Setting", "via": ["solution", "statement"]}
 {"parent": "MulticalibrationERM.Oracle.proposition_6_8", "child": "MulticalibrationERM_Oracle_ERM", "via": ["statement"]}
 {"parent": "MulticalibrationERM.Oracle.proposition_6_8", "child": "MulticalibrationERM_Oracle_Forecast", "via": ["statement"]}
 {"parent": "MulticalibrationERM.Oracle.proposition_6_8", "child": "MulticalibrationERM_Oracle_Setting", "via": ["statement"]}
@@ -72846,9 +72846,9 @@
 {"parent": "MulticastPoS.lemma_4_1", "child": "MulticastPoS_IsGrouping", "via": ["statement"]}
 {"parent": "MulticastPoS.lemma_4_1", "child": "MulticastPoS_IsTerminalTree", "via": ["statement"]}
 {"parent": "MulticastPoS.lemma_4_1", "child": "MulticastPoS_subgraphCost", "via": ["statement"]}
-{"parent": "MulticastPoS.lemma_5_1", "child": "CongestionPoA_AsymSum_Model", "via": ["statement"]}
-{"parent": "MulticastPoS.lemma_5_1", "child": "MulticastPoS_pathStrategies", "via": ["statement"]}
-{"parent": "MulticastPoS.lemma_5_1", "child": "MulticastPoS_walkCount", "via": ["statement"]}
+{"parent": "MulticastPoS.lemma_5_1", "child": "CongestionPoA_AsymSum_Model", "via": ["solution", "statement"]}
+{"parent": "MulticastPoS.lemma_5_1", "child": "MulticastPoS_pathStrategies", "via": ["solution", "statement"]}
+{"parent": "MulticastPoS.lemma_5_1", "child": "MulticastPoS_walkCount", "via": ["solution", "statement"]}
 {"parent": "MulticastPoS.lemma_5_2", "child": "MulticastPoS_IsGrouping", "via": ["statement"]}
 {"parent": "MulticastPoS.lemma_5_2", "child": "MulticastPoS_IsTerminalTree", "via": ["statement"]}
 {"parent": "MulticastPoS.lemma_5_2", "child": "MulticastPoS_subgraphCost", "via": ["statement"]}
@@ -73044,9 +73044,9 @@
 {"parent": "MulticutLShaped_Bound_Cuts", "child": "StochasticProg_Recourse_Instance", "via": ["statement"]}
 {"parent": "MulticutLShaped_Bound_Masters", "child": "StochasticProg_Recourse_Instance", "via": ["statement"]}
 {"parent": "MulticutLShaped_SimpleRecourse_Algorithm", "child": "MulticutLShaped_SimpleRecourse_Model", "via": ["statement"]}
-{"parent": "Multihoming.Hump.deriv_price_factor", "child": "Multihoming_Hump_Model", "via": ["statement"]}
-{"parent": "Multihoming.Hump.deriv_price_signs", "child": "Multihoming_Hump_Model", "via": ["statement"]}
-{"parent": "Multihoming.Hump.deriv_profit_factor", "child": "Multihoming_Hump_Model", "via": ["statement"]}
+{"parent": "Multihoming.Hump.deriv_price_factor", "child": "Multihoming_Hump_Model", "via": ["solution", "statement"]}
+{"parent": "Multihoming.Hump.deriv_price_signs", "child": "Multihoming_Hump_Model", "via": ["solution", "statement"]}
+{"parent": "Multihoming.Hump.deriv_profit_factor", "child": "Multihoming_Hump_Model", "via": ["solution", "statement"]}
 {"parent": "Multihoming.Hump.deriv_profit_neg_at_t", "child": "Multihoming_Hump_Model", "via": ["solution", "statement"]}
 {"parent": "Multihoming.Hump.deriv_profit_pos_at_zero", "child": "Multihoming_Hump_Model", "via": ["solution", "statement"]}
 {"parent": "Multihoming.Hump.profit_hump_at_r1", "child": "Multihoming_Hump_Model", "via": ["statement"]}
@@ -73054,7 +73054,7 @@
 {"parent": "Multihoming.Hump.proposition3_hump_shaped", "child": "Multihoming_Hump_Model", "via": ["solution", "statement"]}
 {"parent": "Multihoming.Hump.r1_r2_pos", "child": "Multihoming_Hump_Model", "via": ["solution", "statement"]}
 {"parent": "Multihoming.Hump.r1_sub_t", "child": "Multihoming_Hump_Model", "via": ["solution", "statement"]}
-{"parent": "Multihoming.Hump.reaction_maximizes", "child": "Multihoming_Hump_Model", "via": ["statement"]}
+{"parent": "Multihoming.Hump.reaction_maximizes", "child": "Multihoming_Hump_Model", "via": ["solution", "statement"]}
 {"parent": "Multihoming.Hump.symmetric_price_profit", "child": "Multihoming_Hump_Model", "via": ["solution", "statement"]}
 {"parent": "Multihoming.Local.closed_forms", "child": "Multihoming_Local_Model", "via": ["solution", "statement"]}
 {"parent": "Multihoming.Local.eq22_derivatives", "child": "Multihoming_Local_Model", "via": ["solution", "statement"]}
@@ -74071,12 +74071,12 @@
 {"parent": "MusicStreaming.Axioms.weighted_homogeneity_additivity", "child": "MusicStreaming_Axioms_Setting", "via": ["solution", "statement"]}
 {"parent": "MusicStreaming.Core.allocSet_subset_harsanyiSet", "child": "MusicStreaming_Core_Harsanyi", "via": ["statement"]}
 {"parent": "MusicStreaming.Core.allocSet_subset_harsanyiSet", "child": "MusicStreaming_Core_Setting", "via": ["statement"]}
-{"parent": "MusicStreaming.Core.dividend_game", "child": "MusicStreaming_Core_Harsanyi", "via": ["statement"]}
-{"parent": "MusicStreaming.Core.dividend_game", "child": "MusicStreaming_Core_Setting", "via": ["statement"]}
-{"parent": "MusicStreaming.Core.game_eq_sum_unanimity", "child": "MonotonicSolutions_StrongMono_Unanimity", "via": ["statement"]}
-{"parent": "MusicStreaming.Core.game_eq_sum_unanimity", "child": "MusicStreaming_Core_Setting", "via": ["statement"]}
-{"parent": "MusicStreaming.Core.game_isConvexGame", "child": "MusicStreaming_Core_Setting", "via": ["statement"]}
-{"parent": "MusicStreaming.Core.game_isConvexGame", "child": "Supermodularity_Cooperative_IsConvexGame", "via": ["statement"]}
+{"parent": "MusicStreaming.Core.dividend_game", "child": "MusicStreaming_Core_Harsanyi", "via": ["solution", "statement"]}
+{"parent": "MusicStreaming.Core.dividend_game", "child": "MusicStreaming_Core_Setting", "via": ["solution", "statement"]}
+{"parent": "MusicStreaming.Core.game_eq_sum_unanimity", "child": "MonotonicSolutions_StrongMono_Unanimity", "via": ["solution", "statement"]}
+{"parent": "MusicStreaming.Core.game_eq_sum_unanimity", "child": "MusicStreaming_Core_Setting", "via": ["solution", "statement"]}
+{"parent": "MusicStreaming.Core.game_isConvexGame", "child": "MusicStreaming_Core_Setting", "via": ["solution", "statement"]}
+{"parent": "MusicStreaming.Core.game_isConvexGame", "child": "Supermodularity_Cooperative_IsConvexGame", "via": ["solution", "statement"]}
 {"parent": "MusicStreaming.Core.harsanyiSet_subset_allocSet", "child": "MusicStreaming_Core_Harsanyi", "via": ["statement"]}
 {"parent": "MusicStreaming.Core.harsanyiSet_subset_allocSet", "child": "MusicStreaming_Core_Setting", "via": ["statement"]}
 {"parent": "MusicStreaming.Core.harsanyi_dividends", "child": "MonotonicSolutions_StrongMono_Unanimity", "via": ["statement"]}
@@ -98913,8 +98913,8 @@
 {"parent": "NearestDSM.display_3_25", "child": "NearestDSM_Fres", "via": ["statement"]}
 {"parent": "NearestDSM.display_3_25", "child": "NearestDSM_jacSet", "via": ["statement"]}
 {"parent": "NearestDSM.display_3_25", "child": "NearestDSM_solSet", "via": ["statement"]}
-{"parent": "NearestDSM.lemma_2_3", "child": "NearestDSM_IsConnectedMat", "via": ["statement"]}
-{"parent": "NearestDSM.lemma_2_3", "child": "NearestDSM_Vmat", "via": ["statement"]}
+{"parent": "NearestDSM.lemma_2_3", "child": "NearestDSM_IsConnectedMat", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.lemma_2_3", "child": "NearestDSM_Vmat", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_3_12", "child": "NearestDSM_equivClass", "via": ["statement"]}
 {"parent": "NearestDSM.lemma_3_14", "child": "NearestDSM_equivClass", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.lemma_3_14", "child": "NearestDSM_shiftVec", "via": ["solution", "statement"]}
@@ -99886,7 +99886,7 @@
 {"parent": "NeedPersuasion.FullInfo.wl_identity", "child": "NeedPersuasion_FullInfo_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion.Homog.WL_mfi_sub_one_bound", "child": "NeedPersuasion_Homog_BetaFi", "via": ["statement"]}
 {"parent": "NeedPersuasion.Homog.WL_mfi_sub_one_bound", "child": "NeedPersuasion_Homog_Model", "via": ["statement"]}
-{"parent": "NeedPersuasion.Homog.fi_feasible", "child": "NeedPersuasion_Homog_Model", "via": ["statement"]}
+{"parent": "NeedPersuasion.Homog.fi_feasible", "child": "NeedPersuasion_Homog_Model", "via": ["solution", "statement"]}
 {"parent": "NeedPersuasion.Homog.lemma_3", "child": "NeedPersuasion_Homog_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion.Homog.lemma_5_2", "child": "NeedPersuasion_Homog_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion.Homog.obedient_threshold_ge", "child": "NeedPersuasion_Homog_Model", "via": ["statement"]}
@@ -99895,7 +99895,7 @@
 {"parent": "NeedPersuasion.Homog.theorem_1", "child": "NeedPersuasion_Homog_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion.Threshold.lemma_3", "child": "NeedPersuasion_Threshold_Model", "via": ["solution", "statement"]}
 {"parent": "NeedPersuasion.Threshold.theorem_1", "child": "NeedPersuasion_Threshold_Model", "via": ["solution", "statement"]}
-{"parent": "NeedPersuasion.Threshold.theorem_1_dichotomy", "child": "NeedPersuasion_Threshold_Model", "via": ["statement"]}
+{"parent": "NeedPersuasion.Threshold.theorem_1_dichotomy", "child": "NeedPersuasion_Threshold_Model", "via": ["solution", "statement"]}
 {"parent": "NeedPersuasion.Threshold.theorem_1_step_1", "child": "NeedPersuasion_Threshold_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion.Threshold.theorem_1_step_2", "child": "NeedPersuasion_Threshold_Model", "via": ["statement"]}
 {"parent": "NeedPersuasion_FirstBest_Objects", "child": "NeedPersuasion_FirstBest_Model", "via": ["statement"]}

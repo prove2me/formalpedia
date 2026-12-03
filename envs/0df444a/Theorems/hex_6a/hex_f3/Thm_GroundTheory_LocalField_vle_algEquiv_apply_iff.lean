@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f3.Thm_GroundTheory_LocalField_vle_algEquiv_apply_iff
 -- name    : GroundTheory.LocalField.vle_algEquiv_apply_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T14:42:19.626444+00:00
 -- url     : https://prove2.me/theorems/6af35304-a23e-505c-a7f6-9d8ebad5cc5f

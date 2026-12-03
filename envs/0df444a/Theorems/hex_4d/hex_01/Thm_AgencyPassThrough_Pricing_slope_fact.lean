@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_01.Thm_AgencyPassThrough_Pricing_slope_fact
 -- name    : AgencyPassThrough.Pricing.slope_fact
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:21:28.254187+00:00
 -- url     : https://prove2.me/theorems/4d0148e6-9902-45df-be80-dac58c2a5b94

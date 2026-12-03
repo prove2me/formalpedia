@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_cd.Thm_GlobalTheory_CompanionTheory_Ar_Flat_root_flat_pushforward_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.root_flat_pushforward_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:15:00.464711+00:00
 -- url     : https://prove2.me/theorems/b6cd907e-1316-578b-94a1-fce4f60e4f3c

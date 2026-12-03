@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3a.Thm_UpperTheory_V_UnitaryThreeInertia_Abs_exists_toA
 -- name    : UpperTheory.V.UnitaryThreeInertia.Abs.exists_toA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T13:25:31.658776+00:00
 -- url     : https://prove2.me/theorems/d83ad5a2-bd5a-55ae-9b68-4ca8f33addd6

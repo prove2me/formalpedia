@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_10.Thm_GlobalTheory_T_depthTable_goodPrimeLeaf
 -- name    : GlobalTheory.T.depthTable_goodPrimeLeaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:21:51.750218+00:00
 -- url     : https://prove2.me/theorems/b110136f-1b86-5ee8-a2af-887f27ba72cf

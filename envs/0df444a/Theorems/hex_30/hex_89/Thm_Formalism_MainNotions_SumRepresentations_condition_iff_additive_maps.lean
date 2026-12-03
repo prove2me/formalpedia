@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_89.Thm_Formalism_MainNotions_SumRepresentations_condition_iff_additive_maps
 -- name    : Formalism.MainNotions.SumRepresentations.condition_iff_additive_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T00:46:33.700863+00:00
 -- url     : https://prove2.me/theorems/3089d397-1481-5ff7-8212-65dfd2ed3d57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_55.Thm_GlobalTheory_UnApprox_weak_approx
 -- name    : GlobalTheory.UnApprox.weak_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:16:04.951884+00:00
 -- url     : https://prove2.me/theorems/2a55f0d5-8a1b-4f1b-af46-daa7a2598dac

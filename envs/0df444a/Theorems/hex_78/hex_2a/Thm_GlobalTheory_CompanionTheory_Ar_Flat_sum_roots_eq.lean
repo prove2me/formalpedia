@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2a.Thm_GlobalTheory_CompanionTheory_Ar_Flat_sum_roots_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.sum_roots_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T21:50:19.882751+00:00
 -- url     : https://prove2.me/theorems/782afd5c-6088-50b4-b917-fffba0b61234

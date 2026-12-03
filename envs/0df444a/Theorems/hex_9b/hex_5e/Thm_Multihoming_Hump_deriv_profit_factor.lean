@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5e.Thm_Multihoming_Hump_deriv_profit_factor
 -- name    : Multihoming.Hump.deriv_profit_factor
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:31:34.216217+00:00
 -- url     : https://prove2.me/theorems/9b5e4d82-ac1b-43cb-b9e2-02cf780007aa

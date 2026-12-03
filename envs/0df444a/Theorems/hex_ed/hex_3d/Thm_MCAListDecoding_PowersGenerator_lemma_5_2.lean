@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3d.Thm_MCAListDecoding_PowersGenerator_lemma_5_2
 -- name    : MCAListDecoding.PowersGenerator.lemma_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T19:18:02.326659+00:00
 -- url     : https://prove2.me/theorems/ed3da2d2-6319-477c-a1c7-529f4a021d26

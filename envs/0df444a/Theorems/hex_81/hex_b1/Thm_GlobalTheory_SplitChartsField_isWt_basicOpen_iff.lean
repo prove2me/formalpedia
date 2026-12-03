@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b1.Thm_GlobalTheory_SplitChartsField_isWt_basicOpen_iff
 -- name    : GlobalTheory.SplitChartsField.isWt_basicOpen_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T17:49:05.207189+00:00
 -- url     : https://prove2.me/theorems/81b10b16-f2d6-517d-ae5a-71a7dcee3539

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b7.Thm_GlobalTheory_CompanionTheory_PairParam_aeval_restrict_coe
 -- name    : GlobalTheory.CompanionTheory.PairParam.aeval_restrict_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T09:43:52.376483+00:00
 -- url     : https://prove2.me/theorems/57b73463-8590-5553-8b76-91a79ec25bc9

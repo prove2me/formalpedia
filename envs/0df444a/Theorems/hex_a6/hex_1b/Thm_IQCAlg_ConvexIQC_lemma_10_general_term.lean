@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1b.Thm_IQCAlg_ConvexIQC_lemma_10_general_term
 -- name    : IQCAlg.ConvexIQC.lemma_10_general_term
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:21:49.36868+00:00
 -- url     : https://prove2.me/theorems/a61b4199-6dd5-42ad-92bd-9c8554d894e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ea.Thm_UpperTheory_ConvolutionTheory_H_satAvg
 -- name    : UpperTheory.ConvolutionTheory.H.satAvg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T15:52:42.929276+00:00
 -- url     : https://prove2.me/theorems/c1eaa61f-972a-5b59-af90-d6d264e42843

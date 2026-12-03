@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_83.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_Nab_co_bracket
 -- name    : ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.co_bracket
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T01:12:05.443132+00:00
 -- url     : https://prove2.me/theorems/2283ce79-6cd5-44aa-baca-363a80a704cb

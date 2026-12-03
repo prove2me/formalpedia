@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_31.Thm_Formalism_MainNotions_N_galois_condition_three_of
 -- name    : Formalism.MainNotions.N.galois_condition_three_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T00:42:31.797449+00:00
 -- url     : https://prove2.me/theorems/be31de27-a063-56a2-92b4-277a7244f6bd

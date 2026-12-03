@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_25.Thm_ConstDepthUnitary_poisson_half_integer_lattice
 -- name    : ConstDepthUnitary.poisson_half_integer_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:44:59.777107+00:00
 -- url     : https://prove2.me/theorems/c7258884-4816-4d56-aad7-ed990945fd0e

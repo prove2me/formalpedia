@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_52.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_tieF_ycond
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.tieF_ycond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:51:23.962826+00:00
 -- url     : https://prove2.me/theorems/3152fe81-5215-51c9-a361-2e3012df165f

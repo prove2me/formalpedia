@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8f.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_levelOK_gB
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.levelOK_gB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:47:38.62635+00:00
 -- url     : https://prove2.me/theorems/4b8fb668-70db-5147-85b6-e70833ab765f

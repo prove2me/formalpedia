@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_84.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_mp_UTleft
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.mp_UTleft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T10:33:42.181561+00:00
 -- url     : https://prove2.me/theorems/b1841e35-569b-489a-a0ad-39d9c0724371

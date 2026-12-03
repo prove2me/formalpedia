@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b9.Thm_KelnerLinSolve_dixon_lifting_1_3
 -- name    : KelnerLinSolve.dixon_lifting_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T07:55:18.367201+00:00
 -- url     : https://prove2.me/theorems/d8b9948b-91ed-45e2-a816-843b95b2083f

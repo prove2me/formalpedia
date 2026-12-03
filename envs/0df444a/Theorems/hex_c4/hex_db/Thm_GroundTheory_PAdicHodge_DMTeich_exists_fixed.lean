@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_db.Thm_GroundTheory_PAdicHodge_DMTeich_exists_fixed
 -- name    : GroundTheory.PAdicHodge.DMTeich.exists_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T13:19:18.433265+00:00
 -- url     : https://prove2.me/theorems/c4db615d-6ab1-5b19-9f71-aec6cabca085

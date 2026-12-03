@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e8.Thm_Formalism_FourierDecayAlt_P_NFx4_peel
 -- name    : Formalism.FourierDecayAlt.P.NFx4.peel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T05:26:10.169159+00:00
 -- url     : https://prove2.me/theorems/76e84762-08dd-46e9-9be3-0f4a0d9ce155

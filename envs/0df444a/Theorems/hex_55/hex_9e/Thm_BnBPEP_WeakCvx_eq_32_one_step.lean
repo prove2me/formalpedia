@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9e.Thm_BnBPEP_WeakCvx_eq_32_one_step
 -- name    : BnBPEP.WeakCvx.eq_32_one_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:47:09.669995+00:00
 -- url     : https://prove2.me/theorems/559efd65-5421-4cdd-bab7-edf88812b4b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_8d.Thm_KUModComp_interpolation
 -- name    : KUModComp.interpolation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:01:25.538171+00:00
 -- url     : https://prove2.me/theorems/758d031d-7436-4274-b94e-4e5dff05689a

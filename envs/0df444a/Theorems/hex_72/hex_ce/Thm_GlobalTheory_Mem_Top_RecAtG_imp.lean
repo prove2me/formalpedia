@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ce.Thm_GlobalTheory_Mem_Top_RecAtG_imp
 -- name    : GlobalTheory.Mem.Top.RecAtG.imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:07:42.29239+00:00
 -- url     : https://prove2.me/theorems/72ce1ed0-82ec-575d-b71b-456ce2be116c

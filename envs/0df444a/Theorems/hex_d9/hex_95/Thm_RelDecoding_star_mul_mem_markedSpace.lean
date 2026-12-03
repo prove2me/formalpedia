@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_95.Thm_RelDecoding_star_mul_mem_markedSpace
 -- name    : RelDecoding.star_mul_mem_markedSpace
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:23:13.978986+00:00
 -- url     : https://prove2.me/theorems/d9952c62-cc65-46e6-a25d-25f1f02ed492

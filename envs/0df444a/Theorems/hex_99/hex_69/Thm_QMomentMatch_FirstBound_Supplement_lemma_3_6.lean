@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_69.Thm_QMomentMatch_FirstBound_Supplement_lemma_3_6
 -- name    : QMomentMatch.FirstBound.Supplement.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:42:13.916113+00:00
 -- url     : https://prove2.me/theorems/99693397-bc72-41b6-aae5-4a05c64a02d9

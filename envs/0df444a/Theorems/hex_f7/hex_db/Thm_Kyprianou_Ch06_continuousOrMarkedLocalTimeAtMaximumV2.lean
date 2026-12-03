@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_db.Thm_Kyprianou_Ch06_continuousOrMarkedLocalTimeAtMaximumV2
 -- name    : Kyprianou.Ch06.continuousOrMarkedLocalTimeAtMaximumV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T20:48:56.121158+00:00
 -- url     : https://prove2.me/theorems/f7dbe31f-ccc4-4ec6-b01e-08ba10188ee7

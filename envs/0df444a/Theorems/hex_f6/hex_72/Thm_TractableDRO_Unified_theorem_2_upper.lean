@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_72.Thm_TractableDRO_Unified_theorem_2_upper
 -- name    : TractableDRO.Unified.theorem_2_upper
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T03:13:39.277526+00:00
 -- url     : https://prove2.me/theorems/f672a133-1baa-49f2-8481-aec0a2cc7919

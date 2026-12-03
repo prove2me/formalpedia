@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_cd.Thm_PI_PolynomialProperness_polyProper5
 -- name    : PI.PolynomialProperness.polyProper5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T06:00:44.239797+00:00
 -- url     : https://prove2.me/theorems/bdcdf66a-b484-4287-8d4f-7ba7576b4ba1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_66.Thm_Formalism_L2_G_Cmp_ValRat_all
 -- name    : Formalism.L2.G.Cmp.ValRat.all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T08:24:16.979854+00:00
 -- url     : https://prove2.me/theorems/fa663e1f-d1cf-50ea-a292-8540ef9d77f9

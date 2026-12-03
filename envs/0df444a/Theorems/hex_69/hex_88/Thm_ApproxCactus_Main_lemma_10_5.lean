@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_88.Thm_ApproxCactus_Main_lemma_10_5
 -- name    : ApproxCactus.Main.lemma_10_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T23:01:58.011814+00:00
 -- url     : https://prove2.me/theorems/69881664-bb21-4a54-b69a-b59b274890a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ca.Thm_GlobalTheory_Mem_Pre_level_split
 -- name    : GlobalTheory.Mem.Pre.level_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T18:14:57.739675+00:00
 -- url     : https://prove2.me/theorems/81ca5a46-53c2-51bb-916c-eae74554769c

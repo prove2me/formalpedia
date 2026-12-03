@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0d.Thm_PI_PairCorankPos_W_corankPosG
 -- name    : PI.PairCorankPos.W.corankPosG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:39:09.480552+00:00
 -- url     : https://prove2.me/theorems/750d6e6f-2a4d-4ea3-a68a-c2d5d683d1ed

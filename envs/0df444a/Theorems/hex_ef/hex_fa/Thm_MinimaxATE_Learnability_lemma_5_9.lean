@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fa.Thm_MinimaxATE_Learnability_lemma_5_9
 -- name    : MinimaxATE.Learnability.lemma_5_9
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:00:21.383745+00:00
 -- url     : https://prove2.me/theorems/effa175e-e00f-4a3d-a744-4d2968541eb0

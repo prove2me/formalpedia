@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1c.Thm_IQCAlg_Main_p_weighted_bound
 -- name    : IQCAlg.Main.p_weighted_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:21:23.178728+00:00
 -- url     : https://prove2.me/theorems/2e1cd6c9-02fe-4ab4-8851-d080552b0ebf

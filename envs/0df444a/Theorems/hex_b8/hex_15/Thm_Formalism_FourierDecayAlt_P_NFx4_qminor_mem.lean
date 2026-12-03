@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_15.Thm_Formalism_FourierDecayAlt_P_NFx4_qminor_mem
 -- name    : Formalism.FourierDecayAlt.P.NFx4.qminor_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:48:38.138992+00:00
 -- url     : https://prove2.me/theorems/b815d1e9-f53f-5027-a595-b949204a0ec6

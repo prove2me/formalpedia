@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_57.Thm_Kyprianou_Ch09_stageC_result_9_8_corrected
 -- name    : Kyprianou.Ch09.stageC_result_9_8_corrected
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-02T14:18:47.942678+00:00
 -- url     : https://prove2.me/theorems/1f576483-e87a-5daf-90dc-8a128f289633

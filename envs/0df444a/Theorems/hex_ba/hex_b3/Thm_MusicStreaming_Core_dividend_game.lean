@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b3.Thm_MusicStreaming_Core_dividend_game
 -- name    : MusicStreaming.Core.dividend_game
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:07:33.369054+00:00
 -- url     : https://prove2.me/theorems/bab36df2-0c0d-423f-9543-9d5c4df84ff7

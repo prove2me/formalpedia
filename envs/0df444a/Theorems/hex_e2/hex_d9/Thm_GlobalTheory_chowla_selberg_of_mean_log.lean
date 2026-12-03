@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d9.Thm_GlobalTheory_chowla_selberg_of_mean_log
 -- name    : GlobalTheory.chowla_selberg_of_mean_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T12:22:14.564256+00:00
 -- url     : https://prove2.me/theorems/e2d997da-c52d-45b9-ae1e-4cfbcd34227d

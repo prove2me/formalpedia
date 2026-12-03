@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ac.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_EigB_cong
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.EigB.cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:30:16.352303+00:00
 -- url     : https://prove2.me/theorems/afac32d8-a01d-4c6d-a02a-1667ff875548

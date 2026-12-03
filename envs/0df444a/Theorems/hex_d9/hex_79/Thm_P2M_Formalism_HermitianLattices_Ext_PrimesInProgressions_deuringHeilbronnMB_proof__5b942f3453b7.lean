@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_79.Thm_P2M_Formalism_HermitianLattices_Ext_PrimesInProgressions_deuringHeilbronnMB_proof__5b942f3453b7
 -- name    : P2M_Formalism_HermitianLattices_Ext_PrimesInProgressions_deuringHeilbronnMB_proof__5b942f3453b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:57:33.343752+00:00
 -- url     : https://prove2.me/theorems/d9791543-a321-58ae-9f3f-72d2f6b777f2

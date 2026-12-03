@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_49.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_curv
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.curv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:50:20.439041+00:00
 -- url     : https://prove2.me/theorems/4c49e5a9-24a1-5538-9954-b4387925ab6d

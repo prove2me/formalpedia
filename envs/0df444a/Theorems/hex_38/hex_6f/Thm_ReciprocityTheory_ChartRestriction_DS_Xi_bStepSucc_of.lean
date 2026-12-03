@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6f.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_bStepSucc_of
 -- name    : ReciprocityTheory.ChartRestriction.DS.Xi.bStepSucc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T09:53:12.505718+00:00
 -- url     : https://prove2.me/theorems/386f794b-4f57-5002-923f-f528ed36bcb3

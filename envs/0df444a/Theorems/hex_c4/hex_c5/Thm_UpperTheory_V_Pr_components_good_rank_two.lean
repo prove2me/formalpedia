@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c5.Thm_UpperTheory_V_Pr_components_good_rank_two
 -- name    : UpperTheory.V.Pr.components_good_rank_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:45:56.65325+00:00
 -- url     : https://prove2.me/theorems/c4c5b36e-311c-5f53-9f37-c7fe2ab2333a

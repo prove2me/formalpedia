@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_86.Thm_Arxiv1801_00461_omega_permDev_lower_half_plane
 -- name    : Arxiv1801_00461.omega_permDev_lower_half_plane
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:07:57.771866+00:00
 -- url     : https://prove2.me/theorems/f0867a2d-9958-4361-8581-7a16cf74044b

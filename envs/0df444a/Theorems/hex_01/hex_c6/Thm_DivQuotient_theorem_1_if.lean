@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c6.Thm_DivQuotient_theorem_1_if
 -- name    : DivQuotient.theorem_1_if
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:54:12.263961+00:00
 -- url     : https://prove2.me/theorems/01c69a6b-492e-4f91-9b6c-9a2511058e9a

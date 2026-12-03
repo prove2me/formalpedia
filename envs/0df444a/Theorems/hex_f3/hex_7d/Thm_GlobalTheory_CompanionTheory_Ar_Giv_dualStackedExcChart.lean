@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7d.Thm_GlobalTheory_CompanionTheory_Ar_Giv_dualStackedExcChart
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.dualStackedExcChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T10:00:10.835212+00:00
 -- url     : https://prove2.me/theorems/f37d1182-cebf-51ee-ab43-58225b3de0ce

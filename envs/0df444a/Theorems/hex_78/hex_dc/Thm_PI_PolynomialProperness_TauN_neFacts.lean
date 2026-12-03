@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_dc.Thm_PI_PolynomialProperness_TauN_neFacts
 -- name    : PI.PolynomialProperness.TauN.neFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T15:50:36.552026+00:00
 -- url     : https://prove2.me/theorems/78dc739b-24c9-4b88-bd20-8bbb6826e8ac

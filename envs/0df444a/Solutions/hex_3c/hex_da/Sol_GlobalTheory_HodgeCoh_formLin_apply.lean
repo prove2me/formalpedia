@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for GlobalTheory.HodgeCoh.formLin_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-03T05:22:40.092592+00:00
+-- url     : https://prove2.me/submissions/dd1dad69-c6e5-4f64-a02c-59a9a4b2048e
+
+import Mathlib
+import Definitions.hex_68.hex_d2.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_CoeEqAlgebraMapZeroEquiv
+import Definitions.hex_02.hex_63.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsAlgHomOfIsBaseChange
+import Definitions.hex_7d.hex_93.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_SurjectiveOfLocallySurjective
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open TensorProduct
+noncomputable section
+open GlobalTheory GlobalTheory.HodgeCoh
+open GlobalTheory.CechDR
+variable (k B B' : Type) [CommRing k] [CommRing B] [CommRing B'] [Algebra k B] [Algebra k B']
+  [Algebra B B'] [IsScalarTower k B B']
+namespace GlobalTheory.HodgeCoh
+theorem _root_.solution {j : ℕ} (x : Om k B j) :
+    formLin k B B' j x = (semiHom_algebraMap k B B').mOm j x := rfl
+end GlobalTheory.HodgeCoh

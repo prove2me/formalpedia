@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_cf.Thm_Formalism_BasicNotions_FBC_length_valuationRing
 -- name    : Formalism.BasicNotions.FBC.length_valuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:23:48.547868+00:00
 -- url     : https://prove2.me/theorems/47cfa6fb-79c0-57f8-a94e-26384d031ce0

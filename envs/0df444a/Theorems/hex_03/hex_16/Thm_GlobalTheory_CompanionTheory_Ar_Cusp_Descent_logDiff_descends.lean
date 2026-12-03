@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_16.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_Descent_logDiff_descends
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.Descent.logDiff_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:14:16.636113+00:00
 -- url     : https://prove2.me/theorems/0316c75c-8b68-5dd6-a7cd-c3428e44b4b8

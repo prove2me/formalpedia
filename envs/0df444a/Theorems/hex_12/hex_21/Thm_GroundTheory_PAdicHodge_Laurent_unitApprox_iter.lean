@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_21.Thm_GroundTheory_PAdicHodge_Laurent_unitApprox_iter
 -- name    : GroundTheory.PAdicHodge.Laurent.unitApprox_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T13:41:00.757397+00:00
 -- url     : https://prove2.me/theorems/1221d9a4-2bc4-4bfe-aec0-655447eb9c6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_54.Thm_GlobalTheory_LatVac_char_sympl_eq_one
 -- name    : GlobalTheory.LatVac.char_sympl_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:33:56.026416+00:00
 -- url     : https://prove2.me/theorems/29548a63-57f9-5b6f-8e95-1852f6a577f1

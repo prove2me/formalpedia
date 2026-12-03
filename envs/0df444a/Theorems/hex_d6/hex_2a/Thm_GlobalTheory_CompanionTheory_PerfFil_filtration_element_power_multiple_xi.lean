@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_2a.Thm_GlobalTheory_CompanionTheory_PerfFil_filtration_element_power_multiple_xi
 -- name    : GlobalTheory.CompanionTheory.PerfFil.filtration_element_power_multiple_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T21:02:50.89296+00:00
 -- url     : https://prove2.me/theorems/d62ab51e-c0f3-469d-927f-d1f6206985ff

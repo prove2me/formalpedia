@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ec.Thm_GlobalTheory_CompanionTheory_SatakeBound_isFix_op
 -- name    : GlobalTheory.CompanionTheory.SatakeBound.isFix_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T15:53:46.502469+00:00
 -- url     : https://prove2.me/theorems/43ec5e44-c81b-5fc3-8482-811f3ba0dcfc

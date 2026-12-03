@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a0.Thm_GlobalTheory_T_isIntegral_derivative_curve_hom_good_reduction
 -- name    : GlobalTheory.T.isIntegral_derivative_curve_hom_good_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T11:29:09.920948+00:00
 -- url     : https://prove2.me/theorems/3ea0f32d-d785-4647-b1b0-7e409c3347c1

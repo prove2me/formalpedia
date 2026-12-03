@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_LieModel_htLat_eq_htOm
 -- name    : GlobalTheory.CompanionTheory.Ar.LieModel.htLat_eq_htOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:17:42.006494+00:00
 -- url     : https://prove2.me/theorems/1906fc06-ebf0-5b45-8ea1-4a0f42235de8

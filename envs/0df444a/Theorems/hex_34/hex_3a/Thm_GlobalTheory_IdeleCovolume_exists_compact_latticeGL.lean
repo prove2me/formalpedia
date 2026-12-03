@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3a.Thm_GlobalTheory_IdeleCovolume_exists_compact_latticeGL
 -- name    : GlobalTheory.IdeleCovolume.exists_compact_latticeGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:21:29.650668+00:00
 -- url     : https://prove2.me/theorems/343a5c85-a5f3-5978-9f44-ff76f196d79f

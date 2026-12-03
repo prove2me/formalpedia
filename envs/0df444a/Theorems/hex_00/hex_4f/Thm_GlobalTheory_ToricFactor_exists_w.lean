@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4f.Thm_GlobalTheory_ToricFactor_exists_w
 -- name    : GlobalTheory.ToricFactor.exists_w
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:28:38.760751+00:00
 -- url     : https://prove2.me/theorems/004f21fd-a810-556d-850b-3b638ea41b7b

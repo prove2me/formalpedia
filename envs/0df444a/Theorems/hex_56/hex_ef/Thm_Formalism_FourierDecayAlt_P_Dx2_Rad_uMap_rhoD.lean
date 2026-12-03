@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ef.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_uMap_rhoD
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.uMap_rhoD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:44:01.885002+00:00
 -- url     : https://prove2.me/theorems/56efafb3-eef9-5a06-b007-fbb509e766f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_92.Thm_SepQPTardos_Main_eq_14_relaxation_gap
 -- name    : SepQPTardos.Main.eq_14_relaxation_gap
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T07:13:25.448787+00:00
 -- url     : https://prove2.me/theorems/7e92a775-1644-49c1-83a0-4accfa80a361

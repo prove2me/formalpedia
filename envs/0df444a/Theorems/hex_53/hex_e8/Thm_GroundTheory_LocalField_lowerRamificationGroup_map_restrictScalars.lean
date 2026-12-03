@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e8.Thm_GroundTheory_LocalField_lowerRamificationGroup_map_restrictScalars
 -- name    : GroundTheory.LocalField.lowerRamificationGroup_map_restrictScalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:50:57.380216+00:00
 -- url     : https://prove2.me/theorems/53e8962e-0216-404d-a3f8-aa9b0b8987c5

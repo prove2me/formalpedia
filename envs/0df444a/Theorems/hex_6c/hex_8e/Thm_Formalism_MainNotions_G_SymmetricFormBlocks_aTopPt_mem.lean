@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8e.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_aTopPt_mem
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.aTopPt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:19:30.233151+00:00
 -- url     : https://prove2.me/theorems/6c8edf52-ec1e-5caf-9d10-c29aceb0f27f

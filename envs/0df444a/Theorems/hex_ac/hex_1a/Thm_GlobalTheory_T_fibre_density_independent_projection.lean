@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1a.Thm_GlobalTheory_T_fibre_density_independent_projection
 -- name    : GlobalTheory.T.fibre_density_independent_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:19:53.261713+00:00
 -- url     : https://prove2.me/theorems/ac1a1b2b-822a-5634-862e-c278b7a8a85a

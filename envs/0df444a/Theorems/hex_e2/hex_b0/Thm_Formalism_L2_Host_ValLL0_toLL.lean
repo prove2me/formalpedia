@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_b0.Thm_Formalism_L2_Host_ValLL0_toLL
 -- name    : Formalism.L2.Host.ValLL0.toLL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T07:23:53.273055+00:00
 -- url     : https://prove2.me/theorems/e2b0881d-f646-4a90-8330-358dbfc1a965

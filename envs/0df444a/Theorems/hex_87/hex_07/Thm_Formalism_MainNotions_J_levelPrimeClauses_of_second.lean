@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_07.Thm_Formalism_MainNotions_J_levelPrimeClauses_of_second
 -- name    : Formalism.MainNotions.J.levelPrimeClauses_of_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:11:24.36514+00:00
 -- url     : https://prove2.me/theorems/87077672-2089-501f-b58d-fcb6cbc465e2

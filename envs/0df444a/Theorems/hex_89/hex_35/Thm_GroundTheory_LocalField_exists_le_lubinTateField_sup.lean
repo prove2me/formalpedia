@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_35.Thm_GroundTheory_LocalField_exists_le_lubinTateField_sup
 -- name    : GroundTheory.LocalField.exists_le_lubinTateField_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:14:29.622388+00:00
 -- url     : https://prove2.me/theorems/8935c1b3-0d19-5ea8-8f3e-9821b8753020

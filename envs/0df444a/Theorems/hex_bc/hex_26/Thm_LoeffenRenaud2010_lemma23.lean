@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_26.Thm_LoeffenRenaud2010_lemma23
 -- name    : LoeffenRenaud2010.lemma23
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-30T07:06:35.938162+00:00
 -- url     : https://prove2.me/theorems/bc263dbe-7a87-5f71-a349-e722c1b5f4d7

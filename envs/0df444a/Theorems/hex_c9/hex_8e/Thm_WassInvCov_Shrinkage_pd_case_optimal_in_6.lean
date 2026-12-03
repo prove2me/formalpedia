@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8e.Thm_WassInvCov_Shrinkage_pd_case_optimal_in_6
 -- name    : WassInvCov.Shrinkage.pd_case_optimal_in_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:30:34.657989+00:00
 -- url     : https://prove2.me/theorems/c98ecb0d-061b-4a8a-bfe5-e137865ce5e1

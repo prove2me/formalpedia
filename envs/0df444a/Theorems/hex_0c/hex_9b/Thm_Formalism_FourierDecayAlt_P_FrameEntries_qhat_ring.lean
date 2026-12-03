@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9b.Thm_Formalism_FourierDecayAlt_P_FrameEntries_qhat_ring
 -- name    : Formalism.FourierDecayAlt.P.FrameEntries.qhat_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T01:43:00.543809+00:00
 -- url     : https://prove2.me/theorems/0c9b22d5-5155-4cf0-9d03-c8f046646746

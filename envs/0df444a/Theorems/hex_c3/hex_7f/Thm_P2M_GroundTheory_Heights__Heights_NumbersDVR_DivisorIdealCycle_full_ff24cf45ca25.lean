@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7f.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DivisorIdealCycle_full_ff24cf45ca25
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_DivisorIdealCycle_full_ff24cf45ca25
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:38:52.010255+00:00
 -- url     : https://prove2.me/theorems/c37f4425-96ed-5613-9be0-d3794cf327bc

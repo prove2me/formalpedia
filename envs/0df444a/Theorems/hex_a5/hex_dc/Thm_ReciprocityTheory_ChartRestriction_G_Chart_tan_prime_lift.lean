@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_dc.Thm_ReciprocityTheory_ChartRestriction_G_Chart_tan_prime_lift
 -- name    : ReciprocityTheory.ChartRestriction.G.Chart.tan_prime_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T15:57:43.922213+00:00
 -- url     : https://prove2.me/theorems/a5dcd3ca-beb8-4e9d-b366-f8fb3bf298e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_18.Thm_OrgDiversity_Optimal_lemma_2
 -- name    : OrgDiversity.Optimal.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:18:58.34513+00:00
 -- url     : https://prove2.me/theorems/dc18e49c-c4cf-4eaf-9d82-3699ad2bd350

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d9.Thm_StatComplexityDM_PCIGW_pcigw_normalizer_exists_unique
 -- name    : StatComplexityDM.PCIGW.pcigw_normalizer_exists_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T22:13:48.04759+00:00
 -- url     : https://prove2.me/theorems/86d9cf78-0095-4b18-8174-5e8691ce82dc

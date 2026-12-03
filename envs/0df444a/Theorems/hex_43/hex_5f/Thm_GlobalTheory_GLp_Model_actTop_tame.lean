@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_5f.Thm_GlobalTheory_GLp_Model_actTop_tame
 -- name    : GlobalTheory.GLp.Model.actTop_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:30:08.080593+00:00
 -- url     : https://prove2.me/theorems/435ff005-ce2b-5950-96b1-a0e491702aaa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_85.Thm_GlobalTheory_UCls_torus_eqvGen_main
 -- name    : GlobalTheory.UCls.torus_eqvGen_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T12:03:44.438177+00:00
 -- url     : https://prove2.me/theorems/a485430a-c855-56c2-b74c-cfbac1e2b728

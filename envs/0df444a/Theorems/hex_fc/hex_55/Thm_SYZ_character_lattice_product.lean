@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_55.Thm_SYZ_character_lattice_product
 -- name    : SYZ.character_lattice_product
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-27T16:41:43.258873+00:00
 -- url     : https://prove2.me/theorems/fc55b3ec-0b15-45e0-bc02-de05105536b7

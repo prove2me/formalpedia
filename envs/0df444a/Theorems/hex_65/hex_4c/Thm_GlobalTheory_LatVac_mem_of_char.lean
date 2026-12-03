@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4c.Thm_GlobalTheory_LatVac_mem_of_char
 -- name    : GlobalTheory.LatVac.mem_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:33:52.531216+00:00
 -- url     : https://prove2.me/theorems/654cfa40-81fb-583f-865b-5332a63b4995

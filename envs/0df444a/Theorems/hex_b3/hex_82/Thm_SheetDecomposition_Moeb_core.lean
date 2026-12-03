@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_82.Thm_SheetDecomposition_Moeb_core
 -- name    : SheetDecomposition.Moeb.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:22:52.207166+00:00
 -- url     : https://prove2.me/theorems/b38284f2-e237-5b98-b55c-7aa89fb766f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_71.Thm_GlobalTheory_Recombine_basisAlong_of_rel
 -- name    : GlobalTheory.Recombine.basisAlong_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:33:07.121122+00:00
 -- url     : https://prove2.me/theorems/0e716855-1ba8-5b08-9710-fe85ab19d133

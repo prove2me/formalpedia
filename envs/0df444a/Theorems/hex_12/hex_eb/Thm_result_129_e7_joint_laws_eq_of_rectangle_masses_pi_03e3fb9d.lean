@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_eb.Thm_result_129_e7_joint_laws_eq_of_rectangle_masses_pi_03e3fb9d
 -- name    : result_129_e7_joint_laws_eq_of_rectangle_masses_pi_03e3fb9d
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-06T11:55:31.670196+00:00
 -- url     : https://prove2.me/theorems/12ebd2ab-bb95-42da-8b97-929fb2c85fa8

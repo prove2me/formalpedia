@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.stage_Bgate_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-11-30T01:45:12.354591+00:00
 -- url     : https://prove2.me/submissions/48cd3fb4-0635-4705-b273-5d524990c392
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_83.hex_ea.Def_GL2QFT_Circuits_BranchPhases
 import Theorems.hex_dd.hex_12.Thm_GL2QFT_Circuits_uniformlyImplementsOn_eq

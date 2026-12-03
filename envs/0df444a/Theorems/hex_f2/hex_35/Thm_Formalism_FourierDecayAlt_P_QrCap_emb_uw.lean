@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_35.Thm_Formalism_FourierDecayAlt_P_QrCap_emb_uw
 -- name    : Formalism.FourierDecayAlt.P.QrCap.emb_uw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:38:18.992056+00:00
 -- url     : https://prove2.me/theorems/f23514f4-7753-5f04-bf29-26f5cb778e7b

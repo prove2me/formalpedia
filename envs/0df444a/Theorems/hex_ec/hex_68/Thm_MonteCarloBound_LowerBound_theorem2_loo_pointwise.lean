@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_68.Thm_MonteCarloBound_LowerBound_theorem2_loo_pointwise
 -- name    : MonteCarloBound.LowerBound.theorem2_loo_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:30:18.407142+00:00
 -- url     : https://prove2.me/theorems/ec68745b-c080-4e77-ab52-d7a6bdb08980

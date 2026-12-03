@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_db.Thm_GroundTheory_LocalField_localEpsilon_eq_gaussSum
 -- name    : GroundTheory.LocalField.localEpsilon_eq_gaussSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:20:34.20213+00:00
 -- url     : https://prove2.me/theorems/f1db809a-7dc2-5d90-a608-03bcb6249f0c

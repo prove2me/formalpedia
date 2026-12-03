@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_03.Thm_GlobalTheory_LevelQuotUnram_eta_pow
 -- name    : GlobalTheory.LevelQuotUnram.eta_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:31:16.026204+00:00
 -- url     : https://prove2.me/theorems/0e03cceb-dea1-5945-b2a0-a1a93271d3ea

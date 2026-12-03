@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for Kyprianou.Ch06.continuousOrMarkedLocalTimeAtMaximumV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-01T18:39:08.68716+00:00
 -- url     : https://prove2.me/submissions/54916150-f1d2-412c-9b5b-f30dd4ff112a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Analysis.Complex.Exponential
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic

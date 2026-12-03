@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_25.Thm_GlobalTheory_UU_SchurComp_phi_shift
 -- name    : GlobalTheory.UU.SchurComp.phi_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T16:11:11.152955+00:00
 -- url     : https://prove2.me/theorems/21251798-c9b2-49ca-b9f7-c00482bbea09

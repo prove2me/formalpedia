@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6a.Thm_GlobalTheory_semiAbelian_rigidity
 -- name    : GlobalTheory.semiAbelian_rigidity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T15:26:38.003428+00:00
 -- url     : https://prove2.me/theorems/356a0366-103e-41ce-a15b-6347b2e4be28

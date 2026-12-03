@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1d.Thm_PI_UnitaryGroupMassFormula_UJClassMass_HX_tcoord_bound
 -- name    : PI.UnitaryGroupMassFormula.UJClassMass.HX.tcoord_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T06:23:40.435693+00:00
 -- url     : https://prove2.me/theorems/dc1d55b9-2560-4cee-9bb7-c2bd678341af

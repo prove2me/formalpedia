@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_65.Thm_GlobalTheory_UT_PhiOrder_phiPow_eq_one
 -- name    : GlobalTheory.UT.PhiOrder.phiPow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T21:19:59.219836+00:00
 -- url     : https://prove2.me/theorems/5365ccbf-3188-48d3-b499-ffeaa7a05f2a

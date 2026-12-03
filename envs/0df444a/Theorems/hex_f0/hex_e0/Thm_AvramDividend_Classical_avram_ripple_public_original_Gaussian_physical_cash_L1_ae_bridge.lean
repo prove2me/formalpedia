@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e0.Thm_AvramDividend_Classical_avram_ripple_public_original_Gaussian_physical_cash_L1_ae_bridge
 -- name    : AvramDividend.Classical.avram_ripple_public_original_Gaussian_physical_cash_L1_ae_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-22T19:26:20.36693+00:00
 -- url     : https://prove2.me/theorems/f0e04f4d-a583-4e2b-b8d2-51e681e10270

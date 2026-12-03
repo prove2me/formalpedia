@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_08.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_exists_tupleOp_aeval_laplacian
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.exists_tupleOp_aeval_laplacian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T13:26:17.30235+00:00
 -- url     : https://prove2.me/theorems/e1080cf7-03b2-4099-8b57-c54fdf7cdd01

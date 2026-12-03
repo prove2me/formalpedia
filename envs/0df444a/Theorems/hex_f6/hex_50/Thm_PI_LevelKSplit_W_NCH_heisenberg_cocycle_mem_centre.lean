@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_50.Thm_PI_LevelKSplit_W_NCH_heisenberg_cocycle_mem_centre
 -- name    : PI.LevelKSplit.W.NCH.heisenberg_cocycle_mem_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T12:20:27.325265+00:00
 -- url     : https://prove2.me/theorems/f6509316-6e93-5cdd-82f1-a08391c96e8d

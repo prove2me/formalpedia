@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a2.Thm_Formalism_MainNotions_WeightDegreeSizes_stmtZ
 -- name    : Formalism.MainNotions.WeightDegreeSizes.stmtZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:07:35.048145+00:00
 -- url     : https://prove2.me/theorems/aba20a42-b69a-55d5-a74b-7c0b90a66563

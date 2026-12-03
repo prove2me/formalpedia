@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7c.Thm_cutoff_plain_and_smoothed
 -- name    : cutoff_plain_and_smoothed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T17:09:59.014088+00:00
 -- url     : https://prove2.me/theorems/027cc594-9ffe-4e52-bf7a-59983176d35f

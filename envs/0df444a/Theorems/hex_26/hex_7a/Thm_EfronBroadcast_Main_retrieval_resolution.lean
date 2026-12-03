@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7a.Thm_EfronBroadcast_Main_retrieval_resolution
 -- name    : EfronBroadcast.Main.retrieval_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:05:55.799205+00:00
 -- url     : https://prove2.me/theorems/267ab882-eab7-41a4-9f04-ede7085d868f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d4.Thm_GroundTheory_LocalField_map_lowerRamificationGroupReal
 -- name    : GroundTheory.LocalField.map_lowerRamificationGroupReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T08:56:27.949332+00:00
 -- url     : https://prove2.me/theorems/0bd45e25-43a7-5167-8a3e-548264a038b0

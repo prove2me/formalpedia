@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e2.Thm_CosDensity_lemma_8_3
 -- name    : CosDensity.lemma_8_3
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T11:39:27.973035+00:00
 -- url     : https://prove2.me/theorems/4ae20be0-7ac5-45ab-8597-0ac7515edf4a

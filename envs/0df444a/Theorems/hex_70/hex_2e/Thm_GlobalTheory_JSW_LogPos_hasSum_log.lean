@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2e.Thm_GlobalTheory_JSW_LogPos_hasSum_log
 -- name    : GlobalTheory.JSW.LogPos.hasSum_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T17:48:20.618909+00:00
 -- url     : https://prove2.me/theorems/702e92a2-822d-5178-9191-7c4b0353e7c4

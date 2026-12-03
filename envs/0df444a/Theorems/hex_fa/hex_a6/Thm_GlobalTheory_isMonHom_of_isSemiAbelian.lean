@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a6.Thm_GlobalTheory_isMonHom_of_isSemiAbelian
 -- name    : GlobalTheory.isMonHom_of_isSemiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T15:25:49.215195+00:00
 -- url     : https://prove2.me/theorems/faa66476-02f3-4c3a-b0ed-f2036d2cfee3

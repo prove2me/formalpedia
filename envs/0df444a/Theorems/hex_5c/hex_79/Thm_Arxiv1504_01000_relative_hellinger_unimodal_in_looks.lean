@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_79.Thm_Arxiv1504_01000_relative_hellinger_unimodal_in_looks
 -- name    : Arxiv1504_01000.relative_hellinger_unimodal_in_looks
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T19:18:51.371777+00:00
 -- url     : https://prove2.me/theorems/5c79aaf7-99af-4f2b-a075-305dc24f3e0a

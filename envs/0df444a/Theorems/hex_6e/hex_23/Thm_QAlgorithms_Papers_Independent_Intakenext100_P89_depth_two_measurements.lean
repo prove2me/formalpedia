@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_23.Thm_QAlgorithms_Papers_Independent_Intakenext100_P89_depth_two_measurements
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P89.depth_two_measurements
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T08:29:44.481998+00:00
 -- url     : https://prove2.me/theorems/6e236a41-71fd-4649-90e5-ced55c66ac84

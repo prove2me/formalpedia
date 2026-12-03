@@ -1,0 +1,256 @@
+-- Prove2me | Theorems.hex_1a.hex_59.Thm_OAI_LinearAlgebra_SpectralBooks_SpectralPlacementPrices_catZero_q683
+-- name    : OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.catZero_q683
+-- status  : Proved
+-- author  : @dbenbenn
+-- created : 2026-12-02T21:08:10.621159+00:00
+-- url     : https://prove2.me/theorems/1a59c177-7047-521e-9fd7-9d11162e1cab
+-- title:
+--   OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.catZero_q683: intermediate lemma from OpenAI, Finite Fourier transform complexity (result family 379)
+-- statement:
+--   An intermediate lemma of the split of OpenAI's proof of `OAI.LinearAlgebra.SpectralBooks.matrix_spectral_plane`, carved from OpenAI's openai/math development for this platform. The statement and its proof are OpenAI's (OpenAI, *Finite Fourier transform complexity (result family 379)*, OpenAI Math Release, November 2026, result family 379, [github.com/openai/math](https://github.com/openai/math), Apache License 2.0); in Lean it is the declaration `OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.catZero` of [lean/OAI/LinearAlgebra/SpectralBooks/Theorem.lean](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/SpectralBooks/Theorem.lean) at commit 3344da5, ported to Lean 4.33.1 and Mathlib 0df444a.
+--
+--   **The statement**, as published (namespace `OAI.LinearAlgebra.SpectralBooks`, with `open OAI.MatrixMultiplication`, `open HyperbolicObstruction`):
+--
+--   ```lean
+--   theorem SpectralPlacementPrices.catZero_q683 (P : SpectralPlacementPrices K X) (g : IsGeodesic X) :
+--       CATZero X
+--   ```
+--
+--   **Definitions.** The statement is written with `OAI.HyperbolicObstruction.IsGeodesic` (definitions bundle `OAIQ683EF000` of this split); `OAI.HyperbolicObstruction.CATZero` and `OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices` (the published bundle `Def_OAIQ556S000`).
+--
+--   **Used by.** The proofs of `OAI.LinearAlgebra.SpectralBooks.exists_jointly_convex_spectral_plane_q683`, `OAI.LinearAlgebra.SpectralBooks.hasProfileShortening_of_tree_q683` and `OAI.LinearAlgebra.SpectralBooks.rank_and_exponent_of_nonTreeWireMetric_q683` of this split import it.
+-- source:
+--   OpenAI, Finite Fourier transform complexity (result family 379), OpenAI Math Release, November 2026, https://github.com/openai/math (result family 379; paper: https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6; Apache License 2.0); Lean: https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/SpectralBooks/Theorem.lean (declaration OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.catZero)
+
+import Mathlib.Algebra.AffineMonoid.Basic
+import Mathlib.Algebra.Algebra.Rat
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
+import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.BigOperators.Ring.Nat
+import Mathlib.Algebra.EuclideanDomain.Basic
+import Mathlib.Algebra.EuclideanDomain.Field
+import Mathlib.Algebra.Field.ZMod
+import Mathlib.Algebra.Group.Basic
+import Mathlib.Algebra.Group.End
+import Mathlib.Algebra.GroupWithZero.Nat
+import Mathlib.Algebra.MvPolynomial.Basic
+import Mathlib.Algebra.MvPolynomial.Polynomial
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.Chebyshev
+import Mathlib.Algebra.Order.Monoid.Defs
+import Mathlib.Algebra.Order.Monoid.Unbundled.Pow
+import Mathlib.Algebra.Order.Ring.Nat
+import Mathlib.Algebra.Order.Ring.Rat
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Algebra.Polynomial.Laurent
+import Mathlib.Algebra.Polynomial.Roots
+import Mathlib.Algebra.Ring.Basic
+import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.AlgebraicTopology.SimplicialComplex.Basic
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
+import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
+import Mathlib.Analysis.CStarAlgebra.Hom
+import Mathlib.Analysis.Calculus.Deriv.Slope
+import Mathlib.Analysis.Calculus.FDeriv.Norm
+import Mathlib.Analysis.Calculus.LineDeriv.Basic
+import Mathlib.Analysis.Calculus.Rademacher
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.Analysis.Complex.Circle
+import Mathlib.Analysis.Complex.Trigonometric
+import Mathlib.Analysis.Convex.Caratheodory
+import Mathlib.Analysis.Convex.Combination
+import Mathlib.Analysis.Convex.Cone.Dual
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.Convex.GaugeRescale
+import Mathlib.Analysis.Convex.Intrinsic
+import Mathlib.Analysis.Convex.Mul
+import Mathlib.Analysis.Convex.PartitionOfUnity
+import Mathlib.Analysis.Convex.PathConnected
+import Mathlib.Analysis.Convex.Topology
+import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.InnerProductSpace.Dual
+import Mathlib.Analysis.InnerProductSpace.OfNorm
+import Mathlib.Analysis.InnerProductSpace.Positive
+import Mathlib.Analysis.InnerProductSpace.StarOrder
+import Mathlib.Analysis.LocallyConvex.Separation
+import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.Normed.Algebra.Spectrum
+import Mathlib.Analysis.Normed.Module.Basic
+import Mathlib.Analysis.Normed.Module.Convex
+import Mathlib.Analysis.Normed.Module.DoubleDual
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.Analysis.Seminorm
+import Mathlib.Analysis.SpecialFunctions.Exp
+import Mathlib.Analysis.SpecialFunctions.Log.Base
+import Mathlib.Analysis.SpecialFunctions.Log.Summable
+import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Analysis.SpecificLimits.Normed
+import Mathlib.Analysis.SumIntegralComparisons
+import Mathlib.Analysis.VonNeumannAlgebra.Basic
+import Mathlib.Combinatorics.Enumerative.DoubleCounting
+import Mathlib.Combinatorics.SimpleGraph.Acyclic
+import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+import Mathlib.Combinatorics.SimpleGraph.Metric
+import Mathlib.Combinatorics.SimpleGraph.Paths
+import Mathlib.Combinatorics.Young.YoungDiagram
+import Mathlib.Data.FinEnum
+import Mathlib.Data.Finset.Card
+import Mathlib.Data.Finset.Insert
+import Mathlib.Data.Finset.Max
+import Mathlib.Data.Finset.Piecewise
+import Mathlib.Data.Finset.Powerset
+import Mathlib.Data.Finset.Sort
+import Mathlib.Data.Finsupp.Pointwise
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Fintype.Card
+import Mathlib.Data.Fintype.CardEmbedding
+import Mathlib.Data.Fintype.EquivFin
+import Mathlib.Data.Fintype.Lattice
+import Mathlib.Data.Fintype.Option
+import Mathlib.Data.Fintype.Powerset
+import Mathlib.Data.Int.ConditionallyCompleteOrder
+import Mathlib.Data.Int.Interval
+import Mathlib.Data.Int.Star
+import Mathlib.Data.List.InsertIdx
+import Mathlib.Data.List.Nodup
+import Mathlib.Data.Matrix.Basic
+import Mathlib.Data.Nat.Cast.Order.Basic
+import Mathlib.Data.Nat.Choose.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Nat.Choose.Vandermonde
+import Mathlib.Data.Nat.Log
+import Mathlib.Data.Nat.Squarefree
+import Mathlib.Data.Rat.Star
+import Mathlib.Data.Real.Basic
+import Mathlib.Dynamics.FixedPoints.Basic
+import Mathlib.Geometry.Convex.Cone.Pointed
+import Mathlib.Geometry.Manifold.IsManifold.Basic
+import Mathlib.GroupTheory.EckmannHilton
+import Mathlib.GroupTheory.FreeGroup.Basic
+import Mathlib.GroupTheory.FreeGroup.Reduce
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
+import Mathlib.GroupTheory.Perm.Cycle.Concrete
+import Mathlib.GroupTheory.Perm.Support
+import Mathlib.GroupTheory.PresentedGroup
+import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.LinearAlgebra.Matrix.Block
+import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import Mathlib.LinearAlgebra.Matrix.Rank
+import Mathlib.LinearAlgebra.Pi
+import Mathlib.LinearAlgebra.TensorProduct.Basic
+import Mathlib.LinearAlgebra.TensorProduct.Matrix
+import Mathlib.Logic.Equiv.Fin.Rotate
+import Mathlib.Logic.Equiv.Sum
+import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+import Mathlib.MeasureTheory.Function.JacobianOneDim
+import Mathlib.MeasureTheory.Function.UniformIntegrable
+import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+import Mathlib.MeasureTheory.MeasurableSpace.Embedding
+import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+import Mathlib.MeasureTheory.Measure.FiniteMeasure
+import Mathlib.MeasureTheory.Measure.LevyConvergence
+import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+import Mathlib.Order.CompletePartialOrder
+import Mathlib.Order.ConditionallyCompleteLattice.Basic
+import Mathlib.Order.Filter.Finite
+import Mathlib.Order.Fin.Basic
+import Mathlib.Order.Lattice.Nat
+import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Probability.HasLaw
+import Mathlib.Probability.Kernel.CompProdEqIff
+import Mathlib.Probability.Kernel.Composition.AbsolutelyContinuous
+import Mathlib.Probability.Kernel.Composition.MeasureComp
+import Mathlib.Probability.Kernel.CondDistrib
+import Mathlib.Probability.Kernel.Defs
+import Mathlib.Probability.Kernel.RadonNikodym
+import Mathlib.Probability.Kernel.WithDensity
+import Mathlib.RingTheory.Etale.Weakly
+import Mathlib.RingTheory.Flat.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.PowerSeries.Trunc
+import Mathlib.RingTheory.PowerSeries.WellKnown
+import Mathlib.RingTheory.TotallySplit
+import Mathlib.Tactic
+import Mathlib.Tactic.Abel
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Linarith.Lemmas
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Ring.Basic
+import Mathlib.Topology.Algebra.LinearMapCompletion
+import Mathlib.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Topology.Algebra.Monoid
+import Mathlib.Topology.Algebra.Order.Field
+import Mathlib.Topology.Algebra.SeparationQuotient.Basic
+import Mathlib.Topology.Basic
+import Mathlib.Topology.Compactness.Compact
+import Mathlib.Topology.Defs.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Topology.Homotopy.Basic
+import Mathlib.Topology.Homotopy.Equiv
+import Mathlib.Topology.Homotopy.HSpaces
+import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Topology.Homotopy.Lifting
+import Mathlib.Topology.Homotopy.LocallyContractible
+import Mathlib.Topology.Homotopy.Path
+import Mathlib.Topology.Homotopy.Product
+import Mathlib.Topology.Instances.Real.Lemmas
+import Mathlib.Topology.MetricSpace.Isometry
+import Mathlib.Topology.Subpath
+import Mathlib.Topology.UnitInterval
+import Definitions.hex_3b.hex_58.Def_OAIQ556S000
+import Definitions.hex_34.hex_92.Def_OAIQ683EF000
+
+section
+
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+namespace OAI
+namespace LinearAlgebra
+namespace SpectralBooks
+
+open OAI.MatrixMultiplication
+
+open HyperbolicObstruction
+
+universe u
+variable {K : Type*} [Field K] {X : Type u} [MetricSpace X]
+
+theorem SpectralPlacementPrices.catZero_q683 (P : SpectralPlacementPrices K X) (g : IsGeodesic X) :
+    CATZero X := by
+  sorry
+
+end SpectralBooks
+end LinearAlgebra
+end OAI
+end

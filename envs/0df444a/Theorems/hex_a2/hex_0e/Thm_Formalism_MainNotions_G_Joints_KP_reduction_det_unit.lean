@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0e.Thm_Formalism_MainNotions_G_Joints_KP_reduction_det_unit
 -- name    : Formalism.MainNotions.G.Joints.KP.reduction_det_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T20:03:00.845124+00:00
 -- url     : https://prove2.me/theorems/a20e6d24-5159-58d4-a48b-7656cbf3d482

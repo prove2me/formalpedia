@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_97.Thm_GlobalTheory_HL_CoordInnerSnd_sub_prF
 -- name    : GlobalTheory.HL.CoordInnerSnd.sub_prF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T14:00:45.925885+00:00
 -- url     : https://prove2.me/theorems/2397a9da-1199-4ef4-b8ec-363890abe5b8

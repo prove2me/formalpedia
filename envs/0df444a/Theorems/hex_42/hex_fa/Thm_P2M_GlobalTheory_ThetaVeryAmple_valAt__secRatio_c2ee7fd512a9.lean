@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fa.Thm_P2M_GlobalTheory_ThetaVeryAmple_valAt__secRatio_c2ee7fd512a9
 -- name    : P2M_GlobalTheory_ThetaVeryAmple_valAt__secRatio_c2ee7fd512a9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:57:55.63476+00:00
 -- url     : https://prove2.me/theorems/42fadfe8-b31a-433d-819c-1cfa9a8bbece

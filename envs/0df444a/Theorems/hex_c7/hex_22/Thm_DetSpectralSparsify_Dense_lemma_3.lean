@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_22.Thm_DetSpectralSparsify_Dense_lemma_3
 -- name    : DetSpectralSparsify.Dense.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:59:12.816068+00:00
 -- url     : https://prove2.me/theorems/c7225224-0bcf-48f6-b634-f145cbb7ceb9

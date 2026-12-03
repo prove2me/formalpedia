@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b6.Thm_Formalism_L2_qchi_congr
 -- name    : Formalism.L2.qchi_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:38:10.118604+00:00
 -- url     : https://prove2.me/theorems/c8b6ff6a-0c23-4219-8d19-b6413efe338c

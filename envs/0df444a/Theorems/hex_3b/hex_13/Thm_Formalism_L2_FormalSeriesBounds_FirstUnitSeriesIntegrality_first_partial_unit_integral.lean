@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_13.Thm_Formalism_L2_FormalSeriesBounds_FirstUnitSeriesIntegrality_first_partial_unit_integral
 -- name    : Formalism.L2.FormalSeriesBounds.FirstUnitSeriesIntegrality.first_partial_unit_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:13:28.164967+00:00
 -- url     : https://prove2.me/theorems/3b1345cd-cd01-5a5e-aa6f-550b9d548857

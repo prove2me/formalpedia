@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0b.Thm_PI_QnHermHaar_hermitian_algebra_generation
 -- name    : PI.QnHermHaar.hermitian_algebra_generation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T06:00:57.468945+00:00
 -- url     : https://prove2.me/theorems/af0b160f-9dad-473e-8ab9-c9d3ebbeb144

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_19.Thm_GlobalTheory_Twist_nontrivial_stalk_twist_iff
 -- name    : GlobalTheory.Twist.nontrivial_stalk_twist_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T12:09:33.057263+00:00
 -- url     : https://prove2.me/theorems/8e19367e-b8bf-51b5-85b3-a10178f9da2e

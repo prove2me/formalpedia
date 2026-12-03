@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_dd.Thm_Formalism_L2_FormalSeriesBounds_CEqGen_sumAt_of
 -- name    : Formalism.L2.FormalSeriesBounds.CEqGen.sumAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:30:29.680394+00:00
 -- url     : https://prove2.me/theorems/65dd11dc-2612-5492-8774-0f9c0503a310

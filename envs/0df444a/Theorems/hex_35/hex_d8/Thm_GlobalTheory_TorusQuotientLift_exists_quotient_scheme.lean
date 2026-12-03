@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d8.Thm_GlobalTheory_TorusQuotientLift_exists_quotient_scheme
 -- name    : GlobalTheory.TorusQuotientLift.exists_quotient_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T16:14:03.737226+00:00
 -- url     : https://prove2.me/theorems/35d812cd-d28e-4add-9b13-0827040b9dda

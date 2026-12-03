@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1f.Thm_ReciprocityTheory_ChartRestriction_G_I2_FPw_paU_int
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.FPw.paU_int
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T16:55:37.16109+00:00
 -- url     : https://prove2.me/theorems/c01f9515-9588-4a70-b023-38f2f4aa1e76

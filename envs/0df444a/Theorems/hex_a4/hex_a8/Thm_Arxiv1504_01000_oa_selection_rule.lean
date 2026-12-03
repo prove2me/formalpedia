@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a8.Thm_Arxiv1504_01000_oa_selection_rule
 -- name    : Arxiv1504_01000.oa_selection_rule
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T18:40:39.731975+00:00
 -- url     : https://prove2.me/theorems/a4a87399-0673-42f1-859f-d4f9a8e86e40

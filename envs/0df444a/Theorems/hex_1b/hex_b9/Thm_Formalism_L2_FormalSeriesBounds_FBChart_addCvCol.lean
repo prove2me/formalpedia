@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b9.Thm_Formalism_L2_FormalSeriesBounds_FBChart_addCvCol
 -- name    : Formalism.L2.FormalSeriesBounds.FBChart.addCvCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:15:32.058675+00:00
 -- url     : https://prove2.me/theorems/1bb9f818-a4fb-4802-8c5c-ef920ba84991

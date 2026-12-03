@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7b.Thm_Formalism_IndefR_SchurOrthogonalityAlt_dRep_gvT
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.dRep_gvT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T12:18:42.473158+00:00
 -- url     : https://prove2.me/theorems/647b051d-12fe-56bc-8f3f-adfa4eaac862

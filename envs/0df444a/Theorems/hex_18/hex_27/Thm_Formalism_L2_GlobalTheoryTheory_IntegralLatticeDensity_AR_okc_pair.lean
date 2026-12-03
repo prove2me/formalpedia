@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_27.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_AR_okc_pair
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.AR.okc_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:13:26.309357+00:00
 -- url     : https://prove2.me/theorems/18275dd3-7115-4d5f-a1af-862916ec5aea

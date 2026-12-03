@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_da.Thm_GlobalTheory_UU_KerPair_val_mul_pt
 -- name    : GlobalTheory.UU.KerPair.val_mul_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T15:08:11.484377+00:00
 -- url     : https://prove2.me/theorems/cbda8278-9566-4cc8-a0eb-8101dadb5cb2

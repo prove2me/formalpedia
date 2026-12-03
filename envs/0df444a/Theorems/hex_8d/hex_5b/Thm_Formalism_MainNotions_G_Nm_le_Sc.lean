@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5b.Thm_Formalism_MainNotions_G_Nm_le_Sc
 -- name    : Formalism.MainNotions.G.Nm_le_Sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:24:15.961603+00:00
 -- url     : https://prove2.me/theorems/8d5b150f-2778-5c78-981a-36225ac70366

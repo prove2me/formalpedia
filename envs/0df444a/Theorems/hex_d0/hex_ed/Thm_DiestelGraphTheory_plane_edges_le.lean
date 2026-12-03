@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ed.Thm_DiestelGraphTheory_plane_edges_le
 -- name    : DiestelGraphTheory.plane_edges_le
--- status  : Open
+-- status  : Proved
 -- author  : @tiago duque marques
 -- created : 2026-11-18T11:36:33.550937+00:00
 -- url     : https://prove2.me/theorems/d0ed5227-699e-4980-a609-7f52f33e47a2

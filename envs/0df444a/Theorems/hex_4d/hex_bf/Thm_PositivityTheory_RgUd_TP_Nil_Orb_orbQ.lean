@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_bf.Thm_PositivityTheory_RgUd_TP_Nil_Orb_orbQ
 -- name    : PositivityTheory.RgUd.TP.Nil.Orb.orbQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:30:17.708364+00:00
 -- url     : https://prove2.me/theorems/4dbf2684-d649-5c9b-a58e-20821ddf4348

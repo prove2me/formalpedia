@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_9d.Thm_PI_UnitaryGroupMassFormula_AlgWtDualEx_match_inv
 -- name    : PI.UnitaryGroupMassFormula.AlgWtDualEx.match_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:36:56.98363+00:00
 -- url     : https://prove2.me/theorems/b49dc8ab-6708-47c8-804f-a597de28e4d2

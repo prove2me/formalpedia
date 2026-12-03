@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a6.Thm_GlobalTheory_TopSteps_CharBound_bound_gen
 -- name    : GlobalTheory.TopSteps.CharBound.bound_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:02:57.029644+00:00
 -- url     : https://prove2.me/theorems/e1a62750-933d-58ff-952e-fe8bb28cd31d

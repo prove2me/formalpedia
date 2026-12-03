@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_32.Thm_KUModComp_psi_degreeOf_le
 -- name    : KUModComp.psi_degreeOf_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:59:09.388665+00:00
 -- url     : https://prove2.me/theorems/f432b5af-4ff0-4cbf-addd-fb7e07871bf0

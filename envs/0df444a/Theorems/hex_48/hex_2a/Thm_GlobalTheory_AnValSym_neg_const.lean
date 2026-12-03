@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2a.Thm_GlobalTheory_AnValSym_neg_const
 -- name    : GlobalTheory.AnValSym.neg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T05:08:53.633022+00:00
 -- url     : https://prove2.me/theorems/482a0997-5258-4e5a-ae9b-825828e0e2d7

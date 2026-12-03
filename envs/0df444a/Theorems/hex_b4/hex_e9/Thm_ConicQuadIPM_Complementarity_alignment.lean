@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e9.Thm_ConicQuadIPM_Complementarity_alignment
 -- name    : ConicQuadIPM.Complementarity.alignment
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:12:57.3669+00:00
 -- url     : https://prove2.me/theorems/b4e9bf29-3e21-4cad-95ce-ccd5b4d66d2b

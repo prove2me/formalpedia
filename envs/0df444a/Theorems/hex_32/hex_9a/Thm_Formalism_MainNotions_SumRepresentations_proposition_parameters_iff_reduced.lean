@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9a.Thm_Formalism_MainNotions_SumRepresentations_proposition_parameters_iff_reduced
 -- name    : Formalism.MainNotions.SumRepresentations.proposition_parameters_iff_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:32:15.138593+00:00
 -- url     : https://prove2.me/theorems/329ac281-bad3-5701-971c-d3465c88da34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_33.Thm_GL2QFT_Circuits_fieldCharacterPair_uniform
 -- name    : GL2QFT.Circuits.fieldCharacterPair_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @marozols
 -- created : 2026-12-02T09:00:15.032353+00:00
 -- url     : https://prove2.me/theorems/45331004-b5ba-5b97-a59f-ba43d1a79063

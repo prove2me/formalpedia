@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_30.Thm_WaitFreeTasks_Characterization_original_colors
 -- name    : WaitFreeTasks.Characterization.original_colors
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:30:51.091256+00:00
 -- url     : https://prove2.me/theorems/4530eb72-dcca-4112-9fb3-4042f773128d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_15.Thm_GlobalTheory_GLm_Cell_sum_cell
 -- name    : GlobalTheory.GLm.Cell.sum_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:27:14.561669+00:00
 -- url     : https://prove2.me/theorems/4f157858-c39b-4568-a90b-a9c6ed8bd36f

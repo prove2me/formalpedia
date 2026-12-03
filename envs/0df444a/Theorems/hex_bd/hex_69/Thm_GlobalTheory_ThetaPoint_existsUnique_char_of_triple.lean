@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_69.Thm_GlobalTheory_ThetaPoint_existsUnique_char_of_triple
 -- name    : GlobalTheory.ThetaPoint.existsUnique_char_of_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:07:27.187072+00:00
 -- url     : https://prove2.me/theorems/bd69c7e1-7427-42e4-bf99-338e93c549ac

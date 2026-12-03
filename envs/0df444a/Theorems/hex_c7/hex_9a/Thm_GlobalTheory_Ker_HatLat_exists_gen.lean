@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_9a.Thm_GlobalTheory_Ker_HatLat_exists_gen
 -- name    : GlobalTheory.Ker.HatLat.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:04:55.44118+00:00
 -- url     : https://prove2.me/theorems/c79affb0-1988-519e-a9c2-683e95c5384a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_61.Thm_pair_corank_pos
 -- name    : pair_corank_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:12:54.122639+00:00
 -- url     : https://prove2.me/theorems/46611b49-a091-5a6a-8008-69791e44860c

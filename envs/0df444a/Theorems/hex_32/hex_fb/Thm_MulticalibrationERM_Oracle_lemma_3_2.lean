@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fb.Thm_MulticalibrationERM_Oracle_lemma_3_2
 -- name    : MulticalibrationERM.Oracle.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:50:45.120842+00:00
 -- url     : https://prove2.me/theorems/32fbb8a7-f72e-4d82-88bc-85d3b8e1c902

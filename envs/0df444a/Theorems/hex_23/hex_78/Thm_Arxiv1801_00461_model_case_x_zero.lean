@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_78.Thm_Arxiv1801_00461_model_case_x_zero
 -- name    : Arxiv1801_00461.model_case_x_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:16:08.34844+00:00
 -- url     : https://prove2.me/theorems/237850c2-d88f-40c8-bebb-0d59fb45e29b

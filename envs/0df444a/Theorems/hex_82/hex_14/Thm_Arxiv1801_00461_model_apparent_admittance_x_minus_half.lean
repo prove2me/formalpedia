@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_14.Thm_Arxiv1801_00461_model_apparent_admittance_x_minus_half
 -- name    : Arxiv1801_00461.model_apparent_admittance_x_minus_half
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:17:30.139059+00:00
 -- url     : https://prove2.me/theorems/82145a6a-6121-4bff-974d-03180db055f2

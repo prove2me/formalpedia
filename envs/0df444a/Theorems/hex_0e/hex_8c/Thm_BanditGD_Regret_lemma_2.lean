@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_8c.Thm_BanditGD_Regret_lemma_2
 -- name    : BanditGD.Regret.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T08:28:10.048508+00:00
 -- url     : https://prove2.me/theorems/0e8c6f30-8242-494c-a8c7-9d5f729a8e53

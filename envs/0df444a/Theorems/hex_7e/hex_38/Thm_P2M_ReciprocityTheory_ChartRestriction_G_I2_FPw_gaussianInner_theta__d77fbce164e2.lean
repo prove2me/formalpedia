@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_38.Thm_P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_theta__d77fbce164e2
 -- name    : P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_theta__d77fbce164e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:16:38.836481+00:00
 -- url     : https://prove2.me/theorems/7e38fa6b-4083-4d8a-ba23-8156e1db2723

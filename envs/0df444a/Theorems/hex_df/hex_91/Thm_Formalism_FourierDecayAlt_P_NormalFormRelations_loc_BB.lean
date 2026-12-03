@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_91.Thm_Formalism_FourierDecayAlt_P_NormalFormRelations_loc_BB
 -- name    : Formalism.FourierDecayAlt.P.NormalFormRelations.loc_BB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:54:22.805399+00:00
 -- url     : https://prove2.me/theorems/df91924b-5945-4cb9-892b-3b6446af3fad

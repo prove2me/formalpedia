@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_22.Thm_MitigateSupplyRisk_Improvement_corollary_2a
 -- name    : MitigateSupplyRisk.Improvement.corollary_2a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T03:15:54.008696+00:00
 -- url     : https://prove2.me/theorems/d52265af-4723-4719-818f-4f8c081258c4

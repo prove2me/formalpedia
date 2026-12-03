@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a8.Thm_GlobalTheory_CompanionTheory_Relay_exists_potential_charts_with_radii
 -- name    : GlobalTheory.CompanionTheory.Relay.exists_potential_charts_with_radii
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T16:58:22.323909+00:00
 -- url     : https://prove2.me/theorems/7ca8a594-ff5c-5b43-bb1d-e067cdb3d7ee

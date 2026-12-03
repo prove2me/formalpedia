@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_db.Thm_GroundTheory_LocalField_setIntegral_units_eq_sum
 -- name    : GroundTheory.LocalField.setIntegral_units_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T07:57:34.534731+00:00
 -- url     : https://prove2.me/theorems/22dbe98b-614d-4f26-84f0-0f91a8af9699

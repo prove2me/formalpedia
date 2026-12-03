@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5b.Thm_GlobalTheory_GLp_Model_isParVec_tame
 -- name    : GlobalTheory.GLp.Model.isParVec_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:06:59.322923+00:00
 -- url     : https://prove2.me/theorems/ec5b667e-615b-5573-b705-f8b97bab92d4

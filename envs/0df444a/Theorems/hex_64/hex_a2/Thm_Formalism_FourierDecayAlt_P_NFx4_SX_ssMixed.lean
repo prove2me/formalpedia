@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a2.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_ssMixed
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.ssMixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:48:17.776048+00:00
 -- url     : https://prove2.me/theorems/64a23c7f-342e-5933-915a-9587e7762ae9

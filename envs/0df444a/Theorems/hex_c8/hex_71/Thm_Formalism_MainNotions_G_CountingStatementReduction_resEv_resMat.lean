@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_71.Thm_Formalism_MainNotions_G_CountingStatementReduction_resEv_resMat
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.resEv_resMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:40:12.100136+00:00
 -- url     : https://prove2.me/theorems/c8715b92-152e-4b37-bd23-b601dcf935ba

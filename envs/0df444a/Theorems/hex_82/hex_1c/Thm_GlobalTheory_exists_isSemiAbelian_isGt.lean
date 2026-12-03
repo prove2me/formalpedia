@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_1c.Thm_GlobalTheory_exists_isSemiAbelian_isGt
 -- name    : GlobalTheory.exists_isSemiAbelian_isGt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T15:27:09.946877+00:00
 -- url     : https://prove2.me/theorems/821c89cb-6538-4e02-a24b-f222235bc666

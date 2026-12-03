@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7c.Thm_GlobalTheory_T_finite_homology_and_exact_cubeComplex_polyGrading
 -- name    : GlobalTheory.T.finite_homology_and_exact_cubeComplex_polyGrading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T00:10:29.800132+00:00
 -- url     : https://prove2.me/theorems/6a7c3856-cbeb-4f50-bf8f-1794532ae41a

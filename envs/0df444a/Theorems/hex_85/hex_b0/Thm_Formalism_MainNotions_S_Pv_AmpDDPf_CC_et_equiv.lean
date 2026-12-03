@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b0.Thm_Formalism_MainNotions_S_Pv_AmpDDPf_CC_et_equiv
 -- name    : Formalism.MainNotions.S.Pv.AmpDDPf.CC.et_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:24:37.211322+00:00
 -- url     : https://prove2.me/theorems/85b00b7d-8216-53b6-b32e-f421aca1055b

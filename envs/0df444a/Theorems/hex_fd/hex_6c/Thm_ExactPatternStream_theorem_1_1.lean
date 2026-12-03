@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6c.Thm_ExactPatternStream_theorem_1_1
 -- name    : ExactPatternStream.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T11:04:49.143227+00:00
 -- url     : https://prove2.me/theorems/fd6cc476-aeb6-4bf2-89a6-92adc96f6f6d

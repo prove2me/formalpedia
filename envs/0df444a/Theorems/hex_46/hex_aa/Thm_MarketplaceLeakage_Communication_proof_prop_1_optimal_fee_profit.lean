@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_aa.Thm_MarketplaceLeakage_Communication_proof_prop_1_optimal_fee_profit
 -- name    : MarketplaceLeakage.Communication.proof_prop_1_optimal_fee_profit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:06:51.922238+00:00
 -- url     : https://prove2.me/theorems/46aa8564-e73b-4571-aa01-db4171092478

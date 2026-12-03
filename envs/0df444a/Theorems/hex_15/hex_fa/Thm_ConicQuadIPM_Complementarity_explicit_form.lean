@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_fa.Thm_ConicQuadIPM_Complementarity_explicit_form
 -- name    : ConicQuadIPM.Complementarity.explicit_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T02:12:33.247678+00:00
 -- url     : https://prove2.me/theorems/15faef61-cc7e-4437-a804-61d8c06ec22d

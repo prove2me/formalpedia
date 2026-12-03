@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_1f.Thm_GlobalTheory_CompanionTheory_HeckeBasis_heckeBasis
 -- name    : GlobalTheory.CompanionTheory.HeckeBasis.heckeBasis
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T09:52:22.82423+00:00
 -- url     : https://prove2.me/theorems/951f8834-c406-4f71-9afb-ea0b7d9f03d7

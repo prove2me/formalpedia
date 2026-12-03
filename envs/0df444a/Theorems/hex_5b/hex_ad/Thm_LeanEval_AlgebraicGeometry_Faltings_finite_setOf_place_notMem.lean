@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ad.Thm_LeanEval_AlgebraicGeometry_Faltings_finite_setOf_place_notMem
 -- name    : LeanEval.AlgebraicGeometry.Faltings.finite_setOf_place_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T01:24:14.804037+00:00
 -- url     : https://prove2.me/theorems/5bad30dc-7d88-4bd8-8d61-70ec6d088bd6

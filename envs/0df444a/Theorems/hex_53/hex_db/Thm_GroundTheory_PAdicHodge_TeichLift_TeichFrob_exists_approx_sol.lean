@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_db.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_exists_approx_sol
 -- name    : GroundTheory.PAdicHodge.TeichLift.TeichFrob.exists_approx_sol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T13:47:52.473035+00:00
 -- url     : https://prove2.me/theorems/53db1b94-c92b-427f-9549-7b02cd2977a6

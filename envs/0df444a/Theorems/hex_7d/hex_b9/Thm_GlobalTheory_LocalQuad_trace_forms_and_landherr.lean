@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b9.Thm_GlobalTheory_LocalQuad_trace_forms_and_landherr
 -- name    : GlobalTheory.LocalQuad.trace_forms_and_landherr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:14:28.640187+00:00
 -- url     : https://prove2.me/theorems/7db94c75-f6c0-44ab-8482-377d4b651126

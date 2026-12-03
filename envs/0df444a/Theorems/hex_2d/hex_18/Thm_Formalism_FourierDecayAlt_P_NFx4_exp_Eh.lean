@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_18.Thm_Formalism_FourierDecayAlt_P_NFx4_exp_Eh
 -- name    : Formalism.FourierDecayAlt.P.NFx4.exp_Eh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:50:19.986536+00:00
 -- url     : https://prove2.me/theorems/2d18ffc8-7f19-43ed-a1e1-890a7f8d21f7

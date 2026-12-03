@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_dc.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RootSum_PP_mono
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RootSum.PP_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:15:03.641154+00:00
 -- url     : https://prove2.me/theorems/3bdc4ee2-4fb5-55fe-b739-7c2aade9f24b

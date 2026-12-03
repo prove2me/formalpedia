@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2a.Thm_GroundTheory_LocalField_fixingSubgroupHomeomorph_apply
 -- name    : GroundTheory.LocalField.fixingSubgroupHomeomorph_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:34:38.638277+00:00
 -- url     : https://prove2.me/theorems/202aaa45-061f-54c1-95e7-28f3dd97ab2a

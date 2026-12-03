@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_8f.hex_d9.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PFibreNormDehomRoots
+-- name    : GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PFibreNormDehomRoots
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-03T00:45:03.814022+00:00
+-- url     : https://prove2.me/theorems/8fd90f08-1c15-583e-b2be-bff1f5a753da
+-- title:
+--   PFibre Norm Dehom Roots
+-- statement:
+--   Definitions and structural lemmas for PFibre Norm Dehom Roots, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HilbertSamuel/PFibreNormDehomRoots.lean
+
+import Mathlib
+import Definitions.hex_2b.hex_6c.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PFibreNormDehomRoots
+import Definitions.hex_2d.hex_99.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PCharpolyRootLift
+import Definitions.hex_6b.hex_d4.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PFibreNormPullbackX
+import Definitions.hex_de.hex_ab.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPullRatiosAlgebraic
+import Definitions.hex_d3.hex_b1.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPullConeNull
+import Definitions.hex_7a.hex_e9.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPullConeDegree
+import Definitions.hex_a4.hex_a3.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPullGradedAlgebraic
+import Definitions.hex_aa.hex_77.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPullFormsGeneric
+import Definitions.hex_fa.hex_b3.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPullSectionIntegral
+import Definitions.hex_bd.hex_58.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PFibreNormDehomCharpoly
+import Definitions.hex_ba.hex_4e.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PDehomCharpolyForms
+import Definitions.hex_fa.hex_c3.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PFibreNormDehomIntegral
+import Definitions.hex_eb.hex_f0.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PFibreNormBadPrimesFinite
+import Definitions.hex_c9.hex_ea.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PFibreNormGoodPrimeIntegral
+import Definitions.hex_e8.hex_79.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PFibreNormPrimeBound
+import Definitions.hex_fc.hex_ee.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPullConeDegreeInt
+import Definitions.hex_66.hex_a0.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PPullSectionIntegralInt
+import Definitions.hex_3a.hex_48.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PDehomNormPIntegral
+import Definitions.hex_eb.hex_ab.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PChartPrimePowerInverse
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+namespace GroundTheory.Heights₂.Heights.HilbertSamuel
+end GroundTheory.Heights₂.Heights.HilbertSamuel
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_3a.Thm_GlobalTheory_CompanionTheory_Ar_PB_SqFirst_firstHalf
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.SqFirst.firstHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T10:27:49.005453+00:00
 -- url     : https://prove2.me/theorems/cc3a6e4e-22ea-5d1c-8692-9c796721bcc8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c7.Thm_GlobalTheory_SW_Lev_dat_lin
 -- name    : GlobalTheory.SW.Lev.dat_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:24:18.028886+00:00
 -- url     : https://prove2.me/theorems/75c74bd5-664a-5d6e-bc35-0917c0a89c00

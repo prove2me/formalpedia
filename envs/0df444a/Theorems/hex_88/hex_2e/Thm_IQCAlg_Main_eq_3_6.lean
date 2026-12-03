@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2e.Thm_IQCAlg_Main_eq_3_6
 -- name    : IQCAlg.Main.eq_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:23:43.164145+00:00
 -- url     : https://prove2.me/theorems/882ecb96-0d5d-44a0-a4bc-ca64e76955d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_35.Thm_GroundTheory_LocalField_mem_unitFiltration_of_mem_range_normUnits
 -- name    : GroundTheory.LocalField.mem_unitFiltration_of_mem_range_normUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T13:56:09.267047+00:00
 -- url     : https://prove2.me/theorems/1d3513c6-c1dc-53e6-b360-7162813c9ed7

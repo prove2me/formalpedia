@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_21.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_ExcessPositive_full_adf577c5bd39
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_ExcessPositive_full_adf577c5bd39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:39:08.917927+00:00
 -- url     : https://prove2.me/theorems/7b211560-10a2-5ca4-b660-4820d491d6b6

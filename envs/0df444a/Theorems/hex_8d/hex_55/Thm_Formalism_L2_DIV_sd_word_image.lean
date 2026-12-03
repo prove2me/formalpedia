@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_55.Thm_Formalism_L2_DIV_sd_word_image
 -- name    : Formalism.L2.DIV.sd_word_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:13:11.148596+00:00
 -- url     : https://prove2.me/theorems/8d55c466-2e4a-5205-a6cf-bd05def33e91

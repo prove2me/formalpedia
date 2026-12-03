@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_81.Thm_GlobalTheory_T_cuspForm_halfSup_at_orthonormalFrame_firstMin
 -- name    : GlobalTheory.T.cuspForm_halfSup_at_orthonormalFrame_firstMin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:28:52.748588+00:00
 -- url     : https://prove2.me/theorems/06813dab-0370-5814-9e79-4816db2ccd66

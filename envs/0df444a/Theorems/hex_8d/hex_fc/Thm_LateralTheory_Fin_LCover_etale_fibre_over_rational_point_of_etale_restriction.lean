@@ -1,0 +1,56 @@
+-- Prove2me | Theorems.hex_8d.hex_fc.Thm_LateralTheory_Fin_LCover_etale_fibre_over_rational_point_of_etale_restriction
+-- name    : LateralTheory.Fin.LCover.etale_fibre_over_rational_point_of_etale_restriction
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-03T01:14:24.604087+00:00
+-- url     : https://prove2.me/theorems/8dfc4f00-15cc-54ed-9370-7cc49f2a37b8
+-- title:
+--   LCover: etale fibre over rational point of etale restriction
+-- statement:
+--   The LCover construction uses the etale fibre over rational point of etale restriction property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/EtaleTrace/FinLCover.lean#L84-L85
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/EtaleCohomology/EtaleTrace/FinLCover.lean#L84-L85
+
+import Definitions.hex_9c.hex_de.Def_Development_EtaleCohomology_EtaleTrace_PNIntegralPf
+import Definitions.hex_01.hex_57.Def_Development_EtaleCohomology_EtaleTrace_PNBasicPf
+import Definitions.hex_62.hex_ca.Def_Development_EtaleCohomology_EtaleTrace_GenAwayEvalPf
+import Definitions.hex_31.hex_79.Def_Development_EtaleCohomology_EtaleTrace_GenOfAwayPf
+import Definitions.hex_05.hex_2d.Def_Development_EtaleCohomology_EtaleTrace_GenInPf
+import Definitions.hex_10.hex_01.Def_Development_EtaleCohomology_EtaleTrace_ChartOverKPf
+import Definitions.hex_71.hex_b1.Def_Development_EtaleCohomology_KummerExtensions_EtaleProjectiveChartGenericValuationIdentity
+import Definitions.hex_de.hex_0d.Def_Development_EtaleCohomology_EtaleTrace_ChartGenOnPf
+import Definitions.hex_77.hex_cb.Def_Development_EtaleCohomology_EtaleTrace_GenOutChartPfGen
+import Definitions.hex_93.hex_0c.Def_Development_EtaleCohomology_EtaleTrace_GenOnAgreePf
+import Definitions.hex_9f.hex_bd.Def_Development_EtaleCohomology_EtaleTrace_GenOutGluePf
+import Definitions.hex_19.hex_06.Def_Development_EtaleCohomology_EtaleTrace_GenOutPf
+import Definitions.hex_62.hex_2f.Def_Development_EtaleCohomology_EtaleTrace_GenUseBackPf
+import Definitions.hex_c8.hex_0d.Def_Development_EtaleCohomology_EtaleTrace_GenUsePf
+import Definitions.hex_40.hex_f4.Def_Development_EtaleCohomology_EtaleTrace_JetSpanPf
+import Definitions.hex_d7.hex_af.Def_Development_EtaleCohomology_EtaleTrace_TrdegLePf
+import Definitions.hex_d6.hex_f3.Def_Development_EtaleCohomology_EtaleTrace_HomRelPf
+import Definitions.hex_8a.hex_1f.Def_Development_EtaleCohomology_EtaleTrace_StepPf
+import Definitions.hex_7c.hex_c8.Def_Development_EtaleCohomology_EtaleTrace_ProjectPf
+import Definitions.hex_e4.hex_2d.Def_Development_EtaleCohomology_EtaleTrace_JetIndepPf
+import Definitions.hex_23.hex_37.Def_Development_EtaleCohomology_EtaleTrace_JetUnramPf
+import Definitions.hex_0b.hex_da.Def_Development_EtaleCohomology_EtaleTrace_FieldDimPf
+import Definitions.hex_04.hex_62.Def_Development_EtaleCohomology_EtaleTrace_FinSurjPfAll
+import Definitions.hex_91.hex_9f.Def_Development_EtaleCohomology_EtaleTrace_GenEtaleAtBotPf
+import Definitions.hex_37.hex_5e.Def_Development_EtaleCohomology_EtaleTrace_GenEtalePfData
+import Definitions.hex_4c.hex_85.Def_Development_EtaleCohomology_EtaleTrace_RatPtInPf
+import Definitions.hex_63.hex_40.Def_Development_EtaleCohomology_EtaleTrace_FibreOfEtalePf
+import Definitions.hex_4e.hex_8e.Def_Development_EtaleCohomology_EtaleTrace_FibrePf
+import Definitions.hex_94.hex_e0.Def_Development_EtaleCohomology_EtaleTrace_LCoverCut
+import Definitions.hex_32.hex_3b.Def_Development_EtaleCohomology_EtaleTrace_FinLCover
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.Fin LateralTheory.Fin.LCover
+
+theorem LateralTheory.Fin.LCover.etale_fibre_over_rational_point_of_etale_restriction : LateralTheory.EtaleTrace.Cov.FibreOfEtale := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ff.Thm_KarimiPL_Rel_rsi_of_qg_convex
 -- name    : KarimiPL.Rel.rsi_of_qg_convex
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T01:44:33.751601+00:00
 -- url     : https://prove2.me/theorems/5aff49f4-74f4-497c-9214-1ea0cf8dd611

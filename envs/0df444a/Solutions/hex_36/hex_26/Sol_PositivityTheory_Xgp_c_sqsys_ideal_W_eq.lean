@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for PositivityTheory.Xgp.c_sqsys.ideal_W_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T03:54:12.085154+00:00
+-- url     : https://prove2.me/submissions/55c5c19c-45cf-41bd-9710-c8ca65c09e5a
+
+import Mathlib
+import Definitions.hex_50.hex_2a.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_LogPeriodStatement
+import Definitions.hex_55.hex_11.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticFifth
+import Definitions.hex_52.hex_36.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticFirst
+import Definitions.hex_54.hex_c6.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverFramesAtPointStatement
+import Definitions.hex_6c.hex_d7.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticEighthStatement
+import Definitions.hex_ad.hex_3b.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticSecondStatement
+import Definitions.hex_e5.hex_0d.Def_Development_WeilBound_CoreStatements_PluriharmonicCharts_PullDegSome
+import Definitions.hex_1e.hex_55.Def_Development_WeilBound_CoreStatements_PluriharmonicCharts_LocalAnalyticSectionCoords
+import Theorems.hex_5b.hex_7d.Thm_PositivityTheory_Xgp_c_sqsys_ideal_W_le
+import Theorems.hex_de.hex_c4.Thm_GlobalTheory_CompanionTheory_Ar_PB_VertClose_symm
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial MeasureTheory Filter Topology Matrix ReciprocityTheory.AnForm ReciprocityTheory.AnForm.M ReciprocityTheory.AnForm.P ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.AI.I1 ReciprocityTheory.ChartRestriction.G.AI.I2 ReciprocityTheory.ChartRestriction.G.AI.I4 GlobalTheory.CompanionTheory.Ar.PB GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.LowerBoundFree
+open scoped ComplexOrder Classical
+open GlobalTheory.CompanionTheory.Ar.PB.WSq GlobalTheory.CompanionTheory.Ar.PB.CovMap PositivityTheory.Xgp.c_algsq
+noncomputable section
+open PositivityTheory PositivityTheory.Xgp PositivityTheory.Xgp.c_sqsys
+variable {K : Type} [Fintype K] {ι : K → Type} [∀ k, Fintype (ι k)] {Φ : Type} [Field Φ] {y : (Σ k, ι k) → Φ}
+  {Ψ : Type} [Fintype Ψ] [DecidableEq Ψ] {N j : ℕ}
+variable {M : FlagModel y Ψ N j} {τ : Ψ} {a b : Fin N} {k₀ : K} {ca cb : Fin N} {d : ℕ}
+namespace PositivityTheory.Xgp.c_sqsys
+theorem _root_.solution {Φ₂ : Type} [Field Φ₂] {y₂ : (Σ k, ι k) → Φ₂} {M₂ : FlagModel y₂ Ψ N j}
+    (S : Sw M τ a b k₀ ca cb) (S₂ : Sw M₂ τ a b k₀ ca cb) (hy : IsArithVar (mCoordIdeal y) (d + 2))
+    (e : mCoordIdeal y₂ = mCoordIdeal y) :
+    mCoordIdeal (M₂.wCo (τ, a) k₀ ca cb RatFunc.X) = mCoordIdeal (M.wCo (τ, a) k₀ ca cb RatFunc.X) :=
+  le_antisymm (ideal_W_le S S₂ hy e) (ideal_W_le S₂ S (e ▸ hy) e.symm)
+end PositivityTheory.Xgp.c_sqsys

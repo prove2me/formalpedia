@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b9.Thm_GroundTheory_PAdicHodge_Laurent_exists_unit_approx
 -- name    : GroundTheory.PAdicHodge.Laurent.exists_unit_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T13:41:36.396377+00:00
 -- url     : https://prove2.me/theorems/c7b95835-2333-593f-a0da-c7cd7034365e

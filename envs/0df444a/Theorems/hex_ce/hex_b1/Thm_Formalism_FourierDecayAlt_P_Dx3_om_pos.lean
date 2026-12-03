@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b1.Thm_Formalism_FourierDecayAlt_P_Dx3_om_pos
 -- name    : Formalism.FourierDecayAlt.P.Dx3.om_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T09:35:40.503767+00:00
 -- url     : https://prove2.me/theorems/ceb18efc-5163-4d35-adcb-685de79f83c4

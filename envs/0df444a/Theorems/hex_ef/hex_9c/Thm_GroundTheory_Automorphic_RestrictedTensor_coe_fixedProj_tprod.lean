@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_9c.Thm_GroundTheory_Automorphic_RestrictedTensor_coe_fixedProj_tprod
 -- name    : GroundTheory.Automorphic.RestrictedTensor.coe_fixedProj_tprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T00:17:45.956164+00:00
 -- url     : https://prove2.me/theorems/ef9cbc45-8e01-4cfe-91d9-508e8be6bdad

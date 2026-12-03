@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_80.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_BL_herm_expand
 -- name    : ReciprocityTheory.ChartRestriction.DS.Xi.BL.herm_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T09:48:01.82742+00:00
 -- url     : https://prove2.me/theorems/39806ddd-f9f3-4b87-9780-dcd4d734dda9

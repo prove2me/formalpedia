@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_15.Thm_GlobalTheory_BlochKatoIntegralScalars_mem_bkAt_of_mem_bk
 -- name    : GlobalTheory.BlochKatoIntegralScalars.mem_bkAt_of_mem_bk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:59:32.761584+00:00
 -- url     : https://prove2.me/theorems/54159c54-c92e-5e3b-8f9e-d733b6d34160

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_17.Thm_GlobalTheory_Amp_DegConv_side
 -- name    : GlobalTheory.Amp.DegConv.side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:08:58.414228+00:00
 -- url     : https://prove2.me/theorems/821711f5-3db1-5f22-ba03-a02324addb03

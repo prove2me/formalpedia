@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4c.Thm_GlobalTheory_T_ptsIntegral_eq_sum_ballDens_integrals
 -- name    : GlobalTheory.T.ptsIntegral_eq_sum_ballDens_integrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:27:39.580162+00:00
 -- url     : https://prove2.me/theorems/6f4cad6b-df64-5e83-b474-d91d57e607dc

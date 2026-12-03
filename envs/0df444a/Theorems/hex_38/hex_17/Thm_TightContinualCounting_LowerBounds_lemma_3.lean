@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_17.Thm_TightContinualCounting_LowerBounds_lemma_3
 -- name    : TightContinualCounting.LowerBounds.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:04:16.162573+00:00
 -- url     : https://prove2.me/theorems/38174711-97d3-47e7-9913-0c42f152e793

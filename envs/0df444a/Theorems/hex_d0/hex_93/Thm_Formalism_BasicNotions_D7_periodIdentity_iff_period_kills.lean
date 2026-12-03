@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_93.Thm_Formalism_BasicNotions_D7_periodIdentity_iff_period_kills
 -- name    : Formalism.BasicNotions.D7.periodIdentity_iff_period_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:18:46.565865+00:00
 -- url     : https://prove2.me/theorems/d09389d6-b5cb-57e2-89c0-550408d71ffa

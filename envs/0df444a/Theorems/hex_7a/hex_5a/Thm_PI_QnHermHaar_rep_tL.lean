@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5a.Thm_PI_QnHermHaar_rep_tL
 -- name    : PI.QnHermHaar.rep_tL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:39:34.25697+00:00
 -- url     : https://prove2.me/theorems/7a5a841a-2a3c-47fd-a88b-c32b83365177

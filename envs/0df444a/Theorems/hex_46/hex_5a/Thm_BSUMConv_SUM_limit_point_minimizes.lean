@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_5a.Thm_BSUMConv_SUM_limit_point_minimizes
 -- name    : BSUMConv.SUM.limit_point_minimizes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T23:14:33.069913+00:00
 -- url     : https://prove2.me/theorems/465acca6-1ebe-4f57-abda-bb80c6d083f7

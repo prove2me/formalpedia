@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9e.Thm_DROReview_PhiDiv_variation_sq_le_hellinger
 -- name    : DROReview.PhiDiv.variation_sq_le_hellinger
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T21:17:01.464814+00:00
 -- url     : https://prove2.me/theorems/c59e3a98-8973-4daf-b232-ce309e49831c

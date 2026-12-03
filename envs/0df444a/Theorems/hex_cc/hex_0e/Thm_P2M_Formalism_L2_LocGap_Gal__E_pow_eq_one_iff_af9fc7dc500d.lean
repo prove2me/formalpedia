@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0e.Thm_P2M_Formalism_L2_LocGap_Gal__E_pow_eq_one_iff_af9fc7dc500d
 -- name    : P2M_Formalism_L2_LocGap_Gal__E_pow_eq_one_iff_af9fc7dc500d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T23:16:25.083137+00:00
 -- url     : https://prove2.me/theorems/cc0e638e-0884-5346-a6f8-141088813c8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8b.Thm_CatalanHashing_Dynamic_lemma_A_1
 -- name    : CatalanHashing.Dynamic.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:06:11.450314+00:00
 -- url     : https://prove2.me/theorems/9c8b0539-1c02-437c-9447-7793dcccf7c2

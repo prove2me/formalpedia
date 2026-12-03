@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c4.Thm_P2M_LevelTowerAlt_Comparison__holoMap_proj_8041ddb5841f
 -- name    : P2M_LevelTowerAlt_Comparison__holoMap_proj_8041ddb5841f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:35:39.318135+00:00
 -- url     : https://prove2.me/theorems/18c4870c-651f-57e2-93df-46c96c636030

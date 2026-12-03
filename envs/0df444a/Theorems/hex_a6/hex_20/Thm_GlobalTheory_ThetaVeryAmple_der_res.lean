@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_20.Thm_GlobalTheory_ThetaVeryAmple_der_res
 -- name    : GlobalTheory.ThetaVeryAmple.der_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:58:30.835058+00:00
 -- url     : https://prove2.me/theorems/a620cf3d-9064-5e71-a83d-585e137515b2

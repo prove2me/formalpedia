@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_57.Thm_Arxiv1801_00461_apparent_parameters_hilbert_pair
 -- name    : Arxiv1801_00461.apparent_parameters_hilbert_pair
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:13:12.246801+00:00
 -- url     : https://prove2.me/theorems/4f575280-a768-41a2-8aa4-b535e21c92e9

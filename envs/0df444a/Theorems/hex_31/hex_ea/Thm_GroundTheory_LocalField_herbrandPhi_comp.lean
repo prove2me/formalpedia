@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ea.Thm_GroundTheory_LocalField_herbrandPhi_comp
 -- name    : GroundTheory.LocalField.herbrandPhi_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T08:51:19.202425+00:00
 -- url     : https://prove2.me/theorems/31ea504f-5bc5-5b7b-8a40-8ad79d761055

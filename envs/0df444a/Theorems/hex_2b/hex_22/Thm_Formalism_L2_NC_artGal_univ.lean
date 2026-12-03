@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_22.Thm_Formalism_L2_NC_artGal_univ
 -- name    : Formalism.L2.NC.artGal_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T00:50:06.323097+00:00
 -- url     : https://prove2.me/theorems/2b22c2eb-70ed-58fc-a115-422224c83741

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_0b.Thm_Formalism_L2_G_Model_edgeLat_of
 -- name    : Formalism.L2.G.Model.edgeLat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T09:49:42.671507+00:00
 -- url     : https://prove2.me/theorems/200bfcea-a94a-4a60-9387-01ef99393b58

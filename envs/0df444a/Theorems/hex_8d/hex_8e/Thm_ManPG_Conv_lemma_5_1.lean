@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8e.Thm_ManPG_Conv_lemma_5_1
 -- name    : ManPG.Conv.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T19:04:38.896628+00:00
 -- url     : https://prove2.me/theorems/8d8e1b94-87eb-47a8-a4ff-e94c47a85017

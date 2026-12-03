@@ -37748,7 +37748,7 @@
 {"parent": "GMFGLearn.lemma_6", "child": "GMFGLearn_Smoothing", "via": ["statement"]}
 {"parent": "GMFGLearn.lemma_7", "child": "GMFGLearn_Smoothing", "via": ["statement"]}
 {"parent": "GMFGLearn.theorem_1", "child": "GMFGLearn_GMFG", "via": ["statement"]}
-{"parent": "GMFGLearn.theorem_1_ne_iff_fixed", "child": "GMFGLearn_GMFG", "via": ["statement"]}
+{"parent": "GMFGLearn.theorem_1_ne_iff_fixed", "child": "GMFGLearn_GMFG", "via": ["solution", "statement"]}
 {"parent": "GMFGLearn.theorem_2", "child": "GMFGLearn_GMFV", "via": ["statement"]}
 {"parent": "GMFGLearn_FiniteLayer", "child": "GMFGLearn_FiniteMDP", "via": ["statement"]}
 {"parent": "GMFGLearn_FiniteLayer", "child": "GMFGLearn_GMFG", "via": ["statement"]}
@@ -38073,8 +38073,8 @@
 {"parent": "GOSNIZK.CircuitZK.trapdoor_opened_wires", "child": "GOSNIZK_CircuitZK_Circuit", "via": ["statement"]}
 {"parent": "GOSNIZK.CircuitZK.trapdoor_opened_wires", "child": "GOSNIZK_CircuitZK_Scheme", "via": ["statement"]}
 {"parent": "GOSNIZK.CircuitZK.wi_two_openings", "child": "GOSNIZK_CircuitZK_Scheme", "via": ["statement"]}
-{"parent": "GOSNIZK.DLINCommit.com_homomorphic", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
-{"parent": "GOSNIZK.DLINCommit.completeness", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
+{"parent": "GOSNIZK.DLINCommit.com_homomorphic", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
+{"parent": "GOSNIZK.DLINCommit.completeness", "child": "GOSNIZK_DLINCommit_Properties", "via": ["solution", "statement"]}
 {"parent": "GOSNIZK.DLINCommit.extraction_display", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
 {"parent": "GOSNIZK.DLINCommit.six_equations", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
 {"parent": "GOSNIZK.DLINCommit.soundness_step", "child": "GOSNIZK_DLINCommit_Properties", "via": ["statement"]}
@@ -43442,7 +43442,7 @@
 {"parent": "GaussToomCook.eq_88", "child": "GaussToomCook_lattice", "via": ["statement"]}
 {"parent": "GaussToomCook.eq_91", "child": "GaussToomCook_IsSmithNF", "via": ["statement"]}
 {"parent": "GaussToomCook.lemma_9_6", "child": "GaussToomCook_IsSmithNF", "via": ["statement"]}
-{"parent": "GaussToomCook.proposition_9_1_det", "child": "GaussToomCook_Nr", "via": ["statement"]}
+{"parent": "GaussToomCook.proposition_9_1_det", "child": "GaussToomCook_Nr", "via": ["solution", "statement"]}
 {"parent": "GaussToomCook.proposition_9_4", "child": "GaussToomCook_IsEvalPoints", "via": ["statement"]}
 {"parent": "GaussToomCook.proposition_9_4", "child": "GaussToomCook_IsInterpolation", "via": ["statement"]}
 {"parent": "GaussToomCook.proposition_9_4", "child": "GaussToomCook_IsSmithNF", "via": ["statement"]}
@@ -45031,7 +45031,7 @@
 {"parent": "GenCoupling.Ergodic.theorem_2_6", "child": "TotalVariationDist", "via": ["statement"]}
 {"parent": "GenCoupling_Ergodic_Setting", "child": "TotalVariationDist", "via": ["statement"]}
 {"parent": "GenEllipPot.Potential.lemma_2_1", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
-{"parent": "GenEllipPot.Potential.lemma_2_2_concave", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
+{"parent": "GenEllipPot.Potential.lemma_2_2_concave", "child": "GenEllipPot_Potential_Model", "via": ["solution", "statement"]}
 {"parent": "GenEllipPot.Potential.lemma_2_2_potential", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
 {"parent": "GenEllipPot.Potential.quadratic_bound", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
 {"parent": "GenEllipPot.Potential.theorem_2_1", "child": "GenEllipPot_Potential_Model", "via": ["statement"]}
@@ -45641,7 +45641,7 @@
 {"parent": "GenTuranHard.corollary_3_3", "child": "GenTuranHard_exT", "via": ["statement"]}
 {"parent": "GenTuranHard.eq_4_5", "child": "GenTuranHard_A0", "via": ["solution", "statement"]}
 {"parent": "GenTuranHard.eq_4_5", "child": "GenTuranHard_Zgraph", "via": ["solution", "statement"]}
-{"parent": "GenTuranHard.ineq_4_11", "child": "GenTuranHard_FinGraph", "via": ["statement"]}
+{"parent": "GenTuranHard.ineq_4_11", "child": "GenTuranHard_FinGraph", "via": ["solution", "statement"]}
 {"parent": "GenTuranHard.ineq_4_12_4_13", "child": "GenTuranHard_A0", "via": ["statement"]}
 {"parent": "GenTuranHard.ineq_4_12_4_13", "child": "GenTuranHard_Zgraph", "via": ["statement"]}
 {"parent": "GenTuranHard.ineq_4_12_4_13", "child": "GenTuranHard_cutR", "via": ["statement"]}
@@ -64893,8 +64893,8 @@
 {"parent": "GeneralizedComplex.plusIEigenspace_properties", "child": "GeneralizedComplex_Basic", "via": ["solution", "statement"]}
 {"parent": "GeneralizedComplex.realIndex_eq_zero_iff", "child": "GeneralizedComplex_Basic", "via": ["solution", "statement"]}
 {"parent": "GeneralizedComplex.symplecticGen_spec", "child": "GeneralizedComplex_Basic", "via": ["solution", "statement"]}
-{"parent": "GeneralizedSortingFourCycles.Sorting.claim_1", "child": "GeneralizedSortingFourCycles_Sorting_CycleModel", "via": ["statement"]}
-{"parent": "GeneralizedSortingFourCycles.Sorting.claim_2", "child": "GeneralizedSortingFourCycles_Sorting_DegreeBuckets", "via": ["statement"]}
+{"parent": "GeneralizedSortingFourCycles.Sorting.claim_1", "child": "GeneralizedSortingFourCycles_Sorting_CycleModel", "via": ["solution", "statement"]}
+{"parent": "GeneralizedSortingFourCycles.Sorting.claim_2", "child": "GeneralizedSortingFourCycles_Sorting_DegreeBuckets", "via": ["solution", "statement"]}
 {"parent": "GeneralizedSortingFourCycles.Sorting.generalized_sorting_four_cycles", "child": "GeneralizedSortingFourCycles_Sorting_MachineModel", "via": ["statement"]}
 {"parent": "GeneralizedSortingFourCycles_Sorting_MachineModel", "child": "GenSort_Promise", "via": ["statement"]}
 {"parent": "GeneralizedSortingFourCycles_Sorting_MachineModel", "child": "GenSort_answers", "via": ["statement"]}
@@ -71801,15 +71801,15 @@
 {"parent": "GlobalTheory.AbLaw.twisted_sections_localise", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_MemNonzeroLocusIffMemBasicOpenChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.twisted_sections_localise", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_TwistedSectionsLocaliseToCharts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.twisted_sections_localise", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_VeryAmpleCompactQuasiSeparatedAffineCharts", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverMorphismRestrictOfRelAmple", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsAffineOfIsAffinePullbackQuotientOfIsNilpotent", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SubmoduleEqTopOfSupSmulOfIsNilpotent", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
+{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverMorphismRestrictOfRelAmple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsAffineOfIsAffinePullbackQuotientOfIsNilpotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SubmoduleEqTopOfSupSmulOfIsNilpotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_isNilpotent", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_relAmple", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_relAmple", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_VeryAmpleByOfRelAmple", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.veryAmpleBy_of_relAmple", "child": "GlobalTheory.AbLaw.isLB_pw", "via": ["solution"]}
@@ -80924,13 +80924,13 @@
 {"parent": "GlobalTheory.AnValSym.negT_translPt", "child": "GlobalTheory.AnValSym.translPt_eq", "via": ["solution"]}
 {"parent": "GlobalTheory.AnValSym.negT_translPt", "child": "GlobalTheory.AnValSym.translT_snd", "via": ["solution"]}
 {"parent": "GlobalTheory.AnValSym.negT_translPt", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ThConst", "via": ["statement"]}
-{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_AbelianHolomorphicFrameReadingConstOfFormsCancel", "via": ["statement"]}
-{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_GeneratorReadingCorrMulInv", "via": ["statement"]}
-{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_GeneratorReadingPullbackPeriodRigid", "via": ["statement"]}
-{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ThetaConstSymmetricSquareEqOne", "via": ["statement"]}
-{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.AnValSym.neg_const", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
+{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ThConst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_AbelianHolomorphicFrameReadingConstOfFormsCancel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_GeneratorReadingCorrMulInv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_GeneratorReadingPullbackPeriodRigid", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ThetaConstSymmetricSquareEqOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AnValSym.neg_const", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AnValSym.neg_const", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AnValSym.ptSecT_negT", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ThConst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AnValSym.ptSecT_negT", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_AbelianHolomorphicFrameReadingConstOfFormsCancel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AnValSym.ptSecT_negT", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_GeneratorReadingCorrMulInv", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_15.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_ycond_vec
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.ycond_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:38:55.729507+00:00
 -- url     : https://prove2.me/theorems/c715578a-3743-5117-a67d-9f1f88ad5f66

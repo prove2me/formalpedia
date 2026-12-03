@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_54.Thm_MusicStreaming_Core_game_eq_sum_unanimity
 -- name    : MusicStreaming.Core.game_eq_sum_unanimity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T03:07:38.537511+00:00
 -- url     : https://prove2.me/theorems/eb54ce2f-c2f5-4c6c-aa2a-d66866e21291

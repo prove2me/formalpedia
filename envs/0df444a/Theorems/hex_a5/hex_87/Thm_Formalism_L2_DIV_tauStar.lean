@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_87.Thm_Formalism_L2_DIV_tauStar
 -- name    : Formalism.L2.DIV.tauStar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T20:30:46.353789+00:00
 -- url     : https://prove2.me/theorems/a5875a4d-ce06-474b-bfdd-5b9932bbc849

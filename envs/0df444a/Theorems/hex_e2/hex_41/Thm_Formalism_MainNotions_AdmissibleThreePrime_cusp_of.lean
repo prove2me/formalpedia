@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_41.Thm_Formalism_MainNotions_AdmissibleThreePrime_cusp_of
 -- name    : Formalism.MainNotions.AdmissibleThreePrime.cusp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T21:17:41.742111+00:00
 -- url     : https://prove2.me/theorems/e241de06-57c1-51c1-9e6e-1518a2b86a5a

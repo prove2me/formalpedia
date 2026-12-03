@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_77.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_restDir_of_lvl
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.restDir_of_lvl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T16:02:42.757845+00:00
 -- url     : https://prove2.me/theorems/4577e72a-b016-53ba-b040-6058aaaae3f0

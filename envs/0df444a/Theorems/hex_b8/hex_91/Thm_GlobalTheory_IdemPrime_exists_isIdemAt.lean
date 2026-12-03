@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_91.Thm_GlobalTheory_IdemPrime_exists_isIdemAt
 -- name    : GlobalTheory.IdemPrime.exists_isIdemAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:26:26.635156+00:00
 -- url     : https://prove2.me/theorems/b89129dc-2dde-512e-acf2-9f2c84a35e3b

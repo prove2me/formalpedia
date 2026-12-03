@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_fc.Thm_GlobalTheory_isIntegral_of_hom_derivative
 -- name    : GlobalTheory.isIntegral_of_hom_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T12:29:34.483468+00:00
 -- url     : https://prove2.me/theorems/5dfcad61-c2fc-448e-940b-197df419231e

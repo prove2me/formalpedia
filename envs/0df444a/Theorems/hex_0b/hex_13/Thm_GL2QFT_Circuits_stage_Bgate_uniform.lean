@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_13.Thm_GL2QFT_Circuits_stage_Bgate_uniform
 -- name    : GL2QFT.Circuits.stage_Bgate_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:29.026265+00:00
 -- url     : https://prove2.me/theorems/0b133ba4-16b1-47db-bd1d-dd8b5aa6f1c7

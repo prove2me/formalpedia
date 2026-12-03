@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_22.Thm_GlobalTheory_T_exists_sections_coords_nonvanishing_at_finset
 -- name    : GlobalTheory.T.exists_sections_coords_nonvanishing_at_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:27:33.060361+00:00
 -- url     : https://prove2.me/theorems/962217af-216f-5a05-bc9d-de948e90e0cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_16.Thm_Formalism_FourierDecayAlt_P_Dx3_om_int
 -- name    : Formalism.FourierDecayAlt.P.Dx3.om_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:35:15.778726+00:00
 -- url     : https://prove2.me/theorems/051693ae-1660-571f-b93c-151ecfb77cf8

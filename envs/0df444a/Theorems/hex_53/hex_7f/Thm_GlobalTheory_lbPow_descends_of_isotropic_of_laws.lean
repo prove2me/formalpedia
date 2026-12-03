@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7f.Thm_GlobalTheory_lbPow_descends_of_isotropic_of_laws
 -- name    : GlobalTheory.lbPow_descends_of_isotropic_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T13:01:50.210648+00:00
 -- url     : https://prove2.me/theorems/537f5745-bc9d-5051-a0f5-5a97fb246927

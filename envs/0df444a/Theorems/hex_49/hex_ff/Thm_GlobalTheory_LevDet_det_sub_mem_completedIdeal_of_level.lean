@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ff.Thm_GlobalTheory_LevDet_det_sub_mem_completedIdeal_of_level
 -- name    : GlobalTheory.LevDet.det_sub_mem_completedIdeal_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:29:25.49395+00:00
 -- url     : https://prove2.me/theorems/49ff9ac7-495f-52b5-9955-dd1933963e7e

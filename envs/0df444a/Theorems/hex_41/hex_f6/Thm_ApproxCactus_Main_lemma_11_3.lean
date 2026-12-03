@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f6.Thm_ApproxCactus_Main_lemma_11_3
 -- name    : ApproxCactus.Main.lemma_11_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T23:02:18.252739+00:00
 -- url     : https://prove2.me/theorems/41f6f498-2943-4c9c-8afc-6e85464e00f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_AvoidingFormExists_full_686bb3005a34
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_AvoidingFormExists_full_686bb3005a34
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:39:09.563826+00:00
 -- url     : https://prove2.me/theorems/aa8d0f76-d764-55e4-9d42-77fdc3075361

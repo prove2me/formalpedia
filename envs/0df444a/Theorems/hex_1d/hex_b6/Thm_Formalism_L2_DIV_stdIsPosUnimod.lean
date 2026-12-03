@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b6.Thm_Formalism_L2_DIV_stdIsPosUnimod
 -- name    : Formalism.L2.DIV.stdIsPosUnimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:44:27.473209+00:00
 -- url     : https://prove2.me/theorems/1db6024b-9ef8-4f30-90f2-8c5069c6e6e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f1.Thm_GlobalTheory_SimilUnit_exists_normalising_unit
 -- name    : GlobalTheory.SimilUnit.exists_normalising_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T13:28:21.169683+00:00
 -- url     : https://prove2.me/theorems/77f1f5b7-3c89-48ab-be95-474c6848a8ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_8d.Thm_LinearPathTuran_Exact_lemma_4_2
 -- name    : LinearPathTuran.Exact.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T19:22:10.809545+00:00
 -- url     : https://prove2.me/theorems/238db6cf-25ac-4043-afe7-1fbcee2889d7

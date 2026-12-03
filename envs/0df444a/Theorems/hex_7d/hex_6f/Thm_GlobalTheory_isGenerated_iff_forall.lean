@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6f.Thm_GlobalTheory_isGenerated_iff_forall
 -- name    : GlobalTheory.isGenerated_iff_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:10:05.950826+00:00
 -- url     : https://prove2.me/theorems/7d6f20fa-319d-5f21-9c58-b823b9d2cbef

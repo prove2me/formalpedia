@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_27.Thm_GlobalTheory_CuspRep_CG_hasSat_mk
 -- name    : GlobalTheory.CuspRep.CG.hasSat_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:39:09.272046+00:00
 -- url     : https://prove2.me/theorems/ee27bdf0-1cfc-57b0-b464-aa50e1b80b5d

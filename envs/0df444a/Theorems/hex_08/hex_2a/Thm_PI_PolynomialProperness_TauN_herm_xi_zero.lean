@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2a.Thm_PI_PolynomialProperness_TauN_herm_xi_zero
 -- name    : PI.PolynomialProperness.TauN.herm_xi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T08:17:52.297257+00:00
 -- url     : https://prove2.me/theorems/082a8b64-774e-5f1c-8340-99d39885c2a1

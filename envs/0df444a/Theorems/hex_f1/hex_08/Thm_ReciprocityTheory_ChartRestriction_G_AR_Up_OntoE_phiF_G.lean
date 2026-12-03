@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_08.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_OntoE_phiF_G
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.OntoE.phiF_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:07:10.026643+00:00
 -- url     : https://prove2.me/theorems/f1083eec-e6ba-4628-87f1-d3300d195944

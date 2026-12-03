@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d1.Thm_Formalism_FourierDecayAlt_P_PBG_AAvop_loc
 -- name    : Formalism.FourierDecayAlt.P.PBG.AAvop_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T02:00:46.349371+00:00
 -- url     : https://prove2.me/theorems/23d1bc7f-0b43-4576-9199-d7ce2e968187

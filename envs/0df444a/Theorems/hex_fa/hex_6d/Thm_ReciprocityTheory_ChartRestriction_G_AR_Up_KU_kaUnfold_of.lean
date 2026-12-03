@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6d.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_KU_kaUnfold_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kaUnfold_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T10:00:52.358504+00:00
 -- url     : https://prove2.me/theorems/fa6dc007-a338-54f0-a1d9-23795407f07a

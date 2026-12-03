@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_11.Thm_GlobalTheory_TwistChoice_psiOk_partD
 -- name    : GlobalTheory.TwistChoice.psiOk_partD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:25:15.597052+00:00
 -- url     : https://prove2.me/theorems/56113c86-297c-46b9-9ba0-631dae23a95d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d1.Thm_HodgeComputer_FourPlusTwoResidual_Proof_globalOneForm_projMap
 -- name    : HodgeComputer.FourPlusTwoResidual.Proof.globalOneForm_projMap
--- status  : Open
+-- status  : Proved
 -- author  : @benediamond
 -- created : 2026-12-02T18:31:50.440557+00:00
 -- url     : https://prove2.me/theorems/aed1c48d-b1aa-5c71-9867-b206197cd613

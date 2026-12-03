@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.lemma_6_8_log_g
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-11-30T02:32:21.837595+00:00
 -- url     : https://prove2.me/submissions/af564510-7439-4e7d-98e8-394166daebee
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fe.hex_3f.Def_GL2QFT_Circuits_Leaves
 import Theorems.hex_18.hex_09.Thm_GL2QFT_Circuits_shorDlog_of_powMul

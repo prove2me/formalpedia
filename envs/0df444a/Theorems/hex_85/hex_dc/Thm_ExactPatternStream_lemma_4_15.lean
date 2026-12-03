@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_dc.Thm_ExactPatternStream_lemma_4_15
 -- name    : ExactPatternStream.lemma_4_15
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T11:05:39.494085+00:00
 -- url     : https://prove2.me/theorems/85dc5645-b550-49eb-8800-a68afe233b92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_13.Thm_PI_QnHermHaar_qnHermHaar_of_alg
 -- name    : PI.QnHermHaar.qnHermHaar_of_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:37:39.656012+00:00
 -- url     : https://prove2.me/theorems/41137365-46af-55f5-8865-338ee95ba54a

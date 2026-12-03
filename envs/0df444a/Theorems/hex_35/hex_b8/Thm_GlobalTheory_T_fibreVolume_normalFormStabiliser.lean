@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b8.Thm_GlobalTheory_T_fibreVolume_normalFormStabiliser
 -- name    : GlobalTheory.T.fibreVolume_normalFormStabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:33:37.466134+00:00
 -- url     : https://prove2.me/theorems/35b8c378-1706-5f99-94f6-038ea3abde29

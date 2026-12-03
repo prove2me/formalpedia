@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ec.Thm_CosDensity_Supplement_theorem_4_1
 -- name    : CosDensity.Supplement.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-17T03:17:59.618005+00:00
 -- url     : https://prove2.me/theorems/baecd903-011e-4121-a8eb-ddbf40208957

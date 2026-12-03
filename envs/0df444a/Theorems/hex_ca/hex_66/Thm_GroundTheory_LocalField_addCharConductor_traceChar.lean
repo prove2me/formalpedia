@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_66.Thm_GroundTheory_LocalField_addCharConductor_traceChar
 -- name    : GroundTheory.LocalField.addCharConductor_traceChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T09:23:36.531184+00:00
 -- url     : https://prove2.me/theorems/ca662d92-72b2-4887-b86d-686f747d28ee

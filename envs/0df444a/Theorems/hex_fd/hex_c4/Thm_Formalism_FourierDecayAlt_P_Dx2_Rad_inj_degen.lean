@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c4.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_inj_degen
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.inj_degen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T08:44:38.406356+00:00
 -- url     : https://prove2.me/theorems/fdc4e85a-e52d-4b49-b36d-d46e8287be90

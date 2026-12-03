@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2b.Thm_LocalBreadth_lemma_5_4
 -- name    : LocalBreadth.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T10:54:53.798952+00:00
 -- url     : https://prove2.me/theorems/922bce9c-1033-4806-9b46-cd6049468485

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b0.Thm_GlobalTheory_ThetaScalar_theta_pt_eq_one_of_actVal
 -- name    : GlobalTheory.ThetaScalar.theta_pt_eq_one_of_actVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T21:08:12.885026+00:00
 -- url     : https://prove2.me/theorems/87b082c2-fedb-451a-aec3-6eee80ed07e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b5.Thm_GlobalTheory_RowLaw_GaugeDeriv_int_tder_of_exp
 -- name    : GlobalTheory.RowLaw.GaugeDeriv.int_tder_of_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T05:19:42.673816+00:00
 -- url     : https://prove2.me/theorems/40b5e7b1-8b80-5229-ab5e-08884037e7f0

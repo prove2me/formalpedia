@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ab.Thm_KServer_sturdyL1_zero_bounded_surpriseC
 -- name    : KServer.sturdyL1_zero_bounded_surpriseC
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-10-02T17:08:29.676988+00:00
 -- url     : https://prove2.me/theorems/b6abd7a2-3ec1-449b-9e3c-1545555dede0

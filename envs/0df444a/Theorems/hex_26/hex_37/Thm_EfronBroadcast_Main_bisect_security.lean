@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_37.Thm_EfronBroadcast_Main_bisect_security
 -- name    : EfronBroadcast.Main.bisect_security
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:04:26.385214+00:00
 -- url     : https://prove2.me/theorems/26376f54-38c3-47f2-8b09-ae2fd5b1203b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_57.Thm_GroundTheory_PAdicHodge_TeichLift_tendsto_of_extNorm
 -- name    : GroundTheory.PAdicHodge.TeichLift.tendsto_of_extNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T23:45:56.461222+00:00
 -- url     : https://prove2.me/theorems/055719ac-a4dd-5c7b-b05e-adb3103d06b6

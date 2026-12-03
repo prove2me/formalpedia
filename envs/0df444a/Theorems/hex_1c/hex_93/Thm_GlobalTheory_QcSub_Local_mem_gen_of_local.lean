@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_93.Thm_GlobalTheory_QcSub_Local_mem_gen_of_local
 -- name    : GlobalTheory.QcSub.Local.mem_gen_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T19:03:30.577222+00:00
 -- url     : https://prove2.me/theorems/1c9337da-e85f-4dc8-ab6c-6dad8389adb8

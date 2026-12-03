@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b5.Thm_GlobalTheory_T_flag_adjacent_rows_base_metric
 -- name    : GlobalTheory.T.flag_adjacent_rows_base_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:56:01.178509+00:00
 -- url     : https://prove2.me/theorems/eeb574e9-25bb-42bf-8202-0508c608a631

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b8.Thm_PartialHomog_Threshold_lemma_E_13_inv_pow_linearIndependent
 -- name    : PartialHomog.Threshold.lemma_E_13_inv_pow_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:27:23.999123+00:00
 -- url     : https://prove2.me/theorems/68b89023-6b9b-4969-9ebf-3cbdb0abd4ac

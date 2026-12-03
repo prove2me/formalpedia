@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c2.Thm_Formalism_FourierDecayAlt_P_NFx4_zeta_smooth_level
 -- name    : Formalism.FourierDecayAlt.P.NFx4.zeta_smooth_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:39:33.53582+00:00
 -- url     : https://prove2.me/theorems/ecc231a9-248f-4558-8eb5-d02b277c3eea

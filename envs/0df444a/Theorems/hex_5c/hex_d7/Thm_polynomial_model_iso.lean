@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d7.Thm_polynomial_model_iso
 -- name    : polynomial_model_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T15:04:26.983324+00:00
 -- url     : https://prove2.me/theorems/5cd78790-c360-52a3-b1fc-e2f972ad2452

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f7.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_rn_fix_z_iff
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.rn_fix_z_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:39:13.930192+00:00
 -- url     : https://prove2.me/theorems/fff73162-f382-5dd7-8874-21dbce54bdd1

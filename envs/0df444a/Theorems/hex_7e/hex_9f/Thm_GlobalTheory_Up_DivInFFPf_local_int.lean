@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9f.Thm_GlobalTheory_Up_DivInFFPf_local_int
 -- name    : GlobalTheory.Up.DivInFFPf.local_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T15:53:20.833831+00:00
 -- url     : https://prove2.me/theorems/7e9f8ae5-4564-41a9-8fc6-274b8774dfea

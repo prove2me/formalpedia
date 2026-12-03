@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_83.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_pairNum_cocycle_b5ab72491309
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_pairNum_cocycle_b5ab72491309
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T04:12:00.568545+00:00
 -- url     : https://prove2.me/theorems/6a830b1b-26dc-42df-a964-3e029d4e7cb2

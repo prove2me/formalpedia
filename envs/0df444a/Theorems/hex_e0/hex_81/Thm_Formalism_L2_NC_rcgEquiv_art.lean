@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_81.Thm_Formalism_L2_NC_rcgEquiv_art
 -- name    : Formalism.L2.NC.rcgEquiv_art
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T04:33:08.848275+00:00
 -- url     : https://prove2.me/theorems/e081ac92-449a-49a7-98c4-299bbcba2b24

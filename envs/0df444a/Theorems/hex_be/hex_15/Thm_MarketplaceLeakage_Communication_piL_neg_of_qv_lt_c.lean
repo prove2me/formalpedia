@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_15.Thm_MarketplaceLeakage_Communication_piL_neg_of_qv_lt_c
 -- name    : MarketplaceLeakage.Communication.piL_neg_of_qv_lt_c
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:04:10.105253+00:00
 -- url     : https://prove2.me/theorems/be15818e-2abb-4c26-9247-24f03c4a8b51

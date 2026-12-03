@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f3.Thm_CSPIdealMem_lemma_5_5
 -- name    : CSPIdealMem.lemma_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T08:28:58.097995+00:00
 -- url     : https://prove2.me/theorems/f0f32ed0-d6f2-4677-9d93-a2d108444783

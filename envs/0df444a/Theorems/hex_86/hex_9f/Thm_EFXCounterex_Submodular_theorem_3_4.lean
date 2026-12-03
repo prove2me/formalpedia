@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9f.Thm_EFXCounterex_Submodular_theorem_3_4
 -- name    : EFXCounterex.Submodular.theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:45:49.560107+00:00
 -- url     : https://prove2.me/theorems/869fefb0-0a8e-420e-b9c3-56c4603de2e4

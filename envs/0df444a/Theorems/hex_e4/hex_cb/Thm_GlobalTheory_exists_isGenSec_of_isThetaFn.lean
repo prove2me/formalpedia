@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_cb.Thm_GlobalTheory_exists_isGenSec_of_isThetaFn
 -- name    : GlobalTheory.exists_isGenSec_of_isThetaFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T12:28:22.029114+00:00
 -- url     : https://prove2.me/theorems/e4cb95c1-ec12-4813-87d2-64e141b60be9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ac.Thm_P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ratDiv_map_64803beba3bf
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ratDiv_map_64803beba3bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T04:25:38.066043+00:00
 -- url     : https://prove2.me/theorems/f9ac8619-1f54-469d-8017-299618bd06d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_48.Thm_BookSixth_standard_pair_relabel_line_path
 -- name    : BookSixth.standard_pair_relabel_line_path
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-09-25T11:48:22.16337+00:00
 -- url     : https://prove2.me/theorems/cf4879ad-d6cf-452a-809a-f0770420e5ba

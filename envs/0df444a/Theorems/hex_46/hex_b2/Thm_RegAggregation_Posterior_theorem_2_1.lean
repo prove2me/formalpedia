@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b2.Thm_RegAggregation_Posterior_theorem_2_1
 -- name    : RegAggregation.Posterior.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T01:24:47.080433+00:00
 -- url     : https://prove2.me/theorems/46b2a537-66c9-4631-bc1d-4cb52feedc8f

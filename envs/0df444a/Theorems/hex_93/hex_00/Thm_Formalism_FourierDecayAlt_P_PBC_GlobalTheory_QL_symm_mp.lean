@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_00.Thm_Formalism_FourierDecayAlt_P_PBC_GlobalTheory_QL_symm_mp
 -- name    : Formalism.FourierDecayAlt.P.PBC.GlobalTheory.QL_symm_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:50:26.671792+00:00
 -- url     : https://prove2.me/theorems/930006fa-a22f-5e74-a274-9f226f037f01

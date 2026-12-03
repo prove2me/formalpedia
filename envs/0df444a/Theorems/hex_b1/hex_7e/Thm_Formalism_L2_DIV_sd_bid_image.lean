@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7e.Thm_Formalism_L2_DIV_sd_bid_image
 -- name    : Formalism.L2.DIV.sd_bid_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:13:12.268055+00:00
 -- url     : https://prove2.me/theorems/b17e5785-59e0-5dd8-8944-40dd8bb17a8e

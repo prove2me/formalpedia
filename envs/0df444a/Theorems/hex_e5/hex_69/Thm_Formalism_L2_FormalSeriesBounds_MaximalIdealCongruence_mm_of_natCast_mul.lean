@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_69.Thm_Formalism_L2_FormalSeriesBounds_MaximalIdealCongruence_mm_of_natCast_mul
 -- name    : Formalism.L2.FormalSeriesBounds.MaximalIdealCongruence.mm_of_natCast_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:44:54.253596+00:00
 -- url     : https://prove2.me/theorems/e56940bb-eff4-5c4a-b510-6e8a3caed5ec

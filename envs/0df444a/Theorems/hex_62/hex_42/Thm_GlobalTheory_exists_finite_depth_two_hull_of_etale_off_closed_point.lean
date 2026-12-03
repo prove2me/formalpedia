@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_42.Thm_GlobalTheory_exists_finite_depth_two_hull_of_etale_off_closed_point
 -- name    : GlobalTheory.exists_finite_depth_two_hull_of_etale_off_closed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T18:48:21.927591+00:00
 -- url     : https://prove2.me/theorems/62425dd5-8cd0-5756-a1d8-aad3d8ca046e

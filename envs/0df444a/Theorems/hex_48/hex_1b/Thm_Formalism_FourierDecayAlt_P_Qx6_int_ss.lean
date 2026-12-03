@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1b.Thm_Formalism_FourierDecayAlt_P_Qx6_int_ss
 -- name    : Formalism.FourierDecayAlt.P.Qx6.int_ss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:59:50.870115+00:00
 -- url     : https://prove2.me/theorems/481bc264-4210-5d41-9155-b7875344d996

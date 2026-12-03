@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f4.Thm_P2M_Formalism_FourierDecayAlt_P_NFx4_SX_blk_21_12__39076bcdce81
 -- name    : P2M_Formalism_FourierDecayAlt_P_NFx4_SX_blk_21_12__39076bcdce81
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:57:30.130074+00:00
 -- url     : https://prove2.me/theorems/40f4edb1-bb56-5b2d-a397-7424d7d265b3

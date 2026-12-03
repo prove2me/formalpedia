@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_59.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_exists_rho
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.exists_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T08:29:01.71997+00:00
 -- url     : https://prove2.me/theorems/c6592563-4649-4b17-b53a-3057f751d1a3

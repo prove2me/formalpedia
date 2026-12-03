@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_37.Thm_Formalism_FourierDecayAlt_P_hermitian_haar_invariance
 -- name    : Formalism.FourierDecayAlt.P.hermitian_haar_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T05:29:28.575032+00:00
 -- url     : https://prove2.me/theorems/4d377be6-54eb-460b-9afb-0a1f27ebebc2

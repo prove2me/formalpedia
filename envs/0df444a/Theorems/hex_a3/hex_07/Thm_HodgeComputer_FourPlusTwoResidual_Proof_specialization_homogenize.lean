@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_07.Thm_HodgeComputer_FourPlusTwoResidual_Proof_specialization_homogenize
 -- name    : HodgeComputer.FourPlusTwoResidual.Proof.specialization_homogenize
--- status  : Open
+-- status  : Proved
 -- author  : @benediamond
 -- created : 2026-12-02T16:11:14.727339+00:00
 -- url     : https://prove2.me/theorems/a307512e-73b6-5bf8-96f2-6e606ffc06db

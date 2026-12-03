@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a7.Thm_GMFGLearn_theorem_1_ne_iff_fixed
 -- name    : GMFGLearn.theorem_1_ne_iff_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:54:38.044982+00:00
 -- url     : https://prove2.me/theorems/32a7bc9e-3cc0-47ee-84ae-f78b069a3ac1

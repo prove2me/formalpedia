@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_42.Thm_GlobalTheory_T_levi_chart_regularity_statement_holds
 -- name    : GlobalTheory.T.levi_chart_regularity_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:05:18.704502+00:00
 -- url     : https://prove2.me/theorems/fc42c6a5-8777-5e76-9187-f1f30a1b204b

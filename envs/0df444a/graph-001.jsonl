@@ -16185,7 +16185,7 @@
 {"parent": "AvgPHETH.lemma_6_5", "child": "AvgPHETH_S2kTIME", "via": ["statement"]}
 {"parent": "AvgPHETH.lemma_6_5", "child": "AvgPHETH_SigmaPO", "via": ["statement"]}
 {"parent": "AvgPHETH.lemma_6_5", "child": "AvgPHETH_TimesUT", "via": ["statement"]}
-{"parent": "AvgPHETH.proposition_4_10", "child": "AvgPHETH_LDown", "via": ["statement"]}
+{"parent": "AvgPHETH.proposition_4_10", "child": "AvgPHETH_LDown", "via": ["solution", "statement"]}
 {"parent": "AvgPHETH.s2_form", "child": "AvgPHETH_HasWitnessLength", "via": ["statement"]}
 {"parent": "AvgPHETH.s2_form", "child": "AvgPHETH_PolyLower", "via": ["statement"]}
 {"parent": "AvgPHETH.s2_form", "child": "AvgPHETH_S2kTIME", "via": ["statement"]}
@@ -87239,12 +87239,12 @@
 {"parent": "BSUMConv.BSUM.next_iterate_tendsto", "child": "TsengBCD_Stationary_Setting", "via": ["statement"]}
 {"parent": "BSUMConv.BSUM.theorem_2_a", "child": "BSUMConv_BSUM_Setting", "via": ["solution", "statement"]}
 {"parent": "BSUMConv.BSUM.theorem_2_a", "child": "TsengBCD_Stationary_Setting", "via": ["solution", "statement"]}
-{"parent": "BSUMConv.SUM.eq_10_11", "child": "BSUMConv_SUM_Setting", "via": ["statement"]}
-{"parent": "BSUMConv.SUM.eq_10_11", "child": "TsengBCD_Stationary_Setting", "via": ["statement"]}
-{"parent": "BSUMConv.SUM.first_order_at_limit", "child": "BSUMConv_SUM_Setting", "via": ["statement"]}
-{"parent": "BSUMConv.SUM.first_order_at_limit", "child": "TsengBCD_Stationary_Setting", "via": ["statement"]}
-{"parent": "BSUMConv.SUM.limit_point_minimizes", "child": "BSUMConv_SUM_Setting", "via": ["statement"]}
-{"parent": "BSUMConv.SUM.limit_point_minimizes", "child": "TsengBCD_Stationary_Setting", "via": ["statement"]}
+{"parent": "BSUMConv.SUM.eq_10_11", "child": "BSUMConv_SUM_Setting", "via": ["solution", "statement"]}
+{"parent": "BSUMConv.SUM.eq_10_11", "child": "TsengBCD_Stationary_Setting", "via": ["solution", "statement"]}
+{"parent": "BSUMConv.SUM.first_order_at_limit", "child": "BSUMConv_SUM_Setting", "via": ["solution", "statement"]}
+{"parent": "BSUMConv.SUM.first_order_at_limit", "child": "TsengBCD_Stationary_Setting", "via": ["solution", "statement"]}
+{"parent": "BSUMConv.SUM.limit_point_minimizes", "child": "BSUMConv_SUM_Setting", "via": ["solution", "statement"]}
+{"parent": "BSUMConv.SUM.limit_point_minimizes", "child": "TsengBCD_Stationary_Setting", "via": ["solution", "statement"]}
 {"parent": "BSUMConv.SUM.theorem_1", "child": "BSUMConv_SUM_Setting", "via": ["solution", "statement"]}
 {"parent": "BSUMConv.SUM.theorem_1", "child": "TsengBCD_Stationary_Setting", "via": ["solution", "statement"]}
 {"parent": "BSUMConv_BSCA_Setting", "child": "BSUMConv_BSUM_Setting", "via": ["statement"]}
@@ -94260,8 +94260,8 @@
 {"parent": "BalancedGames_Comb_Basic", "child": "Supermodularity_Cooperative_Core", "via": ["statement"]}
 {"parent": "BalancedKneser.Supplement.theorem_1_3", "child": "BalancedKneser_KG", "via": ["statement"]}
 {"parent": "BalancedKneser.Supplement.theorem_1_3", "child": "BalancedKneser_Supplement_boxComplex", "via": ["statement"]}
-{"parent": "BalancedKneser.lemma_2_2", "child": "BalancedKneser_KG", "via": ["statement"]}
-{"parent": "BalancedKneser.lemma_2_2", "child": "BalancedKneser_rejectionFamilyFirst", "via": ["statement"]}
+{"parent": "BalancedKneser.lemma_2_2", "child": "BalancedKneser_KG", "via": ["solution", "statement"]}
+{"parent": "BalancedKneser.lemma_2_2", "child": "BalancedKneser_rejectionFamilyFirst", "via": ["solution", "statement"]}
 {"parent": "BalancedKneser.lemma_3_1", "child": "BalancedKneser_IsConnectedUpTo", "via": ["statement"]}
 {"parent": "BalancedKneser.lemma_3_1", "child": "BalancedKneser_nbhdComplex", "via": ["statement"]}
 {"parent": "BalancedKneser.lemma_3_1", "child": "BalancedKneser_simplexBoundary", "via": ["statement"]}
@@ -94356,7 +94356,7 @@
 {"parent": "BalancedPrices.WeakExtension.eq_A_3", "child": "BalancedPrices_WeakExtension_Model", "via": ["statement"]}
 {"parent": "BalancedPrices.WeakExtension.eq_A_4", "child": "BalancedPrices_Extension_Mechanism", "via": ["statement"]}
 {"parent": "BalancedPrices.WeakExtension.eq_A_4", "child": "BalancedPrices_WeakExtension_Model", "via": ["statement"]}
-{"parent": "BalancedPrices.WeakExtension.utility_nonneg", "child": "BalancedPrices_Extension_Mechanism", "via": ["statement"]}
+{"parent": "BalancedPrices.WeakExtension.utility_nonneg", "child": "BalancedPrices_Extension_Mechanism", "via": ["solution", "statement"]}
 {"parent": "BalancedPrices.WeakExtension.utility_nonneg", "child": "BalancedPrices_WeakExtension_Model", "via": ["statement"]}
 {"parent": "BalancedPrices_ClosureMax_Composition", "child": "BalancedPrices_Extension_Model", "via": ["statement"]}
 {"parent": "BalancedPrices_ClosureMax_Composition", "child": "BalancedPrices_WeakExtension_Model", "via": ["statement"]}
@@ -96291,8 +96291,8 @@
 {"parent": "BanditGD.Regret.eq_10", "child": "RegretBandits_Nonlinear_OSGD", "via": ["solution", "statement"]}
 {"parent": "BanditGD.Regret.eq_10", "child": "RegretBandits_Nonlinear_Smoothing", "via": ["solution", "statement"]}
 {"parent": "BanditGD.Regret.lemma_1", "child": "RegretBandits_Nonlinear_Smoothing", "via": ["solution", "statement"]}
-{"parent": "BanditGD.Regret.lemma_2", "child": "BanditGD_Regret_Setting", "via": ["statement"]}
-{"parent": "BanditGD.Regret.lemma_2", "child": "RegretBandits_Nonlinear_OSGD", "via": ["statement"]}
+{"parent": "BanditGD.Regret.lemma_2", "child": "BanditGD_Regret_Setting", "via": ["solution", "statement"]}
+{"parent": "BanditGD.Regret.lemma_2", "child": "RegretBandits_Nonlinear_OSGD", "via": ["solution", "statement"]}
 {"parent": "BanditGD.Regret.points_mem", "child": "BanditGD_Regret_Setting", "via": ["solution", "statement"]}
 {"parent": "BanditGD.Regret.points_mem", "child": "RegretBandits_Nonlinear_OSGD", "via": ["solution", "statement"]}
 {"parent": "BanditGD.Regret.smoothed_regret", "child": "BanditGD_Regret_Setting", "via": ["solution", "statement"]}

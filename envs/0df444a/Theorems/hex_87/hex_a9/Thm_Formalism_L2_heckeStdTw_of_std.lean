@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a9.Thm_Formalism_L2_heckeStdTw_of_std
 -- name    : Formalism.L2.heckeStdTw_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:19:45.585659+00:00
 -- url     : https://prove2.me/theorems/87a97cc7-3ce4-4287-96f5-6b64f051211e

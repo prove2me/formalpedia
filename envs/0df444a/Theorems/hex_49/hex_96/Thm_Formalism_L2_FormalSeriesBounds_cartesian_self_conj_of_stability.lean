@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_96.Thm_Formalism_L2_FormalSeriesBounds_cartesian_self_conj_of_stability
 -- name    : Formalism.L2.FormalSeriesBounds.cartesian_self_conj_of_stability
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T06:30:25.696798+00:00
 -- url     : https://prove2.me/theorems/4996f91c-26d3-589c-9ed9-71f6d371a1ef

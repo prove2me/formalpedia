@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c5.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairK_mul
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:15:13.867452+00:00
 -- url     : https://prove2.me/theorems/c4c59e28-2c78-578c-99c4-e033fb13200e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_05.Thm_CoherenceUncertainty_Qubit_lemma_1_eq_17
 -- name    : CoherenceUncertainty.Qubit.lemma_1_eq_17
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T04:23:23.53498+00:00
 -- url     : https://prove2.me/theorems/cc05ae86-1f7e-438b-821f-3d569f618bc5

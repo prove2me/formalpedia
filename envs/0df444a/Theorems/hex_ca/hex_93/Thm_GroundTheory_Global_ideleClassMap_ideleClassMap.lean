@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_93.Thm_GroundTheory_Global_ideleClassMap_ideleClassMap
 -- name    : GroundTheory.Global.ideleClassMap_ideleClassMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:33:18.11967+00:00
 -- url     : https://prove2.me/theorems/ca93c558-ba74-4f86-96e7-ce158e57d11e

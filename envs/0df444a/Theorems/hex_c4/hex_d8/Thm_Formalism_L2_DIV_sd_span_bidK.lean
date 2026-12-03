@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d8.Thm_Formalism_L2_DIV_sd_span_bidK
 -- name    : Formalism.L2.DIV.sd_span_bidK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:08:43.585318+00:00
 -- url     : https://prove2.me/theorems/c4d8edb4-9591-55f2-9e00-7ba52bb0e0da

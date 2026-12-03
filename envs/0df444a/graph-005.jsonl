@@ -31921,8 +31921,8 @@
 {"parent": "DROReview.PhiDiv.lemma_5_4", "child": "DROReview_PhiDiv_ball", "via": ["solution", "statement"]}
 {"parent": "DROReview.PhiDiv.lemma_5_4", "child": "DROReview_PhiDiv_generators", "via": ["solution", "statement"]}
 {"parent": "DROReview.PhiDiv.lemma_5_4", "child": "DROReview_PhiDiv_phiDiv", "via": ["solution", "statement"]}
-{"parent": "DROReview.PhiDiv.variation_sq_le_hellinger", "child": "DROReview_PhiDiv_generators", "via": ["statement"]}
-{"parent": "DROReview.PhiDiv.variation_sq_le_hellinger", "child": "DROReview_PhiDiv_phiDiv", "via": ["statement"]}
+{"parent": "DROReview.PhiDiv.variation_sq_le_hellinger", "child": "DROReview_PhiDiv_generators", "via": ["solution", "statement"]}
+{"parent": "DROReview.PhiDiv.variation_sq_le_hellinger", "child": "DROReview_PhiDiv_phiDiv", "via": ["solution", "statement"]}
 {"parent": "DROReview_PhiDiv_ball", "child": "DROReview_PhiDiv_phiDiv", "via": ["statement"]}
 {"parent": "DRSOWass.Duality.lemma_3_i", "child": "DRSOWass_Duality_Setting", "via": ["statement"]}
 {"parent": "DRSOWass.Duality.lemma_3_ii", "child": "DRSOWass_Duality_Setting", "via": ["statement"]}
@@ -32014,7 +32014,7 @@
 {"parent": "DRSub4633.lemma_A_2", "child": "DRSub4633_t1", "via": ["statement"]}
 {"parent": "DRSub4633.lemma_A_2", "child": "DRSub4633_theta", "via": ["statement"]}
 {"parent": "DRSub4633.lemma_A_2", "child": "DRSub4633_zCross", "via": ["statement"]}
-{"parent": "DRSub4633.lemma_A_3", "child": "DRSub4633_PqPrefix", "via": ["statement"]}
+{"parent": "DRSub4633.lemma_A_3", "child": "DRSub4633_PqPrefix", "via": ["solution", "statement"]}
 {"parent": "DRSub4633.lemma_A_4", "child": "DRSub4633_Bbudget", "via": ["statement"]}
 {"parent": "DRSub4633.lemma_A_4", "child": "DRSub4633_PqPrefix", "via": ["statement"]}
 {"parent": "DRSub4633.lemma_A_4", "child": "DRSub4633_t0", "via": ["statement"]}
@@ -32689,8 +32689,8 @@
 {"parent": "DataDepProb.Discrete.fact_4_12", "child": "DataDepProb_Discrete_Divergence", "via": ["statement"]}
 {"parent": "DataDepProb.Discrete.fact_4_12", "child": "DataDepProb_Discrete_Machine", "via": ["statement"]}
 {"parent": "DataDepProb.Discrete.fact_4_12", "child": "DataDepProb_Discrete_Simplex", "via": ["statement"]}
-{"parent": "DataDepProb.Discrete.fact_4_4", "child": "DataDepProb_Discrete_Divergence", "via": ["statement"]}
-{"parent": "DataDepProb.Discrete.fact_4_7", "child": "DataDepProb_Discrete_Simplex", "via": ["statement"]}
+{"parent": "DataDepProb.Discrete.fact_4_4", "child": "DataDepProb_Discrete_Divergence", "via": ["solution", "statement"]}
+{"parent": "DataDepProb.Discrete.fact_4_7", "child": "DataDepProb_Discrete_Simplex", "via": ["solution", "statement"]}
 {"parent": "DataDepProb.Discrete.fact_4_9", "child": "DataDepProb_Discrete_Divergence", "via": ["statement"]}
 {"parent": "DataDepProb.Discrete.fact_4_9", "child": "DataDepProb_Discrete_MW", "via": ["statement"]}
 {"parent": "DataDepProb.Discrete.fact_4_9", "child": "DataDepProb_Discrete_Simplex", "via": ["statement"]}
@@ -58679,7 +58679,7 @@
 {"parent": "DecrNbhdCover.lemma_6_1", "child": "DecrNbhdCover_ProcReset", "via": ["statement"]}
 {"parent": "DecrNbhdCover.observation_3_4", "child": "DecrNbhdCover_ShelledCover", "via": ["statement"]}
 {"parent": "DecrNbhdCover.observation_3_5", "child": "DecrNbhdCover_ShelledCover", "via": ["statement"]}
-{"parent": "DecrNbhdCover.observation_3_9", "child": "DecrNbhdCover_MaintainEmulator", "via": ["statement"]}
+{"parent": "DecrNbhdCover.observation_3_9", "child": "DecrNbhdCover_MaintainEmulator", "via": ["solution", "statement"]}
 {"parent": "DecrNbhdCover.theorem_3_15", "child": "DecrNbhdCover_ApproxBall", "via": ["statement"]}
 {"parent": "DecrNbhdCover.theorem_3_17", "child": "DecrNbhdCover_MaintainCluster", "via": ["statement"]}
 {"parent": "DecrNbhdCover.theorem_3_19", "child": "DecrNbhdCover_NeighborhoodCover", "via": ["statement"]}
@@ -68432,7 +68432,7 @@
 {"parent": "DeliveryDisclosure.InfoEffort.eq_10", "child": "DeliveryDisclosure_InfoEffort_Model", "via": ["solution", "statement"]}
 {"parent": "DeliveryDisclosure.InfoEffort.eq_35", "child": "DeliveryDisclosure_InfoEffort_Model", "via": ["statement"]}
 {"parent": "DeliveryDisclosure.InfoEffort.h_left_limit_one", "child": "DeliveryDisclosure_InfoEffort_Model", "via": ["statement"]}
-{"parent": "DeliveryDisclosure.InfoEffort.h_tendsto_zero", "child": "DeliveryDisclosure_InfoEffort_Model", "via": ["statement"]}
+{"parent": "DeliveryDisclosure.InfoEffort.h_tendsto_zero", "child": "DeliveryDisclosure_InfoEffort_Model", "via": ["solution", "statement"]}
 {"parent": "DeliveryDisclosure.InfoEffort.lemma_1_ii", "child": "DeliveryDisclosure_InfoEffort_Model", "via": ["statement"]}
 {"parent": "DeliveryDisclosure.InfoEffort.lemma_2_i", "child": "DeliveryDisclosure_InfoEffort_Model", "via": ["statement"]}
 {"parent": "DeliveryDisclosure.InfoEffort.lemma_2_ii", "child": "DeliveryDisclosure_InfoEffort_Model", "via": ["statement"]}
@@ -72005,9 +72005,9 @@
 {"parent": "DesignTest.lemma_4_12", "child": "DesignTest_momentDist", "via": ["statement"]}
 {"parent": "DesignTest.lemma_4_15", "child": "DesignTest_dilutedLaw", "via": ["statement"]}
 {"parent": "DesignTest.mub_exists_prime_power", "child": "DesignTest_IsMUBFamily", "via": ["statement"]}
-{"parent": "DesignTest.swap_test_expectation", "child": "DesignTest_empFrame", "via": ["statement"]}
-{"parent": "DesignTest.swap_test_expectation", "child": "DesignTest_momentDist", "via": ["statement"]}
-{"parent": "DesignTest.swap_test_expectation", "child": "QLocalCert_swapOp", "via": ["statement"]}
+{"parent": "DesignTest.swap_test_expectation", "child": "DesignTest_empFrame", "via": ["solution", "statement"]}
+{"parent": "DesignTest.swap_test_expectation", "child": "DesignTest_momentDist", "via": ["solution", "statement"]}
+{"parent": "DesignTest.swap_test_expectation", "child": "QLocalCert_swapOp", "via": ["solution", "statement"]}
 {"parent": "DesignTest.theorem_2_2", "child": "DesignTest_NACTester", "via": ["statement"]}
 {"parent": "DesignTest.theorem_2_2", "child": "DesignTest_momentDist", "via": ["statement"]}
 {"parent": "DesignTest.theorem_4_11", "child": "DesignTest_NACTester", "via": ["statement"]}
@@ -75025,8 +75025,8 @@
 {"parent": "DetSpectralSparsify.Dense.lemma_10", "child": "DetSpectralSparsify_Dense_Machine", "via": ["statement"]}
 {"parent": "DetSpectralSparsify.Dense.lemma_11", "child": "DetSpectralSparsify_Dense_Machine", "via": ["statement"]}
 {"parent": "DetSpectralSparsify.Dense.lemma_12", "child": "DetSpectralSparsify_Dense_Machine", "via": ["statement"]}
-{"parent": "DetSpectralSparsify.Dense.lemma_18", "child": "DetSpectralSparsify_Dense_MatrixChernoff", "via": ["statement"]}
-{"parent": "DetSpectralSparsify.Dense.lemma_3", "child": "DetSpectralSparsify_Dense_Multigraph", "via": ["statement"]}
+{"parent": "DetSpectralSparsify.Dense.lemma_18", "child": "DetSpectralSparsify_Dense_MatrixChernoff", "via": ["solution", "statement"]}
+{"parent": "DetSpectralSparsify.Dense.lemma_3", "child": "DetSpectralSparsify_Dense_Multigraph", "via": ["solution", "statement"]}
 {"parent": "DetSpectralSparsify.Dense.lemma_4", "child": "DetSpectralSparsify_Dense_Multigraph", "via": ["solution", "statement"]}
 {"parent": "DetSpectralSparsify.Dense.lemma_5", "child": "DetSpectralSparsify_Dense_MatrixChernoff", "via": ["statement"]}
 {"parent": "DetSpectralSparsify.Dense.lemma_5", "child": "DetSpectralSparsify_Dense_Multigraph", "via": ["statement"]}

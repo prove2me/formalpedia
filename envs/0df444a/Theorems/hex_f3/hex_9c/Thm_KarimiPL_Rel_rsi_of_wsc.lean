@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9c.Thm_KarimiPL_Rel_rsi_of_wsc
 -- name    : KarimiPL.Rel.rsi_of_wsc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T01:42:57.932989+00:00
 -- url     : https://prove2.me/theorems/f39c5e6c-6bf8-44e4-b760-6e5db5f5d0cf

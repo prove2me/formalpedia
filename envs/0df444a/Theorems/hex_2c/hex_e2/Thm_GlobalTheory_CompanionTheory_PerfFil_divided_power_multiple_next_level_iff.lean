@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e2.Thm_GlobalTheory_CompanionTheory_PerfFil_divided_power_multiple_next_level_iff
 -- name    : GlobalTheory.CompanionTheory.PerfFil.divided_power_multiple_next_level_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T20:59:14.849439+00:00
 -- url     : https://prove2.me/theorems/2ce27f28-fbdf-477d-b5bf-4c2ccfc9e392

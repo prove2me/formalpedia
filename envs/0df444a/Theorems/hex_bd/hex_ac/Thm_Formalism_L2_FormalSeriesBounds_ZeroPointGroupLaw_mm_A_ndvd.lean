@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ac.Thm_Formalism_L2_FormalSeriesBounds_ZeroPointGroupLaw_mm_A_ndvd
 -- name    : Formalism.L2.FormalSeriesBounds.ZeroPointGroupLaw.mm_A_ndvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:14:53.427478+00:00
 -- url     : https://prove2.me/theorems/bdac1924-1a1a-56cc-bb29-087d8df6c33b

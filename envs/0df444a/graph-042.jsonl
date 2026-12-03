@@ -6946,7 +6946,7 @@
 {"parent": "QGChasing.eq_4_first_case", "child": "QGChasing_cpdBeta", "via": ["solution", "statement"]}
 {"parent": "QGChasing.eq_4_first_case", "child": "QGChasing_cpdC", "via": ["solution", "statement"]}
 {"parent": "QGChasing.eq_4_first_case", "child": "SuperPolyak_solutionSet", "via": ["solution", "statement"]}
-{"parent": "QGChasing.lemma_3_1", "child": "HomotopyProxVM_IsSmoothParam", "via": ["statement"]}
+{"parent": "QGChasing.lemma_3_1", "child": "HomotopyProxVM_IsSmoothParam", "via": ["solution", "statement"]}
 {"parent": "QGChasing.lemma_4_1", "child": "QGChasing_InFkappa", "via": ["statement"]}
 {"parent": "QGChasing.lemma_4_1", "child": "QGChasing_IsCPDBalanced", "via": ["statement"]}
 {"parent": "QGChasing.lemma_4_1", "child": "QGChasing_cpdBeta", "via": ["statement"]}
@@ -14874,8 +14874,8 @@
 {"parent": "QMaxCutSDP.Rounding.theorem_1", "child": "QMaxCutSDP_Rounding_Model", "via": ["statement"]}
 {"parent": "QMaxCutSDP_Rounding_Model", "child": "QMaxCutSDP_Rounding_Pauli", "via": ["statement"]}
 {"parent": "QMomentMatch.FirstBound.Supplement.lemma_3_3", "child": "QMomentMatch_FirstBound_Supplement_NewtonCoeff", "via": ["statement"]}
-{"parent": "QMomentMatch.FirstBound.Supplement.lemma_3_6", "child": "QMomentMatch_FirstBound_Basic", "via": ["statement"]}
-{"parent": "QMomentMatch.FirstBound.Supplement.lemma_3_6", "child": "QMomentMatch_FirstBound_Supplement_NewtonCoeff", "via": ["statement"]}
+{"parent": "QMomentMatch.FirstBound.Supplement.lemma_3_6", "child": "QMomentMatch_FirstBound_Basic", "via": ["solution", "statement"]}
+{"parent": "QMomentMatch.FirstBound.Supplement.lemma_3_6", "child": "QMomentMatch_FirstBound_Supplement_NewtonCoeff", "via": ["solution", "statement"]}
 {"parent": "QMomentMatch.FirstBound.Supplement.lemma_4_1", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "QMomentMatch.FirstBound.Supplement.lemma_4_1", "child": "QMomentMatch_FirstBound_Basic", "via": ["statement"]}
 {"parent": "QMomentMatch.FirstBound.Supplement.lemma_4_1", "child": "QMomentMatch_FirstBound_InducedDist", "via": ["statement"]}
@@ -14894,7 +14894,7 @@
 {"parent": "QMomentMatch.FirstBound.Supplement.theorem_2_6", "child": "QMomentMatch_FirstBound_InducedDist", "via": ["statement"]}
 {"parent": "QMomentMatch.FirstBound.lemma_3_1", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "QMomentMatch.FirstBound.lemma_3_1", "child": "QMomentMatch_FirstBound_InducedDist", "via": ["statement"]}
-{"parent": "QMomentMatch.FirstBound.lemma_3_4", "child": "QMomentMatch_FirstBound_Basic", "via": ["statement"]}
+{"parent": "QMomentMatch.FirstBound.lemma_3_4", "child": "QMomentMatch_FirstBound_Basic", "via": ["solution", "statement"]}
 {"parent": "QMomentMatch.FirstBound.lemma_3_7", "child": "QMomentMatch_FirstBound_Basic", "via": ["statement"]}
 {"parent": "QMomentMatch.FirstBound.lemma_3_8", "child": "QMomentMatch_FirstBound_Basic", "via": ["statement"]}
 {"parent": "QMomentMatch.FirstBound.lemma_3_9", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
@@ -20572,7 +20572,7 @@
 {"parent": "QTolTest1673.Unified.Supplement.theorem_8_5", "child": "QTolTest1673_Unified_Supplement_Model", "via": ["statement"]}
 {"parent": "QTolTest1673.Unified.display_2_3_classes", "child": "QTolTest1673_Unified_Classes", "via": ["statement"]}
 {"parent": "QTolTest1673.Unified.display_2_4_thresholds", "child": "QTolTest1673_Unified_Classes", "via": ["statement"]}
-{"parent": "QTolTest1673.Unified.lemma_2_1", "child": "FourierDimTesting102_Quantum_Model", "via": ["statement"]}
+{"parent": "QTolTest1673.Unified.lemma_2_1", "child": "FourierDimTesting102_Quantum_Model", "via": ["solution", "statement"]}
 {"parent": "QTolTest1673.Unified.lemma_2_3_mass", "child": "FourierDimTesting102_Quantum_Model", "via": ["statement"]}
 {"parent": "QTolTest1673.Unified.lemma_2_4", "child": "QTolTest1673_Unified_Classes", "via": ["statement"]}
 {"parent": "QTolTest1673.Unified.lemma_3_2", "child": "QTolTest1673_Unified_Classes", "via": ["statement"]}
@@ -23771,7 +23771,7 @@
 {"parent": "QseriesFormalization_Pending_JTP_FormalPS_Mod7", "child": "QseriesFormalization_DefCoreQSeries", "via": ["statement"]}
 {"parent": "QseriesFormalization_Pending_JacobiCubeAnalyticToFormal", "child": "QseriesFormalization_Chapter19_JacobiTripleSignChar", "via": ["statement"]}
 {"parent": "QuadBogolyubov.claim_3_2", "child": "QuadBogolyubov_HasRankAtLeast", "via": ["statement"]}
-{"parent": "QuadBogolyubov.equation_1", "child": "QuadBogolyubov_IsQuadraticPoly", "via": ["statement"]}
+{"parent": "QuadBogolyubov.equation_1", "child": "QuadBogolyubov_IsQuadraticPoly", "via": ["solution", "statement"]}
 {"parent": "QuadBogolyubov.fact_D_2", "child": "QuadBogolyubov_HasRankAtLeast", "via": ["statement"]}
 {"parent": "QuadBogolyubov.lemma_4_5", "child": "QuadBogolyubov_HasRankAtLeast", "via": ["statement"]}
 {"parent": "QuadBogolyubov.lemma_4_5", "child": "QuadBogolyubov_Lam", "via": ["statement"]}
@@ -24109,7 +24109,7 @@
 {"parent": "QuadStatRE.Main.lemma_3_2", "child": "QuadStatRE_Main_BasicEncoding", "via": ["statement"]}
 {"parent": "QuadStatRE.Main.lemma_3_2", "child": "QuadStatRE_Main_LeakageFamily", "via": ["statement"]}
 {"parent": "QuadStatRE.Main.lemma_3_2", "child": "QuadStatRE_Main_LeakyEncoding", "via": ["statement"]}
-{"parent": "QuadStatRE.Main.lemma_4_2", "child": "QuadStatRE_Main_RMSharing", "via": ["statement"]}
+{"parent": "QuadStatRE.Main.lemma_4_2", "child": "QuadStatRE_Main_RMSharing", "via": ["solution", "statement"]}
 {"parent": "QuadStatRE.Main.lemma_4_3", "child": "QuadStatRE_Main_LeakyEncoding", "via": ["statement"]}
 {"parent": "QuadStatRE.Main.lemma_4_3", "child": "QuadStatRE_Main_RMSharing", "via": ["statement"]}
 {"parent": "QuadStatRE.Main.lemma_4_3", "child": "QuadraticRE_IsRE", "via": ["statement"]}
@@ -25496,13 +25496,13 @@
 {"parent": "QuantumLTF.Example.lemma_5_2", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
 {"parent": "QuantumLTF.Example.lemma_5_2", "child": "QuantumLTF_Example_HermiteModel", "via": ["statement"]}
 {"parent": "QuantumLTF.Example.lemma_5_2", "child": "QuantumLTF_Membership_gates12", "via": ["statement"]}
-{"parent": "QuantumLTF.Example.lemma_5_4", "child": "QuantumLTF_Example_LowerModel", "via": ["statement"]}
-{"parent": "QuantumLTF.Example.lemma_5_5", "child": "QuantumLTF_Example_LowerModel", "via": ["statement"]}
+{"parent": "QuantumLTF.Example.lemma_5_4", "child": "QuantumLTF_Example_LowerModel", "via": ["solution", "statement"]}
+{"parent": "QuantumLTF.Example.lemma_5_5", "child": "QuantumLTF_Example_LowerModel", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Example.lemma_5_5", "child": "QuantumLTF_Membership_disagree", "via": ["statement"]}
 {"parent": "QuantumLTF.Example.lemma_5_5", "child": "QuantumLTF_Membership_ltf", "via": ["statement"]}
-{"parent": "QuantumLTF.Example.lemma_5_6", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
+{"parent": "QuantumLTF.Example.lemma_5_6", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Example.lemma_5_6", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
-{"parent": "QuantumLTF.Example.lemma_5_6", "child": "QuantumLTF_Example_LowerModel", "via": ["statement"]}
+{"parent": "QuantumLTF.Example.lemma_5_6", "child": "QuantumLTF_Example_LowerModel", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Example.proposition_5_1", "child": "QuantumLTF_Example_HermiteModel", "via": ["solution", "statement"]}
 {"parent": "QuantumLTF.Example.proposition_5_1", "child": "QuantumLTF_Membership_ltf", "via": ["statement"]}
 {"parent": "QuantumLTF.Example.theorem_5_12", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
@@ -26904,7 +26904,7 @@
 {"parent": "QuantumMaxCutEnergy.exists_0526_approximation", "child": "QuantumMaxCutEnergy.agm_numeric_candidate_combination", "via": ["solution"]}
 {"parent": "QuantumMaxCutEnergy.exists_0526_approximation", "child": "QuantumMaxCutEnergy.polynomialTime_max_with_deterministic_estimator", "via": ["solution"]}
 {"parent": "QuantumMaxCutEnergy.exists_0526_approximation", "child": "QuantumMaxCutEnergyEstimationModel", "via": ["statement"]}
-{"parent": "QuantumMaxCutEnergy.exists_0531_approximation", "child": "QuantumMaxCutEnergyEstimationModel", "via": ["statement"]}
+{"parent": "QuantumMaxCutEnergy.exists_0531_approximation", "child": "QuantumMaxCutEnergyEstimationModel", "via": ["solution", "statement"]}
 {"parent": "QuantumMaxCutEnergy.exists_053_approximation", "child": "QuantumMaxCutEnergy.agm_deterministic_product_value_program", "via": ["solution"]}
 {"parent": "QuantumMaxCutEnergy.exists_053_approximation", "child": "QuantumMaxCutEnergy.agm_finite_product_estimator", "via": ["solution"]}
 {"parent": "QuantumMaxCutEnergy.exists_053_approximation", "child": "QuantumMaxCutEnergy.agm_incident_floorValue_bounds", "via": ["solution"]}
@@ -26920,7 +26920,7 @@
 {"parent": "QuantumMaxCutEnergy.exists_053_from_rank_three_gap_and_sdp_program", "child": "QuantumMaxCutEnergy.agm_sdp_structural_domination", "via": ["solution"]}
 {"parent": "QuantumMaxCutEnergy.exists_053_from_rank_three_gap_and_sdp_program", "child": "QuantumMaxCutEnergyEstimationModel", "via": ["statement"]}
 {"parent": "QuantumMaxCutEnergy.exists_053_from_rank_three_gap_and_sdp_program", "child": "QuantumMaxCutFiniteNumericRuntime", "via": ["solution", "statement"]}
-{"parent": "QuantumMaxCutEnergy.exists_0562_approximation", "child": "QuantumMaxCutEnergyEstimationModel", "via": ["statement"]}
+{"parent": "QuantumMaxCutEnergy.exists_0562_approximation", "child": "QuantumMaxCutEnergyEstimationModel", "via": ["solution", "statement"]}
 {"parent": "QuantumMaxCutEnergy.exists_0595_approximation", "child": "QuantumMaxCutEnergy.PauliSDP.strict_gap_0595", "via": ["solution"]}
 {"parent": "QuantumMaxCutEnergy.exists_0595_approximation", "child": "QuantumMaxCutEnergy.PauliSDP.uniform_value_lower_approximation_compiler", "via": ["solution"]}
 {"parent": "QuantumMaxCutEnergy.exists_0595_approximation", "child": "QuantumMaxCutEnergy.scaled_bounds", "via": ["solution"]}
@@ -29261,12 +29261,12 @@
 {"parent": "QuantumSepPoly.Frobenius.lemma_3_1", "child": "QuantumSepPoly_Frobenius_HaarQR", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_3_3", "child": "QuantumSepPoly_Frobenius_FlatIO", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_4_1", "child": "QuantumSepPoly_Frobenius_Quartic", "via": ["statement"]}
-{"parent": "QuantumSepPoly.Frobenius.lemma_4_2", "child": "QuantumSepPoly_Frobenius_Quartic", "via": ["statement"]}
-{"parent": "QuantumSepPoly.Frobenius.lemma_4_3", "child": "QuantumSepPoly_Frobenius_Quartic", "via": ["statement"]}
+{"parent": "QuantumSepPoly.Frobenius.lemma_4_2", "child": "QuantumSepPoly_Frobenius_Quartic", "via": ["solution", "statement"]}
+{"parent": "QuantumSepPoly.Frobenius.lemma_4_3", "child": "QuantumSepPoly_Frobenius_Quartic", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_4_4", "child": "QuantumSepPoly_Frobenius_DiskNet", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_5_3", "child": "QuantumSepPoly_Frobenius_CSPReduction", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_5_4", "child": "QuantumSepPoly_Frobenius_CSPReduction", "via": ["statement"]}
-{"parent": "QuantumSepPoly.Frobenius.lemma_5_5", "child": "QuantumSepPoly_Frobenius_CSPReduction", "via": ["statement"]}
+{"parent": "QuantumSepPoly.Frobenius.lemma_5_5", "child": "QuantumSepPoly_Frobenius_CSPReduction", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_5_6", "child": "QuantumSepPoly_Frobenius_CSPReduction", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_5_8", "child": "QuantumSepPoly_Frobenius_FrankWolfe", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.optimization_geometry", "child": "QuantumSepPoly_Frobenius_DiskNet", "via": ["statement"]}

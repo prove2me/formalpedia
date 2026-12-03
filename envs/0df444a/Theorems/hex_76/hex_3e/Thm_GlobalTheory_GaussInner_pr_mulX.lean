@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_3e.Thm_GlobalTheory_GaussInner_pr_mulX
 -- name    : GlobalTheory.GaussInner.pr_mulX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:47:51.664895+00:00
 -- url     : https://prove2.me/theorems/763ed524-d326-54f5-ae63-0f20cfcd5de9

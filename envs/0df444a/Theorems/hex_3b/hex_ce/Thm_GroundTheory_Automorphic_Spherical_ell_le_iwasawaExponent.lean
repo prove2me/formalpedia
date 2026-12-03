@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ce.Thm_GroundTheory_Automorphic_Spherical_ell_le_iwasawaExponent
 -- name    : GroundTheory.Automorphic.Spherical.ell_le_iwasawaExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:30:26.165734+00:00
 -- url     : https://prove2.me/theorems/3bce60fc-1142-4550-82a6-f7552f98467f

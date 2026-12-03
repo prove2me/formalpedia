@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8f.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_AR_Bf_lat
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.AR.Bf_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:20:42.36089+00:00
 -- url     : https://prove2.me/theorems/878f2303-cd13-5df0-a955-08224c4b49ee

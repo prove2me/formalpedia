@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b6.Thm_GroundTheory_Automorphic_isCongr_of_det_eq_mul_norm
 -- name    : GroundTheory.Automorphic.isCongr_of_det_eq_mul_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T13:11:05.155902+00:00
 -- url     : https://prove2.me/theorems/8fb68eb9-a480-52d4-a1fc-7e632ac58198

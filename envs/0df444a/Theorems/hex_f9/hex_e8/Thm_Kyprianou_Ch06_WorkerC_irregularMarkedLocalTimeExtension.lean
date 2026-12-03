@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e8.Thm_Kyprianou_Ch06_WorkerC_irregularMarkedLocalTimeExtension
 -- name    : Kyprianou.Ch06.WorkerC.irregularMarkedLocalTimeExtension
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-28T22:38:22.44034+00:00
 -- url     : https://prove2.me/theorems/f9e8133c-2ea4-5f5d-b09f-77811f3f1336

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a6.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_siegel_weil_part_one_of_weil_theorem
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.siegel_weil_part_one_of_weil_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:20:35.613701+00:00
 -- url     : https://prove2.me/theorems/aaa684bb-b4e0-5b2e-9765-8d27c4ac64ca

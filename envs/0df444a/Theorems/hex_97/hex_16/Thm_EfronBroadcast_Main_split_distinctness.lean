@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_16.Thm_EfronBroadcast_Main_split_distinctness
 -- name    : EfronBroadcast.Main.split_distinctness
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:04:24.265935+00:00
 -- url     : https://prove2.me/theorems/97161728-56ac-4a8a-b200-5b02b6c9d6ea

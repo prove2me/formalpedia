@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1c.Thm_RandOrderKnapGAP_Integral_sec_5_gap_in_gpap
 -- name    : RandOrderKnapGAP.Integral.sec_5_gap_in_gpap
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:26:59.050004+00:00
 -- url     : https://prove2.me/theorems/f41c010a-8e5b-474b-9b3e-8aac8749346b

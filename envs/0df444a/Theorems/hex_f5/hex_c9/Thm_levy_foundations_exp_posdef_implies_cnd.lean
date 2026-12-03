@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c9.Thm_levy_foundations_exp_posdef_implies_cnd
 -- name    : levy_foundations_exp_posdef_implies_cnd
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-10T09:08:16.646009+00:00
 -- url     : https://prove2.me/theorems/f5c996d6-db61-4814-bd48-baf9f20c331a

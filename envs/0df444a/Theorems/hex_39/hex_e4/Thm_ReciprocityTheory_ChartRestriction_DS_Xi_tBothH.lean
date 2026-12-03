@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e4.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_tBothH
 -- name    : ReciprocityTheory.ChartRestriction.DS.Xi.tBothH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T14:11:02.907373+00:00
 -- url     : https://prove2.me/theorems/39e43a28-897a-45dd-9717-481dde45b282

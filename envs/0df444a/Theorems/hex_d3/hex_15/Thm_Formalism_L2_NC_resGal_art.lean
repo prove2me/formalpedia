@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_15.Thm_Formalism_L2_NC_resGal_art
 -- name    : Formalism.L2.NC.resGal_art
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:22:31.193832+00:00
 -- url     : https://prove2.me/theorems/d315f143-7785-5665-9c1e-336f48821f3a

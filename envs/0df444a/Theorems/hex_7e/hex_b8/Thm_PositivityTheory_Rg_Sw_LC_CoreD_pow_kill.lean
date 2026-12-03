@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b8.Thm_PositivityTheory_Rg_Sw_LC_CoreD_pow_kill
 -- name    : PositivityTheory.Rg.Sw.LC.CoreD.pow_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:21:36.839962+00:00
 -- url     : https://prove2.me/theorems/7eb80f10-e229-49b1-ac07-38a622658c63

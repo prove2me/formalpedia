@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c4.Thm_GlobalTheory_TotalFamilyRep_exists_rep
 -- name    : GlobalTheory.TotalFamilyRep.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T21:32:58.119261+00:00
 -- url     : https://prove2.me/theorems/7ec4be5c-7f6f-5f30-865a-c06f82fade74

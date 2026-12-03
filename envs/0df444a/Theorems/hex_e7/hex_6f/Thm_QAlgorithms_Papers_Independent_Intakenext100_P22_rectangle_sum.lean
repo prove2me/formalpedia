@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6f.Thm_QAlgorithms_Papers_Independent_Intakenext100_P22_rectangle_sum
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P22.rectangle_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T04:50:04.570735+00:00
 -- url     : https://prove2.me/theorems/e76f4041-1e40-4773-b5b0-d8da22fee448

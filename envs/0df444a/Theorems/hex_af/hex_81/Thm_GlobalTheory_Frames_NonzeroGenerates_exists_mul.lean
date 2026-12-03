@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_81.Thm_GlobalTheory_Frames_NonzeroGenerates_exists_mul
 -- name    : GlobalTheory.Frames.NonzeroGenerates.exists_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:47:40.104358+00:00
 -- url     : https://prove2.me/theorems/af81fd52-75f4-5a58-99df-b1069f4d0b59

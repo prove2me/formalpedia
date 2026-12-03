@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_73.Thm_GlobalTheory_SiegelDataPull_siegData_pull
 -- name    : GlobalTheory.SiegelDataPull.siegData_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T14:19:23.832335+00:00
 -- url     : https://prove2.me/theorems/6873a431-4062-5313-9bef-09f003cb6e7c

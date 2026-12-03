@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_13.Thm_Formalism_L2_SG_Closed_LatCount_holds
 -- name    : Formalism.L2.SG.Closed.LatCount_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T15:11:13.220901+00:00
 -- url     : https://prove2.me/theorems/14130e62-b54c-5da9-84ff-acaeab295882

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_97.Thm_Arxiv1801_00461_admittance_variation_phase
 -- name    : Arxiv1801_00461.admittance_variation_phase
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:11:59.947829+00:00
 -- url     : https://prove2.me/theorems/63972744-5701-4f0b-a025-89ee400e1774

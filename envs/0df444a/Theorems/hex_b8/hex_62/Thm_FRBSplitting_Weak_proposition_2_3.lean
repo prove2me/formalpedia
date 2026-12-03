@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_62.Thm_FRBSplitting_Weak_proposition_2_3
 -- name    : FRBSplitting.Weak.proposition_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:42:40.957762+00:00
 -- url     : https://prove2.me/theorems/b8626b61-afc6-49d1-84d2-943b62b4ce55

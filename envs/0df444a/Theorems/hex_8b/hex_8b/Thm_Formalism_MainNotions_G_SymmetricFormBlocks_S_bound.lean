@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8b.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_S_bound
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.S_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T12:20:29.828482+00:00
 -- url     : https://prove2.me/theorems/8b8b182d-54fc-513b-a306-a72f33b14fe7

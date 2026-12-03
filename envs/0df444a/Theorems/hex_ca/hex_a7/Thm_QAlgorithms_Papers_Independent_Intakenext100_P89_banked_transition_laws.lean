@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a7.Thm_QAlgorithms_Papers_Independent_Intakenext100_P89_banked_transition_laws
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P89.banked_transition_laws
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T08:29:05.885267+00:00
 -- url     : https://prove2.me/theorems/caa7d9a3-d4b5-42be-94df-f44727e834fb

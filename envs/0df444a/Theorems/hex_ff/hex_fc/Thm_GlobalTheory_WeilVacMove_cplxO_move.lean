@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fc.Thm_GlobalTheory_WeilVacMove_cplxO_move
 -- name    : GlobalTheory.WeilVacMove.cplxO_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:02:40.664365+00:00
 -- url     : https://prove2.me/theorems/fffc1667-c03c-585d-bc5c-2be6abab863b

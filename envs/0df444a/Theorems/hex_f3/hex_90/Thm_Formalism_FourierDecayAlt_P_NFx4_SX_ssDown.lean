@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_90.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_ssDown
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.ssDown
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:48:18.142283+00:00
 -- url     : https://prove2.me/theorems/f390493a-aeda-50f3-a1f4-0047d14e17a2

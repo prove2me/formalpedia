@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3f.Thm_GlobalTheory_IdeleCovolume_discrete_latticeGL
 -- name    : GlobalTheory.IdeleCovolume.discrete_latticeGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:33:45.399911+00:00
 -- url     : https://prove2.me/theorems/0b3f252f-12e5-52ef-baec-4e892b1fb931

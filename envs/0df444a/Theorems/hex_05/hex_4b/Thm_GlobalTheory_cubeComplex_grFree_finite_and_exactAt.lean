@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4b.Thm_GlobalTheory_cubeComplex_grFree_finite_and_exactAt
 -- name    : GlobalTheory.cubeComplex_grFree_finite_and_exactAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T00:17:22.832726+00:00
 -- url     : https://prove2.me/theorems/054b2917-ecf4-4de3-8fd6-46fbb377b1a7

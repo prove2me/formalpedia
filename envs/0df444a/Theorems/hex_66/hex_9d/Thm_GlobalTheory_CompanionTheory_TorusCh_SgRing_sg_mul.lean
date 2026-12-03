@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9d.Thm_GlobalTheory_CompanionTheory_TorusCh_SgRing_sg_mul
 -- name    : GlobalTheory.CompanionTheory.TorusCh.SgRing.sg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T09:43:25.177401+00:00
 -- url     : https://prove2.me/theorems/669dd3b9-66bc-5403-8063-355cfdb8e983

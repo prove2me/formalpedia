@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_16.Thm_PI_UnitaryGroupMassFormula_ScXuExists_Gl_glue_holds_var
 -- name    : PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T05:41:47.804825+00:00
 -- url     : https://prove2.me/theorems/a4169245-70d6-4a29-a122-8b6b0e73ba1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8e.Thm_GlobalTheory_exists_projModel_of_cone
 -- name    : GlobalTheory.exists_projModel_of_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T13:34:34.70502+00:00
 -- url     : https://prove2.me/theorems/5c8e303f-fac2-5b1a-bfb9-4e4e2c928346

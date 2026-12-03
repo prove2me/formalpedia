@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_0e.Thm_P2M_Formalism_L2_LocGap_Gal_orderOf__E_e3a4d84f17c3
 -- name    : P2M_Formalism_L2_LocGap_Gal_orderOf__E_e3a4d84f17c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T22:35:09.382271+00:00
 -- url     : https://prove2.me/theorems/570ea0f7-9e53-400a-bc98-9ee177ca8f30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_28.Thm_GlobalTheory_GLp_Model_lift_mul
 -- name    : GlobalTheory.GLp.Model.lift_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:07:12.184555+00:00
 -- url     : https://prove2.me/theorems/782837c5-0cc6-5a29-af61-4a9f2eede6d3

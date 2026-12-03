@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_03.Thm_MonteCarloBound_LowerBound_theorem1_lower_bound
 -- name    : MonteCarloBound.LowerBound.theorem1_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:29:58.356573+00:00
 -- url     : https://prove2.me/theorems/85039a01-3270-4994-8f32-3aae51360e2b

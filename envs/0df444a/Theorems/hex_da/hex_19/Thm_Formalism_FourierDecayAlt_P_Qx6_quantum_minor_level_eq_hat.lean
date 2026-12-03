@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_19.Thm_Formalism_FourierDecayAlt_P_Qx6_quantum_minor_level_eq_hat
 -- name    : Formalism.FourierDecayAlt.P.Qx6.quantum_minor_level_eq_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:38:33.907842+00:00
 -- url     : https://prove2.me/theorems/da19bddc-6c65-5e91-9083-c966f30637eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1f.Thm_ContinualHardness_Linear_lemma_A_9
 -- name    : ContinualHardness.Linear.lemma_A_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T14:11:11.726263+00:00
 -- url     : https://prove2.me/theorems/541fa7be-ca0f-4d81-b17d-898d27db3d79

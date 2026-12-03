@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_87.Thm_GlobalTheory_FrameGen_trait_matrix
 -- name    : GlobalTheory.FrameGen.trait_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T19:38:21.433512+00:00
 -- url     : https://prove2.me/theorems/9387e6a0-8ff6-4f77-98de-d4a46296373f

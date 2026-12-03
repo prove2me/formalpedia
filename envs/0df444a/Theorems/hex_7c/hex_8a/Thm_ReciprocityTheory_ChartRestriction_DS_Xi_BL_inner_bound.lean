@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8a.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_BL_inner_bound
 -- name    : ReciprocityTheory.ChartRestriction.DS.Xi.BL.inner_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T09:48:03.765173+00:00
 -- url     : https://prove2.me/theorems/7c8ad48c-a2c5-4981-9337-2ee047a53800

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_60.Thm_GlobalTheory_Twist_basicOpen_zfun
 -- name    : GlobalTheory.Twist.basicOpen_zfun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T18:44:12.908785+00:00
 -- url     : https://prove2.me/theorems/59609bf3-d696-512e-9b85-6488998ecae4

@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_5f.hex_b1.Thm_GlobalTheory_HodgeCoh_hodgePull_id
+-- name    : GlobalTheory.HodgeCoh.hodgePull_id
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-03T05:28:13.549046+00:00
+-- url     : https://prove2.me/theorems/5fb16b46-9595-5948-a824-431363a0bcdd
+-- title:
+--   Hodge Coh: hodge Pull id
+-- statement:
+--   The Hodge Coh construction uses the hodge Pull id property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/OmegaPullId.lean#L24-L32
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/OmegaPullId.lean#L24-L32
+
+import Mathlib
+import Definitions.hex_68.hex_d2.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_CoeEqAlgebraMapZeroEquiv
+import Definitions.hex_72.hex_44.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_OmegaPullId
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry Opposite ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.HodgeCoh
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.HodgeCoh
+open GlobalTheory.CechDR
+variable {k : Type} [CommRing k] {X : Scheme.{0}}
+
+theorem GlobalTheory.HodgeCoh.hodgePull_id (s : X ⟶ Sp k) (j q : ℕ) (x : hodgeH s j q) :
+    hodgePull (f := 𝟙 X) (Category.id_comp s) j q x = x := by sorry

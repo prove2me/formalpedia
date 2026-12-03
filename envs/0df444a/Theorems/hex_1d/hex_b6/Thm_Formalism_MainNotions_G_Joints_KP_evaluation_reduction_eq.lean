@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b6.Thm_Formalism_MainNotions_G_Joints_KP_evaluation_reduction_eq
 -- name    : Formalism.MainNotions.G.Joints.KP.evaluation_reduction_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:46:34.356269+00:00
 -- url     : https://prove2.me/theorems/1db638c8-7c62-5d51-b2b4-7577ccfa9a8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_23.Thm_GlobalTheory_galoisPart_eq_refl_of_fixes_point
 -- name    : GlobalTheory.galoisPart_eq_refl_of_fixes_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T01:52:38.322163+00:00
 -- url     : https://prove2.me/theorems/1623a184-3570-52bc-866b-ef13450dda48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_75.Thm_GlobalTheory_ThetaVeryAmple_lefschetz_char
 -- name    : GlobalTheory.ThetaVeryAmple.lefschetz_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:59:02.757559+00:00
 -- url     : https://prove2.me/theorems/1375b844-5f29-4fe3-ae7d-effc692c2e84

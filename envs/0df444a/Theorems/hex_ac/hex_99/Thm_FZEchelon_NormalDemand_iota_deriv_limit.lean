@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_99.Thm_FZEchelon_NormalDemand_iota_deriv_limit
 -- name    : FZEchelon.NormalDemand.iota_deriv_limit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T11:44:34.252595+00:00
 -- url     : https://prove2.me/theorems/ac994bd8-777b-4e37-9194-3c3f1cbb01b0

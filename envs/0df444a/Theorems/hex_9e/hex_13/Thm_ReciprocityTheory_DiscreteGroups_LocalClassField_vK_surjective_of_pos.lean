@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_13.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_vK_surjective_of_pos
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.vK_surjective_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T11:01:56.123632+00:00
 -- url     : https://prove2.me/theorems/9e138ecd-e7e1-4deb-beb7-19a1197aa977

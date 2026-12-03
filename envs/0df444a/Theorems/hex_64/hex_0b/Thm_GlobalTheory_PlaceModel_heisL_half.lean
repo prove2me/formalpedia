@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0b.Thm_GlobalTheory_PlaceModel_heisL_half
 -- name    : GlobalTheory.PlaceModel.heisL_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:45:53.92305+00:00
 -- url     : https://prove2.me/theorems/640b585c-1050-5ddd-b094-927460a56e8b

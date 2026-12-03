@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_06.Thm_PI_PoincareSeriesInner_W_complex_double_coset
 -- name    : PI.PoincareSeriesInner.W.complex_double_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:36:13.870201+00:00
 -- url     : https://prove2.me/theorems/4506ddb0-46b7-43b4-a9ac-be7d860ba36a

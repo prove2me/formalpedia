@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3b.Thm_GlobalTheory_UCls_Model_one_le_classNo
 -- name    : GlobalTheory.UCls.Model.one_le_classNo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T11:48:41.854824+00:00
 -- url     : https://prove2.me/theorems/b13bcf8b-0e63-452b-a39a-e7ce24c7a219

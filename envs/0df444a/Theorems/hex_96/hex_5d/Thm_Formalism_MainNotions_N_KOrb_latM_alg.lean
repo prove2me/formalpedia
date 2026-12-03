@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_96.hex_5d.Thm_Formalism_MainNotions_N_KOrb_latM_alg
+-- name    : Formalism.MainNotions.N.KOrb.latM_alg
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-02T18:44:26.215682+00:00
+-- url     : https://prove2.me/theorems/965ddb1e-9ea1-58c6-8e98-d3a5eaf60efd
+-- title:
+--   KOrb: lat M alg
+-- statement:
+--   The KOrb construction uses the lat M alg property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/AdmissibleDesigns/EKSymmCont.lean#L123-L129
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/AdmissibleDesigns/EKSymmCont.lean#L123-L129
+
+import Definitions.hex_8a.hex_7d.Def_Formalism_AdmissibleDesigns_FiniteClassesContinuousLattice
+import Definitions.hex_e7.hex_33.Def_Formalism_AdmissibleDesigns_ExistsWildInertiaCyclotomicGenerator
+import Definitions.hex_28.hex_84.Def_Formalism_AdmissibleDesigns_CoboundaryMemFiniteClasses
+import Definitions.hex_6a.hex_fc.Def_Formalism_AdmissibleDesigns_FgTopContinuousLinearMap
+import Definitions.hex_91.hex_5c.Def_ReciprocityTheory_ReductiveGroups_TraceFormulas_GlobAlgGoodO
+import Definitions.hex_ab.hex_30.Def_Formalism_AdmissibleDesigns_EKSymmCont
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+variable [hT2Core : Fact ReciprocityTheory.ChartRestriction.T2.Core]
+noncomputable section
+set_option linter.style.haveILetI false
+open Formalism.BasicNotions Classical
+open Formalism Formalism.MainNotions Formalism.MainNotions.N Formalism.MainNotions.N.KOrb
+open Module Formalism.MainNotions.N.KHf Formalism.NG
+open Formalism.MainNotions Formalism.MainNotions.N NumberField IsDedekindDomain
+variable {D : D7} (i : D.nd.Loc) (dc : TruncatedSeriesCountingIdentities.Decl D i)
+variable (r : D.nd.X i → (GE D.nd →* GL (Fin D.R.nV) (D.nd.O i))) (π : D.nd.X i) (g0 : GE D.nd)
+  (eB e₁ s : D.nd.X i → MatN D.nd i)
+  (Dd : Formalism.RepresentationBoundsCohomology.ringDataObjects.RingData (D.nd.O i) (D.nd.X i) (Fin D.R.nV) (GE D.nd) D.R.t (RepresentationBoundsCohomology.blk D.R))
+
+theorem Formalism.MainNotions.N.KOrb.latM_alg {n : Type} [Fintype n] [DecidableEq n] (ρ : Dd.R' →ₐ[D.nd.O i] Matrix n n (D.nd.O i))
+    (c : D.nd.O i) (v : Formalism.RepresentationBoundsCohomology.SF.LatM (D.nd.O i) (FractionRing (D.nd.O i)) n ρ.toRingHom) :
+    (algebraMap (D.nd.O i) Dd.R' c) • v = c • v := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e0.Thm_GroundTheory_PAdicHodge_TeichLift_coeffB_invSelf_pow_mul
 -- name    : GroundTheory.PAdicHodge.TeichLift.coeffB_invSelf_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T13:49:18.735312+00:00
 -- url     : https://prove2.me/theorems/25e0d32d-8c03-46f3-b662-b956855956f0

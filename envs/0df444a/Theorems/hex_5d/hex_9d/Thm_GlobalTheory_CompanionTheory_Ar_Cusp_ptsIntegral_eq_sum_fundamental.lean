@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9d.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_ptsIntegral_eq_sum_fundamental
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.ptsIntegral_eq_sum_fundamental
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:25:15.224009+00:00
 -- url     : https://prove2.me/theorems/5d9dde3f-3bfb-513e-8fe6-d255e9f8301b

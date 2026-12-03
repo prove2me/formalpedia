@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_22.Thm_GlobalTheory_SW_SpanMain_summable_of_ne
 -- name    : GlobalTheory.SW.SpanMain.summable_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T12:25:53.58732+00:00
 -- url     : https://prove2.me/theorems/0322bf91-5707-5e52-9aa1-c955ad2cdd4e

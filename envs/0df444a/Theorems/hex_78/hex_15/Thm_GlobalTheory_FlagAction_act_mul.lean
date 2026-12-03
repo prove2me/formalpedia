@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_15.Thm_GlobalTheory_FlagAction_act_mul
 -- name    : GlobalTheory.FlagAction.act_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T15:55:43.03268+00:00
 -- url     : https://prove2.me/theorems/7815a46e-cbeb-5897-8972-977db58caaf7

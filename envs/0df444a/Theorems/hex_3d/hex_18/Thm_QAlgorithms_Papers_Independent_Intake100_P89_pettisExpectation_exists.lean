@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_18.Thm_QAlgorithms_Papers_Independent_Intake100_P89_pettisExpectation_exists
 -- name    : QAlgorithms.Papers.Independent.Intake100.P89.pettisExpectation_exists
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T15:33:11.625459+00:00
 -- url     : https://prove2.me/theorems/3d18e39e-00f5-402c-99b2-a04ab9f1b7ad

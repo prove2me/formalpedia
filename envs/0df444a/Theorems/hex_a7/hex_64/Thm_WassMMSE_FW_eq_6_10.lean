@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_64.Thm_WassMMSE_FW_eq_6_10
 -- name    : WassMMSE.FW.eq_6_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:19:03.079991+00:00
 -- url     : https://prove2.me/theorems/a7643670-60f4-445c-b4b9-ab52e7509b75

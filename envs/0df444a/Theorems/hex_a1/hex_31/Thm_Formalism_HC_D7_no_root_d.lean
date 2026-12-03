@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_31.Thm_Formalism_HC_D7_no_root_d
 -- name    : Formalism.HC.D7.no_root_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T19:40:52.698812+00:00
 -- url     : https://prove2.me/theorems/a1312f9b-7a56-49e6-8d70-0c47352e96c2

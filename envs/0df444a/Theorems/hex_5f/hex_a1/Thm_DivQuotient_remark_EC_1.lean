@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a1.Thm_DivQuotient_remark_EC_1
 -- name    : DivQuotient.remark_EC_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:53:54.046025+00:00
 -- url     : https://prove2.me/theorems/5fa16516-eb9b-4b66-ac99-c495b33ac42a

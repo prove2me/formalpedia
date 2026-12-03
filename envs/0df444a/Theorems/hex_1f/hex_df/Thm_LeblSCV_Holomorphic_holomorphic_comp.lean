@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_df.Thm_LeblSCV_Holomorphic_holomorphic_comp
 -- name    : LeblSCV.Holomorphic.holomorphic_comp
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T02:14:46.943036+00:00
 -- url     : https://prove2.me/theorems/1fdf5631-030d-4a25-a840-8b9a1b963245

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d8.Thm_GlobalTheory_PlaceModel_heisL_comm
 -- name    : GlobalTheory.PlaceModel.heisL_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:45:58.751187+00:00
 -- url     : https://prove2.me/theorems/bed82606-9568-57a4-a1a4-df0ee5a5b84d

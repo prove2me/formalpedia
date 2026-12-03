@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_12.Thm_GlobalTheory_GoodDepth_nuGood
 -- name    : GlobalTheory.GoodDepth.nuGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:50:53.595584+00:00
 -- url     : https://prove2.me/theorems/c112a9d1-955d-5977-a663-a726266c8733

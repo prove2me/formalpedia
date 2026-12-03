@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7a.Thm_Formalism_MainNotions_N_lifting_condition_of_crystalline_lift
 -- name    : Formalism.MainNotions.N.lifting_condition_of_crystalline_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T19:53:10.629364+00:00
 -- url     : https://prove2.me/theorems/597ad05d-f8a8-4a8d-9375-82addebc608c

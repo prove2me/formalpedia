@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fa.Thm_GlobalTheory_UT_val_coeff_of_sumV
 -- name    : GlobalTheory.UT.val_coeff_of_sumV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T07:08:44.053709+00:00
 -- url     : https://prove2.me/theorems/70fa2fdf-9e79-41a3-bc18-d374fa75135d

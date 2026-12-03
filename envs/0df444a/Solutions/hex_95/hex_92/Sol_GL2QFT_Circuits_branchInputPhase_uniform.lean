@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.branchInputPhase_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-11-30T07:27:40.999349+00:00
 -- url     : https://prove2.me/submissions/42fabf2b-030c-4515-becf-a54420acb455
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_8a.hex_44.Thm_GL2QFT_Circuits_branchInputPhase_routing
 import Theorems.hex_e1.hex_25.Thm_GL2QFT_Circuits_lemma_6_8_log_g

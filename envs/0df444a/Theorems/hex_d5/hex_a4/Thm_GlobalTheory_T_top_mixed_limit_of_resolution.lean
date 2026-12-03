@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a4.Thm_GlobalTheory_T_top_mixed_limit_of_resolution
 -- name    : GlobalTheory.T.top_mixed_limit_of_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T17:09:01.298865+00:00
 -- url     : https://prove2.me/theorems/d5a46b64-9679-4643-84b3-395c2a8a3f43

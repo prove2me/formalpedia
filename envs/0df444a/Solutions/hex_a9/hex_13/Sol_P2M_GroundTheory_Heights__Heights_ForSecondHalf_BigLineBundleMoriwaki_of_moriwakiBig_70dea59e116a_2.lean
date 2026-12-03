@@ -1,0 +1,32 @@
+-- Prove2me | solution 2 for P2M_GroundTheory_Heights__Heights_ForSecondHalf_BigLineBundleMoriwaki_of_moriwakiBig_70dea59e116a
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-03T01:29:22.691194+00:00
+-- url     : https://prove2.me/submissions/011ab06b-77a6-4d81-b6bd-7efa1fccd0ed
+
+import Mathlib
+import Definitions.hex_0e.hex_c1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ArithmeticHilbertSamuelLowerBound
+import Definitions.hex_4a.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt
+import Definitions.hex_07.hex_91.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsArith
+import Definitions.hex_7f.hex_1f.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNefOnGenericOfSemipos
+import Definitions.hex_44.hex_ae.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_BigLineBundleMoriwaki
+import Theorems.hex_5c.hex_b9.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_of_moriwakiBig_a96c93a9165f
+import Theorems.hex_0b.hex_ec.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_of_moriwakiBig_only_b7180f9a2914
+import Theorems.hex_3b.hex_b1.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_arithmeticVolumeBig_smoothFibre_5f91dc7cffb9
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.ForSecondHalf
+open ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry
+theorem _root_.solution (hM : MoriwakiBigStatement) : ArithmeticVolumeLowerBound := by
+  first
+  | exact (P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_arithmeticVolumeBig_smoothFibre_5f91dc7cffb9 (P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_of_moriwakiBig_only_b7180f9a2914 hM))
+  | (intros; exact (P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_arithmeticVolumeBig_smoothFibre_5f91dc7cffb9 (P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_of_moriwakiBig_only_b7180f9a2914 hM)))
+  | (apply P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_arithmeticVolumeBig_smoothFibre_5f91dc7cffb9 <;> first | assumption | infer_instance)

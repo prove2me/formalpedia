@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_cf.Thm_Formalism_BasicNotions_FBC_flat_ext
 -- name    : Formalism.BasicNotions.FBC.flat_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T05:18:37.939372+00:00
 -- url     : https://prove2.me/theorems/bbcf3993-f045-5239-9658-6cf15e145d0f

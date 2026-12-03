@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_94.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_Capelli_capelliAPlus
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.Capelli.capelliAPlus
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T06:41:05.955817+00:00
 -- url     : https://prove2.me/theorems/8894732c-5487-44e4-82cb-04b89367c6cb

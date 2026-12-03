@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4b.Thm_GroundTheory_LocalField_adjoin_eq_top_of_irreducible_of_residueDegree_eq_one
 -- name    : GroundTheory.LocalField.adjoin_eq_top_of_irreducible_of_residueDegree_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T13:20:32.209937+00:00
 -- url     : https://prove2.me/theorems/c44baccd-bfb6-532e-b35e-ccdba2d6ade6

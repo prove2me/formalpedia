@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_03.Thm_GlobalTheory_CompanionTheory_Ar_Num_Link_arMono_swapA
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.Link.arMono_swapA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:54:56.763725+00:00
 -- url     : https://prove2.me/theorems/d303336a-736f-5cd9-9bf3-03bc7fda8af8

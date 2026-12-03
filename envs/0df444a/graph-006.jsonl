@@ -43700,7 +43700,7 @@
 {"parent": "DiagLinesLDT.eq_7_4", "child": "DiagLinesLDT_labelMap", "via": ["statement"]}
 {"parent": "DiagLinesLDT.lemma_4_7", "child": "DiagLinesLDT_labelMap", "via": ["solution", "statement"]}
 {"parent": "DiagLinesLDT.lemma_4_8", "child": "DiagLinesLDT_labelMap", "via": ["statement"]}
-{"parent": "DiagLinesLDT.lemma_5_1", "child": "DiagLinesLDT_Gamma", "via": ["statement"]}
+{"parent": "DiagLinesLDT.lemma_5_1", "child": "DiagLinesLDT_Gamma", "via": ["solution", "statement"]}
 {"parent": "DiagLinesLDT.lemma_5_2", "child": "DiagLinesLDT_oddStrategy", "via": ["statement"]}
 {"parent": "DiagLinesLDT.proposition_4_10", "child": "DiagLinesLDT_oddStrategy", "via": ["statement"]}
 {"parent": "DiagLinesLDT.proposition_4_6", "child": "DiagLinesLDT_oddStrategy", "via": ["statement"]}
@@ -52857,7 +52857,7 @@
 {"parent": "DisruptReroute.GenEq.proposition_A_6", "child": "DisruptReroute_GenEq_Model", "via": ["statement"]}
 {"parent": "DisruptReroute.Resil.diversified_cost_inequality", "child": "DisruptReroute_Resil_Diversification", "via": ["statement"]}
 {"parent": "DisruptReroute.Resil.diversified_cost_inequality", "child": "DisruptReroute_Resil_Risk", "via": ["statement"]}
-{"parent": "DisruptReroute.Resil.tier_grouped_cost", "child": "DisruptReroute_Resil_Risk", "via": ["statement"]}
+{"parent": "DisruptReroute.Resil.tier_grouped_cost", "child": "DisruptReroute_Resil_Risk", "via": ["solution", "statement"]}
 {"parent": "DisruptReroute.Resil.zero_stock_cost", "child": "DisruptReroute_Resil_Diversification", "via": ["statement"]}
 {"parent": "DisruptReroute.Resil.zero_stock_cost", "child": "DisruptReroute_Resil_Risk", "via": ["statement"]}
 {"parent": "DisruptReroute_GenEq_Model", "child": "DisruptReroute_GenEq_OrderNetwork", "via": ["statement"]}
@@ -53722,23 +53722,23 @@
 {"parent": "DistributionTheoryMission.wave_fourier_construction", "child": "liuyao_ca_fd889115_k1_Distributions_ForcedWaveTargets", "via": ["statement"]}
 {"parent": "DistributionTheoryMission.wave_kernel_agreement", "child": "liuyao_ca_fd889115_k1_Distributions_ForcedWaveTargets", "via": ["solution", "statement"]}
 {"parent": "DistributionTheoryMission.wave_riesz_construction", "child": "liuyao_ca_fd889115_k1_Distributions_ForcedWaveTargets", "via": ["statement"]}
-{"parent": "DivQuotient.coherent_of_portfolioConvex", "child": "DivQuotient_ProofObjects", "via": ["statement"]}
-{"parent": "DivQuotient.conv_acceptance", "child": "DivQuotient_RiskMeasure", "via": ["statement"]}
+{"parent": "DivQuotient.coherent_of_portfolioConvex", "child": "DivQuotient_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "DivQuotient.conv_acceptance", "child": "DivQuotient_RiskMeasure", "via": ["solution", "statement"]}
 {"parent": "DivQuotient.dq_mem_Icc", "child": "DivQuotient_DQ", "via": ["solution", "statement"]}
-{"parent": "DivQuotient.ec1_a", "child": "DivQuotient_ProofObjects", "via": ["statement"]}
-{"parent": "DivQuotient.ec1_bcd", "child": "DivQuotient_ProofObjects", "via": ["statement"]}
-{"parent": "DivQuotient.ec1_e", "child": "DivQuotient_ProofObjects", "via": ["statement"]}
-{"parent": "DivQuotient.proposition_1", "child": "DivQuotient_DQ", "via": ["statement"]}
+{"parent": "DivQuotient.ec1_a", "child": "DivQuotient_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "DivQuotient.ec1_bcd", "child": "DivQuotient_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "DivQuotient.ec1_e", "child": "DivQuotient_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "DivQuotient.proposition_1", "child": "DivQuotient_DQ", "via": ["solution", "statement"]}
 {"parent": "DivQuotient.remark_1", "child": "DivQuotient_Axioms", "via": ["solution", "statement"]}
-{"parent": "DivQuotient.remark_EC_1", "child": "DivQuotient_ProofObjects", "via": ["statement"]}
+{"parent": "DivQuotient.remark_EC_1", "child": "DivQuotient_ProofObjects", "via": ["solution", "statement"]}
 {"parent": "DivQuotient.remark_EC_2", "child": "DivQuotient_RiskMeasure", "via": ["solution", "statement"]}
-{"parent": "DivQuotient.representation", "child": "DivQuotient_ProofObjects", "via": ["statement"]}
-{"parent": "DivQuotient.sandwich", "child": "DivQuotient_ProofObjects", "via": ["statement"]}
-{"parent": "DivQuotient.sublevel_convex", "child": "DivQuotient_DQ", "via": ["statement"]}
-{"parent": "DivQuotient.sublevel_convex", "child": "DivQuotient_ProofObjects", "via": ["statement"]}
-{"parent": "DivQuotient.theorem_1", "child": "DivQuotient_DQ", "via": ["statement"]}
-{"parent": "DivQuotient.theorem_1_if", "child": "DivQuotient_DQ", "via": ["statement"]}
-{"parent": "DivQuotient.theorem_2", "child": "DivQuotient_DQ", "via": ["statement"]}
+{"parent": "DivQuotient.representation", "child": "DivQuotient_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "DivQuotient.sandwich", "child": "DivQuotient_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "DivQuotient.sublevel_convex", "child": "DivQuotient_DQ", "via": ["solution", "statement"]}
+{"parent": "DivQuotient.sublevel_convex", "child": "DivQuotient_ProofObjects", "via": ["solution", "statement"]}
+{"parent": "DivQuotient.theorem_1", "child": "DivQuotient_DQ", "via": ["solution", "statement"]}
+{"parent": "DivQuotient.theorem_1_if", "child": "DivQuotient_DQ", "via": ["solution", "statement"]}
+{"parent": "DivQuotient.theorem_2", "child": "DivQuotient_DQ", "via": ["solution", "statement"]}
 {"parent": "DivQuotient_Axioms", "child": "DivQuotient_RiskMeasure", "via": ["statement"]}
 {"parent": "DivQuotient_DQ", "child": "DivQuotient_Axioms", "via": ["statement"]}
 {"parent": "DivQuotient_ProofObjects", "child": "DivQuotient_Axioms", "via": ["statement"]}
@@ -57558,21 +57558,21 @@
 {"parent": "EFI1PRS_Uniform_Primitives", "child": "QAlgorithms_Defs_MatrixDistances", "via": ["statement"]}
 {"parent": "EFI1PRS_Uniform_Source", "child": "EFI1PRS_Uniform_Entropy", "via": ["statement"]}
 {"parent": "EFI1PRS_Uniform_Windows", "child": "EFI1PRS_Uniform_Source", "via": ["statement"]}
-{"parent": "EFXCounterex.Submodular.lemma_3_1", "child": "EFXCounterex_Submodular_Instance", "via": ["statement"]}
-{"parent": "EFXCounterex.Submodular.lemma_3_3", "child": "EFXCounterex_Submodular_Instance", "via": ["statement"]}
-{"parent": "EFXCounterex.Submodular.lemma_3_3", "child": "EFXCounterex_Submodular_Setting", "via": ["statement"]}
-{"parent": "EFXCounterex.Submodular.lemma_3_3", "child": "LittleCharity_EFX_Setting", "via": ["statement"]}
+{"parent": "EFXCounterex.Submodular.lemma_3_1", "child": "EFXCounterex_Submodular_Instance", "via": ["solution", "statement"]}
+{"parent": "EFXCounterex.Submodular.lemma_3_3", "child": "EFXCounterex_Submodular_Instance", "via": ["solution", "statement"]}
+{"parent": "EFXCounterex.Submodular.lemma_3_3", "child": "EFXCounterex_Submodular_Setting", "via": ["solution", "statement"]}
+{"parent": "EFXCounterex.Submodular.lemma_3_3", "child": "LittleCharity_EFX_Setting", "via": ["solution", "statement"]}
 {"parent": "EFXCounterex.Submodular.lemma_3_7", "child": "EFXCounterex_Submodular_Setting", "via": ["statement"]}
-{"parent": "EFXCounterex.Submodular.proposition_3_2", "child": "EFXCounterex_Submodular_Instance", "via": ["statement"]}
-{"parent": "EFXCounterex.Submodular.proposition_3_2", "child": "EFXCounterex_Submodular_Setting", "via": ["statement"]}
-{"parent": "EFXCounterex.Submodular.proposition_3_2", "child": "LittleCharity_EFX_Setting", "via": ["statement"]}
+{"parent": "EFXCounterex.Submodular.proposition_3_2", "child": "EFXCounterex_Submodular_Instance", "via": ["solution", "statement"]}
+{"parent": "EFXCounterex.Submodular.proposition_3_2", "child": "EFXCounterex_Submodular_Setting", "via": ["solution", "statement"]}
+{"parent": "EFXCounterex.Submodular.proposition_3_2", "child": "LittleCharity_EFX_Setting", "via": ["solution", "statement"]}
 {"parent": "EFXCounterex.Submodular.strictification", "child": "EFXCounterex_Submodular_Setting", "via": ["solution", "statement"]}
 {"parent": "EFXCounterex.Submodular.strictification", "child": "LittleCharity_EFX_Setting", "via": ["solution", "statement"]}
 {"parent": "EFXCounterex.Submodular.theorem_1_1", "child": "EFXCounterex_Submodular_Setting", "via": ["solution", "statement"]}
 {"parent": "EFXCounterex.Submodular.theorem_1_1", "child": "LittleCharity_EFX_Setting", "via": ["statement"]}
-{"parent": "EFXCounterex.Submodular.theorem_3_4", "child": "EFXCounterex_Submodular_Instance", "via": ["statement"]}
-{"parent": "EFXCounterex.Submodular.theorem_3_4", "child": "EFXCounterex_Submodular_Setting", "via": ["statement"]}
-{"parent": "EFXCounterex.Submodular.theorem_3_4", "child": "LittleCharity_EFX_Setting", "via": ["statement"]}
+{"parent": "EFXCounterex.Submodular.theorem_3_4", "child": "EFXCounterex_Submodular_Instance", "via": ["solution", "statement"]}
+{"parent": "EFXCounterex.Submodular.theorem_3_4", "child": "EFXCounterex_Submodular_Setting", "via": ["solution", "statement"]}
+{"parent": "EFXCounterex.Submodular.theorem_3_4", "child": "LittleCharity_EFX_Setting", "via": ["solution", "statement"]}
 {"parent": "EFXCounterex_Submodular_Setting", "child": "LittleCharity_EFX_Setting", "via": ["statement"]}
 {"parent": "EFXGenVal.TwoVal.complete_of_theorem_14", "child": "EFXGenVal_TwoVal_Setting", "via": ["solution", "statement"]}
 {"parent": "EFXGenVal.TwoVal.complete_of_theorem_14", "child": "LittleCharity_EFX_Setting", "via": ["solution", "statement"]}
@@ -70981,24 +70981,24 @@
 {"parent": "EffRobustLearn_weightVec", "child": "EffRobustLearn_muSeq", "via": ["statement"]}
 {"parent": "EffRobustLearn_weightedERM", "child": "EffRobustLearn_toPM", "via": ["statement"]}
 {"parent": "EfronBroadcast.Main.acceptance_propagation", "child": "EfronBroadcast_Main_Broadcast", "via": ["statement"]}
-{"parent": "EfronBroadcast.Main.bisect_complexity", "child": "EfronBroadcast_Main_Bisect", "via": ["statement"]}
-{"parent": "EfronBroadcast.Main.bisect_security", "child": "EfronBroadcast_Main_Bisect", "via": ["statement"]}
+{"parent": "EfronBroadcast.Main.bisect_complexity", "child": "EfronBroadcast_Main_Bisect", "via": ["solution", "statement"]}
+{"parent": "EfronBroadcast.Main.bisect_security", "child": "EfronBroadcast_Main_Bisect", "via": ["solution", "statement"]}
 {"parent": "EfronBroadcast.Main.broadcast_complexity", "child": "EfronBroadcast_Main_Broadcast", "via": ["statement"]}
 {"parent": "EfronBroadcast.Main.byzantine_broadcast", "child": "EfronBroadcast_Main_Broadcast", "via": ["statement"]}
 {"parent": "EfronBroadcast.Main.comparison_graph_exists", "child": "EfronBroadcast_Main_ComparisonGraph", "via": ["statement"]}
-{"parent": "EfronBroadcast.Main.disjoint_requested_values", "child": "EfronBroadcast_Main_Ladder", "via": ["statement"]}
+{"parent": "EfronBroadcast.Main.disjoint_requested_values", "child": "EfronBroadcast_Main_Ladder", "via": ["solution", "statement"]}
 {"parent": "EfronBroadcast.Main.eligible_senders", "child": "EfronBroadcast_Main_Broadcast", "via": ["statement"]}
 {"parent": "EfronBroadcast.Main.honest_leader_validity", "child": "EfronBroadcast_Main_Broadcast", "via": ["statement"]}
-{"parent": "EfronBroadcast.Main.interval_count_invariant", "child": "EfronBroadcast_Main_Bisect", "via": ["statement"]}
-{"parent": "EfronBroadcast.Main.ladder_security", "child": "EfronBroadcast_Main_Ladder", "via": ["statement"]}
+{"parent": "EfronBroadcast.Main.interval_count_invariant", "child": "EfronBroadcast_Main_Bisect", "via": ["solution", "statement"]}
+{"parent": "EfronBroadcast.Main.ladder_security", "child": "EfronBroadcast_Main_Ladder", "via": ["solution", "statement"]}
 {"parent": "EfronBroadcast.Main.receiver_complexity", "child": "EfronBroadcast_Main_Ladder", "via": ["statement"]}
-{"parent": "EfronBroadcast.Main.retrieval_delivery", "child": "EfronBroadcast_Main_Ladder", "via": ["statement"]}
-{"parent": "EfronBroadcast.Main.retrieval_no_false_blame", "child": "EfronBroadcast_Main_Ladder", "via": ["statement"]}
-{"parent": "EfronBroadcast.Main.retrieval_resolution", "child": "EfronBroadcast_Main_Ladder", "via": ["statement"]}
+{"parent": "EfronBroadcast.Main.retrieval_delivery", "child": "EfronBroadcast_Main_Ladder", "via": ["solution", "statement"]}
+{"parent": "EfronBroadcast.Main.retrieval_no_false_blame", "child": "EfronBroadcast_Main_Ladder", "via": ["solution", "statement"]}
+{"parent": "EfronBroadcast.Main.retrieval_resolution", "child": "EfronBroadcast_Main_Ladder", "via": ["solution", "statement"]}
 {"parent": "EfronBroadcast.Main.scale_progress", "child": "EfronBroadcast_Main_Ladder", "via": ["statement"]}
 {"parent": "EfronBroadcast.Main.sender_complexity", "child": "EfronBroadcast_Main_Ladder", "via": ["statement"]}
-{"parent": "EfronBroadcast.Main.split_distinctness", "child": "EfronBroadcast_Main_Bisect", "via": ["statement"]}
-{"parent": "EfronBroadcast.Main.split_validity", "child": "EfronBroadcast_Main_Bisect", "via": ["statement"]}
+{"parent": "EfronBroadcast.Main.split_distinctness", "child": "EfronBroadcast_Main_Bisect", "via": ["solution", "statement"]}
+{"parent": "EfronBroadcast.Main.split_validity", "child": "EfronBroadcast_Main_Bisect", "via": ["solution", "statement"]}
 {"parent": "EfronBroadcast_Main_Bisect", "child": "EfronBroadcast_Main_Splitting", "via": ["statement"]}
 {"parent": "EfronBroadcast_Main_Broadcast", "child": "EfronBroadcast_Main_Ladder", "via": ["statement"]}
 {"parent": "EfronBroadcast_Main_Ladder", "child": "EfronBroadcast_Main_Bisect", "via": ["statement"]}
@@ -85818,7 +85818,7 @@
 {"parent": "EntAssistOneWay.Separation.lemma_3_2", "child": "EntAssistOneWay_Separation_OptimalSuccess", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.lemma_5_5", "child": "EntAssistOneWay_Separation_GroupAnalysis", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.lemma_5_6", "child": "EntAssistOneWay_Separation_GroupAnalysis", "via": ["statement"]}
-{"parent": "EntAssistOneWay.Separation.lemma_5_7", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["statement"]}
+{"parent": "EntAssistOneWay.Separation.lemma_5_7", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["solution", "statement"]}
 {"parent": "EntAssistOneWay.Separation.lemma_6_2", "child": "EntAssistOneWay_Separation_Heisenberg", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_1_1", "child": "EntAssistOneWay_Separation_Analysis", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_1_1", "child": "EntAssistOneWay_Separation_EAProtocol", "via": ["statement"]}
@@ -91225,7 +91225,7 @@
 {"parent": "Erdos462RH.explicit_bounds_under_rh", "child": "Erdos462Balanced", "via": ["statement"]}
 {"parent": "Erdos462RH.selberg_bound_under_rh", "child": "Erdos462Selberg", "via": ["statement"]}
 {"parent": "Erdos462RH.short_prime_window_moment", "child": "Erdos462PrimeCount", "via": ["statement"]}
-{"parent": "Erdos462RH.twoScale_of_selberg", "child": "Erdos462Selberg", "via": ["statement"]}
+{"parent": "Erdos462RH.twoScale_of_selberg", "child": "Erdos462Selberg", "via": ["solution", "statement"]}
 {"parent": "Erdos592.chang_omega_pow_omega", "child": "Erdos592_Defs", "via": ["statement"]}
 {"parent": "Erdos592.erdos_592_three_indecomposables", "child": "Erdos592_Defs", "via": ["statement"]}
 {"parent": "Erdos592.galvin_larson_indecomposable", "child": "Erdos592_Defs", "via": ["statement"]}
@@ -96991,87 +96991,87 @@
 {"parent": "ExactPatternStream.lemma_4_11", "child": "ExactPatternStream_Pad", "via": ["statement"]}
 {"parent": "ExactPatternStream.lemma_4_11", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
 {"parent": "ExactPatternStream.lemma_4_11", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_4_15", "child": "ExactPatternStream_Build", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_4_15", "child": "ExactPatternStream_Pad", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_4_15", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_4_15", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_4_16", "child": "ExactPatternStream_Build", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_4_16", "child": "ExactPatternStream_Pad", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_4_16", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_4_16", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_4_7", "child": "ExactPatternStream_Pad", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_4_7", "child": "ExactPatternStream_Strings", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_4_15", "child": "ExactPatternStream_Build", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_4_15", "child": "ExactPatternStream_Pad", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_4_15", "child": "ExactPatternStream_ParseTree", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_4_15", "child": "ExactPatternStream_Strings", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_4_16", "child": "ExactPatternStream_Build", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_4_16", "child": "ExactPatternStream_Pad", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_4_16", "child": "ExactPatternStream_ParseTree", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_4_16", "child": "ExactPatternStream_Strings", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_4_7", "child": "ExactPatternStream_Pad", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_4_7", "child": "ExactPatternStream_Strings", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.lemma_5_1", "child": "ExactPatternStream_Build", "via": ["statement"]}
 {"parent": "ExactPatternStream.lemma_5_1", "child": "ExactPatternStream_Pad", "via": ["statement"]}
 {"parent": "ExactPatternStream.lemma_5_1", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
 {"parent": "ExactPatternStream.lemma_5_1", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_5_2", "child": "ExactPatternStream_Build", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_5_2", "child": "ExactPatternStream_Pad", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_5_2", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_5_2", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_6_1", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_6_2", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_1", "child": "ExactPatternStream_HashFamily", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_1", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_1", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_3", "child": "ExactPatternStream_HashFamily", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_3", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_3", "child": "ExactPatternStream_Strings", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_5_2", "child": "ExactPatternStream_Build", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_5_2", "child": "ExactPatternStream_Pad", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_5_2", "child": "ExactPatternStream_ParseTree", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_5_2", "child": "ExactPatternStream_Strings", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_6_1", "child": "ExactPatternStream_LinearMaps", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_6_2", "child": "ExactPatternStream_LinearMaps", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_1", "child": "ExactPatternStream_HashFamily", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_1", "child": "ExactPatternStream_LinearMaps", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_1", "child": "ExactPatternStream_Strings", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_3", "child": "ExactPatternStream_HashFamily", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_3", "child": "ExactPatternStream_LinearMaps", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_3", "child": "ExactPatternStream_Strings", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.lemma_7_4", "child": "ExactPatternStream_HashFamily", "via": ["statement"]}
 {"parent": "ExactPatternStream.lemma_7_4", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
 {"parent": "ExactPatternStream.lemma_7_4", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_5", "child": "ExactPatternStream_Counters", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_5", "child": "ExactPatternStream_HashFamily", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_5", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_5", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_Build", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_Counters", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_HashFamily", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_Pad", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_SeededHash", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_Build", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_Counters", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_HashFamily", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_Pad", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_SeededHash", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_Build", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_Candidates", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_7_5", "child": "ExactPatternStream_Counters", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_5", "child": "ExactPatternStream_HashFamily", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_5", "child": "ExactPatternStream_LinearMaps", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_5", "child": "ExactPatternStream_Strings", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_Build", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_Counters", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_HashFamily", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_LinearMaps", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_Pad", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_ParseTree", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_SeededHash", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_6", "child": "ExactPatternStream_Strings", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_Build", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_Counters", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_HashFamily", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_LinearMaps", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_Pad", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_ParseTree", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_SeededHash", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_7_7", "child": "ExactPatternStream_Strings", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_Build", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_Candidates", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_Counters", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_HashFamily", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_HashFamily", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_Pad", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_Pad", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_SeededHash", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_SeededHash", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.lemma_8_1", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_4", "child": "ExactPatternStream_Build", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_4", "child": "ExactPatternStream_Candidates", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_4", "child": "ExactPatternStream_Pad", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_8_4", "child": "ExactPatternStream_Build", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_8_4", "child": "ExactPatternStream_Candidates", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_8_4", "child": "ExactPatternStream_Pad", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.lemma_8_4", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
 {"parent": "ExactPatternStream.lemma_8_4", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_Build", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_Build", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_Counters", "via": ["statement"]}
 {"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_HashFamily", "via": ["statement"]}
 {"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_Pad", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_Pad", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_SeededHash", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_SeededHash", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.lemma_8_5", "child": "ExactPatternStream_Strings", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_9_2", "child": "DynBrooks_Machine", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_Build", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_Counters", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_HashFamily", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_LinearMaps", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_Pad", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_SeededHash", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_StreamRun", "via": ["statement"]}
-{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_Strings", "via": ["statement"]}
+{"parent": "ExactPatternStream.lemma_9_2", "child": "DynBrooks_Machine", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_Build", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_Counters", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_HashFamily", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_LinearMaps", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_Pad", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_ParseTree", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_SeededHash", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_StreamRun", "via": ["solution", "statement"]}
+{"parent": "ExactPatternStream.lemma_9_2", "child": "ExactPatternStream_Strings", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.observation_8_2", "child": "ExactPatternStream_Build", "via": ["statement"]}
 {"parent": "ExactPatternStream.observation_8_2", "child": "ExactPatternStream_Candidates", "via": ["statement"]}
 {"parent": "ExactPatternStream.observation_8_2", "child": "ExactPatternStream_Pad", "via": ["statement"]}
@@ -97091,7 +97091,7 @@
 {"parent": "ExactPatternStream.observation_9_1", "child": "ExactPatternStream_SeededHash", "via": ["statement"]}
 {"parent": "ExactPatternStream.observation_9_1", "child": "ExactPatternStream_Strings", "via": ["statement"]}
 {"parent": "ExactPatternStream.theorem_1_1", "child": "DynBrooks_Machine", "via": ["statement"]}
-{"parent": "ExactPatternStream.theorem_1_1", "child": "ExactPatternStream_StreamRun", "via": ["statement"]}
+{"parent": "ExactPatternStream.theorem_1_1", "child": "ExactPatternStream_StreamRun", "via": ["solution", "statement"]}
 {"parent": "ExactPatternStream.theorem_1_1", "child": "ExactPatternStream_Strings", "via": ["statement"]}
 {"parent": "ExactPatternStream_Build", "child": "ExactPatternStream_Pad", "via": ["statement"]}
 {"parent": "ExactPatternStream_Build", "child": "ExactPatternStream_ParseTree", "via": ["statement"]}

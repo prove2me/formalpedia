@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_cb.Thm_P2M_Formalism_BasicNotions_Examples__exists_iK_ccbc807f314a
 -- name    : P2M_Formalism_BasicNotions_Examples__exists_iK_ccbc807f314a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:46:14.437903+00:00
 -- url     : https://prove2.me/theorems/08cb8bd2-e0c9-529f-9986-4dc172a9d9c9

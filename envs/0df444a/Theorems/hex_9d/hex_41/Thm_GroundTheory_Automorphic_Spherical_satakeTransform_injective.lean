@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_41.Thm_GroundTheory_Automorphic_Spherical_satakeTransform_injective
 -- name    : GroundTheory.Automorphic.Spherical.satakeTransform_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:25:16.826272+00:00
 -- url     : https://prove2.me/theorems/9d419968-30cc-57b0-90fa-136d49a0527b

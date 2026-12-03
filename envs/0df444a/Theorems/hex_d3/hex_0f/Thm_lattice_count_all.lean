@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_0f.Thm_lattice_count_all
 -- name    : lattice_count_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T11:16:47.874258+00:00
 -- url     : https://prove2.me/theorems/d30f1a9d-cfdb-45ce-bd6e-cda9d02193e0

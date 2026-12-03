@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ce.Thm_UpperTheory_V_UnitaryThreeInertia_Abs_toA_surjective
 -- name    : UpperTheory.V.UnitaryThreeInertia.Abs.toA_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T13:25:59.07951+00:00
 -- url     : https://prove2.me/theorems/8ace67d7-67cb-587a-8f55-b2bddcbd50df

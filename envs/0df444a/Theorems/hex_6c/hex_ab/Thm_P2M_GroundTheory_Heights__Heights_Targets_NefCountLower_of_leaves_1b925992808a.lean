@@ -1,0 +1,62 @@
+-- Prove2me | Theorems.hex_6c.hex_ab.Thm_P2M_GroundTheory_Heights__Heights_Targets_NefCountLower_of_leaves_1b925992808a
+-- name    : P2M_GroundTheory_Heights__Heights_Targets_NefCountLower_of_leaves_1b925992808a
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-03T00:46:02.958453+00:00
+-- url     : https://prove2.me/theorems/6cabf5b7-bc00-566d-becf-f53699899ff2
+-- title:
+--   P2 M Ground Theory Heights  Heights Targets Nef Count Lower of leaves 1b925992808a: P2 M Ground Theory Heights  Heights Targets Nef Count Lower of leaves 1b925992808a
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Targets Nef Count Lower of leaves 1b925992808a construction uses the P2 M Ground Theory Heights  Heights Targets Nef Count Lower of leaves 1b925992808a property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/OrbitLimits/MoriwakiHSFull.lean#L61-L64
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/OrbitLimits/MoriwakiHSFull.lean#L61-L64
+
+import Mathlib
+import Definitions.hex_5e.hex_0d.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_MoriwakiHS
+import Definitions.hex_82.hex_fe.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PNefCountLower
+import Definitions.hex_e9.hex_07.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PNefCountUpper
+import Definitions.hex_f4.hex_56.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNmSectionsFinite
+import Definitions.hex_4b.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSecMRankBound
+import Definitions.hex_7b.hex_29.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PGenericFibreVar
+import Definitions.hex_3e.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNmSectionsRankBound
+import Definitions.hex_59.hex_e1.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSmallSectionsSeparated
+import Definitions.hex_bb.hex_e9.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSmallPacking
+import Definitions.hex_44.hex_4f.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSectionLatticeFinite
+import Definitions.hex_d3.hex_c5.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PRelLatticeFinite
+import Definitions.hex_40.hex_a0.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSpanStepLocal
+import Definitions.hex_41.hex_ee.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSpanStepHomog
+import Definitions.hex_5b.hex_ae.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSerreGraded
+import Definitions.hex_43.hex_61.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSectionSpanStep
+import Definitions.hex_70.hex_9b.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSectionRingFinite
+import Definitions.hex_65.hex_bf.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSectionBounded
+import Definitions.hex_91.hex_10.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSectionBoundedMul
+import Definitions.hex_b8.hex_eb.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ExistsCoordNeZero
+import Definitions.hex_ad.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PEuclideanSectionsPower
+import Definitions.hex_24.hex_b0.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSmallSectionsNonzero
+import Definitions.hex_5d.hex_1f.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSublatticeExtension
+import Definitions.hex_77.hex_dd.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSpanningExtension
+import Definitions.hex_f5.hex_09.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PCovolumeLeGram
+import Definitions.hex_35.hex_0d.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PGramContraction
+import Definitions.hex_11.hex_b5.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PSublatticeDegree
+import Definitions.hex_b5.hex_6b.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PEuclideanSections
+import Definitions.hex_4e.hex_c2.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_UnipotentCharacter
+import Definitions.hex_62.hex_20.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_MoriwakiHSFull
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.Targets
+open ReciprocityTheory.ChartRestriction.G.ArakelovGeometry GroundTheory.Heights₂.Heights.HilbertSamuel
+
+theorem P2M_GroundTheory_Heights__Heights_Targets_NefCountLower_of_leaves_1b925992808a (hM : NefCountAlongMultiples.Statement)
+    (hS : NefSmallSectionEventually.Statement) (hC : KH.CondStatement) (hG : GridSeparation.Statement) :
+    NefCountLower.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«Targets».«NefCountLower».«of_leaves» := P2M_GroundTheory_Heights__Heights_Targets_NefCountLower_of_leaves_1b925992808a

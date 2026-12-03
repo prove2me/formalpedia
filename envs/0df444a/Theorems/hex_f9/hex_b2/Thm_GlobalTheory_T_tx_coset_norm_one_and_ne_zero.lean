@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b2.Thm_GlobalTheory_T_tx_coset_norm_one_and_ne_zero
 -- name    : GlobalTheory.T.tx_coset_norm_one_and_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T06:17:21.150377+00:00
 -- url     : https://prove2.me/theorems/f9b26397-9768-4917-885f-7f205e2be602

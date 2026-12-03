@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ae.Thm_GlobalTheory_ExactTerm_main
 -- name    : GlobalTheory.ExactTerm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:37:55.496516+00:00
 -- url     : https://prove2.me/theorems/16ae7d54-906c-4460-9cb4-c67fd96bd8b5

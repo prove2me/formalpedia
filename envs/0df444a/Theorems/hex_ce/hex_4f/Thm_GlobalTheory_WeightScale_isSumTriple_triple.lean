@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4f.Thm_GlobalTheory_WeightScale_isSumTriple_triple
 -- name    : GlobalTheory.WeightScale.isSumTriple_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:44:29.464236+00:00
 -- url     : https://prove2.me/theorems/ce4f706b-14d3-4f12-80a9-453e17fd35d5

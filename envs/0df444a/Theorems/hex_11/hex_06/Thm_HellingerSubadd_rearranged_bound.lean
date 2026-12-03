@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_06.Thm_HellingerSubadd_rearranged_bound
 -- name    : HellingerSubadd.rearranged_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:55:13.497627+00:00
 -- url     : https://prove2.me/theorems/1106d5ec-7865-4572-8b14-fd41cb7f4d62

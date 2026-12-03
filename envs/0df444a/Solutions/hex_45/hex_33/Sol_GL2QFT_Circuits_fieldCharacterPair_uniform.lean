@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.fieldCharacterPair_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-12-02T10:14:07.128833+00:00
 -- url     : https://prove2.me/submissions/5764b171-245d-4e64-b123-edafd010213c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fb.hex_ef.Def_GL2QFT_Circuits_BranchOutputOperands
 import Definitions.hex_8a.hex_31.Def_QuantumMaxCutFiniteNumericRuntime

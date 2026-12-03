@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ce.Thm_GlobalTheory_LKBound_integral_of_term_ne_zero
 -- name    : GlobalTheory.LKBound.integral_of_term_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T18:19:23.662543+00:00
 -- url     : https://prove2.me/theorems/33ce1be9-cc1e-524c-996e-972f9f1e907c

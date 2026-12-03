@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_de.Thm_ReciprocityTheory_ChartRestriction_G_I2_exists_maximal
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.exists_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T00:51:27.983724+00:00
 -- url     : https://prove2.me/theorems/e1de9820-c1c2-4cf7-b18b-94ba804e021a

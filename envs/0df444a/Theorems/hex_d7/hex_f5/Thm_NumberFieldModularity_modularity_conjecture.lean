@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f5.Thm_NumberFieldModularity_modularity_conjecture
 -- name    : NumberFieldModularity.modularity_conjecture
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-11-26T21:07:06.815276+00:00
 -- url     : https://prove2.me/theorems/d7f561f2-642c-4917-b218-12be7130ad6c

@@ -11706,10 +11706,10 @@
 {"parent": "HMBinPacking_Oracles", "child": "HMBinPacking_Casts", "via": ["statement"]}
 {"parent": "HMBinPacking_Oracles", "child": "HMBinPacking_Encoding", "via": ["statement"]}
 {"parent": "HMS.elliptic_curve_self_mirror", "child": "HMS", "via": ["solution", "statement"]}
-{"parent": "HMS.k3_betti_poincare_duality", "child": "HMS", "via": ["statement"]}
+{"parent": "HMS.k3_betti_poincare_duality", "child": "HMS", "via": ["solution", "statement"]}
 {"parent": "HMS.mirror_diamond_involutive", "child": "HMS", "via": ["solution", "statement"]}
-{"parent": "HMS.mirror_exchange_preserves_calabi_yau", "child": "HMS", "via": ["statement"]}
-{"parent": "HMS.mirror_pair_symmetric", "child": "HMS", "via": ["statement"]}
+{"parent": "HMS.mirror_exchange_preserves_calabi_yau", "child": "HMS", "via": ["solution", "statement"]}
+{"parent": "HMS.mirror_pair_symmetric", "child": "HMS", "via": ["solution", "statement"]}
 {"parent": "HMajConsensus.Supplement.theorem_8_4_lower_bound", "child": "HMajConsensus_Supplement_wPathLaw", "via": ["statement"]}
 {"parent": "HMajConsensus.Supplement.theorem_8_4_lower_bound", "child": "HMajConsensus_pathLaw", "via": ["statement"]}
 {"parent": "HMajConsensus.corollary_5_12_winner_order", "child": "HMajConsensus_majLaw", "via": ["statement"]}
@@ -12060,7 +12060,7 @@
 {"parent": "HWMaskLeak.eq_40", "child": "HWMaskLeak_slice", "via": ["statement"]}
 {"parent": "HWMaskLeak.eq_42", "child": "HWMaskLeak_energyBin", "via": ["statement"]}
 {"parent": "HWMaskLeak.eq_42", "child": "HWMaskLeak_maskSumDistBin", "via": ["statement"]}
-{"parent": "HWMaskLeak.eq_5", "child": "HWMaskLeak_fullRange", "via": ["statement"]}
+{"parent": "HWMaskLeak.eq_5", "child": "HWMaskLeak_fullRange", "via": ["solution", "statement"]}
 {"parent": "HWMaskLeak.eq_9", "child": "HWMaskLeak_fhat", "via": ["statement"]}
 {"parent": "HWMaskLeak.eq_9", "child": "HWMaskLeak_insecurity", "via": ["statement"]}
 {"parent": "HWMaskLeak.eq_9", "child": "HWMaskLeak_slice", "via": ["statement"]}
@@ -23148,7 +23148,7 @@
 {"parent": "HarmonicKServer.Competitive.individual_move_bound", "child": "HarmonicKServer_Competitive_Harmonic", "via": ["statement"]}
 {"parent": "HarmonicKServer.Competitive.online_movement", "child": "HarmonicKServer_Competitive_Electrical", "via": ["statement"]}
 {"parent": "HarmonicKServer.Competitive.online_movement", "child": "HarmonicKServer_Competitive_Harmonic", "via": ["statement"]}
-{"parent": "HarmonicKServer.Competitive.pairwise_current_bound", "child": "HarmonicKServer_Competitive_Electrical", "via": ["statement"]}
+{"parent": "HarmonicKServer.Competitive.pairwise_current_bound", "child": "HarmonicKServer_Competitive_Electrical", "via": ["solution", "statement"]}
 {"parent": "HarmonicKServer.Competitive.pairwise_current_bound", "child": "HarmonicKServer_Competitive_Harmonic", "via": ["statement"]}
 {"parent": "HarmonicKServer.Competitive.potential_criterion", "child": "HarmonicKServer_Competitive_Framework", "via": ["statement"]}
 {"parent": "HarmonicKServer.Competitive.potential_interface", "child": "HarmonicKServer_Competitive_Electrical", "via": ["statement"]}
@@ -27115,13 +27115,13 @@
 {"parent": "Helfgott_PrimePowerRemoval", "child": "Helfgott_WeightedCounting", "via": ["statement"]}
 {"parent": "Helfgott_VaughanData", "child": "Helfgott_Smoothings", "via": ["statement"]}
 {"parent": "Helfgott_VaughanData", "child": "Helfgott_WeightedCounting", "via": ["statement"]}
-{"parent": "HellingerSubadd.combined_bound", "child": "HellingerSubadd_condHellingerSum", "via": ["statement"]}
-{"parent": "HellingerSubadd.combined_bound", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
-{"parent": "HellingerSubadd.combined_bound", "child": "HellingerSubadd_seqLaw", "via": ["statement"]}
+{"parent": "HellingerSubadd.combined_bound", "child": "HellingerSubadd_condHellingerSum", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.combined_bound", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.combined_bound", "child": "HellingerSubadd_seqLaw", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.hellingerSq_convex", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.hellinger_triangle", "child": "HellingerSubadd_hellinger", "via": ["solution", "statement"]}
-{"parent": "HellingerSubadd.kl_chain_rule_le", "child": "HellingerSubadd_condKLSum", "via": ["statement"]}
-{"parent": "HellingerSubadd.kl_chain_rule_le", "child": "HellingerSubadd_seqLaw", "via": ["statement"]}
+{"parent": "HellingerSubadd.kl_chain_rule_le", "child": "HellingerSubadd_condKLSum", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.kl_chain_rule_le", "child": "HellingerSubadd_seqLaw", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.lemmaA10_klDiv_le", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.lemmaA11_eq94", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.lemmaA11_eq95", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
@@ -27129,21 +27129,21 @@
 {"parent": "HellingerSubadd.lemmaA13_hellinger_subadditivity", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.lemmaA13_hellinger_subadditivity", "child": "HellingerSubadd_seqLaw", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd.lemmaA5_hellingerSq_le_klDiv", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
-{"parent": "HellingerSubadd.rearranged_bound", "child": "HellingerSubadd_condHellingerSum", "via": ["statement"]}
-{"parent": "HellingerSubadd.rearranged_bound", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
-{"parent": "HellingerSubadd.rearranged_bound", "child": "HellingerSubadd_seqLaw", "via": ["statement"]}
-{"parent": "HellingerSubadd.termII_after_lemmaA11", "child": "HellingerSubadd_condHellingerSum", "via": ["statement"]}
-{"parent": "HellingerSubadd.termII_after_lemmaA11", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
-{"parent": "HellingerSubadd.termII_after_lemmaA11", "child": "HellingerSubadd_mixKernel", "via": ["statement"]}
-{"parent": "HellingerSubadd.termII_after_lemmaA11", "child": "HellingerSubadd_seqLaw", "via": ["statement"]}
-{"parent": "HellingerSubadd.termII_bound", "child": "HellingerSubadd_condHellingerSum", "via": ["statement"]}
-{"parent": "HellingerSubadd.termII_bound", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
-{"parent": "HellingerSubadd.termII_bound", "child": "HellingerSubadd_mixKernel", "via": ["statement"]}
-{"parent": "HellingerSubadd.termII_bound", "child": "HellingerSubadd_seqLaw", "via": ["statement"]}
-{"parent": "HellingerSubadd.termI_bound", "child": "HellingerSubadd_condHellingerSum", "via": ["statement"]}
-{"parent": "HellingerSubadd.termI_bound", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
-{"parent": "HellingerSubadd.termI_bound", "child": "HellingerSubadd_mixKernel", "via": ["statement"]}
-{"parent": "HellingerSubadd.termI_bound", "child": "HellingerSubadd_seqLaw", "via": ["statement"]}
+{"parent": "HellingerSubadd.rearranged_bound", "child": "HellingerSubadd_condHellingerSum", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.rearranged_bound", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.rearranged_bound", "child": "HellingerSubadd_seqLaw", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termII_after_lemmaA11", "child": "HellingerSubadd_condHellingerSum", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termII_after_lemmaA11", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termII_after_lemmaA11", "child": "HellingerSubadd_mixKernel", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termII_after_lemmaA11", "child": "HellingerSubadd_seqLaw", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termII_bound", "child": "HellingerSubadd_condHellingerSum", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termII_bound", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termII_bound", "child": "HellingerSubadd_mixKernel", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termII_bound", "child": "HellingerSubadd_seqLaw", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termI_bound", "child": "HellingerSubadd_condHellingerSum", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termI_bound", "child": "HellingerSubadd_hellingerSq", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termI_bound", "child": "HellingerSubadd_mixKernel", "via": ["solution", "statement"]}
+{"parent": "HellingerSubadd.termI_bound", "child": "HellingerSubadd_seqLaw", "via": ["solution", "statement"]}
 {"parent": "HellingerSubadd_condHellingerSum", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
 {"parent": "HellingerSubadd_hellinger", "child": "HellingerSubadd_hellingerSq", "via": ["statement"]}
 {"parent": "HellmanLevy.Bayes.lemma_4_4", "child": "HellmanLevy_Bayes_IsHarsanyiEq", "via": ["statement"]}
@@ -28100,12 +28100,12 @@
 {"parent": "HessianDamping.DINAVD.lyap_ineq", "child": "HessianDamping_DINAVD_Setting", "via": ["solution", "statement"]}
 {"parent": "HessianDamping.DINAVD.theorem_1", "child": "HessianDamping_DINAVD_Setting", "via": ["statement"]}
 {"parent": "HessianDamping.DINAVD.vFun_hasDerivWithinAt", "child": "HessianDamping_DINAVD_Setting", "via": ["solution", "statement"]}
-{"parent": "HessianDamping.DINSC.Z_deriv_le", "child": "HessianDamping_DINSC_Setting", "via": ["statement"]}
-{"parent": "HessianDamping.DINSC.lyap_deriv_ineq", "child": "HessianDamping_DINSC_Setting", "via": ["statement"]}
-{"parent": "HessianDamping.DINSC.lyap_deriv_le", "child": "HessianDamping_DINSC_Setting", "via": ["statement"]}
+{"parent": "HessianDamping.DINSC.Z_deriv_le", "child": "HessianDamping_DINSC_Setting", "via": ["solution", "statement"]}
+{"parent": "HessianDamping.DINSC.lyap_deriv_ineq", "child": "HessianDamping_DINSC_Setting", "via": ["solution", "statement"]}
+{"parent": "HessianDamping.DINSC.lyap_deriv_le", "child": "HessianDamping_DINSC_Setting", "via": ["solution", "statement"]}
 {"parent": "HessianDamping.DINSC.lyap_le_exp", "child": "HessianDamping_DINSC_Setting", "via": ["statement"]}
 {"parent": "HessianDamping.DINSC.quad_form_nonneg", "child": "HessianDamping_DINSC_Setting", "via": ["statement"]}
-{"parent": "HessianDamping.DINSC.strong_convexity_ineq", "child": "HessianDamping_DINSC_Setting", "via": ["statement"]}
+{"parent": "HessianDamping.DINSC.strong_convexity_ineq", "child": "HessianDamping_DINSC_Setting", "via": ["solution", "statement"]}
 {"parent": "HessianDamping.DINSC.theorem_7", "child": "HessianDamping_DINSC_Setting", "via": ["solution", "statement"]}
 {"parent": "HessianDamping.DINSC.theorem_7_beta_zero", "child": "HessianDamping_DINSC_Setting", "via": ["statement"]}
 {"parent": "HessianDamping.IGAHD.EK_succ_sub_le", "child": "HessianDamping_IGAHD_Setting", "via": ["statement"]}

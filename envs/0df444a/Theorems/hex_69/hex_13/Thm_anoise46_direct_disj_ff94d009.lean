@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_13.Thm_anoise46_direct_disj_ff94d009
 -- name    : anoise46_direct_disj_ff94d009
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-11-10T14:55:32.404948+00:00
 -- url     : https://prove2.me/theorems/691394a6-789d-4277-ac16-2a08773ec9a6

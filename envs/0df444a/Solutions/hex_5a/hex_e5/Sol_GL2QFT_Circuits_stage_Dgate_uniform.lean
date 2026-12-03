@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.stage_Dgate_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dmitry
 -- created : 2026-11-29T18:25:31.559642+00:00
 -- url     : https://prove2.me/submissions/258241d1-fb47-494f-9332-ac8578fcb871
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_fe.hex_3f.Def_GL2QFT_Circuits_Leaves
 import Definitions.hex_8a.hex_31.Def_QuantumMaxCutFiniteNumericRuntime

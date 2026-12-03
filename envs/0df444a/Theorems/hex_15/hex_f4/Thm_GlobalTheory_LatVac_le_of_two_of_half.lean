@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f4.Thm_GlobalTheory_LatVac_le_of_two_of_half
 -- name    : GlobalTheory.LatVac.le_of_two_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:33:53.996284+00:00
 -- url     : https://prove2.me/theorems/15f482ab-55f9-5bb9-8b16-b68a1de07133

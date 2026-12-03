@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_dc.Thm_HessianDamping_DINSC_lyap_deriv_ineq
 -- name    : HessianDamping.DINSC.lyap_deriv_ineq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:07:01.781185+00:00
 -- url     : https://prove2.me/theorems/1adc96ab-c7ae-4d2b-8e90-3ab32e95179b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_7e.Thm_SambaPG_lemma_8
 -- name    : SambaPG.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T11:40:28.510138+00:00
 -- url     : https://prove2.me/theorems/147ebc15-8d32-4b0f-bdc3-61634ee22c34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a1.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_segChain_deg_last
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.segChain_deg_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:36:19.557988+00:00
 -- url     : https://prove2.me/theorems/1aa1969c-358b-5ffe-be9a-801fb48cfcc8

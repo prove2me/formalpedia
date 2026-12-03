@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_2e.Thm_GlobalTheory_TotalFamilyRep_exists_isometry
 -- name    : GlobalTheory.TotalFamilyRep.exists_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T22:27:12.712808+00:00
 -- url     : https://prove2.me/theorems/502ee382-399e-5f17-9835-975a1eae64cc

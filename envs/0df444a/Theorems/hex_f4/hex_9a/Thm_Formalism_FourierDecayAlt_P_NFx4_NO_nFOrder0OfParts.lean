@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9a.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_nFOrder0OfParts
 -- name    : Formalism.FourierDecayAlt.P.NFx4.NO.nFOrder0OfParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:47:30.300651+00:00
 -- url     : https://prove2.me/theorems/f49ac630-104f-507a-b3ce-2ef3c98059e5

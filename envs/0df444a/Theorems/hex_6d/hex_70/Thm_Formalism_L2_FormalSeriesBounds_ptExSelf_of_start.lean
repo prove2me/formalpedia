@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_70.Thm_Formalism_L2_FormalSeriesBounds_ptExSelf_of_start
 -- name    : Formalism.L2.FormalSeriesBounds.ptExSelf_of_start
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:13:23.976313+00:00
 -- url     : https://prove2.me/theorems/6d70947e-3a30-5fa8-9c24-9bd0c931fd9e

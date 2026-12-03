@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_60.Thm_QuantumMaxCutEnergy_exists_0531_approximation
 -- name    : QuantumMaxCutEnergy.exists_0531_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-01T14:02:28.182437+00:00
 -- url     : https://prove2.me/theorems/78609b23-1bdd-46e1-84d6-d64e67fc2f59

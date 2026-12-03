@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_46.Thm_PositivityTheory_HtPt_Mk_res_finite_open_bt_order
 -- name    : PositivityTheory.HtPt.Mk.res_finite_open_bt_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:15:24.54788+00:00
 -- url     : https://prove2.me/theorems/264603e1-c485-5fac-a9e5-7fca23bf4505

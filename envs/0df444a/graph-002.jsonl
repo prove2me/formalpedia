@@ -13707,7 +13707,7 @@
 {"parent": "BipartiteMatchingHT_Delay_Primitives", "child": "BipartiteMatchingHT_Delay_Transportation", "via": ["statement"]}
 {"parent": "BipartiteMatchingHT_Delay_Queue", "child": "BipartiteMatchingHT_Delay_EventChain", "via": ["statement"]}
 {"parent": "BipartiteMatchingHT_Delay_Queue", "child": "BipartiteMatchingHT_Delay_Primitives", "via": ["statement"]}
-{"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_2", "child": "BipartiteVRM_Competitive_Supplement_Paths", "via": ["statement"]}
+{"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_2", "child": "BipartiteVRM_Competitive_Supplement_Paths", "via": ["solution", "statement"]}
 {"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_3", "child": "BipartiteVRM_Competitive_Supplement_Paths", "via": ["statement"]}
 {"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_4", "child": "BipartiteVRM_Competitive_Supplement_Paths", "via": ["solution", "statement"]}
 {"parent": "BipartiteVRM.Competitive.Supplement.lemma_5_5", "child": "BipartiteVRM_Competitive_Supplement_Specifications", "via": ["statement"]}
@@ -21459,7 +21459,7 @@
 {"parent": "BlockchainTFM_Properties", "child": "BlockchainTFM_Model", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.comparison_inequality", "child": "BlottoFPTAS_Main_Learning", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.eq_14", "child": "BlottoFPTAS_Main_Learning", "via": ["statement"]}
-{"parent": "BlottoFPTAS.Main.eq_3", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
+{"parent": "BlottoFPTAS.Main.eq_3", "child": "BlottoFPTAS_Main_Game", "via": ["solution", "statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_2_1", "child": "BlottoFPTAS_Main_Game", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_4_2", "child": "BlottoFPTAS_Main_Lotto", "via": ["statement"]}
 {"parent": "BlottoFPTAS.Main.lemma_4_2", "child": "BlottoFPTAS_Main_RealRAM", "via": ["statement"]}
@@ -21520,16 +21520,16 @@
 {"parent": "BnBPEP.WeakCvx.corollary_1", "child": "BnBPEP_WeakCvx_IsWeakSubgrad", "via": ["solution", "statement"]}
 {"parent": "BnBPEP.WeakCvx.corollary_1", "child": "BnBPEP_WeakCvx_moreauEnv", "via": ["solution", "statement"]}
 {"parent": "BnBPEP.WeakCvx.corollary_1", "child": "SAGA_Convex_IsProxPoint", "via": ["solution", "statement"]}
-{"parent": "BnBPEP.WeakCvx.eq_32_one_step", "child": "BnBPEP_WeakCvx_InWeakClass", "via": ["statement"]}
-{"parent": "BnBPEP.WeakCvx.eq_32_one_step", "child": "BnBPEP_WeakCvx_IsWeakSubgrad", "via": ["statement"]}
-{"parent": "BnBPEP.WeakCvx.eq_32_one_step", "child": "SAGA_Convex_IsProxPoint", "via": ["statement"]}
+{"parent": "BnBPEP.WeakCvx.eq_32_one_step", "child": "BnBPEP_WeakCvx_InWeakClass", "via": ["solution", "statement"]}
+{"parent": "BnBPEP.WeakCvx.eq_32_one_step", "child": "BnBPEP_WeakCvx_IsWeakSubgrad", "via": ["solution", "statement"]}
+{"parent": "BnBPEP.WeakCvx.eq_32_one_step", "child": "SAGA_Convex_IsProxPoint", "via": ["solution", "statement"]}
 {"parent": "BnBPEP.WeakCvx.moreau_prox_facts", "child": "BnBPEP_WeakCvx_InWeakClass", "via": ["statement"]}
 {"parent": "BnBPEP.WeakCvx.moreau_prox_facts", "child": "BnBPEP_WeakCvx_IsWeakSubgrad", "via": ["statement"]}
 {"parent": "BnBPEP.WeakCvx.moreau_prox_facts", "child": "BnBPEP_WeakCvx_moreauEnv", "via": ["statement"]}
 {"parent": "BnBPEP.WeakCvx.moreau_prox_facts", "child": "SAGA_Convex_IsProxPoint", "via": ["statement"]}
-{"parent": "BnBPEP.WeakCvx.telescoping_rate", "child": "BnBPEP_WeakCvx_InWeakClass", "via": ["statement"]}
-{"parent": "BnBPEP.WeakCvx.telescoping_rate", "child": "BnBPEP_WeakCvx_IsWeakSubgrad", "via": ["statement"]}
-{"parent": "BnBPEP.WeakCvx.telescoping_rate", "child": "SAGA_Convex_IsProxPoint", "via": ["statement"]}
+{"parent": "BnBPEP.WeakCvx.telescoping_rate", "child": "BnBPEP_WeakCvx_InWeakClass", "via": ["solution", "statement"]}
+{"parent": "BnBPEP.WeakCvx.telescoping_rate", "child": "BnBPEP_WeakCvx_IsWeakSubgrad", "via": ["solution", "statement"]}
+{"parent": "BnBPEP.WeakCvx.telescoping_rate", "child": "SAGA_Convex_IsProxPoint", "via": ["solution", "statement"]}
 {"parent": "BnBPEP.WeakCvx.theorem_1", "child": "BnBPEP_WeakCvx_InWeakClass", "via": ["statement"]}
 {"parent": "BnBPEP.WeakCvx.theorem_1", "child": "BnBPEP_WeakCvx_IsWeakSubgrad", "via": ["statement"]}
 {"parent": "BnBPEP.WeakCvx.theorem_1", "child": "BnBPEP_WeakCvx_moreauEnv", "via": ["statement"]}
@@ -74168,7 +74168,7 @@
 {"parent": "CEPolytopeHard_hEnt", "child": "CEPolytopeHard_geo", "via": ["statement"]}
 {"parent": "CEPolytopeHard_liftedGame", "child": "CEPolytopeHard_pm", "via": ["statement"]}
 {"parent": "CFLOutliers.appendixB_approximation", "child": "CFLOutliers_QuotaOut", "via": ["statement"]}
-{"parent": "CFLOutliers.appendixB_operation_count", "child": "CFLOutliers_LocalRun", "via": ["statement"]}
+{"parent": "CFLOutliers.appendixB_operation_count", "child": "CFLOutliers_LocalRun", "via": ["solution", "statement"]}
 {"parent": "CFLOutliers.certificates_upper_bound", "child": "CFLOutliers_assignChange", "via": ["statement"]}
 {"parent": "CFLOutliers.lemma_2_2", "child": "CFLOutliers_MergeSpec", "via": ["statement"]}
 {"parent": "CFLOutliers.lemma_2_2", "child": "CFLOutliers_OutputsWithin", "via": ["statement"]}
@@ -74179,7 +74179,7 @@
 {"parent": "CFLOutliers.theorem_1_1", "child": "CFLOutliers_encInst", "via": ["statement"]}
 {"parent": "CFLOutliers.theorem_2_1", "child": "CFLOutliers_LocalRun", "via": ["statement"]}
 {"parent": "CFLOutliers.theorem_2_1", "child": "CFLOutliers_OPT", "via": ["statement"]}
-{"parent": "CFLOutliers.warm_start_descent", "child": "CFLOutliers_LocalRun", "via": ["statement"]}
+{"parent": "CFLOutliers.warm_start_descent", "child": "CFLOutliers_LocalRun", "via": ["solution", "statement"]}
 {"parent": "CFLOutliers_Inst", "child": "MetricMinTest_IsPseudometric", "via": ["statement"]}
 {"parent": "CFLOutliers_LocalRun", "child": "CFLOutliers_assignChange", "via": ["statement"]}
 {"parent": "CFLOutliers_MergeSpec", "child": "CFLOutliers_Sol", "via": ["statement"]}

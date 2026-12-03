@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f9.Thm_DataDepProb_Discrete_fact_4_4
 -- name    : DataDepProb.Discrete.fact_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:10:27.073932+00:00
 -- url     : https://prove2.me/theorems/9df9765f-557d-4c12-bc40-6e4695221454

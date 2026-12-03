@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3a.Thm_Formalism_L2_SG_Pf_Tau_TraceIntegralityAlt_Lf_lower
 -- name    : Formalism.L2.SG.Pf.Tau.TraceIntegralityAlt.Lf_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:09:37.239136+00:00
 -- url     : https://prove2.me/theorems/263ab1fb-0d78-5040-9722-f7fd9a4ffe0a

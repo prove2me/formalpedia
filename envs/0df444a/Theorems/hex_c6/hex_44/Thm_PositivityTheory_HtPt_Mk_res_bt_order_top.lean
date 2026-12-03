@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_44.Thm_PositivityTheory_HtPt_Mk_res_bt_order_top
 -- name    : PositivityTheory.HtPt.Mk.res_bt_order_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:15:11.818887+00:00
 -- url     : https://prove2.me/theorems/c644c7c6-b4ce-55ad-87cd-d3c46a3a646d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_dd.Thm_GlobalTheory_Published_AutFin_isAtTau_kAt
 -- name    : GlobalTheory.Published.AutFin.isAtTau_kAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:28:35.360128+00:00
 -- url     : https://prove2.me/theorems/2fdd9f5a-c160-5144-8ecd-60d9c3bd2bcf

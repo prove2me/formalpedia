@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_06.Thm_LenstraIP_Hyperplanes_hitIndices_card_le
 -- name    : LenstraIP.Hyperplanes.hitIndices_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T05:03:35.184237+00:00
 -- url     : https://prove2.me/theorems/0906eec9-3cd7-4e0d-afce-530f8927e350

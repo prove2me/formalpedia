@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_eb.Thm_GlobalTheory_TorsionIntegral_exists_restricts
 -- name    : GlobalTheory.TorsionIntegral.exists_restricts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T16:19:22.780867+00:00
 -- url     : https://prove2.me/theorems/18eb3132-9c7b-452a-ac13-dee33773c3a8

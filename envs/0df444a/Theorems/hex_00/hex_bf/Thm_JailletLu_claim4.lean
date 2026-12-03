@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_bf.Thm_JailletLu_claim4
 -- name    : JailletLu.claim4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:33:36.09497+00:00
 -- url     : https://prove2.me/theorems/00bf1582-efd5-4531-a721-156092e3ccfa

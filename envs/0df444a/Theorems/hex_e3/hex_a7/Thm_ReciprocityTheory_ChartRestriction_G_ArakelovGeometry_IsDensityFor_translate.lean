@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a7.Thm_ReciprocityTheory_ChartRestriction_G_ArakelovGeometry_IsDensityFor_translate
 -- name    : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.IsDensityFor.translate
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T06:13:47.436939+00:00
 -- url     : https://prove2.me/theorems/e3a7a384-ace7-4eac-93bd-3984fe69667f

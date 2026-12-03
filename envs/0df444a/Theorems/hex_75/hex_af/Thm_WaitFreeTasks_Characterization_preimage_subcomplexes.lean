@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_af.Thm_WaitFreeTasks_Characterization_preimage_subcomplexes
 -- name    : WaitFreeTasks.Characterization.preimage_subcomplexes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:31:04.299388+00:00
 -- url     : https://prove2.me/theorems/75af3cbd-f222-48e5-9101-763387d57655

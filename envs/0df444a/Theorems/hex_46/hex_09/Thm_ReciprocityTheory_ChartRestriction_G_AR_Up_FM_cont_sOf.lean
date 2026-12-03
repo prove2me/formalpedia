@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_09.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_FM_cont_sOf
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.FM.cont_sOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T09:58:29.832803+00:00
 -- url     : https://prove2.me/theorems/46094b44-14d2-51d2-ba63-2035fccb48c0

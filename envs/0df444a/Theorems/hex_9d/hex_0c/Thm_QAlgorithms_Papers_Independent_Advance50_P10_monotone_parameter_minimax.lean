@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0c.Thm_QAlgorithms_Papers_Independent_Advance50_P10_monotone_parameter_minimax
 -- name    : QAlgorithms.Papers.Independent.Advance50.P10.monotone_parameter_minimax
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:56:32.197507+00:00
 -- url     : https://prove2.me/theorems/9d0ccaf6-e6b1-4800-9b8f-c89c61b12997

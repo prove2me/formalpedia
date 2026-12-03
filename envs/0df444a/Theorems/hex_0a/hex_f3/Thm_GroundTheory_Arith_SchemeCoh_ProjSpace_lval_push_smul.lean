@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f3.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_lval_push_smul
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.lval_push_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:19:17.837001+00:00
 -- url     : https://prove2.me/theorems/0af362a9-0ed6-5160-a0a5-27c48f136fb8

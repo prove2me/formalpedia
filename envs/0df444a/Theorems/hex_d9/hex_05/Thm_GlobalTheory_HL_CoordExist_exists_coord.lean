@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_05.Thm_GlobalTheory_HL_CoordExist_exists_coord
 -- name    : GlobalTheory.HL.CoordExist.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T05:26:07.225899+00:00
 -- url     : https://prove2.me/theorems/d905e40d-db88-4331-804a-faba94872951

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_66.Thm_Formalism_L2_DIV_exists_unitary_lift
 -- name    : Formalism.L2.DIV.exists_unitary_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:42:57.2613+00:00
 -- url     : https://prove2.me/theorems/25660126-5e0b-5dfe-a894-417c44509171

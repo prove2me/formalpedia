@@ -15567,7 +15567,7 @@
 {"parent": "LinearChoresCLS.reduction_figure_1", "child": "LinearChoresCLS.proposition_4_1", "via": ["solution"]}
 {"parent": "LinearChoresCLS.reduction_figure_1", "child": "LinearChoresCLS_ChoresSearch", "via": ["statement"]}
 {"parent": "LinearChoresCLS.reduction_figure_1", "child": "LinearChoresCLS_EpsKKT", "via": ["statement"]}
-{"parent": "LinearChoresCLS.supportCE_isCE", "child": "LinearChoresCLS_SupportCE", "via": ["statement"]}
+{"parent": "LinearChoresCLS.supportCE_isCE", "child": "LinearChoresCLS_SupportCE", "via": ["solution", "statement"]}
 {"parent": "LinearChoresCLS.theorem_1_1", "child": "ConstrSOSP.searchReduces_trans", "via": ["solution"]}
 {"parent": "LinearChoresCLS.theorem_1_1", "child": "LinearChoresCLS.cls_membership", "via": ["solution"]}
 {"parent": "LinearChoresCLS.theorem_1_1", "child": "LinearChoresCLS.reduction_figure_1", "via": ["solution"]}
@@ -16069,8 +16069,8 @@
 {"parent": "LinearPathTuran.Exact.lemma_3_1", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
 {"parent": "LinearPathTuran.Exact.lemma_3_3", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["solution", "statement"]}
 {"parent": "LinearPathTuran.Exact.lemma_3_6", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
-{"parent": "LinearPathTuran.Exact.lemma_4_2", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
-{"parent": "LinearPathTuran.Exact.lemma_4_3", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["statement"]}
+{"parent": "LinearPathTuran.Exact.lemma_4_2", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["solution", "statement"]}
+{"parent": "LinearPathTuran.Exact.lemma_4_3", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["solution", "statement"]}
 {"parent": "LinearPathTuran.Exact.lemma_4_4", "child": "EvenCycleTuran.EvenCount.theorem_2", "via": ["solution"]}
 {"parent": "LinearPathTuran.Exact.proposition_3_4", "child": "LinearPathTuran_Exact_DeltaSystem", "via": ["solution", "statement"]}
 {"parent": "LinearPathTuran.Exact.theorem_1_1", "child": "LinearPathTuran_Exact_Setting", "via": ["solution", "statement"]}
@@ -17524,7 +17524,7 @@
 {"parent": "LittleCharity.EFX.lemma_7", "child": "LittleCharity_EFX_Setting", "via": ["statement"]}
 {"parent": "LittleCharity.EFX.theorem_8", "child": "LittleCharity_EFX_Setting", "via": ["solution", "statement"]}
 {"parent": "LittleCharity.GMMS.lemma_17_a", "child": "LittleCharity_GMMS_Setting", "via": ["solution", "statement"]}
-{"parent": "LittleCharity.GMMS.lemma_17_b", "child": "LittleCharity_GMMS_Setting", "via": ["statement"]}
+{"parent": "LittleCharity.GMMS.lemma_17_b", "child": "LittleCharity_GMMS_Setting", "via": ["solution", "statement"]}
 {"parent": "LittleCharity.GMMS.lemma_17_c", "child": "LittleCharity_GMMS_Setting", "via": ["solution", "statement"]}
 {"parent": "LittleCharity.GMMS.proposition_13", "child": "LittleCharity_GMMS_Setting", "via": ["statement"]}
 {"parent": "LittleCharity.GMMS.proposition_13", "child": "LittleCharity_MMS_Setting", "via": ["solution"]}
@@ -17795,7 +17795,7 @@
 {"parent": "LocalBreadth.lemma_5_22", "child": "LocalBreadth_ProtectedForest", "via": ["statement"]}
 {"parent": "LocalBreadth.lemma_5_22", "child": "LocalBreadth_dBanach", "via": ["statement"]}
 {"parent": "LocalBreadth.lemma_5_22", "child": "LocalBreadth_genOf", "via": ["statement"]}
-{"parent": "LocalBreadth.lemma_5_4", "child": "LocalBreadth_historyTopology", "via": ["statement"]}
+{"parent": "LocalBreadth.lemma_5_4", "child": "LocalBreadth_historyTopology", "via": ["solution", "statement"]}
 {"parent": "LocalBreadth.lemma_5_6", "child": "LocalBreadth_ObsTree", "via": ["statement"]}
 {"parent": "LocalBreadth.lemma_5_6", "child": "LocalBreadth_bTop", "via": ["statement"]}
 {"parent": "LocalBreadth.lemma_5_6", "child": "LocalBreadth_historyTopology", "via": ["statement"]}
@@ -30516,7 +30516,7 @@
 {"parent": "MCAEndToEndMission.concentration_summation", "child": "MCAEndToEnd_formalization", "via": ["solution", "statement"]}
 {"parent": "MCAEndToEndMission.flux_connectivity", "child": "MCAEndToEnd_formalization", "via": ["solution", "statement"]}
 {"parent": "MCAEndToEndMission.flux_summation", "child": "MCAEndToEnd_formalization", "via": ["solution", "statement"]}
-{"parent": "MCAListDecoding.PowersGenerator.corollary_5_3", "child": "MCAListDecoding_PowersGenerator_Moments", "via": ["statement"]}
+{"parent": "MCAListDecoding.PowersGenerator.corollary_5_3", "child": "MCAListDecoding_PowersGenerator_Moments", "via": ["solution", "statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.corollary_7_2", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_10", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_10", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["statement"]}
@@ -30531,7 +30531,7 @@
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_6", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_9", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_4_9", "child": "MCAListDecoding_PowersGenerator_Curves", "via": ["statement"]}
-{"parent": "MCAListDecoding.PowersGenerator.lemma_5_2", "child": "MCAListDecoding_PowersGenerator_Moments", "via": ["statement"]}
+{"parent": "MCAListDecoding.PowersGenerator.lemma_5_2", "child": "MCAListDecoding_PowersGenerator_Moments", "via": ["solution", "statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_5_4", "child": "MCAListDecoding_PowersGenerator_Moments", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.lemma_B_1", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}
 {"parent": "MCAListDecoding.PowersGenerator.theorem_7_1", "child": "MCAListDecoding_PowersGenerator_Code", "via": ["statement"]}

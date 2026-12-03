@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ea.Thm_Multihoming_Hump_reaction_maximizes
 -- name    : Multihoming.Hump.reaction_maximizes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:31:39.772428+00:00
 -- url     : https://prove2.me/theorems/48ea1e55-758b-47ec-b5b0-c57304541fff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d8.Thm_Formalism_FourierDecayAlt_P_corollary_u1_plain
 -- name    : Formalism.FourierDecayAlt.P.corollary_u1_plain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T11:44:43.615563+00:00
 -- url     : https://prove2.me/theorems/74d8a086-f2b6-5e5f-8b5c-ef46490653d6

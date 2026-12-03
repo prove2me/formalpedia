@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d0.Thm_LevelTowerAlt_tied_setting_symmetric_charts
 -- name    : LevelTowerAlt.tied_setting_symmetric_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T16:17:02.858786+00:00
 -- url     : https://prove2.me/theorems/d3d0a5ff-4cc0-527e-8246-fa98c79ee06d

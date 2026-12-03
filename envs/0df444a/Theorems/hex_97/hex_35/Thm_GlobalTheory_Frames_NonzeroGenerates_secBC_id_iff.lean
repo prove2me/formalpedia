@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_35.Thm_GlobalTheory_Frames_NonzeroGenerates_secBC_id_iff
 -- name    : GlobalTheory.Frames.NonzeroGenerates.secBC_id_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T10:34:15.202109+00:00
 -- url     : https://prove2.me/theorems/97358bc8-6fbe-401f-9caf-ac5cf85fb5d3

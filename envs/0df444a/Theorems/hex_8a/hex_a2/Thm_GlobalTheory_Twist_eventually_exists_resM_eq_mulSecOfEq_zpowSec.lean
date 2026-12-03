@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a2.Thm_GlobalTheory_Twist_eventually_exists_resM_eq_mulSecOfEq_zpowSec
 -- name    : GlobalTheory.Twist.eventually_exists_resM_eq_mulSecOfEq_zpowSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T19:11:03.70713+00:00
 -- url     : https://prove2.me/theorems/8aa2f7d0-dc92-4344-9ba0-d90e1a1f028e

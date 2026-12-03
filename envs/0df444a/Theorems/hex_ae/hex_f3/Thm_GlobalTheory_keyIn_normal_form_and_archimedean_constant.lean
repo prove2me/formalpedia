@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f3.Thm_GlobalTheory_keyIn_normal_form_and_archimedean_constant
 -- name    : GlobalTheory.keyIn_normal_form_and_archimedean_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:04:52.209139+00:00
 -- url     : https://prove2.me/theorems/aef3e32b-cd65-55f1-a88f-a19f43612867

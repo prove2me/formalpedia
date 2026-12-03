@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9f.Thm_ReciprocityTheory_Coh_finGen_holds
 -- name    : ReciprocityTheory.Coh.finGen_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T14:27:42.964738+00:00
 -- url     : https://prove2.me/theorems/f59f56f9-03da-4e29-870a-36c13fc53546

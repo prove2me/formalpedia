@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_38.Thm_PositivityTheory_PfBern_Frob_FrMap_surjective
 -- name    : PositivityTheory.PfBern.Frob.FrMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:41:05.198827+00:00
 -- url     : https://prove2.me/theorems/8e38d3ea-8ee5-4e81-b9a2-f95f4b8f5c18

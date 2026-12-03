@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b7.Thm_ReciprocityTheory_ChartRestriction_G_I2_FPw_thF_integrable
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.FPw.thF_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:28:05.18641+00:00
 -- url     : https://prove2.me/theorems/e9b738cc-b0c8-57e3-ae74-a24d59cdca2b

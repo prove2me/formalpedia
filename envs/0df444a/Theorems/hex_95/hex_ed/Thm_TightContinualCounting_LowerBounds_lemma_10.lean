@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ed.Thm_TightContinualCounting_LowerBounds_lemma_10
 -- name    : TightContinualCounting.LowerBounds.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:05:45.964928+00:00
 -- url     : https://prove2.me/theorems/95ed9dff-2d5b-4ea3-b7c7-5fa0879f6436

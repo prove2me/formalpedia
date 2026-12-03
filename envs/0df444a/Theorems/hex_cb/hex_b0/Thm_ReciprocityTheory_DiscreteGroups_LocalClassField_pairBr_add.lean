@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b0.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairBr_add
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairBr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:18:17.083231+00:00
 -- url     : https://prove2.me/theorems/cbb0990f-737b-5c9a-8667-e23db91a3a6a

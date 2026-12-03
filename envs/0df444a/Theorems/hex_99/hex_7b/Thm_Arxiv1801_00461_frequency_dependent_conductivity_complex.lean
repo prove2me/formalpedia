@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7b.Thm_Arxiv1801_00461_frequency_dependent_conductivity_complex
 -- name    : Arxiv1801_00461.frequency_dependent_conductivity_complex
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:14:43.077434+00:00
 -- url     : https://prove2.me/theorems/997b1715-dc65-4a5a-b976-7247e5dde818

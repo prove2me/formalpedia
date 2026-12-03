@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_02.Thm_Formalism_L2_G_sec_mem_UPts
 -- name    : Formalism.L2.G.sec_mem_UPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:21:47.836978+00:00
 -- url     : https://prove2.me/theorems/d502e816-56f6-591e-9b70-ec5e9e6727ed

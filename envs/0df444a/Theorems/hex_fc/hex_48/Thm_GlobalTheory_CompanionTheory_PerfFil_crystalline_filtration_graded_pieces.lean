@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_48.Thm_GlobalTheory_CompanionTheory_PerfFil_crystalline_filtration_graded_pieces
 -- name    : GlobalTheory.CompanionTheory.PerfFil.crystalline_filtration_graded_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T20:59:09.555282+00:00
 -- url     : https://prove2.me/theorems/fc48bbf6-1cd0-5c20-b06a-62bed009d8b4

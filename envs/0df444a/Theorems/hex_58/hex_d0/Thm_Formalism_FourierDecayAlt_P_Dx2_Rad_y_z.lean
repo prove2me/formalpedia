@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d0.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_y_z
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.y_z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:44:02.009054+00:00
 -- url     : https://prove2.me/theorems/58d0d790-ae6e-5af1-bd3b-de183bdbc1df

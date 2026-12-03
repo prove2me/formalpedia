@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_80.Thm_GlobalTheory_RootEx_VolN_isHaarMeasure_volN
 -- name    : GlobalTheory.RootEx.VolN.isHaarMeasure_volN
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T03:54:08.734223+00:00
 -- url     : https://prove2.me/theorems/6f8045bd-8dbf-415d-b3dc-513427f124bf

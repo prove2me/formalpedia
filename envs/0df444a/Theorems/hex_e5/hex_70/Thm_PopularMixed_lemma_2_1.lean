@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_70.Thm_PopularMixed_lemma_2_1
 -- name    : PopularMixed.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:55:15.824006+00:00
 -- url     : https://prove2.me/theorems/e570e99a-c55a-48fe-9188-272a174d01d5

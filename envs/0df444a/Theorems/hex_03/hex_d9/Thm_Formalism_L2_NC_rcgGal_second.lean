@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d9.Thm_Formalism_L2_NC_rcgGal_second
 -- name    : Formalism.L2.NC.rcgGal_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T00:52:37.971654+00:00
 -- url     : https://prove2.me/theorems/03d983c8-941d-558c-99f7-21fad7fcc91b

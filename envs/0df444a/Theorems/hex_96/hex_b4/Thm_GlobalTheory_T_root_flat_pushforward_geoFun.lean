@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b4.Thm_GlobalTheory_T_root_flat_pushforward_geoFun
 -- name    : GlobalTheory.T.root_flat_pushforward_geoFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:27:56.291511+00:00
 -- url     : https://prove2.me/theorems/96b40c42-43f4-51ba-9b4e-8539045db84e

@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.density_lemma_of_slice_data
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-03T05:35:00.463606+00:00
+-- url     : https://prove2.me/submissions/a1822d8c-b8ca-45d0-9cd3-a9a3a2b73e63
+
+import Definitions.hex_9f.hex_6b.Def_Formalism_HermitianCurvature_OrbitalIntegralDiagonalSlice
+import Definitions.hex_61.hex_8e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ChangeOfVariablesXy
+import Definitions.hex_6f.hex_3b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DensityLemmaOfReductions
+import Definitions.hex_78.hex_da.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ThresholdOfLargeConstant
+import Definitions.hex_d0.hex_b1.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_UnitriangularEqOneOfMinorsNonzero
+import Definitions.hex_f9.hex_42.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_InnerDensityOfAveraging
+import Definitions.hex_85.hex_a2.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_AveragingVanishes
+import Definitions.hex_21.hex_66.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StabilizerSplit
+import Definitions.hex_d2.hex_de.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StabilizerPairs
+import Definitions.hex_c9.hex_59.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_InnerAveragingInputOfSliceData
+import Theorems.hex_50.hex_db.Thm_Formalism_FourierDecayAlt_P_inner_averaging_input_of_slice_data
+import Theorems.hex_c1.hex_c1.Thm_Formalism_FourierDecayAlt_P_top_averaging_input_of_slice_data
+import Theorems.hex_5d.hex_df.Thm_Formalism_FourierDecayAlt_P_averaging_vanishes
+import Theorems.hex_26.hex_52.Thm_Formalism_FourierDecayAlt_P_big_cell_density_of_parts
+import Theorems.hex_86.hex_4a.Thm_Formalism_FourierDecayAlt_P_density_lemma_of_reductions
+import Theorems.hex_32.hex_69.Thm_Formalism_FourierDecayAlt_P_inner_density_of_averaging
+import Theorems.hex_b4.hex_10.Thm_Formalism_FourierDecayAlt_P_relevant_trivial_big_cell_of_parts
+import Theorems.hex_64.hex_b6.Thm_Formalism_FourierDecayAlt_P_stabilizer_pairs
+import Theorems.hex_b0.hex_8d.Thm_Formalism_FourierDecayAlt_P_stabilizer_split
+import Theorems.hex_22.hex_f1.Thm_Formalism_FourierDecayAlt_P_top_density_of_averaging
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.REAL Formalism.QuantumDeterminants Formalism.FourierDecayAlt Formalism.FourierDecayAlt.C6 Formalism.FourierDecayAlt.DensityAveraging Formalism.FourierDecayAlt.OrbitalSlices
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution (hJ : Formalism.FourierDecayAlt.OrbitalSlices.SliceInputJ) (hT : Formalism.FourierDecayAlt.OrbitalSlices.SliceInputTop) :
+    Formalism.FourierDecayAlt.C6.LemmaDens :=
+  density_lemma_of_reductions
+    (big_cell_density_of_parts (relevant_trivial_big_cell_of_parts stabilizer_split stabilizer_pairs))
+    (inner_density_of_averaging (inner_averaging_input_of_slice_data hJ) averaging_vanishes)
+    (top_density_of_averaging (top_averaging_input_of_slice_data hT) averaging_vanishes)
+end Formalism.FourierDecayAlt.P

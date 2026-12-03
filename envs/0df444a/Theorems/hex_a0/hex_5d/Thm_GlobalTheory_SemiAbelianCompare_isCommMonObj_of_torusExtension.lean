@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5d.Thm_GlobalTheory_SemiAbelianCompare_isCommMonObj_of_torusExtension
 -- name    : GlobalTheory.SemiAbelianCompare.isCommMonObj_of_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T15:52:10.266886+00:00
 -- url     : https://prove2.me/theorems/a05db091-322b-55c5-ab73-ec05e548dd64

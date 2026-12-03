@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_23.Thm_GlobalTheory_SemiAbelianCompare_nonempty_torusExtension_iff
 -- name    : GlobalTheory.SemiAbelianCompare.nonempty_torusExtension_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T15:39:00.786936+00:00
 -- url     : https://prove2.me/theorems/5f23961b-1135-4e5f-8436-b11983c85a32

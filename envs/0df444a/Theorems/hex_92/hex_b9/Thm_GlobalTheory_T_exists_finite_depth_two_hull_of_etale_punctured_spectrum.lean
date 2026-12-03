@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b9.Thm_GlobalTheory_T_exists_finite_depth_two_hull_of_etale_punctured_spectrum
 -- name    : GlobalTheory.T.exists_finite_depth_two_hull_of_etale_punctured_spectrum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T18:50:51.465063+00:00
 -- url     : https://prove2.me/theorems/92b904ea-361b-43c6-92dd-ca4971a53f53

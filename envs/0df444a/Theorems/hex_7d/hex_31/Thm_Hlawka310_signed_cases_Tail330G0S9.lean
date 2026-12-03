@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_31.Thm_Hlawka310_signed_cases_Tail330G0S9
 -- name    : Hlawka310.signed_cases_Tail330G0S9
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-12-02T18:27:06.92015+00:00
 -- url     : https://prove2.me/theorems/7d318921-0efc-57bb-9617-99fd3f0dfd7b

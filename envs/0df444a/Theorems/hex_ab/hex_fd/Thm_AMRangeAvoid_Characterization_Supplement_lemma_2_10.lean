@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fd.Thm_AMRangeAvoid_Characterization_Supplement_lemma_2_10
 -- name    : AMRangeAvoid.Characterization.Supplement.lemma_2_10
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:26:57.599054+00:00
 -- url     : https://prove2.me/theorems/abfdfda7-ddf6-445b-a372-b150029ea6c6

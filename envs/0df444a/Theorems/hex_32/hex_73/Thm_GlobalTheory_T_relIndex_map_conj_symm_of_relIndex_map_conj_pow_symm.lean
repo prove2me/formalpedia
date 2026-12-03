@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_73.Thm_GlobalTheory_T_relIndex_map_conj_symm_of_relIndex_map_conj_pow_symm
 -- name    : GlobalTheory.T.relIndex_map_conj_symm_of_relIndex_map_conj_pow_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:34:00.690087+00:00
 -- url     : https://prove2.me/theorems/327354df-e898-4e73-a27e-c9755518dadc

@@ -1,0 +1,47 @@
+-- Prove2me | solution 1 for gg_matrix_bound
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T05:20:50.7239+00:00
+-- url     : https://prove2.me/submissions/a8a9005d-c505-41c8-a098-851af8731878
+
+import Mathlib
+import Definitions.hex_ee.hex_a4.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GGMirabolic
+import Definitions.hex_88.hex_50.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MatrixCoefficientBound_GgMatrixBoundOfLitOf
+import Definitions.hex_04.hex_71.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MatrixCoefficientBound_GamOneReal
+import Definitions.hex_51.hex_e8.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MatrixCoefficientBound_ProdFormula
+import Definitions.hex_ab.hex_a0.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MatrixCoefficientBound_IrreducibleOfMinimal
+import Definitions.hex_27.hex_47.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MatrixCoefficientBound_JointEigenvectorExists
+import Definitions.hex_59.hex_04.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MatrixCoefficientBound_GammaMatrixInverse
+import Definitions.hex_31.hex_73.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MatrixCoefficientBound_MatrixCoefficientEquation
+import Definitions.hex_e1.hex_7c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MatrixCoefficientBound_SpectrumPositiveSemidefinite
+import Definitions.hex_79.hex_8a.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_GGConvScalar
+import Definitions.hex_8a.hex_50.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_GGGenRatio
+import Definitions.hex_22.hex_bd.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_GGCardUni
+import Definitions.hex_1b.hex_8e.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_GGMatBound
+import Theorems.hex_4f.hex_65.Thm_P2M_PI_GGMatBoundW_prod_formula__2c80237a3610
+import Theorems.hex_5b.hex_bc.Thm_PI_GGMatBoundW_eigBound_of
+import Theorems.hex_a8.hex_9e.Thm_PI_GGMatBoundW_ggMatrixBoundOfLit_of
+import Theorems.hex_a7.hex_0b.Thm_PI_GGMatBoundW_joint_eigenvector_exists
+import Theorems.hex_6e.hex_61.Thm_PI_GGMatBoundW_local_place_bound
+import Theorems.hex_ee.hex_73.Thm_PI_GGMatBoundW_matrix_coefficient_equation
+import Theorems.hex_9f.hex_88.Thm_PI_GGMatBoundW_spectrum_positive_semidefinite
+import Theorems.hex_00.hex_01.Thm_PI_GGMatBoundW_totally_hermitian_form
+import Theorems.hex_3d.hex_db.Thm_convolution_scalar
+import Theorems.hex_7b.hex_b9.Thm_generic_ratio_bound
+import Theorems.hex_d6.hex_5f.Thm_mirabolic_card_unipotent
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem _root_.solution : Formalism.L2.SG.GGMirabolic.GGMatrixBoundOfLit :=
+  PI.GGMatBoundW.ggMatrixBoundOfLit_of PI.GGMatBoundW.matrix_coefficient_equation PI.GGMatBoundW.totally_hermitian_form
+    (PI.GGMatBoundW.eigBound_of PI.GGMatBoundW.local_place_bound PI.GGMatBoundW.joint_eigenvector_exists
+      PI.GGMatBoundW.prod_formula')
+    PI.GGMatBoundW.spectrum_positive_semidefinite convolution_scalar generic_ratio_bound mirabolic_card_unipotent

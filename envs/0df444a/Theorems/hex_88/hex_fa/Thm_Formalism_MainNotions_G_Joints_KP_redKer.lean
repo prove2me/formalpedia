@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fa.Thm_Formalism_MainNotions_G_Joints_KP_redKer
 -- name    : Formalism.MainNotions.G.Joints.KP.redKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:44:25.871585+00:00
 -- url     : https://prove2.me/theorems/88fa5789-e558-591f-95f1-5ad686f8adb1

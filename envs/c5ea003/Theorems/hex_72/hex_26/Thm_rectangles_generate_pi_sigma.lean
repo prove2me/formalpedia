@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_26.Thm_rectangles_generate_pi_sigma
 -- name    : rectangles_generate_pi_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @timmy
 -- created : 2026-12-01T16:16:11.610104+00:00
 -- url     : https://prove2.me/theorems/7226b5c7-e707-54c1-81bc-d434e0ef7fb5

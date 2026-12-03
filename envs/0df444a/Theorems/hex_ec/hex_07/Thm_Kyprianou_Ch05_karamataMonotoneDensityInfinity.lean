@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_07.Thm_Kyprianou_Ch05_karamataMonotoneDensityInfinity
 -- name    : Kyprianou.Ch05.karamataMonotoneDensityInfinity
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-11-15T09:53:45.841046+00:00
 -- url     : https://prove2.me/theorems/ec070bd9-0bf9-442a-ab9f-62bf7d063196

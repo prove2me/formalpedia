@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_d7.hex_a9.Thm_PositivityTheory_Xgn_A_s_joinright_of_pullback
+-- name    : PositivityTheory.Xgn.A_s_joinright.of_pullback
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-12-03T03:48:41.762397+00:00
+-- url     : https://prove2.me/theorems/d7a936a5-b080-5a0b-879f-6ad3f54ea253
+-- title:
+--   A s joinright: of pullback
+-- statement:
+--   The A s joinright construction uses the of pullback property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/TorusUniformisation/ChowMahlerFamilies/XSJoinright.lean#L32-L36
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/TorusUniformisation/ChowMahlerFamilies/XSJoinright.lean#L32-L36
+
+import Mathlib
+import Definitions.hex_b5.hex_4e.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_ExSubAlt
+import Definitions.hex_cd.hex_66.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_OfSteps
+import Definitions.hex_04.hex_ff.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_AssemblyCN
+import Definitions.hex_3d.hex_d4.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PComponentDim
+import Definitions.hex_d5.hex_44.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PFibreVarieties
+import Definitions.hex_5a.hex_52.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PGenericDimGe
+import Definitions.hex_69.hex_42.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinBirationalJoin
+import Definitions.hex_f5.hex_50.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinFlagModelJoinRight
+import Definitions.hex_04.hex_36.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinFlagPairJoinRight
+import Definitions.hex_23.hex_67.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinJoinVertDiv
+import Definitions.hex_d8.hex_81.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinJoinVertDivLeft
+import Definitions.hex_34.hex_be.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinJoinVertDivRight
+import Definitions.hex_61.hex_e3.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinPairNumJoinLeft
+import Definitions.hex_e0.hex_e2.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinPairNumJoinRight
+import Definitions.hex_41.hex_55.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PTwinPairNumRelabel
+import Definitions.hex_19.hex_62.Def_GroundTheory_HeightsAndTheta_Heights_DiscreteValuationNumbers_PVerticalComponentFibre
+import Definitions.hex_a5.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_PairNumberPullbackStatement
+import Definitions.hex_65.hex_f3.Def_Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_XSJoinright
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Xgn PositivityTheory.Xgn.A_s_joinright
+open GroundTheory.Heights₂.Heights.NumbersDVR
+
+theorem PositivityTheory.Xgn.A_s_joinright.of_pullback (h : PairNumberPullback.Statement) : FlagModelJoinRightAlt.Statement := by sorry

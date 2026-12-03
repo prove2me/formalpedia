@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e9.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_LT_inner_psi
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.LT.inner_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T05:33:21.960121+00:00
 -- url     : https://prove2.me/theorems/88e9ef45-9bd6-4e7f-b97b-4db92df867a5

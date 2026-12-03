@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b3.Thm_GlobalTheory_TopSteps_CharBound_resBound_chars
 -- name    : GlobalTheory.TopSteps.CharBound.resBound_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:56:06.836149+00:00
 -- url     : https://prove2.me/theorems/3db3f5bb-5609-5300-aac6-e2ff30475e45

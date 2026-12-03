@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c3.Thm_GroundTheory_PAdicHodge_ACris_thetaZero_logTermJ_zero
 -- name    : GroundTheory.PAdicHodge.ACris.thetaZero_logTermJ_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:16:03.307165+00:00
 -- url     : https://prove2.me/theorems/8cc39aee-f09b-4f18-86fa-6bc27ec961c4

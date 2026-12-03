@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_4f.Thm_FRBSplitting_Inertial_eq_37
 -- name    : FRBSplitting.Inertial.eq_37
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T13:44:36.914213+00:00
 -- url     : https://prove2.me/theorems/d74ff30b-53e3-4943-be6f-cba3041c73e6

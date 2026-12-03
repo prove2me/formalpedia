@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_66.Thm_MultiverseInvariantFragment_button_background_branches
 -- name    : MultiverseInvariantFragment.button_background_branches
--- status  : Open
+-- status  : Proved
 -- author  : @raver1975
 -- created : 2026-09-12T14:38:55.094946+00:00
 -- url     : https://prove2.me/theorems/3d66fdba-dee7-49f6-8f41-ce30df6efa64

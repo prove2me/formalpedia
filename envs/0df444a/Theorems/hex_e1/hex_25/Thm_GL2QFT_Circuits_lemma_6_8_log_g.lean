@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_25.Thm_GL2QFT_Circuits_lemma_6_8_log_g
 -- name    : GL2QFT.Circuits.lemma_6_8_log_g
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:50.246844+00:00
 -- url     : https://prove2.me/theorems/e125db3c-1785-4837-9cad-f95359957f4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a1.Thm_GlobalTheory_CompanionTheory_Relay_symmetric_charts_of_regularization
 -- name    : GlobalTheory.CompanionTheory.Relay.symmetric_charts_of_regularization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T16:25:10.585628+00:00
 -- url     : https://prove2.me/theorems/f1a156b4-1222-59ab-81e9-83f35e24306d

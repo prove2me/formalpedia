@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_09.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_EigB_iotaLift
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.EigB.iotaLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T19:55:08.798875+00:00
 -- url     : https://prove2.me/theorems/6d092ed7-f892-5161-88b8-8f10049e554e

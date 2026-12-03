@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9e.Thm_RelDecoding_isometry_on_subspace
 -- name    : RelDecoding.isometry_on_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T06:23:34.981204+00:00
 -- url     : https://prove2.me/theorems/ec9e8c60-73ae-4add-91e9-6e16f371ada4

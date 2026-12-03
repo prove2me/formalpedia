@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0c.Thm_GlobalTheory_LevActs_extendsAut_up
 -- name    : GlobalTheory.LevActs.extendsAut_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:28:51.231615+00:00
 -- url     : https://prove2.me/theorems/220ce176-9154-59e4-a2c0-32cb2063b578

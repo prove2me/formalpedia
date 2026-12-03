@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1f.Thm_QECDecodingHardness_AllThree_isolated_defects_nonnegative_excess
 -- name    : QECDecodingHardness.AllThree.isolated_defects_nonnegative_excess
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:59:41.203204+00:00
 -- url     : https://prove2.me/theorems/b41f0395-1268-4adc-9df9-42aa686529f0

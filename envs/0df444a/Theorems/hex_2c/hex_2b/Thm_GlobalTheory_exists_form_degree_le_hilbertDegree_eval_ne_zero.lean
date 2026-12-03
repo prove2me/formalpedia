@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2b.Thm_GlobalTheory_exists_form_degree_le_hilbertDegree_eval_ne_zero
 -- name    : GlobalTheory.exists_form_degree_le_hilbertDegree_eval_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T12:26:35.989209+00:00
 -- url     : https://prove2.me/theorems/2c2befc3-72d4-4d90-8693-ec03ee97c71c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_64.Thm_GlobalTheory_tx_coset_criterion
 -- name    : GlobalTheory.tx_coset_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T23:25:44.696409+00:00
 -- url     : https://prove2.me/theorems/3c648b28-9bb5-45c2-bcc2-82fb7c045871

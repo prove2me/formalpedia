@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_69.Thm_GlobalTheory_T_isAlgClosed_tiltField_and_valuationRing
 -- name    : GlobalTheory.T.isAlgClosed_tiltField_and_valuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:40:36.855215+00:00
 -- url     : https://prove2.me/theorems/4b696fb9-6cc5-5f20-8308-8565be91351f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ac.Thm_GlobalTheory_TorsionLift_existsUnique_of_isAdicComplete
 -- name    : GlobalTheory.TorsionLift.existsUnique_of_isAdicComplete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T00:02:42.777043+00:00
 -- url     : https://prove2.me/theorems/bdac7ada-e62b-4672-b25a-84791945262c

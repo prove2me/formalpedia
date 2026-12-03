@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d7.Thm_BalancedPrices_WeakExtension_utility_nonneg
 -- name    : BalancedPrices.WeakExtension.utility_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T16:05:49.246806+00:00
 -- url     : https://prove2.me/theorems/f7d7308b-5da6-4ef9-90c3-db9c2c85dc9d

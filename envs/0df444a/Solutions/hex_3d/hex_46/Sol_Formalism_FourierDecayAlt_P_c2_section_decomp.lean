@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.c2_section_decomp
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-03T05:27:50.918977+00:00
+-- url     : https://prove2.me/submissions/6feb0485-abb8-4021-a7c1-f9739a2045f3
+
+import Definitions.hex_a7.hex_41.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SectionDecompositionOfParts
+import Definitions.hex_6c.hex_a3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_InverseSplitting
+import Definitions.hex_9b.hex_75.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ZhatSectionExists
+import Definitions.hex_21.hex_66.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StabilizerSplit
+import Definitions.hex_d2.hex_de.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StabilizerPairs
+import Definitions.hex_d7.hex_a8.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SectionDecomposition
+import Theorems.hex_88.hex_41.Thm_Formalism_FourierDecayAlt_P_c2_section_decomp_of_pieces
+import Theorems.hex_8b.hex_e4.Thm_Formalism_FourierDecayAlt_P_c2_tau_mem
+import Theorems.hex_64.hex_b6.Thm_Formalism_FourierDecayAlt_P_stabilizer_pairs
+import Theorems.hex_b0.hex_8d.Thm_Formalism_FourierDecayAlt_P_stabilizer_split
+import Theorems.hex_9e.hex_4b.Thm_Formalism_FourierDecayAlt_P_standard_flag_property
+import Theorems.hex_fb.hex_a5.Thm_Formalism_FourierDecayAlt_P_unipotent_map_frame
+import Theorems.hex_43.hex_59.Thm_Formalism_FourierDecayAlt_P_unipotent_radical_image
+import Theorems.hex_ae.hex_a9.Thm_Formalism_FourierDecayAlt_P_upper_splitting
+import Theorems.hex_ad.hex_11.Thm_Formalism_FourierDecayAlt_P_zhat_equivalence
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Formalism.FourierDecayAlt.C2.SectionDecomp :=
+  c2_section_decomp_of_pieces stabilizer_split stabilizer_pairs unipotent_radical_image upper_splitting standard_flag_property
+    unipotent_map_frame zhat_equivalence c2_tau_mem
+end Formalism.FourierDecayAlt.P

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_78.Thm_ApproxCactus_Main_observation_4_11
 -- name    : ApproxCactus.Main.observation_4_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T23:01:14.200764+00:00
 -- url     : https://prove2.me/theorems/a67881ee-c35f-4e38-beda-a901dbcab4a5

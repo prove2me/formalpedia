@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_57.Thm_GlobalTheory_SheafPull_exists_hom_injectiveShortComplex
 -- name    : GlobalTheory.SheafPull.exists_hom_injectiveShortComplex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T04:37:16.591159+00:00
 -- url     : https://prove2.me/theorems/fd57b881-f6ce-5124-9399-cdb7222883e1

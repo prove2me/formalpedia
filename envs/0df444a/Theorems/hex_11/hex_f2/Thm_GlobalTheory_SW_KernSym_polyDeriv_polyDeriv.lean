@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f2.Thm_GlobalTheory_SW_KernSym_polyDeriv_polyDeriv
 -- name    : GlobalTheory.SW.KernSym.polyDeriv_polyDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:21:38.133046+00:00
 -- url     : https://prove2.me/theorems/11f2fd12-36c2-5352-b96e-b3ad8db0f86e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0f.Thm_Formalism_MainNotions_G_eventually_sizes_admitted
 -- name    : Formalism.MainNotions.G.eventually_sizes_admitted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T15:24:06.243042+00:00
 -- url     : https://prove2.me/theorems/4c0f4416-a75c-5b63-8ef4-106dae5a46f9

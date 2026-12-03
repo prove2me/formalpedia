@@ -12322,7 +12322,7 @@
 {"parent": "Catalog.Geometry.ShallowProductCoin.isBox_iff_eq_product", "child": "Geometry_ShallowProductCoinRigidity", "via": ["solution", "statement"]}
 {"parent": "Catalog.Geometry.ShallowProductCoin.prod_defect_identity", "child": "Geometry_ShallowProductCoinRigidity", "via": ["solution", "statement"]}
 {"parent": "Catalog.Geometry.ShallowProductCoin.productCoin_amplitude_sq_le_of_not_box", "child": "Geometry_ShallowProductCoinRigidity", "via": ["solution", "statement"]}
-{"parent": "Catalog.Geometry.ShallowProductCoin.productCoin_depth_amplitude_sq_le_of_not_box", "child": "Geometry_ShallowProductCoinRigidity", "via": ["statement"]}
+{"parent": "Catalog.Geometry.ShallowProductCoin.productCoin_depth_amplitude_sq_le_of_not_box", "child": "Geometry_ShallowProductCoinRigidity", "via": ["solution", "statement"]}
 {"parent": "Catalog.Geometry.ShallowProductCoin.resonanceAmplitude_defect_identity", "child": "Geometry_ShallowProductCoinRigidity", "via": ["solution", "statement"]}
 {"parent": "Catalog.Geometry.ShallowProductCoin.resonanceAmplitude_sq_eq_iff", "child": "Catalog.Geometry.ShallowProductCoin.resonanceAmplitude_defect_identity", "via": ["solution"]}
 {"parent": "Catalog.Geometry.ShallowProductCoin.resonanceAmplitude_sq_eq_iff", "child": "Geometry_ShallowProductCoinRigidity", "via": ["solution", "statement"]}
@@ -47035,10 +47035,10 @@
 {"parent": "KServer.sturdyL1_full_slow_decrementC", "child": "KServer_chunk_slow_decrement_cond", "via": ["solution", "statement"]}
 {"parent": "KServer.sturdyL1_full_slow_decrementC", "child": "KServer_chunk_stopping", "via": ["solution"]}
 {"parent": "KServer.sturdyL1_full_slow_decrementC", "child": "KServer_sturdy", "via": ["solution", "statement"]}
-{"parent": "KServer.sturdyL1_zero_bounded_surpriseC", "child": "KServer_chunk_slow_decrement_cond", "via": ["statement"]}
-{"parent": "KServer.sturdyL1_zero_bounded_surpriseC", "child": "KServer_sturdy", "via": ["statement"]}
-{"parent": "KServer.sturdyL1_zero_slow_decrementC", "child": "KServer_chunk_slow_decrement_cond", "via": ["statement"]}
-{"parent": "KServer.sturdyL1_zero_slow_decrementC", "child": "KServer_sturdy", "via": ["statement"]}
+{"parent": "KServer.sturdyL1_zero_bounded_surpriseC", "child": "KServer_chunk_slow_decrement_cond", "via": ["solution", "statement"]}
+{"parent": "KServer.sturdyL1_zero_bounded_surpriseC", "child": "KServer_sturdy", "via": ["solution", "statement"]}
+{"parent": "KServer.sturdyL1_zero_slow_decrementC", "child": "KServer_chunk_slow_decrement_cond", "via": ["solution", "statement"]}
+{"parent": "KServer.sturdyL1_zero_slow_decrementC", "child": "KServer_sturdy", "via": ["solution", "statement"]}
 {"parent": "KServer.three_server_of_semiLazy_le_lazy", "child": "KServer.lazyPot_le_semiLazyPot", "via": ["solution"]}
 {"parent": "KServer.three_server_of_semiLazy_le_lazy", "child": "KServer.lazyPot_offset", "via": ["solution"]}
 {"parent": "KServer.three_server_of_semiLazy_le_lazy", "child": "KServer.potential_criterion", "via": ["solution"]}
@@ -51507,7 +51507,7 @@
 {"parent": "MultiverseInvariantFragment.background_branches_iff", "child": "BooleanValuedRealization.sat_quot_iff", "via": ["solution"]}
 {"parent": "MultiverseInvariantFragment.background_branches_iff", "child": "Logic_Multiverse_BooleanValuedRealization", "via": ["solution", "statement"]}
 {"parent": "MultiverseInvariantFragment.background_branches_iff", "child": "Logic_Multiverse_InvariantFragment", "via": ["solution", "statement"]}
-{"parent": "MultiverseInvariantFragment.button_background_branches", "child": "Logic_Multiverse_BooleanValuedRealization", "via": ["statement"]}
+{"parent": "MultiverseInvariantFragment.button_background_branches", "child": "Logic_Multiverse_BooleanValuedRealization", "via": ["solution", "statement"]}
 {"parent": "MultiverseInvariantFragment.button_background_branches", "child": "Logic_Multiverse_InvariantFragment", "via": ["statement"]}
 {"parent": "MultiverseInvariantFragment.cacc_euclidean_iff", "child": "Logic_Multiverse_BooleanValuedRealization", "via": ["solution", "statement"]}
 {"parent": "MultiverseInvariantFragment.cacc_euclidean_iff", "child": "Logic_Multiverse_InvariantFragment", "via": ["solution", "statement"]}
@@ -65730,7 +65730,7 @@
 {"parent": "Talagrand.lipschitz_concentration", "child": "Probability_TalagrandDefs", "via": ["statement"]}
 {"parent": "Talagrand.lipschitz_concentration", "child": "Probability_TalagrandProduct", "via": ["statement"]}
 {"parent": "Talagrand.mass_mul_mass_le_exp", "child": "Probability_TalagrandDefs", "via": ["statement"]}
-{"parent": "Talagrand.mass_mul_mass_le_exp", "child": "Probability_TalagrandProduct", "via": ["statement"]}
+{"parent": "Talagrand.mass_mul_mass_le_exp", "child": "Probability_TalagrandProduct", "via": ["solution", "statement"]}
 {"parent": "TalagrandCore.candes_romberg_talagrand_leaf", "child": "TalagrandCore.contraction_main", "via": ["solution"]}
 {"parent": "TalagrandCore.candes_romberg_talagrand_leaf", "child": "TalagrandCore.entropy_tensor_psi", "via": ["solution"]}
 {"parent": "TalagrandCore.candes_romberg_talagrand_leaf", "child": "TalagrandCore.gaussian_upper_cgf", "via": ["solution"]}
@@ -93309,7 +93309,7 @@
 {"parent": "Exchangeability.DeFinetti.ViaMartingale.comap_consRV_eq_sup", "child": "Exchangeability_Probability_InfiniteProduct", "via": ["statement"]}
 {"parent": "Exchangeability.DeFinetti.ViaMartingale.comap_consRV_eq_sup", "child": "Exchangeability_Tail_TailSigma", "via": ["statement"]}
 {"parent": "Exchangeability.DeFinetti.ViaMartingale.comap_consRV_eq_sup", "child": "Exchangeability_Probability_CondIndep_Basic", "via": ["statement"]}
-{"parent": "Exchangeability.DeFinetti.ViaMartingale.comap_consRV_eq_sup", "child": "Exchangeability_DeFinetti_ViaMartingale_ShiftOperations", "via": ["statement"]}
+{"parent": "Exchangeability.DeFinetti.ViaMartingale.comap_consRV_eq_sup", "child": "Exchangeability_DeFinetti_ViaMartingale_ShiftOperations", "via": ["solution", "statement"]}
 {"parent": "Exchangeability_ConditionallyIID", "child": "Exchangeability_Util_StrictMono", "via": ["statement"]}
 {"parent": "Exchangeability_ConditionallyIID", "child": "Exchangeability_Contractability", "via": ["statement"]}
 {"parent": "Exchangeability_ConditionallyIID", "child": "Exchangeability_Probability_InfiniteProduct", "via": ["statement"]}
@@ -93376,3 +93376,5 @@
 {"parent": "Exchangeability_DeFinetti_ViaKoopman_InfraCore", "child": "Exchangeability_Contractability", "via": ["statement"]}
 {"parent": "Exchangeability_DeFinetti_ViaKoopman_InfraCore", "child": "Exchangeability_PathSpace_CylinderHelpers", "via": ["statement"]}
 {"parent": "MeasureTheory.eLpNorm_lt_of_integral_sq_lt", "child": "MeasureTheory.eLpNorm_two_sq_eq_integral_sq", "via": ["solution"]}
+{"parent": "Catalog.Geometry.ShallowProductCoin.productCoin_depth_amplitude_sq_le_of_not_box", "child": "Catalog.Geometry.ShallowProductCoin.productCoin_amplitude_sq_le_of_not_box", "via": ["solution"]}
+{"parent": "Talagrand.mass_mul_mass_le_exp", "child": "Talagrand.Eexp_mul_mass_le_one", "via": ["solution"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_4d.Thm_PI_ScalarPairDr_W_scalarDr
 -- name    : PI.ScalarPairDr.W.scalarDr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:49:34.589186+00:00
 -- url     : https://prove2.me/theorems/a44d5e3e-03e4-521f-8c19-26e68fc1ac26

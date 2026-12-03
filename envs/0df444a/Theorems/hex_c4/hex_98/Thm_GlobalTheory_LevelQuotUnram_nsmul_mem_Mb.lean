@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_98.Thm_GlobalTheory_LevelQuotUnram_nsmul_mem_Mb
 -- name    : GlobalTheory.LevelQuotUnram.nsmul_mem_Mb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:31:32.139605+00:00
 -- url     : https://prove2.me/theorems/c4980e89-8045-569e-8761-30cee6382c4e

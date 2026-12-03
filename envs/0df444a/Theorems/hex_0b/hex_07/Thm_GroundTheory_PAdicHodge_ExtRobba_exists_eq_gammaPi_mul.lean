@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_07.Thm_GroundTheory_PAdicHodge_ExtRobba_exists_eq_gammaPi_mul
 -- name    : GroundTheory.PAdicHodge.ExtRobba.exists_eq_gammaPi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T20:22:00.441378+00:00
 -- url     : https://prove2.me/theorems/0b077a0a-c4f1-4f62-b4ee-e658c812e728

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e3.Thm_GlobalTheory_Recombine_rel_inv
 -- name    : GlobalTheory.Recombine.rel_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:33:09.918215+00:00
 -- url     : https://prove2.me/theorems/0fe38bad-4a3e-5a8d-ab29-c45fb906ceee

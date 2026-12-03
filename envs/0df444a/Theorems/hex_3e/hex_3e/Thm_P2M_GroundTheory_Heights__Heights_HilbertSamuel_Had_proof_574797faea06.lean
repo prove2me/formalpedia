@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3e.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_Had_proof_574797faea06
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_Had_proof_574797faea06
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:17:56.640164+00:00
 -- url     : https://prove2.me/theorems/3e3e0f0c-8abc-516e-94b1-f132b5a88f04

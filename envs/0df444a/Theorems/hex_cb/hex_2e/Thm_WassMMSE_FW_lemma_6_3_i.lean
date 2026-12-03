@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2e.Thm_WassMMSE_FW_lemma_6_3_i
 -- name    : WassMMSE.FW.lemma_6_3_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:19:01.943993+00:00
 -- url     : https://prove2.me/theorems/cb2e871d-40ca-481c-a760-4b9fd4814d04

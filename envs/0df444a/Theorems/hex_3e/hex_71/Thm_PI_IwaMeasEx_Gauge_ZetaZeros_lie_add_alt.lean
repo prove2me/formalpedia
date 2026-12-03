@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_71.Thm_PI_IwaMeasEx_Gauge_ZetaZeros_lie_add_alt
 -- name    : PI.IwaMeasEx.Gauge.ZetaZeros.lie_add_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:26:14.330166+00:00
 -- url     : https://prove2.me/theorems/3e716c55-cfdd-531e-8d39-9b4888a2527a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_44.Thm_GeneralizedSortingFourCycles_Sorting_claim_2
 -- name    : GeneralizedSortingFourCycles.Sorting.claim_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T03:36:50.57213+00:00
 -- url     : https://prove2.me/theorems/b2443a68-0b2e-4ad5-b683-3ed9aa8af378

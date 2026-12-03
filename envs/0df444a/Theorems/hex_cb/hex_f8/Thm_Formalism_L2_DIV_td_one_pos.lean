@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f8.Thm_Formalism_L2_DIV_td_one_pos
 -- name    : Formalism.L2.DIV.td_one_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:13:09.62141+00:00
 -- url     : https://prove2.me/theorems/cbf81d93-7dc2-5ac5-b6be-5011bcfe66b9

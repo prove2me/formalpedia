@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_fa.Thm_eichlerTau
 -- name    : eichlerTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T11:15:18.104109+00:00
 -- url     : https://prove2.me/theorems/77fa7ccc-1bc1-4f93-8b38-b88ef06ef38e

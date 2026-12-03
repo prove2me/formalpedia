@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_18.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OD_good
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OD.good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:43:33.147956+00:00
 -- url     : https://prove2.me/theorems/6c18e948-2a0b-4801-ae4e-a9982c57a9ad

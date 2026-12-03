@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_68.Thm_GlobalTheory_UU_UnitRigid_unit_eq_one
 -- name    : GlobalTheory.UU.UnitRigid.unit_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T08:00:43.673438+00:00
 -- url     : https://prove2.me/theorems/f968ce5c-01ab-4697-a278-8a00213304c3

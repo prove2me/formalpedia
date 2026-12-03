@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_bb.Thm_ReciprocityTheory_Coh_ses_j
 -- name    : ReciprocityTheory.Coh.ses_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:57:14.907606+00:00
 -- url     : https://prove2.me/theorems/2abb4b96-4249-5459-ac36-fe5642aea446

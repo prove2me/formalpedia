@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2e.Thm_PI_MultFromLatWork_multBound_of
 -- name    : PI.MultFromLatWork.multBound_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T05:35:20.111427+00:00
 -- url     : https://prove2.me/theorems/8b2e4a7d-1560-47e1-9c24-140c5b59096d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a4.Thm_KnapsackFPRAS_lemma_4_15
 -- name    : KnapsackFPRAS.lemma_4_15
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T08:39:37.733783+00:00
 -- url     : https://prove2.me/theorems/dfa4a752-d9a8-4763-8147-b5590bf14d38

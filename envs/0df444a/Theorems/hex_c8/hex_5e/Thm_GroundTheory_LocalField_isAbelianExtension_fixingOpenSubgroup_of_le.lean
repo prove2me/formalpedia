@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5e.Thm_GroundTheory_LocalField_isAbelianExtension_fixingOpenSubgroup_of_le
 -- name    : GroundTheory.LocalField.isAbelianExtension_fixingOpenSubgroup_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:23:40.900899+00:00
 -- url     : https://prove2.me/theorems/c85eae0a-4edc-56e8-a485-7ab7c51351bd

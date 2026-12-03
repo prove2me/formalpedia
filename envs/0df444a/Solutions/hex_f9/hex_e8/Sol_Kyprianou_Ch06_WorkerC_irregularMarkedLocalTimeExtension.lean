@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.WorkerC.irregularMarkedLocalTimeExtension
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-02T04:17:11.244816+00:00
 -- url     : https://prove2.me/submissions/8785851a-307e-4f0a-b763-d49f5dd9d5f6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- f9e parent bridge 01: sketch from combined count/marks + remaining bridge (split, no monolith).
 -- Imports Proved c02 (combined Nmono+H/marks, connects 38a8+556b) + Open 1cbf (finiteness)

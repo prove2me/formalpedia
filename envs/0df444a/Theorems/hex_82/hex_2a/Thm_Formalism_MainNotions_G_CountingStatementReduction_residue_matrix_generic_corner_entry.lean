@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_2a.Thm_Formalism_MainNotions_G_CountingStatementReduction_residue_matrix_generic_corner_entry
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.residue_matrix_generic_corner_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:33:49.30247+00:00
 -- url     : https://prove2.me/theorems/822a5145-606d-5c4a-b84a-f7bb7a716883

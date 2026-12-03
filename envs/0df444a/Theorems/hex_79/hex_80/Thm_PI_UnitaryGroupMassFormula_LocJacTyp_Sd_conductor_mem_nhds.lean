@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_80.Thm_PI_UnitaryGroupMassFormula_LocJacTyp_Sd_conductor_mem_nhds
 -- name    : PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:57:09.891816+00:00
 -- url     : https://prove2.me/theorems/79808f60-edb4-52ef-98da-4d380a767f48

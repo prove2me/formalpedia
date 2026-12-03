@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8f.Thm_P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isFieldIntersection_pull_bcce6c8749d7
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isFieldIntersection_pull_bcce6c8749d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T04:41:07.515361+00:00
 -- url     : https://prove2.me/theorems/d88f93b7-cc02-53ac-b89c-39bba8ed132a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_66.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_RRop_step
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.RRop_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:44:23.963064+00:00
 -- url     : https://prove2.me/theorems/8466ed73-383a-42b5-9b7c-57d66c682e9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2e.Thm_GlobalTheory_SplitChartsField_main
 -- name    : GlobalTheory.SplitChartsField.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T02:08:55.140765+00:00
 -- url     : https://prove2.me/theorems/322ef106-1955-5148-8db5-6dcfe397ec2b

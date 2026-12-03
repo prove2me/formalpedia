@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_57.Thm_QAlgorithms_Papers_Independent_Intakethird100_P57_cyclic_translation_invariance
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P57.cyclic_translation_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:10:33.355221+00:00
 -- url     : https://prove2.me/theorems/3557cb95-996c-4dc7-8f16-bb87c0140e00

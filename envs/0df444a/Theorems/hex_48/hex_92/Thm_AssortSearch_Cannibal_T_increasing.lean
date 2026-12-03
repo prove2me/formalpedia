@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_92.Thm_AssortSearch_Cannibal_T_increasing
 -- name    : AssortSearch.Cannibal.T_increasing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:31:47.672155+00:00
 -- url     : https://prove2.me/theorems/48928e91-ff52-4f0c-8bbb-8f6463ad67d4

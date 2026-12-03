@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_51.Thm_GlobalTheory_SW_Lev_dat_congr
 -- name    : GlobalTheory.SW.Lev.dat_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:48:27.056493+00:00
 -- url     : https://prove2.me/theorems/e9514273-dc9d-5202-9eb8-c501a154446f

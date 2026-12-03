@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_29.Thm_modelIso_closed
 -- name    : modelIso_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:24:49.705478+00:00
 -- url     : https://prove2.me/theorems/2d297f5e-d3e9-5b80-be53-b9558becb5f6

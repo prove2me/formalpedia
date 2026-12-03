@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2e.Thm_Formalism_L2_Geo_one_le_dimKap
 -- name    : Formalism.L2.Geo.one_le_dimKap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:34:39.28164+00:00
 -- url     : https://prove2.me/theorems/672ea677-3cbe-5a6d-a4ff-f9a384ee9942

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7f.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_theta_smulLDeg
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.theta_smulLDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:19:11.584135+00:00
 -- url     : https://prove2.me/theorems/b87f868e-5f63-5036-bd74-b122fe98faad

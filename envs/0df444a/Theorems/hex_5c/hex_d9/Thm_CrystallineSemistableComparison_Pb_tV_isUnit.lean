@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d9.Thm_CrystallineSemistableComparison_Pb_tV_isUnit
 -- name    : CrystallineSemistableComparison.Pb.tV_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T18:17:48.120908+00:00
 -- url     : https://prove2.me/theorems/5cd9a90a-1c7e-534d-bdaf-1e25e3ca0699

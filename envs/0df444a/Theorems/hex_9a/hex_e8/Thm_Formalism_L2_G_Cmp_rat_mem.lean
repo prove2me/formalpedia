@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e8.Thm_Formalism_L2_G_Cmp_rat_mem
 -- name    : Formalism.L2.G.Cmp.rat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T08:16:45.050134+00:00
 -- url     : https://prove2.me/theorems/9ae86fec-2194-4571-a6c2-e4097f301124

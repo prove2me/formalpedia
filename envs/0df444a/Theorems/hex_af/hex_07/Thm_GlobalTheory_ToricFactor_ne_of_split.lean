@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_07.Thm_GlobalTheory_ToricFactor_ne_of_split
 -- name    : GlobalTheory.ToricFactor.ne_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:28:25.130238+00:00
 -- url     : https://prove2.me/theorems/af074568-c9ed-556f-8cc8-af0bc7eedf49

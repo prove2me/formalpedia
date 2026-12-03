@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_75.Thm_Formalism_L2_RowLocTied_card_satW
 -- name    : Formalism.L2.RowLocTied.card_satW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:47:23.723065+00:00
 -- url     : https://prove2.me/theorems/0175e8c0-7cf5-5ee9-b7e3-646a99c7a3b3

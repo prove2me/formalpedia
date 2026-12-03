@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_38.Thm_XORFullTilt_Hardness_classical_cube_parity
 -- name    : XORFullTilt.Hardness.classical_cube_parity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:52:24.690542+00:00
 -- url     : https://prove2.me/theorems/b4383357-a365-4e14-a312-7d01c402dfb5

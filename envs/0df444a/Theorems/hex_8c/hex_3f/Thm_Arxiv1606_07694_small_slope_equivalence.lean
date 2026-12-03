@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3f.Thm_Arxiv1606_07694_small_slope_equivalence
 -- name    : Arxiv1606_07694.small_slope_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T23:41:13.788803+00:00
 -- url     : https://prove2.me/theorems/8c3f8be5-96ae-4cf6-b730-d3707bab3a96

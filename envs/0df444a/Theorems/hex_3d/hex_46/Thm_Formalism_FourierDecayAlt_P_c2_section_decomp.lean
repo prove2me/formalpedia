@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_46.Thm_Formalism_FourierDecayAlt_P_c2_section_decomp
 -- name    : Formalism.FourierDecayAlt.P.c2_section_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T17:57:21.858809+00:00
 -- url     : https://prove2.me/theorems/3d46d033-74dd-4fba-9de2-cb49c63ffa5a

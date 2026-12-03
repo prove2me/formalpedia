@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_5e.Thm_TailRiskTheory_Generator_proposition_1
 -- name    : TailRiskTheory.Generator.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T07:20:59.436131+00:00
 -- url     : https://prove2.me/theorems/2a5ef140-846a-4123-88b2-94df66459b9c

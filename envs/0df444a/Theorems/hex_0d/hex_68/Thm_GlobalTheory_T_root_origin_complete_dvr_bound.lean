@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_68.Thm_GlobalTheory_T_root_origin_complete_dvr_bound
 -- name    : GlobalTheory.T.root_origin_complete_dvr_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:15:18.573378+00:00
 -- url     : https://prove2.me/theorems/0d680b30-8b62-590c-8c12-61ef45b9b259

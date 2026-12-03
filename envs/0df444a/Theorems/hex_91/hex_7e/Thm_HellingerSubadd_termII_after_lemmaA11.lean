@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7e.Thm_HellingerSubadd_termII_after_lemmaA11
 -- name    : HellingerSubadd.termII_after_lemmaA11
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T02:54:00.814067+00:00
 -- url     : https://prove2.me/theorems/917efc3f-e8cc-42a8-a0f5-8ddfa6d0cc71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6c.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpModel_of_open_9ed3983bea4f
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpModel_of_open_9ed3983bea4f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T06:45:35.186028+00:00
 -- url     : https://prove2.me/theorems/476ca738-9df1-498d-97df-b6fbaef7f626

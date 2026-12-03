@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_dd.Thm_GlobalTheory_rhoN_norm_le_and_casimir_arith
 -- name    : GlobalTheory.rhoN_norm_le_and_casimir_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T03:54:54.120293+00:00
 -- url     : https://prove2.me/theorems/e9dd42aa-36b9-488f-ae27-8e4e1d9fb997

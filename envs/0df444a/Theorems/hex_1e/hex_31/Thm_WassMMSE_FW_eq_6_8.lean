@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_31.Thm_WassMMSE_FW_eq_6_8
 -- name    : WassMMSE.FW.eq_6_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:21:20.432568+00:00
 -- url     : https://prove2.me/theorems/1e31f9d9-8965-4818-9ea0-b6db9fd8009a

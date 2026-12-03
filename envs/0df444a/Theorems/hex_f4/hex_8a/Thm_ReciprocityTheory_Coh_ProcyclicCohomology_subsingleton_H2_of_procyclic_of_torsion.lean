@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8a.Thm_ReciprocityTheory_Coh_ProcyclicCohomology_subsingleton_H2_of_procyclic_of_torsion
 -- name    : ReciprocityTheory.Coh.ProcyclicCohomology.subsingleton_H2_of_procyclic_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:51:24.649092+00:00
 -- url     : https://prove2.me/theorems/f48a90c1-399f-5e7b-bcac-2154ae489dad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4a.Thm_LinearChoresCLS_supportCE_isCE
 -- name    : LinearChoresCLS.supportCE_isCE
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T04:00:45.86548+00:00
 -- url     : https://prove2.me/theorems/3a4a5022-ea5f-46f6-a515-c461de47b5d6

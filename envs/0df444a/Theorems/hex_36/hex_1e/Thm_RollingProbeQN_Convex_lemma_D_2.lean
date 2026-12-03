@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1e.Thm_RollingProbeQN_Convex_lemma_D_2
 -- name    : RollingProbeQN.Convex.lemma_D_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-05T20:21:33.091069+00:00
 -- url     : https://prove2.me/theorems/361ed56e-dff8-48f3-b928-99873a43bb7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f9.Thm_GlobalTheory_TwistChoice_zk_pow_prim
 -- name    : GlobalTheory.TwistChoice.zk_pow_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:39:15.414149+00:00
 -- url     : https://prove2.me/theorems/cef9f7fc-c4b1-50ef-8ae5-89d3c6c0827a

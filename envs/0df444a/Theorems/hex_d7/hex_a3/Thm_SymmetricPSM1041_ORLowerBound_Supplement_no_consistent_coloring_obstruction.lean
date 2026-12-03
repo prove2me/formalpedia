@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a3.Thm_SymmetricPSM1041_ORLowerBound_Supplement_no_consistent_coloring_obstruction
 -- name    : SymmetricPSM1041.ORLowerBound.Supplement.no_consistent_coloring_obstruction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T03:50:06.183022+00:00
 -- url     : https://prove2.me/theorems/d7a35e1a-90b1-4531-98db-30416ce51583

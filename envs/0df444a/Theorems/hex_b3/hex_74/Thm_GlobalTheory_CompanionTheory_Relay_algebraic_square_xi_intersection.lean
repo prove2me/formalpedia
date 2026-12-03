@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_74.Thm_GlobalTheory_CompanionTheory_Relay_algebraic_square_xi_intersection
 -- name    : GlobalTheory.CompanionTheory.Relay.algebraic_square_xi_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:00:33.019649+00:00
 -- url     : https://prove2.me/theorems/b374dfe6-e7a4-4813-a087-c7deba92c1fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_15.Thm_IQCAlg_Main_eucl_bound
 -- name    : IQCAlg.Main.eucl_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:21:36.277692+00:00
 -- url     : https://prove2.me/theorems/e815494d-16e9-46cd-8a7b-d20c86efcad3

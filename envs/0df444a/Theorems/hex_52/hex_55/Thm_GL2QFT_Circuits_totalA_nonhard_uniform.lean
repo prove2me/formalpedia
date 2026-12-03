@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_55.Thm_GL2QFT_Circuits_totalA_nonhard_uniform
 -- name    : GL2QFT.Circuits.totalA_nonhard_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:46.721477+00:00
 -- url     : https://prove2.me/theorems/52550b49-d89f-4639-b217-21332e35333c

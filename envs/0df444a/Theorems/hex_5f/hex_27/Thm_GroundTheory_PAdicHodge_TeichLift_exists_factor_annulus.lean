@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_27.Thm_GroundTheory_PAdicHodge_TeichLift_exists_factor_annulus
 -- name    : GroundTheory.PAdicHodge.TeichLift.exists_factor_annulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:33:38.93665+00:00
 -- url     : https://prove2.me/theorems/5f27979b-6e0d-5382-8a2d-b67c438ac449

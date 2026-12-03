@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_91.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SymmetricSpanHsymm_full_71e348a55947
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_SymmetricSpanHsymm_full_71e348a55947
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:39:10.278774+00:00
 -- url     : https://prove2.me/theorems/6b913ae3-86da-56ba-915a-3f57226433d5

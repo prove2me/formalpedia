@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c3.Thm_Formalism_L2_DIV_unitary_of_herm
 -- name    : Formalism.L2.DIV.unitary_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:12:52.99864+00:00
 -- url     : https://prove2.me/theorems/40c3202e-c8aa-5d4e-8e33-499afd9276f6

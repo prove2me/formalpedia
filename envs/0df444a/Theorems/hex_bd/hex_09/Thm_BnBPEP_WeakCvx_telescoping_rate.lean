@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_09.Thm_BnBPEP_WeakCvx_telescoping_rate
 -- name    : BnBPEP.WeakCvx.telescoping_rate
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:47:20.558196+00:00
 -- url     : https://prove2.me/theorems/bd093572-bd07-4a1c-ab87-6cb83c755fa9

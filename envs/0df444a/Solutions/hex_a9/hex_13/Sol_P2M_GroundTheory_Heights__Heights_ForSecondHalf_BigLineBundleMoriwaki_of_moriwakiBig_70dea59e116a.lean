@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_ForSecondHalf_BigLineBundleMoriwaki_of_moriwakiBig_70dea59e116a
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T00:44:26.527181+00:00
+-- url     : https://prove2.me/submissions/09de16b6-c00d-4677-aa11-35c12dab4e4f
+
+import Mathlib
+import Definitions.hex_0e.hex_c1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ArithmeticHilbertSamuelLowerBound
+import Definitions.hex_4a.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt
+import Definitions.hex_07.hex_91.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsArith
+import Definitions.hex_7f.hex_1f.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNefOnGenericOfSemipos
+import Definitions.hex_44.hex_ae.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_BigLineBundleMoriwaki
+import Theorems.hex_3b.hex_b1.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_arithmeticVolumeBig_smoothFibre_5f91dc7cffb9
+import Theorems.hex_0b.hex_ec.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ArithmeticVolumeBig_of_moriwakiBig_only_b7180f9a2914
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.ForSecondHalf
+open ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry
+namespace GroundTheory.Heights₂.Heights.ForSecondHalf
+namespace BigLineBundleMoriwaki
+theorem _root_.solution (hM : MoriwakiBigStatement) : ArithmeticVolumeLowerBound :=
+  HilbertSamuel.ArithmeticVolumeBig.arithmeticVolumeBig_smoothFibre (HilbertSamuel.ArithmeticVolumeBig.of_moriwakiBig_only hM)
+end BigLineBundleMoriwaki
+end GroundTheory.Heights₂.Heights.ForSecondHalf

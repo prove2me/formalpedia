@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_4c.Thm_PositivityTheory_Rg_Sw_LC_CoreD_exists_q
 -- name    : PositivityTheory.Rg.Sw.LC.CoreD.exists_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:21:22.382399+00:00
 -- url     : https://prove2.me/theorems/d74c557e-dbc7-4d83-95ba-aa0d9025c8fe

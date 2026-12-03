@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_40.Thm_GroundTheory_PAdicHodge_ExtRobba_gammaPhi_bijective
 -- name    : GroundTheory.PAdicHodge.ExtRobba.gammaPhi_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:34:08.241228+00:00
 -- url     : https://prove2.me/theorems/7a409bc4-59ba-56eb-8735-30796907bded

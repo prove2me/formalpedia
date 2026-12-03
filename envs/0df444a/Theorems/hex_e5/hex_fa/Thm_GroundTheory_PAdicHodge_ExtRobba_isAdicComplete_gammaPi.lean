@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fa.Thm_GroundTheory_PAdicHodge_ExtRobba_isAdicComplete_gammaPi
 -- name    : GroundTheory.PAdicHodge.ExtRobba.isAdicComplete_gammaPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:31:21.851364+00:00
 -- url     : https://prove2.me/theorems/e5fa24f5-8114-4872-a36a-548437a336af

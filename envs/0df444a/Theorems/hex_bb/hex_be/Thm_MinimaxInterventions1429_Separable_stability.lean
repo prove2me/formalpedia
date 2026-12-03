@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_be.Thm_MinimaxInterventions1429_Separable_stability
 -- name    : MinimaxInterventions1429.Separable.stability
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:56:02.476776+00:00
 -- url     : https://prove2.me/theorems/bbbe8393-22eb-4314-b9c3-9381c67f2398

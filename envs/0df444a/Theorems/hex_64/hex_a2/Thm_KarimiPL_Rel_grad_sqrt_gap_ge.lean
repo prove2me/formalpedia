@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a2.Thm_KarimiPL_Rel_grad_sqrt_gap_ge
 -- name    : KarimiPL.Rel.grad_sqrt_gap_ge
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T01:44:14.30141+00:00
 -- url     : https://prove2.me/theorems/64a2cabf-1a5a-4480-a5ff-c0972a5f3ac6

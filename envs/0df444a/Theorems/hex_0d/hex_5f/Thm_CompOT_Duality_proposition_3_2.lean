@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5f.Thm_CompOT_Duality_proposition_3_2
 -- name    : CompOT.Duality.proposition_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:24:21.817253+00:00
 -- url     : https://prove2.me/theorems/0d5f08cf-8e71-4946-8fde-25b419abdf4a

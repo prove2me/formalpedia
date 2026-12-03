@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_70.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagRatioTrdeg_pivot_indep_1a68c8fa3328
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_FlagRatioTrdeg_pivot_indep_1a68c8fa3328
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T09:27:58.810215+00:00
 -- url     : https://prove2.me/theorems/c870aa70-b7a4-443d-b505-2e2dc89f0cb4

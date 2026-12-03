@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_86.Thm_Formalism_L2_DIV_nablaDeltaLocal_holds
 -- name    : Formalism.L2.DIV.nablaDeltaLocal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T07:22:26.278666+00:00
 -- url     : https://prove2.me/theorems/8c863cd9-f97a-4e98-bdc3-a488a1e6efed

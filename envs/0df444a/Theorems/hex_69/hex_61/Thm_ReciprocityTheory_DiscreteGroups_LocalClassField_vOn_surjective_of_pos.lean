@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_61.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_vOn_surjective_of_pos
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.vOn_surjective_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T18:05:28.317533+00:00
 -- url     : https://prove2.me/theorems/69611cac-488c-4cd9-b7b6-e2b836ef8724

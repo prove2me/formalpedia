@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_26.Thm_GroundTheory_PAdicHodge_ExtRobba_mem_span_of_repr_mem_span
 -- name    : GroundTheory.PAdicHodge.ExtRobba.mem_span_of_repr_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:30:45.710921+00:00
 -- url     : https://prove2.me/theorems/2126807a-0e1d-5c02-9c80-19b15b1a7101

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_32.Thm_WassInvCov_Shrinkage_worstCaseExp_eq_covariance_sup
 -- name    : WassInvCov.Shrinkage.worstCaseExp_eq_covariance_sup
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:30:39.967952+00:00
 -- url     : https://prove2.me/theorems/a8322b52-5412-41ee-8e05-38200dea1e9a

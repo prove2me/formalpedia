@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7a.Thm_Formalism_FourierDecayAlt_P_Qx6_stp_repTLs
 -- name    : Formalism.FourierDecayAlt.P.Qx6.stp_repTLs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:58:58.189785+00:00
 -- url     : https://prove2.me/theorems/b27a7c0b-0843-5a44-99b3-6ca4e199f2b7

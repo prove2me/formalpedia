@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ce.Thm_FracColorLocal_KrFree_eta0_pos
 -- name    : FracColorLocal.KrFree.eta0_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T07:12:23.117863+00:00
 -- url     : https://prove2.me/theorems/2bce0dd5-0fa7-4471-9adb-4d7660ba791d

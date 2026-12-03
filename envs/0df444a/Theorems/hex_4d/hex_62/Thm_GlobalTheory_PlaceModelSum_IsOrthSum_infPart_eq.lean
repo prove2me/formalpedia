@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_62.Thm_GlobalTheory_PlaceModelSum_IsOrthSum_infPart_eq
 -- name    : GlobalTheory.PlaceModelSum.IsOrthSum.infPart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:27:16.661332+00:00
 -- url     : https://prove2.me/theorems/4d62042f-bcc9-5dbb-a7a7-0d90ba69a347

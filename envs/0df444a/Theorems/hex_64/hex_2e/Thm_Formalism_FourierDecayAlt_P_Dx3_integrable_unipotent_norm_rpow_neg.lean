@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2e.Thm_Formalism_FourierDecayAlt_P_Dx3_integrable_unipotent_norm_rpow_neg
 -- name    : Formalism.FourierDecayAlt.P.Dx3.integrable_unipotent_norm_rpow_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:46:59.179489+00:00
 -- url     : https://prove2.me/theorems/642e0e2a-5b70-5f1c-878c-b231ed4eddc4

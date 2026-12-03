@@ -1,0 +1,48 @@
+-- Prove2me | Theorems.hex_3d.hex_02.Thm_P2M_GroundTheory_Heights__Heights_DimX_hyps_inhabited_f04cc0122aea
+-- name    : P2M_GroundTheory_Heights__Heights_DimX_hyps_inhabited_f04cc0122aea
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-03T05:18:57.276429+00:00
+-- url     : https://prove2.me/theorems/3d0279f4-e88a-5775-9aae-09e0171116c8
+-- title:
+--   P2 M Ground Theory Heights  Heights Dim X hyps inhabited f04cc0122aea: P2 M Ground Theory Heights  Heights Dim X hyps inhabited f04cc0122aea
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Dim X hyps inhabited f04cc0122aea construction uses the P2 M Ground Theory Heights  Heights Dim X hyps inhabited f04cc0122aea property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HodgeLowerBound/StatementsDimX.lean#L21-L22
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HodgeLowerBound/StatementsDimX.lean#L21-L22
+
+import Mathlib
+import Definitions.hex_da.hex_77.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_IsIntersectionFamily
+import Definitions.hex_b4.hex_69.Def_GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SpecFirstDetFormNeZero
+import Definitions.hex_89.hex_19.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsDimX
+import Theorems.hex_81.hex_51.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_ChowFormSectionPoint_hyps_inhabited_ff9bcb28a25b
+import Theorems.hex_0b.hex_e1.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_ChowFormSection_hyps_inhabited_eb4adb29761c
+import Theorems.hex_27.hex_a1.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_ChowFormTransposition_hyps_inhabited_5c85a07671be
+import Theorems.hex_08.hex_0b.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_ChowHeightCycle_hyps_inhabited_e5e5e8b50b4b
+import Theorems.hex_9c.hex_e3.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_ChowHeightLowerBound_hyps_inhabited_128e93f3754c
+import Theorems.hex_e1.hex_7e.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_GaussNormMul_hyps_inhabited_7d471d9f3501
+import Theorems.hex_8e.hex_ca.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_IntersectionEqChowHeight_hyps_inhabited_99b35b7292bc
+import Theorems.hex_6d.hex_c0.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_LogMeanMul_hyps_inhabited_85cd9374b6fe
+import Theorems.hex_f2.hex_27.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_LogNormIntegral_hyps_inhabited_f3118eba3afc
+import Theorems.hex_a6.hex_31.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_SphereMeanLinear_hyps_inhabited_d1d53610149d
+import Theorems.hex_c0.hex_2f.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_ArithBezout_VerticalPartGauss_hyps_inhabited_506f082cc729
+import Theorems.hex_c0.hex_fa.Thm_P2M_GroundTheory_Heights__Heights_Inter_DegreeGeneric_hyps_inhabited_36d80aab7c4b
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+open ReciprocityTheory.ChartRestriction.G.Geo (MRing IsArithVar PBlk)
+
+theorem P2M_GroundTheory_Heights__Heights_DimX_hyps_inhabited_f04cc0122aea : IsArithVar (⊥ : Ideal (MRing (PBlk 2))) (1 + 1) := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«DimX».«hyps_inhabited» := P2M_GroundTheory_Heights__Heights_DimX_hyps_inhabited_f04cc0122aea

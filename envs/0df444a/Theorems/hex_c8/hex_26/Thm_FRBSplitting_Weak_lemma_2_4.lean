@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_26.Thm_FRBSplitting_Weak_lemma_2_4
 -- name    : FRBSplitting.Weak.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:42:46.360347+00:00
 -- url     : https://prove2.me/theorems/c8263e2b-1482-44ac-b759-8860c01c4519

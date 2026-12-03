@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_89.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_pderiv_ycond
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.pderiv_ycond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:34:08.709978+00:00
 -- url     : https://prove2.me/theorems/f089521a-6fc5-5139-8200-cea1ec216fab

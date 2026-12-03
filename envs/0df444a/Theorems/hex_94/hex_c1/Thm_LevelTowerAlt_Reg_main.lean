@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c1.Thm_LevelTowerAlt_Reg_main
 -- name    : LevelTowerAlt.Reg.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T17:12:36.372697+00:00
 -- url     : https://prove2.me/theorems/94c1eab3-4d7c-525c-a04b-eefa26f8d800

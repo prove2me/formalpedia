@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_2e.Thm_PI_WHw_highest_weight_in_closure
 -- name    : PI.WHw.highest_weight_in_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T05:47:00.186274+00:00
 -- url     : https://prove2.me/theorems/d32e5dd6-7d9f-4bc8-90e5-1df8134831e0

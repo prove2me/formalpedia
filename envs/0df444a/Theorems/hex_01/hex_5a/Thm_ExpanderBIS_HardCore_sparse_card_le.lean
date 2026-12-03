@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5a.Thm_ExpanderBIS_HardCore_sparse_card_le
 -- name    : ExpanderBIS.HardCore.sparse_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T04:34:14.171795+00:00
 -- url     : https://prove2.me/theorems/015ac635-5037-42f9-92f1-e2f9c7db98cf

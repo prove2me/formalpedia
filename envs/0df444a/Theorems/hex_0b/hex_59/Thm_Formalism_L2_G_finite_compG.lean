@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_59.Thm_Formalism_L2_G_finite_compG
 -- name    : Formalism.L2.G.finite_compG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:18:14.210915+00:00
 -- url     : https://prove2.me/theorems/0b599153-1ec4-5fe9-957e-58fb3a5996b6

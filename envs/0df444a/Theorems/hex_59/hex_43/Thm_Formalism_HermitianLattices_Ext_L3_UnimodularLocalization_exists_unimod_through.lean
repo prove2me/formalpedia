@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_43.Thm_Formalism_HermitianLattices_Ext_L3_UnimodularLocalization_exists_unimod_through
 -- name    : Formalism.HermitianLattices.Ext.L3.UnimodularLocalization.exists_unimod_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:04:16.707158+00:00
 -- url     : https://prove2.me/theorems/59439859-d305-4d3f-8c88-464659c05438

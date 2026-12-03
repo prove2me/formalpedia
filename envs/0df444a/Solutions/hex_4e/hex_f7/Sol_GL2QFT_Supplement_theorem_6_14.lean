@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Supplement.theorem_6_14
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dmitry
 -- created : 2026-11-22T05:14:32.464031+00:00
 -- url     : https://prove2.me/submissions/b5be9bd1-36f3-484f-9d0d-186d816963dd
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_a4.hex_b7.Def_GL2QFT_Supplement_TotalA
 import Theorems.hex_76.hex_58.Thm_GL2QFT_theorem_6_34

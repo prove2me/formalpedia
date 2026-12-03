@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e6.Thm_HomogLCP_Embed_eq_4_11_to_4_13
 -- name    : HomogLCP.Embed.eq_4_11_to_4_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T14:43:10.983129+00:00
 -- url     : https://prove2.me/theorems/5be6e58a-d61d-4f20-9bbb-442019190ec8

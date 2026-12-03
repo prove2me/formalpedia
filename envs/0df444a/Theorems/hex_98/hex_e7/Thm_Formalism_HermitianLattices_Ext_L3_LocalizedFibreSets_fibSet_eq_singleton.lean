@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e7.Thm_Formalism_HermitianLattices_Ext_L3_LocalizedFibreSets_fibSet_eq_singleton
 -- name    : Formalism.HermitianLattices.Ext.L3.LocalizedFibreSets.fibSet_eq_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T03:44:01.68843+00:00
 -- url     : https://prove2.me/theorems/98e77337-5bd5-5189-bc1e-dd0b1df8ca78

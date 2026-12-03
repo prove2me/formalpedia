@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_aa.Thm_GlobalTheory_CuspRep_CG_twist_injective
 -- name    : GlobalTheory.CuspRep.CG.twist_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:38:54.611294+00:00
 -- url     : https://prove2.me/theorems/8eaa5498-439f-5a48-a5fd-eb4f09ae438a

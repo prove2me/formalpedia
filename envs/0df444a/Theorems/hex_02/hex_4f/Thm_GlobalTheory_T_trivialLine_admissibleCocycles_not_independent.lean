@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_4f.Thm_GlobalTheory_T_trivialLine_admissibleCocycles_not_independent
 -- name    : GlobalTheory.T.trivialLine_admissibleCocycles_not_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:52:58.47527+00:00
 -- url     : https://prove2.me/theorems/024fe2c5-3554-5d2a-9dd1-88d3a0a508ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a0.Thm_MeasureTheory_eLpNorm_two_sq_eq_integral_sq
 -- name    : MeasureTheory.eLpNorm_two_sq_eq_integral_sq
--- status  : Open
+-- status  : Proved
 -- author  : @timmy
 -- created : 2026-12-01T16:16:11.358161+00:00
 -- url     : https://prove2.me/theorems/10a0a28a-0733-5615-9d65-d1ac2cfb76c8

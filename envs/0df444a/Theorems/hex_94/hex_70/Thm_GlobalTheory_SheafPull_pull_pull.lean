@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_70.Thm_GlobalTheory_SheafPull_pull_pull
 -- name    : GlobalTheory.SheafPull.pull_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:22:49.8678+00:00
 -- url     : https://prove2.me/theorems/947044cc-e65d-55b8-9170-dd60f6841745

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_96.Thm_GlobalTheory_CompanionTheory_Ar_Num_Swap_arList_swap_map
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.Swap.arList_swap_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:55:01.263165+00:00
 -- url     : https://prove2.me/theorems/cb96a6d4-6f7f-5bbe-9639-ed5a6bbd7d6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6b.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_u_zero
 -- name    : ReciprocityTheory.ChartRestriction.G.Out.TLinPf.u_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T10:33:11.760188+00:00
 -- url     : https://prove2.me/theorems/a06bdbdd-ce91-55fa-b8f8-34b9b8d96203

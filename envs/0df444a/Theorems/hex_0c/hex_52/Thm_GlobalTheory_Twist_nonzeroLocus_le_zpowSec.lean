@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_52.Thm_GlobalTheory_Twist_nonzeroLocus_le_zpowSec
 -- name    : GlobalTheory.Twist.nonzeroLocus_le_zpowSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T18:52:17.929452+00:00
 -- url     : https://prove2.me/theorems/0c520c62-d080-42bc-883c-0d18d1bd7574

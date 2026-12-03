@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7e.Thm_Formalism_MainNotions_G_ColumnFamilies_glOperatorsEmbedded_mem_multidegree
 -- name    : Formalism.MainNotions.G.ColumnFamilies.glOperatorsEmbedded_mem_multidegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:40:55.58774+00:00
 -- url     : https://prove2.me/theorems/cb7e5b0e-e9a4-47e8-b33b-2eb0a50d0516

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_62.Thm_GlobalTheory_T_rough_hormander_estimate_compact_manifold
 -- name    : GlobalTheory.T.rough_hormander_estimate_compact_manifold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:11:49.61996+00:00
 -- url     : https://prove2.me/theorems/69620f78-bc06-5b22-bfe4-14dd2b04d247

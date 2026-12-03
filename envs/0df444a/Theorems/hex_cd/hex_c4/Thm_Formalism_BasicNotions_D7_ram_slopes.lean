@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c4.Thm_Formalism_BasicNotions_D7_ram_slopes
 -- name    : Formalism.BasicNotions.D7.ram_slopes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T05:31:01.119872+00:00
 -- url     : https://prove2.me/theorems/cdc4afbd-70ca-4fcb-8091-ed56a1240f65

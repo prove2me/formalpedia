@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_98.Thm_Formalism_FourierDecayAlt_P_OperatorRepresentations_rep_chY
 -- name    : Formalism.FourierDecayAlt.P.OperatorRepresentations.rep_chY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T17:11:32.005404+00:00
 -- url     : https://prove2.me/theorems/3a98c625-dcad-4293-a1f2-152ad364b25a

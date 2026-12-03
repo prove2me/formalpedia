@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_68.Thm_PermInvCC_lemma_2_7
 -- name    : PermInvCC.lemma_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T20:25:16.006168+00:00
 -- url     : https://prove2.me/theorems/78686378-1747-4b45-aabf-6d1edebbec23

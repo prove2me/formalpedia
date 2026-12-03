@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_71.Thm_PI_QnHermHaar_glue_holds_var
 -- name    : PI.QnHermHaar.glue_holds_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T16:08:43.077234+00:00
 -- url     : https://prove2.me/theorems/9371ff8d-89b1-4e0b-b074-001813722cc1

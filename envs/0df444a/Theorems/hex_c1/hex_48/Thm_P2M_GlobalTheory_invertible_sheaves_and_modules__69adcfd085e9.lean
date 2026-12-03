@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_48.Thm_P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
 -- name    : P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T08:48:24.546577+00:00
 -- url     : https://prove2.me/theorems/c148fc6c-2583-59af-9836-9560b6743dae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_31.Thm_AgencyPassThrough_Pricing_agency_retailer_profit
 -- name    : AgencyPassThrough.Pricing.agency_retailer_profit
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:21:43.448159+00:00
 -- url     : https://prove2.me/theorems/da3127bc-4a80-419e-b472-3c57c58bba1f

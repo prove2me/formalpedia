@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e4.Thm_GlobalTheory_CompanionTheory_PerfFil_filtration_element_mod_next_level
 -- name    : GlobalTheory.CompanionTheory.PerfFil.filtration_element_mod_next_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T20:59:09.806384+00:00
 -- url     : https://prove2.me/theorems/95e4201f-c955-5345-be85-b731a429c571

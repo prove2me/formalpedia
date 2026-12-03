@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9a.Thm_CycleLengthsExp_WellSpread_lemma_2_1
 -- name    : CycleLengthsExp.WellSpread.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:23:12.449014+00:00
 -- url     : https://prove2.me/theorems/729acad4-5701-41e7-9522-0ec64f47f94d

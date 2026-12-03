@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7a.Thm_GlobalTheory_ExceptionalPair_main
 -- name    : GlobalTheory.ExceptionalPair.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:52:33.872052+00:00
 -- url     : https://prove2.me/theorems/567a6f21-7efa-5d1e-889d-c79b93d29eaa

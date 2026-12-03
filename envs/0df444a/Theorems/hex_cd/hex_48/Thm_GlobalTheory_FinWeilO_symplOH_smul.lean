@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_48.Thm_GlobalTheory_FinWeilO_symplOH_smul
 -- name    : GlobalTheory.FinWeilO.symplOH_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T19:50:43.123996+00:00
 -- url     : https://prove2.me/theorems/cd48f348-c6ab-548b-aaeb-81da0e4e7da7

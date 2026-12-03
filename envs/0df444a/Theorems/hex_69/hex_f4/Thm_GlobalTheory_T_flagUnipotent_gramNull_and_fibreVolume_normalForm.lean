@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f4.Thm_GlobalTheory_T_flagUnipotent_gramNull_and_fibreVolume_normalForm
 -- name    : GlobalTheory.T.flagUnipotent_gramNull_and_fibreVolume_normalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:38:09.013167+00:00
 -- url     : https://prove2.me/theorems/69f48600-9f24-574c-8030-3bdf1569b972

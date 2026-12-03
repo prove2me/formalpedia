@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7b.Thm_GroundTheory_LocalField_eq_localArtinMap_of
 -- name    : GroundTheory.LocalField.eq_localArtinMap_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:13:00.279873+00:00
 -- url     : https://prove2.me/theorems/fe7b9062-67c2-5e72-bc5f-f3ec425bb193

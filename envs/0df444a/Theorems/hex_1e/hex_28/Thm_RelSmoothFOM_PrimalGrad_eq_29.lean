@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_28.Thm_RelSmoothFOM_PrimalGrad_eq_29
 -- name    : RelSmoothFOM.PrimalGrad.eq_29
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:34:31.267926+00:00
 -- url     : https://prove2.me/theorems/1e28d160-dc9e-408f-a79a-1d802a15aebd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0a.Thm_GlobalTheory_GaugeConst_expJ_image_mem_nhds
 -- name    : GlobalTheory.GaugeConst.expJ_image_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T01:38:30.38517+00:00
 -- url     : https://prove2.me/theorems/3d0a6c27-1cb6-5247-8c80-db60884d4dee

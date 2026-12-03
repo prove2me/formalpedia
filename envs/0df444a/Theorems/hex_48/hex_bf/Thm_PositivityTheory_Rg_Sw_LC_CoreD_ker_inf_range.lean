@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_bf.Thm_PositivityTheory_Rg_Sw_LC_CoreD_ker_inf_range
 -- name    : PositivityTheory.Rg.Sw.LC.CoreD.ker_inf_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:21:08.555913+00:00
 -- url     : https://prove2.me/theorems/48bff32b-f0ad-45f6-964e-7d7fe802aab3

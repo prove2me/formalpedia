@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_20.Thm_Formalism_FourierDecayAlt_P_NFRO_good_pow
 -- name    : Formalism.FourierDecayAlt.P.NFRO.good_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:47:20.310638+00:00
 -- url     : https://prove2.me/theorems/e7205d15-f2e7-5397-864f-29c407363e57

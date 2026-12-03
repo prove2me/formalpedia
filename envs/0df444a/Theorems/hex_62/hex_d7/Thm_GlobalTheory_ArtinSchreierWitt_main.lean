@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d7.Thm_GlobalTheory_ArtinSchreierWitt_main
 -- name    : GlobalTheory.ArtinSchreierWitt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:36:49.432077+00:00
 -- url     : https://prove2.me/theorems/62d7716c-1cba-4762-9220-91bfdbcb09b9

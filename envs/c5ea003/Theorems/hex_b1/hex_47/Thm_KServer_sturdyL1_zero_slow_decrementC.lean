@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_47.Thm_KServer_sturdyL1_zero_slow_decrementC
 -- name    : KServer.sturdyL1_zero_slow_decrementC
--- status  : Open
+-- status  : Disproved
 -- author  : @WillR
 -- created : 2026-10-02T16:27:26.689732+00:00
 -- url     : https://prove2.me/theorems/b147ce57-6a45-42e1-a80b-f789aa87ad51

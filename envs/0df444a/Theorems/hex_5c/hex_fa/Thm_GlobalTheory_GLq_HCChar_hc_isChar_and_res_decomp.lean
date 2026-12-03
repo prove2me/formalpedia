@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fa.Thm_GlobalTheory_GLq_HCChar_hc_isChar_and_res_decomp
 -- name    : GlobalTheory.GLq.HCChar.hc_isChar_and_res_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:39:13.2874+00:00
 -- url     : https://prove2.me/theorems/5cfa3984-1ac2-5847-b4af-d1d83845393e

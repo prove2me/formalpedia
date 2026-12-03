@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_df.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_ssComm
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.ssComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:48:21.420033+00:00
 -- url     : https://prove2.me/theorems/85dff18b-477c-56c2-87ee-fc4c4396ff81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8e.Thm_CompanionTheory_D_gk_HC_kFiniteWordBound_indefUnitary
 -- name    : CompanionTheory.D.gk.HC.kFiniteWordBound_indefUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T16:43:31.350269+00:00
 -- url     : https://prove2.me/theorems/938ecdd9-8741-5cc7-aa1a-4b7318f87c6a

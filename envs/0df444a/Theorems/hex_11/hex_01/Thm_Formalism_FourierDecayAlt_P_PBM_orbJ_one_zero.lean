@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_01.Thm_Formalism_FourierDecayAlt_P_PBM_orbJ_one_zero
 -- name    : Formalism.FourierDecayAlt.P.PBM.orbJ_one_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:43:01.842491+00:00
 -- url     : https://prove2.me/theorems/11017207-0221-5431-b250-511d581ddaaa

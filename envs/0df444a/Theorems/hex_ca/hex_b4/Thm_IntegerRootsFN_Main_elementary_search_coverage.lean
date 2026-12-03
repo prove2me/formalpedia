@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b4.Thm_IntegerRootsFN_Main_elementary_search_coverage
 -- name    : IntegerRootsFN.Main.elementary_search_coverage
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:42:23.865669+00:00
 -- url     : https://prove2.me/theorems/cab4d51f-307e-4c6d-98c1-96d42c27b610

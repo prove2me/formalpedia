@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3f.Thm_GlobalTheory_CompanionTheory_SatakeBound_jacquetShalikaBound_of_steps
 -- name    : GlobalTheory.CompanionTheory.SatakeBound.jacquetShalikaBound_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T15:53:19.62986+00:00
 -- url     : https://prove2.me/theorems/953f91a8-fbd4-5b3b-ae84-d614e9a124d8

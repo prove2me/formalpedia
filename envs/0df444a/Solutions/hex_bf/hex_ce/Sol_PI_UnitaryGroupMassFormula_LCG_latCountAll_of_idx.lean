@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-03T05:11:49.01163+00:00
+-- url     : https://prove2.me/submissions/f00b0cc5-6c9d-43e4-8bdc-f7a2e09fd644
+
+import Mathlib
+import Definitions.hex_3e.hex_ff.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_LatCountAllOf
+import Definitions.hex_6d.hex_63.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_SublatticeOfLattice
+import Definitions.hex_41.hex_0a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_LatticeIsDiscreteGroup
+import Definitions.hex_4d.hex_fe.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeSizeContinuity_NormProd
+import Definitions.hex_56.hex_b0.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeSizeContinuity_DetMono
+import Definitions.hex_8b.hex_33.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_BoxBound
+import Definitions.hex_f0.hex_30.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_PackLem
+import Definitions.hex_6d.hex_75.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_ArchIneq
+import Definitions.hex_b1.hex_a5.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_DualIncl
+import Definitions.hex_4c.hex_9a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_Choose
+import Definitions.hex_78.hex_34.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_ArchPlace
+import Definitions.hex_0d.hex_66.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_IndexDefs
+import Definitions.hex_7f.hex_9a.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_IndexDual
+import Definitions.hex_33.hex_97.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_Assemble
+import Theorems.hex_c1.hex_35.Thm_PI_UnitaryGroupMassFormula_LCG_latCountAll_of_index
+import Theorems.hex_96.hex_08.Thm_PI_UnitaryGroupMassFormula_LCG_dual_index_formula
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.UnitaryGroupMassFormula PI.UnitaryGroupMassFormula.LCG
+namespace PI.UnitaryGroupMassFormula.LCG
+theorem _root_.solution (hD2 : DetIdx) (hIO : IndexOf) : PI.LatCountG.LatCountAll :=
+  latCountAll_of_index (hIO dual_index_formula hD2)
+end PI.UnitaryGroupMassFormula.LCG

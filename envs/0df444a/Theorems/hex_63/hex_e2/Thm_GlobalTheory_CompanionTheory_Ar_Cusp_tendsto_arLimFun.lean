@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e2.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_tendsto_arLimFun
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.tendsto_arLimFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:48:22.038779+00:00
 -- url     : https://prove2.me/theorems/63e2063f-f9d4-5993-85c6-61ed04335d9b

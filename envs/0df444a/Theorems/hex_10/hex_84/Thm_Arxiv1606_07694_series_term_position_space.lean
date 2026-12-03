@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_84.Thm_Arxiv1606_07694_series_term_position_space
 -- name    : Arxiv1606_07694.series_term_position_space
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T23:33:42.234828+00:00
 -- url     : https://prove2.me/theorems/1084389a-15c3-4c4d-93f6-660c67b5f02c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_67.Thm_GlobalTheory_ThetaFinOrd_exists_pow_scalar
 -- name    : GlobalTheory.ThetaFinOrd.exists_pow_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T07:13:40.457723+00:00
 -- url     : https://prove2.me/theorems/476723cd-a084-4f2e-b376-b111a01d90a0

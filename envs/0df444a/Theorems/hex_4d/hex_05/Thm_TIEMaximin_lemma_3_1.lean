@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_05.Thm_TIEMaximin_lemma_3_1
 -- name    : TIEMaximin.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:39:57.223206+00:00
 -- url     : https://prove2.me/theorems/4d055b16-03bb-4ad4-9423-1d09f2fabc9f

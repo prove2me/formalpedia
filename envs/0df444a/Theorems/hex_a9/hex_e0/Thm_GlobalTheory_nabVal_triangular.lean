@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e0.Thm_GlobalTheory_nabVal_triangular
 -- name    : GlobalTheory.nabVal_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T23:14:16.760656+00:00
 -- url     : https://prove2.me/theorems/a9e0f408-f637-4854-9cfc-c5a07eddf746

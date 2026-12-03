@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_4a.Thm_Formalism_HermitianLattices_Ext_L3_UnimodularLocalization_loc_eq_loc_adjoin_cut
 -- name    : Formalism.HermitianLattices.Ext.L3.UnimodularLocalization.loc_eq_loc_adjoin_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T04:24:57.136801+00:00
 -- url     : https://prove2.me/theorems/594ae89c-b957-4def-80b5-4ee6f5aba506

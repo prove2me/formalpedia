@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f0.Thm_MarketplaceLeakage_Communication_eta_star
 -- name    : MarketplaceLeakage.Communication.eta_star
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:46:21.689856+00:00
 -- url     : https://prove2.me/theorems/50f00960-61d6-49af-a605-23e838ed9c3d

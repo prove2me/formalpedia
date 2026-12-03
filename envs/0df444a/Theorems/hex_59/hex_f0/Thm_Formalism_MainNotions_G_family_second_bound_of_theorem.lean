@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f0.Thm_Formalism_MainNotions_G_family_second_bound_of_theorem
 -- name    : Formalism.MainNotions.G.family_second_bound_of_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:24:18.38814+00:00
 -- url     : https://prove2.me/theorems/59f06a7b-9c2e-564a-aa53-f5c08c8e5964

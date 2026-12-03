@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_eb.Thm_Formalism_HC_D7_iod_fix
 -- name    : Formalism.HC.D7.iod_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T19:40:27.401795+00:00
 -- url     : https://prove2.me/theorems/e7eb3be1-abb6-42ce-aa52-7106b50d6757

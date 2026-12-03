@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_62.Thm_Formalism_L2_DIV_nd_half
 -- name    : Formalism.L2.DIV.nd_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:01:33.986748+00:00
 -- url     : https://prove2.me/theorems/7b6295ee-3bb8-5cff-a79d-382946ad0067

@@ -940,9 +940,9 @@
 {"parent": "MSetBandit.lemma_1", "child": "MSetBandit_phi", "via": ["statement"]}
 {"parent": "MSetBandit.lemma_1", "child": "MSetBandit_secondMoment", "via": ["statement"]}
 {"parent": "MSetBandit.lemma_1", "child": "MSetBandit_wdist", "via": ["statement"]}
-{"parent": "MSetBandit.lemma_2", "child": "MSetBandit_cov", "via": ["statement"]}
-{"parent": "MSetBandit.lemma_2", "child": "MSetBandit_pinvMat", "via": ["statement"]}
-{"parent": "MSetBandit.lemma_2", "child": "MSetBandit_wdist", "via": ["statement"]}
+{"parent": "MSetBandit.lemma_2", "child": "MSetBandit_cov", "via": ["solution", "statement"]}
+{"parent": "MSetBandit.lemma_2", "child": "MSetBandit_pinvMat", "via": ["solution", "statement"]}
+{"parent": "MSetBandit.lemma_2", "child": "MSetBandit_wdist", "via": ["solution", "statement"]}
 {"parent": "MSetBandit.lemma_3", "child": "MSetBandit_Plam", "via": ["statement"]}
 {"parent": "MSetBandit.lemma_3", "child": "MSetBandit_surrogate", "via": ["statement"]}
 {"parent": "MSetBandit.lemma_4", "child": "ConvexRMDP_kl", "via": ["statement"]}
@@ -8145,9 +8145,9 @@
 {"parent": "ManPG.Conv.eq_5_5", "child": "ManPG_Conv_Basic", "via": ["statement"]}
 {"parent": "ManPG.Conv.eq_5_5", "child": "ManPG_Conv_Setting", "via": ["statement"]}
 {"parent": "ManPG.Conv.eq_5_5", "child": "ProjLikeRetr_Stiefel_stiefel", "via": ["statement"]}
-{"parent": "ManPG.Conv.lemma_5_1", "child": "ManPG_Conv_Basic", "via": ["statement"]}
-{"parent": "ManPG.Conv.lemma_5_1", "child": "ManPG_Conv_Setting", "via": ["statement"]}
-{"parent": "ManPG.Conv.lemma_5_1", "child": "ProjLikeRetr_Stiefel_stiefel", "via": ["statement"]}
+{"parent": "ManPG.Conv.lemma_5_1", "child": "ManPG_Conv_Basic", "via": ["solution", "statement"]}
+{"parent": "ManPG.Conv.lemma_5_1", "child": "ManPG_Conv_Setting", "via": ["solution", "statement"]}
+{"parent": "ManPG.Conv.lemma_5_1", "child": "ProjLikeRetr_Stiefel_stiefel", "via": ["solution", "statement"]}
 {"parent": "ManPG.Conv.lemma_5_2", "child": "ManPG_Conv_Basic", "via": ["statement"]}
 {"parent": "ManPG.Conv.lemma_5_2", "child": "ManPG_Conv_Setting", "via": ["statement"]}
 {"parent": "ManPG.Conv.lemma_5_2", "child": "ProjLikeRetr_Stiefel_stiefel", "via": ["statement"]}
@@ -9495,30 +9495,30 @@
 {"parent": "MarketplaceLeakage.Benefits.profit_b_f", "child": "MarketplaceLeakage_Benefits_Setting", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Benefits.proposition_2", "child": "MarketplaceLeakage_Baseline_Setting", "via": ["solution"]}
 {"parent": "MarketplaceLeakage.Benefits.proposition_2", "child": "MarketplaceLeakage_Benefits_Setting", "via": ["solution", "statement"]}
-{"parent": "MarketplaceLeakage.Communication.ban_profit_is_max", "child": "MarketplaceLeakage_Communication_banProfit", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.ban_profit_is_max", "child": "MarketplaceLeakage_Communication_banRevenue", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.ban_profit_is_max", "child": "MarketplaceLeakage_Communication_highPriceThreshold", "via": ["statement"]}
+{"parent": "MarketplaceLeakage.Communication.ban_profit_is_max", "child": "MarketplaceLeakage_Communication_banProfit", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.ban_profit_is_max", "child": "MarketplaceLeakage_Communication_banRevenue", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.ban_profit_is_max", "child": "MarketplaceLeakage_Communication_highPriceThreshold", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Communication.ban_value", "child": "MarketplaceLeakage_Communication_Setting", "via": ["solution", "statement"]}
-{"parent": "MarketplaceLeakage.Communication.endpoint_values_and_limits", "child": "MarketplaceLeakage_Communication_piH", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.endpoint_values_and_limits", "child": "MarketplaceLeakage_Communication_piL", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.etaStar_tendsto_one", "child": "MarketplaceLeakage_Communication_etaStar", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.etaStar_unique_crossing", "child": "MarketplaceLeakage_Communication_etaStar", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.etaStar_unique_crossing", "child": "MarketplaceLeakage_Communication_piH", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.etaStar_unique_crossing", "child": "MarketplaceLeakage_Communication_piL", "via": ["statement"]}
+{"parent": "MarketplaceLeakage.Communication.endpoint_values_and_limits", "child": "MarketplaceLeakage_Communication_piH", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.endpoint_values_and_limits", "child": "MarketplaceLeakage_Communication_piL", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.etaStar_tendsto_one", "child": "MarketplaceLeakage_Communication_etaStar", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.etaStar_unique_crossing", "child": "MarketplaceLeakage_Communication_etaStar", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.etaStar_unique_crossing", "child": "MarketplaceLeakage_Communication_piH", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.etaStar_unique_crossing", "child": "MarketplaceLeakage_Communication_piL", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Communication.eta_star", "child": "MarketplaceLeakage_Communication_Setting", "via": ["statement"]}
 {"parent": "MarketplaceLeakage.Communication.eta_star_limit", "child": "MarketplaceLeakage_Communication_Setting", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Communication.piL_deriv", "child": "MarketplaceLeakage_Communication_Setting", "via": ["solution", "statement"]}
-{"parent": "MarketplaceLeakage.Communication.piL_deriv_and_monotonicity", "child": "MarketplaceLeakage_Communication_piH", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.piL_deriv_and_monotonicity", "child": "MarketplaceLeakage_Communication_piL", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.piL_neg_of_qv_lt_c", "child": "MarketplaceLeakage_Communication_banProfit", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.proof_prop_1_optimal_fee_profit", "child": "MarketplaceLeakage_Communication_piStarUniform", "via": ["statement"]}
-{"parent": "MarketplaceLeakage.Communication.proof_prop_1_optimal_fee_profit", "child": "MarketplaceLeakage_Communication_uniformFeeProfit", "via": ["statement"]}
+{"parent": "MarketplaceLeakage.Communication.piL_deriv_and_monotonicity", "child": "MarketplaceLeakage_Communication_piH", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.piL_deriv_and_monotonicity", "child": "MarketplaceLeakage_Communication_piL", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.piL_neg_of_qv_lt_c", "child": "MarketplaceLeakage_Communication_banProfit", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.proof_prop_1_optimal_fee_profit", "child": "MarketplaceLeakage_Communication_piStarUniform", "via": ["solution", "statement"]}
+{"parent": "MarketplaceLeakage.Communication.proof_prop_1_optimal_fee_profit", "child": "MarketplaceLeakage_Communication_uniformFeeProfit", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Communication.proposition_3_ban_communication", "child": "MarketplaceLeakage_Communication_PrefersAllow", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Communication.proposition_3_ban_communication", "child": "MarketplaceLeakage_Communication_PrefersBan", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Communication.proposition_3_ban_communication", "child": "MarketplaceLeakage_Communication_piL", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Communication.proposition_3_ban_communication", "child": "MarketplaceLeakage_Communication_piStarUniform", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Communication.s_option_choice", "child": "MarketplaceLeakage_Communication_Setting", "via": ["solution", "statement"]}
-{"parent": "MarketplaceLeakage.Communication.seller_prefers_high_price_iff", "child": "MarketplaceLeakage_Communication_highPriceThreshold", "via": ["statement"]}
+{"parent": "MarketplaceLeakage.Communication.seller_prefers_high_price_iff", "child": "MarketplaceLeakage_Communication_highPriceThreshold", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Parity.pi_ppc", "child": "MarketplaceLeakage_Baseline_Setting", "via": ["solution"]}
 {"parent": "MarketplaceLeakage.Parity.pi_ppc", "child": "MarketplaceLeakage_Parity_Setting", "via": ["solution", "statement"]}
 {"parent": "MarketplaceLeakage.Parity.pi_ppc_closed_form", "child": "MarketplaceLeakage_Baseline_Setting", "via": ["solution"]}
@@ -10214,8 +10214,8 @@
 {"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_exoEntanglement", "via": ["statement"]}
 {"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "markov_entanglement", "via": ["statement"]}
 {"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "markov_entanglement_multi", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.local_stationary_marginal", "child": "MarkovEntanglementExact_IsOccupancy", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.local_stationary_marginal", "child": "markov_entanglement", "via": ["statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.local_stationary_marginal", "child": "MarkovEntanglementExact_IsOccupancy", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.local_stationary_marginal", "child": "markov_entanglement", "via": ["solution", "statement"]}
 {"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_IsOccupancy", "via": ["statement"]}
 {"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_IsSeparableWitness", "via": ["statement"]}
 {"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muATVDistA", "via": ["statement"]}
@@ -10315,8 +10315,8 @@
 {"parent": "MarkovIdentityTest.Reversible.eq_5_2", "child": "CEPolytopeHard_IsStochastic", "via": ["statement"]}
 {"parent": "MarkovIdentityTest.Reversible.eq_5_2", "child": "MarkovIdentityTest_Reversible_StoppedRow", "via": ["statement"]}
 {"parent": "MarkovIdentityTest.Reversible.eq_5_2", "child": "MarkovIdentityTest_Reversible_Trajectory", "via": ["statement"]}
-{"parent": "MarkovIdentityTest.Reversible.lemma_4_4", "child": "MarkovIdentityTest_Reversible_Discrepancy", "via": ["statement"]}
-{"parent": "MarkovIdentityTest.Reversible.lemma_4_4", "child": "MarkovIdentityTest_Reversible_RowStatistics", "via": ["statement"]}
+{"parent": "MarkovIdentityTest.Reversible.lemma_4_4", "child": "MarkovIdentityTest_Reversible_Discrepancy", "via": ["solution", "statement"]}
+{"parent": "MarkovIdentityTest.Reversible.lemma_4_4", "child": "MarkovIdentityTest_Reversible_RowStatistics", "via": ["solution", "statement"]}
 {"parent": "MarkovIdentityTest.Reversible.lemma_5_1", "child": "MarkovIdentityTest_Reversible_StoppedRow", "via": ["statement"]}
 {"parent": "MarkovIdentityTest.Reversible.lemma_5_2", "child": "CEPolytopeHard_IsStochastic", "via": ["statement"]}
 {"parent": "MarkovIdentityTest.Reversible.lemma_5_2", "child": "MarkovIdentityTest_Reversible_StoppedRow", "via": ["statement"]}
@@ -28053,8 +28053,8 @@
 {"parent": "MaxEntCont.theorem_5_6_two_of_one", "child": "TriangleFace", "via": ["statement"]}
 {"parent": "MaxEntCont_IsLowerSemicontinuousFaceFunction", "child": "TriangleFace", "via": ["statement"]}
 {"parent": "MaxEntCont_faceDim", "child": "TriangleFace", "via": ["statement"]}
-{"parent": "MaxEntOCRS.closing_step", "child": "MaxEntOCRS_alpha", "via": ["statement"]}
-{"parent": "MaxEntOCRS.closing_step", "child": "MaxEntOCRS_beta", "via": ["statement"]}
+{"parent": "MaxEntOCRS.closing_step", "child": "MaxEntOCRS_alpha", "via": ["solution", "statement"]}
+{"parent": "MaxEntOCRS.closing_step", "child": "MaxEntOCRS_beta", "via": ["solution", "statement"]}
 {"parent": "MaxEntOCRS.eq_1_2", "child": "EdmondsMatching65_Polyhedron_Graph", "via": ["statement"]}
 {"parent": "MaxEntOCRS.eq_1_2", "child": "MaxEntOCRS_DeltaMat", "via": ["statement"]}
 {"parent": "MaxEntOCRS.eq_1_2", "child": "MaxEntOCRS_Hloc", "via": ["statement"]}
@@ -53408,8 +53408,8 @@
 {"parent": "MetricGenerators.FewComponents.min_tjoin_card", "child": "MetricGenerators_FewComponents_TJoin", "via": ["statement"]}
 {"parent": "MetricGenerators.FewComponents.min_tjoin_components", "child": "MetricGenerators_FewComponents_Gadget", "via": ["statement"]}
 {"parent": "MetricGenerators.FewComponents.min_tjoin_components", "child": "MetricGenerators_FewComponents_TJoin", "via": ["statement"]}
-{"parent": "MetricGenerators.FewComponents.tjoin_card_lower_bound", "child": "MetricGenerators_FewComponents_Gadget", "via": ["statement"]}
-{"parent": "MetricGenerators.FewComponents.tjoin_card_lower_bound", "child": "MetricGenerators_FewComponents_TJoin", "via": ["statement"]}
+{"parent": "MetricGenerators.FewComponents.tjoin_card_lower_bound", "child": "MetricGenerators_FewComponents_Gadget", "via": ["solution", "statement"]}
+{"parent": "MetricGenerators.FewComponents.tjoin_card_lower_bound", "child": "MetricGenerators_FewComponents_TJoin", "via": ["solution", "statement"]}
 {"parent": "MetricGenerators.IsometryExt.candidates_stabilize", "child": "MetricGenerators_IsometryExt_Basic", "via": ["solution", "statement"]}
 {"parent": "MetricGenerators.IsometryExt.candidates_stabilize", "child": "MetricGenerators_IsometryExt_Representation", "via": ["solution", "statement"]}
 {"parent": "MetricGenerators.IsometryExt.initial_candidates", "child": "MetricGenerators_IsometryExt_Basic", "via": ["solution", "statement"]}
@@ -55648,7 +55648,7 @@
 {"parent": "MinCostArbPacking_Main_Supplement_Reduction", "child": "MinCostArbPacking_Main_Supplement_Weighted", "via": ["statement"]}
 {"parent": "MinCostArbPacking_Main_Supplement_Weighted", "child": "MinCostArbPacking_Main_IO", "via": ["statement"]}
 {"parent": "MinCostMaj.lemma_basic_2_absorption", "child": "MinCostMaj_BinInst", "via": ["statement"]}
-{"parent": "MinCostMaj.lemma_basic_2_absorption", "child": "MinCostMaj_BinPol", "via": ["statement"]}
+{"parent": "MinCostMaj.lemma_basic_2_absorption", "child": "MinCostMaj_BinPol", "via": ["solution", "statement"]}
 {"parent": "MinCostMaj.lemma_basic_2_absorption", "child": "MinCostMaj_Pattern", "via": ["statement"]}
 {"parent": "MinCostMaj.lemma_cost_truncated", "child": "MinCostMaj_Levels", "via": ["statement"]}
 {"parent": "MinCostMaj.lemma_cost_truncated", "child": "MinCostMaj_thresholdLaw", "via": ["statement"]}
@@ -56715,7 +56715,7 @@
 {"parent": "MinimaxATE.Learnability.informal_theorem_1", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["statement"]}
 {"parent": "MinimaxATE.Learnability.informal_theorem_1_measurable_singletons", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
 {"parent": "MinimaxATE.Learnability.informal_theorem_1_measurable_singletons", "child": "MinimaxATE_Learnability_SampleComplexity", "via": ["statement"]}
-{"parent": "MinimaxATE.Learnability.lemma_1_9", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
+{"parent": "MinimaxATE.Learnability.lemma_1_9", "child": "MinimaxATE_Learnability_FatDims", "via": ["solution", "statement"]}
 {"parent": "MinimaxATE.Learnability.lemma_4_1", "child": "MinimaxATE_Learnability_FatDims", "via": ["statement"]}
 {"parent": "MinimaxATE.Learnability.lemma_4_4", "child": "MinimaxATE_Learnability_DRScore", "via": ["statement"]}
 {"parent": "MinimaxATE.Learnability.lemma_B_1", "child": "MinimaxATE_Learnability_DRScore", "via": ["statement"]}
@@ -57493,8 +57493,8 @@
 {"parent": "MitigateSupplyRisk.Heterogeneity.theorem_6a", "child": "MitigateSupplyRisk_Heterogeneity_Model", "via": ["statement"]}
 {"parent": "MitigateSupplyRisk.Heterogeneity.theorem_6b", "child": "MitigateSupplyRisk_Heterogeneity_Model", "via": ["statement"]}
 {"parent": "MitigateSupplyRisk.Heterogeneity.theorem_7", "child": "MitigateSupplyRisk_Heterogeneity_Model", "via": ["solution", "statement"]}
-{"parent": "MitigateSupplyRisk.Improvement.corollary_2a", "child": "MitigateSupplyRisk_Improvement_FirstStage", "via": ["statement"]}
-{"parent": "MitigateSupplyRisk.Improvement.corollary_2a", "child": "MitigateSupplyRisk_Improvement_Model", "via": ["statement"]}
+{"parent": "MitigateSupplyRisk.Improvement.corollary_2a", "child": "MitigateSupplyRisk_Improvement_FirstStage", "via": ["solution", "statement"]}
+{"parent": "MitigateSupplyRisk.Improvement.corollary_2a", "child": "MitigateSupplyRisk_Improvement_Model", "via": ["solution", "statement"]}
 {"parent": "MitigateSupplyRisk.Improvement.corollary_2b", "child": "MitigateSupplyRisk_Improvement_FirstStage", "via": ["statement"]}
 {"parent": "MitigateSupplyRisk.Improvement.corollary_2b", "child": "MitigateSupplyRisk_Improvement_Model", "via": ["statement"]}
 {"parent": "MitigateSupplyRisk.Improvement.corollary_2c", "child": "MitigateSupplyRisk_Improvement_FirstStage", "via": ["statement"]}

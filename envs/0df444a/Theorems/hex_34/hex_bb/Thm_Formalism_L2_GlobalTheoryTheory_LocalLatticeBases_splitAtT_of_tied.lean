@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_bb.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_splitAtT_of_tied
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.splitAtT_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T10:16:26.141979+00:00
 -- url     : https://prove2.me/theorems/34bb770a-80ca-4498-9cc4-e11c5212de3a

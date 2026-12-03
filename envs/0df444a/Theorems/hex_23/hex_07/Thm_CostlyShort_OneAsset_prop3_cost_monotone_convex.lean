@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_07.Thm_CostlyShort_OneAsset_prop3_cost_monotone_convex
 -- name    : CostlyShort.OneAsset.prop3_cost_monotone_convex
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T22:35:33.065365+00:00
 -- url     : https://prove2.me/theorems/2307edbd-55b9-42ba-8b5d-ece110c2ddc4

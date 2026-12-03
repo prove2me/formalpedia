@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f8.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_uniformiser_Kur
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_uniformiser_Kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T15:26:34.341946+00:00
 -- url     : https://prove2.me/theorems/b2f80244-c9fb-573e-b7df-4d33b039f25b

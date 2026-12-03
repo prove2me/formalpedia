@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_06.Thm_HessianDamping_DINSC_Z_deriv_le
 -- name    : HessianDamping.DINSC.Z_deriv_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:06:50.70058+00:00
 -- url     : https://prove2.me/theorems/aa06fd33-ef17-48a5-9c58-5fd9f3257ce9

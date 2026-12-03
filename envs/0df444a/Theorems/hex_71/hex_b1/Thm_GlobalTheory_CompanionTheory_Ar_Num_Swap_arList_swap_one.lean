@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b1.Thm_GlobalTheory_CompanionTheory_Ar_Num_Swap_arList_swap_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.Swap.arList_swap_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:55:01.268985+00:00
 -- url     : https://prove2.me/theorems/71b14573-64f7-5552-bfed-5735e4ca243c

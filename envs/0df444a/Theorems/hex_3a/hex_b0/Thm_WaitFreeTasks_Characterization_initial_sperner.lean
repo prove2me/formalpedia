@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b0.Thm_WaitFreeTasks_Characterization_initial_sperner
 -- name    : WaitFreeTasks.Characterization.initial_sperner
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:31:05.941915+00:00
 -- url     : https://prove2.me/theorems/3ab0ab02-9798-4e89-a52c-e1357665d333

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_70.Thm_CatalanHashing_Dynamic_lemma_3_3
 -- name    : CatalanHashing.Dynamic.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:06:10.494865+00:00
 -- url     : https://prove2.me/theorems/6e70dbfc-fe6f-4dba-9143-08aacb1df5de

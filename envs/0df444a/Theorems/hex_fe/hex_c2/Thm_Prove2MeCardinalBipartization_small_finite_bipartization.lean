@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c2.Thm_Prove2MeCardinalBipartization_small_finite_bipartization
 -- name    : Prove2MeCardinalBipartization.small_finite_bipartization
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-02T05:05:23.432061+00:00
 -- url     : https://prove2.me/theorems/fec2186a-4cd0-5bae-80af-f39080f11c90

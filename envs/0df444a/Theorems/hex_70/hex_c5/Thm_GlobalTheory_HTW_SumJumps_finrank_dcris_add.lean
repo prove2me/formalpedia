@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c5.Thm_GlobalTheory_HTW_SumJumps_finrank_dcris_add
 -- name    : GlobalTheory.HTW.SumJumps.finrank_dcris_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T21:42:15.14642+00:00
 -- url     : https://prove2.me/theorems/70c51895-6dba-41cf-a472-6106334b1209

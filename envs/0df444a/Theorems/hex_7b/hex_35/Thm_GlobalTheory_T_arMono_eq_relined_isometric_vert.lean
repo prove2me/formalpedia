@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_35.Thm_GlobalTheory_T_arMono_eq_relined_isometric_vert
 -- name    : GlobalTheory.T.arMono_eq_relined_isometric_vert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:09:45.205844+00:00
 -- url     : https://prove2.me/theorems/7b35ca14-02f0-4a56-a10d-ac203a86e88f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c7.Thm_MinimaxATE_Learnability_lemma_1_9
 -- name    : MinimaxATE.Learnability.lemma_1_9
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:01:37.171197+00:00
 -- url     : https://prove2.me/theorems/3bc78f5e-5385-45b9-b5c7-4f447dea7fa5

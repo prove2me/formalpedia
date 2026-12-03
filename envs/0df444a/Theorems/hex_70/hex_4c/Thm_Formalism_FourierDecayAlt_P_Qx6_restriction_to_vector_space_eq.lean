@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4c.Thm_Formalism_FourierDecayAlt_P_Qx6_restriction_to_vector_space_eq
 -- name    : Formalism.FourierDecayAlt.P.Qx6.restriction_to_vector_space_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:58:14.347524+00:00
 -- url     : https://prove2.me/theorems/704ccb98-e9b0-52fb-9ae7-cc43b72c9675

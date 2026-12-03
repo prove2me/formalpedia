@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ba.Thm_ReciprocityTheory_Coh_zHat_holds
 -- name    : ReciprocityTheory.Coh.zHat_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:58:47.720796+00:00
 -- url     : https://prove2.me/theorems/6cbae27d-2fc4-599f-b2d4-a6b07fc6f92c

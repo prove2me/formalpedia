@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_64.Thm_QCSepTotal_eq_1
 -- name    : QCSepTotal.eq_1
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-08T08:37:32.301173+00:00
 -- url     : https://prove2.me/theorems/08643253-19ca-4adb-9c64-87eb22a99c14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_16.Thm_Arxiv1801_00461_kramers_kronig_admittance
 -- name    : Arxiv1801_00461.kramers_kronig_admittance
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:11:05.788368+00:00
 -- url     : https://prove2.me/theorems/cf16481b-cf18-4d60-8f6d-9ce24f14e2a9

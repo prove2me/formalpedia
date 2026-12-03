@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_7c.Thm_Formalism_MainNotions_S_Pv_AmpDDPf_CC_pair_bound
 -- name    : Formalism.MainNotions.S.Pv.AmpDDPf.CC.pair_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T10:33:58.277002+00:00
 -- url     : https://prove2.me/theorems/737c45f4-8f0d-5db2-91df-b5b912e66e51

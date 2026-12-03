@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_81.Thm_GL2QFT_Circuits_mackeyEnc_uniform
 -- name    : GL2QFT.Circuits.mackeyEnc_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T06:00:57.461558+00:00
 -- url     : https://prove2.me/theorems/f781f761-0032-4e1e-a1fb-5ea1ad5fa959

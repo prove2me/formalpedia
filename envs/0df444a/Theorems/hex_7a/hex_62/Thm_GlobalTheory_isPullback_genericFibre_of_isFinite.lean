@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_62.Thm_GlobalTheory_isPullback_genericFibre_of_isFinite
 -- name    : GlobalTheory.isPullback_genericFibre_of_isFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:35:33.050241+00:00
 -- url     : https://prove2.me/theorems/7a622c52-5399-5f16-b4d2-3ebb9f6d34e8

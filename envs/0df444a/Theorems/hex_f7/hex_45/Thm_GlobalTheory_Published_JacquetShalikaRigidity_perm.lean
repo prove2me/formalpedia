@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_45.Thm_GlobalTheory_Published_JacquetShalikaRigidity_perm
 -- name    : GlobalTheory.Published.JacquetShalikaRigidity.perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:38:55.652397+00:00
 -- url     : https://prove2.me/theorems/f7458ad0-02ce-57df-ba6a-df602512cb66

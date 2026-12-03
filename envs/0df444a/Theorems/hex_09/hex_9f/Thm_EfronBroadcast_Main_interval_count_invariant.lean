@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9f.Thm_EfronBroadcast_Main_interval_count_invariant
 -- name    : EfronBroadcast.Main.interval_count_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:04:21.001002+00:00
 -- url     : https://prove2.me/theorems/099fa4a9-dc59-4b54-b500-47543e6d5301

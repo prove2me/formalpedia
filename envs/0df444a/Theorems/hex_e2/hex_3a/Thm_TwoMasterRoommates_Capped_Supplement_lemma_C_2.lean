@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3a.Thm_TwoMasterRoommates_Capped_Supplement_lemma_C_2
 -- name    : TwoMasterRoommates.Capped.Supplement.lemma_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T16:33:41.426649+00:00
 -- url     : https://prove2.me/theorems/e23aaadc-2987-4c36-afa7-176ac0b4e4c4

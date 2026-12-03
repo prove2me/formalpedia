@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_cd.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_qK_eq_pow_fLK
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.qK_eq_pow_fLK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T08:00:10.348335+00:00
 -- url     : https://prove2.me/theorems/d0cd4b1b-8676-56ce-81d7-eeaf496f5186

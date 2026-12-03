@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b5.Thm_EfronBroadcast_Main_split_validity
 -- name    : EfronBroadcast.Main.split_validity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T11:04:12.780288+00:00
 -- url     : https://prove2.me/theorems/fcb519cd-da7e-446f-b0a8-a028be621654

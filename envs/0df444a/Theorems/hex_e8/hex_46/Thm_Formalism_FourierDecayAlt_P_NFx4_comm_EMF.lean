@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_46.Thm_Formalism_FourierDecayAlt_P_NFx4_comm_EMF
 -- name    : Formalism.FourierDecayAlt.P.NFx4.comm_EMF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:48:40.298029+00:00
 -- url     : https://prove2.me/theorems/e8464b9f-d571-5a56-bffc-937405f80110

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_44.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_classNum_map_fc925925eead
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_classNum_map_fc925925eead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T05:55:52.562255+00:00
 -- url     : https://prove2.me/theorems/77446f2c-284e-56a1-9c91-62db3984140d

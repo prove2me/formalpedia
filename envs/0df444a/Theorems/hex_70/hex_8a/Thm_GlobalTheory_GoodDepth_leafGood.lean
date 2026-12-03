@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8a.Thm_GlobalTheory_GoodDepth_leafGood
 -- name    : GlobalTheory.GoodDepth.leafGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T23:51:23.370471+00:00
 -- url     : https://prove2.me/theorems/708a7160-973d-568b-b29a-53c2396241fa

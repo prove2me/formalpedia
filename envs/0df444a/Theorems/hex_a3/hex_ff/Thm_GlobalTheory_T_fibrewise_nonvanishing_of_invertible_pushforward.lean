@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ff.Thm_GlobalTheory_T_fibrewise_nonvanishing_of_invertible_pushforward
 -- name    : GlobalTheory.T.fibrewise_nonvanishing_of_invertible_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T02:22:45.734683+00:00
 -- url     : https://prove2.me/theorems/a3ffef6e-981b-428a-87dd-97a2ba37a25e

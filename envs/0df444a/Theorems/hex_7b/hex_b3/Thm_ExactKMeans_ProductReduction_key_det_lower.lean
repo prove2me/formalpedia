@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b3.Thm_ExactKMeans_ProductReduction_key_det_lower
 -- name    : ExactKMeans.ProductReduction.key_det_lower
--- status  : Open
+-- status  : Proved
 -- author  : @milia
 -- created : 2026-12-02T16:53:05.253558+00:00
 -- url     : https://prove2.me/theorems/7bb384f3-2792-58e5-9d28-1ab0b92bc719

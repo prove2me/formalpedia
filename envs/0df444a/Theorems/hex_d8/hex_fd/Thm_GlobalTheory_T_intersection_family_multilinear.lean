@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fd.Thm_GlobalTheory_T_intersection_family_multilinear
 -- name    : GlobalTheory.T.intersection_family_multilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T08:07:51.82914+00:00
 -- url     : https://prove2.me/theorems/d8fd0cb9-1d00-555e-9985-e7051ed402c0

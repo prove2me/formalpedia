@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_15.Thm_Formalism_FourierDecayAlt_P_NFx4_upper_right_monomial_action
 -- name    : Formalism.FourierDecayAlt.P.NFx4.upper_right_monomial_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:58:04.470223+00:00
 -- url     : https://prove2.me/theorems/6d1553bc-7c7b-5de4-811a-76ee75a9cb70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_47.Thm_VaccineAMC_Framework_accounting_6
 -- name    : VaccineAMC.Framework.accounting_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:23:16.488752+00:00
 -- url     : https://prove2.me/theorems/85470ba4-2bda-4179-ba1d-bbd7b5044ae2

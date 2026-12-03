@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_fe.Thm_GroundTheory_PAdicHodge_DMTeich_matOp_sub_surjective
 -- name    : GroundTheory.PAdicHodge.DMTeich.matOp_sub_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T13:21:17.476991+00:00
 -- url     : https://prove2.me/theorems/c0fe5263-97c0-4447-8f5d-94718060d384

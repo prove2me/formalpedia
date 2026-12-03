@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e6.Thm_GlobalTheory_CuspRep_CG_exponent_unique
 -- name    : GlobalTheory.CuspRep.CG.exponent_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:39:33.480067+00:00
 -- url     : https://prove2.me/theorems/68e6e867-a6f4-5b63-9d4c-996563bd3302

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0a.Thm_GlobalTheory_CuspRep_CG_hasSat_ofChar
 -- name    : GlobalTheory.CuspRep.CG.hasSat_ofChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:38:54.397908+00:00
 -- url     : https://prove2.me/theorems/d90af84f-2283-54b2-a0dd-f1d07c02cdc9

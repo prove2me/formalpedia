@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a9.Thm_Formalism_MainNotions_G_family_admitted_of_parts
 -- name    : Formalism.MainNotions.G.family_admitted_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T15:27:01.567194+00:00
 -- url     : https://prove2.me/theorems/ffa92fec-d7e8-5de6-a8fc-a14727078c68

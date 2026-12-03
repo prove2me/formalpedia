@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b3.Thm_GlobalTheory_heckePoints_of_parts_comm
 -- name    : GlobalTheory.heckePoints_of_parts_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T12:34:50.22054+00:00
 -- url     : https://prove2.me/theorems/68b3b72f-30a5-5cb1-9246-5b02657fcedb

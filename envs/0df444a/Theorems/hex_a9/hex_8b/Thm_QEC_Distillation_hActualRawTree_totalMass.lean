@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_8b.Thm_QEC_Distillation_hActualRawTree_totalMass
 -- name    : QEC.Distillation.hActualRawTree_totalMass
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-11-19T21:31:58.084907+00:00
 -- url     : https://prove2.me/theorems/a98b4c11-eef3-44e1-bd10-53bc1e05b891

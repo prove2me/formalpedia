@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_22.Thm_Formalism_FourierDecayAlt_P_PBG_La_AAv
 -- name    : Formalism.FourierDecayAlt.P.PBG.La_AAv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T02:01:33.060527+00:00
 -- url     : https://prove2.me/theorems/b3225012-f961-4dd7-a4bb-1c60bd4c18fe

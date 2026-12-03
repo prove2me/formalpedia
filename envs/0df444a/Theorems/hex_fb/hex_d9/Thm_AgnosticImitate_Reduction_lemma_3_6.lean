@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d9.Thm_AgnosticImitate_Reduction_lemma_3_6
 -- name    : AgnosticImitate.Reduction.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T21:24:02.939207+00:00
 -- url     : https://prove2.me/theorems/fbd97b9c-6a20-4fc6-9b7b-0943545aec43

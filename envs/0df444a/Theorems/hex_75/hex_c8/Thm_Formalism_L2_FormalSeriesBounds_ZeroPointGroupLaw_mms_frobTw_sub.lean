@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c8.Thm_Formalism_L2_FormalSeriesBounds_ZeroPointGroupLaw_mms_frobTw_sub
 -- name    : Formalism.L2.FormalSeriesBounds.ZeroPointGroupLaw.mms_frobTw_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:14:53.663053+00:00
 -- url     : https://prove2.me/theorems/75c8e241-28ff-5f0e-bc34-64bd4bd6dba9

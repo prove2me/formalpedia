@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_aa.Thm_Formalism_MainNotions_N_FrobeniusPowerSeries_numeric_bound_two_a_le_b1
 -- name    : Formalism.MainNotions.N.FrobeniusPowerSeries.numeric_bound_two_a_le_b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:19:49.550485+00:00
 -- url     : https://prove2.me/theorems/10aac4d1-e3ee-4fd8-ba3c-3b23b51b7bc9

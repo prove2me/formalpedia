@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5f.Thm_GlobalTheory_HeightsClauseCompare_heights_iff
 -- name    : GlobalTheory.HeightsClauseCompare.heights_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:22:02.942383+00:00
 -- url     : https://prove2.me/theorems/cd5f047f-03fe-4b16-a9d8-d6d45e7ddb4a

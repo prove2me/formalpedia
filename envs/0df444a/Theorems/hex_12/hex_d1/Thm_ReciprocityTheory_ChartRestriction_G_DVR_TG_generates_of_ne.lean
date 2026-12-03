@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d1.Thm_ReciprocityTheory_ChartRestriction_G_DVR_TG_generates_of_ne
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.TG.generates_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T07:13:32.474602+00:00
 -- url     : https://prove2.me/theorems/12d1be27-e548-516c-aa9d-cd4d8b903b47

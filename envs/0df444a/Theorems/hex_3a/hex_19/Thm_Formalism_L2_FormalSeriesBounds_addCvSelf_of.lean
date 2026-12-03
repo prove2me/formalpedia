@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_19.Thm_Formalism_L2_FormalSeriesBounds_addCvSelf_of
 -- name    : Formalism.L2.FormalSeriesBounds.addCvSelf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:46:03.17216+00:00
 -- url     : https://prove2.me/theorems/3a19de62-c701-5ae6-a5b0-3b044dfded62

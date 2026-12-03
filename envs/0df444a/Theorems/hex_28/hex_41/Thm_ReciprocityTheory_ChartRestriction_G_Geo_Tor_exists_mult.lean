@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_41.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_exists_mult
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.exists_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:45:05.488914+00:00
 -- url     : https://prove2.me/theorems/28410491-003f-4279-b35c-4c29ca076bc9

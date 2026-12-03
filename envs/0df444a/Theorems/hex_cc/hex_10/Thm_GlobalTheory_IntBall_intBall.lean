@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_10.Thm_GlobalTheory_IntBall_intBall
 -- name    : GlobalTheory.IntBall.intBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:25:41.630665+00:00
 -- url     : https://prove2.me/theorems/cc100a43-ea73-539b-b3e6-046be212bfb6

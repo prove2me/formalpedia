@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4b.Thm_Formalism_L2_G_Model_isGLRep
 -- name    : Formalism.L2.G.Model.isGLRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T09:42:24.94822+00:00
 -- url     : https://prove2.me/theorems/974bcac2-3ecc-5581-9794-16e9182f5a04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_23.Thm_GlobalTheory_ZV_CoordEmbed_vAmp_of_projRep
 -- name    : GlobalTheory.ZV.CoordEmbed.vAmp_of_projRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T12:20:05.505797+00:00
 -- url     : https://prove2.me/theorems/ae2318ed-a7dd-48d2-8b7a-434865ac2cb5

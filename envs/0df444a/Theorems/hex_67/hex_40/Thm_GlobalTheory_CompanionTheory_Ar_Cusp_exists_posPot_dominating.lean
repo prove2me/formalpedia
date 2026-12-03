@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_40.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_exists_posPot_dominating
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.exists_posPot_dominating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:16:16.156237+00:00
 -- url     : https://prove2.me/theorems/6740f881-bdbe-5935-878f-d90536866e5d

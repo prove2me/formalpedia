@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ec.Thm_GlobalTheory_Mem_Pre_g_cond
 -- name    : GlobalTheory.Mem.Pre.g_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T18:06:31.435086+00:00
 -- url     : https://prove2.me/theorems/63ec56f9-6eb7-470e-a372-61a9cd2f43fc

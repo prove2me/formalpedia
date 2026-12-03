@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f9.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_PoinPf_pert_entry
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.PoinPf.pert_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:06:44.517795+00:00
 -- url     : https://prove2.me/theorems/fbf902e2-029c-5452-962c-fef5bfc1c6f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_58.Thm_GL2QFT_theorem_6_34
 -- name    : GL2QFT.theorem_6_34
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-10T21:23:04.835203+00:00
 -- url     : https://prove2.me/theorems/7658fd97-f9b7-4f04-b9f6-4682cdd7b485

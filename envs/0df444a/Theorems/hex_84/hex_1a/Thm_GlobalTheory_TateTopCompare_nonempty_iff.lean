@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1a.Thm_GlobalTheory_TateTopCompare_nonempty_iff
 -- name    : GlobalTheory.TateTopCompare.nonempty_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:20:10.68105+00:00
 -- url     : https://prove2.me/theorems/841a6a21-4893-4d82-8a40-705e3b054cb6

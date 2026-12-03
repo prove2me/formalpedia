@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ab.Thm_DivQuotient_conv_acceptance
 -- name    : DivQuotient.conv_acceptance
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-31T07:52:18.83038+00:00
 -- url     : https://prove2.me/theorems/36ab373e-ed7b-43db-9614-400424fbbb5f

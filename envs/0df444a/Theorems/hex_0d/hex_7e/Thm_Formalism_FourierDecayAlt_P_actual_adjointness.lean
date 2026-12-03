@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7e.Thm_Formalism_FourierDecayAlt_P_actual_adjointness
 -- name    : Formalism.FourierDecayAlt.P.actual_adjointness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T05:48:38.575451+00:00
 -- url     : https://prove2.me/theorems/0d7e13f0-2f24-4d5a-b83a-fee03736fa23

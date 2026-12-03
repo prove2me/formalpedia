@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d4.Thm_Formalism_MainNotions_IntegralHeckeForms_scaleLat_inLoc
 -- name    : Formalism.MainNotions.IntegralHeckeForms.scaleLat_inLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T19:03:47.849785+00:00
 -- url     : https://prove2.me/theorems/3cd46c02-ded1-5bd2-844f-d6ae759454cb

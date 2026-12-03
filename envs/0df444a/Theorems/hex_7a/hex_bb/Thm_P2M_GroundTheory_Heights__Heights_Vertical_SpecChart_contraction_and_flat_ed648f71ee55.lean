@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_bb.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_contraction_and_flat_ed648f71ee55
 -- name    : P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_contraction_and_flat_ed648f71ee55
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T08:09:25.57829+00:00
 -- url     : https://prove2.me/theorems/7abb41f6-ce72-46d2-812b-2689078d7d1e

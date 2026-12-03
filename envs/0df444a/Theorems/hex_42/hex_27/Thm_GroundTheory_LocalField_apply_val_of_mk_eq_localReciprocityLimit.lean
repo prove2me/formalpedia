@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_27.Thm_GroundTheory_LocalField_apply_val_of_mk_eq_localReciprocityLimit
 -- name    : GroundTheory.LocalField.apply_val_of_mk_eq_localReciprocityLimit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:13:15.04721+00:00
 -- url     : https://prove2.me/theorems/422775d1-45e6-5f02-b3ba-8d76322a4390

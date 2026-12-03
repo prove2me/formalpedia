@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_7e.Thm_PIW_MassDataColumns_hModel_of_adapt
 -- name    : PIW.MassDataColumns.hModel_of_adapt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T14:30:35.567193+00:00
 -- url     : https://prove2.me/theorems/2a7e0066-af10-51ff-b9b9-fd5112283bb7

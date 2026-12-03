@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_78.Thm_LeblSCV_Holomorphic_det_real_jacobian
 -- name    : LeblSCV.Holomorphic.det_real_jacobian
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-28T02:15:22.038983+00:00
 -- url     : https://prove2.me/theorems/44786aa6-0710-488d-8426-fe904fdd6125

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_2d.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_u_lstg
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.u_lstg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T08:34:03.680971+00:00
 -- url     : https://prove2.me/theorems/092d38a3-c16f-5d17-8900-81b757fb45f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_17.Thm_NeedPersuasion_Homog_fi_feasible
 -- name    : NeedPersuasion.Homog.fi_feasible
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T01:05:00.631833+00:00
 -- url     : https://prove2.me/theorems/43170db4-c8eb-47ee-9f1e-dd91bb22842f

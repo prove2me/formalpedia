@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_aa.Thm_GL2QFT_Circuits_qftGL2_of_mackey_bridge
 -- name    : GL2QFT.Circuits.qftGL2_of_mackey_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-11-22T04:38:58.990977+00:00
 -- url     : https://prove2.me/theorems/d6aabe66-955e-43c5-a365-183e94cd9ce2

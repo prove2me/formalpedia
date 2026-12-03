@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_5d.Thm_GroundTheory_Automorphic_Parabolic_finite_support_normSq_twVec
 -- name    : GroundTheory.Automorphic.Parabolic.finite_support_normSq_twVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:16:36.655699+00:00
 -- url     : https://prove2.me/theorems/3a5dad7e-6820-5fbd-b966-94b3478fc34c

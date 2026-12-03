@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4b.Thm_FZEchelon_NormalDemand_eq12_PL_integral
 -- name    : FZEchelon.NormalDemand.eq12_PL_integral
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T11:44:18.580516+00:00
 -- url     : https://prove2.me/theorems/8d4b7df8-ab4d-4fd6-bd07-6cf77cd4422b

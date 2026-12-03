@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d8.Thm_GlobalTheory_T_cokernel_latticeMap_killed_by_prime_pow
 -- name    : GlobalTheory.T.cokernel_latticeMap_killed_by_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T15:14:51.74748+00:00
 -- url     : https://prove2.me/theorems/c9d8db28-73f0-5c74-a982-c3e18dc5758a

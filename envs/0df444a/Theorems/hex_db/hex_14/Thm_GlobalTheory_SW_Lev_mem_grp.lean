@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_14.Thm_GlobalTheory_SW_Lev_mem_grp
 -- name    : GlobalTheory.SW.Lev.mem_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:20:17.594111+00:00
 -- url     : https://prove2.me/theorems/db14f4cd-c0a9-5712-b8e9-ba271bed215e

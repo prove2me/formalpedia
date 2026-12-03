@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e8.Thm_SymmetricPSM1041_ORLowerBound_restriction_lifting
 -- name    : SymmetricPSM1041.ORLowerBound.restriction_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T12:57:45.68134+00:00
 -- url     : https://prove2.me/theorems/87e8098e-8b54-4aac-97b0-2f45e8ac9957

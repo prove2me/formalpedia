@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ae.Thm_Formalism_MainNotions_TestSideCounting_theta_inj_Hd
 -- name    : Formalism.MainNotions.TestSideCounting.theta_inj_Hd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:27:56.837542+00:00
 -- url     : https://prove2.me/theorems/b1ae553e-16dd-5e3c-88da-9a9c55c50bbf

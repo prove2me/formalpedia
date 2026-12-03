@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_92.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_FlagBundleLineBase_of_open_dc5af95e9d07
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_FlagBundleLineBase_of_open_dc5af95e9d07
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:47:38.821657+00:00
 -- url     : https://prove2.me/theorems/7a923606-60a6-48d0-a03a-40d0cb9bc40a

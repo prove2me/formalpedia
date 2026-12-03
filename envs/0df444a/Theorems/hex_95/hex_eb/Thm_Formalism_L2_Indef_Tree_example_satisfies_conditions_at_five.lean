@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_eb.Thm_Formalism_L2_Indef_Tree_example_satisfies_conditions_at_five
 -- name    : Formalism.L2.Indef.Tree.example_satisfies_conditions_at_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T17:25:22.276674+00:00
 -- url     : https://prove2.me/theorems/95eb9713-2528-5157-8e16-bb473e6544b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ee.Thm_KarimiPL_Rel_esc_of_sc
 -- name    : KarimiPL.Rel.esc_of_sc
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T01:42:05.229567+00:00
 -- url     : https://prove2.me/theorems/0eee253b-e79a-43b9-85b1-0fc1f7211525

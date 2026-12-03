@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d4.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_LeftSideAdditiveInDegree_full_19180d91d0f9
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_LeftSideAdditiveInDegree_full_19180d91d0f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:38:40.465999+00:00
 -- url     : https://prove2.me/theorems/1bd48c27-9266-5ad8-90d0-24f734b515df

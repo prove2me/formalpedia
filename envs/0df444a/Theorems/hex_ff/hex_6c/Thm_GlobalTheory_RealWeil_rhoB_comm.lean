@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6c.Thm_GlobalTheory_RealWeil_rhoB_comm
 -- name    : GlobalTheory.RealWeil.rhoB_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T18:13:02.865672+00:00
 -- url     : https://prove2.me/theorems/ff6cdceb-a32d-5df3-b4c3-3bd50c025e10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c0.Thm_Formalism_L2_FormalSeriesBounds_FunEq_iterate_pderiv_triple_multiplication
 -- name    : Formalism.L2.FormalSeriesBounds.FunEq.iterate_pderiv_triple_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:13:58.293384+00:00
 -- url     : https://prove2.me/theorems/25c05aff-a5af-5070-a318-0411a4df3236

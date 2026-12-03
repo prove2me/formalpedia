@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_34.Thm_Formalism_FourierDecayAlt_P_shift_extra
 -- name    : Formalism.FourierDecayAlt.P.shift_extra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:41:46.219937+00:00
 -- url     : https://prove2.me/theorems/073429b5-9512-5f16-a2ff-5586ce7a8534

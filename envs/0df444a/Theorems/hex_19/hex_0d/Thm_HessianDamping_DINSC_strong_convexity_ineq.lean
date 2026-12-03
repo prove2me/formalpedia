@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0d.Thm_HessianDamping_DINSC_strong_convexity_ineq
 -- name    : HessianDamping.DINSC.strong_convexity_ineq
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T20:06:50.239625+00:00
 -- url     : https://prove2.me/theorems/190d8965-de0f-4026-9011-d90019818c7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3b.Thm_Formalism_BasicNotions_gIdx_of_cand
 -- name    : Formalism.BasicNotions.gIdx_of_cand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:30:42.0401+00:00
 -- url     : https://prove2.me/theorems/403bf09a-34a6-5a16-b3b3-e1bf41685473

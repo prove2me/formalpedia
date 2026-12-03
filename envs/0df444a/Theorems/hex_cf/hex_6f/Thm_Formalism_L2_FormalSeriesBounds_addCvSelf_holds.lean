@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6f.Thm_Formalism_L2_FormalSeriesBounds_addCvSelf_holds
 -- name    : Formalism.L2.FormalSeriesBounds.addCvSelf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:14:49.968547+00:00
 -- url     : https://prove2.me/theorems/cf6f2a21-619e-5029-a6d4-2b683ed594de

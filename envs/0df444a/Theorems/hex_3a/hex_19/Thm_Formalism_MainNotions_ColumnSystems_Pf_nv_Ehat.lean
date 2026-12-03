@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_19.Thm_Formalism_MainNotions_ColumnSystems_Pf_nv_Ehat
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.nv_Ehat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:15:26.245266+00:00
 -- url     : https://prove2.me/theorems/3a1965f8-c1b3-4c9f-88f3-3d5b8b363687

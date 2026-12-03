@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5d.Thm_Formalism_L2_DIV_sd_dual_bases
 -- name    : Formalism.L2.DIV.sd_dual_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:12:52.64949+00:00
 -- url     : https://prove2.me/theorems/fb5dd0a5-8220-53bb-ade7-9c609c60fecf

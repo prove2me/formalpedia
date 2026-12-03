@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_cf.Thm_HarmonicKServer_Competitive_pairwise_current_bound
 -- name    : HarmonicKServer.Competitive.pairwise_current_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-08T12:00:34.813035+00:00
 -- url     : https://prove2.me/theorems/eecff857-cb93-4e84-be36-f925dab73062

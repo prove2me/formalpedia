@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0b.Thm_HypercliqueRefutation_FourClique_Supplement_lemma_3_1
 -- name    : HypercliqueRefutation.FourClique.Supplement.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T09:27:38.925294+00:00
 -- url     : https://prove2.me/theorems/0d0bfb3c-9e2b-47c5-8587-efdd7070b6ab

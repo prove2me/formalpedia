@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ed.Thm_AgencyPassThrough_Pricing_piTilde_antitone
 -- name    : AgencyPassThrough.Pricing.piTilde_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:21:39.859527+00:00
 -- url     : https://prove2.me/theorems/5fed336b-f8f1-4626-bb99-2967b39946fc

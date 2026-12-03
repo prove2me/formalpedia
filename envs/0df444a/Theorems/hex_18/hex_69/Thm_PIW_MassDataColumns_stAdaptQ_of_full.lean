@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_69.Thm_PIW_MassDataColumns_stAdaptQ_of_full
 -- name    : PIW.MassDataColumns.stAdaptQ_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:29:56.049876+00:00
 -- url     : https://prove2.me/theorems/1869c50d-037a-5ad4-b180-02efc165ea4a

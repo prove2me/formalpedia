@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_62.Thm_StatComplexityDM_LowerBound_multiplicative_hellinger
 -- name    : StatComplexityDM.LowerBound.multiplicative_hellinger
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T20:20:43.126649+00:00
 -- url     : https://prove2.me/theorems/26625dac-5e61-42d2-8eb4-cfb8f8cd95d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d4.Thm_GlobalTheory_Twist_basicOpen_resG_zfun
 -- name    : GlobalTheory.Twist.basicOpen_resG_zfun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T19:07:31.07117+00:00
 -- url     : https://prove2.me/theorems/89d4bb58-7e2d-50fd-8676-8ff900200cec

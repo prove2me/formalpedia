@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.shorDlog_of_powMul
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-12-02T14:46:25.577308+00:00
 -- url     : https://prove2.me/submissions/b8c63f29-4b00-4153-b532-e070c8cad25a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_67.hex_2d.Def_GL2QFT_Circuits_ShorCleanRecovery
 import Theorems.hex_4b.hex_d1.Thm_GL2QFT_Circuits_shorDlog_cleanRecovery_error

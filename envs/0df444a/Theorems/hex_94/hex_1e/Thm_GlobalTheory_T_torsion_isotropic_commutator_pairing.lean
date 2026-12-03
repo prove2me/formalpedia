@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_1e.Thm_GlobalTheory_T_torsion_isotropic_commutator_pairing
 -- name    : GlobalTheory.T.torsion_isotropic_commutator_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T11:33:29.542882+00:00
 -- url     : https://prove2.me/theorems/941ea9cb-631e-47df-ae56-48bb5836443c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_51.Thm_PI_PoincareSeriesInner_W_fold_L2_complex_of
 -- name    : PI.PoincareSeriesInner.W.fold_L2_complex_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:35:54.225857+00:00
 -- url     : https://prove2.me/theorems/e6518c30-3dcc-46f5-bb41-978a7dd7b7fe

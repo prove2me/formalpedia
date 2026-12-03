@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_95.Thm_ReciprocityTheory_ChartRestriction_DS_casimir_eq_casVal_of_model
 -- name    : ReciprocityTheory.ChartRestriction.DS.casimir_eq_casVal_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T09:49:51.258965+00:00
 -- url     : https://prove2.me/theorems/9f95a044-1783-401c-ac1c-51c933b22615

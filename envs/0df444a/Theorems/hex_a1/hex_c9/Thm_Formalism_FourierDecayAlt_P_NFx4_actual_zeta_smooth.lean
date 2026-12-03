@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c9.Thm_Formalism_FourierDecayAlt_P_NFx4_actual_zeta_smooth
 -- name    : Formalism.FourierDecayAlt.P.NFx4.actual_zeta_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:48:39.667201+00:00
 -- url     : https://prove2.me/theorems/a1c9d9b4-2007-56ad-9283-af1ab14bfd99

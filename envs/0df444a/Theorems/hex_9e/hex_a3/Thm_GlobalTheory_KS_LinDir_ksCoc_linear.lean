@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a3.Thm_GlobalTheory_KS_LinDir_ksCoc_linear
 -- name    : GlobalTheory.KS.LinDir.ksCoc_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T16:33:32.396029+00:00
 -- url     : https://prove2.me/theorems/9ea3d1c5-0978-5fe5-b828-5a226f34420a

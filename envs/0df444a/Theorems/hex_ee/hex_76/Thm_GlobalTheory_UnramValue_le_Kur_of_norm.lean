@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_76.Thm_GlobalTheory_UnramValue_le_Kur_of_norm
 -- name    : GlobalTheory.UnramValue.le_Kur_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T18:42:36.341939+00:00
 -- url     : https://prove2.me/theorems/ee76cdb8-52db-5d44-a785-a6467e73a282

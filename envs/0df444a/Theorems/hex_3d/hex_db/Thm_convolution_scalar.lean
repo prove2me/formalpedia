@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_db.Thm_convolution_scalar
 -- name    : convolution_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T09:24:27.60963+00:00
 -- url     : https://prove2.me/theorems/3ddb99dc-30ef-4107-be47-0031b793cef1

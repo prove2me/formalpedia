@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b6.Thm_Formalism_FourierDecayAlt_P_stabilizer_pairs
 -- name    : Formalism.FourierDecayAlt.P.stabilizer_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-24T17:56:00.303012+00:00
 -- url     : https://prove2.me/theorems/64b6d469-9b96-4ae0-a098-5b79325b6ab4

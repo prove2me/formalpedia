@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c6.Thm_SheetDecomposition_sheet_pieces_component
 -- name    : SheetDecomposition.sheet_pieces_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:20:39.500225+00:00
 -- url     : https://prove2.me/theorems/5ac66f48-2fa3-5a5f-ac6f-33bb5bab7344

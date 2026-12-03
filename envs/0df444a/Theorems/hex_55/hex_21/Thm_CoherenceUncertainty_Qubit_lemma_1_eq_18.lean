@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_21.Thm_CoherenceUncertainty_Qubit_lemma_1_eq_18
 -- name    : CoherenceUncertainty.Qubit.lemma_1_eq_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T04:23:27.722177+00:00
 -- url     : https://prove2.me/theorems/5521e794-1228-4370-b7e1-d2f7c65e238f

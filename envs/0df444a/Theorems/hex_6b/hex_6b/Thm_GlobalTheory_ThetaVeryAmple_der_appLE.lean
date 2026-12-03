@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_6b.Thm_GlobalTheory_ThetaVeryAmple_der_appLE
 -- name    : GlobalTheory.ThetaVeryAmple.der_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:58:46.708213+00:00
 -- url     : https://prove2.me/theorems/6b6bba27-da97-4877-93d8-9af0235af73b

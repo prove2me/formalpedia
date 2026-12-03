@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_bb.Thm_TailRiskTheory_Generator_eq_14
 -- name    : TailRiskTheory.Generator.eq_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T07:21:14.118989+00:00
 -- url     : https://prove2.me/theorems/b8bb48f4-fdce-4338-9b3d-c2697a66957e

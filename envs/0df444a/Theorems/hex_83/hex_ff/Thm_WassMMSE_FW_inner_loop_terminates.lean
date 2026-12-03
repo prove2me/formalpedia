@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ff.Thm_WassMMSE_FW_inner_loop_terminates
 -- name    : WassMMSE.FW.inner_loop_terminates
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:19:23.407898+00:00
 -- url     : https://prove2.me/theorems/83ff1887-97ed-4639-8253-b0e27ae7768c

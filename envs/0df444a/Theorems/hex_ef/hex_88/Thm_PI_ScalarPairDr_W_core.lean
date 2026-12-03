@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_88.Thm_PI_ScalarPairDr_W_core
 -- name    : PI.ScalarPairDr.W.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T07:47:04.30606+00:00
 -- url     : https://prove2.me/theorems/ef88c810-cd95-43d0-9c54-360f6727f4f9

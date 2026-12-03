@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e7.Thm_Formalism_FourierDecayAlt_P_Qx6_good_Top
 -- name    : Formalism.FourierDecayAlt.P.Qx6.good_Top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:59:47.387822+00:00
 -- url     : https://prove2.me/theorems/dce7dbe7-21ee-59dc-8b1e-cfa1360552bd

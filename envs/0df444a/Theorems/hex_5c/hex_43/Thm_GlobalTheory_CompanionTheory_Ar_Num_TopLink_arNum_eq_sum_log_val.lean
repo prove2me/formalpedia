@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_43.Thm_GlobalTheory_CompanionTheory_Ar_Num_TopLink_arNum_eq_sum_log_val
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.TopLink.arNum_eq_sum_log_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T10:43:11.633297+00:00
 -- url     : https://prove2.me/theorems/5c43adf3-0679-536d-888d-cd33504a1f08

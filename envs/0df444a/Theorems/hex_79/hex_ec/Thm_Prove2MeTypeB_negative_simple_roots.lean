@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ec.Thm_Prove2MeTypeB_negative_simple_roots
 -- name    : Prove2MeTypeB.negative_simple_roots
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-01T21:27:12.600462+00:00
 -- url     : https://prove2.me/theorems/79ec1d45-5ad3-5c7a-a669-dea7bcc273cf

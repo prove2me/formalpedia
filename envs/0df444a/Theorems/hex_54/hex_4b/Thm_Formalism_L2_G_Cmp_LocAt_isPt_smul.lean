@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_4b.Thm_Formalism_L2_G_Cmp_LocAt_isPt_smul
 -- name    : Formalism.L2.G.Cmp.LocAt.isPt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:25:22.006655+00:00
 -- url     : https://prove2.me/theorems/544be7ac-0893-52a3-be00-dded5775fc73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e8.Thm_Formalism_L2_SG_Pf_UnitPairSolutions_inP_alg_iff
 -- name    : Formalism.L2.SG.Pf.UnitPairSolutions.inP_alg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:21:48.567396+00:00
 -- url     : https://prove2.me/theorems/cae83620-120c-4c8c-a2b0-9757d57252a9

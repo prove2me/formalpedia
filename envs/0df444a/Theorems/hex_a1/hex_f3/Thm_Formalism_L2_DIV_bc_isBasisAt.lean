@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f3.Thm_Formalism_L2_DIV_bc_isBasisAt
 -- name    : Formalism.L2.DIV.bc_isBasisAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T08:00:30.478641+00:00
 -- url     : https://prove2.me/theorems/a1f301e4-9932-4b63-a6ed-b8116ad3613e

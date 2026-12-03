@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_17.Thm_Formalism_L2_SG_Pf_fibreCountingData_div_mul_mem_SP_of_sub
 -- name    : Formalism.L2.SG.Pf.fibreCountingData.div_mul_mem_SP_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T12:02:10.655843+00:00
 -- url     : https://prove2.me/theorems/a5171748-3e11-44a9-9472-e8e05b7164a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_95.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_KU_kap_lact_cpt
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.KU.kap_lact_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:06:33.330835+00:00
 -- url     : https://prove2.me/theorems/b795f095-df13-5803-84ba-b5b10645854a

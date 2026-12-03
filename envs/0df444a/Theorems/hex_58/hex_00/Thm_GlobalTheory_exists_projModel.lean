@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_00.Thm_GlobalTheory_exists_projModel
 -- name    : GlobalTheory.exists_projModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T13:32:37.803215+00:00
 -- url     : https://prove2.me/theorems/5800bd0a-ee70-4c65-bd16-f63d637fc03a

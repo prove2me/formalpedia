@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b3.Thm_PositivityTheory_Xgn_ModelPushforward_special_mp
 -- name    : PositivityTheory.Xgn.ModelPushforward.special_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T11:36:46.336642+00:00
 -- url     : https://prove2.me/theorems/f4b36b9e-f968-5474-9262-cbe451988eed

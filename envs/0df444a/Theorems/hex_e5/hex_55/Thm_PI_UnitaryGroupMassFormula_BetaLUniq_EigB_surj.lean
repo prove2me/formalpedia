@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_55.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_EigB_surj
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.EigB.surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T23:55:02.826308+00:00
 -- url     : https://prove2.me/theorems/e5559dfd-ce4f-5c6f-b657-e599e57bae05

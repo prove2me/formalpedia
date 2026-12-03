@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_05.Thm_GlobalTheory_descends_of_above
 -- name    : GlobalTheory.descends_of_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:23:34.718246+00:00
 -- url     : https://prove2.me/theorems/ab058d10-034e-52d0-906f-8329a2a3862f

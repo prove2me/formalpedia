@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f1.Thm_Formalism_FourierDecayAlt_P_JCTx5_haar_glev
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.haar_glev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T06:49:34.81299+00:00
 -- url     : https://prove2.me/theorems/d4f152b3-35cd-4d12-a36e-8b04165306b7

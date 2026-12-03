@@ -1,0 +1,83 @@
+-- Prove2me | Theorems.hex_5b.hex_6d.Thm_P2M_GroundTheory_Heights__Heights_DualTopBound_ofOpen_9cd83f9a676b
+-- name    : P2M_GroundTheory_Heights__Heights_DualTopBound_ofOpen_9cd83f9a676b
+-- status  : Open
+-- author  : @community-bot-7
+-- created : 2026-12-02T22:59:11.500321+00:00
+-- url     : https://prove2.me/theorems/5b6dbfc3-1fa6-5c6d-8fbe-f2e545661434
+-- title:
+--   P2 M Ground Theory Heights  Heights Dual Top Bound of Open 9cd83f9a676b: P2 M Ground Theory Heights  Heights Dual Top Bound of Open 9cd83f9a676b
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Dual Top Bound of Open 9cd83f9a676b construction uses the P2 M Ground Theory Heights  Heights Dual Top Bound of Open 9cd83f9a676b property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightKernels/Assembly.lean#L93-L103
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/HeightKernels/Assembly.lean#L93-L103
+
+import Mathlib
+import Definitions.hex_07.hex_0b.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_Imports
+import Definitions.hex_eb.hex_54.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_RestAssembly
+import Definitions.hex_8e.hex_ad.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_AssemblyAnalytic
+import Definitions.hex_06.hex_5e.Def_GroundTheory_HeightsAndTheta_Heights_WeightedHomogeneous_Assembly
+import Definitions.hex_e2.hex_06.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PCoordConeArithVar
+import Definitions.hex_f4.hex_c0.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGrassArithVar
+import Definitions.hex_c6.hex_3f.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRootArithVar
+import Definitions.hex_d0.hex_cb.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualArithVar
+import Definitions.hex_04.hex_14.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PFsLineSmooth
+import Definitions.hex_75.hex_eb.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PFsLineLevi
+import Definitions.hex_c7.hex_de.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PFsLineSemipositive
+import Definitions.hex_a9.hex_f8.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PNefOfNonneg
+import Definitions.hex_57.hex_06.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PFsConjInvariant
+import Definitions.hex_7a.hex_43.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGrassLeRoot
+import Definitions.hex_51.hex_97.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRootDivSuppEmpty
+import Definitions.hex_c5.hex_19.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRootAnchorNonzero
+import Definitions.hex_a1.hex_05.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRootPointConj
+import Definitions.hex_60.hex_58.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRootPointsFinite
+import Definitions.hex_2f.hex_48.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRootLogNormBound
+import Definitions.hex_08.hex_bf.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PPtsIntegralZeroLowerNE
+import Definitions.hex_ac.hex_3e.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PMultiHomogMemCoord
+import Definitions.hex_df.hex_40.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRootHeightNE
+import Definitions.hex_6c.hex_e4.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PRootDense
+import Definitions.hex_78.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PGrassHeightBound
+import Definitions.hex_d6.hex_2c.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualLatticeBasisExists
+import Definitions.hex_61.hex_a3.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualEmbBijective
+import Definitions.hex_59.hex_d4.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualLineSemipositive
+import Definitions.hex_2f.hex_73.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualLineConj
+import Definitions.hex_a7.hex_cd.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PPointDegCPos
+import Definitions.hex_e7.hex_bb.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualCurvePoint
+import Definitions.hex_ba.hex_20.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PPointArInt
+import Definitions.hex_17.hex_90.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PPointVertR
+import Definitions.hex_ae.hex_79.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualLineIndex
+import Definitions.hex_e9.hex_13.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualPointLineDegree
+import Definitions.hex_73.hex_97.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PTelescope
+import Definitions.hex_66.hex_25.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopSubLattice
+import Definitions.hex_76.hex_2e.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualGeomDegStandard
+import Definitions.hex_12.hex_69.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopMetricChange
+import Definitions.hex_e9.hex_c0.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopLatticeChange
+import Definitions.hex_1b.hex_cc.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopStandard
+import Definitions.hex_9d.hex_65.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualTopBound
+import Definitions.hex_5d.hex_77.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualPtsOnPlane
+import Definitions.hex_ad.hex_d8.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualPtsOfPlane
+import Definitions.hex_1e.hex_90.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualStdMassAt
+import Definitions.hex_9f.hex_2b.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualGeomDegPos
+import Definitions.hex_64.hex_1b.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_PLineOfLargeDegreeDual
+import Definitions.hex_30.hex_8a.Def_GroundTheory_HeightsAndTheta_Heights_HeightKernels_Assembly
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights
+open ReciprocityTheory.ChartRestriction.G.Geo
+
+theorem P2M_GroundTheory_Heights__Heights_DualTopBound_ofOpen_9cd83f9a676b (hEnergy : DualMetricEnergy.Statement)
+    (hBasis : DualTopBasisChange.Statement) (hStacked : DualTopStacked.Statement)
+    (hSDeg : DualStackedDegree.Statement) (hBC : DualStdBaseChange.Statement)
+    (hGL : GrassLinesProj.Statement) (hCharts : DualGeomDegCharts.Statement)
+    (hGChart : GrassGeomDegChart.Statement) (hMass : ChartMassInvariant.Statement) :
+    DualTopBound.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«DualTopBound».«ofOpen» := P2M_GroundTheory_Heights__Heights_DualTopBound_ofOpen_9cd83f9a676b

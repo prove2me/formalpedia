@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_bc.Thm_GroundTheory_LocalField_norm_quasiChar_apply
 -- name    : GroundTheory.LocalField.norm_quasiChar_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T09:42:44.224675+00:00
 -- url     : https://prove2.me/theorems/f5bc7ef2-a767-5573-8009-1d307ff115e2

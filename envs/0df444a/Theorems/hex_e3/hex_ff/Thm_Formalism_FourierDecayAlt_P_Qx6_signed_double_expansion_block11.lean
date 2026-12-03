@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ff.Thm_Formalism_FourierDecayAlt_P_Qx6_signed_double_expansion_block11
 -- name    : Formalism.FourierDecayAlt.P.Qx6.signed_double_expansion_block11
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T05:37:55.966073+00:00
 -- url     : https://prove2.me/theorems/e3ff35fe-fc98-4a3d-a4da-63c677934db9

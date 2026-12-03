@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6e.Thm_DesignTest_swap_test_expectation
 -- name    : DesignTest.swap_test_expectation
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-11T04:12:37.585195+00:00
 -- url     : https://prove2.me/theorems/1e6e18c2-affa-4d90-be68-fc333f2d4f6b

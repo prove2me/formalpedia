@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3e.Thm_GlobalTheory_SymFirstOrder_lbIso_of_symmetric
 -- name    : GlobalTheory.SymFirstOrder.lbIso_of_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:59:50.576607+00:00
 -- url     : https://prove2.me/theorems/8f3eeb67-1978-53ef-9935-271d07c54cd9

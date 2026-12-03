@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_46.Thm_GlobalTheory_CuspRep_CG_hasCentChar_ofChar
 -- name    : GlobalTheory.CuspRep.CG.hasCentChar_ofChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:38:54.658051+00:00
 -- url     : https://prove2.me/theorems/fb4604ff-816c-5190-91fb-40d5bc205202

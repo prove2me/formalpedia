@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b3.Thm_Formalism_IndefR_SchurOrthogonalityAlt_good_of_mem
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.good_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:06:54.418533+00:00
 -- url     : https://prove2.me/theorems/bab3224d-ca92-5220-a45f-28fae97457a7

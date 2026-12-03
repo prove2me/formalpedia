@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_80.Thm_GlobalTheory_ThetaVeryAmple_veryAmpleAt_of_isClosedImmersion
 -- name    : GlobalTheory.ThetaVeryAmple.veryAmpleAt_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:56:39.14808+00:00
 -- url     : https://prove2.me/theorems/e3808834-4e41-49e7-aa4b-32f460d288f9

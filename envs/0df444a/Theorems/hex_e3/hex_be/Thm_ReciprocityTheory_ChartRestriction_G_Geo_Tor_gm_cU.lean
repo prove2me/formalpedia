@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_be.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_gm_cU
 -- name    : ReciprocityTheory.ChartRestriction.G.Geo.Tor.gm_cU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T03:44:46.965287+00:00
 -- url     : https://prove2.me/theorems/e3be8f49-0ccb-457f-bcd5-b7d346689e5c

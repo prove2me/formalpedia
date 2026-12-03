@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b6.Thm_GlobalTheory_T_admissibleCocycles_neg_char_pow_mem_cob
 -- name    : GlobalTheory.T.admissibleCocycles_neg_char_pow_mem_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T02:16:48.145217+00:00
 -- url     : https://prove2.me/theorems/0eb6ade4-26af-5802-aaf5-3d3a0b1d097b

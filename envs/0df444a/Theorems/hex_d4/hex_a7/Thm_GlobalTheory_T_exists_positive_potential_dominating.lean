@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a7.Thm_GlobalTheory_T_exists_positive_potential_dominating
 -- name    : GlobalTheory.T.exists_positive_potential_dominating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T16:26:01.08775+00:00
 -- url     : https://prove2.me/theorems/d4a7cceb-f96c-5905-b036-8f57f434f03d

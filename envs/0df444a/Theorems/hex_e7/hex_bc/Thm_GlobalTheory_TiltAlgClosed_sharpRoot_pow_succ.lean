@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bc.Thm_GlobalTheory_TiltAlgClosed_sharpRoot_pow_succ
 -- name    : GlobalTheory.TiltAlgClosed.sharpRoot_pow_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:28:38.859824+00:00
 -- url     : https://prove2.me/theorems/e7bceb58-344e-4c98-ba73-b0cdbb88ce20

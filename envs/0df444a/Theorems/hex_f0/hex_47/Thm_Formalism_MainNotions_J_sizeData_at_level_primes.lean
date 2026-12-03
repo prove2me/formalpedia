@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_47.Thm_Formalism_MainNotions_J_sizeData_at_level_primes
 -- name    : Formalism.MainNotions.J.sizeData_at_level_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T12:48:34.316237+00:00
 -- url     : https://prove2.me/theorems/f0470a9e-e2c5-5523-9a28-1ccab75d166d

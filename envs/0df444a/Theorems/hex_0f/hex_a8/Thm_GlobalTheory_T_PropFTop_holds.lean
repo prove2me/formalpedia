@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a8.Thm_GlobalTheory_T_PropFTop_holds
 -- name    : GlobalTheory.T.PropFTop_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:23:46.780152+00:00
 -- url     : https://prove2.me/theorems/0fa8074f-ec67-5271-99db-fa150f0a0881

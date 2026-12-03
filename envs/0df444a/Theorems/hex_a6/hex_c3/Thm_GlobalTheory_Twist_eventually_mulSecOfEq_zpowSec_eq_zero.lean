@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c3.Thm_GlobalTheory_Twist_eventually_mulSecOfEq_zpowSec_eq_zero
 -- name    : GlobalTheory.Twist.eventually_mulSecOfEq_zpowSec_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T19:44:38.98021+00:00
 -- url     : https://prove2.me/theorems/a6c3d9a4-6b01-52f8-ae1e-824b36ea9f5b

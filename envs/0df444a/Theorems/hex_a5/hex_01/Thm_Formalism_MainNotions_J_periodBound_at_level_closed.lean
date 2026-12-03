@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_01.Thm_Formalism_MainNotions_J_periodBound_at_level_closed
 -- name    : Formalism.MainNotions.J.periodBound_at_level_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:00:50.901243+00:00
 -- url     : https://prove2.me/theorems/a5017bdc-4c62-55a6-abe3-65d8a8ecda0f

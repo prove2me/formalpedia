@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_17.Thm_GlobalTheory_cubeComplex_polyGrading_finite_exact
 -- name    : GlobalTheory.cubeComplex_polyGrading_finite_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T00:05:39.74562+00:00
 -- url     : https://prove2.me/theorems/c21794bd-6229-4bfc-8829-a8ddd0f4e89d

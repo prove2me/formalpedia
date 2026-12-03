@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_69.Thm_Formalism_FourierDecayAlt_P_NFx4_SX_blk_mixed2
 -- name    : Formalism.FourierDecayAlt.P.NFx4.SX.blk_mixed2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:48:07.006058+00:00
 -- url     : https://prove2.me/theorems/4e69190b-289d-5c19-aa69-413676c5a81a

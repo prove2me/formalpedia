@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_44.Thm_GlobalTheory_T_tendsto_swd_pushZ_atTop_zero
 -- name    : GlobalTheory.T.tendsto_swd_pushZ_atTop_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T02:55:46.203645+00:00
 -- url     : https://prove2.me/theorems/0a44e3c5-5ff9-557b-b8de-d5f61e049bfb

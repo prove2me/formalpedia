@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d3.Thm_Formalism_L2_FormalSeriesBounds_cartesian_self_conj_of_germs
 -- name    : Formalism.L2.FormalSeriesBounds.cartesian_self_conj_of_germs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:14:50.3639+00:00
 -- url     : https://prove2.me/theorems/ead371f7-0dba-5481-a3dc-dbe94362ef66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_dd.Thm_Formalism_L2_Herm_JoinTied_piG_lev
 -- name    : Formalism.L2.Herm.JoinTied.piG_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:22:42.893114+00:00
 -- url     : https://prove2.me/theorems/11dd258b-f55f-5140-be51-14d2506bfb76

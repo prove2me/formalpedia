@@ -9354,18 +9354,18 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_cycEval_map_87059aec3247", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_cycEval_map_87059aec3247", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_cycEval_map_87059aec3247", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_SwapLoc", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_divCycle_map_apply_aba993e8abcb", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_divCycle_map_apply_aba993e8abcb", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_divCycle_map_apply_aba993e8abcb", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_SwapLoc", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_divCycle_map_apply_aba993e8abcb", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_divCycle_map_apply_aba993e8abcb", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_divCycle_map_apply_aba993e8abcb", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_SwapLoc", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_idealEquiv_apply_240b37bfc4da", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_idealEquiv_apply_240b37bfc4da", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_idealEquiv_apply_240b37bfc4da", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_SwapLoc", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isChart_map_a98f636a4476", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isChart_map_a98f636a4476", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isChart_map_a98f636a4476", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_SwapLoc", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isFieldIntersection_pull_bcce6c8749d7", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isFieldIntersection_pull_bcce6c8749d7", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isFieldIntersection_pull_bcce6c8749d7", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_SwapLoc", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isFieldIntersection_pull_bcce6c8749d7", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isFieldIntersection_pull_bcce6c8749d7", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isFieldIntersection_pull_bcce6c8749d7", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_SwapLoc", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isMultiHomogIdeal_map_c8689bb35698", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isMultiHomogIdeal_map_c8689bb35698", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_isMultiHomogIdeal_map_c8689bb35698", "child": "P2M_GroundTheory_Heights__Heights_FieldNumbers_isMultiHomogIdeal_map_e1ed5f7bf88c", "via": ["statement"]}
@@ -9438,9 +9438,9 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ptDeg_map_8a1763d69c18", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ptDeg_map_8a1763d69c18", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ptDeg_map_8a1763d69c18", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_SwapLoc", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ratDiv_map_64803beba3bf", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ratDiv_map_64803beba3bf", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ratDiv_map_64803beba3bf", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_SwapLoc", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ratDiv_map_64803beba3bf", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ratDiv_map_64803beba3bf", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ratDiv_map_64803beba3bf", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_SwapLoc", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ren_X_11215966aa96", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_ExistsUnique", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ren_X_11215966aa96", "child": "GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PExistsUniqueRelabel", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ren_X_11215966aa96", "child": "P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_ren_apply_8f65176f1b12", "via": ["solution"]}
@@ -13367,8 +13367,8 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_cinv_mul_cx_d1cdfb4307c6", "child": "GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PChartDomain", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_cinv_mul_cx_d1cdfb4307c6", "child": "GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSpecChartIso", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_cinv_mul_cx_d1cdfb4307c6", "child": "GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSpecMax", "via": ["solution", "statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_contraction_and_flat_ed648f71ee55", "child": "GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSpecChartBack", "via": ["statement"]}
-{"parent": "P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_contraction_and_flat_ed648f71ee55", "child": "GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSpecChartIso", "via": ["statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_contraction_and_flat_ed648f71ee55", "child": "GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSpecChartBack", "via": ["solution", "statement"]}
+{"parent": "P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_contraction_and_flat_ed648f71ee55", "child": "GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSpecChartIso", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_disjoint_powers_8cdf492256f5", "child": "GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PChartDomain", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_disjoint_powers_8cdf492256f5", "child": "GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSpecChartIso", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_disjoint_powers_8cdf492256f5", "child": "GroundTheory_HeightsAndTheta_Heights_VerticalDivisors_PSpecMax", "via": ["solution", "statement"]}
@@ -23756,8 +23756,8 @@
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_UnitaryGroupOfForm_inner_map_map__a3d9c3698dd1", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_RigidityTheorems_IrredA", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_gram_mat__78f14edbfb72", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InvSqrtTwoMulSelf", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_gram_mat__78f14edbfb72", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MatExtBvec", "via": ["solution", "statement"]}
-{"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_herm_linF__555b137a7515", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InnerBound", "via": ["statement"]}
-{"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_herm_linF__555b137a7515", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MpUnitary", "via": ["statement"]}
+{"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_herm_linF__555b137a7515", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InnerBound", "via": ["solution", "statement"]}
+{"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_herm_linF__555b137a7515", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MpUnitary", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_hpk_apply__1773ba6bb307", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.BL.hpk_apply", "via": ["solution"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_hpk_apply__1773ba6bb307", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_InductiveHeisenbergInputs", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_hpk_apply__1773ba6bb307", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MatExtBvec", "via": ["solution", "statement"]}
@@ -25001,8 +25001,8 @@
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_jet__df00fb8a6479", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_ExpNEllMem", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_jet__df00fb8a6479", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_IteratedFDerivTailZero", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_jet__df00fb8a6479", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaIPZeroRight", "via": ["solution", "statement"]}
-{"parent": "P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_theta__d77fbce164e2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_HfEqInner", "via": ["statement"]}
-{"parent": "P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_theta__d77fbce164e2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaUContinuous", "via": ["statement"]}
+{"parent": "P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_theta__d77fbce164e2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_HfEqInner", "via": ["solution", "statement"]}
+{"parent": "P2M_ReciprocityTheory_ChartRestriction_G_I2_FPw_gaussianInner_theta__d77fbce164e2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_FourierProjections_PaUContinuous", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_G_I2_Hf_actE__3dabe342590f", "child": "ReciprocityTheory.ChartRestriction.G.I2.actE_apply", "via": ["solution"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_G_I2_Hf_actE__3dabe342590f", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_ActEMemSpanOmega", "via": ["solution", "statement"]}
 {"parent": "P2M_ReciprocityTheory_ChartRestriction_G_I2_Hf_actE__3dabe342590f", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_SquareIntegrability_SplitA", "via": ["solution", "statement"]}
@@ -27618,8 +27618,8 @@
 {"parent": "P7ThreeColor.Lemma11.claim_12", "child": "P7ThreeColor_Lemma11_Setting", "via": ["statement"]}
 {"parent": "P7ThreeColor.Lemma11.claim_12", "child": "StrongPerfectGraph_Main_IsInducedPath", "via": ["statement"]}
 {"parent": "P7ThreeColor.Lemma11.claim_13", "child": "P7ThreeColor_Lemma11_Setting", "via": ["statement"]}
-{"parent": "P7ThreeColor.Lemma11.display_1", "child": "P7ThreeColor_Lemma11_Seed", "via": ["statement"]}
-{"parent": "P7ThreeColor.Lemma11.display_1", "child": "StrongPerfectGraph_Main_IsInducedPath", "via": ["statement"]}
+{"parent": "P7ThreeColor.Lemma11.display_1", "child": "P7ThreeColor_Lemma11_Seed", "via": ["solution", "statement"]}
+{"parent": "P7ThreeColor.Lemma11.display_1", "child": "StrongPerfectGraph_Main_IsInducedPath", "via": ["solution", "statement"]}
 {"parent": "P7ThreeColor.Lemma11.list_of_seed_nbr", "child": "P7ThreeColor_Lemma11_Setting", "via": ["solution", "statement"]}
 {"parent": "P7ThreeColor.Seed.connected_p3free_complete", "child": "P7ThreeColor_Seed_Basic", "via": ["solution", "statement"]}
 {"parent": "P7ThreeColor.Seed.corollary_5", "child": "P7ThreeColor_Seed_Basic", "via": ["solution", "statement"]}
@@ -39669,9 +39669,9 @@
 {"parent": "PI.GGConvScalarW.IsUTm.inv_val", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_SuperdiagSgnConj", "via": ["solution", "statement"]}
 {"parent": "PI.GGConvScalarW.IsUTm.mul", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GGMirabolic", "via": ["solution", "statement"]}
 {"parent": "PI.GGConvScalarW.IsUTm.mul", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_SuperdiagSgnConj", "via": ["solution", "statement"]}
-{"parent": "PI.GGConvScalarW.averaging_operator_idempotent", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_AveragingOperatorIdempotent", "via": ["statement"]}
-{"parent": "PI.GGConvScalarW.averaging_operator_idempotent", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_CardUNeZero", "via": ["statement"]}
-{"parent": "PI.GGConvScalarW.averaging_operator_idempotent", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_SuperdiagSgnConj", "via": ["statement"]}
+{"parent": "PI.GGConvScalarW.averaging_operator_idempotent", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_AveragingOperatorIdempotent", "via": ["solution", "statement"]}
+{"parent": "PI.GGConvScalarW.averaging_operator_idempotent", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_CardUNeZero", "via": ["solution", "statement"]}
+{"parent": "PI.GGConvScalarW.averaging_operator_idempotent", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_SuperdiagSgnConj", "via": ["solution", "statement"]}
 {"parent": "PI.GGConvScalarW.cardU_ne_zero", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GGMirabolic", "via": ["solution", "statement"]}
 {"parent": "PI.GGConvScalarW.cardU_ne_zero", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_CardUNeZero", "via": ["solution", "statement"]}
 {"parent": "PI.GGConvScalarW.convScalarOfLit_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_CardUNeZero", "via": ["solution", "statement"]}
@@ -39688,10 +39688,10 @@
 {"parent": "PI.GGConvScalarW.idempotent_trace_formula", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_AveragingOperatorIdempotent", "via": ["solution", "statement"]}
 {"parent": "PI.GGConvScalarW.idempotent_trace_formula", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_CardUNeZero", "via": ["solution", "statement"]}
 {"parent": "PI.GGConvScalarW.idempotent_trace_formula", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_SuperdiagSgnConj", "via": ["solution", "statement"]}
-{"parent": "PI.GGConvScalarW.intertwiner_rank_le_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_AveragingOperatorIdempotent", "via": ["statement"]}
-{"parent": "PI.GGConvScalarW.intertwiner_rank_le_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_CardUNeZero", "via": ["statement"]}
-{"parent": "PI.GGConvScalarW.intertwiner_rank_le_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_IntertwinerRankLeOne", "via": ["statement"]}
-{"parent": "PI.GGConvScalarW.intertwiner_rank_le_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_SuperdiagSgnConj", "via": ["statement"]}
+{"parent": "PI.GGConvScalarW.intertwiner_rank_le_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_AveragingOperatorIdempotent", "via": ["solution", "statement"]}
+{"parent": "PI.GGConvScalarW.intertwiner_rank_le_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_CardUNeZero", "via": ["solution", "statement"]}
+{"parent": "PI.GGConvScalarW.intertwiner_rank_le_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_IntertwinerRankLeOne", "via": ["solution", "statement"]}
+{"parent": "PI.GGConvScalarW.intertwiner_rank_le_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_SuperdiagSgnConj", "via": ["solution", "statement"]}
 {"parent": "PI.GGConvScalarW.isUTm_sgn_conj", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GGMirabolic", "via": ["solution", "statement"]}
 {"parent": "PI.GGConvScalarW.isUTm_sgn_conj", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_SuperdiagSgnConj", "via": ["solution", "statement"]}
 {"parent": "PI.GGConvScalarW.isUTm_sgn_conj", "child": "PI.GGConvScalarW.sgn_conj_apply", "via": ["solution"]}
@@ -44512,10 +44512,10 @@
 {"parent": "PI.LevelKSplit.W.NCH.H_hf", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_NCDefs", "via": ["solution", "statement"]}
 {"parent": "PI.LevelKSplit.W.NCH.H_hf", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_ToMatrixLin", "via": ["solution", "statement"]}
 {"parent": "PI.LevelKSplit.W.NCH.H_hf", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_UnipotentRadicalActionFormula", "via": ["solution", "statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.H_isWp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergCocycleMemCentre", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.H_isWp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_NCDefs", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.H_isWp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_ToMatrixLin", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.H_isWp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_UnipotentRadicalActionFormula", "via": ["statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.H_isWp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergCocycleMemCentre", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.H_isWp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_NCDefs", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.H_isWp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_ToMatrixLin", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.H_isWp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_UnipotentRadicalActionFormula", "via": ["solution", "statement"]}
 {"parent": "PI.LevelKSplit.W.NCH.H_xp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergCocycleMemCentre", "via": ["solution", "statement"]}
 {"parent": "PI.LevelKSplit.W.NCH.H_xp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_NCDefs", "via": ["solution", "statement"]}
 {"parent": "PI.LevelKSplit.W.NCH.H_xp", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_ToMatrixLin", "via": ["solution", "statement"]}
@@ -44633,15 +44633,15 @@
 {"parent": "PI.LevelKSplit.W.NCH.h_uv_uv", "child": "P2M_PI_LevelKSplit_W_NCH_h_W_e__02b956afd230", "via": ["solution"]}
 {"parent": "PI.LevelKSplit.W.NCH.h_uv_uv", "child": "PI.VolSemiDirect.W.PG.Dat.h_add_left", "via": ["solution"]}
 {"parent": "PI.LevelKSplit.W.NCH.h_uv_uv", "child": "PI.VolSemiDirect.W.PG.Dat.h_smul_left", "via": ["solution"]}
-{"parent": "PI.LevelKSplit.W.NCH.heisenberg_cocycle_mem_centre", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergCocycleMemCentre", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.heisenberg_cocycle_mem_centre", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_NCDefs", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.heisenberg_cocycle_mem_centre", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_ToMatrixLin", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.heisenberg_cocycle_mem_centre", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_UnipotentRadicalActionFormula", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicLocalCompactness_T2SpaceTensorProductFiniteExtension", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergCocycleMemCentre", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergParabolicAll", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_NCHeisC", "via": ["statement"]}
-{"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_NCIface", "via": ["statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.heisenberg_cocycle_mem_centre", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergCocycleMemCentre", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.heisenberg_cocycle_mem_centre", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_NCDefs", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.heisenberg_cocycle_mem_centre", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_ToMatrixLin", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.heisenberg_cocycle_mem_centre", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_UnipotentRadicalActionFormula", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicLocalCompactness_T2SpaceTensorProductFiniteExtension", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergCocycleMemCentre", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergParabolicAll", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_NCHeisC", "via": ["solution", "statement"]}
+{"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_NCIface", "via": ["solution", "statement"]}
 {"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic_all", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicLocalCompactness_T2SpaceTensorProductFiniteExtension", "via": ["statement"]}
 {"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic_all", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergCocycleMemCentre", "via": ["statement"]}
 {"parent": "PI.LevelKSplit.W.NCH.heisenberg_parabolic_all", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LevelSplitting_HeisenbergParabolicAll", "via": ["statement"]}
@@ -46425,10 +46425,10 @@
 {"parent": "PI.MultFromLatWork.kset_unitary", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution"]}
 {"parent": "PI.MultFromLatWork.kset_unitary", "child": "Formalism_PeriodIntegrals_LatCountG", "via": ["solution", "statement"]}
 {"parent": "PI.MultFromLatWork.kset_unitary", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeMultiplicity_EncardLeOfFinset", "via": ["solution", "statement"]}
-{"parent": "PI.MultFromLatWork.multBound_of", "child": "Formalism_PeriodIntegrals_LatCountG", "via": ["statement"]}
-{"parent": "PI.MultFromLatWork.multBound_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeMultiplicity_EncardLeOfFinset", "via": ["statement"]}
-{"parent": "PI.MultFromLatWork.multFromLat_main", "child": "Formalism_PeriodIntegrals_LatCountG", "via": ["statement"]}
-{"parent": "PI.MultFromLatWork.multFromLat_main", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeMultiplicity_EncardLeOfFinset", "via": ["statement"]}
+{"parent": "PI.MultFromLatWork.multBound_of", "child": "Formalism_PeriodIntegrals_LatCountG", "via": ["solution", "statement"]}
+{"parent": "PI.MultFromLatWork.multBound_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeMultiplicity_EncardLeOfFinset", "via": ["solution", "statement"]}
+{"parent": "PI.MultFromLatWork.multFromLat_main", "child": "Formalism_PeriodIntegrals_LatCountG", "via": ["solution", "statement"]}
+{"parent": "PI.MultFromLatWork.multFromLat_main", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeMultiplicity_EncardLeOfFinset", "via": ["solution", "statement"]}
 {"parent": "PI.MultFromLatWork.symD_inv", "child": "Formalism_PeriodIntegrals_LatCountG", "via": ["solution", "statement"]}
 {"parent": "PI.MultFromLatWork.symD_inv", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeMultiplicity_EncardLeOfFinset", "via": ["solution", "statement"]}
 {"parent": "PI.MultFromLatWork.symD_set_inv", "child": "Formalism_PeriodIntegrals_LatCountG", "via": ["solution", "statement"]}
@@ -49497,15 +49497,15 @@
 {"parent": "PI.PoincareSeriesFinite.UnitaryGroupMassFormula.quotientLIntegral_le_multiplicityLIntegral", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_MultiplicityMeasurability_MeasurableMult", "via": ["solution", "statement"]}
 {"parent": "PI.PoincareSeriesFinite.UnitaryGroupMassFormula.quotientLIntegral_le_multiplicityLIntegral", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_QuotientIntegralBound_QuotientLIntegralLeMultiplicityLIntegral", "via": ["solution", "statement"]}
 {"parent": "PI.PoincareSeriesFinite.UnitaryGroupMassFormula.quotientLIntegral_le_multiplicityLIntegral", "child": "PI.FoldMult.UnitaryGroupMassFormula.one_le_mult", "via": ["solution"]}
-{"parent": "PI.PoincareSeriesInner.W.complex_double_coset", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FoldDCUnfold", "via": ["statement"]}
-{"parent": "PI.PoincareSeriesInner.W.complex_double_coset", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_ComplexDoubleCoset", "via": ["statement"]}
-{"parent": "PI.PoincareSeriesInner.W.complex_double_coset", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_CplxDC", "via": ["statement"]}
-{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FoldDCUnfold", "via": ["statement"]}
-{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FoldMult", "via": ["statement"]}
-{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FoldUnfold", "via": ["statement"]}
-{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_CplxDC", "via": ["statement"]}
-{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_FoldL2ComplexOf", "via": ["statement"]}
-{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FoldingUnfolding_TranslationIndependent", "via": ["statement"]}
+{"parent": "PI.PoincareSeriesInner.W.complex_double_coset", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FoldDCUnfold", "via": ["solution", "statement"]}
+{"parent": "PI.PoincareSeriesInner.W.complex_double_coset", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_ComplexDoubleCoset", "via": ["solution", "statement"]}
+{"parent": "PI.PoincareSeriesInner.W.complex_double_coset", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_CplxDC", "via": ["solution", "statement"]}
+{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FoldDCUnfold", "via": ["solution", "statement"]}
+{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FoldMult", "via": ["solution", "statement"]}
+{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FoldUnfold", "via": ["solution", "statement"]}
+{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_CplxDC", "via": ["solution", "statement"]}
+{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_FoldL2ComplexOf", "via": ["solution", "statement"]}
+{"parent": "PI.PoincareSeriesInner.W.fold_L2_complex_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FoldingUnfolding_TranslationIndependent", "via": ["solution", "statement"]}
 {"parent": "PI.PoincareSeriesInner.W.measurable_part", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FoldDCUnfold", "via": ["solution", "statement"]}
 {"parent": "PI.PoincareSeriesInner.W.measurable_part", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_ComplexDoubleCoset", "via": ["solution", "statement"]}
 {"parent": "PI.PoincareSeriesInner.W.measurable_part", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ComplexDoubleCosets_CplxDC", "via": ["solution", "statement"]}
@@ -49938,13 +49938,13 @@
 {"parent": "PI.PolynomialProperness.TauN.T_ne", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TwoByOneBlock", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.TauN.T_ne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_HermitianXiOrthogonal", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.TauN.T_ne", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_TauDefs", "via": ["solution", "statement"]}
-{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_GNonneg", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_UnitaryWeylNormalHolds", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationInvarianceEverySetting", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormFlagVector", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TwoByOneBlock", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_HermitianXiOrthogonal", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_TauDefs", "via": ["statement"]}
+{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_GNonneg", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_UnitaryWeylNormalHolds", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationInvarianceEverySetting", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormFlagVector", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TwoByOneBlock", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_HermitianXiOrthogonal", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.herm_xi_zero", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_TauDefs", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.TauN.hermitian_xi_orthogonal", "child": "Formalism.FourierDecayAlt.P.B2x3.Hpk_eq", "via": ["solution"]}
 {"parent": "PI.PolynomialProperness.TauN.hermitian_xi_orthogonal", "child": "Formalism.QuantumDeterminants.GBasic.Hpk_eq", "via": ["solution"]}
 {"parent": "PI.PolynomialProperness.TauN.hermitian_xi_orthogonal", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_GNonneg", "via": ["solution", "statement"]}
@@ -49975,13 +49975,13 @@
 {"parent": "PI.PolynomialProperness.TauN.nEich_mulVec", "child": "PI.PolynomialProperness.TauN.smul_mv", "via": ["solution"]}
 {"parent": "PI.PolynomialProperness.TauN.nEich_mulVec", "child": "PI.PolynomialProperness.TauN.star_H_dot", "via": ["solution"]}
 {"parent": "PI.PolynomialProperness.TauN.nEich_mulVec", "child": "PI.PolynomialProperness.TauN.vmv_mulVec", "via": ["solution"]}
-{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_GNonneg", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_UnitaryWeylNormalHolds", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationInvarianceEverySetting", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormFlagVector", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TwoByOneBlock", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_HermitianXiOrthogonal", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_TauDefs", "via": ["statement"]}
+{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_GNonneg", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_UnitaryWeylNormalHolds", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationInvarianceEverySetting", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormFlagVector", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TwoByOneBlock", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_HermitianXiOrthogonal", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.TauN.neFacts", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_TauDefs", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.TauN.smul_mv", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_GNonneg", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.TauN.smul_mv", "child": "Formalism_FormalDegreeBessel_FormalDegreeRatio_UnitaryWeylNormalHolds", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.TauN.smul_mv", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationInvarianceEverySetting", "via": ["solution", "statement"]}
@@ -50133,24 +50133,24 @@
 {"parent": "PI.PolynomialProperness.nsq_mulVec_le", "child": "PI.PolynomialProperness.nsq_eq_norm", "via": ["solution"]}
 {"parent": "PI.PolynomialProperness.one_mem_UW", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_UnipotentFixesFrameVector", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.one_mem_UW", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_UnitriangularInversePolynomialBound", "via": ["solution", "statement"]}
-{"parent": "PI.PolynomialProperness.polyProper5", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_MXMulVecMid", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper5", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_PolyProper5OfSteps", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper5", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_PolyProperOfMx", "via": ["statement"]}
+{"parent": "PI.PolynomialProperness.polyProper5", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_MXMulVecMid", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper5", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_PolyProper5OfSteps", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper5", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_PolyProperOfMx", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.polyProper5_of_steps", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_MXMulVecMid", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.polyProper5_of_steps", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_PolyProper5OfSteps", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.polyProper5_of_steps", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_PolyProperOfMx", "via": ["solution", "statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormFlagVector", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FrameInd", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_AddLeMulPowOfSqLeOfLeMul", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_CoreInst", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_FvecCastSucc", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_HermitianXiOrthogonal", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_IsoRightInv", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_NsqMulVecLe", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_PolyProperOfMx", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_SecondOrderNormBound", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_UnipotentFixesFrameVector", "via": ["statement"]}
-{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_UnitriangularInverseBoundOf", "via": ["statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormFlagVector", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_FrameInd", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_AddLeMulPowOfSqLeOfLeMul", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_CoreInst", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_FvecCastSucc", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_HermitianXiOrthogonal", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_IsoRightInv", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_NsqMulVecLe", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_PolyProperOfMx", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_SecondOrderNormBound", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_UnipotentFixesFrameVector", "via": ["solution", "statement"]}
+{"parent": "PI.PolynomialProperness.polyProper_of_mx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_UnitriangularInverseBoundOf", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.polyProper_of_steps", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_AddLeMulPowOfSqLeOfLeMul", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.polyProper_of_steps", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_UnitriangularInversePolynomialBound", "via": ["solution", "statement"]}
 {"parent": "PI.PolynomialProperness.polyProper_of_steps", "child": "PI.PolynomialProperness.bound_core", "via": ["solution"]}
@@ -51576,17 +51576,17 @@
 {"parent": "PI.QnHermHaar.glRel_A", "child": "PI.QnHermHaar.Gen.repOn_sub", "via": ["solution"]}
 {"parent": "PI.QnHermHaar.glRel_A", "child": "PI.QnHermHaar.repE", "via": ["solution"]}
 {"parent": "PI.QnHermHaar.glRel_A", "child": "PI.QnHermHaar.repOn_of_eq", "via": ["solution"]}
-{"parent": "PI.QnHermHaar.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepOnOfEq", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepresentsTransferOneOne", "via": ["statement"]}
+{"parent": "PI.QnHermHaar.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepOnOfEq", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepresentsTransferOneOne", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.hermFromSteps_of", "child": "Formalism_HermitianCurvature_StatementQ", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.hermFromSteps_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_Development", "via": ["solution", "statement"]}
-{"parent": "PI.QnHermHaar.hermFromSteps_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_Assemble", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.hermFromSteps_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_ElementaryGeneratorAdjoint", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.hermFromSteps_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_ElementaryGeneratorPreservesTest", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.hermFromSteps_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepresentsTransferOneOne", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.hermFromSteps_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RestrictedGramHermitianInvolution", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.hermitian_algebra_generation", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_GeneralSecondMinorExpansion", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.hermitian_algebra_generation", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_HermitianAlgebraGeneration", "via": ["statement"]}
+{"parent": "PI.QnHermHaar.hermFromSteps_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_Assemble", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.hermFromSteps_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_ElementaryGeneratorAdjoint", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.hermFromSteps_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_ElementaryGeneratorPreservesTest", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.hermFromSteps_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepresentsTransferOneOne", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.hermFromSteps_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RestrictedGramHermitianInvolution", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.hermitian_algebra_generation", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_GeneralSecondMinorExpansion", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.hermitian_algebra_generation", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_HermitianAlgebraGeneration", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.intCastMul", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_Development", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.intCastMul", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_NestedMinorExpansionOneZero", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.leibCov", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_LowerRightNeZeroOfUpperRightZero", "via": ["solution", "statement"]}
@@ -51655,11 +51655,11 @@
 {"parent": "PI.QnHermHaar.qnHermHaar_of", "child": "Formalism_HermitianCurvature_StatementQ", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.qnHermHaar_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_Development", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.qnHermHaar_of", "child": "PI.QnHermHaar.hermFromSteps_of", "via": ["solution"]}
-{"parent": "PI.QnHermHaar.qnHermHaar_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_Assemble", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.qnHermHaar_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_ElementaryGeneratorAdjoint", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.qnHermHaar_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_ElementaryGeneratorPreservesTest", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.qnHermHaar_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepresentsTransferOneOne", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.qnHermHaar_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RestrictedGramHermitianInvolution", "via": ["statement"]}
+{"parent": "PI.QnHermHaar.qnHermHaar_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_Assemble", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.qnHermHaar_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_ElementaryGeneratorAdjoint", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.qnHermHaar_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_ElementaryGeneratorPreservesTest", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.qnHermHaar_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepresentsTransferOneOne", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.qnHermHaar_of_alg", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RestrictedGramHermitianInvolution", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.qpApply", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_LowerRightNeZeroOfUpperRightZero", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.qpApply", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_SumFourCommVersion", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.relCov", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_LowerRightNeZeroOfUpperRightZero", "via": ["solution", "statement"]}
@@ -51723,8 +51723,8 @@
 {"parent": "PI.QnHermHaar.repYb", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepOnAlgebraMap", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.repYb", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_SmoothLevZero", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.repYb", "child": "PI.QnHermHaar.Gen.repOn_toA", "via": ["solution"]}
-{"parent": "PI.QnHermHaar.rep_tL", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepOnOfEq", "via": ["statement"]}
-{"parent": "PI.QnHermHaar.rep_tL", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepresentsTransferOneOne", "via": ["statement"]}
+{"parent": "PI.QnHermHaar.rep_tL", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepOnOfEq", "via": ["solution", "statement"]}
+{"parent": "PI.QnHermHaar.rep_tL", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepresentsTransferOneOne", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.represents_transfer_one_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepOnOfEq", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.represents_transfer_one_one", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepresentsTransferOneOne", "via": ["solution", "statement"]}
 {"parent": "PI.QnHermHaar.represents_transfer_one_zero", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianHaarMeasure_RepOnOfEq", "via": ["solution", "statement"]}
@@ -58882,8 +58882,8 @@
 {"parent": "PI.StabPairs.Conv.cancel_of_pair", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerPairs_UtSubOneLast", "via": ["solution", "statement"]}
 {"parent": "PI.StabPairs.Conv.cancel_of_pair", "child": "PI.StabPairs.Conv.ut_conj_fix", "via": ["solution"]}
 {"parent": "PI.StabPairs.Conv.cancel_of_pair", "child": "PI.StabPairs.Conv.ut_det", "via": ["solution"]}
-{"parent": "PI.StabPairs.Conv.converseStep_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerPairs_ConverseStepOf", "via": ["statement"]}
-{"parent": "PI.StabPairs.Conv.converseStep_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerPairs_HermBvecFvec", "via": ["statement"]}
+{"parent": "PI.StabPairs.Conv.converseStep_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerPairs_ConverseStepOf", "via": ["solution", "statement"]}
+{"parent": "PI.StabPairs.Conv.converseStep_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerPairs_HermBvecFvec", "via": ["solution", "statement"]}
 {"parent": "PI.StabPairs.Conv.gram_Km", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerPairs_HermBvecFvec", "via": ["solution", "statement"]}
 {"parent": "PI.StabPairs.Conv.gram_Km", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerPairs_IsUnitDetOfMemGV", "via": ["solution", "statement"]}
 {"parent": "PI.StabPairs.Conv.gram_Km", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_StabilizerPairs_UtSubOneLast", "via": ["solution", "statement"]}
@@ -63896,8 +63896,8 @@
 {"parent": "PI.UnitaryGroupMassFormula.InHHClassFin.frameExists", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianClassFiniteness_HformSumRight", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.InHHClassFin.frameExists", "child": "PI.UnitaryGroupMassFormula.InHHClassFin.fr_disj", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.InHHClassFin.frameExists", "child": "PI.UnitaryGroupMassFormula.InHHClassFin.fr_sup", "via": ["solution"]}
-{"parent": "PI.UnitaryGroupMassFormula.InHHClassFin.frameGram", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianClassFiniteness_Development", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.InHHClassFin.frameGram", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianClassFiniteness_HformSumRight", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.InHHClassFin.frameGram", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianClassFiniteness_Development", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.InHHClassFin.frameGram", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianClassFiniteness_HformSumRight", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.InHHClassFin.frameRat", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_DictRing", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.InHHClassFin.frameRat", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianClassFiniteness_Development", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.InHHClassFin.frameRat", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HermitianClassFiniteness_RtUnitaryOf", "via": ["solution", "statement"]}
@@ -64604,20 +64604,20 @@
 {"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of", "child": "PI.UnitaryGroupMassFormula.LCG.hsN_nonneg", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of", "child": "PI.UnitaryGroupMassFormula.LCG.hsN_zero", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of", "child": "PI.UnitaryGroupMassFormula.LCG.phi_eq", "via": ["solution"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_ArchIneq", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_ArchPlace", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_Assemble", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_BoxBound", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_Choose", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_DualIncl", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_IndexDefs", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_IndexDual", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_LatCountAllOf", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_LatticeIsDiscreteGroup", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_PackLem", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_SublatticeOfLattice", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeSizeContinuity_DetMono", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeSizeContinuity_NormProd", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_ArchIneq", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_ArchPlace", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_Assemble", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_BoxBound", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_Choose", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_DualIncl", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_IndexDefs", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_IndexDual", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_LatCountAllOf", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_LatticeIsDiscreteGroup", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_PackLem", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_SublatticeOfLattice", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeSizeContinuity_DetMono", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_idx", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeSizeContinuity_NormProd", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_index", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_ArchIneq", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_index", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_ArchPlace", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LCG.latCountAll_of_index", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeCountingBound_Assemble", "via": ["solution", "statement"]}
@@ -65254,14 +65254,14 @@
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isCompact", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_DiagonalPhaseFirstVector", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isCompact", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isCompact", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["solution", "statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isOpen", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_ComponentsOfD1EqZero", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isOpen", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_DiagonalPhaseFirstVector", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isOpen", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isOpen", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_mem_nhds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_ComponentsOfD1EqZero", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_mem_nhds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_DiagonalPhaseFirstVector", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_mem_nhds", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_mem_nhds", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isOpen", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_ComponentsOfD1EqZero", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isOpen", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_DiagonalPhaseFirstVector", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isOpen", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isOpen", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_mem_nhds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_ComponentsOfD1EqZero", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_mem_nhds", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_DiagonalPhaseFirstVector", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_mem_nhds", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_mem_nhds", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.continuous_psiV_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_ContinuousPsiVOf", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.continuous_psiV_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_ContinuousTrESymm", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.continuous_psiV_of", "child": "P2M_PI_UnitaryGroupMassFormula_LocJacTyp_Sd_psiV_add__9a67760e36c5", "via": ["solution"]}
@@ -65297,10 +65297,10 @@
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_not_mem_oev", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_ComponentsOfD1EqZero", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_not_mem_oev", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_not_mem_oev", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["solution", "statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_sd", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_DiagonalPhaseFirstVector", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_sd", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_IsCompactDbox", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_sd", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_sd", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_sd", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_DiagonalPhaseFirstVector", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_sd", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_IsCompactDbox", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_sd", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.exists_sd", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.haar_smul_map", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_DiagonalPhaseFirstVector", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.haar_smul_map", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_IsCompactDbox", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.haar_smul_map", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["solution", "statement"]}
@@ -65335,10 +65335,10 @@
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isCompact_oev", "child": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.oev_smul", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isCompact_oev", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isCompact_oev", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["solution", "statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_dbox", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_DiagonalPhaseFirstVector", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_dbox", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_IsCompactDbox", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_dbox", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_dbox", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_dbox", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_DiagonalPhaseFirstVector", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_dbox", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_IsCompactDbox", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_dbox", "child": "PI.VolStabSW.locallyCompact_Fv", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_dbox", "child": "PI.VolStabSW.secondCountable_Fv", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_obox", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_ChiZeroRight", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_obox", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_ContinuousPsiVOf", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.LocJacTyp.Sd.isOpen_obox", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LocalJacobianType_Development", "via": ["solution", "statement"]}
@@ -67775,13 +67775,13 @@
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.finite_over", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_Development", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.finite_over", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_GlueHoldsVar", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.finite_over", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_Levelaf", "via": ["solution", "statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_Reduce", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FiniteAdelicComparison_AdelicLatticeToLocalLattices", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FiniteAdelicComparison_LocFrom", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FiniteAdelicComparison_LocInj", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_Development", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_GlueHoldsVar", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_Levelaf", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_Reduce", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FiniteAdelicComparison_AdelicLatticeToLocalLattices", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FiniteAdelicComparison_LocFrom", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FiniteAdelicComparison_LocInj", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_Development", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_GlueHoldsVar", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.glue_holds_var", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_Levelaf", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.mL_one_le", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.mL_one_le", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.Gl.mL_one_le", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicIndexEquality_Reduce", "via": ["solution", "statement"]}
@@ -67993,10 +67993,10 @@
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.psiV_natCast", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_FiniteAdelicComparison_AdelicLatticeToLocalLattices", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.psiV_natCast", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_LocDefs", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.psiV_natCast", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_ValNatCastLtOne", "via": ["solution", "statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.scXuExists_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_Assemble", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.scXuExists_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_GlueHoldsVar", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.scXuExists_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_LinMain", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.scXuExists_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_LocalIdempotentExistence", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.scXuExists_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_Assemble", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.scXuExists_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_GlueHoldsVar", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.scXuExists_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_LinMain", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.ScXuExists.scXuExists_of", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_LocalIdempotentExistence", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.smem", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_LinBase", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.smem", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_LinDefs", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.ScXuExists.target_of", "child": "Formalism_PeriodIntegrals_ScXuExists", "via": ["solution", "statement"]}
@@ -68466,8 +68466,8 @@
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.HX.coordBound", "child": "Formalism.MainNotions.S.Loc.Pt.cast_blocks", "via": ["solution"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.HX.coordBound", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermT", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.HX.coordBound", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_TcoordBound", "via": ["solution", "statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.HX.tcoord_bound", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermT", "via": ["statement"]}
-{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.HX.tcoord_bound", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_TcoordBound", "via": ["statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.HX.tcoord_bound", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermT", "via": ["solution", "statement"]}
+{"parent": "PI.UnitaryGroupMassFormula.UJClassMass.HX.tcoord_bound", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_TcoordBound", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.HX.tensA_mul", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermT", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.HX.tensA_mul", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_TcoordBound", "via": ["solution", "statement"]}
 {"parent": "PI.UnitaryGroupMassFormula.UJClassMass.HX.tensInt_le", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_PHermT", "via": ["solution", "statement"]}
@@ -81239,13 +81239,13 @@
 {"parent": "PI.WHw.bC_euler_monomial", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_BCRowGenMonomial", "via": ["solution", "statement"]}
 {"parent": "PI.WHw.bC_euler_monomial", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ClosedEqNablaC", "via": ["solution", "statement"]}
 {"parent": "PI.WHw.bC_euler_monomial", "child": "PI.WHw.bC_rowGen_monomial", "via": ["solution"]}
-{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_ClosedEqNabla", "via": ["statement"]}
-{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_FockQRowDivAdj", "via": ["statement"]}
-{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_LFocksLemmas", "via": ["statement"]}
-{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_LGradedLemmas", "via": ["statement"]}
-{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_LHwinLemmas", "via": ["statement"]}
-{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_BCRowGenMonomial", "via": ["statement"]}
-{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ClosedEqNablaC", "via": ["statement"]}
+{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_ClosedEqNabla", "via": ["solution", "statement"]}
+{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_FockQRowDivAdj", "via": ["solution", "statement"]}
+{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_LFocksLemmas", "via": ["solution", "statement"]}
+{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_LGradedLemmas", "via": ["solution", "statement"]}
+{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_GradedWeylDivisibility_FockSpaceTableaux_LHwinLemmas", "via": ["solution", "statement"]}
+{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_BCRowGenMonomial", "via": ["solution", "statement"]}
+{"parent": "PI.WHw.bC_exists_killed", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ClosedEqNablaC", "via": ["solution", "statement"]}
 {"parent": "PI.WHw.bC_fd", "child": "Formalism.GradedWeylDivisibility.rowDivL_apply", "via": ["solution"]}
 {"parent": "PI.WHw.bC_fd", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["solution"]}
 {"parent": "PI.WHw.bC_fd", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution"]}
@@ -81319,9 +81319,9 @@
 {"parent": "PI.WHw.bC_smul_right", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_BCRowGenMonomial", "via": ["solution", "statement"]}
 {"parent": "PI.WHw.bC_smul_right", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ClosedEqNablaC", "via": ["solution", "statement"]}
 {"parent": "PI.WHw.bC_smul_right", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ConstructionB", "via": ["solution", "statement"]}
-{"parent": "PI.WHw.closure_eq_nabla", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_BCRowGenMonomial", "via": ["statement"]}
-{"parent": "PI.WHw.closure_eq_nabla", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ClosedEqNablaC", "via": ["statement"]}
-{"parent": "PI.WHw.closure_eq_nabla", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ConstructionB", "via": ["statement"]}
+{"parent": "PI.WHw.closure_eq_nabla", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_BCRowGenMonomial", "via": ["solution", "statement"]}
+{"parent": "PI.WHw.closure_eq_nabla", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ClosedEqNablaC", "via": ["solution", "statement"]}
+{"parent": "PI.WHw.closure_eq_nabla", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ConstructionB", "via": ["solution", "statement"]}
 {"parent": "PI.WHw.coeff_mem_of_eval", "child": "Formalism.GradedWeylDivisibility.rowDivL_apply", "via": ["solution"]}
 {"parent": "PI.WHw.coeff_mem_of_eval", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["solution"]}
 {"parent": "PI.WHw.coeff_mem_of_eval", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution"]}
@@ -81344,9 +81344,9 @@
 {"parent": "PI.WHw.fixed_vectors_killed", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ConstructionA", "via": ["solution", "statement"]}
 {"parent": "PI.WHw.fixed_vectors_killed", "child": "PI.WHw.coeff_mem_of_eval", "via": ["solution"]}
 {"parent": "PI.WHw.fixed_vectors_killed", "child": "PI.WHw.eval_rowGen", "via": ["solution"]}
-{"parent": "PI.WHw.highest_weight_in_closure", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_BCRowGenMonomial", "via": ["statement"]}
-{"parent": "PI.WHw.highest_weight_in_closure", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ClosedEqNablaC", "via": ["statement"]}
-{"parent": "PI.WHw.highest_weight_in_closure", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ConstructionB", "via": ["statement"]}
+{"parent": "PI.WHw.highest_weight_in_closure", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_BCRowGenMonomial", "via": ["solution", "statement"]}
+{"parent": "PI.WHw.highest_weight_in_closure", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ClosedEqNablaC", "via": ["solution", "statement"]}
+{"parent": "PI.WHw.highest_weight_in_closure", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_HighestWeightIrreducible_ConstructionB", "via": ["solution", "statement"]}
 {"parent": "PI.WHw.hwIrred_of", "child": "Formalism.GradedWeylDivisibility.hwLine", "via": ["solution"]}
 {"parent": "PI.WHw.hwIrred_of", "child": "Formalism.GradedWeylDivisibility.weylLeDual", "via": ["solution"]}
 {"parent": "PI.WHw.hwIrred_of", "child": "Formalism.GradedWeylDivisibility.weylRowDivStable", "via": ["solution"]}

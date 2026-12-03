@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_aa.Thm_SheetDecomposition_transferU
 -- name    : SheetDecomposition.transferU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T18:20:52.99415+00:00
 -- url     : https://prove2.me/theorems/b0aaf773-0a47-5818-919c-11466132d2ff

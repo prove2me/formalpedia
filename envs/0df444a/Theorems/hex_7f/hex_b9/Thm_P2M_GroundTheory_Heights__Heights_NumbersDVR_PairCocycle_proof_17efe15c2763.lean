@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b9.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairCocycle_proof_17efe15c2763
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairCocycle_proof_17efe15c2763
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T13:33:56.577208+00:00
 -- url     : https://prove2.me/theorems/7fb9627d-53f9-42e7-b340-2f0bfc9ae73b

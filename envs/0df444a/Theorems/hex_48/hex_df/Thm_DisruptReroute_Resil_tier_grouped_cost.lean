@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_df.Thm_DisruptReroute_Resil_tier_grouped_cost
 -- name    : DisruptReroute.Resil.tier_grouped_cost
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T04:31:21.138551+00:00
 -- url     : https://prove2.me/theorems/48df23a6-fa8e-49f2-94ba-736d62a1d53f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_25.Thm_GlobalTheory_TopSteps_TrivLine_main
 -- name    : GlobalTheory.TopSteps.TrivLine.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T16:19:28.638076+00:00
 -- url     : https://prove2.me/theorems/df25f67d-de2f-5a1e-8e4b-bccf7eff2044

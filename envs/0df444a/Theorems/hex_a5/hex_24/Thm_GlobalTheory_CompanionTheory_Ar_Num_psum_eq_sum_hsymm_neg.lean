@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_24.Thm_GlobalTheory_CompanionTheory_Ar_Num_psum_eq_sum_hsymm_neg
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.psum_eq_sum_hsymm_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T08:49:55.439719+00:00
 -- url     : https://prove2.me/theorems/a524921d-0643-5544-a960-48f7d336359f

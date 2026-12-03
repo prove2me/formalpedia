@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ea.Thm_GlobalTheory_ThetaPoint_exists_unique_half_char
 -- name    : GlobalTheory.ThetaPoint.exists_unique_half_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T11:42:55.971161+00:00
 -- url     : https://prove2.me/theorems/46ea9e95-e4d5-5d86-a800-df9ef3c16a99

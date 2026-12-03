@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_Formalism_BasicNotions_D7_T_modEq_of_dvd
 -- name    : Formalism.BasicNotions.D7.T_modEq_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T05:02:10.211398+00:00
 -- url     : https://prove2.me/theorems/aff09053-8047-41ea-aa26-14242229c302

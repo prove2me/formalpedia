@@ -2223,8 +2223,8 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P88.optimization_response_finite", "child": "QAlgorithms_Papers_Independent_Intakenext100_P88", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P89.appendix_pauli_reordering", "child": "QAlgorithms_Papers_Independent_Intakenext100_P89", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P89.balanced_cluster_size", "child": "QAlgorithms_Papers_Independent_Intakenext100_P89", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P89.banked_transition_laws", "child": "QAlgorithms_Papers_Independent_Intakenext100_P89", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P89.depth_two_measurements", "child": "QAlgorithms_Papers_Independent_Intakenext100_P89", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P89.banked_transition_laws", "child": "QAlgorithms_Papers_Independent_Intakenext100_P89", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P89.depth_two_measurements", "child": "QAlgorithms_Papers_Independent_Intakenext100_P89", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P89.loss_protection_ceiling", "child": "QAlgorithms_Papers_Independent_Intakenext100_P89", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P89.naive_heralding_success", "child": "QAlgorithms_Papers_Independent_Intakenext100_P89", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P89.naive_source_count", "child": "QAlgorithms_Papers_Independent_Intakenext100_P89", "via": ["solution", "statement"]}
@@ -2987,7 +2987,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.arbitrarily_long_range", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.arbitrary_block_entropy", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.completeness", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.cyclic_translation_invariance", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.cyclic_translation_invariance", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.exact_network_extensions", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.exact_phase_gate_update", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P57.explicit_energy_gradient", "child": "QAlgorithms_Papers_Independent_Intakethird100_P57", "via": ["statement"]}
@@ -8927,11 +8927,11 @@
 {"parent": "QCSepTotal.Supplement.theorem_1_3", "child": "QCSepTotal_QProtocol", "via": ["statement"]}
 {"parent": "QCSepTotal.Supplement.theorem_1_3", "child": "QCSepTotal_RandProtocol", "via": ["statement"]}
 {"parent": "QCSepTotal.claim_1", "child": "QCSepTotal_tv", "via": ["statement"]}
-{"parent": "QCSepTotal.eq_1", "child": "QCSepTotal_hellingerSq", "via": ["statement"]}
-{"parent": "QCSepTotal.eq_1", "child": "QCSepTotal_tv", "via": ["statement"]}
+{"parent": "QCSepTotal.eq_1", "child": "QCSepTotal_hellingerSq", "via": ["solution", "statement"]}
+{"parent": "QCSepTotal.eq_1", "child": "QCSepTotal_tv", "via": ["solution", "statement"]}
 {"parent": "QCSepTotal.fact_1", "child": "QCSepTotal_RandProtocol", "via": ["statement"]}
 {"parent": "QCSepTotal.fact_1", "child": "QCSepTotal_hellingerSq", "via": ["statement"]}
-{"parent": "QCSepTotal.lemma_2_1", "child": "QCSepTotal_tv", "via": ["statement"]}
+{"parent": "QCSepTotal.lemma_2_1", "child": "QCSepTotal_tv", "via": ["solution", "statement"]}
 {"parent": "QCSepTotal.lemma_2_2", "child": "MultiphaseDisj_FiniteInfo", "via": ["statement"]}
 {"parent": "QCSepTotal.lemma_2_2", "child": "QCSepTotal_tv", "via": ["statement"]}
 {"parent": "QCSepTotal.lemma_2_3", "child": "QCSepTotal_IsStrongExtractor", "via": ["statement"]}
@@ -8991,8 +8991,8 @@
 {"parent": "QCollLB.Supplement.theorem_1_3", "child": "QCollLB_OneRound", "via": ["statement"]}
 {"parent": "QCollLB.Supplement.theorem_1_3", "child": "QCollLB_Supplement_testProb", "via": ["statement"]}
 {"parent": "QCollLB.claim_6_3", "child": "QCollLB_Buckets", "via": ["statement"]}
-{"parent": "QCollLB.claim_6_5", "child": "QCollLB_Buckets", "via": ["statement"]}
-{"parent": "QCollLB.claim_6_5", "child": "QCollLB_OneRound", "via": ["statement"]}
+{"parent": "QCollLB.claim_6_5", "child": "QCollLB_Buckets", "via": ["solution", "statement"]}
+{"parent": "QCollLB.claim_6_5", "child": "QCollLB_OneRound", "via": ["solution", "statement"]}
 {"parent": "QCollLB.claim_7_2", "child": "QCollLB_Harmonic", "via": ["statement"]}
 {"parent": "QCollLB.claim_7_3", "child": "QCollLB_Harmonic", "via": ["statement"]}
 {"parent": "QCollLB.lemma_3_1", "child": "QCollLB_OneRound", "via": ["statement"]}

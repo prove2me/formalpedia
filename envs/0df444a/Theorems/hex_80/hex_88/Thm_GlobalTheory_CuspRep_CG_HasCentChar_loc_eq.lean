@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_88.Thm_GlobalTheory_CuspRep_CG_HasCentChar_loc_eq
 -- name    : GlobalTheory.CuspRep.CG.HasCentChar.loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:38:52.820528+00:00
 -- url     : https://prove2.me/theorems/8088880c-0ccb-5a32-8859-75b4dff0ffc5

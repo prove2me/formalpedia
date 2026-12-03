@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e1.Thm_SheetDecomposition_famVol
 -- name    : SheetDecomposition.famVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T18:26:10.772155+00:00
 -- url     : https://prove2.me/theorems/afe1dfa3-48a7-5121-a4b0-274fcc6ac4c7

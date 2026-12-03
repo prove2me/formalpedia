@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8c.Thm_MulticalibrationERM_Oracle_lemma_6_7
 -- name    : MulticalibrationERM.Oracle.lemma_6_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T16:50:33.053712+00:00
 -- url     : https://prove2.me/theorems/568cc924-1ad4-4177-9984-ddbd102683e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_64.Thm_GroundTheory_LocalField_vle_apply_iff_of_continuous
 -- name    : GroundTheory.LocalField.vle_apply_iff_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:21:38.471127+00:00
 -- url     : https://prove2.me/theorems/4564130b-6982-5ba2-b3f9-bc199f653a34

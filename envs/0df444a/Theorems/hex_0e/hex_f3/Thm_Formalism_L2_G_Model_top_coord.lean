@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f3.Thm_Formalism_L2_G_Model_top_coord
 -- name    : Formalism.L2.G.Model.top_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:38:33.899178+00:00
 -- url     : https://prove2.me/theorems/0ef377ac-85c9-5c77-88f2-f69026491349

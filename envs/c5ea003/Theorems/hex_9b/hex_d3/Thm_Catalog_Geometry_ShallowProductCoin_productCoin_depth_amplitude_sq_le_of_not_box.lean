@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d3.Thm_Catalog_Geometry_ShallowProductCoin_productCoin_depth_amplitude_sq_le_of_not_box
 -- name    : Catalog.Geometry.ShallowProductCoin.productCoin_depth_amplitude_sq_le_of_not_box
--- status  : Open
+-- status  : Proved
 -- author  : @raver1975
 -- created : 2026-09-11T01:08:17.65239+00:00
 -- url     : https://prove2.me/theorems/9bd3888d-0623-495d-986a-df59c12cd7f2

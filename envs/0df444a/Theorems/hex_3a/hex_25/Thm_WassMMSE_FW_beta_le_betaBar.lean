@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_25.Thm_WassMMSE_FW_beta_le_betaBar
 -- name    : WassMMSE.FW.beta_le_betaBar
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:19:10.847557+00:00
 -- url     : https://prove2.me/theorems/3a25d999-cbe4-4cd2-b46a-c2844d93ae38

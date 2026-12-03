@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e1.Thm_GlobalTheory_cohOn_pushforwardEquiv_map
 -- name    : GlobalTheory.cohOn.pushforwardEquiv_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:36:06.773054+00:00
 -- url     : https://prove2.me/theorems/8fe141c7-b725-53b0-a15a-8c934f9d483c

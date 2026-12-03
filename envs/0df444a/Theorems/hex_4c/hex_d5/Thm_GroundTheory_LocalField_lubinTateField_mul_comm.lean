@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d5.Thm_GroundTheory_LocalField_lubinTateField_mul_comm
 -- name    : GroundTheory.LocalField.lubinTateField_mul_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T13:56:09.512967+00:00
 -- url     : https://prove2.me/theorems/4cd5d63b-a9ee-55fa-8ac6-8ee4c82789a6

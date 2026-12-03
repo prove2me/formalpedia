@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a8.Thm_Formalism_HermitianLattices_Ext_L3_LocalizedFibreSets_form_smul_smul
 -- name    : Formalism.HermitianLattices.Ext.L3.LocalizedFibreSets.form_smul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T04:26:28.38108+00:00
 -- url     : https://prove2.me/theorems/3da8e8a2-2d02-47be-abe9-d63cd772e709

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_bc.Thm_GlobalTheory_Mem_ColsModel_exists_cols
 -- name    : GlobalTheory.Mem.ColsModel.exists_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:35:21.709835+00:00
 -- url     : https://prove2.me/theorems/18bc5e71-7f90-444f-86c4-e1f65ca94230

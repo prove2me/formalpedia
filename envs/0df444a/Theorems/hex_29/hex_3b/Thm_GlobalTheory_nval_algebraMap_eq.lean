@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3b.Thm_GlobalTheory_nval_algebraMap_eq
 -- name    : GlobalTheory.nval_algebraMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:05:34.648859+00:00
 -- url     : https://prove2.me/theorems/293b96ae-a479-5469-8d7d-031680bb057c

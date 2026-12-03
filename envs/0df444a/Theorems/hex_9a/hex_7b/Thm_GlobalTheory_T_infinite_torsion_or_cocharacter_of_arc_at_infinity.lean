@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7b.Thm_GlobalTheory_T_infinite_torsion_or_cocharacter_of_arc_at_infinity
 -- name    : GlobalTheory.T.infinite_torsion_or_cocharacter_of_arc_at_infinity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T07:58:01.284919+00:00
 -- url     : https://prove2.me/theorems/9a7b5a53-a736-5916-b8b4-1cbc2f345bad

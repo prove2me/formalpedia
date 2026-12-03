@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_Flat_PoleDisc_pole_disc
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.PoleDisc.pole_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:26:16.130381+00:00
 -- url     : https://prove2.me/theorems/8a53150a-63b1-5e4f-bf82-cb6a1c05d2d7

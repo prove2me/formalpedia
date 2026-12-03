@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a4.Thm_RelSmoothFOM_PrimalGrad_monotonicity
 -- name    : RelSmoothFOM.PrimalGrad.monotonicity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T03:34:33.332882+00:00
 -- url     : https://prove2.me/theorems/27a4e5f6-a11b-4a78-a110-ed871f620043

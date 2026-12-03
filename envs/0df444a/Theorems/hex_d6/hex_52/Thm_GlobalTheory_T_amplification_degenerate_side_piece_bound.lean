@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_52.Thm_GlobalTheory_T_amplification_degenerate_side_piece_bound
 -- name    : GlobalTheory.T.amplification_degenerate_side_piece_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T01:00:03.669323+00:00
 -- url     : https://prove2.me/theorems/d65279f8-0b3d-556f-8e8d-1f3fae42e85f

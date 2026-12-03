@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8a.Thm_GlobalTheory_isNormalScheme_genericFibre
 -- name    : GlobalTheory.isNormalScheme_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:12:50.010002+00:00
 -- url     : https://prove2.me/theorems/9c8a9648-6612-4ed5-a808-1e3e35828311

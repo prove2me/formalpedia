@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_33.Thm_GlobalTheory_T_holomorphic_disc_ratio_growth
 -- name    : GlobalTheory.T.holomorphic_disc_ratio_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:22:24.6732+00:00
 -- url     : https://prove2.me/theorems/6e33e11d-9e41-5a86-b42f-4ae505accf16

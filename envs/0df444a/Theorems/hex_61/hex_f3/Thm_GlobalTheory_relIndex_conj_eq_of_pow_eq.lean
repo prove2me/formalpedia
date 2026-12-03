@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f3.Thm_GlobalTheory_relIndex_conj_eq_of_pow_eq
 -- name    : GlobalTheory.relIndex_conj_eq_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T12:36:38.717926+00:00
 -- url     : https://prove2.me/theorems/61f3d6e8-4777-5a75-997f-57a4dc7999bd

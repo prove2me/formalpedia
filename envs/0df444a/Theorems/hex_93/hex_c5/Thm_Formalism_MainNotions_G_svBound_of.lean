@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c5.Thm_Formalism_MainNotions_G_svBound_of
 -- name    : Formalism.MainNotions.G.svBound_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T15:24:22.166666+00:00
 -- url     : https://prove2.me/theorems/93c5c58a-0854-5e88-8728-f602cafee2d3

@@ -1,0 +1,375 @@
+-- Prove2me | solution 1 for PositivityTheory.Xgp.W.arith_pen
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-03T05:23:47.727055+00:00
+-- url     : https://prove2.me/submissions/43b5da24-630a-4b00-907c-72c9e430bac0
+
+import Mathlib
+import Definitions.hex_21.hex_c4.Def_Development_WeilBound_CoreStatements_PluriharmonicCharts_MCoordIdealLeOfHomog
+import Definitions.hex_21.hex_64.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverTransferIdealEq
+import Definitions.hex_74.hex_ce.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_PullbackPullback
+import Definitions.hex_89.hex_54.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_PFnFieldTrdeg
+import Definitions.hex_d9.hex_5e.Def_GroundTheory_HeightsAndTheta_Heights_Intersections_PDiagFormDiv
+import Definitions.hex_43.hex_15.Def_Development_WeilBound_CoreStatements_PluriharmonicCharts_IsBlockMapInitialVertex
+import Theorems.hex_3c.hex_e7.Thm_PositivityTheory_Xgp_W_ideal_pen_poly
+import Theorems.hex_cb.hex_9e.Thm_PositivityTheory_Xgp_W_ideal_pen_plane
+import Theorems.hex_00.hex_6d.Thm_PositivityTheory_Xgp_W_PenFrame_ker_eq
+import Theorems.hex_2a.hex_b6.Thm_PositivityTheory_Xgp_W_HasVal_mem_ratioField
+import Theorems.hex_ae.hex_c9.Thm_PositivityTheory_Xgp_W_arith_of_birational
+import Theorems.hex_83.hex_3e.Thm_PositivityTheory_Xgp_W_trdeg_ratFunc
+import Theorems.hex_cf.hex_e9.Thm_PositivityTheory_Xgp_W_birational_extension_two
+import Theorems.hex_3c.hex_9b.Thm_PositivityTheory_Xgp_W_pen_blocks
+import Theorems.hex_ea.hex_60.Thm_PositivityTheory_Xgp_W_birational_pen
+import Theorems.hex_8f.hex_45.Thm_GlobalTheory_CompanionTheory_Ar_PB_CovGraph_GenIdeal_mCoordIdeal_eq
+import Theorems.hex_de.hex_c4.Thm_GlobalTheory_CompanionTheory_Ar_PB_VertClose_symm
+import Theorems.hex_18.hex_12.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_ext
+import Theorems.hex_31.hex_a8.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_add
+import Theorems.hex_44.hex_64.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_mkSection
+import Theorems.hex_91.hex_33.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_neg
+import Theorems.hex_13.hex_f9.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_sub
+import Theorems.hex_69.hex_95.Thm_GroundTheory_Arith_SchemeCoh_ProjTwist_val_zero
+import Theorems.hex_3a.hex_d8.Thm_GroundTheory_Automorphic_HermitianForm_equivOfIsometry_apply
+import Theorems.hex_52.hex_ac.Thm_GroundTheory_Automorphic_HermitianForm_restrict_apply
+import Theorems.hex_bc.hex_05.Thm_GroundTheory_Automorphic_conj_conj
+import Theorems.hex_a0.hex_42.Thm_GroundTheory_Automorphic_finiteAdeleUnitaryEquiv_apply
+import Theorems.hex_76.hex_44.Thm_GroundTheory_Automorphic_matrixCoords_zero
+import Theorems.hex_78.hex_8f.Thm_GroundTheory_Automorphic_unitaryPiEquiv_apply
+import Theorems.hex_00.hex_9b.Thm_GroundTheory_Global_IdeleGroup_coe_finiteEmbedding
+import Theorems.hex_16.hex_4a.Thm_GroundTheory_Global_IdeleGroup_coe_finiteProj
+import Theorems.hex_04.hex_92.Thm_GroundTheory_Global_IdeleGroup_coe_finiteProj_diagonal
+import Theorems.hex_4e.hex_63.Thm_GroundTheory_Global_IdeleGroup_coe_infiniteEmbedding
+import Theorems.hex_f3.hex_08.Thm_GroundTheory_Global_IdeleGroup_coe_infiniteProj
+import Theorems.hex_cb.hex_99.Thm_GroundTheory_Global_IdeleGroup_coe_infiniteProj_diagonal
+import Theorems.hex_a4.hex_30.Thm_GroundTheory_Global_IdeleGroup_finiteAdeleSingle_apply_self
+import Theorems.hex_01.hex_52.Thm_GroundTheory_Global_IdeleGroup_finiteProj_finiteEmbedding
+import Theorems.hex_75.hex_53.Thm_GroundTheory_Global_IdeleGroup_finiteUnitsEquiv_apply
+import Theorems.hex_c6.hex_e8.Thm_GroundTheory_Global_IdeleGroup_infiniteProj_infiniteEmbedding
+import Theorems.hex_df.hex_db.Thm_GroundTheory_Global_IdeleGroup_prodRestrictedEquiv_apply_fst
+import Theorems.hex_13.hex_87.Thm_GroundTheory_Global_IdeleGroup_prodRestrictedEquiv_apply_snd
+import Theorems.hex_58.hex_1c.Thm_GroundTheory_Global_RestrictedProduct_continuousUnitsEquiv_apply
+import Theorems.hex_62.hex_08.Thm_GroundTheory_Global_residueFieldEquiv_mk
+import Theorems.hex_cd.hex_13.Thm_GroundTheory_LocalField_coe_normUnits
+import Theorems.hex_70.hex_f9.Thm_GroundTheory_LocalField_ord_zero
+import Theorems.hex_32.hex_4f.Thm_GroundTheory_LocalField_residueAlgEquiv_residue
+import Theorems.hex_18.hex_0b.Thm_GroundTheory_LocalField_unitsEquivResidueProd_fst
+import Theorems.hex_35.hex_67.Thm_GroundTheory_LocalField_unitsEquivResidueProd_symm_apply
+import Theorems.hex_44.hex_6f.Thm_P2M_GroundTheory_Heights__Heights_AddBlockBridge_full_64df81fc6855
+import Theorems.hex_f1.hex_58.Thm_P2M_GroundTheory_Heights__Heights_BlockImage_full_c9e1397ed40a
+import Theorems.hex_34.hex_a9.Thm_P2M_GroundTheory_Heights__Heights_BlockSurjectivity_full_305247d2c001
+import Theorems.hex_7f.hex_9c.Thm_P2M_GroundTheory_Heights__Heights_BoundedMonomials_full_0736ffff6035
+import Theorems.hex_b1.hex_db.Thm_P2M_GroundTheory_Heights__Heights_CP_liftCLM_apply_9967eb0e0ab3
+import Theorems.hex_d9.hex_29.Thm_P2M_GroundTheory_Heights__Heights_ChartCrossRatio_full_d29cb32e248c
+import Theorems.hex_c5.hex_22.Thm_P2M_GroundTheory_Heights__Heights_ChartDenominatorAlt_full_0e87b4d2a66c
+import Theorems.hex_0c.hex_22.Thm_P2M_GroundTheory_Heights__Heights_ChartFormsAlt_full_971dbc02c5c3
+import Theorems.hex_28.hex_65.Thm_P2M_GroundTheory_Heights__Heights_ChartLatNmSection_full_a892bc2c93bc
+import Theorems.hex_eb.hex_b1.Thm_P2M_GroundTheory_Heights__Heights_ChartLatSection_full_75416e7ed9ad
+import Theorems.hex_42.hex_77.Thm_P2M_GroundTheory_Heights__Heights_ChartMetric_full_9c7e89b0055f
+import Theorems.hex_93.hex_0f.Thm_P2M_GroundTheory_Heights__Heights_ChartPrimality_full_01a96ae1ae80
+import Theorems.hex_69.hex_92.Thm_P2M_GroundTheory_Heights__Heights_ChartRingDescription_full_b8bd6662c907
+import Theorems.hex_bf.hex_db.Thm_P2M_GroundTheory_Heights__Heights_ChartVanishing_full_6c0e0298b8ac
+import Theorems.hex_de.hex_48.Thm_P2M_GroundTheory_Heights__Heights_ChowFormBirational_full_a1a443495caf
+import Theorems.hex_b4.hex_42.Thm_P2M_GroundTheory_Heights__Heights_ChowFormMultiHomog_full_170d305c33fb
+import Theorems.hex_87.hex_07.Thm_P2M_GroundTheory_Heights__Heights_ConeDimComponent_full_3c77610d8bea
+import Theorems.hex_3e.hex_ae.Thm_P2M_GroundTheory_Heights__Heights_ConePointsConverse_full_28c3391a35e2
+import Theorems.hex_9d.hex_5a.Thm_P2M_GroundTheory_Heights__Heights_ConePoints_full_c0ca0c89810b
+import Theorems.hex_a1.hex_ce.Thm_P2M_GroundTheory_Heights__Heights_ConeTrdeg_full_547ff2563870
+import Theorems.hex_2c.hex_87.Thm_P2M_GroundTheory_Heights__Heights_CoordinateConeArithVar_birational_7092d53bf062
+import Theorems.hex_78.hex_0a.Thm_P2M_GroundTheory_Heights__Heights_CoordinateConeArithVar_mCoordIdeal_ratioPtL_13ad74b72e74
+import Theorems.hex_fc.hex_e1.Thm_P2M_GroundTheory_Heights__Heights_DualBasisExists_full_25f95070efe9
+import Theorems.hex_91.hex_d7.Thm_P2M_GroundTheory_Heights__Heights_ExtensionDimension_full_0bbf9f3d1da7
+import Theorems.hex_98.hex_da.Thm_P2M_GroundTheory_Heights__Heights_FGNullstellensatz_full_c041cab9ec81
+import Theorems.hex_16.hex_3a.Thm_P2M_GroundTheory_Heights__Heights_FibreCompDimZ_full_59e81587ef0f
+import Theorems.hex_50.hex_bb.Thm_P2M_GroundTheory_Heights__Heights_FibrePoints_full_9f933551fcfe
+import Theorems.hex_19.hex_32.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_CutRational_full_8d5f762e8d7e
+import Theorems.hex_d3.hex_ae.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_CutRegular_full_ac03394930d4
+import Theorems.hex_a9.hex_c2.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_DivCycleSupport_full_b68354a103bc
+import Theorems.hex_58.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_DivPrincipalDegree_full_6e6f900afb9f
+import Theorems.hex_ae.hex_f4.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_EventuallyPolyShift_full_3e83791d07cb
+import Theorems.hex_88.hex_59.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_EventuallyPolyUnique_full_1ae94674fa8c
+import Theorems.hex_5c.hex_5f.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_ExistsForm_full_b71e103d3043
+import Theorems.hex_56.hex_00.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_GradedFinite_full_2dd95aaf6200
+import Theorems.hex_3c.hex_72.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbAddBlock_full_86bdbec1ad71
+import Theorems.hex_8c.hex_04.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbDegreeBound_full_0f663b3745c8
+import Theorems.hex_36.hex_75.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbEventuallyPoly_full_5a5c38a32bde
+import Theorems.hex_3a.hex_d9.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbExactDivide_full_0f2f0f58e172
+import Theorems.hex_6f.hex_d2.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_HilbIrrelevantZero_full_5ed47ff014e6
+import Theorems.hex_d0.hex_29.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_IntNumAdd_full_4432b4029401
+import Theorems.hex_17.hex_08.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_IntNumBaseChange_full_6df51af375e0
+import Theorems.hex_b1.hex_40.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_IntNumBase_full_445a4fc5d4ad
+import Theorems.hex_17.hex_cb.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_IntNumSymm_full_f0ce13bb1efa
+import Theorems.hex_4e.hex_58.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_IntNumUnique_full_8f84846f6911
+import Theorems.hex_e5.hex_e3.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_IntNumZeroSlot_full_6a25c94c4fbb
+import Theorems.hex_c3.hex_ae.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_MixedDiffConst_full_d8fe33f0d33f
+import Theorems.hex_1e.hex_a2.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_MultEqualsCoeff_full_9a265befc0bd
+import Theorems.hex_be.hex_a6.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_PolyOfDiffs_full_8a29ddac6ae8
+import Theorems.hex_f2.hex_f9.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_PrimeFiltration_full_ddb66bf62e3b
+import Theorems.hex_a0.hex_04.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_ProductWithProjectiveSpace_full_43857f204b40
+import Theorems.hex_bd.hex_d6.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_ProjectionFormulaContracted_full_172c369c81be
+import Theorems.hex_15.hex_89.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_RelevantPrimeDimGe_full_0a5670f550c6
+import Theorems.hex_83.hex_15.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_RenameHilbFn_full_6877e7527e38
+import Theorems.hex_12.hex_cd.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_RenameIntNum_full_0c9654587864
+import Theorems.hex_0b.hex_e4.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_RenameMultiHomog_full_d903e62f16ff
+import Theorems.hex_6e.hex_47.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_RenameMultiProjPrime_full_96f7f7138ed3
+import Theorems.hex_65.hex_84.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_SplitRelDeg_full_2a21a1de630e
+import Theorems.hex_a4.hex_1d.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_coeff_coeffForm_479fc53ecb0b
+import Theorems.hex_ba.hex_ed.Thm_P2M_GroundTheory_Heights__Heights_GenericLinearTrdeg_full_e01f5bc142f0
+import Theorems.hex_58.hex_5b.Thm_P2M_GroundTheory_Heights__Heights_GeometricArithmeticNumbers_full_30bb522e8652
+import Theorems.hex_23.hex_b1.Thm_P2M_GroundTheory_Heights__Heights_HadamardGramBound_full_0484081203b9
+import Theorems.hex_c8.hex_1a.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_one_661faae583ac
+import Theorems.hex_51.hex_30.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_zero_4f3b615e7508
+import Theorems.hex_c1.hex_57.Thm_P2M_GroundTheory_Heights__Heights_HomogGeneratorsExist_full_216d352268dc
+import Theorems.hex_2a.hex_7a.Thm_P2M_GroundTheory_Heights__Heights_IdealIndexPlaces_full_5b72423d527c
+import Theorems.hex_49.hex_d6.Thm_P2M_GroundTheory_Heights__Heights_IncIdealPrime_full_6783f27ff1f2
+import Theorems.hex_45.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_IncidenceGeneric_full_2ed6f60b95ac
+import Theorems.hex_05.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_BlockSurjectivity_full_52b6addcec55
+import Theorems.hex_21.hex_ac.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_BoundedMonomials_full_4c5588b2e8cc
+import Theorems.hex_7a.hex_75.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_ChartCrossRatio_full_df9e48e30a43
+import Theorems.hex_1d.hex_bd.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_ChartDenominatorAlt_full_770387a1d5ff
+import Theorems.hex_7a.hex_12.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_ChartFormsAlt_full_13c231b3778a
+import Theorems.hex_d3.hex_40.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_ChartMetric_full_42dd43330413
+import Theorems.hex_71.hex_9d.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_ChartPrimality_full_dcd28b957a8d
+import Theorems.hex_06.hex_88.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_ChartRingDescription_full_793e733c72ab
+import Theorems.hex_69.hex_1f.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_ChartVanishing_full_bb7c8052ffd6
+import Theorems.hex_1f.hex_31.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_ConePointsConverse_full_2565a0609351
+import Theorems.hex_ad.hex_a2.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_ConePoints_full_fa0ce1b6d7e3
+import Theorems.hex_36.hex_14.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_ExtensionDimension_full_9b47fceea694
+import Theorems.hex_9b.hex_d2.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_HadamardGramBound_full_22bbee72a2e9
+import Theorems.hex_be.hex_42.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_LatticePacking_full_504c7cc77e77
+import Theorems.hex_92.hex_a4.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_LatticePointCount_full_546eb22f8253
+import Theorems.hex_33.hex_74.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_LineDegreeBundle_full_17a5038705ef
+import Theorems.hex_e2.hex_10.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_MonomialMap_full_0778bb385034
+import Theorems.hex_5c.hex_2c.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_OneBlockModel_full_e8ca7794d97c
+import Theorems.hex_e2.hex_94.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_OneBlockPoints_full_2486f912b8d5
+import Theorems.hex_aa.hex_9a.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_PointHeightDegree_full_399e0f5714a7
+import Theorems.hex_9d.hex_55.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_SectionCycle_full_ce12c69cc847
+import Theorems.hex_bb.hex_bf.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_SectionInjectivity_full_16fb17f21127
+import Theorems.hex_f5.hex_74.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_SectionNorm_full_9d5412eac2fb
+import Theorems.hex_20.hex_b1.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_SmallSections_full_0d43ae479e61
+import Theorems.hex_fd.hex_52.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_SupNormEquality_full_22323d5525e6
+import Theorems.hex_cb.hex_3c.Thm_P2M_GroundTheory_Heights__Heights_IndefiniteRowSideFullHecke_Close_WeightedDegree_full_8ac5abc57209
+import Theorems.hex_af.hex_03.Thm_P2M_GroundTheory_Heights__Heights_IntDomainDim_full_f3f66bf04657
+import Theorems.hex_97.hex_68.Thm_P2M_GroundTheory_Heights__Heights_LatticeLineExists_full_3baa722ac20e
+import Theorems.hex_1e.hex_a8.Thm_P2M_GroundTheory_Heights__Heights_LatticeModel_algebraMap_C_06ff1ad36227
+import Theorems.hex_3a.hex_3f.Thm_P2M_GroundTheory_Heights__Heights_LatticePacking_full_d76969673ca8
+import Theorems.hex_69.hex_2f.Thm_P2M_GroundTheory_Heights__Heights_LatticePointCount_full_2a434e9d5a3b
+import Theorems.hex_50.hex_55.Thm_P2M_GroundTheory_Heights__Heights_LengthQuotientDet_full_fd16d306f769
+import Theorems.hex_80.hex_8d.Thm_P2M_GroundTheory_Heights__Heights_LineIdealDual_full_44d698489816
+import Theorems.hex_d6.hex_cd.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_FnFieldTrdeg_full_eb80245d0b83
+import Theorems.hex_80.hex_dd.Thm_P2M_GroundTheory_Heights__Heights_MinimalPrimeHomog_full_c65cd628d2cf
+import Theorems.hex_79.hex_32.Thm_P2M_GroundTheory_Heights__Heights_MonomialMapNorm_full_5f266cd2f16a
+import Theorems.hex_f9.hex_6d.Thm_P2M_GroundTheory_Heights__Heights_MonomialMap_full_9fddd5520a47
+import Theorems.hex_ff.hex_5e.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_AssociatedMultiHomogPrime_full_5416d4f8697b
+import Theorems.hex_56.hex_65.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlockAdjoinPrime_full_27b78af63e63
+import Theorems.hex_a5.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_ColonMultiHomog_full_3c31a3970a42
+import Theorems.hex_8a.hex_33.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_ConservationOfNumber_full_ee704963d4c9
+import Theorems.hex_50.hex_a9.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_CutByForm_full_0c66abb922ae
+import Theorems.hex_74.hex_ee.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_CutPieces_full_9be0f785df3c
+import Theorems.hex_58.hex_90.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DegLTClosure_full_387bac3abff8
+import Theorems.hex_cf.hex_82.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DegLTEventuallyConst_full_76382d88c543
+import Theorems.hex_53.hex_eb.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DegLTOfUnitSteps_full_d76226a470e7
+import Theorems.hex_4b.hex_0d.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DiffStepExpansion_full_6946d5894041
+import Theorems.hex_48.hex_46.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_DimStrictDrop_full_79815419df15
+import Theorems.hex_ee.hex_36.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_EventualValueFacts_full_1343954b1686
+import Theorems.hex_b9.hex_8f.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_FiltrationStepHilb_full_2b57b4d2e6f6
+import Theorems.hex_36.hex_8b.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_FiltrationStepLength_full_d5706813b6b6
+import Theorems.hex_23.hex_ae.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_GenericPieceRank_full_d5874b23092e
+import Theorems.hex_88.hex_a3.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_GradedPieceFree_full_cc691bbcb599
+import Theorems.hex_cf.hex_27.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_GradedPieceQuot_full_7edb3c42e515
+import Theorems.hex_a6.hex_98.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_HilbDegBound_full_691111804308
+import Theorems.hex_98.hex_17.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_HilbFnCut_full_f4fcd26110e0
+import Theorems.hex_bb.hex_0e.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_HilbFnVanishBlock_full_2dc75e0b6f64
+import Theorems.hex_7e.hex_8a.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_IntNumAssoc_full_e4a37910a9db
+import Theorems.hex_cb.hex_e7.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_IntNumOfFiltration_full_168c8be204f7
+import Theorems.hex_1c.hex_36.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_IntNumVanish_full_2a840cdbfb6a
+import Theorems.hex_b6.hex_25.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_MixedDiffLinear_full_5651e788a99f
+import Theorems.hex_61.hex_59.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_MultAtPrimeAtMinimal_full_a6913b264424
+import Theorems.hex_5b.hex_2e.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_MultiHomogPrimeCriterion_full_79502d829842
+import Theorems.hex_84.hex_39.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PrimeFiltration_full_2db4fff2cfec
+import Theorems.hex_5b.hex_d8.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_RelevantDimGe_full_9f97c7a61be3
+import Theorems.hex_ff.hex_e5.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialCycleEval_full_8fe07c1aa7fb
+import Theorems.hex_db.hex_3d.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialDimBound_full_e8abe55b867c
+import Theorems.hex_d7.hex_f4.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialIdealCorresp_full_47011ebc762b
+import Theorems.hex_0c.hex_fd.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialIdealMultiHomog_full_2811bc85ebb5
+import Theorems.hex_36.hex_dd.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialIdealSurj_full_77390cb64252
+import Theorems.hex_d3.hex_94.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialMultAt_full_bee9ac9009be
+import Theorems.hex_96.hex_a7.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_SpecialPieceRank_full_07a10348de93
+import Theorems.hex_b8.hex_56.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_TopDimMinimal_full_dd96a1e44d7a
+import Theorems.hex_6c.hex_56.Thm_P2M_GroundTheory_Heights__Heights_OneBlockModel_full_99eb6f6716e9
+import Theorems.hex_aa.hex_03.Thm_P2M_GroundTheory_Heights__Heights_OneBlockPoints_full_6c34befbb2e1
+import Theorems.hex_ec.hex_e7.Thm_P2M_GroundTheory_Heights__Heights_OneBlockStandard_full_cb9727993b09
+import Theorems.hex_bf.hex_87.Thm_P2M_GroundTheory_Heights__Heights_OrdPolynomialLocalization_full_a5b1dec7ff9b
+import Theorems.hex_d3.hex_eb.Thm_P2M_GroundTheory_Heights__Heights_PlurisubharmonicMetric_full_b82c73632024
+import Theorems.hex_aa.hex_e4.Thm_P2M_GroundTheory_Heights__Heights_PointHeightDegree_full_53a9c47f0a4d
+import Theorems.hex_9e.hex_51.Thm_P2M_GroundTheory_Heights__Heights_ProjNullstellensatz_full_95d9082050e7
+import Theorems.hex_9c.hex_18.Thm_P2M_GroundTheory_Heights__Heights_ReadsMul_full_d3ab88631670
+import Theorems.hex_5c.hex_ad.Thm_P2M_GroundTheory_Heights__Heights_SectionCycle_full_33250071a5bc
+import Theorems.hex_08.hex_e2.Thm_P2M_GroundTheory_Heights__Heights_SectionInjectivity_full_9f8e8b419ded
+import Theorems.hex_19.hex_55.Thm_P2M_GroundTheory_Heights__Heights_SectionNorm_full_a4ae68f1fe0c
+import Theorems.hex_86.hex_7e.Thm_P2M_GroundTheory_Heights__Heights_SectionSmall_full_2910c7d29be4
+import Theorems.hex_ef.hex_3a.Thm_P2M_GroundTheory_Heights__Heights_SmallSections_full_5e9ac13d4dcc
+import Theorems.hex_01.hex_1c.Thm_P2M_GroundTheory_Heights__Heights_SpanningAtDominantWeight_full_1b4d3374b053
+import Theorems.hex_70.hex_5d.Thm_P2M_GroundTheory_Heights__Heights_SupNormEquality_full_aa9459dde4cb
+import Theorems.hex_b6.hex_50.Thm_P2M_GroundTheory_Heights__Heights_Vertical_ChartDomain_full_63404e90a7dd
+import Theorems.hex_c8.hex_06.Thm_P2M_GroundTheory_Heights__Heights_Vertical_ChartTorsion_full_eff1c51b0103
+import Theorems.hex_e5.hex_35.Thm_P2M_GroundTheory_Heights__Heights_Vertical_ChowFormHomog_full_65ad1b6457fc
+import Theorems.hex_fe.hex_3a.Thm_P2M_GroundTheory_Heights__Heights_Vertical_ChowSecDvd_full_b65f56a48535
+import Theorems.hex_c4.hex_6f.Thm_P2M_GroundTheory_Heights__Heights_Vertical_CodimOnePrimeAvoid_full_4c3c2858927e
+import Theorems.hex_a3.hex_58.Thm_P2M_GroundTheory_Heights__Heights_Vertical_FibreClosedComponent_full_9b72a19dbb39
+import Theorems.hex_ff.hex_23.Thm_P2M_GroundTheory_Heights__Heights_Vertical_FibreCompDim_full_c1ccb373b3b3
+import Theorems.hex_16.hex_4e.Thm_P2M_GroundTheory_Heights__Heights_Vertical_FibreCut_full_53bf62ae21fa
+import Theorems.hex_c8.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_Vertical_FiniteOrd_full_de3687cec453
+import Theorems.hex_b5.hex_f8.Thm_P2M_GroundTheory_Heights__Heights_Vertical_GaussDVR_full_7bc826b94cd6
+import Theorems.hex_37.hex_95.Thm_P2M_GroundTheory_Heights__Heights_Vertical_GenChowIrreducible_full_e2edc04f07c1
+import Theorems.hex_90.hex_2b.Thm_P2M_GroundTheory_Heights__Heights_Vertical_GenSecDomain_full_aacdd22029c9
+import Theorems.hex_47.hex_ed.Thm_P2M_GroundTheory_Heights__Heights_Vertical_GenSecKer_full_af1f18264478
+import Theorems.hex_81.hex_98.Thm_P2M_GroundTheory_Heights__Heights_Vertical_GenSecKer_ker_eq_d460a27c2b3a
+import Theorems.hex_f0.hex_07.Thm_P2M_GroundTheory_Heights__Heights_Vertical_GenericFibreDrop_full_959c0db1119a
+import Theorems.hex_1e.hex_e7.Thm_P2M_GroundTheory_Heights__Heights_Vertical_IncidenceNull_full_c0388e22a0dc
+import Theorems.hex_82.hex_67.Thm_P2M_GroundTheory_Heights__Heights_Vertical_LengthDecomp_full_8c462bc5a676
+import Theorems.hex_c7.hex_7f.Thm_P2M_GroundTheory_Heights__Heights_Vertical_NormFormDvd_full_799e373b4e84
+import Theorems.hex_e2.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_Vertical_NormFormEval_full_81cff2ee7885
+import Theorems.hex_b8.hex_28.Thm_P2M_GroundTheory_Heights__Heights_Vertical_NormFormIrreducible_full_5caaa0159231
+import Theorems.hex_72.hex_6e.Thm_P2M_GroundTheory_Heights__Heights_Vertical_NormFormLocalization_full_1e813d5473c2
+import Theorems.hex_e7.hex_6f.Thm_P2M_GroundTheory_Heights__Heights_Vertical_NormLength_full_787411ed14ea
+import Theorems.hex_35.hex_81.Thm_P2M_GroundTheory_Heights__Heights_Vertical_ParAlgIndep_full_2806eb7d8526
+import Theorems.hex_f8.hex_de.Thm_P2M_GroundTheory_Heights__Heights_Vertical_ParDVRIsDVR_full_cba5bd2e1390
+import Theorems.hex_3e.hex_26.Thm_P2M_GroundTheory_Heights__Heights_Vertical_ParFracIsFractionRing_full_98a638335fb7
+import Theorems.hex_52.hex_8a.Thm_P2M_GroundTheory_Heights__Heights_Vertical_PrimitiveScale_full_2b8f4f38918e
+import Theorems.hex_f2.hex_d4.Thm_P2M_GroundTheory_Heights__Heights_Vertical_PrimitiveUnit_full_f1284a905258
+import Theorems.hex_b2.hex_d5.Thm_P2M_GroundTheory_Heights__Heights_Vertical_ResidueAlgIndep_full_bf95dcbe41bb
+import Theorems.hex_f0.hex_3b.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SecAlgFieldChange_full_f3233ff86989
+import Theorems.hex_73.hex_e6.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SecAlgField_full_4fee2338bcc2
+import Theorems.hex_f2.hex_66.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SecAlgFinite_full_935894b0c4a4
+import Theorems.hex_b1.hex_31.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SecBFinite_full_a62b2d10049c
+import Theorems.hex_9d.hex_e9.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SecBGeneric_full_5970e19a3861
+import Theorems.hex_aa.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SecBTorsionFree_full_e6d4f7fde531
+import Theorems.hex_9d.hex_fc.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SecIdealOfPrime_full_a1cfa439293b
+import Theorems.hex_41.hex_6f.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SpecCompDim_full_3408a2e6d272
+import Theorems.hex_47.hex_48.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SpecFirstNeField_full_7383cad05322
+import Theorems.hex_89.hex_05.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SpecMax_full_884e12acb501
+import Theorems.hex_db.hex_c5.Thm_P2M_GroundTheory_Heights__Heights_Vertical_VertSpec_full_3835caba40f9
+import Theorems.hex_bf.hex_7f.Thm_P2M_GroundTheory_Heights__Heights_Vertical_VertTermEq_full_44bafdd0e674
+import Theorems.hex_a5.hex_3e.Thm_P2M_GroundTheory_Heights__Heights_WeightedDegree_full_6b454aa97bd9
+import Theorems.hex_ad.hex_df.Thm_P2M_GroundTheory_Heights__Heights_YPlusArithVar_full_04c3025e0412
+import Theorems.hex_2b.hex_b9.Thm_P2M_GroundTheory_Heights__Heights_YPlusMetric_full_1956a14f4b3a
+import Theorems.hex_bf.hex_cf.Thm_P2M_GroundTheory_Heights__Heights_YPlusSec_full_58c4b61f22bd
+import Theorems.hex_b9.hex_46.Thm_P2M_GroundTheory_Heights__Heights_YPlusSmall_full_4bd1ee52d1bc
+import Theorems.hex_0a.hex_54.Thm_P2M_GroundTheory_Heights__Heights_YPlusSupSmall_full_dc5bb3b1f27e
+import Theorems.hex_93.hex_5b.Thm_PositivityTheory_Xgp_W_IsPt_comp
+import Theorems.hex_37.hex_8c.Thm_PositivityTheory_Xgp_W_isPt_self
+import Theorems.hex_46.hex_2d.Thm_ReciprocityTheory_AnForm_M_ima_apply
+import Theorems.hex_6b.hex_e7.Thm_ReciprocityTheory_AnForm_M_rea_apply
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_add
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_mkSection
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_neg
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_sub
+attribute [local simp] GroundTheory.Arith.SchemeCoh.ProjTwist.val_zero
+attribute [local simp] GroundTheory.Automorphic.HermitianForm.equivOfIsometry_apply
+attribute [local simp] GroundTheory.Automorphic.HermitianForm.restrict_apply
+attribute [local simp] GroundTheory.Automorphic.conj_conj
+attribute [local simp] GroundTheory.Automorphic.finiteAdeleUnitaryEquiv_apply
+attribute [local simp] GroundTheory.Automorphic.matrixCoords_zero
+attribute [local simp] GroundTheory.Automorphic.unitaryPiEquiv_apply
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_finiteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_finiteProj
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_finiteProj_diagonal
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_infiniteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_infiniteProj
+attribute [local simp] GroundTheory.Global.IdeleGroup.coe_infiniteProj_diagonal
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteAdeleSingle_apply_self
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteProj_finiteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.finiteUnitsEquiv_apply
+attribute [local simp] GroundTheory.Global.IdeleGroup.infiniteProj_infiniteEmbedding
+attribute [local simp] GroundTheory.Global.IdeleGroup.prodRestrictedEquiv_apply_fst
+attribute [local simp] GroundTheory.Global.IdeleGroup.prodRestrictedEquiv_apply_snd
+attribute [local simp] GroundTheory.Global.RestrictedProduct.continuousUnitsEquiv_apply
+attribute [local simp] GroundTheory.Global.residueFieldEquiv_mk
+attribute [local simp] GroundTheory.LocalField.coe_normUnits
+attribute [local simp] GroundTheory.LocalField.ord_zero
+attribute [local simp] GroundTheory.LocalField.residueAlgEquiv_residue
+attribute [local simp] GroundTheory.LocalField.unitsEquivResidueProd_fst
+attribute [local simp] GroundTheory.LocalField.unitsEquivResidueProd_symm_apply
+attribute [local simp] P2M_GroundTheory_Heights__Heights_CP_liftCLM_apply_9967eb0e0ab3
+attribute [local simp] P2M_GroundTheory_Heights__Heights_FieldNumbers_coeff_coeffForm_479fc53ecb0b
+attribute [local simp] P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_one_661faae583ac
+attribute [local simp] P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjLine_y_zero_4f3b615e7508
+attribute [local simp] ReciprocityTheory.AnForm.M.ima_apply
+attribute [local simp] ReciprocityTheory.AnForm.M.rea_apply
+
+
+
+set_option autoImplicit false
+open MvPolynomial Matrix ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.AI.I1 ReciprocityTheory.ChartRestriction.G.AI.I4 GlobalTheory.CompanionTheory.Ar.PB GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.LowerBoundFree
+open scoped Classical
+noncomputable section
+set_option linter.unusedSectionVars false
+open PositivityTheory PositivityTheory.Xgp PositivityTheory.Xgp.W
+attribute [local instance 2000] PositivityTheory.Xgp.W.intAlg2
+open GlobalTheory.CompanionTheory.Ar.PB.CovGraph.GenIdeal GlobalTheory.CompanionTheory.Ar.PB.WSq
+variable {K : Type} [Fintype K] {ι : K → Type} [∀ k, Fintype (ι k)] {Φ : Type} [Field Φ] {L : Type} [Field L]
+variable (y : (Σ k, ι k) → Φ) (k₀ : K) (A B : ι k₀ → Φ)
+variable {y k₀ B}
+open CoordinateConeArithVar
+namespace PositivityTheory.Xgp.W
+theorem _root_.solution [CharZero Φ] {cf : Φ} {e : K → ℤ} {c : ∀ k, ι k} (hc : ∀ k, y ⟨k, c k⟩ ≠ 0)
+    (Fr : PenFrame y k₀ B cf e y c) {d : ℕ} (hY : IsArithVar (mCoordIdeal y) (d + 1)) :
+    IsArithVar (mCoordIdeal (penCo y k₀ (fun m => y ⟨k₀, m⟩) B RatFunc.X)) (d + 2) ∧
+      IsArithVar (mCoordIdeal (ext2 y k₀ fun m => y ⟨k₀, m⟩)) (d + 1) := by
+  have hpt : IsPt y y := isPt_self fun k => ⟨c k, hc k⟩
+  let F := ratioField y c
+  let Y : (Σ k, ι k) → F := ratioPtL y c
+  have hbir : Birational Y := birational y c hc
+  have hYc : ∀ k, Y ⟨k, c k⟩ = 1 := fun k => Subtype.ext (div_self (hc k))
+  have hY0 : ∀ k, ∃ i, Y ⟨k, i⟩ ≠ 0 := fun k => ⟨c k, by rw [hYc]; exact one_ne_zero⟩
+  have htr : Algebra.trdeg ℤ F = d :=
+    FnFieldTrdeg.full K ι F Y d hbir (by rw [mCoordIdeal_ratioPtL y c hc]; exact hY)
+  have hsc : ∀ q, y q = y ⟨q.1, c q.1⟩ * (Y q : Φ) := fun q => (mul_div_cancel₀ _ (hc q.1)).symm
+  constructor
+  · let p : ι k₀ → F := fun m => ⟨Fr.p m, (Fr.hp m).mem_ratioField hpt hc⟩
+    let r : ι k₀ → F := fun m => ⟨Fr.r m, (Fr.hr m).mem_ratioField hpt hc⟩
+    let α : ι k₀ → F := fun m => ⟨Fr.α m, (Fr.hα m).mem_ratioField hpt hc⟩
+    let β : ι k₀ → F := fun m => ⟨Fr.β m, (Fr.hβ m).mem_ratioField hpt hc⟩
+    have h1 : ∑ m, α m * p m = 1 := Subtype.ext (by simpa [α, p] using Fr.αp)
+    have h2 : ∑ m, α m * r m = 0 := Subtype.ext (by simpa [α, r] using Fr.αr)
+    have h3 : ∑ m, β m * p m = 0 := Subtype.ext (by simpa [β, p] using Fr.βp)
+    have h4 : ∑ m, β m * r m = 1 := Subtype.ext (by simpa [β, r] using Fr.βr)
+    have e1 : mCoordIdeal (penCo y k₀ Fr.p Fr.r RatFunc.X) = mCoordIdeal (penCo Y k₀ p r RatFunc.X) := by
+      rw [ideal_pen_poly Y]
+      refine mCoordIdeal_eq ((algebraMap (Polynomial Φ) (RatFunc Φ)).comp (Polynomial.mapRingHom (algebraMap F Φ)))
+        ((IsFractionRing.injective _ _).comp (Polynomial.map_injective _ (algebraMap F Φ).injective)) _ _
+        (fun o => o.elim 1 fun k => algebraMap Φ (RatFunc Φ) (y ⟨k, c k⟩)) ?_ ?_
+      · rintro (_ | k)
+        · exact one_ne_zero
+        · exact (map_ne_zero _).2 (hc k)
+      · rintro ⟨_ | k, m⟩
+        · simp [penCo, polyPen, ext2, p, r, -Polynomial.X_mul_C]
+        · simp only [penCo, polyPen, ext2, Option.elim, RingHom.comp_apply, Polynomial.coe_mapRingHom,
+            Polynomial.map_C, RatFunc.algebraMap_C]
+          rw [hsc ⟨k, m⟩, map_mul]
+          rfl
+    rw [ideal_pen_plane, Fr.ker_eq, ← ideal_pen_plane, e1]
+    refine arith_of_birational (birational_pen p hbir hY0 h1 h2 h3 h4) (pen_blocks p hY0 h1 h2 _) (n := d + 1) ?_
+    rw [trdeg_ratFunc, htr]
+    simp
+  · have e1 : mCoordIdeal (ext2 y k₀ fun m => y ⟨k₀, m⟩) = mCoordIdeal (ext2 Y k₀ fun m => Y ⟨k₀, m⟩) := by
+      rw [mCoordIdeal_eq (RingHom.id F) Function.injective_id (ext2 Y k₀ fun m => Y ⟨k₀, m⟩)
+        (ext2 Y k₀ fun m => Y ⟨k₀, m⟩) (fun _ => 1)
+        (fun _ => one_ne_zero) fun q => (one_mul _).symm]
+      refine mCoordIdeal_eq (algebraMap F Φ) (algebraMap F Φ).injective _ _
+        (fun o => y ⟨o.getD k₀, c _⟩) (fun o => hc _) ?_
+      rintro ⟨_ | k, m⟩
+      · exact hsc ⟨k₀, m⟩
+      · exact hsc ⟨k, m⟩
+    rw [e1]
+    refine arith_of_birational (birational_extension_two hbir _) ?_ htr
+    rintro (_ | k)
+    · exact hY0 k₀
+    · exact hY0 k
+end PositivityTheory.Xgp.W

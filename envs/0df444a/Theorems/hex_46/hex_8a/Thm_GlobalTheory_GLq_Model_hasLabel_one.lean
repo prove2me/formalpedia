@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8a.Thm_GlobalTheory_GLq_Model_hasLabel_one
 -- name    : GlobalTheory.GLq.Model.hasLabel_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:22:21.386362+00:00
 -- url     : https://prove2.me/theorems/468a015e-b12c-55fa-ab79-5bf91fe74627

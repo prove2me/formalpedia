@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fe.Thm_GlobalTheory_CompanionTheory_Relay_exists_regularization_setting
 -- name    : GlobalTheory.CompanionTheory.Relay.exists_regularization_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T17:07:32.588815+00:00
 -- url     : https://prove2.me/theorems/0bfe79a9-a110-5230-8c95-489f83460a41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_55.Thm_FowlerLSQC_Shor_factor_extraction
 -- name    : FowlerLSQC.Shor.factor_extraction
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-04T06:36:07.134604+00:00
 -- url     : https://prove2.me/theorems/da55fe71-6132-499e-8668-f509aba740c1

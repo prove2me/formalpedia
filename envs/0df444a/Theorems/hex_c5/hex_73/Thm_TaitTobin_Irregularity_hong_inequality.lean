@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_73.Thm_TaitTobin_Irregularity_hong_inequality
 -- name    : TaitTobin.Irregularity.hong_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T10:08:52.25943+00:00
 -- url     : https://prove2.me/theorems/c5734591-86e5-48e5-84d0-db37b6c72fc5

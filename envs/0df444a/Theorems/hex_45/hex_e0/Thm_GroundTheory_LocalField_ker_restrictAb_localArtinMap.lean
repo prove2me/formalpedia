@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e0.Thm_GroundTheory_LocalField_ker_restrictAb_localArtinMap
 -- name    : GroundTheory.LocalField.ker_restrictAb_localArtinMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:04:31.891139+00:00
 -- url     : https://prove2.me/theorems/45e014a2-88b6-5a94-b3bb-9bbd6e3bd5a1

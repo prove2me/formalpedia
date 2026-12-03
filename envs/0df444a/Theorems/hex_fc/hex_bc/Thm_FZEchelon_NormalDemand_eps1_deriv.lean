@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_bc.Thm_FZEchelon_NormalDemand_eps1_deriv
 -- name    : FZEchelon.NormalDemand.eps1_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T11:44:50.975679+00:00
 -- url     : https://prove2.me/theorems/fcbc2fd1-4adb-44d1-9669-857a1e1ed4fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_55.Thm_MarketplaceLeakage_Communication_endpoint_values_and_limits
 -- name    : MarketplaceLeakage.Communication.endpoint_values_and_limits
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T01:04:41.017418+00:00
 -- url     : https://prove2.me/theorems/6355b84a-54d0-463b-aa4b-a66140a1ca61

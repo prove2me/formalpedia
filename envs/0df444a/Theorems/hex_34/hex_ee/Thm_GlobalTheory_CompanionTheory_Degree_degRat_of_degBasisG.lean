@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ee.Thm_GlobalTheory_CompanionTheory_Degree_degRat_of_degBasisG
 -- name    : GlobalTheory.CompanionTheory.Degree.degRat_of_degBasisG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T21:56:12.554875+00:00
 -- url     : https://prove2.me/theorems/34eef856-9b4d-5f8f-b8eb-763155de7d19

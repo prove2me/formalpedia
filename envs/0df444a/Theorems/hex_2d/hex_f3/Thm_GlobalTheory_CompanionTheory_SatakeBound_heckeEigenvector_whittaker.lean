@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f3.Thm_GlobalTheory_CompanionTheory_SatakeBound_heckeEigenvector_whittaker
 -- name    : GlobalTheory.CompanionTheory.SatakeBound.heckeEigenvector_whittaker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-30T15:52:17.091656+00:00
 -- url     : https://prove2.me/theorems/2df37e27-1cf8-5ccc-8ef5-db50c0128932

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_88.Thm_AgencyPassThrough_Pricing_condition_8_rewrite
 -- name    : AgencyPassThrough.Pricing.condition_8_rewrite
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:21:40.07482+00:00
 -- url     : https://prove2.me/theorems/7188a1bd-7fb7-4e58-a709-bd30e0eeff89

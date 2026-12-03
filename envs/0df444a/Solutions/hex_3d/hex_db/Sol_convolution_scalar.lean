@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for convolution_scalar
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-03T05:11:56.283419+00:00
+-- url     : https://prove2.me/submissions/012dc50a-cb0c-425e-b553-8d94920e3a85
+
+import Mathlib
+import Definitions.hex_ee.hex_a4.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GGMirabolic
+import Definitions.hex_54.hex_42.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_ConvScalarOfLitOf
+import Definitions.hex_a8.hex_67.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_RepresentationDimensionPos
+import Definitions.hex_6c.hex_31.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_Reindex
+import Definitions.hex_2e.hex_c4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_AveragingOperatorIdempotent
+import Definitions.hex_1d.hex_7f.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_ScalarConvolutionTrace_IntertwinerRankLeOne
+import Definitions.hex_79.hex_8a.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_GGConvScalar
+import Theorems.hex_70.hex_74.Thm_PI_GGConvScalarW_averaging_operator_idempotent
+import Theorems.hex_d8.hex_73.Thm_PI_GGConvScalarW_convScalarOfLit_of
+import Theorems.hex_6e.hex_61.Thm_PI_GGConvScalarW_generic_iff_criterion
+import Theorems.hex_fc.hex_a7.Thm_PI_GGConvScalarW_idempotent_trace_formula
+import Theorems.hex_8f.hex_68.Thm_PI_GGConvScalarW_intertwiner_rank_le_one
+import Theorems.hex_de.hex_bc.Thm_PI_GGConvScalarW_representation_commutes_gamma
+import Theorems.hex_51.hex_11.Thm_PI_GGConvScalarW_representation_conjugate_gamma
+import Theorems.hex_2d.hex_72.Thm_PI_GGConvScalarW_representation_dimension_pos
+import Theorems.hex_80.hex_b0.Thm_PI_GGConvScalarW_schur_lemma_complex
+import Theorems.hex_a6.hex_ed.Thm_PI_GGConvScalarW_trace_representation_gamma
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem _root_.solution : Formalism.L2.SG.GGMirabolic.ConvScalarOfLit :=
+  PI.GGConvScalarW.convScalarOfLit_of PI.GGConvScalarW.representation_conjugate_gamma PI.GGConvScalarW.representation_commutes_gamma
+    PI.GGConvScalarW.averaging_operator_idempotent PI.GGConvScalarW.generic_iff_criterion PI.GGConvScalarW.intertwiner_rank_le_one
+    PI.GGConvScalarW.schur_lemma_complex PI.GGConvScalarW.trace_representation_gamma PI.GGConvScalarW.idempotent_trace_formula
+    PI.GGConvScalarW.representation_dimension_pos

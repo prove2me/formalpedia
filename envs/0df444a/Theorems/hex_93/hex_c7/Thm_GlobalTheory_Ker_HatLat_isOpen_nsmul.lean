@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c7.Thm_GlobalTheory_Ker_HatLat_isOpen_nsmul
 -- name    : GlobalTheory.Ker.HatLat.isOpen_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:16:01.36576+00:00
 -- url     : https://prove2.me/theorems/93c7a37c-ad85-5526-a1b8-aeafac59afc3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_05.Thm_MultiAccessLogspace_Halting_lemma_3_4_failure_cover
 -- name    : MultiAccessLogspace.Halting.lemma_3_4_failure_cover
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T02:40:07.828491+00:00
 -- url     : https://prove2.me/theorems/e3052b0e-0d3e-44bf-b38b-9c6466aa10f6

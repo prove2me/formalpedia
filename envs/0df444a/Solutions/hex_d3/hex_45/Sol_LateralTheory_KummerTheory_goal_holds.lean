@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for LateralTheory.KummerTheory.goal_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-03T03:47:02.251414+00:00
+-- url     : https://prove2.me/submissions/773fa3c4-07f4-47b2-a273-fde230f7fadf
+
+import Definitions.hex_7a.hex_27.Def_Development_EtaleCohomology_KummerTheory_InvOfField
+import Definitions.hex_c6.hex_04.Def_Development_EtaleCohomology_KummerTheory_LocalHomotopyEtaleCohomology
+import Definitions.hex_9a.hex_20.Def_Development_EtaleCohomology_KummerTheory_FinSHInv
+import Definitions.hex_92.hex_f1.Def_Development_EtaleCohomology_KummerTheory_FinStalk
+import Definitions.hex_8f.hex_35.Def_Development_EtaleCohomology_KummerTheory_FinBock
+import Definitions.hex_70.hex_40.Def_Development_EtaleCohomology_KummerTheory_FinAdicDeg
+import Definitions.hex_38.hex_95.Def_Development_EtaleCohomology_KummerTheory_FinLimit
+import Definitions.hex_41.hex_72.Def_Development_EtaleCohomology_KummerTheory_GoalHolds
+import Theorems.hex_21.hex_b1.Thm_LateralTheory_Fin_AdicDeg_intersectionNumber_baseChange
+import Theorems.hex_d8.hex_54.Thm_LateralTheory_Fin_Bock_intersectionNumber_baseChange
+import Theorems.hex_c0.hex_10.Thm_LateralTheory_Fin_EtaleCochainSemilinearMapOnClasses_intersectionNumber_baseChange
+import Theorems.hex_90.hex_28.Thm_LateralTheory_Fin_LH_intersectionNumber_baseChange
+import Theorems.hex_cd.hex_b4.Thm_LateralTheory_Fin_Limit_intersectionNumber_baseChange
+import Theorems.hex_24.hex_45.Thm_LateralTheory_Fin_SHInv_intersectionNumber_baseChange
+import Theorems.hex_43.hex_75.Thm_LateralTheory_Fin_Stalk_intersectionNumber_baseChange
+import Theorems.hex_7e.hex_3a.Thm_LateralTheory_Fix_EtaleCochainSemilinearMapCompCompatible_intersectionNumber_baseChange
+import Theorems.hex_3f.hex_0c.Thm_LateralTheory_Fix_Stalk_intersectionNumber_baseChange
+import Theorems.hex_88.hex_51.Thm_LateralTheory_KummerTheory_BockCut_goal_of
+import Theorems.hex_82.hex_a3.Thm_LateralTheory_KummerTheory_ContCut_goal_of
+import Theorems.hex_fd.hex_e2.Thm_LateralTheory_KummerTheory_LHCut_goal_of
+import Theorems.hex_7b.hex_8a.Thm_LateralTheory_KummerTheory_SHenCut_goal_of
+import Theorems.hex_16.hex_e3.Thm_LateralTheory_KummerTheory_goal_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open LateralTheory LateralTheory.KummerTheory
+namespace LateralTheory.KummerTheory
+theorem _root_.solution : GOAL :=
+  goal_of LateralTheory.Fin.LH.intersectionNumber_baseChange LateralTheory.Fin.SHInv.intersectionNumber_baseChange LateralTheory.Fin.Stalk.intersectionNumber_baseChange LateralTheory.Fin.Bock.intersectionNumber_baseChange
+    LateralTheory.Fin.AdicDeg.intersectionNumber_baseChange LateralTheory.Fin.Limit.intersectionNumber_baseChange
+end LateralTheory.KummerTheory

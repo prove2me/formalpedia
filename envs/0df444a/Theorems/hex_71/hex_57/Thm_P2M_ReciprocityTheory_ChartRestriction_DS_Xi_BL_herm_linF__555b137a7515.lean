@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_57.Thm_P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_herm_linF__555b137a7515
 -- name    : P2M_ReciprocityTheory_ChartRestriction_DS_Xi_BL_herm_linF__555b137a7515
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T06:01:52.424039+00:00
 -- url     : https://prove2.me/theorems/715789c3-534b-5c80-b212-ea523ad2b375

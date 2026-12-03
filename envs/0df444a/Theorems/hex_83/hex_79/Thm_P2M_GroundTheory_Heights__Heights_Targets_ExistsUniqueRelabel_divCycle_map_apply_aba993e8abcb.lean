@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_79.Thm_P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_divCycle_map_apply_aba993e8abcb
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_divCycle_map_apply_aba993e8abcb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T04:42:37.627052+00:00
 -- url     : https://prove2.me/theorems/8379215f-dab2-4536-bb1f-58bc195b7b39

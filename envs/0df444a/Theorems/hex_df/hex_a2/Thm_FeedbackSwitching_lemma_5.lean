@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a2.Thm_FeedbackSwitching_lemma_5
 -- name    : FeedbackSwitching.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-06T00:42:00.615515+00:00
 -- url     : https://prove2.me/theorems/dfa217b9-1508-4be8-94d4-7d7c27341609

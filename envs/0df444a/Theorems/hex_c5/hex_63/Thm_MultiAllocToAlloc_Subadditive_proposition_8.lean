@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_63.Thm_MultiAllocToAlloc_Subadditive_proposition_8
 -- name    : MultiAllocToAlloc.Subadditive.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T18:10:22.623199+00:00
 -- url     : https://prove2.me/theorems/c563a201-2b2d-4085-a7ec-3ac90dfad001

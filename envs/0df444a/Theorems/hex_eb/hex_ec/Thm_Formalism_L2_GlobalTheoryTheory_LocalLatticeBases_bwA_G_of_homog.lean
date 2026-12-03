@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ec.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwA_G_of_homog
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwA_G_of_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T09:45:37.250835+00:00
 -- url     : https://prove2.me/theorems/ebecf5fd-8ea0-44c8-b242-63da1e2104c2

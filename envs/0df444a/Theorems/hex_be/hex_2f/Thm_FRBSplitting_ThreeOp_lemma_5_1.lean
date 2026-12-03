@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2f.Thm_FRBSplitting_ThreeOp_lemma_5_1
 -- name    : FRBSplitting.ThreeOp.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T13:44:48.852629+00:00
 -- url     : https://prove2.me/theorems/be2f4c8a-7203-4030-8722-2c52ea322b0d

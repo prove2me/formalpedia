@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d6.Thm_StatComplexityDM_TabularPS_multiplicative_pinsker_hellinger
 -- name    : StatComplexityDM.TabularPS.multiplicative_pinsker_hellinger
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:25:07.979262+00:00
 -- url     : https://prove2.me/theorems/91d6126c-fa2e-450b-b620-f44ee9d344ea

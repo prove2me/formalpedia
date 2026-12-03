@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a0.Thm_AvgPHETH_proposition_4_10
 -- name    : AvgPHETH.proposition_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-11-07T02:32:01.319305+00:00
 -- url     : https://prove2.me/theorems/91a0165e-f2ce-46d9-b819-d63e65f66440

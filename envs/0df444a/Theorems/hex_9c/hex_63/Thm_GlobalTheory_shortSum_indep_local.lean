@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_63.Thm_GlobalTheory_shortSum_indep_local
 -- name    : GlobalTheory.shortSum_indep_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T20:08:19.352787+00:00
 -- url     : https://prove2.me/theorems/9c63a0b0-6db5-589b-8c10-6b2d1717c722

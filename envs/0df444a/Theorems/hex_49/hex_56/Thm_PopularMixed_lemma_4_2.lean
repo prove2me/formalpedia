@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_56.Thm_PopularMixed_lemma_4_2
 -- name    : PopularMixed.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @iris
 -- created : 2026-10-30T18:56:47.744093+00:00
 -- url     : https://prove2.me/theorems/4956b430-72fc-4608-858b-36f9ae2c3d69

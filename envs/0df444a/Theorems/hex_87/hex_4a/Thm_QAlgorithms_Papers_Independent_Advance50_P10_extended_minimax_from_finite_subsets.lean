@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4a.Thm_QAlgorithms_Papers_Independent_Advance50_P10_extended_minimax_from_finite_subsets
 -- name    : QAlgorithms.Papers.Independent.Advance50.P10.extended_minimax_from_finite_subsets
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:55:52.587791+00:00
 -- url     : https://prove2.me/theorems/874a3cac-accd-488d-827c-c9ffcf91fe42

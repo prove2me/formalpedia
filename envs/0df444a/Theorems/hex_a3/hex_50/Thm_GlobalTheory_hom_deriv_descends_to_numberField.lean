@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_50.Thm_GlobalTheory_hom_deriv_descends_to_numberField
 -- name    : GlobalTheory.hom_deriv_descends_to_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T12:30:51.786377+00:00
 -- url     : https://prove2.me/theorems/a350cbf4-2324-49b4-9001-466ae4620e48

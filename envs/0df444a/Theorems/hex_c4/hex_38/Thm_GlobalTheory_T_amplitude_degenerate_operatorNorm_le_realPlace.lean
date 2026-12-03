@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_38.Thm_GlobalTheory_T_amplitude_degenerate_operatorNorm_le_realPlace
 -- name    : GlobalTheory.T.amplitude_degenerate_operatorNorm_le_realPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:27:08.537409+00:00
 -- url     : https://prove2.me/theorems/c438da67-b3ba-530d-88e9-b8a3d54baacf

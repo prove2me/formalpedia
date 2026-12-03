@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e1.Thm_GroundTheory_Automorphic_Sobolev_exists_parametrix
 -- name    : GroundTheory.Automorphic.Sobolev.exists_parametrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T08:59:38.743797+00:00
 -- url     : https://prove2.me/theorems/c9e170d8-261f-5f40-bc7c-e60ac23a9e04

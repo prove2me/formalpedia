@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_32.Thm_HodgeComputer_FourPlusTwoResidual_Proof_cechOmegaLift_eigen_diag
 -- name    : HodgeComputer.FourPlusTwoResidual.Proof.cechOmegaLift_eigen_diag
--- status  : Open
+-- status  : Proved
 -- author  : @benediamond
 -- created : 2026-12-02T18:30:33.192696+00:00
 -- url     : https://prove2.me/theorems/f0329170-650a-572a-a07e-7148d3bfc81e

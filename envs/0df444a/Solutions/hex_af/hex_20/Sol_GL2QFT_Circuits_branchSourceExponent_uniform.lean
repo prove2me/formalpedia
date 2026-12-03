@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GL2QFT.Circuits.branchSourceExponent_uniform
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @marozols
 -- created : 2026-11-30T03:06:06.759173+00:00
 -- url     : https://prove2.me/submissions/1b066c3d-0835-4b62-97fe-34e4dac83901
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_8a.hex_31.Def_QuantumMaxCutFiniteNumericRuntime
 import Definitions.hex_e8.hex_7b.Def_GL2QFT_Circuits_BranchFourierCoordinates

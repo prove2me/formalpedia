@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_27.Thm_GlobalTheory_PlaceModelSum_IsOrthSum_infPart_half
 -- name    : GlobalTheory.PlaceModelSum.IsOrthSum.infPart_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T13:49:20.627197+00:00
 -- url     : https://prove2.me/theorems/932721f0-4d84-552e-9ff7-fad559bd127c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4b.Thm_Multihoming_Hump_deriv_price_signs
 -- name    : Multihoming.Hump.deriv_price_signs
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:31:40.154268+00:00
 -- url     : https://prove2.me/theorems/214b22fe-577e-419a-82a8-6355535b18b3

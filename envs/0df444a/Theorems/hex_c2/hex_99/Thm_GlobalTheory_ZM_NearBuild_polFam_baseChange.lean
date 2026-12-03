@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_99.Thm_GlobalTheory_ZM_NearBuild_polFam_baseChange
 -- name    : GlobalTheory.ZM.NearBuild.polFam_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T02:00:04.285622+00:00
 -- url     : https://prove2.me/theorems/c2995f14-f70a-535e-abbc-0e9b671ab767

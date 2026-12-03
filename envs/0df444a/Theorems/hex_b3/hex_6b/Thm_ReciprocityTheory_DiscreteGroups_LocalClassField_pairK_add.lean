@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_6b.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_pairK_add
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.pairK_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T16:15:14.95708+00:00
 -- url     : https://prove2.me/theorems/b36b27ff-3d8a-5672-8219-e1aadb0c179f

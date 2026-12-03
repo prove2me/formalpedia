@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5e.Thm_Arxiv1801_00461_omega_permDev_phase
 -- name    : Arxiv1801_00461.omega_permDev_phase
--- status  : Open
+-- status  : Proved
 -- author  : @Xeroth
 -- created : 2026-11-24T04:08:59.037248+00:00
 -- url     : https://prove2.me/theorems/045e4ab7-bde0-44f8-ab8b-b555216dbc61

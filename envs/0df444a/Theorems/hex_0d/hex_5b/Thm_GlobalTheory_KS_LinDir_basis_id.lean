@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5b.Thm_GlobalTheory_KS_LinDir_basis_id
 -- name    : GlobalTheory.KS.LinDir.basis_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T16:16:45.009163+00:00
 -- url     : https://prove2.me/theorems/0d5b9168-f907-4ebb-99d5-b652ba661e7f

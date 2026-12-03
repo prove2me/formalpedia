@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_26.Thm_SheetDecomposition_Moeb_moeb_meas
 -- name    : SheetDecomposition.Moeb.moeb_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T18:22:58.459146+00:00
 -- url     : https://prove2.me/theorems/0126f7a8-c6fb-50e9-85d5-b4063a88584a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_61.Thm_DiestelGraphTheory_euler_formula
 -- name    : DiestelGraphTheory.euler_formula
--- status  : Open
+-- status  : Proved
 -- author  : @tiago duque marques
 -- created : 2026-11-18T11:35:58.296438+00:00
 -- url     : https://prove2.me/theorems/d661e285-44da-4325-834a-13053edca622

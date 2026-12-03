@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_7d.Thm_ReciprocityTheory_ChartRestriction_G_DVR_cross_vanish
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.cross_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:40:21.455836+00:00
 -- url     : https://prove2.me/theorems/6b7d0fd1-efba-4767-957a-017ee3399afb

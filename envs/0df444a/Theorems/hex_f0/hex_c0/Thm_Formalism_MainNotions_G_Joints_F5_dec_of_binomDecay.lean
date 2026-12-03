@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c0.Thm_Formalism_MainNotions_G_Joints_F5_dec_of_binomDecay
 -- name    : Formalism.MainNotions.G.Joints.F5.dec_of_binomDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:39:25.44801+00:00
 -- url     : https://prove2.me/theorems/f0c0b368-3371-55e8-a4e2-7761fff98dfe

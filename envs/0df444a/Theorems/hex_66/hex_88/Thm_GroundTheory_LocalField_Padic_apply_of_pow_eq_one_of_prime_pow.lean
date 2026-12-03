@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_88.Thm_GroundTheory_LocalField_Padic_apply_of_pow_eq_one_of_prime_pow
 -- name    : GroundTheory.LocalField.Padic.apply_of_pow_eq_one_of_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T14:12:59.52194+00:00
 -- url     : https://prove2.me/theorems/66883233-2849-5000-9d88-85db39c38444

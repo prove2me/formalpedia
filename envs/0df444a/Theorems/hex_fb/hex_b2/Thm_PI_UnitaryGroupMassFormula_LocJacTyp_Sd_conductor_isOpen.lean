@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b2.Thm_PI_UnitaryGroupMassFormula_LocJacTyp_Sd_conductor_isOpen
 -- name    : PI.UnitaryGroupMassFormula.LocJacTyp.Sd.conductor_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T07:43:30.850188+00:00
 -- url     : https://prove2.me/theorems/fbb2e05c-6da1-474c-af45-f9cc08f9ea7e

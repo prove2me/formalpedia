@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_95.Thm_GroundTheory_Global_distribHaarChar_finiteSingleUnits
 -- name    : GroundTheory.Global.distribHaarChar_finiteSingleUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T01:14:19.134599+00:00
 -- url     : https://prove2.me/theorems/fa950997-2f14-4119-8254-72165776a0bd

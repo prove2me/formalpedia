@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ee.Thm_Sherbrooke_lowerHull_diff_tendsto_zero
 -- name    : Sherbrooke.lowerHull_diff_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:24:49.555868+00:00
 -- url     : https://prove2.me/theorems/7bee55c0-a6ef-4925-8f89-db608aca2d43

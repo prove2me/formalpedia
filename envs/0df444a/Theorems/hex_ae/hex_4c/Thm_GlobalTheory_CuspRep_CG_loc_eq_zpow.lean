@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4c.Thm_GlobalTheory_CuspRep_CG_loc_eq_zpow
 -- name    : GlobalTheory.CuspRep.CG.loc_eq_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:48:39.025608+00:00
 -- url     : https://prove2.me/theorems/ae4c1f09-c0d3-4d8f-bfc5-3e00e75eb448

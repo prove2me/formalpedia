@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.WorkerC.irregularContactsFinite
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-02T05:13:52.467157+00:00
 -- url     : https://prove2.me/submissions/634201a7-5659-49f7-9644-b1494e047ade
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 -- 1cbf parent bridge v05: finite contacts from recursion with short gaps.
 -- Imports new child C1v2 (recursion+short gaps, Open) plus Proved 357c+9570.
