@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8a.Thm_GlobalTheory_GLm_HcAssoc_stage_right
 -- name    : GlobalTheory.GLm.HcAssoc.stage_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T20:56:19.65264+00:00
 -- url     : https://prove2.me/theorems/c48a93d8-8fa9-5080-860c-b0ea44cbbe7d

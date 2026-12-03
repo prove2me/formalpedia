@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c4.Thm_Formalism_L2_Fam_ThC_ga_ext
 -- name    : Formalism.L2.Fam.ThC.ga_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:13:02.750761+00:00
 -- url     : https://prove2.me/theorems/e2c497b7-4ed2-5f2b-b7b2-161e606d9225

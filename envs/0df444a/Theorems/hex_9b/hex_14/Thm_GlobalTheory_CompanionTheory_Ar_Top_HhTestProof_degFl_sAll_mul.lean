@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_14.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_degFl_sAll_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.degFl_sAll_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:04:48.287595+00:00
 -- url     : https://prove2.me/theorems/9b14e9d8-1e35-5ac0-8a6c-3a3ae2117fb4

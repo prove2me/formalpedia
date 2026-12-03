@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_11.Thm_Formalism_FourierDecayAlt_P_PBG_kr_rightEq
 -- name    : Formalism.FourierDecayAlt.P.PBG.kr_rightEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:38:02.07723+00:00
 -- url     : https://prove2.me/theorems/27110407-767e-5156-8a71-6e6403b08765

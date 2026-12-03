@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b4.Thm_Formalism_HermitianLattices_Ext_L3_UnimodularLocalization_exists_lattice_of_fibLoc_ne_zero_good
 -- name    : Formalism.HermitianLattices.Ext.L3.UnimodularLocalization.exists_lattice_of_fibLoc_ne_zero_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T04:23:10.332812+00:00
 -- url     : https://prove2.me/theorems/41b484d8-d3a3-4284-862e-7a64f1aa1c0d

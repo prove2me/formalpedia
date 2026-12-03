@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8c.Thm_Formalism_FourierDecayAlt_P_Qx6_capelli_det_second_order_intertwines
 -- name    : Formalism.FourierDecayAlt.P.Qx6.capelli_det_second_order_intertwines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T10:13:33.293238+00:00
 -- url     : https://prove2.me/theorems/708cc795-a9e3-56ba-94b9-99d770525cd0

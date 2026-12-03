@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fd.Thm_P2M_GroundTheory_Heights__Heights_OrbitArchSum_of_conjSum_4663557be194
 -- name    : P2M_GroundTheory_Heights__Heights_OrbitArchSum_of_conjSum_4663557be194
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T10:04:30.8341+00:00
 -- url     : https://prove2.me/theorems/75fd9c6a-9cd5-45cd-bd18-a47ff0f05ce2

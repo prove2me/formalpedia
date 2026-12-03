@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_77.Thm_Formalism_L2_DIV_ofRecord_FRamD
 -- name    : Formalism.L2.DIV.ofRecord_FRamD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:36.620301+00:00
 -- url     : https://prove2.me/theorems/7577f65d-3809-5517-924a-8a3ecd19f2bd

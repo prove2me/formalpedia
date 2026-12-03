@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7b.Thm_Formalism_FourierDecayAlt_P_local_logarithm_unitary
 -- name    : Formalism.FourierDecayAlt.P.local_logarithm_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:48:09.110322+00:00
 -- url     : https://prove2.me/theorems/597b3219-1d08-503c-af5f-ffae86d11011

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_56.Thm_P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_proof_c4117e019e79
 -- name    : P2M_GroundTheory_Heights__Heights_Targets_ExistsUniqueRelabel_proof_c4117e019e79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:58:49.990324+00:00
 -- url     : https://prove2.me/theorems/875602a6-d1e2-51aa-a84c-25cf45e5c6c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_67.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_xiExists
 -- name    : ReciprocityTheory.ChartRestriction.DS.Xi.xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T15:06:42.003661+00:00
 -- url     : https://prove2.me/theorems/57676b02-9845-4e6e-a8e5-5a4a953d285e

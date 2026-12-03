@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b6.Thm_GroundTheory_Arith_SchemeCoh_bijective_unit_app_of_le
 -- name    : GroundTheory.Arith.SchemeCoh.bijective_unit_app_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T08:49:15.51396+00:00
 -- url     : https://prove2.me/theorems/29b6d32c-6ab4-5f5c-b571-ab0d84de9915

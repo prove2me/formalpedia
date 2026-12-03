@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b0.Thm_GlobalTheory_Published_AutFin_Model_kAt_mul
 -- name    : GlobalTheory.Published.AutFin.Model.kAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:25:11.180306+00:00
 -- url     : https://prove2.me/theorems/65b053b3-94ba-5fde-bcc7-96a99621ad51

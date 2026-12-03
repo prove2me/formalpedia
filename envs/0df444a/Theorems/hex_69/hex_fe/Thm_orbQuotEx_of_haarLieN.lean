@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fe.Thm_orbQuotEx_of_haarLieN
 -- name    : orbQuotEx_of_haarLieN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:48:47.138233+00:00
 -- url     : https://prove2.me/theorems/69fe4b4d-9a2b-58e6-a4ff-9f1223347b8b

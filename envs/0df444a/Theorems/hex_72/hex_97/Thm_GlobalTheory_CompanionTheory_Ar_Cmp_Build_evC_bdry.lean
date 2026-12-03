@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_97.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_Build_evC_bdry
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.Build.evC_bdry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:04:44.279437+00:00
 -- url     : https://prove2.me/theorems/7297ff05-e287-5b10-9787-aab25257c203

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ef.Thm_GlobalTheory_AdelicU_Supp_eq_placeIdem_of_isPrimeIdem
 -- name    : GlobalTheory.AdelicU.Supp.eq_placeIdem_of_isPrimeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:24:50.964411+00:00
 -- url     : https://prove2.me/theorems/e3effa7a-339d-5d21-b45b-ecf53abf6c63

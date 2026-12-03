@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_56.Thm_GlobalTheory_HTW_SumJumps_tateDual_summand
 -- name    : GlobalTheory.HTW.SumJumps.tateDual_summand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:18:40.747032+00:00
 -- url     : https://prove2.me/theorems/62566c89-6630-5bf4-bea3-f132584cecbb

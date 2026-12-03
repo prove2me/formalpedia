@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f2.Thm_Formalism_L2_Fam_ThC_fin_inf_comm
 -- name    : Formalism.L2.Fam.ThC.fin_inf_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T18:37:58.282136+00:00
 -- url     : https://prove2.me/theorems/e0f2218c-7dac-5615-8852-f50d48f02934

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_87.Thm_GroundTheory_Automorphic_Spherical_nonempty_equiv_of_isSatakeParameter
 -- name    : GroundTheory.Automorphic.Spherical.nonempty_equiv_of_isSatakeParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:09.496876+00:00
 -- url     : https://prove2.me/theorems/9e87259d-0b09-58ed-8528-915ca8f82660

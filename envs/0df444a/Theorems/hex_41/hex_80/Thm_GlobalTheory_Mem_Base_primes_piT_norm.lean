@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_80.Thm_GlobalTheory_Mem_Base_primes_piT_norm
 -- name    : GlobalTheory.Mem.Base.primes_piT_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:38.18341+00:00
 -- url     : https://prove2.me/theorems/418024b6-77f6-51bb-92af-41565f5adbf7

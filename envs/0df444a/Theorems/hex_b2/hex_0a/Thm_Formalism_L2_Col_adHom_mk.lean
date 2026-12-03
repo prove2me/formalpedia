@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_0a.Thm_Formalism_L2_Col_adHom_mk
 -- name    : Formalism.L2.Col.adHom_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:20.320067+00:00
 -- url     : https://prove2.me/theorems/b20a7246-f3b5-5f84-bce8-c17a498f9c40

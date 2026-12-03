@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a2.Thm_GlobalTheory_KnownTwist_known_of_translate
 -- name    : GlobalTheory.KnownTwist.known_of_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T00:21:59.336485+00:00
 -- url     : https://prove2.me/theorems/82a2e81c-6383-5107-925a-c86eeee9f185

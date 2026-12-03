@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_09.Thm_Formalism_FourierDecayAlt_P_representation_smooth
 -- name    : Formalism.FourierDecayAlt.P.representation_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T13:02:40.198857+00:00
 -- url     : https://prove2.me/theorems/df096405-85f8-5c1b-9cfb-4d1719a5629c

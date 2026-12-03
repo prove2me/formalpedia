@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ae.Thm_Formalism_FourierDecayAlt_P_Qx6_eval_two_removed_term_on_level
 -- name    : Formalism.FourierDecayAlt.P.Qx6.eval_two_removed_term_on_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:47:45.79472+00:00
 -- url     : https://prove2.me/theorems/58ae95e8-c937-55ea-9bba-81960dd6650f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_62.Thm_Formalism_FourierDecayAlt_P5_HerA_cl_minus
 -- name    : Formalism.FourierDecayAlt.P5.HerA.cl_minus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:07:18.232494+00:00
 -- url     : https://prove2.me/theorems/b262eaa1-704f-50c9-8a5b-bab38dd0f354

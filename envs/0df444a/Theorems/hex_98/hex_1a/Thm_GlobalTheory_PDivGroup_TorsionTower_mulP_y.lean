@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1a.Thm_GlobalTheory_PDivGroup_TorsionTower_mulP_y
 -- name    : GlobalTheory.PDivGroup.TorsionTower.mulP_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:37:06.154993+00:00
 -- url     : https://prove2.me/theorems/981a8591-db9b-54ce-8d5e-b3b3b8457a9b

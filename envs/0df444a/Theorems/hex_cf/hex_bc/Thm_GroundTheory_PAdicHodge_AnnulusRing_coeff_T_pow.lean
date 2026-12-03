@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_bc.Thm_GroundTheory_PAdicHodge_AnnulusRing_coeff_T_pow
 -- name    : GroundTheory.PAdicHodge.AnnulusRing.coeff_T_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:46.839102+00:00
 -- url     : https://prove2.me/theorems/cfbc47e6-872d-59e0-ac8d-209f3af7da8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1c.Thm_Formalism_L2_Col_RowPar_hcV_int
 -- name    : Formalism.L2.Col.RowPar.hcV_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:31:13.666156+00:00
 -- url     : https://prove2.me/theorems/371c0771-22eb-59c6-9e11-0735de8f45ca

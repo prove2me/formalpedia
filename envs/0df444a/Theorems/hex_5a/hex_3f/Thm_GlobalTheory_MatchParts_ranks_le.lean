@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_3f.Thm_GlobalTheory_MatchParts_ranks_le
 -- name    : GlobalTheory.MatchParts.ranks_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T18:22:24.319958+00:00
 -- url     : https://prove2.me/theorems/5a3f9117-8daf-42b9-9df2-842817471f00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_3d.Thm_GlobalTheory_ThetaEigen_main
 -- name    : GlobalTheory.ThetaEigen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T17:21:18.323563+00:00
 -- url     : https://prove2.me/theorems/1b3daffe-649b-56d5-9360-8a3b4752ac36

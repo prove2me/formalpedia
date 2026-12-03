@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_78.Thm_GroundTheory_Automorphic_Spherical_evalAt_comp_of_mem
 -- name    : GroundTheory.Automorphic.Spherical.evalAt_comp_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:32:26.854139+00:00
 -- url     : https://prove2.me/theorems/ed789947-5054-5c3d-8cd4-8df75fce2d30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_89.Thm_Formalism_IndefR_SchurOrthogonalityAlt_schurMult
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.schurMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:19:33.152847+00:00
 -- url     : https://prove2.me/theorems/98899050-1aee-5277-aa99-27c0f28cb58a

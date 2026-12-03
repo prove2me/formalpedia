@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_66.Thm_GlobalTheory_AlgFormsFin_finiteDimensional_forms
 -- name    : GlobalTheory.AlgFormsFin.finiteDimensional_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T18:19:53.91553+00:00
 -- url     : https://prove2.me/theorems/1c667f90-a4fd-5747-9663-6899cc2f697b

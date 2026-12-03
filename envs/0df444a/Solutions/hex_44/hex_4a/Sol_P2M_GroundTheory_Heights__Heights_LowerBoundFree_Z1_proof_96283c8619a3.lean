@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for P2M_GroundTheory_Heights__Heights_LowerBoundFree_Z1_proof_96283c8619a3
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-03T09:21:33.502154+00:00
+-- url     : https://prove2.me/submissions/15fb495f-8a0a-47fe-acc8-3d7d01247f4d
+
+import Mathlib
+import Definitions.hex_4a.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt
+import Definitions.hex_80.hex_d0.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PtsIntegralCurveConst
+import Definitions.hex_7f.hex_1f.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PNefOnGenericOfSemipos
+import Definitions.hex_db.hex_20.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PCurvePointsFinite
+import Definitions.hex_5d.hex_ed.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsBirationalModelExists
+import Definitions.hex_be.hex_40.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_OfMoriwakiHS
+import Theorems.hex_04.hex_05.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_ArithKleiman_of_moriwakiHS_829cf6baedac
+import Theorems.hex_dd.hex_36.Thm_P2M_GroundTheory_Heights__Heights_ConeTrdeg_proof_69ca55d428ae
+import Theorems.hex_82.hex_08.Thm_P2M_GroundTheory_Heights__Heights_CoordConeArithVar_proof_c88814975c4f
+import Theorems.hex_27.hex_91.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_CurvePointsFinite_proof_1a53106a6849
+import Theorems.hex_ba.hex_d0.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G5_proof_778fdb38237b
+import Theorems.hex_8e.hex_88.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G5_proof__456f3ae5a11f
+import Theorems.hex_01.hex_a5.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_NefOnGenericOfSemipos_proof_a7229eba716d
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.LowerBoundFree
+open ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry GroundTheory.Heights₂.Heights.HilbertSamuel Filter Topology
+namespace GroundTheory.Heights₂.Heights.LowerBoundFree
+namespace Z1
+theorem _root_.solution (hM : MoriwakiHSStatement) (hB : BirationalModelExists.Statement) : SuccessiveMinimaLowerBound :=
+  G5.proof' (ArithKleiman.of_moriwakiHS hM hB) CurvePointsFinite.proof
+end Z1
+end GroundTheory.Heights₂.Heights.LowerBoundFree

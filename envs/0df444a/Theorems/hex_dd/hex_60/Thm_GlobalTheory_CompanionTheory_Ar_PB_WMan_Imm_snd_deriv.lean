@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_60.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_snd_deriv
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.snd_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T03:57:42.658475+00:00
 -- url     : https://prove2.me/theorems/dd608bd4-3b0b-56e2-bb7c-c85dd46a05b6

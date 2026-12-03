@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_64.Thm_ReciprocityTheory_ChartRestriction_G_Chart_frameLieBCR
 -- name    : ReciprocityTheory.ChartRestriction.G.Chart.frameLieBCR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:10:30.717034+00:00
 -- url     : https://prove2.me/theorems/db64f7f4-9347-542f-b726-6819d616a915

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ec.Thm_GlobalTheory_AbLaw_FromCube_kerPow
 -- name    : GlobalTheory.AbLaw.FromCube.kerPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:00:13.566925+00:00
 -- url     : https://prove2.me/theorems/f6ecbbba-a60b-46a3-aa79-daeac4396faa

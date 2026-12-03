@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_33.Thm_GroundTheory_Automorphic_Reduction_exists_siegelSet
 -- name    : GroundTheory.Automorphic.Reduction.exists_siegelSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T06:37:49.64284+00:00
 -- url     : https://prove2.me/theorems/59335f40-7586-4f2a-8d32-ab6355391ba1

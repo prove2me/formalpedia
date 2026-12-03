@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_29.Thm_schur_fock
 -- name    : schur_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T11:29:28.273906+00:00
 -- url     : https://prove2.me/theorems/9d29e6d5-971d-5246-bdc5-ac73e788b507

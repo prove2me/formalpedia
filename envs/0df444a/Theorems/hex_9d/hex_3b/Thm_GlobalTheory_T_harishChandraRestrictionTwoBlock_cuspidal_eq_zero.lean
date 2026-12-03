@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3b.Thm_GlobalTheory_T_harishChandraRestrictionTwoBlock_cuspidal_eq_zero
 -- name    : GlobalTheory.T.harishChandraRestrictionTwoBlock_cuspidal_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T13:04:09.680416+00:00
 -- url     : https://prove2.me/theorems/9d3bb4ab-4d4c-46cc-8de0-00bad375c16a

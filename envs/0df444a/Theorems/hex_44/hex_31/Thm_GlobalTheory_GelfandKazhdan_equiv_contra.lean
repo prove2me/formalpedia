@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_31.Thm_GlobalTheory_GelfandKazhdan_equiv_contra
 -- name    : GlobalTheory.GelfandKazhdan.equiv_contra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:34:16.399262+00:00
 -- url     : https://prove2.me/theorems/443191bd-3c28-594a-af69-3d0941d5355f

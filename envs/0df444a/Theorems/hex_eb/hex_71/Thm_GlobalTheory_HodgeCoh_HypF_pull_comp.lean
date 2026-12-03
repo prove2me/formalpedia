@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_71.Thm_GlobalTheory_HodgeCoh_HypF_pull_comp
 -- name    : GlobalTheory.HodgeCoh.HypF.pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:06.072586+00:00
 -- url     : https://prove2.me/theorems/eb71f446-69b0-597f-ba1f-08b58db01866

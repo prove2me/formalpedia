@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4e.Thm_GlobalTheory_T_harishChandra_induction_character_restriction_decomp
 -- name    : GlobalTheory.T.harishChandra_induction_character_restriction_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T12:43:12.267202+00:00
 -- url     : https://prove2.me/theorems/304e17b2-ad1e-529e-900e-57b57a5ed9c4

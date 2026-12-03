@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ef.Thm_Formalism_L2_SG_Pf_RowForm_ClassFramePositivePartDecomposition_ker_transport_rev
 -- name    : Formalism.L2.SG.Pf.RowForm.ClassFramePositivePartDecomposition.ker_transport_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:46:53.353187+00:00
 -- url     : https://prove2.me/theorems/edef98df-f5b0-4f72-936b-7f187a936f5b

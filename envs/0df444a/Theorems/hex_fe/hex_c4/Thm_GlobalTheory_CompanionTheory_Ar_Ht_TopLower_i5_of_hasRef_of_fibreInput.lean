@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c4.Thm_GlobalTheory_CompanionTheory_Ar_Ht_TopLower_i5_of_hasRef_of_fibreInput
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.TopLower.i5_of_hasRef_of_fibreInput
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:31:37.74846+00:00
 -- url     : https://prove2.me/theorems/fec436c1-9296-5b0b-8cbf-2a7813ee5f8a

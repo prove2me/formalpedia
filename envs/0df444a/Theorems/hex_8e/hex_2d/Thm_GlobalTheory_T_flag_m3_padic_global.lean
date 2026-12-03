@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2d.Thm_GlobalTheory_T_flag_m3_padic_global
 -- name    : GlobalTheory.T.flag_m3_padic_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T04:43:13.305324+00:00
 -- url     : https://prove2.me/theorems/8e2d4a7f-1c2f-5cb7-8460-4051fcfa2107

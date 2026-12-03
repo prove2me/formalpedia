@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3e.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_Len_good_pow
 -- name    : Formalism.L2.GlobalTheoryTheory.FamRec.Len.good_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:14:12.603861+00:00
 -- url     : https://prove2.me/theorems/953e1423-63c8-56e7-8b0e-7003d2776524

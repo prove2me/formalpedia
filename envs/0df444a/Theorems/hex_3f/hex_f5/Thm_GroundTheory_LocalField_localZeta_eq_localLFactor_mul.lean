@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f5.Thm_GroundTheory_LocalField_localZeta_eq_localLFactor_mul
 -- name    : GroundTheory.LocalField.localZeta_eq_localLFactor_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:06:36.930258+00:00
 -- url     : https://prove2.me/theorems/3ff569f8-4eba-5df6-98f3-1cacb9cb4ecc

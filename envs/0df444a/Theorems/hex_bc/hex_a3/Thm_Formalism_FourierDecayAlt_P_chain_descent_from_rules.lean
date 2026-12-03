@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a3.Thm_Formalism_FourierDecayAlt_P_chain_descent_from_rules
 -- name    : Formalism.FourierDecayAlt.P.chain_descent_from_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:39:41.477518+00:00
 -- url     : https://prove2.me/theorems/bca3650b-3c6a-5ceb-a4e3-ef68502348e3

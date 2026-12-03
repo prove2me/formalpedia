@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_10.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_reg_u
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.reg_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:04:51.819798+00:00
 -- url     : https://prove2.me/theorems/e5109261-ad72-57a4-966e-e36c30a78c86

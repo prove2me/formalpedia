@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_43.Thm_GlobalTheory_MemLoc_exists_frobenius_Kur
 -- name    : GlobalTheory.MemLoc.exists_frobenius_Kur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:32:02.771322+00:00
 -- url     : https://prove2.me/theorems/c543208f-148f-550a-97ca-9d35a53dd87e

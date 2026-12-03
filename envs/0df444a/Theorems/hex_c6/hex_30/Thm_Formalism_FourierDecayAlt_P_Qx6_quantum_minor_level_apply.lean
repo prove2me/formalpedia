@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_30.Thm_Formalism_FourierDecayAlt_P_Qx6_quantum_minor_level_apply
 -- name    : Formalism.FourierDecayAlt.P.Qx6.quantum_minor_level_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T12:28:56.525502+00:00
 -- url     : https://prove2.me/theorems/c6304619-5685-5681-b361-5de4e5183c1a

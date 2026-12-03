@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_54.Thm_Formalism_L2_G_Model_bePerfect
 -- name    : Formalism.L2.G.Model.bePerfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T08:08:34.557592+00:00
 -- url     : https://prove2.me/theorems/8354d7ca-2fc9-4bd7-b94b-45b7be97643c

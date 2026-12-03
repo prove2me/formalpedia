@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b6.Thm_GlobalTheory_FinTranslate_isThetaFunO_heisO
 -- name    : GlobalTheory.FinTranslate.isThetaFunO_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:52:09.256235+00:00
 -- url     : https://prove2.me/theorems/d9b6b689-15e8-5be7-967f-987bc69cfaf0

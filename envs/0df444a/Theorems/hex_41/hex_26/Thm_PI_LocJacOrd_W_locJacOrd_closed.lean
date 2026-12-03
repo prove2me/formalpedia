@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_PI_LocJacOrd_W_locJacOrd_closed
 -- name    : PI.LocJacOrd.W.locJacOrd_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T13:27:08.766804+00:00
 -- url     : https://prove2.me/theorems/4126237a-67f5-5888-82da-ab1db8006799

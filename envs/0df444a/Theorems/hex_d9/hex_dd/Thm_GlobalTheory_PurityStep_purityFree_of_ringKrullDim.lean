@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_dd.Thm_GlobalTheory_PurityStep_purityFree_of_ringKrullDim
 -- name    : GlobalTheory.PurityStep.purityFree_of_ringKrullDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:14:26.035559+00:00
 -- url     : https://prove2.me/theorems/d9dd206c-498a-57f9-8e44-d09472c68a18

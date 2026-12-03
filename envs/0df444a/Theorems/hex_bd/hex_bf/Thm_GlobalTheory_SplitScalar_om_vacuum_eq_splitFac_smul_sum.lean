@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bf.Thm_GlobalTheory_SplitScalar_om_vacuum_eq_splitFac_smul_sum
 -- name    : GlobalTheory.SplitScalar.om_vacuum_eq_splitFac_smul_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:15:08.715029+00:00
 -- url     : https://prove2.me/theorems/bdbffb49-79aa-5e0c-99b6-739523b004a8

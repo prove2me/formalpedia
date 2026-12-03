@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ab.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_sv_sum
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_sv_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:53.03216+00:00
 -- url     : https://prove2.me/theorems/75ab08c5-90d4-5e7d-bf20-04cc834f4514

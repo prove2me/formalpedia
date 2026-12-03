@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_30.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_exists_eq_conv_of_aeval_laplacian_eq_zero
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.exists_eq_conv_of_aeval_laplacian_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T09:45:50.13553+00:00
 -- url     : https://prove2.me/theorems/c0306c31-b3e0-4904-9a8e-2082de86c4f2

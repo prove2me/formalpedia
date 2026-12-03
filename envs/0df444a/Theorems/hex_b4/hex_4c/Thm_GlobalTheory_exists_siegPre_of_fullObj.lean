@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_4c.Thm_GlobalTheory_exists_siegPre_of_fullObj
 -- name    : GlobalTheory.exists_siegPre_of_fullObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:42:27.277643+00:00
 -- url     : https://prove2.me/theorems/b44c556d-b121-4589-bbcf-de5a227811fd

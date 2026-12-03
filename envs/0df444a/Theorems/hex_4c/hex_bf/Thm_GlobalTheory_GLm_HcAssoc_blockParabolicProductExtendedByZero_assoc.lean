@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_bf.Thm_GlobalTheory_GLm_HcAssoc_blockParabolicProductExtendedByZero_assoc
 -- name    : GlobalTheory.GLm.HcAssoc.blockParabolicProductExtendedByZero_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T21:54:51.296276+00:00
 -- url     : https://prove2.me/theorems/4cbf2580-765c-5a83-a749-53d760d61f14

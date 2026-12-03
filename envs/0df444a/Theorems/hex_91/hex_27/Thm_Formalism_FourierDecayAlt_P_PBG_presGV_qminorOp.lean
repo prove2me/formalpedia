@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_27.Thm_Formalism_FourierDecayAlt_P_PBG_presGV_qminorOp
 -- name    : Formalism.FourierDecayAlt.P.PBG.presGV_qminorOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T07:14:45.342059+00:00
 -- url     : https://prove2.me/theorems/9127c16d-b333-4d89-befa-16049cdf58a2

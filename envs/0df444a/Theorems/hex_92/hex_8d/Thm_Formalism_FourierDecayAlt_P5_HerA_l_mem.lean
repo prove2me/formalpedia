@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8d.Thm_Formalism_FourierDecayAlt_P5_HerA_l_mem
 -- name    : Formalism.FourierDecayAlt.P5.HerA.l_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:40:50.098038+00:00
 -- url     : https://prove2.me/theorems/928dc8b2-953b-5e2a-b821-a94b74a2c761

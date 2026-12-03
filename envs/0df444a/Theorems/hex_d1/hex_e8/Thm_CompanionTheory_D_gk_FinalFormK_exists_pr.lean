@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e8.Thm_CompanionTheory_D_gk_FinalFormK_exists_pr
 -- name    : CompanionTheory.D.gk.FinalFormK.exists_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:32:01.95812+00:00
 -- url     : https://prove2.me/theorems/d1e8d3a7-2d9d-4e24-ad6a-14ed69638fa6

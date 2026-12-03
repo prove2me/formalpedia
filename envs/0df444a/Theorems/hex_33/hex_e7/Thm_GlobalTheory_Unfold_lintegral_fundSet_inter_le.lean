@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e7.Thm_GlobalTheory_Unfold_lintegral_fundSet_inter_le
 -- name    : GlobalTheory.Unfold.lintegral_fundSet_inter_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T01:24:59.697137+00:00
 -- url     : https://prove2.me/theorems/33e75ba6-9f0b-4a1c-b26f-c38256e21469

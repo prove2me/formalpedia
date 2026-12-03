@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7f.Thm_GlobalTheory_T_arc_abelianLocus_and_moduli_of_traitData
 -- name    : GlobalTheory.T.arc_abelianLocus_and_moduli_of_traitData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:17:22.822426+00:00
 -- url     : https://prove2.me/theorems/537fc49a-d8d3-5743-84fa-2759de33edb4

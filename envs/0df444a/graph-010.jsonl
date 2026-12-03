@@ -73,8 +73,8 @@
 {"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueInlInl", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LinearIndependentOrth", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.family_dual_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_SmulMemLocFOfSP", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.family_gram_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyGramHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.family_gram_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_InPOfMemPow", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.family_gram_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyGramHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.family_gram_holds", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_InPOfMemPow", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.family_top_holds", "child": "Formalism.H.dualEquiv_apply", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.family_top_holds", "child": "Formalism.HermitianLattices.Ext.L3.FiniteUnitaryColumns.emb_succ_succ", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.family_top_holds", "child": "Formalism.HermitianLattices.Ext.L3.FiniteUnitaryColumns.emb_succ_zero", "via": ["solution"]}
@@ -127,13 +127,13 @@
 {"parent": "Formalism.L2.SG.Pf.GluingBases.glueLocal_of_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NondegOnOfCompl", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_IsGlueDataPre", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NondegOnOfCompl", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyGramHolds", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfBasis", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLastDual", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GluingVectorsExist", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_JordanSplittingExists", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LastRescaleOf", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LinearIndependentOrth", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_FamilyGramHolds", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfBasis", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GlueExistsOfLastDual", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_GluingVectorsExist", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_JordanSplittingExists", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LastRescaleOf", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LinearIndependentOrth", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.gluing_vectors_exist", "child": "Formalism.H.dualEquiv_apply", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.gluing_vectors_exist", "child": "Formalism.HermitianLattices.Ext.L3.FiniteUnitaryColumns.emb_succ_succ", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.gluing_vectors_exist", "child": "Formalism.HermitianLattices.Ext.L3.FiniteUnitaryColumns.emb_succ_zero", "via": ["solution"]}
@@ -164,9 +164,9 @@
 {"parent": "Formalism.L2.SG.Pf.GluingBases.isLattice_span", "child": "Formalism.HermitianLattices.Ext.L3.BallB.isLattice_span", "via": ["statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.isLattice_span", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LeDualFOfGram", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.isLattice_span", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_NondegOnOfCompl", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.lastRescale_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_InPOfMemPow", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.lastRescale_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_IsGlueDataPre", "via": ["statement"]}
-{"parent": "Formalism.L2.SG.Pf.GluingBases.lastRescale_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LastRescaleOf", "via": ["statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.lastRescale_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_InPOfMemPow", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.lastRescale_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_IsGlueDataPre", "via": ["solution", "statement"]}
+{"parent": "Formalism.L2.SG.Pf.GluingBases.lastRescale_of", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DualFamilyCounting_LastRescaleOf", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.le_dualF_of_gram", "child": "Formalism.H.dualEquiv_apply", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.le_dualF_of_gram", "child": "Formalism.HermitianLattices.Ext.L3.FiniteUnitaryColumns.emb_succ_succ", "via": ["solution"]}
 {"parent": "Formalism.L2.SG.Pf.GluingBases.le_dualF_of_gram", "child": "Formalism.HermitianLattices.Ext.L3.FiniteUnitaryColumns.emb_succ_zero", "via": ["solution"]}
@@ -38621,10 +38621,10 @@
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_cB_ne", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_FormalGroupCopies", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_cB_ne", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_DofComm", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_cB_ne", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeTrans", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_comm", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_FoldPermutation", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_comm", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_FormalGroupCopies", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_comm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_DofComm", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_comm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeTrans", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_comm", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_FoldPermutation", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_comm", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_FormalGroupCopies", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_comm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_DofComm", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_comm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GaugeTrans", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_embP", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.cz_embP", "via": ["solution"]}
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_embP", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.ev_ptz", "via": ["solution"]}
 {"parent": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_embP", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.pderiv_embP", "via": ["solution"]}

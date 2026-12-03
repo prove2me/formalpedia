@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b3.Thm_Formalism_HermitianLattices_Ext_L3_LIOrb_exists_mReps
 -- name    : Formalism.HermitianLattices.Ext.L3.LIOrb.exists_mReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T08:50:31.593843+00:00
 -- url     : https://prove2.me/theorems/80b31f20-e2ea-5559-bbfb-67500eda7d6f

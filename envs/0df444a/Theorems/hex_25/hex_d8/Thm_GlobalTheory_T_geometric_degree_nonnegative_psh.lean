@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d8.Thm_GlobalTheory_T_geometric_degree_nonnegative_psh
 -- name    : GlobalTheory.T.geometric_degree_nonnegative_psh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T01:30:31.057019+00:00
 -- url     : https://prove2.me/theorems/25d81870-1643-5744-a67d-3a5e18d9c27f

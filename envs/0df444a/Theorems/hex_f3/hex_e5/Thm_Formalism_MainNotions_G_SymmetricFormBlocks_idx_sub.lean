@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e5.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_idx_sub
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.idx_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:47:51.625427+00:00
 -- url     : https://prove2.me/theorems/f3e5d81d-72a9-55bc-9ca2-d184ce30c87d

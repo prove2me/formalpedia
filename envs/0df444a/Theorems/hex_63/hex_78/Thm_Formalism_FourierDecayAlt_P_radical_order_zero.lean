@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_78.Thm_Formalism_FourierDecayAlt_P_radical_order_zero
 -- name    : Formalism.FourierDecayAlt.P.radical_order_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:41:22.09612+00:00
 -- url     : https://prove2.me/theorems/637873e4-137d-582a-9211-13181d3b0a27

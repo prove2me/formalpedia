@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1e.Thm_GlobalTheory_isDR_and_DdR_le_Fil_zero_of_twist
 -- name    : GlobalTheory.isDR_and_DdR_le_Fil_zero_of_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T04:10:42.277125+00:00
 -- url     : https://prove2.me/theorems/d31e9992-8c49-46a9-bff5-fd274d9a4d9d

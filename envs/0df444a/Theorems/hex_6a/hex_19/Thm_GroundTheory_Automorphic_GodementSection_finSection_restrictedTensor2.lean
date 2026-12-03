@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_19.Thm_GroundTheory_Automorphic_GodementSection_finSection_restrictedTensor2
 -- name    : GroundTheory.Automorphic.GodementSection.finSection_restrictedTensor2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T11:28:17.734298+00:00
 -- url     : https://prove2.me/theorems/6a190157-9910-591a-8b0a-c6167f3b734d

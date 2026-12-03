@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c2.Thm_Formalism_FourierDecayAlt_P_Qx6_tL_one_one_w1_mul_eq_mB
 -- name    : Formalism.FourierDecayAlt.P.Qx6.tL_one_one_w1_mul_eq_mB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:06:58.739117+00:00
 -- url     : https://prove2.me/theorems/b9c2b92a-cfa1-4984-bfe9-1a24c9a02e5a

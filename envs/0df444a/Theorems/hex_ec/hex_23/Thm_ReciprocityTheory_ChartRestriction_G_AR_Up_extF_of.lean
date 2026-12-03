@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_23.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_extF_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.extF_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T14:12:36.390254+00:00
 -- url     : https://prove2.me/theorems/ec23fe92-18d0-4007-adb7-d2400bd4c09f

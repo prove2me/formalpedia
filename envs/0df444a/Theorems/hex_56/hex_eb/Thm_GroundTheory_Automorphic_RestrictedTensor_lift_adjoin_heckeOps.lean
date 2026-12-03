@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_eb.Thm_GroundTheory_Automorphic_RestrictedTensor_lift_adjoin_heckeOps
 -- name    : GroundTheory.Automorphic.RestrictedTensor.lift_adjoin_heckeOps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T00:56:15.778741+00:00
 -- url     : https://prove2.me/theorems/56ebc1d4-f764-407a-b011-e8c07ac5ea98

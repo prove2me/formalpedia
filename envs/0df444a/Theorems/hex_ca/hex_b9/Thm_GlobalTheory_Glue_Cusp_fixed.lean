@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b9.Thm_GlobalTheory_Glue_Cusp_fixed
 -- name    : GlobalTheory.Glue.Cusp.fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:56:20.707284+00:00
 -- url     : https://prove2.me/theorems/cab966db-f792-5617-af20-527958f7d709

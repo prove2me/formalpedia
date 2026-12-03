@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_96.Thm_GlobalTheory_cubeComplex_grCube_exactAt_of_card_lt
 -- name    : GlobalTheory.cubeComplex_grCube_exactAt_of_card_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T00:27:36.245798+00:00
 -- url     : https://prove2.me/theorems/6b96ed1c-f5b7-4bb1-a5bc-65d79c018293

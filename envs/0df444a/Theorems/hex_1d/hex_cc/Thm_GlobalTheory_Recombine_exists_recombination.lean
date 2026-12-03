@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_cc.Thm_GlobalTheory_Recombine_exists_recombination
 -- name    : GlobalTheory.Recombine.exists_recombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T01:32:57.659587+00:00
 -- url     : https://prove2.me/theorems/1dcc424e-4d00-5173-a96a-d4279ceed1c1

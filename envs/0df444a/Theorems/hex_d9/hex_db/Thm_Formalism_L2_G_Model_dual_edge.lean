@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_db.Thm_Formalism_L2_G_Model_dual_edge
 -- name    : Formalism.L2.G.Model.dual_edge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T09:59:14.32137+00:00
 -- url     : https://prove2.me/theorems/d9db8cb9-a534-4f9e-94cd-20e6e3685176

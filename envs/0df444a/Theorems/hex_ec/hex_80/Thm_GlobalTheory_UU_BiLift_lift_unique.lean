@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_80.Thm_GlobalTheory_UU_BiLift_lift_unique
 -- name    : GlobalTheory.UU.BiLift.lift_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T03:13:07.953459+00:00
 -- url     : https://prove2.me/theorems/ec80ecd8-a9e4-5b36-bb98-c5a67c0c1847

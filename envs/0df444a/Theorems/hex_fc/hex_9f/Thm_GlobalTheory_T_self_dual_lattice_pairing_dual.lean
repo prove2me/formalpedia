@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9f.Thm_GlobalTheory_T_self_dual_lattice_pairing_dual
 -- name    : GlobalTheory.T.self_dual_lattice_pairing_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-30T15:48:06.230418+00:00
 -- url     : https://prove2.me/theorems/fc9f7fd3-e81b-5530-8d2c-b226b7872e7d

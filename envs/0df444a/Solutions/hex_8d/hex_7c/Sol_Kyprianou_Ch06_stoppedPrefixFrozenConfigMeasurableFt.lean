@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.stoppedPrefixFrozenConfigMeasurableFt
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Cloud 
 -- created : 2026-12-03T02:54:54.318153+00:00
 -- url     : https://prove2.me/submissions/97c61bae-dce5-449c-bbf8-bee5d39d3815
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_32.hex_1c.Thm_Kyprianou_Ch06_stoppedPrefixFrozenConfigEvalMeasurableFt
 import Definitions.hex_6b.hex_3b.Def_Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2

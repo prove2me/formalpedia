@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5d.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_cont_apply
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_cont_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:47.684004+00:00
 -- url     : https://prove2.me/theorems/805d47db-a77d-5117-baeb-04fed34aa1a3

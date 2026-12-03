@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_bf.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_disint
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.disint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:59:16.232996+00:00
 -- url     : https://prove2.me/theorems/8bbf456a-affb-5b88-a38d-9c3848e2d364

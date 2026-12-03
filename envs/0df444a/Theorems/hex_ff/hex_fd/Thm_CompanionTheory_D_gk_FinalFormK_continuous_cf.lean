@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fd.Thm_CompanionTheory_D_gk_FinalFormK_continuous_cf
 -- name    : CompanionTheory.D.gk.FinalFormK.continuous_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:13:36.659143+00:00
 -- url     : https://prove2.me/theorems/fffdfce5-49bb-5698-bfb0-186a8bd7b8d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_bb.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_AdelicCovolumeFinite_of_remaining_614a36ea56c2
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_AdelicCovolumeFinite_of_remaining_614a36ea56c2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:35:46.138157+00:00
 -- url     : https://prove2.me/theorems/4ebb0407-f9ce-5f57-97e8-d504f435bd36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a5.Thm_PI_AmpOrbQuot_exists_isOrbQuot_of_isHaarOn
 -- name    : PI.AmpOrbQuot.exists_isOrbQuot_of_isHaarOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T13:48:38.600839+00:00
 -- url     : https://prove2.me/theorems/60a51a0b-a049-5fe8-ae06-f797f644ce8b

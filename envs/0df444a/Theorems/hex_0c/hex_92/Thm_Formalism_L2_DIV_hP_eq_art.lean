@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_92.Thm_Formalism_L2_DIV_hP_eq_art
 -- name    : Formalism.L2.DIV.hP_eq_art
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:26.007549+00:00
 -- url     : https://prove2.me/theorems/0c921745-c93f-5779-b133-09ab35486616

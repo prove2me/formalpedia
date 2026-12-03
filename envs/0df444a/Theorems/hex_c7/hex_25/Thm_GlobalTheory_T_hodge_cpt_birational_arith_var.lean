@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_25.Thm_GlobalTheory_T_hodge_cpt_birational_arith_var
 -- name    : GlobalTheory.T.hodge_cpt_birational_arith_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:04:22.959186+00:00
 -- url     : https://prove2.me/theorems/c725545f-cd1b-5cc1-97c7-59741cc49f80

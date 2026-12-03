@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c6.Thm_GlobalTheory_PDivGroup_TorsionTower_act_apply
 -- name    : GlobalTheory.PDivGroup.TorsionTower.act_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:37:05.89931+00:00
 -- url     : https://prove2.me/theorems/cec6af3e-d921-5e6e-b46d-a6948790d993

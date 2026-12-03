@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3e.Thm_Formalism_HermitianLattices_Ext_L3_BrB_good_cut
 -- name    : Formalism.HermitianLattices.Ext.L3.BrB.good_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T06:40:58.419379+00:00
 -- url     : https://prove2.me/theorems/953e564b-78f7-513f-92b2-ee121c4093bf

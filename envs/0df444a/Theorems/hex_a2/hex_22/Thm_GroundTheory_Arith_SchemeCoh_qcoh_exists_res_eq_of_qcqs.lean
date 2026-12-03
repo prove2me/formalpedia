@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_22.Thm_GroundTheory_Arith_SchemeCoh_qcoh_exists_res_eq_of_qcqs
 -- name    : GroundTheory.Arith.SchemeCoh.qcoh_exists_res_eq_of_qcqs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T12:45:37.480592+00:00
 -- url     : https://prove2.me/theorems/a2220b2d-ff9d-4a9d-b465-7ad83049b94d

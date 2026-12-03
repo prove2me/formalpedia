@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_20.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_Pts_main
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.Pts.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T23:10:17.988975+00:00
 -- url     : https://prove2.me/theorems/c920cc61-5468-5340-bb91-6126a30ef708

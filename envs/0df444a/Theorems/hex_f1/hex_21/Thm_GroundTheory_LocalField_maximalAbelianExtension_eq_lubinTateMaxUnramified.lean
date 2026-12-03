@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_21.Thm_GroundTheory_LocalField_maximalAbelianExtension_eq_lubinTateMaxUnramified
 -- name    : GroundTheory.LocalField.maximalAbelianExtension_eq_lubinTateMaxUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:19:58.650132+00:00
 -- url     : https://prove2.me/theorems/f1212d22-5e39-54b5-b6bc-1215921e0aab

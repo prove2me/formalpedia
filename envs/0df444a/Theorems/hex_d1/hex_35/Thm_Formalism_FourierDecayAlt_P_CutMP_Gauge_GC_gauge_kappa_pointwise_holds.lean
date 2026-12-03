@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_35.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gauge_kappa_pointwise_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_kappa_pointwise_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T07:21:03.97053+00:00
 -- url     : https://prove2.me/theorems/d135f58c-bdd3-42a3-9dca-a3b7722edc0d

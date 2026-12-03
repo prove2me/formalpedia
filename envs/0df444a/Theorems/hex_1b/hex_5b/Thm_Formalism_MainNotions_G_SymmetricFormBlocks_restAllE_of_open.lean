@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5b.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_restAllE_of_open
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.restAllE_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:54:57.852955+00:00
 -- url     : https://prove2.me/theorems/1b5b4843-22da-5856-ba33-f3e2ae4d3706

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_96.Thm_GlobalTheory_ZJ_AbelianLocus_isProper_iff_of_split
 -- name    : GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T21:59:19.449897+00:00
 -- url     : https://prove2.me/theorems/32969d32-784a-5f82-b7e0-29c3a3500f7d

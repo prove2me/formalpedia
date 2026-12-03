@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f4.Thm_GroundTheory_Automorphic_RestrictedTensor_isIrreducible_comp
 -- name    : GroundTheory.Automorphic.RestrictedTensor.isIrreducible_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:44.369861+00:00
 -- url     : https://prove2.me/theorems/5ef44f6c-821b-553e-8e16-6e9ce2e57f74

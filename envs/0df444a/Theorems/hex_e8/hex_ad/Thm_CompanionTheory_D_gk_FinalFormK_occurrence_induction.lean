@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ad.Thm_CompanionTheory_D_gk_FinalFormK_occurrence_induction
 -- name    : CompanionTheory.D.gk.FinalFormK.occurrence_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:13:28.579923+00:00
 -- url     : https://prove2.me/theorems/e8ad1c08-a1e8-5d3f-afa5-2b10d67cd34a

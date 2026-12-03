@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ad.Thm_Formalism_L2_G_Model_testSide
 -- name    : Formalism.L2.G.Model.testSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:02:16.682067+00:00
 -- url     : https://prove2.me/theorems/97ad4dcd-4416-4a0c-9a64-e5d9fcb28c19

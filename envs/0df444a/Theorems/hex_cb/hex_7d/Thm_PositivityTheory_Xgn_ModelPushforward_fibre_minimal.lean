@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7d.Thm_PositivityTheory_Xgn_ModelPushforward_fibre_minimal
 -- name    : PositivityTheory.Xgn.ModelPushforward.fibre_minimal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:36:44.45629+00:00
 -- url     : https://prove2.me/theorems/cb7d379c-1b18-5d46-872e-0cb6c40041d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ce.Thm_Formalism_IndefR_Conj_labOf_base
 -- name    : Formalism.IndefR.Conj.labOf_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:06:34.28915+00:00
 -- url     : https://prove2.me/theorems/7ece815a-b802-5eb8-8161-fa523b57e696

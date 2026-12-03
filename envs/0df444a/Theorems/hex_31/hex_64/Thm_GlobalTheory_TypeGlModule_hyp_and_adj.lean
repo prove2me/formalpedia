@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_64.Thm_GlobalTheory_TypeGlModule_hyp_and_adj
 -- name    : GlobalTheory.TypeGlModule.hyp_and_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:19:20.087247+00:00
 -- url     : https://prove2.me/theorems/3164496c-1ff8-5d56-92c6-8bb0ca0fb060

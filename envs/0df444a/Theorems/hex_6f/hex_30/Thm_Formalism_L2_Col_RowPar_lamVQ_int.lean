@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_30.Thm_Formalism_L2_Col_RowPar_lamVQ_int
 -- name    : Formalism.L2.Col.RowPar.lamVQ_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:31:27.92316+00:00
 -- url     : https://prove2.me/theorems/6f3089f2-8b41-5a5a-b807-895c96fe297b

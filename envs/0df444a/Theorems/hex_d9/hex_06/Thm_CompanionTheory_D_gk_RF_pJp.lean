@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_06.Thm_CompanionTheory_D_gk_RF_pJp
 -- name    : CompanionTheory.D.gk.RF.pJp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:15:15.613715+00:00
 -- url     : https://prove2.me/theorems/d90612a4-8520-51f6-8825-b691e7572c88

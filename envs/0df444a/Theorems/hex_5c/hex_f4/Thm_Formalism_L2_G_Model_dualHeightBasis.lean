@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f4.Thm_Formalism_L2_G_Model_dualHeightBasis
 -- name    : Formalism.L2.G.Model.dualHeightBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:51:25.526249+00:00
 -- url     : https://prove2.me/theorems/5cf4e38b-a355-5d2e-8f2f-f13657d963d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_09.Thm_Formalism_FourierDecayAlt_P_Topx1_typ_frame_change
 -- name    : Formalism.FourierDecayAlt.P.Topx1.typ_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T09:41:04.629734+00:00
 -- url     : https://prove2.me/theorems/9d0984a2-f179-407e-9e7c-509290ff49d5

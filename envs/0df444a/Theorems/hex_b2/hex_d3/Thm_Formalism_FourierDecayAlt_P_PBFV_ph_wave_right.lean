@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d3.Thm_Formalism_FourierDecayAlt_P_PBFV_ph_wave_right
 -- name    : Formalism.FourierDecayAlt.P.PBFV.ph_wave_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:11:34.595923+00:00
 -- url     : https://prove2.me/theorems/b2d3da00-fb2f-5069-82ba-9371af11527e

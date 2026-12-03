@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c1.Thm_GlobalTheory_ZJ_GenericTorus_exists_kerIs_generic
 -- name    : GlobalTheory.ZJ.GenericTorus.exists_kerIs_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T21:32:18.96252+00:00
 -- url     : https://prove2.me/theorems/a3c16636-eb16-5aa8-8fd6-2aed51ccef49

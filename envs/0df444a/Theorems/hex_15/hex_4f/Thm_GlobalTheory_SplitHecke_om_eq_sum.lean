@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4f.Thm_GlobalTheory_SplitHecke_om_eq_sum
 -- name    : GlobalTheory.SplitHecke.om_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T07:25:56.695675+00:00
 -- url     : https://prove2.me/theorems/154f90d4-eefd-54c6-94bb-0b422f5a257b

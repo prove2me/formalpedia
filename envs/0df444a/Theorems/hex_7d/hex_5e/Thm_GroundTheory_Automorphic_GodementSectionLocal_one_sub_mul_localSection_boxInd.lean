@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5e.Thm_GroundTheory_Automorphic_GodementSectionLocal_one_sub_mul_localSection_boxInd
 -- name    : GroundTheory.Automorphic.GodementSectionLocal.one_sub_mul_localSection_boxInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:37:41.602248+00:00
 -- url     : https://prove2.me/theorems/7d5e4836-5955-5da9-9611-630f847872c3

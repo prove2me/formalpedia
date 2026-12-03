@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2d.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_hypTie_proved
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.hypTie_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:47:42.331332+00:00
 -- url     : https://prove2.me/theorems/042d5703-469f-5b8a-a5ec-65e3efaf551f

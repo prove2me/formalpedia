@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ee.Thm_Formalism_L2_DIV_NumDatum_FjP_off_supp
 -- name    : Formalism.L2.DIV.NumDatum.FjP_off_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:32.954661+00:00
 -- url     : https://prove2.me/theorems/97ee81c7-e6e3-5fd3-9d16-acbcbce4c569

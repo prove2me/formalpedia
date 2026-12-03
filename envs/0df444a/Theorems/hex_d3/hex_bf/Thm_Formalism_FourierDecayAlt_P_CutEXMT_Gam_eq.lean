@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bf.Thm_Formalism_FourierDecayAlt_P_CutEXMT_Gam_eq
 -- name    : Formalism.FourierDecayAlt.P.CutEXMT.Gam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:40:42.603075+00:00
 -- url     : https://prove2.me/theorems/d3bfae7b-de62-5289-b5fa-b99d6a0ffb59

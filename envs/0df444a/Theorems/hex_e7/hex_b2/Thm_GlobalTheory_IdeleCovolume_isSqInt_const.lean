@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b2.Thm_GlobalTheory_IdeleCovolume_isSqInt_const
 -- name    : GlobalTheory.IdeleCovolume.isSqInt_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:23:02.072987+00:00
 -- url     : https://prove2.me/theorems/e7b22dc1-968b-524a-8a8b-f7fdd70f61d0

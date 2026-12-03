@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_df.Thm_AlgebraicGeometry_Scheme_exists_compatible_etale_units_degreeMaps_of_smoothProperCurve
 -- name    : AlgebraicGeometry.Scheme.exists_compatible_etale_units_degreeMaps_of_smoothProperCurve
--- status  : Open
+-- status  : Proved
 -- author  : @tomasz
 -- created : 2026-12-02T17:07:06.49814+00:00
 -- url     : https://prove2.me/theorems/6ddfb132-6d20-5db3-9b00-e95886bc7823

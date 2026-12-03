@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_4c.Thm_GlobalTheory_CycTrace_coeff_bound
 -- name    : GlobalTheory.CycTrace.coeff_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:32:01.656387+00:00
 -- url     : https://prove2.me/theorems/604cecf2-d632-5990-ba75-bbdbaa8b62ed

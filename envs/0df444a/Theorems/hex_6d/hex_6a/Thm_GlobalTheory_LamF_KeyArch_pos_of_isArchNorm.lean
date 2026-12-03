@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6a.Thm_GlobalTheory_LamF_KeyArch_pos_of_isArchNorm
 -- name    : GlobalTheory.LamF.KeyArch.pos_of_isArchNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T13:57:59.53606+00:00
 -- url     : https://prove2.me/theorems/6d6aa1d7-a01e-4941-b8e2-c77cc1d548aa

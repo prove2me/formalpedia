@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_04.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CohomologyFilteredColimitOfEtaleDescent
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_CohomologyFilteredColimitOfEtaleDescent
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-03T06:52:41.652601+00:00
+-- url     : https://prove2.me/theorems/04f7de24-d038-51d8-9aef-f1aaa4e6f5d7
+-- title:
+--   Cohomology Filtered Colimit Of Etale Descent
+-- statement:
+--   Definitions and structural lemmas for Cohomology Filtered Colimit Of Etale Descent, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CohomologyFilteredColimitOfEtaleDescent.lean
+
+import Mathlib
+import Definitions.hex_70.hex_46.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IndEtOfForallFinset
+import Definitions.hex_05.hex_47.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocallyInjectiveOfIsoOnFiniteTypeRingsStatement
+import Definitions.hex_41.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocallySurjectiveOfIsoOnFiniteTypeApproximationStatement
+import Definitions.hex_22.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CartanQuasiIsoOfLocalQuasiIsoBoundedBelowDescentStatement
+import Definitions.hex_e1.hex_69.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexCohomologyCommutesWithFilteredColimitsStatement
+import Definitions.hex_a4.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FilteredColimitCohomologyTransportQuasiIsoStatement
+import Definitions.hex_6c.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleFaithfullyFlatRingHomBasicPropertiesStatement
+import Definitions.hex_cd.hex_55.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PreservesFilteredColimitsAddCommGrpIffElementsStatement
+import Definitions.hex_ce.hex_a3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoalternatingExactOfFiniteTypeIsoFilteredColimitStatement
+import Definitions.hex_ca.hex_21.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPreservesFilteredColimitsIsoOnFiniteTypeStatement
+import Definitions.hex_96.hex_82.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFilteredColimitFiniteTypeIntRingsStatement
+import Definitions.hex_a8.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoveringsRefineOfCechConervePropertyStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits AlgebraicGeometry Opposite CochainComplex CochainComplex.HomComplex TensorProduct GlobalTheory.EtC
+namespace GlobalTheory.EtC.ContAlg
+end GlobalTheory.EtC.ContAlg
+
+

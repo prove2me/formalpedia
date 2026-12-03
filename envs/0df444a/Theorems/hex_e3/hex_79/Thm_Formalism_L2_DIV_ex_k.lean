@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_79.Thm_Formalism_L2_DIV_ex_k
 -- name    : Formalism.L2.DIV.ex_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:36:28.336402+00:00
 -- url     : https://prove2.me/theorems/e3799e1a-6221-5160-ae01-c3e830d34ab9

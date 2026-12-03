@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_db.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_lower_bound_initial_multiplicity
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.lower_bound_initial_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:22:05.978141+00:00
 -- url     : https://prove2.me/theorems/16db93d9-7b69-5e7f-82a8-1b7ffbf91ab2

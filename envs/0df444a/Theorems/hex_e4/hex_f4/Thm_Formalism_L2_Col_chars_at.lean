@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f4.Thm_Formalism_L2_Col_chars_at
 -- name    : Formalism.L2.Col.chars_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:35:39.036271+00:00
 -- url     : https://prove2.me/theorems/e4f40490-4e04-53c9-92c6-83c0a224c2b2

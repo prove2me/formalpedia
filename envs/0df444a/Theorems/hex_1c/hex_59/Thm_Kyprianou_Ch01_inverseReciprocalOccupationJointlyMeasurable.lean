@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_59.Thm_Kyprianou_Ch01_inverseReciprocalOccupationJointlyMeasurable
 -- name    : Kyprianou.Ch01.inverseReciprocalOccupationJointlyMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-11-24T14:19:43.802368+00:00
 -- url     : https://prove2.me/theorems/1c590987-c68c-48f8-bd2c-5ddefffd6958

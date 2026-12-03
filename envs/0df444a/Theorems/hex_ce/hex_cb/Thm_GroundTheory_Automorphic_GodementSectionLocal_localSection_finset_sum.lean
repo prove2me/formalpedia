@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cb.Thm_GroundTheory_Automorphic_GodementSectionLocal_localSection_finset_sum
 -- name    : GroundTheory.Automorphic.GodementSectionLocal.localSection_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T10:38:45.169207+00:00
 -- url     : https://prove2.me/theorems/cecbe4b8-3e43-5fb8-8a27-39de09385a5f

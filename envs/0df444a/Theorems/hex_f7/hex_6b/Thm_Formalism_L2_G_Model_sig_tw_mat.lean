@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_6b.Thm_Formalism_L2_G_Model_sig_tw_mat
 -- name    : Formalism.L2.G.Model.sig_tw_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:16:31.534155+00:00
 -- url     : https://prove2.me/theorems/f76bfd71-fa88-5a84-8063-056bd388359c

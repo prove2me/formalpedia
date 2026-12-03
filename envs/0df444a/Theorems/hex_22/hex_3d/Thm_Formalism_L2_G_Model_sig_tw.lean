@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3d.Thm_Formalism_L2_G_Model_sig_tw
 -- name    : Formalism.L2.G.Model.sig_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:46:40.598057+00:00
 -- url     : https://prove2.me/theorems/223dfc3e-f1cc-50cb-af30-7435a780e9b8

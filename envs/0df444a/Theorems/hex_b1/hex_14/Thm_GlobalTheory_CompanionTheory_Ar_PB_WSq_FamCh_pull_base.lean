@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_14.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_pull_base
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.pull_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:04:46.387936+00:00
 -- url     : https://prove2.me/theorems/b114f3fc-9df7-5455-8242-0ae980e0d301

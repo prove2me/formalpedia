@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_34.Thm_Formalism_FourierDecayAlt_P_type_projectors_exist
 -- name    : Formalism.FourierDecayAlt.P.type_projectors_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:40:02.584248+00:00
 -- url     : https://prove2.me/theorems/45348ebf-807e-5f4d-969e-f2336ac3f200

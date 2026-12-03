@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fc.Thm_Formalism_FourierDecayAlt_P_radical_reduction_surjective
 -- name    : Formalism.FourierDecayAlt.P.radical_reduction_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T13:02:38.023685+00:00
 -- url     : https://prove2.me/theorems/d6fc0967-56bd-516e-9c01-697fd8f2d6ed

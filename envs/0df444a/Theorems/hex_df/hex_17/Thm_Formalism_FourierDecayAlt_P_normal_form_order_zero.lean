@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_17.Thm_Formalism_FourierDecayAlt_P_normal_form_order_zero
 -- name    : Formalism.FourierDecayAlt.P.normal_form_order_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T05:04:36.181202+00:00
 -- url     : https://prove2.me/theorems/df1768b8-e5b3-4d73-94b3-a979f81c6ee0

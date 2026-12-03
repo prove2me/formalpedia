@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e1.Thm_GlobalTheory_HL_CoordInnerSnd_mkW_prF
 -- name    : GlobalTheory.HL.CoordInnerSnd.mkW_prF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T13:18:48.168908+00:00
 -- url     : https://prove2.me/theorems/34e1a576-b2a6-401e-a0c3-2475f1a682ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_52.Thm_GlobalTheory_FiniteCohTwists_of_isZero
 -- name    : GlobalTheory.FiniteCohTwists.of_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:31:34.896123+00:00
 -- url     : https://prove2.me/theorems/5d5207fb-72a4-54b1-8447-1bedbc572c2b

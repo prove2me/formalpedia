@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_63.Thm_GroundTheory_Automorphic_GodementSectionLocal_localSection_add
 -- name    : GroundTheory.Automorphic.GodementSectionLocal.localSection_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:35:12.100121+00:00
 -- url     : https://prove2.me/theorems/35637ea7-d34f-52f0-913d-1d12f2df081e

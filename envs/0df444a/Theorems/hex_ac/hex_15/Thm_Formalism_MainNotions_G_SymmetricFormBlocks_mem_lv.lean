@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_15.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_mem_lv
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.mem_lv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:35:43.975762+00:00
 -- url     : https://prove2.me/theorems/ac1590dc-d37f-53d3-ae61-7458ecb7d854

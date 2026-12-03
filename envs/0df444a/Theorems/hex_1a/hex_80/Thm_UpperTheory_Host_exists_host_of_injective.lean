@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_80.Thm_UpperTheory_Host_exists_host_of_injective
 -- name    : UpperTheory.Host.exists_host_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:48.076551+00:00
 -- url     : https://prove2.me/theorems/1a80e8e3-a787-5504-8a6d-b7094601a66b

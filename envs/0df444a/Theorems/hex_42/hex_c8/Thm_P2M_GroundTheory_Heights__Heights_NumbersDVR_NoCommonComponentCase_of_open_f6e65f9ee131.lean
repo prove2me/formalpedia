@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c8.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_NoCommonComponentCase_of_open_f6e65f9ee131
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_NoCommonComponentCase_of_open_f6e65f9ee131
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T06:44:10.513135+00:00
 -- url     : https://prove2.me/theorems/42c8524a-2c33-5049-b4a6-e07f62e4c091

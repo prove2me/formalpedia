@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_4a.Thm_Formalism_IndefR_SchurOrthogonalityAlt_schurMult_of
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.schurMult_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:10:32.395075+00:00
 -- url     : https://prove2.me/theorems/424aebbf-5e62-5eb5-92fb-adec6e5754f1

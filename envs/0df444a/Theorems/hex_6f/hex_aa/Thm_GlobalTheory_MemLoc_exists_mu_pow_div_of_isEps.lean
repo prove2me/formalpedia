@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_aa.Thm_GlobalTheory_MemLoc_exists_mu_pow_div_of_isEps
 -- name    : GlobalTheory.MemLoc.exists_mu_pow_div_of_isEps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:32:01.23172+00:00
 -- url     : https://prove2.me/theorems/6faa6975-15c0-5c83-95ea-4f49956ceb9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_75.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_A_dframe_tau_inv
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.A.dframe_tau_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:35:05.814127+00:00
 -- url     : https://prove2.me/theorems/94757cc5-20af-5ca0-84b1-87898cd8818e

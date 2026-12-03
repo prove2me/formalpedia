@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5c.Thm_GroundTheory_Automorphic_HarishChandra_eval_eq_eval_reflect_of_nat
 -- name    : GroundTheory.Automorphic.HarishChandra.eval_eq_eval_reflect_of_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T04:03:00.7552+00:00
 -- url     : https://prove2.me/theorems/885ce237-4376-5285-a58f-b5b844400cf3

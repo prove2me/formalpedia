@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d3.Thm_GlobalTheory_BasicOpenLocalExtension_appLE_ratio_mul
 -- name    : GlobalTheory.BasicOpenLocalExtension.appLE_ratio_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:04.369072+00:00
 -- url     : https://prove2.me/theorems/09d34afd-a1e1-54b5-9b90-1cb50f51dd41

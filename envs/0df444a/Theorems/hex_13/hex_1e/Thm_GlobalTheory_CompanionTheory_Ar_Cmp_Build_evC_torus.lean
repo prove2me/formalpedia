@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1e.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_Build_evC_torus
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.Build.evC_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:04:49.433495+00:00
 -- url     : https://prove2.me/theorems/131e0157-c656-574e-b0b9-0e004816af8f

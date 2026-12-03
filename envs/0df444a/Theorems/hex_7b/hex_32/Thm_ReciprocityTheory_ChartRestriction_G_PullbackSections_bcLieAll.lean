@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_32.Thm_ReciprocityTheory_ChartRestriction_G_PullbackSections_bcLieAll
 -- name    : ReciprocityTheory.ChartRestriction.G.PullbackSections.bcLieAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:08:37.689454+00:00
 -- url     : https://prove2.me/theorems/7b32c448-5c61-5d2b-82a3-592b43e726a0

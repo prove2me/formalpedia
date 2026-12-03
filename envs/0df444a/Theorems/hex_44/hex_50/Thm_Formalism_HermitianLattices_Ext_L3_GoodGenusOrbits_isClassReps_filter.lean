@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_50.Thm_Formalism_HermitianLattices_Ext_L3_GoodGenusOrbits_isClassReps_filter
 -- name    : Formalism.HermitianLattices.Ext.L3.GoodGenusOrbits.isClassReps_filter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:17:42.252846+00:00
 -- url     : https://prove2.me/theorems/4450998e-ca6a-44d8-a15d-2fbf996efa2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_36.Thm_GroundTheory_LocalField_localZeta_mul_localZeta_fourier_eq
 -- name    : GroundTheory.LocalField.localZeta_mul_localZeta_fourier_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:12:07.882989+00:00
 -- url     : https://prove2.me/theorems/d036c1e6-389d-5594-9ee2-826cbed71fde

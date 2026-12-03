@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_57.Thm_GlobalTheory_T_exists_numberField_defining_cm_curve_homs
 -- name    : GlobalTheory.T.exists_numberField_defining_cm_curve_homs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T11:29:43.353808+00:00
 -- url     : https://prove2.me/theorems/bb577a67-c58d-44cd-8dbf-94a326c30185

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f0.Thm_Formalism_FourierDecayAlt_P_PBC_pbc_blockLatV
 -- name    : Formalism.FourierDecayAlt.P.PBC.pbc_blockLatV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:11:32.867667+00:00
 -- url     : https://prove2.me/theorems/76f0d8dd-a7df-54e2-aa60-521e64a52207

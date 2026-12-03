@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_fb.Thm_GlobalTheory_mul_eq_of_isSemiAbelian
 -- name    : GlobalTheory.mul_eq_of_isSemiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T15:26:44.918496+00:00
 -- url     : https://prove2.me/theorems/02fb21c0-74b9-499a-9105-70d782bdbb9c

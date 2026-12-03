@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c8.Thm_Formalism_FourierDecayAlt_P_Dx1_LZ_residue_operator_at_first
 -- name    : Formalism.FourierDecayAlt.P.Dx1.LZ.residue_operator_at_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:41:17.024952+00:00
 -- url     : https://prove2.me/theorems/9dc89c3e-012a-57cd-8e0b-8bf46932d162

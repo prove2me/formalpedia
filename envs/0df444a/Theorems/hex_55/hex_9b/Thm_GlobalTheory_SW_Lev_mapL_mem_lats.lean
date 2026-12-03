@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9b.Thm_GlobalTheory_SW_Lev_mapL_mem_lats
 -- name    : GlobalTheory.SW.Lev.mapL_mem_lats
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:26:14.633176+00:00
 -- url     : https://prove2.me/theorems/559b3ee3-bc79-4fa8-aa44-1433d1c63c1e

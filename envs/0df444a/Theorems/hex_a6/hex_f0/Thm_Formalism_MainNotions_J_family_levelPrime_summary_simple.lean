@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f0.Thm_Formalism_MainNotions_J_family_levelPrime_summary_simple
 -- name    : Formalism.MainNotions.J.family_levelPrime_summary_simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T20:28:35.549458+00:00
 -- url     : https://prove2.me/theorems/a6f05a2e-04eb-523c-a53f-73f5dce7d805

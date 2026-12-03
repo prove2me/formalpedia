@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_54.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_FlagBundlePullbackVanish_of_open_c19c4665ddf5
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_FlagBundlePullbackVanish_of_open_c19c4665ddf5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:48:11.875155+00:00
 -- url     : https://prove2.me/theorems/0e5453c9-fd2b-478e-8e43-d2f613096049

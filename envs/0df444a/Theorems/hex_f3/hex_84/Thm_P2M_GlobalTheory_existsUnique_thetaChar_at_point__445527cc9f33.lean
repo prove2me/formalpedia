@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_84.Thm_P2M_GlobalTheory_existsUnique_thetaChar_at_point__445527cc9f33
 -- name    : P2M_GlobalTheory_existsUnique_thetaChar_at_point__445527cc9f33
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T04:14:39.204251+00:00
 -- url     : https://prove2.me/theorems/f384be33-3d3f-516f-a2f1-2bd8472734e9

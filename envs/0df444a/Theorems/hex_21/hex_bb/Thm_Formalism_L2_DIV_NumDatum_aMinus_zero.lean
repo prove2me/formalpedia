@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_bb.Thm_Formalism_L2_DIV_NumDatum_aMinus_zero
 -- name    : Formalism.L2.DIV.NumDatum.aMinus_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:24.10773+00:00
 -- url     : https://prove2.me/theorems/21bbb1e9-410e-5bfe-80a9-0ab8e6a05b41

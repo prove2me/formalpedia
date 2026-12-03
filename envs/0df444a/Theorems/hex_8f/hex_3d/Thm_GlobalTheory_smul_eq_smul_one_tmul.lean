@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3d.Thm_GlobalTheory_smul_eq_smul_one_tmul
 -- name    : GlobalTheory.smul_eq_smul_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T12:42:10.261704+00:00
 -- url     : https://prove2.me/theorems/8f3d3052-aa5c-4f5d-a483-b605739ec1b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2c.Thm_GlobalTheory_Dict_DualMark_exists_roots
 -- name    : GlobalTheory.Dict.DualMark.exists_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:52:39.085446+00:00
 -- url     : https://prove2.me/theorems/382c877f-277e-57ad-ad6c-8ae0aac02acd

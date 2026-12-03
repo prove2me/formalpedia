@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6a.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OD_rhoP_N
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OD.rhoP_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:37:41.476857+00:00
 -- url     : https://prove2.me/theorems/dd6af08e-cb49-5993-8aa0-a5cb60310f41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ce.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_proof_b8b519fe2ec3
 -- name    : P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_proof_b8b519fe2ec3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T08:59:25.617985+00:00
 -- url     : https://prove2.me/theorems/1bcef170-6c33-4301-9dc6-62b74bcdf519

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ce.Thm_Kyprianou_Ch06_Bridges_regularClockPriorTailCondIndepV2
 -- name    : Kyprianou.Ch06.Bridges.regularClockPriorTailCondIndepV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T14:18:31.737676+00:00
 -- url     : https://prove2.me/theorems/abce673b-ba07-5911-bee7-df8223a72d3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_43.Thm_GlobalTheory_TorusQuotientGlue_exists_quotient
 -- name    : GlobalTheory.TorusQuotientGlue.exists_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T03:05:05.931131+00:00
 -- url     : https://prove2.me/theorems/ef43cc2c-7c7e-524f-ac2b-8737d5639ab9

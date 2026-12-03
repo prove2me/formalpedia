@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c3.Thm_Formalism_L2_Col_conjO_iO
 -- name    : Formalism.L2.Col.conjO_iO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:35:39.281654+00:00
 -- url     : https://prove2.me/theorems/16c3ed95-64a5-5d42-8a1b-508ce4d1e796

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bd.Thm_Formalism_L2_G_Model_tens_Le
 -- name    : Formalism.L2.G.Model.tens_Le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:33:25.095907+00:00
 -- url     : https://prove2.me/theorems/10bd0a39-d1d3-544b-98ec-7937d099b2df

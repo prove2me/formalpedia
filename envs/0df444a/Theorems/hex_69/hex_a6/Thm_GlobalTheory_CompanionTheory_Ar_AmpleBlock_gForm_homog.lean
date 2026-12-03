@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a6.Thm_GlobalTheory_CompanionTheory_Ar_AmpleBlock_gForm_homog
 -- name    : GlobalTheory.CompanionTheory.Ar.AmpleBlock.gForm_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:15:07.301635+00:00
 -- url     : https://prove2.me/theorems/69a60ad3-36ee-55a1-b089-eb8394d63ba1

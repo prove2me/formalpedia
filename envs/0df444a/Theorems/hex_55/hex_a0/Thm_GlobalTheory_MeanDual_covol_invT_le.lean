@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a0.Thm_GlobalTheory_MeanDual_covol_invT_le
 -- name    : GlobalTheory.MeanDual.covol_invT_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:45:04.028899+00:00
 -- url     : https://prove2.me/theorems/55a0214d-8d98-5d56-ae17-9ef2904ee331

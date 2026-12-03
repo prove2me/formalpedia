@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_36.Thm_GlobalTheory_VecTheta_vecThetaSD
 -- name    : GlobalTheory.VecTheta.vecThetaSD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:31:12.803128+00:00
 -- url     : https://prove2.me/theorems/b336fd63-4e17-5bf7-a918-ed308a1f1a15

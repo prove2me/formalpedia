@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9f.Thm_GlobalTheory_Ker_FockAlg_aPlus_rho
 -- name    : GlobalTheory.Ker.FockAlg.aPlus_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:40:43.49662+00:00
 -- url     : https://prove2.me/theorems/6e9ff172-9c0c-5784-b292-20f86a70be48

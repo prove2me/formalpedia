@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_73.Thm_GlobalTheory_Ker_SignVac_char_sympl_hatA
 -- name    : GlobalTheory.Ker.SignVac.char_sympl_hatA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:33:25.707576+00:00
 -- url     : https://prove2.me/theorems/4b73e8a9-03a5-5753-88a1-36d1559ab687

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_48.Thm_Formalism_L2_Col_gauss_rank
 -- name    : Formalism.L2.Col.gauss_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:36:00.673762+00:00
 -- url     : https://prove2.me/theorems/6948d99d-d6ec-52fd-b992-d988f354f6c5

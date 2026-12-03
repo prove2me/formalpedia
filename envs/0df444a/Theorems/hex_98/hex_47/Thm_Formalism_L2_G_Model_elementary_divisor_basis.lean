@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_47.Thm_Formalism_L2_G_Model_elementary_divisor_basis
 -- name    : Formalism.L2.G.Model.elementary_divisor_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:46:43.032636+00:00
 -- url     : https://prove2.me/theorems/98473900-aebb-5d79-aaf5-1e48cb945bd6

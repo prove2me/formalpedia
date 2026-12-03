@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d3.Thm_GroundTheory_Automorphic_Spherical_isSatakeParameter_principalSeries
 -- name    : GroundTheory.Automorphic.Spherical.isSatakeParameter_principalSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:32:34.094152+00:00
 -- url     : https://prove2.me/theorems/23d37e65-a1ed-51ea-97d2-bfc79d7d09bf

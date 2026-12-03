@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_13.Thm_GroundTheory_Automorphic_GodementSectionLocal_localSection_boxInd_zero_of_mem
 -- name    : GroundTheory.Automorphic.GodementSectionLocal.localSection_boxInd_zero_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:58:38.379898+00:00
 -- url     : https://prove2.me/theorems/ad139dee-070f-5b5e-9224-83fbc59990b9

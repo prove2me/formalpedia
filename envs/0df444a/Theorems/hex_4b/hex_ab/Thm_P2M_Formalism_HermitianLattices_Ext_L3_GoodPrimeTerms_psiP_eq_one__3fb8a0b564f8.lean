@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ab.Thm_P2M_Formalism_HermitianLattices_Ext_L3_GoodPrimeTerms_psiP_eq_one__3fb8a0b564f8
 -- name    : P2M_Formalism_HermitianLattices_Ext_L3_GoodPrimeTerms_psiP_eq_one__3fb8a0b564f8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:55:40.145425+00:00
 -- url     : https://prove2.me/theorems/4bab9bda-8604-4432-be57-41c707c44dac

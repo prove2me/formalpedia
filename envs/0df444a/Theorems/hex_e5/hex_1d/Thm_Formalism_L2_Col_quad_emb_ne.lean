@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1d.Thm_Formalism_L2_Col_quad_emb_ne
 -- name    : Formalism.L2.Col.quad_emb_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:35:39.600194+00:00
 -- url     : https://prove2.me/theorems/e51d6313-23f8-5644-bce2-2a68436abb95

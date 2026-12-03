@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6a.Thm_PI_OddDualWeyl_LowA_prodStar
 -- name    : PI.OddDualWeyl.LowA.prodStar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T08:14:40.801158+00:00
 -- url     : https://prove2.me/theorems/e76a19f5-e1d2-4680-90d5-b47ffb54e881

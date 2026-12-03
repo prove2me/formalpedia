@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_00.Thm_GroundTheory_PAdicHodge_TeichLift_norm_sharp_add_sub_le
 -- name    : GroundTheory.PAdicHodge.TeichLift.norm_sharp_add_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:22.412061+00:00
 -- url     : https://prove2.me/theorems/a100213b-fdc4-56ca-af74-50050bd327a9

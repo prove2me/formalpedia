@@ -1,0 +1,39 @@
+-- Prove2me | Theorems.hex_b5.hex_28.Thm_GlobalTheory_Mem_FieldsLaws_mem_Kq_iff
+-- name    : GlobalTheory.Mem.FieldsLaws.mem_Kq_iff
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-03T09:13:43.339867+00:00
+-- url     : https://prove2.me/theorems/b5289fe7-5c40-559e-8287-02f76b0a011b
+-- title:
+--   Fields Laws: mem Kq iff
+-- statement:
+--   The Fields Laws construction uses the mem Kq iff property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/BaseFieldsDefiniteLaws.lean#L102-L112
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/BaseFieldsDefiniteLaws.lean#L102-L112
+
+import Mathlib
+import Definitions.hex_eb.hex_56.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BaseDataEmbeddingConj
+import Definitions.hex_9f.hex_d8.Def_Formalism_LocalToGlobal_Columns_BaseLemmas
+import Definitions.hex_96.hex_a8.Def_Formalism_LocalToGlobal_LatticeGeometry_CmTypeMeetsConjugatePair
+import Definitions.hex_b6.hex_7d.Def_Formalism_LocalRingCardinality_ConjSqrtMinusD
+import Definitions.hex_7f.hex_a6.Def_Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_SplitK
+import Definitions.hex_7d.hex_48.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HostCmData
+import Definitions.hex_cd.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HostCmEmbeddingProperties
+import Definitions.hex_3e.hex_59.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BaseFieldsDefiniteLaws
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions NumberField IsDedekindDomain GlobalTheory.Mem
+open Formalism.L2.Col
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.FieldsLaws
+open Formalism.FrobeniusOrbits
+variable (B : Base)
+
+theorem GlobalTheory.Mem.FieldsLaws.mem_Kq_iff (x : B.host.E) : x ∈ B.fields.Kq ↔ x ∈ B.host.K := by sorry

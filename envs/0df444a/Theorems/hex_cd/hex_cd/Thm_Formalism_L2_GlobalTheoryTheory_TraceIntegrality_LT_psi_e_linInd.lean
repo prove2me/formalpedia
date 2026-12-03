@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cd.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_LT_psi_e_linInd
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.LT.psi_e_linInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:33:21.31835+00:00
 -- url     : https://prove2.me/theorems/cdcd8671-66b5-4bbd-916a-ff53ffdc15e1

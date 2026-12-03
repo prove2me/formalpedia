@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_PB_flag_isArithVar_and_image
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.flag_isArithVar_and_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:01:50.33083+00:00
 -- url     : https://prove2.me/theorems/11a8b0e9-a1d9-5787-9dd3-a1c40280e45b

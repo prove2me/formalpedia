@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5e.Thm_GlobalTheory_CycTrace_coeff_bound_unif
 -- name    : GlobalTheory.CycTrace.coeff_bound_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:32:05.502586+00:00
 -- url     : https://prove2.me/theorems/185e5a1c-452d-5251-9317-acf227a64a73

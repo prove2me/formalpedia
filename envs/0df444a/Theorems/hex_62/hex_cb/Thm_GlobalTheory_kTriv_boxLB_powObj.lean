@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_cb.Thm_GlobalTheory_kTriv_boxLB_powObj
 -- name    : GlobalTheory.kTriv_boxLB_powObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T14:00:07.735632+00:00
 -- url     : https://prove2.me/theorems/62cb6876-79a0-4c73-8d6c-4e78da05633d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_45.Thm_Formalism_FourierDecayAlt_P_Qx6_tL_zero_one_w1_mul_eq_neg_borderedMinor
 -- name    : Formalism.FourierDecayAlt.P.Qx6.tL_zero_one_w1_mul_eq_neg_borderedMinor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:05:37.782548+00:00
 -- url     : https://prove2.me/theorems/eb45bac4-7cb7-54fd-a158-d9af1605df0b

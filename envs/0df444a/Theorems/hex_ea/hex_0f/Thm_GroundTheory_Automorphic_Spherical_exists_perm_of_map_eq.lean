@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_0f.Thm_GroundTheory_Automorphic_Spherical_exists_perm_of_map_eq
 -- name    : GroundTheory.Automorphic.Spherical.exists_perm_of_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:32:56.016746+00:00
 -- url     : https://prove2.me/theorems/ea0f9a4b-ebd9-51bc-9af8-b5fb43ab7bcb

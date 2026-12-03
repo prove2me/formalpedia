@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_33.Thm_GlobalTheory_AbLaw_FromCube_symLift
 -- name    : GlobalTheory.AbLaw.FromCube.symLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T09:59:56.161943+00:00
 -- url     : https://prove2.me/theorems/d8331654-938d-4634-8cc5-82c295dae59c

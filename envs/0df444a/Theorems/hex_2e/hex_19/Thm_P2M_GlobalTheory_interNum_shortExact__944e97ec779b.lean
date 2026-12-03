@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_19.Thm_P2M_GlobalTheory_interNum_shortExact__944e97ec779b
 -- name    : P2M_GlobalTheory_interNum_shortExact__944e97ec779b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:31:25.89055+00:00
 -- url     : https://prove2.me/theorems/2e19cac6-84fc-5fe7-8908-0ea81abd5336

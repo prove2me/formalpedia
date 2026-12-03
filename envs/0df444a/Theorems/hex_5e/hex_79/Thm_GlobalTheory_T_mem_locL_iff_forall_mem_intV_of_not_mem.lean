@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_79.Thm_GlobalTheory_T_mem_locL_iff_forall_mem_intV_of_not_mem
 -- name    : GlobalTheory.T.mem_locL_iff_forall_mem_intV_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:39:18.135402+00:00
 -- url     : https://prove2.me/theorems/5e7964bb-8cb3-4ea6-bb2d-932271e6e246

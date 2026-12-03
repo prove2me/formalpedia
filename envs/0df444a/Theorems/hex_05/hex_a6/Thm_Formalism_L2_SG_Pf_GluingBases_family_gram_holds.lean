@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a6.Thm_Formalism_L2_SG_Pf_GluingBases_family_gram_holds
 -- name    : Formalism.L2.SG.Pf.GluingBases.family_gram_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T08:09:08.180127+00:00
 -- url     : https://prove2.me/theorems/05a6729a-8b4c-41f2-85c0-5543c110bd5e

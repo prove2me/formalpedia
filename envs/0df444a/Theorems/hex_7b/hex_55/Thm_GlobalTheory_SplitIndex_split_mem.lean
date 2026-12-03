@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_55.Thm_GlobalTheory_SplitIndex_split_mem
 -- name    : GlobalTheory.SplitIndex.split_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:22:58.600686+00:00
 -- url     : https://prove2.me/theorems/7b5585ee-cd7e-4336-813b-35c4a9f838de

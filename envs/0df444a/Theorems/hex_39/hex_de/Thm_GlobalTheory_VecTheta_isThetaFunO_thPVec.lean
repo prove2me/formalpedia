@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_de.Thm_GlobalTheory_VecTheta_isThetaFunO_thPVec
 -- name    : GlobalTheory.VecTheta.isThetaFunO_thPVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:29:52.110525+00:00
 -- url     : https://prove2.me/theorems/39dee40a-b34f-523a-b288-ba6975b17bb6

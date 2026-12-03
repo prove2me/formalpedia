@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_61.Thm_GlobalTheory_HodgeCoh_Hyp_mk_surjective
 -- name    : GlobalTheory.HodgeCoh.Hyp.mk_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:31:19.805075+00:00
 -- url     : https://prove2.me/theorems/f36145d2-b923-51ea-8eed-a239fa73043d

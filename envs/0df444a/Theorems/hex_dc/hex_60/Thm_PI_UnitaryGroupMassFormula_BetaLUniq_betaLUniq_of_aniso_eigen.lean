@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_60.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_betaLUniq_of_aniso_eigen
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.betaLUniq_of_aniso_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:39:54.890197+00:00
 -- url     : https://prove2.me/theorems/dc60013d-c90e-492a-bbd4-42f9961344c1

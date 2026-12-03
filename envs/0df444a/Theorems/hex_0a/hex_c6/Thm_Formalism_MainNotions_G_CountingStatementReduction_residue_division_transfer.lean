@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c6.Thm_Formalism_MainNotions_G_CountingStatementReduction_residue_division_transfer
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.residue_division_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T09:43:43.218875+00:00
 -- url     : https://prove2.me/theorems/0ac663ce-0461-5ba0-81d2-883d47ea55f4

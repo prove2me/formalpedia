@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ce.Thm_GlobalTheory_MetricWeightTest_exists_fundSet_orth
 -- name    : GlobalTheory.MetricWeightTest.exists_fundSet_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T07:55:04.519712+00:00
 -- url     : https://prove2.me/theorems/73ce2e4d-5062-5682-b853-9eeabeb3bec6

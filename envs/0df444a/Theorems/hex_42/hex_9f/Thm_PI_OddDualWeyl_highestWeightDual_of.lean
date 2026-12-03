@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9f.Thm_PI_OddDualWeyl_highestWeightDual_of
 -- name    : PI.OddDualWeyl.highestWeightDual_of
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T05:50:07.159718+00:00
 -- url     : https://prove2.me/theorems/429f6265-e055-409d-8d7e-64787d6bb96d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_20.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_hhFl_monomial
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.hhFl_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:05:12.965537+00:00
 -- url     : https://prove2.me/theorems/4a209dbc-e1b7-592f-9490-45180b3dd5eb

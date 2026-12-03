@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_63.Thm_Kyprianou_Ch06_Bridges_regularCanonicalTailFromTripleLawV3
 -- name    : Kyprianou.Ch06.Bridges.regularCanonicalTailFromTripleLawV3
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T17:19:34.508786+00:00
 -- url     : https://prove2.me/theorems/53637ae3-33ea-5f68-b245-d4e17f9b8749

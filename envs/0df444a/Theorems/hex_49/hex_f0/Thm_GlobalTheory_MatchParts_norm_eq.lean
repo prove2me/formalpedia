@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f0.Thm_GlobalTheory_MatchParts_norm_eq
 -- name    : GlobalTheory.MatchParts.norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T06:22:35.803662+00:00
 -- url     : https://prove2.me/theorems/49f0655e-342b-47fd-8f32-1ccd3b0ae7c3

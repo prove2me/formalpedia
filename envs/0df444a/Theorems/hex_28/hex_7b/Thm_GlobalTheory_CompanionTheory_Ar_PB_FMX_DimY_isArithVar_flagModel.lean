@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7b.Thm_GlobalTheory_CompanionTheory_Ar_PB_FMX_DimY_isArithVar_flagModel
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FMX.DimY.isArithVar_flagModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:00:47.098309+00:00
 -- url     : https://prove2.me/theorems/287b7217-fab8-5c7f-85e4-68af54dbfdd3

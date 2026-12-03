@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_57.Thm_Formalism_L2_DIV_sd_nabStd
 -- name    : Formalism.L2.DIV.sd_nabStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:12:55.170495+00:00
 -- url     : https://prove2.me/theorems/4a5771a1-b643-530f-8e14-381de07c0089

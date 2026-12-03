@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3a.Thm_GlobalTheory_T_eventually_unitaryPair_keeps_completedLattice
 -- name    : GlobalTheory.T.eventually_unitaryPair_keeps_completedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:32:10.806907+00:00
 -- url     : https://prove2.me/theorems/a33abd58-45d2-50af-9dcc-bfa9101b9ce5

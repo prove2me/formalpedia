@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_cf.Thm_PI_WGL_capelli_scalar_identity
 -- name    : PI.WGL.capelli_scalar_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T08:50:56.446663+00:00
 -- url     : https://prove2.me/theorems/92cf96b8-e431-5994-9792-3af984b02138

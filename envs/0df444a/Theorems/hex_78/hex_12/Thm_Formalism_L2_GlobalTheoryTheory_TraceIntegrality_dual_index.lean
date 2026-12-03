@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_12.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_dual_index
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.dual_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T10:54:08.689395+00:00
 -- url     : https://prove2.me/theorems/78129a23-6517-5dd4-a5cc-438e36da5b11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_bc.Thm_GlobalTheory_LevelUnique_fibre
 -- name    : GlobalTheory.LevelUnique.fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:31:34.741528+00:00
 -- url     : https://prove2.me/theorems/45bc9151-e238-589b-aec9-e8ad3f6ca234

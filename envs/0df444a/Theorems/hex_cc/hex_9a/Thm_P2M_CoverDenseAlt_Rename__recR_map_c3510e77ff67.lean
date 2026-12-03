@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_9a.Thm_P2M_CoverDenseAlt_Rename__recR_map_c3510e77ff67
 -- name    : P2M_CoverDenseAlt_Rename__recR_map_c3510e77ff67
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:54:49.230067+00:00
 -- url     : https://prove2.me/theorems/cc9a7582-70e5-4d6c-8071-56cbba0d70a7

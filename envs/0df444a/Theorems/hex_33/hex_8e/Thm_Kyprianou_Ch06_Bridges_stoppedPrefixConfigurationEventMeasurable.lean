@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_8e.Thm_Kyprianou_Ch06_Bridges_stoppedPrefixConfigurationEventMeasurable
 -- name    : Kyprianou.Ch06.Bridges.stoppedPrefixConfigurationEventMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T23:05:55.157885+00:00
 -- url     : https://prove2.me/theorems/338e28f9-9a03-5b8b-b150-07cc5c80b253

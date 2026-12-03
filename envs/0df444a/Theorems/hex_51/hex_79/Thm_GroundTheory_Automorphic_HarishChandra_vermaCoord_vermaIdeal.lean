@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_79.Thm_GroundTheory_Automorphic_HarishChandra_vermaCoord_vermaIdeal
 -- name    : GroundTheory.Automorphic.HarishChandra.vermaCoord_vermaIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T04:03:51.478912+00:00
 -- url     : https://prove2.me/theorems/5179ee5a-a36f-47a9-a324-0f018f8296a4

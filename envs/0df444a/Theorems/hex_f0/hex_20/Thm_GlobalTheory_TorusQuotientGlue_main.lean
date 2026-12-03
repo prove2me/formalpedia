@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_20.Thm_GlobalTheory_TorusQuotientGlue_main
 -- name    : GlobalTheory.TorusQuotientGlue.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T08:12:47.721053+00:00
 -- url     : https://prove2.me/theorems/f0201eaf-1178-556d-8517-ae832dcd951d

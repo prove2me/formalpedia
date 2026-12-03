@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6c.Thm_PI_AmpOrbQuot_cutoff_exists
 -- name    : PI.AmpOrbQuot.cutoff_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:41:09.848054+00:00
 -- url     : https://prove2.me/theorems/356c73d3-a0a1-58fb-8b43-dd74b239b690

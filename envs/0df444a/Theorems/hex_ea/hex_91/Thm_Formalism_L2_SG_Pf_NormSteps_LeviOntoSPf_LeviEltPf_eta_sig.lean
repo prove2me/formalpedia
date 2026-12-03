@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_ea.hex_91.Thm_Formalism_L2_SG_Pf_NormSteps_LeviOntoSPf_LeviEltPf_eta_sig
+-- name    : Formalism.L2.SG.Pf.NormSteps.LeviOntoSPf.LeviEltPf.eta_sig
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-03T09:06:53.505483+00:00
+-- url     : https://prove2.me/theorems/ea912055-4131-5edf-98d4-4f5f318eb543
+-- title:
+--   Levi Elt Pf: eta sig
+-- statement:
+--   The Levi Elt Pf construction uses the eta sig property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/NormStepsLeviElt.lean#L103-L107
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/ClosedLocalOrbits/GaugeLatticeShifts/NormStepsLeviElt.lean#L103-L107
+
+import Mathlib
+import Definitions.hex_e7.hex_cd.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_LevelSubgroupCharacterUnitary
+import Definitions.hex_d1.hex_3d.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_NormStepsLeviOntoS
+import Definitions.hex_61.hex_3e.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_SignActionMapComm
+import Definitions.hex_1e.hex_a7.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_ClosedLocalOrbits_GaugeLatticeShifts_NormStepsLeviElt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Classical TensorProduct
+open NumberField Formalism.BasicNotions Formalism.MainNotions.S Formalism.L2.SG.HidaSetting Formalism.L2.SG.TermOp Matrix Formalism.L2.SG.Pf.unitaryCongruence
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.NormSteps Formalism.L2.SG.Pf.NormSteps.LeviOntoSPf
+open Formalism.L2.SG.Pf.NormSteps.LeviOntoSPf.LeviEltPf
+variable {D : D7} {X : Formalism.L2.SG.HidaSetting.HidaSetting D} {u : D.what₂.Word}
+
+theorem Formalism.L2.SG.Pf.NormSteps.LeviOntoSPf.LeviEltPf.eta_sig {η : X.B.I.E ⊗[X.B.I.F] Af X.B.I.F} (hew : η * X.ew = η) : η * sigA X.B.I η = 0 := by sorry

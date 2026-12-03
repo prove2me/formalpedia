@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e1.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_Build_evC_rename
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.Build.evC_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T23:04:44.297323+00:00
 -- url     : https://prove2.me/theorems/5ae1a97e-7d4e-5517-8145-e1969104dee6

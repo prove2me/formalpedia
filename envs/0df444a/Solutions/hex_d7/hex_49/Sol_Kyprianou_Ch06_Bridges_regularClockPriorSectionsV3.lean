@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.Bridges.regularClockPriorSectionsV3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Jonats Zerep
 -- created : 2026-12-03T02:21:21.71883+00:00
 -- url     : https://prove2.me/submissions/5c4aadb3-c99c-42ab-94f1-20d592c4ba01
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6b.hex_3b.Def_Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2
 import Definitions.hex_e1.hex_30.Def_Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals

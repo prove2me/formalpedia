@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_72.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_eig
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-30T14:34:07.416509+00:00
 -- url     : https://prove2.me/theorems/aa725779-a36a-5ddf-9dda-46e0db8f3f03

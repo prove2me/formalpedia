@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ad.Thm_Formalism_FourierDecayAlt_P_Topx1_vecw_good_of_eig
 -- name    : Formalism.FourierDecayAlt.P.Topx1.vecw_good_of_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:39:26.599593+00:00
 -- url     : https://prove2.me/theorems/bbadf260-ba7e-54c7-8963-434a6d8f5b34

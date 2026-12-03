@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7e.Thm_Formalism_HermitianLattices_Ext_L3_PinC_exists_isom_cut
 -- name    : Formalism.HermitianLattices.Ext.L3.PinC.exists_isom_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:07:08.484733+00:00
 -- url     : https://prove2.me/theorems/397ecadf-43fe-5dbb-86cc-b574aa874299

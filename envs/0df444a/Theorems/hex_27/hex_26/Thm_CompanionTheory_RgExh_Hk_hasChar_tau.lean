@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_26.Thm_CompanionTheory_RgExh_Hk_hasChar_tau
 -- name    : CompanionTheory.RgExh.Hk.hasChar_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:28:44.707849+00:00
 -- url     : https://prove2.me/theorems/27260dc2-cf9e-5f84-bb57-eaaea8578fb4

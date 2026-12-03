@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_04.Thm_GlobalTheory_chi_biprod
 -- name    : GlobalTheory.chi_biprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:37.2192+00:00
 -- url     : https://prove2.me/theorems/2f04e212-67f4-55a4-94a4-ddf52d226182

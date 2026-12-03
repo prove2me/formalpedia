@@ -1,0 +1,73 @@
+-- Prove2me | solution 1 for GlobalTheory.PicZeroVan.isIso_shear
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-03T08:20:54.820146+00:00
+-- url     : https://prove2.me/submissions/ac4d6708-9743-4c77-8339-194dcd8e1562
+
+import Mathlib
+import Definitions.hex_33.hex_3a.Def_Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_IsScalarTowerOfAlgebraMapEq
+import Definitions.hex_57.hex_c9.Def_Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_ExistsAwayFracOfMemHomLoc
+import Definitions.hex_df.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubeTotalComplexAcyclicOfSlicesInductionOnCard
+import Definitions.hex_22.hex_da.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_AbelianProjectiveBaseChange
+import Definitions.hex_42.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_CechLBHomologyZeroEquivSections
+import Definitions.hex_0a.hex_34.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_CechLBHomologyFiniteOfAffineCover
+import Definitions.hex_68.hex_52.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_FinrankCechLBHomologyExtProdStatement
+import Definitions.hex_fb.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_CechComplexAcyclicAdditiveLineBundleNoSections
+import Theorems.hex_71.hex_b8.Thm_GlobalTheory_AbLaw_CechOne_kerEquiv_val
+import Theorems.hex_ef.hex_d3.Thm_GlobalTheory_AbLaw_ExtProd_secMulHom_tmul
+import Theorems.hex_1f.hex_29.Thm_GlobalTheory_AbLaw_SecOnR_baseChangeEquiv_tmul
+import Theorems.hex_90.hex_7a.Thm_GlobalTheory_AbLaw_cechLBBaseChangeIso_hom
+import Theorems.hex_5e.hex_69.Thm_GlobalTheory_Descent_freeIso_hom
+import Theorems.hex_64.hex_27.Thm_GlobalTheory_GrSum_map_of
+import Theorems.hex_a6.hex_ec.Thm_GlobalTheory_LB_pullbackIso_hom
+import Theorems.hex_f3.hex_c6.Thm_GlobalTheory_QCoh_germLinear_apply
+import Theorems.hex_45.hex_23.Thm_GlobalTheory_QCoh_homAppLinear_apply
+import Theorems.hex_7d.hex_4e.Thm_GlobalTheory_QCoh_resBasicOpen_apply
+import Theorems.hex_1b.hex_0a.Thm_GlobalTheory_QCoh_resLinear_apply
+import Theorems.hex_1a.hex_63.Thm_GlobalTheory_Wick_dividedContraction_one
+import Theorems.hex_8e.hex_d0.Thm_GlobalTheory_locCubeMap_app_toLocCube
+import Theorems.hex_86.hex_4e.Thm_GlobalTheory_locCubeMap_id
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.AbLaw.CechOne.kerEquiv_val
+attribute [local simp] GlobalTheory.AbLaw.ExtProd.secMulHom_tmul
+attribute [local simp] GlobalTheory.AbLaw.SecOnR.baseChangeEquiv_tmul
+attribute [local simp] GlobalTheory.AbLaw.cechLBBaseChangeIso_hom
+attribute [local simp] GlobalTheory.Descent.freeIso_hom
+attribute [local simp] GlobalTheory.GrSum.map_of
+attribute [local simp] GlobalTheory.LB.pullbackIso_hom
+attribute [local simp] GlobalTheory.QCoh.germLinear_apply
+attribute [local simp] GlobalTheory.QCoh.homAppLinear_apply
+attribute [local simp] GlobalTheory.QCoh.resBasicOpen_apply
+attribute [local simp] GlobalTheory.QCoh.resLinear_apply
+attribute [local simp] GlobalTheory.Wick.dividedContraction_one
+attribute [local simp] GlobalTheory.locCubeMap_app_toLocCube
+attribute [local simp] GlobalTheory.locCubeMap_id
+
+
+
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry DirectSum TensorProduct
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Semi
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.AbLaw
+open GlobalTheory GlobalTheory.PicZeroVan
+namespace GlobalTheory.PicZeroVan
+theorem _root_.solution {C : Type*} [Category C] [CartesianMonoidalCategory C] (A : C) [GrpObj A] :
+    IsIso (lift μ[A] (snd A A)) := by
+  have hμ : μ[A] = fst A A * snd A A := by simp [Hom.mul_def]
+  refine ⟨lift (fst A A * (snd A A)⁻¹) (snd A A), ?_, ?_⟩
+  · ext
+    · rw [Category.assoc, lift_fst, comp_mul, GrpObj.comp_inv, lift_fst, lift_snd, hμ]
+      simp
+    · simp
+  · ext
+    · rw [Category.assoc, lift_fst, hμ, comp_mul, lift_fst, lift_snd]
+      simp
+    · simp
+end GlobalTheory.PicZeroVan

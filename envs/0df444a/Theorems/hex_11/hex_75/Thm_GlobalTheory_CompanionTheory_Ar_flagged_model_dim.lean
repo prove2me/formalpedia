@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_75.Thm_GlobalTheory_CompanionTheory_Ar_flagged_model_dim
 -- name    : GlobalTheory.CompanionTheory.Ar.flagged_model_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:02:26.771179+00:00
 -- url     : https://prove2.me/theorems/11759640-6516-5477-900f-f70815e5afdd

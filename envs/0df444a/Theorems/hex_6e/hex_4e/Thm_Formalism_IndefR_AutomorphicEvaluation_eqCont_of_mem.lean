@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4e.Thm_Formalism_IndefR_AutomorphicEvaluation_eqCont_of_mem
 -- name    : Formalism.IndefR.AutomorphicEvaluation.eqCont_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-30T15:26:45.100378+00:00
 -- url     : https://prove2.me/theorems/6e4e93a4-f040-5188-9cba-03dd01296246

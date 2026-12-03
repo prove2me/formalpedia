@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c5.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_adjInt_hyps_inhabited
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.adjInt_hyps_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:35:40.400572+00:00
 -- url     : https://prove2.me/theorems/41c50d2f-a640-597f-9fc7-32a39f9b8be9

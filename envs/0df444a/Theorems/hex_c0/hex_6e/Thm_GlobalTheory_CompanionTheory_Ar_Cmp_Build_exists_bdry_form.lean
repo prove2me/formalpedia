@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_6e.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_Build_exists_bdry_form
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.Build.exists_bdry_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:04:47.101211+00:00
 -- url     : https://prove2.me/theorems/c06ec480-ec9d-5445-bdf6-be98531f41f6

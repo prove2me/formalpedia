@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e9.Thm_GlobalTheory_AdelicU_Supp_suppF_iff_of_isPrimeIdem
 -- name    : GlobalTheory.AdelicU.Supp.suppF_iff_of_isPrimeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T02:24:40.580894+00:00
 -- url     : https://prove2.me/theorems/69e90596-7211-5a46-b25e-a967dfc545af

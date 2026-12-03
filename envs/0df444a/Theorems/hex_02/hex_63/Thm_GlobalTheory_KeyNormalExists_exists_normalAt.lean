@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_63.Thm_GlobalTheory_KeyNormalExists_exists_normalAt
 -- name    : GlobalTheory.KeyNormalExists.exists_normalAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:08:25.526046+00:00
 -- url     : https://prove2.me/theorems/026341d4-8b29-45c7-b259-1dabfe33fa73

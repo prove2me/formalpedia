@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c8.Thm_GlobalTheory_SW_KernSym_kZero_ortho
 -- name    : GlobalTheory.SW.KernSym.kZero_ortho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:37:07.158234+00:00
 -- url     : https://prove2.me/theorems/7dc85535-d112-5871-9b9f-2be5852a2e74

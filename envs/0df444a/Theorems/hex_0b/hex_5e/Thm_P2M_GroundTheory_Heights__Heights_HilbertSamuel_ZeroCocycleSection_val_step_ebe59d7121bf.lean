@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5e.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_val_step_ebe59d7121bf
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_val_step_ebe59d7121bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T10:13:34.083291+00:00
 -- url     : https://prove2.me/theorems/0b5ed418-eb56-5228-9f1d-7740b28569bc

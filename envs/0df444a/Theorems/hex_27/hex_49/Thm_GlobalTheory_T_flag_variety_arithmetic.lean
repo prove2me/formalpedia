@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_49.Thm_GlobalTheory_T_flag_variety_arithmetic
 -- name    : GlobalTheory.T.flag_variety_arithmetic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:03:09.634153+00:00
 -- url     : https://prove2.me/theorems/2749c522-dcaa-5898-bc24-10d39112a082

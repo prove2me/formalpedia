@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_fd.Thm_Formalism_FourierDecayAlt_P_PBM_uw_block
 -- name    : Formalism.FourierDecayAlt.P.PBM.uw_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T09:11:17.494376+00:00
 -- url     : https://prove2.me/theorems/cafd060d-c0d0-41ce-b2e0-a328c6a017bb

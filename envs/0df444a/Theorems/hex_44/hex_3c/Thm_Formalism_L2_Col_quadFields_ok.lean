@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3c.Thm_Formalism_L2_Col_quadFields_ok
 -- name    : Formalism.L2.Col.quadFields_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:35:39.821529+00:00
 -- url     : https://prove2.me/theorems/443c4404-b299-59dc-9ca1-f520f128d7cd

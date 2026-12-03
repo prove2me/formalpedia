@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d2.Thm_Formalism_FourierDecayAlt_P_JCTx5_capRep_lift
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.capRep_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:48:40.435323+00:00
 -- url     : https://prove2.me/theorems/88d2d7b2-3aaa-543e-a236-102df21b0f4e

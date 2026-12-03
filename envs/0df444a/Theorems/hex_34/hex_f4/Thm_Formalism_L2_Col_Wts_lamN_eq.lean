@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f4.Thm_Formalism_L2_Col_Wts_lamN_eq
 -- name    : Formalism.L2.Col.Wts.lamN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:30:57.099763+00:00
 -- url     : https://prove2.me/theorems/34f4e14a-b3c5-5268-a950-805f413c8896

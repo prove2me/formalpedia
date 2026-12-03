@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b5.Thm_GlobalTheory_interNumOn_eq_interNumSub
 -- name    : GlobalTheory.interNumOn_eq_interNumSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:31:01.999095+00:00
 -- url     : https://prove2.me/theorems/72b5281a-b1e8-5f6b-ac3b-652e37005b53

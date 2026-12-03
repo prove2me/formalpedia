@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_78.Thm_GlobalTheory_powRow_matrix
 -- name    : GlobalTheory.powRow_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T22:30:46.126158+00:00
 -- url     : https://prove2.me/theorems/67782642-3d9d-5873-9b94-9d68719cc174

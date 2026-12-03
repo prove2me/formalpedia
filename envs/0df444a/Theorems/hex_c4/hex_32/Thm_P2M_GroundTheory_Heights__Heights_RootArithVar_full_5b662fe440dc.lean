@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_32.Thm_P2M_GroundTheory_Heights__Heights_RootArithVar_full_5b662fe440dc
 -- name    : P2M_GroundTheory_Heights__Heights_RootArithVar_full_5b662fe440dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:22:13.042512+00:00
 -- url     : https://prove2.me/theorems/c4326c86-d31c-5edf-a77a-d3702f2ec50b

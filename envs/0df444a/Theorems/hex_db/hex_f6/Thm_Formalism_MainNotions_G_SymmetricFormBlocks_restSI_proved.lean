@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f6.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_restSI_proved
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.restSI_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:22:14.428621+00:00
 -- url     : https://prove2.me/theorems/dbf621f0-ac52-5ad3-a6bd-97f09fd10374

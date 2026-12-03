@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_66.Thm_GlobalTheory_FormBundleKer_eq_one_of_slice_trivial
 -- name    : GlobalTheory.FormBundleKer.eq_one_of_slice_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:38:07.225809+00:00
 -- url     : https://prove2.me/theorems/9566b46c-0f63-494a-83a2-7254fc526252

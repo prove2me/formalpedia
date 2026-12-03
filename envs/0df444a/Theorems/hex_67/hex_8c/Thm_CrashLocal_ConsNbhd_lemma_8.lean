@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8c.Thm_CrashLocal_ConsNbhd_lemma_8
 -- name    : CrashLocal.ConsNbhd.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T20:00:54.197698+00:00
 -- url     : https://prove2.me/theorems/678c5277-6a62-45aa-bf7a-336d7237ba65

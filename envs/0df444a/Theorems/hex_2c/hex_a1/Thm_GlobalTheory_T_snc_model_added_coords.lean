@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a1.Thm_GlobalTheory_T_snc_model_added_coords
 -- name    : GlobalTheory.T.snc_model_added_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:30:15.626036+00:00
 -- url     : https://prove2.me/theorems/2ca1d3c1-dcaa-58ee-baea-962be9a09fea

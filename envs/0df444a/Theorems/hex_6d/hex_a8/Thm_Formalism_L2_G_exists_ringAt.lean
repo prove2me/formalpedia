@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a8.Thm_Formalism_L2_G_exists_ringAt
 -- name    : Formalism.L2.G.exists_ringAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:33:12.286149+00:00
 -- url     : https://prove2.me/theorems/6da8aa23-47a5-5965-9d18-e06c8b1dba71

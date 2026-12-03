@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3a.Thm_GlobalTheory_MatchParts_inG_imp
 -- name    : GlobalTheory.MatchParts.inG_imp
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T06:22:58.573355+00:00
 -- url     : https://prove2.me/theorems/523a1161-812d-4d5c-858c-0c1e572617ec

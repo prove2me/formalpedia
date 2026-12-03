@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_b5.Thm_GlobalTheory_CompanionTheory_Ar_Ht_RefTower_point_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.RefTower.point_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:19:10.324162+00:00
 -- url     : https://prove2.me/theorems/03b5b16f-43b9-5c59-a8a2-4a3970f7d3c0

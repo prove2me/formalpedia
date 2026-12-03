@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_27.Thm_Formalism_HermitianLattices_Ext_L3_LocalFactorEquality_sum_genus
 -- name    : Formalism.HermitianLattices.Ext.L3.LocalFactorEquality.sum_genus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:17:41.244777+00:00
 -- url     : https://prove2.me/theorems/7a279b39-48a9-5894-8903-f782bab4ad80

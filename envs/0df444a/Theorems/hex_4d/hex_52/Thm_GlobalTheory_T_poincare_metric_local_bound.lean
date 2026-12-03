@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_52.Thm_GlobalTheory_T_poincare_metric_local_bound
 -- name    : GlobalTheory.T.poincare_metric_local_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T01:45:38.741239+00:00
 -- url     : https://prove2.me/theorems/4d526cd8-2e38-4440-82d4-809bf0979d79

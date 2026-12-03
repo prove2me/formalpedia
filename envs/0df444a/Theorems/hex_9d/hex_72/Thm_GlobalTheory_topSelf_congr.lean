@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_72.Thm_GlobalTheory_topSelf_congr
 -- name    : GlobalTheory.topSelf_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:31:17.749949+00:00
 -- url     : https://prove2.me/theorems/9d72b939-9cfb-5723-bff0-dbfedfd054ae

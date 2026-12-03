@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_80.Thm_GlobalTheory_CompanionTheory_Ar_Top_FlDeg_isArithVar_pPart
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.FlDeg.isArithVar_pPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:00:49.935772+00:00
 -- url     : https://prove2.me/theorems/9a802503-32ab-5668-b698-e4d29be00ec1

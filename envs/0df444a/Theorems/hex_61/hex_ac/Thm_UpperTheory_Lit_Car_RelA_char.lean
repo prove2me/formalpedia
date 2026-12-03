@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ac.Thm_UpperTheory_Lit_Car_RelA_char
 -- name    : UpperTheory.Lit.Car.RelA.char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T03:52:47.885309+00:00
 -- url     : https://prove2.me/theorems/61acf65b-cd4f-42c1-83e5-0ae1879a6f33

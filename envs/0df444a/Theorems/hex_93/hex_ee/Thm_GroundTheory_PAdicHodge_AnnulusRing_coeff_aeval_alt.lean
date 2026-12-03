@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ee.Thm_GroundTheory_PAdicHodge_AnnulusRing_coeff_aeval_alt
 -- name    : GroundTheory.PAdicHodge.AnnulusRing.coeff_aeval_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:40.46585+00:00
 -- url     : https://prove2.me/theorems/93ee33f9-e9d5-5525-a9c6-f42d327e7583

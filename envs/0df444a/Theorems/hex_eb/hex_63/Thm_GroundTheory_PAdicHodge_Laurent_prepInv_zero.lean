@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_63.Thm_GroundTheory_PAdicHodge_Laurent_prepInv_zero
 -- name    : GroundTheory.PAdicHodge.Laurent.prepInv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:06.968409+00:00
 -- url     : https://prove2.me/theorems/eb63f061-0f75-5e5f-8588-ef001d958d6b

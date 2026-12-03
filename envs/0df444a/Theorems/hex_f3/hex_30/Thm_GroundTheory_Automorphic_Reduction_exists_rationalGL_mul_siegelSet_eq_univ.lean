@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_30.Thm_GroundTheory_Automorphic_Reduction_exists_rationalGL_mul_siegelSet_eq_univ
 -- name    : GroundTheory.Automorphic.Reduction.exists_rationalGL_mul_siegelSet_eq_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T12:59:49.193795+00:00
 -- url     : https://prove2.me/theorems/f330f242-f8e4-5c18-a014-0b653a0d503c

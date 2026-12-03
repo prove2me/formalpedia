@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_84.Thm_GlobalTheory_ZJ_Charts_kerIs_of_torus
 -- name    : GlobalTheory.ZJ.Charts.kerIs_of_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T18:29:47.89704+00:00
 -- url     : https://prove2.me/theorems/27840552-7d54-4b41-a1a4-d2026d131d33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_71.Thm_GlobalTheory_LN_ArcExtends_exists_extension
 -- name    : GlobalTheory.LN.ArcExtends.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:32:36.110838+00:00
 -- url     : https://prove2.me/theorems/b97189bd-9529-4785-b773-722a9cfa58ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6c.Thm_Formalism_FourierDecayAlt_P_Qx6_tL_zero_zero_w1_mul_eq_capelliDet
 -- name    : Formalism.FourierDecayAlt.P.Qx6.tL_zero_zero_w1_mul_eq_capelliDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:05:40.394016+00:00
 -- url     : https://prove2.me/theorems/716ce007-455f-5f7c-a870-59309dc3b311

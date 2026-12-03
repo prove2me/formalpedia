@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_68.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_fibre_ineq
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.fibre_ineq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:47:28.558754+00:00
 -- url     : https://prove2.me/theorems/6068f98a-7d3b-5405-a9ee-d1537988b4f5

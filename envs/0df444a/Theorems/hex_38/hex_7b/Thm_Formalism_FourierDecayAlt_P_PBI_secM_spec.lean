@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7b.Thm_Formalism_FourierDecayAlt_P_PBI_secM_spec
 -- name    : Formalism.FourierDecayAlt.P.PBI.secM_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:57:18.651054+00:00
 -- url     : https://prove2.me/theorems/387bb75a-8b1a-5339-a673-0e93fd800902

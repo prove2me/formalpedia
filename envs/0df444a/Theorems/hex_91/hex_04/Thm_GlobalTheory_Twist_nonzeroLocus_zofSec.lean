@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_04.Thm_GlobalTheory_Twist_nonzeroLocus_zofSec
 -- name    : GlobalTheory.Twist.nonzeroLocus_zofSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T03:36:28.964069+00:00
 -- url     : https://prove2.me/theorems/910467cc-3e2b-4f69-9bba-0b286b46fc7a

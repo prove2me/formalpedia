@@ -1,0 +1,205 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.SymmetricFormBlocks.restTMSize_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-03T08:58:08.116044+00:00
+-- url     : https://prove2.me/submissions/91ece2cf-ff57-4a4e-a8a0-cf7461df8aba
+
+import Definitions.hex_9f.hex_c1.Def_Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_WindowEntryLeTwoMulA
+import Definitions.hex_84.hex_44.Def_Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_RestTMSizeOf
+import Theorems.hex_7b.hex_c2.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_digits_of_idx
+import Theorems.hex_6c.hex_8e.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_aTopPt_mem
+import Theorems.hex_22.hex_e6.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_setTies_top
+import Theorems.hex_df.hex_7f.Thm_Formalism_FrobeniusOrbits_galEquiv_apply
+import Theorems.hex_9d.hex_1b.Thm_Formalism_GM_FrozenVariableComponents_comb_castSucc
+import Theorems.hex_6e.hex_62.Thm_Formalism_GM_FrozenVariableComponents_comb_last
+import Theorems.hex_10.hex_3f.Thm_Formalism_GM_FrozenVariableComponents_etaPart_apply
+import Theorems.hex_68.hex_34.Thm_Formalism_GM_FrozenVariableComponents_etaPart_comb
+import Theorems.hex_9d.hex_6b.Thm_Formalism_GM_FrozenVariableComponents_llPart_apply
+import Theorems.hex_dc.hex_c6.Thm_Formalism_GM_FrozenVariableComponents_llPart_comb
+import Theorems.hex_3b.hex_cb.Thm_Formalism_GM_M_FB_evVal_castSucc
+import Theorems.hex_b5.hex_f9.Thm_Formalism_GM_M_FB_evVal_last
+import Theorems.hex_7a.hex_72.Thm_Formalism_GM_M_FB_ext_castSucc
+import Theorems.hex_27.hex_4e.Thm_Formalism_GM_M_FB_ext_last
+import Theorems.hex_12.hex_5c.Thm_Formalism_GM_M_FB_res_apply
+import Theorems.hex_f0.hex_3f.Thm_Formalism_GM_M_FB_res_ext
+import Theorems.hex_21.hex_b4.Thm_Formalism_GM_M_FB_snoc_deg_castSucc
+import Theorems.hex_65.hex_e6.Thm_Formalism_GM_M_FB_snoc_deg_last
+import Theorems.hex_47.hex_68.Thm_Formalism_GM_M_FB_snoc_vec_castSucc
+import Theorems.hex_0d.hex_48.Thm_Formalism_GM_M_FB_snoc_vec_last
+import Theorems.hex_25.hex_07.Thm_Formalism_GM_QuotientRingDecomposition_E_apply
+import Theorems.hex_af.hex_d3.Thm_Formalism_GM_QuotientRingDecomposition_divQ_apply
+import Theorems.hex_6d.hex_fb.Thm_Formalism_GaloisCohomology_scalRep_apply
+import Theorems.hex_05.hex_e2.Thm_Formalism_GradedWeylDivisibility_rowDivL_apply
+import Theorems.hex_56.hex_7a.Thm_Formalism_HC_Frame_iotaInv_iota
+import Theorems.hex_a9.hex_63.Thm_Formalism_HC_Frame_iota_iotaInv
+import Theorems.hex_51.hex_7a.Thm_Formalism_MainNotions_G_EpDef_le
+import Theorems.hex_c0.hex_47.Thm_Formalism_MainNotions_G_GLWeightTheory_homRepresentation_apply
+import Theorems.hex_8a.hex_2d.Thm_Formalism_MainNotions_G_GLWeightTheory_prodRepresentation_apply
+import Theorems.hex_43.hex_ca.Thm_Formalism_MainNotions_G_GLWeightTheory_restrictRepresentation_coe
+import Theorems.hex_42.hex_88.Thm_Formalism_MainNotions_G_GLWeightTheory_restricted_operator_coe
+import Theorems.hex_c3.hex_34.Thm_Formalism_MainNotions_G_KapIDef_le
+import Theorems.hex_13.hex_35.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_b_small
+import Theorems.hex_83.hex_bd.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_chain_wt
+import Theorems.hex_10.hex_ae.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_coarseA_upper
+import Theorems.hex_66.hex_b2.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_lLL_deg_le
+import Theorems.hex_28.hex_30.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_lLL_deg_le_chain
+import Theorems.hex_b4.hex_3d.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_p_le_P
+import Theorems.hex_d5.hex_a3.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_r5
+import Theorems.hex_3e.hex_6d.Thm_Formalism_MainNotions_S_Loc_Pt_cast_blocks
+import Theorems.hex_8f.hex_2d.Thm_P2M_Formalism_MainNotions_G_SymmetricFormBlocks_mem_cbox__46541c2d4f6a
+import Theorems.hex_17.hex_5b.Thm_Reformulated_AutPerF_AinfInv_liftFracWitt_algebraMap
+import Theorems.hex_6e.hex_fa.Thm_Reformulated_AutPerF_Ainf_ofWitt_teichmuller
+import Theorems.hex_cd.hex_fd.Thm_Reformulated_AutPerF_Ainf_theta_xi
+import Theorems.hex_a8.hex_6a.Thm_Reformulated_AutPerF_Bcris_logTeich_one
+import Theorems.hex_b8.hex_3c.Thm_Reformulated_AutPerF_BdRPlus_mapEquiv_apply
+import Theorems.hex_ec.hex_21.Thm_Reformulated_AutPerF_BdRPlus_thetaC_wittSection
+import Theorems.hex_c9.hex_36.Thm_Reformulated_AutPerF_BdR_map_algebraMap
+import Theorems.hex_24.hex_3f.Thm_Reformulated_AutPerF_BdR_map_algebraMap_padic
+import Theorems.hex_66.hex_ea.Thm_Reformulated_AutPerF_BdR_map_refl
+import Theorems.hex_54.hex_a7.Thm_Reformulated_AutPerF_Bst_frob_algebraMap
+import Theorems.hex_4b.hex_33.Thm_Reformulated_AutPerF_Bst_frob_algebraMap_padic
+import Theorems.hex_a9.hex_03.Thm_Reformulated_AutPerF_Bst_frob_logFlat
+import Theorems.hex_b9.hex_38.Thm_Reformulated_AutPerF_Bst_map_algebraMap
+import Theorems.hex_b2.hex_9e.Thm_Reformulated_AutPerF_Bst_map_algebraMap_padic
+import Theorems.hex_7c.hex_95.Thm_Reformulated_AutPerF_Bst_map_id
+import Theorems.hex_00.hex_38.Thm_Reformulated_AutPerF_Bst_map_logFlat
+import Theorems.hex_51.hex_36.Thm_Reformulated_AutPerF_Bst_monodromy_algebraMap
+import Theorems.hex_32.hex_c0.Thm_Reformulated_AutPerF_Bst_monodromy_logFlat
+import Theorems.hex_2e.hex_0c.Thm_Reformulated_AutPerF_OCK_coe_ofInteger
+import Theorems.hex_c4.hex_d8.Thm_Reformulated_AutPerF_awayMap_algebraMap
+import Theorems.hex_31.hex_43.Thm_Reformulated_AutPerF_fracWittLift_algebraMap
+import Theorems.hex_b5.hex_a0.Thm_Reformulated_AutPerF_thetaC_padicAlgClToBdRPlus
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FrobeniusOrbits.galEquiv_apply
+attribute [local simp] Formalism.GM.FrozenVariableComponents.comb_castSucc
+attribute [local simp] Formalism.GM.FrozenVariableComponents.comb_last
+attribute [local simp] Formalism.GM.FrozenVariableComponents.etaPart_apply
+attribute [local simp] Formalism.GM.FrozenVariableComponents.etaPart_comb
+attribute [local simp] Formalism.GM.FrozenVariableComponents.llPart_apply
+attribute [local simp] Formalism.GM.FrozenVariableComponents.llPart_comb
+attribute [local simp] Formalism.GM.M.FB.evVal_castSucc
+attribute [local simp] Formalism.GM.M.FB.evVal_last
+attribute [local simp] Formalism.GM.M.FB.ext_castSucc
+attribute [local simp] Formalism.GM.M.FB.ext_last
+attribute [local simp] Formalism.GM.M.FB.res_apply
+attribute [local simp] Formalism.GM.M.FB.res_ext
+attribute [local simp] Formalism.GM.M.FB.snoc_deg_castSucc
+attribute [local simp] Formalism.GM.M.FB.snoc_deg_last
+attribute [local simp] Formalism.GM.M.FB.snoc_vec_castSucc
+attribute [local simp] Formalism.GM.M.FB.snoc_vec_last
+attribute [local simp] Formalism.GM.QuotientRingDecomposition.E_apply
+attribute [local simp] Formalism.GM.QuotientRingDecomposition.divQ_apply
+attribute [local simp] Formalism.GaloisCohomology.scalRep_apply
+attribute [local simp] Formalism.GradedWeylDivisibility.rowDivL_apply
+attribute [local simp] Formalism.HC.Frame.iotaInv_iota
+attribute [local simp] Formalism.HC.Frame.iota_iotaInv
+attribute [local simp] Formalism.MainNotions.G.GLWeightTheory.homRepresentation_apply
+attribute [local simp] Formalism.MainNotions.G.GLWeightTheory.prodRepresentation_apply
+attribute [local simp] Formalism.MainNotions.G.GLWeightTheory.restrictRepresentation_coe
+attribute [local simp] Formalism.MainNotions.G.GLWeightTheory.restricted_operator_coe
+attribute [local simp] Formalism.MainNotions.S.Loc.Pt.cast_blocks
+attribute [local simp] Reformulated.AutPerF.Ainf.ofWitt_teichmuller
+attribute [local simp] Reformulated.AutPerF.Ainf.theta_xi
+attribute [local simp] Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bcris.logTeich_one
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.BdR.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.BdR.map_refl
+attribute [local simp] Reformulated.AutPerF.BdRPlus.mapEquiv_apply
+attribute [local simp] Reformulated.AutPerF.BdRPlus.thetaC_wittSection
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.frob_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.frob_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.map_algebraMap_padic
+attribute [local simp] Reformulated.AutPerF.Bst.map_id
+attribute [local simp] Reformulated.AutPerF.Bst.map_logFlat
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_algebraMap
+attribute [local simp] Reformulated.AutPerF.Bst.monodromy_logFlat
+attribute [local simp] Reformulated.AutPerF.OCK.coe_ofInteger
+attribute [local simp] Reformulated.AutPerF.awayMap_algebraMap
+attribute [local simp] Reformulated.AutPerF.fracWittLift_algebraMap
+attribute [local simp] Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus
+
+
+
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.SymmetricFormBlocks
+open MvPolynomial Finset Formalism.MainNotions.G Formalism.MainNotions.flipOneThree Formalism.MainNotions.G.CountingStatementReduction
+variable {C0 CE1 CE2 : ℝ} {X : flipOneThree.Inst}
+namespace Formalism.MainNotions.G.SymmetricFormBlocks
+theorem _root_.solution (hS : SegFacts C0 CE1 CE2 X) (hFree : RestFree C0 CE1 CE2 X) (hSI : RestSI (C0 := C0) (CE1 := CE1)
+    (CE2 := CE2) (X := X)) : RestTMSize C0 CE1 CE2 X := by
+  intro dl hdl a ha x hx
+  have ha' := aTopPt_mem ha
+  have hx' : x ∈ idx C0 CE1 CE2 X dl (aTopPt C0 CE1 CE2 X dl a) := by
+    rw [← hFree dl hdl a ha _ ha']; exact hx
+  obtain ⟨hK', -, -⟩ := digits_of_idx hx'
+  have hT' := (mem_cbox' ha').1
+  have e := setTies_top ha hx
+  refine ⟨hSI dl hdl a ha x hx, ?_, ?_, ?_, ?_⟩
+  · intro y
+    rw [e]
+    exact lLL_deg_le hS _ hT' x.1 hK' x.2 y
+  · intro i
+    show coarseA X.p (X.S C0 CE1 CE2) x.1 (uTop (X.S C0 CE1 CE2) i) - x.1.o (uTop (X.S C0 CE1 CE2) i) ≤ 2 * X.L.a
+    have h1 := coarseA_upper hS x.1 (uTop (X.S C0 CE1 CE2) i)
+    have h2 := b_small hS
+    have hP : (1 : ℝ) ≤ ((X.S C0 CE1 CE2).P X.p (uTop (X.S C0 CE1 CE2) i) : ℝ) := by exact_mod_cast hS.P1 _
+    have h0 : (0 : ℝ) ≤ (coarseA X.p (X.S C0 CE1 CE2) x.1 (uTop (X.S C0 CE1 CE2) i) : ℝ) := Nat.cast_nonneg _
+    have ha0 : (0 : ℝ) ≤ X.L.a := Nat.cast_nonneg _
+    have h3 : (coarseA X.p (X.S C0 CE1 CE2) x.1 (uTop (X.S C0 CE1 CE2) i) : ℝ) ≤ 2 * X.L.a := by nlinarith
+    have h4 : coarseA X.p (X.S C0 CE1 CE2) x.1 (uTop (X.S C0 CE1 CE2) i) ≤ 2 * X.L.a := by exact_mod_cast h3
+    omega
+  ·
+    rw [e, Fin.sum_univ_castSucc]
+    have hs : 2 * X.s + 2 ≤ X.r := hS.hF.s_le
+    have hp : ((X.r : ℝ) + 1) ^ 2 ≤ (X.p : ℝ) := hS.hF.p_ge
+    have hr5 := r5 hS
+    have ha0 : (0 : ℝ) ≤ X.L.a := Nat.cast_nonneg _
+    have hp0 : (0 : ℝ) < (X.p : ℝ) := by nlinarith
+    have hlast := lLL_deg_le hS _ hT' x.1 hK' x.2 (Fin.last (2 * X.s))
+    have hone : ∀ q : Fin (2 * X.s),
+        ((lLL C0 CE1 CE2 X (aTopPt C0 CE1 CE2 X dl a) x.1 x.2).deg q.castSucc : ℝ) * X.p ≤ 2 * X.L.a := by
+      intro q
+      have hq : ((q.castSucc : Fin (2 * X.s + 1)) : ℕ) ≠ 2 * X.s := by
+        have := q.2
+        simp only [Fin.val_castSucc]
+        omega
+      have h1 := chain_wt hS _ hT' x.1 hK' q.castSucc hq
+      have h2 : ((lLL C0 CE1 CE2 X (aTopPt C0 CE1 CE2 X dl a) x.1 x.2).deg q.castSucc : ℝ) ≤
+          ((segChain X.p (X.S C0 CE1 CE2) (aTopPt C0 CE1 CE2 X dl a) x.1).deg q.castSucc : ℝ) := by
+        exact_mod_cast lLL_deg_le_chain hS _ x.1 x.2 q.castSucc
+      have h3 : (X.p : ℝ) ≤ ((X.S C0 CE1 CE2).P X.p (topOf q.castSucc hq) : ℝ) := by
+        exact_mod_cast p_le_P (C0 := C0) (CE1 := CE1) (CE2 := CE2) (X := X) (topOf q.castSucc hq)
+      calc ((lLL C0 CE1 CE2 X (aTopPt C0 CE1 CE2 X dl a) x.1 x.2).deg q.castSucc : ℝ) * X.p
+          ≤ ((segChain X.p (X.S C0 CE1 CE2) (aTopPt C0 CE1 CE2 X dl a) x.1).deg q.castSucc : ℝ) *
+            ((X.S C0 CE1 CE2).P X.p (topOf q.castSucc hq) : ℝ) :=
+            mul_le_mul h2 h3 hp0.le (Nat.cast_nonneg _)
+        _ ≤ 2 * X.L.a := h1
+    have hsum : ((∑ q : Fin (2 * X.s), (lLL C0 CE1 CE2 X (aTopPt C0 CE1 CE2 X dl a) x.1 x.2).deg q.castSucc : ℕ) : ℝ) *
+        X.p ≤ (2 * X.s : ℕ) * (2 * X.L.a) := by
+      rw [Nat.cast_sum, Finset.sum_mul]
+      calc ∑ q : Fin (2 * X.s), ((lLL C0 CE1 CE2 X (aTopPt C0 CE1 CE2 X dl a) x.1 x.2).deg q.castSucc : ℝ) * X.p
+          ≤ ∑ _q : Fin (2 * X.s), 2 * (X.L.a : ℝ) := Finset.sum_le_sum fun q _ => hone q
+        _ = (2 * X.s : ℕ) * (2 * X.L.a) := by
+          rw [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+    have hsp : ((2 * X.s : ℕ) : ℝ) ≤ X.p := by
+      have h1 : ((2 * X.s : ℕ) : ℝ) ≤ (X.r : ℝ) := by exact_mod_cast (by omega : 2 * X.s ≤ X.r)
+      nlinarith
+    have hsum2 : ((∑ q : Fin (2 * X.s), (lLL C0 CE1 CE2 X (aTopPt C0 CE1 CE2 X dl a) x.1 x.2).deg q.castSucc : ℕ) : ℝ) ≤
+        2 * X.L.a := by
+      have h1 : ((2 * X.s : ℕ) : ℝ) * (2 * X.L.a) ≤ (2 * X.L.a) * X.p := by nlinarith
+      exact le_of_mul_le_mul_right (hsum.trans h1) hp0
+    have hsum3 : (∑ q : Fin (2 * X.s), (lLL C0 CE1 CE2 X (aTopPt C0 CE1 CE2 X dl a) x.1 x.2).deg q.castSucc) ≤
+        2 * X.L.a := by exact_mod_cast hsum2
+    exact (Nat.add_le_add hsum3 hlast).trans (by omega)
+  · exact_mod_cast hS.hF.a1
+end Formalism.MainNotions.G.SymmetricFormBlocks

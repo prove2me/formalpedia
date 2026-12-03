@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f0.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_negX_fibClass
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.negX_fibClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:05:12.823645+00:00
 -- url     : https://prove2.me/theorems/7af0511b-ddd0-5433-8dd3-0a0e5754b6f0

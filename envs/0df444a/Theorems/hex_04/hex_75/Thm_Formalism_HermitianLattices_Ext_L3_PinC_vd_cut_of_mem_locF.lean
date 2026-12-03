@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_75.Thm_Formalism_HermitianLattices_Ext_L3_PinC_vd_cut_of_mem_locF
 -- name    : Formalism.HermitianLattices.Ext.L3.PinC.vd_cut_of_mem_locF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:56:40.269794+00:00
 -- url     : https://prove2.me/theorems/04757e68-6b61-40ac-a7f7-593d9119cb4c

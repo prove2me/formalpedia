@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4d.Thm_UpperTheory_Et_E3_main
 -- name    : UpperTheory.Et.E3.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T01:13:21.165655+00:00
 -- url     : https://prove2.me/theorems/624da1e7-643a-515d-8eab-653e6c78b7b7

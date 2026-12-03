@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_4a.Thm_P2M_GroundTheory_Heights__Heights_LowerBoundFree_Z1_proof_96283c8619a3
 -- name    : P2M_GroundTheory_Heights__Heights_LowerBoundFree_Z1_proof_96283c8619a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:45:48.452167+00:00
 -- url     : https://prove2.me/theorems/444abaa0-0b54-520c-9692-68f3ba53dea4

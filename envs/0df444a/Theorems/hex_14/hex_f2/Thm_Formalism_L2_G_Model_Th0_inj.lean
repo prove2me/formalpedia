@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f2.Thm_Formalism_L2_G_Model_Th0_inj
 -- name    : Formalism.L2.G.Model.Th0_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:00:36.877128+00:00
 -- url     : https://prove2.me/theorems/14f21aab-d38a-560d-9f77-6ad232225daa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_af.Thm_GlobalTheory_algebraic_step_bound
 -- name    : GlobalTheory.algebraic_step_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:33:40.584311+00:00
 -- url     : https://prove2.me/theorems/d9af8fa9-2bd1-5360-b629-7c63dbb245d3

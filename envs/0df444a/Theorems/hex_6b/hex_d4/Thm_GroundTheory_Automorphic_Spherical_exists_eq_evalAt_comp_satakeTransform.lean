@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d4.Thm_GroundTheory_Automorphic_Spherical_exists_eq_evalAt_comp_satakeTransform
 -- name    : GroundTheory.Automorphic.Spherical.exists_eq_evalAt_comp_satakeTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:31:59.505161+00:00
 -- url     : https://prove2.me/theorems/6bd483a3-5645-5560-ad62-3d58e8eb30c0

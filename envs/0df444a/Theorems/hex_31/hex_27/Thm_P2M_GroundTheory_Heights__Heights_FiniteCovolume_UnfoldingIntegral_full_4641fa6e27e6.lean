@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_27.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_UnfoldingIntegral_full_4641fa6e27e6
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_UnfoldingIntegral_full_4641fa6e27e6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T17:27:53.6968+00:00
 -- url     : https://prove2.me/theorems/312785d1-c060-5408-9eb6-181448797c08

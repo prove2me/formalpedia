@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_07.Thm_GroundTheory_Automorphic_Parabolic_exists_coeffSum_ne_zero
 -- name    : GroundTheory.Automorphic.Parabolic.exists_coeffSum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T13:09:59.838348+00:00
 -- url     : https://prove2.me/theorems/16077d5e-d469-54d2-b95a-6c9b6301c052

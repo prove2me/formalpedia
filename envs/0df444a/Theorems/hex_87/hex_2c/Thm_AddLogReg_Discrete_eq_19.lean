@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_2c.Thm_AddLogReg_Discrete_eq_19
 -- name    : AddLogReg.Discrete.eq_19
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:02:28.383789+00:00
 -- url     : https://prove2.me/theorems/872c5dc1-d83a-4b01-9213-f72c37759163

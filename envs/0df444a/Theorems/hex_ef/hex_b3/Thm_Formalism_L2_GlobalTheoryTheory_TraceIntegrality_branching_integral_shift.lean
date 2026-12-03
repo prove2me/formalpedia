@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b3.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_branching_integral_shift
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_integral_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:12:15.168008+00:00
 -- url     : https://prove2.me/theorems/efb38223-a3cb-5671-b83c-ddfd1a62a57c

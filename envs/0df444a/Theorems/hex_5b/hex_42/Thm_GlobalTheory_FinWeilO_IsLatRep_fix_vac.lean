@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_42.Thm_GlobalTheory_FinWeilO_IsLatRep_fix_vac
 -- name    : GlobalTheory.FinWeilO.IsLatRep.fix_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:36:11.71473+00:00
 -- url     : https://prove2.me/theorems/5b423d61-784b-52f1-85ec-2f1c23418323

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f3.Thm_CrashLocal_ConsNbhd_lemma_15
 -- name    : CrashLocal.ConsNbhd.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T20:01:16.795731+00:00
 -- url     : https://prove2.me/theorems/58f3337b-0c8e-44f3-a715-996e33dc1226

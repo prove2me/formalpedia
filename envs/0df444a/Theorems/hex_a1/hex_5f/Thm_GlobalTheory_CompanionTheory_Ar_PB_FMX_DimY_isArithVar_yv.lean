@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5f.Thm_GlobalTheory_CompanionTheory_Ar_PB_FMX_DimY_isArithVar_yv
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FMX.DimY.isArithVar_yv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:00:39.488064+00:00
 -- url     : https://prove2.me/theorems/a15f71a8-dd45-53df-bd30-637648eef28f

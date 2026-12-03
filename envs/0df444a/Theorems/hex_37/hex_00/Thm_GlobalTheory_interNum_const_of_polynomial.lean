@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_00.Thm_GlobalTheory_interNum_const_of_polynomial
 -- name    : GlobalTheory.interNum_const_of_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:31:08.802646+00:00
 -- url     : https://prove2.me/theorems/3700b971-3e01-51c2-894d-d786f511cbb2

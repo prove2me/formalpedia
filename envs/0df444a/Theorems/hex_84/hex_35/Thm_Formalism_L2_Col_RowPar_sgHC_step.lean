@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_35.Thm_Formalism_L2_Col_RowPar_sgHC_step
 -- name    : Formalism.L2.Col.RowPar.sgHC_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:30:58.71622+00:00
 -- url     : https://prove2.me/theorems/843570ff-a23d-53ba-8140-345f06729bf5

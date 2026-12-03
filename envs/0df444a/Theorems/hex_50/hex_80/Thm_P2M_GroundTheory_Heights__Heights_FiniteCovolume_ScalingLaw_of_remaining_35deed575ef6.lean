@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_80.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_ScalingLaw_of_remaining_35deed575ef6
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_ScalingLaw_of_remaining_35deed575ef6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:35:28.269012+00:00
 -- url     : https://prove2.me/theorems/50809970-70f4-5e39-bd11-531914c0ad2f

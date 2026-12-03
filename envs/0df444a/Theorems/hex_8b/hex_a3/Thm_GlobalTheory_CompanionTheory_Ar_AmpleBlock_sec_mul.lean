@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a3.Thm_GlobalTheory_CompanionTheory_Ar_AmpleBlock_sec_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.AmpleBlock.sec_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:15:02.120532+00:00
 -- url     : https://prove2.me/theorems/8ba3418f-3619-58df-bf68-ca3985b319f7

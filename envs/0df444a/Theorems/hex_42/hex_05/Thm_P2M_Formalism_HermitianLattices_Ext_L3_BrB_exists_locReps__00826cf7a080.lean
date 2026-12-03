@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_05.Thm_P2M_Formalism_HermitianLattices_Ext_L3_BrB_exists_locReps__00826cf7a080
 -- name    : P2M_Formalism_HermitianLattices_Ext_L3_BrB_exists_locReps__00826cf7a080
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T07:55:55.85987+00:00
 -- url     : https://prove2.me/theorems/42054ac4-bb49-4ca1-b7b9-42745c1af958

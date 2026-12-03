@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_93.Thm_GlobalTheory_CompanionTheory_Ar_PB_PFl_Imm_pRead_deriv
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.PFl.Imm.pRead_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:04:00.551492+00:00
 -- url     : https://prove2.me/theorems/c393d05d-62bd-5de3-bc0e-2e28cda5b19a

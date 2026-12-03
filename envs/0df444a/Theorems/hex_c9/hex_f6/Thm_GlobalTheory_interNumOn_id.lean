@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f6.Thm_GlobalTheory_interNumOn_id
 -- name    : GlobalTheory.interNumOn_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:29:21.213555+00:00
 -- url     : https://prove2.me/theorems/c9f6afa7-a26c-5ef3-9c32-54ddf51e1646

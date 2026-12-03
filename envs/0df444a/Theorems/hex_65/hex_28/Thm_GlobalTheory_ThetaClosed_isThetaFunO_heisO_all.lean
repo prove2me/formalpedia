@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_28.Thm_GlobalTheory_ThetaClosed_isThetaFunO_heisO_all
 -- name    : GlobalTheory.ThetaClosed.isThetaFunO_heisO_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:33:23.788679+00:00
 -- url     : https://prove2.me/theorems/65286d0a-8b91-4374-aaef-528b680550ce

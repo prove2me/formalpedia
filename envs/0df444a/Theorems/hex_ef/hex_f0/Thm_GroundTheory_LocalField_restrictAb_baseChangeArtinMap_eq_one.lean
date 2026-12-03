@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f0.Thm_GroundTheory_LocalField_restrictAb_baseChangeArtinMap_eq_one
 -- name    : GroundTheory.LocalField.restrictAb_baseChangeArtinMap_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:24:05.203538+00:00
 -- url     : https://prove2.me/theorems/eff0bb93-e117-52ea-bf35-33fba17a5c32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_74.Thm_GlobalTheory_FrameGen_exists_gl
 -- name    : GlobalTheory.FrameGen.exists_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T20:49:04.950672+00:00
 -- url     : https://prove2.me/theorems/a474372a-c810-55ed-9983-894d087fbeee

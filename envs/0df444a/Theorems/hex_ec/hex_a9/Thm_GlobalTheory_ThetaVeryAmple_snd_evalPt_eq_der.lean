@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a9.Thm_GlobalTheory_ThetaVeryAmple_snd_evalPt_eq_der
 -- name    : GlobalTheory.ThetaVeryAmple.snd_evalPt_eq_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:57:46.160302+00:00
 -- url     : https://prove2.me/theorems/eca9b9c3-1af8-4c7a-ab97-2e9a9060e56b

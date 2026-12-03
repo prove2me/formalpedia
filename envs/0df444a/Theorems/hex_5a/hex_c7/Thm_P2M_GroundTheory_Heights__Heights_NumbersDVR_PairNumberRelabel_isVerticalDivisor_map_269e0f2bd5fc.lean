@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_isVerticalDivisor_map_269e0f2bd5fc
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_isVerticalDivisor_map_269e0f2bd5fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T05:03:39.992426+00:00
 -- url     : https://prove2.me/theorems/5ac716a0-b450-4ca0-b9c0-e376781d2115

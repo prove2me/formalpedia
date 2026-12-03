@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_a5.Thm_GlobalTheory_CrisMaps_sigA_eq
 -- name    : GlobalTheory.CrisMaps.sigA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:32:03.378872+00:00
 -- url     : https://prove2.me/theorems/eaa51820-2bcb-5158-ad69-5bcdaa065cca

@@ -68791,16 +68791,16 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FundamentalDomainSymplecticPreimageStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtMapApply", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodDatumCurvatureIntegralChangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsProperIffOfSplit", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_JacobsonClosedPointsToolsInt", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsNormalSchemeSp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsDenseClosedPointsChartSplittingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_WeightedProjectiveChartsSplitGenericPointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsAffineSplitTorusLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianSchemeProperClosureDataBasicProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SplitChartsTorusExtensionOverFieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ArcWitMemRangeJKOfMemRangeJ", "via": ["statement"]}
+{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsProperIffOfSplit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_JacobsonClosedPointsToolsInt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsNormalSchemeSp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsDenseClosedPointsChartSplittingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_WeightedProjectiveChartsSplitGenericPointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsAffineSplitTorusLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianSchemeProperClosureDataBasicProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SplitChartsTorusExtensionOverFieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.AbelianLocus.isProper_iff_of_split", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ArcWitMemRangeJKOfMemRangeJ", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.etale_tate_twist_generator_root_change_of_local_primitive_root_powers", "child": "Development_EtaleCohomology_TateTwists_EtaleTateTwistLocalGenerationAndRootCompatOfPart", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.EtaleFoundations.etale_tate_twist_generator_root_change_of_local_primitive_root_powers", "child": "Development_EtaleCohomology_TateTwists_EtaleTateTwistGeneratorRestrictionAndRootChangeH", "via": ["solution", "statement"]}
 {"parent": "LateralTheory.E.LeafZModInjFlatPf.LeafZModInjFlat_of", "child": "Development_EtaleCohomology_EtaleSheaves_LeafTensQIsoPf", "via": ["solution", "statement"]}
@@ -69161,16 +69161,16 @@
 {"parent": "GroundTheory.Automorphic.unipMeasure_scaledUnipFD", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_TorusDifference", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.unipMeasure_scaledUnipFD", "child": "GroundTheory_AutomorphicForms_CuspidalDiscreteness_AltSum", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.unipMeasure_scaledUnipFD", "child": "GroundTheory_AutomorphicForms_AutomorphicFormSpaces", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SplitAllAndIsSemiAbelian", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsNormalSchemeSp", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsDenseClosedPointsChartSplitting", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsSplitExtIsGtOfTorusExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_WeightedProjectiveChartsSplitGenericPointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsAffineSplitTorusLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianSchemeProperClosureDataBasicProperties", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SplitChartsTorusExtensionOverFieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsSemiAbelianOfSplitAll", "via": ["statement"]}
+{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SplitAllAndIsSemiAbelian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsNormalSchemeSp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsDenseClosedPointsChartSplitting", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsSplitExtIsGtOfTorusExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_WeightedProjectiveChartsSplitGenericPointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsAffineSplitTorusLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianSchemeProperClosureDataBasicProperties", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SplitChartsTorusExtensionOverFieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsSemiAbelianOfSplitAll", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c192", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c192", "child": "PinwheelDensity_ExactRange_CoverCheck", "via": ["solution", "statement"]}
 {"parent": "PinwheelDensity.ExactRange.Cover.cover_m5D9p7_c349", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_53.Thm_GlobalTheory_T_mem_adjoin_restricted_sections_of_local
 -- name    : GlobalTheory.T.mem_adjoin_restricted_sections_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T16:39:14.988155+00:00
 -- url     : https://prove2.me/theorems/9953554e-3703-479f-89d0-68e4b7c9fa59

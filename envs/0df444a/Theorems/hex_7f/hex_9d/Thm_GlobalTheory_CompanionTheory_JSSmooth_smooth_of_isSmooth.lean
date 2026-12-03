@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9d.Thm_GlobalTheory_CompanionTheory_JSSmooth_smooth_of_isSmooth
 -- name    : GlobalTheory.CompanionTheory.JSSmooth.smooth_of_isSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-30T15:53:41.94426+00:00
 -- url     : https://prove2.me/theorems/7f9d05ca-6f1e-556d-8ae0-b62d7546a3f2

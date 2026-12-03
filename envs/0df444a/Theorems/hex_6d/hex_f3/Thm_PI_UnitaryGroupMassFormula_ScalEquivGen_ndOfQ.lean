@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f3.Thm_PI_UnitaryGroupMassFormula_ScalEquivGen_ndOfQ
 -- name    : PI.UnitaryGroupMassFormula.ScalEquivGen.ndOfQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T07:31:00.759135+00:00
 -- url     : https://prove2.me/theorems/6df332ae-252b-57ee-af2f-ef0f8f37d010

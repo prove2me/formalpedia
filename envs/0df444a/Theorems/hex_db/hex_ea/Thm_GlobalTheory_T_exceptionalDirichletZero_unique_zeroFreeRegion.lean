@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ea.Thm_GlobalTheory_T_exceptionalDirichletZero_unique_zeroFreeRegion
 -- name    : GlobalTheory.T.exceptionalDirichletZero_unique_zeroFreeRegion
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-23T07:49:34.15599+00:00
 -- url     : https://prove2.me/theorems/dbea1243-79e5-4503-9250-c8cef56c18f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ef.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_isOpen_SI
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.StabFin.isOpen_SI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:20:45.186051+00:00
 -- url     : https://prove2.me/theorems/deef9a30-2786-5eac-b05a-87af3d31168c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_db.Thm_GlobalTheory_CompanionTheory_QuotNorm_ae_lt_top_of_normaliser
 -- name    : GlobalTheory.CompanionTheory.QuotNorm.ae_lt_top_of_normaliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:26:17.172058+00:00
 -- url     : https://prove2.me/theorems/e9dbf4f7-70d7-5fb3-8098-34c6290afd7e

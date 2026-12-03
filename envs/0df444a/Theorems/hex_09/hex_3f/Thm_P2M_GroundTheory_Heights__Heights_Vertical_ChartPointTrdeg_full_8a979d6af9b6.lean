@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3f.Thm_P2M_GroundTheory_Heights__Heights_Vertical_ChartPointTrdeg_full_8a979d6af9b6
 -- name    : P2M_GroundTheory_Heights__Heights_Vertical_ChartPointTrdeg_full_8a979d6af9b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T12:40:08.793521+00:00
 -- url     : https://prove2.me/theorems/093fb2f0-fa3a-551d-85e6-259868d2a3c2

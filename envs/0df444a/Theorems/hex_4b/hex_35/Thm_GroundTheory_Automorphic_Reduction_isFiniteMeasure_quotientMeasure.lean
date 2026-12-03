@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_35.Thm_GroundTheory_Automorphic_Reduction_isFiniteMeasure_quotientMeasure
 -- name    : GroundTheory.Automorphic.Reduction.isFiniteMeasure_quotientMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T09:06:24.36714+00:00
 -- url     : https://prove2.me/theorems/4b3540b1-6cb1-5975-a933-f03fc4d371a2

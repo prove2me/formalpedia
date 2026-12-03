@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_54.Thm_GroundTheory_Automorphic_ArchWhittaker_exists_smooth_weight
 -- name    : GroundTheory.Automorphic.ArchWhittaker.exists_smooth_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T12:50:58.877665+00:00
 -- url     : https://prove2.me/theorems/40545daf-181b-4b78-b4eb-98323628293b

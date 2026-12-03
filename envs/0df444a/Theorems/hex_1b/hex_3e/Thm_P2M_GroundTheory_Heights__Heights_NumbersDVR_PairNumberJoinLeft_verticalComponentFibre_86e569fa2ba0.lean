@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_3e.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberJoinLeft_verticalComponentFibre_86e569fa2ba0
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberJoinLeft_verticalComponentFibre_86e569fa2ba0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T08:50:55.23375+00:00
 -- url     : https://prove2.me/theorems/1b3e81da-7791-5908-9b85-2191068d9c9e

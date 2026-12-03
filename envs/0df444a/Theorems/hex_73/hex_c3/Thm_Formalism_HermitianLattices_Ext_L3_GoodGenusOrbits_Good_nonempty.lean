@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c3.Thm_Formalism_HermitianLattices_Ext_L3_GoodGenusOrbits_Good_nonempty
 -- name    : Formalism.HermitianLattices.Ext.L3.GoodGenusOrbits.Good.nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T06:38:58.271898+00:00
 -- url     : https://prove2.me/theorems/73c30be7-ba6d-5d43-84be-145c2a241ae1

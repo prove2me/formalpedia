@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_39.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjFrameFibrePt_ratio_isIntegral_702286c5a46b
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjFrameFibrePt_ratio_isIntegral_702286c5a46b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:23:38.580139+00:00
 -- url     : https://prove2.me/theorems/77390b2c-762e-5188-963c-d967df7a360c

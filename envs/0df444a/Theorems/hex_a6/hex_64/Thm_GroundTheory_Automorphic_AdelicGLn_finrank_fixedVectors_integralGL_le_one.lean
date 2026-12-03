@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_64.Thm_GroundTheory_Automorphic_AdelicGLn_finrank_fixedVectors_integralGL_le_one
 -- name    : GroundTheory.Automorphic.AdelicGLn.finrank_fixedVectors_integralGL_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:25.165151+00:00
 -- url     : https://prove2.me/theorems/a664a34a-1999-5eaa-8974-8870b4396d12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_dc.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_TautologicalCase_full_3490f967c0f7
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_TautologicalCase_full_3490f967c0f7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:39:10.211137+00:00
 -- url     : https://prove2.me/theorems/1adcce63-9ad3-5241-b2f3-5a66fda25b46

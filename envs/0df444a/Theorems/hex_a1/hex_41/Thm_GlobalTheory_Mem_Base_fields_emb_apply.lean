@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_41.Thm_GlobalTheory_Mem_Base_fields_emb_apply
 -- name    : GlobalTheory.Mem.Base.fields_emb_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:51.451558+00:00
 -- url     : https://prove2.me/theorems/a1410b19-61fd-50d2-a0f5-7db27baa6291

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8e.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OF_inj_Tt
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OF.inj_Tt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:54:42.349976+00:00
 -- url     : https://prove2.me/theorems/628ea19e-0dae-5935-99b4-6b3573098f00

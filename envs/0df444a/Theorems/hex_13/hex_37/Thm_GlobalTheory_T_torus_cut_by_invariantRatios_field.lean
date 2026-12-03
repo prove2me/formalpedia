@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_37.Thm_GlobalTheory_T_torus_cut_by_invariantRatios_field
 -- name    : GlobalTheory.T.torus_cut_by_invariantRatios_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T18:31:38.837802+00:00
 -- url     : https://prove2.me/theorems/13372350-fc67-4d80-baaf-1a22d8aac47f

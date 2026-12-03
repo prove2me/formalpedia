@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ba.Thm_GroundTheory_Automorphic_ContragredientTranspose_mem_relT_univ
 -- name    : GroundTheory.Automorphic.ContragredientTranspose.mem_relT_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T02:56:05.556467+00:00
 -- url     : https://prove2.me/theorems/82ba7c96-b285-522a-998d-2a3410544708

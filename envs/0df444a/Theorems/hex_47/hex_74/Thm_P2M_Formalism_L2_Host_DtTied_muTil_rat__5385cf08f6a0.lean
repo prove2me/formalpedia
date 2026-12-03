@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_74.Thm_P2M_Formalism_L2_Host_DtTied_muTil_rat__5385cf08f6a0
 -- name    : P2M_Formalism_L2_Host_DtTied_muTil_rat__5385cf08f6a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:19:02.791201+00:00
 -- url     : https://prove2.me/theorems/47743d6e-b9a2-56e9-ad55-ade98942a7a2

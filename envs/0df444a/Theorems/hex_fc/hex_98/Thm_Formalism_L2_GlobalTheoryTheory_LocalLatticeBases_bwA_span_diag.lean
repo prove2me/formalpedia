@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_98.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwA_span_diag
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwA_span_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:49:04.611322+00:00
 -- url     : https://prove2.me/theorems/fc9852af-2748-56cf-9958-6bb68c0b43eb

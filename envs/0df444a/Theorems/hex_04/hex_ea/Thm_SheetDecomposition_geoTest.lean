@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ea.Thm_SheetDecomposition_geoTest
 -- name    : SheetDecomposition.geoTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:02:43.092975+00:00
 -- url     : https://prove2.me/theorems/04ea9bd0-46a2-51fe-9f90-020c43104fd5

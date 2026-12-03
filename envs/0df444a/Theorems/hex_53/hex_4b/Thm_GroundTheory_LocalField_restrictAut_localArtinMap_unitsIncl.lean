@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4b.Thm_GroundTheory_LocalField_restrictAut_localArtinMap_unitsIncl
 -- name    : GroundTheory.LocalField.restrictAut_localArtinMap_unitsIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T14:17:29.373869+00:00
 -- url     : https://prove2.me/theorems/534b79b7-fcac-5c8a-9962-245e78b5b2e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_50.Thm_GlobalTheory_SW_DblAdm_red_rows
 -- name    : GlobalTheory.SW.DblAdm.red_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:26:50.356295+00:00
 -- url     : https://prove2.me/theorems/7d502111-e7d8-59e3-8b6d-726127459e2d

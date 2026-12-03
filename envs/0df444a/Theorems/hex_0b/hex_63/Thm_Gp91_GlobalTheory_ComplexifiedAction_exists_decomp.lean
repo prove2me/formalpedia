@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_63.Thm_Gp91_GlobalTheory_ComplexifiedAction_exists_decomp
 -- name    : Gp91.GlobalTheory.ComplexifiedAction.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T00:06:29.382158+00:00
 -- url     : https://prove2.me/theorems/0b63a4ea-af67-5a92-8402-915751d8e834

@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.Joints.saturated_restriction_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-03T09:09:59.696193+00:00
+-- url     : https://prove2.me/submissions/9e3f39e8-b630-41cb-ba6e-40c82be81ec5
+
+import Definitions.hex_1b.hex_2d.Def_Formalism_SharpRestriction_GrowthBounds_TableLineDegreeFive
+import Definitions.hex_bb.hex_4c.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_DescendingProdEqFactorialChoose
+import Definitions.hex_e0.hex_fe.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_ExponentFactorialAddSingleOne
+import Definitions.hex_40.hex_35.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_IsotypicProjectorLatticeScaling
+import Definitions.hex_a4.hex_57.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_ValuationNonnegIffIntegral
+import Definitions.hex_f1.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_ProjectionOfIsotypicDecomposition
+import Definitions.hex_12.hex_b1.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_WeightConditionFromIntegralForm
+import Definitions.hex_2b.hex_e3.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_PolynomialMemWeightSpaceIff
+import Definitions.hex_47.hex_ba.Def_Formalism_GrowthSums_FactorialBaseGrowth_Coarse
+import Definitions.hex_14.hex_ae.Def_Formalism_GrowthSums_FactorialBaseGrowth_Harmonic
+import Definitions.hex_7a.hex_64.Def_Formalism_GrowthSums_FactorialBaseGrowth_LogCoef
+import Definitions.hex_d0.hex_82.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_MahPadicGeOfDvd
+import Definitions.hex_0e.hex_54.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_BinomialExpansionCoeffZeroOfDeg
+import Definitions.hex_1a.hex_a3.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_MemBoundedDegreeExponentsIff
+import Definitions.hex_35.hex_bc.Def_Formalism_SharpRestriction_GrowthBounds_CountingStatementReduction
+import Definitions.hex_aa.hex_9f.Def_Formalism_GradedWeylDivisibility_FinalC
+import Definitions.hex_b4.hex_73.Def_Formalism_GradedWeylDivisibility_FinalD
+import Definitions.hex_e7.hex_c7.Def_Lemmata_MiscLemmasE_Imports
+import Definitions.hex_17.hex_be.Def_Formalism_SharpRestriction_GrowthBounds_InitialMinorTransposeMemHighestWeight
+import Theorems.hex_b6.hex_a0.Thm_Formalism_MainNotions_G_Joints_KP_hbLin
+import Theorems.hex_05.hex_30.Thm_Formalism_MainNotions_G_Joints_KP_hbMul
+import Theorems.hex_74.hex_05.Thm_Formalism_MainNotions_G_Joints_KP_hbDet
+import Theorems.hex_e3.hex_f9.Thm_Formalism_MainNotions_G_Joints_KP_redBasic
+import Theorems.hex_fd.hex_b9.Thm_Formalism_MainNotions_G_Joints_KP_redHB
+import Theorems.hex_88.hex_fa.Thm_Formalism_MainNotions_G_Joints_KP_redKer
+import Theorems.hex_08.hex_7d.Thm_Formalism_MainNotions_G_Joints_KP_kp1Dom
+import Theorems.hex_07.hex_3a.Thm_Formalism_MainNotions_G_Joints_KP_g0rCancel
+import Theorems.hex_26.hex_57.Thm_Formalism_MainNotions_G_Joints_KP_sizes_bound_of_log_estimates
+import Theorems.hex_e2.hex_1f.Thm_Formalism_MainNotions_G_Joints_kp_lift
+import Theorems.hex_cd.hex_f1.Thm_Formalism_MainNotions_G_GLWeightTheory_sizes_bound_of_log_estimates
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.Joints
+open KP
+namespace Formalism.MainNotions.G.Joints
+theorem _root_.solution (D : Formalism.BasicNotions.D7) : Formalism.MainNotions.flipOneThree.adm5 D :=
+  sizes_bound_of_log_estimates D kp_lift hbLin hbMul hbDet redBasic redHB redKer kp1Dom g0rCancel
+end Formalism.MainNotions.G.Joints

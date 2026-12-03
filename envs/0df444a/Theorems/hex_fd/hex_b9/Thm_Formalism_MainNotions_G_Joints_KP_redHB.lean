@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b9.Thm_Formalism_MainNotions_G_Joints_KP_redHB
 -- name    : Formalism.MainNotions.G.Joints.KP.redHB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:41:49.057226+00:00
 -- url     : https://prove2.me/theorems/fdb9702f-82e5-5e6b-abeb-12c9ef97adad

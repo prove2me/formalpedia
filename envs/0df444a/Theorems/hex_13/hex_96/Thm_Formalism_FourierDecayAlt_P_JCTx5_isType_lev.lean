@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_96.Thm_Formalism_FourierDecayAlt_P_JCTx5_isType_lev
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.isType_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:48:11.080516+00:00
 -- url     : https://prove2.me/theorems/1396c102-6655-50c0-96f2-40a287f4b190

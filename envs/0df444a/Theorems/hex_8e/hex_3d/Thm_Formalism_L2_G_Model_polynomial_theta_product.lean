@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3d.Thm_Formalism_L2_G_Model_polynomial_theta_product
 -- name    : Formalism.L2.G.Model.polynomial_theta_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:17:57.371055+00:00
 -- url     : https://prove2.me/theorems/8e3ddb57-119c-5b6d-aaca-f531ab70be52

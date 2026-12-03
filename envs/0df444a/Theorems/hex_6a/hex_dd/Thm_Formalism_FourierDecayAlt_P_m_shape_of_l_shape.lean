@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_dd.Thm_Formalism_FourierDecayAlt_P_m_shape_of_l_shape
 -- name    : Formalism.FourierDecayAlt.P.m_shape_of_l_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:39:39.874509+00:00
 -- url     : https://prove2.me/theorems/6addbd46-73b6-5121-ba0a-3df520e2604d

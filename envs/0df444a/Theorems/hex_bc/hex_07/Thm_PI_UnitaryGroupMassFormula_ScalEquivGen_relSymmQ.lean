@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_07.Thm_PI_UnitaryGroupMassFormula_ScalEquivGen_relSymmQ
 -- name    : PI.UnitaryGroupMassFormula.ScalEquivGen.relSymmQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T04:58:15.454368+00:00
 -- url     : https://prove2.me/theorems/bc07c524-7758-5c60-b411-9dc4e0f841ea

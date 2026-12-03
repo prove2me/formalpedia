@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_06.Thm_Formalism_FourierDecayAlt_P_Dx3_d_orbJConv
 -- name    : Formalism.FourierDecayAlt.P.Dx3.d_orbJConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T09:38:47.413569+00:00
 -- url     : https://prove2.me/theorems/6e06f9b2-f855-4020-97ee-a52d91274d47

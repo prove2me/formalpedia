@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d3.Thm_RoughSurfaceScattering_helmholtz_line_bounded
 -- name    : RoughSurfaceScattering.helmholtz_line_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T05:46:11.76936+00:00
 -- url     : https://prove2.me/theorems/87d32543-0498-5377-a481-bd49cc368421

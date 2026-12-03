@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_44.Thm_GlobalTheory_T_mem_torusExtensionCone_iff_smallDegreeForms
 -- name    : GlobalTheory.T.mem_torusExtensionCone_iff_smallDegreeForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:42:45.502859+00:00
 -- url     : https://prove2.me/theorems/9c441574-777a-5bb9-9c79-04dab4b040ca

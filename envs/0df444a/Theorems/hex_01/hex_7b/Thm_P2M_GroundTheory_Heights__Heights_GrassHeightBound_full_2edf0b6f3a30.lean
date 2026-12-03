@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7b.Thm_P2M_GroundTheory_Heights__Heights_GrassHeightBound_full_2edf0b6f3a30
 -- name    : P2M_GroundTheory_Heights__Heights_GrassHeightBound_full_2edf0b6f3a30
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:22:13.211911+00:00
 -- url     : https://prove2.me/theorems/017b0e5b-c567-5e78-8e5d-0bb85a7ee222

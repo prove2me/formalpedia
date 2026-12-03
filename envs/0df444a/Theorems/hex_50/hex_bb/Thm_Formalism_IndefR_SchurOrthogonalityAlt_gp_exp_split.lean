@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_bb.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_exp_split
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_exp_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:36:47.416575+00:00
 -- url     : https://prove2.me/theorems/50bb3b60-a26b-5dd4-81c5-16fbfdea3f7c

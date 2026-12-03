@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_16.Thm_GlobalTheory_LamF_KeyArch_exists_pos_keyArchAt
 -- name    : GlobalTheory.LamF.KeyArch.exists_pos_keyArchAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T00:24:30.907916+00:00
 -- url     : https://prove2.me/theorems/0a167ee4-fb61-58e4-8b5f-849f3d3b9857

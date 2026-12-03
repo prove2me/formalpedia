@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2c.Thm_GlobalTheory_CompanionTheory_FieldNumbers_projectionFormulaDegree
 -- name    : GlobalTheory.CompanionTheory.FieldNumbers.projectionFormulaDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T22:08:04.405975+00:00
 -- url     : https://prove2.me/theorems/bd2cc051-3602-4e27-8670-166ff31a9028

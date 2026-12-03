@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_42.Thm_Formalism_L2_G_Model_fewBadOrbits
 -- name    : Formalism.L2.G.Model.fewBadOrbits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:16:03.277553+00:00
 -- url     : https://prove2.me/theorems/5742d2de-3cba-5049-a409-75fe2b4f4db7

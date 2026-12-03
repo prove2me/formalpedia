@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6c.Thm_GlobalTheory_interNumOn_comp_of_isIso
 -- name    : GlobalTheory.interNumOn_comp_of_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:30:43.708658+00:00
 -- url     : https://prove2.me/theorems/186c89b7-0f20-5190-8910-b7a5e0141374

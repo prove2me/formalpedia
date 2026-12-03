@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_58.Thm_Formalism_HermitianLattices_Ext_L3_LocalFactorEquality_card_fibG_eq_zero
 -- name    : Formalism.HermitianLattices.Ext.L3.LocalFactorEquality.card_fibG_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T07:07:19.5944+00:00
 -- url     : https://prove2.me/theorems/8458ec9b-cfc4-529a-b4a4-4f24a5ac85df

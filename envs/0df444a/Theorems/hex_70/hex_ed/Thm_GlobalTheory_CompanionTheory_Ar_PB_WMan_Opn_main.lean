@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ed.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Opn_main
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Opn.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T23:09:58.615164+00:00
 -- url     : https://prove2.me/theorems/70ed81f3-89dc-5be3-ac87-43d9099373e2

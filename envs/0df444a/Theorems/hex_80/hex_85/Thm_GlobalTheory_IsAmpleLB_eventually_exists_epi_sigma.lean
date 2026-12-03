@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_85.Thm_GlobalTheory_IsAmpleLB_eventually_exists_epi_sigma
 -- name    : GlobalTheory.IsAmpleLB.eventually_exists_epi_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T13:05:30.468048+00:00
 -- url     : https://prove2.me/theorems/8085a351-ae03-5c2f-a391-3e3954961e20

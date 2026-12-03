@@ -8236,7 +8236,7 @@
 {"parent": "APSCounting893.Main.Supplement.homogeneous_puiseux_iff", "child": "HahnSeries.mem_puiseuxRamSubfield_iff", "via": ["solution"]}
 {"parent": "APSCounting893.Main.Supplement.integral_closure_in_ch", "child": "APSCounting893_Main_Supplement_DecisionProblems", "via": ["statement"]}
 {"parent": "APSCounting893.Main.Supplement.integral_iff_bounded_branches", "child": "APSCounting893_Main_Supplement_Certificates", "via": ["statement"]}
-{"parent": "APSCounting893.Main.Supplement.integral_iff_global_certificate", "child": "APSCounting893_Main_Supplement_Certificates", "via": ["statement"]}
+{"parent": "APSCounting893.Main.Supplement.integral_iff_global_certificate", "child": "APSCounting893_Main_Supplement_Certificates", "via": ["solution", "statement"]}
 {"parent": "APSCounting893.Main.Supplement.integral_iff_powered_nonaps", "child": "APSCounting893_Main_Supplement_Certificates", "via": ["statement"]}
 {"parent": "APSCounting893.Main.Supplement.nonaps_equivalent_integrality", "child": "APSCounting893_Main_Supplement_DecisionProblems", "via": ["statement"]}
 {"parent": "APSCounting893.Main.Supplement.pointwise_iff_global", "child": "APSCounting893_Main_Supplement_Certificates", "via": ["solution", "statement"]}

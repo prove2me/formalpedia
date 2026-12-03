@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_27.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_normTil_nonneg
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.normTil_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:30:18.789094+00:00
 -- url     : https://prove2.me/theorems/ca27ff18-909e-54ff-88ea-a357abd09802

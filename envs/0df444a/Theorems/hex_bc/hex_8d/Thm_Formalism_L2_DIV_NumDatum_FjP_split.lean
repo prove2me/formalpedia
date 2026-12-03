@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_8d.Thm_Formalism_L2_DIV_NumDatum_FjP_split
 -- name    : Formalism.L2.DIV.NumDatum.FjP_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:21.703571+00:00
 -- url     : https://prove2.me/theorems/bc8d2bbf-e663-50df-a876-89b444628473

@@ -42955,7 +42955,7 @@
 {"parent": "RoughSurfaceScattering.dipole_core_bound", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.dipole_data_holder", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.dipole_diff_h1_uniform", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
-{"parent": "RoughSurfaceScattering.dipole_field_joint_continuous", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
+{"parent": "RoughSurfaceScattering.dipole_field_joint_continuous", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.dipole_h1_core", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
 {"parent": "RoughSurfaceScattering.dipole_helmholtz", "child": "RoughSurfaceScattering.phi_helmholtz", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.dipole_helmholtz", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
@@ -43078,7 +43078,7 @@
 {"parent": "RoughSurfaceScattering.inverse_problem_uniqueness", "child": "RoughSurfaceScattering.near_field_data_continuation", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.inverse_problem_uniqueness", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.itp_local_estimate", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
-{"parent": "RoughSurfaceScattering.itp_small_domain_l2", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
+{"parent": "RoughSurfaceScattering.itp_small_domain_l2", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.itp_small_domain_l2_local", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
 {"parent": "RoughSurfaceScattering.laplace_h1_blowup", "child": "RoughSurfaceScattering.dipole_l2_blowup", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.laplace_h1_blowup", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
@@ -43099,7 +43099,7 @@
 {"parent": "RoughSurfaceScattering.lower_wavenumber_uniqueness", "child": "RoughSurfaceScattering.point_source_singularity", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.lower_wavenumber_uniqueness", "child": "RoughSurfaceScattering.vCorr_continuousOn", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.lower_wavenumber_uniqueness", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
-{"parent": "RoughSurfaceScattering.mop_solvable", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
+{"parent": "RoughSurfaceScattering.mop_solvable", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.morse_change_of_variables", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.mu_itp_bound", "child": "RoughSurfaceScattering.exists_c2_domain", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.mu_itp_bound", "child": "RoughSurfaceScattering.h1Norm_sub_le", "via": ["solution"]}
@@ -43168,7 +43168,7 @@
 {"parent": "RoughSurfaceScattering.stationary_phase_local", "child": "RoughSurfaceScattering.morse_change_of_variables", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.stationary_phase_local", "child": "RoughSurfaceScattering.quadratic_phase_asymptotics", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.stationary_phase_local", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
-{"parent": "RoughSurfaceScattering.tsp_dipole_derivative", "child": "RoughSurfaceScattering_Basic", "via": ["statement"]}
+{"parent": "RoughSurfaceScattering.tsp_dipole_derivative", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}
 {"parent": "RoughSurfaceScattering.tsp_exists", "child": "RoughSurfaceScattering.layer_ansatz_tsp", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.tsp_exists", "child": "RoughSurfaceScattering.mop_solvable", "via": ["solution"]}
 {"parent": "RoughSurfaceScattering.tsp_exists", "child": "RoughSurfaceScattering_Basic", "via": ["solution", "statement"]}

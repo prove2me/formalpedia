@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ca.Thm_PositivityTheory_Rg_BcB_CV_QuotientProduct_exists_haar_inv
 -- name    : PositivityTheory.Rg.BcB.CV.QuotientProduct.exists_haar_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:51:36.822568+00:00
 -- url     : https://prove2.me/theorems/3dcab0de-523c-5b6a-921b-90ca98e4e9c8

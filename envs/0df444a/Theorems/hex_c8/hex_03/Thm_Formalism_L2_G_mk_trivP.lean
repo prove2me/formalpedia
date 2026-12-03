@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_03.Thm_Formalism_L2_G_mk_trivP
 -- name    : Formalism.L2.G.mk_trivP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:11:36.144757+00:00
 -- url     : https://prove2.me/theorems/c8032cdf-f3d2-5bce-be91-670ec5031ccc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2c.Thm_Formalism_MainNotions_G_ColumnFamilies_polynomialTypeSums_by_evaluation
 -- name    : Formalism.MainNotions.G.ColumnFamilies.polynomialTypeSums_by_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:30:01.038134+00:00
 -- url     : https://prove2.me/theorems/aa2c0d3e-a50a-5361-8b1a-6898a3ef7c4c

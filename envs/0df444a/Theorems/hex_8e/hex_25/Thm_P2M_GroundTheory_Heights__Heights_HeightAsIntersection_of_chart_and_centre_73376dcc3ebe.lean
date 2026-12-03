@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_25.Thm_P2M_GroundTheory_Heights__Heights_HeightAsIntersection_of_chart_and_centre_73376dcc3ebe
 -- name    : P2M_GroundTheory_Heights__Heights_HeightAsIntersection_of_chart_and_centre_73376dcc3ebe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T13:56:01.683381+00:00
 -- url     : https://prove2.me/theorems/8e258fc0-b024-45fa-95a5-3733383b390e

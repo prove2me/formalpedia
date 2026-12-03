@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c3.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_restTMSize_of
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.restTMSize_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T12:19:20.941022+00:00
 -- url     : https://prove2.me/theorems/3cc3bd36-afa6-5c17-8456-d5c107a0cccc

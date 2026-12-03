@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ab.Thm_Formalism_FourierDecayAlt_P_sum_form_of_local_statements
 -- name    : Formalism.FourierDecayAlt.P.sum_form_of_local_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:17:31.152122+00:00
 -- url     : https://prove2.me/theorems/3bab6e29-7453-54c4-8f47-7f37d94cc4d9

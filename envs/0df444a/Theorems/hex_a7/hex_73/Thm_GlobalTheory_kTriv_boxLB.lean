@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_73.Thm_GlobalTheory_kTriv_boxLB
 -- name    : GlobalTheory.kTriv_boxLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:42:02.13385+00:00
 -- url     : https://prove2.me/theorems/a773719f-dfef-5e56-b465-11fd0111406f

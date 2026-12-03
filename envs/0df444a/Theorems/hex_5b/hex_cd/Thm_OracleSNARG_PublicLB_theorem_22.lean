@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cd.Thm_OracleSNARG_PublicLB_theorem_22
 -- name    : OracleSNARG.PublicLB.theorem_22
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:47:32.411416+00:00
 -- url     : https://prove2.me/theorems/5bcdc6bb-29d6-4454-8502-32935ce3bf43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_38.Thm_GroundTheory_LocalField_restrictAb_baseChangeArtinMap_uniformizer
 -- name    : GroundTheory.LocalField.restrictAb_baseChangeArtinMap_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T14:23:44.893943+00:00
 -- url     : https://prove2.me/theorems/77380475-5872-5693-acde-bf86e02754dc

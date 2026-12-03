@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fb.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpReduction_of_open_fac1f3d94513
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpReduction_of_open_fac1f3d94513
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T06:45:59.340861+00:00
 -- url     : https://prove2.me/theorems/b7fb2721-c775-4891-84a7-46fb85a80b32

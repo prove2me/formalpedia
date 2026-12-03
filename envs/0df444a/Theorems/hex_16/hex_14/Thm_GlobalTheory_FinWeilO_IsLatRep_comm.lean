@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_14.Thm_GlobalTheory_FinWeilO_IsLatRep_comm
 -- name    : GlobalTheory.FinWeilO.IsLatRep.comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:48.196775+00:00
 -- url     : https://prove2.me/theorems/1614b567-2ee2-525e-bbcc-001c3eabe75b

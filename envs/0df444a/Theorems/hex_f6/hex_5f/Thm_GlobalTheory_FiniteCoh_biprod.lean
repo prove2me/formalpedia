@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5f.Thm_GlobalTheory_FiniteCoh_biprod
 -- name    : GlobalTheory.FiniteCoh.biprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:31:17.406259+00:00
 -- url     : https://prove2.me/theorems/f65f3c3a-ae7d-5703-8e7b-2d109c899658

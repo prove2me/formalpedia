@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_de.Thm_Formalism_MainNotions_G_Joints_saturated_restriction_holds
 -- name    : Formalism.MainNotions.G.Joints.saturated_restriction_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:54:48.994046+00:00
 -- url     : https://prove2.me/theorems/98de861f-c2cb-5259-be47-1773d977e8a0

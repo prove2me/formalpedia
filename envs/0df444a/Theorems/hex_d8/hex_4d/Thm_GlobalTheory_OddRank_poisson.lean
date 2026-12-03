@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_4d.Thm_GlobalTheory_OddRank_poisson
 -- name    : GlobalTheory.OddRank.poisson
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:56:11.014173+00:00
 -- url     : https://prove2.me/theorems/d84ddff9-b81d-5e2f-be47-244c512f1366

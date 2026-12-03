@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_df.Thm_GlobalTheory_ZJ_GenericWt_stable_and_hasWt_generic
 -- name    : GlobalTheory.ZJ.GenericWt.stable_and_hasWt_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T21:33:13.855836+00:00
 -- url     : https://prove2.me/theorems/35df74a7-fd57-5a14-94d0-7a1e657e7d12

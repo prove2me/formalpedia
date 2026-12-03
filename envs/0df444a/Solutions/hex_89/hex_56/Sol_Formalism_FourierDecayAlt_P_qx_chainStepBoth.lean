@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.qx_chainStepBoth
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-03T09:21:48.990177+00:00
+-- url     : https://prove2.me/submissions/783f15c6-c7dc-462b-816b-7c73cc316f65
+
+import Definitions.hex_70.hex_8a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ChainRecursionFromSingleDescent
+import Definitions.hex_20.hex_1d.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LemmaDDeterminantIdentity
+import Definitions.hex_58.hex_b4.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OperatorPreservesFusionForms
+import Definitions.hex_07.hex_8d.Def_Formalism_FormalDegreeBessel_FormalDegreeRatio_WRWeyl
+import Definitions.hex_79.hex_cf.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_QxChain
+import Theorems.hex_bc.hex_a3.Thm_Formalism_FourierDecayAlt_P_chain_descent_from_rules
+import Theorems.hex_9f.hex_67.Thm_Formalism_FourierDecayAlt_P_border_first_expansion
+import Theorems.hex_d9.hex_d4.Thm_Formalism_FourierDecayAlt_P_border_full_expansion
+import Theorems.hex_21.hex_56.Thm_Formalism_FourierDecayAlt_P_border_last_expansion
+import Theorems.hex_e1.hex_f7.Thm_Formalism_FourierDecayAlt_P_generator_action_preserved
+import Theorems.hex_2e.hex_71.Thm_Formalism_FourierDecayAlt_P_generator_gl_level
+import Theorems.hex_98.hex_eb.Thm_Formalism_FourierDecayAlt_P_left_action_rule
+import Theorems.hex_6a.hex_c4.Thm_Formalism_FourierDecayAlt_P_quantum_minor_left_hermitian
+import Theorems.hex_ce.hex_e1.Thm_Formalism_FourierDecayAlt_P_right_action_rule
+import Theorems.hex_79.hex_f0.Thm_Formalism_FourierDecayAlt_P_torus_action_rule
+import Theorems.hex_b3.hex_18.Thm_Formalism_FourierDecayAlt_P_weyl_level_element_properties
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Formalism.FourierDecayAlt.Q.ChainStepRaw ∧ Formalism.FourierDecayAlt.Q.ChainStep :=
+  chain_descent_from_rules border_first_expansion border_last_expansion border_full_expansion generator_gl_level
+    generator_action_preserved quantum_minor_left_hermitian right_action_rule left_action_rule torus_action_rule weyl_level_element_properties
+end Formalism.FourierDecayAlt.P

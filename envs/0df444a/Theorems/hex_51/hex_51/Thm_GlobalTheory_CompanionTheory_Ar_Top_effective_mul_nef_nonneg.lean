@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_51.Thm_GlobalTheory_CompanionTheory_Ar_Top_effective_mul_nef_nonneg
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.effective_mul_nef_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T01:31:40.317633+00:00
 -- url     : https://prove2.me/theorems/515125e6-a1f2-5fa0-a935-92bb3a570a60

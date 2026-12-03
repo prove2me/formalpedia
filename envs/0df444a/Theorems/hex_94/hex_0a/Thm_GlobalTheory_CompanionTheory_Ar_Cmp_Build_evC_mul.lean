@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_0a.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_Build_evC_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.Build.evC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:04:45.007895+00:00
 -- url     : https://prove2.me/theorems/940ae697-bc91-5d84-8d79-536866e49b3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4f.Thm_GlobalTheory_CompanionTheory_Ar_Flat_ExpChart_lie_der_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.lie_der_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T09:56:14.952884+00:00
 -- url     : https://prove2.me/theorems/294f1bf8-839e-4e17-9676-119a45b5ae79

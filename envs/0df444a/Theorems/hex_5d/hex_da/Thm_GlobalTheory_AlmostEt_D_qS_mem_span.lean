@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_da.Thm_GlobalTheory_AlmostEt_D_qS_mem_span
 -- name    : GlobalTheory.AlmostEt.D_qS_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:32:07.234887+00:00
 -- url     : https://prove2.me/theorems/5dda3269-c092-5550-a7c2-5731c6e0a38f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_34.Thm_GlobalTheory_T_level_structure_properties
 -- name    : GlobalTheory.T.level_structure_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:35:44.129063+00:00
 -- url     : https://prove2.me/theorems/a334d65a-b9ef-53af-afa1-610e00a74f6f

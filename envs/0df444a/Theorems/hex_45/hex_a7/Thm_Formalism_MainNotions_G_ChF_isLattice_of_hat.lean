@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a7.Thm_Formalism_MainNotions_G_ChF_isLattice_of_hat
 -- name    : Formalism.MainNotions.G.ChF.isLattice_of_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:08:58.015915+00:00
 -- url     : https://prove2.me/theorems/45a73a7f-d161-5083-a247-8fbc7b1be4c3

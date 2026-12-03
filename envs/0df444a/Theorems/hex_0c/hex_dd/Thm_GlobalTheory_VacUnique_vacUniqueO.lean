@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_dd.Thm_GlobalTheory_VacUnique_vacUniqueO
 -- name    : GlobalTheory.VacUnique.vacUniqueO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T07:05:26.33363+00:00
 -- url     : https://prove2.me/theorems/0cdd0e34-41eb-5259-8f7f-3554f4cc21c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2e.Thm_GlobalTheory_cechHEquivCoh_toCechH
 -- name    : GlobalTheory.cechHEquivCoh_toCechH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:32.563799+00:00
 -- url     : https://prove2.me/theorems/912e43e3-da0d-51c8-8aa8-d478e6f5f190

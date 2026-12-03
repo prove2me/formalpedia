@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_0c.Thm_GlobalTheory_CrisMaps_phiA_sigA
 -- name    : GlobalTheory.CrisMaps.phiA_sigA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:32:04.671153+00:00
 -- url     : https://prove2.me/theorems/720cf477-cc67-5485-ad6d-3910112ba8cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1d.Thm_Formalism_L2_DIV_NumDatum_eq_d_of_ramD
 -- name    : Formalism.L2.DIV.NumDatum.eq_d_of_ramD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:28.311835+00:00
 -- url     : https://prove2.me/theorems/151d403c-102f-59e7-a32d-7c880aee939c

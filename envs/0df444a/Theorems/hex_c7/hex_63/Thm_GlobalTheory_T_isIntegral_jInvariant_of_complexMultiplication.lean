@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_63.Thm_GlobalTheory_T_isIntegral_jInvariant_of_complexMultiplication
 -- name    : GlobalTheory.T.isIntegral_jInvariant_of_complexMultiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T22:41:47.955854+00:00
 -- url     : https://prove2.me/theorems/c763b38d-f767-5c85-a9fd-150e7c7198c9

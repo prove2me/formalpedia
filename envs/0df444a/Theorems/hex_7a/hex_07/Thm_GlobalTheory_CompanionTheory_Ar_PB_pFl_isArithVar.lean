@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_07.Thm_GlobalTheory_CompanionTheory_Ar_PB_pFl_isArithVar
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.pFl_isArithVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T23:01:53.033389+00:00
 -- url     : https://prove2.me/theorems/7a072e25-3dde-52e0-8d3c-bb7a856947b4

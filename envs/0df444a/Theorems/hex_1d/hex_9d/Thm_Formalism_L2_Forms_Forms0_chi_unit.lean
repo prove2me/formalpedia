@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_9d.Thm_Formalism_L2_Forms_Forms0_chi_unit
 -- name    : Formalism.L2.Forms.Forms0.chi_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:32:07.735427+00:00
 -- url     : https://prove2.me/theorems/1d9d13b2-e2da-5391-b8e2-8a75bae08552

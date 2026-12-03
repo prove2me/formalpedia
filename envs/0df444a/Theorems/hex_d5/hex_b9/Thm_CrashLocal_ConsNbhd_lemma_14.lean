@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b9.Thm_CrashLocal_ConsNbhd_lemma_14
 -- name    : CrashLocal.ConsNbhd.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T20:01:26.508588+00:00
 -- url     : https://prove2.me/theorems/d5b9827a-9b38-4798-b78c-6a07c2b7b3af

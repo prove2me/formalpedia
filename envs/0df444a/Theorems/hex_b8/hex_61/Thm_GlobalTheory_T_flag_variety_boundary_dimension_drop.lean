@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_61.Thm_GlobalTheory_T_flag_variety_boundary_dimension_drop
 -- name    : GlobalTheory.T.flag_variety_boundary_dimension_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:03:06.081162+00:00
 -- url     : https://prove2.me/theorems/b86188a9-0ea1-5e88-bf18-1dcdca80fa1c

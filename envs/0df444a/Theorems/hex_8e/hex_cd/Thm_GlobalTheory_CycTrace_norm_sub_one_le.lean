@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_cd.Thm_GlobalTheory_CycTrace_norm_sub_one_le
 -- name    : GlobalTheory.CycTrace.norm_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:32:01.011563+00:00
 -- url     : https://prove2.me/theorems/8ecd1594-e9d4-5d44-b125-e8122feb5c91

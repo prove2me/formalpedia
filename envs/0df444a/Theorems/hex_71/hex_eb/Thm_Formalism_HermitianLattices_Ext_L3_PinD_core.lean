@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_eb.Thm_Formalism_HermitianLattices_Ext_L3_PinD_core
 -- name    : Formalism.HermitianLattices.Ext.L3.PinD.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T09:23:33.732566+00:00
 -- url     : https://prove2.me/theorems/71eb5ea8-5db8-5c9b-80b6-d235e53d7f70

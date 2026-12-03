@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_65.Thm_Formalism_FourierDecayAlt_P_QrCap_capChange
 -- name    : Formalism.FourierDecayAlt.P.QrCap.capChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T05:39:59.279911+00:00
 -- url     : https://prove2.me/theorems/77655b0e-e0a1-4276-a015-158b17f8982d

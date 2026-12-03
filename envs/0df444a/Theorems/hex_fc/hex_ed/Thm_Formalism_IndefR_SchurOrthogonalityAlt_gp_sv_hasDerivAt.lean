@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ed.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_sv_hasDerivAt
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_sv_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:47.538238+00:00
 -- url     : https://prove2.me/theorems/fcedac57-eeac-5f6a-ad6c-7d7852a552f6

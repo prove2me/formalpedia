@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_47.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_base_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.base_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T03:57:45.271212+00:00
 -- url     : https://prove2.me/theorems/1947c56b-0dd0-573f-9581-c36dbed0bc8c

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for stoppedPrefixFrozenConfigurationEventMeasurable
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Cloud 
 -- created : 2026-12-03T02:00:49.066908+00:00
 -- url     : https://prove2.me/submissions/5d4c199a-a734-4913-9278-219e8b439a55
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_8d.hex_7c.Thm_Kyprianou_Ch06_stoppedPrefixFrozenConfigMeasurableFt
 import Theorems.hex_49.hex_1f.Thm_Kyprianou_Ch06_restrictMarkedConfigMeasurable

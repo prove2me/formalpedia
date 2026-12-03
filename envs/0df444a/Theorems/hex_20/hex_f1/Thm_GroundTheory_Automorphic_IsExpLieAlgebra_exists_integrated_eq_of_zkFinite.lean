@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f1.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_exists_integrated_eq_of_zkFinite
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.exists_integrated_eq_of_zkFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T09:39:13.123258+00:00
 -- url     : https://prove2.me/theorems/20f1772e-3961-5fe6-a3a1-fc1d7ae0e021

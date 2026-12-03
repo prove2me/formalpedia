@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e6.Thm_GlobalTheory_UnitFrames_uMat_conj_eq_diagonal
 -- name    : GlobalTheory.UnitFrames.uMat_conj_eq_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:20.877153+00:00
 -- url     : https://prove2.me/theorems/59e6cee1-634b-50d3-b8f3-af8356ac9387

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1e.Thm_GlobalTheory_BasicOpenLocalExtension_appLE_ratio
 -- name    : GlobalTheory.BasicOpenLocalExtension.appLE_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:11.221726+00:00
 -- url     : https://prove2.me/theorems/3e1e4f90-78b3-5ed5-9cee-ef4f175613af

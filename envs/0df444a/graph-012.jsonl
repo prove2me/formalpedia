@@ -11288,12 +11288,12 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.compIdeal_injective", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RegularSystemOfParametersLocalRingAltBis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.compIdeal_injective", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SncChartRegularAtConePoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.compIdeal_injective", "child": "GlobalTheory.CompanionTheory.Ar.PB.VertClose.symm", "via": ["solution"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_AffineChartIdealPrimeAndSaturatedStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ChPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FiniteMinimalPrimes", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MinimalPrimesOfMultihomogSupStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RegularSystemOfParametersLocalRingAltBis", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SncChartRegularAtConePoint", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_AffineChartIdealPrimeAndSaturatedStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ChPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FiniteMinimalPrimes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_MinimalPrimesOfMultihomogSupStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RegularSystemOfParametersLocalRingAltBis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SncChartRegularAtConePoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.deh_mem", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_AffineChartIdealPrimeAndSaturatedStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.deh_mem", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ChPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.deh_mem", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FiniteMinimalPrimes", "via": ["solution", "statement"]}
@@ -14421,10 +14421,10 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.le_preimage_jet", "child": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.aug_sq", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.le_preimage_jet", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsLieBasisBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.le_preimage_jet", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushRProdPtsResP", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.lie_der_basis", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_DerivationVanishingConstants", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.lie_der_basis", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_OneLeftSpMap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.lie_der_basis", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsLieBasisBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.lie_der_basis", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushRProdPtsResP", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.lie_der_basis", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_DerivationVanishingConstants", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.lie_der_basis", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_OneLeftSpMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.lie_der_basis", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsLieBasisBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.lie_der_basis", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_PushRProdPtsResP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.one_left_spMap", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_PointEqOfSubsingleton", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.one_left_spMap", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_HolomorphicHomDetermined", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.ExpChart.one_left_spMap", "child": "Development_AbelianVarietyTheory_Proofs_ToricGeometry_TangentBijectionOfValues", "via": ["solution", "statement"]}
@@ -36308,9 +36308,9 @@
 {"parent": "GlobalTheory.CompanionTheory.HeckeBern.smul_mk", "child": "CompanionTheory_RealGroups_UnitaryAdmissibility_ArchimedeanUnitaryDual_InhabitedFinite", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HeckeBern.smul_mk", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HeckeAlgebraStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HeckeBern.smul_mk", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HeckeOperatorsSpanAndFaithful", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HeckeBern.stHecke", "child": "CompanionTheory_RealGroups_UnitaryAdmissibility_ArchimedeanUnitaryDual_InhabitedFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HeckeBern.stHecke", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HeckeAlgebraStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.HeckeBern.stHecke", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HeckeOperatorsSpanAndFaithful", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HeckeBern.stHecke", "child": "CompanionTheory_RealGroups_UnitaryAdmissibility_ArchimedeanUnitaryDual_InhabitedFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HeckeBern.stHecke", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HeckeAlgebraStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.HeckeBern.stHecke", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HeckeOperatorsSpanAndFaithful", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HeckeCapelli.capelli_component", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_HeckeAlgebraActions_BackStable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HeckeCapelli.capelli_component", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_OmegaMinor", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HeckeCapelli.capelli_component", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_QuantumDeterminantEqualityStatement", "via": ["solution", "statement"]}
@@ -61082,21 +61082,21 @@
 {"parent": "GlobalTheory.Conv.valR_spMap_top", "child": "GlobalTheory.Conv.valR_id_top", "via": ["solution"]}
 {"parent": "GlobalTheory.Conv.valR_spMap_top", "child": "GlobalTheory.HolHom.valR_spMap", "via": ["solution"]}
 {"parent": "GlobalTheory.Conv.valR_spMap_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_OneArc", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueSamePt", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_SvalTwistOne", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_WCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AdicSumRel", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ConvTermFe", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsGenT", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_RelationOfFiniteLevels", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SecRelationDescends", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SvalSecScale", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ValuesNatural", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["statement"]}
-{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueSamePt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_SvalTwistOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_WCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AdicSumRel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ConvTermFe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsGenT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_RelationOfFiniteLevels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SecRelationDescends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SvalSecScale", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ValuesNatural", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_PhiGenPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_QkToAkU", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConvFE.conv_famFE", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConvFE.cst_specMap", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueSamePt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConvFE.cst_specMap", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_SvalTwistOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConvFE.cst_specMap", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_WCompat", "via": ["solution", "statement"]}
@@ -97744,10 +97744,10 @@
 {"parent": "GlobalTheory.FiniteCovolume.exists_unitary_elem_of_isUStab", "child": "GlobalTheory.FiniteCovolume.isUnitaryC_of_isUStab", "via": ["solution"]}
 {"parent": "GlobalTheory.FiniteCovolume.exists_unitary_elem_of_isUStab", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FiniteCovolume.exists_unitary_elem_of_isUStab", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CuspidalExponentialDecay", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FiniteCovolume.finMu_of_finite_covolume", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuOfFiniteCovolume", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteCovolume.finMu_of_finite_covolume", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteCovolume.finMu_of_finite_covolume", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfS", "via": ["statement"]}
-{"parent": "GlobalTheory.FiniteCovolume.finMu_of_finite_covolume", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["statement"]}
+{"parent": "GlobalTheory.FiniteCovolume.finMu_of_finite_covolume", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuOfFiniteCovolume", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteCovolume.finMu_of_finite_covolume", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_FundSetPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteCovolume.finMu_of_finite_covolume", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfS", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FiniteCovolume.finMu_of_finite_covolume", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_WeightFunctionOnFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FiniteCovolume.hermC_eq_dotProduct", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_FinMuOfFiniteCovolume", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FiniteCovolume.hermC_eq_dotProduct", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_add", "via": ["solution"]}
 {"parent": "GlobalTheory.FiniteCovolume.hermC_eq_dotProduct", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc", "via": ["solution"]}

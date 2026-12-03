@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_af.Thm_GlobalTheory_T_real_tower_nef_general
 -- name    : GlobalTheory.T.real_tower_nef_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:31:29.053648+00:00
 -- url     : https://prove2.me/theorems/f4af3323-31d9-5b45-bbaa-202d5e4712c0

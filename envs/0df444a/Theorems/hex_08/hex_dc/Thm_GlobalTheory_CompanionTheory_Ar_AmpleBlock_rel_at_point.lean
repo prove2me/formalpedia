@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_dc.Thm_GlobalTheory_CompanionTheory_Ar_AmpleBlock_rel_at_point
 -- name    : GlobalTheory.CompanionTheory.Ar.AmpleBlock.rel_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:15:06.915999+00:00
 -- url     : https://prove2.me/theorems/08dc3994-2d39-517e-970d-ab96f1f25a8f

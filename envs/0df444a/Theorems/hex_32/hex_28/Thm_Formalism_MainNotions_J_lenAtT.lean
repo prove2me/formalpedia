@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_28.Thm_Formalism_MainNotions_J_lenAtT
 -- name    : Formalism.MainNotions.J.lenAtT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T12:29:46.449907+00:00
 -- url     : https://prove2.me/theorems/3228f664-b944-5f0e-8525-a28df7a7be63

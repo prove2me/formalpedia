@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d7.Thm_Formalism_FourierDecayAlt_P_PBFV_topDens_wave_right
 -- name    : Formalism.FourierDecayAlt.P.PBFV.topDens_wave_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:11:41.039195+00:00
 -- url     : https://prove2.me/theorems/d4d704a5-2570-57b1-a422-087588638d77

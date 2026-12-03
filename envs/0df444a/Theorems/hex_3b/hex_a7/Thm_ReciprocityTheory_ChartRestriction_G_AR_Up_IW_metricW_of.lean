@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a7.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_IW_metricW_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.IW.metricW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:02:38.509883+00:00
 -- url     : https://prove2.me/theorems/3ba76ab8-cbff-50b0-8aa3-e21cdc595445

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6d.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_idx__Ext_2d3ff2ec444e
 -- name    : P2M_GroundTheory_PAdicHodge_TeichLift_idx__Ext_2d3ff2ec444e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:23.288763+00:00
 -- url     : https://prove2.me/theorems/456d843b-783a-5ef9-b703-b3dc1b45ef0c

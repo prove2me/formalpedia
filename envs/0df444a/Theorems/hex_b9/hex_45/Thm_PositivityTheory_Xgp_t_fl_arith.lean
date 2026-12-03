@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_45.Thm_PositivityTheory_Xgp_t_fl_arith
 -- name    : PositivityTheory.Xgp.t_fl_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:00:46.542629+00:00
 -- url     : https://prove2.me/theorems/b94511c0-fe30-5763-9835-7bf5c0d9cbc4

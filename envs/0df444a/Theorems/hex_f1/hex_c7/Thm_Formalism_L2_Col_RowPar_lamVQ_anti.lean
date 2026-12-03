@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c7.Thm_Formalism_L2_Col_RowPar_lamVQ_anti
 -- name    : Formalism.L2.Col.RowPar.lamVQ_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:31:26.348826+00:00
 -- url     : https://prove2.me/theorems/f1c72a8c-c7e4-5bdb-8167-e94689ebf979

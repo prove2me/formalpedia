@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_12.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_isHaar_stabilizer_measure
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.isHaar_stabilizer_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:11:38.283001+00:00
 -- url     : https://prove2.me/theorems/57128d8c-7c01-578c-9f96-a61fa0d1a102

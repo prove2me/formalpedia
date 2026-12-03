@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_80.Thm_Formalism_FourierDecayAlt_P5_HerA_frameAlg
 -- name    : Formalism.FourierDecayAlt.P5.HerA.frameAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T04:27:09.27746+00:00
 -- url     : https://prove2.me/theorems/1d80a7a0-4fd4-4feb-81a7-bd9a383d843d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3a.Thm_Formalism_L2_DIV_ofRecord_La
 -- name    : Formalism.L2.DIV.ofRecord_La
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:26.812999+00:00
 -- url     : https://prove2.me/theorems/523a9b8c-5d85-5cc1-a95b-78aeaccb9291

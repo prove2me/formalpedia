@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3c.Thm_P2M_GroundTheory_Heights__Heights_Vertical_ChowFormSectionVertical_of_freeParAlgIndep_ff79c09f03a3
 -- name    : P2M_GroundTheory_Heights__Heights_Vertical_ChowFormSectionVertical_of_freeParAlgIndep_ff79c09f03a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:15:10.22145+00:00
 -- url     : https://prove2.me/theorems/9d3cfdf3-0a41-5a58-83d1-8e44e993ad0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a1.Thm_GlobalTheory_T_tower_i5_of_reference
 -- name    : GlobalTheory.T.tower_i5_of_reference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T23:20:25.234394+00:00
 -- url     : https://prove2.me/theorems/33a1eae2-ea76-5d5e-a3df-51940cdb27b5

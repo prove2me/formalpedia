@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_70.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_BuildK_isMultiHomog_rename
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.BuildK.isMultiHomog_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:03:06.143338+00:00
 -- url     : https://prove2.me/theorems/f170b347-d814-5b8c-87ca-1576a61087de

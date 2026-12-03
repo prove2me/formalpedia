@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fc.Thm_Formalism_L2_G_val_nonneg_iff
 -- name    : Formalism.L2.G.val_nonneg_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:29.138454+00:00
 -- url     : https://prove2.me/theorems/68fc62f1-3856-5fa8-8d59-0067133a3ac7

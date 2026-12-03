@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a5.Thm_P2M_GroundTheory_Heights__Heights_HeightAsIntersection_of_orbit_parts_9a4818756f81
 -- name    : P2M_GroundTheory_Heights__Heights_HeightAsIntersection_of_orbit_parts_9a4818756f81
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T13:54:52.513333+00:00
 -- url     : https://prove2.me/theorems/f7a59b89-a5da-47c3-8c55-3c8d0610c172

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cd.Thm_GlobalTheory_T_hodgeCpt_frame_unit_criterion
 -- name    : GlobalTheory.T.hodgeCpt_frame_unit_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:46:07.118167+00:00
 -- url     : https://prove2.me/theorems/90cd1fcb-152a-5234-ba42-ee8c0063102b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_9c.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_sv_of_mem
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_sv_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:36:36.088593+00:00
 -- url     : https://prove2.me/theorems/929c1c15-5c05-5530-836d-943fed861fcf

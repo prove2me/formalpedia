@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_13.Thm_GlobalTheory_OddRank_oddEq_of_mem
 -- name    : GlobalTheory.OddRank.oddEq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:38:47.573242+00:00
 -- url     : https://prove2.me/theorems/2713e038-2cdf-5ff7-81c6-b318f5949418

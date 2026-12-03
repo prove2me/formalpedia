@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ad.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_blockDiag_transvection
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.blockDiag_transvection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:04:45.882796+00:00
 -- url     : https://prove2.me/theorems/48ad40b2-f42a-550b-bffe-769248c22065

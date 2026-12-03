@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d9.Thm_GlobalTheory_AbLaw_FromCube_charPair
 -- name    : GlobalTheory.AbLaw.FromCube.charPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T10:02:58.72765+00:00
 -- url     : https://prove2.me/theorems/37d91fd2-3fa2-4d2d-ad15-d8bf307d066d

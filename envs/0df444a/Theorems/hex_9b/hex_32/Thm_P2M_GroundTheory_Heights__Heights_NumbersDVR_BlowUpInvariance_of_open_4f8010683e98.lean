@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_32.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpInvariance_of_open_4f8010683e98
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpInvariance_of_open_4f8010683e98
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T06:44:18.350037+00:00
 -- url     : https://prove2.me/theorems/9b32bec4-85dc-509b-b1ab-0429067a36cf

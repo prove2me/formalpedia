@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_88.Thm_GlobalTheory_GLm_DerTail_der_tail
 -- name    : GlobalTheory.GLm.DerTail.der_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:10:54.925279+00:00
 -- url     : https://prove2.me/theorems/ab88c2f9-c843-45bb-842f-8e816bbec657

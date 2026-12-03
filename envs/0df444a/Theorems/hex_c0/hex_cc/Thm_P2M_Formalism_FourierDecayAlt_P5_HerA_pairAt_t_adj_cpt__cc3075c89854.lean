@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_cc.Thm_P2M_Formalism_FourierDecayAlt_P5_HerA_pairAt_t_adj_cpt__cc3075c89854
 -- name    : P2M_Formalism_FourierDecayAlt_P5_HerA_pairAt_t_adj_cpt__cc3075c89854
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T12:07:14.067059+00:00
 -- url     : https://prove2.me/theorems/c0cc76a1-0ca8-5216-9470-02bbdf9f4483

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5e.Thm_Formalism_FourierDecayAlt_P_PBM_orbJ_one_eq
 -- name    : Formalism.FourierDecayAlt.P.PBM.orbJ_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T09:50:57.129169+00:00
 -- url     : https://prove2.me/theorems/615e4a62-3252-5e64-b1d2-a036976c261d

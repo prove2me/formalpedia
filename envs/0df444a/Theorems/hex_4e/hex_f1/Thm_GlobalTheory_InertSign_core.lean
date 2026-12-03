@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f1.Thm_GlobalTheory_InertSign_core
 -- name    : GlobalTheory.InertSign.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:09:45.141846+00:00
 -- url     : https://prove2.me/theorems/4ef1bc20-b74d-5d11-b095-a08d2b557900

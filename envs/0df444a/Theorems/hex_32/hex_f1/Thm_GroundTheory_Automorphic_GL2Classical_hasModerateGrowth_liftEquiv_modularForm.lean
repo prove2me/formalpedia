@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f1.Thm_GroundTheory_Automorphic_GL2Classical_hasModerateGrowth_liftEquiv_modularForm
 -- name    : GroundTheory.Automorphic.GL2Classical.hasModerateGrowth_liftEquiv_modularForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T12:55:26.33214+00:00
 -- url     : https://prove2.me/theorems/32f1c3d6-45a1-5b27-befe-6c0fa9b2b02e

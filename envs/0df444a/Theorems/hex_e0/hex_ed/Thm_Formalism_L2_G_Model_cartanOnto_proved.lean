@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ed.Thm_Formalism_L2_G_Model_cartanOnto_proved
 -- name    : Formalism.L2.G.Model.cartanOnto_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:47:00.406046+00:00
 -- url     : https://prove2.me/theorems/e0ed5ba9-e440-5324-99b5-f23780df3edf

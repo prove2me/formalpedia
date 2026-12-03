@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_bb.Thm_GlobalTheory_Ker_HatLat_mem_of_fT_mem
 -- name    : GlobalTheory.Ker.HatLat.mem_of_fT_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:07:29.4828+00:00
 -- url     : https://prove2.me/theorems/67bbbeaf-0488-5a88-9ade-62633ec39fae

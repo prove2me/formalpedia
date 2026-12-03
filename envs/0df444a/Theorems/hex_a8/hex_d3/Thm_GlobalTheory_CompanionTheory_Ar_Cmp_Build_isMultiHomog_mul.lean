@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d3.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_Build_isMultiHomog_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.Build.isMultiHomog_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:04:40.547949+00:00
 -- url     : https://prove2.me/theorems/a8d38fa8-0c08-5764-9b7f-036aae5af242

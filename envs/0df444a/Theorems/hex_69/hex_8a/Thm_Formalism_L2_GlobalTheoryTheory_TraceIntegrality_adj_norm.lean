@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8a.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_adj_norm
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.adj_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:37:40.861165+00:00
 -- url     : https://prove2.me/theorems/698a820e-9960-5a41-9418-24f3dd70187d

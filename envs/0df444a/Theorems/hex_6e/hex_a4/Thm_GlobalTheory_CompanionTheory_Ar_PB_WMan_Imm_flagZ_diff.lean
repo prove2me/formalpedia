@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a4.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_flagZ_diff
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.flagZ_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T03:57:42.232147+00:00
 -- url     : https://prove2.me/theorems/6ea4eaf1-20f7-5842-9dfa-92a2abf791d1

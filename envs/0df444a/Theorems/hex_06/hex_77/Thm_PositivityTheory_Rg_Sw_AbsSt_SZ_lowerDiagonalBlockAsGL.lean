@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_77.Thm_PositivityTheory_Rg_Sw_AbsSt_SZ_lowerDiagonalBlockAsGL
 -- name    : PositivityTheory.Rg.Sw.AbsSt.SZ.lowerDiagonalBlockAsGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T05:14:13.562883+00:00
 -- url     : https://prove2.me/theorems/067751b1-878a-550b-9df7-192b9a65c429

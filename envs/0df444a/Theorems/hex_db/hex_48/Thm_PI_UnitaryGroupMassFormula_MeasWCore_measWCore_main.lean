@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_48.Thm_PI_UnitaryGroupMassFormula_MeasWCore_measWCore_main
 -- name    : PI.UnitaryGroupMassFormula.MeasWCore.measWCore_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T23:58:18.070036+00:00
 -- url     : https://prove2.me/theorems/db48326f-6c4f-41e7-8ea5-a483c160fbb7

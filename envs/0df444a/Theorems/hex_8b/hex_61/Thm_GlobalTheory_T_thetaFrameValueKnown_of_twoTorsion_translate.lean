@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_61.Thm_GlobalTheory_T_thetaFrameValueKnown_of_twoTorsion_translate
 -- name    : GlobalTheory.T.thetaFrameValueKnown_of_twoTorsion_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:51:00.632192+00:00
 -- url     : https://prove2.me/theorems/8b6143a5-2de2-5b55-b3c0-894ffdcefd35

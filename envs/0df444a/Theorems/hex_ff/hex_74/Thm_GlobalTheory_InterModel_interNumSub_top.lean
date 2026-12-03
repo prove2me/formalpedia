@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_74.Thm_GlobalTheory_InterModel_interNumSub_top
 -- name    : GlobalTheory.InterModel.interNumSub_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:36.986601+00:00
 -- url     : https://prove2.me/theorems/ff74a7b1-ad37-58a5-b944-07d898ed0df7

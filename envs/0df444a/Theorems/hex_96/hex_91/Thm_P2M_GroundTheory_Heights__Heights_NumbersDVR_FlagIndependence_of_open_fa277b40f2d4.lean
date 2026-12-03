@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_91.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_FlagIndependence_of_open_fa277b40f2d4
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_FlagIndependence_of_open_fa277b40f2d4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T06:45:05.821364+00:00
 -- url     : https://prove2.me/theorems/96915440-d4a6-5653-997f-f17a55bf1510

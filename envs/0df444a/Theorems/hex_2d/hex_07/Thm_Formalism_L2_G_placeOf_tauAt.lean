@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_07.Thm_Formalism_L2_G_placeOf_tauAt
 -- name    : Formalism.L2.G.placeOf_tauAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:13.353729+00:00
 -- url     : https://prove2.me/theorems/2d07404f-4fa2-5dcb-9f26-9110f6036ed8

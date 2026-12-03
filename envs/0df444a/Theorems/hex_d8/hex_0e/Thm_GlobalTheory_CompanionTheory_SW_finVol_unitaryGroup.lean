@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0e.Thm_GlobalTheory_CompanionTheory_SW_finVol_unitaryGroup
 -- name    : GlobalTheory.CompanionTheory.SW.finVol_unitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T14:42:35.728407+00:00
 -- url     : https://prove2.me/theorems/d80ec6ee-7210-5121-b589-270b408a3719

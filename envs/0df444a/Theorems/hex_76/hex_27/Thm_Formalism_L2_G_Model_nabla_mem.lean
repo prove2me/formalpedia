@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_27.Thm_Formalism_L2_G_Model_nabla_mem
 -- name    : Formalism.L2.G.Model.nabla_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:44:16.97429+00:00
 -- url     : https://prove2.me/theorems/7627c5a1-9f27-5c76-8008-60fece122953

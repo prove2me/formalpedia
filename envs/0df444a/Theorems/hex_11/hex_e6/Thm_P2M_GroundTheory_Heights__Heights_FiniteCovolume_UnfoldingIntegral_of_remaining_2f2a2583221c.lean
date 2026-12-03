@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e6.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_UnfoldingIntegral_of_remaining_2f2a2583221c
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_UnfoldingIntegral_of_remaining_2f2a2583221c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:35:41.827891+00:00
 -- url     : https://prove2.me/theorems/11e63234-fa84-5128-a208-a90610442f9a

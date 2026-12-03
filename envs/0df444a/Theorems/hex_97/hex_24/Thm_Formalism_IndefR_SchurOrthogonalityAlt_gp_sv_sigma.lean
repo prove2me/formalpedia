@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_24.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_sv_sigma
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_sv_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:36.263333+00:00
 -- url     : https://prove2.me/theorems/9724c1a1-0a73-5993-bea7-56dc9b3b572a

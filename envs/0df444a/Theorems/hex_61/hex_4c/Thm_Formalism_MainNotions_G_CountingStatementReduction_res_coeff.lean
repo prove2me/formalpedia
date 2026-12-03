@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_4c.Thm_Formalism_MainNotions_G_CountingStatementReduction_res_coeff
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.res_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:32:09.144661+00:00
 -- url     : https://prove2.me/theorems/614c0d83-54bb-53b5-b385-f776e8002d42

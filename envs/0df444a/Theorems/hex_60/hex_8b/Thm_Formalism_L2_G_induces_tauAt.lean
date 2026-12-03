@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_8b.Thm_Formalism_L2_G_induces_tauAt
 -- name    : Formalism.L2.G.induces_tauAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:07.741299+00:00
 -- url     : https://prove2.me/theorems/608bfddf-e5bd-5488-8c85-4674f820ee63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_same_block
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.same_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:04:46.754424+00:00
 -- url     : https://prove2.me/theorems/ef091614-60fa-529b-98ef-283dd2552560

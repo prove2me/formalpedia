@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9f.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_adjoint_integrality
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.adjoint_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T20:31:13.437404+00:00
 -- url     : https://prove2.me/theorems/429f9d8e-4c1d-5e16-a075-2c63c45ba916

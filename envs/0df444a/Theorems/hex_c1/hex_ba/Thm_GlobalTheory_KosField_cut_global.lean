@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ba.Thm_GlobalTheory_KosField_cut_global
 -- name    : GlobalTheory.KosField.cut_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T23:58:40.855378+00:00
 -- url     : https://prove2.me/theorems/c1ba8bc0-5443-5136-877a-815655366768

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8b.Thm_Formalism_HermitianLattices_Ext_L3_PinB_akCount_split
 -- name    : Formalism.HermitianLattices.Ext.L3.PinB.akCount_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T08:17:53.90203+00:00
 -- url     : https://prove2.me/theorems/868b1bb8-baf3-4c78-aaee-1a595242bf72

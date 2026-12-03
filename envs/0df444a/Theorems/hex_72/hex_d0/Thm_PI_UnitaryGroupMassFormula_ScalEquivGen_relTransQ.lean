@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d0.Thm_PI_UnitaryGroupMassFormula_ScalEquivGen_relTransQ
 -- name    : PI.UnitaryGroupMassFormula.ScalEquivGen.relTransQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T04:58:00.6169+00:00
 -- url     : https://prove2.me/theorems/72d0104b-8b2c-563f-acc5-9f999dd768f6

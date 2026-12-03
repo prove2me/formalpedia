@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_08.Thm_GlobalTheory_TorusModel_exists_model
 -- name    : GlobalTheory.TorusModel.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:27:29.89099+00:00
 -- url     : https://prove2.me/theorems/d70840ea-5360-5474-8e7d-34d763dc285a

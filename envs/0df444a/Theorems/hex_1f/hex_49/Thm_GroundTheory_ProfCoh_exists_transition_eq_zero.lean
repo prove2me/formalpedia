@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_49.Thm_GroundTheory_ProfCoh_exists_transition_eq_zero
 -- name    : GroundTheory.ProfCoh.exists_transition_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:34:08.858217+00:00
 -- url     : https://prove2.me/theorems/1f49d485-a023-5da6-a805-795c5da2eb12

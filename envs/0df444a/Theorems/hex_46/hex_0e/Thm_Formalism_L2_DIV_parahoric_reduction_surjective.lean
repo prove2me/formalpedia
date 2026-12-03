@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0e.Thm_Formalism_L2_DIV_parahoric_reduction_surjective
 -- name    : Formalism.L2.DIV.parahoric_reduction_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T06:30:13.328757+00:00
 -- url     : https://prove2.me/theorems/460ed9b6-5aea-5668-b32d-2acdc1cacdc6

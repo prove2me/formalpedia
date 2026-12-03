@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d5.Thm_GlobalTheory_IndefiniteRowSideFullHecke_SpehProductSatake_isSatStringAt_one
 -- name    : GlobalTheory.IndefiniteRowSideFullHecke.SpehProductSatake.isSatStringAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T19:23:46.895168+00:00
 -- url     : https://prove2.me/theorems/2ad500ad-0e0e-5bc0-a5ed-d4a0e48c3364

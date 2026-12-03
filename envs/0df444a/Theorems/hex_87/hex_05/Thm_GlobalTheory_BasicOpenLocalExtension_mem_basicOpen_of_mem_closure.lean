@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_05.Thm_GlobalTheory_BasicOpenLocalExtension_mem_basicOpen_of_mem_closure
 -- name    : GlobalTheory.BasicOpenLocalExtension.mem_basicOpen_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:51.592187+00:00
 -- url     : https://prove2.me/theorems/8705cb58-a7e6-56b8-948f-d8b869d77665

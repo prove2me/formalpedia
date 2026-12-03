@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ea.Thm_GroundTheory_Automorphic_Spherical_exists_satakeParameter
 -- name    : GroundTheory.Automorphic.Spherical.exists_satakeParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:32:28.149647+00:00
 -- url     : https://prove2.me/theorems/5cea1185-fd6f-54ce-9246-b13ece4120b2

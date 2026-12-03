@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6a.Thm_GlobalTheory_BaseRing_inclusion_RZ
 -- name    : GlobalTheory.BaseRing.inclusion_RZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T13:15:00.507734+00:00
 -- url     : https://prove2.me/theorems/bc6ae961-2f58-5671-9a60-c5dfbc7a49ee

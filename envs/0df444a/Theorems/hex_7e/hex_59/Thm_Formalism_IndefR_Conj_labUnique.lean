@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_59.Thm_Formalism_IndefR_Conj_labUnique
 -- name    : Formalism.IndefR.Conj.labUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T12:59:53.249777+00:00
 -- url     : https://prove2.me/theorems/7e59d552-3796-5daa-964d-b31cb36e9b36

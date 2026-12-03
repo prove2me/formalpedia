@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a4.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_VNumCut_full_536bcb7e688d
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_VNumCut_full_536bcb7e688d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:39:09.981224+00:00
 -- url     : https://prove2.me/theorems/6ba4d606-e592-524f-9c4c-5ec01a317a44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_be.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_xiExists_of_in
 -- name    : ReciprocityTheory.ChartRestriction.DS.Xi.xiExists_of_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T15:10:03.837344+00:00
 -- url     : https://prove2.me/theorems/f7be3693-0052-49cb-9835-197b97536bba

@@ -70301,61 +70301,61 @@
 {"parent": "GlobalTheory.AbLaw.Dehom.ratio_self", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_TwistedSectionsLocaliseToChartsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.Dehom.ratio_self", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution"]}
 {"parent": "GlobalTheory.AbLaw.Dehom.ratio_self", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.trans", "via": ["solution"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.all_of_cubeGen", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.charPair", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.cube", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.cube", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.cube", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["solution", "statement"]}
@@ -70384,33 +70384,33 @@
 {"parent": "GlobalTheory.AbLaw.FromCube.cube", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.cube", "child": "GlobalTheory.PairingLevels.Rep.cube", "via": ["statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.cube", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.kerPow", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.mulA_props", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.mulA_props", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.mulA_props", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["solution", "statement"]}
@@ -70466,33 +70466,33 @@
 {"parent": "GlobalTheory.AbLaw.FromCube.mulPull", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.mulPull", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.mulPull", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.sec_split", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.square", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.square", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.square", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["solution", "statement"]}
@@ -70521,87 +70521,87 @@
 {"parent": "GlobalTheory.AbLaw.FromCube.square", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.square", "child": "GlobalTheory.AbSquare.square_of_cube", "via": ["solution"]}
 {"parent": "GlobalTheory.AbLaw.FromCube.square", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["statement"]}
-{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.symLift", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weil", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsOfCubeBundleGenerator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsWithoutCohomologyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_CubicalOfNormalised", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsCommVOfLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfLocalOnBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenOfMemChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsGenTranslEqPairing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsIsGenOfInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueDescendOfTorsionInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatAndSurjectiveOfIsFiniteAbelianEnd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FlatOfIsFiniteOfFlatGeometricFibres", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ForallGeometricallyIntegralOfSmoothOfGeometrical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FormallyUnramifiedMulInvertibleIntegerStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_HasEnoughRootsOfUnityGlobalSections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsAffineHomFromSpecResidueField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LocGenOfTrivial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulAFiniteFlatSurjectiveEtale", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_MulPullOfCubeOfSymm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_NonemptyEquivPiOfWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_SymmetricLiftOddOrderExistsUniqueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TwistedPowTranslate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsAlternatingSkewNatural", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsIffCommIsOfAndLiftSubsingleton", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilIsValueEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_WeilStOfParts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AbLaw.FromCube.weilNondeg", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.H1Iso.firstCohomologyVanishes_of_iso_of_isGen", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.H1Iso.firstCohomologyVanishes_of_iso_of_isGen", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_FirstCohomologyVanishesOfIsoOfIsGen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AbLaw.H1Iso.firstCohomologyVanishes_of_iso_of_isGen", "child": "GlobalTheory.AbLaw.H1Iso.iso_rel", "via": ["solution"]}
@@ -76953,15 +76953,15 @@
 {"parent": "GlobalTheory.AlgFormsFin.exists_class", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FiniteDimensionalForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AlgFormsFin.exists_class", "child": "Formalism_LocalToGlobal_GaloisLevelStructure_TiedHecke", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AlgFormsFin.exists_class", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_DictRing", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AlgFormsFin.exists_cover", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FiniteDimensionalForms", "via": ["statement"]}
-{"parent": "GlobalTheory.AlgFormsFin.exists_cover", "child": "Formalism_LocalToGlobal_GaloisLevelStructure_TiedHecke", "via": ["statement"]}
-{"parent": "GlobalTheory.AlgFormsFin.exists_cover", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_DictRing", "via": ["statement"]}
-{"parent": "GlobalTheory.AlgFormsFin.finiteDimensional_forms", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FiniteDimensionalForms", "via": ["statement"]}
-{"parent": "GlobalTheory.AlgFormsFin.finiteDimensional_forms", "child": "Formalism_LocalToGlobal_GaloisLevelStructure_TiedHecke", "via": ["statement"]}
-{"parent": "GlobalTheory.AlgFormsFin.finiteDimensional_forms", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_DictRing", "via": ["statement"]}
-{"parent": "GlobalTheory.AlgFormsFin.fixedForms_finite", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FiniteDimensionalForms", "via": ["statement"]}
-{"parent": "GlobalTheory.AlgFormsFin.fixedForms_finite", "child": "Formalism_LocalToGlobal_GaloisLevelStructure_TiedHecke", "via": ["statement"]}
-{"parent": "GlobalTheory.AlgFormsFin.fixedForms_finite", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_DictRing", "via": ["statement"]}
+{"parent": "GlobalTheory.AlgFormsFin.exists_cover", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FiniteDimensionalForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AlgFormsFin.exists_cover", "child": "Formalism_LocalToGlobal_GaloisLevelStructure_TiedHecke", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AlgFormsFin.exists_cover", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_DictRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AlgFormsFin.finiteDimensional_forms", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FiniteDimensionalForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AlgFormsFin.finiteDimensional_forms", "child": "Formalism_LocalToGlobal_GaloisLevelStructure_TiedHecke", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AlgFormsFin.finiteDimensional_forms", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_DictRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AlgFormsFin.fixedForms_finite", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FiniteDimensionalForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AlgFormsFin.fixedForms_finite", "child": "Formalism_LocalToGlobal_GaloisLevelStructure_TiedHecke", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AlgFormsFin.fixedForms_finite", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_DictRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AlgFormsFin.le_ALint", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FiniteDimensionalForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AlgFormsFin.le_ALint", "child": "Formalism_LocalToGlobal_GaloisLevelStructure_TiedHecke", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AlgFormsFin.le_ALint", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_AdelicClassFiniteness_DictRing", "via": ["solution", "statement"]}

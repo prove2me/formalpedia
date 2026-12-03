@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_78.Thm_regularExcursionCanonicalShiftGeometryV7
 -- name    : regularExcursionCanonicalShiftGeometryV7
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T22:26:08.556988+00:00
 -- url     : https://prove2.me/theorems/6078ca62-7ba5-5e31-9672-3d72cfc2b3e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_68.Thm_LateralTheory_E_OverMVPf_OverMV_of
 -- name    : LateralTheory.E.OverMVPf.OverMV_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:32:04.481152+00:00
 -- url     : https://prove2.me/theorems/41687ad7-7a7e-5a9a-b56e-7f52fca2b9b1

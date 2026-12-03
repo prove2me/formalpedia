@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_da.Thm_GroundTheory_PAdicHodge_TeichLift_isPrimOne_sub_of_prefix
 -- name    : GroundTheory.PAdicHodge.TeichLift.isPrimOne_sub_of_prefix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:41.492023+00:00
 -- url     : https://prove2.me/theorems/d3da22bf-e219-5a9c-85b9-804db15360a0

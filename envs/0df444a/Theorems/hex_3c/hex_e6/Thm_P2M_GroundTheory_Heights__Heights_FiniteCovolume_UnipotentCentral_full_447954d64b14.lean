@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e6.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_UnipotentCentral_full_447954d64b14
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_UnipotentCentral_full_447954d64b14
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T17:28:08.299522+00:00
 -- url     : https://prove2.me/theorems/3ce6db5f-9d2b-534b-966b-ac7789b4e010

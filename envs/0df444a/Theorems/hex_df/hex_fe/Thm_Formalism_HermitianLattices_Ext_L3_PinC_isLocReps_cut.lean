@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fe.Thm_Formalism_HermitianLattices_Ext_L3_PinC_isLocReps_cut
 -- name    : Formalism.HermitianLattices.Ext.L3.PinC.isLocReps_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:53:58.040916+00:00
 -- url     : https://prove2.me/theorems/dffec121-4873-5b15-9f11-0aefc9a1965d

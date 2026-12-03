@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_42.Thm_GlobalTheory_T_hopf_order_translation_invariant
 -- name    : GlobalTheory.T.hopf_order_translation_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T04:41:54.944751+00:00
 -- url     : https://prove2.me/theorems/4c429b77-5231-4459-8cd6-35425fc1598b

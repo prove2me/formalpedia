@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_83.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_flagInt_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.flagInt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:05:01.851173+00:00
 -- url     : https://prove2.me/theorems/aa839544-1af0-51c6-9bfa-9c756d19b84a

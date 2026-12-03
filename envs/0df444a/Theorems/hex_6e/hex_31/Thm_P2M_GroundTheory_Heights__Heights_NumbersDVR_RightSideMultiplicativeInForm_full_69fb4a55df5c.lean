@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_31.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_RightSideMultiplicativeInForm_full_69fb4a55df5c
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_RightSideMultiplicativeInForm_full_69fb4a55df5c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:38:46.791754+00:00
 -- url     : https://prove2.me/theorems/6e31b2a9-55f6-571f-80b4-fdbc6b856281

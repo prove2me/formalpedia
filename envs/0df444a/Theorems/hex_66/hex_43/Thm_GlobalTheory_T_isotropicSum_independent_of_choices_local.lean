@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_43.Thm_GlobalTheory_T_isotropicSum_independent_of_choices_local
 -- name    : GlobalTheory.T.isotropicSum_independent_of_choices_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:44:17.923281+00:00
 -- url     : https://prove2.me/theorems/66430d52-39b6-5c9a-bcd8-60d8ff352533

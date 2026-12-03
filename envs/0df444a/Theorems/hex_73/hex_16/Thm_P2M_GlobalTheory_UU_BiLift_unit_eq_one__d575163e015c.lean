@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_16.Thm_P2M_GlobalTheory_UU_BiLift_unit_eq_one__d575163e015c
 -- name    : P2M_GlobalTheory_UU_BiLift_unit_eq_one__d575163e015c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T04:15:24.079361+00:00
 -- url     : https://prove2.me/theorems/7316ee96-77f5-5cb2-a359-1fbd816205de

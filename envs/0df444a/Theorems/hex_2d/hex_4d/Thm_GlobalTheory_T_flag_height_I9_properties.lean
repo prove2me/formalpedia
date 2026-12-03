@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4d.Thm_GlobalTheory_T_flag_height_I9_properties
 -- name    : GlobalTheory.T.flag_height_I9_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T01:30:27.41741+00:00
 -- url     : https://prove2.me/theorems/2d4d6df5-7810-5dda-be47-2c61693414a2

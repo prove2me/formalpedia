@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_96.Thm_Formalism_L2_G_Cmp_yv_span
 -- name    : Formalism.L2.G.Cmp.yv_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:11:35.627256+00:00
 -- url     : https://prove2.me/theorems/66964b06-521a-5892-b3f1-30c1dec7cd03

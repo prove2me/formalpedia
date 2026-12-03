@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_46.Thm_GlobalTheory_CycTrace_normalised_trace_bound
 -- name    : GlobalTheory.CycTrace.normalised_trace_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:32:07.451554+00:00
 -- url     : https://prove2.me/theorems/48465c55-2392-5f23-af8a-66037fb86780

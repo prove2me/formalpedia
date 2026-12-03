@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e9.Thm_Formalism_L2_Col_principal_le_congruence_subgroup
 -- name    : Formalism.L2.Col.principal_le_congruence_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:19.529958+00:00
 -- url     : https://prove2.me/theorems/10e9915f-18b0-501a-b170-09ac824380e3

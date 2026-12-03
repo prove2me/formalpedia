@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1a.Thm_masses_at_instance
 -- name    : masses_at_instance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:51:34.804812+00:00
 -- url     : https://prove2.me/theorems/691a46fb-b747-436e-9870-f308fa71832d

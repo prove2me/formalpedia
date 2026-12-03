@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_37.Thm_GroundTheory_LocalField_localZetaRatio_eq_div
 -- name    : GroundTheory.LocalField.localZetaRatio_eq_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:11:40.453554+00:00
 -- url     : https://prove2.me/theorems/4b378a8a-bd48-5d7e-a9f4-94e90d4ad801

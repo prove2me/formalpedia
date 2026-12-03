@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Opn_fstPt_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Opn.fstPt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:09:53.20264+00:00
 -- url     : https://prove2.me/theorems/5673e4c4-9c54-5daf-9f0f-a6566436fce4

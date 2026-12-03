@@ -1,0 +1,239 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.StabilizerDisintegration.CV.conv0
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-03T06:51:13.417541+00:00
+-- url     : https://prove2.me/submissions/cb8055d2-7a9a-408a-a607-b56ba17a1e9f
+
+import Definitions.hex_b3.hex_f1.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ExistsHaarStabilizer
+import Definitions.hex_bb.hex_60.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_IntegrableUnipotentNormRpowNeg
+import Definitions.hex_ae.hex_af.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OrbJConvCpt
+import Theorems.hex_83.hex_fa.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_first_eq_one
+import Theorems.hex_41.hex_66.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_last_eq_zero
+import Theorems.hex_b4.hex_49.Thm_Formalism_FourierDecayAlt_P_B2x6_base_vector_restriction_zero
+import Theorems.hex_91.hex_90.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_first_eq_zero
+import Theorems.hex_19.hex_e8.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_last
+import Theorems.hex_fa.hex_ca.Thm_Formalism_FourierDecayAlt_P_B2x6_dual_base_vector_restriction_zero
+import Theorems.hex_31.hex_23.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_F
+import Theorems.hex_b8.hex_32.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_L
+import Theorems.hex_45.hex_b8.Thm_Formalism_FourierDecayAlt_P_B2x6_lift_res
+import Theorems.hex_67.hex_8c.Thm_Formalism_FourierDecayAlt_P_B5_ae_inSS
+import Theorems.hex_70.hex_2a.Thm_Formalism_FourierDecayAlt_P_B6_ae_inSS
+import Theorems.hex_b1.hex_9f.Thm_Formalism_FourierDecayAlt_P_B6_gN_mul_le
+import Theorems.hex_d8.hex_ca.Thm_Formalism_FourierDecayAlt_P_B6_gN_nonneg
+import Theorems.hex_8e.hex_5c.Thm_Formalism_FourierDecayAlt_P_B7_ae_inSS
+import Theorems.hex_39.hex_a0.Thm_Formalism_FourierDecayAlt_P_B7_norm_rho_le
+import Theorems.hex_1e.hex_eb.Thm_Formalism_FourierDecayAlt_P_B7_norm_xi
+import Theorems.hex_1c.hex_52.Thm_Formalism_FourierDecayAlt_P_B7_sgs_mem
+import Theorems.hex_99.hex_51.Thm_Formalism_FourierDecayAlt_P_BetaSesquilinearity_gN_ge_one
+import Theorems.hex_62.hex_9d.Thm_Formalism_FourierDecayAlt_P_Dx2_OrbJ_ae_inSS
+import Theorems.hex_ca.hex_d3.Thm_Formalism_FourierDecayAlt_P_Dx2_OrbJ_sigmaF
+import Theorems.hex_c6.hex_59.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_exists_rho
+import Theorems.hex_7d.hex_8e.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_haar_good
+import Theorems.hex_3b.hex_98.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_std
+import Theorems.hex_b6.hex_8f.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_u_inj
+import Theorems.hex_09.hex_2d.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_u_lstg
+import Theorems.hex_a4.hex_06.Thm_Formalism_FourierDecayAlt_P_Dx3_UW_bound
+import Theorems.hex_1f.hex_09.Thm_Formalism_FourierDecayAlt_P_Dx3_cut_meas
+import Theorems.hex_e7.hex_96.Thm_Formalism_FourierDecayAlt_P_Dx3_cut_nonneg
+import Theorems.hex_44.hex_c1.Thm_Formalism_FourierDecayAlt_P_Dx3_cut_norm
+import Theorems.hex_ff.hex_ff.Thm_Formalism_FourierDecayAlt_P_Dx3_geom
+import Theorems.hex_4d.hex_d2.Thm_Formalism_FourierDecayAlt_P_Dx3_intR
+import Theorems.hex_6f.hex_a1.Thm_Formalism_FourierDecayAlt_P_Dx3_integrand_aesm
+import Theorems.hex_be.hex_9f.Thm_Formalism_FourierDecayAlt_P_Dx3_key_real
+import Theorems.hex_96.hex_20.Thm_Formalism_FourierDecayAlt_P_Dx3_maj_int
+import Theorems.hex_d1.hex_42.Thm_Formalism_FourierDecayAlt_P_Dx3_om_lower
+import Theorems.hex_ce.hex_b1.Thm_Formalism_FourierDecayAlt_P_Dx3_om_pos
+import Theorems.hex_a3.hex_2e.Thm_Formalism_FourierDecayAlt_P_HermitianFormFactor_Frame_mp
+import Theorems.hex_f1.hex_0e.Thm_Formalism_FourierDecayAlt_P_Mx6_PC_IsPoly_smul
+import Theorems.hex_35.hex_ec.Thm_Formalism_FourierDecayAlt_P_Mx8_z_mem
+import Theorems.hex_b1.hex_28.Thm_Formalism_FourierDecayAlt_P_NormBallVolumes_one_mem
+import Theorems.hex_7d.hex_06.Thm_Formalism_FourierDecayAlt_P_Qx2_Good_smul
+import Theorems.hex_52.hex_04.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyAt_smul
+import Theorems.hex_08.hex_46.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_at
+import Theorems.hex_da.hex_db.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_smul
+import Theorems.hex_46.hex_75.Thm_Formalism_FourierDecayAlt_P_Qx8_IsLin_smul
+import Theorems.hex_f1.hex_b6.Thm_Formalism_FourierDecayAlt_P_SliceLastLevel_gN_mul_le
+import Theorems.hex_8c.hex_ef.Thm_Formalism_FourierDecayAlt_P_TwoByOneBlock_trans
+import Theorems.hex_eb.hex_1c.Thm_Formalism_FourierDecayAlt_P_norm_of_inverse
+import Theorems.hex_6e.hex_4b.Thm_Formalism_FourierDecayAlt_P_unitary_group_closed
+import Theorems.hex_93.hex_09.Thm_Formalism_QuantumDeterminants_WeylGroupFacts_uh_inv
+import Theorems.hex_b2.hex_33.Thm_Formalism_QuantumDeterminants_WeylGroupFacts_uh_mul
+import Theorems.hex_17.hex_d2.Thm_Formalism_QuantumDeterminants_WeylGroupFacts_uw_inv
+import Theorems.hex_dc.hex_bd.Thm_PI_PolynomialProperness_GN_gN_ge_one
+import Theorems.hex_6f.hex_c5.Thm_PI_PolynomialProperness_GN_gN_mul_le
+import Theorems.hex_e0.hex_4e.Thm_PI_PolynomialProperness_GN_gN_nonneg
+import Theorems.hex_24.hex_c2.Thm_PI_PolynomialProperness_GN_one_mem
+import Theorems.hex_36.hex_1d.Thm_PI_QnWCellW_cN_val
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_first_eq_one
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_last_eq_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.base_vector_restriction_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_first_eq_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_last
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.dual_base_vector_restriction_zero
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_F
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_L
+attribute [local simp] Formalism.FourierDecayAlt.P.B2x6.lift_res
+attribute [local simp] PI.QnWCellW.cN_val
+
+
+
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Matrix Formalism.QuantumDeterminants Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P.Dx3
+open scoped ComplexConjugate ENNReal
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.StabilizerDisintegration Formalism.FourierDecayAlt.P.StabilizerDisintegration.CV
+variable {k r : ℕ} {Wp Wq : Type} [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp] [NormedAddCommGroup Wq]
+  [InnerProductSpace ℂ Wq]
+namespace Formalism.FourierDecayAlt.P.StabilizerDisintegration.CV
+theorem _root_.solution (D : B.RealPlaceData k r Wp Wq) (γ : B.Mat k r) (w : Equiv.Perm (Fin (r + 1))) (d : Fin (r + 1) → ℂ)
+    (A : ℝ) (F : B.Mat k r → (Wq →L[ℂ] Wp)) (c₁ : ℕ)
+    (hPP : ∀ (k r : ℕ) (z z' : Fin (2 * r + k + 1) → ℂ) (γ : B.Mat k r), C2.Std k r z z' → C2.PosPt k r z z' γ →
+      C2.IsMonomial (Zhat k r z z' γ) → ∃ C : ℝ,
+        (∀ σ ∈ C2.Sg k r z z' γ, ∀ s' ∈ Sset k r z',
+          B.gN σ + B.gN s' ≤ C * B.gN (σ⁻¹ * γ * s') ^ (c₁ * (r + 1) ^ 2)) ∧
+        (∀ s ∈ Sset k r z, ∀ σ' ∈ C2.Sg' k r z z' γ,
+          B.gN s + B.gN σ' ≤ C * B.gN (s⁻¹ * γ * σ') ^ (c₁ * (r + 1) ^ 2)))
+    (hγ : γ ∈ B.GV k r) (hd : ∀ a, d a ≠ 0) (hZ : Zhat k r D.z D.z' γ = C2.monoP w d)
+    (hpos : 0 < Gf k r D.z D.z' γ)
+    (hA : 16 * ((c₁ : ℝ) + 1) * ((r : ℝ) + 1) ^ 2 * ((r : ℝ) * ((2 * r + k + 1 : ℕ) : ℝ) + 1) ≤ A)
+    (hFc : ContinuousOn F (B.GV k r)) (sharpFunctionalExponent : ℝ) (hb : ∀ g ∈ B.GV k r, B.gN g ^ A * ‖F g‖ ≤ sharpFunctionalExponent) :
+    ∃ θ, Formalism.FourierDecayAlt.D.IsNormCut D γ (Formalism.FourierDecayAlt.D.muR D γ w) θ ∧
+      Integrable (fun p => θ p • Formalism.FourierDecayAlt.D.orbIntegrand D γ F p) D.μSS := by
+  set nn : ℝ := ((2 * r + k + 1 : ℕ) : ℝ) with hnn
+  set bN : ℝ := 4 * ((r : ℝ) * nn + 1) with hbN
+  set c : ℕ := (c₁ + 1) * (r + 1) ^ 2 with hc
+  set M : ℝ := A / c - 2 * bN with hM
+  have hmono : C2.IsMonomial (Zhat k r D.z D.z' γ) := ⟨w, d, hd, hZ⟩
+  obtain ⟨CP, hCP, -⟩ := hPP k r D.z D.z' γ (P.Dx2.Rad.std D) ⟨hγ, hpos⟩ hmono
+
+  have hc1 : 1 ≤ c := Nat.one_le_iff_ne_zero.mpr (by positivity)
+  have hcpos : (0 : ℝ) < c := by exact_mod_cast hc1
+  have hnn0 : 0 ≤ nn := by positivity
+  have hrn : 0 ≤ (r : ℝ) * nn := by positivity
+  have hbN0 : 0 ≤ bN := by positivity
+  have hccast : (c : ℝ) = ((c₁ : ℝ) + 1) * ((r : ℝ) + 1) ^ 2 := by rw [hc]; push_cast; ring
+  have hAc : 16 * ((r : ℝ) * nn + 1) ≤ A / c := by
+    rw [le_div_iff₀ hcpos, hccast]
+    calc 16 * ((r : ℝ) * nn + 1) * (((c₁ : ℝ) + 1) * ((r : ℝ) + 1) ^ 2)
+        = 16 * ((c₁ : ℝ) + 1) * ((r : ℝ) + 1) ^ 2 * ((r : ℝ) * nn + 1) := by ring
+      _ ≤ A := hA
+  have hA4 : 4 * bN ≤ A / c := by rw [hbN]; linarith
+  have hk1 : (1 : ℝ) ≤ k := by exact_mod_cast D.k_pos
+  have hr2 : ((r : ℝ) + 1) ^ 2 ≤ (r : ℝ) * nn + 1 := by
+    rw [hnn]; push_cast
+    nlinarith [mul_nonneg (Nat.cast_nonneg r : (0 : ℝ) ≤ r)
+      (show (0 : ℝ) ≤ r + k - 1 by linarith [(Nat.cast_nonneg r : (0 : ℝ) ≤ r)])]
+  have hMR : 2 * ((r : ℝ) + 1) ^ 2 < M := by
+    rw [hM, hbN]; nlinarith [sq_nonneg ((r : ℝ) + 1)]
+  have hM0 : 0 ≤ M := by nlinarith [sq_nonneg ((r : ℝ) + 1)]
+  have hA0 : 0 ≤ A := by
+    have := div_nonneg_iff.mp (show 0 ≤ A / c by linarith)
+    rcases this with h | h
+    · exact h.1
+    · linarith [h.2]
+
+  have hG : P.Dx2.Rad.Good D γ w d := ⟨P.Dx2.Rad.exists_rho D hγ hpos hd hZ, P.Dx2.Rad.u_inj D hγ hpos hd hZ,
+    fun ρ hρ => P.Dx2.Rad.u_lstg D hγ hpos hd hZ hρ⟩
+  have hR := P.Dx2.Rad.haar_good D hγ hd hG
+  have := P.Dx2.OrbJ.sigmaF hR
+  have hI := intR D hγ hd hG hMR
+  set μR := Formalism.FourierDecayAlt.D.muR D γ w with hμR
+  set cR : ℝ := ∫ x, B.gN (Matrix.of x) ^ (-M) ∂μR with hcRdef
+  have hone : Matrix.of (Matrix.of.symm (1 : B.Mat k r)) ∈ B.GV k r := by
+    simpa using (P.unitary_group_closed k r).one_mem
+  have hcR : 0 < cR := by
+    have := om_pos hR hM0 hI hone
+    simpa [Om] using this
+
+  set cF := max sharpFunctionalExponent 0 with hcF
+  have hFb : ∀ g ∈ B.GV k r, ‖F g‖ ≤ cF * B.gN g ^ (-A) := by
+    intro g hg
+    have h0 := hb g hg
+    have hg1 : 1 ≤ B.gN g := P.BetaSesquilinearity.gN_ge_one hg
+    have hpw : 0 < B.gN g ^ A := Real.rpow_pos_of_pos (by linarith) _
+    rw [Real.rpow_neg (by linarith), ← div_eq_mul_inv, le_div_iff₀ hpw]
+    calc ‖F g‖ * B.gN g ^ A = B.gN g ^ A * ‖F g‖ := by ring
+      _ ≤ sharpFunctionalExponent := h0
+      _ ≤ cF := le_max_left _ _
+
+  obtain ⟨KW, hKW1, hKW⟩ := UW_bound D.z D.z_mem D.T_pos
+  obtain ⟨KW', hKW1', hKW'⟩ := UW_bound D.z' D.z'_mem D.T'_pos
+  set K1 := KW * KW' with hK1
+  set Kγ := B.gN γ⁻¹ * B.gN γ with hKγ
+  have hγ1 : 1 ≤ B.gN γ := P.BetaSesquilinearity.gN_ge_one hγ
+  have hγi : B.gN γ⁻¹ = B.gN γ := (P.norm_of_inverse k r γ hγ).1
+  have hKγ0 : 0 < Kγ := by rw [hKγ, hγi]; nlinarith
+  set Kf := cF * K1 ^ A * CP ^ (A / c) * Kγ ^ bN / cR with hKf
+  refine ⟨cut μR M, ⟨cut_meas M, cut_nonneg μR M, fun p hp => cut_norm hR hM0 hI p hp.2.1⟩, ?_⟩
+  have hmaj := (maj_int D (A / c - 3 * bN) bN (by linarith) le_rfl).const_mul Kf
+  refine Integrable.mono' hmaj ((cut_meas M).aestronglyMeasurable.smul (integrand_aesm D hγ hFc)) ?_
+  filter_upwards [P.Dx2.OrbJ.ae_inSS D] with p hp
+  obtain ⟨h1, h2, h3, h4⟩ := hp
+  obtain ⟨ρ, σ, X, hρ, hσ, hnρσ, hσX, hXY, hn'le⟩ := geom D hγ hpos hCP hmono h2 h4
+  have hN1 : 1 ≤ B.gN (Matrix.of p.1.2 : B.Mat k r) := P.BetaSesquilinearity.gN_ge_one h2.1
+  have hN1' : 1 ≤ B.gN (Matrix.of p.2.2 : B.Mat k r) := P.BetaSesquilinearity.gN_ge_one h4.1
+  have hS1 : 1 ≤ B.gN σ := P.BetaSesquilinearity.gN_ge_one hσ
+  have hg0 : (Matrix.of p.1.2 : B.Mat k r)⁻¹ * γ * Matrix.of p.2.2 ∈ B.GV k r :=
+    Formalism.QuantumDeterminants.WeylGroupFacts.uh_mul (Formalism.QuantumDeterminants.WeylGroupFacts.uh_mul (Formalism.QuantumDeterminants.WeylGroupFacts.uh_inv h2.1) hγ) h4.1
+  have hY1 : 1 ≤ B.gN ((Matrix.of p.1.2 : B.Mat k r)⁻¹ * γ * Matrix.of p.2.2) := P.BetaSesquilinearity.gN_ge_one hg0
+  have hsgs := P.B7.sgs_mem D ⟨h1, h2, h3, h4⟩ hγ
+  have hGg : 0 < B.gN (B.sgs p γ) := by linarith [P.BetaSesquilinearity.gN_ge_one hsgs]
+  have hYG : B.gN ((Matrix.of p.1.2 : B.Mat k r)⁻¹ * γ * Matrix.of p.2.2) ≤ K1 * B.gN (B.sgs p γ) := by
+    have hhu : IsUnit (Matrix.of p.1.1 : B.Mat k r).det := (P.unitary_group_closed k r).unit _ h1.1
+    have hh'u : IsUnit (Matrix.of p.2.1 : B.Mat k r).det := (P.unitary_group_closed k r).unit _ h3.1
+    have e : (Matrix.of p.1.2 : B.Mat k r)⁻¹ * γ * Matrix.of p.2.2 =
+        (Matrix.of p.1.1 : B.Mat k r) * B.sgs p γ * (Matrix.of p.2.1 : B.Mat k r)⁻¹ := by
+      simp only [B.sgs, Matrix.mul_assoc]
+      rw [Matrix.mul_nonsing_inv_cancel_left _ _ hhu, Matrix.mul_nonsing_inv _ hh'u, Matrix.mul_one]
+    rw [e]
+    calc B.gN ((Matrix.of p.1.1 : B.Mat k r) * B.sgs p γ * (Matrix.of p.2.1 : B.Mat k r)⁻¹)
+        ≤ B.gN (Matrix.of p.1.1 : B.Mat k r) * B.gN (B.sgs p γ) * B.gN (Matrix.of p.2.1 : B.Mat k r)⁻¹ :=
+          (P.B6.gN_mul_le _ _).trans (mul_le_mul_of_nonneg_right (P.B6.gN_mul_le _ _) (P.B6.gN_nonneg _))
+      _ ≤ KW * B.gN (B.sgs p γ) * KW' := by
+          have a1 := hKW _ h1
+          have a2 := hKW' _ (Formalism.QuantumDeterminants.WeylGroupFacts.uw_inv h3)
+          have s0 := P.B6.gN_nonneg (B.sgs p γ)
+          exact mul_le_mul (mul_le_mul_of_nonneg_right a1 s0) a2 (P.B6.gN_nonneg _)
+            (mul_nonneg (by linarith) s0)
+      _ = K1 * B.gN (B.sgs p γ) := by rw [hK1]; ring
+  have hθ : cut μR M p ≤ B.gN (Matrix.of p.1.2 : B.Mat k r) ^ (-M) * B.gN σ ^ M / cR := by
+    have hlow := om_lower hR hM0 hI hρ hσ
+    have e : Matrix.of.symm (ρ * σ) = p.1.2 := by rw [← hnρσ]; exact Equiv.symm_apply_apply _ _
+    rw [e] at hlow
+    have hσp : 0 < B.gN σ ^ (-M) := Real.rpow_pos_of_pos (by linarith) _
+    have hpos' : 0 < cR * B.gN σ ^ (-M) := mul_pos hcR hσp
+    unfold cut
+    calc B.gN (Matrix.of p.1.2 : B.Mat k r) ^ (-M) / Om μR M p.1.2
+        ≤ B.gN (Matrix.of p.1.2 : B.Mat k r) ^ (-M) / (cR * B.gN σ ^ (-M)) :=
+          div_le_div_of_nonneg_left (Real.rpow_nonneg (P.B6.gN_nonneg _) _) hpos' hlow
+      _ = B.gN (Matrix.of p.1.2 : B.Mat k r) ^ (-M) * B.gN σ ^ M / cR := by
+          rw [Real.rpow_neg (P.B6.gN_nonneg σ)]
+          have : 0 < B.gN σ ^ M := Real.rpow_pos_of_pos (by linarith) _
+          field_simp
+  have hθ0 := cut_nonneg μR M p
+  have hFv : ‖B.rho D p F γ‖ ≤ cF * B.gN (B.sgs p γ) ^ (-A) :=
+    (P.B7.norm_rho_le D ⟨h1, h2, h3, h4⟩ F γ).trans (hFb _ hsgs)
+  have hCP0 : 0 < CP := by
+    by_contra hle'
+    have hle := not_lt.mp hle'
+    have := mul_nonpos_of_nonpos_of_nonneg hle
+      (pow_nonneg (P.B6.gN_nonneg ((Matrix.of p.1.2 : B.Mat k r)⁻¹ * γ * Matrix.of p.2.2)) (c₁ * (r + 1) ^ 2))
+    linarith
+  have hec : c₁ * (r + 1) ^ 2 ≤ c := Nat.mul_le_mul_right _ (Nat.le_succ _)
+  have hXY' : X ≤ CP * B.gN ((Matrix.of p.1.2 : B.Mat k r)⁻¹ * γ * Matrix.of p.2.2) ^ c :=
+    hXY.trans (mul_le_mul_of_nonneg_left (pow_le_pow_right₀ hY1 hec) hCP0.le)
+  have hK10 : 0 < K1 := by rw [hK1]; positivity
+  have hkey := key_real hN1 hS1 hσX hY1 hGg hc1 hXY' hn'le hN1' hYG hθ hθ0 hFv (norm_nonneg _) hcR
+    (le_max_right _ _) hCP0 hK10 hKγ0 hM hbN0 hA4
+  rw [norm_smul, Real.norm_of_nonneg hθ0]
+  unfold Formalism.FourierDecayAlt.D.orbIntegrand
+  rw [norm_smul, P.B7.norm_xi, one_mul]
+  exact hkey
+end Formalism.FourierDecayAlt.P.StabilizerDisintegration.CV

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7b.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_an_prod
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.an_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:04:46.716894+00:00
 -- url     : https://prove2.me/theorems/be7b6815-5758-54e2-96f1-ab4548657999

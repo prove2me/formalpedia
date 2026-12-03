@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c5.Thm_GroundTheory_LocalField_localZeta_fourier_indicator_integers
 -- name    : GroundTheory.LocalField.localZeta_fourier_indicator_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:17:38.368575+00:00
 -- url     : https://prove2.me/theorems/9dc50ed3-9d1d-57ea-a8aa-5c0fdb83b33d

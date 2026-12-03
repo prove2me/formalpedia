@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6d.Thm_GroundTheory_Automorphic_RestrictedTensor_le_range_windowEmbed
 -- name    : GroundTheory.Automorphic.RestrictedTensor.le_range_windowEmbed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T00:17:49.416178+00:00
 -- url     : https://prove2.me/theorems/7b6d3a5f-5924-47fb-833e-5f801d6fab92

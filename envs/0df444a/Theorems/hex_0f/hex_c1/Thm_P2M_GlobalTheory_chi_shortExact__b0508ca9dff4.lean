@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c1.Thm_P2M_GlobalTheory_chi_shortExact__b0508ca9dff4
 -- name    : P2M_GlobalTheory_chi_shortExact__b0508ca9dff4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:31:44.593217+00:00
 -- url     : https://prove2.me/theorems/0fc1333e-e3ce-5c0d-b1e4-74ffee779bcf

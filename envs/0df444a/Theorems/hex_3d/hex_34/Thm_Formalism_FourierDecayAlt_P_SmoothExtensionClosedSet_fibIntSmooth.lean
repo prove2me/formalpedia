@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_34.Thm_Formalism_FourierDecayAlt_P_SmoothExtensionClosedSet_fibIntSmooth
 -- name    : Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet.fibIntSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:35:30.289364+00:00
 -- url     : https://prove2.me/theorems/3d3486c3-294a-5f59-a39d-bd3cc5522da3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c4.Thm_Formalism_MainNotions_G_CountingStatementReduction_res_div
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.res_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:32:08.345388+00:00
 -- url     : https://prove2.me/theorems/58c48bee-c80f-53ef-9f87-d31326e3310b

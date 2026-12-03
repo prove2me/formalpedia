@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6d.Thm_CompanionTheory_D_gk_RF_unipotent_radical_subgroup
 -- name    : CompanionTheory.D.gk.RF.unipotent_radical_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:15:25.233383+00:00
 -- url     : https://prove2.me/theorems/746db81a-398c-5505-ab8d-d16ea06934e2

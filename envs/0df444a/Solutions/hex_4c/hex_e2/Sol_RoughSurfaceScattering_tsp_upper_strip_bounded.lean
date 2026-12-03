@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.tsp_upper_strip_bounded
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T05:46:39.863169+00:00
 -- url     : https://prove2.me/submissions/10f36915-0c81-4774-8498-2ba85a09cf8a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

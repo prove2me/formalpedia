@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_41.Thm_PositivityTheory_AutomorphicGaloisHodgeTate_G8_HBC_bcSum_single
 -- name    : PositivityTheory.AutomorphicGaloisHodgeTate.G8.HBC.bcSum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:34:14.92316+00:00
 -- url     : https://prove2.me/theorems/1e416efe-020a-590d-ab33-ebbe1f4d216e

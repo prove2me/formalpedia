@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e8.Thm_GlobalTheory_FinWeilO_smooth_theta
 -- name    : GlobalTheory.FinWeilO.smooth_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T19:56:12.560949+00:00
 -- url     : https://prove2.me/theorems/8fe8a15e-3c48-5355-ac9c-82c7f93bc4c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_4a.Thm_GroundTheory_PAdicHodge_Laurent_gaussNorm_sub_trunc_lt
 -- name    : GroundTheory.PAdicHodge.Laurent.gaussNorm_sub_trunc_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:20.52419+00:00
 -- url     : https://prove2.me/theorems/d54ab05e-681a-5806-b815-c3a7b885dfcd

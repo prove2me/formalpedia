@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_64.Thm_Formalism_FourierDecayAlt_P_Qx6_stp_chainStepFromRules
 -- name    : Formalism.FourierDecayAlt.P.Qx6.stp_chainStepFromRules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:17:13.938456+00:00
 -- url     : https://prove2.me/theorems/d8644cf9-8e86-4672-ba1b-0ed9abbd3beb

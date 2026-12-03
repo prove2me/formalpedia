@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_14.Thm_GlobalTheory_interNum_eq_zero_of_isZero
 -- name    : GlobalTheory.interNum_eq_zero_of_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:31:16.143054+00:00
 -- url     : https://prove2.me/theorems/2714575c-e44c-5c1d-addd-ea335bcba78b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e5.Thm_Formalism_FourierDecayAlt_P_PBFV_rr_wave_A
 -- name    : Formalism.FourierDecayAlt.P.PBFV.rr_wave_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T11:30:30.612671+00:00
 -- url     : https://prove2.me/theorems/d7e5f59a-3a56-5615-8d92-68e985912eab

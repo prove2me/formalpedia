@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_94.Thm_Formalism_MainNotions_G_Joints_F5_binomial_basis_approximation
 -- name    : Formalism.MainNotions.G.Joints.F5.binomial_basis_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:39:27.005926+00:00
 -- url     : https://prove2.me/theorems/a0942a4f-3fb2-5bd5-b75d-8a693fe2f99c

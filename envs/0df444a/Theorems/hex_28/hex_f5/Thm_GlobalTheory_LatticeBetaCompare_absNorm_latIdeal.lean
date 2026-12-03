@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f5.Thm_GlobalTheory_LatticeBetaCompare_absNorm_latIdeal
 -- name    : GlobalTheory.LatticeBetaCompare.absNorm_latIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:35:51.637509+00:00
 -- url     : https://prove2.me/theorems/28f5b3af-6def-5b38-9ad8-1c50a06734d3

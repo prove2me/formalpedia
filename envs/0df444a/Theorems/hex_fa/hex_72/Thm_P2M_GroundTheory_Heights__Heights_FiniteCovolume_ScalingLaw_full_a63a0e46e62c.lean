@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_72.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_ScalingLaw_full_a63a0e46e62c
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_ScalingLaw_full_a63a0e46e62c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T17:28:08.416153+00:00
 -- url     : https://prove2.me/theorems/fa72505b-5aa4-5937-8e02-8386594b5be8

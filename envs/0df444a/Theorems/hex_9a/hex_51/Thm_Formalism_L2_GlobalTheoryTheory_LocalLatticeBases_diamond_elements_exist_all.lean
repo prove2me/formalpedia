@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_51.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_diamond_elements_exist_all
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.diamond_elements_exist_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T10:15:52.147495+00:00
 -- url     : https://prove2.me/theorems/9a51a232-bc54-4320-8462-5e995f80c943

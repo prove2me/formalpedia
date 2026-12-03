@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_87.Thm_SheetDecomposition_geoFun_prod
 -- name    : SheetDecomposition.geoFun_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T23:02:39.636927+00:00
 -- url     : https://prove2.me/theorems/cc87bbbe-6251-5c90-a4f8-0e8c8bd3f9f1

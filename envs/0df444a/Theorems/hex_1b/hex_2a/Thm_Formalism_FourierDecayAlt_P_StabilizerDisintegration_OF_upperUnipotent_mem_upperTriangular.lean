@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_2a.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OF_upperUnipotent_mem_upperTriangular
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OF.upperUnipotent_mem_upperTriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:55:49.319854+00:00
 -- url     : https://prove2.me/theorems/1b2aa106-3256-49aa-a9fa-c99fa6064b3e

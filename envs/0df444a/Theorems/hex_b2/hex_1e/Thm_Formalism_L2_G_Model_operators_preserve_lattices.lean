@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1e.Thm_Formalism_L2_G_Model_operators_preserve_lattices
 -- name    : Formalism.L2.G.Model.operators_preserve_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T07:31:08.202402+00:00
 -- url     : https://prove2.me/theorems/b21e0b4a-1c63-4384-befd-57d882333d4e

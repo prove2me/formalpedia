@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_68.Thm_GlobalTheory_CompanionTheory_Relay_isArithVar_of_snc_model
 -- name    : GlobalTheory.CompanionTheory.Relay.isArithVar_of_snc_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:03:41.741641+00:00
 -- url     : https://prove2.me/theorems/1568fcb9-6d46-5a6f-8612-6a4f5fd9e43e

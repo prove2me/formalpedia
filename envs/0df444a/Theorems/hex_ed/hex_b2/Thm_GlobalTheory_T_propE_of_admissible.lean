@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b2.Thm_GlobalTheory_T_propE_of_admissible
 -- name    : GlobalTheory.T.propE_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T03:44:53.307726+00:00
 -- url     : https://prove2.me/theorems/edb21e81-5df4-59f0-b8b8-638859f1ba00

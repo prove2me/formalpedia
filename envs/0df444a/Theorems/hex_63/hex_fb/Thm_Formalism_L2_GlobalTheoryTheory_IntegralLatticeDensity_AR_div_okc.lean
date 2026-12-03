@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fb.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_AR_div_okc
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.AR.div_okc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:17:29.261204+00:00
 -- url     : https://prove2.me/theorems/63fb4754-3b50-5ecc-a0d2-2fac7e98f803

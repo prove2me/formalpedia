@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_08.Thm_GlobalTheory_PlaceVec_placeModel_unique
 -- name    : GlobalTheory.PlaceVec.placeModel_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T22:09:40.173382+00:00
 -- url     : https://prove2.me/theorems/6b082a87-b2cd-5ff3-891c-d15cf0a0010a

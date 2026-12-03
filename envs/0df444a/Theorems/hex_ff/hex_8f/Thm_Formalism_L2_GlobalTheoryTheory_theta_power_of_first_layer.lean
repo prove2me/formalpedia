@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_8f.Thm_Formalism_L2_GlobalTheoryTheory_theta_power_of_first_layer
 -- name    : Formalism.L2.GlobalTheoryTheory.theta_power_of_first_layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T10:13:50.423282+00:00
 -- url     : https://prove2.me/theorems/ff8f3c55-5611-5cf4-b64a-f28f5dc28657

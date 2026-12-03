@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d5.Thm_Formalism_L2_DIV_ex_m
 -- name    : Formalism.L2.DIV.ex_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:28.541517+00:00
 -- url     : https://prove2.me/theorems/2bd5c091-a7b1-5df7-ae93-4906e7fca52f

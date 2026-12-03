@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_47.Thm_Formalism_FourierDecayAlt_P_TLA_ColumnLift_x_site
 -- name    : Formalism.FourierDecayAlt.P.TLA.ColumnLift.x_site
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:03:55.780404+00:00
 -- url     : https://prove2.me/theorems/c747875f-d6d6-5985-8985-d3d00d411fd1

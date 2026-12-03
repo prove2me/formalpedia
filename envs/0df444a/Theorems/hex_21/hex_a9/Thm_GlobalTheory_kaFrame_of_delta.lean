@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a9.Thm_GlobalTheory_kaFrame_of_delta
 -- name    : GlobalTheory.kaFrame_of_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T18:05:55.474641+00:00
 -- url     : https://prove2.me/theorems/21a999eb-de37-578a-812a-5c24595c8154

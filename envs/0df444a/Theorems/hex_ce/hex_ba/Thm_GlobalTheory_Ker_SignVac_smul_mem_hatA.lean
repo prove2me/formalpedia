@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ba.Thm_GlobalTheory_Ker_SignVac_smul_mem_hatA
 -- name    : GlobalTheory.Ker.SignVac.smul_mem_hatA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:33:20.010061+00:00
 -- url     : https://prove2.me/theorems/ceba8b0f-2a2e-5d6a-bcf4-deea10cfe111

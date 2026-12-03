@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d3.Thm_Formalism_L2_SG_Pf_GluingBases_glueVecs_of_last
 -- name    : Formalism.L2.SG.Pf.GluingBases.glueVecs_of_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T09:27:30.75947+00:00
 -- url     : https://prove2.me/theorems/76d3b7ed-baa7-4b4e-b38d-32e559a3aee7

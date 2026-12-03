@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4e.Thm_GlobalTheory_T_isAbsIrrChar_map_ringHom
 -- name    : GlobalTheory.T.isAbsIrrChar_map_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:32:20.155501+00:00
 -- url     : https://prove2.me/theorems/724efb7a-0805-544a-8923-3ffd99ecb4b0

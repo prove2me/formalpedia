@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6f.Thm_GlobalTheory_FrameGen_exists_gen_of_frames
 -- name    : GlobalTheory.FrameGen.exists_gen_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T21:09:41.691196+00:00
 -- url     : https://prove2.me/theorems/2f6f6e62-9a74-5e36-a902-5fcda713a20f

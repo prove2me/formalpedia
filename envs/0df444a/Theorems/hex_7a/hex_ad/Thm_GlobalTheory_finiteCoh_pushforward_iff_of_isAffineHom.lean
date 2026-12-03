@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ad.Thm_GlobalTheory_finiteCoh_pushforward_iff_of_isAffineHom
 -- name    : GlobalTheory.finiteCoh_pushforward_iff_of_isAffineHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:39.211706+00:00
 -- url     : https://prove2.me/theorems/7aad4de5-8500-5ca1-b6e8-bebceefde341

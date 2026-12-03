@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_bd.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_crd_up
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.StabFin.crd_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T13:28:46.277697+00:00
 -- url     : https://prove2.me/theorems/98bd5dba-8fd9-4fbd-8ab0-c91404d3cefe

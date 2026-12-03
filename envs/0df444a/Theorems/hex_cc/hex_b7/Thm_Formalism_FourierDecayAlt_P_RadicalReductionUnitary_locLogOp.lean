@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b7.Thm_Formalism_FourierDecayAlt_P_RadicalReductionUnitary_locLogOp
 -- name    : Formalism.FourierDecayAlt.P.RadicalReductionUnitary.locLogOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T18:48:56.857176+00:00
 -- url     : https://prove2.me/theorems/ccb79c42-02f5-53a6-b41d-24f7a8f8828e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8e.Thm_Formalism_FourierDecayAlt_P_radial_measure_is_haar
 -- name    : Formalism.FourierDecayAlt.P.radial_measure_is_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T08:21:44.083156+00:00
 -- url     : https://prove2.me/theorems/498ea158-ac15-4b84-97ea-7255a0bc7cb4

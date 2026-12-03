@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_35.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwA_diag_gen
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwA_diag_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:22:31.093173+00:00
 -- url     : https://prove2.me/theorems/5535ff3d-8f12-5aeb-a7f7-3dc0af1714ef

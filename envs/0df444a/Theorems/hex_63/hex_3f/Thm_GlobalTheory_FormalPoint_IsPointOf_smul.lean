@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3f.Thm_GlobalTheory_FormalPoint_IsPointOf_smul
 -- name    : GlobalTheory.FormalPoint.IsPointOf.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T07:10:20.190515+00:00
 -- url     : https://prove2.me/theorems/633f9d82-87e6-5fed-a5ce-dddc3d7baba1

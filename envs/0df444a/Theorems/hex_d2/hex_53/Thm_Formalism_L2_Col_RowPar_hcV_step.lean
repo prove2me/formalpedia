@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_53.Thm_Formalism_L2_Col_RowPar_hcV_step
 -- name    : Formalism.L2.Col.RowPar.hcV_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:31:13.096682+00:00
 -- url     : https://prove2.me/theorems/d2533bb3-d576-51e4-aaee-da1e1bcc4e2d

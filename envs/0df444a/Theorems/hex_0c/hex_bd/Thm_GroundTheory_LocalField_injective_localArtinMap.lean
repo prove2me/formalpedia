@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_bd.Thm_GroundTheory_LocalField_injective_localArtinMap
 -- name    : GroundTheory.LocalField.injective_localArtinMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:10:00.068819+00:00
 -- url     : https://prove2.me/theorems/0cbd9f2c-d109-533d-b010-5eed1c7e24c7

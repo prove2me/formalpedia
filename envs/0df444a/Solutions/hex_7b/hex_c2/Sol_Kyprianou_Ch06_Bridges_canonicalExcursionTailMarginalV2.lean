@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Kyprianou.Ch06.Bridges.canonicalExcursionTailMarginalV2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-02T13:33:07.209995+00:00
 -- url     : https://prove2.me/submissions/b27f0f12-f6c0-4e57-9b8b-c5a4bea6db7d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6b.hex_3b.Def_Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2
 import Definitions.hex_e1.hex_30.Def_Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals

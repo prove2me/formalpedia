@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_99.Thm_nablaDim_closed
 -- name    : nablaDim_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:24:48.405115+00:00
 -- url     : https://prove2.me/theorems/b79911a3-ba3b-5870-978b-5c44ca7b0709

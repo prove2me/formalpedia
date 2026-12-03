@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7f.Thm_GroundTheory_Global_IdeleClassLimit_hom_ext
 -- name    : GroundTheory.Global.IdeleClassLimit.hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:33:31.278914+00:00
 -- url     : https://prove2.me/theorems/c67f7a30-63bb-59b0-8c89-c95ace7756d0

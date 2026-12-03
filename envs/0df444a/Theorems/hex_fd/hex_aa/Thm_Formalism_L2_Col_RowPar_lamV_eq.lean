@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_aa.Thm_Formalism_L2_Col_RowPar_lamV_eq
 -- name    : Formalism.L2.Col.RowPar.lamV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:31:18.228122+00:00
 -- url     : https://prove2.me/theorems/fdaafa7a-a534-5487-a413-8285c397a366

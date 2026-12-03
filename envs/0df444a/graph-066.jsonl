@@ -5656,14 +5656,14 @@
 {"parent": "UpperTheory.V.Z.GSp4Splitting.Low.cone_sum", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_TraceFormula_GL4GeometricSide_LowTypeA", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Z.GSp4Splitting.Low.cone_sum", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_ConeWeightsNotSecondType", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Z.GSp4Splitting.Low.cone_sum", "child": "Development_WeilBound_RepresentationTheoryGL_CasimirAlgebra_TensorRelationsGL_LiftCommEAt", "via": ["solution", "statement"]}
-{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_ZhatNormLinearBound", "via": ["statement"]}
-{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SettingExistence", "via": ["statement"]}
-{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_AdmissibleSmoothVectors_AdmissibleOfIwasawa", "via": ["statement"]}
-{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_HaarBumpFunctions_PoulsenSmoothVectorsDense", "via": ["statement"]}
-{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_IsSimpleFam", "via": ["statement"]}
-{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_OrbitDerivatives_HasDerivAtMatrixExpZero", "via": ["statement"]}
-{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LowerSmoothStability_ExistsFinStableOfMemSSup", "via": ["statement"]}
-{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_OrbitDerivatives_EtaleClosedPointLiftsSimpleRootsMonic", "via": ["statement"]}
+{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_PolynomialProperness_ZhatNormLinearBound", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SettingExistence", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_AdmissibleSmoothVectors_AdmissibleOfIwasawa", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_HaarBumpFunctions_PoulsenSmoothVectorsDense", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "CompanionTheory_AutomorphicTheory_ZuckermanCommutation_ZuckermanFunctors_IsSimpleFam", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_OrbitDerivatives_HasDerivAtMatrixExpZero", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LowerSmoothStability_ExistsFinStableOfMemSSup", "via": ["solution", "statement"]}
+{"parent": "CompanionTheory.D.gk.FinalFormK.continuous_cf", "child": "CompanionTheory_HarishChandraModules_KFiniteAnalyticVectors_OrbitDerivatives_EtaleClosedPointLiftsSimpleRootsMonic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PotentialTransfer.minorProd_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovVolumes_UpperBounds_OntoStatementPfB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PotentialTransfer.minorProd_ne_zero", "child": "ReciprocityTheory_L2DbarEstimates_LeviForms_EventuallyDifferentiableAtOfContDiffAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PotentialTransfer.minorProd_ne_zero", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_CuspidalExponentialDecay", "via": ["solution", "statement"]}

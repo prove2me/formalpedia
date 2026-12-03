@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_30.Thm_GlobalTheory_Ker_SignVac_one_smul_hatA
 -- name    : GlobalTheory.Ker.SignVac.one_smul_hatA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T05:33:20.471277+00:00
 -- url     : https://prove2.me/theorems/34304365-2b50-5854-9cb1-330dc7ca4176

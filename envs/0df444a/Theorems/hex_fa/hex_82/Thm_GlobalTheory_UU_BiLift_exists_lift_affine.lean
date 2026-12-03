@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_82.Thm_GlobalTheory_UU_BiLift_exists_lift_affine
 -- name    : GlobalTheory.UU.BiLift.exists_lift_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T03:12:43.435277+00:00
 -- url     : https://prove2.me/theorems/fa820239-79c8-5f57-85b5-022b49d2e38a

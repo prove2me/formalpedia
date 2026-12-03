@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9d.Thm_Formalism_L2_Host_NGalChrTied_delta
 -- name    : Formalism.L2.Host.NGalChrTied.delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:18:55.311612+00:00
 -- url     : https://prove2.me/theorems/809d3b90-2902-5144-8bcf-4127cfe2bbbc

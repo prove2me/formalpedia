@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_26.Thm_Formalism_L2_Col_RowPar_sgQ_int
 -- name    : Formalism.L2.Col.RowPar.sgQ_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:31:31.867335+00:00
 -- url     : https://prove2.me/theorems/db263ccb-6e9c-5195-bc0e-10fecd18972e

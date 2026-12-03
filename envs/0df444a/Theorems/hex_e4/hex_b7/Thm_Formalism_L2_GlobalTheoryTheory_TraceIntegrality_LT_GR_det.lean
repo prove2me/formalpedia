@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b7.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_LT_GR_det
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.LT.GR_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:57:22.329911+00:00
 -- url     : https://prove2.me/theorems/e4b71671-d874-4e5e-a369-80190ab5262e

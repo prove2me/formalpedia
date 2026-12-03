@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e4.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_G5_ptsIntegral_curve_const_35f27bdc01db
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_G5_ptsIntegral_curve_const_35f27bdc01db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T08:46:24.181433+00:00
 -- url     : https://prove2.me/theorems/0ae4a6d0-f2ce-4573-ad48-1f655c444362

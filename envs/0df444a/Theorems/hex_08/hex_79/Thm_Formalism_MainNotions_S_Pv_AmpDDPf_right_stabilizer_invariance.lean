@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_79.Thm_Formalism_MainNotions_S_Pv_AmpDDPf_right_stabilizer_invariance
 -- name    : Formalism.MainNotions.S.Pv.AmpDDPf.right_stabilizer_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:34:36.7112+00:00
 -- url     : https://prove2.me/theorems/08797251-9c92-5b0e-9e1c-951fecd1d088

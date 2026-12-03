@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d5.Thm_GlobalTheory_PlaceModelSum_placeModelExistsSum
 -- name    : GlobalTheory.PlaceModelSum.placeModelExistsSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:08:51.817131+00:00
 -- url     : https://prove2.me/theorems/13d578c8-51f1-5618-8cd7-13e097b13952

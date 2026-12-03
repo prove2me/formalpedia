@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_29.Thm_GlobalTheory_Ker_ColChange_crea_smul
 -- name    : GlobalTheory.Ker.ColChange.crea_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:13:28.756623+00:00
 -- url     : https://prove2.me/theorems/d029c1a6-6aec-553d-9dfd-94e01d642fa4

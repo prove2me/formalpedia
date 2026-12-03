@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_65.Thm_Formalism_MainNotions_G_Joints_coarse_units_lemma
 -- name    : Formalism.MainNotions.G.Joints.coarse_units_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:43:33.379458+00:00
 -- url     : https://prove2.me/theorems/896599dc-6767-5cef-b714-83608bae40b8

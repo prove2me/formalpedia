@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1a.Thm_GlobalTheory_T_height_of_zero_dim_variety
 -- name    : GlobalTheory.T.height_of_zero_dim_variety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T11:20:50.404476+00:00
 -- url     : https://prove2.me/theorems/691ae55a-f0e5-5edc-8a78-d34be77af24c

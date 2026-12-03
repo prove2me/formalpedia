@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_87.Thm_Formalism_L2_SG_Pf_GluingBases_lastRescale_of
 -- name    : Formalism.L2.SG.Pf.GluingBases.lastRescale_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T12:50:16.044797+00:00
 -- url     : https://prove2.me/theorems/d087d3b7-8ccc-57c3-a22b-3e689fec64a7

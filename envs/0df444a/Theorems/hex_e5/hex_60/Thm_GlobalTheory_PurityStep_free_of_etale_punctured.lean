@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_60.Thm_GlobalTheory_PurityStep_free_of_etale_punctured
 -- name    : GlobalTheory.PurityStep.free_of_etale_punctured
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:14:27.124346+00:00
 -- url     : https://prove2.me/theorems/e56082eb-e0b9-586c-9a28-010bc38bd20a

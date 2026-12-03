@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_29.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_chartCell_good_3e91037a10cd
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_chartCell_good_3e91037a10cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:49:26.508047+00:00
 -- url     : https://prove2.me/theorems/12293d6e-66f6-5225-832e-01ed1e87b660

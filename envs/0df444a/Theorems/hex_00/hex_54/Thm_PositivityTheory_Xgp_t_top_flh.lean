@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_54.Thm_PositivityTheory_Xgp_t_top_flh
 -- name    : PositivityTheory.Xgp.t_top_flh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:31:45.576273+00:00
 -- url     : https://prove2.me/theorems/0054886e-6413-591f-aaec-11f0bffbb7cd

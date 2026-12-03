@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ff.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_NumericalSegre_of_open_2e8b6e073918
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_NumericalSegre_of_open_2e8b6e073918
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T06:45:58.981714+00:00
 -- url     : https://prove2.me/theorems/dfff23a1-1304-5ab9-9648-08e382a61aa3

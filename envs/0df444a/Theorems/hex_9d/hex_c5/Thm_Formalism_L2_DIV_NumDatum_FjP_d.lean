@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c5.Thm_Formalism_L2_DIV_NumDatum_FjP_d
 -- name    : Formalism.L2.DIV.NumDatum.FjP_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:22.627153+00:00
 -- url     : https://prove2.me/theorems/9dc5f9b7-f1ca-55b5-b9d5-1e2916b8ccb4

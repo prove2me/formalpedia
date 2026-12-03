@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6d.Thm_GlobalTheory_MeanDual_measurePreserving_mul_left
 -- name    : GlobalTheory.MeanDual.measurePreserving_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T14:44:22.992904+00:00
 -- url     : https://prove2.me/theorems/dd6d6a12-22e0-5150-88a8-150793eef434

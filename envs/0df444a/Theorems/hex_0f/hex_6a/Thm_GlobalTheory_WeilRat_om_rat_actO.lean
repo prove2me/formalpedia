@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6a.Thm_GlobalTheory_WeilRat_om_rat_actO
 -- name    : GlobalTheory.WeilRat.om_rat_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:40:54.054986+00:00
 -- url     : https://prove2.me/theorems/0f6aaa67-8325-4d86-be52-3dab3e3b0924

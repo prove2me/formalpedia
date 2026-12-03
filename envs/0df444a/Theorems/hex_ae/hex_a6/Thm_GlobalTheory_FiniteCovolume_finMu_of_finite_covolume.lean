@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a6.Thm_GlobalTheory_FiniteCovolume_finMu_of_finite_covolume
 -- name    : GlobalTheory.FiniteCovolume.finMu_of_finite_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T12:06:45.56626+00:00
 -- url     : https://prove2.me/theorems/aea63673-09aa-48ef-8ec0-45e1487662a5

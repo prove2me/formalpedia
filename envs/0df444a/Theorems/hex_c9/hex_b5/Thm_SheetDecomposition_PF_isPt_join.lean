@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b5.Thm_SheetDecomposition_PF_isPt_join
 -- name    : SheetDecomposition.PF.isPt_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:00:45.341534+00:00
 -- url     : https://prove2.me/theorems/c9b5ebca-c4c8-5317-8640-8676351acf87

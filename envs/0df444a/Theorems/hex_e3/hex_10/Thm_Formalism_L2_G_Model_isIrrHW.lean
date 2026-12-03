@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_10.Thm_Formalism_L2_G_Model_isIrrHW
 -- name    : Formalism.L2.G.Model.isIrrHW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:16:05.413325+00:00
 -- url     : https://prove2.me/theorems/e310ed9c-0429-5b30-9a96-dc2e20614c15

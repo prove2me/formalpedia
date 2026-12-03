@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_3c.Thm_Formalism_FourierDecayAlt_P_isotropic_vectors_linear_indep
 -- name    : Formalism.FourierDecayAlt.P.isotropic_vectors_linear_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T08:22:26.105933+00:00
 -- url     : https://prove2.me/theorems/ca3cef67-b53a-488e-b35d-9d36d83d388a

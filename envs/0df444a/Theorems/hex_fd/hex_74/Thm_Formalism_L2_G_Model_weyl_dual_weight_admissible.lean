@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_74.Thm_Formalism_L2_G_Model_weyl_dual_weight_admissible
 -- name    : Formalism.L2.G.Model.weyl_dual_weight_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:51:26.585082+00:00
 -- url     : https://prove2.me/theorems/fd742ecf-d27b-5aae-81e9-72dad9bd851f

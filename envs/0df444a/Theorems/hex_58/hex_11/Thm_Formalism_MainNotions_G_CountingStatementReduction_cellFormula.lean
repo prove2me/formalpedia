@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_11.Thm_Formalism_MainNotions_G_CountingStatementReduction_cellFormula
 -- name    : Formalism.MainNotions.G.CountingStatementReduction.cellFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T15:31:02.660027+00:00
 -- url     : https://prove2.me/theorems/58110502-7585-596b-9e76-332899159fa4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d9.Thm_Formalism_FourierDecayAlt_P_PBF_ps_mem_at
 -- name    : Formalism.FourierDecayAlt.P.PBF.ps_mem_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:56:31.598065+00:00
 -- url     : https://prove2.me/theorems/37d98aad-e9b4-5901-b3f6-02d84de7db4e

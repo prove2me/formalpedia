@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_63.Thm_GlobalTheory_AbLaw_FromCube_weil
 -- name    : GlobalTheory.AbLaw.FromCube.weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T09:59:31.414774+00:00
 -- url     : https://prove2.me/theorems/f56339e9-58a5-4893-b583-0de3d522b80d

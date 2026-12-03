@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7b.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_an_tail_tail
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.an_tail_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:04:46.86815+00:00
 -- url     : https://prove2.me/theorems/167b36bf-d237-555f-8135-3c4dae41e792

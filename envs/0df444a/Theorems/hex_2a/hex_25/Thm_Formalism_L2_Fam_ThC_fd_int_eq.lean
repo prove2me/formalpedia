@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_25.Thm_Formalism_L2_Fam_ThC_fd_int_eq
 -- name    : Formalism.L2.Fam.ThC.fd_int_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:12:55.160042+00:00
 -- url     : https://prove2.me/theorems/2a250c11-dbd5-57a2-b65d-4bec1207ea4d

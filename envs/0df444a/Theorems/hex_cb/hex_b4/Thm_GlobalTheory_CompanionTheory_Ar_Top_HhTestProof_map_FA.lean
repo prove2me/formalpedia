@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b4.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_map_FA
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.map_FA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:04:49.937493+00:00
 -- url     : https://prove2.me/theorems/cbb41945-d7b0-5776-b77e-df4f6bd4fb1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_48.Thm_Formalism_FourierDecayAlt_P_Dx2_VV_orbJ_rep
 -- name    : Formalism.FourierDecayAlt.P.Dx2.VV.orbJ_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:46:29.588056+00:00
 -- url     : https://prove2.me/theorems/9048b05e-eefe-53f1-b048-99dbc181e6ab

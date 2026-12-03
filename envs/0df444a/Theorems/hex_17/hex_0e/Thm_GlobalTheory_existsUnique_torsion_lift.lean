@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0e.Thm_GlobalTheory_existsUnique_torsion_lift
 -- name    : GlobalTheory.existsUnique_torsion_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T00:02:59.81191+00:00
 -- url     : https://prove2.me/theorems/170e43ff-bd72-4793-85d4-19b6adb75e49

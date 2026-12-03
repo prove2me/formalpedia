@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0e.Thm_Formalism_L2_G_lamHU_princ
 -- name    : Formalism.L2.G.lamHU_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:34:16.933155+00:00
 -- url     : https://prove2.me/theorems/af0eb2b2-4e76-5ec0-8b1d-0568c16cc455

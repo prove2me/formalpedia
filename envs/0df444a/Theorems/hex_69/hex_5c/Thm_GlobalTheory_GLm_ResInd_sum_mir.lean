@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_5c.Thm_GlobalTheory_GLm_ResInd_sum_mir
 -- name    : GlobalTheory.GLm.ResInd.sum_mir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T21:23:57.692671+00:00
 -- url     : https://prove2.me/theorems/695c9841-a0be-5ccd-951f-25fa75c527f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_0d.Thm_GlobalTheory_chi_pushforward_of_isClosedImmersion
 -- name    : GlobalTheory.chi_pushforward_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:31:18.587238+00:00
 -- url     : https://prove2.me/theorems/600d3584-ac18-5fe6-8cc5-e9ac76a0c4a2

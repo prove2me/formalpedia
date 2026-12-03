@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_31.Thm_GlobalTheory_GaussInner_hasDerivAt_pairing
 -- name    : GlobalTheory.GaussInner.hasDerivAt_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T23:42:33.271464+00:00
 -- url     : https://prove2.me/theorems/003118e3-da1b-58c2-8c10-2a761fcc202d

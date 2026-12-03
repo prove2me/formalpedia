@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_77.Thm_GlobalTheory_VacuumScalar_scalar_formula
 -- name    : GlobalTheory.VacuumScalar.scalar_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:17:47.894912+00:00
 -- url     : https://prove2.me/theorems/db77f015-91c7-5f7e-9bb4-18871f389038

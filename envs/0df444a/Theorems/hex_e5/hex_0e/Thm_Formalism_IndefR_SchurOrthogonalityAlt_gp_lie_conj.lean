@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0e.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_lie_conj
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_lie_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:36.24619+00:00
 -- url     : https://prove2.me/theorems/e50e3a10-a0a0-56b7-9c43-64d1a3dc5da3

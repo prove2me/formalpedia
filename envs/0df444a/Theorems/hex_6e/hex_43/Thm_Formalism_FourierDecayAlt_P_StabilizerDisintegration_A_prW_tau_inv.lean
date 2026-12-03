@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_43.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_A_prW_tau_inv
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.A.prW_tau_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:00:23.520568+00:00
 -- url     : https://prove2.me/theorems/6e432893-b779-5091-9a09-01209d2305a0

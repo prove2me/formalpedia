@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_79.Thm_Formalism_FourierDecayAlt_P_exists_auxiliary_xi
 -- name    : Formalism.FourierDecayAlt.P.exists_auxiliary_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T15:27:18.112458+00:00
 -- url     : https://prove2.me/theorems/15795431-1de3-5524-8003-6859b0f366d9

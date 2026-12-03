@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f4.Thm_GlobalTheory_WeightScale_isMonHom_scaleOver
 -- name    : GlobalTheory.WeightScale.isMonHom_scaleOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:21:40.236423+00:00
 -- url     : https://prove2.me/theorems/e0f45d5a-cb39-516a-825e-2373f618b6e2

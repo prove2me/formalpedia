@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_61.Thm_PositivityTheory_Rg_Sw_WR_K_GB_TW_iter
 -- name    : PositivityTheory.Rg.Sw.WR.K.GB.TW.iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T09:02:17.046214+00:00
 -- url     : https://prove2.me/theorems/7861d0de-a635-42e8-8565-517cf6f4d4d0

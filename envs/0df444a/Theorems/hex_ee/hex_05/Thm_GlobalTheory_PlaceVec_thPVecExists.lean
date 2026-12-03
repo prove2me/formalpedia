@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_05.Thm_GlobalTheory_PlaceVec_thPVecExists
 -- name    : GlobalTheory.PlaceVec.thPVecExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T22:19:29.215363+00:00
 -- url     : https://prove2.me/theorems/ee05d841-f727-56b1-ac06-539c5e7af0c1

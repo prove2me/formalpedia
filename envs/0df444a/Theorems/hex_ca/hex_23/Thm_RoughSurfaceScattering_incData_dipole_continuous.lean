@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_23.Thm_RoughSurfaceScattering_incData_dipole_continuous
 -- name    : RoughSurfaceScattering.incData_dipole_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T06:29:29.736151+00:00
 -- url     : https://prove2.me/theorems/ca237430-42c5-52ef-a975-d26abde2b36b

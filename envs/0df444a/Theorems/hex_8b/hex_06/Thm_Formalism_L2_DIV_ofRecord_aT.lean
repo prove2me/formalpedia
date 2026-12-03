@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_06.Thm_Formalism_L2_DIV_ofRecord_aT
 -- name    : Formalism.L2.DIV.ofRecord_aT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:36:25.6053+00:00
 -- url     : https://prove2.me/theorems/8b067ef3-1880-5cc4-b200-8704465f1cd3

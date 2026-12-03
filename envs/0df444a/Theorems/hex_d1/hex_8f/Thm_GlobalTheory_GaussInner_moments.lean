@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8f.Thm_GlobalTheory_GaussInner_moments
 -- name    : GlobalTheory.GaussInner.moments
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T23:42:29.667708+00:00
 -- url     : https://prove2.me/theorems/d18f163c-79a2-5b08-aa24-8555bdc9c1b1

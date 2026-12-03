@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b3.Thm_GlobalTheory_FrameGen_const_matrix
 -- name    : GlobalTheory.FrameGen.const_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T19:49:17.886868+00:00
 -- url     : https://prove2.me/theorems/21b36d5f-e1a5-4015-8935-5914735633f9

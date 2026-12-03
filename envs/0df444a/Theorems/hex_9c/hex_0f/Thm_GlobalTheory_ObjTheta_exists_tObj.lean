@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0f.Thm_GlobalTheory_ObjTheta_exists_tObj
 -- name    : GlobalTheory.ObjTheta.exists_tObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:55:25.00917+00:00
 -- url     : https://prove2.me/theorems/9c0f8e86-6afa-5e0f-8c42-42ea0c180b2d

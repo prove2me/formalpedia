@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_74.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_map_J
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.map_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:04:48.583069+00:00
 -- url     : https://prove2.me/theorems/fd741a05-b689-55e6-af6e-dff51f23a84a

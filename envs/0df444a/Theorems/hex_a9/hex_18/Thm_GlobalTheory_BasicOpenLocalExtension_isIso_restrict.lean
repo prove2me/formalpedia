@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_18.Thm_GlobalTheory_BasicOpenLocalExtension_isIso_restrict
 -- name    : GlobalTheory.BasicOpenLocalExtension.isIso_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:03.657005+00:00
 -- url     : https://prove2.me/theorems/a9181816-1632-5e62-bb41-5f56fc09ec1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d4.Thm_GlobalTheory_ConvFE_conv_famFE
 -- name    : GlobalTheory.ConvFE.conv_famFE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T16:57:24.794656+00:00
 -- url     : https://prove2.me/theorems/39d4bdef-1c7a-4d2e-836f-06973a0b81a6

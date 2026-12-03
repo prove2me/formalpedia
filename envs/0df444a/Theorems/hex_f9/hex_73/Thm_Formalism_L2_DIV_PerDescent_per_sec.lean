@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_73.Thm_Formalism_L2_DIV_PerDescent_per_sec
 -- name    : Formalism.L2.DIV.PerDescent.per_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:32:12.714506+00:00
 -- url     : https://prove2.me/theorems/f973dd78-93fc-567e-8b77-c24c2d3efbad

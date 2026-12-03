@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_39.Thm_P2M_GroundTheory_Heights__Heights_VarMassNearSmall_volume_image_eq_zero_6086d79dcb7d
 -- name    : P2M_GroundTheory_Heights__Heights_VarMassNearSmall_volume_image_eq_zero_6086d79dcb7d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T04:41:54.199741+00:00
 -- url     : https://prove2.me/theorems/8f398b81-8f65-410f-a5ed-f30eef57b5cd

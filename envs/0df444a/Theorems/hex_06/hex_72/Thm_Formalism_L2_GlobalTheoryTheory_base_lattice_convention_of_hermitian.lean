@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_72.Thm_Formalism_L2_GlobalTheoryTheory_base_lattice_convention_of_hermitian
 -- name    : Formalism.L2.GlobalTheoryTheory.base_lattice_convention_of_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:30:25.361536+00:00
 -- url     : https://prove2.me/theorems/06720434-675a-5c9c-8911-799a48ecd897

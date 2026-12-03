@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_17.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjFrameFibrePt_transcendental_frame_6dec4cabb6e1
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ProjFrameFibrePt_transcendental_frame_6dec4cabb6e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T04:23:39.033131+00:00
 -- url     : https://prove2.me/theorems/a8179584-7511-53b6-9fc1-e391eb4f845b

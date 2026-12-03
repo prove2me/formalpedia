@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_39.Thm_GlobalTheory_CompanionTheory_Ar_Num_PlacesFlagM3_flag_m3_padic
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.PlacesFlagM3.flag_m3_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T03:48:26.169318+00:00
 -- url     : https://prove2.me/theorems/c1398ab7-f08b-58e2-8947-12874908689f

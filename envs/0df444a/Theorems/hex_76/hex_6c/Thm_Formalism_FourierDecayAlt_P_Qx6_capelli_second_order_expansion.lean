@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_6c.Thm_Formalism_FourierDecayAlt_P_Qx6_capelli_second_order_expansion
 -- name    : Formalism.FourierDecayAlt.P.Qx6.capelli_second_order_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:57:56.901386+00:00
 -- url     : https://prove2.me/theorems/766c7ce5-b10d-5488-9405-b20421dc1404

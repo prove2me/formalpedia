@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_8b.Thm_GlobalTheory_ThetaDet_cone_subset
 -- name    : GlobalTheory.ThetaDet.cone_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:00:15.694555+00:00
 -- url     : https://prove2.me/theorems/108b6fe2-9744-5a97-a610-7b1770d57c59

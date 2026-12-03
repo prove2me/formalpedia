@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_7a.Thm_P2M_GroundTheory_Heights__Heights_PtsIntegralPoints_homogProof_96456b6f5381
 -- name    : P2M_GroundTheory_Heights__Heights_PtsIntegralPoints_homogProof_96456b6f5381
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:06:02.883866+00:00
 -- url     : https://prove2.me/theorems/e27abed3-3ad4-4e88-9f87-0ba5de8b6f78

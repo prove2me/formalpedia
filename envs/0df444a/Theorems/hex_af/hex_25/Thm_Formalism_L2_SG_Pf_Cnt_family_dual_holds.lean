@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_25.Thm_Formalism_L2_SG_Pf_Cnt_family_dual_holds
 -- name    : Formalism.L2.SG.Pf.Cnt.family_dual_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T13:47:09.737095+00:00
 -- url     : https://prove2.me/theorems/af2540c1-2398-5ffd-9501-08c5005ac22b

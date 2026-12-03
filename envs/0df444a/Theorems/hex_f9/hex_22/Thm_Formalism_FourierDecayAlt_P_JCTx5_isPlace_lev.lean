@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_22.Thm_Formalism_FourierDecayAlt_P_JCTx5_isPlace_lev
 -- name    : Formalism.FourierDecayAlt.P.JCTx5.isPlace_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T06:47:17.834806+00:00
 -- url     : https://prove2.me/theorems/f922ec59-bf4a-402e-b92b-b975d7c296ee

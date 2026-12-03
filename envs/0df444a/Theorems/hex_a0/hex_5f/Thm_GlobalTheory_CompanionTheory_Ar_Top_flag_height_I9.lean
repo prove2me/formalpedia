@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5f.Thm_GlobalTheory_CompanionTheory_Ar_Top_flag_height_I9
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.flag_height_I9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:46:05.806247+00:00
 -- url     : https://prove2.me/theorems/a05fd1ae-3e48-5a4e-a88f-6b6af7239e0a

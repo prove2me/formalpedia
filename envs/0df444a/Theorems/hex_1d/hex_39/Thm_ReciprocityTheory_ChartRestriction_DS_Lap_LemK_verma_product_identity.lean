@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_39.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_verma_product_identity
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.verma_product_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:39:59.056254+00:00
 -- url     : https://prove2.me/theorems/1d39e2fe-bfaf-55df-9b2d-329bf535b97b

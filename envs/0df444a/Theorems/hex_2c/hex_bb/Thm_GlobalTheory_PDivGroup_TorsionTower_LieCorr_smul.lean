@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_bb.Thm_GlobalTheory_PDivGroup_TorsionTower_LieCorr_smul
 -- name    : GlobalTheory.PDivGroup.TorsionTower.LieCorr.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:49.778708+00:00
 -- url     : https://prove2.me/theorems/2cbbcbcb-8eb9-52a1-b48b-81f7d047094e

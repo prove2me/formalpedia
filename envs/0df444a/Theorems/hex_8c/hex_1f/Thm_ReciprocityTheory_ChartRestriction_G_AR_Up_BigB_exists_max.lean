@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1f.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_BigB_exists_max
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.BigB.exists_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T15:12:00.059019+00:00
 -- url     : https://prove2.me/theorems/8c1fb457-1295-45a4-b568-051d9f4648a0

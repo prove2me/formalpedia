@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_58.Thm_Gp91_GlobalTheory_ComplexifiedAction_dsig_smul_left
 -- name    : Gp91.GlobalTheory.ComplexifiedAction.dsig_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T00:06:21.927429+00:00
 -- url     : https://prove2.me/theorems/7f58b067-5417-54ad-b6ae-e554b0f0a9c4

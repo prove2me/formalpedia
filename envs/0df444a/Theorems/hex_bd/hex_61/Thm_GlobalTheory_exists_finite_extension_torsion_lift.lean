@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_61.Thm_GlobalTheory_exists_finite_extension_torsion_lift
 -- name    : GlobalTheory.exists_finite_extension_torsion_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T00:08:42.811088+00:00
 -- url     : https://prove2.me/theorems/bd6197ac-9278-41db-a892-7083dc8380f7

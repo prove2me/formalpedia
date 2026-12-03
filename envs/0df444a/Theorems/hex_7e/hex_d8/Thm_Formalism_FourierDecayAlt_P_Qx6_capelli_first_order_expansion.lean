@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d8.Thm_Formalism_FourierDecayAlt_P_Qx6_capelli_first_order_expansion
 -- name    : Formalism.FourierDecayAlt.P.Qx6.capelli_first_order_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:00:53.769123+00:00
 -- url     : https://prove2.me/theorems/7ed85417-16e4-5490-b41d-04dce0a1becd

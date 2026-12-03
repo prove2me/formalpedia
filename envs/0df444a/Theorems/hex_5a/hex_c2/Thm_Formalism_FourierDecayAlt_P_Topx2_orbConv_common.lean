@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c2.Thm_Formalism_FourierDecayAlt_P_Topx2_orbConv_common
 -- name    : Formalism.FourierDecayAlt.P.Topx2.orbConv_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:11:32.131493+00:00
 -- url     : https://prove2.me/theorems/5ac26da6-1d41-574c-9def-4188f2b48181

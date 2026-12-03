@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d1.Thm_GroundTheory_PAdicHodge_TeichLift_TeichFrob_exists_step
 -- name    : GroundTheory.PAdicHodge.TeichLift.TeichFrob.exists_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:53:05.704426+00:00
 -- url     : https://prove2.me/theorems/a3d1db95-d6b3-53ae-a414-88f6f8675ffa

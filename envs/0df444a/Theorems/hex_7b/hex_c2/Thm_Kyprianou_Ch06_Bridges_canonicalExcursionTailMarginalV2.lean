@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c2.Thm_Kyprianou_Ch06_Bridges_canonicalExcursionTailMarginalV2
 -- name    : Kyprianou.Ch06.Bridges.canonicalExcursionTailMarginalV2
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T02:36:41.262261+00:00
 -- url     : https://prove2.me/theorems/7bc227b4-a35b-5cf8-8f33-fab53ea87497

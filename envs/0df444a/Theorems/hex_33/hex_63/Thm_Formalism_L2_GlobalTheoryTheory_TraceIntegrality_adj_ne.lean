@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_63.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_adj_ne
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.adj_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:36:43.068203+00:00
 -- url     : https://prove2.me/theorems/33635ee6-25d1-5145-8daa-fb70ea95d27a

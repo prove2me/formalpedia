@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_dc.Thm_LateralTheory_E_OverMVPf_fO_fst
 -- name    : LateralTheory.E.OverMVPf.fO_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:32:10.067304+00:00
 -- url     : https://prove2.me/theorems/0edc1f89-fd2f-5e4b-9e12-1fd4031b60d2

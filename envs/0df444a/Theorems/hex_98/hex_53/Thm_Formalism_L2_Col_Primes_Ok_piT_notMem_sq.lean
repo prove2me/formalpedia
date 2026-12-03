@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_53.Thm_Formalism_L2_Col_Primes_Ok_piT_notMem_sq
 -- name    : Formalism.L2.Col.Primes.Ok.piT_notMem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:31:14.790708+00:00
 -- url     : https://prove2.me/theorems/985393cc-1efa-5f87-b62d-ecd3e59d2382

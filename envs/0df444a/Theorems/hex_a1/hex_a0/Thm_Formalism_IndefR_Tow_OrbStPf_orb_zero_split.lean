@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a0.Thm_Formalism_IndefR_Tow_OrbStPf_orb_zero_split
 -- name    : Formalism.IndefR.Tow.OrbStPf.orb_zero_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T17:10:55.555217+00:00
 -- url     : https://prove2.me/theorems/a1a01a9e-f033-5843-9fd8-64564ba041ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_5f.Thm_Formalism_MainNotions_ColumnSystems_Pf_cth_gen
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.cth_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:05:12.039713+00:00
 -- url     : https://prove2.me/theorems/bf5f773a-a541-5367-b6b7-3ece3cab410d

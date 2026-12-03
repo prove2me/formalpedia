@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_44.Thm_GlobalTheory_Frames_NonzeroGenerates_pull_iff_of_mul
 -- name    : GlobalTheory.Frames.NonzeroGenerates.pull_iff_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T10:37:41.694416+00:00
 -- url     : https://prove2.me/theorems/b344f13d-3100-48d9-93e0-ed4c055b4034

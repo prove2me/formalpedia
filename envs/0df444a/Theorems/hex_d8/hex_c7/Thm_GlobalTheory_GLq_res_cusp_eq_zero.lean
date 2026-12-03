@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c7.Thm_GlobalTheory_GLq_res_cusp_eq_zero
 -- name    : GlobalTheory.GLq.res_cusp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T13:47:21.267572+00:00
 -- url     : https://prove2.me/theorems/d8c73429-7f59-4210-9589-8db5efdc91ac

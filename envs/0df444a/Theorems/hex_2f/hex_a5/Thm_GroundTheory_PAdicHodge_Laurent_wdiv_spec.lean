@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a5.Thm_GroundTheory_PAdicHodge_Laurent_wdiv_spec
 -- name    : GroundTheory.PAdicHodge.Laurent.wdiv_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:06.972771+00:00
 -- url     : https://prove2.me/theorems/2fa510a5-3f79-5740-9dc7-522cf67fe848

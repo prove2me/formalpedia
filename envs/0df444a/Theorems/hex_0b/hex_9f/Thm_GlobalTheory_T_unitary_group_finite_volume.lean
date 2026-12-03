@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9f.Thm_GlobalTheory_T_unitary_group_finite_volume
 -- name    : GlobalTheory.T.unitary_group_finite_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:43:40.377317+00:00
 -- url     : https://prove2.me/theorems/0b9f147c-3dca-5a5b-8b2a-28c860a2fad4

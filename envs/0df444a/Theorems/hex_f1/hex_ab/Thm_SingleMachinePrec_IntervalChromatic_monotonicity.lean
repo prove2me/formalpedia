@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ab.Thm_SingleMachinePrec_IntervalChromatic_monotonicity
 -- name    : SingleMachinePrec.IntervalChromatic.monotonicity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T01:27:01.065129+00:00
 -- url     : https://prove2.me/theorems/f1abdd7a-4fc6-4722-acc2-ba44c0275fb6

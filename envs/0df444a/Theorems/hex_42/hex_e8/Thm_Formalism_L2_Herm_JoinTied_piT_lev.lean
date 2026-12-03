@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e8.Thm_Formalism_L2_Herm_JoinTied_piT_lev
 -- name    : Formalism.L2.Herm.JoinTied.piT_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:22:43.137206+00:00
 -- url     : https://prove2.me/theorems/42e8ebb0-fd7c-5133-82d3-dde118442b52

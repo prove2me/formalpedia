@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_01.Thm_P2M_PositivityTheory_RgUd_Form_LeviSmoothness_stab_key__2cef06e30391
 -- name    : P2M_PositivityTheory_RgUd_Form_LeviSmoothness_stab_key__2cef06e30391
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T03:57:02.936388+00:00
 -- url     : https://prove2.me/theorems/0d017deb-dbad-5044-ae42-b08137f6c171

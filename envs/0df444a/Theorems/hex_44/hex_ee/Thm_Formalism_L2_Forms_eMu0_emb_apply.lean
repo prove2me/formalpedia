@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ee.Thm_Formalism_L2_Forms_eMu0_emb_apply
 -- name    : Formalism.L2.Forms.eMu0_emb_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T10:13:40.797676+00:00
 -- url     : https://prove2.me/theorems/44ee6ac2-db91-5290-9b3b-ae522b3a21d2

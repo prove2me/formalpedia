@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_cc.Thm_Formalism_FourierDecayAlt_P_CutMP_coefficient_vector_preserves_form
 -- name    : Formalism.FourierDecayAlt.P.CutMP.coefficient_vector_preserves_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:41:22.614055+00:00
 -- url     : https://prove2.me/theorems/84ccc4b6-964f-55b4-b3e8-743204957727

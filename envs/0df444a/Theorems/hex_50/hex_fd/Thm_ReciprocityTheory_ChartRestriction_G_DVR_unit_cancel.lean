@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_fd.Thm_ReciprocityTheory_ChartRestriction_G_DVR_unit_cancel
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.unit_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:14.003159+00:00
 -- url     : https://prove2.me/theorems/50fd15b3-151e-568e-8542-ce89e40c26bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_59.Thm_GlobalTheory_T_glFreeAlgebraToSpecialLinearEmb_injective_hom
 -- name    : GlobalTheory.T.glFreeAlgebraToSpecialLinearEmb_injective_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T13:07:09.83591+00:00
 -- url     : https://prove2.me/theorems/d3597adc-61b6-4ba7-b686-1de7c41e272f

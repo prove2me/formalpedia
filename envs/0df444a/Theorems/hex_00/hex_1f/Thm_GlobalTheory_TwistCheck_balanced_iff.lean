@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_1f.Thm_GlobalTheory_TwistCheck_balanced_iff
 -- name    : GlobalTheory.TwistCheck.balanced_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T00:01:08.015038+00:00
 -- url     : https://prove2.me/theorems/001f735e-2c8f-4f6d-8f82-66120163c01c

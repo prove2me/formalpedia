@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_91.Thm_Formalism_L2_DIV_ofRecord_logOm
 -- name    : Formalism.L2.DIV.ofRecord_logOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:26.314804+00:00
 -- url     : https://prove2.me/theorems/11918333-74b5-5ad3-ac4c-1fc147b1a828

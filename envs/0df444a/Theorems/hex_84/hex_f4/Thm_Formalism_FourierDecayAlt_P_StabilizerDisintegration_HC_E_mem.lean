@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f4.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_E_mem
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.E_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:11:03.294056+00:00
 -- url     : https://prove2.me/theorems/84f419bd-b832-40a7-bc4b-eb667557ff8e

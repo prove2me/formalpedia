@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for Formalism.IndefR.Fin.LevelGroupLemmas.Lat.gram_mul_gramInv
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-03T08:24:30.085855+00:00
+-- url     : https://prove2.me/submissions/02b52680-913d-4803-a15c-7bd84fc1bc0b
+
+import Definitions.hex_49.hex_83.Def_Formalism_LocalToGlobal_IndefiniteReal_DatumVec
+import Definitions.hex_e5.hex_83.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_PlaceS
+import Definitions.hex_0c.hex_4f.Def_Formalism_LocalToGlobal_IndefiniteReal_SubgroupCharExtensionOneApply
+import Definitions.hex_c4.hex_ae.Def_Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil
+import Definitions.hex_8d.hex_b5.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_InfPartOfSplitIdem
+import Theorems.hex_c8.hex_44.Thm_Formalism_L2_Theta_gram_det_ne
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta MeasureTheory IsDedekindDomain NumberField Matrix
+open Formalism.IndefR.Datum
+open scoped TensorProduct
+set_option synthInstance.maxHeartbeats 160000
+open Formalism Formalism.IndefR Formalism.IndefR.Fin Formalism.IndefR.Fin.LevelGroupLemmas Formalism.IndefR.Fin.LevelGroupLemmas.Lat
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7}
+namespace Formalism.IndefR.Fin.LevelGroupLemmas.Lat
+theorem _root_.solution (V : HSp D) : V.gram.map (incA D) * (V.gram⁻¹).map (incA D) = 1 := by
+  rw [← Matrix.map_mul, Matrix.mul_nonsing_inv _ (isUnit_iff_ne_zero.mpr (gram_det_ne V)), Matrix.map_one _ (map_zero _) (map_one _)]
+end Formalism.IndefR.Fin.LevelGroupLemmas.Lat

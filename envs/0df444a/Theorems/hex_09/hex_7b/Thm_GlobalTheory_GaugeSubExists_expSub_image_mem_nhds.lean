@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_7b.Thm_GlobalTheory_GaugeSubExists_expSub_image_mem_nhds
 -- name    : GlobalTheory.GaugeSubExists.expSub_image_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T01:46:26.780317+00:00
 -- url     : https://prove2.me/theorems/097b9f15-0199-584e-b834-8be8aed28adb

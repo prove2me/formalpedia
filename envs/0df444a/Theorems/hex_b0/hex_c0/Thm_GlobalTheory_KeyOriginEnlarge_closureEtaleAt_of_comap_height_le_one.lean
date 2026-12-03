@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c0.Thm_GlobalTheory_KeyOriginEnlarge_closureEtaleAt_of_comap_height_le_one
 -- name    : GlobalTheory.KeyOriginEnlarge.closureEtaleAt_of_comap_height_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:20:58.933144+00:00
 -- url     : https://prove2.me/theorems/b0c07dc5-f13b-5268-8bdd-f5c9ca79727f

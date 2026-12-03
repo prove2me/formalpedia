@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3f.Thm_Formalism_MainNotions_J_gains_losses_eq_defined
 -- name    : Formalism.MainNotions.J.gains_losses_eq_defined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:09:18.640902+00:00
 -- url     : https://prove2.me/theorems/2c3f9efe-b806-5701-b45d-1cffbdb46dbf

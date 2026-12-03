@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_76.Thm_GlobalTheory_T_nef_polarization
 -- name    : GlobalTheory.T.nef_polarization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T02:42:12.702275+00:00
 -- url     : https://prove2.me/theorems/82764053-be83-55da-9aaa-848eea053dc2

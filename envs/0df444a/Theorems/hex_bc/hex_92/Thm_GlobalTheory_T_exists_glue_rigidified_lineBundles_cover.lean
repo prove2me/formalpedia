@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_92.Thm_GlobalTheory_T_exists_glue_rigidified_lineBundles_cover
 -- name    : GlobalTheory.T.exists_glue_rigidified_lineBundles_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T08:57:21.769581+00:00
 -- url     : https://prove2.me/theorems/bc924f40-e51c-4c6a-9aa6-ce834f541a81

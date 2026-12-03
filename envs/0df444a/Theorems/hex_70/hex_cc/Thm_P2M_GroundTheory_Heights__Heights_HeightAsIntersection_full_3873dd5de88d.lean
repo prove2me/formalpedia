@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cc.Thm_P2M_GroundTheory_Heights__Heights_HeightAsIntersection_full_3873dd5de88d
 -- name    : P2M_GroundTheory_Heights__Heights_HeightAsIntersection_full_3873dd5de88d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T02:24:36.605516+00:00
 -- url     : https://prove2.me/theorems/70ccb3f7-d4ed-4d5e-a704-b30f9b43e48f

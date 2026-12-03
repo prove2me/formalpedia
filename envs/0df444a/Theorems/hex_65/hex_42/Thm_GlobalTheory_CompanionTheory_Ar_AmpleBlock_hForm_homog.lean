@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_42.Thm_GlobalTheory_CompanionTheory_Ar_AmpleBlock_hForm_homog
 -- name    : GlobalTheory.CompanionTheory.Ar.AmpleBlock.hForm_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:15:07.302877+00:00
 -- url     : https://prove2.me/theorems/6542e53f-af1e-5d3d-863c-28c7eb776343

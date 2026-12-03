@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4a.Thm_PositivityTheory_Xgp_fl_arith_arith_of_trdeg
 -- name    : PositivityTheory.Xgp.fl_arith.arith_of_trdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:00:41.619157+00:00
 -- url     : https://prove2.me/theorems/704a65fb-4969-5cf9-b88a-996cc781fd97

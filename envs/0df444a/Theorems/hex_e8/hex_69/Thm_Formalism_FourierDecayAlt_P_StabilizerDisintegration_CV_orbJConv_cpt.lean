@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_69.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_CV_orbJConv_cpt
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.CV.orbJConv_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:59:15.463713+00:00
 -- url     : https://prove2.me/theorems/e8690bef-07bd-5cd9-9418-1211c34262bb

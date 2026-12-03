@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_2b.Thm_Formalism_MainNotions_G_ColumnFamilies_glOperatorsEmbedded_locallyFinite
 -- name    : Formalism.MainNotions.G.ColumnFamilies.glOperatorsEmbedded_locallyFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:35:26.580542+00:00
 -- url     : https://prove2.me/theorems/7a2b5e6d-d5ba-4491-aed5-f1f9d597fd00

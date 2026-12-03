@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_cc.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OF_emb_Tt
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OF.emb_Tt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:53:21.427132+00:00
 -- url     : https://prove2.me/theorems/04cce333-1bb4-565a-94e0-b772a507df3b

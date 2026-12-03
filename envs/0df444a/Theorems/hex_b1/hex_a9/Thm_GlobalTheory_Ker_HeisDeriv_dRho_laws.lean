@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a9.Thm_GlobalTheory_Ker_HeisDeriv_dRho_laws
 -- name    : GlobalTheory.Ker.HeisDeriv.dRho_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T18:43:55.596302+00:00
 -- url     : https://prove2.me/theorems/b1a9ed1d-a6e6-5eb4-9ba5-fe90190cbba1

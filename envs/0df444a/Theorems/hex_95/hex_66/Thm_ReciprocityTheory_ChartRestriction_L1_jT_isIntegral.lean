@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_66.Thm_ReciprocityTheory_ChartRestriction_L1_jT_isIntegral
 -- name    : ReciprocityTheory.ChartRestriction.L1.jT_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-24T11:58:41.639284+00:00
 -- url     : https://prove2.me/theorems/9566f09a-2e09-49f8-a05a-77a349f50810

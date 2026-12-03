@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6c.Thm_GlobalTheory_CompanionTheory_Ar_Ht_RefTower_i5_of_hasRef_of_refLower
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.RefTower.i5_of_hasRef_of_refLower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:19:10.50617+00:00
 -- url     : https://prove2.me/theorems/716c1f30-f939-50e3-9549-e47f351b556a

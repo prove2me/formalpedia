@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a8.Thm_Formalism_L2_DIV_NumDatum_sigW_snd
 -- name    : Formalism.L2.DIV.NumDatum.sigW_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:27.504353+00:00
 -- url     : https://prove2.me/theorems/aea8df11-3eb3-56fe-a627-9e5cf208dde6

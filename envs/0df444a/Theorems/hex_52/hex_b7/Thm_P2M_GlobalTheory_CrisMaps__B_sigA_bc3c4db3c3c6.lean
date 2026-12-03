@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b7.Thm_P2M_GlobalTheory_CrisMaps__B_sigA_bc3c4db3c3c6
 -- name    : P2M_GlobalTheory_CrisMaps__B_sigA_bc3c4db3c3c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:32:01.718337+00:00
 -- url     : https://prove2.me/theorems/52b7c829-f4e5-5061-b25b-80d4d29a9728

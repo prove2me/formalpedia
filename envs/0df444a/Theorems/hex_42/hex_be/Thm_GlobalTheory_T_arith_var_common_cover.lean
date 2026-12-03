@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_be.Thm_GlobalTheory_T_arith_var_common_cover
 -- name    : GlobalTheory.T.arith_var_common_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:03:13.068159+00:00
 -- url     : https://prove2.me/theorems/42be89ac-13dd-53d0-aa5b-85bb9a8eb12a

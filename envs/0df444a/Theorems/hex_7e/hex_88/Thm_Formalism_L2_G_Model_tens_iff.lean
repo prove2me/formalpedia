@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_88.Thm_Formalism_L2_G_Model_tens_iff
 -- name    : Formalism.L2.G.Model.tens_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:46:41.12945+00:00
 -- url     : https://prove2.me/theorems/7e8871cd-a750-54e0-9a9d-49e09802988c

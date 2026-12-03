@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_a6.Thm_GlobalTheory_SW_level_laws
 -- name    : GlobalTheory.SW.level_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:20:22.383254+00:00
 -- url     : https://prove2.me/theorems/f8a6b935-0dc7-5572-a0d3-a3ab7fbbf48d

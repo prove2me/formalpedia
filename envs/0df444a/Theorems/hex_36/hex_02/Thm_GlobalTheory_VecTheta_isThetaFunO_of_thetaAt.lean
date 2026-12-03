@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_02.Thm_GlobalTheory_VecTheta_isThetaFunO_of_thetaAt
 -- name    : GlobalTheory.VecTheta.isThetaFunO_of_thetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:29:49.56234+00:00
 -- url     : https://prove2.me/theorems/3602bede-c8b1-5ae5-b938-275d0e0c6375

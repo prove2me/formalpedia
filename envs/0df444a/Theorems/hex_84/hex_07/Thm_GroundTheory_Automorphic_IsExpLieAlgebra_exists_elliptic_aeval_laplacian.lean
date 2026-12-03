@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_07.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_exists_elliptic_aeval_laplacian
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.exists_elliptic_aeval_laplacian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T09:45:38.818827+00:00
 -- url     : https://prove2.me/theorems/84074b20-6062-4507-be3d-201b0e45df36

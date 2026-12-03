@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1d.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_FB_fib_indep
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.FB.fib_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:25:45.530132+00:00
 -- url     : https://prove2.me/theorems/f21d0ec6-2351-5999-acc7-07fbde6c716d

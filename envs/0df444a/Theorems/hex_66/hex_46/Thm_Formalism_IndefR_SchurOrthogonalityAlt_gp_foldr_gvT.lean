@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_46.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_foldr_gvT
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_foldr_gvT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:47.63472+00:00
 -- url     : https://prove2.me/theorems/6646d33c-72f5-5991-88c5-dbc2360424c6

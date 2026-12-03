@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3b.Thm_GlobalTheory_T_log_period_statement
 -- name    : GlobalTheory.T.log_period_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:31:04.229154+00:00
 -- url     : https://prove2.me/theorems/133be068-dc09-55d4-afa4-7364daa7f6a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_15.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_inf_all
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.StabFin.inf_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:29:48.968432+00:00
 -- url     : https://prove2.me/theorems/8b15f86a-5c9b-5b19-82c9-1f5710535db0

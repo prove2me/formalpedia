@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_96.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_VerticalDivisorsCommute_of_open_8df27489dd71
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_VerticalDivisorsCommute_of_open_8df27489dd71
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T06:46:10.312857+00:00
 -- url     : https://prove2.me/theorems/bf966203-f897-476f-8d28-9e1d9f34ffbe

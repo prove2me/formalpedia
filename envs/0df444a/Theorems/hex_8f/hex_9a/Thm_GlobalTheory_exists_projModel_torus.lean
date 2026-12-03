@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_9a.Thm_GlobalTheory_exists_projModel_torus
 -- name    : GlobalTheory.exists_projModel_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T13:33:45.090625+00:00
 -- url     : https://prove2.me/theorems/8f9a734c-89b1-52c0-a83c-a55ee15a3a6b

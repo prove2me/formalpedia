@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a5.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OD_Xi_eq
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OD.Xi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:37:38.433844+00:00
 -- url     : https://prove2.me/theorems/59a5d62d-c353-5550-b47d-7cca913e6d06

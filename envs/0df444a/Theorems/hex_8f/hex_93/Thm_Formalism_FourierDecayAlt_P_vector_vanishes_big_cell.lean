@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_93.Thm_Formalism_FourierDecayAlt_P_vector_vanishes_big_cell
 -- name    : Formalism.FourierDecayAlt.P.vector_vanishes_big_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T09:43:10.817356+00:00
 -- url     : https://prove2.me/theorems/8f93dad3-73a7-5b62-8743-d7d3aa854092

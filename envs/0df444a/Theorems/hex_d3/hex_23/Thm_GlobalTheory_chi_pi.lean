@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_23.Thm_GlobalTheory_chi_pi
 -- name    : GlobalTheory.chi_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:30:46.687811+00:00
 -- url     : https://prove2.me/theorems/d32398b8-627c-5e4b-9dfc-d05c06c07db0

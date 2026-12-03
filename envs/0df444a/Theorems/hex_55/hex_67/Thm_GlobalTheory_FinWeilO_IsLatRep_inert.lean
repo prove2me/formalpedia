@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_67.Thm_GlobalTheory_FinWeilO_IsLatRep_inert
 -- name    : GlobalTheory.FinWeilO.IsLatRep.inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:48.05486+00:00
 -- url     : https://prove2.me/theorems/55678aed-2feb-5f1a-b1e3-0cd641a99fc0

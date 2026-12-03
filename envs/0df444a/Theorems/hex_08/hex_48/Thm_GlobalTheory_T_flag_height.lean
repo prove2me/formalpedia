@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_48.Thm_GlobalTheory_T_flag_height
 -- name    : GlobalTheory.T.flag_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:44:22.965933+00:00
 -- url     : https://prove2.me/theorems/0848f4c2-9634-5b0f-9121-fa005495abff

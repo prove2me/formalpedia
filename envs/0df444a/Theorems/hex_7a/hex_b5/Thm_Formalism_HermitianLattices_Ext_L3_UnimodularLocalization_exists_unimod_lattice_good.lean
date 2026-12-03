@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b5.Thm_Formalism_HermitianLattices_Ext_L3_UnimodularLocalization_exists_unimod_lattice_good
 -- name    : Formalism.HermitianLattices.Ext.L3.UnimodularLocalization.exists_unimod_lattice_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T05:01:00.834607+00:00
 -- url     : https://prove2.me/theorems/7ab58f62-cb8d-4ef5-906e-3e2798098f26

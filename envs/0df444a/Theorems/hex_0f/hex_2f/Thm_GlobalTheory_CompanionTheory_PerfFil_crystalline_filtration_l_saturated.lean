@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2f.Thm_GlobalTheory_CompanionTheory_PerfFil_crystalline_filtration_l_saturated
 -- name    : GlobalTheory.CompanionTheory.PerfFil.crystalline_filtration_l_saturated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T21:03:52.981252+00:00
 -- url     : https://prove2.me/theorems/0f2ff064-574f-53c4-81e6-3311638a465f

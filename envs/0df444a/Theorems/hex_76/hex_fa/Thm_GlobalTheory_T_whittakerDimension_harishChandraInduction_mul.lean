@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fa.Thm_GlobalTheory_T_whittakerDimension_harishChandraInduction_mul
 -- name    : GlobalTheory.T.whittakerDimension_harishChandraInduction_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T14:29:38.541054+00:00
 -- url     : https://prove2.me/theorems/76fa4938-eaca-5891-b713-8d555857ac97

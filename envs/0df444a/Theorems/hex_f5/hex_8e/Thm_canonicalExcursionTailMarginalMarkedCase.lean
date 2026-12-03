@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8e.Thm_canonicalExcursionTailMarginalMarkedCase
 -- name    : canonicalExcursionTailMarginalMarkedCase
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T13:26:22.497013+00:00
 -- url     : https://prove2.me/theorems/f58e3dcc-817c-5f82-8c8d-e832657763f1

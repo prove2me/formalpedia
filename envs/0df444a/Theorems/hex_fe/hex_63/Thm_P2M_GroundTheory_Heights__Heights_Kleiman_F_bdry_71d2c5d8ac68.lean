@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_63.Thm_P2M_GroundTheory_Heights__Heights_Kleiman_F_bdry_71d2c5d8ac68
 -- name    : P2M_GroundTheory_Heights__Heights_Kleiman_F_bdry_71d2c5d8ac68
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T13:43:34.694739+00:00
 -- url     : https://prove2.me/theorems/fe633e59-a47b-4c53-be3c-e8ac4d87c752

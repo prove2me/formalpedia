@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_70.Thm_GlobalTheory_chi_eq_zero_of_isZero
 -- name    : GlobalTheory.chi_eq_zero_of_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:29:21.797795+00:00
 -- url     : https://prove2.me/theorems/5e7045e1-304e-5af2-a4b6-5f125b74e803

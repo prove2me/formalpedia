@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_92.Thm_GlobalTheory_MemLoc_exists_mu_pow_div
 -- name    : GlobalTheory.MemLoc.exists_mu_pow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:32:02.964483+00:00
 -- url     : https://prove2.me/theorems/8192668b-8988-57d9-8d15-c096b3c8ddcd

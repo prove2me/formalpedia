@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f1.Thm_Formalism_L2_DIV_PerDescent_exists_ext
 -- name    : Formalism.L2.DIV.PerDescent.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:32:05.482236+00:00
 -- url     : https://prove2.me/theorems/6ef1b1ca-874e-5e11-8434-d04921cc96cf

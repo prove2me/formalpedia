@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_63.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_isModelOver_map_004993793bf9
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_isModelOver_map_004993793bf9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T05:04:24.789567+00:00
 -- url     : https://prove2.me/theorems/9663df5b-438a-4cd2-915d-bedde413c018

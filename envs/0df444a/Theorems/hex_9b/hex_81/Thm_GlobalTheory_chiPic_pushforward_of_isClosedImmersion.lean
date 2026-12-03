@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_81.Thm_GlobalTheory_chiPic_pushforward_of_isClosedImmersion
 -- name    : GlobalTheory.chiPic_pushforward_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:34.09515+00:00
 -- url     : https://prove2.me/theorems/9b81ee7e-83f9-5957-834c-bc432ae7c13c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_58.Thm_GlobalTheory_GLm_Recip_mean_res
 -- name    : GlobalTheory.GLm.Recip.mean_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T22:47:56.615236+00:00
 -- url     : https://prove2.me/theorems/c9588f90-bee6-504e-8a45-76c0688bac11

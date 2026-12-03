@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f8.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_one_add_single_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.one_add_single_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:04:47.100027+00:00
 -- url     : https://prove2.me/theorems/44f8f655-154f-58c1-b14a-1149b9ea160e

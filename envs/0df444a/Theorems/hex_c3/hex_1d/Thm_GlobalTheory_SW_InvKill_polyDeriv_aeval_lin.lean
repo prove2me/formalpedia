@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1d.Thm_GlobalTheory_SW_InvKill_polyDeriv_aeval_lin
 -- name    : GlobalTheory.SW.InvKill.polyDeriv_aeval_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:37:16.206088+00:00
 -- url     : https://prove2.me/theorems/c31d5a35-baf7-5e9b-9014-999430f931da

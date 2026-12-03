@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_66.Thm_Formalism_HC_exists_hostAx
 -- name    : Formalism.HC.exists_hostAx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:33:04.888164+00:00
 -- url     : https://prove2.me/theorems/ca66339a-1736-5d9e-903c-a522b071ca57

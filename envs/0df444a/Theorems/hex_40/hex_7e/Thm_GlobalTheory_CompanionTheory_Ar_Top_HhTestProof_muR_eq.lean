@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7e.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_muR_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.muR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T23:04:39.995192+00:00
 -- url     : https://prove2.me/theorems/407eb328-82de-5980-91f6-ac6264e2132a

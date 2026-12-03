@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_41.Thm_P2M_GlobalTheory_MemLoc_ThetaD_isUnit_of_eval__42c560dbd081
 -- name    : P2M_GlobalTheory_MemLoc_ThetaD_isUnit_of_eval__42c560dbd081
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:32:06.298216+00:00
 -- url     : https://prove2.me/theorems/0d410d85-b798-58d5-b9a6-f165f0ebd373

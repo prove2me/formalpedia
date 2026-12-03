@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_03.Thm_Formalism_FourierDecayAlt_P_determinant_hat
 -- name    : Formalism.FourierDecayAlt.P.determinant_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T06:03:17.657442+00:00
 -- url     : https://prove2.me/theorems/5903f8ac-f68d-4d17-975b-c77fdc564515

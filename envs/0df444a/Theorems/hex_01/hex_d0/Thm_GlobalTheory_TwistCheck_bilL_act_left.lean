@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d0.Thm_GlobalTheory_TwistCheck_bilL_act_left
 -- name    : GlobalTheory.TwistCheck.bilL_act_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T00:00:38.046162+00:00
 -- url     : https://prove2.me/theorems/01d03e14-f0d7-4c8e-94ec-ba843f5171fc

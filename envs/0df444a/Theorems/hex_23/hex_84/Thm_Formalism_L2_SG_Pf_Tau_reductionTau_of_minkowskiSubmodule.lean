@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_84.Thm_Formalism_L2_SG_Pf_Tau_reductionTau_of_minkowskiSubmodule
 -- name    : Formalism.L2.SG.Pf.Tau.reductionTau_of_minkowskiSubmodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:44:11.421476+00:00
 -- url     : https://prove2.me/theorems/23840f1a-138c-5910-9df5-f960e3395109

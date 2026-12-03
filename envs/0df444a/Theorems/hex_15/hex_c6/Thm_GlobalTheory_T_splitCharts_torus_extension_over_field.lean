@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c6.Thm_GlobalTheory_T_splitCharts_torus_extension_over_field
 -- name    : GlobalTheory.T.splitCharts_torus_extension_over_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T17:59:55.641721+00:00
 -- url     : https://prove2.me/theorems/15c6c3cc-a4ae-4e06-85c6-a6a445570a6e

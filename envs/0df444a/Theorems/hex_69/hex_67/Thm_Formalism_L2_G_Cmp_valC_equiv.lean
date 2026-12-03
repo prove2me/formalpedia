@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_67.Thm_Formalism_L2_G_Cmp_valC_equiv
 -- name    : Formalism.L2.G.Cmp.valC_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:28:24.351066+00:00
 -- url     : https://prove2.me/theorems/69675b64-610c-5b15-bef3-d5c74f51fa0d

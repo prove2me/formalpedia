@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c6.Thm_Formalism_FourierDecayAlt_P_PBC_sumFormOfLoc
 -- name    : Formalism.FourierDecayAlt.P.PBC.sumFormOfLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T22:17:30.960132+00:00
 -- url     : https://prove2.me/theorems/22c6e1d3-515a-56a4-977b-5add7fbd8592

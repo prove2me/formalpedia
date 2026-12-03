@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d8.Thm_Formalism_L2_Col_quad_emb_all
 -- name    : Formalism.L2.Col.quad_emb_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:00.503569+00:00
 -- url     : https://prove2.me/theorems/a2d8d12f-257b-5d23-a079-52dcf901948a

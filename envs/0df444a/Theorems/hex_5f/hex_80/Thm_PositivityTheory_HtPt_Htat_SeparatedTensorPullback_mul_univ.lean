@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_80.Thm_PositivityTheory_HtPt_Htat_SeparatedTensorPullback_mul_univ
 -- name    : PositivityTheory.HtPt.Htat.SeparatedTensorPullback.mul_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T10:47:37.023516+00:00
 -- url     : https://prove2.me/theorems/5f80f5a2-57fc-5d07-bb78-7bf2de2a9142

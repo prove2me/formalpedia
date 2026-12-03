@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_96.Thm_GlobalTheory_BranchPurity_etale_of_etale_height_one
 -- name    : GlobalTheory.BranchPurity.etale_of_etale_height_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T01:43:16.447682+00:00
 -- url     : https://prove2.me/theorems/05961862-7bd5-5aed-b826-b45a566636d5

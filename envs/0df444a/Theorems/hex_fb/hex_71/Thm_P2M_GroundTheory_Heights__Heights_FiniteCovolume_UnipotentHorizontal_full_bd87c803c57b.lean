@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_71.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_UnipotentHorizontal_full_bd87c803c57b
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_UnipotentHorizontal_full_bd87c803c57b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T17:28:07.91381+00:00
 -- url     : https://prove2.me/theorems/fb71e1c6-f25b-589a-a5fe-88039297827f

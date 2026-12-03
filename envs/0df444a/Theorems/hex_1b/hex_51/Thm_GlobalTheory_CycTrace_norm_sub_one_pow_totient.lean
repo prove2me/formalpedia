@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_51.Thm_GlobalTheory_CycTrace_norm_sub_one_pow_totient
 -- name    : GlobalTheory.CycTrace.norm_sub_one_pow_totient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:32:07.936243+00:00
 -- url     : https://prove2.me/theorems/1b51a425-2202-5fbd-80a7-52f1382d350f

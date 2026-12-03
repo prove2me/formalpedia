@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d3.Thm_GlobalTheory_comodule_dual_invariants_integrals
 -- name    : GlobalTheory.comodule_dual_invariants_integrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T01:44:32.89449+00:00
 -- url     : https://prove2.me/theorems/c0d3f3cb-5ce1-4b04-b205-cdcd57ecbbb6

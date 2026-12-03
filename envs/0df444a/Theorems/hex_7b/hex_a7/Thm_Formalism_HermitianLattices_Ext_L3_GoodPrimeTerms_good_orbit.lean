@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a7.Thm_Formalism_HermitianLattices_Ext_L3_GoodPrimeTerms_good_orbit
 -- name    : Formalism.HermitianLattices.Ext.L3.GoodPrimeTerms.good_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T06:10:31.374884+00:00
 -- url     : https://prove2.me/theorems/7ba72e87-7dc0-56ad-ab83-1652455dc992

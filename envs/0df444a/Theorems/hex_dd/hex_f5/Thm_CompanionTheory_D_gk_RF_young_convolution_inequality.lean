@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f5.Thm_CompanionTheory_D_gk_RF_young_convolution_inequality
 -- name    : CompanionTheory.D.gk.RF.young_convolution_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:15:27.449365+00:00
 -- url     : https://prove2.me/theorems/ddf53b4d-be3b-55a8-96f5-2c89e691fdc7

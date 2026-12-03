@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_20.Thm_GlobalTheory_Mem_Base_fields_embC
 -- name    : GlobalTheory.Mem.Base.fields_embC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:38.008866+00:00
 -- url     : https://prove2.me/theorems/0a20b90d-e0f7-579d-bf5c-4d11a339afdb

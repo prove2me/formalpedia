@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d6.Thm_APSCounting893_Main_Supplement_integral_iff_global_certificate
 -- name    : APSCounting893.Main.Supplement.integral_iff_global_certificate
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T21:11:47.742511+00:00
 -- url     : https://prove2.me/theorems/a6d66cf3-9034-4f27-b4c6-de6cff09a3b4

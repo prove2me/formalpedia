@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_11.Thm_GlobalTheory_T_normalizedValuation_algebraMap_eq
 -- name    : GlobalTheory.T.normalizedValuation_algebraMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T03:37:48.873053+00:00
 -- url     : https://prove2.me/theorems/0c11dc7c-81f4-49c1-9173-524afb50c665

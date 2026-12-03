@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_99.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gcl_isRadDiff
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gcl_isRadDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:41:14.696838+00:00
 -- url     : https://prove2.me/theorems/3a9935d6-b044-5e0d-bd22-3bbe6e768d5b

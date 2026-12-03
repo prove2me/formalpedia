@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_cb.Thm_Formalism_MainNotions_flipOneThree_Pf_pb_smith_lam
 -- name    : Formalism.MainNotions.flipOneThree.Pf.pb_smith_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T21:02:32.993578+00:00
 -- url     : https://prove2.me/theorems/81cb95dc-930c-54c3-8700-62718e1b5239

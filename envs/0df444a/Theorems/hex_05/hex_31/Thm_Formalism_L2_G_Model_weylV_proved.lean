@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_31.Thm_Formalism_L2_G_Model_weylV_proved
 -- name    : Formalism.L2.G.Model.weylV_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:46:52.958055+00:00
 -- url     : https://prove2.me/theorems/0531dd47-c813-5aad-bd25-a5a9041e8b0e

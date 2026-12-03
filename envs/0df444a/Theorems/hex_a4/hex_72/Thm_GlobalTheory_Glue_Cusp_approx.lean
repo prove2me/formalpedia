@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_72.Thm_GlobalTheory_Glue_Cusp_approx
 -- name    : GlobalTheory.Glue.Cusp.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T16:56:20.536619+00:00
 -- url     : https://prove2.me/theorems/a47272ec-9f63-51a1-a7be-d007546c6b18

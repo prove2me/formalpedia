@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_42.Thm_GlobalTheory_HL_CoordInnerSnd_mem_map_sec
 -- name    : GlobalTheory.HL.CoordInnerSnd.mem_map_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-24T13:17:49.636826+00:00
 -- url     : https://prove2.me/theorems/3f4246bf-16fd-4e8a-a04b-d43f6c2873d3

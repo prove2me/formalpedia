@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1a.Thm_GlobalTheory_Mem_Base_wts_isOk
 -- name    : GlobalTheory.Mem.Base.wts_isOk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:31.605035+00:00
 -- url     : https://prove2.me/theorems/c81a2983-d484-5e04-8265-f71ed12c1631

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fa.Thm_GlobalTheory_FinWeilO_isHeis_opF
 -- name    : GlobalTheory.FinWeilO.isHeis_opF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T19:51:20.731554+00:00
 -- url     : https://prove2.me/theorems/b7faa78b-3cf8-5885-9977-26192f151373

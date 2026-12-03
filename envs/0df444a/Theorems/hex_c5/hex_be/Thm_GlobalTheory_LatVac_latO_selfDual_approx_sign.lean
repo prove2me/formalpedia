@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_be.Thm_GlobalTheory_LatVac_latO_selfDual_approx_sign
 -- name    : GlobalTheory.LatVac.latO_selfDual_approx_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:33:54.536363+00:00
 -- url     : https://prove2.me/theorems/c5be53c2-02f1-538c-860d-0f71f1de0f7b

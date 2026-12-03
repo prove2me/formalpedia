@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_4e.Thm_GlobalTheory_finiteCoh_pushforward_iff_of_isClosedImmersion
 -- name    : GlobalTheory.finiteCoh_pushforward_iff_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:36.899307+00:00
 -- url     : https://prove2.me/theorems/a34eab18-d5c5-5560-b1e6-99b1262a0887

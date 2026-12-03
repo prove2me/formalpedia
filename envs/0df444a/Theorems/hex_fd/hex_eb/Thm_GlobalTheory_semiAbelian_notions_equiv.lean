@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_eb.Thm_GlobalTheory_semiAbelian_notions_equiv
 -- name    : GlobalTheory.semiAbelian_notions_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T15:43:26.774588+00:00
 -- url     : https://prove2.me/theorems/fdeb8f44-edde-42c4-a7ed-17eeef2515e9

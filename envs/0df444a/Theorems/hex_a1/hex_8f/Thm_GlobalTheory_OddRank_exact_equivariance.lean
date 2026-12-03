@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8f.Thm_GlobalTheory_OddRank_exact_equivariance
 -- name    : GlobalTheory.OddRank.exact_equivariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T07:56:14.564379+00:00
 -- url     : https://prove2.me/theorems/a18f8c23-6ec4-5cfe-8fe0-23876b0e6f70

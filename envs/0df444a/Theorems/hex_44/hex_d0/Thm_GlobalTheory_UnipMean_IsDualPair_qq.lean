@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d0.Thm_GlobalTheory_UnipMean_IsDualPair_qq
 -- name    : GlobalTheory.UnipMean.IsDualPair.qq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:55:19.094732+00:00
 -- url     : https://prove2.me/theorems/44d0e3f2-50e2-46a4-a598-873e6a826bbc

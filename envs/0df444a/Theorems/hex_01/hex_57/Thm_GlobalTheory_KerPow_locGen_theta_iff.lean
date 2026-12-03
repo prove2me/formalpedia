@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_57.Thm_GlobalTheory_KerPow_locGen_theta_iff
 -- name    : GlobalTheory.KerPow.locGen_theta_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T13:29:12.559044+00:00
 -- url     : https://prove2.me/theorems/01571c53-e587-5b24-8174-47d4ab98bc34

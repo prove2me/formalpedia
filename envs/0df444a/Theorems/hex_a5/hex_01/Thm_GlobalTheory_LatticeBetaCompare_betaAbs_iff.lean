@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_01.Thm_GlobalTheory_LatticeBetaCompare_betaAbs_iff
 -- name    : GlobalTheory.LatticeBetaCompare.betaAbs_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T17:46:17.046626+00:00
 -- url     : https://prove2.me/theorems/a501f96e-9e6d-5424-8460-eafae98e9df6

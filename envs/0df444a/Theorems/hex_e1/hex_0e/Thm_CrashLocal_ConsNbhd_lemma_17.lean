@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0e.Thm_CrashLocal_ConsNbhd_lemma_17
 -- name    : CrashLocal.ConsNbhd.lemma_17
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T20:01:36.270778+00:00
 -- url     : https://prove2.me/theorems/e10ec619-9847-4449-9b19-3a6bf7445c37

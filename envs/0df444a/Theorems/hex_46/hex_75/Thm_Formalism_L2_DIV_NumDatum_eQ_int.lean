@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_75.Thm_Formalism_L2_DIV_NumDatum_eQ_int
 -- name    : Formalism.L2.DIV.NumDatum.eQ_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:22.5063+00:00
 -- url     : https://prove2.me/theorems/46754912-874a-5954-a153-b56a54bdc391

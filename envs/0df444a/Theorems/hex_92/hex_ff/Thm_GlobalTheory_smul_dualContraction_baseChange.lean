@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ff.Thm_GlobalTheory_smul_dualContraction_baseChange
 -- name    : GlobalTheory.smul_dualContraction_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T02:20:59.284054+00:00
 -- url     : https://prove2.me/theorems/92ff1b41-5b3e-4a53-9bae-913bc23e6bd4

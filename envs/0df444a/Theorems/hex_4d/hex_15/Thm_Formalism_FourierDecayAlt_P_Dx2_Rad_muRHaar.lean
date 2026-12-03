@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_15.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_muRHaar
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.muRHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:35:51.804587+00:00
 -- url     : https://prove2.me/theorems/4d15b96c-6643-5e73-9d6c-251dfe4735e4

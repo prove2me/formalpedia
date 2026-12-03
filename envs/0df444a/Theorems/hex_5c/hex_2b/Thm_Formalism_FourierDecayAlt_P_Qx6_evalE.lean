@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2b.Thm_Formalism_FourierDecayAlt_P_Qx6_evalE
 -- name    : Formalism.FourierDecayAlt.P.Qx6.evalE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T15:53:43.636014+00:00
 -- url     : https://prove2.me/theorems/5c2b0c26-97e4-5d95-8b47-3fb7cc4ddc81

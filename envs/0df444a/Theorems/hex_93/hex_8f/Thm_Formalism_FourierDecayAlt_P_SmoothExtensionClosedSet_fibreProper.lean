@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8f.Thm_Formalism_FourierDecayAlt_P_SmoothExtensionClosedSet_fibreProper
 -- name    : Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet.fibreProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:59:59.366267+00:00
 -- url     : https://prove2.me/theorems/938fee04-163d-58f0-9706-5e586faeb512

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_27.Thm_GlobalTheory_DomCongr_bddSec_cusp_congr
 -- name    : GlobalTheory.DomCongr.bddSec_cusp_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:06:39.06333+00:00
 -- url     : https://prove2.me/theorems/b227cc6b-6730-5da0-b341-3cb111b401f7

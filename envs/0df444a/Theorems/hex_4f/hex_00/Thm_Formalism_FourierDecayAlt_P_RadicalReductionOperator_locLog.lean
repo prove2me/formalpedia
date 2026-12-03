@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_00.Thm_Formalism_FourierDecayAlt_P_RadicalReductionOperator_locLog
 -- name    : Formalism.FourierDecayAlt.P.RadicalReductionOperator.locLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:49:00.050414+00:00
 -- url     : https://prove2.me/theorems/4f00cdb2-6cef-5320-b23e-e4ac95e22774

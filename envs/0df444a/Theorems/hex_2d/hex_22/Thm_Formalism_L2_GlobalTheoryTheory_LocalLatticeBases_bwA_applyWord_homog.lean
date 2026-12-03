@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_22.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_bwA_applyWord_homog
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.bwA_applyWord_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:22:27.594067+00:00
 -- url     : https://prove2.me/theorems/2d22f4bd-e4ee-594f-a2f2-d91fbdfdd4d5

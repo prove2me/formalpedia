@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e6.Thm_Formalism_L2_G_Model_sig_tw_inv
 -- name    : Formalism.L2.G.Model.sig_tw_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T18:26:59.094542+00:00
 -- url     : https://prove2.me/theorems/3de6f768-c881-5eda-b350-f5a288cb6d43

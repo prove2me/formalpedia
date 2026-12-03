@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bd.Thm_CompanionTheory_RgExh_Hk_dualfacts_of
 -- name    : CompanionTheory.RgExh.Hk.dualfacts_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:28:23.914488+00:00
 -- url     : https://prove2.me/theorems/b9bde400-27ca-509c-a307-7be7c8da0285

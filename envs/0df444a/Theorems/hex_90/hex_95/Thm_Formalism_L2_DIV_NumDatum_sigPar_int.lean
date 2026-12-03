@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_95.Thm_Formalism_L2_DIV_NumDatum_sigPar_int
 -- name    : Formalism.L2.DIV.NumDatum.sigPar_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:28.473498+00:00
 -- url     : https://prove2.me/theorems/9095c11f-9056-5aed-b97c-87b15a14860b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_34.Thm_Formalism_L2_GlobalTheoryTheory_base_lattice_convention_of_flags
 -- name    : Formalism.L2.GlobalTheoryTheory.base_lattice_convention_of_flags
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:30:22.023153+00:00
 -- url     : https://prove2.me/theorems/44342f1c-c35d-5406-89af-9b183000f63a

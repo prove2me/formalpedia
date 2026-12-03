@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c4.Thm_GlobalTheory_chi_twist_pushforward_of_isClosedImmersion
 -- name    : GlobalTheory.chi_twist_pushforward_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:31:04.595155+00:00
 -- url     : https://prove2.me/theorems/eac4891b-b10d-5183-8ac1-31c4b7d8ff23

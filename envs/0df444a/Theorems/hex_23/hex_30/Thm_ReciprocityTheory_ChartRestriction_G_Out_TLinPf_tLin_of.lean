@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_30.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_tLin_of
 -- name    : ReciprocityTheory.ChartRestriction.G.Out.TLinPf.tLin_of
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-11-24T04:34:30.570388+00:00
 -- url     : https://prove2.me/theorems/23304b67-b044-466d-8430-7c933bf90a01

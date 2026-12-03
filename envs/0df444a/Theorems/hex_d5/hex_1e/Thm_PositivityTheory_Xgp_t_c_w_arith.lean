@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1e.Thm_PositivityTheory_Xgp_t_c_w_arith
 -- name    : PositivityTheory.Xgp.t_c_w_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T23:02:42.399047+00:00
 -- url     : https://prove2.me/theorems/d51ed351-d0fa-5f9a-8edb-e6a05b63fda0

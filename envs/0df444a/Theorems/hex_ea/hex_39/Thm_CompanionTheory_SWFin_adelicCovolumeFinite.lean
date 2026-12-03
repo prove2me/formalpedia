@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_39.Thm_CompanionTheory_SWFin_adelicCovolumeFinite
 -- name    : CompanionTheory.SWFin.adelicCovolumeFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T14:36:48.842781+00:00
 -- url     : https://prove2.me/theorems/ea39badc-5c5c-5980-8dc9-fbd4b0e1491b

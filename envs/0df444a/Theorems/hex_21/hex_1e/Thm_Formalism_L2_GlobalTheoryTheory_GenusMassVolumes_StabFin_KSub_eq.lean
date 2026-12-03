@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1e.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_KSub_eq
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.StabFin.KSub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:17:59.469505+00:00
 -- url     : https://prove2.me/theorems/211ef36d-eb69-5d45-be1c-f295d0a44ef9

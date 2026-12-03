@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_2d.Thm_P2M_ReciprocityTheory_ChartRestriction_G_DVR_isTheta_of_nonzeroOnSpecial__db2bca40e992
 -- name    : P2M_ReciprocityTheory_ChartRestriction_G_DVR_isTheta_of_nonzeroOnSpecial__db2bca40e992
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T02:24:43.667082+00:00
 -- url     : https://prove2.me/theorems/3f2dfad3-31f2-5cb5-a9a5-bf072be3e918

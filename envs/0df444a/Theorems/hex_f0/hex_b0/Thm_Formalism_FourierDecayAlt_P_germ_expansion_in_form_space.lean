@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b0.Thm_Formalism_FourierDecayAlt_P_germ_expansion_in_form_space
 -- name    : Formalism.FourierDecayAlt.P.germ_expansion_in_form_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T11:48:07.486826+00:00
 -- url     : https://prove2.me/theorems/f0b0ca1c-923c-544c-8372-648d047b06c3

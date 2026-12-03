@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a5.Thm_GlobalTheory_CompanionTheory_HeckeBern_stHecke
 -- name    : GlobalTheory.CompanionTheory.HeckeBern.stHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T11:45:38.625495+00:00
 -- url     : https://prove2.me/theorems/09a5cf93-135e-456a-83ec-006c76d727cc

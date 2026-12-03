@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ec.Thm_P2M_GroundTheory_Heights__Heights_FiniteCovolume_ArithmeticCovolumeFinite_of_remaining_52143e8347f3
 -- name    : P2M_GroundTheory_Heights__Heights_FiniteCovolume_ArithmeticCovolumeFinite_of_remaining_52143e8347f3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T14:35:44.058416+00:00
 -- url     : https://prove2.me/theorems/61ec04ec-f7a1-5cc0-856b-75aea910ce5a

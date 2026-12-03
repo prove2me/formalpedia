@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_59.Thm_Formalism_L2_GlobalTheoryTheory_tauLL_of_K
 -- name    : Formalism.L2.GlobalTheoryTheory.tauLL_of_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T12:43:30.600058+00:00
 -- url     : https://prove2.me/theorems/cb596602-27c5-5cd4-8274-96c62b46d6bb

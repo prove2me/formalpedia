@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4a.Thm_GroundTheory_BlockD_FourierDecayAlt_GaugeExists_quantum_determinant_leading_terms
 -- name    : GroundTheory.BlockD.FourierDecayAlt.GaugeExists.quantum_determinant_leading_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T08:02:08.26797+00:00
 -- url     : https://prove2.me/theorems/0d4a2f12-2764-5d10-a8f8-595f3a366beb

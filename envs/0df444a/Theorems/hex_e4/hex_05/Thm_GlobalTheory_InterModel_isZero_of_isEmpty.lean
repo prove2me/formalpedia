@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_05.Thm_GlobalTheory_InterModel_isZero_of_isEmpty
 -- name    : GlobalTheory.InterModel.isZero_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:42.775307+00:00
 -- url     : https://prove2.me/theorems/e4054a74-f127-5ad3-920d-6546f7f53a80

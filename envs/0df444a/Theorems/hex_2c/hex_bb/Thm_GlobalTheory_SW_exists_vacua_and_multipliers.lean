@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_bb.Thm_GlobalTheory_SW_exists_vacua_and_multipliers
 -- name    : GlobalTheory.SW.exists_vacua_and_multipliers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:28:07.454589+00:00
 -- url     : https://prove2.me/theorems/2cbb0bbc-c78c-5a2b-9ccc-0826171e430b

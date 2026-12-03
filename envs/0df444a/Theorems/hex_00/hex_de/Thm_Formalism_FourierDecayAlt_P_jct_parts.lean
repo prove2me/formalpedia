@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_de.Thm_Formalism_FourierDecayAlt_P_jct_parts
 -- name    : Formalism.FourierDecayAlt.P.jct_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T09:07:58.096057+00:00
 -- url     : https://prove2.me/theorems/00de1219-46a7-45cb-9f47-3a5b7e345f08

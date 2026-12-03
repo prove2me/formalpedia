@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b7.Thm_Formalism_L2_Col_quad_emb_star
 -- name    : Formalism.L2.Col.quad_emb_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:35:40.331591+00:00
 -- url     : https://prove2.me/theorems/2cb7e0c5-f7ed-597c-a066-dbbb37e09784

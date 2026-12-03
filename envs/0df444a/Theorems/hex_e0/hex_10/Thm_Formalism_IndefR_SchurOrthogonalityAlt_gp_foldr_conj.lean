@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_10.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_foldr_conj
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_foldr_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:23.212745+00:00
 -- url     : https://prove2.me/theorems/e0101320-8748-585e-adec-aa7457e3df44

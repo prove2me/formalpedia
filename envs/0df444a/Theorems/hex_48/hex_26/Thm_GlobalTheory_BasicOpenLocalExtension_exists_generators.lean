@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_26.Thm_GlobalTheory_BasicOpenLocalExtension_exists_generators
 -- name    : GlobalTheory.BasicOpenLocalExtension.exists_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:05.446038+00:00
 -- url     : https://prove2.me/theorems/48267291-9dc0-50d6-8369-1ce916863061

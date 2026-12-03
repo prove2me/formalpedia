@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c3.Thm_P2M_GlobalTheory_cechHEquivCoh___bc66f8b27b79
 -- name    : P2M_GlobalTheory_cechHEquivCoh___bc66f8b27b79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:32:00.703572+00:00
 -- url     : https://prove2.me/theorems/edc3d76f-2b82-523c-bec7-08f13523f39d

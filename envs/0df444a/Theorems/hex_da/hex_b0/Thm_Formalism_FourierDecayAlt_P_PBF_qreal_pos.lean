@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b0.Thm_Formalism_FourierDecayAlt_P_PBF_qreal_pos
 -- name    : Formalism.FourierDecayAlt.P.PBF.qreal_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:36:35.675536+00:00
 -- url     : https://prove2.me/theorems/dab0d175-ed91-569c-b22d-2201467eda09

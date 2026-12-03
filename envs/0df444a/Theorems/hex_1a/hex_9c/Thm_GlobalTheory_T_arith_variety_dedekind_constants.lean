@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9c.Thm_GlobalTheory_T_arith_variety_dedekind_constants
 -- name    : GlobalTheory.T.arith_variety_dedekind_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T03:48:20.131943+00:00
 -- url     : https://prove2.me/theorems/1a9c8c25-b2a7-55af-a56b-02a7980ba874

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f1.Thm_GlobalTheory_exists_siegPre_of_polAV
 -- name    : GlobalTheory.exists_siegPre_of_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T07:49:08.695569+00:00
 -- url     : https://prove2.me/theorems/dcf15a2a-8b6e-434c-957f-a5812467cd18

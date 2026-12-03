@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_5d.Thm_GlobalTheory_AdelicU_Supp_isSplitIdem_iff_exists
 -- name    : GlobalTheory.AdelicU.Supp.isSplitIdem_iff_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:24:55.625944+00:00
 -- url     : https://prove2.me/theorems/965d4f0a-8f28-59df-b670-42b47f8719df

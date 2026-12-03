@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_56.Thm_Formalism_FourierDecayAlt_P_qx_chainStepBoth
 -- name    : Formalism.FourierDecayAlt.P.qx_chainStepBoth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:41:27.692755+00:00
 -- url     : https://prove2.me/theorems/8956a3a4-f07f-5cc3-b02d-b273887e35d7

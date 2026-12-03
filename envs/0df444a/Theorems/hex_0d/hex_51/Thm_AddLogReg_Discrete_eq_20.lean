@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_51.Thm_AddLogReg_Discrete_eq_20
 -- name    : AddLogReg.Discrete.eq_20
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:02:30.502888+00:00
 -- url     : https://prove2.me/theorems/0d511d47-40f0-46d6-a3b1-a77ff1d6070c

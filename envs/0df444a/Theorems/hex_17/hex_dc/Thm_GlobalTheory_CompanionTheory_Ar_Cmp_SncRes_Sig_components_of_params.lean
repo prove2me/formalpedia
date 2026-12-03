@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_dc.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_SncRes_Sig_components_of_params
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.SncRes.Sig.components_of_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T14:47:53.533343+00:00
 -- url     : https://prove2.me/theorems/17dc09ba-c8d3-4a2e-9672-c1efd9f81ae9

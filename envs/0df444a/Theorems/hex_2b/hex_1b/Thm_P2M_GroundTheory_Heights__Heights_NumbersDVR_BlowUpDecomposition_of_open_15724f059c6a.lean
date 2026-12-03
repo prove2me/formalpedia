@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1b.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpDecomposition_of_open_15724f059c6a
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_BlowUpDecomposition_of_open_15724f059c6a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T06:45:00.448943+00:00
 -- url     : https://prove2.me/theorems/2b1b3623-0045-4c6e-81a2-2d42c57581be

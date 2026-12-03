@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a3.Thm_GroundTheory_Global_addHaar_smul_finiteAdeleRing
 -- name    : GroundTheory.Global.addHaar_smul_finiteAdeleRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T01:13:19.852051+00:00
 -- url     : https://prove2.me/theorems/cea3d23d-f991-4b88-b831-9a90bb34f6e1

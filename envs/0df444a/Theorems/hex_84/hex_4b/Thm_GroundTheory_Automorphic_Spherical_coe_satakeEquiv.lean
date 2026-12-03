@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4b.Thm_GroundTheory_Automorphic_Spherical_coe_satakeEquiv
 -- name    : GroundTheory.Automorphic.Spherical.coe_satakeEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:10.576385+00:00
 -- url     : https://prove2.me/theorems/844b432a-96c9-5e2b-a371-5785872e4854

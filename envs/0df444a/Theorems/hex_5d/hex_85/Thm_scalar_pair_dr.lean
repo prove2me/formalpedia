@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_85.Thm_scalar_pair_dr
 -- name    : scalar_pair_dr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:25:01.212135+00:00
 -- url     : https://prove2.me/theorems/5d85fb4e-6b8e-5af5-9f77-1354e848b154

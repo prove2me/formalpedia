@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_20.Thm_GlobalTheory_finite_cubeComplex_grCube_homology
 -- name    : GlobalTheory.finite_cubeComplex_grCube_homology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T00:27:49.424805+00:00
 -- url     : https://prove2.me/theorems/81207f45-3188-4fc2-9eab-22b1b1dfbc09

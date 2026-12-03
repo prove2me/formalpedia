@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_da.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_MI_lintegral_cpt_muX_indep_of_isOrtho
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.MI.lintegral_cpt_muX_indep_of_isOrtho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:01:06.174083+00:00
 -- url     : https://prove2.me/theorems/eeda3610-3a20-4c1f-a0b4-6a1e5ee74d7f

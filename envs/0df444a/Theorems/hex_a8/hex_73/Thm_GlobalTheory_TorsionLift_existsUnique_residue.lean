@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_73.Thm_GlobalTheory_TorsionLift_existsUnique_residue
 -- name    : GlobalTheory.TorsionLift.existsUnique_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T00:02:47.402638+00:00
 -- url     : https://prove2.me/theorems/a873d103-3492-4b04-aadd-4a178b3b716f

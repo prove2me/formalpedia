@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f9.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_eigenOne_gen
 -- name    : PI.UnitaryGroupMassFormula.BetaLUniq.eigenOne_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T04:19:05.698061+00:00
 -- url     : https://prove2.me/theorems/7bf9081c-7c78-45e8-8096-90206077c79b

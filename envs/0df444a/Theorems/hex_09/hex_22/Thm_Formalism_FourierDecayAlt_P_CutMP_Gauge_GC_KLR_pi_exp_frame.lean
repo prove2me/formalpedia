@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_22.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_KLR_pi_exp_frame
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.KLR.pi_exp_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:40:51.084002+00:00
 -- url     : https://prove2.me/theorems/0922c6dc-8317-5487-ba25-2c8cb059bc7a

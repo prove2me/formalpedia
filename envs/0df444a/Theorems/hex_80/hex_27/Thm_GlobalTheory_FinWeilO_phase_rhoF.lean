@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_27.Thm_GlobalTheory_FinWeilO_phase_rhoF
 -- name    : GlobalTheory.FinWeilO.phase_rhoF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:14.203364+00:00
 -- url     : https://prove2.me/theorems/802737c1-5042-5bf9-87c6-4792ce206671

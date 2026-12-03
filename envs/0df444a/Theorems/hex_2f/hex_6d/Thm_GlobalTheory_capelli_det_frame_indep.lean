@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6d.Thm_GlobalTheory_capelli_det_frame_indep
 -- name    : GlobalTheory.capelli_det_frame_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T14:49:39.43133+00:00
 -- url     : https://prove2.me/theorems/2f6dc286-ce69-5b11-91ef-4121807ea0dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_86.Thm_GlobalTheory_FinWeilO_IsLatRep_real_triv
 -- name    : GlobalTheory.FinWeilO.IsLatRep.real_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:19.929432+00:00
 -- url     : https://prove2.me/theorems/5b86ca4e-7218-58fd-a763-608244d2e953

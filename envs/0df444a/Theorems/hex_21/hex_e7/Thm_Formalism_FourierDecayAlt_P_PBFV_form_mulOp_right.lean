@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e7.Thm_Formalism_FourierDecayAlt_P_PBFV_form_mulOp_right
 -- name    : Formalism.FourierDecayAlt.P.PBFV.form_mulOp_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:11:44.967801+00:00
 -- url     : https://prove2.me/theorems/21e7b19b-dd09-5ce4-a1a8-8fbe4cb6cc2e

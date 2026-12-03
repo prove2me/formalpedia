@@ -1,0 +1,41 @@
+-- Prove2me | solution 2 for Formalism.FourierDecayAlt.P.branching_compact
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-03T07:07:24.327583+00:00
+-- url     : https://prove2.me/submissions/0fdb169f-0a76-43ac-9269-27d418d1aad6
+
+import Definitions.hex_aa.hex_50.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_IrreducibleCapelliModules
+import Definitions.hex_e8.hex_da.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_GroupGeneratedByExp
+import Definitions.hex_db.hex_88.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LieBracketMultiplication
+import Definitions.hex_83.hex_61.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LieListProducts
+import Definitions.hex_6e.hex_5b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianFormRankFour
+import Definitions.hex_b3.hex_92.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ExistsFrameTwo
+import Definitions.hex_33.hex_81.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameCompletion
+import Definitions.hex_ea.hex_c0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameExtension
+import Definitions.hex_ea.hex_69.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ProductIntervalFrames
+import Definitions.hex_4c.hex_9e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RadialDecompositionSpectralOfBranching
+import Definitions.hex_33.hex_3a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DifferentialOperatorBracket
+import Theorems.hex_b0.hex_ef.Thm_Formalism_FourierDecayAlt_P_frame_general_linear
+import Theorems.hex_8f.hex_cd.Thm_Formalism_FourierDecayAlt_P_lie_stabilizer
+import Theorems.hex_4b.hex_ac.Thm_Formalism_FourierDecayAlt_P_qr_frameChange_proof
+import Theorems.hex_7f.hex_2b.Thm_Formalism_FourierDecayAlt_P_branching_algebraic
+import Theorems.hex_f9.hex_21.Thm_Formalism_FourierDecayAlt_P_exists_frame_two
+import Theorems.hex_45.hex_f8.Thm_Formalism_FourierDecayAlt_P_qr_branchingK_of
+import Theorems.hex_99.hex_08.Thm_Formalism_FourierDecayAlt_P_stabilizer_lie_algebra
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.Q
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution : Qr.BranchingK :=
+  qr_branchingK_of branching_algebraic frame_general_linear lie_stabilizer stabilizer_lie_algebra qr_frameChange_proof
+    exists_frame_two
+end Formalism.FourierDecayAlt.P

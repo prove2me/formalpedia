@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1b.Thm_Formalism_L2_SG_Pf_RowForm_ClassFramePositivePartDecomposition_disj
 -- name    : Formalism.L2.SG.Pf.RowForm.ClassFramePositivePartDecomposition.disj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:55:42.335052+00:00
 -- url     : https://prove2.me/theorems/591bb68d-bb75-5307-abb9-341c04e7c9cf

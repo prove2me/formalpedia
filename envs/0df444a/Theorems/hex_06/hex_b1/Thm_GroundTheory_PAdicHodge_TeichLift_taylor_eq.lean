@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b1.Thm_GroundTheory_PAdicHodge_TeichLift_taylor_eq
 -- name    : GroundTheory.PAdicHodge.TeichLift.taylor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:22.366182+00:00
 -- url     : https://prove2.me/theorems/06b10057-2631-51da-84b8-58611295a4ef

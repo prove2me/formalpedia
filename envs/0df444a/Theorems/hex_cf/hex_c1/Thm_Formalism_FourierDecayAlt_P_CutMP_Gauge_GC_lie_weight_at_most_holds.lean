@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c1.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_lie_weight_at_most_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.lie_weight_at_most_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:40:59.936496+00:00
 -- url     : https://prove2.me/theorems/cfc17e5c-1a62-591b-8590-4211ea0b875f

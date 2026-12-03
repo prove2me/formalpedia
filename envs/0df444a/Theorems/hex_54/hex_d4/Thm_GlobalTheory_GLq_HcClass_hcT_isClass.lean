@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d4.Thm_GlobalTheory_GLq_HcClass_hcT_isClass
 -- name    : GlobalTheory.GLq.HcClass.hcT_isClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:31.576458+00:00
 -- url     : https://prove2.me/theorems/54d410d2-42af-5c6b-8090-93d4ab845c19

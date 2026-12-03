@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e2.Thm_RoughSurfaceScattering_tsp_upper_strip_bounded
 -- name    : RoughSurfaceScattering.tsp_upper_strip_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-11-27T15:24:34.993976+00:00
 -- url     : https://prove2.me/theorems/4ce2376a-78e0-40d9-aa65-89bc7aea7b36

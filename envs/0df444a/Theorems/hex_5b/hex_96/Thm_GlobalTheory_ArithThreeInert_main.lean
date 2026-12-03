@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_96.Thm_GlobalTheory_ArithThreeInert_main
 -- name    : GlobalTheory.ArithThreeInert.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:57:51.757312+00:00
 -- url     : https://prove2.me/theorems/5b96cebd-c4ab-57e5-a4d9-f725cdc79c0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_45.Thm_Formalism_MainNotions_S_Pv_AmpDDPf_rStabInv_of_k
 -- name    : Formalism.MainNotions.S.Pv.AmpDDPf.rStabInv_of_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:34:39.827134+00:00
 -- url     : https://prove2.me/theorems/f2450867-205c-5717-b452-74193d645139

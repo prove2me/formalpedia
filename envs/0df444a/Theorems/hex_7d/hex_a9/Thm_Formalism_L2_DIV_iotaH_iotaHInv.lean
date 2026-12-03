@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a9.Thm_Formalism_L2_DIV_iotaH_iotaHInv
 -- name    : Formalism.L2.DIV.iotaH_iotaHInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:22.272651+00:00
 -- url     : https://prove2.me/theorems/7da91e7d-bd05-5ec0-b255-bc203c4d3330

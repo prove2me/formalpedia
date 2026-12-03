@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f0.Thm_Formalism_IndefR_SchurOrthogonalityAlt_gp_dRep_conj
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.gp_dRep_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:51.321526+00:00
 -- url     : https://prove2.me/theorems/48f04147-efde-5ed9-9dab-c4fa4035ec72

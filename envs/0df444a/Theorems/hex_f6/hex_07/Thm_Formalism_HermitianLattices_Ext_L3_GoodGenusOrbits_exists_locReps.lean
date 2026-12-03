@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_07.Thm_Formalism_HermitianLattices_Ext_L3_GoodGenusOrbits_exists_locReps
 -- name    : Formalism.HermitianLattices.Ext.L3.GoodGenusOrbits.exists_locReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T06:34:32.497097+00:00
 -- url     : https://prove2.me/theorems/f6073d2c-623e-416b-8cba-7864470df108

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_aa.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_DiaMul_tied
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.DiaMul_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T10:37:24.274129+00:00
 -- url     : https://prove2.me/theorems/f4aa8212-89ef-4545-907f-5d5091bd55b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_da.Thm_GlobalTheory_T_invariantOperator_value_triangular_change
 -- name    : GlobalTheory.T.invariantOperator_value_triangular_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T20:47:56.696799+00:00
 -- url     : https://prove2.me/theorems/deda703c-ec8f-4d47-8c22-3c3ac03f6ff5

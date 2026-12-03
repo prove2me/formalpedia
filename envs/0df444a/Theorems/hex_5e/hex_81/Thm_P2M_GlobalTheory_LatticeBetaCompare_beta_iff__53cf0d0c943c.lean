@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_81.Thm_P2M_GlobalTheory_LatticeBetaCompare_beta_iff__53cf0d0c943c
 -- name    : P2M_GlobalTheory_LatticeBetaCompare_beta_iff__53cf0d0c943c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T17:29:11.839055+00:00
 -- url     : https://prove2.me/theorems/5e816d9d-27ad-4286-aae0-5d9c837dac06

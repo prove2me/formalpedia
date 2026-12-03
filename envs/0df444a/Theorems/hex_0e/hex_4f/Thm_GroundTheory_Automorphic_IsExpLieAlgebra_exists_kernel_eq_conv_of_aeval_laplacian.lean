@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4f.Thm_GroundTheory_Automorphic_IsExpLieAlgebra_exists_kernel_eq_conv_of_aeval_laplacian
 -- name    : GroundTheory.Automorphic.IsExpLieAlgebra.exists_kernel_eq_conv_of_aeval_laplacian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T01:51:09.713809+00:00
 -- url     : https://prove2.me/theorems/0e4fe497-dbe2-557e-8c55-0baa5d2e8150

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_67.Thm_GlobalTheory_riemann_extension_coordinate_hyperplane
 -- name    : GlobalTheory.riemann_extension_coordinate_hyperplane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-24T23:17:41.063402+00:00
 -- url     : https://prove2.me/theorems/4d6709bb-d75c-4c23-94fe-72a67b42325d

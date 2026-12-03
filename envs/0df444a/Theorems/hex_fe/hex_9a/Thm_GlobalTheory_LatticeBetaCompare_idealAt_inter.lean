@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9a.Thm_GlobalTheory_LatticeBetaCompare_idealAt_inter
 -- name    : GlobalTheory.LatticeBetaCompare.idealAt_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T17:31:24.747254+00:00
 -- url     : https://prove2.me/theorems/fe9afe63-d999-5b81-8e61-519390a5db87

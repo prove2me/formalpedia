@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f5.Thm_Formalism_FourierDecayAlt_P_Dx2_VV_orbJ_pt
 -- name    : Formalism.FourierDecayAlt.P.Dx2.VV.orbJ_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T08:27:20.338741+00:00
 -- url     : https://prove2.me/theorems/a9f5d854-49e4-4179-ab7c-c1b87fcfa458

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5e.Thm_GlobalTheory_PlaceModel_exists_placeModel
 -- name    : GlobalTheory.PlaceModel.exists_placeModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:42:56.634056+00:00
 -- url     : https://prove2.me/theorems/3c5e45bf-7fa0-51d0-acd7-267b1127f2c0

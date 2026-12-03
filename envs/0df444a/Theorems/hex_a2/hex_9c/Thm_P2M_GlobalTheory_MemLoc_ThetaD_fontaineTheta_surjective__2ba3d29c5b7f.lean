@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9c.Thm_P2M_GlobalTheory_MemLoc_ThetaD_fontaineTheta_surjective__2ba3d29c5b7f
 -- name    : P2M_GlobalTheory_MemLoc_ThetaD_fontaineTheta_surjective__2ba3d29c5b7f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:32:06.378875+00:00
 -- url     : https://prove2.me/theorems/a29ccd81-375a-5c30-806b-80a8e1c8bc8f

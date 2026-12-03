@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_3b.Thm_Kyprianou_Ch06_Bridges_regularClockPriorSectionAERepresentableV3
 -- name    : Kyprianou.Ch06.Bridges.regularClockPriorSectionAERepresentableV3
--- status  : Open
+-- status  : Proved
 -- author  : @Jonats Zerep
 -- created : 2026-12-03T02:16:06.308773+00:00
 -- url     : https://prove2.me/theorems/1a3bf346-8057-50d4-82a2-a3dd3432d4cd

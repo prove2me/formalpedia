@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5c.Thm_GlobalTheory_HeisThetaLaws_heis_theta_laws
 -- name    : GlobalTheory.HeisThetaLaws.heis_theta_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-30T15:49:41.862059+00:00
 -- url     : https://prove2.me/theorems/d05ca7fd-eca8-5023-a2d4-770d78a6a9ed

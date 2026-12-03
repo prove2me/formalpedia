@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_42.Thm_Formalism_HermitianLattices_Ext_L3_PinC_exists_aut_map
 -- name    : Formalism.HermitianLattices.Ext.L3.PinC.exists_aut_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:58:24.13447+00:00
 -- url     : https://prove2.me/theorems/3842df8c-633d-4fab-b9ce-e216d404a93b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_38.Thm_GlobalTheory_BasicOpenLocalExtension_exists_glue
 -- name    : GlobalTheory.BasicOpenLocalExtension.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:03.205787+00:00
 -- url     : https://prove2.me/theorems/1d38c1b1-5d89-5ef4-a468-fd83af0fa442

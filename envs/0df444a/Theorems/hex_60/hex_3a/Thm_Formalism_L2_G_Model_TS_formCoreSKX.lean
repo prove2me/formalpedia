@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3a.Thm_Formalism_L2_G_Model_TS_formCoreSKX
 -- name    : Formalism.L2.G.Model.TS.formCoreSKX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:29:51.910099+00:00
 -- url     : https://prove2.me/theorems/603af658-f79a-54b3-8345-ed4205ed004b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e8.Thm_GlobalTheory_TorusLift_main
 -- name    : GlobalTheory.TorusLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T16:06:07.509066+00:00
 -- url     : https://prove2.me/theorems/81e8ee2d-a04a-4fd1-9c55-f2c9a70c851c

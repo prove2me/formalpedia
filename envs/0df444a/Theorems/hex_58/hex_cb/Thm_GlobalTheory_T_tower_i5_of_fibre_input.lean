@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_cb.Thm_GlobalTheory_T_tower_i5_of_fibre_input
 -- name    : GlobalTheory.T.tower_i5_of_fibre_input
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:46:32.787441+00:00
 -- url     : https://prove2.me/theorems/58cb975c-a323-5472-b7a3-b88712a27589

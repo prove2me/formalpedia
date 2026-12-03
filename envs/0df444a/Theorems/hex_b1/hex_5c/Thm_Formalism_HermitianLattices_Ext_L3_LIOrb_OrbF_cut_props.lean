@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_5c.Thm_Formalism_HermitianLattices_Ext_L3_LIOrb_OrbF_cut_props
 -- name    : Formalism.HermitianLattices.Ext.L3.LIOrb.OrbF.cut_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T07:30:54.291172+00:00
 -- url     : https://prove2.me/theorems/b15c383e-5177-5865-acdb-fb8fe3558096

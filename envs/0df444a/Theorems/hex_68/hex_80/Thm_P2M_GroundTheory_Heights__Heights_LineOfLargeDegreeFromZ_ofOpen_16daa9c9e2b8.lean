@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_80.Thm_P2M_GroundTheory_Heights__Heights_LineOfLargeDegreeFromZ_ofOpen_16daa9c9e2b8
 -- name    : P2M_GroundTheory_Heights__Heights_LineOfLargeDegreeFromZ_ofOpen_16daa9c9e2b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T22:59:11.633102+00:00
 -- url     : https://prove2.me/theorems/6880babf-a165-56ee-b1d0-c15fc32b645e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_51.Thm_Formalism_L2_DIV_ofRecord_uW
 -- name    : Formalism.L2.DIV.ofRecord_uW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:25.815066+00:00
 -- url     : https://prove2.me/theorems/e4517c00-3bc6-5b09-a8f0-3ee7aac01494

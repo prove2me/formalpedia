@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1f.Thm_Formalism_FourierDecayAlt_P_Qx6_int_minor
 -- name    : Formalism.FourierDecayAlt.P.Qx6.int_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T05:26:10.012586+00:00
 -- url     : https://prove2.me/theorems/e91f41b1-7efe-5383-b04e-c245192d2187

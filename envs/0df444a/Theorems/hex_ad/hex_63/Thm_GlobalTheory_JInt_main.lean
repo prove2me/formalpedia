@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_63.Thm_GlobalTheory_JInt_main
 -- name    : GlobalTheory.JInt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T20:49:52.948379+00:00
 -- url     : https://prove2.me/theorems/ad63bc31-684d-5996-b9b1-57ca9c4df4b0

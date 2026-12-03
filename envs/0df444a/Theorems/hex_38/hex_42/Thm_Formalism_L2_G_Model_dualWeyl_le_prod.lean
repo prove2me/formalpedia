@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_42.Thm_Formalism_L2_G_Model_dualWeyl_le_prod
 -- name    : Formalism.L2.G.Model.dualWeyl_le_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:29:58.708934+00:00
 -- url     : https://prove2.me/theorems/3842325e-3caf-52ee-9661-a4116230a3d3

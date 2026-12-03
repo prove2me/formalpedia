@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0f.Thm_Formalism_FourierDecayAlt_P_Qx6_capelli_minor_two_removed_eq
 -- name    : Formalism.FourierDecayAlt.P.Qx6.capelli_minor_two_removed_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:38:40.761504+00:00
 -- url     : https://prove2.me/theorems/620f6a0e-99bd-5d75-81d3-af25d36ec775

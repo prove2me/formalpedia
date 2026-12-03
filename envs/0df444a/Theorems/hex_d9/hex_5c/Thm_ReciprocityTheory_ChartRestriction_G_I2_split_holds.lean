@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_5c.Thm_ReciprocityTheory_ChartRestriction_G_I2_split_holds
 -- name    : ReciprocityTheory.ChartRestriction.G.I2.split_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:39:23.329157+00:00
 -- url     : https://prove2.me/theorems/d95c6a0e-cd1f-5f44-b322-6fa90734c618

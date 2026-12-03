@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_33.Thm_GlobalTheory_HCF_exists_siegel_band
 -- name    : GlobalTheory.HCF.exists_siegel_band
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:12:57.031503+00:00
 -- url     : https://prove2.me/theorems/5233aa23-751b-5d70-ad0b-22f910e5e2f5

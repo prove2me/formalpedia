@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a1.Thm_GlobalTheory_T_integralClosureEtaleAt_of_height_le_one_purity
 -- name    : GlobalTheory.T.integralClosureEtaleAt_of_height_le_one_purity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:22:30.388807+00:00
 -- url     : https://prove2.me/theorems/77a1619a-6cce-5dad-a7b2-0b125f77e725

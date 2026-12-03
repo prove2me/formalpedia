@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_85.Thm_Formalism_L2_DIV_sd_span_wordK
 -- name    : Formalism.L2.DIV.sd_span_wordK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:08:41.189136+00:00
 -- url     : https://prove2.me/theorems/c1850a9b-f6c7-530c-8aec-d91e27730186

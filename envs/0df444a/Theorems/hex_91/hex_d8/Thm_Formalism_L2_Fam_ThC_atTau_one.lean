@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d8.Thm_Formalism_L2_Fam_ThC_atTau_one
 -- name    : Formalism.L2.Fam.ThC.atTau_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:13:15.129724+00:00
 -- url     : https://prove2.me/theorems/91d867d2-e2a9-5fed-a518-4dd6531b4e0d

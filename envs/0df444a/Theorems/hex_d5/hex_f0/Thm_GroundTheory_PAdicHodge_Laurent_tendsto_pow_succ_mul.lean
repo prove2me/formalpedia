@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f0.Thm_GroundTheory_PAdicHodge_Laurent_tendsto_pow_succ_mul
 -- name    : GroundTheory.PAdicHodge.Laurent.tendsto_pow_succ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:18.206638+00:00
 -- url     : https://prove2.me/theorems/d5f059ea-529d-5943-af1f-5d9bccb3e424

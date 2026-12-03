@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ed.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SecPointSeparable_of_freeParAlgIndep_bfbb344e8ed1
 -- name    : P2M_GroundTheory_Heights__Heights_Vertical_SecPointSeparable_of_freeParAlgIndep_bfbb344e8ed1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T10:21:21.549799+00:00
 -- url     : https://prove2.me/theorems/93ed3948-523b-416d-9663-ff21f12a5622

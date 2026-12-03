@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b9.Thm_GroundTheory_LocalField_Padic_addCharConductor_stdCharOf
 -- name    : GroundTheory.LocalField.Padic.addCharConductor_stdCharOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T09:35:08.668793+00:00
 -- url     : https://prove2.me/theorems/1ab9066d-868f-504b-8af9-8393bca2a4d5

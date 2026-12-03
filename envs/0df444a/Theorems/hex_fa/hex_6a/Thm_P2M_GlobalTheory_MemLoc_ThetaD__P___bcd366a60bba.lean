@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6a.Thm_P2M_GlobalTheory_MemLoc_ThetaD__P___bcd366a60bba
 -- name    : P2M_GlobalTheory_MemLoc_ThetaD__P___bcd366a60bba
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:32:09.798162+00:00
 -- url     : https://prove2.me/theorems/fa6af18c-341a-5539-94f6-f8c8e4b7454c

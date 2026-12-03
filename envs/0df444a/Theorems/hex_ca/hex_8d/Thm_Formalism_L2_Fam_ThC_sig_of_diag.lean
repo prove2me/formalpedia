@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8d.Thm_Formalism_L2_Fam_ThC_sig_of_diag
 -- name    : Formalism.L2.Fam.ThC.sig_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:13:20.630853+00:00
 -- url     : https://prove2.me/theorems/ca8db7bf-f1f2-5b05-b402-e58dd2721457

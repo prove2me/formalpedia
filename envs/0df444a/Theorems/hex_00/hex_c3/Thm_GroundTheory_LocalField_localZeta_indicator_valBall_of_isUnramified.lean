@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c3.Thm_GroundTheory_LocalField_localZeta_indicator_valBall_of_isUnramified
 -- name    : GroundTheory.LocalField.localZeta_indicator_valBall_of_isUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:17:51.852078+00:00
 -- url     : https://prove2.me/theorems/00c3bbab-3bd2-4503-9e58-63e553f27b47

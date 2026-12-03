@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_99.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_AdditivityInDivisor_full_da7eb584492b
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_AdditivityInDivisor_full_da7eb584492b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:38:53.932673+00:00
 -- url     : https://prove2.me/theorems/f5996c6a-7559-5373-8336-391b29cd419a

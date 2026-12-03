@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_59.Thm_Formalism_L2_DIV_bc_transLat
 -- name    : Formalism.L2.DIV.bc_transLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:28:42.831166+00:00
 -- url     : https://prove2.me/theorems/5959cdfa-9420-57a4-8544-97e7696b9b35

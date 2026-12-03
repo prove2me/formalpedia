@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_db.Thm_canonicalExcursionTailMarginalRegularCase
 -- name    : canonicalExcursionTailMarginalRegularCase
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T13:26:21.943478+00:00
 -- url     : https://prove2.me/theorems/9cdbf706-ccf0-5674-87a0-2e414bc53327

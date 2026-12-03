@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ee.Thm_GlobalTheory_ObjTheta_exists_weilIs_root
 -- name    : GlobalTheory.ObjTheta.exists_weilIs_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T10:49:49.883227+00:00
 -- url     : https://prove2.me/theorems/3cee8547-50a5-43f5-b03c-42734024c783

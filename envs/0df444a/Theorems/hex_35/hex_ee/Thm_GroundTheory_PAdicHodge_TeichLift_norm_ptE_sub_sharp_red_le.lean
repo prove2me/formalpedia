@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ee.Thm_GroundTheory_PAdicHodge_TeichLift_norm_ptE_sub_sharp_red_le
 -- name    : GroundTheory.PAdicHodge.TeichLift.norm_ptE_sub_sharp_red_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:15.704018+00:00
 -- url     : https://prove2.me/theorems/35eea63d-7262-52dd-acee-86956576a5cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_86.Thm_Formalism_L2_Fam_ThC_intC_eq
 -- name    : Formalism.L2.Fam.ThC.intC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T15:56:34.458265+00:00
 -- url     : https://prove2.me/theorems/c7869201-2106-4441-b8e7-eeb018e1ace1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4a.Thm_GlobalTheory_FinTranslate_dRho_heisO
 -- name    : GlobalTheory.FinTranslate.dRho_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:00:44.428833+00:00
 -- url     : https://prove2.me/theorems/b94ae0a8-07b8-411a-93cf-68ef0b526eaf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f5.Thm_UnitOfRootLog_Bridge_CrisLoc_unit_of_root_aB
 -- name    : UnitOfRootLog.Bridge.CrisLoc.unit_of_root_aB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:22:25.331155+00:00
 -- url     : https://prove2.me/theorems/2af58991-f5c6-5c37-b474-43088f98d71f

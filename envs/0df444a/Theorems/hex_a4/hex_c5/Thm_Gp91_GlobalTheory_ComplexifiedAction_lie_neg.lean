@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c5.Thm_Gp91_GlobalTheory_ComplexifiedAction_lie_neg
 -- name    : Gp91.GlobalTheory.ComplexifiedAction.lie_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T00:06:19.703331+00:00
 -- url     : https://prove2.me/theorems/a4c5b711-39f3-5288-a427-8c308211b61f

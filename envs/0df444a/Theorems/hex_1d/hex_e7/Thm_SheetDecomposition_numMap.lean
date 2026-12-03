@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e7.Thm_SheetDecomposition_numMap
 -- name    : SheetDecomposition.numMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T23:45:51.817174+00:00
 -- url     : https://prove2.me/theorems/1de7e979-1b2c-5ff9-9cd8-a94170d48391

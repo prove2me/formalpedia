@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4f.Thm_GlobalTheory_InertSign_vacuum_inert
 -- name    : GlobalTheory.InertSign.vacuum_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T16:09:59.161546+00:00
 -- url     : https://prove2.me/theorems/9d4fe584-3fdc-532d-8d27-0a608d634f59

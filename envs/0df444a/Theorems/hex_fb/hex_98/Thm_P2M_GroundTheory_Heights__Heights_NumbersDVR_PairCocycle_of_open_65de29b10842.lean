@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_98.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairCocycle_of_open_65de29b10842
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairCocycle_of_open_65de29b10842
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:20:38.710163+00:00
 -- url     : https://prove2.me/theorems/fb980ca0-a8e4-531e-8f6e-c3a0e46a3480

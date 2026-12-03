@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d1.Thm_Formalism_BasicNotions_D7_lenLoc_atT
 -- name    : Formalism.BasicNotions.D7.lenLoc_atT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T11:30:39.282134+00:00
 -- url     : https://prove2.me/theorems/72d15ee2-7746-533b-b188-e20219be8970

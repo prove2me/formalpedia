@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d7.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_IL_iso_core
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.IL.iso_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T18:21:44.946162+00:00
 -- url     : https://prove2.me/theorems/1ad783dc-a2ad-5798-a3fe-581d9b3d0ea8

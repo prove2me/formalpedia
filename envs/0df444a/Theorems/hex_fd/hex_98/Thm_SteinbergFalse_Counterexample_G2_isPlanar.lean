@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_98.Thm_SteinbergFalse_Counterexample_G2_isPlanar
 -- name    : SteinbergFalse.Counterexample.G2_isPlanar
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T21:11:49.842108+00:00
 -- url     : https://prove2.me/theorems/fd984e47-6fec-4990-9d6b-773730d70490

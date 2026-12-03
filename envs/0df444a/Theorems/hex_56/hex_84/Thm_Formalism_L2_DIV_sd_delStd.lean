@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_84.Thm_Formalism_L2_DIV_sd_delStd
 -- name    : Formalism.L2.DIV.sd_delStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:00:08.988818+00:00
 -- url     : https://prove2.me/theorems/56845a04-4dc7-5024-9334-42b3d322e8b7

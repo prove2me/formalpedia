@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_32.Thm_Formalism_FourierDecayAlt_P5_Kfp_diagonal_transfer_action
 -- name    : Formalism.FourierDecayAlt.P5.Kfp.diagonal_transfer_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T05:27:46.953272+00:00
 -- url     : https://prove2.me/theorems/3e32d9eb-2909-40d7-92a4-0b430eb8f76e

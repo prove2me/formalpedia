@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f7.Thm_CatalanHashing_Dynamic_lemma_4_2
 -- name    : CatalanHashing.Dynamic.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:06:11.298201+00:00
 -- url     : https://prove2.me/theorems/14f77927-51e5-4e53-b07b-e6805b78ed71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d7.Thm_GlobalTheory_ThetaEquiv_exists_isVal
 -- name    : GlobalTheory.ThetaEquiv.exists_isVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T03:00:23.28975+00:00
 -- url     : https://prove2.me/theorems/18d7a90d-2d81-519d-b7cb-3ceacbfb0860

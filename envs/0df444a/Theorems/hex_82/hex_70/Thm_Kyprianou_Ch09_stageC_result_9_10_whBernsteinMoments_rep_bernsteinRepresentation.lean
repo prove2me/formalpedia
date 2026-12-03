@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_70.Thm_Kyprianou_Ch09_stageC_result_9_10_whBernsteinMoments_rep_bernsteinRepresentation
 -- name    : Kyprianou.Ch09.stageC_result_9_10_whBernsteinMoments_rep_bernsteinRepresentation
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-12-03T02:09:57.929919+00:00
 -- url     : https://prove2.me/theorems/8270b5d9-c787-53b7-a518-fd074caf3030

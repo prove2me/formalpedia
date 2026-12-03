@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ab.Thm_Formalism_L2_G_Pend_latAt_isLattice
 -- name    : Formalism.L2.G.Pend.latAt_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:17:42.825151+00:00
 -- url     : https://prove2.me/theorems/69abb5b1-930a-5014-8b95-fb3bdf7d524b

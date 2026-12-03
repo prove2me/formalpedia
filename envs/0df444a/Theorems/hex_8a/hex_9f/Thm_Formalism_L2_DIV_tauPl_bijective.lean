@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_9f.Thm_Formalism_L2_DIV_tauPl_bijective
 -- name    : Formalism.L2.DIV.tauPl_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:38.580076+00:00
 -- url     : https://prove2.me/theorems/8a9f1b0b-6a62-506b-8546-3e04b3053138

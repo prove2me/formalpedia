@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ec.Thm_GlobalTheory_HodgeCoh_HypF_mk_eq_zero
 -- name    : GlobalTheory.HodgeCoh.HypF.mk_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:31:16.433484+00:00
 -- url     : https://prove2.me/theorems/12ec1bc9-27e4-5f42-a3bb-45791e494ff5

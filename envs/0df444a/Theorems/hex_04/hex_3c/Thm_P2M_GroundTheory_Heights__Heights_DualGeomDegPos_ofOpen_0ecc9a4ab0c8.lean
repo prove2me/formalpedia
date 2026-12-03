@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3c.Thm_P2M_GroundTheory_Heights__Heights_DualGeomDegPos_ofOpen_0ecc9a4ab0c8
 -- name    : P2M_GroundTheory_Heights__Heights_DualGeomDegPos_ofOpen_0ecc9a4ab0c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T22:59:23.631173+00:00
 -- url     : https://prove2.me/theorems/043c3f78-371a-54a2-90a4-a69db0eb845d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_88.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_wPhi_diff
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.wPhi_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T03:57:48.731143+00:00
 -- url     : https://prove2.me/theorems/ad88c20d-d0e5-5eca-ad99-e233bd899b17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ae.Thm_CoverDenseAlt_heightRecR_full
 -- name    : CoverDenseAlt.heightRecR_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T00:58:02.534578+00:00
 -- url     : https://prove2.me/theorems/46aeb8b3-1b5f-50de-9b07-a16d44d1ea0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d5.Thm_GlobalTheory_SplitIndex_not_dvd_relIndex
 -- name    : GlobalTheory.SplitIndex.not_dvd_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T02:08:04.291013+00:00
 -- url     : https://prove2.me/theorems/17d52f00-6b2d-51ec-ba0d-bc827f00467a

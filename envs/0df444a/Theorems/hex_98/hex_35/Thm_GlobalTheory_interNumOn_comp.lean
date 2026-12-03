@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_35.Thm_GlobalTheory_interNumOn_comp
 -- name    : GlobalTheory.interNumOn_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:30:57.718303+00:00
 -- url     : https://prove2.me/theorems/9835286a-9550-5204-95d3-7b7de6e53475

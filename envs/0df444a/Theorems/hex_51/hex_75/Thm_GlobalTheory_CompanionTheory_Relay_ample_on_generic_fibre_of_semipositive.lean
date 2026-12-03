@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_75.Thm_GlobalTheory_CompanionTheory_Relay_ample_on_generic_fibre_of_semipositive
 -- name    : GlobalTheory.CompanionTheory.Relay.ample_on_generic_fibre_of_semipositive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T02:40:30.962826+00:00
 -- url     : https://prove2.me/theorems/5175fc45-8193-50d8-9643-f70f79ec4e3e

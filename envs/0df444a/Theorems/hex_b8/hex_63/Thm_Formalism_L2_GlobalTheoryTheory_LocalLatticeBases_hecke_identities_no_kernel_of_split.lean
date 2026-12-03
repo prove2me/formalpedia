@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_63.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_hecke_identities_no_kernel_of_split
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.hecke_identities_no_kernel_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:35:40.318072+00:00
 -- url     : https://prove2.me/theorems/b8632721-1ada-51c6-9778-6543c5814392

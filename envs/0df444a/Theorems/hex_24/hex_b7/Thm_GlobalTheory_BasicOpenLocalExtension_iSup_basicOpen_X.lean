@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b7.Thm_GlobalTheory_BasicOpenLocalExtension_iSup_basicOpen_X
 -- name    : GlobalTheory.BasicOpenLocalExtension.iSup_basicOpen_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:04.930138+00:00
 -- url     : https://prove2.me/theorems/24b73007-d04c-57c2-8fe1-4c4bd8c66368

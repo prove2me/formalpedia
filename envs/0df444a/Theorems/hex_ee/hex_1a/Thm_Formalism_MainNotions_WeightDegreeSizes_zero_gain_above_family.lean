@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1a.Thm_Formalism_MainNotions_WeightDegreeSizes_zero_gain_above_family
 -- name    : Formalism.MainNotions.WeightDegreeSizes.zero_gain_above_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:01:52.197355+00:00
 -- url     : https://prove2.me/theorems/ee1a786d-f200-5dbb-8ed9-a42397ee0a00

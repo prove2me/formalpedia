@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_55.Thm_P2M_GlobalTheory_MemLoc_ThetaD_isUnit_eval__4a816d5b3062
 -- name    : P2M_GlobalTheory_MemLoc_ThetaD_isUnit_eval__4a816d5b3062
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T06:32:05.122381+00:00
 -- url     : https://prove2.me/theorems/c855ab11-dd0e-57e2-a4ff-35e212ea27fa

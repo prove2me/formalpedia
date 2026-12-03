@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fd.Thm_GlobalTheory_interNum_twist_cons
 -- name    : GlobalTheory.interNum_twist_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:37.42092+00:00
 -- url     : https://prove2.me/theorems/0afd1d10-24b6-502c-b50f-fc9f7c62b19e

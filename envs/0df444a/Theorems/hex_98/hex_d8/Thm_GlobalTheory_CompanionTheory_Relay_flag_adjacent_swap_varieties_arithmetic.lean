@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d8.Thm_GlobalTheory_CompanionTheory_Relay_flag_adjacent_swap_varieties_arithmetic
 -- name    : GlobalTheory.CompanionTheory.Relay.flag_adjacent_swap_varieties_arithmetic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:03:43.996624+00:00
 -- url     : https://prove2.me/theorems/98d80081-eaba-535d-a916-e4598ef36a24

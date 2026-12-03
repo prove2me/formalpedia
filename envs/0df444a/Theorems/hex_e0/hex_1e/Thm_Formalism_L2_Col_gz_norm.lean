@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1e.Thm_Formalism_L2_Col_gz_norm
 -- name    : Formalism.L2.Col.gz_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:35:38.457228+00:00
 -- url     : https://prove2.me/theorems/e01eb862-9ace-5906-b03b-15ccd2fee60c

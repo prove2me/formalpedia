@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c6.Thm_Formalism_L2_Col_principal_le_adelic_unitary
 -- name    : Formalism.L2.Col.principal_le_adelic_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:19.830087+00:00
 -- url     : https://prove2.me/theorems/a5c6e97c-4448-56b4-bc38-84e8ee3a3ba3

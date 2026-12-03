@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a8.Thm_Formalism_FourierDecayAlt_P_derivative_bound_in_banach_space
 -- name    : Formalism.FourierDecayAlt.P.derivative_bound_in_banach_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-24T18:46:33.764069+00:00
 -- url     : https://prove2.me/theorems/8ba88a28-6f56-4edf-963f-4fbfb9def72a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_34.Thm_GlobalTheory_TorusModel_main
 -- name    : GlobalTheory.TorusModel.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:27:25.410874+00:00
 -- url     : https://prove2.me/theorems/8e348776-88bd-5b5a-b3fa-26c1fe179faa

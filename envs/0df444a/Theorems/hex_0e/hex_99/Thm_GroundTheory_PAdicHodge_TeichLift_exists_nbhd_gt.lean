@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_99.Thm_GroundTheory_PAdicHodge_TeichLift_exists_nbhd_gt
 -- name    : GroundTheory.PAdicHodge.TeichLift.exists_nbhd_gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:20.197068+00:00
 -- url     : https://prove2.me/theorems/0e9965dc-dc8d-5856-943d-a97fcb0fa992

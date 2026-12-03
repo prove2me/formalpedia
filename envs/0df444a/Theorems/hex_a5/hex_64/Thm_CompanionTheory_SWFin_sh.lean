@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_64.Thm_CompanionTheory_SWFin_sh
 -- name    : CompanionTheory.SWFin.sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T14:36:51.736987+00:00
 -- url     : https://prove2.me/theorems/a564e41b-4b86-5ee1-8456-eeeea8455eab

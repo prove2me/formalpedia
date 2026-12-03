@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_58.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_full_f332b6da53ed
 -- name    : P2M_GroundTheory_Heights__Heights_Vertical_SpecChart_full_f332b6da53ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T12:40:23.576486+00:00
 -- url     : https://prove2.me/theorems/c158f3e6-8e85-52bb-99e4-bd4e1b2ec3bc

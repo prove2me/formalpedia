@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c5.Thm_Formalism_L2_DIV_bc_descent_transLat
 -- name    : Formalism.L2.DIV.bc_descent_transLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T19:05:41.165716+00:00
 -- url     : https://prove2.me/theorems/2cc5e7f3-d34f-5be4-94ca-78b2d29e4b7a

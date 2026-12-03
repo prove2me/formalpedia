@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d1.Thm_GlobalTheory_FinWeilO_gamF_rhoF
 -- name    : GlobalTheory.FinWeilO.gamF_rhoF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:36:14.45808+00:00
 -- url     : https://prove2.me/theorems/c5d1880f-d6ee-515d-9db5-5868b4205269

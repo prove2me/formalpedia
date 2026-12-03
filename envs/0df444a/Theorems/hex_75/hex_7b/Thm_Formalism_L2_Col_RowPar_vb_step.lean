@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7b.Thm_Formalism_L2_Col_RowPar_vb_step
 -- name    : Formalism.L2.Col.RowPar.vb_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:31:01.707545+00:00
 -- url     : https://prove2.me/theorems/757ba89d-c47a-598e-aff9-edaf8208ce3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_29.Thm_GlobalTheory_CompanionTheory_CTFin_QdetCoeff_qdetPoly_coeff_top
 -- name    : GlobalTheory.CompanionTheory.CTFin.QdetCoeff.qdetPoly_coeff_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:15:17.168946+00:00
 -- url     : https://prove2.me/theorems/3e29555e-2d71-5a9b-b056-82d010bf6536

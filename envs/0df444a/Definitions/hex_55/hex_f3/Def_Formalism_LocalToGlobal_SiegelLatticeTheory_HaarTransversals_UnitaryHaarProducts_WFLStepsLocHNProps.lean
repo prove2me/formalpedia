@@ -1,0 +1,34 @@
+-- Prove2me | Definitions.hex_55.hex_f3.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_WFLStepsLocHNProps
+-- name    : Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_WFLStepsLocHNProps
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-03T08:00:48.887152+00:00
+-- url     : https://prove2.me/theorems/55f3e53a-0876-5114-9d9b-273821bcb02e
+-- title:
+--   WFLSteps Loc HNProps
+-- statement:
+--   Definitions and structural lemmas for WFLSteps Loc HNProps, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/SiegelLatticeTheory/HaarTransversals/UnitaryHaarProducts/WFLStepsLocHNProps.lean
+
+import Definitions.hex_42.hex_24.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_BesselLevi
+import Definitions.hex_72.hex_61.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_SCompact
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix Formalism.L2.SG.HidaSetting Formalism.MainNotions.S
+namespace Formalism.L2.SG.Pf.WFL.HNL
+variable {n r : ℕ} {ε : Fin n → Bool} {e : Fin r → Fin n → ℂ} {z : Fin n → ℂ}
+end Formalism.L2.SG.Pf.WFL.HNL
+namespace Formalism.L2.SG.Pf.WFL
+open Formalism.L2.SG.Pf.WFL.HNL
+variable {k r : ℕ}
+end Formalism.L2.SG.Pf.WFL
+
+

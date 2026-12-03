@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2c.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_ME_muSS_eq
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.ME.muSS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T20:05:59.494212+00:00
 -- url     : https://prove2.me/theorems/3b2c474e-7028-5817-88e9-15c51d48f8a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_78.Thm_GlobalTheory_interNum_comp_perm
 -- name    : GlobalTheory.interNum_comp_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:31:27.277191+00:00
 -- url     : https://prove2.me/theorems/f77844ca-bba7-55bf-b7f9-77c234b335b8

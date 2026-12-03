@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8a.Thm_Formalism_L2_SG_Pf_Tau_t0
 -- name    : Formalism.L2.SG.Pf.Tau.t0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T16:24:44.108201+00:00
 -- url     : https://prove2.me/theorems/4f8ad495-3c9f-4edd-8712-c6dc5eb82075

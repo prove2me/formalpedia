@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_42.Thm_GlobalTheory_SupNonzero_prod_eq
 -- name    : GlobalTheory.SupNonzero.prod_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T18:24:26.774398+00:00
 -- url     : https://prove2.me/theorems/57424157-849b-5fbd-819b-28c4c62a0a2a

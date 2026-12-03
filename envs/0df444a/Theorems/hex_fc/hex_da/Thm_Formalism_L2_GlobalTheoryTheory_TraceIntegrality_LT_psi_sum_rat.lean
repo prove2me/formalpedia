@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_da.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_LT_psi_sum_rat
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.LT.psi_sum_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:58:01.971753+00:00
 -- url     : https://prove2.me/theorems/fcdaa1cf-5ec4-4ff2-a5a5-faa8b839094e

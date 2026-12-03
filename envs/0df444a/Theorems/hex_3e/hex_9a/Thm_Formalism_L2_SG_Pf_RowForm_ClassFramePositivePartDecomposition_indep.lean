@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_9a.Thm_Formalism_L2_SG_Pf_RowForm_ClassFramePositivePartDecomposition_indep
 -- name    : Formalism.L2.SG.Pf.RowForm.ClassFramePositivePartDecomposition.indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T11:55:42.212937+00:00
 -- url     : https://prove2.me/theorems/3e9a196b-16a8-50b2-9513-278ccf5899e6

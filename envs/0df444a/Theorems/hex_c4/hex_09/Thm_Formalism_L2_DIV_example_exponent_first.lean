@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_09.Thm_Formalism_L2_DIV_example_exponent_first
 -- name    : Formalism.L2.DIV.example_exponent_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:36:38.598047+00:00
 -- url     : https://prove2.me/theorems/c4093730-2d71-5490-a06d-96da882aaff1

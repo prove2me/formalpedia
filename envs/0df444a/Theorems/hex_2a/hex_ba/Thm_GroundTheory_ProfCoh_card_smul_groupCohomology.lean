@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ba.Thm_GroundTheory_ProfCoh_card_smul_groupCohomology
 -- name    : GroundTheory.ProfCoh.card_smul_groupCohomology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:34:07.915243+00:00
 -- url     : https://prove2.me/theorems/2aba79a3-6a12-5d6a-a482-b1d44d53a970

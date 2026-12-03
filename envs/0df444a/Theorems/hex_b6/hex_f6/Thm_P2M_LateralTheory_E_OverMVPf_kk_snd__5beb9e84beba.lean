@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f6.Thm_P2M_LateralTheory_E_OverMVPf_kk_snd__5beb9e84beba
 -- name    : P2M_LateralTheory_E_OverMVPf_kk_snd__5beb9e84beba
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T06:32:09.371584+00:00
 -- url     : https://prove2.me/theorems/b6f6111c-eb7c-5930-8b58-08f0c05164cb

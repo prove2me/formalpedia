@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_0e.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OF_mp_Tx
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OF.mp_Tx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:50:17.684446+00:00
 -- url     : https://prove2.me/theorems/910e59d2-8f72-56e6-be5b-3a1f9f02f670

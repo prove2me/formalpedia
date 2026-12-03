@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_70.Thm_Formalism_L2_DIV_NumDatum_aMinus_ge_one
 -- name    : Formalism.L2.DIV.NumDatum.aMinus_ge_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:39.245968+00:00
 -- url     : https://prove2.me/theorems/60704842-0750-52ee-bafe-3690d0a695b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_94.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_twMinor_fst
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.twMinor_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T03:57:48.337919+00:00
 -- url     : https://prove2.me/theorems/6e94d073-a817-53a4-bb53-513f22442693

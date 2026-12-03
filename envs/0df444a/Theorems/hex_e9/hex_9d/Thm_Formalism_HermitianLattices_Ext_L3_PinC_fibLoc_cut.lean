@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9d.Thm_Formalism_HermitianLattices_Ext_L3_PinC_fibLoc_cut
 -- name    : Formalism.HermitianLattices.Ext.L3.PinC.fibLoc_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:07:16.00927+00:00
 -- url     : https://prove2.me/theorems/e99de80a-8ea9-5440-8c2a-f870283e78d7

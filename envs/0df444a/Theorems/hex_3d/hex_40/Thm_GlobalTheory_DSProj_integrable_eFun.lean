@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_40.Thm_GlobalTheory_DSProj_integrable_eFun
 -- name    : GlobalTheory.DSProj.integrable_eFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T22:43:07.515877+00:00
 -- url     : https://prove2.me/theorems/3d409db7-a7fe-5692-9f74-69a219801880

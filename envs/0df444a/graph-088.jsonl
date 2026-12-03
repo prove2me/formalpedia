@@ -93672,18 +93672,18 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.eabB_zero", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_IntegrableComplexContinuousBoundedSupport", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.eabB_zero", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_ImageLeClosGen", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.Lap.QuotA.eabB_zero", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_LaplaceOperators_LaplaceEstimates_SmoothMatrixMaps_IntOfBound", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_OrthogonalComplementCharacterisation", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_IndefiniteWeightData", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ScaledMatrixMemRationalLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_SubgroupCharExtensionOneApply", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_HeckeTupleStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_MemLatOIffExistsActO", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_ScalarOnPartsFull", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ThetaAtEqSumHeisOfFourierSum", "via": ["statement"]}
-{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_OrthogonalComplementCharacterisation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_IndefiniteWeightData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ScaledMatrixMemRationalLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_SubgroupCharExtensionOneApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_HeckeTupleStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsSelfDualCLatFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_MemLatOIffExistsActO", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_ScalarOnPartsFull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ThetaAtEqSumHeisOfFourierSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlaceDatum.exists_isThetaAt", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["solution", "statement"]}
 {"parent": "NRR.FiniteIncidenceCycle.orbitQuotient_coefficient", "child": "NRR_PrimePolyhedron_FoxNeuwirth_OrbitIncidenceQuotient", "via": ["solution", "statement"]}
 {"parent": "NRR.FiniteIncidenceCycle.orbitQuotient_coefficient", "child": "NRR_PrimePolyhedron_FoxNeuwirth_FiniteAffineZeroCount", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BoundaryProdCreationLeviChains", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_BoundaryCreationAnticommutator", "via": ["statement"]}

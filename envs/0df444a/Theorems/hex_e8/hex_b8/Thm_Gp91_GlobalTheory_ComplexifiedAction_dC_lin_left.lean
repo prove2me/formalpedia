@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b8.Thm_Gp91_GlobalTheory_ComplexifiedAction_dC_lin_left
 -- name    : Gp91.GlobalTheory.ComplexifiedAction.dC_lin_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T00:06:21.468053+00:00
 -- url     : https://prove2.me/theorems/e8b87da0-1fcc-56d7-926b-cf83d0443090

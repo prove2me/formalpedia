@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_50.Thm_P2M_GroundTheory_Heights__Heights_RootLogNormBound_full_927c53a0d8f1
 -- name    : P2M_GroundTheory_Heights__Heights_RootLogNormBound_full_927c53a0d8f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:22:11.209022+00:00
 -- url     : https://prove2.me/theorems/cf50031b-6425-5a66-9e9a-fa51b89c9d1f

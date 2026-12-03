@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c6.Thm_GlobalTheory_Ker_HatLat_isCompact_hatG
 -- name    : GlobalTheory.Ker.HatLat.isCompact_hatG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:15:59.511571+00:00
 -- url     : https://prove2.me/theorems/8cc6d1c1-87aa-55ce-b246-9268c1e1c7b6

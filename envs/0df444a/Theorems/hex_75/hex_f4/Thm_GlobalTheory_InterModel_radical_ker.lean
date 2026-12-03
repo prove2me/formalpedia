@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f4.Thm_GlobalTheory_InterModel_radical_ker
 -- name    : GlobalTheory.InterModel.radical_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:44.004026+00:00
 -- url     : https://prove2.me/theorems/75f486d9-03a9-5823-b86a-b0bfecf74de5

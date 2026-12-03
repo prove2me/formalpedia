@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_98.Thm_GlobalTheory_AlgFormsFin_exists_cover
 -- name    : GlobalTheory.AlgFormsFin.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-27T13:57:42.601883+00:00
 -- url     : https://prove2.me/theorems/fd9808ed-16a4-434f-a71a-05edfc76c1e5

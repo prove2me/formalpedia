@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b2.Thm_GlobalTheory_CompanionTheory_Ar_PB_PFl_Imm_pPhi_diff
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.PFl.Imm.pPhi_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:03:50.305179+00:00
 -- url     : https://prove2.me/theorems/9eb2bfa8-2356-5a15-a349-a11d041c7cd6

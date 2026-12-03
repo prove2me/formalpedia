@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0e.Thm_AddLogReg_Discrete_eq_17_18
 -- name    : AddLogReg.Discrete.eq_17_18
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:02:26.573332+00:00
 -- url     : https://prove2.me/theorems/880e436c-d46e-4675-a564-2d9417f21fb3

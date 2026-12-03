@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c2.Thm_ReciprocityTheory_ChartRestriction_G_FD_unitaryUnipotentMove
 -- name    : ReciprocityTheory.ChartRestriction.G.FD.unitaryUnipotentMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T11:00:58.423919+00:00
 -- url     : https://prove2.me/theorems/9fc21ae2-b610-5a61-898a-cf38dbcd787c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a6.Thm_GlobalTheory_GLq_HcClass_dg_inv
 -- name    : GlobalTheory.GLq.HcClass.dg_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:28.321153+00:00
 -- url     : https://prove2.me/theorems/3ba6e717-290f-5cb9-897a-d3fcd1013f50

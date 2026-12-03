@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_72.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_LT_one_le_norm
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.LT.one_le_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:29:26.324757+00:00
 -- url     : https://prove2.me/theorems/4c72a360-837a-5ea0-8073-3042ab6279da

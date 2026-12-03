@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7c.Thm_Formalism_FourierDecayAlt_P_Qx6_stp_chainStep
 -- name    : Formalism.FourierDecayAlt.P.Qx6.stp_chainStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:11:30.303141+00:00
 -- url     : https://prove2.me/theorems/057ccdc5-7019-549a-93f3-213442649e89

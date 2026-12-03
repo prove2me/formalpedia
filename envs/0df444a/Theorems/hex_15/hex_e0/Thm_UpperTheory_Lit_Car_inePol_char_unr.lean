@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e0.Thm_UpperTheory_Lit_Car_inePol_char_unr
 -- name    : UpperTheory.Lit.Car.inePol_char_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T03:53:42.434283+00:00
 -- url     : https://prove2.me/theorems/15e02ffc-c621-4e14-879c-8b988bcc7625

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_75.Thm_Formalism_FourierDecayAlt_P5_HerA_cl_ofWord
 -- name    : Formalism.FourierDecayAlt.P5.HerA.cl_ofWord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:07:18.67204+00:00
 -- url     : https://prove2.me/theorems/537531cd-cb99-54a0-b188-1f0a25cd1f77

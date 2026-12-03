@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b7.Thm_GlobalTheory_GLm_HcAssoc_indicatorIdempotent_eq_add_sum
 -- name    : GlobalTheory.GLm.HcAssoc.indicatorIdempotent_eq_add_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T21:39:02.72156+00:00
 -- url     : https://prove2.me/theorems/5fb7bfe6-3914-4da2-b490-f934cabe3dc8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_76.Thm_PI_UnitaryGroupMassFormula_UJClassMass_tensLocX_of
 -- name    : PI.UnitaryGroupMassFormula.UJClassMass.tensLocX_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T06:20:22.000875+00:00
 -- url     : https://prove2.me/theorems/2076799d-4941-5925-8521-671e7091e7f0

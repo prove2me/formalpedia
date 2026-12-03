@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_62.Thm_GlobalTheory_CompanionTheory_Ar_Ht_RefTower_transfer
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.RefTower.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:19:10.55054+00:00
 -- url     : https://prove2.me/theorems/35629b41-ee78-5887-a799-3c3da6ce5284

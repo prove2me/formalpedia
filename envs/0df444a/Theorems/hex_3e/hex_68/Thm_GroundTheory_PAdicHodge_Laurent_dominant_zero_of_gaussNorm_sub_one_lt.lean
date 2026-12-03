@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_68.Thm_GroundTheory_PAdicHodge_Laurent_dominant_zero_of_gaussNorm_sub_one_lt
 -- name    : GroundTheory.PAdicHodge.Laurent.dominant_zero_of_gaussNorm_sub_one_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:07.076158+00:00
 -- url     : https://prove2.me/theorems/3e6820f0-dd8b-56b5-8802-a6913a9a9ed1

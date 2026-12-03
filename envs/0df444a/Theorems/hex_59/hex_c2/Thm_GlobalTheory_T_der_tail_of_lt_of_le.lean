@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c2.Thm_GlobalTheory_T_der_tail_of_lt_of_le
 -- name    : GlobalTheory.T.der_tail_of_lt_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T02:21:23.933255+00:00
 -- url     : https://prove2.me/theorems/59c254c4-9e40-527b-b4df-3352e1308e33

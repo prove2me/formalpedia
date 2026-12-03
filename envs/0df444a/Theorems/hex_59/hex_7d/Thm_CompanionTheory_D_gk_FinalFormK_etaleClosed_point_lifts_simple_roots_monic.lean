@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7d.Thm_CompanionTheory_D_gk_FinalFormK_etaleClosed_point_lifts_simple_roots_monic
 -- name    : CompanionTheory.D.gk.FinalFormK.etaleClosed_point_lifts_simple_roots_monic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:13:42.588248+00:00
 -- url     : https://prove2.me/theorems/597daf42-0cd5-568d-84ba-97d94035dc16

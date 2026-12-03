@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_23.Thm_Formalism_FourierDecayAlt_P5_Kfp_qdet_symm
 -- name    : Formalism.FourierDecayAlt.P5.Kfp.qdet_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T11:40:53.901901+00:00
 -- url     : https://prove2.me/theorems/bc23ae54-9d6d-5d57-8154-44aac0ad3508

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_87.Thm_GlobalTheory_CompanionTheory_Ar_ModelFib_model_fibPF
 -- name    : GlobalTheory.CompanionTheory.Ar.ModelFib.model_fibPF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T01:31:36.174551+00:00
 -- url     : https://prove2.me/theorems/2687a503-c54f-5c2a-8542-baac4cfa8969

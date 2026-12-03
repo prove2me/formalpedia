@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0d.Thm_GlobalTheory_MeanDual_measurePreserving_invT
 -- name    : GlobalTheory.MeanDual.measurePreserving_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T14:43:17.891494+00:00
 -- url     : https://prove2.me/theorems/a90d9891-c4b5-5389-a7ea-3a4f6b22fcd4

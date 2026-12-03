@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4f.Thm_GlobalTheory_FlagAction_convIdempotent_act
 -- name    : GlobalTheory.FlagAction.convIdempotent_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T19:16:43.249305+00:00
 -- url     : https://prove2.me/theorems/b84f305f-c04f-5495-a5fc-96c316c32e83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ba.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_BuildK_assemble
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.BuildK.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:03:08.534182+00:00
 -- url     : https://prove2.me/theorems/f6ba967d-4f9d-55b6-853f-fb7e31058b11

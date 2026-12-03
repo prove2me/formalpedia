@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_67.Thm_GlobalTheory_HodgeCoh_HypF_pull_id
 -- name    : GlobalTheory.HodgeCoh.HypF.pull_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:17.714144+00:00
 -- url     : https://prove2.me/theorems/50679f9f-89d2-5b10-a10a-16c2039d310e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_0a.Thm_GroundTheory_Automorphic_ContragredientTranspose_distribution_transpose_invariant
 -- name    : GroundTheory.Automorphic.ContragredientTranspose.distribution_transpose_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T03:47:03.548855+00:00
 -- url     : https://prove2.me/theorems/950a4ce1-4077-58d4-8e61-c02cabcfeb37

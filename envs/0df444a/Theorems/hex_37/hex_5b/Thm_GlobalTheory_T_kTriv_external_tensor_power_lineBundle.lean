@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5b.Thm_GlobalTheory_T_kTriv_external_tensor_power_lineBundle
 -- name    : GlobalTheory.T.kTriv_external_tensor_power_lineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T07:58:08.046079+00:00
 -- url     : https://prove2.me/theorems/375b60a9-e8de-4168-8f8c-9ed0821371c3

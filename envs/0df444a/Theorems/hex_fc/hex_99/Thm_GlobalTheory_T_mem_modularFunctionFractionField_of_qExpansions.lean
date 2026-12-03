@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_99.Thm_GlobalTheory_T_mem_modularFunctionFractionField_of_qExpansions
 -- name    : GlobalTheory.T.mem_modularFunctionFractionField_of_qExpansions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T01:43:53.393637+00:00
 -- url     : https://prove2.me/theorems/fc9963ff-7049-439a-810b-47c4fb97e751

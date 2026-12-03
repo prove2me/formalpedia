@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f5.Thm_Formalism_L2_G_Pend_repOf_lat
 -- name    : Formalism.L2.G.Pend.repOf_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:33:54.73474+00:00
 -- url     : https://prove2.me/theorems/dff5856b-6c37-4e6f-bec6-c25e6bfd0c2d

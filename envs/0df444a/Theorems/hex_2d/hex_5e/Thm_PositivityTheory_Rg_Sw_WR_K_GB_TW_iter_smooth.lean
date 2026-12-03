@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_5e.Thm_PositivityTheory_Rg_Sw_WR_K_GB_TW_iter_smooth
 -- name    : PositivityTheory.Rg.Sw.WR.K.GB.TW.iter_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T09:18:57.336349+00:00
 -- url     : https://prove2.me/theorems/2d5ee551-e451-592d-9452-ea85c04054fa

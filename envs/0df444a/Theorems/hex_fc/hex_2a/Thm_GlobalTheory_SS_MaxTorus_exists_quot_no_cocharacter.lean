@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2a.Thm_GlobalTheory_SS_MaxTorus_exists_quot_no_cocharacter
 -- name    : GlobalTheory.SS.MaxTorus.exists_quot_no_cocharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T08:45:03.540804+00:00
 -- url     : https://prove2.me/theorems/fc2a36be-84d0-4614-870c-a0ea6cba548f

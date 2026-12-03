@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_16.Thm_GlobalTheory_GLm_ResInd_card_inR_succ
 -- name    : GlobalTheory.GLm.ResInd.card_inR_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T21:13:30.922022+00:00
 -- url     : https://prove2.me/theorems/3d160511-090e-5784-891a-272a468d78f1

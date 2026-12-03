@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d7.Thm_Formalism_HermitianLattices_Ext_L3_MassProductFormula_sum_regroup
 -- name    : Formalism.HermitianLattices.Ext.L3.MassProductFormula.sum_regroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T07:17:47.078999+00:00
 -- url     : https://prove2.me/theorems/83d705d7-9a05-566f-91d7-486ddfd1b33f

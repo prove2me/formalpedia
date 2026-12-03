@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_01.Thm_P2M_CoverDenseAlt_Rename__ptsIntegral_map_b0b604a893c4
 -- name    : P2M_CoverDenseAlt_Rename__ptsIntegral_map_b0b604a893c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T13:39:56.047046+00:00
 -- url     : https://prove2.me/theorems/b6011988-93d6-5370-901b-a23fa426efaf

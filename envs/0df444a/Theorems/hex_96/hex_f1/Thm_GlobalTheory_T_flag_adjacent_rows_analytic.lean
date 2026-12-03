@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f1.Thm_GlobalTheory_T_flag_adjacent_rows_analytic
 -- name    : GlobalTheory.T.flag_adjacent_rows_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:20:09.586986+00:00
 -- url     : https://prove2.me/theorems/96f1206e-a319-5736-8883-8e60f7450b1e

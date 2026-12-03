@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_63.Thm_GlobalTheory_Ker_ColChange_crea_sum
 -- name    : GlobalTheory.Ker.ColChange.crea_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:13:06.747176+00:00
 -- url     : https://prove2.me/theorems/09639518-7143-53ca-9562-2a81c1918180

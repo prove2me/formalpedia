@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e3.Thm_GlobalTheory_Mem_Base_mem_wts_tops
 -- name    : GlobalTheory.Mem.Base.mem_wts_tops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:39.118445+00:00
 -- url     : https://prove2.me/theorems/27e394b2-19fc-5804-94db-59309971515d

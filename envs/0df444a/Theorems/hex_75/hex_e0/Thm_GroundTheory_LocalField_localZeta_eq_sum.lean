@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e0.Thm_GroundTheory_LocalField_localZeta_eq_sum
 -- name    : GroundTheory.LocalField.localZeta_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:06:45.383706+00:00
 -- url     : https://prove2.me/theorems/75e0e05f-64fe-57a7-ab3a-08cb2cacb223

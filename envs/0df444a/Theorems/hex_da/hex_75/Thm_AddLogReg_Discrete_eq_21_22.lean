@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_75.Thm_AddLogReg_Discrete_eq_21_22
 -- name    : AddLogReg.Discrete.eq_21_22
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:03:03.688901+00:00
 -- url     : https://prove2.me/theorems/da75421e-5339-4fde-848c-79d2e9500d18

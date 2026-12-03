@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_6d.Thm_P2M_GroundTheory_Heights__Heights_DualTopBound_ofOpen_9cd83f9a676b
 -- name    : P2M_GroundTheory_Heights__Heights_DualTopBound_ofOpen_9cd83f9a676b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T22:59:11.500321+00:00
 -- url     : https://prove2.me/theorems/5b6dbfc3-1fa6-5c6d-8fbe-f2e545661434

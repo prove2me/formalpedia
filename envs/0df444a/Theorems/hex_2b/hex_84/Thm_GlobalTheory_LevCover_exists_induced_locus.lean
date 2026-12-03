@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_84.Thm_GlobalTheory_LevCover_exists_induced_locus
 -- name    : GlobalTheory.LevCover.exists_induced_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T15:26:52.831308+00:00
 -- url     : https://prove2.me/theorems/2b847fea-eff1-57b1-a43c-6716f4d41344

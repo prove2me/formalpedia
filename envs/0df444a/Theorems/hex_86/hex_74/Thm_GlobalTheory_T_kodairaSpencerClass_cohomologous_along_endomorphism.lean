@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_74.Thm_GlobalTheory_T_kodairaSpencerClass_cohomologous_along_endomorphism
 -- name    : GlobalTheory.T.kodairaSpencerClass_cohomologous_along_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T16:19:04.097807+00:00
 -- url     : https://prove2.me/theorems/8674a1fa-41b4-4455-844d-74252a0af01c

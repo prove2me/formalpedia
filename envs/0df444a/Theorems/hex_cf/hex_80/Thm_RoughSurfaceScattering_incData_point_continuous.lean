@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_80.Thm_RoughSurfaceScattering_incData_point_continuous
 -- name    : RoughSurfaceScattering.incData_point_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T06:29:30.419783+00:00
 -- url     : https://prove2.me/theorems/cf8047c6-b196-578b-ae1e-7328e90f57d5

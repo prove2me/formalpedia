@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d7.Thm_GlobalTheory_T_flag_cover_arithmetic_fourth
 -- name    : GlobalTheory.T.flag_cover_arithmetic_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T23:01:49.52315+00:00
 -- url     : https://prove2.me/theorems/72d7a8ea-392f-5ace-bbc9-040cf5215e84

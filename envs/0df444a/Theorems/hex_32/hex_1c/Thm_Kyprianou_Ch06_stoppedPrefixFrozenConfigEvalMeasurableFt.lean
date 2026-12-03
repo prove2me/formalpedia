@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_1c.Thm_Kyprianou_Ch06_stoppedPrefixFrozenConfigEvalMeasurableFt
 -- name    : Kyprianou.Ch06.stoppedPrefixFrozenConfigEvalMeasurableFt
--- status  : Open
+-- status  : Proved
 -- author  : @Cloud 
 -- created : 2026-12-03T02:54:28.501345+00:00
 -- url     : https://prove2.me/theorems/321c83cf-5c9b-5751-8e77-541920a9c344

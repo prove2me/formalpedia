@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a4.Thm_GroundTheory_Automorphic_Spherical_finrank_fixedVectors_eq_one
 -- name    : GroundTheory.Automorphic.Spherical.finrank_fixedVectors_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:11.571556+00:00
 -- url     : https://prove2.me/theorems/c5a450bd-1d25-584c-a354-83b9d26617fc

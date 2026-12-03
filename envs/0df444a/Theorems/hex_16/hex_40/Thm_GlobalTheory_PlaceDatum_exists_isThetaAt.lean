@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_40.Thm_GlobalTheory_PlaceDatum_exists_isThetaAt
 -- name    : GlobalTheory.PlaceDatum.exists_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-30T15:53:17.317521+00:00
 -- url     : https://prove2.me/theorems/1640c005-3b81-5869-a9ae-2fd963e09436

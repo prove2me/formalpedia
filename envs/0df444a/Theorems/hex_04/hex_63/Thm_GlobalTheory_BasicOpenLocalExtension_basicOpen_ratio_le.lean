@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_63.Thm_GlobalTheory_BasicOpenLocalExtension_basicOpen_ratio_le
 -- name    : GlobalTheory.BasicOpenLocalExtension.basicOpen_ratio_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:33:01.428488+00:00
 -- url     : https://prove2.me/theorems/0463cbda-31b7-59fe-9c6b-686f393fa5d9

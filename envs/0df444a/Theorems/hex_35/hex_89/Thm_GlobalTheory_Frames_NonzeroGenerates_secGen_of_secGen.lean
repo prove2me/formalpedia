@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_89.Thm_GlobalTheory_Frames_NonzeroGenerates_secGen_of_secGen
 -- name    : GlobalTheory.Frames.NonzeroGenerates.secGen_of_secGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T10:37:34.192403+00:00
 -- url     : https://prove2.me/theorems/3589fb72-f69c-4813-8f03-8df14304f92b

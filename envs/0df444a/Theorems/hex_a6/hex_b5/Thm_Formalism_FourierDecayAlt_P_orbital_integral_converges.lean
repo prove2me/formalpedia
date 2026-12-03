@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b5.Thm_Formalism_FourierDecayAlt_P_orbital_integral_converges
 -- name    : Formalism.FourierDecayAlt.P.orbital_integral_converges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T09:34:16.07721+00:00
 -- url     : https://prove2.me/theorems/a6b52d10-3c5c-4324-9fcf-ef2f2bc3611c

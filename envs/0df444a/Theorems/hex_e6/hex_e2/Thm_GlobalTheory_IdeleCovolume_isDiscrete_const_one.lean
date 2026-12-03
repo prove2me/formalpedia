@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e2.Thm_GlobalTheory_IdeleCovolume_isDiscrete_const_one
 -- name    : GlobalTheory.IdeleCovolume.isDiscrete_const_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:05:30.92123+00:00
 -- url     : https://prove2.me/theorems/e6e2e4d1-8724-59f7-9678-14b82cda0619

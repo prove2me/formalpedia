@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8b.Thm_Formalism_HermitianLattices_Ext_L3_GoodPrimeTerms_good_term
 -- name    : Formalism.HermitianLattices.Ext.L3.GoodPrimeTerms.good_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T06:27:44.781637+00:00
 -- url     : https://prove2.me/theorems/6c8bc708-beda-5108-b038-08937d8c78bb

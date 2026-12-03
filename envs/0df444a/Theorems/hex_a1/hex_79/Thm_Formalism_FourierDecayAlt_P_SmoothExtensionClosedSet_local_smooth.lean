@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_79.Thm_Formalism_FourierDecayAlt_P_SmoothExtensionClosedSet_local_smooth
 -- name    : Formalism.FourierDecayAlt.P.SmoothExtensionClosedSet.local_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T17:00:47.777363+00:00
 -- url     : https://prove2.me/theorems/a1794656-cad7-5f32-86f5-f229b2f08cee

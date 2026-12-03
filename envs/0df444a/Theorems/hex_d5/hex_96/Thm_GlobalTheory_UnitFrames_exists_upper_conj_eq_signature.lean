@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_96.Thm_GlobalTheory_UnitFrames_exists_upper_conj_eq_signature
 -- name    : GlobalTheory.UnitFrames.exists_upper_conj_eq_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:23.223963+00:00
 -- url     : https://prove2.me/theorems/d59686aa-a48d-59cb-b504-c1bc53176000

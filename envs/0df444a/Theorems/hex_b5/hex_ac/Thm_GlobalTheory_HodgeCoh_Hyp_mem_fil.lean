@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ac.Thm_GlobalTheory_HodgeCoh_Hyp_mem_fil
 -- name    : GlobalTheory.HodgeCoh.Hyp.mem_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:05.731534+00:00
 -- url     : https://prove2.me/theorems/b5ac9748-3ae9-5578-8147-041715fab6ef

@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GlobalTheory.T.hilbert_samuel_G3_of_moriwaki
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T08:37:09.468294+00:00
+-- url     : https://prove2.me/submissions/819a0cac-a094-4844-86ba-55b64b512614
+
+import Mathlib
+import Definitions.hex_fd.hex_cc.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_HilbertSamuelG3OfMoriwaki
+import Mathlib
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed
+import Definitions.hex_23.hex_f7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt
+import Definitions.hex_be.hex_7b.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterRes
+import Definitions.hex_f8.hex_01.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement
+import Definitions.hex_4a.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt
+import Definitions.hex_07.hex_91.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsArith
+import Definitions.hex_1c.hex_ef.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsPieceDegree
+import Definitions.hex_a9.hex_83.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsEmbeddingPieces
+import Definitions.hex_b9.hex_af.Def_GroundTheory_HeightsAndTheta_Heights_Intersections_Statements
+import Definitions.hex_b0.hex_c8.Def_GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown
+import Definitions.hex_71.hex_61.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_HilbertSamuelG3OfMoriwakiStatement
+import Theorems.hex_45.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_Giv_selfIntersection_le_of_boundedInjection
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry Filter Topology NumberField
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.MoriwakiHSStatement → ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.MoriwakiBigStatement → GroundTheory.Heights₂.Heights.HilbertSamuel.G3.Statement := by
+  first | exact @GlobalTheory.CompanionTheory.Ar.Giv.selfIntersection_le_of_boundedInjection | exact GlobalTheory.CompanionTheory.Ar.Giv.selfIntersection_le_of_boundedInjection | (intros; apply GlobalTheory.CompanionTheory.Ar.Giv.selfIntersection_le_of_boundedInjection <;> assumption)
+end _root_.GlobalTheory.T

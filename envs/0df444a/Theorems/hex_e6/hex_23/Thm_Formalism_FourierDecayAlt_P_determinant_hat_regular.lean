@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_23.Thm_Formalism_FourierDecayAlt_P_determinant_hat_regular
 -- name    : Formalism.FourierDecayAlt.P.determinant_hat_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T04:35:38.424159+00:00
 -- url     : https://prove2.me/theorems/e6236ff7-104e-4f00-8977-f557a777fa2a

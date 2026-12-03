@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_00.Thm_GlobalTheory_PDivGroup_TorsionTower_toBase_y
 -- name    : GlobalTheory.PDivGroup.TorsionTower.toBase_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:37:06.892766+00:00
 -- url     : https://prove2.me/theorems/360032ee-0a45-5303-834f-c8073d23dfee

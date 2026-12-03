@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_33.Thm_GlobalTheory_FullSiegel_eq_one_of_lam_triv
 -- name    : GlobalTheory.FullSiegel.eq_one_of_lam_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T23:37:36.115065+00:00
 -- url     : https://prove2.me/theorems/b033a15f-e211-59ee-8586-50db96297cd5

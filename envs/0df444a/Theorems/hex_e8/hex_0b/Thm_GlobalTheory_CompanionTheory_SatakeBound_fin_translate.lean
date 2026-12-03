@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_0b.Thm_GlobalTheory_CompanionTheory_SatakeBound_fin_translate
 -- name    : GlobalTheory.CompanionTheory.SatakeBound.fin_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-30T15:53:07.066895+00:00
 -- url     : https://prove2.me/theorems/e80bbec6-e533-52d4-b313-6d48efb15bd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d1.Thm_Formalism_FourierDecayAlt_P_PBL_q_pos_cut
 -- name    : Formalism.FourierDecayAlt.P.PBL.q_pos_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T08:38:58.515651+00:00
 -- url     : https://prove2.me/theorems/8ad1e7ad-d20a-5ce4-9358-385c56eb0e2a

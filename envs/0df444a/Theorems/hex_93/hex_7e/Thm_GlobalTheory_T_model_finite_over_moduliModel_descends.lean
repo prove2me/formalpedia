@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_7e.Thm_GlobalTheory_T_model_finite_over_moduliModel_descends
 -- name    : GlobalTheory.T.model_finite_over_moduliModel_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T04:11:46.508336+00:00
 -- url     : https://prove2.me/theorems/937e8c6a-9a57-48b8-80f4-d957091b8942

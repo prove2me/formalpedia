@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_06.Thm_Formalism_L2_Col_Wts_lamTrue_old
 -- name    : Formalism.L2.Col.Wts.lamTrue_old
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:31:19.501449+00:00
 -- url     : https://prove2.me/theorems/920688ad-87fa-5231-a90d-bfc9130c865e

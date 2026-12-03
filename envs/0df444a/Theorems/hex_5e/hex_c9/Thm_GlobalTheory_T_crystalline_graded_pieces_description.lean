@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c9.Thm_GlobalTheory_T_crystalline_graded_pieces_description
 -- name    : GlobalTheory.T.crystalline_graded_pieces_description
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T21:01:47.090311+00:00
 -- url     : https://prove2.me/theorems/5ec9bb1f-8443-5c33-a4c4-afce2bb0cadc

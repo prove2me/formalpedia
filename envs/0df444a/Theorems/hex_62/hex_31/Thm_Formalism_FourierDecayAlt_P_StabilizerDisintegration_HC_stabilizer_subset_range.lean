@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_31.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_stabilizer_subset_range
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.stabilizer_subset_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:11:33.280334+00:00
 -- url     : https://prove2.me/theorems/62314df2-e0dc-5c8e-ac42-a09509e1c1e9

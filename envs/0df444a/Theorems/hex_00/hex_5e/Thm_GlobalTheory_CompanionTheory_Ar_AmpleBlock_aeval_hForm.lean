@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_5e.Thm_GlobalTheory_CompanionTheory_Ar_AmpleBlock_aeval_hForm
 -- name    : GlobalTheory.CompanionTheory.Ar.AmpleBlock.aeval_hForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:15:02.758625+00:00
 -- url     : https://prove2.me/theorems/005e21b2-2276-5639-aaef-d9afff3023a9

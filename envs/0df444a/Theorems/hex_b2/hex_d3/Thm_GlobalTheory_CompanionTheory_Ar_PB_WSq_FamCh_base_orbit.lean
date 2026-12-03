@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d3.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_FamCh_base_orbit
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.FamCh.base_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T04:04:46.424341+00:00
 -- url     : https://prove2.me/theorems/b2d30c0c-0ba1-5dcf-b0a7-d5a0656055b1

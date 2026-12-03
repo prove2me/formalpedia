@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_00.Thm_GlobalTheory_AdelicU_Supp_isIdemAt_iff_exists
 -- name    : GlobalTheory.AdelicU.Supp.isIdemAt_iff_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T02:24:54.340819+00:00
 -- url     : https://prove2.me/theorems/0100e31a-c706-5db1-91b9-fc7244930e0b

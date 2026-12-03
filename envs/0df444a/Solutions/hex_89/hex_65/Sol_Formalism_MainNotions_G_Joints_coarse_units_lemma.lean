@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.Joints.coarse_units_lemma
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-03T09:07:27.783703+00:00
+-- url     : https://prove2.me/submissions/5ba729b9-391e-4647-a0d5-b3743ad1aa25
+
+import Definitions.hex_1b.hex_2d.Def_Formalism_SharpRestriction_GrowthBounds_TableLineDegreeFive
+import Definitions.hex_bb.hex_4c.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_DescendingProdEqFactorialChoose
+import Definitions.hex_e0.hex_fe.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_ExponentFactorialAddSingleOne
+import Definitions.hex_40.hex_35.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_IsotypicProjectorLatticeScaling
+import Definitions.hex_a4.hex_57.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_ValuationNonnegIffIntegral
+import Definitions.hex_f1.hex_3d.Def_Formalism_SharpRestriction_GrowthBounds_ProjectionOfIsotypicDecomposition
+import Definitions.hex_12.hex_b1.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_WeightConditionFromIntegralForm
+import Definitions.hex_2b.hex_e3.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_PolynomialMemWeightSpaceIff
+import Definitions.hex_47.hex_ba.Def_Formalism_GrowthSums_FactorialBaseGrowth_Coarse
+import Definitions.hex_14.hex_ae.Def_Formalism_GrowthSums_FactorialBaseGrowth_Harmonic
+import Definitions.hex_7a.hex_64.Def_Formalism_GrowthSums_FactorialBaseGrowth_LogCoef
+import Definitions.hex_d0.hex_82.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_MahPadicGeOfDvd
+import Definitions.hex_0e.hex_54.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_BinomialExpansionCoeffZeroOfDeg
+import Definitions.hex_1a.hex_a3.Def_Formalism_SharpRestriction_GrowthBounds_RootWeights_MemBoundedDegreeExponentsIff
+import Definitions.hex_35.hex_bc.Def_Formalism_SharpRestriction_GrowthBounds_CountingStatementReduction
+import Definitions.hex_aa.hex_9f.Def_Formalism_GradedWeylDivisibility_FinalC
+import Definitions.hex_b4.hex_73.Def_Formalism_GradedWeylDivisibility_FinalD
+import Definitions.hex_e7.hex_c7.Def_Lemmata_MiscLemmasE_Imports
+import Definitions.hex_17.hex_be.Def_Formalism_SharpRestriction_GrowthBounds_InitialMinorTransposeMemHighestWeight
+import Theorems.hex_2f.hex_f7.Thm_Formalism_MainNotions_G_Joints_F1_plog_prod
+import Theorems.hex_64.hex_d1.Thm_Formalism_MainNotions_G_Joints_F2_coarse_unit_product_prime_power
+import Theorems.hex_5c.hex_60.Thm_Formalism_MainNotions_G_Joints_F2_padic_log_unit_factor_series
+import Theorems.hex_a0.hex_87.Thm_Formalism_MainNotions_G_Joints_F3_padic_val_harmonic_lower_bound
+import Theorems.hex_92.hex_f5.Thm_Formalism_MainNotions_G_Joints_F3_power_sum_polynomial_exists
+import Theorems.hex_aa.hex_4d.Thm_Formalism_MainNotions_G_Joints_F3_padic_val_harmonic_term_bound
+import Theorems.hex_90.hex_06.Thm_Formalism_MainNotions_G_Joints_F4_binomial_decay_unit_factor
+import Theorems.hex_c3.hex_6c.Thm_Formalism_MainNotions_G_Joints_F4_binomial_decay_unit_factor_inv
+import Theorems.hex_7c.hex_7d.Thm_Formalism_MainNotions_G_Joints_F4_binomial_decay_second_factor
+import Theorems.hex_a0.hex_94.Thm_Formalism_MainNotions_G_Joints_F5_binomial_basis_approximation
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.Joints
+open Formalism.MainNotions.G Formalism.MainNotions.tableLineDegreeFive
+namespace Formalism.MainNotions.G.Joints
+theorem _root_.solution (D : Formalism.BasicNotions.D7) : Formalism.MainNotions.tableLineDegreeFive.adm22 D := by
+  intro p _ h5 t
+  exact ⟨F2.coarse_unit_product_prime_power p t, F2.padic_log_unit_factor_series p (fun s f h => F1.plog_prod p s f h) t, F3.padic_val_harmonic_lower_bound p h5 t, F3.power_sum_polynomial_exists,
+    F3.padic_val_harmonic_term_bound p h5 t, F4.binomial_decay_unit_factor p h5 t, F4.binomial_decay_unit_factor_inv p h5 t, F4.binomial_decay_second_factor p h5 t, F5.binomial_basis_approximation p⟩
+end Formalism.MainNotions.G.Joints

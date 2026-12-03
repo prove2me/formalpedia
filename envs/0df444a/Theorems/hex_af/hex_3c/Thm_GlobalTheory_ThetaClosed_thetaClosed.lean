@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3c.Thm_GlobalTheory_ThetaClosed_thetaClosed
 -- name    : GlobalTheory.ThetaClosed.thetaClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:20:08.466166+00:00
 -- url     : https://prove2.me/theorems/af3cd1c9-ed16-5ea6-b567-c7c934c92aa0

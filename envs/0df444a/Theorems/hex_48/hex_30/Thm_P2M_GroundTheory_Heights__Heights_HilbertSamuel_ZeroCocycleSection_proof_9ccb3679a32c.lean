@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_30.Thm_P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_proof_9ccb3679a32c
 -- name    : P2M_GroundTheory_Heights__Heights_HilbertSamuel_ZeroCocycleSection_proof_9ccb3679a32c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T12:17:34.183812+00:00
 -- url     : https://prove2.me/theorems/4830ca25-6178-46eb-bf91-3ecc3c2c1ca0

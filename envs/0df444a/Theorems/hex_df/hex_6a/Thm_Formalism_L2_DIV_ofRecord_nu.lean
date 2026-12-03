@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_6a.Thm_Formalism_L2_DIV_ofRecord_nu
 -- name    : Formalism.L2.DIV.ofRecord_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:28.001285+00:00
 -- url     : https://prove2.me/theorems/df6a6392-f450-5693-9dad-68f0a15a90cd

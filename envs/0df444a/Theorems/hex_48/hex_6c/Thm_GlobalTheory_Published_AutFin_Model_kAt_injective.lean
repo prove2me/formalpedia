@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6c.Thm_GlobalTheory_Published_AutFin_Model_kAt_injective
 -- name    : GlobalTheory.Published.AutFin.Model.kAt_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:58:45.219671+00:00
 -- url     : https://prove2.me/theorems/486cb2c7-426d-5f3c-bcc5-6042616c94f5

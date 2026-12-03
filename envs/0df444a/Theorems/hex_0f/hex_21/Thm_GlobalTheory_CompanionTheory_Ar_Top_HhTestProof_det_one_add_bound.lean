@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_21.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_det_one_add_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.det_one_add_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:04:48.682764+00:00
 -- url     : https://prove2.me/theorems/0f217cff-b69c-5544-a44b-17ec01cda3b8

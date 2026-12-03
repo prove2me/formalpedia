@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d1.Thm_Formalism_IndefR_SchurOrthogonalityAlt_sum_gvT_le
 -- name    : Formalism.IndefR.SchurOrthogonalityAlt.sum_gvT_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T12:19:33.134155+00:00
 -- url     : https://prove2.me/theorems/00d10f86-4ccd-5116-97ae-a960ed2330b4

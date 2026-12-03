@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a4.Thm_GlobalTheory_RealWeil_exists_isInfWeil
 -- name    : GlobalTheory.RealWeil.exists_isInfWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T18:13:01.777476+00:00
 -- url     : https://prove2.me/theorems/04a44521-03d0-5edb-8cae-6e7355d9f2ab

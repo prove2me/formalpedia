@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0a.Thm_Formalism_HermitianLattices_Ext_L3_LIOrb_main_term
 -- name    : Formalism.HermitianLattices.Ext.L3.LIOrb.main_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:56:03.933832+00:00
 -- url     : https://prove2.me/theorems/540a4bcb-60bf-5630-9380-c0589e5adcec

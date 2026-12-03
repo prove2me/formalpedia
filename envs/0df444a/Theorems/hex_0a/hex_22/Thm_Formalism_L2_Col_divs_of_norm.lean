@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_22.Thm_Formalism_L2_Col_divs_of_norm
 -- name    : Formalism.L2.Col.divs_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:35:56.940739+00:00
 -- url     : https://prove2.me/theorems/0a22020e-59ef-5724-b659-5754b08290ba

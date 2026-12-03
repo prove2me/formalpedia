@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a3.Thm_Formalism_L2_Col_Wts_nuW_eq_true
 -- name    : Formalism.L2.Col.Wts.nuW_eq_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:31:13.112021+00:00
 -- url     : https://prove2.me/theorems/4ca31ef6-dc2b-5d96-a3ef-8299edfa368e

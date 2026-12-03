@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fa.Thm_Formalism_FourierDecayAlt_P_PBF_pair_step
 -- name    : Formalism.FourierDecayAlt.P.PBF.pair_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T17:09:58.604554+00:00
 -- url     : https://prove2.me/theorems/19fa02d2-d1d5-40c9-9acb-c8a492d194ef

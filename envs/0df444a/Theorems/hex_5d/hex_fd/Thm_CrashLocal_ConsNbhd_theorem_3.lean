@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_fd.Thm_CrashLocal_ConsNbhd_theorem_3
 -- name    : CrashLocal.ConsNbhd.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T20:02:57.934199+00:00
 -- url     : https://prove2.me/theorems/5dfd6651-d4ac-42a5-9c0b-9e3063cebc5f

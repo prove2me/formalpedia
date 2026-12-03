@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f8.Thm_GlobalTheory_VacuumEven_vacuum_even
 -- name    : GlobalTheory.VacuumEven.vacuum_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T08:13:49.674851+00:00
 -- url     : https://prove2.me/theorems/65f84339-2287-57c3-81f5-89e7939492b1

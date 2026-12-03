@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_22.Thm_ReciprocityTheory_ChartRestriction_G_DVR_isBoxSecG_boxSecG
 -- name    : ReciprocityTheory.ChartRestriction.G.DVR.isBoxSecG_boxSecG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:29.162883+00:00
 -- url     : https://prove2.me/theorems/dd22c568-809d-58ae-93c7-e698e1d2494f

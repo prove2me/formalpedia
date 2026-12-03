@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1e.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_Build_side
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.Build.side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:04:47.382583+00:00
 -- url     : https://prove2.me/theorems/b01e016c-1f84-52f7-b58e-774e42579acd

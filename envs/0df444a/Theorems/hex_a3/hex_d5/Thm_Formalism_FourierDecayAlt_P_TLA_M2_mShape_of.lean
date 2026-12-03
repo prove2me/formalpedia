@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d5.Thm_Formalism_FourierDecayAlt_P_TLA_M2_mShape_of
 -- name    : Formalism.FourierDecayAlt.P.TLA.M2.mShape_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T17:00:56.647069+00:00
 -- url     : https://prove2.me/theorems/a3d521c4-af8a-56ca-ab1a-2bc35955a956

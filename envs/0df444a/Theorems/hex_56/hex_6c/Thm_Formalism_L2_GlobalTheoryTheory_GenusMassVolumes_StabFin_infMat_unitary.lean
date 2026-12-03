@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6c.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_infMat_unitary
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.StabFin.infMat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T13:18:58.006998+00:00
 -- url     : https://prove2.me/theorems/566cbd7a-5e37-5b88-aef9-e8bc7bee17cd

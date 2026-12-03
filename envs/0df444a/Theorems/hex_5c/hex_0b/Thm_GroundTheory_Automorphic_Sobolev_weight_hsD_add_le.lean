@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0b.Thm_GroundTheory_Automorphic_Sobolev_weight_hsD_add_le
 -- name    : GroundTheory.Automorphic.Sobolev.weight_hsD_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T13:12:12.352108+00:00
 -- url     : https://prove2.me/theorems/5c0b30dc-c1b9-5974-987b-d49ba45e0ec0

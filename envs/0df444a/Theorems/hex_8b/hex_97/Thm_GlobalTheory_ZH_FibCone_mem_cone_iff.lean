@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_97.Thm_GlobalTheory_ZH_FibCone_mem_cone_iff
 -- name    : GlobalTheory.ZH.FibCone.mem_cone_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:54:14.916618+00:00
 -- url     : https://prove2.me/theorems/8b973e5e-a9d6-43a0-8c09-d13e7822c2a1

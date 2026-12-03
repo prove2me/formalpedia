@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_44.Thm_Formalism_FourierDecayAlt_P_fibre_integral_smooth
 -- name    : Formalism.FourierDecayAlt.P.fibre_integral_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T18:35:15.575378+00:00
 -- url     : https://prove2.me/theorems/ca441212-284f-5196-8c39-73e466bd55f0

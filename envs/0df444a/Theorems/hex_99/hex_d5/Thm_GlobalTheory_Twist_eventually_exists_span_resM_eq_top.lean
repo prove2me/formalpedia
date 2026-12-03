@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d5.Thm_GlobalTheory_Twist_eventually_exists_span_resM_eq_top
 -- name    : GlobalTheory.Twist.eventually_exists_span_resM_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:09:54.722133+00:00
 -- url     : https://prove2.me/theorems/99d5b0e1-8890-56b2-8efd-fab818d55205

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_11.Thm_Formalism_FourierDecayAlt_P5_topTwistDensOfZeta
 -- name    : Formalism.FourierDecayAlt.P5.topTwistDensOfZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:41:12.320636+00:00
 -- url     : https://prove2.me/theorems/d2117871-229c-58a9-b551-30dac1a57b1a

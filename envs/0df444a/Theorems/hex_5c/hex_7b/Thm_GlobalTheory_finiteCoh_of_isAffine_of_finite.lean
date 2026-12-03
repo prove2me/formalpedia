@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7b.Thm_GlobalTheory_finiteCoh_of_isAffine_of_finite
 -- name    : GlobalTheory.finiteCoh_of_isAffine_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:37.258873+00:00
 -- url     : https://prove2.me/theorems/5c7b0cae-a5ec-5536-93a9-1665236c5f91

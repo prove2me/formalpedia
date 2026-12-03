@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_cc.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OD_left_stabilizer_mem
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OD.left_stabilizer_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:37:41.515098+00:00
 -- url     : https://prove2.me/theorems/1ecc8dea-97be-5179-8a5e-3324b9793ae7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4d.Thm_GroundTheory_Automorphic_Spherical_exists_irreducible_isSatakeParameter
 -- name    : GroundTheory.Automorphic.Spherical.exists_irreducible_isSatakeParameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:26.900544+00:00
 -- url     : https://prove2.me/theorems/4b4d884e-5b35-5b31-b6bd-b20998778f56

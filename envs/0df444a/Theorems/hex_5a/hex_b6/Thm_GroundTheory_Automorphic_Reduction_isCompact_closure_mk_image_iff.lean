@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b6.Thm_GroundTheory_Automorphic_Reduction_isCompact_closure_mk_image_iff
 -- name    : GroundTheory.Automorphic.Reduction.isCompact_closure_mk_image_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:16:14.734479+00:00
 -- url     : https://prove2.me/theorems/5ab62765-1093-5722-a127-c0b8d538775f

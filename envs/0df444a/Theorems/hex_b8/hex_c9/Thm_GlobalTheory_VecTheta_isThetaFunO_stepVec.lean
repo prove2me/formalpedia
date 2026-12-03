@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c9.Thm_GlobalTheory_VecTheta_isThetaFunO_stepVec
 -- name    : GlobalTheory.VecTheta.isThetaFunO_stepVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T03:19:49.190294+00:00
 -- url     : https://prove2.me/theorems/b8c9e92c-f765-5425-9d0c-1ec6d1dc7593

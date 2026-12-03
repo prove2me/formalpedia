@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c8.Thm_MindUploadWiring_class_balanced_rewiring_sharp_preactivation_bound
 -- name    : MindUploadWiring.class_balanced_rewiring_sharp_preactivation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-03T05:36:44.464639+00:00
 -- url     : https://prove2.me/theorems/3fc86944-51af-5c7b-83dc-22b4b7c88ffe

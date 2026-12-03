@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_7f.Thm_P2M_GlobalTheory_MemLoc_ThetaD___surj_ef291a2ca6f7
 -- name    : P2M_GlobalTheory_MemLoc_ThetaD___surj_ef291a2ca6f7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:32:05.270256+00:00
 -- url     : https://prove2.me/theorems/0b7f13d4-42d3-5927-b9ea-3512646b7f2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0e.Thm_GlobalTheory_MemLoc_eps_coeff
 -- name    : GlobalTheory.MemLoc.eps_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:32:01.29551+00:00
 -- url     : https://prove2.me/theorems/a60e5673-e934-5a38-9415-964310619a2f

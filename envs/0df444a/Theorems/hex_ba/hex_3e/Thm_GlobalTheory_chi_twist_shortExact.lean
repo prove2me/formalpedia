@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3e.Thm_GlobalTheory_chi_twist_shortExact
 -- name    : GlobalTheory.chi_twist_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:30:47.486985+00:00
 -- url     : https://prove2.me/theorems/ba3ee084-9418-51c4-ae7b-6192d54c27df

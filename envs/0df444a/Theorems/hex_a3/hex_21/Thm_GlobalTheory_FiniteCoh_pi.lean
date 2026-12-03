@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_21.Thm_GlobalTheory_FiniteCoh_pi
 -- name    : GlobalTheory.FiniteCoh.pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:29:22.573806+00:00
 -- url     : https://prove2.me/theorems/a3214430-b0b8-5d65-8da6-7bdd63d8c678

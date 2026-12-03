@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_60.Thm_GlobalTheory_CompanionTheory_GKLocalProof_gkLocal
 -- name    : GlobalTheory.CompanionTheory.GKLocalProof.gkLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T05:44:10.095257+00:00
 -- url     : https://prove2.me/theorems/07608a4f-1c6d-52fb-ac0d-9d033abc75ad

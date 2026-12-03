@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_73.Thm_PI_UnitaryGroupMassFormula_LocJacTyp_Sd_sdNorm_holds
 -- name    : PI.UnitaryGroupMassFormula.LocJacTyp.Sd.sdNorm_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T13:09:51.07774+00:00
 -- url     : https://prove2.me/theorems/d3737de3-cbd2-5b92-b240-dfa1fdbd0729

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ab.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_branching_constant_bound
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.branching_constant_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:12:14.728546+00:00
 -- url     : https://prove2.me/theorems/13ab5a7f-be1a-5c46-a108-6e40b2418cf2

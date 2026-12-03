@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b0.Thm_GlobalTheory_CompanionTheory_GenGK_gkLocal_gen
 -- name    : GlobalTheory.CompanionTheory.GenGK.gkLocal_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T06:48:36.462548+00:00
 -- url     : https://prove2.me/theorems/dab0e414-9160-500e-9095-ac1335b20288

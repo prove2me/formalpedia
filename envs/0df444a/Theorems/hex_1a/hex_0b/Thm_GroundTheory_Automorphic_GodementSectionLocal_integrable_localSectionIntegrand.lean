@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0b.Thm_GroundTheory_Automorphic_GodementSectionLocal_integrable_localSectionIntegrand
 -- name    : GroundTheory.Automorphic.GodementSectionLocal.integrable_localSectionIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:38:56.930396+00:00
 -- url     : https://prove2.me/theorems/1a0b13a7-906f-5b7f-9d19-d9b0241de42e

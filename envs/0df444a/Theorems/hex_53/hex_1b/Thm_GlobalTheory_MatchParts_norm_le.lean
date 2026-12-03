@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1b.Thm_GlobalTheory_MatchParts_norm_le
 -- name    : GlobalTheory.MatchParts.norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-24T18:20:28.437804+00:00
 -- url     : https://prove2.me/theorems/531bc56d-1a5d-46f3-a26b-75e99c8c244c

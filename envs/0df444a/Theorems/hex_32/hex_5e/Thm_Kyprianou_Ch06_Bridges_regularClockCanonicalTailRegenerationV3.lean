@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5e.Thm_Kyprianou_Ch06_Bridges_regularClockCanonicalTailRegenerationV3
 -- name    : Kyprianou.Ch06.Bridges.regularClockCanonicalTailRegenerationV3
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T15:40:36.273421+00:00
 -- url     : https://prove2.me/theorems/325e08b7-d4a6-5900-b5d3-c7a24114cee5

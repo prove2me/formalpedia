@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0a.Thm_Gp91_GlobalTheory_ComplexifiedAction_dsig_neg_left
 -- name    : Gp91.GlobalTheory.ComplexifiedAction.dsig_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T00:06:21.669934+00:00
 -- url     : https://prove2.me/theorems/b80a875f-123c-5fe1-8538-c8b22e9bd651

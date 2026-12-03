@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8c.Thm_GlobalTheory_CompanionTheory_Ar_Top_HhTestProof_fibClass_homog
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.fibClass_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:04:41.096738+00:00
 -- url     : https://prove2.me/theorems/118cd56a-2930-533e-b4a4-da4bfc8d440a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_6a.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_HfArithRec_of_int
 -- name    : Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.HfArithRec_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T19:20:13.092159+00:00
 -- url     : https://prove2.me/theorems/f86ad4ba-4a3e-4c06-9333-295d8b514384

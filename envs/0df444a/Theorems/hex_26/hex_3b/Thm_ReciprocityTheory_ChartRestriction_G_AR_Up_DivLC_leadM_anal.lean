@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3b.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_DivLC_leadM_anal
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.leadM_anal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T09:58:37.396814+00:00
 -- url     : https://prove2.me/theorems/263b8608-e89c-5a63-b750-e55091885546

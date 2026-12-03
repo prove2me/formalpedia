@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c5.Thm_ReciprocityTheory_ChartRestriction_G_AR_Up_kaUnfold_of
 -- name    : ReciprocityTheory.ChartRestriction.G.AR.Up.kaUnfold_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T14:21:18.19368+00:00
 -- url     : https://prove2.me/theorems/39c51246-1f63-4787-b091-0aab521f1895

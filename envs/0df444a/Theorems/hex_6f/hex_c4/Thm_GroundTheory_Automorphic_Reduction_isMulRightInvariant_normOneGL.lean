@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c4.Thm_GroundTheory_Automorphic_Reduction_isMulRightInvariant_normOneGL
 -- name    : GroundTheory.Automorphic.Reduction.isMulRightInvariant_normOneGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T11:28:19.844393+00:00
 -- url     : https://prove2.me/theorems/6fc4ee35-4cac-5386-b3e2-e96a83c77e21

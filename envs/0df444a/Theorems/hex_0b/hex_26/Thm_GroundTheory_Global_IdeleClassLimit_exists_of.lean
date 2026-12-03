@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_26.Thm_GroundTheory_Global_IdeleClassLimit_exists_of
 -- name    : GroundTheory.Global.IdeleClassLimit.exists_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:33:35.353525+00:00
 -- url     : https://prove2.me/theorems/0b26f492-fc2a-593a-bd39-6aeee0126b04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_05.Thm_GlobalTheory_CompanionTheory_Ar_CoordRead_flagPair_coord
 -- name    : GlobalTheory.CompanionTheory.Ar.CoordRead.flagPair_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T02:27:25.812855+00:00
 -- url     : https://prove2.me/theorems/9205aefd-77b9-5ab0-ad94-d094eef3c10e

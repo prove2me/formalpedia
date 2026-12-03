@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8f.Thm_Formalism_HermitianLattices_Ext_L3_card_fibG_eq_prod
 -- name    : Formalism.HermitianLattices.Ext.L3.card_fibG_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T04:56:52.465138+00:00
 -- url     : https://prove2.me/theorems/818f6a11-70ee-53ba-b45c-ec9d0099e9e0

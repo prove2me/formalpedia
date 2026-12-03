@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ae.Thm_GlobalTheory_CompanionTheory_Ar_PB_WSq_Pr_two_projections
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WSq.Pr.two_projections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:09:57.885235+00:00
 -- url     : https://prove2.me/theorems/fbaeb8ea-be86-5a4b-ba5a-a0225734ff56

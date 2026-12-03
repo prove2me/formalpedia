@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ce.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_CoordK_side_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.CoordK.side_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T23:04:26.104169+00:00
 -- url     : https://prove2.me/theorems/32ce2b99-2882-564a-8261-6dafd4093216

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5d.Thm_GlobalTheory_BaseRing_isIntegrallyClosed_RZ
 -- name    : GlobalTheory.BaseRing.isIntegrallyClosed_RZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T21:29:21.200015+00:00
 -- url     : https://prove2.me/theorems/bc5da407-fc10-5f91-9f58-f16d3f52f870

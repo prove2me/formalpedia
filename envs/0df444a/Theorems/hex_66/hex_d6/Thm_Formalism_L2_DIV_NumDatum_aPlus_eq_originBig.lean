@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d6.Thm_Formalism_L2_DIV_NumDatum_aPlus_eq_originBig
 -- name    : Formalism.L2.DIV.NumDatum.aPlus_eq_originBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:32.870085+00:00
 -- url     : https://prove2.me/theorems/66d6abd1-84c3-515b-bb5f-b0b42d9dfd48

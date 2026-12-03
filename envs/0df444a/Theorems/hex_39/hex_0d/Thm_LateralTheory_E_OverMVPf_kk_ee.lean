@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0d.Thm_LateralTheory_E_OverMVPf_kk_ee
 -- name    : LateralTheory.E.OverMVPf.kk_ee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T06:32:10.268166+00:00
 -- url     : https://prove2.me/theorems/390d8861-cb05-52a0-94a7-2cdd47c8dde9

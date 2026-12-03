@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1d.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_coord_base
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.coord_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T03:57:42.502478+00:00
 -- url     : https://prove2.me/theorems/811d250f-1adc-5ee0-ad55-179d4c032b60

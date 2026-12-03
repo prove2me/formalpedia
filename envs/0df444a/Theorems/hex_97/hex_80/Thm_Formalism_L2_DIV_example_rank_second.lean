@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_80.Thm_Formalism_L2_DIV_example_rank_second
 -- name    : Formalism.L2.DIV.example_rank_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:26.10333+00:00
 -- url     : https://prove2.me/theorems/97802f06-a7ab-598a-b8fb-e3647c72a6a0

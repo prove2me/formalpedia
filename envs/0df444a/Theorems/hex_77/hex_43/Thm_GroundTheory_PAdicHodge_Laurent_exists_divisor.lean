@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_43.Thm_GroundTheory_PAdicHodge_Laurent_exists_divisor
 -- name    : GroundTheory.PAdicHodge.Laurent.exists_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T09:40:03.090976+00:00
 -- url     : https://prove2.me/theorems/774379b6-6193-587a-a05f-492fbb7fd8af

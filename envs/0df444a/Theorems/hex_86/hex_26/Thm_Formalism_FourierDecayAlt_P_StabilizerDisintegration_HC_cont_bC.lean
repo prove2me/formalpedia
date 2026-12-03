@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_26.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_HC_cont_bC
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.HC.cont_bC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:11:15.460823+00:00
 -- url     : https://prove2.me/theorems/8626c5c2-696a-47e0-9a6d-3b85db9cf5d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b0.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FoldPermutation_dofN_comm
 -- name    : Formalism.MainNotions.ModuliIntegralCharts.H1.FoldPermutation.dofN_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T02:27:31.219785+00:00
 -- url     : https://prove2.me/theorems/99b090cb-72d8-5800-b25c-5e9c106e7951

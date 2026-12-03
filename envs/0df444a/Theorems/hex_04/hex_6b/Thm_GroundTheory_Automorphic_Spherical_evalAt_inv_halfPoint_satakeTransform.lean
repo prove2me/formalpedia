@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6b.Thm_GroundTheory_Automorphic_Spherical_evalAt_inv_halfPoint_satakeTransform
 -- name    : GroundTheory.Automorphic.Spherical.evalAt_inv_halfPoint_satakeTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:26.896067+00:00
 -- url     : https://prove2.me/theorems/046b8250-08e7-58bc-8774-f7aa31664f03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a9.Thm_GroundTheory_ProfCoh_exists_inflation_eq
 -- name    : GroundTheory.ProfCoh.exists_inflation_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:33:40.666927+00:00
 -- url     : https://prove2.me/theorems/ffa9798e-8c48-5e05-a701-ecf2c8f69b0a

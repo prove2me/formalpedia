@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8d.Thm_GroundTheory_Global_IdeleClassLimit_lift_comp_of
 -- name    : GroundTheory.Global.IdeleClassLimit.lift_comp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:33:35.004102+00:00
 -- url     : https://prove2.me/theorems/2f8de92e-54d7-5b69-9df6-e22a287b46f6

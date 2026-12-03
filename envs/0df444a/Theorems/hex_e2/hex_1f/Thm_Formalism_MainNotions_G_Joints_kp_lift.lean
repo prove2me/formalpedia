@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_1f.Thm_Formalism_MainNotions_G_Joints_kp_lift
 -- name    : Formalism.MainNotions.G.Joints.kp_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:45:34.735065+00:00
 -- url     : https://prove2.me/theorems/e21fb845-bd82-5ba6-b317-0a3b313929b8

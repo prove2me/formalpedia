@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b4.Thm_GroundTheory_Global_IdeleClassLimit_lift_unique
 -- name    : GroundTheory.Global.IdeleClassLimit.lift_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:33:34.394349+00:00
 -- url     : https://prove2.me/theorems/d9b40c3d-7ea6-5378-915b-21e0184f9bc8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9c.Thm_Formalism_L2_G_Cmp_yvRat_of_valRat
 -- name    : Formalism.L2.G.Cmp.yvRat_of_valRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:11:32.779381+00:00
 -- url     : https://prove2.me/theorems/489cbf36-9f7d-52d1-a7f8-27674de7d634

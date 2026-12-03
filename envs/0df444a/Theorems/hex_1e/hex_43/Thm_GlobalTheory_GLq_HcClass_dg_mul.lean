@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_43.Thm_GlobalTheory_GLq_HcClass_dg_mul
 -- name    : GlobalTheory.GLq.HcClass.dg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:31.633155+00:00
 -- url     : https://prove2.me/theorems/1e438eac-3e4d-5fa9-86ee-45fa163c61ce

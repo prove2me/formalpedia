@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a8.Thm_PositivityTheory_Xgn_ModelPushforward_Setup_local_sum
 -- name    : PositivityTheory.Xgn.ModelPushforward.Setup.local_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T11:36:49.789237+00:00
 -- url     : https://prove2.me/theorems/eea85133-2f4d-5fee-87d5-0dce01527b98

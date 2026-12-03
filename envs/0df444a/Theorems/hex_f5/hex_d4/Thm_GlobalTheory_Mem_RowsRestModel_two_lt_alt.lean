@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d4.Thm_GlobalTheory_Mem_RowsRestModel_two_lt_alt
 -- name    : GlobalTheory.Mem.RowsRestModel.two_lt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:58:32.012992+00:00
 -- url     : https://prove2.me/theorems/f5d44c01-d003-5386-9796-a2ff097743e5

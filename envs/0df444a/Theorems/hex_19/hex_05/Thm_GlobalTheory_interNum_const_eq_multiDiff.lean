@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_05.Thm_GlobalTheory_interNum_const_eq_multiDiff
 -- name    : GlobalTheory.interNum_const_eq_multiDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:31:36.994367+00:00
 -- url     : https://prove2.me/theorems/19059fb4-3f90-5437-9e52-133f925018a6

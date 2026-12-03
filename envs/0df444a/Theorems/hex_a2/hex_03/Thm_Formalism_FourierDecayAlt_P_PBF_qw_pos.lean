@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_03.Thm_Formalism_FourierDecayAlt_P_PBF_qw_pos
 -- name    : Formalism.FourierDecayAlt.P.PBF.qw_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T08:06:56.491365+00:00
 -- url     : https://prove2.me/theorems/a20316be-4452-4ca1-ac02-347f0f22041e

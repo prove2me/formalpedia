@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c6.Thm_PositivityTheory_Xgp_t_c_bm_exists_arith
 -- name    : PositivityTheory.Xgp.t_c_bm_exists_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:02:15.597851+00:00
 -- url     : https://prove2.me/theorems/59c6cc12-ecb5-521e-a5ac-a5af4cd6cf6c

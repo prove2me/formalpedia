@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_3f.Thm_GlobalTheory_SW_RecSum_exists_reps
 -- name    : GlobalTheory.SW.RecSum.exists_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:22:26.001707+00:00
 -- url     : https://prove2.me/theorems/f33f58ac-d072-5ddb-8616-750e9c87ac59

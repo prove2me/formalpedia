@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_af.Thm_Formalism_FourierDecayAlt_P_germ_expansion_applies
 -- name    : Formalism.FourierDecayAlt.P.germ_expansion_applies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T11:43:54.611407+00:00
 -- url     : https://prove2.me/theorems/1caf79f9-0db4-4b45-b726-e69f7f77afe4

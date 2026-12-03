@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_90.Thm_GlobalTheory_PDivGroup_TorsionTower_LieCorr_unique_left
 -- name    : GlobalTheory.PDivGroup.TorsionTower.LieCorr.unique_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:49.857755+00:00
 -- url     : https://prove2.me/theorems/4190da46-0cee-5d4d-af1c-fc815e803db1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3f.Thm_GlobalTheory_TriangularFrame_sum_eq
 -- name    : GlobalTheory.TriangularFrame.sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T09:09:52.281577+00:00
 -- url     : https://prove2.me/theorems/103fc724-3c97-4e61-9140-5fdaddd73d1f

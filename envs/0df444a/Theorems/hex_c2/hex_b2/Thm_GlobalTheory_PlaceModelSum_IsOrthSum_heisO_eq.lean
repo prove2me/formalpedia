@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b2.Thm_GlobalTheory_PlaceModelSum_IsOrthSum_heisO_eq
 -- name    : GlobalTheory.PlaceModelSum.IsOrthSum.heisO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T17:27:10.914255+00:00
 -- url     : https://prove2.me/theorems/c2b2c9c0-c289-51b0-8d0c-136363a5b3b8

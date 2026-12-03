@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a8.Thm_Formalism_FourierDecayAlt_P5_kappaFibrePos
 -- name    : Formalism.FourierDecayAlt.P5.kappaFibrePos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T05:27:24.888005+00:00
 -- url     : https://prove2.me/theorems/6ca89d9d-819c-4a3f-bc85-90be3ff5fa34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0a.Thm_GlobalTheory_all_classes_occur
 -- name    : GlobalTheory.all_classes_occur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T03:34:05.793139+00:00
 -- url     : https://prove2.me/theorems/110a33a3-bf86-522a-942f-1aa7905dfa14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_fa.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_isMultiHomog_rename_50c94d286de0
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabel_isMultiHomog_rename_50c94d286de0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T05:22:48.702095+00:00
 -- url     : https://prove2.me/theorems/78fa0828-0b66-49c3-a932-6c863010616c

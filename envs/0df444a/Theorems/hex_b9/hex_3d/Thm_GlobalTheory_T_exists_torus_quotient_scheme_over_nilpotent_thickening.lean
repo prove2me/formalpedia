@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3d.Thm_GlobalTheory_T_exists_torus_quotient_scheme_over_nilpotent_thickening
 -- name    : GlobalTheory.T.exists_torus_quotient_scheme_over_nilpotent_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T07:57:19.363825+00:00
 -- url     : https://prove2.me/theorems/b93d25d5-e356-53e6-8efa-52d3078aa840

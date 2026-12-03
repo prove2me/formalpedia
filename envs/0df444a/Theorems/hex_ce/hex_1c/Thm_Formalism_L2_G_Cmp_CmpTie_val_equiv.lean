@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_1c.Thm_Formalism_L2_G_Cmp_CmpTie_val_equiv
 -- name    : Formalism.L2.G.Cmp.CmpTie.val_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:28:48.042255+00:00
 -- url     : https://prove2.me/theorems/ce1c1d18-689d-5fae-b915-03d7cab71c43

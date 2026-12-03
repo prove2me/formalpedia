@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e4.Thm_GroundTheory_LocalField_localZeta_fourier_oneAddValBallIndicator
 -- name    : GroundTheory.LocalField.localZeta_fourier_oneAddValBallIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:18:09.46972+00:00
 -- url     : https://prove2.me/theorems/fae4c95b-4bbd-51e8-adbb-6c427e00b5be

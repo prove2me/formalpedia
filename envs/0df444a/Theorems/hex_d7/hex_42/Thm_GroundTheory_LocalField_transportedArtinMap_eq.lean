@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_42.Thm_GroundTheory_LocalField_transportedArtinMap_eq
 -- name    : GroundTheory.LocalField.transportedArtinMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T14:20:24.177045+00:00
 -- url     : https://prove2.me/theorems/d74205db-ed47-57fc-9c3a-2418bf765b96

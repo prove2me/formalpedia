@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_19.Thm_GlobalTheory_T_cmModelCoefficient_inclusions_etale_openImmersion
 -- name    : GlobalTheory.T.cmModelCoefficient_inclusions_etale_openImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:22:39.511273+00:00
 -- url     : https://prove2.me/theorems/98196999-9b90-585a-a99a-540f19e25063

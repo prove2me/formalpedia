@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_36.Thm_GlobalTheory_FinTranslate_finite_translate
 -- name    : GlobalTheory.FinTranslate.finite_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T15:53:50.977206+00:00
 -- url     : https://prove2.me/theorems/2736a1cc-c7a0-58a3-a292-9bac44d7b6f7

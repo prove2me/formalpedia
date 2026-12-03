@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_15.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_rho_e
 -- name    : ReciprocityTheory.ChartRestriction.G.Out.TLinPf.rho_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:37:36.048126+00:00
 -- url     : https://prove2.me/theorems/2d15acaa-60c6-457d-a939-f1a939813be8

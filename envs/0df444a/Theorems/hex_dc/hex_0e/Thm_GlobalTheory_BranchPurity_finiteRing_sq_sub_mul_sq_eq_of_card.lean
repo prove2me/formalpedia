@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0e.Thm_GlobalTheory_BranchPurity_finiteRing_sq_sub_mul_sq_eq_of_card
 -- name    : GlobalTheory.BranchPurity.finiteRing_sq_sub_mul_sq_eq_of_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T01:43:13.795573+00:00
 -- url     : https://prove2.me/theorems/dc0e194d-731d-5223-a98e-dec4633e1008

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a4.Thm_GlobalTheory_Dict_Stab_cong_frame
 -- name    : GlobalTheory.Dict.Stab.cong_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:39:47.947181+00:00
 -- url     : https://prove2.me/theorems/2da4b849-5577-4ec4-b79e-975126df12c0

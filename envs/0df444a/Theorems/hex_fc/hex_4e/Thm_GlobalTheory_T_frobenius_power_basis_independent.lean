@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4e.Thm_GlobalTheory_T_frobenius_power_basis_independent
 -- name    : GlobalTheory.T.frobenius_power_basis_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T01:24:43.027148+00:00
 -- url     : https://prove2.me/theorems/fc4e7a51-b45e-4511-a2cb-46000710b130

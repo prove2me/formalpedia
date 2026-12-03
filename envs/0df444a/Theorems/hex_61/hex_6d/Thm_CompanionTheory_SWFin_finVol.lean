@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_6d.Thm_CompanionTheory_SWFin_finVol
 -- name    : CompanionTheory.SWFin.finVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T14:41:43.570576+00:00
 -- url     : https://prove2.me/theorems/616d82c7-fcf4-5ad5-8a8f-67e26b55f19f

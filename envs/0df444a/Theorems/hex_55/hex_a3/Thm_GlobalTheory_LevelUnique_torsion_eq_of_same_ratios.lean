@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a3.Thm_GlobalTheory_LevelUnique_torsion_eq_of_same_ratios
 -- name    : GlobalTheory.LevelUnique.torsion_eq_of_same_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T13:50:56.476477+00:00
 -- url     : https://prove2.me/theorems/55a3663f-fc13-5389-aa54-a7f9b4103feb

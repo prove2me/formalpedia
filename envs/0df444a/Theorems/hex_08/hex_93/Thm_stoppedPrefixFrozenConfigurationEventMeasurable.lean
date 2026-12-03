@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_93.Thm_stoppedPrefixFrozenConfigurationEventMeasurable
 -- name    : stoppedPrefixFrozenConfigurationEventMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T00:13:30.860802+00:00
 -- url     : https://prove2.me/theorems/08935c8d-cd21-5dbd-9e01-95b2c4c44248

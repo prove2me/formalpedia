@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_41.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_KLExOf_side
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.KLExOf.side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:41:24.251869+00:00
 -- url     : https://prove2.me/theorems/4c41910f-be00-531c-a687-c6d99e24f80d

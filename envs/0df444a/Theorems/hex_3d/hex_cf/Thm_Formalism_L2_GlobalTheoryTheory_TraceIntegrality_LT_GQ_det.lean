@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cf.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_LT_GQ_det
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.LT.GQ_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:49:29.941656+00:00
 -- url     : https://prove2.me/theorems/3dcf3894-d5ce-5ba0-8694-4e92f6acffc3

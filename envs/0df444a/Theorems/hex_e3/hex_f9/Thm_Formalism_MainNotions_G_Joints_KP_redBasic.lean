@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f9.Thm_Formalism_MainNotions_G_Joints_KP_redBasic
 -- name    : Formalism.MainNotions.G.Joints.KP.redBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T15:45:22.170162+00:00
 -- url     : https://prove2.me/theorems/e3f95844-0816-564f-9830-5ae76de8c8e6

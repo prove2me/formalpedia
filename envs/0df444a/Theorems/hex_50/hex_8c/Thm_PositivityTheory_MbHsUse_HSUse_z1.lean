@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8c.Thm_PositivityTheory_MbHsUse_HSUse_z1
 -- name    : PositivityTheory.MbHsUse.HSUse.z1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T08:53:06.864853+00:00
 -- url     : https://prove2.me/theorems/508c2255-70b6-5280-b5e6-a37b370d3e86

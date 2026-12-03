@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_07.Thm_GlobalTheory_PDivGroup_TorsionTower_semiOf_semiOf
 -- name    : GlobalTheory.PDivGroup.TorsionTower.semiOf_semiOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:36:50.831606+00:00
 -- url     : https://prove2.me/theorems/b0073cb3-d357-5228-9d3c-1fb48f2ec100

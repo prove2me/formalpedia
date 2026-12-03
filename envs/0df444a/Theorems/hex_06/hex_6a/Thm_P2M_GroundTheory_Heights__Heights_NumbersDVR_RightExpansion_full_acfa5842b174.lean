@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6a.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_RightExpansion_full_acfa5842b174
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_RightExpansion_full_acfa5842b174
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:38:43.358319+00:00
 -- url     : https://prove2.me/theorems/066a0667-f19a-5ad2-8c54-d4e08f3ea970

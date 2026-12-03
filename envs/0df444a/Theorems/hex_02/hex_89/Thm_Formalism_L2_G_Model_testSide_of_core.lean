@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_89.Thm_Formalism_L2_G_Model_testSide_of_core
 -- name    : Formalism.L2.G.Model.testSide_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T17:16:25.44171+00:00
 -- url     : https://prove2.me/theorems/02896c9b-5f3c-5345-87b1-4a52131c7886

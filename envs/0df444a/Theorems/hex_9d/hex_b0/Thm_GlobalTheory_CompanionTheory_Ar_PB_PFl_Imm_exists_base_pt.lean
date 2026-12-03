@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b0.Thm_GlobalTheory_CompanionTheory_Ar_PB_PFl_Imm_exists_base_pt
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.PFl.Imm.exists_base_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:03:50.019033+00:00
 -- url     : https://prove2.me/theorems/9db0e3fa-b430-52bb-9ac6-389707090c20

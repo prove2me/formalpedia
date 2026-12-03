@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b3.Thm_GlobalTheory_Glue_Cusp_orth
 -- name    : GlobalTheory.Glue.Cusp.orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T16:56:19.203388+00:00
 -- url     : https://prove2.me/theorems/20b34054-fe44-5971-b791-97e5bb03a18d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_93.Thm_Formalism_MainNotions_J_family_periodBound_at_level
 -- name    : Formalism.MainNotions.J.family_periodBound_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:03:17.413137+00:00
 -- url     : https://prove2.me/theorems/7f93a9fc-b990-5426-a000-cf8b11d89a4d

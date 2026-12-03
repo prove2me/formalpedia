@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_95.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_admissible_of_round_trips
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.admissible_of_round_trips
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T06:35:39.356125+00:00
 -- url     : https://prove2.me/theorems/2195b688-3100-56dc-8ed7-2c56a193a507

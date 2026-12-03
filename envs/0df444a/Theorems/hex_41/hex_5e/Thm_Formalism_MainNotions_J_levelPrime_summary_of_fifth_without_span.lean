@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5e.Thm_Formalism_MainNotions_J_levelPrime_summary_of_fifth_without_span
 -- name    : Formalism.MainNotions.J.levelPrime_summary_of_fifth_without_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T07:14:13.62064+00:00
 -- url     : https://prove2.me/theorems/415e424b-b3da-4d80-bf4c-b0efae80291c

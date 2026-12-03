@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f8.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_restTMEps_of
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.restTMEps_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T12:27:55.725619+00:00
 -- url     : https://prove2.me/theorems/4df8aa5e-4250-59b7-b73a-dc2dc97a73dc

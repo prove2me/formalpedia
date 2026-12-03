@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_dd.Thm_Formalism_L2_G_Model_base_change_H0
 -- name    : Formalism.L2.G.Model.base_change_H0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:28:28.505238+00:00
 -- url     : https://prove2.me/theorems/5edd9071-19f6-509c-8282-a1d0002841bb

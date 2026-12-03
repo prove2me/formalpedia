@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ed.Thm_GlobalTheory_CompanionTheory_Ar_ModelFib_exists_complete_dvr
 -- name    : GlobalTheory.CompanionTheory.Ar.ModelFib.exists_complete_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T01:31:37.225658+00:00
 -- url     : https://prove2.me/theorems/bfed62c5-bc5b-5ae9-af24-a32dd1567140

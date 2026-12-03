@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b1.Thm_GlobalTheory_CompanionTheory_Ar_Ht_height_eq_intersection_number
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.height_eq_intersection_number
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:54:13.173461+00:00
 -- url     : https://prove2.me/theorems/d8b19b0d-54f6-562f-8afd-94b5760e74f9

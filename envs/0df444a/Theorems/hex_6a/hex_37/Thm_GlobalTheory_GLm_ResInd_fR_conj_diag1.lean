@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_37.Thm_GlobalTheory_GLm_ResInd_fR_conj_diag1
 -- name    : GlobalTheory.GLm.ResInd.fR_conj_diag1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T04:27:46.840763+00:00
 -- url     : https://prove2.me/theorems/6a3722a0-1130-4ed8-b76f-71d91ae04a2b

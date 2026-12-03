@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_21.Thm_P2M_GlobalTheory_FiniteCohTwists_of_shortExact__a233ad28afad
 -- name    : P2M_GlobalTheory_FiniteCohTwists_of_shortExact__a233ad28afad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:31:18.311415+00:00
 -- url     : https://prove2.me/theorems/392122e7-aa99-564b-9ccd-12a771f8548a

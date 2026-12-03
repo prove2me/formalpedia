@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_aa.Thm_GlobalTheory_T_wPhi_mem_mcPts_wP
 -- name    : GlobalTheory.T.wPhi_mem_mcPts_wP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T03:54:38.68957+00:00
 -- url     : https://prove2.me/theorems/19aaf66f-fe0a-5f09-bf08-1f681b678c4c

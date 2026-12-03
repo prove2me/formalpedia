@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c4.Thm_GlobalTheory_FrameGen_card_eq
 -- name    : GlobalTheory.FrameGen.card_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T21:09:35.457476+00:00
 -- url     : https://prove2.me/theorems/b8c46104-e6cd-58de-b4be-d61e3e6a80d0

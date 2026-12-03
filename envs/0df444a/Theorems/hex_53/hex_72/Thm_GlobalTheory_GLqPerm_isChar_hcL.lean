@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_72.Thm_GlobalTheory_GLqPerm_isChar_hcL
 -- name    : GlobalTheory.GLqPerm.isChar_hcL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T12:59:56.440392+00:00
 -- url     : https://prove2.me/theorems/5372fb8c-5aa4-4b56-8fb1-c242bed45369

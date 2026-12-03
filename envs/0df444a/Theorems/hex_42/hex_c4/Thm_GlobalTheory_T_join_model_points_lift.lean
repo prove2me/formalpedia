@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c4.Thm_GlobalTheory_T_join_model_points_lift
 -- name    : GlobalTheory.T.join_model_points_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:19:17.373444+00:00
 -- url     : https://prove2.me/theorems/42c43491-8047-5df5-a3ec-603e327ed869

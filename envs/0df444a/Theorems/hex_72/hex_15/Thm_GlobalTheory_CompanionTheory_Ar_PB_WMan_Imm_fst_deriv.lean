@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_15.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_fst_deriv
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.fst_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T03:57:42.579702+00:00
 -- url     : https://prove2.me/theorems/7215e6c7-e847-5a4a-8cc9-475aeb72999d

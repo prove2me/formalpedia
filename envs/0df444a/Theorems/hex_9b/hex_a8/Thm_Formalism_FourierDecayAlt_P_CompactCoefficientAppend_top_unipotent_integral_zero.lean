@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a8.Thm_Formalism_FourierDecayAlt_P_CompactCoefficientAppend_top_unipotent_integral_zero
 -- name    : Formalism.FourierDecayAlt.P.CompactCoefficientAppend.top_unipotent_integral_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:40:58.196051+00:00
 -- url     : https://prove2.me/theorems/9ba882f2-a055-5f63-9848-73b0459f3de2

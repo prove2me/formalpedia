@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e1.Thm_GroundTheory_Global_FiniteSubfield_ideleClassMap_mk
 -- name    : GroundTheory.Global.FiniteSubfield.ideleClassMap_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:33:31.191115+00:00
 -- url     : https://prove2.me/theorems/3ae12290-508a-5918-a68a-db53c4b8f33c

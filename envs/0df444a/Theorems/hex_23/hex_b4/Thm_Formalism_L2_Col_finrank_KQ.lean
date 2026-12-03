@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b4.Thm_Formalism_L2_Col_finrank_KQ
 -- name    : Formalism.L2.Col.finrank_KQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:35:56.539954+00:00
 -- url     : https://prove2.me/theorems/23b40773-8647-5492-81dc-b1d692471a8d

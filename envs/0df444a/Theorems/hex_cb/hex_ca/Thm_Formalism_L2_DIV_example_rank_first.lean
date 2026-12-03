@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ca.Thm_Formalism_L2_DIV_example_rank_first
 -- name    : Formalism.L2.DIV.example_rank_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:19.883457+00:00
 -- url     : https://prove2.me/theorems/cbca8cf6-1df2-53ba-adce-f56c08dfee06

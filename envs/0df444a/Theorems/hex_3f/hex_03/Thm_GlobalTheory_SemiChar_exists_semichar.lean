@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_03.Thm_GlobalTheory_SemiChar_exists_semichar
 -- name    : GlobalTheory.SemiChar.exists_semichar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T19:44:05.640106+00:00
 -- url     : https://prove2.me/theorems/3f03fba5-15af-5847-a23c-561afa850e9e

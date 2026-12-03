@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e0.Thm_PI_UnitaryGroupMassFormula_LocJacTyp_locJacTyp_closed
 -- name    : PI.UnitaryGroupMassFormula.LocJacTyp.locJacTyp_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T13:49:43.052103+00:00
 -- url     : https://prove2.me/theorems/83e0106d-6ad9-597e-89e7-1fea79a4727c

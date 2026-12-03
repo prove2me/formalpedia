@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_39.Thm_SheetDecomposition_geoFun_word
 -- name    : SheetDecomposition.geoFun_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:02:43.065815+00:00
 -- url     : https://prove2.me/theorems/e5391f20-10c8-5073-8c82-2323cbbb9009

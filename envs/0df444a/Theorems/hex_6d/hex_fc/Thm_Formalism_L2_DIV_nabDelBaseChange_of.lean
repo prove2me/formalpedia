@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fc.Thm_Formalism_L2_DIV_nabDelBaseChange_of
 -- name    : Formalism.L2.DIV.nabDelBaseChange_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T10:54:02.749425+00:00
 -- url     : https://prove2.me/theorems/6dfc9d5f-6d9b-5bb5-8f06-ba3a28a21787

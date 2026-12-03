@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_70.Thm_Formalism_L2_G_Model_gl_branching_dimension
 -- name    : Formalism.L2.G.Model.gl_branching_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:51:41.32437+00:00
 -- url     : https://prove2.me/theorems/cd706d52-978b-5b80-8fb6-df137c0c80c9

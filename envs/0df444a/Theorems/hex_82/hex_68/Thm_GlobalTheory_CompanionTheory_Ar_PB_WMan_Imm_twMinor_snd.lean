@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_68.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_twMinor_snd
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.twMinor_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T03:57:41.807718+00:00
 -- url     : https://prove2.me/theorems/82685094-bf19-510d-a253-632dc5d7b599

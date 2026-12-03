@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_02.Thm_CompanionTheory_SWFin_uh
 -- name    : CompanionTheory.SWFin.uh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T05:17:38.203918+00:00
 -- url     : https://prove2.me/theorems/1102d6bd-f7b2-5b20-ace0-00c4fdb6b6d0

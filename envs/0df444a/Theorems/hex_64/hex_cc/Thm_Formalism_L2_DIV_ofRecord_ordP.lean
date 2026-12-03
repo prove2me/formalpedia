@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_cc.Thm_Formalism_L2_DIV_ofRecord_ordP
 -- name    : Formalism.L2.DIV.ofRecord_ordP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:37.09919+00:00
 -- url     : https://prove2.me/theorems/64cc317c-063a-5280-81e5-f46da50ad736

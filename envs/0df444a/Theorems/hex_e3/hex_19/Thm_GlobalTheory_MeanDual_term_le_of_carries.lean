@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_19.Thm_GlobalTheory_MeanDual_term_le_of_carries
 -- name    : GlobalTheory.MeanDual.term_le_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:45:12.156195+00:00
 -- url     : https://prove2.me/theorems/e31983fd-7b2f-533f-9fe3-2c0f05dcdbd9

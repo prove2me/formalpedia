@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5a.Thm_GlobalTheory_T_local_langlands_of_irreducible_admissible
 -- name    : GlobalTheory.T.local_langlands_of_irreducible_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:16:49.536247+00:00
 -- url     : https://prove2.me/theorems/b75a35e4-d90b-579b-a4cd-e58d1f02b826

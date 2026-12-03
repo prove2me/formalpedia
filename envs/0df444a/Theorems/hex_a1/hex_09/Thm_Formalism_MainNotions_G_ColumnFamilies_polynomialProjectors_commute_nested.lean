@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_09.Thm_Formalism_MainNotions_G_ColumnFamilies_polynomialProjectors_commute_nested
 -- name    : Formalism.MainNotions.G.ColumnFamilies.polynomialProjectors_commute_nested
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T19:30:02.311547+00:00
 -- url     : https://prove2.me/theorems/a1093ebb-27f2-5d58-813c-ea8de34ce8ca

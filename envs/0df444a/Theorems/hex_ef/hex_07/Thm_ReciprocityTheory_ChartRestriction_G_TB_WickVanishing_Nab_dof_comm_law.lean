@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_07.Thm_ReciprocityTheory_ChartRestriction_G_TB_WickVanishing_Nab_dof_comm_law
 -- name    : ReciprocityTheory.ChartRestriction.G.TB.WickVanishing.Nab.dof_comm_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:42:19.369518+00:00
 -- url     : https://prove2.me/theorems/ef078bec-e9d9-4a42-8b7c-6fbf9cfca152

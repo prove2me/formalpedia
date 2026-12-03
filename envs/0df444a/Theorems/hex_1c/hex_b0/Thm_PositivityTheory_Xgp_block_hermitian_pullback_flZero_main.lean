@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b0.Thm_PositivityTheory_Xgp_block_hermitian_pullback_flZero_main
 -- name    : PositivityTheory.Xgp.block_hermitian_pullback.flZero_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-02T23:46:28.396763+00:00
 -- url     : https://prove2.me/theorems/1cb08456-9904-59a0-877e-07a130391f0e

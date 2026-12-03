@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e1.Thm_GlobalTheory_baseChange_one_tmul_mem_annihilator_ker
 -- name    : GlobalTheory.baseChange_one_tmul_mem_annihilator_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T12:13:35.277399+00:00
 -- url     : https://prove2.me/theorems/79e1bc45-3b95-4a61-8b93-ba2105f0e8df

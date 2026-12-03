@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0f.Thm_GlobalTheory_T_join_coords_unit_values
 -- name    : GlobalTheory.T.join_coords_unit_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:04:49.510813+00:00
 -- url     : https://prove2.me/theorems/ce0f354c-23b4-55f3-94fb-5bce92e34e2a

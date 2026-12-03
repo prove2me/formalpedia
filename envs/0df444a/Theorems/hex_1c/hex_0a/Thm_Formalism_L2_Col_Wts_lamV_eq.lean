@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0a.Thm_Formalism_L2_Col_Wts_lamV_eq
 -- name    : Formalism.L2.Col.Wts.lamV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:31:15.379594+00:00
 -- url     : https://prove2.me/theorems/1c0a176f-7258-544a-967f-033719de65f0

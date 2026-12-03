@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_01.Thm_GlobalTheory_chowla_selberg_lie_lines
 -- name    : GlobalTheory.chowla_selberg_lie_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:28:05.422185+00:00
 -- url     : https://prove2.me/theorems/cd01d179-4341-56fc-b719-1cb219cffe48

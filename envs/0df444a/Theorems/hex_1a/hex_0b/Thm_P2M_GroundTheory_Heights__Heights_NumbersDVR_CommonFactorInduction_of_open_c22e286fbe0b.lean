@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0b.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_CommonFactorInduction_of_open_c22e286fbe0b
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_CommonFactorInduction_of_open_c22e286fbe0b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:50:58.315951+00:00
 -- url     : https://prove2.me/theorems/1a0b78db-6012-4157-a902-a240d33a3aba

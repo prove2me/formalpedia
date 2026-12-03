@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_3b.Thm_GlobalTheory_RootEx_QuotStep_integral_conj
 -- name    : GlobalTheory.RootEx.QuotStep.integral_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-24T19:25:37.20777+00:00
 -- url     : https://prove2.me/theorems/733bfe3d-9370-4283-9724-3a1c79904907

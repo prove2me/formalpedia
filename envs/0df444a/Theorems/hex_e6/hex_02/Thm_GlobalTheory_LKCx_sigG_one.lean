@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_02.Thm_GlobalTheory_LKCx_sigG_one
 -- name    : GlobalTheory.LKCx.sigG_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T19:05:16.178006+00:00
 -- url     : https://prove2.me/theorems/e602d518-9142-54ad-84ac-2ef2ff9e1c3b

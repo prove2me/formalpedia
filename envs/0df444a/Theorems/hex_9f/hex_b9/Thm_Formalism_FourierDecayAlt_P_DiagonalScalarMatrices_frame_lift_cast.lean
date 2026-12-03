@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b9.Thm_Formalism_FourierDecayAlt_P_DiagonalScalarMatrices_frame_lift_cast
 -- name    : Formalism.FourierDecayAlt.P.DiagonalScalarMatrices.frame_lift_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T11:35:34.775572+00:00
 -- url     : https://prove2.me/theorems/9fb91105-455e-5f21-80ab-6fe41cae7b5f

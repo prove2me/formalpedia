@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_38.Thm_GlobalTheory_T_free_of_etale_on_punctured_spectrum
 -- name    : GlobalTheory.T.free_of_etale_on_punctured_spectrum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T01:42:29.374606+00:00
 -- url     : https://prove2.me/theorems/c1383e6b-1a70-5360-ba10-fb3577d3640d

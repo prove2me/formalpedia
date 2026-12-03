@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_55.Thm_GlobalTheory_CompanionTheory_Ar_AmpleBlock_homog_rename
 -- name    : GlobalTheory.CompanionTheory.Ar.AmpleBlock.homog_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:15:01.783431+00:00
 -- url     : https://prove2.me/theorems/1255492c-bf44-5e0b-8d50-68069d302791

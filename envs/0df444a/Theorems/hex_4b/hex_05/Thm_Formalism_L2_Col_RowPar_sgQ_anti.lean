@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_05.Thm_Formalism_L2_Col_RowPar_sgQ_anti
 -- name    : Formalism.L2.Col.RowPar.sgQ_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:31:36.012546+00:00
 -- url     : https://prove2.me/theorems/4b051b49-b0f6-53ad-a95c-041672c74a67

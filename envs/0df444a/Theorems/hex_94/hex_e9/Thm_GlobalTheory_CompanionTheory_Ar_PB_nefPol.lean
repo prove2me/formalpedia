@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e9.Thm_GlobalTheory_CompanionTheory_Ar_PB_nefPol
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.nefPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T02:40:52.319281+00:00
 -- url     : https://prove2.me/theorems/94e9c8ca-fc2f-500e-b5db-d0bb4c23c06c

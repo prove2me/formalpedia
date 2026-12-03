@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_78.Thm_Formalism_FourierDecayAlt_P_DiagonalScalarMatrices_capRep_lift_cast
 -- name    : Formalism.FourierDecayAlt.P.DiagonalScalarMatrices.capRep_lift_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T11:34:31.716728+00:00
 -- url     : https://prove2.me/theorems/47784d4b-0810-53f2-a8c0-80a4e822f386

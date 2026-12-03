@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ef.Thm_Formalism_BasicNotions_LatCmp_sizeDataLat_of_fin
 -- name    : Formalism.BasicNotions.LatCmp.sizeDataLat_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:23:46.045224+00:00
 -- url     : https://prove2.me/theorems/25efc01e-2b08-57ae-9e92-84eb4c11b703

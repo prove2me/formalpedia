@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for sc_xu_exists
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-03T06:45:54.498488+00:00
+-- url     : https://prove2.me/submissions/29668da1-2e5c-4bc4-a505-43f724aff2f5
+
+import Mathlib
+import Definitions.hex_78.hex_8a.Def_Formalism_PeriodIntegrals_ScXuExists
+import Definitions.hex_a3.hex_d4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_Assemble
+import Definitions.hex_0a.hex_2c.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_SplitLoc
+import Definitions.hex_42.hex_38.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_LocalDataSatisfyLinearHypotheses
+import Definitions.hex_8c.hex_ec.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_LatticeAutomorphismApprox_SplitUnitaryProjectionCompatibility
+import Definitions.hex_a1.hex_b4.Def_Formalism_PeriodIntegrals_OrbitalBoundsConclusion_ScXuExists
+import Theorems.hex_94.hex_11.Thm_PI_UnitaryGroupMassFormula_ScXuExists_BrA_local_data_satisfy_linear_hypotheses
+import Theorems.hex_71.hex_d5.Thm_PI_UnitaryGroupMassFormula_ScXuExists_BrB_split_unitary_projection_compatibility
+import Theorems.hex_cd.hex_5c.Thm_PI_UnitaryGroupMassFormula_ScXuExists_local_splitting_projection
+import Theorems.hex_a4.hex_55.Thm_PI_UnitaryGroupMassFormula_ScXuExists_scXuExists_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+theorem _root_.solution : PI.ScXuExists.Target :=
+  PI.UnitaryGroupMassFormula.ScXuExists.scXuExists_of PI.UnitaryGroupMassFormula.ScXuExists.local_splitting_projection
+    PI.UnitaryGroupMassFormula.ScXuExists.BrA.local_data_satisfy_linear_hypotheses PI.UnitaryGroupMassFormula.ScXuExists.BrB.split_unitary_projection_compatibility

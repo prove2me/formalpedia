@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_37.Thm_GlobalTheory_CompanionTheory_Ar_AmpleBlock_ampleQ_of_forms
 -- name    : GlobalTheory.CompanionTheory.Ar.AmpleBlock.ampleQ_of_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:15:02.080912+00:00
 -- url     : https://prove2.me/theorems/5f37a0d2-a743-5551-9680-438179887cb9

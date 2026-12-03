@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ed.Thm_NetworkSumSecure_Solvability_theorem_6
 -- name    : NetworkSumSecure.Solvability.theorem_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T05:05:28.312499+00:00
 -- url     : https://prove2.me/theorems/47ed35f6-4e97-416d-af9f-aca3f2e7439a

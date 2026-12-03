@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a5.Thm_GlobalTheory_LevelForms_finiteDimensional_of_level
 -- name    : GlobalTheory.LevelForms.finiteDimensional_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T02:31:29.204342+00:00
 -- url     : https://prove2.me/theorems/a8a58245-b6b6-5450-8903-5e9f71677012

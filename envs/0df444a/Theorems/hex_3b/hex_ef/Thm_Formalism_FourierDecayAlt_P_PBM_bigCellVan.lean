@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ef.Thm_Formalism_FourierDecayAlt_P_PBM_bigCellVan
 -- name    : Formalism.FourierDecayAlt.P.PBM.bigCellVan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T09:43:04.015904+00:00
 -- url     : https://prove2.me/theorems/3bef039b-a3a8-5a2a-8ba6-27b8ac0ec2d6

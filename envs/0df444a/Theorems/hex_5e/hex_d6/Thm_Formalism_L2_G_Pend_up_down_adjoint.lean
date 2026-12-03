@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d6.Thm_Formalism_L2_G_Pend_up_down_adjoint
 -- name    : Formalism.L2.G.Pend.up_down_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-02T11:35:36.11647+00:00
 -- url     : https://prove2.me/theorems/5ed688a2-90ee-5d30-850f-d1545e74d4c2

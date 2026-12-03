@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_89.Thm_PI_UnitaryGroupMassFormula_MeasWCore_product_decomposition_holds
 -- name    : PI.UnitaryGroupMassFormula.MeasWCore.product_decomposition_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T12:41:25.969014+00:00
 -- url     : https://prove2.me/theorems/6889495d-a3d4-5337-b4ed-5f8db3f03dd0

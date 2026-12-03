@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_17.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_LT_trR_dual_ge
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.LT.trR_dual_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:12:42.900867+00:00
 -- url     : https://prove2.me/theorems/5517be47-828a-5afb-b353-9a647c3e487a

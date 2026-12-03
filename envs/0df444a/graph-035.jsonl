@@ -57173,8 +57173,8 @@
 {"parent": "PositivityTheory.Rg.Sw.SP.hYp", "child": "PositivityTheory.Rg.Sw.SP.diff_inv_Y", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.hYp", "child": "PositivityTheory.Rg.Sw.SP.inv_line", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.hYp", "child": "PositivityTheory.Rg.Sw.SP.mY", "via": ["solution"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.hasDerivAt_evQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeB", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.SP.hasDerivAt_evQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.hasDerivAt_evQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeB", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.SP.hasDerivAt_evQ", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeC", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.hasDerivAt_eval", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeA", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.hasDerivAt_eval", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_BridgeH", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.SP.hasDerivAt_eval", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MinorFormulas_DetSqSplit", "via": ["solution", "statement"]}
@@ -58475,10 +58475,10 @@
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.foldr_supp", "child": "PositivityTheory.Rg.Sw.WR.K.GB.TW.TD_supp", "via": ["solution"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.herm_isHermitian", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBTwist", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.herm_isHermitian", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Lagr", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.iter", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBTwist", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.iter", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Lagr", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.iter_smooth", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBTwist", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.iter_smooth", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Lagr", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.iter", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBTwist", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.iter", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Lagr", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.iter_smooth", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBTwist", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.iter_smooth", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Lagr", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.step", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_GBTwist", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.step", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Lagr", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.WR.K.GB.TW.step", "child": "PositivityTheory.Rg.Sw.WR.K.GB.TW.contDiff_Lc", "via": ["solution"]}

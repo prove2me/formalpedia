@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a0.Thm_P2M_Formalism_BasicNotions_LatCmp_length_quotient_ne_top__f4300bdd3fbf
 -- name    : P2M_Formalism_BasicNotions_LatCmp_length_quotient_ne_top__f4300bdd3fbf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:55:38.184418+00:00
 -- url     : https://prove2.me/theorems/b9a0d373-f40f-5e81-a7b7-b9a983c72570

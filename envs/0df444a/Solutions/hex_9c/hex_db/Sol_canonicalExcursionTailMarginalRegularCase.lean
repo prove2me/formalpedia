@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for canonicalExcursionTailMarginalRegularCase
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @WillR
 -- created : 2026-12-02T22:27:21.788368+00:00
 -- url     : https://prove2.me/submissions/f2cf3998-3b9a-4b66-9cf2-b1f15d568d69
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_6b.hex_3b.Def_Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2
 import Definitions.hex_e1.hex_30.Def_Kyprianou_Ch06_RealLevyLawAndRegularityIntegrals

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6c.Thm_GlobalTheory_GLm_GGSum_wh_hc
 -- name    : GlobalTheory.GLm.GGSum.wh_hc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T13:47:51.799543+00:00
 -- url     : https://prove2.me/theorems/156c94d3-5853-5fd1-9050-bda69f059945

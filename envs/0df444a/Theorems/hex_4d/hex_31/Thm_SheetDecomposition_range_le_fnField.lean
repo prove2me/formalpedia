@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_31.Thm_SheetDecomposition_range_le_fnField
 -- name    : SheetDecomposition.range_le_fnField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-02T23:45:48.210845+00:00
 -- url     : https://prove2.me/theorems/4d311b2f-0d20-563a-8d7a-86849ef57a17

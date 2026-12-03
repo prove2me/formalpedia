@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_41.Thm_Formalism_FourierDecayAlt_P5_HerA_pairAt_t_adj_cpt
 -- name    : Formalism.FourierDecayAlt.P5.HerA.pairAt_t_adj_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:03:04.875985+00:00
 -- url     : https://prove2.me/theorems/444104b9-331b-5239-8cfc-7dfa4566a0fa

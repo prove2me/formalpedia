@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7e.Thm_P2M_GroundTheory_Heights__Heights_RootDense_full_ae94fc8a9b51
 -- name    : P2M_GroundTheory_Heights__Heights_RootDense_full_ae94fc8a9b51
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:22:10.584145+00:00
 -- url     : https://prove2.me/theorems/d27effd4-40e2-5152-ad09-50fc62384ac4

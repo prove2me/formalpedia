@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_dd.Thm_Kyprianou_Ch06_Bridges_markedClockPriorAtInverseInformationV3
 -- name    : Kyprianou.Ch06.Bridges.markedClockPriorAtInverseInformationV3
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-02T15:59:53.658696+00:00
 -- url     : https://prove2.me/theorems/e9ddef36-ce25-5bd2-8d49-38ee0056a21d

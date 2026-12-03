@@ -1,0 +1,55 @@
+-- Prove2me | solution 1 for ReciprocityTheory.ChartRestriction.DS.Xi.xiExists_of_in
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-03T06:45:53.36015+00:00
+-- url     : https://prove2.me/submissions/9c8fcbcd-e52c-40d9-80e5-116fd7bd77c6
+
+import Definitions.hex_d4.hex_4b.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XiExists2
+import Definitions.hex_dd.hex_9b.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_HeisenbergHaarFactsHold
+import Definitions.hex_53.hex_eb.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XiIntStepOf
+import Definitions.hex_64.hex_5f.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_TailFinOf
+import Definitions.hex_02.hex_1c.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_FormulaFOf
+import Definitions.hex_0c.hex_31.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_OsOf
+import Definitions.hex_1d.hex_3d.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_AStepSuccOf
+import Definitions.hex_62.hex_ab.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_MeasurableHaarKernelTriple
+import Definitions.hex_cd.hex_20.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_BStepSuccOf
+import Definitions.hex_5e.hex_16.Def_ReciprocityTheory_ReductiveGroups_DiscreteSeries_TailIntegrals_XiExistsOfIn
+import Theorems.hex_97.hex_33.Thm_P2M_ReciprocityTheory_ChartRestriction_DS_Xi_oscillatoryBound__7c2bfb15abea
+import Theorems.hex_62.hex_1a.Thm_P2M_ReciprocityTheory_ChartRestriction_DS_Xi_quadraticSublevelDecay__420e02ea6103
+import Theorems.hex_63.hex_d4.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_formulaF_all
+import Theorems.hex_bf.hex_22.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_aStepBase_of
+import Theorems.hex_77.hex_82.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_aStepSucc_of
+import Theorems.hex_9b.hex_97.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_bStepBase_of
+import Theorems.hex_38.hex_6f.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_bStepSucc_of
+import Theorems.hex_e6.hex_97.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_c1
+import Theorems.hex_cb.hex_40.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_ch_of
+import Theorems.hex_19.hex_06.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_coefStep_of
+import Theorems.hex_41.hex_ae.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_det_of
+import Theorems.hex_eb.hex_c7.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_iwB
+import Theorems.hex_9f.hex_8f.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_ker
+import Theorems.hex_c9.hex_6c.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_slow
+import Theorems.hex_39.hex_e4.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_tBothH
+import Theorems.hex_e2.hex_b7.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_tLeftH
+import Theorems.hex_bd.hex_2f.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_tailFin_of
+import Theorems.hex_69.hex_0f.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_xiExists_of_induction_steps
+import Theorems.hex_c8.hex_35.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_xiIntH
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open ReciprocityTheory ReciprocityTheory.ChartRestriction ReciprocityTheory.ChartRestriction.DS ReciprocityTheory.ChartRestriction.DS.Xi
+namespace ReciprocityTheory.ChartRestriction.DS.Xi
+theorem _root_.solution (h : InductiveHeisenbergInputs) : Formalism.FourierDecayAlt.B.XiExists :=
+  xiExists_of_induction_steps (aStepBase_of h (tBothH iwB h))
+    (aStepSucc_of h iwB (tLeftH iwB h) FormulaFAux.formulaF_all (ch_of c1))
+    (bStepBase_of h)
+    (bStepSucc_of h iwB FormulaFAux.formulaF_all
+      (oscillatoryBound' (tailFin_of (ch_of c1)) c1 quadraticSublevelDecay' ker slow))
+    (coefStep_of h (tBothH iwB h) (det_of h)) (xiIntH h)
+end ReciprocityTheory.ChartRestriction.DS.Xi

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_50.Thm_Formalism_MainNotions_flipOneThree_Pf_smithP
 -- name    : Formalism.MainNotions.flipOneThree.Pf.smithP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T21:03:35.596743+00:00
 -- url     : https://prove2.me/theorems/9e5058df-76a8-58f4-99fe-7d18f37f3873

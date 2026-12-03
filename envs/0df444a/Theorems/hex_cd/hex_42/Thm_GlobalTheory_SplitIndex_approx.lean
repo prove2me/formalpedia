@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_42.Thm_GlobalTheory_SplitIndex_approx
 -- name    : GlobalTheory.SplitIndex.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:32:35.727722+00:00
 -- url     : https://prove2.me/theorems/cd42aa63-d564-52d7-8260-77989af68777

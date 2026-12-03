@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f5.Thm_GlobalTheory_T_arith_intersection_section_bound
 -- name    : GlobalTheory.T.arith_intersection_section_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:43:29.416753+00:00
 -- url     : https://prove2.me/theorems/60f5ea26-3db5-5141-b59d-1146c04800e5

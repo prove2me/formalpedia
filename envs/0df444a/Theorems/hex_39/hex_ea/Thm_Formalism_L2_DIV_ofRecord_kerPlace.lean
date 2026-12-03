@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ea.Thm_Formalism_L2_DIV_ofRecord_kerPlace
 -- name    : Formalism.L2.DIV.ofRecord_kerPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:36:38.606922+00:00
 -- url     : https://prove2.me/theorems/39ea2881-e7d8-5084-a8eb-6d45d9bd1b58

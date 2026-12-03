@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7c.Thm_GlobalTheory_Published_JacquetShalikaRigidity_unitary
 -- name    : GlobalTheory.Published.JacquetShalikaRigidity.unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:39:09.538565+00:00
 -- url     : https://prove2.me/theorems/ea7c9d30-6730-506a-a251-9cac83538585

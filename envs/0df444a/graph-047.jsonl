@@ -17925,7 +17925,7 @@
 {"parent": "SingleMachinePrec.Framework.hochbaum_cover", "child": "SingleMachinePrec_Framework_CSLP", "via": ["solution", "statement"]}
 {"parent": "SingleMachinePrec.Framework.prop_3_2", "child": "SingleMachinePrec_Framework_VertexCoverGraph", "via": ["solution", "statement"]}
 {"parent": "SingleMachinePrec.IntervalChromatic.adjacent_four", "child": "SingleMachinePrec_IntervalChromatic_CanonicalOrder", "via": ["solution", "statement"]}
-{"parent": "SingleMachinePrec.IntervalChromatic.monotonicity", "child": "SingleMachinePrec_IntervalChromatic_CanonicalOrder", "via": ["statement"]}
+{"parent": "SingleMachinePrec.IntervalChromatic.monotonicity", "child": "SingleMachinePrec_IntervalChromatic_CanonicalOrder", "via": ["solution", "statement"]}
 {"parent": "SingleMachinePrec.IntervalChromatic.theorem_4_3", "child": "SingleMachinePrec.IntervalChromatic.adjacent_four", "via": ["solution"]}
 {"parent": "SingleMachinePrec.IntervalChromatic.theorem_4_3", "child": "SingleMachinePrec_IntervalChromatic_CanonicalOrder", "via": ["solution", "statement"]}
 {"parent": "SingleMachinePrec.IntervalReduction.claim_1", "child": "SingleMachinePrec_IntervalReduction_TreeLayout", "via": ["solution", "statement"]}
@@ -49566,10 +49566,10 @@
 {"parent": "SteerableE2CNN.so2_steerable_kernel_basis", "child": "SteerableE2CNN_Basic", "via": ["solution", "statement"]}
 {"parent": "SteerableE2CNN.steerable_conv_equivariant", "child": "SteerableE2CNN_Basic", "via": ["solution", "statement"]}
 {"parent": "SteerableE2CNN.vector_field_nonlinearity_equivariant", "child": "SteerableE2CNN_Basic", "via": ["solution", "statement"]}
-{"parent": "SteinbergFalse.Counterexample.G1_isPlanar", "child": "SteinbergFalse_Counterexample_G1", "via": ["statement"]}
-{"parent": "SteinbergFalse.Counterexample.G1_isPlanar", "child": "opg37357_obstacle_number", "via": ["statement"]}
-{"parent": "SteinbergFalse.Counterexample.G2_isPlanar", "child": "SteinbergFalse_Counterexample_G2", "via": ["statement"]}
-{"parent": "SteinbergFalse.Counterexample.G2_isPlanar", "child": "opg37357_obstacle_number", "via": ["statement"]}
+{"parent": "SteinbergFalse.Counterexample.G1_isPlanar", "child": "SteinbergFalse_Counterexample_G1", "via": ["solution", "statement"]}
+{"parent": "SteinbergFalse.Counterexample.G1_isPlanar", "child": "opg37357_obstacle_number", "via": ["solution", "statement"]}
+{"parent": "SteinbergFalse.Counterexample.G2_isPlanar", "child": "SteinbergFalse_Counterexample_G2", "via": ["solution", "statement"]}
+{"parent": "SteinbergFalse.Counterexample.G2_isPlanar", "child": "opg37357_obstacle_number", "via": ["solution", "statement"]}
 {"parent": "SteinbergFalse.Counterexample.G_isPlanar", "child": "SteinbergFalse_Counterexample_G", "via": ["solution", "statement"]}
 {"parent": "SteinbergFalse.Counterexample.G_isPlanar", "child": "opg37357_obstacle_number", "via": ["solution", "statement"]}
 {"parent": "SteinbergFalse.Counterexample.G_noFourFiveCycle", "child": "SteinbergFalse_Counterexample_G", "via": ["solution", "statement"]}
@@ -49577,8 +49577,8 @@
 {"parent": "SteinbergFalse.Counterexample.G_not_colorable", "child": "SteinbergFalse_Counterexample_G", "via": ["solution", "statement"]}
 {"parent": "SteinbergFalse.Counterexample.lemma_1", "child": "SteinbergFalse_Counterexample_G1", "via": ["solution", "statement"]}
 {"parent": "SteinbergFalse.Counterexample.lemma_1", "child": "SteinbergFalse_Counterexample_NoFourFiveCycle", "via": ["solution", "statement"]}
-{"parent": "SteinbergFalse.Counterexample.lemma_2", "child": "SteinbergFalse_Counterexample_G2", "via": ["statement"]}
-{"parent": "SteinbergFalse.Counterexample.lemma_2", "child": "SteinbergFalse_Counterexample_NoFourFiveCycle", "via": ["statement"]}
+{"parent": "SteinbergFalse.Counterexample.lemma_2", "child": "SteinbergFalse_Counterexample_G2", "via": ["solution", "statement"]}
+{"parent": "SteinbergFalse.Counterexample.lemma_2", "child": "SteinbergFalse_Counterexample_NoFourFiveCycle", "via": ["solution", "statement"]}
 {"parent": "SteinbergFalse.Counterexample.theorem_3", "child": "SteinbergFalse.Counterexample.G_isPlanar", "via": ["solution"]}
 {"parent": "SteinbergFalse.Counterexample.theorem_3", "child": "SteinbergFalse.Counterexample.G_noFourFiveCycle", "via": ["solution"]}
 {"parent": "SteinbergFalse.Counterexample.theorem_3", "child": "SteinbergFalse.Counterexample.G_not_colorable", "via": ["solution"]}

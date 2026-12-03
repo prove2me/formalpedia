@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e9.Thm_GlobalTheory_chiPic_shortExact
 -- name    : GlobalTheory.chiPic_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:30:45.811409+00:00
 -- url     : https://prove2.me/theorems/75e977a2-fd9f-55df-bcbb-b596c1a2027e

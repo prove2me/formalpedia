@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9d.Thm_Formalism_FourierDecayAlt_P_regular_to_smooth
 -- name    : Formalism.FourierDecayAlt.P.regular_to_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T11:52:13.879899+00:00
 -- url     : https://prove2.me/theorems/a09dd5db-77a8-4fa3-aa60-a5d2d6b4b584

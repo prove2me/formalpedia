@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1b.Thm_Formalism_MainNotions_S_Pv_AmpDDPf_haarR_bi
 -- name    : Formalism.MainNotions.S.Pv.AmpDDPf.haarR_bi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T09:34:40.339179+00:00
 -- url     : https://prove2.me/theorems/651bc0cf-49d3-57a9-8dd8-29545d0c1e51

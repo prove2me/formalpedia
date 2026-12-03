@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_88.Thm_GlobalTheory_Up_DivInFFPf_muF_lt_top
 -- name    : GlobalTheory.Up.DivInFFPf.muF_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T15:54:53.802892+00:00
 -- url     : https://prove2.me/theorems/b188f161-8e96-4f97-85aa-ad6c775b6c25

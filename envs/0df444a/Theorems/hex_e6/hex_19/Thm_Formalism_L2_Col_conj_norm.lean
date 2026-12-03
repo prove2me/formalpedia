@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_19.Thm_Formalism_L2_Col_conj_norm
 -- name    : Formalism.L2.Col.conj_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:35:41.85649+00:00
 -- url     : https://prove2.me/theorems/e6193627-47aa-5393-870a-ee5618c1dab5

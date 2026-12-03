@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4d.Thm_GlobalTheory_OddRank_row
 -- name    : GlobalTheory.OddRank.row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T04:38:40.113223+00:00
 -- url     : https://prove2.me/theorems/ca4dc7ae-ee40-511b-bfc0-c8ff9eacba56

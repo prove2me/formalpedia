@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_bc.Thm_GlobalTheory_Ker_FockAlg_aPlus_add
 -- name    : GlobalTheory.Ker.FockAlg.aPlus_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T06:40:51.448614+00:00
 -- url     : https://prove2.me/theorems/91bc683c-d190-5c9e-9950-acfba5f518a4

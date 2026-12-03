@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_33.Thm_GroundTheory_LocalField_exists_localZeta_eq_mul_evalQpow
 -- name    : GroundTheory.LocalField.exists_localZeta_eq_mul_evalQpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-25T10:07:03.735953+00:00
 -- url     : https://prove2.me/theorems/073347aa-3e04-5a48-a40d-19c3465b3160

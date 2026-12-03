@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0a.Thm_Formalism_MainNotions_G_Joints_Lit_NPDesc_of
 -- name    : Formalism.MainNotions.G.Joints.Lit.NPDesc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T19:52:53.353132+00:00
 -- url     : https://prove2.me/theorems/7d0afe92-305c-47f1-9350-fe4291233a0a

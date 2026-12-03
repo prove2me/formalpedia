@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_54.Thm_Formalism_FourierDecayAlt_P_Qx6_stp_keys
 -- name    : Formalism.FourierDecayAlt.P.Qx6.stp_keys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:13:47.062136+00:00
 -- url     : https://prove2.me/theorems/cb54717f-9bf1-5ff7-bc93-92425fc4c5f5

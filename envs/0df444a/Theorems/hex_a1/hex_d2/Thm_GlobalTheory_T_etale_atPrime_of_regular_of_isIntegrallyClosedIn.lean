@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d2.Thm_GlobalTheory_T_etale_atPrime_of_regular_of_isIntegrallyClosedIn
 -- name    : GlobalTheory.T.etale_atPrime_of_regular_of_isIntegrallyClosedIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:04:19.566648+00:00
 -- url     : https://prove2.me/theorems/a1d2c61c-60ee-5519-aa0e-383791fdfaec

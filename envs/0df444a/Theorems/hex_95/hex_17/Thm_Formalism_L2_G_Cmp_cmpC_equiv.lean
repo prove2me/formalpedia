@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_17.Thm_Formalism_L2_G_Cmp_cmpC_equiv
 -- name    : Formalism.L2.G.Cmp.cmpC_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:49:04.501136+00:00
 -- url     : https://prove2.me/theorems/9517515e-fe1f-5eb6-9b88-a63de0e5464c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_91.Thm_Formalism_HermitianLattices_Ext_L3_PinD_alphaL_split
 -- name    : Formalism.HermitianLattices.Ext.L3.PinD.alphaL_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T08:27:49.900824+00:00
 -- url     : https://prove2.me/theorems/6291d09f-115b-44dc-9af0-fd2e0a497833

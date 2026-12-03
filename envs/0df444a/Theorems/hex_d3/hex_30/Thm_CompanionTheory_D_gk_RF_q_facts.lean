@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_30.Thm_CompanionTheory_D_gk_RF_q_facts
 -- name    : CompanionTheory.D.gk.RF.q_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T16:15:17.943361+00:00
 -- url     : https://prove2.me/theorems/d3309dbb-fc95-5810-95ae-90a05055ee25

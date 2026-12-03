@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b2.Thm_Formalism_MainNotions_J_family_level_column_bound
 -- name    : Formalism.MainNotions.J.family_level_column_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T20:08:22.393651+00:00
 -- url     : https://prove2.me/theorems/b1b29b31-04ef-54aa-8a4d-955c2840d136

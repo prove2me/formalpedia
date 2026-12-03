@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6f.Thm_GlobalTheory_AbLaw_FromCube_sec_split
 -- name    : GlobalTheory.AbLaw.FromCube.sec_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T10:10:07.339123+00:00
 -- url     : https://prove2.me/theorems/db6f5dc0-df17-4e8a-af73-ea41ac762ff7

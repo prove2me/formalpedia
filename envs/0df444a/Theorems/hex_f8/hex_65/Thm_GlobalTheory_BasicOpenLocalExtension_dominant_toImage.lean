@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_65.Thm_GlobalTheory_BasicOpenLocalExtension_dominant_toImage
 -- name    : GlobalTheory.BasicOpenLocalExtension.dominant_toImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:32:52.94751+00:00
 -- url     : https://prove2.me/theorems/f865275f-576e-5e8e-8163-9fe38b1ac8f7

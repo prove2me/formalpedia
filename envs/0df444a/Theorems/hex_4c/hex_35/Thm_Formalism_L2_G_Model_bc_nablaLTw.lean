@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_35.Thm_Formalism_L2_G_Model_bc_nablaLTw
 -- name    : Formalism.L2.G.Model.bc_nablaLTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:15:44.906052+00:00
 -- url     : https://prove2.me/theorems/4c35ad0d-220c-5f94-be72-4e72ab7977e8

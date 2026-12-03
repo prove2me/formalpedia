@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d5.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabelAlt_pairNum_eq_intNum_9faa61f1ab63
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberRelabelAlt_pairNum_eq_intNum_9faa61f1ab63
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T13:54:21.76131+00:00
 -- url     : https://prove2.me/theorems/80d55b39-33ce-5dc4-8577-4703ba10464c

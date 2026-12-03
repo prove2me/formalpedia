@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_11.Thm_Formalism_L2_GlobalTheoryTheory_TraceIntegrality_relIndex_mulDual
 -- name    : Formalism.L2.GlobalTheoryTheory.TraceIntegrality.relIndex_mulDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T10:54:17.59495+00:00
 -- url     : https://prove2.me/theorems/ce114f4e-41c8-5ece-aeb5-bb927fa8a331

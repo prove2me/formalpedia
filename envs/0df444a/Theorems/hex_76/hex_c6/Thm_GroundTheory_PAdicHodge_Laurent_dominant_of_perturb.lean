@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c6.Thm_GroundTheory_PAdicHodge_Laurent_dominant_of_perturb
 -- name    : GroundTheory.PAdicHodge.Laurent.dominant_of_perturb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:13.405956+00:00
 -- url     : https://prove2.me/theorems/76c65569-6789-5998-85ec-ec1fd82ea095

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_08.Thm_GlobalTheory_PurityLoc_etale_atPrime_of_isIntegrallyClosedIn
 -- name    : GlobalTheory.PurityLoc.etale_atPrime_of_isIntegrallyClosedIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T04:43:33.682924+00:00
 -- url     : https://prove2.me/theorems/9b08e58d-20b5-5a9c-b700-839108ab3046

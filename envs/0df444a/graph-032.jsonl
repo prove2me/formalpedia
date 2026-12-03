@@ -80249,10 +80249,10 @@
 {"parent": "OracleSNARG.PublicLB.robustness", "child": "OracleSNARG_PublicLB_Majority", "via": ["solution", "statement"]}
 {"parent": "OracleSNARG.PublicLB.robustness", "child": "OracleSNARG_PublicLB_ProofObjects", "via": ["solution", "statement"]}
 {"parent": "OracleSNARG.PublicLB.robustness", "child": "OracleSNARG_PublicLB_Scheme", "via": ["solution", "statement"]}
-{"parent": "OracleSNARG.PublicLB.theorem_22", "child": "OWFLocalDesc_Negligible", "via": ["statement"]}
-{"parent": "OracleSNARG.PublicLB.theorem_22", "child": "OracleSNARG_PublicLB_Algorithms", "via": ["statement"]}
-{"parent": "OracleSNARG.PublicLB.theorem_22", "child": "OracleSNARG_PublicLB_Majority", "via": ["statement"]}
-{"parent": "OracleSNARG.PublicLB.theorem_22", "child": "OracleSNARG_PublicLB_Scheme", "via": ["statement"]}
+{"parent": "OracleSNARG.PublicLB.theorem_22", "child": "OWFLocalDesc_Negligible", "via": ["solution", "statement"]}
+{"parent": "OracleSNARG.PublicLB.theorem_22", "child": "OracleSNARG_PublicLB_Algorithms", "via": ["solution", "statement"]}
+{"parent": "OracleSNARG.PublicLB.theorem_22", "child": "OracleSNARG_PublicLB_Majority", "via": ["solution", "statement"]}
+{"parent": "OracleSNARG.PublicLB.theorem_22", "child": "OracleSNARG_PublicLB_Scheme", "via": ["solution", "statement"]}
 {"parent": "OracleSNARG_PublicLB_Algorithms", "child": "OracleSNARG_PublicLB_Majority", "via": ["statement"]}
 {"parent": "OracleSNARG_PublicLB_ProofObjects", "child": "OracleSNARG_PublicLB_Algorithms", "via": ["statement"]}
 {"parent": "OracleSNARG_PublicLB_ProofObjects", "child": "OracleSNARG_PublicLB_Majority", "via": ["statement"]}
@@ -87948,8 +87948,8 @@
 {"parent": "P2M_CoverDenseAlt_Rename__multAt_map_cc0d999f0241", "child": "P2M_GroundTheory_Heights__Heights_length_localizedModule_quotient_map_06587b043cc3", "via": ["solution"]}
 {"parent": "P2M_CoverDenseAlt_Rename__out_eq_2208c1f4a791", "child": "Development_WeilBound_CoreStatements_AmpleLineBundles_HeightRecRFull", "via": ["solution", "statement"]}
 {"parent": "P2M_CoverDenseAlt_Rename__out_eq_2208c1f4a791", "child": "Development_WeilBound_CoreStatements_AmpleLineBundles_PtsIntegralMap", "via": ["solution", "statement"]}
-{"parent": "P2M_CoverDenseAlt_Rename__ptsIntegral_map_b0b604a893c4", "child": "Development_WeilBound_CoreStatements_AmpleLineBundles_HeightRecRFull", "via": ["statement"]}
-{"parent": "P2M_CoverDenseAlt_Rename__ptsIntegral_map_b0b604a893c4", "child": "Development_WeilBound_CoreStatements_AmpleLineBundles_PtsIntegralMap", "via": ["statement"]}
+{"parent": "P2M_CoverDenseAlt_Rename__ptsIntegral_map_b0b604a893c4", "child": "Development_WeilBound_CoreStatements_AmpleLineBundles_HeightRecRFull", "via": ["solution", "statement"]}
+{"parent": "P2M_CoverDenseAlt_Rename__ptsIntegral_map_b0b604a893c4", "child": "Development_WeilBound_CoreStatements_AmpleLineBundles_PtsIntegralMap", "via": ["solution", "statement"]}
 {"parent": "P2M_CoverDenseAlt_Rename__relevant_iff_d969656bb823", "child": "Development_WeilBound_CoreStatements_AmpleLineBundles_HeightRecRFull", "via": ["solution", "statement"]}
 {"parent": "P2M_CoverDenseAlt_Rename__relevant_iff_d969656bb823", "child": "Development_WeilBound_CoreStatements_AmpleLineBundles_PtsIntegralMap", "via": ["solution", "statement"]}
 {"parent": "P2M_CoverDenseAlt_Rename__relevant_iff_d969656bb823", "child": "P2M_CoverDenseAlt_Rename__ren_X_b6a11d2d2ef1", "via": ["solution"]}
@@ -93537,10 +93537,10 @@
 {"parent": "P2M_Formalism_HermitianLatticesTheory_neighbourBasic_gen__90f7c5007d13", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_LocBasic", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLatticesTheory_neighbourBasic_gen__90f7c5007d13", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_NeighbourBasic", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLatticesTheory_neighbourBasic_gen__90f7c5007d13", "child": "Formalism_HermitianLattices_StatementLat", "via": ["solution", "statement"]}
-{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_exists_locReps__00826cf7a080", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsLocReps", "via": ["statement"]}
-{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_exists_locReps__00826cf7a080", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsIntegralLatOfForall", "via": ["statement"]}
-{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_exists_locReps__00826cf7a080", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_DualLattice", "via": ["statement"]}
-{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_exists_locReps__00826cf7a080", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_FinIntermediate", "via": ["statement"]}
+{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_exists_locReps__00826cf7a080", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsLocReps", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_exists_locReps__00826cf7a080", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsIntegralLatOfForall", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_exists_locReps__00826cf7a080", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_DualLattice", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_exists_locReps__00826cf7a080", "child": "Formalism_HermitianLattices_HermitianLatticesProofs_FinIntermediate", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_localFactor_map__d589e579cc17", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsIntegralLatOfForall", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_localFactor_map__d589e579cc17", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_SumLocRepsEq", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_BrB_psiP_eq_sum__9d7549458ff1", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsIntegralLatOfForall", "via": ["solution", "statement"]}
@@ -93574,9 +93574,9 @@
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_FirstPropositionFrame_card_lift_unimod__01843a216c6e", "child": "Formalism.HermitianLattices.Ext.L3.HermitianSublattices.card_hermSub_sq", "via": ["solution"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_FirstPropositionFrame_card_lift_unimod__01843a216c6e", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_CardLiftMatrix", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_FirstPropositionFrame_card_lift_unimod__01843a216c6e", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_CardLiftUnimod", "via": ["solution", "statement"]}
-{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_GoodPrimeTerms_psiP_eq_one__3fb8a0b564f8", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_CardFibGEqProd", "via": ["statement"]}
-{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_GoodPrimeTerms_psiP_eq_one__3fb8a0b564f8", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsLatticeOfFibLocNeZeroGood", "via": ["statement"]}
-{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_GoodPrimeTerms_psiP_eq_one__3fb8a0b564f8", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsIntegralAtLocF", "via": ["statement"]}
+{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_GoodPrimeTerms_psiP_eq_one__3fb8a0b564f8", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_CardFibGEqProd", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_GoodPrimeTerms_psiP_eq_one__3fb8a0b564f8", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsLatticeOfFibLocNeZeroGood", "via": ["solution", "statement"]}
+{"parent": "P2M_Formalism_HermitianLattices_Ext_L3_GoodPrimeTerms_psiP_eq_one__3fb8a0b564f8", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_IsIntegralAtLocF", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_HU_exists_E__cec9a940fda7", "child": "Formalism.H.dualEquiv_apply", "via": ["solution"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_HU_exists_E__cec9a940fda7", "child": "Formalism.HermitianLattices.Ext.L3.HU.exists_E", "via": ["solution"]}
 {"parent": "P2M_Formalism_HermitianLattices_Ext_L3_HU_exists_E__cec9a940fda7", "child": "Formalism.HermitianLattices.Ext.L3.HU.exists_common_den", "via": ["solution"]}

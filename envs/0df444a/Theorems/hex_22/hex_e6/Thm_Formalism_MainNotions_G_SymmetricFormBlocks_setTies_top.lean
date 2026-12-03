@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e6.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_setTies_top
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.setTies_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:19:30.19449+00:00
 -- url     : https://prove2.me/theorems/22e62d64-7cd8-5a00-9345-7cfa4005e4d3

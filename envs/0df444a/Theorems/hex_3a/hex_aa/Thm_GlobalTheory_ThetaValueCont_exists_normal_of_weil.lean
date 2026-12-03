@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_aa.Thm_GlobalTheory_ThetaValueCont_exists_normal_of_weil
 -- name    : GlobalTheory.ThetaValueCont.exists_normal_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T03:03:37.610631+00:00
 -- url     : https://prove2.me/theorems/3aaa4e66-9ff9-58ea-8a0b-667b76e23350

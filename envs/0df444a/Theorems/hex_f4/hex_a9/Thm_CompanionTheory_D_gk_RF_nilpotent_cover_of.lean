@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a9.Thm_CompanionTheory_D_gk_RF_nilpotent_cover_of
 -- name    : CompanionTheory.D.gk.RF.nilpotent_cover_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T11:42:02.994073+00:00
 -- url     : https://prove2.me/theorems/f4a97184-f24f-54f6-8967-c5777f62fc84

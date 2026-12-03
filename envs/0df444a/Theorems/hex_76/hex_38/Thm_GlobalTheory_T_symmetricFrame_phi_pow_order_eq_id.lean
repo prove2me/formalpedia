@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_38.Thm_GlobalTheory_T_symmetricFrame_phi_pow_order_eq_id
 -- name    : GlobalTheory.T.symmetricFrame_phi_pow_order_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T12:42:54.554622+00:00
 -- url     : https://prove2.me/theorems/76381903-5217-4bc0-8af0-f9bc2acefd65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_52.Thm_CompanionTheory_D_gk_RF_second_order_exp_conj
 -- name    : CompanionTheory.D.gk.RF.second_order_exp_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:21:48.856095+00:00
 -- url     : https://prove2.me/theorems/9a523310-e288-4a54-917a-403ba458c242

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_93.Thm_P2M_GroundTheory_Heights__Heights_KernelProjMeasurable_proof_63aa1cdc1b32
 -- name    : P2M_GroundTheory_Heights__Heights_KernelProjMeasurable_proof_63aa1cdc1b32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:35:24.827845+00:00
 -- url     : https://prove2.me/theorems/b393faab-02b9-5272-a4cb-2a64c68e0365

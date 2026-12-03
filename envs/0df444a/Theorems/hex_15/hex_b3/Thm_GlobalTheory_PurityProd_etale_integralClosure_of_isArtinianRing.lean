@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b3.Thm_GlobalTheory_PurityProd_etale_integralClosure_of_isArtinianRing
 -- name    : GlobalTheory.PurityProd.etale_integralClosure_of_isArtinianRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T03:48:37.290569+00:00
 -- url     : https://prove2.me/theorems/15b3780f-6de5-5b6f-85c7-5115223a4673

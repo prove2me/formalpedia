@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_cf.Thm_GlobalTheory_GLm_mackey_cell_term
 -- name    : GlobalTheory.GLm.mackey_cell_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T04:05:11.717816+00:00
 -- url     : https://prove2.me/theorems/bccfc3a1-1036-58f5-b204-35b9680c1af1

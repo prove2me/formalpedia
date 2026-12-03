@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e8.Thm_GlobalTheory_T_weilRepresentation_vacuum_sign_inert_places
 -- name    : GlobalTheory.T.weilRepresentation_vacuum_sign_inert_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:23:04.073601+00:00
 -- url     : https://prove2.me/theorems/14e80abc-402f-59bf-a79d-f8ecdfd0b082

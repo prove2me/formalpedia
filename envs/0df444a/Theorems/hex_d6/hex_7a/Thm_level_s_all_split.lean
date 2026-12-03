@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7a.Thm_level_s_all_split
 -- name    : level_s_all_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T13:02:25.056413+00:00
 -- url     : https://prove2.me/theorems/d67a7d4e-202e-5dd7-8437-24cc8ec5f86d

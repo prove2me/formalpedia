@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8c.Thm_Formalism_MainNotions_G_Joints_Lit_NPDesc_ofU
 -- name    : Formalism.MainNotions.G.Joints.Lit.NPDesc_ofU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T06:56:09.349384+00:00
 -- url     : https://prove2.me/theorems/9e8c505b-2d88-55a5-8810-a3d92c96e1d2

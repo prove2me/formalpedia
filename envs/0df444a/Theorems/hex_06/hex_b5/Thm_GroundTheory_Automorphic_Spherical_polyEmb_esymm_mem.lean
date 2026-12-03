@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b5.Thm_GroundTheory_Automorphic_Spherical_polyEmb_esymm_mem
 -- name    : GroundTheory.Automorphic.Spherical.polyEmb_esymm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:32:00.503407+00:00
 -- url     : https://prove2.me/theorems/06b569dd-0abf-535f-bc07-68de4002a497

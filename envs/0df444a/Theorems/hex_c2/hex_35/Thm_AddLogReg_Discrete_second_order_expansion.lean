@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_35.Thm_AddLogReg_Discrete_second_order_expansion
 -- name    : AddLogReg.Discrete.second_order_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T00:02:51.358458+00:00
 -- url     : https://prove2.me/theorems/c235302b-24a6-4b29-9cd3-c28a44f288f3

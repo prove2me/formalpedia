@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_32.Thm_P2M_GroundTheory_Heights__Heights_RootHeight_full_b705ab966cf4
 -- name    : P2M_GroundTheory_Heights__Heights_RootHeight_full_b705ab966cf4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:22:10.842931+00:00
 -- url     : https://prove2.me/theorems/1332340b-e701-5b6f-9a87-4265264bdfb6

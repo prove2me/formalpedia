@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fa.Thm_GlobalTheory_MemLoc_ThetaD_fontaineTheta_eq_zero
 -- name    : GlobalTheory.MemLoc.ThetaD.fontaineTheta_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T06:32:08.228964+00:00
 -- url     : https://prove2.me/theorems/6dfa0cfc-2448-5f94-9d69-5e17ffe540e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_00.Thm_GlobalTheory_TateTopCompare_nonempty_iff_of_ringEquiv
 -- name    : GlobalTheory.TateTopCompare.nonempty_iff_of_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-27T22:05:10.945005+00:00
 -- url     : https://prove2.me/theorems/6600cb5f-d704-5df1-86a3-5e3ee2066950

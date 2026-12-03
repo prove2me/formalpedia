@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_1c.Thm_Formalism_L2_DIV_nabDelDescent_of
 -- name    : Formalism.L2.DIV.nabDelDescent_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T17:12:33.229079+00:00
 -- url     : https://prove2.me/theorems/061c9639-2844-5967-9dba-cbbfc7b15abf

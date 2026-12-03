@@ -1,0 +1,65 @@
+-- Prove2me | Theorems.hex_e9.hex_0e.Thm_UpperTheory_Et_E6_a9
+-- name    : UpperTheory.Et.E6.a9
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-03T08:53:23.392657+00:00
+-- url     : https://prove2.me/theorems/e90e26d0-0d45-5210-89aa-6071f4750b59
+-- title:
+--   E6: a9
+-- statement:
+--   The E6 construction uses the a9 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/CommutativeAlgebra/EtaleCohomology/EtaleAxioms/A11.lean#L51-L51
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/CommutativeAlgebra/EtaleCohomology/EtaleAxioms/A11.lean#L51-L51
+
+import Mathlib
+import Definitions.hex_88.hex_1e.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_LeafProdLeafLocOfLeafLevel
+import Definitions.hex_95.hex_83.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_LeafProdHolds
+import Definitions.hex_73.hex_df.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_AffineLeafOfProjectiveLeaves
+import Definitions.hex_9e.hex_c3.Def_Development_EtaleCohomology_EtaleSheaves_ChartAwayPf
+import Definitions.hex_65.hex_6f.Def_Development_EtaleCohomology_EtaleSheaves_ChartGeoPf
+import Definitions.hex_93.hex_8a.Def_Development_EtaleCohomology_EtaleSheaves_AwSpec
+import Definitions.hex_9e.hex_7d.Def_Development_EtaleCohomology_EtaleSheaves_LeafChartAffPf
+import Definitions.hex_db.hex_d7.Def_Development_EtaleCohomology_EtaleSheaves_LeafChartAwayPf
+import Definitions.hex_5e.hex_f1.Def_Development_EtaleCohomology_EtaleSheaves_LeafChartPf
+import Definitions.hex_26.hex_57.Def_Development_EtaleCohomology_EtaleSheaves_LeafChartRingPf
+import Definitions.hex_7e.hex_e5.Def_Development_EtaleCohomology_EtaleSheaves_LeafCokIsoPf
+import Definitions.hex_ee.hex_8d.Def_Development_EtaleCohomology_EtaleSheaves_LeafCoordsPfNakH
+import Definitions.hex_d7.hex_ca.Def_Development_EtaleCohomology_EtaleSheaves_LeafCoordsPointPf
+import Definitions.hex_f7.hex_81.Def_Development_EtaleCohomology_EtaleSheaves_LeafCoordsPointResPfY
+import Definitions.hex_23.hex_6a.Def_Development_EtaleCohomology_EtaleSheaves_LeafCov1Of
+import Definitions.hex_d4.hex_bb.Def_Development_EtaleCohomology_EtaleSheaves_EtLocOfOpens
+import Definitions.hex_b8.hex_e2.Def_Development_EtaleCohomology_EtaleSheaves_LeafDiscPf
+import Definitions.hex_e4.hex_60.Def_Development_EtaleCohomology_EtaleSheaves_ConeExcision_ExcisionOfCokernel
+import Definitions.hex_60.hex_1a.Def_Development_EtaleCohomology_EtaleSheaves_LeafExcRingOf
+import Definitions.hex_cb.hex_15.Def_Development_EtaleCohomology_EtaleSheaves_LeafFreeLocPf
+import Definitions.hex_09.hex_fe.Def_Development_EtaleCohomology_EtaleSheaves_LeafHIPf
+import Definitions.hex_c9.hex_92.Def_Development_EtaleCohomology_EtaleSheaves_LeafJacobianPf
+import Definitions.hex_a7.hex_76.Def_Development_EtaleCohomology_EtaleSheaves_LeafLevelPf
+import Definitions.hex_b6.hex_27.Def_Development_EtaleCohomology_EtaleSheaves_LeafPolyEtPf
+import Definitions.hex_b3.hex_eb.Def_Development_EtaleCohomology_EtaleSheaves_LeafProjPf
+import Definitions.hex_87.hex_0f.Def_Development_EtaleCohomology_EtaleSheaves_LeafQuotEtPf
+import Definitions.hex_18.hex_69.Def_Development_EtaleCohomology_EtaleSheaves_LeafRelPf
+import Definitions.hex_2d.hex_e5.Def_Development_EtaleCohomology_EtaleSheaves_LeafResDimQePf
+import Definitions.hex_d5.hex_87.Def_Development_EtaleCohomology_EtaleSheaves_LeafResKerPf
+import Definitions.hex_ca.hex_f2.Def_Development_EtaleCohomology_EtaleSheaves_LeafRoofEtPPf
+import Definitions.hex_cf.hex_c6.Def_Development_EtaleCohomology_EtaleSheaves_LeafRoofEtPf
+import Definitions.hex_dd.hex_e0.Def_Development_EtaleCohomology_EtaleSheaves_LeafRoofPf
+import Definitions.hex_60.hex_31.Def_Development_EtaleCohomology_EtaleSheaves_LeafSqPf
+import Definitions.hex_5d.hex_b5.Def_Development_EtaleCohomology_EtaleSheaves_SheafPushoutSquare
+import Definitions.hex_a5.hex_b6.Def_Development_EtaleCohomology_EtaleSheaves_ChainTower
+import Definitions.hex_c5.hex_13.Def_Development_EtaleCohomology_EtaleSheaves_InstCommRingR
+import Definitions.hex_91.hex_4f.Def_Development_EtaleCohomology_EtaleSheaves_LeafChartRing
+import Definitions.hex_03.hex_0d.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_EtaleCohomology_EtaleAxioms_A11
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Et UpperTheory.Et.E6
+
+theorem UpperTheory.Et.E6.a9 : LateralTheory.E.LeafExcPf.LeafCokIso := by sorry

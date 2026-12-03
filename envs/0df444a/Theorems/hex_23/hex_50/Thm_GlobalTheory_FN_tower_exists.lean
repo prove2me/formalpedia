@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_50.Thm_GlobalTheory_FN_tower_exists
 -- name    : GlobalTheory.FN.tower_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T17:21:49.690477+00:00
 -- url     : https://prove2.me/theorems/23504e1a-7332-4ddc-82d7-fa4b1402540e

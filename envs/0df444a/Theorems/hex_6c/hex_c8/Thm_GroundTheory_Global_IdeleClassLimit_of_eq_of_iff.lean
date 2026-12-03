@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c8.Thm_GroundTheory_Global_IdeleClassLimit_of_eq_of_iff
 -- name    : GroundTheory.Global.IdeleClassLimit.of_eq_of_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:33:35.211243+00:00
 -- url     : https://prove2.me/theorems/6cc8c282-7e8e-579b-919c-cfd9d407e145

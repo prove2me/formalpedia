@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ee.Thm_UpperTheory_Gal_Mod_cycExt
 -- name    : UpperTheory.Gal.Mod.cycExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T01:26:10.701104+00:00
 -- url     : https://prove2.me/theorems/ffee980a-6152-5881-a8ae-2bd024415f66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_84.Thm_Formalism_FourierDecayAlt_P_PBI_nco_self
 -- name    : Formalism.FourierDecayAlt.P.PBI.nco_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:11:40.381288+00:00
 -- url     : https://prove2.me/theorems/e2841d52-a9fe-5327-bed0-2b16479a90bc

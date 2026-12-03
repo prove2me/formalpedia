@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d7.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_CV_conv0
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.CV.conv0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:12:12.217158+00:00
 -- url     : https://prove2.me/theorems/42d7d289-b370-59ed-9080-04ef315c3aac

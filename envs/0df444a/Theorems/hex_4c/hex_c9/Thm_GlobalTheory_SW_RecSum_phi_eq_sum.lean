@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c9.Thm_GlobalTheory_SW_RecSum_phi_eq_sum
 -- name    : GlobalTheory.SW.RecSum.phi_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T07:22:15.89315+00:00
 -- url     : https://prove2.me/theorems/4cc9789d-5522-560f-ae16-e275243a664c

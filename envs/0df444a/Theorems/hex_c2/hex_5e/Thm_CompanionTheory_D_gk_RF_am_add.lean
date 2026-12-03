@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_5e.Thm_CompanionTheory_D_gk_RF_am_add
 -- name    : CompanionTheory.D.gk.RF.am_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:31:08.84658+00:00
 -- url     : https://prove2.me/theorems/c25e89c3-a0c8-55af-b1f3-919d35ef3928

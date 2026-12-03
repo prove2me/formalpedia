@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_48.Thm_GlobalTheory_ThetaEigen_exists_gen_of_eigen
 -- name    : GlobalTheory.ThetaEigen.exists_gen_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T15:49:37.963901+00:00
 -- url     : https://prove2.me/theorems/e148f31e-49c8-5cb2-ab38-8fee8351014d

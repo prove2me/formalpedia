@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_69.Thm_CompanionTheory_D_gk_RF_conj_xw
 -- name    : CompanionTheory.D.gk.RF.conj_xw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-28T16:17:18.98092+00:00
 -- url     : https://prove2.me/theorems/74690797-007b-545f-b158-100acad96c89

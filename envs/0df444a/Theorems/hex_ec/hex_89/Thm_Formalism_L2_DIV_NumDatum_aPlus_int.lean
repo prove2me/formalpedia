@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_89.Thm_Formalism_L2_DIV_NumDatum_aPlus_int
 -- name    : Formalism.L2.DIV.NumDatum.aPlus_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:24.026933+00:00
 -- url     : https://prove2.me/theorems/ec89c177-b73b-5e2b-9a66-3eae1287f376

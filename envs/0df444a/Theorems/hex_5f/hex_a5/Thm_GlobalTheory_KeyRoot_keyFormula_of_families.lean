@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a5.Thm_GlobalTheory_KeyRoot_keyFormula_of_families
 -- name    : GlobalTheory.KeyRoot.keyFormula_of_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-29T00:21:41.714168+00:00
 -- url     : https://prove2.me/theorems/5fa5818a-b96f-58d8-acd8-2ce4281d4eca

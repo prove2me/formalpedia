@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_20.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_theorem_three_all_unitary
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.theorem_three_all_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-28T12:55:40.174528+00:00
 -- url     : https://prove2.me/theorems/88206bc6-1398-4688-87b6-a59a89fba562

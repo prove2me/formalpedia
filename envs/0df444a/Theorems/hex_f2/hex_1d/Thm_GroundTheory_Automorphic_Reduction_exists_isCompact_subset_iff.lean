@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1d.Thm_GroundTheory_Automorphic_Reduction_exists_isCompact_subset_iff
 -- name    : GroundTheory.Automorphic.Reduction.exists_isCompact_subset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T08:16:23.260416+00:00
 -- url     : https://prove2.me/theorems/f21d9487-f5e7-5e42-ad04-a95ad9fad983

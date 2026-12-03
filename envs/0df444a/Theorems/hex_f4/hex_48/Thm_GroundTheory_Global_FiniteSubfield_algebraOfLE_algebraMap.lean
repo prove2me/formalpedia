@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_48.Thm_GroundTheory_Global_FiniteSubfield_algebraOfLE_algebraMap
 -- name    : GroundTheory.Global.FiniteSubfield.algebraOfLE_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:33:31.150511+00:00
 -- url     : https://prove2.me/theorems/f448199a-3c0d-5f88-bc73-e343ce211a5e

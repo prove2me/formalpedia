@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_be.Thm_GlobalTheory_FrameGen_trait_det
 -- name    : GlobalTheory.FrameGen.trait_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-27T21:18:00.277092+00:00
 -- url     : https://prove2.me/theorems/7ebea66c-7372-434e-825a-1ce8af7080c6

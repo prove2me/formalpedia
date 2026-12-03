@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_21.Thm_Formalism_MainNotions_G_ColumnFamilies_determinant_divisibility
 -- name    : Formalism.MainNotions.G.ColumnFamilies.determinant_divisibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T19:30:33.628937+00:00
 -- url     : https://prove2.me/theorems/4b2182a4-0466-5177-a241-d18062be727f

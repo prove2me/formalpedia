@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_76.Thm_Formalism_MainNotions_AdmissibleThreePrime_residual_irreducible_of_theorem_three_prime
 -- name    : Formalism.MainNotions.AdmissibleThreePrime.residual_irreducible_of_theorem_three_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T00:39:30.364073+00:00
 -- url     : https://prove2.me/theorems/1b76995b-396f-54c5-907f-8a0260337b15

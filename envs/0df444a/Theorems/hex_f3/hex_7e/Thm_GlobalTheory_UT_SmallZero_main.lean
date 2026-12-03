@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7e.Thm_GlobalTheory_UT_SmallZero_main
 -- name    : GlobalTheory.UT.SmallZero.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:37:23.461154+00:00
 -- url     : https://prove2.me/theorems/f37e61ca-55a5-547e-9913-539459dd34bd

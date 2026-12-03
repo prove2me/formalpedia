@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_PB_flagHeight_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.flagHeight_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T03:49:11.787124+00:00
 -- url     : https://prove2.me/theorems/c50927cb-62cd-5251-983a-1ad936eeb5e3

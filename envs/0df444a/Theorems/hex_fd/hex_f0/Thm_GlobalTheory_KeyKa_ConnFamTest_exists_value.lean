@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f0.Thm_GlobalTheory_KeyKa_ConnFamTest_exists_value
 -- name    : GlobalTheory.KeyKa.ConnFamTest.exists_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T07:43:45.105422+00:00
 -- url     : https://prove2.me/theorems/fdf06778-d1b9-587b-9834-ca5485f38fb0

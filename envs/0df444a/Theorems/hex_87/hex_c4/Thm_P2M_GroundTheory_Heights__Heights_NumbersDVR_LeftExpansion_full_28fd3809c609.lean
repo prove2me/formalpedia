@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c4.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_LeftExpansion_full_28fd3809c609
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_LeftExpansion_full_28fd3809c609
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:48:15.797876+00:00
 -- url     : https://prove2.me/theorems/87c4a3cc-6a42-5706-b89e-c91215eb5dc9

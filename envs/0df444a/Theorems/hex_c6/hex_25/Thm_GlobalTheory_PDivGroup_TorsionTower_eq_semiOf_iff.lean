@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_25.Thm_GlobalTheory_PDivGroup_TorsionTower_eq_semiOf_iff
 -- name    : GlobalTheory.PDivGroup.TorsionTower.eq_semiOf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T05:37:06.204828+00:00
 -- url     : https://prove2.me/theorems/c62544b8-b045-5a3c-94a3-f24c03931bb9

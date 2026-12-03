@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c1.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_latHat_up
 -- name    : Formalism.L2.GlobalTheoryTheory.GenusMassVolumes.StabFin.latHat_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T13:19:10.498856+00:00
 -- url     : https://prove2.me/theorems/abc1eeb2-d659-564f-aa8c-d4a24e64f508

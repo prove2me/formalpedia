@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_18.Thm_GlobalTheory_T_exists_normalising_unit_similitude_origin
 -- name    : GlobalTheory.T.exists_normalising_unit_similitude_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T13:45:14.711424+00:00
 -- url     : https://prove2.me/theorems/4718c13e-cb3e-557c-95a9-0bab1b3da154

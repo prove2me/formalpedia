@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ca.Thm_GlobalTheory_ToricFactor_propE
 -- name    : GlobalTheory.ToricFactor.propE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-27T20:30:39.345957+00:00
 -- url     : https://prove2.me/theorems/53ca4ed1-058f-58bc-9a14-5ec63173bc12

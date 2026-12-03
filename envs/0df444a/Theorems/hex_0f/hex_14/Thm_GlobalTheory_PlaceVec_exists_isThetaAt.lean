@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_14.Thm_GlobalTheory_PlaceVec_exists_isThetaAt
 -- name    : GlobalTheory.PlaceVec.exists_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T22:09:52.850753+00:00
 -- url     : https://prove2.me/theorems/0f140a8b-23f8-56b1-ab71-7bd9a94b136e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_95.Thm_GroundTheory_PAdicHodge_TeichLift_norm_ptEval_le_r
 -- name    : GroundTheory.PAdicHodge.TeichLift.norm_ptEval_le_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:20.885918+00:00
 -- url     : https://prove2.me/theorems/c395cf3f-aaee-56f6-a0df-1c34abac024e

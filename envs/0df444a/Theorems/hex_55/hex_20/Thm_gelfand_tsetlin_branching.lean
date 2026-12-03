@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_20.Thm_gelfand_tsetlin_branching
 -- name    : gelfand_tsetlin_branching
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T11:27:08.275568+00:00
 -- url     : https://prove2.me/theorems/55204e63-31b2-4e8e-8200-5ac1bc7c722c

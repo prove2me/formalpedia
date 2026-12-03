@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ae.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_hypU_proved
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.hypU_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:47:50.666322+00:00
 -- url     : https://prove2.me/theorems/82ae4880-e7d3-5ad6-86e2-b8b356738481

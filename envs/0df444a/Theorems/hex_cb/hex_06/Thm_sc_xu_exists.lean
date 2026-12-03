@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_06.Thm_sc_xu_exists
 -- name    : sc_xu_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-25T11:28:50.528238+00:00
 -- url     : https://prove2.me/theorems/cb060c42-3b85-5192-a1fa-8bdb4514c722

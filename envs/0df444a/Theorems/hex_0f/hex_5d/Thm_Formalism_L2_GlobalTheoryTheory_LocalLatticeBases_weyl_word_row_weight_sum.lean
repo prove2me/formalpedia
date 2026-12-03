@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5d.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_weyl_word_row_weight_sum
 -- name    : Formalism.L2.GlobalTheoryTheory.LocalLatticeBases.weyl_word_row_weight_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-02T12:44:58.716163+00:00
 -- url     : https://prove2.me/theorems/0f5d114f-e91b-5956-8f05-4bae379a7e46

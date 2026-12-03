@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e7.Thm_GroundTheory_Automorphic_Anisotropic_exists_isCompact_centralizer_reduction
 -- name    : GroundTheory.Automorphic.Anisotropic.exists_isCompact_centralizer_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T14:50:13.946397+00:00
 -- url     : https://prove2.me/theorems/75e7bcf4-3622-574c-b54e-dda372665b1d

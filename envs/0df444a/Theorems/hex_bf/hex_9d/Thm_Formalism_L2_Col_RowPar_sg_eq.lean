@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9d.Thm_Formalism_L2_Col_RowPar_sg_eq
 -- name    : Formalism.L2.Col.RowPar.sg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:30:44.994891+00:00
 -- url     : https://prove2.me/theorems/bf9db1c5-a29d-5b52-b4c2-1ab86c38218e

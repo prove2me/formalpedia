@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_89.Thm_GlobalTheory_PlaceDatum_stepVecExists
 -- name    : GlobalTheory.PlaceDatum.stepVecExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-29T00:43:34.27975+00:00
 -- url     : https://prove2.me/theorems/3e89adf1-b115-5ea8-a6f1-1618afad88b1

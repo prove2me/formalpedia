@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_92.Thm_P2M_GroundTheory_Heights__Heights_DualArithVar_full_baf9c98b8bac
 -- name    : P2M_GroundTheory_Heights__Heights_DualArithVar_full_baf9c98b8bac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:22:10.774259+00:00
 -- url     : https://prove2.me/theorems/4892c922-b688-590c-ba7a-f7b3795d190a

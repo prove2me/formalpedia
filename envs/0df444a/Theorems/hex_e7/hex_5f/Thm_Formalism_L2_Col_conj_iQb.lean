@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_5f.Thm_Formalism_L2_Col_conj_iQb
 -- name    : Formalism.L2.Col.conj_iQb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:35:41.550751+00:00
 -- url     : https://prove2.me/theorems/e75f3aaf-29e7-53e7-9566-faa1070b7f19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4a.Thm_GlobalTheory_ZJ_FibreSplit_exists_splitExt_of_split
 -- name    : GlobalTheory.ZJ.FibreSplit.exists_splitExt_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-29T22:02:38.526878+00:00
 -- url     : https://prove2.me/theorems/334ac38f-bb67-5d6a-9e0d-6762a83b2558

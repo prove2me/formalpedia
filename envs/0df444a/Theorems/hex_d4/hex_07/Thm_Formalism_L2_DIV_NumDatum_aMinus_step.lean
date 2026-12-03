@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_07.Thm_Formalism_L2_DIV_NumDatum_aMinus_step
 -- name    : Formalism.L2.DIV.NumDatum.aMinus_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:22.746172+00:00
 -- url     : https://prove2.me/theorems/d407d7c6-b423-5077-bd89-a8d0a2b7f8f8

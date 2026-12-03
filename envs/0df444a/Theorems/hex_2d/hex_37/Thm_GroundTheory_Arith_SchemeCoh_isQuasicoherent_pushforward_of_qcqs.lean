@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_37.Thm_GroundTheory_Arith_SchemeCoh_isQuasicoherent_pushforward_of_qcqs
 -- name    : GroundTheory.Arith.SchemeCoh.isQuasicoherent_pushforward_of_qcqs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T01:51:15.04074+00:00
 -- url     : https://prove2.me/theorems/2d37b915-7bdb-42bb-9f15-c564045b3b65

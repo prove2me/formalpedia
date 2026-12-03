@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_4b.Thm_PositivityTheory_Rg_BcB_CV_QuotientProduct_left
 -- name    : PositivityTheory.Rg.BcB.CV.QuotientProduct.left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T05:13:57.494876+00:00
 -- url     : https://prove2.me/theorems/b64bbbd8-40ce-5469-93f6-a5f423eb4ae6

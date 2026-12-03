@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_dc.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_mult__Ext_ec664a751efd
 -- name    : P2M_GroundTheory_PAdicHodge_TeichLift_mult__Ext_ec664a751efd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:32:24.53615+00:00
 -- url     : https://prove2.me/theorems/81dccc6e-84b4-54db-a656-3379089b1d43

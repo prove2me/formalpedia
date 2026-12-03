@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d3.Thm_ReciprocityTheory_ChartRestriction_DS_Lap_LemK_verma_cone
 -- name    : ReciprocityTheory.ChartRestriction.DS.Lap.LemK.verma_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T05:40:00.989951+00:00
 -- url     : https://prove2.me/theorems/28d38906-b7a8-565c-8c93-91219406a224

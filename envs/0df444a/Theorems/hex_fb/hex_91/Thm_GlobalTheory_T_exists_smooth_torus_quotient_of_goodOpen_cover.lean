@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_91.Thm_GlobalTheory_T_exists_smooth_torus_quotient_of_goodOpen_cover
 -- name    : GlobalTheory.T.exists_smooth_torus_quotient_of_goodOpen_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-27T08:28:43.225641+00:00
 -- url     : https://prove2.me/theorems/fb91228b-a94e-47e9-97e8-88174d990fa4

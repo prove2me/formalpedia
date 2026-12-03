@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_13.Thm_GlobalTheory_Published_thetaRationalInvariance_holds
 -- name    : GlobalTheory.Published.thetaRationalInvariance_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T04:48:03.757129+00:00
 -- url     : https://prove2.me/theorems/1213286b-9f8a-5373-a16f-1128ced714da

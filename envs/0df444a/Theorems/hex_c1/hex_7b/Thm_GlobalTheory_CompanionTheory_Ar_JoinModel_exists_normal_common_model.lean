@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7b.Thm_GlobalTheory_CompanionTheory_Ar_JoinModel_exists_normal_common_model
 -- name    : GlobalTheory.CompanionTheory.Ar.JoinModel.exists_normal_common_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T23:02:05.121578+00:00
 -- url     : https://prove2.me/theorems/c17b003a-9fad-5bd9-a03b-064afa9f623d

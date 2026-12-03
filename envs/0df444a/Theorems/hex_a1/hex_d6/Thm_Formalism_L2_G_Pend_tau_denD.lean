@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d6.Thm_Formalism_L2_G_Pend_tau_denD
 -- name    : Formalism.L2.G.Pend.tau_denD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T17:17:46.390049+00:00
 -- url     : https://prove2.me/theorems/a1d65c86-de40-5b0a-9af5-b56efdf2c785

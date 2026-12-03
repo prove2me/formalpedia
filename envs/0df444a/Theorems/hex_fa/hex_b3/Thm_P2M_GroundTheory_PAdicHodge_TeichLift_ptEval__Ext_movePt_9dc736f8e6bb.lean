@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b3.Thm_P2M_GroundTheory_PAdicHodge_TeichLift_ptEval__Ext_movePt_9dc736f8e6bb
 -- name    : P2M_GroundTheory_PAdicHodge_TeichLift_ptEval__Ext_movePt_9dc736f8e6bb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:32:22.986527+00:00
 -- url     : https://prove2.me/theorems/fab3656f-22ff-51b6-9541-9fbb7975169c

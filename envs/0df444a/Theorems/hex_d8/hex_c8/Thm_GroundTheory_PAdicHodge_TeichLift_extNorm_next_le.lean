@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c8.Thm_GroundTheory_PAdicHodge_TeichLift_extNorm_next_le
 -- name    : GroundTheory.PAdicHodge.TeichLift.extNorm_next_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:32:21.194149+00:00
 -- url     : https://prove2.me/theorems/d8c8f55f-a3ec-5458-8602-bc88ef13e883

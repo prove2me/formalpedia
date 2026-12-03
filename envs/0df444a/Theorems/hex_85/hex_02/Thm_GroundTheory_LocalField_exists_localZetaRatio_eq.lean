@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_02.Thm_GroundTheory_LocalField_exists_localZetaRatio_eq
 -- name    : GroundTheory.LocalField.exists_localZetaRatio_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-11-25T10:06:57.781521+00:00
 -- url     : https://prove2.me/theorems/8502043b-65b4-4f26-bee9-19dbdf5b676e

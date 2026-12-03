@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4f.Thm_Formalism_MainNotions_G_svBound_ev
 -- name    : Formalism.MainNotions.G.svBound_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T15:25:03.765776+00:00
 -- url     : https://prove2.me/theorems/764ffcc6-3d45-5e0f-805d-3b20f40ef54b

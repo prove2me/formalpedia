@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_04.Thm_GlobalTheory_GaugeConst_exists_unique_isGauge
 -- name    : GlobalTheory.GaugeConst.exists_unique_isGauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T01:38:14.301737+00:00
 -- url     : https://prove2.me/theorems/f304b1bc-ae26-5490-8b77-9bc06b320033

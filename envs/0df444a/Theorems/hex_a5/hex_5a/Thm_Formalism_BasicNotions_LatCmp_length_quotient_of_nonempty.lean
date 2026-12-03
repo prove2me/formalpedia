@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5a.Thm_Formalism_BasicNotions_LatCmp_length_quotient_of_nonempty
 -- name    : Formalism.BasicNotions.LatCmp.length_quotient_of_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T16:23:39.844595+00:00
 -- url     : https://prove2.me/theorems/a55a175c-a0aa-5b3f-be95-b18c0a68289a

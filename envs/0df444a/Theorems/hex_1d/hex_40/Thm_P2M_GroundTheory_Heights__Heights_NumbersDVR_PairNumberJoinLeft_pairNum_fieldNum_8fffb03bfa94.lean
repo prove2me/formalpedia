@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_40.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberJoinLeft_pairNum_fieldNum_8fffb03bfa94
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_PairNumberJoinLeft_pairNum_fieldNum_8fffb03bfa94
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-25T08:39:50.474147+00:00
 -- url     : https://prove2.me/theorems/1d40d40b-2c04-5d39-bce4-ee06e307f855

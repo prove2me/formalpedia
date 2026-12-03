@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3e.Thm_Formalism_L2_DIV_NumDatum_sigW_fst
 -- name    : Formalism.L2.DIV.NumDatum.sigW_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:36:21.661538+00:00
 -- url     : https://prove2.me/theorems/3d3e6493-5219-5118-80ce-8e7255dd992f

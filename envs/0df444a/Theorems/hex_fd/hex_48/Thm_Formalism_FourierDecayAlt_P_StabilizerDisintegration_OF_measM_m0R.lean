@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_48.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OF_measM_m0R
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OF.measM_m0R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T19:49:43.68102+00:00
 -- url     : https://prove2.me/theorems/fd48fc6e-437c-5a36-8d20-6bf5aecf7a42

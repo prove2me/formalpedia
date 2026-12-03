@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c2.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Imm_twMinor_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Imm.twMinor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T04:04:50.730295+00:00
 -- url     : https://prove2.me/theorems/1ec2e2c7-92b9-59ba-b3ef-07cf34f080ea

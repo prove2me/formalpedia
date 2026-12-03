@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5a.Thm_GlobalTheory_AbLaw_FromCube_all_of_cubeGen
 -- name    : GlobalTheory.AbLaw.FromCube.all_of_cubeGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T10:00:00.657835+00:00
 -- url     : https://prove2.me/theorems/2c5ac1d5-2605-48b1-8bb2-1412036b0690

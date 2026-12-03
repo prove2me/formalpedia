@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_8a.Thm_GroundTheory_Automorphic_Reduction_exists_isCompact_forall_of_pos_le_height
 -- name    : GroundTheory.Automorphic.Reduction.exists_isCompact_forall_of_pos_le_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T11:16:48.727226+00:00
 -- url     : https://prove2.me/theorems/1f8a2b7e-9262-5a27-be4f-56dc4a0405f5

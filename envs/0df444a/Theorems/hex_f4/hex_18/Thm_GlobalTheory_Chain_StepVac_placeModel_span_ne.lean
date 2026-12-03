@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_18.Thm_GlobalTheory_Chain_StepVac_placeModel_span_ne
 -- name    : GlobalTheory.Chain.StepVac.placeModel_span_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:42:32.568986+00:00
 -- url     : https://prove2.me/theorems/f41862f6-e633-540d-88fe-c4f0be8f3e43

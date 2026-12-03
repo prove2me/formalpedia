@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_41.Thm_GlobalTheory_LevelUnique_core
 -- name    : GlobalTheory.LevelUnique.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-29T00:30:23.076589+00:00
 -- url     : https://prove2.me/theorems/6c417083-dc9b-5083-9690-df4c479071c2

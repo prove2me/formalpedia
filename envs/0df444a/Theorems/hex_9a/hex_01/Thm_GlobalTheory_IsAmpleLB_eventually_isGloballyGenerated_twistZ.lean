@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_01.Thm_GlobalTheory_IsAmpleLB_eventually_isGloballyGenerated_twistZ
 -- name    : GlobalTheory.IsAmpleLB.eventually_isGloballyGenerated_twistZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T05:53:35.436055+00:00
 -- url     : https://prove2.me/theorems/9a01cf72-fb0a-4eca-bf5b-a86c6bea612c

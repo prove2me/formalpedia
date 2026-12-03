@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_6c.Thm_GlobalTheory_PlaceModelSum_IsOrthSum_exists_model
 -- name    : GlobalTheory.PlaceModelSum.IsOrthSum.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T16:54:06.54493+00:00
 -- url     : https://prove2.me/theorems/076c7996-fd47-5974-89eb-a53505b6c6bf

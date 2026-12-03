@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_01.Thm_Gp91_GlobalTheory_ComplexifiedAction_dC_lie
 -- name    : Gp91.GlobalTheory.ComplexifiedAction.dC_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T00:06:21.679973+00:00
 -- url     : https://prove2.me/theorems/6e01061b-08d2-5e7a-9b56-47c874e27076

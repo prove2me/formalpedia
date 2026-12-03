@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_6e.Thm_P2M_Formalism_L2_SG_Pf_RowForm_ClassFramePositivePartDecomposition_indep__88740f265b40
 -- name    : P2M_Formalism_L2_SG_Pf_RowForm_ClassFramePositivePartDecomposition_indep__88740f265b40
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T03:58:08.688295+00:00
 -- url     : https://prove2.me/theorems/eb6e4bd0-6a9e-5614-96fc-0ad4f5eb89b2

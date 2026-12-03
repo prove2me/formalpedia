@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_59.Thm_GlobalTheory_T_hecke_operators_span_and_faithful
 -- name    : GlobalTheory.T.hecke_operators_span_and_faithful
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-24T20:45:47.61602+00:00
 -- url     : https://prove2.me/theorems/7359b9e2-c58a-47fb-80a0-2dcb87583758

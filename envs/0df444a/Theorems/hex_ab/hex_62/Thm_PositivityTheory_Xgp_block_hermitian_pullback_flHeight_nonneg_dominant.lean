@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_62.Thm_PositivityTheory_Xgp_block_hermitian_pullback_flHeight_nonneg_dominant
 -- name    : PositivityTheory.Xgp.block_hermitian_pullback.flHeight_nonneg_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T01:30:22.729262+00:00
 -- url     : https://prove2.me/theorems/ab62dfd2-295c-5480-aaf5-d80592a0f5b9

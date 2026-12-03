@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_5d.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_CommonFactorRemoval_full_0c823f58a972
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_CommonFactorRemoval_full_0c823f58a972
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T00:39:10.130242+00:00
 -- url     : https://prove2.me/theorems/575d6351-ffa7-5ee0-b3d2-28de0b4b6d08

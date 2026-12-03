@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ed.Thm_GlobalTheory_T_model_fibres_power_free
 -- name    : GlobalTheory.T.model_fibres_power_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T02:39:40.603429+00:00
 -- url     : https://prove2.me/theorems/57ed6d45-a860-5740-b268-e444e5aa4063

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_98.Thm_Formalism_MainNotions_flipOneThree_Pf_pb_finrank
 -- name    : Formalism.MainNotions.flipOneThree.Pf.pb_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T14:45:31.457903+00:00
 -- url     : https://prove2.me/theorems/4d9877c1-5d9a-4db3-a475-87c00ff8fea3

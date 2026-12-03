@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_64.hex_d7.Thm_Formalism_L2_Col_glEquiv_toGLm
+-- name    : Formalism.L2.Col.glEquiv_toGLm
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-03T06:50:56.236392+00:00
+-- url     : https://prove2.me/theorems/64d7ff5c-30fc-5394-a8e6-f46fb6406a2e
+-- title:
+--   Col: gl Equiv to GLm
+-- statement:
+--   The Col construction uses the gl Equiv to GLm property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/Columns/CoefColLemmas.lean#L272-L274
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/LocalToGlobal/Columns/CoefColLemmas.lean#L272-L274
+
+import Mathlib
+import Definitions.hex_2b.hex_8a.Def_Formalism_LocalToGlobal_Columns_CoefCol
+import Definitions.hex_eb.hex_bc.Def_Formalism_LocalToGlobal_Divisibility_CoefModLemmas
+import Definitions.hex_83.hex_16.Def_Formalism_SatakeDualWeyl_AdelicIwasawaHecke_Bridge
+import Definitions.hex_9f.hex_d8.Def_Formalism_LocalToGlobal_Columns_BaseLemmas
+import Definitions.hex_b8.hex_35.Def_Formalism_LocalToGlobal_Columns_CoefColLemmas
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Module
+open scoped Matrix
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Col
+open Formalism.BasicNotions Formalism.HermitianLatticesTheory Formalism.L2.DIV
+variable {E : Type} [Field E] [StarRing E] {n : ℕ}
+
+theorem Formalism.L2.Col.glEquiv_toGLm (ga : Sp E n ≃ₗ[E] Sp E n) : Formalism.UG.glEquiv (toGLm E n ga) = ga := by sorry

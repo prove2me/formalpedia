@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_60.Thm_stoppedPrefixFrozenConfigurationAgreementAE
 -- name    : stoppedPrefixFrozenConfigurationAgreementAE
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T00:16:06.64396+00:00
 -- url     : https://prove2.me/theorems/95604d42-ce63-5a02-acc7-1d4da4908b44

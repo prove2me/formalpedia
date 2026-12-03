@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7f.Thm_P2M_GroundTheory_Heights__Heights_NumbersDVR_VertCutEff_full_7e222dcec7c2
 -- name    : P2M_GroundTheory_Heights__Heights_NumbersDVR_VertCutEff_full_7e222dcec7c2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T00:38:56.623581+00:00
 -- url     : https://prove2.me/theorems/6d7f4d22-0f4b-53eb-82c7-f4e1f05dea71

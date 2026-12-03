@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4f.Thm_SheetDecomposition_PF_arith_of_isPt
 -- name    : SheetDecomposition.PF.arith_of_isPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-02T23:00:45.313808+00:00
 -- url     : https://prove2.me/theorems/834f43a0-399c-52bb-873d-d7e46fb901c9

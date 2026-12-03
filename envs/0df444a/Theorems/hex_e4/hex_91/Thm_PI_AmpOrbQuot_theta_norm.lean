@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_91.Thm_PI_AmpOrbQuot_theta_norm
 -- name    : PI.AmpOrbQuot.theta_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T13:41:13.096387+00:00
 -- url     : https://prove2.me/theorems/e4918bdb-5d6f-5626-bd79-b0fb7e3c022c

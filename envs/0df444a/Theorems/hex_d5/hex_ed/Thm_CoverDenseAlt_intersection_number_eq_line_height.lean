@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ed.Thm_CoverDenseAlt_intersection_number_eq_line_height
 -- name    : CoverDenseAlt.intersection_number_eq_line_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-29T09:52:34.973442+00:00
 -- url     : https://prove2.me/theorems/d5ed08fc-5c6c-5b34-9217-52373800ca11

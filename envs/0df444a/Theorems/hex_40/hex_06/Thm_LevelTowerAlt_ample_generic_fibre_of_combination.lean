@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_06.Thm_LevelTowerAlt_ample_generic_fibre_of_combination
 -- name    : LevelTowerAlt.ample_generic_fibre_of_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-02T23:46:30.244556+00:00
 -- url     : https://prove2.me/theorems/4006da8c-55bd-5114-83c9-744e516eae97

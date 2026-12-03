@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_39.Thm_GlobalTheory_CompanionTheory_Ar_Num_power_sum_height_model_change
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.power_sum_height_model_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T05:23:46.261057+00:00
 -- url     : https://prove2.me/theorems/cb39d5c3-ba30-53b5-a5b3-64762b3c2447

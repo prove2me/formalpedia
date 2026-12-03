@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_63.Thm_GroundTheory_LocalField_Padic_exists_le_adjoin_rootsOfUnity
 -- name    : GroundTheory.LocalField.Padic.exists_le_adjoin_rootsOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-29T14:10:05.585418+00:00
 -- url     : https://prove2.me/theorems/9c63a310-c704-50ec-89df-20aa17958f77

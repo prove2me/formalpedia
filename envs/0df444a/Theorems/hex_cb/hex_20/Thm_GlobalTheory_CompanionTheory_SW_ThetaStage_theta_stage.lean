@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_20.Thm_GlobalTheory_CompanionTheory_SW_ThetaStage_theta_stage
 -- name    : GlobalTheory.CompanionTheory.SW.ThetaStage.theta_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-02T18:10:40.481257+00:00
 -- url     : https://prove2.me/theorems/cb205417-c0fb-5634-8ba5-747746d4b0f6

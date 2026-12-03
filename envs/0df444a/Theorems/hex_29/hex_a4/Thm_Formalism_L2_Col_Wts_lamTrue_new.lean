@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a4.Thm_Formalism_L2_Col_Wts_lamTrue_new
 -- name    : Formalism.L2.Col.Wts.lamTrue_new
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:31:19.530153+00:00
 -- url     : https://prove2.me/theorems/29a4a2b9-75a1-5e71-8d53-91a6d6a98242

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_dc.Thm_GlobalTheory_cech_computes_coh_of_affine_cover
 -- name    : GlobalTheory.cech_computes_coh_of_affine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:32:13.972149+00:00
 -- url     : https://prove2.me/theorems/87dcba7d-829c-5e9a-99dd-b2ca3077ddaa

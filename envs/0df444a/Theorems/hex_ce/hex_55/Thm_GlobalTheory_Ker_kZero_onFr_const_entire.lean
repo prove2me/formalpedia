@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_55.Thm_GlobalTheory_Ker_kZero_onFr_const_entire
 -- name    : GlobalTheory.Ker.kZero_onFr_const_entire
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-28T18:21:54.761676+00:00
 -- url     : https://prove2.me/theorems/ce550214-0ea8-5252-a3d6-b9a4a797d36c

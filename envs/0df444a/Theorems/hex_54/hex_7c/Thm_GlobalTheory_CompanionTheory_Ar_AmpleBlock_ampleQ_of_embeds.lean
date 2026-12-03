@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7c.Thm_GlobalTheory_CompanionTheory_Ar_AmpleBlock_ampleQ_of_embeds
 -- name    : GlobalTheory.CompanionTheory.Ar.AmpleBlock.ampleQ_of_embeds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T01:15:06.986916+00:00
 -- url     : https://prove2.me/theorems/547c248a-df76-5926-8e32-db4ac4ccee00

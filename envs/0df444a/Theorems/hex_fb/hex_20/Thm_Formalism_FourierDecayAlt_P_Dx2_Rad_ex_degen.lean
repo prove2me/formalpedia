@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_20.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_ex_degen
 -- name    : Formalism.FourierDecayAlt.P.Dx2.Rad.ex_degen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-28T08:47:24.014536+00:00
 -- url     : https://prove2.me/theorems/fb209626-c2b6-474a-801c-c00f6d4df192

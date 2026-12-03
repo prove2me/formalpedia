@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_62.Thm_GlobalTheory_InterModel_interNumRed_eq_interNumOn
 -- name    : GlobalTheory.InterModel.interNumRed_eq_interNumOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-03T05:32:41.537152+00:00
 -- url     : https://prove2.me/theorems/8462b18d-0c39-5911-a83c-40010e8c9220

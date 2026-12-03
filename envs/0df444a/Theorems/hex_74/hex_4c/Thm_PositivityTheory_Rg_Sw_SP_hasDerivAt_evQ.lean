@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4c.Thm_PositivityTheory_Rg_Sw_SP_hasDerivAt_evQ
 -- name    : PositivityTheory.Rg.Sw.SP.hasDerivAt_evQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T09:04:42.62146+00:00
 -- url     : https://prove2.me/theorems/744caac8-1504-4759-a943-dc89c33fdf94

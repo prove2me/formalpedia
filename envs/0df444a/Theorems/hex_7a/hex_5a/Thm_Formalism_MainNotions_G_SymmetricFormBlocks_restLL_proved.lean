@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5a.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_restLL_proved
 -- name    : Formalism.MainNotions.G.SymmetricFormBlocks.restLL_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:55:12.53112+00:00
 -- url     : https://prove2.me/theorems/7a5a5e59-cfa0-5a24-9457-c35076dea6f9

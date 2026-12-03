@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_50.Thm_GlobalTheory_CompanionTheory_Ar_PB_WMan_Read_chart_reads
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.WMan.Read.chart_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T03:55:35.357808+00:00
 -- url     : https://prove2.me/theorems/e45064c3-f8ff-5ce9-9e8f-f299c73cc96f

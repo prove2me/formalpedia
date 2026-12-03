@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_9e.Thm_ReciprocityTheory_ChartRestriction_DS_Mult1_S0_A_nIntAt_step
 -- name    : ReciprocityTheory.ChartRestriction.DS.Mult1.S0.A.nIntAt_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T05:50:08.405413+00:00
 -- url     : https://prove2.me/theorems/dc9e5b6c-20e1-56f1-a17b-c391ce7ac967

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_08.Thm_Formalism_L2_Col_conjO_gz
 -- name    : Formalism.L2.Col.conjO_gz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-03T05:35:41.232169+00:00
 -- url     : https://prove2.me/theorems/0708e1bd-e9a1-5007-8dc9-2490388a4bb4

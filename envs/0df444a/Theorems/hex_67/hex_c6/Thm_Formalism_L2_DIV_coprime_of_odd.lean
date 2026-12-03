@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c6.Thm_Formalism_L2_DIV_coprime_of_odd
 -- name    : Formalism.L2.DIV.coprime_of_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:28.821834+00:00
 -- url     : https://prove2.me/theorems/67c602a5-a7b7-539c-9738-6a7ccfc874c6

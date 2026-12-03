@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ba.Thm_Formalism_L2_DIV_reduction_surjective_bis
 -- name    : Formalism.L2.DIV.reduction_surjective_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T06:17:42.897083+00:00
 -- url     : https://prove2.me/theorems/69baa0b6-b720-4f6c-bc84-822d7f63f0d4

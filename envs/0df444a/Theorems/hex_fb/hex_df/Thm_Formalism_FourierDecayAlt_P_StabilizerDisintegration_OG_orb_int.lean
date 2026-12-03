@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_df.Thm_Formalism_FourierDecayAlt_P_StabilizerDisintegration_OG_orb_int
 -- name    : Formalism.FourierDecayAlt.P.StabilizerDisintegration.OG.orb_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T20:16:29.143565+00:00
 -- url     : https://prove2.me/theorems/fbdf2350-0b9a-5d27-b913-86780c14a2c3

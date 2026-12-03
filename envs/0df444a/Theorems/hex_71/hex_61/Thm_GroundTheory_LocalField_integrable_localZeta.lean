@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_61.Thm_GroundTheory_LocalField_integrable_localZeta
 -- name    : GroundTheory.LocalField.integrable_localZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-25T10:07:39.598162+00:00
 -- url     : https://prove2.me/theorems/7161c657-4404-4d20-b930-fd14c14d3c64

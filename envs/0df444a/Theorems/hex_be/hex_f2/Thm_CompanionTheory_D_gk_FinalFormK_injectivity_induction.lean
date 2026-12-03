@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f2.Thm_CompanionTheory_D_gk_FinalFormK_injectivity_induction
 -- name    : CompanionTheory.D.gk.FinalFormK.injectivity_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-28T16:13:24.060597+00:00
 -- url     : https://prove2.me/theorems/bef2ffd0-c300-512e-b12e-66fcf9ad219b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_12.Thm_Formalism_L2_DIV_NumDatum_aPlus_last
 -- name    : Formalism.L2.DIV.NumDatum.aPlus_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T05:36:24.162534+00:00
 -- url     : https://prove2.me/theorems/7c124ac3-c9c9-5c24-a42a-970ad4f4a1f5

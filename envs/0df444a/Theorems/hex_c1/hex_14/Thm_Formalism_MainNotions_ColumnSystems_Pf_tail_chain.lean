@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_14.Thm_Formalism_MainNotions_ColumnSystems_Pf_tail_chain
 -- name    : Formalism.MainNotions.ColumnSystems.Pf.tail_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-11-28T19:20:05.64699+00:00
 -- url     : https://prove2.me/theorems/c114833d-2caa-463b-be83-f3aa56a7a01c

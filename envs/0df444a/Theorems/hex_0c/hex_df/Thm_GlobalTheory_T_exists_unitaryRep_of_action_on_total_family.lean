@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_df.Thm_GlobalTheory_T_exists_unitaryRep_of_action_on_total_family
 -- name    : GlobalTheory.T.exists_unitaryRep_of_action_on_total_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-29T02:33:21.117228+00:00
 -- url     : https://prove2.me/theorems/0cdf7683-3acb-50cd-aa26-07ede2259696

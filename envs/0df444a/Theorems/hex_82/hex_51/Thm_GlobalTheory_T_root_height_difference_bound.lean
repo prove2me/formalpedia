@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_51.Thm_GlobalTheory_T_root_height_difference_bound
 -- name    : GlobalTheory.T.root_height_difference_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-02T23:04:45.985085+00:00
 -- url     : https://prove2.me/theorems/82517e99-e11f-5eef-9877-e5994cafec0f

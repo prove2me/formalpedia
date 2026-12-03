@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3b.Thm_P2M_GroundTheory_Heights__Heights_SegreChartProjFinite_pow_mem_c96ba42f31b5
 -- name    : P2M_GroundTheory_Heights__Heights_SegreChartProjFinite_pow_mem_c96ba42f31b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-11-25T16:34:50.983193+00:00
 -- url     : https://prove2.me/theorems/3e3bff44-f478-5635-a312-a5fb4bf66a6f

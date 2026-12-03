@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1f.Thm_GlobalTheory_AbLaw_FromCube_weilNondeg
 -- name    : GlobalTheory.AbLaw.FromCube.weilNondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T09:59:50.707798+00:00
 -- url     : https://prove2.me/theorems/971f9fba-72da-4e22-b353-733b7001577a

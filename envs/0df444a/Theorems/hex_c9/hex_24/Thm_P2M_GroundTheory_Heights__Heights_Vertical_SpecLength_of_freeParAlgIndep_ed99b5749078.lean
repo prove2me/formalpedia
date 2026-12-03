@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_24.Thm_P2M_GroundTheory_Heights__Heights_Vertical_SpecLength_of_freeParAlgIndep_ed99b5749078
 -- name    : P2M_GroundTheory_Heights__Heights_Vertical_SpecLength_of_freeParAlgIndep_ed99b5749078
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-11-25T10:15:35.702641+00:00
 -- url     : https://prove2.me/theorems/c924c490-9c92-577e-8b4d-31cc8c3519c1

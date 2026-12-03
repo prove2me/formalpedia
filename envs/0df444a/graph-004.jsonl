@@ -78566,32 +78566,32 @@
 {"parent": "Cramer.primeGap_isBigO_sqrt_mul_log_sq_of_riemannHypothesis", "child": "LandauCriterion.psi_error_of_riemannHypothesis", "via": ["solution"]}
 {"parent": "Cramer.primeGap_isBigO_sqrt_mul_log_sq_of_riemannHypothesis", "child": "LandauExplore.theta_error_of_psi_error", "via": ["solution"]}
 {"parent": "Cramer.primeGap_isBigO_sqrt_mul_log_sq_of_riemannHypothesis", "child": "LindelofHypothesis_GrowthAndZeroCounts", "via": ["solution", "statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_10", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_10", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_11", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_11", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_12", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_12", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_13", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_13", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_14", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_14", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_15", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_15", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_16", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_16", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_17", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_17", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_18", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_18", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_19", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_19", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_8", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_8", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_9", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.lemma_9", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.theorem_3", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["statement"]}
-{"parent": "CrashLocal.ConsNbhd.theorem_3", "child": "CrashLocal_ConsNbhd_Problem", "via": ["statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_10", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_10", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_11", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_11", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_12", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_12", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_13", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_13", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_14", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_14", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_15", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_15", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_16", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_16", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_17", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_17", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_18", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_18", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_19", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_19", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_8", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_8", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_9", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.lemma_9", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.theorem_3", "child": "CrashLocal_ConsNbhd_Algorithms", "via": ["solution", "statement"]}
+{"parent": "CrashLocal.ConsNbhd.theorem_3", "child": "CrashLocal_ConsNbhd_Problem", "via": ["solution", "statement"]}
 {"parent": "CrashLocal_ConsNbhd_Algorithms", "child": "CrashLocal_ConsNbhd_Flooding", "via": ["statement"]}
 {"parent": "CrashLocal_ConsNbhd_Algorithms", "child": "CrashLocal_ConsNbhd_Gathering", "via": ["statement"]}
 {"parent": "CrashLocal_ConsNbhd_Flooding", "child": "CrashLocal_ConsNbhd_Model", "via": ["statement"]}

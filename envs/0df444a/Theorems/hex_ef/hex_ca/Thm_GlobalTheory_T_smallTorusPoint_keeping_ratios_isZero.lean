@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ca.Thm_GlobalTheory_T_smallTorusPoint_keeping_ratios_isZero
 -- name    : GlobalTheory.T.smallTorusPoint_keeping_ratios_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-27T11:35:07.232383+00:00
 -- url     : https://prove2.me/theorems/efcaae28-aa2e-443d-a885-b1e7a9f063e4

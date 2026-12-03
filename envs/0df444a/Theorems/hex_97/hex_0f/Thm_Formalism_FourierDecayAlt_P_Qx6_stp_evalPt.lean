@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0f.Thm_Formalism_FourierDecayAlt_P_Qx6_stp_evalPt
 -- name    : Formalism.FourierDecayAlt.P.Qx6.stp_evalPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-11-28T05:26:47.565353+00:00
 -- url     : https://prove2.me/theorems/970f8167-3c93-5ce4-9a5c-d7eb1aa1f326

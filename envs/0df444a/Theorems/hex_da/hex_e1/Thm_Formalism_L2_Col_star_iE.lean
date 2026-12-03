@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e1.Thm_Formalism_L2_Col_star_iE
 -- name    : Formalism.L2.Col.star_iE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-03T05:36:00.600237+00:00
 -- url     : https://prove2.me/theorems/dae11e47-549e-5b15-b008-582cc9964a8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_39.Thm_GlobalTheory_GLm_Cell_mackey_cell_term_of_block_sizes
 -- name    : GlobalTheory.GLm.Cell.mackey_cell_term_of_block_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-27T22:12:11.284866+00:00
 -- url     : https://prove2.me/theorems/07396d68-5d9b-52e7-b866-e38dd55d8e8f

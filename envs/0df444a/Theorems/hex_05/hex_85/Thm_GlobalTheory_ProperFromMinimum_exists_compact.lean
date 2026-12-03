@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_85.Thm_GlobalTheory_ProperFromMinimum_exists_compact
 -- name    : GlobalTheory.ProperFromMinimum.exists_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-25T15:22:16.080473+00:00
 -- url     : https://prove2.me/theorems/0585e423-65ed-51d0-a980-5a941d7b2b09

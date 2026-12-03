@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3f.Thm_GlobalTheory_AlgFormsFin_fixedForms_finite
 -- name    : GlobalTheory.AlgFormsFin.fixedForms_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-11-27T14:00:28.582693+00:00
 -- url     : https://prove2.me/theorems/cf3f95a5-18e0-5799-aa87-3805a0fd833f

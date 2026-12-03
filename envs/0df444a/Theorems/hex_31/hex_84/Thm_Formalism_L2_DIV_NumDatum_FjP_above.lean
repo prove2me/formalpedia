@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_84.Thm_Formalism_L2_DIV_NumDatum_FjP_above
 -- name    : Formalism.L2.DIV.NumDatum.FjP_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T05:36:23.073244+00:00
 -- url     : https://prove2.me/theorems/318445d1-6e6d-524a-a5c2-2557fec18712
